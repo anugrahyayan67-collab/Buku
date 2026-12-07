@@ -1,7 +1,3 @@
-# Bagian I — Satu Benda Bergetar
-
-Pada Pembuka, titik P hanya naik-turun di tempat. Bagian ini mempelajari gerak semacam itu tanpa gelombang: satu benda yang bolak-balik di sekitar satu posisi. Bab 1 menetapkan bahasanya, yaitu kapan satu getaran selesai dan bagaimana menyatakannya dengan angka dan grafik. Bab 2 menjawab mengapa benda berbalik arah. Bab 3 menjawab mengapa ayunan bisa mengecil atau malah membesar.
-
 # Bab 1 Kapan Satu Getaran Selesai?
 
 ![Gambar 1.1 (a) Bandul sederhana: beban kecil di ujung tali sepanjang L. Titik A dan B adalah dua titik terjauh, O adalah posisi setimbang, dan θ adalah sudut simpangan. (b) Balok pada pegas di atas lantai licin. Simpangan x diukur dari posisi setimbang O; −A dan +A adalah titik terjauh.](fig/1-1-bandul-pegas.png){width=92%}
@@ -137,7 +133,7 @@ Hubungan ini hanya berlaku jika $\theta$ dinyatakan dalam radian, karena radian 
 :::
 
 ::: {.contoh}
-**Contoh 1.1 — Amplitudo dalam tiga bahasa**
+**Contoh 1.1 · Amplitudo dalam tiga bahasa**
 
 Sebuah bandul dengan panjang tali 1,20 m dilepas dari keadaan diam ketika bebannya berada 10,0 cm (diukur sepanjang busur) di kiri titik terendah. Nyatakan amplitudonya sebagai busur dan sebagai sudut. Berapa jarak yang ditempuh beban dalam satu getaran penuh?
 
@@ -165,7 +161,7 @@ Satuan frekuensi adalah **hertz** (Hz), yaitu 1 Hz = 1 getaran per sekon = 1 s�
 Hubungan $f = 1/T$ bukan hukum alam. Ia hanyalah dua cara menyatakan hal yang sama. Jika satu getaran memakan 0,25 s, dalam satu sekon terjadi 4 getaran. Periode yang panjang berarti frekuensi yang kecil.
 
 ::: {.contoh}
-**Contoh 1.2 — Dari stopwatch ke frekuensi**
+**Contoh 1.2 · Dari stopwatch ke frekuensi**
 
 Seorang mahasiswa mencatat bahwa bandulnya menyelesaikan 20 getaran penuh dalam 31,4 s. Tentukan periode dan frekuensinya.
 
@@ -196,7 +192,7 @@ Bagaimana cara mengukur $T$ supaya hasilnya bisa dipercaya? Ada tiga keputusan, 
 :::
 
 ::: {.contoh}
-**Contoh 1.3 — Satu getaran yang hilang**
+**Contoh 1.3 · Satu getaran yang hilang**
 
 Seorang mahasiswa menekan stopwatch sambil berkata "satu" saat beban lewat titik terendah ke kanan, lalu berhenti tepat ketika berkata "dua puluh", setelah 29,8 s. Ia menulis $T$ = 29,8 s / 20 = 1,49 s. Perbaiki hasil itu dan hitung seberapa besar kesalahannya.
 
@@ -314,7 +310,7 @@ Kemiringan grafik $x$–$t$ tidak lain adalah **kecepatan**, $v = \Delta x / \De
 :::
 
 ::: {.contoh}
-**Contoh 1.4 — Membaca satu grafik untuk enam jawaban**
+**Contoh 1.4 · Membaca satu grafik untuk enam jawaban**
 
 Gunakan Gambar 1.3. (a) Berapa amplitudo, periode, dan frekuensinya? (b) Pada saat apa saja dalam selang 0–2 s balok berada di posisi setimbang? (c) Ke mana balok bergerak pada t = 0,5 s? (d) Kapan pertama kali balok kembali ke keadaan yang sama seperti di titik P?
 
@@ -390,7 +386,7 @@ Persamaan pertama menentukan $\cos\varphi$ dari posisi awal. Namun setiap nilai 
 :::
 
 ::: {.contoh}
-**Contoh 1.5 — Meramal posisi**
+**Contoh 1.5 · Meramal posisi**
 
 Balok pada Gambar 1.3 ($A$ = 5,0 cm, $T$ = 2,0 s) dilepas dari $x = +A$ pada $t$ = 0. (a) Tuliskan $x(t)$. (b) Di mana balok pada $t$ = 0,25 s dan $t$ = 1,5 s? (c) Kapan pertama kali balok berada di $x$ = −2,5 cm?
 
@@ -407,7 +403,7 @@ Balok pada Gambar 1.3 ($A$ = 5,0 cm, $T$ = 2,0 s) dilepas dari $x = +A$ pada $t$
 :::
 
 ::: {.contoh}
-**Contoh 1.6 — Posisi sama, keadaan berbeda, fase berbeda**
+**Contoh 1.6 · Posisi sama, keadaan berbeda, fase berbeda**
 
 Balok yang sama ($A$ = 5,0 cm, $T$ = 2,0 s) diamati mulai saat berada di $x$ = +2,5 cm. (a) Tentukan $\varphi$ jika balok sedang bergerak *menuju* O. (b) Tentukan $\varphi$ jika balok sedang bergerak *menjauhi* O. (c) Dalam kasus (a), kapan balok pertama kali mencapai $-A$?
 
@@ -438,7 +434,7 @@ Tiga kasus mendapat nama khusus (Gambar 1.5): **sefase** ($\Delta\varphi$ = 0, $
 ![Gambar 1.5 Dua bandul dengan periode sama (2 s) dan tiga beda fase. Pada panel tengah, bandul 2 mencapai puncaknya 0,5 s (seperempat periode) setelah bandul 1.](fig/1-5-beda-fase.png){width=100%}
 
 ::: {.contoh}
-**Contoh 1.7 — Dari selang waktu ke beda fase**
+**Contoh 1.7 · Dari selang waktu ke beda fase**
 
 Dua bandul identik berperiode 2,0 s. Bandul 2 mencapai ujung kanannya 0,50 s setelah bandul 1. (a) Berapa beda fasenya? (b) Di mana bandul 2 ketika bandul 1 berada di ujung kanan?
 
@@ -457,7 +453,7 @@ Dua bandul identik berperiode 2,0 s. Bandul 2 mencapai ujung kanannya 0,50 s set
 Semua istilah di bab ini juga berlaku untuk balok pada pegas (Gambar 1.1b). Posisi setimbang adalah posisi saat pegas tidak teregang, simpangan $x$ diukur dari sana, dan $A$, $T$, $f$, $\omega$, serta $\varphi$ berarti sama persis. Kosakata ini tidak bergantung pada benda yang bergetar. Itulah gunanya: begitu kamu fasih, kamu bisa memakainya untuk molekul yang bergetar, senar gitar, atau medan listrik dalam gelombang cahaya.
 
 ::: {.contoh}
-**Contoh 1.8 — Membaca rekaman video**
+**Contoh 1.8 · Membaca rekaman video**
 
 Gerak balok pada pegas direkam dengan kamera. Pada rekaman, balok berada di ujung kanan, +4,0 cm, pada $t$ = 0,10 s; di ujung kiri, −4,0 cm, pada $t$ = 0,45 s; dan kembali di ujung kanan pada $t$ = 0,80 s. Tentukan $A$, $T$, $f$, dan $\omega$.
 
@@ -471,18 +467,3 @@ Gerak balok pada pegas direkam dengan kamera. Pada rekaman, balok berada di ujun
 :::
 
 Ada satu perbedaan penting antara pegas dan bandul yang belum bisa kita jelaskan. Jika balok pada pegas ditarik 2 cm atau 6 cm (selama pegasnya tidak teregang berlebihan), periodenya **tetap sama**: pegas ideal benar-benar isokron, tidak hanya untuk simpangan kecil. Bandul hanya isokron secara pendekatan (Gambar 1.4). Mengapa dua benda yang sama-sama "berayun bolak-balik" berperilaku berbeda? Jawabannya terletak pada **gaya** yang menarik benda kembali ke posisi setimbang, dan itulah pertanyaan Bab 2: *kenapa benda berbalik?*
-
-## Ringkasan Bab 1
-
-- **Satu getaran** selesai ketika **keadaan gerak** (posisi *dan* kecepatan) terulang untuk pertama kali. Dari ujung ke ujung (A → B) baru setengah getaran. Setiap posisi di antara kedua ujung dilewati dua kali per getaran, dengan arah berlawanan.
-- **Posisi setimbang**: tempat benda bisa diam. **Simpangan** ($x$, $\theta$, atau $s = L\theta$): letak bertanda dari posisi setimbang. **Amplitudo** $A$: besar simpangan terjauh, bukan jarak ujung ke ujung. Jarak tempuh per getaran sama dengan $4A$.
-- **Periode** $T$ (s) dan **frekuensi** $f = 1/T$ (Hz). Ukur periode dari banyak getaran, mulai dan berhenti di titik setimbang dengan arah yang sama, dan hitung dari nol.
-- Periode bandul sederhana **bergantung sedikit pada amplitudo** (Huygens, 1673; Gambar 1.4). Di bawah sekitar 15°, selisihnya kurang dari 0,5 %. Pegas ideal isokron sepenuhnya.
-- Pada grafik $x$–$t$: tinggi puncak = $A$, jarak antarpuncak = $T$, kemiringan = kecepatan.
-- $x(t) = A\cos(\omega t + \varphi)$, dengan $\omega = 2\pi/T = 2\pi f$ (rad/s). $\varphi$ ditentukan oleh posisi awal **dan** arah gerak awal. Beda fase: $\Delta\varphi = 2\pi\,\Delta t/T$.
-
-::: {.ketukar}
-**Daftar "sering ketukar" bab ini**
-
-A → B vs A → B → A · posisi sama vs keadaan sama · amplitudo vs jarak ujung ke ujung · *recursus* (satu lintasan) vs periode · hitungan "satu" vs "nol" saat mulai · sikloid Huygens vs bandul sederhana · grafik $x$–$t$ vs lintasan · $f$ (Hz) vs $\omega$ (rad/s) · jawaban tunggal $\cos^{-1}$ vs dua kemungkinan fase.
-:::

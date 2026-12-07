@@ -2,7 +2,9 @@
 
 Osilasi, Gelombang, Bunyi, dan Optik Gelombang. Seri "Bengkel Ilmuwan"; hanya Jilid 1 yang dikerjakan. Buku berakhir di optik gelombang dan latihan penutup, tanpa jembatan ke Kimia Kuantum.
 
-Cara membangun: `./build.sh bab01 "Bab 1 Kapan Satu Getaran Selesai?"` (satu bagian) atau `./build.sh semua` (buku utuh). Gambar: `python3 alat/fig_*.py`.
+Cara mencetak (gaya seri, turunan `kimia-anorganik/edisi`): `python3 bengkel-ilmuwan/edisi/cetak.py` (`--lewati-bab` bila isi bab tidak berubah, `--cetak` untuk versi bolak-balik) → `bengkel-ilmuwan/Bengkel-Ilmuwan-Jilid-1.pdf`. Gambar isi: `python3 alat/fig_*.py`; ilustrasi pembuka bab dan halaman bagian: `edisi/pembuka2.py` (tambahkan `bNN` setiap bab baru); sampul: `edisi/sampul.py`; palet petrol–kuningan: `edisi/bi.css`.
+
+Susunan berkas: `pembuka/a-isi.md` (`# Pembuka Judul`), `babNN/a-isi.md` (`# Bab N Judul`, subbab `## N.k`, contoh `**Contoh N.k · Judul**`), `babNN/z-akhir.md` (`# Ringkasan Bab N`, `# Latihan` dengan `## A./B./C.` dan `**N.k**`, `# Pembahasan Latihan`), `bagian.md` (nama dan pengantar bagian, `{bab=a-b}`), `edisi/depan.md` (Kata Pengantar, Cara Memakai). Kotak: `.naskah`, `.rekaan`, `.modern`, `.ketukar`, `.lab`, `.tujuan`, `.mat`, `.contoh`.
 
 ## Peta cakupan dan status
 
