@@ -1,40 +1,4 @@
-# Cara Memakai Buku Ini
-
-Buku ini mengajak kamu belajar seperti orang yang bekerja di bengkel. Di bengkel, kita tidak mulai dengan menghafal nama alat. Kita mulai dengan benda yang perlu diperbaiki, lalu mengamatinya, menggambarnya, menebak penyebab masalahnya, dan memilih pengukuran yang bisa membuktikan tebakan itu salah. Rumus baru dipakai setelah kita tahu persis pertanyaan apa yang ingin dijawab.
-
-Meski begitu, isi buku ini selengkap buku ajar fisika dasar untuk topik osilasi, gelombang, bunyi, dan optik gelombang. Setiap bab berisi definisi, grafik, rumus beserta asal-usulnya, satuan, asumsi, batas berlakunya model, contoh hitung, dan latihan. Bedanya ada pada urutan: masalah dulu, rumus kemudian.
-
-Kamu akan bertemu tiga jenis teks. Ketiganya diberi label agar tidak tercampur.
-
-::: {.naskah}
-**Naskah**
-
-Cuplikan pendek dari tulisan ilmuwan masa lalu yang benar-benar dibaca untuk buku ini. Setiap cuplikan dilengkapi judul karya, halaman atau bagian, sumber yang dibaca (cetakan asli, transkripsi, atau terjemahan), dan terjemahan bahasa Indonesia. Jika sebuah naskah tidak bisa dibuka, buku ini tidak mengutipnya.
-:::
-
-::: {.rekaan}
-**Adegan rekaan**
-
-Percakapan yang sengaja dikarang untuk membantumu ikut menyelidiki. Tokohnya bisa "kamu", seorang Penyelidik, atau teman semeja. Adegan rekaan **bukan** catatan sejarah. Isinya tidak boleh dibaca sebagai ucapan atau pikiran tokoh nyata.
-:::
-
-::: {.modern}
-**Penjelasan modern**
-
-Model, notasi, diagram, dan koreksi sebagaimana dipahami hari ini. Jika ilmuwan masa lalu memakai istilah lain atau keliru, koreksinya ada di sini, bukan dimasukkan ke mulut mereka.
-:::
-
-Selain tiga label itu, ada beberapa kotak lain:
-
-- **Sering ketukar**: dua hal yang mirip dan sering tertukar, diletakkan dekat konsepnya.
-- **Lebih dalam**: turunan atau pembuktian yang boleh dilewati pada bacaan pertama.
-- **Lab**: percobaan sederhana atau simulasi PhET, selalu dengan satu hal yang diubah, satu hal yang ditahan tetap, dan satu hasil yang diamati. Setiap lab punya sketsa pengganti sehingga buku tetap bisa dipelajari tanpa internet.
-
-Latihan di akhir bab disusun bertingkat: **contoh terbimbing** (langkahnya ditunjukkan), **variasi** (petunjuknya sedikit), dan **masalah baru** (tanpa petunjuk rumus; kamu sendiri yang memutuskan gambar, pengukuran, asumsi, dan rumus). Pembahasan diletakkan terpisah dari soal. Coba dulu sebelum membalik halaman.
-
-Satuan yang dipakai adalah SI, dengan koma sebagai tanda desimal: 9,81 m/s², bukan 9.81. Tanda "≈" berarti "kira-kira sama dengan".
-
-# Pembuka: Satu Tali, Dua Cara Melihat
+# Pembuka Satu Tali, Dua Cara Melihat
 
 Ikat salah satu ujung tali panjang ke tiang, pegang ujung lainnya, lalu gerakkan tanganmu naik-turun secara teratur. Sebuah pola bergelombang segera berlari menjauhi tanganmu.
 

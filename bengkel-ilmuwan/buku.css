@@ -80,22 +80,3 @@ div.tujuan li::marker { color:#fff; }
 /* kotak "Lebih dalam" (edisi 3) */
 div.dalam { margin: 5mm 0; padding: 3.5mm 5mm; font-size: 9.9pt; background: #fbf7f2; border: 0.8px solid #e3c7b4; border-top: 1.4mm solid var(--hangat); border-radius: 0 0 1.5mm 1.5mm; }
 div.dalam > p:first-child > strong:first-child { color: var(--hangat); text-transform: uppercase; letter-spacing: .8px; font-family: "Inter","Liberation Sans",sans-serif; font-size: 9pt; }
-/* Bengkel Ilmuwan: tiga jenis teks + kotak khusus */
-div.naskah,div.rekaan,div.modern,div.ketukar,div.dalam,div.lab,div.latihan,div.masalah { margin: 4.5mm 0; padding: 3mm 5mm; font-size: 9.8pt; }
-div.naskah,div.ketukar,div.lab { page-break-inside: avoid; }
-div.naskah > p:first-child > strong:first-child, div.rekaan > p:first-child > strong:first-child, div.modern > p:first-child > strong:first-child, div.ketukar > p:first-child > strong:first-child, div.dalam > p:first-child > strong:first-child, div.lab > p:first-child > strong:first-child, div.masalah > p:first-child > strong:first-child { font-family:"Inter","Liberation Sans",sans-serif; font-size: 8.6pt; font-weight: 800; padding: 0.5mm 2.5mm; border-radius: 1mm; letter-spacing:.6px; text-transform: uppercase; color:#fff; }
-div.naskah { background:#fbf7ec; border-left: 1.4mm solid #8a6d2b; font-family:"Liberation Serif",serif; }
-div.naskah > p:first-child > strong:first-child { background:#8a6d2b; }
-div.naskah blockquote { margin: 2mm 0 2mm 2mm; font-style: italic; color:#3d3426; }
-div.rekaan { background:#f4f1fa; border-left: 1.4mm solid #6a4fa0; }
-div.rekaan > p:first-child > strong:first-child { background:#6a4fa0; }
-div.modern { background: var(--muda); border-left: 1.4mm solid var(--biru); }
-div.modern > p:first-child > strong:first-child { background: var(--biru); }
-div.ketukar { border: 1.4px solid var(--hangat); border-radius: 1.5mm; background:#fdf6ef; }
-div.ketukar > p:first-child > strong:first-child { background: var(--hangat); }
-div.dalam { border: 0.8px dashed var(--tua); background:#f7fafd; }
-div.dalam > p:first-child > strong:first-child { background: var(--tua); }
-div.lab { background:#eef6f1; border-left: 1.4mm solid #1a8a6a; }
-div.lab > p:first-child > strong:first-child { background:#1a8a6a; }
-div.masalah { border-top: 3px solid var(--tua); border-bottom: 3px solid var(--tua); background:#f6f6f8; }
-div.masalah > p:first-child > strong:first-child { background: var(--tua); }
