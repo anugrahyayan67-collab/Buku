@@ -159,3 +159,12 @@ Setiap kisah di kotak *Jejak ilmuwan* dicek ke sumber yang dapat ditelusuri sebe
 | Soxhlet, SPME, QuEChERS (16.8, 16.10) | Soxhlet 1879 untuk lemak susu; SPME dikembangkan Pawliszyn (± 1990); QuEChERS Anastassiades dkk., J. AOAC Int. 86 (2003) 412–431 | dari ingatan, belum dicek ke sumber primer |
 | Tetapan | *K*D I₂ CCl₄/air ≈ 85; *K* I₃⁻ ≈ 710; titik kritis CO₂ 31,0 °C dan 73,8 bar; tabel pelarut (kerapatan, titik didih, kelarutan dalam air) | Harris; Christian; Lange; nilai *K*ex Cu/Ni-oksin, *D* Fe/eter = 50 ilustratif |
 
+## Bab 17
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Spedding dan lantanida (pembuka, Menuju) | Frank Spedding, Iowa State College/Laboratorium Ames; metode pertukaran ion untuk memisahkan dan memurnikan tanah jarang; resin kation tersulfonasi, eluen asam sitrat yang disangga amonia (paten AS 2 539 282, 1951); laporan 1948 "jumlah makro" | en.wikipedia.org/wiki/Frank_Spedding; patents.google.com/patent/US2539282. Urutan elusi (lantanida kecil keluar lebih dulu) dan kristalisasi bertingkat ribuan kali dari pengetahuan umum |
+| Thompson dan Way (17.4) | Thompson mengamati amonium sulfat ditahan tanah sementara kalsium sulfat keluar; Way (kimiawan Royal Agricultural Society) melaporkan pengamatan kuantitatif pertama 1850; anion tidak ditahan; tafsiran Way: silikat ganda. Tahun mulai percobaan Thompson berbeda antarsumber (1845 atau 1848) sehingga ditulis "sekitar pertengahan 1840-an" | chemistryworld.com (Way's double silicates); zenodo.org/records/1920415. Zeolit awal abad ke-20, resin organik 1930-an, PS-DVB 1940-an dari ingatan |
+| Tetapan dan angka | λ° ion (H⁺ 349,8; OH⁻ 198,6; Na⁺ 50,1; Cl⁻ 76,3; HCO₃⁻ 44,5; ½CO₃²⁻ 69,3); *K*w 1,008 × 10⁻¹⁴; 18,2 MΩ cm (dihitung); selektivitas relatif resin X8 tipikal; tekanan osmotik air laut nyata ≈ 27 bar (koefisien osmotik ≈ 0,9); energi RO nyata 2–3 kali batas termodinamika; urutan elusi Co/Fe/Zn pada resin anion HCl | Harris; Christian; Mulder; Helfferich. Angka energi RO nyata dan urutan elusi dari ingatan |
+| Terapan depot air minum | rangkaian alat depot isi ulang; TDS meter = konduktometer dengan faktor 0,5–0,7 | pengetahuan umum, belum dicek ke peraturan |
+

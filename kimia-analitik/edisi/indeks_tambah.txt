@@ -462,3 +462,31 @@ QuEChERS
 fluida superkritis
 Craig
 Zosel
+pertukaran ion
+resin penukar ion
+kapasitas resin
+ion lawan
+koefisien selektivitas
+elektroselektivitas
+volume retensi
+kapasitas tukar kation
+pelunak air
+deionisasi
+unggun campuran
+dialisis
+eksklusi ukuran
+batas massa molekul
+fluks membran
+rejeksi
+mikrofiltrasi
+ultrafiltrasi
+nanofiltrasi
+diafiltrasi
+polarisasi konsentrasi
+osmosis balik
+tekanan osmotik
+elektrodialisis
+eksklusi Donnan
+supresor
+Spedding
+Way
