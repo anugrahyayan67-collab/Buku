@@ -257,3 +257,11 @@ Satu gagasan menyatukan seluruh bab: pada kesetimbangan, perbandingan aktivitas 
 
 Hitung koefisien aktivitas Ca²⁺ dalam larutan dengan μ = 0,010 M menggunakan (a) hukum pembatas; (b) persamaan diperluas (α = 600 pm); (c) persamaan Davies. Mana yang paling kamu percaya, dan mengapa?
 :::
+
+## Menuju bab berikutnya
+
+Kita kembali ke urine. Hitungan sederhana di awal bab menyebut urine sekitar 440 kali lewat jenuh terhadap kalsium oksalat. Sekarang kita tahu di mana hitungan itu terlalu sederhana. Urine kaya garam, sehingga koefisien aktivitas ion bermuatan dua jauh di bawah satu, dan hasil kali **aktivitas** kalsium dan oksalat jauh lebih kecil dari hasil kali konsentrasinya. Sebagian kalsium terikat sitrat dan sebagian oksalat terikat magnesium sebagai kompleks yang larut. Setelah semua itu diperhitungkan, lewat jenuhnya turun menjadi beberapa puluh kali, dan sisanya ditahan oleh kinetika: kristal sulit terbentuk dan inhibitor menahan pertumbuhannya.
+
+Bab ini membangun alat-alat yang diperlukan untuk penalaran semacam itu: tetapan kesetimbangan dan hubungannya dengan energi bebas, cara menggabungkan tetapan, kelarutan dan ion senama, asam–basa lemah dan kuat, kompleks dan tetapan pembentukan bertahap, diagram tangga, serta aktivitas dan koefisien aktivitas.
+
+Namun hampir setiap soal di bab ini dapat diselesaikan dengan **satu** kesetimbangan utama. Urine menunjukkan bahwa kenyataan tidak begitu: kalsium sekaligus mengendap, membentuk kompleks dengan sitrat, dan dipengaruhi pH lewat oksalat dan sitrat yang dapat terprotonasi. Ketika beberapa kesetimbangan berbagi satu spesies, hitungan "satu persamaan" dapat meleset jauh. Bab 5 membangun cara yang tidak pernah gagal untuk keadaan seperti itu, metode sistematis dengan neraca massa dan neraca muatan, dan memakainya untuk kelarutan yang bergantung pada pH, asam poliprotik, dan larutan penyangga, dimulai dari penyangga paling penting bagi hidup kita: darah.

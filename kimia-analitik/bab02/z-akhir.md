@@ -257,7 +257,7 @@ Data: nilai kritis *t*, *F*, *Q*, dan Grubbs dari Tabel 2.1, Tabel 2.2, dan Lamp
 
 **73.** Dari mana faktor $\sqrt{N_1N_2/(N_1 + N_2)}$ dalam persamaan *t* dua rerata? Turunkan dengan rambatan galat.
 
-**74.** Rayleigh juga dapat membandingkan nitrogen udaranya dengan *satu* nilai nitrogen kimia, misalnya 2,2990 g. Uji apa yang dipakai, dan mengapa uji dua rerata pada Contoh 2.17 lebih tepat?
+**74.** Rayleigh juga dapat membandingkan nitrogen udaranya dengan *satu* nilai nitrogen kimia, misalnya 2,2990 g. Uji apa yang dipakai, dan mengapa uji dua rerata pada Contoh 2.18 lebih tepat?
 
 ## Subbab 2.11: Membandingkan presisi: uji F
 

@@ -15,7 +15,7 @@ $$n\ (\text{mmol}) = \frac{m\ (\text{mg})}{M\ (\text{g mol}^{-1})} = \frac{m\ (\
 Massa molar dalam g mol⁻¹ sama angkanya dengan mg mmol⁻¹. Begitu pula 1 M = 1 mol L⁻¹ = 1 mmol mL⁻¹. Kebanyakan perhitungan titrasi menjadi lebih rapi bila semuanya dikerjakan dalam mmol, mL, dan mg.
 
 ::: {.contoh}
-**Contoh 1.7 · Dari gram ke mol dan ke partikel**
+**Contoh 1.8 · Dari gram ke mol dan ke partikel**
 
 (a) Berapa milimol dan berapa ion Na⁺ dalam 2,500 g NaCl? (b) Berapa mikromol besi dalam 0,250 mg Fe?
 
@@ -64,7 +64,7 @@ sehingga konsentrasi molekul CH₃COOH yang benar-benar ada lebih kecil dari 0,1
 Keduanya dihubungkan oleh **neraca massa**: semua asetat yang dimasukkan harus berada dalam salah satu bentuk, sehingga $c_\text{HOAc} = [\text{CH}_3\text{COOH}] + [\text{CH}_3\text{COO}^-]$. Neraca massa menjadi alat utama di Bab 5.
 
 ::: {.contoh}
-**Contoh 1.8 · Seberapa jauh konsentrasi formal berbeda dari konsentrasi spesies?**
+**Contoh 1.9 · Seberapa jauh konsentrasi formal berbeda dari konsentrasi spesies?**
 
 Larutan asam asetat 0,100 F mempunyai $K_\text{a} = 1{,}75 \times 10^{-5}$. Hitung [CH₃COO⁻] dan [CH₃COOH], lalu persen asam yang terionisasi.
 
@@ -112,7 +112,7 @@ $$\text{pX} = -\log_{10}[\text{X}] \qquad \text{(1.5)}$$
 pH adalah contoh yang paling terkenal, tetapi kita akan sering bertemu pAg (titrasi pengendapan, Bab 10), pCa dan pM (titrasi kompleksometri, Bab 11), dan pK (logaritma tetapan kesetimbangan). Perhatikan dua sifat fungsi p. Pertama, nilainya *naik* bila konsentrasi *turun*. Kedua, setiap perubahan satu satuan p berarti perubahan konsentrasi sepuluh kali. Kurva titrasi yang digambar sebagai pX terhadap volume menampilkan perubahan konsentrasi jutaan kali dalam satu grafik yang rapi.
 
 ::: {.contoh}
-**Contoh 1.9 · Fungsi p dalam campuran garam**
+**Contoh 1.10 · Fungsi p dalam campuran garam**
 
 Larutan dibuat dengan melarutkan NaCl dan CaCl₂ sehingga konsentrasi analitiknya 0,0200 M NaCl dan 0,005 00 M CaCl₂. Hitung pNa, pCa, dan pCl.
 
@@ -130,7 +130,7 @@ $$c = \frac{1000\ \text{mL L}^{-1} \times \rho \times w}{M} \qquad \text{(1.6)}$
 dengan ρ kerapatan (g/mL) dan *w* fraksi massa.
 
 ::: {.contoh}
-**Contoh 1.10 · Molaritas asam klorida pekat**
+**Contoh 1.11 · Molaritas asam klorida pekat**
 
 Botol HCl pekat bertuliskan 37 % (b/b), kerapatan 1,19 g/mL. Berapa molaritasnya?
 
@@ -164,7 +164,7 @@ $$c_\text{pekat} V_\text{pekat} = c_\text{encer} V_\text{encer} \qquad \text{(1.
 Persamaan ini berlaku untuk satuan konsentrasi apa pun yang berbasis volume (M, mg/L, ppm dalam larutan encer), asalkan kedua sisi memakai satuan yang sama.
 
 ::: {.contoh}
-**Contoh 1.11 · Larutan natrium karbonat dari padatan**
+**Contoh 1.12 · Larutan natrium karbonat dari padatan**
 
 Bagaimana membuat 500,0 mL Na₂CO₃ 0,1000 M dari padatan murni yang sudah dikeringkan (*M* = 105,99 g mol⁻¹)?
 
@@ -174,9 +174,9 @@ Bagaimana membuat 500,0 mL Na₂CO₃ 0,1000 M dari padatan murni yang sudah dik
 :::
 
 ::: {.contoh}
-**Contoh 1.12 · Larutan encer dari asam pekat**
+**Contoh 1.13 · Larutan encer dari asam pekat**
 
-Berapa mL HCl pekat (12,1 M, Contoh 1.10) yang diperlukan untuk membuat 1,00 L HCl sekitar 0,100 M?
+Berapa mL HCl pekat (12,1 M, Contoh 1.11) yang diperlukan untuk membuat 1,00 L HCl sekitar 0,100 M?
 
 **Penyelesaian.** $V_\text{pekat} = (0{,}100\ \text{M})(1000\ \text{mL})/(12{,}1\ \text{M}) = 8{,}28$ mL. Ambil sekitar 8,3 mL dengan gelas ukur, masukkan ke dalam ±500 mL air (asam ke air, bukan sebaliknya), lalu encerkan sampai sekitar 1 L.
 
@@ -190,7 +190,7 @@ Larutan standar untuk kurva kalibrasi biasanya dibuat dari **larutan induk** 100
 Mengapa tidak langsung mengencerkan 1 mL larutan induk menjadi 1000 mL? Karena pipet kecil mempunyai galat relatif yang lebih besar. Pipet 1 mL kelas A mempunyai toleransi ±0,006 mL (0,6 %), sedangkan pipet 10 mL ±0,02 mL (0,2 %). Pengenceran bertahap dengan pipet dan labu yang lebih besar sering lebih teliti daripada satu langkah dengan pipet sangat kecil, walaupun setiap langkah menambah galatnya sendiri (rambatan galat, Bab 2). Pengenceran bertahap juga menghemat larutan induk dan memudahkan pembuatan seluruh deret standar.
 
 ::: {.contoh}
-**Contoh 1.13 · Deret standar dengan pengenceran berseri**
+**Contoh 1.14 · Deret standar dengan pengenceran berseri**
 
 Dari larutan induk Fe 1000 mg/L, buatlah larutan kerja 10,0 mg/L, lalu dari larutan kerja itu deret standar 0,50; 1,00; 2,00; dan 4,00 mg/L masing-masing 50,00 mL.
 
@@ -214,7 +214,7 @@ Metode klasik bekerja dengan cara yang sama: analit direaksikan sempurna dengan 
 3. Ubah mol analit menjadi besaran yang diminta (massa, persen, konsentrasi), dengan memperhitungkan pengenceran dan alikuot.
 
 ::: {.contoh}
-**Contoh 1.14 · Membakukan NaOH dengan kalium hidrogen ftalat**
+**Contoh 1.15 · Membakukan NaOH dengan kalium hidrogen ftalat**
 
 Sebanyak 0,5105 g kalium hidrogen ftalat (KHP, KHC₈H₄O₄, *M* = 204,22 g mol⁻¹) dilarutkan dan dititrasi dengan larutan NaOH; titik akhir tercapai pada 24,85 mL. Berapa konsentrasi NaOH?
 
@@ -227,7 +227,7 @@ $$n_\text{KHP} = \frac{510{,}5\ \text{mg}}{204{,}22\ \text{mg mmol}^{-1}} = 2{,}
 :::
 
 ::: {.contoh}
-**Contoh 1.15 · Kadar besi bijih dengan permanganat**
+**Contoh 1.16 · Kadar besi bijih dengan permanganat**
 
 Sebanyak 0,4500 g bijih besi dilarutkan, seluruh besinya direduksi menjadi Fe²⁺, lalu dititrasi dengan KMnO₄ 0,020 00 M; diperlukan 28,40 mL. Hitung persen besi.
 
@@ -239,7 +239,7 @@ $$m_\text{Fe} = 2{,}840\ \text{mmol} \times 55{,}845\ \text{mg mmol}^{-1} = 158{
 :::
 
 ::: {.contoh}
-**Contoh 1.16 · Sulfat dalam pupuk sebagai barium sulfat**
+**Contoh 1.17 · Sulfat dalam pupuk sebagai barium sulfat**
 
 Sebanyak 0,6000 g pupuk dilarutkan dan sulfatnya diendapkan dengan BaCl₂ berlebih. Endapan BaSO₄ yang sudah dipijarkan beratnya 0,7354 g. Hitung persen SO₄²⁻ dan persen S.
 
@@ -252,14 +252,14 @@ dan dengan cara yang sama %S = 0,7354 × (32,06/233,39)/0,6000 × 100 = 16,84 %.
 
 ### Titrasi langsung, titrasi balik, dan analisis tidak langsung
 
-Pada Contoh 1.14 dan 1.15 titran bereaksi langsung dengan analit; ini **titrasi langsung**. Kadang cara itu tidak dapat dipakai: analit berupa padatan yang larut lambat, reaksinya lambat di dekat titik ekuivalen, atau tidak ada indikator yang cocok. Maka dipakai **titrasi balik**: ke dalam sampel ditambahkan pereaksi dalam jumlah *berlebih yang diketahui tepat*, reaksi dibiarkan sempurna, lalu sisa pereaksi dititrasi dengan titran kedua. Logikanya sebuah neraca:
+Pada Contoh 1.15 dan 1.16 titran bereaksi langsung dengan analit; ini **titrasi langsung**. Kadang cara itu tidak dapat dipakai: analit berupa padatan yang larut lambat, reaksinya lambat di dekat titik ekuivalen, atau tidak ada indikator yang cocok. Maka dipakai **titrasi balik**: ke dalam sampel ditambahkan pereaksi dalam jumlah *berlebih yang diketahui tepat*, reaksi dibiarkan sempurna, lalu sisa pereaksi dititrasi dengan titran kedua. Logikanya sebuah neraca:
 
 $$n_\text{pereaksi yang bereaksi dengan analit} = n_\text{pereaksi ditambahkan} - n_\text{pereaksi sisa}$$
 
 Cara ketiga adalah **analisis tidak langsung**: analit diubah lebih dulu menjadi zat lain dengan perbandingan tetap, dan zat lain itulah yang diukur. Kalsium, misalnya, tidak bereaksi dengan permanganat, tetapi dapat diendapkan sebagai CaC₂O₄; endapan dilarutkan dalam asam dan oksalatnya dititrasi dengan permanganat. Dalam semua kasus, kuncinya sama: tulis rantai stoikiometri dari analit sampai zat yang diukur sebelum menghitung.
 
 ::: {.contoh}
-**Contoh 1.17 · Kalsium karbonat dalam antasida dengan titrasi balik**
+**Contoh 1.18 · Kalsium karbonat dalam antasida dengan titrasi balik**
 
 Sebanyak 0,5000 g serbuk tablet antasida direaksikan dengan 50,00 mL HCl 0,2000 M. Setelah larutan dididihkan sebentar untuk mengusir CO₂ dan didinginkan, sisa HCl dititrasi dengan NaOH 0,1000 M sampai titik akhir fenolftalein, memerlukan 21,40 mL. Hitung persen CaCO₃ (anggap hanya CaCO₃ yang bereaksi dengan asam).
 
@@ -315,7 +315,7 @@ $$N_1 V_1 = N_2 V_2 \qquad \text{(1.9)}$$
 untuk reaksi apa pun, tanpa perbandingan stoikiometri.
 
 ::: {.contoh}
-**Contoh 1.18 · Mengubah molaritas ke normalitas**
+**Contoh 1.19 · Mengubah molaritas ke normalitas**
 
 (a) KMnO₄ 0,020 00 M dalam titrasi Fe²⁺ dalam suasana asam. (b) H₂SO₄ 0,0500 M dalam titrasi dengan NaOH. (c) K₂Cr₂O₇ yang berlabel 0,1000 N untuk titrasi redoks (Cr₂O₇²⁻ → 2Cr³⁺).
 

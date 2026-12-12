@@ -8,9 +8,12 @@ def c(x,d=2): return f'{x:.{d}f}'.replace('.',',')
 ksp=[('AgBr','5,0e-13'),('Ag₂CO₃','8,1e-12'),('AgCl','1,8e-10'),('Ag₂CrO₄','1,2e-12'),('AgI','8,3e-17'),('AgIO₃','3,1e-8'),('AgSCN','1,1e-12'),('Ag₂SO₄','1,5e-5'),
 ('Al(OH)₃','3e-34'),('BaCO₃','5,0e-9'),('BaCrO₄','2,1e-10'),('BaSO₄','1,1e-10'),('CaCO₃ (kalsit)','4,5e-9'),('CaC₂O₄·H₂O','1,7e-9'),('CaF₂','3,9e-11'),('Ca(OH)₂','6,5e-6'),('CaSO₄','2,4e-5'),
 ('Cu(OH)₂','4,8e-20'),('CuI','1e-12'),('Fe(OH)₂','7,9e-16'),('Fe(OH)₃','2e-39'),('Hg₂Cl₂','1,2e-18'),('Mg(OH)₂','7,1e-12'),('MgNH₄PO₄','3e-13'),('Mn(OH)₂','1,6e-13'),
-('PbCl₂','1,7e-5'),('PbCrO₄','3e-13'),('PbI₂','7,9e-9'),('PbSO₄','1,6e-8'),('SrSO₄','3,2e-7'),('Zn(OH)₂','3,0e-16')]
-L=['# Lampiran B Hasil Kali Kelarutan','','Tabel B.1 Hasil kali kelarutan *K*sp pada 25 °C dan kekuatan ion nol, diurutkan menurut kation. Nilai untuk endapan yang sangat sukar larut (hidroksida, sulfida) bergantung pada umur dan bentuk kristal endapan, dan di berbagai sumber dapat berbeda sampai beberapa kali lipat; anggap angkanya tepat hanya sampai orde besarnya. Cara memakainya: subbab 4.4–4.5 dan 4.13.','','| Senyawa | *K*sp | p*K*sp | Senyawa | *K*sp | p*K*sp |','|---|---|---|---|---|---|']
-rows=[]
+('PbCl₂','1,7e-5'),('PbCrO₄','3e-13'),('PbI₂','7,9e-9'),('PbSO₄','1,6e-8'),('SrSO₄','3,2e-7'),('Zn(OH)₂','3,0e-16'),
+('Ag₂S','6,3e-50'),('Bi₂S₃','1e-97'),('CdS','8,0e-27'),('CoS (α)','4,0e-21'),('Cr(OH)₃','6,3e-31'),('CuS','6,3e-36'),('FeS','6,3e-18'),('HgS (hitam)','1,6e-52'),
+('MnS (merah muda)','2,5e-10'),('MnS (hijau)','2,5e-13'),('NiS (α)','3,2e-19'),('PbS','8,0e-28'),('SnS','1,0e-25'),('ZnS (sfalerit)','1,6e-24'),('ZnS (segar)','2,5e-22'),
+('CaCrO₄','7,1e-4'),('SrCrO₄','2,2e-5'),('MgCO₃','3,5e-8')]
+L=['# Lampiran B Hasil Kali Kelarutan','','Tabel B.1 Hasil kali kelarutan *K*sp pada 25 °C dan kekuatan ion nol, diurutkan menurut kation. Nilai untuk endapan yang sangat sukar larut (hidroksida, sulfida) bergantung pada umur dan bentuk kristal endapan, dan di berbagai sumber dapat berbeda sampai beberapa kali lipat; anggap angkanya tepat hanya sampai orde besarnya. Cara memakainya: subbab 4.4–4.5 dan 4.13. *K*sp sulfida memakai konvensi $K_\\text{a1}K_\\text{a2}$(H₂S) = 1,24 × 10⁻²¹ (p*K*a₂ ≈ 13,9) dan hanya bermakna bila dipakai dengan konvensi yang sama (subbab 6.3); yang dapat dipercaya adalah perbandingan antarlogam, bukan nilai mutlaknya.','','| Senyawa | *K*sp | p*K*sp | Senyawa | *K*sp | p*K*sp |','|---|---|---|---|---|---|']
+rows=[]; ksp=sorted(ksp,key=lambda t:t[0].lower())
 for n,v in ksp:
     x=float(v.replace(',','.')); d=len(v.split('e')[0].replace(',','').replace('.',''))
     rows.append((n,f(x,max(d,1)),c(-math.log10(x))))
@@ -22,10 +25,11 @@ open(f'{R}/b-ksp.md','w').write('\n'.join(L)+'\n')
 # C: Ka (pKa sebagai data)
 ka=[('asam asetat','CH₃COOH','4,756'),('asam benzoat','C₆H₅COOH','4,202'),('asam borat','B(OH)₃','9,24'),('asam fluorida','HF','3,17'),('asam format','HCOOH','3,745'),
 ('asam hidrosianat','HCN','9,21'),('asam hipoklorit','HOCl','7,53'),('asam kloroasetat','ClCH₂COOH','2,865'),('asam laktat','CH₃CH(OH)COOH','3,86'),('asam nitrit','HNO₂','3,15'),
-('fenol','C₆H₅OH','9,99'),('ion hidrogen sulfat','HSO₄⁻','1,99'),
+('fenol','C₆H₅OH','9,99'),('ion hidrogen kromat','HCrO₄⁻','6,51'),('ion hidrogen sulfat','HSO₄⁻','1,99'),
 ('asam fosfat','H₃PO₄','2,148; 7,199; 12,35'),('asam karbonat','H₂CO₃ (CO₂ + H₂O)','6,351; 10,329'),('asam oksalat','H₂C₂O₄','1,250; 4,266'),('asam ftalat','C₆H₄(COOH)₂','2,950; 5,408'),
 ('asam sitrat','C₃H₅O(COOH)₃','3,128; 4,761; 6,396'),('asam sulfida','H₂S','7,02; sekitar 14 (tidak pasti)'),('asam sulfit','H₂SO₃','1,86; 7,17'),('asam tartrat','(CHOH)₂(COOH)₂','3,036; 4,366'),
-('ion amonium','NH₄⁺','9,244'),('ion metilamonium','CH₃NH₃⁺','10,64'),('ion anilinium','C₆H₅NH₃⁺','4,60'),('ion piridinium','C₅H₅NH⁺','5,23'),('Tris-H⁺','(HOCH₂)₃CNH₃⁺','8,07'),
+('ion amonium','NH₄⁺','9,244'),('ion metilamonium','CH₃NH₃⁺','10,64'),('ion anilinium','C₆H₅NH₃⁺','4,60'),('ion piridinium','C₅H₅NH⁺','5,23'),('Tris-H⁺','(HOCH₂)₃CNH₃⁺','8,07'),('MES','C₆H₁₃NO₄S','6,27'),('MOPS','C₇H₁₅NO₄S','7,18'),('HEPES','C₈H₁₈N₂O₄S','7,56'),
+('glisin','⁺H₃NCH₂COOH','2,35; 9,78'),('alanina','⁺H₃NCH(CH₃)COOH','2,34; 9,69'),
 ('ion etilendiamonium','H₃NCH₂CH₂NH₃²⁺','6,85; 9,93'),('ion besi(III) terhidrasi','Fe(H₂O)₆³⁺','2,19'),('ion aluminium terhidrasi','Al(H₂O)₆³⁺','sekitar 5,0')]
 L=['# Lampiran C Tetapan Penguraian Asam','','Tabel C.1 Tetapan penguraian asam pada 25 °C dan kekuatan ion nol, dinyatakan sebagai p*K*a = −log *K*a. Untuk basa, tabel memuat p*K*a asam konjugatnya; *K*b dihitung dengan $K_\\text{b} = K_\\text{w}/K_\\text{a}$ (subbab 4.9), dengan $K_\\text{w} = 1{,}0 \\times 10^{-14}$ (lebih tepat 1,01 × 10⁻¹⁴, p*K*w = 13,995). Untuk asam poliprotik, p*K*a ditulis berurutan dari proton pertama. Nilai p*K*a₂ H₂S sangat tidak pasti (perkiraan berkisar 12–19).','','| Asam | Rumus | p*K*a | *K*a |','|---|---|---|---|']
 for n,r,p in ka:

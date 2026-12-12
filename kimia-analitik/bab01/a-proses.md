@@ -57,6 +57,18 @@ Kimia analitik juga menjadi dasar bagi cabang kimia lain. Rumus molekul senyawa 
 Laboratorium klinik menjalankan jutaan uji darah setiap hari untuk diagnosis. Badan pengawas obat dan makanan menguji kadar zat aktif dan cemaran pada obat, kosmetik, dan pangan. Industri baja menganalisis karbon dalam logam cair beberapa menit sebelum dituang, lalu menyesuaikan campuran. Pemantauan kualitas udara mengukur partikel halus dan ozon setiap jam. Semua keputusan ini, dari dosis obat sampai komposisi baja, bergantung pada angka yang dihasilkan kimia analitik.
 :::
 
+::: {.contoh}
+**Contoh 1.1 · Pertanyaan petani tentang pupuk urea**
+
+Karung pupuk urea, CO(NH₂)₂, bertuliskan "N 46 %". (a) Apakah angka itu masuk akal untuk urea murni? (b) Laboratorium menganalisis sampel dari karung itu dan memperoleh N 44,8 %. Jika satu-satunya zat lain dalam pupuk tidak mengandung nitrogen, berapa persen urea dalam pupuk?
+
+**Perkiraan.** Urea (*M* ≈ 60) mengandung dua atom N (2 × 14 = 28), jadi sekitar 28/60 ≈ 47 % N.
+
+**Penyelesaian.** (a) *M*(urea) = 12,011 + 15,999 + 2(14,007 + 2 × 1,008) = 60,056 g/mol. Fraksi nitrogen = 2 × 14,007/60,056 = 0,4665, yaitu 46,6 %. Label "46 %" sedikit di bawah nilai teoretis, wajar untuk produk teknis. (b) Persen urea = 44,8/46,65 × 100 = 96,0 %.
+
+**Memahami hasil.** Pertanyaan petani yang sederhana sudah memuat kedua pertanyaan kimia analitik: **apa** (benarkah ini urea, bukan zat lain yang juga mengandung nitrogen?) dan **berapa banyak** (berapa persen nitrogen?). Jawaban (b) bergantung pada anggapan bahwa zat lain tidak mengandung nitrogen; bila pupuk dicampur zat bernitrogen lain, angka 96,0 % menjadi salah walaupun pengukurannya benar. Analis selalu menyebut anggapan seperti ini bersama hasilnya. Ada satu hal lagi yang belum kita jawab: apakah 44,8 % berbeda nyata dari 46 %, atau selisihnya masih dalam ketidakpastian pengukuran? Bab 2 memberi alat untuk menjawabnya.
+:::
+
 ::: {.kuis}
 **Kuis cepat 1.1**
 
@@ -78,7 +90,7 @@ Supaya pembicaraan tentang analisis tidak membingungkan, kita perlu beberapa ist
 - **Penentuan** (*determination*) adalah pengukuran jumlah analit; yang dianalisis adalah sampel. Jadi kita *menganalisis* air sungai untuk *menentukan* kadar merkuri. Perbedaan kata ini kecil, tetapi membantu berpikir jernih: yang memberi angka adalah analit, yang menentukan kesulitan adalah sampel.
 
 ::: {.contoh}
-**Contoh 1.1 · Mengenali analit, matriks, dan gangguan**
+**Contoh 1.2 · Mengenali analit, matriks, dan gangguan**
 
 Sebuah laboratorium diminta memeriksa apakah lipstik impor mengandung timbal melebihi batas. Pada tahap awal, sampel dilarutkan dengan asam nitrat pekat lalu diukur dengan spektrometri serapan atom. Sebutkan jenis analisisnya, analit, matriks, dan satu kemungkinan gangguan.
 
@@ -111,7 +123,7 @@ Ketika seseorang berkata "kami menganalisis besi dengan spektrofotometri", ia se
 Mengapa pembedaan ini berguna? Karena ketika sebuah hasil diragukan, kita tahu di tingkat mana harus mencari. Bila tekniknya tidak cocok (misalnya spektrofotometri dipakai untuk analit yang tidak berwarna dan tidak dapat dibuat berwarna), seluruh pendekatan harus diganti. Bila metodenya kurang selektif untuk matriks tertentu, kita perlu langkah pemisahan atau penopengan. Bila prosedurnya kurang rinci, dua analis dapat melakukan hal yang berbeda tanpa sadar. Seorang analis yang berpikir seperti ilmuwan selalu bertanya: hasil saya ditentukan oleh prinsip, oleh rancangan metode, atau oleh pelaksanaan?
 
 ::: {.contoh}
-**Contoh 1.2 · Menempatkan pernyataan pada tingkat yang benar**
+**Contoh 1.3 · Menempatkan pernyataan pada tingkat yang benar**
 
 Golongkan setiap pernyataan berikut sebagai teknik, metode, prosedur, atau protokol. (a) "Titrasi kompleksometri." (b) "Kesadahan total air ditentukan dengan titrasi EDTA pada pH 10 memakai indikator Eriochrome Black T." (c) "Pipet 50,00 mL sampel ke erlenmeyer 250 mL, tambahkan 2 mL penyangga NH₃/NH₄Cl pH 10 dan 3 tetes indikator, titrasi dengan EDTA 0,01 M sampai warna berubah dari merah anggur menjadi biru." (d) "Standar nasional untuk uji kesadahan air minum, yang mensyaratkan satu blangko dan satu bahan acuan setiap sepuluh sampel."
 
@@ -161,7 +173,7 @@ Patterson tidak menyalahkan alat dan tidak menerima angka yang tidak masuk akal.
 :::
 
 ::: {.contoh}
-**Contoh 1.3 · Merancang proses analisis untuk masalah nyata**
+**Contoh 1.4 · Merancang proses analisis untuk masalah nyata**
 
 Seorang warga mengeluh air sumurnya berbau logam dan meninggalkan noda kuning kecokelatan pada pakaian. Ia ingin tahu apakah perlu memasang saringan. Rancanglah garis besar proses analisisnya dan sebutkan satu sumber galat yang paling perlu diwaspadai pada setiap tahap.
 
@@ -229,7 +241,7 @@ Menurut massa sampel, analisis disebut **makro** bila sampel lebih dari 0,1 g, *
 Kedua skala ini bebas satu sama lain. Menentukan merkuri pada tingkat ppb dalam 1 mL air sungai adalah analisis *semimikro* (1 g sampel) untuk komponen *renik*. Menentukan kadar kalsium dalam 5 mg tulang adalah analisis *mikro* untuk komponen *utama*. Analisis yang paling sulit adalah yang menggabungkan sampel kecil dengan kadar sangat rendah, karena jumlah mutlak analit menjadi sangat kecil, sedangkan sumbangan kontaminasi tidak ikut mengecil.
 
 ::: {.contoh}
-**Contoh 1.4 · Berapa banyak analit yang sebenarnya ditimbang?**
+**Contoh 1.5 · Berapa banyak analit yang sebenarnya ditimbang?**
 
 Hitung massa mutlak analit dalam setiap kasus dan golongkan analisisnya. (a) 0,500 g bijih yang mengandung 35 % besi. (b) 25 mL air minum dengan arsen 8 µg/L. (c) 2,0 mg serbuk obat yang mengandung 98 % parasetamol.
 
@@ -264,14 +276,14 @@ $$c_\text{BD} = \frac{3\,s_\text{bl}}{m} \qquad \text{(1.1)}$$
 
 **Rentang dinamis** (rentang linear) adalah selang konsentrasi tempat hubungan sinyal–konsentrasi berlaku, dari batas kuantitasi sampai konsentrasi tempat garis mulai melengkung. Gambar 1.4 merangkum keempat ciri ini dalam satu kurva kalibrasi.
 
-![Gambar 1.4 Ciri kinerja pada kurva kalibrasi (data Contoh 1.5: *s*_bl = 0,0012, *m* = 0,155 ppm⁻¹). Kiri: kemiringan adalah kepekaan; rentang linear berakhir ketika kurva mulai melengkung. Kanan: perbesaran dekat nol. Pita jingga adalah sebaran sinyal blangko (±3*s*_bl); batas deteksi (BD) dan batas kuantitasi (BK) adalah konsentrasi yang sinyalnya 3*s*_bl dan 10*s*_bl di atas blangko.](fig/kalibrasi.png){width=96%}
+![Gambar 1.4 Ciri kinerja pada kurva kalibrasi (data Contoh 1.6: *s*_bl = 0,0012, *m* = 0,155 ppm⁻¹). Kiri: kemiringan adalah kepekaan; rentang linear berakhir ketika kurva mulai melengkung. Kanan: perbesaran dekat nol. Pita jingga adalah sebaran sinyal blangko (±3*s*_bl); batas deteksi (BD) dan batas kuantitasi (BK) adalah konsentrasi yang sinyalnya 3*s*_bl dan 10*s*_bl di atas blangko.](fig/kalibrasi.png){width=96%}
 
 **Selektivitas** adalah kemampuan metode memberi sinyal hanya dari analit walaupun ada zat lain. Bila zat B ikut memberi sinyal dengan kepekaan $m_\text{B}$, maka **koefisien selektivitas** terhadap analit A adalah $k_\text{B,A} = m_\text{B}/m_\text{A}$. Makin kecil koefisien itu, makin selektif metodenya.
 
 Di samping itu ada ciri praktis: **waktu** per sampel, **biaya** alat dan pereaksi, **keterampilan** yang dibutuhkan, **jumlah sampel** yang tersedia, dan apakah metodenya **merusak** sampel.
 
 ::: {.contoh}
-**Contoh 1.5 · Batas deteksi dari data blangko**
+**Contoh 1.6 · Batas deteksi dari data blangko**
 
 Pada penentuan tembaga dengan spektrofotometri, dua puluh pengukuran blangko memberi simpangan baku serapan 0,0012. Kurva kalibrasi mempunyai kemiringan 0,155 per ppm. Hitung batas deteksi dan batas kuantitasi.
 
@@ -285,7 +297,7 @@ dan batas kuantitasi $10 \times 0{,}0012 / 0{,}155 = 0{,}077$ ppm.
 :::
 
 ::: {.contoh}
-**Contoh 1.6 · Seberapa besar gangguan sebuah zat lain?**
+**Contoh 1.7 · Seberapa besar gangguan sebuah zat lain?**
 
 Pada metode yang sama, nikel juga memberi serapan dengan kemiringan 0,0062 per ppm. Sebuah sampel mengandung 2,0 ppm tembaga dan 10 ppm nikel. Hitung koefisien selektivitas dan galat relatif bila nikel diabaikan.
 

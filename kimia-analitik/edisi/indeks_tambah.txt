@@ -165,3 +165,67 @@ Sørensen
 Debye
 Hückel
 Kielland
+kesetimbangan ganda
+metode sistematis
+neraca massa
+neraca muatan
+galat neraca ion
+sistem terbuka
+tetapan bersyarat
+larutan penyangga
+persamaan Henderson–Hasselbalch
+kapasitas penyangga
+asam poliprotik
+spesies amfoter
+fraksi α
+diagram spesiasi
+diagram logaritma konsentrasi
+kondisi proton
+titik isoelektrik
+zwiter ion
+penyangga Good
+persamaan induk
+Henderson
+Hasselbalch
+Van Slyke
+Good
+analisis kualitatif
+pereaksi golongan
+pereaksi selektif
+pereaksi spesifik
+blanko
+kontrol positif
+semimikro
+sentrifus
+percepatan sentrifugal relatif
+pencucian endapan
+hidrogen sulfida
+tioasetamida
+pengendapan homogen
+skema golongan kation
+subgolongan tembaga
+subgolongan arsen
+amonium polisulfida
+air raja
+dimetilglioksim
+aluminon
+uji nyala
+kaca kobalt
+pereaksi Nessler
+kobaltinitrit
+ekstrak soda
+uji cincin coklat
+uji bintik
+penopeng
+batas identifikasi
+batas pengenceran
+pD
+reaksi Gutzeit
+reaksi Griess
+positif palsu
+negatif palsu
+skema asam–basa
+Fresenius
+Bunsen
+Kirchhoff
+Feigl

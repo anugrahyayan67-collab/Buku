@@ -193,3 +193,11 @@ Kalibrasi menerjemahkan sinyal menjadi konsentrasi. Garis kuadrat terkecil melal
 
 Sampel kontrol dengan μ = 25,0 dan σ = 0,4. Tiga hasil berturut-turut: 25,9; 24,8; 25,9. Apakah metode masih terkendali? Aturan mana yang kamu pakai?
 :::
+
+## Menuju bab berikutnya
+
+Kita kembali ke tongkang berisi 5000 ton bijih tembaga. Angka kadar tembaga yang akhirnya disepakati penjual dan pembeli tidak lahir dari satu alat yang hebat, tetapi dari satu rantai: rencana sampling yang menentukan berapa banyak dan dari mana contoh diambil, pengecilan sampel yang tidak membuang bagian penting, pelarutan yang tidak menghilangkan analit, kalibrasi dengan standar yang dapat ditelusuri, blangko dan sampel kontrol yang membuktikan metode bekerja hari itu, dan uji banding yang membuktikan dua laboratorium sepakat. Setiap mata rantai mempunyai ketidakpastiannya sendiri, dan Bab 2 memberi kita cara menjumlahkannya.
+
+Sampai di sini kita memperlakukan metode analisis hampir sebagai kotak hitam: sampel masuk, sinyal keluar, kalibrasi menerjemahkan. Padahal di dalam kotak itu bekerja kimia. Bijih dilarutkan dalam asam; tembaga diendapkan, dititrasi, atau dikomplekskan; pH diatur dengan penyangga; ion pengganggu ditopengi dengan ligan. Apakah endapan benar-benar lengkap? Apakah titik akhir titrasi tajam? Mengapa pengotor tertentu mengganggu dan yang lain tidak?
+
+Pertanyaan-pertanyaan itu adalah pertanyaan **kesetimbangan kimia**, pokok Bab 4. Bab itu dimulai dengan teka-teki dari tubuh kita sendiri: urine yang menurut hitungan sederhana sudah ratusan kali lewat jenuh terhadap kalsium oksalat, tetapi pada kebanyakan orang tidak membentuk batu ginjal.

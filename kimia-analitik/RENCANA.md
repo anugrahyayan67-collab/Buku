@@ -96,13 +96,17 @@ Status: ☐ belum · ◐ sedang · ☑ selesai
 
 *Catatan Bab 4:* 4 berkas isi (a-dasar, b-kelarutan, c-asambasa, d-kompleks-aktivitas), ± 9 800 kata, 21 contoh (setiap subbab minimal satu), 10 gambar (`alat/gambar/bab04.py`), Tabel 4.1 (parameter ukuran ion Kielland), 3 Jejak ilmuwan (Guldberg–Waage, Sørensen, Debye–Hückel; dicek di `SUMBER.md`), 2 Otak-atik, 67 soal (7 [P]), 26 pertanyaan. Angka: `alat/hitung_bab04.py`, `alat/hitung_contoh04b.py`, `alat/hitung_soal04.py`; Kw = 1,0 × 10⁻¹⁴. Lampiran B (Ksp), C (pKa, pKw), D (tetapan kompleks, EDTA) dibuat bersama bab ini (`alat/lampiran_bcd.py`).
 
-### ☐ Bab 5 Kesetimbangan Ganda dan Larutan Penyangga
+### ☑ Bab 5 Kesetimbangan Ganda dan Larutan Penyangga
 5.1 Mengapa satu persamaan tidak cukup · 5.2 Neraca massa dan neraca muatan · 5.3 Metode sistematis langkah demi langkah · 5.4 Kelarutan yang dipengaruhi pH · 5.5 Kelarutan yang dipengaruhi pembentukan kompleks · 5.6 Larutan penyangga: cara kerja dan persamaan Henderson–Hasselbalch · 5.7 Kapasitas penyangga; membuat penyangga · 5.8 Asam poliprotik: Ka bertahap · 5.9 Spesies amfoter: larutan NaHA · 5.10 Fraksi α dan diagram spesiasi · 5.11 Diagram logaritma konsentrasi · 5.12 Asam amino dan penyangga biologis · 5.13 Menyelesaikan kesetimbangan dengan komputer
+
+*Catatan Bab 5:* 5 berkas isi (a-sistematis, b-kelarutan, c-penyangga, d-poliprotik, e-diagram), ± 11 100 kata, 18 contoh (setiap subbab minimal satu), gambar belum (penanda `<!-- GAMBAR NANTI -->`), 2 Jejak ilmuwan (Henderson–Hasselbalch, Good), 3 Otak-atik, 67 soal (9 [P]), 26 pertanyaan. Angka: `alat/hitung_bab05.py`, `alat/hitung_soal05.py`. Lampiran C ditambah p*K*a HCrO₄⁻, MES, MOPS, HEPES, glisina, alanina.
 
 ## Bagian III · Analisis Kualitatif
 
-### ☐ Bab 6 Analisis Kualitatif Anorganik
+### ☑ Bab 6 Analisis Kualitatif Anorganik
 6.1 Dari reaksi ke identifikasi: cara berpikir analisis kualitatif · 6.2 Teknik semimikro: pengendapan, sentrifugasi, pencucian, pemanasan · 6.3 Mengatur [S²⁻] dengan pH: dasar pemisahan sulfida · 6.4 Gambaran skema golongan kation · 6.5 Golongan I: Ag⁺, Pb²⁺, Hg₂²⁺ · 6.6 Golongan II: sulfida dalam asam (Cu, Bi, Cd, Hg, Pb; As, Sb, Sn) · 6.7 Golongan III: sulfida dan hidroksida dalam basa (Al, Cr, Fe, Mn, Co, Ni, Zn) · 6.8 Golongan IV: karbonat (Ba, Sr, Ca) · 6.9 Golongan V: Mg²⁺, Na⁺, K⁺, NH₄⁺; uji nyala · 6.10 Skema tanpa H₂S · 6.11 Analisis anion: uji pendahuluan dan uji khusus · 6.12 Menganalisis sampel tak dikenal: dari pengamatan awal sampai kesimpulan · 6.13 Uji kualitatif modern: uji bintik, kertas uji, dan batas deteksi
+
+*Catatan Bab 6:* 5 berkas isi (a-dasar, b-golongan, c-golongan, d-anion, e-modern), ± 14 100 kata, 14 contoh (setiap subbab minimal satu), gambar belum (penanda `<!-- GAMBAR NANTI -->`), 3 Jejak ilmuwan (Fresenius, Bunsen–Kirchhoff, Feigl), 3 Otak-atik, 73 soal (9 [P]), 30 pertanyaan. Angka: `alat/hitung_bab06.py`, `alat/hitung_soal06.py`. Konvensi H₂S: *K*a₁ = 10⁻⁷·⁰², *K*a₂ = 1,3 × 10⁻¹⁴, [H₂S] jenuh 0,10 M, sehingga [S²⁻] = 1,24 × 10⁻²²/[H⁺]²; Lampiran B ditambah Ksp sulfida (konvensi yang sama), kromat, MgCO₃, Cr(OH)₃.
 
 ## Bagian IV · Analisis Kuantitatif Klasik
 

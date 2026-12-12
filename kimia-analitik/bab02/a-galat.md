@@ -62,6 +62,16 @@ Ada tiga cara untuk memperkirakan ketidakpastian, dan analis yang baik memakai k
 
 Perlu dibedakan dua kata yang sering tertukar. **Galat** (*error*) adalah selisih antara hasil dan nilai sebenarnya. Karena nilai sebenarnya hampir tidak pernah diketahui, galat juga hampir tidak pernah diketahui secara pasti. **Ketidakpastian** (*uncertainty*) adalah perkiraan seberapa besar galat itu mungkin terjadi, dan inilah yang dapat kita hitung dan laporkan. Kata "galat" dalam bab ini kadang dipakai secara longgar untuk keduanya, tetapi bedanya penting: kita *melaporkan ketidakpastian*, dan *mencari serta menghilangkan galat*.
 
+::: {.contoh}
+**Contoh 2.1 · Satu angka atau satu rentang?**
+
+(a) Dari enam hasil titrasi di awal subbab ini (24,85; 24,91; 24,80; 24,88; 24,93; 24,86 mL), hitung rerata dan selisih hasil terbesar dan terkecil. (b) Sebuah laboratorium melaporkan timbal 11,0 µg/L dalam air minum yang batasnya 10 µg/L. Apa kesimpulannya bila ketidakpastian (95 %) adalah ±0,5 µg/L, dan bila ±3 µg/L?
+
+**Penyelesaian.** (a) Rerata = 149,23/6 = 24,87 mL; hasil terkecil 24,80 dan terbesar 24,93 mL, selisihnya 0,13 mL. (b) Dengan ±0,5 µg/L, rentangnya 10,5 sampai 11,5 µg/L, seluruhnya di atas batas: air melanggar batas. Dengan ±3 µg/L, rentangnya 8 sampai 14 µg/L, mencakup nilai di bawah maupun di atas batas: data ini belum cukup untuk memutuskan.
+
+**Memahami hasil.** Angka 11,0 µg/L yang sama mendukung dua kesimpulan berbeda, bergantung pada ketidakpastiannya. Karena itu ketidakpastian bukan hiasan di belakang angka, tetapi bagian dari hasil itu sendiri. Pada kasus kedua, jalan keluarnya adalah mengurangi ketidakpastian (mengulang pengukuran, memakai metode yang lebih teliti), dan subbab 2.7–2.9 menunjukkan berapa banyak ulangan yang diperlukan. Selisih 0,13 mL pada bagian (a) adalah bahan mentah untuk menghitung ketidakpastian itu.
+:::
+
 ::: {.kuis}
 **Kuis cepat 2.1**
 
@@ -97,7 +107,7 @@ Galat sistematik dapat dibedakan lagi menurut hubungannya dengan ukuran sampel, 
 ![Gambar 2.1 Galat tetap dan galat sebanding. Kiri: massa analit yang ditemukan terhadap massa analit yang sebenarnya; galat tetap menggeser garis (titik potong tidak nol), galat sebanding mengubah kemiringannya. Kanan: galat relatif akibat kehilangan tetap 0,40 mg mengecil ketika massa analit bertambah.](fig/galat-tetap.png)
 
 ::: {.contoh}
-**Contoh 2.1 · Kehilangan endapan: galat tetap**
+**Contoh 2.2 · Kehilangan endapan: galat tetap**
 
 Pada suatu penentuan gravimetri, pencucian endapan dengan 200 mL air melarutkan sekitar 0,40 mg endapan, berapa pun banyak endapannya. Hitung galat relatif bila massa endapan yang seharusnya 50 mg, 200 mg, dan 500 mg.
 
@@ -110,7 +120,7 @@ $$\frac{-0{,}40}{50} \times 100 = -0{,}80\,\% \qquad \frac{-0{,}40}{200} \times 
 :::
 
 ::: {.contoh}
-**Contoh 2.2 · Konsentrasi titran yang keliru: galat sebanding**
+**Contoh 2.3 · Konsentrasi titran yang keliru: galat sebanding**
 
 Seorang analis memakai larutan KMnO₄ yang di labelnya tertulis 0,020 00 M, padahal konsentrasinya sudah naik menjadi 0,020 20 M karena sebagian air menguap. Ke arah mana dan berapa persen hasil kadar besinya bergeser? Apakah bergantung pada massa sampel?
 
@@ -119,7 +129,7 @@ $$\frac{0{,}020\,00}{0{,}020\,20} = 0{,}9901, \qquad \text{galat relatif} = -0{,
 
 Faktor ini sama berapa pun volume titran, sehingga galat relatifnya −0,99 % untuk sampel kecil maupun besar.
 
-**Memahami hasil.** Memperbesar sampel tidak menolong galat sebanding. Yang menolong adalah membakukan ulang titran pada hari pemakaian. Bandingkan dengan Contoh 2.1: membedakan kedua jenis galat ini langsung menunjukkan obatnya.
+**Memahami hasil.** Memperbesar sampel tidak menolong galat sebanding. Yang menolong adalah membakukan ulang titran pada hari pemakaian. Bandingkan dengan Contoh 2.2: membedakan kedua jenis galat ini langsung menunjukkan obatnya.
 :::
 
 ### Galat acak
@@ -165,14 +175,14 @@ Keterulangan selalu yang paling baik (simpangan bakunya paling kecil), karena pa
 ![Gambar 2.2 Akurasi dan presisi sebagai sebaran hasil ulangan. Metode A tidak bias (pusat sebarannya tepat pada nilai sebenarnya μ) tetapi kurang presisi; metode B presisi tetapi bias. Bias adalah jarak antara rerata dan μ; presisi adalah lebar sebaran.](fig/bias-sebaran.png)
 
 ::: {.contoh}
-**Contoh 2.3 · Galat absolut dan relatif terhadap bahan acuan**
+**Contoh 2.4 · Galat absolut dan relatif terhadap bahan acuan**
 
 Sebuah bahan acuan bijih besi bersertifikat mengandung 35,24 % Fe. Seorang mahasiswa memperoleh rerata 35,09 % dari lima ulangan. Hitung galat absolut dan relatifnya dalam persen dan dalam ppt.
 
 **Penyelesaian.**
 $$E = 35{,}09 - 35{,}24 = -0{,}15\ \text{(satuan \%Fe)} \qquad E_\text{r} = \frac{-0{,}15}{35{,}24} \times 100 = -0{,}43\,\% = -4{,}3\ \text{ppt}$$
 
-**Memahami hasil.** Perhatikan satuan galat absolut: "0,15 % Fe", yaitu satuan kadar, bukan galat relatif 0,15 %. Untuk menghindari kekeliruan ini, sebagian analis menulisnya "−0,15 satuan persen" atau "−0,15 % (absolut)". Apakah −0,43 % ini bias sungguhan atau hanya kebetulan dari galat acak? Pertanyaan ini dijawab dengan uji *t* pada Contoh 2.16.
+**Memahami hasil.** Perhatikan satuan galat absolut: "0,15 % Fe", yaitu satuan kadar, bukan galat relatif 0,15 %. Untuk menghindari kekeliruan ini, sebagian analis menulisnya "−0,15 satuan persen" atau "−0,15 % (absolut)". Apakah −0,43 % ini bias sungguhan atau hanya kebetulan dari galat acak? Pertanyaan ini dijawab dengan uji *t* pada Contoh 2.17.
 :::
 
 ::: {.kuis}
@@ -206,7 +216,7 @@ Blangko tidak dapat menangkap galat yang hanya terjadi bila ada analit atau matr
 Cara keempat memanfaatkan perbedaan galat tetap dan sebanding (subbab 2.2). Analisis beberapa porsi sampel yang massanya berbeda. Bila metodenya bebas galat tetap, banyaknya analit yang ditemukan berbanding lurus dengan massa sampel, dan garisnya melewati titik nol. Bila ada galat tetap, garis itu memotong sumbu tegak tidak di nol, dan kadar yang dihitung (analit ÷ massa sampel) berubah-ubah dengan ukuran sampel.
 
 ::: {.contoh}
-**Contoh 2.4 · Mendeteksi galat tetap dengan variasi ukuran sampel**
+**Contoh 2.5 · Mendeteksi galat tetap dengan variasi ukuran sampel**
 
 Lima porsi sebuah bahan dengan massa berbeda dianalisis. Hasilnya:
 
@@ -233,7 +243,7 @@ Titik potongnya +1,27 mg (dengan simpangan baku sekitar 0,15 mg, jadi jelas buka
 **Memahami hasil.** Galat tetap +1,27 mg menyumbang sekitar +6 % relatif pada porsi 0,2 g (1,27 mg dari 20,99 mg) tetapi hanya +1,2 % pada porsi 1 g. Langkah berikutnya yang wajar adalah menjalankan blangko: bila blangko juga memberi sekitar 1,3 mg, sumbernya pereaksi atau wadah, dan koreksi blangko akan menghilangkannya. Perhatikan juga bahwa uji ini tidak dapat mendeteksi galat sebanding; galat sebanding hanya mengubah kemiringan dan tidak meninggalkan jejak pada titik potong.
 :::
 
-![Gambar 2.3 Data Contoh 2.4. Garis lurus terbaik melalui massa analit yang ditemukan memotong sumbu tegak di +1,27 mg, bukan di nol (perbesaran di kiri bawah): tanda galat tetap. Garis putus-putus adalah hasil yang diharapkan tanpa galat tetap.](fig/ukuran-sampel.png)
+![Gambar 2.3 Data Contoh 2.5. Garis lurus terbaik melalui massa analit yang ditemukan memotong sumbu tegak di +1,27 mg, bukan di nol (perbesaran di kiri bawah): tanda galat tetap. Garis putus-putus adalah hasil yang diharapkan tanpa galat tetap.](fig/ukuran-sampel.png)
 
 ::: {.terapan}
 **Uji banding antarlaboratorium**

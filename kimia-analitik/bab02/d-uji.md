@@ -2,7 +2,7 @@
 
 ### Logika uji hipotesis
 
-Kembali ke Contoh 2.3: bahan acuan bersertifikat 35,24 % Fe, dan lima ulangan seorang mahasiswa memberi rerata 35,09 %. Selisihnya −0,15. Apakah metodenya bias, atau selisih itu kebetulan dari galat acak? Lima hasil lain dari percobaan yang sama pasti memberi rerata yang sedikit berbeda, mungkin 35,13 atau 35,05. Pertanyaannya adalah apakah selisih −0,15 **terlalu besar untuk dianggap kebetulan**.
+Kembali ke Contoh 2.4: bahan acuan bersertifikat 35,24 % Fe, dan lima ulangan seorang mahasiswa memberi rerata 35,09 %. Selisihnya −0,15. Apakah metodenya bias, atau selisih itu kebetulan dari galat acak? Lima hasil lain dari percobaan yang sama pasti memberi rerata yang sedikit berbeda, mungkin 35,13 atau 35,05. Pertanyaannya adalah apakah selisih −0,15 **terlalu besar untuk dianggap kebetulan**.
 
 Statistika menjawab pertanyaan seperti ini dengan cara yang mirip pengadilan. Kita mulai dengan anggapan "tidak bersalah", yang disebut **hipotesis nol** H₀: tidak ada perbedaan, μ = 35,24, dan selisih yang teramati hanya akibat galat acak. Lalu kita hitung seberapa mungkin selisih sebesar itu (atau lebih besar) muncul bila H₀ benar. Bila peluang itu sangat kecil, kita **menolak H₀** dan menyimpulkan bahwa perbedaannya **nyata** (bermakna, *significant*). Batas "sangat kecil" disebut **taraf nyata** α, biasanya 0,05; padanannya, tingkat kepercayaan 95 %.
 
@@ -25,7 +25,7 @@ $$t_\text{hitung} = \frac{|\bar{x} - \mu|}{s/\sqrt{N}} \qquad \text{(2.19)}$$
 dan bandingkan dengan *t*_kritis untuk ν = *N* − 1 pada tingkat kepercayaan yang dipilih (Tabel 2.1). Rumus ini hanyalah selang kepercayaan (2.17) yang dibalik: *t*_hitung > *t*_kritis sama artinya dengan μ berada di luar selang kepercayaan $\bar{x} \pm ts/\sqrt{N}$.
 
 ::: {.contoh}
-**Contoh 2.16 · Apakah metode besi itu bias?**
+**Contoh 2.17 · Apakah metode besi itu bias?**
 
 Lima ulangan analisis bahan acuan bijih besi (nilai sertifikat 35,24 % Fe) memberi 35,08; 35,12; 35,03; 35,15; 35,09 %. Apakah metodenya bias pada tingkat kepercayaan 95 %?
 
@@ -38,11 +38,11 @@ Untuk ν = 4, *t*_kritis (95 %) = 2,776. Karena 7,2 > 2,776, H₀ ditolak: **met
 **Memahami hasil.** Bias −0,15 satuan persen (−0,41 % relatif) kecil, tetapi data yang presisi membuatnya jelas terlihat. Bias negatif pada titrasi besi dengan permanganat biasanya berarti sebagian besi belum tereduksi menjadi Fe²⁺ sebelum dititrasi, misalnya karena reduktornya kurang atau waktu reduksinya terlalu singkat (Bab 13). Uji statistik tidak memberi tahu penyebabnya; ia hanya memberi tahu bahwa ada penyebab yang perlu dicari. Itulah pekerjaan kimiawan.
 :::
 
-![Gambar 2.10 Uji *t* dua sisi untuk Contoh 2.16 (ν = 4). Bila H₀ benar, *t* tersebar mengikuti kurva ini; daerah jingga di kedua ekor (masing-masing 2,5 %) adalah daerah penolakan, di luar ±2,776. Nilai *t* hitung 7,2 jauh di dalam daerah penolakan.](fig/uji-t.png)
+![Gambar 2.10 Uji *t* dua sisi untuk Contoh 2.17 (ν = 4). Bila H₀ benar, *t* tersebar mengikuti kurva ini; daerah jingga di kedua ekor (masing-masing 2,5 %) adalah daerah penolakan, di luar ±2,776. Nilai *t* hitung 7,2 jauh di dalam daerah penolakan.](fig/uji-t.png)
 
 ### Uji satu sisi dan dua sisi
 
-Pada Contoh 2.16 kita bertanya "apakah μ *berbeda* dari 35,24?", tanpa menetapkan arahnya. Perbedaan ke atas atau ke bawah sama-sama berarti bias. Ini **uji dua sisi**: α = 0,05 dibagi dua, 2,5 % di setiap ekor. Kadang pertanyaannya punya arah: "apakah kadar timbal *melebihi* batas?" atau "apakah metode baru *lebih* presisi?". Itu **uji satu sisi**: seluruh 5 % diletakkan di satu ekor, sehingga nilai kritisnya lebih kecil (untuk ν = 4, 2,132 alih-alih 2,776). Arah pertanyaan harus ditetapkan **sebelum** melihat data; memilih uji satu sisi setelah melihat arah perbedaannya adalah kecurangan halus yang menggandakan peluang kesimpulan palsu.
+Pada Contoh 2.17 kita bertanya "apakah μ *berbeda* dari 35,24?", tanpa menetapkan arahnya. Perbedaan ke atas atau ke bawah sama-sama berarti bias. Ini **uji dua sisi**: α = 0,05 dibagi dua, 2,5 % di setiap ekor. Kadang pertanyaannya punya arah: "apakah kadar timbal *melebihi* batas?" atau "apakah metode baru *lebih* presisi?". Itu **uji satu sisi**: seluruh 5 % diletakkan di satu ekor, sehingga nilai kritisnya lebih kecil (untuk ν = 4, 2,132 alih-alih 2,776). Arah pertanyaan harus ditetapkan **sebelum** melihat data; memilih uji satu sisi setelah melihat arah perbedaannya adalah kecurangan halus yang menggandakan peluang kesimpulan palsu.
 
 ### Dua jenis kesalahan keputusan
 
@@ -77,7 +77,7 @@ dan dibandingkan dengan *t*_kritis untuk ν = *N*₁ + *N*₂ − 2. Faktor akar
 Bila presisi kedua kelompok berbeda nyata, penggabungan tidak sah dan dipakai **uji *t* Welch**, yang memakai $\sqrt{s_1^2/N_1 + s_2^2/N_2}$ dengan derajat kebebasan yang dikoreksi. Lembar kerja dan perangkat lunak statistika mengerjakannya otomatis (`T.TEST` dengan tipe 3).
 
 ::: {.contoh}
-**Contoh 2.17 · Nitrogen Rayleigh: apakah kedua gas berbeda?**
+**Contoh 2.18 · Nitrogen Rayleigh: apakah kedua gas berbeda?**
 
 Rayleigh melaporkan massa nitrogen (g) dalam bolanya pada keadaan baku. Nitrogen dari udara (oksigen diikat dengan tembaga panas, besi panas, dan besi(II) hidroksida): 2,3103; 2,3100; 2,3102. Nitrogen kimia (dari nitrogen monoksida, dinitrogen oksida, dua sediaan amonium nitrit, dan urea): 2,3001; 2,2990; 2,2987; 2,2985; 2,2987. Apakah perbedaannya nyata?
 
@@ -118,7 +118,7 @@ $$t_\text{hitung} = \frac{|\bar{d}|}{s_d/\sqrt{N}} \qquad \text{(2.22)}$$
 dengan $s_d$ simpangan baku selisih dan ν = *N* − 1 (*N* = banyaknya pasangan).
 
 ::: {.contoh}
-**Contoh 2.18 · Titrasi lawan KCKT untuk vitamin C**
+**Contoh 2.19 · Titrasi lawan KCKT untuk vitamin C**
 
 | Jus | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---|---|---|---|---|---|
@@ -153,7 +153,7 @@ Variansi yang lebih besar selalu diletakkan di pembilang, sehingga $F \geq 1$. B
 Uji *F* juga punya versi satu sisi dan dua sisi. Bila pertanyaannya "apakah metode A *lebih* presisi daripada B?" (arah ditetapkan sebelumnya), pakai tabel *F* satu sisi 95 %. Bila pertanyaannya "apakah presisi keduanya *berbeda*?", pakai tabel dua sisi (yang setara dengan *F* satu sisi 97,5 %).
 
 ::: {.contoh}
-**Contoh 2.19 · Apakah metode baru lebih presisi?**
+**Contoh 2.20 · Apakah metode baru lebih presisi?**
 
 Metode KCKT baru untuk suatu obat diuji dengan enam ulangan dan memberi *s* = 0,12 %. Metode titrasi lama memberi *s* = 0,31 % dari enam ulangan pada sampel yang sama. (a) Apakah metode baru lebih presisi? (b) Bagaimana bila pertanyaannya hanya "apakah presisinya berbeda?"
 
@@ -207,7 +207,7 @@ Tabel 2.2 Nilai kritis uji *Q* (Dixon) dan uji Grubbs *G*, tingkat kepercayaan 9
 | *G*_kritis | 1,155 | 1,481 | 1,715 | 1,887 | 2,020 | 2,127 | 2,215 | 2,290 |
 
 ::: {.contoh}
-**Contoh 2.20 · Haruskah 20,61 dibuang?**
+**Contoh 2.21 · Haruskah 20,61 dibuang?**
 
 Untuk data klorida di atas (20,15; 20,22; 20,18; 20,61; 20,19; 20,24 %), tidak ada catatan laboratorium yang menjelaskan hasil 20,61. Uji dengan uji *Q* dan uji Grubbs pada 95 %.
 
@@ -280,7 +280,7 @@ Bila sinyal sampel tidak dapat dibedakan dari blangko, jangan melaporkan "0" ata
 Laboratorium terakreditasi umumnya melaporkan **ketidakpastian yang diperluas** *U* = *k* × *u*_c, dengan *u*_c ketidakpastian baku gabungan dari anggaran ketidakpastian (subbab 2.6) dan *k* faktor cakupan, biasanya 2 (setara kira-kira tingkat kepercayaan 95 % untuk derajat kebebasan besar). Pernyataan seperti "Fe = 35,09 % ± 0,06 % (*k* = 2)" berarti ketidakpastian baku gabungannya 0,03 %. Pendekatan ini diatur dalam *Guide to the Expression of Uncertainty in Measurement* (GUM) dan pedoman EURACHEM/CITAC, dan dibahas lebih lanjut di buku *Statistika untuk Kimia*.
 
 ::: {.contoh}
-**Contoh 2.21 · Dari data mentah ke laporan**
+**Contoh 2.22 · Dari data mentah ke laporan**
 
 Empat pembakuan larutan NaOH dengan KHP memberi 0,1012; 0,1007; 0,1015; 0,1010 M. Catatan laboratorium tidak menunjukkan masalah. Susunlah laporan hasilnya.
 
@@ -295,7 +295,7 @@ $$\frac{t\,s}{\sqrt{N}} = \frac{3{,}182 \times 0{,}000\,34}{2} = 0{,}000\,54\ \t
 
 *Laporan:* **Konsentrasi NaOH = 0,1011 ± 0,0005 M** (rerata ± selang kepercayaan 95 %, *N* = 4; dibakukan dengan KHP, titik akhir fenolftalein).
 
-**Memahami hasil.** Bandingkan selang ini (±0,0005 M, atau 0,5 %) dengan anggaran ketidakpastian Contoh 2.8 (±0,0002 M, atau 0,15 %, untuk satu pembakuan). Sebaran nyata empat pembakuan lebih besar daripada yang diramalkan dari ketidakpastian buret dan neraca saja. Itu petunjuk berharga: ada sumber galat acak yang belum masuk anggaran, mungkin penilaian titik akhir fenolftalein yang pudar, atau CO₂ yang terserap selama titrasi. Membandingkan "galat yang diramalkan" dengan "galat yang teramati" adalah cara terbaik untuk menemukan sumber galat yang tersembunyi.
+**Memahami hasil.** Bandingkan selang ini (±0,0005 M, atau 0,5 %) dengan anggaran ketidakpastian Contoh 2.9 (±0,0002 M, atau 0,15 %, untuk satu pembakuan). Sebaran nyata empat pembakuan lebih besar daripada yang diramalkan dari ketidakpastian buret dan neraca saja. Itu petunjuk berharga: ada sumber galat acak yang belum masuk anggaran, mungkin penilaian titik akhir fenolftalein yang pudar, atau CO₂ yang terserap selama titrasi. Membandingkan "galat yang diramalkan" dengan "galat yang teramati" adalah cara terbaik untuk menemukan sumber galat yang tersembunyi.
 :::
 
 ::: {.strategi}
@@ -324,3 +324,11 @@ Uji statistik menjawab satu pertanyaan: apakah perbedaan yang teramati lebih bes
 
 Tulis ulang laporan berikut dengan benar: (a) "Kadar Fe = 35,094356 % ± 0,0559 %"; (b) "Pb = 0,00 mg/L" (batas deteksi metode 0,005 mg/L); (c) "Kadar air = 12,3 %" untuk sampel tepung yang dianalisis tiga kali dengan *s* = 0,4 %.
 :::
+
+## Menuju bab berikutnya
+
+Kita kembali ke Rayleigh. Selisih 11 mg antara dua bola nitrogen bukan "galat percobaan", karena uji statistik menunjukkan bahwa selisih itu berkali-kali lebih besar daripada sebaran penimbangannya sendiri. Ketika galat acak sudah diukur dengan jujur, sisanya harus dijelaskan dengan kimia, dan penjelasan itu adalah unsur baru. Statistika tidak menemukan argon; statistika memberi Rayleigh keberanian untuk **tidak** membuang selisih yang kecil.
+
+Bab ini memberi kita bahasa untuk ketidakpastian. Kita membedakan galat acak, sistematik, dan kasar; menulis angka dengan angka penting yang jujur; merambatkan ketidakpastian dari setiap pengukuran ke hasil akhir; menghitung rerata, simpangan baku, dan selang kepercayaan; serta memakai uji *t*, uji *F*, dan uji pencilan untuk mengambil keputusan.
+
+Tetapi Rayleigh beruntung dalam satu hal: sampelnya adalah gas murni yang dapat ia buat sendiri, dan neracanya mengukur massa secara langsung. Kebanyakan analis tidak seberuntung itu. Sampel mereka diambil dari bahan yang besar dan tidak seragam, satu bongkah bijih atau satu sungai, dan alat mereka tidak mengukur kadar secara langsung, tetapi sinyal yang harus diterjemahkan menjadi kadar. Bab 3 membahas kedua sisi itu: **sampling**, yang sering menjadi sumber ketidakpastian terbesar, dan **kalibrasi**, yang menghubungkan sinyal dengan konsentrasi, beserta sistem jaminan mutu yang menjaga keduanya.

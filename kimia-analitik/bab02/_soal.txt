@@ -102,7 +102,7 @@ Metode A: $\bar{x}$ = 24,31; *s* = 0,04; *N* = 5. Metode B: $\bar{x}$ = 24,48; *
 Dua laboratorium menganalisis sampel yang sama: lab 1: $\bar{x}$ = 15,42; *s* = 0,11; *N* = 6. Lab 2: $\bar{x}$ = 15,61; *s* = 0,09; *N* = 6. Apakah hasilnya berbeda nyata? ||| *F* = 1,49 (boleh digabung); *s*_gab = 0,10; *t* = 3,27 > 2,228; berbeda nyata
 Mengapa perbandingan dua metode pada sepuluh sampel yang kadarnya sangat berbeda harus memakai uji *t* berpasangan? ||| sebaran antarsampel sangat besar dan akan menutupi perbedaan antarmetode; uji berpasangan menghilangkannya dengan memakai selisih per sampel
 Dari mana faktor $\sqrt{N_1N_2/(N_1 + N_2)}$ dalam persamaan *t* dua rerata? Turunkan dengan rambatan galat. ||| ketidakpastian selisih dua rerata $\sqrt{s^2/N_1 + s^2/N_2} = s\sqrt{(N_1 + N_2)/(N_1N_2)}$; *t* = selisih dibagi ketidakpastian itu
-Rayleigh juga dapat membandingkan nitrogen udaranya dengan *satu* nilai nitrogen kimia, misalnya 2,2990 g. Uji apa yang dipakai, dan mengapa uji dua rerata pada Contoh 2.17 lebih tepat? ||| uji *t* satu rerata; tetapi 2,2990 sendiri adalah rerata dengan ketidakpastian, bukan nilai acuan pasti, sehingga ketidakpastian kedua kelompok harus diperhitungkan
+Rayleigh juga dapat membandingkan nitrogen udaranya dengan *satu* nilai nitrogen kimia, misalnya 2,2990 g. Uji apa yang dipakai, dan mengapa uji dua rerata pada Contoh 2.18 lebih tepat? ||| uji *t* satu rerata; tetapi 2,2990 sendiri adalah rerata dengan ketidakpastian, bukan nilai acuan pasti, sehingga ketidakpastian kedua kelompok harus diperhitungkan
 
 ## Subbab 2.11: Membandingkan presisi: uji F
 

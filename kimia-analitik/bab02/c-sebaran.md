@@ -29,7 +29,7 @@ $$z = \frac{x - \mu}{\sigma} \qquad \text{(2.10)}$$
 Peluang untuk setiap nilai *z* dapat dibaca dari tabel sebaran normal atau dihitung dengan fungsi lembar kerja (misalnya `NORM.S.DIST`).
 
 ::: {.contoh}
-**Contoh 2.11 · Seberapa jarang sebuah hasil?**
+**Contoh 2.12 · Seberapa jarang sebuah hasil?**
 
 Dari pengalaman panjang, metode titrasi vitamin C di sebuah laboratorium mempunyai σ = 0,40 mg/100 mL. Untuk jus dengan μ = 48,15 mg/100 mL, berapa peluang satu hasil lebih besar daripada 49,0? Berapa persen hasil yang menyimpang lebih dari 2σ ke arah mana pun?
 
@@ -57,7 +57,7 @@ $$\text{RSD} = \frac{s}{\bar{x}} \times 100\,\% \qquad \text{(2.13)}$$
 Pertanyaan yang hampir selalu muncul: **mengapa dibagi *N* − 1, bukan *N*?** Jawaban intuitifnya: simpangan dihitung dari $\bar{x}$, bukan dari μ yang tidak kita ketahui. Padahal $\bar{x}$ dihitung dari data yang sama, sehingga ia selalu berada "di tengah-tengah" data itu, lebih dekat ke data daripada μ yang sebenarnya. Akibatnya jumlah kuadrat simpangan dari $\bar{x}$ selalu sedikit lebih kecil daripada jumlah kuadrat simpangan dari μ. Membagi dengan *N* − 1 yang lebih kecil mengoreksi kecenderungan ini. Cara lain melihatnya: setelah $\bar{x}$ dihitung, hanya *N* − 1 simpangan yang bebas, karena jumlah semua simpangan $(x_i - \bar{x})$ pasti nol; simpangan terakhir dapat dihitung dari yang lain. Banyaknya nilai yang bebas ini disebut **derajat kebebasan**, ν = *N* − 1. Dengan satu data saja, ν = 0 dan simpangan baku tidak dapat dihitung, sesuai akal sehat: satu pengukuran tidak memberi tahu apa pun tentang sebaran.
 
 ::: {.contoh}
-**Contoh 2.12 · Rerata, simpangan baku, dan RSD**
+**Contoh 2.13 · Rerata, simpangan baku, dan RSD**
 
 Kadar vitamin C sebuah jus jeruk dititrasi enam kali dengan 2,6-diklorofenolindofenol. Hasilnya (mg/100 mL): 48,2; 47,6; 48,9; 48,0; 47,8; 48,4. Hitung rerata, simpangan baku, variansi, dan RSD.
 
@@ -86,7 +86,7 @@ $$s_\text{gab} = \sqrt{\frac{\sum_{i} (x_i - \bar{x}_1)^2 + \sum_{j} (x_j - \bar
 Simpangan setiap data dihitung dari rerata set-nya sendiri, dan satu derajat kebebasan hilang untuk setiap rerata yang dihitung.
 
 ::: {.contoh}
-**Contoh 2.13 · Simpangan baku gabungan dari tiga sampel pupuk**
+**Contoh 2.14 · Simpangan baku gabungan dari tiga sampel pupuk**
 
 Kadar kalium (% K) tiga sampel pupuk ditentukan dengan metode yang sama: sampel 1: 2,31; 2,27; 2,35. Sampel 2: 4,82; 4,90; 4,85; 4,87. Sampel 3: 1,12; 1,09; 1,15. Hitung simpangan baku gabungan.
 
@@ -102,7 +102,7 @@ Mengapa kita mengulang pengukuran? Karena rerata dari *N* hasil lebih dekat ke �
 
 $$\sigma_{\bar{x}} = \frac{\sigma}{\sqrt{N}} \qquad s_{\bar{x}} = \frac{s}{\sqrt{N}} \qquad \text{(2.15)}$$
 
-Besaran ini disebut **simpangan baku rerata** atau **galat baku**. Untuk data Contoh 2.12, $s_{\bar{x}} = 0{,}46/\sqrt{6} = 0{,}19$ mg/100 mL.
+Besaran ini disebut **simpangan baku rerata** atau **galat baku**. Untuk data Contoh 2.13, $s_{\bar{x}} = 0{,}46/\sqrt{6} = 0{,}19$ mg/100 mL.
 
 Faktor $\sqrt{N}$ membawa kabar baik sekaligus kabar buruk. Kabar baik: empat ulangan membuat rerata dua kali lebih pasti daripada satu hasil. Kabar buruk: untuk dua kali lebih pasti lagi, perlu enam belas ulangan; untuk sepuluh kali lebih pasti, seratus ulangan. Mengulang pengukuran cepat sekali kehilangan manfaatnya. Di atas 5–10 ulangan, lebih baik memperbaiki metodenya (subbab 2.6).
 
@@ -154,9 +154,9 @@ Tabel 2.1 Nilai *t* Student untuk selang kepercayaan dua sisi (ν = *N* − 1). 
 ![Gambar 2.8 Sebaran *t* untuk ν = 2 dan ν = 5 dibandingkan dengan sebaran normal (ν = ∞). Sebaran *t* lebih pendek dan berekor lebih tebal, sehingga batas yang memuat 95 % luasnya (garis tegak) lebih jauh dari pusat: 4,30 untuk ν = 2, 2,57 untuk ν = 5, dan 1,96 untuk sebaran normal.](fig/sebaran-t.png)
 
 ::: {.contoh}
-**Contoh 2.14 · Selang kepercayaan vitamin C**
+**Contoh 2.15 · Selang kepercayaan vitamin C**
 
-Dari data Contoh 2.12 ($\bar{x}$ = 48,15; *s* = 0,464; *N* = 6), hitung selang kepercayaan 90 %, 95 %, dan 99 % untuk μ.
+Dari data Contoh 2.13 ($\bar{x}$ = 48,15; *s* = 0,464; *N* = 6), hitung selang kepercayaan 90 %, 95 %, dan 99 % untuk μ.
 
 **Penyelesaian.** ν = 5; dari Tabel 2.1, *t* = 2,015; 2,571; 4,032. Galat baku $s/\sqrt{6} = 0{,}189$.
 
@@ -194,7 +194,7 @@ $$N = \left(\frac{z\,\sigma}{E}\right)^2 \qquad \text{(2.18)}$$
 Bila hanya *s* yang diketahui, *t* bergantung pada *N* yang belum diketahui, sehingga perhitungannya dicoba-ulang: tebak *N*, cari *t*, hitung *N* lagi, sampai stabil.
 
 ::: {.contoh}
-**Contoh 2.15 · Berapa ulangan yang diperlukan?**
+**Contoh 2.16 · Berapa ulangan yang diperlukan?**
 
 Metode vitamin C laboratorium mempunyai σ = 0,40 mg/100 mL (dari ratusan data kendali mutu). Pelanggan meminta hasil dengan selang kepercayaan 95 % tidak lebih lebar daripada ±0,30 mg/100 mL. Berapa ulangan harus dikerjakan?
 
@@ -208,7 +208,7 @@ Bulatkan ke atas: **7 ulangan**. Cek: $1{,}96 \times 0{,}40/\sqrt{7} = 0{,}30$.
 ::: {.otak}
 **Otak-atik: σ diketahui atau tidak?**
 
-Kembali ke data Contoh 2.12, tetapi kali ini anggap hanya tiga hasil pertama yang ada: 48,2; 47,6; 48,9. Reratanya 48,23 dan *s* = 0,65. Dengan *t* (ν = 2): selang 95 % = $48{,}23 \pm 4{,}303 \times 0{,}65/\sqrt{3} = 48{,}23 \pm 1{,}62$. Bila laboratorium sudah tahu σ = 0,40 dari pengalaman panjang, selangnya $48{,}23 \pm 1{,}96 \times 0{,}40/\sqrt{3} = 48{,}23 \pm 0{,}45$, hampir empat kali lebih sempit dengan data yang sama. Pengetahuan tentang presisi metode yang dikumpulkan dari waktu ke waktu (kartu kendali, subbab 3.12) bernilai sama dengan banyak sekali ulangan tambahan.
+Kembali ke data Contoh 2.13, tetapi kali ini anggap hanya tiga hasil pertama yang ada: 48,2; 47,6; 48,9. Reratanya 48,23 dan *s* = 0,65. Dengan *t* (ν = 2): selang 95 % = $48{,}23 \pm 4{,}303 \times 0{,}65/\sqrt{3} = 48{,}23 \pm 1{,}62$. Bila laboratorium sudah tahu σ = 0,40 dari pengalaman panjang, selangnya $48{,}23 \pm 1{,}96 \times 0{,}40/\sqrt{3} = 48{,}23 \pm 0{,}45$, hampir empat kali lebih sempit dengan data yang sama. Pengetahuan tentang presisi metode yang dikumpulkan dari waktu ke waktu (kartu kendali, subbab 3.12) bernilai sama dengan banyak sekali ulangan tambahan.
 :::
 
 ::: {.inti}

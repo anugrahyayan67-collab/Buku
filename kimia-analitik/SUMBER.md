@@ -36,3 +36,26 @@ Setiap kisah di kotak *Jejak ilmuwan* dicek ke sumber yang dapat ditelusuri sebe
 | Parameter ukuran ion (Tabel 4.1) | nilai α dalam pm untuk persamaan Debye–Hückel diperluas | Kielland, *J. Am. Chem. Soc.* 59 (1937) 1675–1678 |
 | *K*sp AgCl dari ΔG°f (Contoh 4.2) | ΔG°f Ag⁺(aq) 77,11; Cl⁻(aq) −131,23; AgCl(s) −109,79 kJ/mol | tabel termodinamika NBS (Wagman dkk., *J. Phys. Chem. Ref. Data* 11, Supl. 2, 1982) |
 
+
+## Bab 5
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Henderson dan Hasselbalch (5.6) | Henderson 1908, "Concerning the relationship between the strength of acids and their capacity to preserve neutrality", *Am. J. Physiol.* 21:173–179; Hasselbalch (Kopenhagen) menulis ulang dalam bentuk logaritma dan memakainya untuk pH darah | en.wikipedia.org/wiki/Henderson–Hasselbalch_equation; memoar NAS tentang L. J. Henderson (nasonline.org) |
+| Van Slyke (5.7) | definisi kapasitas penyangga, *J. Biol. Chem.* 52 (1922) 525–570 | makalah asli |
+| Norman Good (5.12) | Good dkk., "Hydrogen ion buffers for biological research", *Biochemistry* 5 (1966) 467–477; kriteria penyangga Good | en.wikipedia.org/wiki/Good%27s_buffers; PubMed |
+| Penyangga fosfat NIST (5.7) | pH 6,865 pada 25 °C untuk KH₂PO₄/Na₂HPO₄ 0,025 mol/kg | NIST SRM 186 (sertifikat) |
+| Galat neraca ion (5.2) | kriteria penerimaan sekitar ± 2 % untuk air dengan jumlah anion 3–10 meq/L | *Standard Methods for the Examination of Water and Wastewater*, 1030E |
+| Darah (pembuka, akhir) | pH normal 7,35–7,45; p*K*' 6,1 pada 37 °C; [HCO₃⁻] ≈ 24 mM, CO₂ terlarut ≈ 1,2 mM (*P*CO₂ 40 mmHg) | buku teks fisiologi asam–basa standar |
+
+## Bab 6
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Fresenius (6.4) | 1818–1897; magang apotek, belajar di Bonn; *Anleitung zur qualitativen chemischen Analyse* 1841 (disusun di Bonn); asisten Liebig di Giessen; laboratorium Wiesbaden dibuka 1848; mendirikan jurnal kimia analitik | encyclopedia.com (Fresenius, Carl Remigius); GDCh, brosur "Historische Stätten der Chemie: Fresenius" (gdch.de) |
+| Bunsen dan Kirchhoff (6.9) | spektroskopi nyala di Heidelberg; sesium 1860 (garis biru, *caesius*) dari air mineral; rubidium 1861 (garis merah tua, *rubidus*) dari lepidolit | buku teks sejarah kimia; en.wikipedia.org/wiki/Caesium, /Rubidium |
+| Fritz Feigl (6.13) | 1891–1971; Wina; analisis tetes (*Tüpfelanalyse*); kehilangan jabatan 1938; tiba di Brasil 1940, bekerja di Rio de Janeiro; penghargaan Fritz Feigl | en.wikipedia.org/wiki/Fritz_Feigl; geschichte.univie.ac.at (Feigl); encyclopedia.com (Feigl, Fritz) |
+| *K*sp sulfida, *K*a₂ H₂S (6.3) | nilai klasik (CuS 6,3 × 10⁻³⁶, ZnS sfalerit 1,6 × 10⁻²⁴ dan segar 2,5 × 10⁻²², MnS 2,5 × 10⁻¹⁰/10⁻¹³, dll.) konsisten dengan *K*a₂ ≈ 1,3 × 10⁻¹⁴; rentang *K*a₂ terlapor 10⁻¹⁴–10⁻¹⁹ | LibreTexts, tabel E3 *Solubility Constants*; tabel Martell–Smith (unife.it); data tambahan RSC (c8cc00187a) |
+| H₂S (6.10) | penciuman lelah mulai sekitar 100 ppm, saraf penciuman lumpuh sekitar 150 ppm; IDLH NIOSH 100 ppm; beberapa ratus ppm dapat fatal | NIOSH *Pocket Guide to Chemical Hazards*, hidrogen sulfida; OSHA, halaman Hydrogen Sulfide; NRC *Acute Exposure Guideline Levels* (NCBI Bookshelf) |
+| Tioasetamida (6.10) | IARC golongan 2B | daftar IARC Monographs |
+| Arsen (6.13) | pedoman WHO 10 µg/L; reaksi Gutzeit (AsH₃ pada kertas HgBr₂) sebagai dasar kit lapangan; kajian lapangan menemukan negatif palsu pada kadar dekat ambang | WHO *Guidelines for Drinking-water Quality*; Rahman dkk., "Effectiveness and reliability of arsenic field testing kits", *Environ. Sci. Technol.* 36 (2002) 5385–5394 |

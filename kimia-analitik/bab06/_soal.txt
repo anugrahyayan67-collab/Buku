@@ -1,0 +1,113 @@
+## Subbab 6.1: Dari reaksi ke identifikasi: cara berpikir analisis kualitatif
+
+> Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampiran D, semua pada 25 °C. Untuk H₂S jenuh dipakai [S²⁻] = 1,24 × 10⁻²²/[H⁺]² (persamaan (6.3)). Konsentrasi ion logam 0,010 M bila tidak disebut lain. Soal bertanda **[P]** dibahas di akhir bab.
+
+Golongkan setiap pereaksi berikut sebagai pereaksi golongan, pereaksi selektif, atau (mendekati) spesifik, dan beri alasan: (a) HCl encer untuk kation; (b) dimetilglioksim dalam larutan amonia lemah; (c) (NH₄)₂CO₃ dalam penyangga amonia; (d) natrium bismutat dalam HNO₃ untuk Mn²⁺. ||| (a) pereaksi golongan (mengendapkan Ag⁺, Hg₂²⁺, Pb²⁺); (b) selektif (di antara kation umum hanya Ni²⁺ memberi endapan merah); (c) pereaksi golongan (Ba²⁺, Sr²⁺, Ca²⁺); (d) sangat selektif untuk mangan (MnO₄⁻ ungu), tetapi tetap bukan spesifik mutlak
+Larutan mengandung Ag⁺ dan Zn²⁺. Berapa [Ag⁺] yang tersisa bila HCl ditambahkan sampai [Cl⁻] = 0,050 M? Apakah Zn²⁺ ikut mengendap? ||| 3,6 × 10⁻⁹ M; tidak, ZnCl₂ mudah larut
+Larutan mengandung Ag⁺ dan Ba²⁺, masing-masing 0,020 M. Seorang praktikan menambahkan H₂SO₄ lebih dulu sampai [SO₄²⁻] = 0,10 M. Berapa bagian perak yang ikut mengendap sebagai Ag₂SO₄? Apa pelajarannya? ||| [Ag⁺] maks 0,0122 M; sekitar 39 % perak ikut mengendap; perak harus dipisahkan lebih dulu dengan HCl
+Blanko sebuah uji besi dengan tiosianat memberi warna merah muda samar, sama dengan sampel. Apa kesimpulanmu tentang sampel, dan apa yang harus diperbaiki? ||| sampel tidak menunjukkan besi di atas blanko; warna berasal dari pereaksi atau alat yang tercemar besi; ganti pereaksi atau bersihkan alat, ulangi dengan kontrol positif
+@rancang [P] Larutan mengandung Pb²⁺, Cu²⁺, dan Al³⁺, masing-masing 0,010 M. (a) Tunjukkan dengan *K*sp mengapa HCl bukan pilihan yang baik untuk memisahkan timbal. (b) Rancang pemisahan dengan H₂SO₄ dan NH₃, dan hitung sisa setiap ion yang harus mengendap. ||| (a) PbCl₂ baru mulai mengendap pada [Cl⁻] = 0,041 M, dan pada 0,10 M masih 17 % tersisa; (b) H₂SO₄ ([SO₄²⁻] = 0,10 M): sisa Pb²⁺ 1,6 × 10⁻⁷ M (0,0016 %); lalu NH₃ berlebih dengan NH₄⁺ (pH 9,24): Al(OH)₃ mengendap, sisa Al³⁺ ≤ 5,6 × 10⁻²⁰ M; Cu²⁺ tetap larut sebagai Cu(NH₃)₄²⁺ biru
+
+## Subbab 6.2: Teknik semimikro: pengendapan, sentrifugasi, pencucian, pemanasan
+
+Hitung RCF sentrifus dengan jari-jari 12 cm pada 2500 putaran per menit. ||| sekitar 840*g*
+Berapa putaran per menit diperlukan untuk RCF 1500*g* pada jari-jari 9,0 cm? ||| sekitar 3900 putaran per menit
+Endapan menahan 0,08 mL larutan dan dicuci tiga kali dengan 0,5 mL. Berapa bagian pengotor yang tersisa? ||| 2,6 × 10⁻³ (0,26 %)
+Endapan menahan 0,05 mL larutan. Berapa kali paling sedikit endapan harus dicuci dengan 0,5 mL agar pengotor yang tersisa kurang dari 0,1 %? ||| 3 kali (*n* ≥ 2,88)
+Satu tetes (0,05 mL) HCl 6 M diteteskan ke 1,0 mL larutan. Berapa [Cl⁻] yang dihasilkan? Apakah cukup untuk mengendapkan golongan I? ||| 0,29 M; cukup (berlebih sedikit)
+Mengapa tabung semimikro dipanaskan di penangas air, tidak langsung di atas nyala? Sebutkan dua alasan. ||| mencegah letupan (*bumping*) yang menyemburkan isi tabung; membatasi suhu sekitar 100 °C; pemanasan lebih merata
+@cuci [P] Endapan golongan I (AgCl dan PbCl₂) menahan 0,05 mL larutan yang mengandung Cu²⁺ 0,10 M. (a) Berapa mmol tembaga tersisa setelah dua kali pencucian dengan 1,0 mL? (b) Hitung kelarutan PbCl₂ (dari *K*sp) dalam air dan dalam HCl 0,10 M, dalam mg per mL. Cairan pencuci mana yang lebih tepat untuk endapan ini? ||| (a) 5,0 × 10⁻³ mmol menjadi 1,1 × 10⁻⁵ mmol; (b) air 0,016 M (4,5 mg/mL), HCl 0,10 M 1,7 × 10⁻³ M (0,47 mg/mL); HCl encer dingin, karena ion senama menekan pelarutan PbCl₂ (dan AgCl)
+
+## Subbab 6.3: Mengatur [S²⁻] dengan pH: dasar pemisahan sulfida
+
+Hitung [S²⁻] dan log[S²⁻] dalam larutan H₂S jenuh pada pH 1,5; 3,0; dan 5,0. ||| 1,2 × 10⁻¹⁹ (−18,91); 1,2 × 10⁻¹⁶ (−15,91); 1,2 × 10⁻¹² M (−11,91)
+Pada pH berapa CdS mulai mengendap dari larutan Cd²⁺ 1,0 × 10⁻³ M? Apa arti hasilnya? ||| pH −0,60; CdS mengendap bahkan dalam asam sekitar 4 M
+Larutan Cu²⁺ dan Zn²⁺ (masing-masing 0,010 M) dijenuhkan H₂S pada pH 1,0. Hitung sisa tembaga dan *Q*/*K*sp ZnS (segar). Ulangi *Q*/*K*sp untuk pH 2,0. ||| Cu sisa 5,1 × 10⁻¹⁶ M; *Q*/*K*sp ZnS 0,50 (tidak mengendap, tetapi dekat batas); pada pH 2,0 *Q*/*K*sp = 50 (mengendap)
+Larutan Ni²⁺ dan Fe²⁺ (masing-masing 0,010 M) akan dipisahkan dengan H₂S. Pada pH berapa 99 % nikel mengendap? Apakah pemisahan dari besi mungkin? ||| pH 3,71; tidak, karena FeS sudah mulai mengendap pada pH 3,35
+Mengapa garis log[S²⁻] terhadap pH dalam larutan H₂S jenuh (larutan asam) mempunyai kemiringan +2? ||| [S²⁻] ∝ 1/[H⁺]², sehingga log[S²⁻] = tetapan + 2pH
+Pada [H⁺] = 0,30 M, *Q*/*K*sp untuk ZnS sfalerit sekitar 9, tetapi seng tidak mengendap. Jelaskan. ||| endapan yang terbentuk mula-mula adalah ZnS "segar" yang lebih larut (*Q*/*K*sp 0,055); lewat jenuh terhadap sfalerit kecil sehingga pengintian sangat lambat
+@sulfida [P] Larutan mengandung Cd²⁺ dan Zn²⁺, masing-masing 0,010 M, dalam H₂S jenuh. (a) Tentukan rentang [H⁺] sehingga 99,9 % kadmium mengendap dan ZnS (segar) tidak mengendap. (b) Ulangi syarat seng dengan *K*sp sfalerit. Apa artinya? ||| (a) 0,070 M < [H⁺] ≤ 0,39 M (pH 0,40–1,15); (b) seng (sfalerit) baru tidak mengendap bila [H⁺] > 0,88 M, di luar batas kadmium: secara termodinamika tidak ada jendela; pemisahan bekerja karena ZnS segar dan lambatnya pengintian
+
+## Subbab 6.4: Gambaran skema golongan kation
+
+Larutan mengandung Ag⁺, Cu²⁺, dan Zn²⁺. Apa yang terjadi bila (NH₄)₂S ditambahkan langsung dalam larutan basa, tanpa HCl dan H₂S asam lebih dulu? ||| ketiganya mengendap bersama sebagai Ag₂S, CuS, ZnS; tidak ada pemisahan
+Sebutkan tujuan setiap kondisi berikut: (a) HCl golongan I dingin; (b) keasaman golongan II 0,3 M; (c) NH₄Cl di golongan III; (d) (NH₄)₂CO₃ tidak dididihkan. ||| (a) PbCl₂ lebih sukar larut dan kompleks kloro dicegah; (b) mengendapkan CdS, PbS, SnS lengkap tanpa ZnS, CoS, NiS; (c) menahan pH sekitar 9 agar Mg(OH)₂ tidak mengendap dan Al(OH)₃ tidak melarut; (d) (NH₄)₂CO₃ terurai menjadi NH₃ dan CO₂
+Ramalkan pengamatan pada setiap golongan untuk larutan yang mengandung Hg₂²⁺, Fe³⁺, Ba²⁺, dan K⁺. ||| gol. I: endapan putih (Hg₂Cl₂) yang menghitam dengan NH₃; gol. II: kekeruhan belerang putih kekuningan (Fe³⁺ mengoksidasi H₂S); gol. III: endapan hitam FeS; gol. IV: endapan putih BaCO₃ (kromat kuning); gol. V: nyala lila melalui kaca kobalt
+Mengapa nomor golongan dapat berbeda di antara buku, padahal urutan pereaksinya sama? ||| penomoran hanya label; sebagian buku menukar golongan III dan IV atau memecah golongan III; yang penting urutan pereaksi dari yang paling sempit ke yang paling luas
+
+## Subbab 6.5: Golongan I: Ag⁺, Pb²⁺, Hg₂²⁺
+
+Berapa [Ag⁺] tersisa bila [Cl⁻] = 0,050 M? ||| 3,6 × 10⁻⁹ M
+Larutan Pb²⁺ 0,020 M diberi HCl sampai [Cl⁻] = 0,10 M. Berapa persen timbal yang tersisa? Pada [Cl⁻] berapa pengendapan mulai? ||| 8,5 %; 0,029 M
+Tuliskan reaksi Hg₂Cl₂ dengan amonia, dan jelaskan mengapa endapan menjadi hitam. ||| Hg₂Cl₂ + 2NH₃ → Hg + HgNH₂Cl + NH₄⁺ + Cl⁻; disproporsionasi Hg(I) menjadi Hg(0) halus yang hitam dan Hg(II) dalam HgNH₂Cl putih
+Mengapa HCl untuk golongan I tidak boleh terlalu pekat? ||| klorida berlebih membentuk kompleks AgCl₂⁻ dan PbCl₃⁻/PbCl₄²⁻ sehingga endapan melarut kembali
+Mengapa larutan Ag(NH₃)₂⁺ harus diasamkan dengan HNO₃, bukan HCl, untuk menegaskan perak? ||| HCl menambahkan klorida dari luar, sehingga endapan AgCl tidak membuktikan bahwa klorida dan perak berasal dari endapan yang dilarutkan; HNO₃ hanya memecah kompleks (Cl⁻ sudah ada di larutan dari AgCl yang larut)
+@timbal [P] Larutan 1,0 mL mengandung Pb²⁺ 0,050 M. HCl ditambahkan sampai [Cl⁻] = 0,10 M. (a) Berapa persen timbal mengendap, dan berapa mg PbCl₂ yang terbentuk? (b) Bila kelarutan PbCl₂ dalam air mendidih sekitar 30 mg/mL, berapa volume air panas paling sedikit untuk melarutkannya? (c) Timbal yang tidak mengendap masuk golongan II. Berapa sisanya setelah pengendapan PbS pada [H⁺] = 0,30 M? ||| (a) 96,6 %; 13,4 mg; (b) sekitar 0,45 mL (praktisnya 1 mL dan dua kali); (c) 5,8 × 10⁻⁷ M (0,03 % dari 1,7 × 10⁻³ M)
+
+## Subbab 6.6: Golongan II: sulfida dalam asam (Cu, Bi, Cd, Hg, Pb; As, Sb, Sn)
+
+Hitung [S²⁻] dan persen kadmium yang tersisa pada [H⁺] = 0,20 M. ||| 3,1 × 10⁻²¹ M; 0,026 %
+Tuliskan reaksi Fe³⁺ dengan H₂S dalam larutan asam. Apa yang tampak, dan di golongan mana besi akhirnya ditemukan? ||| 2Fe³⁺ + H₂S → 2Fe²⁺ + S + 2H⁺; kekeruhan belerang putih kekuningan; besi ditemukan di golongan III sebagai FeS
+Tuliskan reaksi pelarutan SnS₂ dan As₂S₃ dalam larutan sulfida berlebih. Sifat apa yang membuat keduanya larut? ||| SnS₂ + S²⁻ → SnS₃²⁻; As₂S₃ + 3S²⁻ → 2AsS₃³⁻; sulfida yang bersifat asam (amfoter) membentuk tioanion
+Mengapa natrium ditionit dapat dipakai untuk menegaskan kadmium dengan adanya tembaga? ||| ditionit mereduksi Cu²⁺ menjadi tembaga logam yang disaring, sedangkan Cd²⁺ tidak tereduksi; H₂S lalu memberi CdS kuning tanpa tertutup CuS hitam
+Tuliskan reaksi bismut hidroksida dengan ion stanit dalam basa. ||| 2Bi(OH)₃ + 3Sn(OH)₃⁻ + 3OH⁻ → 2Bi + 3Sn(OH)₆²⁻
+Mengapa As₂S₃ tidak larut dalam HCl pekat, sedangkan Sb₂S₃ dan SnS₂ larut? ||| As₂S₃ sangat sukar larut dan arsen membentuk kompleks kloro yang lemah; antimon dan timah membentuk kompleks kloro yang stabil (SbCl₄⁻, SnCl₆²⁻) yang menarik kesetimbangan ke larutan
+@asam [P] Seorang praktikan menetralkan terlalu banyak sehingga golongan II diendapkan pada [H⁺] = 0,050 M. Larutan mengandung Cd²⁺, Zn²⁺, Co²⁺, dan Ni²⁺, masing-masing 0,010 M. (a) Hitung *Q*/*K*sp untuk ZnS (segar), CoS, dan NiS. (b) Ke subgolongan mana seng yang ikut mengendap akan masuk, dan bagaimana ia dapat menyesatkan uji kadmium? ||| (a) pH 1,30; ZnS 2,0 (dapat mengendap), CoS 0,12, NiS 0,0016; (b) ZnS tidak larut dalam polisulfida sehingga masuk subgolongan tembaga, larut dalam HNO₃, tetap larut dalam NH₃ sebagai Zn(NH₃)₄²⁺, lalu memberi endapan putih ZnS pada uji kadmium yang dapat mengaburkan atau disangka hasil kadmium
+
+## Subbab 6.7: Golongan III: sulfida dan hidroksida dalam basa (Al, Cr, Fe, Mn, Co, Ni, Zn)
+
+Hitung [Mg²⁺] maksimum yang tetap larut pada pH 9,0 dan pH 9,5. ||| 0,071 M; 7,1 × 10⁻³ M
+Larutan mengandung Mg²⁺ 0,050 M. Berapa perbandingan [NH₄⁺]/[NH₃] paling kecil agar Mg(OH)₂ tidak mengendap? ||| pH ≤ 9,08; [NH₄⁺]/[NH₃] ≥ 1,47
+Setarakan reaksi oksidasi kromium(III) oleh H₂O₂ dalam basa, dengan Cr(III) sebagai Cr(OH)₄⁻. ||| 2Cr(OH)₄⁻ + 3H₂O₂ + 2OH⁻ → 2CrO₄²⁻ + 8H₂O
+Setarakan reaksi uji mangan dengan natrium bismutat dalam asam. ||| 2Mn²⁺ + 5BiO₃⁻ + 14H⁺ → 2MnO₄⁻ + 5Bi³⁺ + 7H₂O
+Mengapa CoS dan NiS tidak larut dalam HCl 1 M, padahal *K*sp-nya meramalkan sebaliknya? ||| endapan berubah cepat menjadi bentuk yang jauh lebih sukar dan lambat larut; pelarutannya memerlukan oksidator (air raja, HCl + H₂O₂)
+Endapan golongan III larut sempurna dalam HCl 1 M, dan dengan NaOH + H₂O₂ tidak ada endapan serta larutannya tidak berwarna. Ion apa yang mungkin ada? ||| Al³⁺ dan/atau Zn²⁺ (Co, Ni, Fe, Mn, Cr tidak terdeteksi)
+@magnesium [P] Larutan mengandung Mg²⁺ 0,010 M dan Al³⁺ 0,010 M. NH₃ total 0,50 M dipakai untuk golongan III. (a) Berapa [NH₄⁺] paling sedikit agar Mg(OH)₂ tidak mengendap? (b) Jika NH₄Cl 1,0 M yang dipakai, hitung pH, [Mg²⁺] maksimum, dan [Al³⁺] maksimum. Apakah aluminium masih mengendap lengkap? ||| (a) pH ≤ 9,43, [NH₄⁺] ≥ 0,33 M; (b) pH 8,94; Mg maks 0,092 M; Al maks 4,4 × 10⁻¹⁹ M: aluminium tetap mengendap lengkap
+
+## Subbab 6.8: Golongan IV: karbonat (Ba, Sr, Ca)
+
+Hitung α(CO₃²⁻) dan [CO₃²⁻] pada pH 10,0 bila karbonat total 0,10 M. ||| 0,32; 0,032 M
+Hitung [CrO₄²⁻], sisa barium, dan *Q* SrCrO₄ bila kromat total 0,010 M pada pH 4,0 (Ba²⁺, Sr²⁺ masing-masing 0,010 M). ||| 3,1 × 10⁻⁵ M; 6,8 × 10⁻⁶ M (0,068 %); *Q* = 3,1 × 10⁻⁷ < *K*sp
+Berapa perbandingan *K*sp CaSO₄ terhadap SrSO₄? Mengapa pemisahan strontium dari kalsium dengan sulfat dianggap kurang tajam? ||| 75; selisih kurang dari dua orde besaran, sehingga CaSO₄ mudah ikut mengendap bila pekat
+Sebutkan warna nyala Ba, Sr, Ca, Na, dan K. ||| Ba hijau kekuningan; Sr merah tua (karmin); Ca merah bata; Na kuning; K lila (melalui kaca kobalt)
+Mengapa sebagian kecil magnesium dapat ikut mengendap di golongan IV, dan apa akibatnya bagi uji golongan V? ||| *K*sp MgCO₃ cukup kecil dan larutan lewat jenuh tidak selalu bertahan; uji Mg negatif di golongan V harus dibaca hati-hati
+@kromat [P] Larutan mengandung Ba²⁺ 1,0 × 10⁻³ M dan Sr²⁺ 0,050 M; kromat total 0,010 M. (a) Tentukan rentang pH yang menyisakan barium ≤ 0,1 % tanpa mengendapkan SrCrO₄. (b) Apakah penyangga asetat pH 4,7 masih memadai? ||| (a) pH 4,84 sampai 5,17; (b) hampir: sisa barium 0,14 % (sedikit di atas sasaran), SrCrO₄ tidak mengendap (*Q*/*K*sp 0,35); pH sebaiknya dinaikkan sedikit ke sekitar 5,0
+
+## Subbab 6.9: Golongan V: Mg²⁺, Na⁺, K⁺, NH₄⁺; uji nyala
+
+Sampel 0,5 mL mengandung NH₄⁺ 0,010 M. Selama skema ditambahkan 1 mL NH₃ 6 M. Berapa kali amonium/amonia dari pereaksi dibanding dari sampel? ||| 6 mmol lawan 0,005 mmol, sekitar 1200 kali
+Hitung energi satu foton garis natrium 589,0 nm dan garis kalium 766,5 nm dalam eV dan kJ/mol. ||| Na 2,10 eV (203 kJ/mol); K 1,62 eV (156 kJ/mol)
+Mengapa nyala kalium dilihat melalui kaca kobalt? ||| kaca kobalt menyerap cahaya kuning natrium yang menutupi nyala kalium, tetapi meneruskan sebagian cahaya ungu dan merah kalium
+Tuliskan rumus endapan uji magnesium dengan fosfat dan uji kalium dengan kobaltinitrit. Ion apa yang mengganggu uji kalium? ||| MgNH₄PO₄·6H₂O; K₂Na[Co(NO₂)₆]; NH₄⁺
+Sebuah sampel memberi nyala kuning terang yang bertahan lama, jauh lebih kuat dari blanko. Apa kesimpulanmu? ||| natrium terdeteksi dalam sampel (bukan sekadar cemaran)
+
+## Subbab 6.10: Skema tanpa H₂S
+
+Tioasetamida 1,0 mL 1,0 M dihidrolisis sempurna di dalam lemari asam yang volume udaranya 0,5 m³ (tanpa aliran). Berapa kadar H₂S rata-ratanya (ppm)? Bandingkan dengan IDLH 100 ppm. ||| 24,5 mL H₂S; sekitar 49 ppm, sekitar setengah IDLH; karena itu lemari asam harus menyala (aliran udara membuang gas)
+Tuliskan reaksi hidrolisis tioasetamida dalam larutan basa (hasil sulfida berupa HS⁻). ||| CH₃CSNH₂ + 2OH⁻ → CH₃COO⁻ + NH₃ + HS⁻
+Dalam skema asam–basa, di mana timbal dan aluminium ditemukan? ||| timbal: sebagian di golongan HCl, sisanya di golongan H₂SO₄ (PbSO₄); aluminium: larut dalam NaOH berlebih sebagai Al(OH)₄⁻ (golongan amfoter)
+Apa yang dimaksud pengendapan homogen, dan mengapa endapannya lebih mudah disentrifus? ||| pereaksi pengendap dihasilkan perlahan dan merata di seluruh larutan; lewat jenuh lokal kecil sehingga butir endapan lebih besar dan padat
+
+## Subbab 6.11: Analisis anion: uji pendahuluan dan uji khusus
+
+Berapa mL NH₃ 1,0 M paling sedikit yang diperlukan untuk melarutkan 5 mg AgCl? (Gunakan Contoh 6.11.) ||| sekitar 0,7 mL
+Tuliskan dua reaksi dalam uji cincin coklat. ||| 3Fe²⁺ + NO₃⁻ + 4H⁺ → 3Fe³⁺ + NO + 2H₂O; [Fe(H₂O)₆]²⁺ + NO → [Fe(H₂O)₅NO]²⁺ + H₂O
+Endapan putih dengan BaCl₂ larut dalam HCl encer dan melepaskan gas berbau menusuk yang melunturkan KMnO₄. Anion apa? ||| sulfit (BaSO₃; gas SO₂)
+Dalam uji dengan air klor, lapisan heksana mula-mula ungu, lalu tidak berwarna, lalu jingga coklat. Jelaskan. ||| iodida dioksidasi lebih dulu menjadi I₂ (ungu), lalu I₂ dioksidasi lanjut menjadi IO₃⁻ (tak berwarna), lalu bromida dioksidasi menjadi Br₂ (jingga coklat): sampel mengandung I⁻ dan Br⁻
+Mengapa uji halida dengan AgNO₃ dikerjakan dalam HNO₃ encer? ||| asam mencegah pengendapan garam perak dari anion basa (Ag₂CO₃, Ag₃PO₄, Ag₂CrO₄, Ag₂O)
+@halida [P] Endapan dari uji AgNO₃/HNO₃ berisi 2 mg AgCl dan 2 mg AgI. (a) Endapan dikocok dengan 1,0 mL NH₃ 1,0 M. Berapa mg setiap garam yang larut? (b) Larutan amonia itu diasamkan dengan HNO₃. Apa yang mengendap? (c) Ulangi (a) untuk NH₃ 6,0 M dan nilailah akibatnya. ||| (a) AgCl larut seluruhnya (kapasitas 7,1 mg); AgI hanya 0,009 mg (0,4 %); (b) AgCl putih (dengan jejak AgI yang tidak terlihat): klorida tertegaskan; (c) AgI larut 0,05 mg (2,6 %); endapan setelah diasamkan sedikit kekuningan, tetapi klorida tetap tertegaskan; amonia pekat tidak diperlukan dan menambah gangguan
+
+## Subbab 6.12: Menganalisis sampel tak dikenal: dari pengamatan awal sampai kesimpulan
+
+Larutan jernih mengandung Pb²⁺ 0,010 M. Berapa [SO₄²⁻], [Cl⁻], dan [CrO₄²⁻] maksimum yang dapat ada? ||| SO₄²⁻ 1,6 × 10⁻⁶ M; Cl⁻ 0,041 M; CrO₄²⁻ 3 × 10⁻¹¹ M
+Padatan putih larut sempurna dalam air dingin. Mana yang tidak mungkin menjadi komponennya: NaCl, PbCl₂, AgNO₃, BaSO₄, CaCO₃, KNO₃? ||| BaSO₄ dan CaCO₃ (dan PbCl₂ dalam jumlah lebih dari sekitar 1 g per 100 mL)
+Larutan berwarna biru dan memberi endapan hitam di golongan II. Endapan larut dalam HNO₃ panas, dan dengan NH₃ berlebih larutan menjadi biru tua tanpa endapan. Ion apa yang terdeteksi, dan ion apa dari subgolongan tembaga yang tidak terdeteksi? ||| Cu²⁺ terdeteksi; Hg²⁺ (tidak ada sisa HgS), Bi³⁺ (tidak ada endapan putih) tidak terdeteksi; Pb²⁺ dan Cd²⁺ perlu uji tersendiri
+Sampel dilarutkan dalam HCl encer. Anion apa yang kemudian tidak dapat diuji, dan bagaimana mengatasinya? ||| klorida (dan karbonat, sulfida yang lepas sebagai gas); uji pada sampel asli atau larutkan sebagian sampel dengan HNO₃
+@sampel [P] Larutan hijau sangat pucat. Uji pada sampel asli: NaOH memberi gas yang membirukan lakmus merah; nyala lila terlihat melalui kaca kobalt. HCl: tidak ada endapan. H₂S dalam HCl 0,3 M: endapan kuning yang tidak larut dalam amonium polisulfida. Golongan III: endapan hitam yang tidak larut dalam HCl 1 M; setelah dilarutkan dengan air raja, DMG memberi endapan merah; SCN⁻ dalam aseton tidak memberi warna biru. Golongan IV: tidak ada endapan. Anion: BaCl₂ memberi endapan putih yang tidak larut dalam HCl; AgNO₃/HNO₃ tidak memberi endapan. Tentukan ion yang terdeteksi dan periksa kesesuaiannya. ||| NH₄⁺, K⁺, Cd²⁺, Ni²⁺, SO₄²⁻ terdeteksi; Co²⁺, golongan I, golongan IV, halida tidak terdeteksi; sesuai: semua sulfatnya larut, warna hijau pucat dari Ni²⁺, misalnya campuran (NH₄)₂SO₄, K₂SO₄, CdSO₄, NiSO₄
+
+## Subbab 6.13: Uji kualitatif modern: uji bintik, kertas uji, dan batas deteksi
+
+Sebuah uji bintik mempunyai batas identifikasi 0,5 µg dengan tetes 0,03 mL. Hitung konsentrasi batas dan p*D*. ||| 16,7 µg/mL; p*D* 4,78
+Uji tembaga mempunyai p*D* 6,0. Nyatakan dalam µg/mL dan mol/L. ||| 1,0 µg/mL; 1,6 × 10⁻⁵ M
+Kit arsen memakai 100 mL sampel, 90 % arsen sampai ke kertas, dan noda terlihat mulai 0,5 µg. Berapa kadar arsen terendah yang terdeteksi? Apakah kit ini memadai untuk ambang 10 µg/L? ||| 5,6 µg/L; memadai, batasnya sekitar setengah ambang
+Beri satu contoh positif palsu dan satu contoh negatif palsu dari skema golongan, dan cara mencegahnya. ||| positif palsu: nyala kuning natrium dari cemaran (cegah dengan blanko); negatif palsu: timbal tidak mengendap di golongan I karena encer (cari lagi di golongan II), atau Mg hilang di golongan III tanpa NH₄Cl

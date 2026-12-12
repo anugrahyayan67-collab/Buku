@@ -15,6 +15,7 @@ Tabel C.1 Tetapan penguraian asam pada 25 °C dan kekuatan ion nol, dinyatakan s
 | asam laktat | CH₃CH(OH)COOH | 3,86 | 1,38 × 10⁻⁴ |
 | asam nitrit | HNO₂ | 3,15 | 7,08 × 10⁻⁴ |
 | fenol | C₆H₅OH | 9,99 | 1,02 × 10⁻¹⁰ |
+| ion hidrogen kromat | HCrO₄⁻ | 6,51 | 3,09 × 10⁻⁷ |
 | ion hidrogen sulfat | HSO₄⁻ | 1,99 | 1,02 × 10⁻² |
 | asam fosfat | H₃PO₄ | 2,148; 7,199; 12,35 | 7,11 × 10⁻³; 6,32 × 10⁻⁸; 4,47 × 10⁻¹³ |
 | asam karbonat | H₂CO₃ (CO₂ + H₂O) | 6,351; 10,329 | 4,46 × 10⁻⁷; 4,69 × 10⁻¹¹ |
@@ -29,6 +30,11 @@ Tabel C.1 Tetapan penguraian asam pada 25 °C dan kekuatan ion nol, dinyatakan s
 | ion anilinium | C₆H₅NH₃⁺ | 4,60 | 2,51 × 10⁻⁵ |
 | ion piridinium | C₅H₅NH⁺ | 5,23 | 5,89 × 10⁻⁶ |
 | Tris-H⁺ | (HOCH₂)₃CNH₃⁺ | 8,07 | 8,51 × 10⁻⁹ |
+| MES | C₆H₁₃NO₄S | 6,27 | 5,37 × 10⁻⁷ |
+| MOPS | C₇H₁₅NO₄S | 7,18 | 6,61 × 10⁻⁸ |
+| HEPES | C₈H₁₈N₂O₄S | 7,56 | 2,75 × 10⁻⁸ |
+| glisin | ⁺H₃NCH₂COOH | 2,35; 9,78 | 4,47 × 10⁻³; 1,66 × 10⁻¹⁰ |
+| alanina | ⁺H₃NCH(CH₃)COOH | 2,34; 9,69 | 4,57 × 10⁻³; 2,04 × 10⁻¹⁰ |
 | ion etilendiamonium | H₃NCH₂CH₂NH₃²⁺ | 6,85; 9,93 | 1,41 × 10⁻⁷; 1,17 × 10⁻¹⁰ |
 | ion besi(III) terhidrasi | Fe(H₂O)₆³⁺ | 2,19 | 6,46 × 10⁻³ |
 | ion aluminium terhidrasi | Al(H₂O)₆³⁺ | sekitar 5,0 | — |

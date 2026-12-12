@@ -16,7 +16,7 @@
 | Asam amino | zwiter ion = bentuk amfoter; pI = ½(p*K* di kedua sisi bentuk netral); histidina dan protein sebagai penyangga; penyangga Good (MES, MOPS, HEPES); Tris peka suhu | 5.12 |
 | Komputer | persamaan induk dari neraca muatan dengan satu peubah [H⁺]; bisection atau Goal Seek; iterasi aktivitas; komputer tidak memilih reaksi | 5.13 |
 
-**Jawaban kuis cepat.** **5.1** (a) Memadai: Cl⁻ bukan basa. (b) Tidak: CO₃²⁻ basa yang kuat, *K*b₁ lebih besar dari [CO₃²⁻]. (c) Memadai: SO₄²⁻ basa sangat lemah. (d) Tidak: PO₄³⁻ basa kuat (*K*b₁ = 0,022). **5.2** (a) 0,050 = [NH₄⁺] + [NH₃]; [NH₄⁺] + [H⁺] = [Cl⁻] + [OH⁻] dengan [Cl⁻] = 0,050 M. (b) [Ag⁺] = 2([CO₃²⁻] + [HCO₃⁻] + [H₂CO₃]); [Ag⁺] + [H⁺] = 2[CO₃²⁻] + [HCO₃⁻] + [OH⁻]. **5.3** (a) CaF₂(s) ⇌ Ca²⁺ + 2F⁻; F⁻ + H₂O ⇌ HF + OH⁻; H₂O ⇌ H⁺ + OH⁻. (b) Tak diketahui lima ([Ca²⁺], [F⁻], [HF], [H⁺], [OH⁻]); persamaan lima (*K*sp, *K*b, *K*w, neraca massa 2[Ca²⁺] = [F⁻] + [HF], neraca muatan 2[Ca²⁺] + [H⁺] = [F⁻] + [OH⁻]). (c) *K*b = 1,5 × 10⁻¹¹, [F⁻] ≈ 4,3 × 10⁻⁴ M, *K*b/*F* = 3,5 × 10⁻⁸: protonasi dapat diabaikan. **5.4** (a) Cl⁻ berasal dari asam kuat sehingga tidak menarik proton; CO₃²⁻ basa yang diprotonasi asam. (b) 6,96 × 10⁻⁵ M pada pH 4 dan 4,13 × 10⁻⁵ M pada pH 7, perbandingan 1,7. **5.5** (a) 2,9 × 10⁻³ M. (b) Sekitar 2 kali, karena *s* ≈ $\sqrt{K_\text{sp}\beta_2}$[NH₃] sebanding dengan [NH₃]. **5.6** (a) NH₃ 10,0 mmol, NH₄⁺ 15,0 mmol: pH = 9,244 + log(10/15) = 9,07. (b) NH₃ 11,0, NH₄⁺ 14,0 mmol: pH 9,14. **5.7** (a) Amonia (p*K*a 9,24, dalam ± 0,3 dari 9,5). (b) β = 0,106 M per satuan pH. **5.8** pH 4,18 (tahap pertama saja); [CO₃²⁻] ≈ *K*a₂ = 4,7 × 10⁻¹¹ M. **5.9** HPO₄²⁻ adalah bentuk amfoter di antara H₂PO₄⁻ dan PO₄³⁻, jadi dipakai *K*a₂ dan *K*a₃; persamaan (5.e8) memberi pH 9,73 (rata-rata p*K*a 9,77). **5.10** (a) 7,20; (b) 4,67; (c) 8,20. **5.11** (a) NH₄Cl: kondisi proton [H⁺] = [NH₃] + [OH⁻], perpotongan garis H⁺ dan NH₃ di pH 5,12. (b) NH₃: [NH₄⁺] + [H⁺] = [OH⁻], perpotongan garis NH₄⁺ dan OH⁻ di pH 11,12. **5.12** (a) HOOC–CH₂–CH(NH₃⁺)–COO⁻: satu karboksil terdeprotonasi, satu belum, dan gugus amonium bermuatan positif. (b) Bentuk netral berada di antara p*K*a 1,99 dan 3,90, jadi pI = (1,99 + 3,90)/2 = 2,95. **5.13** Peubahnya [H⁺]: $2C + [\text{H}^+] = A + [\text{OH}^-] + C(\alpha_{\text{HCO}_3^-} + 2\alpha_{\text{CO}_3^{2-}})$, dengan Na⁺ = 2*C* dan Cl⁻ = *A* sebagai ion penonton.
+**Jawaban kuis cepat.** **5.1** (a) Memadai: Cl⁻ bukan basa. (b) Tidak: CO₃²⁻ basa yang kuat, *K*b₁ lebih besar dari [CO₃²⁻]. (c) Memadai: SO₄²⁻ basa sangat lemah. (d) Tidak: PO₄³⁻ basa kuat (*K*b₁ = 0,022). **5.2** (a) 0,050 = [NH₄⁺] + [NH₃]; [NH₄⁺] + [H⁺] = [Cl⁻] + [OH⁻] dengan [Cl⁻] = 0,050 M. (b) [Ag⁺] = 2([CO₃²⁻] + [HCO₃⁻] + [H₂CO₃]); [Ag⁺] + [H⁺] = 2[CO₃²⁻] + [HCO₃⁻] + [OH⁻]. **5.3** (a) CaF₂(s) ⇌ Ca²⁺ + 2F⁻; F⁻ + H₂O ⇌ HF + OH⁻; H₂O ⇌ H⁺ + OH⁻. (b) Tak diketahui lima ([Ca²⁺], [F⁻], [HF], [H⁺], [OH⁻]); persamaan lima (*K*sp, *K*b, *K*w, neraca massa 2[Ca²⁺] = [F⁻] + [HF], neraca muatan 2[Ca²⁺] + [H⁺] = [F⁻] + [OH⁻]). (c) *K*b = 1,5 × 10⁻¹¹, [F⁻] ≈ 4,3 × 10⁻⁴ M, *K*b/*F* = 3,5 × 10⁻⁸: protonasi dapat diabaikan. **5.4** (a) Cl⁻ berasal dari asam kuat sehingga tidak menarik proton; CO₃²⁻ basa yang diprotonasi asam. (b) 6,96 × 10⁻⁵ M pada pH 4 dan 4,13 × 10⁻⁵ M pada pH 7, perbandingan 1,7. **5.5** (a) 2,9 × 10⁻³ M. (b) Sekitar 2 kali, karena *s* ≈ $\sqrt{K_\text{sp}\beta_2}$[NH₃] sebanding dengan [NH₃]. **5.6** (a) NH₃ 10,0 mmol, NH₄⁺ 15,0 mmol: pH = 9,244 + log(10/15) = 9,07. (b) NH₃ 11,0, NH₄⁺ 14,0 mmol: pH 9,14. **5.7** (a) Amonia (p*K*a 9,24, dalam ± 0,3 dari 9,5). (b) β = 0,106 M per satuan pH. **5.8** pH 4,18 (tahap pertama saja); [CO₃²⁻] ≈ *K*a₂ = 4,7 × 10⁻¹¹ M. **5.9** HPO₄²⁻ adalah bentuk amfoter di antara H₂PO₄⁻ dan PO₄³⁻, jadi dipakai *K*a₂ dan *K*a₃; persamaan (5.8) memberi pH 9,73 (rata-rata p*K*a 9,77). **5.10** (a) 7,20; (b) 4,67; (c) 8,20. **5.11** (a) NH₄Cl: kondisi proton [H⁺] = [NH₃] + [OH⁻], perpotongan garis H⁺ dan NH₃ di pH 5,12. (b) NH₃: [NH₄⁺] + [H⁺] = [OH⁻], perpotongan garis NH₄⁺ dan OH⁻ di pH 11,12. **5.12** (a) HOOC–CH₂–CH(NH₃⁺)–COO⁻: satu karboksil terdeprotonasi, satu belum, dan gugus amonium bermuatan positif. (b) Bentuk netral berada di antara p*K*a 1,99 dan 3,90, jadi pI = (1,99 + 3,90)/2 = 2,95. **5.13** Peubahnya [H⁺]: $2C + [\text{H}^+] = A + [\text{OH}^-] + C(\alpha_{\text{HCO}_3^-} + 2\alpha_{\text{CO}_3^{2-}})$, dengan Na⁺ = 2*C* dan Cl⁻ = *A* sebagai ion penonton.
 
 # Pertanyaan
 
@@ -157,7 +157,7 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 
 **28.** Ke dalam 200,0 mL penyangga asetat (masing-masing 0,050 M) ditambahkan 2,0 mL NaOH 1,0 M. Hitung pH sebelum dan sesudah.
 
-**29.** [P] Hitung pH penyangga asam kloroasetat dan natrium kloroasetat masing-masing (a) 0,10 M; (b) 0,010 M (p*K*a = 2,865), dengan Henderson–Hasselbalch dan dengan persamaan (5.e6).
+**29.** [P] Hitung pH penyangga asam kloroasetat dan natrium kloroasetat masing-masing (a) 0,10 M; (b) 0,010 M (p*K*a = 2,865), dengan Henderson–Hasselbalch dan dengan persamaan (5.6).
 
 **30.** Berapa gram NH₄Cl (*M* = 53,49) harus ditambahkan ke 100,0 mL NH₃ 0,20 M agar pH 9,50?
 
@@ -193,7 +193,7 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 
 ## Subbab 5.9: Spesies amfoter: larutan NaHA
 
-**44.** Hitung pH NaHC₂O₄ 0,10 M dengan persamaan (5.e8) dan bandingkan dengan rata-rata p*K*a. Mengapa berbeda?
+**44.** Hitung pH NaHC₂O₄ 0,10 M dengan persamaan (5.8) dan bandingkan dengan rata-rata p*K*a. Mengapa berbeda?
 
 **45.** Kalium hidrogen ftalat (KHP) 0,050 M: hitung pH (p*K*a 2,950; 5,408). Larutan baku KHP 0,05 mol/kg ber-pH 4,005; apa sebab selisihnya?
 
@@ -201,7 +201,7 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 
 **47.** Mengapa larutan NaHCO₃ cocok sebagai antasida ringan, sedangkan Na₂CO₃ tidak?
 
-**48.** [P] Hitung pH NaH₂PO₄ 1,0 × 10⁻³ M dan 1,0 × 10⁻⁴ M dengan persamaan (5.e8). Mengapa pH-nya makin jauh dari rata-rata p*K*a (4,67) ketika larutan diencerkan?
+**48.** [P] Hitung pH NaH₂PO₄ 1,0 × 10⁻³ M dan 1,0 × 10⁻⁴ M dengan persamaan (5.8). Mengapa pH-nya makin jauh dari rata-rata p*K*a (4,67) ketika larutan diencerkan?
 
 ## Subbab 5.10: Fraksi α dan diagram spesiasi
 
@@ -213,7 +213,7 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 
 **52.** Berapa fraksi terbesar yang dapat dicapai HPO₄²⁻, dan pada pH berapa?
 
-**53.** Tunjukkan dari persamaan (5.e9) bahwa jumlah semua fraksi selalu 1, dan bahwa fraksi tidak bergantung pada *F*.
+**53.** Tunjukkan dari persamaan (5.9) bahwa jumlah semua fraksi selalu 1, dan bahwa fraksi tidak bergantung pada *F*.
 
 ## Subbab 5.11: Diagram logaritma konsentrasi
 
@@ -304,7 +304,7 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 
 $$[\text{Ca}^{2+}] = \frac{K_\text{sp}}{\alpha_{\text{C}_2\text{O}_4^{2-}} \times 0{,}040} \le 1{,}0 \times 10^{-5} \quad\Rightarrow\quad \alpha_{\text{C}_2\text{O}_4^{2-}} \ge \frac{1{,}7 \times 10^{-9}}{1{,}0 \times 10^{-5} \times 0{,}040} = 4{,}25 \times 10^{-3}$$
 
-Dengan persamaan (5.e9) untuk asam diprotik, α(C₂O₄²⁻) = 4,25 × 10⁻³ dicapai pada pH 1,97. Di atas pH itu, pengendapan memenuhi syarat.
+Dengan persamaan (5.9) untuk asam diprotik, α(C₂O₄²⁻) = 4,25 × 10⁻³ dicapai pada pH 1,97. Di atas pH itu, pengendapan memenuhi syarat.
 
 *Cara berpikir:* pertanyaan "pH berapa?" dibalik menjadi "fraksi berapa?", lalu fraksi diubah ke pH. Hasil pH 2 tampak mengejutkan rendah: oksalat berlebih menutupi sebagian besar kerugian akibat protonasi. Namun di dekat batas, kesempurnaan pengendapan sangat peka terhadap pH dan kelebihan pereaksi, dan pada pH rendah kristal tumbuh lambat. Karena itu prosedur gravimetri memulai pengendapan dalam suasana asam (agar kristal besar) lalu menaikkan pH perlahan sampai sekitar 4 atau lebih (agar sempurna). Perhitungan memberi batas; prosedur memberi cadangan aman.
 
@@ -312,7 +312,7 @@ Dengan persamaan (5.e9) untuk asam diprotik, α(C₂O₄²⁻) = 4,25 × 10⁻³
 
 *Cara berpikir:* pada pH yang sama, yang berubah hanya [NH₃] bebas, tetapi karena kompleks Cu(NH₃)₄²⁺ memuat empat ligan, menurunkan [NH₃] sepuluh kali menurunkan 1/α hampir 10⁴ kali. Inilah sebabnya analisis kualitatif menyuruh "tambahkan amonia **berlebih**": sedikit amonia mula-mula mengendapkan Cu(OH)₂ biru pucat, dan baru amonia berlebih melarutkannya menjadi larutan biru tua. Satu pengamatan di laboratorium (endapan yang muncul lalu hilang) adalah kurva α yang dilihat langsung.
 
-**Soal 29.** Henderson–Hasselbalch memberi pH = p*K*a = 2,87 untuk keduanya. Dengan persamaan (5.e6), [OH⁻] diabaikan:
+**Soal 29.** Henderson–Hasselbalch memberi pH = p*K*a = 2,87 untuk keduanya. Dengan persamaan (5.6), [OH⁻] diabaikan:
 
 $$K_\text{a} = \frac{[\text{H}^+](F + [\text{H}^+])}{F - [\text{H}^+]}, \quad K_\text{a} = 1{,}36 \times 10^{-3}$$
 
@@ -332,7 +332,7 @@ pH 5,60. [HCO₃⁻] = 2,5 × 10⁻⁶ M; [CO₃²⁻] = *K*a₂ = 4,7 × 10⁻�
 
 *Cara berpikir:* air hujan yang benar-benar bersih sudah bersifat asam, pH 5,6, hanya karena CO₂ udara. Karena itu "hujan asam" didefinisikan sebagai hujan dengan pH **di bawah 5,6**, bukan di bawah 7: asam tambahan itu berasal dari SO₂ dan NOₓ. Angka 5,6 pun tidak tetap: kadar CO₂ udara terus naik, dan karena [H⁺] ∝ √*P*CO₂, kenaikan CO₂ sebesar 20 % menurunkan pH hujan "bersih" sekitar 0,04 satuan.
 
-**Soal 48.** Dengan *K*₁ = 7,11 × 10⁻³, *K*₂ = 6,32 × 10⁻⁸ dalam persamaan (5.e8): untuk *F* = 1,0 × 10⁻³ M, pH 5,13; untuk 1,0 × 10⁻⁴ M, pH 5,60 (penyelesaian lengkap 5,61).
+**Soal 48.** Dengan *K*₁ = 7,11 × 10⁻³, *K*₂ = 6,32 × 10⁻⁸ dalam persamaan (5.8): untuk *F* = 1,0 × 10⁻³ M, pH 5,13; untuk 1,0 × 10⁻⁴ M, pH 5,60 (penyelesaian lengkap 5,61).
 
 *Cara berpikir:* rumus sederhana ½(p*K*₁ + p*K*₂) lahir dari anggapan *K*₁ + *F* ≈ *F*. Untuk dihidrogen fosfat, *K*₁ sebesar 7 × 10⁻³ sudah tujuh kali *F* = 10⁻³; penyebut didominasi *K*₁, dan [H⁺]² ≈ *K*₂*F* + *K*w, seperti asam lemah H₂PO₄⁻ biasa. Secara kimia: dalam larutan encer, reaksi H₂PO₄⁻ sebagai basa (membentuk H₃PO₄) tidak lagi dapat "menangkap" proton yang dilepas reaksinya sebagai asam, karena H₃PO₄ sendiri cukup kuat untuk terurai kembali. Selalu periksa perbandingan *K*₁/*F* sebelum memakai rata-rata p*K*a.
 

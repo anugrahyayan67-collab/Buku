@@ -292,7 +292,7 @@ Data: massa atom relatif dari Lampiran A; *N*_A = 6,022 × 10²³ mol⁻¹. Kera
 
 **85.** Larutan 0,1000 M dibuat pada 20 °C (kerapatan air 0,998 20 g/mL) dan dipakai pada 30 °C (0,995 65 g/mL). Berapa konsentrasinya pada 30 °C?
 
-**86.** [P] Dengan tabel koreksi buret di Contoh 1.21, pembacaan awal 0,05 mL dan akhir 27,62 mL. Berapa volume titran sebenarnya?
+**86.** [P] Dengan tabel koreksi buret di Contoh 1.22, pembacaan awal 0,05 mL dan akhir 27,62 mL. Berapa volume titran sebenarnya?
 
 **87.** Mengapa pipet volumetrik tidak boleh ditiup untuk mengeluarkan tetes terakhir (kecuali bertanda "tiup")?
 

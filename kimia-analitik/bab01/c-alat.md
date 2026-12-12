@@ -35,7 +35,7 @@ Untuk anak timbangan baja tahan karat, *d*ₐ = 8,0 g/mL. Kerapatan udara 0,0012
 Gambar 1.5 memperlihatkan besar koreksi itu. Untuk air dan larutan encer (*d* ≈ 1,0 g/mL) koreksinya +0,105 %, untuk etanol +0,137 %, untuk NaCl (2,16 g/mL) +0,041 %, untuk KHP (1,64 g/mL) +0,058 %, untuk BaSO₄ (4,50 g/mL) +0,012 %, dan untuk benda yang kerapatannya sama dengan anak timbangan, nol. Untuk benda yang lebih rapat daripada baja (raksa, emas), koreksinya sedikit negatif.
 
 ::: {.contoh}
-**Contoh 1.19 · Berapa massa air yang sebenarnya?**
+**Contoh 1.20 · Berapa massa air yang sebenarnya?**
 
 Air dalam botol timbang terbaca 9,9814 g pada neraca yang dikalibrasi dengan anak timbangan baja tahan karat. Kerapatan air pada 25 °C 0,997 05 g/mL. Hitung massa sebenarnya.
 
@@ -48,7 +48,7 @@ $$m = 9{,}9814\left[1 + 0{,}0012\left(\frac{1}{0{,}997\,05} - \frac{1}{8{,}0}\ri
 ::: {.otak}
 **Otak-atik**
 
-*Bagaimana jika* KHP 0,5105 g pada Contoh 1.14 dikoreksi daya apungnya? Massa sebenarnya $0{,}5105 \times [1 + 0{,}0012(1/1{,}64 - 1/8{,}0)] = 0{,}5108$ g, selisih 0,3 mg atau 0,06 %. Konsentrasi NaOH berubah dari 0,100 59 menjadi 0,100 65 M. Untuk kebanyakan pekerjaan ini masih dalam batas galat lain, tetapi untuk pembakuan yang sangat teliti (misalnya pembuatan bahan acuan) koreksi ini tidak boleh dilupakan. *Bagaimana jika* laboratorium berada di dataran tinggi dengan tekanan 0,80 atm? Kerapatan udara turun 20 %, dan koreksi untuk air turun dari 0,105 % menjadi sekitar 0,084 %.
+*Bagaimana jika* KHP 0,5105 g pada Contoh 1.15 dikoreksi daya apungnya? Massa sebenarnya $0{,}5105 \times [1 + 0{,}0012(1/1{,}64 - 1/8{,}0)] = 0{,}5108$ g, selisih 0,3 mg atau 0,06 %. Konsentrasi NaOH berubah dari 0,100 59 menjadi 0,100 65 M. Untuk kebanyakan pekerjaan ini masih dalam batas galat lain, tetapi untuk pembakuan yang sangat teliti (misalnya pembuatan bahan acuan) koreksi ini tidak boleh dilupakan. *Bagaimana jika* laboratorium berada di dataran tinggi dengan tekanan 0,80 atm? Kerapatan udara turun 20 %, dan koreksi untuk air turun dari 0,105 % menjadi sekitar 0,084 %.
 :::
 
 ::: {.ilmuwan}
@@ -114,7 +114,7 @@ Alat gelas volumetrik harus bersih sampai air membasahinya sebagai lapisan rata.
 Toleransi kelas A sudah cukup untuk sebagian besar pekerjaan. Untuk pekerjaan yang lebih teliti, atau untuk memeriksa alat yang dicurigai, alat dikalibrasi: air yang dikeluarkan (atau ditampung) **ditimbang**, lalu massanya diubah menjadi volume dengan kerapatan air pada suhu itu. Dua koreksi harus diterapkan: koreksi daya apung pada penimbangan air (persamaan 1.10) dan kerapatan air yang bergantung pada suhu (0,998 20 g/mL pada 20 °C; 0,997 05 g/mL pada 25 °C). Digabungkan, setiap gram air yang terbaca pada neraca berarti 1,0029 mL pada 20 °C dan 1,0040 mL pada 25 °C.
 
 ::: {.contoh}
-**Contoh 1.20 · Mengkalibrasi pipet 10 mL**
+**Contoh 1.21 · Mengkalibrasi pipet 10 mL**
 
 Air yang dikeluarkan pipet volumetrik 10 mL pada 25 °C ditimbang dan terbaca 9,9772 g. Berapa volume yang dikeluarkan pipet? Apakah pipet memenuhi toleransi kelas A?
 
@@ -126,7 +126,7 @@ Air yang dikeluarkan pipet volumetrik 10 mL pada 25 °C ditimbang dan terbaca 9,
 :::
 
 ::: {.contoh}
-**Contoh 1.21 · Tabel koreksi buret**
+**Contoh 1.22 · Tabel koreksi buret**
 
 Sebuah buret 50 mL dikalibrasi pada 25 °C dengan mengeluarkan air dari 0,00 mL ke beberapa pembacaan dan menimbangnya. Hasilnya: sampai 10,00 mL terbaca 9,9600 g; 20,00 mL, 19,9290 g; 30,00 mL, 29,8680 g; 40,00 mL, 39,8110 g; 50,00 mL, 49,7820 g. Buatlah tabel koreksi, lalu koreksi volume titran bila pembacaan awal 0,00 mL dan akhir 35,00 mL.
 
@@ -178,7 +178,7 @@ $$P_\text{kering} = \frac{P_\text{diterima}}{1 - w_\text{air}} \qquad \text{(1.1
 karena analit yang sama kini dibagi dengan massa yang lebih kecil (massa tanpa air).
 
 ::: {.contoh}
-**Contoh 1.22 · Kadar air dan basis kering**
+**Contoh 1.23 · Kadar air dan basis kering**
 
 Sebanyak 1,5034 g tepung dikeringkan sampai bobot tetap; massanya menjadi 1,4672 g. Sampel lain dari tepung yang sama, tanpa dikeringkan, dianalisis dan memberi kadar protein 18,6 %. (a) Berapa kadar air? (b) Berapa kadar protein pada basis kering?
 

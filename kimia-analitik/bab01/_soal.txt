@@ -123,7 +123,7 @@ Labu takar 250 mL diisi air sampai tanda pada 20 °C; massa airnya 248,75 g. Ber
 Bila ketidakpastian volume titran 0,03 mL, berapa ketidakpastian relatifnya pada volume 15 mL dan 40 mL? Apa pelajarannya bagi perancangan titrasi? ||| 0,20 % dan 0,075 %; rancang sampel supaya titran 20–40 mL
 Sampel diencerkan dengan pipet 10 mL ke labu takar 100 mL kelas A. Berapa galat relatif terburuk dari kedua alat? ||| 0,28 %
 Larutan 0,1000 M dibuat pada 20 °C (kerapatan air 0,998 20 g/mL) dan dipakai pada 30 °C (0,995 65 g/mL). Berapa konsentrasinya pada 30 °C? ||| 0,09974 M
-@buret [P] Dengan tabel koreksi buret di Contoh 1.21, pembacaan awal 0,05 mL dan akhir 27,62 mL. Berapa volume titran sebenarnya? ||| 27,56 mL
+@buret [P] Dengan tabel koreksi buret di Contoh 1.22, pembacaan awal 0,05 mL dan akhir 27,62 mL. Berapa volume titran sebenarnya? ||| 27,56 mL
 Mengapa pipet volumetrik tidak boleh ditiup untuk mengeluarkan tetes terakhir (kecuali bertanda "tiup")? ||| pipet dikalibrasi dengan tetes terakhir tertinggal di ujung; meniupnya menambah volume yang keluar
 
 ## Subbab 1.14: Pengeringan, penimbangan, dan buku catatan laboratorium
