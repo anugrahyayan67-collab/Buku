@@ -1,0 +1,107 @@
+## Subbab 4.1: Larutan elektrolit dan zat terlarut dalam air
+
+> Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampiran D, massa atom dari Lampiran A. Semua pada 25 °C dengan *K*w = 1,0 × 10⁻¹⁴, dan aktivitas diabaikan kecuali pada subbab 4.12–4.13 atau bila diminta. Soal bertanda **[P]** dibahas di akhir bab.
+
+Golongkan sebagai elektrolit kuat, elektrolit lemah, atau nonelektrolit: (a) HClO₄; (b) CH₃NH₂; (c) MgSO₄; (d) urea; (e) HCN; (f) AgBr. ||| (a) kuat; (b) lemah; (c) kuat; (d) nonelektrolit; (e) lemah; (f) kuat (yang larut terurai sempurna) meskipun sukar larut
+Sebanyak 2,22 g CaCl₂ dilarutkan menjadi 500,0 mL. Hitung konsentrasi analitis CaCl₂ dan konsentrasi kesetimbangan Ca²⁺ dan Cl⁻. ||| 0,0400 M; [Ca²⁺] = 0,0400 M; [Cl⁻] = 0,0800 M
+Tuliskan neraca massa untuk (a) asam fluorida dengan konsentrasi analitis 0,020 M; (b) asam fosfat 0,050 M. ||| (a) 0,020 = [HF] + [F⁻]; (b) 0,050 = [H₃PO₄] + [H₂PO₄⁻] + [HPO₄²⁻] + [PO₄³⁻]
+Mengapa garam yang sukar larut seperti BaSO₄ tetap digolongkan elektrolit kuat? ||| "kuat" menyatakan tingkat penguraian bagian yang larut, bukan kelarutan; BaSO₄ yang larut seluruhnya berupa Ba²⁺ dan SO₄²⁻
+
+## Subbab 4.2: Tetapan kesetimbangan dan hubungannya dengan ΔG°
+
+Tuliskan ungkapan tetapan kesetimbangan untuk (a) PbI₂(s) ⇌ Pb²⁺ + 2I⁻; (b) NH₃ + H₂O ⇌ NH₄⁺ + OH⁻; (c) Zn(s) + Cu²⁺ ⇌ Zn²⁺ + Cu(s); (d) CO₂(g) + H₂O ⇌ H⁺ + HCO₃⁻. ||| (a) [Pb²⁺][I⁻]²; (b) [NH₄⁺][OH⁻]/[NH₃]; (c) [Zn²⁺]/[Cu²⁺]; (d) [H⁺][HCO₃⁻]/*P*_CO₂
+Energi bebas pembentukan standar: Ba²⁺(aq) −560,77; SO₄²⁻(aq) −744,53; BaSO₄(s) −1362,2 kJ/mol. Hitung ΔG° dan *K*sp BaSO₄. ||| ΔG° = +56,9 kJ/mol; *K*sp = 1,07 × 10⁻¹⁰
+Suatu reaksi mempunyai ΔG° = −11,4 kJ/mol pada 25 °C. Berapa *K*? Bila ΔG° bertambah 5,7 kJ/mol, menjadi berapa *K*? ||| 99; sekitar 10
+Tetapan suatu kesetimbangan menjadi dua kali lipat ketika suhu naik dari 25 °C ke 35 °C. Hitung ΔH°. ||| +52,9 kJ/mol
+@vanthoff [P] Pelarutan AgCl mempunyai ΔH° = +65,43 kJ/mol dan *K*sp = 1,77 × 10⁻¹⁰ pada 25 °C. (a) Hitung *K*sp dan kelarutan molar pada 80 °C. (b) Endapan AgCl dicuci dengan 200 mL air. Berapa miligram AgCl paling banyak dapat hilang bila air pencuci bersuhu 25 °C dan bila 80 °C? ||| (a) 1,08 × 10⁻⁸; 1,04 × 10⁻⁴ M; (b) 0,38 mg dan 3,0 mg
+Larutan mengandung Ag⁺ 1,0 × 10⁻⁹ M dan Cl⁻ 1,0 × 10⁻² M (ΔG° pelarutan AgCl = +55,67 kJ/mol). Hitung ΔG untuk pelarutan AgCl dan tentukan apakah AgCl padat yang dimasukkan akan melarut. ||| ΔG = −7,1 kJ/mol; *Q* < *K*sp, AgCl melarut
+
+## Subbab 4.3: Memanipulasi tetapan kesetimbangan; asas Le Châtelier
+
+Hitung *K* untuk Ag₂CrO₄(s) + 2Cl⁻ ⇌ 2AgCl(s) + CrO₄²⁻. Apa artinya bagi metode Mohr? ||| *K* = *K*sp(Ag₂CrO₄)/*K*sp(AgCl)² = 3,7 × 10⁷; Ag₂CrO₄ berubah menjadi AgCl selama Cl⁻ masih ada, sehingga warna merah baru menetap setelah Cl⁻ habis
+Hitung *K* untuk HF + CH₃COO⁻ ⇌ F⁻ + CH₃COOH. ||| 39
+Hitung *K* untuk Mg(OH)₂(s) + 2NH₄⁺ ⇌ Mg²⁺ + 2NH₃ + 2H₂O. Mengapa garam amonium dapat mencegah pengendapan Mg(OH)₂ dalam larutan amonia? ||| *K* = *K*sp/*K*b² = 0,023; NH₄⁺ menyerap OH⁻ (menurunkan [OH⁻]), sehingga hasil kali ion Mg(OH)₂ tetap di bawah *K*sp
+Ke arah mana kesetimbangan CaCO₃(s) ⇌ Ca²⁺ + CO₃²⁻ bergeser bila (a) ditambah HCl; (b) ditambah Na₂CO₃; (c) ditambah CaCO₃ padat; (d) ditambah EDTA yang mengikat Ca²⁺? ||| (a) kanan (CO₃²⁻ diprotonasi); (b) kiri; (c) tidak bergeser; (d) kanan
+Jelaskan mengapa menambah katalis tidak mengubah *K*, sedangkan menaikkan suhu mengubahnya. ||| katalis mempercepat reaksi maju dan balik sama besar, tidak mengubah ΔG°; suhu mengubah *RT* dan ΔG° (persamaan van 't Hoff)
+
+## Subbab 4.4: Kesetimbangan kelarutan: *K*sp, kelarutan molar, efek ion senama
+
+Hitung kelarutan molar BaSO₄ dalam air murni, dan nyatakan dalam mg/L. ||| 1,05 × 10⁻⁵ M; 2,4 mg/L
+Hitung kelarutan molar Ca(OH)₂ dan pH larutan jenuhnya. ||| 0,0118 M; pH 12,37
+Hitung kelarutan molar Mg(OH)₂ dan pH larutan jenuhnya. ||| 1,21 × 10⁻⁴ M; pH 10,38
+Larutan jenuh AgIO₃ mengandung 0,050 g AgIO₃ per liter. Hitung *K*sp. ||| 3,1 × 10⁻⁸
+Hitung kelarutan PbCl₂ dalam air murni (dalam g/L) dan dalam NaCl 0,10 M. ||| 0,0162 M (4,5 g/L); 1,7 × 10⁻³ M
+@cuci [P] Endapan BaSO₄ seberat 0,2500 g dicuci dengan 200 mL cairan. Hitung kehilangan endapan paling banyak (mg dan persen) bila cairan pencuci (a) air murni; (b) Na₂SO₄ 0,0010 M. Mengapa larutan pencuci (b) tidak dipakai bila endapan akan dipijarkan dan ditimbang? ||| (a) 0,49 mg (0,20 %); (b) 0,0051 mg; Na₂SO₄ tidak menguap saat dipijarkan dan akan ikut tertimbang; dipakai H₂SO₄ encer atau air panas sedikit
+Mengapa membandingkan *K*sp AgCl dan Ag₂CrO₄ tidak cukup untuk menentukan mana yang lebih larut? ||| ungkapan *K*sp berbeda bentuk (s² lawan 4s³); harus dibandingkan kelarutan molarnya
+
+## Subbab 4.5: Kapan endapan terbentuk: *Q* lawan *K*sp, pengendapan bertingkat
+
+Sebanyak 25 mL Pb(NO₃)₂ 0,0020 M dicampur dengan 25 mL NaCl 0,0040 M. Apakah PbCl₂ mengendap? ||| *Q* = 4 × 10⁻⁹ < 1,7 × 10⁻⁵; tidak mengendap
+Volume sama CaCl₂ 0,0010 M dan Na₂C₂O₄ 1,0 × 10⁻⁴ M dicampur. Apakah CaC₂O₄ mengendap? ||| *Q* = 2,5 × 10⁻⁸ > 1,7 × 10⁻⁹; mengendap
+@mohr [P] Dalam titrasi Mohr, larutan mengandung Cl⁻ 0,10 M dan indikator CrO₄²⁻ 0,0050 M. (a) Pada [Ag⁺] berapa AgCl dan Ag₂CrO₄ masing-masing mulai mengendap? (b) Berapa persen Cl⁻ yang masih tertinggal ketika Ag₂CrO₄ mulai mengendap? Abaikan perubahan volume. ||| (a) 1,8 × 10⁻⁹ M dan 1,55 × 10⁻⁵ M; (b) [Cl⁻] = 1,16 × 10⁻⁵ M, 0,012 %
+Larutan mengandung Fe³⁺ dan Cu²⁺, masing-masing 0,010 M. Pada rentang pH berapa Fe³⁺ dapat diendapkan 99,99 % tanpa Cu(OH)₂ ikut mengendap? ||| antara pH 3,1 dan 5,3
+Larutan mengandung Ba²⁺ dan Sr²⁺, masing-masing 0,010 M. Sulfat ditambahkan sedikit demi sedikit. Berapa persen Ba²⁺ masih di larutan ketika SrSO₄ mulai mengendap? Apakah pemisahannya kuantitatif? ||| 3,4 × 10⁻⁶ M (0,034 %); ya, lebih dari 99,9 % Ba²⁺ sudah mengendap
+Mengapa endapan belum tentu terbentuk meskipun *Q* > *K*sp? ||| pembentukan inti kristal memerlukan kelewatjenuhan tertentu dan waktu; larutan dapat tetap lewat jenuh (metastabil)
+
+## Subbab 4.6: Autoionisasi air dan skala pH
+
+Hitung pOH dan [OH⁻] untuk larutan dengan pH 3,20. ||| pOH 10,80; 1,6 × 10⁻¹¹ M
+Hitung [H⁺] dan [OH⁻] larutan dengan pH 9,75. ||| 1,8 × 10⁻¹⁰ M; 5,6 × 10⁻⁵ M
+Berapa kali [H⁺] larutan pH 2,0 dibandingkan larutan pH 5,0? ||| 1000 kali
+Pada 50 °C, p*K*w = 13,28. Berapa pH air netral? Larutan dengan pH 6,8 pada 50 °C: asam, netral, atau basa? ||| 6,64; basa
+Mengapa pH meter harus dikalibrasi dan dipakai pada suhu yang diketahui? ||| *K*w, pH larutan penyangga baku, dan kemiringan respons elektrode bergantung pada suhu
+
+## Subbab 4.7: Asam dan basa kuat; asam dan basa sangat encer
+
+Hitung pH (a) HNO₃ 0,025 M; (b) Ca(OH)₂ 0,0030 M. ||| (a) 1,60; (b) 11,78
+Sebanyak 1,00 mL HCl 0,10 M diencerkan menjadi 1,000 L. Berapa pH-nya? Apakah perlu memperhitungkan air? ||| 4,00; tidak, karena 10⁻⁴ ≫ 10⁻⁷
+@encer [P] Hitung pH (a) HCl 2,0 × 10⁻⁷ M; (b) NaOH 5,0 × 10⁻⁸ M. Bandingkan dengan hasil pendekatan sederhana dan jelaskan perbedaannya. ||| (a) [H⁺] = 2,41 × 10⁻⁷ M, pH 6,62 (pendekatan 6,70); (b) [OH⁻] = 1,28 × 10⁻⁷ M, pH 7,11 (pendekatan 6,70, mustahil karena di bawah 7)
+Mengapa hanya sedikit asam yang tergolong asam kuat dalam air? ||| air sendiri basa yang cukup kuat; semua asam yang lebih kuat dari H₃O⁺ terurai sempurna dan tampak sama kuat (efek perataan)
+
+## Subbab 4.8: Asam dan basa lemah: *K*a, *K*b, dan pendekatan yang diuji
+
+Hitung pH dan derajat penguraian asam format 0,050 M. Uji pendekatanmu. ||| [H⁺] = 2,91 × 10⁻³ M; pH 2,54; α = 5,8 %; pendekatan √(*K*a*F*) memberi 3,0 × 10⁻³ (galat 3 %), di batas
+Hitung pH asam hipoklorit 0,020 M. ||| pH 4,61 (α = 0,12 %)
+@lemah [P] Hitung pH larutan (a) HNO₂ 0,0050 M; (b) asam kloroasetat 0,010 M. Untuk keduanya bandingkan hasil pendekatan √(*K*a*F*) dengan penyelesaian tepat. ||| (a) pH 2,81 (α = 31 %; pendekatan 2,73, galat [H⁺] 21 %); (b) pH 2,51 (α = 31 %; pendekatan galat 20 %)
+Larutan asam lemah HA 0,10 M mempunyai pH 2,87. Hitung *K*a dan p*K*a. Asam apa kira-kira? ||| *K*a = 1,8 × 10⁻⁵; p*K*a 4,73; mirip asam asetat
+Hitung pH metilamina 0,10 M dan persentase yang terprotonasi. ||| pH 11,81; 6,4 %
+Hitung pH piridin 0,010 M. ||| pH 8,61
+Hitung pH fenol 1,0 × 10⁻⁴ M (p*K*a 9,99). Mengapa *K*w tidak boleh diabaikan? ||| pH 6,85; *K*a*F* = 1,0 × 10⁻¹⁴ ≈ *K*w, sehingga air menyumbang separuh H⁺ (tanpa *K*w: 7,00, keliru)
+
+## Subbab 4.9: Pasangan asam–basa konjugat dan garam
+
+Hitung *K*b untuk F⁻, CN⁻, dan CH₃COO⁻. Urutkan kekuatan basanya. ||| 1,5 × 10⁻¹¹; 1,6 × 10⁻⁵; 5,7 × 10⁻¹⁰; CN⁻ > CH₃COO⁻ > F⁻
+Hitung pH (a) NaF 0,10 M; (b) NH₄NO₃ 0,050 M; (c) KCN 0,010 M. ||| (a) 8,09; (b) 5,27; (c) 10,60
+Hitung pH piridinium klorida 0,020 M. ||| 3,47
+Hitung pH larutan AlCl₃ 0,010 M (p*K*a Al³⁺ ≈ 5,0). ||| 3,51
+Tanpa menghitung, ramalkan apakah larutan berikut asam, basa, atau netral: KNO₃, NH₄Cl, Na₂CO₃, FeCl₃, CH₃COONH₄, NaHSO₄. ||| netral; asam; basa; asam; hampir netral; asam
+
+## Subbab 4.10: Kesetimbangan kompleks: tetapan bertahap dan keseluruhan
+
+Hitung log β₄ untuk Zn–NH₃ dan fraksi setiap spesies dalam amonia bebas 0,10 M. ||| log β₄ = 8,89; α₄ = 0,911; α₃ = 0,085; α₂ = 0,0037; sisanya < 0,001
+Larutan Ag⁺ 0,010 M dalam amonia 1,0 M. Hitung [Ag⁺] bebas (anggap hampir semua perak berupa Ag(NH₃)₂⁺). ||| [NH₃] bebas ≈ 0,98 M; [Ag⁺] ≈ 6,3 × 10⁻¹⁰ M
+@tiosulfat [P] Film fotografi hitam-putih "difiksasi" dengan tiosulfat yang melarutkan AgBr yang tidak tersinari. (a) Hitung *K* untuk AgBr(s) + 2S₂O₃²⁻ ⇌ Ag(S₂O₃)₂³⁻ + Br⁻. (b) Hitung kelarutan AgBr dalam Na₂S₂O₃ 0,10 M dan bandingkan dengan dalam NH₃ 0,10 M. ||| (a) *K* = 14; (b) 0,044 M (8,3 g/L) lawan 2,9 × 10⁻⁴ M; tiosulfat 150 kali lebih ampuh
+Untuk Ni–NH₃ (Lampiran D), spesies apa yang dominan dalam amonia bebas 1,0 M? ||| Ni(NH₃)₆²⁺ (46 %) dan Ni(NH₃)₅²⁺ (43 %) hampir sama, karena log *K*₆ = 0,03 ≈ p[NH₃] = 0
+Mengapa tetapan bertahap *K*ₙ biasanya menurun dengan bertambahnya *n*? ||| faktor statistik (tempat kosong makin sedikit, ligan yang dapat lepas makin banyak), muatan efektif logam menurun, dan halangan ruang
+
+## Subbab 4.11: Diagram tangga: membaca spesies dominan sekilas
+
+Gambarlah diagram tangga asam karbonat. Spesies apa yang dominan pada pH 4, 8,3, dan 12? Pada pH 8,3 berapa perbandingan [H₂CO₃]/[HCO₃⁻] dan [CO₃²⁻]/[HCO₃⁻]? ||| H₂CO₃; HCO₃⁻; CO₃²⁻; keduanya sekitar 0,01
+Pada pH 7,0, berapa perbandingan [HPO₄²⁻]/[H₂PO₄⁻]? ||| 0,63
+Dengan diagram tangga, ramalkan apakah NH₄⁺ bereaksi sempurna dengan CO₃²⁻, dan hitung log *K*. ||| daerah NH₄⁺ (pH < 9,24) dan CO₃²⁻ (pH > 10,33) tidak bertumpang tindih, jadi bereaksi, tetapi log *K* hanya 1,09 (*K* = 12), jauh dari sempurna
+Apakah HSO₄⁻ bereaksi dengan CH₃COO⁻? Hitung *K*. ||| ya; *K* = 10²·⁷⁷ = 5,8 × 10²
+
+## Subbab 4.12: Aktivitas dan kekuatan ion
+
+Hitung kekuatan ion (a) K₃PO₄ 0,010 M; (b) campuran CaCl₂ 0,020 M dan NaCl 0,010 M; (c) MgSO₄ 0,025 M. ||| (a) 0,060 M; (b) 0,070 M; (c) 0,10 M
+Mengapa muatan ion dikuadratkan dalam rumus kekuatan ion? ||| gaya antarion dan energi awan ion sebanding dengan hasil kali muatan; ion bermuatan dua berinteraksi empat kali lebih kuat dengan lingkungannya
+Mengapa koefisien aktivitas molekul netral seperti asam asetat mendekati 1? ||| molekul netral tidak membentuk awan ion bermuatan berlawanan; interaksinya dengan ion jauh lebih lemah
+Jelaskan dengan gambaran awan ion mengapa KNO₃ menaikkan kelarutan BaSO₄. ||| awan ion menyelubungi Ba²⁺ dan SO₄²⁻ sehingga aktivitasnya turun; agar hasil kali aktivitas tetap sama dengan *K*sp, konsentrasinya harus naik
+
+## Subbab 4.13: Persamaan Debye–Hückel dan efek garam pada kesetimbangan
+
+Hitung γ Ca²⁺ pada μ = 0,10 M dengan hukum pembatas, persamaan diperluas (α = 600 pm), dan persamaan Davies. Mana yang tidak boleh dipakai pada kekuatan ion ini? ||| 0,23; 0,40; 0,37; hukum pembatas
+Hitung pH HCl 0,050 M dengan memperhitungkan aktivitas H⁺ (α = 900 pm). ||| γ = 0,85; pH 1,37 (bukan 1,30)
+Hitung kelarutan AgCl dalam KNO₃ 0,050 M (α Ag⁺ 250 pm, Cl⁻ 300 pm). ||| 1,67 × 10⁻⁵ M (1,24 kali dalam air)
+Hitung kelarutan CaF₂ dalam NaNO₃ 0,050 M (α Ca²⁺ 600, F⁻ 350 pm) dan bandingkan dengan dalam air. ||| 3,1 × 10⁻⁴ M lawan 2,1 × 10⁻⁴ M (naik 47 %)
+@aktivitas [P] Asam asetat 0,10 M dilarutkan dalam NaCl 0,10 M. (a) Hitung tetapan konsentrasi *K*c = *K*a/(γ_H⁺ γ_OAc⁻) dengan α H⁺ 900 pm dan α CH₃COO⁻ 450 pm. (b) Hitung [H⁺] dan pH yang terbaca pH meter. (c) Bandingkan dengan larutan tanpa NaCl. ||| (a) *K*c = 2,7 × 10⁻⁵ (p*K*c 4,56); (b) [H⁺] = 1,64 × 10⁻³ M, pH (aktivitas) 2,87; (c) tanpa garam pH 2,88: [H⁺] naik 25 % tetapi pH hampir tidak berubah karena γ_H⁺ turun

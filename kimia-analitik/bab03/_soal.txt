@@ -1,0 +1,105 @@
+## Subbab 3.1: Sampel dan populasi; galat sampling
+
+> Data: nilai kritis *t* dari Tabel 2.1 dan Lampiran F; massa atom dari Lampiran A. Kecuali disebut lain, tingkat kepercayaan 95 %. Soal bertanda **[P]** dibahas di akhir bab.
+
+Jelaskan dengan contoh beras di gudang: apa yang dimaksud populasi, sampel bruto, sampel laboratorium, dan porsi uji? ||| populasi = seluruh beras di gudang; sampel bruto = gabungan beras dari banyak karung; sampel laboratorium = bagian sampel bruto yang sudah diperkecil dan dikirim ke laboratorium; porsi uji = bagian yang ditimbang untuk satu analisis
+Sepuluh sampel pupuk dari satu kiriman, masing-masing dianalisis sekali, memberi simpangan baku relatif 8,2 % untuk kadar kaliumnya. Ulangan analisis satu larutan memberi 1,5 %. Hitung simpangan baku relatif sampling. Apa yang harus diperbaiki lebih dulu? ||| $s_\text{s}$ = 8,1 %; sampling, karena hampir seluruh variansi (97 %) berasal dari sana
+Setiap sampel tanah dianalisis tiga kali dan reratanya dipakai. Simpangan baku relatif satu analisis 0,9 %, sedangkan simpangan baku relatif rerata-rerata itu antarsampel 3,1 %. Hitung simpangan baku relatif sampling. ||| simpangan baku rerata tiga analisis 0,52 %; $s_\text{s}$ = 3,06 %
+Simpangan baku sampling suatu bahan 3,5 %. Target simpangan baku keseluruhan 4,0 %. Berapa simpangan baku analisis paling besar yang masih diizinkan? ||| 1,9 %
+Bila $s_\text{s}$ = 6 %, berapa persen $s_\text{o}$ naik akibat analisis dengan $s_\text{m}$ = 2 %? Dan dengan $s_\text{m}$ = 0,5 %? Simpulkan aturan praktisnya. ||| 6,32 % (naik 5,4 %); 6,02 % (naik 0,35 %); bila $s_\text{m}$ < $s_\text{s}$/3, analisis hampir tidak menambah ketidakpastian
+Mengapa galat sampling tidak dapat dikurangi dengan mengganti alat ukur di laboratorium dengan alat yang lebih teliti? ||| galat sampling berasal dari perbedaan komposisi bahan yang diambil, bukan dari pengukuran; ia hanya berkurang dengan lebih banyak atau lebih besar sampel, atau bahan yang lebih homogen
+
+## Subbab 3.2: Berapa banyak sampel dan berapa besar: teori sampling sederhana
+
+@jumlah [P] Kadar protein dalam gabah dari sebuah silo mempunyai simpangan baku relatif sampling 8 % (dari pengalaman sebelumnya); galat analisis dapat diabaikan. (a) Berapa sampel yang harus diambil agar rerata berada dalam ±5 % dari rerata populasi (95 %)? (b) Berapa bila targetnya ±2,5 %? (c) Mengapa perhitungan harus diulang beberapa kali? ||| (a) 13; (b) 42; (c) *t* bergantung pada *n* yang belum diketahui, jadi dimulai dengan *z* = 1,96 lalu diulang sampai *n* tidak berubah
+Pada soal sebelumnya, berapa sampel diperlukan untuk $s_\text{s}$ = 4 % dan target ±2 % pada 95 % dan pada 99 %? ||| 18 dan 31
+Porsi 0,50 g bahan memberi simpangan baku relatif sampling 6,0 %. (a) Hitung $K_\text{s}$. (b) Berapa *R* untuk porsi 4,0 g? (c) Berapa massa porsi untuk *R* = 1 %? (d) Berapa *R* untuk porsi 0,10 g? ||| (a) 18 g; (b) 2,1 %; (c) 18 g; (d) 13 %
+Bahan dengan $K_\text{s}$ = 25 g digiling dari ukuran partikel 1 mm menjadi 0,25 mm. Bila $K_\text{s}$ sebanding dengan pangkat tiga diameter partikel, berapa $K_\text{s}$ baru dan berapa massa untuk *R* = 1 %? ||| 0,39 g; 0,39 g
+Suatu bijih mengandung 5 % (dalam jumlah partikel) butir mineral berharga. Anggap semua partikel bulat, berdiameter 75 µm, dan bermassa jenis 3,0 g/cm³. Berapa partikel dan berapa gram sampel diperlukan agar simpangan baku relatif sampling 0,5 %? ||| 7,6 × 10⁵ partikel; 0,50 g
+Butir emas merupakan 1 dari 10 000 partikel dalam suatu bijih. (a) Berapa partikel diperlukan untuk simpangan baku relatif 5 %? (b) Berapa gram bila partikel bulat berdiameter 0,10 mm dan bermassa jenis 2,7 g/cm³? (c) Berapa gram bila bijih digiling hingga 0,05 mm? ||| (a) 4,0 × 10⁶; (b) 5,7 g; (c) 0,71 g
+Jelaskan mengapa analisis emas dalam bijih memerlukan porsi uji jauh lebih besar daripada analisis besi dalam bijih yang sama kehalusannya. ||| partikel emas sangat jarang (*p* sangat kecil), sehingga $\sigma_\text{r} = \sqrt{(1-p)/(np)}$ menuntut jumlah partikel sangat besar; besi tersebar di banyak partikel
+
+## Subbab 3.3: Rencana sampling dan penanganan sampel
+
+Pilih rancangan sampling (acak, sistematik, berlapis, atau tertuju) dan beri alasan: (a) kadar rata-rata nitrat air sumur di satu desa; (b) sumber kebocoran minyak di sebuah pantai; (c) kadar timbal di sepanjang 2 km tepi jalan raya; (d) kadar air biji kopi dalam gudang yang berisi kopi dari tiga pemasok. ||| (a) acak; (b) tertuju (berdasarkan pengetahuan lokasi bocoran); (c) sistematik (grid sepanjang jalan); (d) berlapis menurut pemasok
+Sampel bruto 32 kg harus diperkecil menjadi sekitar 1 kg. Berapa kali pembagian dengan pembagi riffle diperlukan? Mengapa bahan perlu digiling dulu sebelum diperkecil lebih lanjut? ||| 5 kali (32 → 16 → 8 → 4 → 2 → 1); menggiling menurunkan $K_\text{s}$ sehingga massa yang lebih kecil tetap mewakili
+Kapan sampel komposit boleh dipakai dan kapan tidak? Beri satu contoh untuk masing-masing. ||| boleh untuk rata-rata (kadar rata-rata pupuk satu truk); tidak untuk keragaman atau titik panas (mencari titik tanah tercemar)
+Untuk setiap analit, sebutkan wadah dan cara pengawetan yang tepat: (a) logam renik dalam air sungai; (b) oksigen terlarut; (c) amonium dalam air limbah; (d) raksa. ||| (a) botol polietilena cuci asam, diasamkan HNO₃ hingga pH < 2; (b) difiksasi di tempat (Winkler) atau diukur langsung; (c) didinginkan sekitar 4 °C, diasamkan H₂SO₄, dianalisis cepat; (d) botol kaca atau fluoropolimer, diasamkan, tidak memakai polietilena biasa yang tembus uap raksa
+Apa itu rantai pengawasan dan mengapa penting untuk sampel yang dapat menjadi bukti hukum? ||| catatan siapa, kapan, di mana, dengan cara apa sampel diambil, dipegang, dan disimpan; tanpa catatan itu hasil dapat ditolak karena sampel mungkin tertukar atau berubah
+Sampel air untuk analisis fosfat disimpan dalam botol kaca yang dicuci dengan deterjen biasa. Hasilnya jauh lebih tinggi daripada perkiraan. Apa kemungkinan penyebabnya? ||| deterjen mengandung fosfat yang tertinggal di botol (kontaminasi); botol harus dicuci asam dan dibilas air bebas fosfat
+
+## Subbab 3.4: Menyiapkan sampel: pelarutan, destruksi basah dan kering, peleburan
+
+@zn [P] Daun kering udara (kadar air 12,0 %) seberat 0,7520 g didestruksi dengan HNO₃–H₂O₂ dalam oven gelombang mikro lalu diencerkan menjadi 50,00 mL. AAS memberi 0,356 mg/L Zn; blangko metode 0,008 mg/L. Hitung kadar seng dalam mg/kg berdasarkan berat kering udara dan berdasarkan berat kering. ||| 23,1 mg/kg (kering udara); 26,3 mg/kg (kering)
+Susu bubuk 2,0016 g diabukan pada 550 °C, abunya dilarutkan dalam HCl encer menjadi 100,0 mL, lalu diencerkan 10 kali. Larutan ukur mengandung 4,85 mg/L Ca. Hitung kadar Ca dalam mg/kg dan dalam persen. ||| 2,42 × 10³ mg/kg; 0,242 %
+Sampel 5,0000 g dikeringkan pada 105 °C hingga bobot tetap 4,6125 g. (a) Berapa kadar air? (b) Kadar sulfur sampel asli 0,85 %. Berapa kadar sulfur berdasarkan berat kering? ||| (a) 7,75 %; (b) 0,921 %
+Pilih cara penyiapan dan beri alasan: (a) silikat dalam batuan; (b) emas dalam bijih; (c) kalium dalam daun; (d) arsen dalam ikan. ||| (a) peleburan Na₂CO₃ (atau destruksi HF bila Si tidak diukur); (b) air raja atau *fire assay*; (c) pengabuan kering atau destruksi basah HNO₃; (d) destruksi basah dalam wadah tertutup, karena pengabuan kering dapat menguapkan arsen
+Mengapa pengabuan kering tidak cocok untuk raksa, sedangkan cocok untuk kalsium? ||| raksa dan senyawanya mudah menguap pada suhu pengabuan sehingga hilang; kalsium membentuk oksida atau karbonat yang tidak menguap
+Sebutkan dua kerugian peleburan dibandingkan destruksi asam. ||| fluks dalam jumlah besar menambah garam (dan pengotor) ke larutan; suhu tinggi dapat melarutkan sebagian wadah (kontaminasi); lebih sulit untuk analisis renik
+Pada destruksi gelombang mikro dalam wadah tertutup, mengapa kehilangan unsur yang mudah menguap lebih kecil daripada destruksi dalam gelas piala terbuka? ||| uap tidak dapat keluar dari wadah tertutup, dan suhu lebih tinggi pada tekanan tinggi membuat destruksi lebih cepat dan sempurna
+
+## Subbab 3.5: Standar: baku primer, bahan acuan baku, blangko
+
+Sebutkan syarat baku primer. Mengapa NaOH padat tidak dapat dipakai sebagai baku primer? ||| kemurnian tinggi dan diketahui, stabil di udara, tidak higroskopis, massa molar besar, mudah larut, bereaksi stoikiometris; NaOH higroskopis dan menyerap CO₂
+Larutan HCl sekitar 0,1 M akan dibakukan sehingga titrasi memakai sekitar 25 mL (2,5 mmol HCl). Hitung massa Na₂CO₃ (105,99 g/mol, bereaksi dengan 2 H⁺) dan Tris (121,14 g/mol, 1 H⁺) yang diperlukan, serta galat relatif penimbangan bila setiap penimbangan ±0,0001 g dan massa diperoleh dari dua penimbangan. ||| Na₂CO₃ 0,1325 g (0,107 %); Tris 0,3029 g (0,047 %)
+Massa asam benzoat (122,12 g/mol) untuk membakukan sekitar 25 mL NaOH 0,1 M? Bandingkan galat penimbangannya dengan KHP (204,22 g/mol). ||| 0,3053 g (0,046 %); KHP 0,5106 g (0,028 %)
+Jelaskan perbedaan bahan acuan (RM) dan bahan acuan bersertifikat (CRM). Mengapa CRM mahal? ||| CRM disertai sertifikat nilai, ketidakpastian, dan ketertelusuran, yang ditetapkan lewat banyak metode dan laboratorium; RM hanya homogen dan stabil
+Sebutkan tiga jenis blangko dan apa yang diukur oleh masing-masing. ||| blangko pereaksi (pengotor pereaksi), blangko metode (seluruh prosedur laboratorium), blangko lapangan (kontaminasi saat sampling, pengangkutan, penyimpanan)
+Blangko metode untuk nitrat memberi rerata 0,05 mg/L dengan simpangan baku 0,02 mg/L. Sampel memberi 0,12 mg/L sebelum dikoreksi. Berapa hasil terkoreksi dan apa catatanmu? ||| 0,07 mg/L; blangko mencapai 40 % dari sinyal sampel, sehingga ketidakpastian hasil besar; perlu pereaksi yang lebih bersih
+
+## Subbab 3.6: Kalibrasi eksternal dan metode kuadrat terkecil
+
+@kalibrasi [P] Standar fosfat (mg/L P) dan absorbansinya: 0; 2,00; 4,00; 6,00; 8,00; 10,00 → 0,003; 0,152; 0,307; 0,449; 0,601; 0,748. (a) Hitung *m*, *b*, $s_y$, $s_m$, $s_b$, dan *r*. (b) Periksa residunya. (c) Apakah titik potong berbeda nyata dari nol? ||| (a) *m* = 0,074 49 L/mg; *b* = 0,0042; $s_y$ = 0,0029; $s_m$ = 0,000 34; $s_b$ = 0,0021; *r* = 0,999 96; (b) residu ≤ 0,005 tanpa pola; (c) *t* = 2,04 < 2,776, tidak berbeda nyata
+Data 0; 1; 2; 3; 4; 5 mM memberi sinyal 0,002; 0,212; 0,405; 0,574; 0,722; 0,846. Hitung garis lurusnya, *r*, dan residunya. Apakah kalibrasi lurus layak dipakai? ||| *m* = 0,169; *b* = 0,037; *r* = 0,9956; residu −0,035; +0,006; +0,029; +0,029; +0,008; −0,037 berpola lengkung; tidak layak, pakai rentang lebih sempit atau fungsi kuadrat
+Mengapa regresi dilakukan untuk *y* terhadap *x* dan bukan sebaliknya? ||| kuadrat terkecil menganggap seluruh galat ada di *y*; konsentrasi standar (x) dibuat dengan galat jauh lebih kecil daripada galat sinyal
+Mengapa *r* yang mendekati 1 bukan bukti linearitas? Bagaimana memeriksa linearitas yang benar? ||| *r* tinggi juga diperoleh dari data melengkung atau dengan satu titik jauh; periksa plot residu (harus acak), uji ketidaksesuaian, atau Anscombe
+Sebuah titik standar tertinggi memberi residu 5 kali $s_y$, sedangkan titik lain kecil. Apa yang harus kamu lakukan? ||| periksa catatan pembuatan standar itu (galat kasar?) dan kemungkinan kelengkungan di ujung atas; buat ulang standar atau persempit rentang; jangan dibuang tanpa alasan
+Mengapa standar harus mencakup rentang konsentrasi sampel dan sebaiknya tersebar merata? ||| ekstrapolasi tidak terjamin lurus dan ketidakpastiannya besar; titik yang merata membuat $S_{xx}$ cukup besar dan linearitas teruji di seluruh rentang
+
+## Subbab 3.7: Ketidakpastian hasil dari kurva kalibrasi
+
+@pita [P] Dengan kalibrasi fosfat pada soal {{kalibrasi}}, (a) sampel diukur dua kali dengan rerata absorbansi 0,380. Hitung konsentrasi, $s_x$, dan selang kepercayaan 95 %. (b) Bagaimana bila diukur empat kali? (c) Ulangi (a) untuk absorbansi 0,050 dan 0,700. Simpulkan. ||| (a) 5,04 mg/L; $s_x$ = 0,031; 5,04 ± 0,09 mg/L; (b) $s_x$ = 0,025; ± 0,07; (c) 0,61 ± 0,10 mg/L dan 9,34 ± 0,10 mg/L; ketidakpastian terkecil di dekat titik tengah, dan relatifnya besar pada konsentrasi rendah
+Sebutkan tiga cara memperkecil $s_x$ dan suku persamaan (3.10) yang dipengaruhi masing-masing. ||| ulangi sampel (1/*k*); tambah standar (1/*n*); perlebar rentang atau dekatkan sinyal sampel ke $\bar{y}$ ($S_{xx}$ dan suku ketiga); turunkan $s_y$ dengan teknik lebih cermat
+Mengapa hasil yang diperoleh dengan ekstrapolasi di luar rentang standar tidak boleh dilaporkan? ||| linearitas tidak teruji di luar rentang dan suku ketiga (3.10) membesar cepat; encerkan sampel agar masuk rentang
+Sinyal sampel diukur 3 kali. Hasil analisis laboratorium dilaporkan sebagai rerata ± $t \cdot s_x$ dengan *t* untuk ν = *n* − 2. Mengapa derajat kebebasannya ditentukan oleh jumlah standar, bukan jumlah ulangan sampel? ||| $s_y$ diperkirakan dari residu kurva kalibrasi dengan *n* − 2 derajat kebebasan
+
+## Subbab 3.8: Adisi standar
+
+@adisi [P] Timbal dalam air ditentukan dengan voltametri lucutan anodik. Ke dalam labu 10,00 mL dimasukkan 5,00 mL sampel dan 0; 0,50; 1,00; 1,50; 2,00 mL standar Pb 50,0 µg/L, lalu diencerkan sampai tanda. Arus puncak: 0,82; 1,31; 1,83; 2,30; 2,81 µA. (a) Hitung kadar Pb dalam sampel dan selang kepercayaan 95 %. (b) Bandingkan dengan hasil adisi tunggal (hanya labu pertama dan ketiga). ||| (a) 8,2 ± 0,5 µg/L (8,25; $s$ = 0,15); (b) 8,1 µg/L
+Kemiringan kalibrasi dalam air murni 0,1012 L/mg, sedangkan kemiringan adisi standar dalam sampel 0,0847 L/mg. Berapa persen sinyal ditekan oleh matriks? Ke arah mana galat hasil bila memakai kalibrasi eksternal? ||| −16 %; hasil kalibrasi eksternal 16 % terlalu rendah
+Sampel 25,0 mL memberi sinyal 2,40. Setelah ditambah 1,00 mL standar 100 mg/L (tanpa pengenceran ke volume tetap), sinyalnya 3,95. Hitung konsentrasi analit dalam sampel. ||| 5,62 mg/L
+Sebutkan dua anggapan adisi standar. Apa yang terjadi bila salah satunya tidak terpenuhi? ||| sinyal sebanding konsentrasi tanpa titik potong dari blangko (blangko sudah dikoreksi); hubungan lurus sampai konsentrasi tertinggi; bila tidak, ekstrapolasi memberi hasil bias
+Mengapa ketidakpastian hasil adisi standar umumnya lebih besar daripada kalibrasi eksternal dengan jumlah titik yang sama? ||| titik yang dicari (sinyal nol) berada di luar rentang data, sehingga suku ketiga (3.12) besar
+
+## Subbab 3.9: Standar internal
+
+@internal [P] Metanol dalam minuman ditentukan dengan kromatografi gas memakai 1-propanol sebagai standar internal. Campuran standar berisi metanol 0,500 mg/mL dan propanol 0,400 mg/mL memberi luas puncak 12 450 dan 10 870. Sampel 5,00 mL ditambah propanol lalu diencerkan menjadi 25,00 mL sehingga kadar propanol 0,400 mg/mL; luas puncak metanol 8720 dan propanol 11 230. Hitung *F* dan kadar metanol dalam sampel. ||| *F* = 0,9163; 0,339 mg/mL dalam larutan ukur; 1,69 mg/mL dalam sampel
+Pada soal sebelumnya, volume suntikan sampel ternyata 15 % lebih kecil daripada standar. Bagaimana pengaruhnya terhadap luas puncak dan terhadap hasil? ||| kedua luas turun 15 %, rasionya tetap, hasil tidak berubah
+Sebutkan syarat zat yang dipilih sebagai standar internal. ||| tidak ada dalam sampel; mirip sifat kimia dan perilakunya dengan analit; sinyalnya terpisah jelas; stabil dan tidak bereaksi; sinyal sebanding konsentrasi
+Kapan standar internal paling bermanfaat? Beri dua contoh teknik. ||| bila sinyal berubah karena volume suntikan, kondisi alat, atau kehilangan dalam penyiapan; kromatografi gas, ICP-OES/ICP-MS, spektrometri massa (standar isotop)
+
+## Subbab 3.10: Ciri kinerja metode: kepekaan, batas deteksi, batas kuantitasi, rentang linear, selektivitas
+
+@lod [P] Sepuluh blangko memberi rerata absorbansi 0,012 dan simpangan baku 0,0021. Kemiringan kalibrasi 0,0748 L/mg. (a) Hitung ambang keputusan (positif palsu 5 %), sinyal batas deteksi $y_\text{BD}$, batas deteksi, dan batas kuantitasi. (b) Sampel memberi absorbansi 0,026. Bagaimana kamu melaporkannya? ||| (a) 0,0155; 0,0183; 0,084 mg/L; 0,28 mg/L; (b) sinyal di atas ambang (terdeteksi) tetapi konsentrasi 0,19 mg/L di bawah batas kuantitasi: laporkan "terdeteksi, < 0,28 mg/L"
+Metode voltametri: simpangan baku blangko 0,15 µA, kepekaan 2,48 µA/µM. Hitung batas deteksi dan batas kuantitasi. ||| 0,18 µM dan 0,60 µM
+Bedakan kepekaan dan batas deteksi. Dapatkah metode yang kepekaannya lebih tinggi mempunyai batas deteksi lebih buruk? ||| kepekaan = kemiringan; batas deteksi = 3 $s_\text{bl}$/kemiringan; ya, bila derau blangkonya jauh lebih besar
+Apa beda rentang linear dan rentang dinamis? ||| rentang linear: sinyal sebanding konsentrasi; rentang dinamis: seluruh rentang tempat sinyal masih bertambah dengan konsentrasi sehingga dapat dipakai (boleh melengkung), sampai sinyal jenuh
+Apa yang dimaksud selektivitas? Sebutkan dua cara memperbaiki selektivitas metode. ||| kemampuan mengukur analit tanpa gangguan zat lain; pemisahan (ekstraksi, kromatografi), penopeng (*masking*), pengaturan pH, pemilihan panjang gelombang lain
+
+## Subbab 3.11: Validasi metode dan uji perolehan kembali
+
+Sampel air memberi 1,92 mg/L nitrat. Porsi lain ditambah 4,00 mg/L dan memberi 6,15 mg/L. Hitung perolehan kembali dan nilai apakah dapat diterima. ||| 105,8 %; dapat diterima untuk kadar mg/L (rentang umum sekitar 90–110 %)
+Dengan persamaan Horwitz, hitung $\text{RSD}_R$ yang diharapkan untuk kadar 10 %, 0,1 %, 0,1 mg/kg, dan 10 µg/kg. ||| 2,8 %; 5,7 %; 23 %; 32 %
+Uji antarlaboratorium aflatoksin pada kadar 1 mg/kg (10⁻⁶) memberi $\text{RSD}_R$ 18 %. Hitung HorRat (perbandingan RSD hasil terhadap ramalan Horwitz). Apakah metode wajar? ||| ramalan 16 %; HorRat 1,1; wajar (umumnya 0,5–2)
+Sebutkan parameter validasi metode dan cara memeriksa masing-masing. ||| selektivitas (blangko matriks, pengganggu), linearitas dan rentang (kalibrasi, residu), akurasi (CRM, metode pembanding, perolehan kembali), presisi (keterulangan, presisi antara, ketertiruan), batas deteksi dan kuantitasi, ketangguhan (ubah kondisi sedikit)
+Mengapa perolehan kembali 100 % belum menjamin bahwa analit asli dalam sampel terekstraksi sempurna? ||| analit tambahan berada di permukaan dalam bentuk mudah larut, analit asli mungkin terikat kuat dalam matriks
+Apa yang diuji dalam uji ketangguhan (*robustness*)? Beri dua contoh. ||| apakah hasil tetap bila kondisi berubah sedikit; pH ±0,2, suhu kolom ±2 °C, waktu destruksi ±10 %, pemasok pereaksi lain
+
+## Subbab 3.12: Jaminan mutu: kartu kendali dan uji banding antarlaboratorium
+
+@kendali [P] Sampel kontrol mempunyai μ = 50,0 dan σ = 0,6 (mg/L). (a) Hitung batas peringatan dan batas tindakan. (b) Nilailah setiap rangkaian hasil berikut: (i) 50,3; 51,3; 49,9; 51,4; (ii) 49,1; 49,4; 49,6; 49,9; 50,3; 50,6; 50,8; (iii) 51,7; 50,2; 49,8; (iv) 48,1. ||| (a) 48,8 dan 51,2; 48,2 dan 51,8; (b) (i) tidak terkendali (dua dari tiga di atas batas peringatan); (ii) tidak terkendali (enam titik berturut-turut naik); (iii) terkendali, satu titik di zona peringatan; (iv) tidak terkendali (di luar batas tindakan)
+Sampel kontrol dengan μ = 25,0 dan σ = 0,4. Hitung batas peringatan dan batas tindakannya. ||| 24,2 dan 25,8; 23,8 dan 26,2
+Pada uji profisiensi, nilai yang ditetapkan 124,0 mg/kg dan $\sigma_\text{p}$ = 3,1 mg/kg. Hitung skor *z* dan nilailah hasil: 128,4; 119,0; 135,5; 124,9 mg/kg. ||| 1,42 memuaskan; −1,61 memuaskan; 3,71 tidak memuaskan; 0,29 memuaskan
+Mengapa aturan "sembilan titik berturut-turut di satu sisi garis tengah" dipakai, padahal semua titik masih di dalam batas peringatan? ||| peluangnya hanya (1/2)⁹ ≈ 0,002 bila metode terkendali; aturan ini menangkap galat sistematik kecil yang tumbuh pelan
+Berapa peluang satu titik berada di luar batas peringatan (±2σ) dan di luar batas tindakan (±3σ) bila metode terkendali? ||| sekitar 4,6 % dan 0,27 %
+Laboratorium yang mendapat |*z*| ≥ 3 dalam uji profisiensi. Apa yang harus dilakukannya? ||| menyelidiki penyebab (perhitungan, kalibrasi, standar, penyiapan sampel), melakukan tindakan perbaikan, mendokumentasikannya, dan memeriksa hasil rutin yang mungkin terpengaruh

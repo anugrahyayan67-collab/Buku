@@ -1,0 +1,94 @@
+# Sumber kotak Jejak ilmuwan dan fakta sejarah
+
+Setiap kisah di kotak *Jejak ilmuwan* dicek ke sumber yang dapat ditelusuri sebelum ditulis. Teks buku ditulis sendiri; sumber di bawah hanya untuk memeriksa fakta.
+
+## Bab 1
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Clair Patterson (1.4) | blangko timbal yang besar, ruang bersih, troilit meteorit Canyon Diablo, umur Bumi ≈ 4,55 miliar tahun (1956), peran dalam penghapusan bensin bertimbal | Caltech News "Getting the Lead Out" (caltech.edu/news/getting-lead-out-47935); NAS Biographical Memoir Clair C. Patterson (nasonline.org); Patterson, *Geochim. Cosmochim. Acta* 10 (1956) 230–237 |
+| Gay-Lussac (1.10) | cara basah penentuan perak dengan NaCl (1832), larutan yang 100 mL-nya mengendapkan 1 g perak, dipakai di percetakan uang | 911metallurgist "Gay-Lussac method silver determination"; Skoog dkk., *Fundamentals of Analytical Chemistry*, sejarah titrimetri |
+| Theodore W. Richards (1.12) | penentuan massa atom teliti, Nobel Kimia 1914 (diserahkan 1915), sumber galat terbesar pada langkah kimia (kelarutan endapan, air terserap), bukan penimbangan | nobelprize.org/prizes/chemistry/1914/richards/facts |
+
+## Bab 2
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Rayleigh dan Ramsay (2.10) | kerapatan nitrogen "atmosferik" lebih besar ± 0,5 % daripada nitrogen kimia; nilai delapan pengukuran massa gas dalam bola; amonia dengan oksigen murni memperbesar selisih ± 5 kali; Ramsay memisahkan sisa gas dengan magnesium panas; diumumkan di British Association, Agustus 1894; Nobel 1904 (Rayleigh fisika, Ramsay kimia) | Rayleigh, kuliah Royal Institution "Argon" (1895), salinan di web.lemoyne.edu/GIUNTA/EA/RAYLEIGHann.html; nobelprize.org/prizes/physics/1904/strutt/facts; APS News "This Month in Physics History" (Agustus 2013) |
+| William S. Gosset, "Student" (2.8) | kimiawan Guinness di Dublin, sampel kecil (jelai, ragi), makalah "The probable error of a mean", *Biometrika* 6 (1908) 1–25, nama samaran karena kebijakan Guinness, dikembangkan Fisher | mathshistory.st-andrews.ac.uk/DNB/Gosset; Student, *Biometrika* 6 (1908) 1–25 |
+| Nilai kritis *Q* (Tabel 2.2, Lampiran F) | nilai 90/95/99 % untuk N = 3–10 | Rorabacher, *Anal. Chem.* 63 (1991) 139–146; diperiksa ulang dengan simulasi (`alat/tabel_statistika.py`) |
+
+## Bab 3
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Gauss, Legendre, dan Ceres (3.6) | Ceres ditemukan Piazzi 1 Januari 1801 lalu hilang di balik Matahari; Gauss meramalkan posisinya dan Ceres ditemukan kembali akhir 1801; Legendre menerbitkan metode kuadrat terkecil 1805, Gauss (1809) menyatakan telah memakainya sejak 1795 | mathshistory.st-andrews.ac.uk/Biographies/Gauss; en.wikipedia.org/wiki/Least_squares |
+| Walter Shewhart (3.12) | memo satu halaman di Bell Telephone Laboratories, 16 Mei 1924, berisi kartu kendali pertama; buku *Economic Control of Quality of Manufactured Product* (1931) | en.wikipedia.org/wiki/Walter_A._Shewhart; NIST/SEMATECH e-Handbook 6.1.1 (itl.nist.gov/div898/handbook/pmc/section1/pmc11.htm); Quality Digest (qualitydigest.com/node/36766) |
+| Ingamells, Horwitz, Anscombe | persamaan $mR^2 = K_\text{s}$; "terompet Horwitz"; kuartet Anscombe | Ingamells & Switzer, *Talanta* 20 (1973) 547; Horwitz, *Anal. Chem.* 54 (1982) 67A; Anscombe, *Am. Stat.* 27 (1973) 17 |
+
+## Bab 4
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Guldberg dan Waage (4.2) | makalah pertama dalam bahasa Norwegia (Maret 1864), versi Prancis *Études sur les affinités chimiques* (1867), versi Jerman 1879; "massa aktif" | en.wikipedia.org/wiki/Law_of_mass_action; terjemahan 1867 di web.lemoyne.edu/GIUNTA/GuldbergWaage1867.pdf; biografi Guldberg (mathshistory.st-andrews.ac.uk/DSB/guldberg.pdf) |
+| S. P. L. Sørensen (4.6) | Laboratorium Carlsberg, Kopenhagen; studi enzim 1909 yang memperkenalkan lambang p_H; asal huruf "p" diperdebatkan | Science History Institute (sciencehistory.org/education/scientific-biographies/soren-sorensen); Museion, Universitas Kopenhagen, "100 years with pH" (museion.ku.dk/blog/100-years-with-ph) |
+| Debye dan Hückel (4.13) | "Zur Theorie der Elektrolyte", *Physikalische Zeitschrift* 24 (1923) 185, ETH Zürich; Arrhenius Nobel Kimia 1903; Debye Nobel Kimia 1936; Hückel kemudian dikenal dengan teori orbital molekul | Debye & Hückel, *Phys. Z.* 24 (1923) 185–206; nobelprize.org (Arrhenius 1903, Debye 1936) |
+| Parameter ukuran ion (Tabel 4.1) | nilai α dalam pm untuk persamaan Debye–Hückel diperluas | Kielland, *J. Am. Chem. Soc.* 59 (1937) 1675–1678 |
+| *K*sp AgCl dari ΔG°f (Contoh 4.2) | ΔG°f Ag⁺(aq) 77,11; Cl⁻(aq) −131,23; AgCl(s) −109,79 kJ/mol | tabel termodinamika NBS (Wagman dkk., *J. Phys. Chem. Ref. Data* 11, Supl. 2, 1982) |
+
+
+## Bab 5
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Henderson dan Hasselbalch (5.6) | Henderson 1908, "Concerning the relationship between the strength of acids and their capacity to preserve neutrality", *Am. J. Physiol.* 21:173–179; Hasselbalch (Kopenhagen) menulis ulang dalam bentuk logaritma dan memakainya untuk pH darah | en.wikipedia.org/wiki/Henderson–Hasselbalch_equation; memoar NAS tentang L. J. Henderson (nasonline.org) |
+| Van Slyke (5.7) | definisi kapasitas penyangga, *J. Biol. Chem.* 52 (1922) 525–570 | makalah asli |
+| Norman Good (5.12) | Good dkk., "Hydrogen ion buffers for biological research", *Biochemistry* 5 (1966) 467–477; kriteria penyangga Good | en.wikipedia.org/wiki/Good%27s_buffers; PubMed |
+| Penyangga fosfat NIST (5.7) | pH 6,865 pada 25 °C untuk KH₂PO₄/Na₂HPO₄ 0,025 mol/kg | NIST SRM 186 (sertifikat) |
+| Galat neraca ion (5.2) | kriteria penerimaan sekitar ± 2 % untuk air dengan jumlah anion 3–10 meq/L | *Standard Methods for the Examination of Water and Wastewater*, 1030E |
+| Darah (pembuka, akhir) | pH normal 7,35–7,45; p*K*' 6,1 pada 37 °C; [HCO₃⁻] ≈ 24 mM, CO₂ terlarut ≈ 1,2 mM (*P*CO₂ 40 mmHg) | buku teks fisiologi asam–basa standar |
+
+## Bab 6
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Fresenius (6.4) | 1818–1897; magang apotek, belajar di Bonn; *Anleitung zur qualitativen chemischen Analyse* 1841 (disusun di Bonn); asisten Liebig di Giessen; laboratorium Wiesbaden dibuka 1848; mendirikan jurnal kimia analitik | encyclopedia.com (Fresenius, Carl Remigius); GDCh, brosur "Historische Stätten der Chemie: Fresenius" (gdch.de) |
+| Bunsen dan Kirchhoff (6.9) | spektroskopi nyala di Heidelberg; sesium 1860 (garis biru, *caesius*) dari air mineral; rubidium 1861 (garis merah tua, *rubidus*) dari lepidolit | buku teks sejarah kimia; en.wikipedia.org/wiki/Caesium, /Rubidium |
+| Fritz Feigl (6.13) | 1891–1971; Wina; analisis tetes (*Tüpfelanalyse*); kehilangan jabatan 1938; tiba di Brasil 1940, bekerja di Rio de Janeiro; penghargaan Fritz Feigl | en.wikipedia.org/wiki/Fritz_Feigl; geschichte.univie.ac.at (Feigl); encyclopedia.com (Feigl, Fritz) |
+| *K*sp sulfida, *K*a₂ H₂S (6.3) | nilai klasik (CuS 6,3 × 10⁻³⁶, ZnS sfalerit 1,6 × 10⁻²⁴ dan segar 2,5 × 10⁻²², MnS 2,5 × 10⁻¹⁰/10⁻¹³, dll.) konsisten dengan *K*a₂ ≈ 1,3 × 10⁻¹⁴; rentang *K*a₂ terlapor 10⁻¹⁴–10⁻¹⁹ | LibreTexts, tabel E3 *Solubility Constants*; tabel Martell–Smith (unife.it); data tambahan RSC (c8cc00187a) |
+| H₂S (6.10) | penciuman lelah mulai sekitar 100 ppm, saraf penciuman lumpuh sekitar 150 ppm; IDLH NIOSH 100 ppm; beberapa ratus ppm dapat fatal | NIOSH *Pocket Guide to Chemical Hazards*, hidrogen sulfida; OSHA, halaman Hydrogen Sulfide; NRC *Acute Exposure Guideline Levels* (NCBI Bookshelf) |
+| Tioasetamida (6.10) | IARC golongan 2B | daftar IARC Monographs |
+| Arsen (6.13) | pedoman WHO 10 µg/L; reaksi Gutzeit (AsH₃ pada kertas HgBr₂) sebagai dasar kit lapangan; kajian lapangan menemukan negatif palsu pada kadar dekat ambang | WHO *Guidelines for Drinking-water Quality*; Rahman dkk., "Effectiveness and reliability of arsenic field testing kits", *Environ. Sci. Technol.* 36 (2002) 5385–5394 |
+
+## Bab 7
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Willard dan PFHS (7.4) | H. H. Willard, Universitas Michigan; pengendapan dengan urea, Willard dan Tang 1937; monografi Gordon, Salutsky dan Willard, *Precipitation from Homogeneous Solution* (Wiley, 1959) | katalog ebusca.uv.mx (Record cern-109533); ulasan buku di *Physics Today* (physicstoday.aip.org/reviews/precipitation-from-homogeneous-solution); sejarah departemen kimia Universitas Michigan |
+| Chugaev dan DMG (7.8) | L. A. Chugaev (Tschugaeff) melaporkan reaksi Ni–dimetilglioksim 1905 (*Berichte*); O. Brunck memakainya untuk gravimetri nikel dalam baja 1907 | en.wikipedia.org/wiki/Lev_Chugaev; encyclopedia.com; arsip Zenodo makalah *Berichte* |
+| Pregl (7.9) | Fritz Pregl, Graz; Nobel Kimia 1923 untuk mikroanalisis organik; sampel 2–4 mg, neraca mikro ±0,001 mg | nobelprize.org/prizes/chemistry/1923/summary; kuliah Nobel Pregl (nobelprize.org) |
+| Liebig (7.9) | alat kaliapparat untuk analisis pembakaran C dan H, 1831 | buku teks sejarah kimia |
+| Honda (7.6) | K. Honda, timbangan termal (termogravimetri) 1915 | buku teks analisis termal |
+| Schulze–Hardy (Otak-atik 7.3) | konsentrasi koagulasi sol As₂S₃: KCl 49,5; BaCl₂ 0,691; AlCl₃ 0,093 mmol/L | ulasan Težak tentang koagulasi (hrcak.srce.hr), data klasik Freundlich |
+| Istilah inklusi/oklusi (kotak Awas 7.5) | Skoog memakai "inklusi" untuk kristal campuran dan "oklusi" untuk kantong larutan; Harris memakai "inklusi" untuk ion yang menempati posisi kisi | Skoog dkk. ed. 10, Bab 12; Harris dan Lucy ed. 10, Bab 27 |
+
+## Bab 8
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Mohr (8.1) | K. F. Mohr, apoteker Koblenz; buret berjepit dan pipet; *Lehrbuch der chemisch-analytischen Titrirmethode* (Braunschweig, 1855–1856) | Chemistry World (artikel sejarah buret Mohr); e-rara.ch (pindaian *Lehrbuch*) |
+| Gran (8.8) | G. Gran, kimiawan Swedia; Part I bersama rekan di *Acta Chem. Scand.* 4 (1950) 559–577; Part II "Determination of the equivalence point in potentiometric titrations", *Analyst* 77 (1952) 661–671; afiliasi tidak dicantumkan karena belum terkonfirmasi | pubs.rsc.org (doi 10.1039/AN9527700661); en.wikipedia.org/wiki/Gran_plot |
+| Daya hantar ionik molar (Contoh 8.15) | λ° pada 25 °C (S cm² mol⁻¹): H⁺ 349,65; Na⁺ 50,08; Cl⁻ 76,31; OH⁻ 198,0 | *CRC Handbook of Chemistry and Physics*, tabel daya hantar ionik |
+| Baku primer (8.4) | KHP stabil sampai ± 120 °C; Na₂CO₃ dikeringkan 270–300 °C; boraks dapat kehilangan air hidrat | Skoog dkk. ed. 10 Bab 13–16; Vogel ed. 6 |
+
+## Bab 9
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Kolthoff (9.1) | I. M. Kolthoff (1894–1993), lahir di Almelo, doktor Universitas Utrecht, mengajar di Utrecht sampai 1927, Universitas Minnesota 1927, pensiun resmi 1962 | National Academies, *Biographical Memoirs* (Kolthoff); en.wikipedia.org/wiki/Izaak_Kolthoff |
+| Kjeldahl (9.10) | J. Kjeldahl (1849–1900), kepala bagian kimia Laboratorium Carlsberg 1876–1900; metode dipaparkan 7 Maret 1883 di Perhimpunan Kimia Denmark; *Z. anal. Chem.* 22 (1883) 366–382 (doi 10.1007/BF01338151); latar: perubahan protein dalam pembuatan bir; perbaikan Gunning (K₂SO₄) dan Winkler (asam borat) | en.wikipedia.org/wiki/Johan_Kjeldahl; encyclopedia.com (Kjeldahl); doi.org/10.1007/BF01338151 |
+| Krisis melamin 2008 (pembuka, 9.10) | > 54 000 anak berobat, ± 12 900 dirawat inap, beberapa bayi meninggal (angka kematian berbeda antarlaporan, ditulis "beberapa"); batas Codex 2010: 1 mg/kg susu formula bubuk bayi, 2,5 mg/kg pangan lain | WHO Disease Outbreak News 22-09-2008 dan laporan lanjutan; FAO newsroom "Melamine milk crisis" |
+| Tabel indikator (9.1) | rentang dan p*K*In mengikuti tabel buku teks; merah metil kadang ditulis 4,4–6,2 | Skoog dkk. ed. 10 Bab 14; Harris & Lucy ed. 10 Bab 11 |
+| HCl didih tetap (9.9) | ± 20,2 % b/b HCl, komposisi bergantung tekanan (20,222 % pada 760 mmHg) | Vogel ed. 6; Harris & Lucy (baku primer) |
+| Asam asetat glasial (9.11) | koefisien muai volume ± 1,1 × 10⁻³ per °C (± 5 kali air); urutan kekuatan HClO₄ > HBr > H₂SO₄ > HCl > HNO₃ | Vogel ed. 6 (titrasi bukan air); Skoog dkk. |
+| Faktor protein (9.10) | 6,25 umum; 6,38 susu; 5,70 gandum | Codex/AOAC dan buku teks analisis pangan |

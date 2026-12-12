@@ -1,0 +1,304 @@
+analisis kualitatif
+analisis kuantitatif
+analit
+matriks
+sampel
+blangko
+teknik
+metode
+prosedur
+protokol
+akurasi
+presisi
+bias
+kepekaan
+kepekaan analitik
+batas deteksi
+batas kuantitasi
+rentang dinamis
+selektivitas
+koefisien selektivitas
+mol
+massa molar
+molaritas
+konsentrasi analitik
+konsentrasi kesetimbangan
+formalitas
+molalitas
+fraksi mol
+ppm
+ppb
+fungsi p
+pengenceran
+pengenceran berseri
+larutan induk
+stoikiometri
+titrasi balik
+faktor gravimetri
+ekuivalen
+normalitas
+bobot ekuivalen
+neraca analitik
+daya apung
+zat higroskopis
+labu takar
+pipet volumetrik
+buret
+toleransi
+meniskus
+paralaks
+kalibrasi
+bobot tetap
+desikator
+basis kering
+buku catatan laboratorium
+Patterson
+Gay-Lussac
+Richards
+galat kasar
+galat sistematik
+galat acak
+galat absolut
+galat relatif
+galat tetap
+galat metode
+galat alat
+galat pribadi
+bahan acuan bersertifikat
+uji profisiensi
+angka penting
+pembulatan
+rambatan galat
+ketidakpastian baku
+anggaran ketidakpastian
+kovarians
+faktor cakupan
+sebaran normal
+simpangan baku
+variansi
+simpangan baku relatif
+koefisien variasi
+derajat kebebasan
+simpangan baku gabungan
+galat baku
+selang kepercayaan
+tingkat kepercayaan
+sebaran t
+hipotesis nol
+uji t
+uji t berpasangan
+uji F
+uji Q
+uji Grubbs
+pencilan
+galat jenis I
+galat jenis II
+sampling
+galat sampling
+konstanta sampling
+sampel komposit
+sampling acak
+sampling sistematik
+sampling berlapis
+rantai pengawasan
+destruksi basah
+pengabuan kering
+peleburan
+baku primer
+blangko metode
+blangko lapangan
+kalibrasi eksternal
+kuadrat terkecil
+kurva kalibrasi
+residu
+adisi standar
+standar internal
+efek matriks
+rentang linear
+validasi metode
+perolehan kembali
+kartu kendali
+batas peringatan
+batas tindakan
+ISO/IEC 17025
+Ingamells
+Horwitz
+Shewhart
+Anscombe
+elektrolit kuat
+elektrolit lemah
+nonelektrolit
+konsentrasi analitis
+neraca massa
+neraca muatan
+tetapan kesetimbangan
+hukum aksi massa
+energi bebas Gibbs
+asas Le Châtelier
+hasil kali kelarutan
+kelarutan molar
+efek ion senama
+pengendapan bertingkat
+autoionisasi air
+skala pH
+asam kuat
+asam lemah
+basa lemah
+derajat penguraian
+pasangan asam–basa konjugat
+tetapan pembentukan
+tetapan bertahap
+tetapan keseluruhan
+fraksi spesies
+diagram tangga
+kekuatan ion
+aktivitas
+koefisien aktivitas
+persamaan Debye–Hückel
+persamaan Davies
+hukum pembatas
+efek garam
+awan ion
+Guldberg
+Waage
+Sørensen
+Debye
+Hückel
+Kielland
+kesetimbangan ganda
+metode sistematis
+galat neraca ion
+sistem terbuka
+tetapan bersyarat
+larutan penyangga
+persamaan Henderson–Hasselbalch
+kapasitas penyangga
+asam poliprotik
+spesies amfoter
+fraksi α
+diagram spesiasi
+diagram logaritma konsentrasi
+kondisi proton
+titik isoelektrik
+zwiter ion
+penyangga Good
+persamaan induk
+Henderson
+Hasselbalch
+Van Slyke
+Good
+pereaksi golongan
+pereaksi selektif
+pereaksi spesifik
+blanko
+kontrol positif
+semimikro
+sentrifus
+percepatan sentrifugal relatif
+pencucian endapan
+hidrogen sulfida
+tioasetamida
+pengendapan homogen
+skema golongan kation
+subgolongan tembaga
+subgolongan arsen
+amonium polisulfida
+air raja
+dimetilglioksim
+aluminon
+uji nyala
+kaca kobalt
+pereaksi Nessler
+kobaltinitrit
+ekstrak soda
+uji cincin coklat
+uji bintik
+penopeng
+batas identifikasi
+batas pengenceran
+pD
+reaksi Gutzeit
+reaksi Griess
+positif palsu
+negatif palsu
+skema asam–basa
+Fresenius
+Bunsen
+Kirchhoff
+Feigl
+gravimetri
+supersaturasi relatif
+persamaan von Weimarn
+pengintian
+koloid
+koagulasi
+peptisasi
+pencernaan endapan
+pematangan Ostwald
+pengendapan dari larutan homogen
+kopresipitasi
+adsorpsi permukaan
+kristal campuran
+oklusi
+inklusi
+pascapengendapan
+pengendapan ulang
+termogravimetri
+8-hidroksikuinolin
+tetrafenilborat
+analisis pembakaran
+susut pengeringan
+Willard
+Chugaev
+Pregl
+Schulze–Hardy
+titrimetri
+titran
+titik ekuivalen
+titik akhir
+galat titrasi
+titrasi blanko
+baku sekunder
+standardisasi
+kalium hidrogen ftalat
+titer
+berat faktor
+titrasi tidak langsung
+titrasi penggantian
+kurva titrasi
+kurva sigmoid
+titrasi konduktometri
+titrasi potensiometri
+turunan pertama
+turunan kedua
+plot Gran
+titrasi gravimetri
+titrator otomatis
+keasaman tertitrasi
+Mohr
+Gran
+indikator asam–basa
+rentang perubahan warna
+indikator campuran
+galat indikator
+persamaan induk kurva titrasi
+metode dua indikator
+metode Warder
+metode Winkler
+galat karbonat
+NaOH bebas karbonat
+HCl didih tetap
+metode Kjeldahl
+protein kasar
+faktor protein
+melamin
+alkalinitas
+alkalinitas fenolftalein
+alkalinitas total
+efek perataan
+efek pembeda
+titrasi bukan air
+kristal violet
+tetrabutilamonium hidroksida
+Kolthoff
+Kjeldahl

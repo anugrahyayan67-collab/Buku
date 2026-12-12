@@ -39,3 +39,8 @@ apt-get install -y fonts-stix   # STIX Math: kurung matriks MathML merentang (Ki
 - Satu sesi = satu bab (paling banyak dua). Materi dulu, desain belakangan.
 - Commit setiap bab selesai, dorong ke cabang kerja, lalu perbarui RENCANA.md.
 - Cetak buku utuh Edisi 1 (sampul, pembuka bab bergambar, daftar isi bertaut, indeks): `python3 kimia-kuantum/edisi/cetak.py` (`--lewati-bab` bila isi bab tidak berubah). Gambar pembuka (gaya terang, sesuai isi bab): `kimia-kuantum/edisi/pembuka2.py`; sampul: `edisi/sampul.py`; palet: `edisi/kk.css`.
+
+## Kimia Analitik 1
+- Rencana bab dan subbab beserta status: `kimia-analitik/RENCANA.md`; pedoman khusus (cara mengajar seperti ilmuwan, kotak Jejak ilmuwan dan Otak-atik, langkah Perkiraan, pelajaran Bab 1–4): `kimia-analitik/PEDOMAN.md`; sumber fakta sejarah: `kimia-analitik/SUMBER.md`.
+- Satu sesi = satu atau dua bab. Setiap subbab minimal satu kotak contoh. Angka di `alat/hitung_babNN.py` dan `alat/hitung_soal0N.py`; tetapan di Lampiran B–D (`alat/lampiran_bcd.py`).
+- Cetak: `python3 kimia-analitik/edisi/cetak.py` (± 10 menit) lalu `--cetak --lewati-bab`; salin ke `pdf/` (`git add -f`), perbarui `pdf/README.md`.

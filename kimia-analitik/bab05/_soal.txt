@@ -1,0 +1,107 @@
+## Subbab 5.1: Mengapa satu persamaan tidak cukup
+
+> Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampiran D. Semua pada 25 °C dengan *K*w = 1,0 × 10⁻¹⁴; aktivitas diabaikan kecuali diminta. Soal bertanda **[P]** dibahas di akhir bab.
+
+Untuk garam berikut, mana yang kelarutannya dalam air murni dapat dihitung dengan baik dari *K*sp saja, dan mana yang tidak? (a) BaSO₄; (b) CaF₂; (c) BaCO₃; (d) Fe(OH)₃; (e) AgBr. ||| (a) cukup; (b) cukup (F⁻ basa sangat lemah, *K*b/*F* ≈ 3 × 10⁻⁸); (c) tidak cukup (CO₃²⁻ basa kuat); (d) tidak cukup (kelarutan sangat kecil, OH⁻ dari air dan kompleks hidrokso dominan); (e) cukup
+Hitung kelarutan Ag₂CO₃ (*K*sp = 8,1 × 10⁻¹²) dengan *K*sp saja, lalu uji anggapan bahwa karbonat tidak bereaksi dengan air. ||| *s* = 1,27 × 10⁻⁴ M; *K*b₁/[CO₃²⁻] = 1,7 > 1, sebagian besar karbonat terprotonasi; anggapan gagal
+Hitung kelarutan BaCO₃ (*K*sp = 5,0 × 10⁻⁹) dengan *K*sp saja dan nilai *K*b₁/*s*. Apa artinya? ||| 7,1 × 10⁻⁵ M; 3,0; kelarutan sebenarnya lebih besar karena karbonat sebagian besar berubah menjadi HCO₃⁻
+Seorang mahasiswa menghitung pH larutan asam asetat yang sangat encer dan memperoleh 7,3. Apa yang dapat ia simpulkan tanpa menghitung ulang? ||| ada spesies yang terlupa (H⁺ dan OH⁻ dari air); larutan asam tidak mungkin ber-pH di atas 7 pada 25 °C
+
+## Subbab 5.2: Neraca massa dan neraca muatan
+
+Tuliskan neraca massa dan neraca muatan untuk (a) H₂SO₄ 0,10 M (tahap kedua lemah); (b) larutan AgNO₃ 0,010 M dalam NH₃ 0,50 M; (c) larutan jenuh Ca₃(PO₄)₂ dalam air. ||| (a) 0,10 = [HSO₄⁻] + [SO₄²⁻]; [H⁺] = [HSO₄⁻] + 2[SO₄²⁻] + [OH⁻]; (b) 0,010 = [Ag⁺] + [AgNH₃⁺] + [Ag(NH₃)₂⁺]; 0,50 = [NH₃] + [NH₄⁺] + [AgNH₃⁺] + 2[Ag(NH₃)₂⁺]; [Ag⁺] + [AgNH₃⁺] + [Ag(NH₃)₂⁺] + [NH₄⁺] + [H⁺] = [NO₃⁻] + [OH⁻]; (c) 2[Ca²⁺] = 3([PO₄³⁻] + [HPO₄²⁻] + [H₂PO₄⁻] + [H₃PO₄]); 2[Ca²⁺] + [H⁺] = 3[PO₄³⁻] + 2[HPO₄²⁻] + [H₂PO₄⁻] + [OH⁻]
+Periksa neraca muatan larutan yang mengandung MgCl₂ 0,020 M dan Na₂SO₄ 0,010 M (abaikan H⁺ dan OH⁻). ||| muatan positif 2(0,020) + 0,020 = 0,060 M; negatif 0,040 + 2(0,010) = 0,060 M; seimbang
+Mengapa [H₂CO₃] tidak muncul dalam neraca muatan larutan NaHCO₃, padahal muncul di neraca massanya? ||| H₂CO₃ tidak bermuatan; neraca muatan hanya memuat ion
+@neraca [P] Analisis air sumur (mg/L): Ca²⁺ 60,1; Mg²⁺ 9,7; K⁺ 2,0; HCO₃⁻ 244; Cl⁻ 35,5; SO₄²⁻ 48,0. Natrium belum diukur. (a) Dari neraca ion, berapa mg/L Na⁺ yang seharusnya ada? (b) Laboratorium lalu mengukur Na⁺ = 46,0 mg/L. Hitung galat neraca ion dan nilailah apakah data dapat diterima (kriteria ± 2 %). ||| (a) 2,15 meq/L, 49,5 mg/L; (b) −1,3 %, diterima
+
+## Subbab 5.3: Metode sistematis langkah demi langkah
+
+Untuk larutan NH₃ 0,010 M, tuliskan semua reaksi, ungkapan tetapan, neraca massa, dan neraca muatan. Hitung jumlah tak diketahui dan jumlah persamaan. ||| reaksi: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, H₂O ⇌ H⁺ + OH⁻; neraca massa 0,010 = [NH₃] + [NH₄⁺]; neraca muatan [NH₄⁺] + [H⁺] = [OH⁻]; tak diketahui 4 ([NH₃], [NH₄⁺], [H⁺], [OH⁻]), persamaan 4
+Hitung pH larutan NaOH 1,0 × 10⁻⁷ M. ||| [OH⁻] = 1,62 × 10⁻⁷ M, pH 7,21
+Hitung kelarutan Fe(OH)₂ (*K*sp = 7,9 × 10⁻¹⁶) dalam air dan pH larutan jenuhnya. Uji apakah H⁺ dapat diabaikan dalam neraca muatan. ||| *s* = 5,8 × 10⁻⁶ M, pH 9,07; [H⁺] = 8,6 × 10⁻¹⁰ M, sepuluh ribu kali lebih kecil dari 2*s*: boleh diabaikan
+Hitung pH HCN 1,0 × 10⁻⁵ M (*K*a = 6,2 × 10⁻¹⁰) (a) dengan mengabaikan air; (b) dengan $[\text{H}^+] \approx \sqrt{K_\text{a}F + K_\text{w}}$. Mana yang masuk akal? ||| (a) pH 7,10, mustahil untuk asam; (b) pH 6,90
+Dengan metode sistematis (larutan tertutup), kelarutan Ag₂CO₃ dalam air adalah 1,79 × 10⁻⁴ M dan pH larutan jenuhnya 10,06. (a) Hitung fraksi karbon yang berupa CO₃²⁻ dan HCO₃⁻ pada pH itu. (b) Berapa kali kelarutan ini dibanding jawaban satu persamaan? ||| (a) CO₃²⁻ 35 %, HCO₃⁻ 65 %; (b) 1,42 kali
+
+## Subbab 5.4: Kelarutan yang dipengaruhi pH
+
+Hitung kelarutan CaF₂ (*K*sp = 3,9 × 10⁻¹¹) dalam larutan yang pH-nya dijaga 2,50. ||| 6,8 × 10⁻⁴ M
+Berapa [Mg²⁺] paling tinggi yang dapat ada tanpa mengendapkan Mg(OH)₂ dalam larutan yang pH-nya dijaga 9,00? ||| 0,071 M
+Endapan CaC₂O₄ dicuci dengan 200 mL larutan yang pH-nya 2,0. Berapa mg CaC₂O₄ yang dapat larut, dan berapa kali kelarutan pada pH 7? ||| *s* = 6,1 × 10⁻⁴ M; 15,6 mg; 15 kali
+@caox [P] Kalsium 0,010 M akan diendapkan sebagai CaC₂O₄ dengan oksalat total 0,050 M. Berapa pH terendah yang masih memastikan 99,9 % kalsium mengendap? Anggap volume tetap. ||| α(C₂O₄²⁻) ≥ 4,25 × 10⁻³; pH ≥ 1,97; agar ada cadangan aman, pengendapan biasanya diselesaikan pada pH 4 atau lebih
+Mengapa BaSO₄ dapat diendapkan untuk gravimetri sulfat dari larutan yang diasamkan dengan HCl, sedangkan CaC₂O₄ tidak? ||| SO₄²⁻ basa sangat lemah (p*K*a HSO₄⁻ 1,99), sehingga kelarutan BaSO₄ hampir tidak naik pada pH 1–2; C₂O₄²⁻ basa lebih kuat (p*K*a₂ 4,27), kelarutan CaC₂O₄ naik belasan kali
+Kelarutan suatu garam MA naik 10 kali ketika pH diturunkan dari 7 ke 3. Tunjukkan bahwa p*K*a HA kira-kira 5. ||| *s* ∝ α^(−1/2); naik 10 kali berarti α = 0,01 pada pH 3, sehingga *K*a/(*K*a + 10⁻³) = 0,01, *K*a ≈ 10⁻⁵
+
+## Subbab 5.5: Kelarutan yang dipengaruhi pembentukan kompleks
+
+Hitung kelarutan AgCl dalam NH₃ 0,50 M dalam mol/L dan g/L. ||| 0,0246 M; 3,5 g/L
+Hitung kelarutan AgI (*K*sp = 8,3 × 10⁻¹⁷) dalam NH₃ 1,0 M. Berapa kali lebih kecil daripada AgCl dalam larutan yang sama? ||| 3,7 × 10⁻⁵ M; sekitar 1300 kali
+Hitung *K*′sp AgCl dalam NH₃ 0,10 M bila $\alpha_{\text{Ag}^+}$ = 7,4 × 10⁻⁶. ||| 2,4 × 10⁻⁵
+@cuamonia [P] Larutan berisi Cu²⁺ dan Fe³⁺ masing-masing 0,010 M diberi penyangga NH₃/NH₄Cl pada pH 9,24. (a) Bila [NH₃] bebas 0,50 M, apakah Cu(OH)₂ (*K*sp = 4,8 × 10⁻²⁰) mengendap? (b) Bagaimana bila [NH₃] bebas hanya 0,050 M (pH sama)? (c) Apakah Fe(OH)₃ mengendap? ||| (a) tidak; batas total Cu terlarut 5,8 M; (b) ya; batas hanya 9,2 × 10⁻⁴ M; (c) ya, [Fe³⁺] ≤ 3,7 × 10⁻²⁵ M
+Mengapa Al(OH)₃ larut dalam NaOH berlebih tetapi Fe(OH)₃ tidak? Apa kegunaannya dalam analisis? ||| Al(OH)₃ amfoter, membentuk Al(OH)₄⁻; Fe(OH)₃ tidak membentuk kompleks hidrokso larut yang berarti; dipakai memisahkan Al dari Fe
+Kelarutan AgCl dalam NH₃ 2,0 M adalah 0,0985 M. Bandingkan dengan dalam NH₃ 1,0 M dan jelaskan mengapa perbandingannya sedikit di bawah 2. ||| 0,0985/0,0493 = 2,0; sedikit di bawah karena sebagian NH₃ terpakai menjadi kompleks (*L* = *F* − 2*s*)
+
+## Subbab 5.6: Larutan penyangga: cara kerja dan persamaan Henderson–Hasselbalch
+
+Hitung pH penyangga asam format 0,050 M dan natrium format 0,075 M (p*K*a = 3,745). ||| 3,92
+Berapa gram natrium benzoat (*M* = 144,10) harus dilarutkan dalam 250,0 mL asam benzoat 0,10 M agar pH 4,50? (p*K*a = 4,202) ||| 0,0497 mol; 7,15 g
+Ke dalam 200,0 mL penyangga asetat (masing-masing 0,050 M) ditambahkan 2,0 mL NaOH 1,0 M. Hitung pH sebelum dan sesudah. ||| 4,76 menjadi 4,93
+@hhgagal [P] Hitung pH penyangga asam kloroasetat dan natrium kloroasetat masing-masing (a) 0,10 M; (b) 0,010 M (p*K*a = 2,865), dengan Henderson–Hasselbalch dan dengan persamaan (5.6). ||| HH: 2,87 untuk keduanya; tepat: (a) 2,88; (b) 2,96
+Berapa gram NH₄Cl (*M* = 53,49) harus ditambahkan ke 100,0 mL NH₃ 0,20 M agar pH 9,50? ||| 0,0111 mol; 0,59 g
+Penyangga fosfat baku KH₂PO₄/Na₂HPO₄ masing-masing 0,025 mol/kg mempunyai pH 6,865, padahal p*K*a₂ = 7,20. Jelaskan perbedaan itu. ||| pH meter mengukur aktivitas; γ HPO₄²⁻ (muatan 2) jauh lebih kecil daripada γ H₂PO₄⁻, sehingga perbandingan aktivitas basa/asam < 1
+
+## Subbab 5.7: Kapasitas penyangga; membuat penyangga
+
+Hitung kapasitas penyangga asetat dengan konsentrasi total 0,10 M pada pH 5,00. ||| 0,053 M per satuan pH
+Pilih pasangan penyangga (dari Lampiran C) untuk pH (a) 3,5; (b) 7,4; (c) 10,0. ||| (a) asam format/format (p*K*a 3,75); (b) H₂PO₄⁻/HPO₄²⁻ (7,20) atau Tris (8,07, kurang baik); (c) HCO₃⁻/CO₃²⁻ (10,33) atau NH₄⁺/NH₃ (9,24)
+Buat 500,0 mL penyangga Tris 0,100 M pH 7,80. Berapa gram Tris (*M* = 121,14) dan berapa mL HCl 1,00 M? (p*K*a = 8,07) ||| 6,057 g; 32,5 mL
+@kapasitas [P] Sebanyak 50,0 mL penyangga asetat (HOAc dan NaOAc masing-masing 0,100 M) akan menerima asam kuat. (a) Berapa mmol HCl menurunkan pH satu satuan? (b) Berapa mmol yang diramalkan dari β pada pH awal? Mengapa berbeda? ||| (a) 4,09 mmol; (b) β = 0,576 × 0,20 = 0,115 M per satuan pH, × 0,0500 L × 1 = 5,8 mmol; ramalan terlalu besar karena β maksimum di pH awal dan makin kecil ketika pH menjauh dari p*K*a
+Buat 1,000 L penyangga fosfat 0,050 M pH 7,40 dari KH₂PO₄ (*M* = 136,09) dan K₂HPO₄ (*M* = 174,18). ||| K₂HPO₄ 5,34 g; KH₂PO₄ 2,63 g
+Mengapa penyangga yang dibuat dengan menitrasi satu bentuk (misalnya Tris dengan HCl) sambil memantau pH lebih disukai daripada mencampur dua garam dalam perbandingan hasil hitungan? ||| koreksi aktivitas, ketakmurnian, dan suhu otomatis tercakup karena pH diukur langsung; tidak bergantung pada tetapan yang sedikit meleset
+
+## Subbab 5.8: Asam poliprotik: *K*a bertahap
+
+Hitung pH H₂C₂O₄ 0,020 M dan fraksi C₂O₄²⁻ dalam larutan itu. ||| pH 1,80; 0,27 %
+Hitung pH H₂SO₃ 0,050 M (p*K*a 1,86; 7,17) dan [SO₃²⁻]. ||| pH 1,69; [SO₃²⁻] ≈ *K*a₂ = 6,8 × 10⁻⁸ M
+Hitung pH asam sitrat 0,050 M (p*K*a 3,128; 4,761; 6,396). Apakah boleh diperlakukan sebagai asam monoprotik? ||| pH 2,24; ya, monoprotik memberi 2,24 (tahap kedua menyumbang kurang dari 0,5 %)
+Hitung pH Na₂C₂O₄ 0,10 M. ||| *K*b₁ = 1,8 × 10⁻¹⁰; pH 8,63
+Hitung pH Na₃PO₄ 0,020 M dan bagian fosfat yang berubah menjadi HPO₄²⁻. ||| pH 12,11; 64 %
+@hujan [P] Air hujan bersentuhan dengan udara yang mengandung CO₂ pada tekanan parsial 4,2 × 10⁻⁴ atm; tetapan Henry 0,034 M/atm. Hitung pH air hujan "bersih" serta [HCO₃⁻] dan [CO₃²⁻]. ||| [CO₂(aq)] = 1,43 × 10⁻⁵ M; pH 5,60; [HCO₃⁻] = 2,5 × 10⁻⁶ M; [CO₃²⁻] = 4,7 × 10⁻¹¹ M
+
+## Subbab 5.9: Spesies amfoter: larutan NaHA
+
+Hitung pH NaHC₂O₄ 0,10 M dengan persamaan (5.8) dan bandingkan dengan rata-rata p*K*a. Mengapa berbeda? ||| 2,86 (penyelesaian lengkap 2,86); rata-rata 2,76; *K*₁ = 0,056 tidak jauh lebih kecil dari *F*
+Kalium hidrogen ftalat (KHP) 0,050 M: hitung pH (p*K*a 2,950; 5,408). Larutan baku KHP 0,05 mol/kg ber-pH 4,005; apa sebab selisihnya? ||| 4,18; aktivitas (kekuatan ion) menurunkan pH terukur
+Hitung pH NaHSO₃ 0,10 M (p*K*a 1,86; 7,17). ||| 4,54
+Mengapa larutan NaHCO₃ cocok sebagai antasida ringan, sedangkan Na₂CO₃ tidak? ||| NaHCO₃ ber-pH sekitar 8,3 dan menetralkan asam lambung tanpa membuat larutan sangat basa; Na₂CO₃ ber-pH sekitar 11,5, terlalu basa dan mengiritasi
+@amfoter [P] Hitung pH NaH₂PO₄ 1,0 × 10⁻³ M dan 1,0 × 10⁻⁴ M dengan persamaan (5.8). Mengapa pH-nya makin jauh dari rata-rata p*K*a (4,67) ketika larutan diencerkan? ||| 5,13 dan 5,60; suku *K*₁ dalam penyebut tidak dapat diabaikan bila *F* tidak jauh lebih besar dari *K*₁ = 7,1 × 10⁻³
+
+## Subbab 5.10: Fraksi α dan diagram spesiasi
+
+Hitung fraksi H₂CO₃, HCO₃⁻, dan CO₃²⁻ pada pH 6,0; 8,0; dan 10,0. ||| pH 6: 0,692; 0,308; 1,4 × 10⁻⁵; pH 8: 0,022; 0,974; 0,0046; pH 10: 1,5 × 10⁻⁴; 0,681; 0,319
+Hitung fraksi keempat spesies asam sitrat pada pH 5,00. ||| H₃Cit 0,0048; H₂Cit⁻ 0,355; HCit²⁻ 0,616; Cit³⁻ 0,025
+Pada pH berapa HC₂O₄⁻ mencapai fraksi terbesar, dan berapa fraksinya? ||| pH 2,76; 0,94
+Berapa fraksi terbesar yang dapat dicapai HPO₄²⁻, dan pada pH berapa? ||| 0,995 pada pH 9,77
+Tunjukkan dari persamaan (5.9) bahwa jumlah semua fraksi selalu 1, dan bahwa fraksi tidak bergantung pada *F*. ||| semua pembilang dijumlahkan sama dengan penyebut *D*; *F* tidak muncul di rumus
+
+## Subbab 5.11: Diagram logaritma konsentrasi
+
+Sketsa diagram log konsentrasi untuk HF 0,010 M (p*K*a 3,17). Tentukan pH HF 0,010 M dan NaF 0,010 M, lalu periksa dengan perhitungan. ||| HF: pH 2,64 (perpotongan H⁺ dan F⁻); NaF: pH 7,60 (perpotongan HF dan OH⁻)
+Dari diagram asetat *F* = 0,010 M, berapa log [HOAc] pada pH 9,00? Periksa dengan rumus. ||| −6,24
+Berapa kemiringan garis log [A²⁻] di sebelah kiri p*K*₁ pada diagram asam diprotik? Jelaskan. ||| +2; di daerah itu H₂A dominan, dan A²⁻ kekurangan dua proton, sehingga [A²⁻] ∝ 1/[H⁺]²
+Dari diagram NH₄⁺/NH₃ dengan *F* = 0,10 M, tentukan pH NH₄Cl 0,10 M dan NH₃ 0,10 M. ||| 5,12 dan 11,12
+
+## Subbab 5.12: Asam amino dan penyangga biologis
+
+Alanina mempunyai p*K*a 2,34 dan 9,69. Hitung titik isoelektrik dan pH larutan alanina 0,050 M. ||| pI 6,02; pH 6,03
+Hitung fraksi ketiga bentuk glisin pada pH 2,00. ||| kation 0,691; zwiter ion 0,309; anion 5 × 10⁻⁹
+Histidina mempunyai p*K*a 1,82 (–COOH), 6,00 (imidazol), dan 9,17 (–NH₃⁺). Hitung titik isoelektriknya. ||| bentuk netral di antara p*K*a 6,00 dan 9,17; pI = 7,59
+Sebuah enzim harus diuji pada pH 7,0 tanpa gangguan ion logam. Pilih antara fosfat, MES, MOPS, dan HEPES, dan beri alasan. ||| MOPS (p*K*a ≈ 7,2) atau HEPES (≈ 7,5); fosfat mengikat logam dan mengendapkan Ca²⁺; MES terlalu jauh (≈ 6,3)
+@tris [P] Penyangga Tris harus ber-pH 7,40 pada 37 °C. Pengguna membuatnya pada 25 °C dengan pH meter. (a) Berapa p*K*a Tris pada 37 °C bila p*K*a turun 0,028 per derajat dari 8,07 pada 25 °C? (b) Pada pH berapa pH meter harus ditunjukkan saat penyangga dibuat pada 25 °C? ||| (a) 7,73; (b) 7,74
+
+## Subbab 5.13: Menyelesaikan kesetimbangan dengan komputer
+
+Tuliskan persamaan induk untuk larutan yang dibuat dari NH₃ (total *F*) dan HCl (konsentrasi *A*). ||| $F\alpha_{\text{NH}_4^+} + [\text{H}^+] = A + K_\text{w}/[\text{H}^+]$, dengan $\alpha_{\text{NH}_4^+} = [\text{H}^+]/([\text{H}^+] + K_\text{a})$
+Berapa kali selang pH 0–14 harus dibagi dua dalam metode bisection agar ketidakpastian pH kurang dari 0,001? ||| 14 kali
+Hitung pH campuran HOAc 0,020 M dan NH₃ 0,010 M dengan persamaan induk dan bandingkan dengan Henderson–Hasselbalch. ||| 4,757; HH 4,756
+@induk [P] Larutan dibuat dari Na₂CO₃ 0,010 M dan HCl 0,0050 M. (a) Hitung pH dengan Henderson–Hasselbalch. (b) Tulis persamaan induk dan selesaikan. (c) Jelaskan selisihnya. ||| (a) 10,33; (b) 10,29; (c) CO₃²⁻ adalah basa yang cukup kuat (*K*b₁ = 2,1 × 10⁻⁴ sebanding dengan [CO₃²⁻] = 0,005 M), sehingga sebagian terprotonasi dan perbandingan sebenarnya bukan 1:1
+Jelaskan bagaimana program dapat memperhitungkan aktivitas dengan iterasi. ||| selesaikan dengan *K*, hitung μ dari konsentrasi hasil, hitung γ (Debye–Hückel/Davies), ubah *K* menjadi *K*′ = *K*/Πγ, selesaikan lagi, ulangi sampai tetap

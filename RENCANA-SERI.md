@@ -18,7 +18,7 @@ Status: ☑ selesai · ◐ rancangan ada · ☐ belum
 | 6 | Kimia Fisika 1: Termodinamika Kimia | Termodinamika Kimia | 2 | sekarang, bab demi bab | ◐ `termodinamika-kimia/` (Edisi 1.2: 15 bab selesai, tinggal baca ulang dan cetak akhir; PDF di `pdf/`) |
 | 7 | Kimia Organik 1: Senyawa Monofungsi | Senyawa Organik Monofungsi | 2 | sekarang, bab demi bab | ☑ `kimia-organik/` (Bab 1–16 selesai; PDF digital di `pdf/`) |
 | 8 | Kimia Anorganik 1: Teori Dasar | Teori Dasar Anorganik | 2 | Des–Jan | ☑ `kimia-anorganik/` (13 bab + 2 lampiran selesai, 426 halaman; tinggal pemeriksaan angka data rujukan oleh penyusun) |
-| 9 | Kimia Analitik 1: Dasar Analisis dan Pemisahan | Dasar-dasar Kimia Analisis; Dasar-dasar Pemisahan Kimia | 2–3 | Des–Jan | ☐ |
+| 9 | Kimia Analitik 1: Dasar Analisis dan Pemisahan | Dasar-dasar Kimia Analisis; Dasar-dasar Pemisahan Kimia | 2–3 | Des–Jan | ◐ `kimia-analitik/` (18 bab direncanakan di `RENCANA.md`; Bab 1–9 selesai, gambar Bab 5–9 menyusul) |
 | 10 | Kimia Fisika 2: Kinetika Kimia | Kinetika Kimia | 3 | libur tengah 2027 | ☐ |
 | 11 | Kimia Organik 2: Senyawa Polifungsi | Senyawa Organik Polifungsi | 3 | libur tengah 2027 | ☐ |
 | 12 | Kimia Anorganik 2: Kimia Koordinasi | Kimia Koordinasi | 3 | libur tengah 2027 | ☐ |
@@ -48,7 +48,7 @@ Struktur dan ikatan · Tata nama · Asam–basa · Alkana dan konformasi · Ster
 ### 8. Kimia Anorganik 1: Teori Dasar (± 12 bab)
 1 Struktur atom dan sifat periodik lanjut · 2 Ikatan ion dan energi kisi (siklus Born–Haber) · 3 Struktur padatan ionik dan aturan rasio jari-jari · 4 Ikatan kovalen, VSEPR, hibridisasi · 5 Teori orbital molekul diatom dan poliatom · 6 Simetri molekul dan teori grup dasar · 7 Ikatan logam dan teori pita · 8 Asam–basa anorganik: Brønsted, Lewis, HSAB · 9 Redoks anorganik: diagram Latimer dan Frost · 10 Kimia dalam pelarut tak berair · 11 Pengantar senyawa koordinasi · 12 Kimia hidrogen dan gas mulia
 
-### 9. Kimia Analitik 1: Dasar Analisis dan Pemisahan (± 13 bab)
+### 9. Kimia Analitik 1: Dasar Analisis dan Pemisahan (18 bab, lihat `kimia-analitik/RENCANA.md`)
 1 Proses analisis dan data analitik · 2 Galat, angka penting, statistika dasar · 3 Larutan dan perhitungan konsentrasi · 4 Kesetimbangan kimia dalam analisis · 5 Gravimetri · 6 Titrasi asam–basa · 7 Titrasi pengendapan · 8 Titrasi kompleksometri (EDTA) · 9 Titrasi redoks · 10 Dasar-dasar pemisahan dan koefisien distribusi · 11 Ekstraksi pelarut · 12 Pengantar kromatografi (KLT, kolom) · 13 Pertukaran ion dan pemisahan lain
 
 ### 10. Kimia Fisika 2: Kinetika Kimia (± 11 bab)
