@@ -490,3 +490,27 @@ eksklusi Donnan
 supresor
 Spedding
 Way
+kromatografi
+fase diam
+fase gerak
+faktor retensi
+faktor selektivitas
+pelat teoretis
+HETP
+van Deemter
+resolusi
+Rf
+KLT
+kromatografi kilat
+volume kolom
+kromatografi gas
+FID
+indeks retensi Kovats
+KCKT
+fase terbalik
+elusi bergradien
+elektroforesis kapiler
+aliran elektroosmotik
+baku internal
+faktor respons
+Tswett

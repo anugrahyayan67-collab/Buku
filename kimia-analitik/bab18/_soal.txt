@@ -1,0 +1,80 @@
+## Subbab 18.1: Dari pita warna Tswett ke kromatografi modern
+
+> Data: waktu dalam menit kecuali disebut lain; puncak dianggap Gauss. Soal bertanda **[P]** dibahas di akhir bab.
+
+Suatu zat keluar pada 8,0 menit, sedangkan fase gerak melintasi kolom dalam 2,0 menit. Berapa persen waktu zat berada di fase diam? ||| 75 %
+Jelaskan dengan bahasa tabung Craig mengapa kolom kromatografi dapat memisahkan dua zat yang koefisien distribusinya hanya berbeda 10 %. ||| kolom setara ribuan tahap kesetimbangan; jarak antarpita tumbuh sebanding jumlah tahap, lebar hanya sebanding akarnya, sehingga selisih kecil akhirnya melebihi lebar pita
+Apa yang membuat penemuan Tswett hampir terlupakan selama dua puluh lima tahun, dan apa yang menghidupkannya kembali? ||| diterbitkan di jurnal botani dan ditentang sebagian kimiawan; dihidupkan kembali oleh Kuhn dan Lederer (sekitar 1931) yang memisahkan karotenoid dengan kolom penjerap
+
+## Subbab 18.2: Menggolongkan kromatografi
+
+Tentukan mekanisme utama: (a) KLT silika; (b) KCKT C18; (c) kolom resin sulfonat untuk asam amino; (d) kolom gel untuk protein; (e) KG kolom polidimetilsiloksan. ||| (a) adsorpsi; (b) partisi (fase terbalik); (c) pertukaran ion; (d) eksklusi ukuran; (e) partisi gas–cair
+Urutkan keluarnya heksanol, fenol, dan toluena pada KCKT fase terbalik dan pada kolom silika fase normal. ||| fase terbalik: fenol dan heksanol (lebih polar) lebih dulu, toluena terakhir; fase normal: toluena lebih dulu, fenol dan heksanol lebih tertahan (urutan keduanya bergantung pada kondisi)
+Mengapa kromatografi afinitas dapat memurnikan satu protein dari ribuan protein lain dalam satu langkah? ||| ligan mengikat protein sasaran secara sangat spesifik (α sangat besar); protein lain lewat, lalu sasaran dilepas dengan mengubah pH, kekuatan ion, atau dengan zat pesaing
+
+## Subbab 18.3: Retensi: faktor retensi dan selektivitas
+
+@retensi [P] Pada KCKT, *t*M = 1,50 menit; dua zat keluar pada 7,20 dan 8,10 menit. Hitung *k*₁, *k*₂, α, dan *K* masing-masing bila *V*M/*V*S = 6,0. ||| *k*₁ = 3,80; *k*₂ = 4,40; α = 1,158; *K* = 22,8 dan 26,4
+Zat dengan *k* = 5,0 pada kolom dengan *t*M = 2,0 menit keluar pada menit ke berapa? Bila panjang kolom dinaikkan 1,5 kali? ||| 12,0 menit; 18,0 menit (*k* tetap)
+Hitung *t*R zat dengan *K* = 50 pada kolom dengan *V*S/*V*M = 0,10 dan *t*M = 1,20 menit. ||| *k* = 5,0; *t*R = 7,20 menit
+Mengapa α = 1 berarti dua zat tidak dapat dipisahkan dengan kolom sepanjang apa pun? ||| kedua zat bergerak dengan kecepatan rata-rata yang sama; jarak antarpuncak nol, sehingga menambah pelat hanya mempersempit puncak yang tetap bertumpuk
+
+## Subbab 18.4: Teori pelat
+
+@pelat [P] Pada kolom KG 25 m, puncak dengan *t*R = 9,80 menit memiliki lebar alas 0,42 menit. Hitung *N* dan *H* (mm). ||| *N* = 8711; *H* = 2,87 mm
+Puncak KCKT dengan *t*R = 4,25 menit memiliki *W*½ = 0,080 menit pada kolom 10 cm. Hitung *N* dan *H* (µm). ||| *N* = 15 635; *H* = 6,4 µm
+Kolom dengan *N* = 12 000 memisahkan zat dengan *t*R = 15,0 menit. Berapa lebar alas puncaknya? ||| 0,548 menit
+Tunjukkan bahwa 16(*t*R/*W*)² dan 5,54(*t*R/*W*½)² memberi *N* yang sama untuk puncak Gauss. ||| *W* = 4σ dan *W*½ = 2,355σ; 16/4² = 1 dan 5,54/2,355² = 1, keduanya memberi *N* = (*t*R/σ)²
+
+## Subbab 18.5: Pelebaran pita: persamaan van Deemter
+
+@vandeemter [P] Kolom KG terkemas memiliki *A* = 0,10 cm, *B* = 0,25 cm² s⁻¹, *C* = 0,010 s. Hitung *u*opt, *H*min, dan *H* pada 10 cm/s dan 2,5 cm/s. ||| *u*opt = 5,0 cm/s; *H*min = 0,20 cm; *H*(10) = 0,225 cm; *H*(2,5) = 0,225 cm
+Dari tiga data (*u*, *H*) = (1,0; 0,355), (4,0; 0,1825), (10; 0,175) dalam cm/s dan cm, tentukan *A*, *B*, dan *C*. ||| *A* = 0,10 cm; *B* = 0,25 cm² s⁻¹; *C* = 0,0050 s (menyelesaikan tiga persamaan linear)
+Mengapa kolom kapiler terbuka pada KG tidak memiliki suku *A*? ||| tidak ada butiran yang menciptakan lintasan berbeda; semua molekul mengalir melalui satu saluran terbuka
+Mengapa hidrogen sebagai gas pembawa KG memungkinkan analisis lebih cepat daripada nitrogen tanpa banyak kehilangan efisiensi? ||| koefisien difusi zat dalam H₂ lebih besar sehingga suku *C* kecil; *u*opt lebih tinggi dan kurva lebih datar di sisi laju tinggi
+
+## Subbab 18.6: Resolusi dan cara memperbaikinya
+
+@resolusi [P] Dua zat dengan α = 1,08 dan *k*₂ = 3,0 dipisahkan pada kolom dengan *N* = 8000. Hitung *R*s dan *N* yang diperlukan untuk *R*s = 1,5. Berapa panjang kolom bila kolom semula 15 cm? ||| *R*s = 1,24; *N* = 11 664; panjang ≈ 22 cm
+Dua puncak keluar pada 9,80 dan 10,40 menit dengan lebar alas 0,38 dan 0,42 menit. Hitung *R*s. ||| 1,50
+Bila *k* dinaikkan dari 1,0 menjadi 4,0 (α dan *N* tetap), berapa kali *R*s berubah? ||| 1,60 kali
+Untuk α = 1,02 dan *k* = 5, berapa pelat yang diperlukan untuk *R*s = 1,5? Apa kesimpulanmu? ||| *N* = 134 836; terlalu besar untuk kolom biasa, sehingga α harus diperbaiki
+
+## Subbab 18.7: Kromatografi kertas dan lapis tipis; nilai Rf
+
+@rf [P] Pada KLT, garis depan pelarut 7,5 cm dari garis awal. Bercak A pada 2,1 cm dan bercak B pada 3,6 cm. Hitung *R*f, *k*, dan α. ||| *R*f: A 0,28, B 0,48; *k*: A 2,57, B 1,08; α = 2,37
+Seorang mahasiswa mengukur jarak dari tepi bawah pelat (garis awal 1,0 cm di atas tepi): bercak 4,0 cm, garis depan 9,0 cm. Berapa *R*f yang dilaporkannya dan berapa yang benar? ||| dilaporkan 0,44; benar 0,375
+Mengapa bejana KLT harus dijenuhkan uap pelarut sebelum pelat dimasukkan? ||| tanpa kejenuhan, pelarut menguap dari permukaan pelat selama naik, sehingga komposisinya berubah dan *R*f tidak terulang serta garis depan melengkung
+Apa guna totolan campuran (sampel + baku di titik yang sama)? ||| bila zatnya sama, terbentuk satu bercak bulat; bila berbeda, terbentuk dua bercak atau bercak memanjang, sehingga perbedaan kecil *R*f terlihat langsung
+
+## Subbab 18.8: Kromatografi kolom dan kilat
+
+Produk ber-*R*f 0,30 dan pengotor 0,45 pada KLT. Perkirakan CV keduanya dan selisihnya. Apakah pemisahan di kolom kilat mudah? ||| produk 3,3 CV, pengotor 2,2 CV; selisih 1,1 CV, cukup (≥ 1)
+Dengan fase gerak lebih lemah, *R*f menjadi 0,18 dan 0,28. Hitung selisih CV dan bandingkan dengan soal sebelumnya. ||| 5,56 dan 3,57 CV; selisih 1,98 CV, lebih besar, tetapi perlu lebih banyak pelarut
+Mengapa elusi bergradien dipakai pada kromatografi kilat untuk campuran yang *R*f-nya tersebar dari 0,05 sampai 0,8? ||| fase gerak lemah di awal memisahkan zat yang mudah bergerak; fase gerak dikuatkan bertahap agar zat yang tertahan kuat keluar dengan pita sempit dalam waktu wajar
+
+## Subbab 18.9: Perkenalan kromatografi gas
+
+@kovats [P] Pada KG isotermal, *t*M = 1,00 menit, dekana keluar pada 9,20 menit, undekana pada 14,60 menit, dan zat X pada 11,50 menit. Hitung indeks retensi Kovats X. ||| *I* = 1049
+Sebutkan dua syarat zat agar dapat dianalisis dengan KG, dan satu cara bila syarat itu tidak dipenuhi. ||| atsiri pada suhu kolom dan stabil terhadap panas; derivatisasi (misalnya sililasi gugus –OH) atau beralih ke KCKT
+Detektor apa yang paling cocok untuk: (a) hidrokarbon dalam bensin; (b) pestisida organoklorin renik; (c) komposisi gas alam (CH₄, CO₂, N₂)? ||| (a) FID; (b) ECD; (c) TCD
+Mengapa mode split dipakai untuk sampel pekat dan mode splitless untuk analisis renik? ||| split membuang sebagian besar uap agar kolom kapiler tidak kelebihan beban; splitless memasukkan hampir seluruh sampel agar kepekaan maksimum
+
+## Subbab 18.10: Perkenalan kromatografi cair kinerja tinggi
+
+@gradien [P] Suatu zat memiliki *k* = 15 dengan metanol–air 50 : 50. Dengan *S* = 4,5, berapa persen metanol untuk *k* = 4? ||| Δφ = 0,128; metanol ≈ 63 %
+Mengapa kolom KCKT dengan butiran 1,7 µm memerlukan pompa bertekanan sangat tinggi? ||| tekanan untuk mendorong cairan melalui unggun terkemas berbanding terbalik dengan kuadrat diameter butiran; butiran 1,7 µm memerlukan sekitar 9 kali tekanan butiran 5 µm
+Mengapa fase gerak untuk asam karboksilat pada KCKT fase terbalik sering diasamkan dengan asam format atau fosfat? ||| agar asam berada dalam bentuk HA yang netral: retensi cukup, puncak tajam, dan waktu retensi tidak peka terhadap perubahan kecil pH
+
+## Subbab 18.11: Elektroforesis
+
+@ce [P] Kapiler EK panjang total 50 cm, panjang ke detektor 40 cm, tegangan 20 kV. Zat dengan μapp = 3,0 × 10⁻⁴ cm² V⁻¹ s⁻¹ dan *D* = 8,0 × 10⁻⁶ cm²/s. Hitung waktu migrasi dan *N*. ||| *t* = 333 s; *N* = 3,0 × 10⁵
+Mengapa aliran elektroosmotik hampir tidak melebarkan pita, sedangkan aliran yang didorong tekanan di pipa melebarkannya? ||| aliran elektroosmotik digerakkan di dinding sehingga profilnya datar (sumbat); aliran tekanan berprofil parabola, cairan di tengah lebih cepat daripada di dinding
+Urutkan waktu migrasi kation, zat netral, dan anion pada EK dengan aliran elektroosmotik ke katode. ||| kation (paling cepat), zat netral (bersama aliran elektroosmotik), anion (paling lambat, asalkan aliran elektroosmotik lebih besar dari mobilitas anion)
+
+## Subbab 18.12: Analisis kualitatif dan kuantitatif dari kromatogram
+
+@bakuinternal [P] Campuran baku: kafein 5,0 µg/mL dan baku internal 10,0 µg/mL memberi luas 3150 dan 4020. Sampel yang ditambah baku internal sampai 10,0 µg/mL memberi luas 2210 (kafein) dan 4100 (baku internal). Hitung *F* dan [kafein]. ||| *F* = 1,567; [kafein] = 3,44 µg/mL
+Kromatogram tiga komponen memberi luas 1250, 3400, dan 560. Hitung persen normalisasi luas. Kapan angka ini sama dengan persen massa? ||| 24,0 %, 65,3 %, 10,7 %; hanya bila respons detektor per satuan massa sama untuk ketiga zat
+Kurva baku eksternal: 2,0; 4,0; 6,0; 8,0 µg/mL memberi luas 1050, 2080, 3150, 4180. Sampel memberi luas 2620. Hitung konsentrasinya dengan regresi linear. ||| kemiringan 523,0; perpotongan 0,0; [X] = 5,01 µg/mL
+Sebutkan tiga syarat baku internal yang baik. ||| mirip analit secara kimia (perilaku penyiapan dan respons), terpisah sempurna dari analit dan matriks, tidak ada dalam sampel asli, stabil, dan ditambahkan sedini mungkin

@@ -167,8 +167,12 @@ Status: ☐ belum · ◐ sedang · ☑ selesai
 
 *Catatan Bab 17:* 3 berkas isi (a-resin, b-membran, c-osmosis), ± 7 000 kata, 10 contoh (setiap subbab satu), gambar belum (5 penanda: struktur resin, kromatogram Na/K, eksklusi ukuran, osmosis balik, elektrodialisis), 1 Jejak ilmuwan (Thompson dan Way, pertukaran ion di tanah 1850), 2 Otak-atik (regenerasi pelunak dengan garam dapur melawan selektivitas; air RO yang asam), 1 Lebih dalam (eksklusi Donnan), 1 Awas (kesalahan dengan resin dan membran), 37 soal (9 [P]), 30 pertanyaan. Kait pembuka: pemisahan lantanida oleh Spedding dengan resin dan eluen sitrat, dijawab di Menuju (kompleks + banyak tahap → jembatan ke Bab 18). Angka: `alat/hitung_bab17.py`, `alat/hitung_soal17.py`. Selektivitas relatif resin X8 bersifat tipikal dan disebut demikian.
 
-### ☐ Bab 18 Dasar Kromatografi
+### ☑ Bab 18 Dasar Kromatografi
 18.1 Dari pita warna Tswett ke kromatografi modern · 18.2 Menggolongkan kromatografi · 18.3 Retensi: faktor retensi dan selektivitas · 18.4 Teori pelat · 18.5 Pelebaran pita: persamaan van Deemter · 18.6 Resolusi dan cara memperbaikinya · 18.7 Kromatografi kertas dan lapis tipis; nilai Rf · 18.8 Kromatografi kolom dan kilat · 18.9 Perkenalan kromatografi gas · 18.10 Perkenalan kromatografi cair kinerja tinggi · 18.11 Elektroforesis · 18.12 Analisis kualitatif dan kuantitatif dari kromatogram
+
+*Catatan Bab 18:* 3 berkas isi (a-retensi, b-resolusi, c-teknik), ± 7 500 kata, 12 contoh (setiap subbab satu), gambar belum (7 penanda GAMBAR NANTI), 1 Jejak ilmuwan (Mikhail Tswett), 2 Otak-atik (aliran lebih pelan memperburuk pemisahan; kolom dua kali lebih panjang atau pelarut lain), 1 Lebih dalam (pelebaran pita sebagai jalan acak dan penjumlahan varians), 1 Awas (lima kesalahan membaca kromatogram), 1 Terapan (alkohol darah dengan KG ruang-atas), 43 soal (9 [P]), 30 pertanyaan. Kait pembuka: jamu pegal linu yang dicampur bahan kimia obat dan KLT dengan baku, dijawab di Menuju buku berikutnya (Kimia Analitik 2). Angka: `alat/hitung_bab18.py`, `alat/hitung_soal18.py`. Koefisien van Deemter dan *S* = 4 bersifat ilustratif.
+
+**Isi Kimia Analitik 1 selesai (Bab 1–18).** Sisa: gambar Bab 5–18, gambar pembuka b05–b18, cetak ulang PDF.
 
 ## Lampiran (direncanakan)
 A Massa atom relatif dan massa molar (☑, Bab 1) · B Tetapan hasil kali kelarutan · C Tetapan disosiasi asam · D Tetapan pembentukan kompleks · E Potensial elektrode baku dan formal · F Tabel t, F, Q, dan Grubbs · G Baku primer yang dianjurkan · H Toleransi alat gelas volumetrik

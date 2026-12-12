@@ -168,3 +168,11 @@ Setiap kisah di kotak *Jejak ilmuwan* dicek ke sumber yang dapat ditelusuri sebe
 | Tetapan dan angka | λ° ion (H⁺ 349,8; OH⁻ 198,6; Na⁺ 50,1; Cl⁻ 76,3; HCO₃⁻ 44,5; ½CO₃²⁻ 69,3); *K*w 1,008 × 10⁻¹⁴; 18,2 MΩ cm (dihitung); selektivitas relatif resin X8 tipikal; tekanan osmotik air laut nyata ≈ 27 bar (koefisien osmotik ≈ 0,9); energi RO nyata 2–3 kali batas termodinamika; urutan elusi Co/Fe/Zn pada resin anion HCl | Harris; Christian; Mulder; Helfferich. Angka energi RO nyata dan urutan elusi dari ingatan |
 | Terapan depot air minum | rangkaian alat depot isi ulang; TDS meter = konduktometer dengan faktor 0,5–0,7 | pengetahuan umum, belum dicek ke peraturan |
 
+## Bab 18
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Tswett (18.1) | Mikhail Tswett, botanis Rusia; kolom kalsium karbonat (inulin, sukrosa) dengan petroleum eter; pigmen klorofil dan karotenoid; presentasi pertama 1903; dua makalah 1906 di *Ber. Dtsch. Bot. Ges.* 24, 316–323 dan 384–393; istilah "kromatografi"; metode baru dihidupkan Kuhn dan Lederer di Heidelberg 1930–31 | en.wikipedia.org/wiki/Tswett; link.springer.com/article/10.1007/BF02274528; dx.doi.org/10.1007/BF02277520; chromatographyonline.com (Rebirth of chromatography 75 years ago); web.lemoyne.edu/Giunta/tswett.html. Lahir di Italia, studi di Jenewa, tempat presentasi 1903 (Warsawa), menguji "lebih dari 100 penjerap" dari ingatan, belum dicek |
+| Teori dan sejarah lain | van Deemter, Zuiderweg, Klinkenberg 1956 (*Chem. Eng. Sci.*); James dan Martin 1952 (KG); Still, Kahn, Mitra 1978 (kromatografi kilat); indeks Kovats; tumpang tindih ≈ 2 % pada *R*s 1,0 dan ≈ 0,1 % pada 1,5; *S* ≈ 3–5 untuk fase terbalik; CV kolom 40 g silika ≈ 60 mL | Harris; Skoog; Miller; Snyder–Kirkland–Dolan. Dari ingatan, belum dicek ke sumber primer |
+| Terapan alkohol darah | KG ruang-atas, baku internal n-propanol atau t-butanol, dua kolom berbeda | praktik forensik umum, belum dicek ke prosedur resmi |
+| Kait jamu BKO | pengawasan jamu yang dicampur bahan kimia obat; KLT dan KCKT sebagai alat penyaring | pengetahuan umum, belum dicek ke dokumen BPOM |
