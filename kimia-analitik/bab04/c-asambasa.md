@@ -34,6 +34,20 @@ Autoionisasi air endoterm, sehingga *K*w naik dengan suhu: p*K*w = 14,94 pada 0 
 
 ![Gambar 4.4 pH air netral (½ p*K*w) terhadap suhu. Garis putus-putus: pH 7. Di atas 25 °C pH netral di bawah 7; pada suhu tubuh sekitar 6,8.](fig/ph-netral.png)
 
+::: {.contoh}
+**Contoh 4.11 · Membaca skala pH**
+
+(a) Jus lemon mempunyai pH 2,30 dan air hujan biasa pH 5,60. Berapa kali [H⁺] jus lemon dibandingkan air hujan? (b) Air kapur jernih mengandung [OH⁻] = $3{,}2 \times 10^{-3}$ M. Hitung pH-nya pada 25 °C (p*K*w = 14,00) dan pada 37 °C (p*K*w = 13,62).
+
+**Perkiraan.** (a) Selisih pH sekitar 3, jadi sekitar seribu kali. (b) [OH⁻] sekitar 10⁻²·⁵, jadi pOH sekitar 2,5 dan pH sekitar 11,5 pada 25 °C.
+
+**Penyelesaian.** (a) Perbandingan [H⁺] = $10^{-2{,}30}/10^{-5{,}60} = 10^{3{,}30} = 2{,}0 \times 10^3$. Jus lemon dua ribu kali lebih asam (dalam [H⁺]) daripada air hujan.
+
+(b) pOH = $-\log(3{,}2 \times 10^{-3}) = 2{,}49$. Pada 25 °C: pH = 14,00 − 2,49 = 11,51, dan [H⁺] = $3{,}1 \times 10^{-12}$ M. Pada 37 °C: pH = 13,62 − 2,49 = 11,13, dan [H⁺] = $7{,}5 \times 10^{-12}$ M.
+
+**Memahami hasil.** Selisih 3,3 satuan pH terdengar kecil, tetapi berarti faktor dua ribu; selisih 0,3 satuan pH saja sudah berarti faktor dua. Bagian (b) menunjukkan hal yang sering terlewat: larutan basa dengan [OH⁻] yang **sama** menunjukkan pH berbeda 0,4 satuan pada dua suhu, karena pH dihitung lewat *K*w. Larutan itu tidak menjadi "kurang basa"; [OH⁻] tetap seribu kali lebih besar daripada [OH⁻] air netral pada suhu masing-masing. Inilah sebabnya pH meter harus dikalibrasi dan dibaca pada suhu yang sama dengan larutan.
+:::
+
 Untuk analis, akibat praktisnya dua. Pertama, kalibrasi pH meter harus memperhitungkan suhu (pH larutan penyangga baku juga berubah dengan suhu). Kedua, tetapan kesetimbangan dalam buku ini berlaku pada 25 °C; untuk pekerjaan pada suhu lain diperlukan nilai pada suhu itu.
 
 ::: {.otak}
@@ -73,6 +87,43 @@ Untuk $c = 1{,}0 \times 10^{-8}$: $[\text{H}^+] = 1{,}05 \times 10^{-7}$ M, pH 6
 Persamaan (4.10) berlaku untuk semua konsentrasi. Bila *c* jauh lebih besar dari $\sqrt{K_\text{w}} = 10^{-7}$ M, akarnya mendekati *c* dan [H⁺] = *c*. Bila *c* jauh lebih kecil dari 10⁻⁷, [H⁺] mendekati 10⁻⁷ dan pH mendekati 7. Pendekatan sederhana pH = −log *c* aman sampai sekitar *c* = 10⁻⁶ M (galat 0,004 satuan pH), mulai menyimpang pada 10⁻⁷ M (pH sebenarnya 6,79, bukan 7,00), dan sama sekali salah di bawahnya.
 
 ![Gambar 4.5 pH larutan HCl terhadap log konsentrasi. Garis lurus putus-putus: pendekatan pH = −log *c*. Kurva: penyelesaian lengkap persamaan (4.10). Keduanya berimpit sampai sekitar 10⁻⁶ M, lalu kurva lengkap mendatar menuju pH 7, sedangkan pendekatan terus naik melewati garis netral, hal yang mustahil.](fig/asam-encer.png)
+
+::: {.contoh}
+**Contoh 4.12 · Mengencerkan asam kuat terus-menerus**
+
+Larutan HCl 0,010 M diencerkan seratus kali berulang-ulang sehingga konsentrasinya menjadi $1{,}0 \times 10^{-4}$, $1{,}0 \times 10^{-6}$, dan $1{,}0 \times 10^{-8}$ M. Hitung pH setiap larutan dengan pendekatan pH = −log *c* dan dengan persamaan (4.10).
+
+**Perkiraan.** Selama *c* jauh di atas 10⁻⁷ M, kedua cara mestinya sama. Pada 10⁻⁸ M pendekatan akan melewati pH 7, jadi di situ pasti gagal.
+
+**Penyelesaian.**
+
+| *c* (M) | pH = −log *c* | pH dari persamaan (4.10) |
+|---|---|---|
+| $1{,}0 \times 10^{-2}$ | 2,00 | 2,00 |
+| $1{,}0 \times 10^{-4}$ | 4,00 | 4,00 |
+| $1{,}0 \times 10^{-6}$ | 6,00 | 6,00 (tepatnya 5,996) |
+| $1{,}0 \times 10^{-8}$ | 8,00 | 6,98 |
+
+**Memahami hasil.** Setiap pengenceran seratus kali menaikkan pH dua satuan, sampai sumbangan air mulai terasa. Pada 10⁻⁶ M, air baru menyumbang 0,4 % dari H⁺; pada 10⁻⁸ M, air menyumbang lebih dari 90 %. Asam kuat yang diencerkan terus tidak pernah menjadi basa; pH-nya mendekati 7 dari bawah. Prinsip yang sama berlaku untuk basa kuat: pH-nya mendekati 7 dari atas.
+:::
+
+Persamaan (4.10) juga menjawab soal yang sangat sering muncul di laboratorium: mencampur asam kuat dengan basa kuat. H⁺ dan OH⁻ bereaksi hampir sempurna ($K = 1/K_\text{w} = 10^{14}$), sehingga yang menentukan pH adalah pereaksi yang berlebih.
+
+::: {.contoh}
+**Contoh 4.13 · Mencampur asam kuat dan basa kuat**
+
+Ke dalam 25,00 mL HCl 0,1000 M ditambahkan (a) 20,00 mL dan (b) 30,00 mL NaOH 0,1000 M. Hitung pH setiap campuran.
+
+**Rencana.** Hitung mol H⁺ dan OH⁻, kurangkan (reaksi praktis sempurna), lalu bagi sisa pereaksi yang berlebih dengan volume total.
+
+**Penyelesaian.** H⁺ mula-mula: $25{,}00 \times 0{,}1000 = 2{,}500$ mmol.
+
+(a) OH⁻ ditambahkan 2,000 mmol. Sisa H⁺ = 0,500 mmol dalam 45,00 mL: [H⁺] = 0,01111 M, pH 1,95.
+
+(b) OH⁻ ditambahkan 3,000 mmol. Kelebihan OH⁻ = 0,500 mmol dalam 55,00 mL: [OH⁻] = 0,00909 M, pOH 2,04, pH 11,96.
+
+**Memahami hasil.** Dari 20 mL ke 30 mL NaOH, pH melompat sepuluh satuan; di antara keduanya ada titik ketika mol asam tepat sama dengan mol basa dan pH = 7,00. Lonjakan tajam di sekitar titik itu adalah dasar titrasi asam–basa (Bab 9). Perhatikan juga bahwa volume total harus dipakai: melupakan pengenceran oleh NaOH membuat [H⁺] di (a) terhitung 0,020 M dan pH 1,70, galat yang cukup besar.
+:::
 
 ::: {.strategi}
 **Strategi: menyelesaikan soal kesetimbangan dengan sistematis**
@@ -119,7 +170,7 @@ $$x = \frac{-K_\text{a} + \sqrt{K_\text{a}^2 + 4K_\text{a}F}}{2}$$
 Namun sering ada jalan pintas. Bila asam terurai sedikit, *x* ≪ *F*, dan persamaan (4.13) menjadi $x \approx \sqrt{K_\text{a}F}$. Pendekatan ini harus selalu **diuji**: hitung *x*/*F*, dan bila lebih dari sekitar 5 %, pakai rumus kuadrat. Perhatikan pula pendekatan kedua yang tersembunyi: H⁺ dari air diabaikan. Pendekatan itu aman selama *x* jauh lebih besar dari 10⁻⁷ M, atau lebih tepat, selama $K_\text{a}F \gg K_\text{w}$.
 
 ::: {.contoh}
-**Contoh 4.11 · Asam asetat pada beberapa konsentrasi**
+**Contoh 4.14 · Asam asetat pada beberapa konsentrasi**
 
 Hitung pH dan derajat penguraian α = [A⁻]/*F* untuk asam asetat (*K*a = $1{,}75 \times 10^{-5}$) dengan konsentrasi 0,100 M dan 0,0010 M. Bandingkan pendekatan $x \approx \sqrt{K_\text{a}F}$ dengan penyelesaian tepat.
 
@@ -143,13 +194,13 @@ Satu kasus lagi patut dicatat: asam yang sangat lemah dan sangat encer. Untuk HC
 Perhitungannya sama, dengan OH⁻ menggantikan H⁺.
 
 ::: {.contoh}
-**Contoh 4.12 · Amonia 0,10 M**
+**Contoh 4.15 · Amonia 0,10 M**
 
 Hitung pH larutan NH₃ 0,10 M. *K*a NH₄⁺ = $5{,}70 \times 10^{-10}$.
 
 **Penyelesaian.** $K_\text{b} = K_\text{w}/K_\text{a} = 1{,}0 \times 10^{-14}/5{,}70 \times 10^{-10} = 1{,}75 \times 10^{-5}$ (hubungan ini dibahas di subbab 4.9). Dengan *x* = [OH⁻]: $x \approx \sqrt{1{,}75 \times 10^{-6}} = 1{,}32 \times 10^{-3}$ M. Uji: 1,3 %, diterima. pOH 2,88, pH 11,12.
 
-**Memahami hasil.** Hanya 1,3 % amonia yang berupa NH₄⁺; sisanya molekul NH₃. Itu sebabnya larutan amonia berbau tajam: banyak NH₃ bebas yang dapat menguap. Kebetulan *K*b amonia hampir sama dengan *K*a asam asetat, sehingga angkanya mirip dengan Contoh 4.11; pH-nya "bercermin" terhadap 7.
+**Memahami hasil.** Hanya 1,3 % amonia yang berupa NH₄⁺; sisanya molekul NH₃. Itu sebabnya larutan amonia berbau tajam: banyak NH₃ bebas yang dapat menguap. Kebetulan *K*b amonia hampir sama dengan *K*a asam asetat, sehingga angkanya mirip dengan Contoh 4.14; pH-nya "bercermin" terhadap 7.
 :::
 
 ::: {.kuis}
@@ -185,7 +236,7 @@ Garam terurai sempurna, lalu ionnya dapat bereaksi dengan air. Ion dari asam kua
 - **Garam dari asam lemah dan basa lemah** (CH₃COONH₄): pH ditentukan oleh persaingan keduanya; bila konsentrasinya tidak terlalu kecil, $\text{pH} \approx \tfrac{1}{2}(\text{p}K_\text{a1} + \text{p}K_\text{a2})$, dengan p*K*a kedua asam yang terlibat (untuk amonium asetat: ½(4,76 + 9,24) = 7,00).
 
 ::: {.contoh}
-**Contoh 4.13 · pH larutan garam**
+**Contoh 4.16 · pH larutan garam**
 
 Hitung pH larutan (a) CH₃COONa 0,10 M; (b) NH₄Cl 0,10 M; (c) Fe(NO₃)₃ 0,010 M (p*K*a Fe³⁺ = 2,19).
 

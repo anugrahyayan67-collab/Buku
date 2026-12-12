@@ -30,7 +30,7 @@ $$\alpha_n = \frac{[\text{ML}_n]}{c_\text{M}} = \frac{\beta_n[\text{L}]^n}{1 + \
 dengan $\beta_0 = 1$ untuk ion logam bebas. Hal yang penting: semua fraksi hanya bergantung pada konsentrasi ligan **bebas** [L], bukan pada konsentrasi logam.
 
 ::: {.contoh}
-**Contoh 4.14 · Tembaga dalam amonia**
+**Contoh 4.17 · Tembaga dalam amonia**
 
 Larutan mengandung Cu²⁺ $1{,}0 \times 10^{-3}$ M dalam amonia yang konsentrasi bebasnya 0,10 M. Hitung fraksi setiap spesies dan konsentrasi Cu²⁺ bebas.
 
@@ -47,7 +47,7 @@ Fraksi: α₄ = 0,748; α₃ = 0,248; α₂ = 0,0039; α₁ = $1{,}5 \times 10^{
 ![Gambar 4.7 Fraksi spesies Cu(II)–amonia terhadap p[NH₃] = −log [NH₃] bebas. Setiap kompleks mendominasi di sekitar p[NH₃] antara dua nilai log *K* berturut-turut. Cu(NH₃)²⁺ dan Cu(NH₃)₂²⁺ hanya mencapai puncak sekitar 0,49 karena log *K* yang berurutan berdekatan (4,04; 3,43; 2,80), sehingga daerah dominannya sempit; Cu(NH₃)₃²⁺ mencapai 0,69 karena log *K*₄ jauh lebih kecil.](fig/kompleks-cu.png)
 
 ::: {.contoh}
-**Contoh 4.15 · AgCl, AgBr, dan AgI dalam amonia 1,0 M**
+**Contoh 4.18 · AgCl, AgBr, dan AgI dalam amonia 1,0 M**
 
 Dengan *K* = *K*sp β₂ dari Contoh 4.3, hitung kelarutan AgCl, AgBr, dan AgI dalam larutan amonia 1,0 M. *K*sp: AgCl $1{,}8 \times 10^{-10}$, AgBr $5{,}0 \times 10^{-13}$, AgI $8{,}3 \times 10^{-17}$; log β₂ = 7,22.
 
@@ -85,7 +85,7 @@ Untuk asam fosfat dengan p*K*a 2,15; 7,20; 12,35, tangga mempunyai tiga anak tan
 Letakkan dua sistem pada satu tangga. Dua zat yang **daerah dominannya tidak bertumpang tindih** tidak dapat hidup berdampingan: mereka bereaksi sampai salah satunya habis. Zat yang daerahnya bertumpang tindih dapat berada bersama dalam kesetimbangan.
 
 ::: {.contoh}
-**Contoh 4.16 · Asam asetat dan hidrogen fosfat**
+**Contoh 4.19 · Asam asetat dan hidrogen fosfat**
 
 Apakah asam asetat bereaksi dengan Na₂HPO₄ bila keduanya dicampur dalam jumlah mol sama? Berapa *K*-nya?
 
@@ -104,7 +104,7 @@ Hal yang sama berlaku untuk kompleks, dengan sumbu p[L] = −log [L] menggantika
 
 $$\text{p[L]} = \log K_n + \log\frac{[\text{ML}_{n-1}]}{[\text{ML}_n]} \qquad \text{(4.18)}$$
 
-Bila p[L] lebih besar dari log *K*ₙ (ligan sedikit), ML$_{n-1}$ dominan; bila lebih kecil (ligan banyak), ML$_n$ dominan. Untuk Cu–NH₃ anak tangganya di p[NH₃] = 4,04; 3,43; 2,80; 1,48. Dengan amonia bebas 0,10 M (p[NH₃] = 1,0, di bawah 1,48), Cu(NH₃)₄²⁺ dominan, sesuai dengan Contoh 4.14.
+Bila p[L] lebih besar dari log *K*ₙ (ligan sedikit), ML$_{n-1}$ dominan; bila lebih kecil (ligan banyak), ML$_n$ dominan. Untuk Cu–NH₃ anak tangganya di p[NH₃] = 4,04; 3,43; 2,80; 1,48. Dengan amonia bebas 0,10 M (p[NH₃] = 1,0, di bawah 1,48), Cu(NH₃)₄²⁺ dominan, sesuai dengan Contoh 4.17.
 
 ![Gambar 4.8 Diagram tangga. (a) Asam asetat dan asam fosfat pada sumbu pH. Daerah CH₃COOH dan HPO₄²⁻ tidak bertumpang tindih, sehingga keduanya bereaksi. (b) Tembaga–amonia pada sumbu p[NH₃]: ligan makin banyak ke arah bawah.](fig/tangga.png)
 
@@ -129,7 +129,7 @@ $$\mu = \tfrac{1}{2}\sum_i c_i z_i^2 \qquad \text{(4.19)}$$
 dengan $c_i$ konsentrasi molar ion *i* dan $z_i$ muatannya. Muatan dikuadratkan: ion bermuatan dua menyumbang empat kali, bermuatan tiga sembilan kali.
 
 ::: {.contoh}
-**Contoh 4.17 · Menghitung kekuatan ion**
+**Contoh 4.20 · Menghitung kekuatan ion**
 
 Hitung μ untuk (a) NaCl 0,10 M; (b) Na₂SO₄ 0,010 M; (c) MgCl₂ 0,10 M; (d) campuran KNO₃ 0,010 M dan Na₂SO₄ 0,020 M.
 
@@ -211,7 +211,7 @@ Ion kecil seperti H⁺ dan Al³⁺ mempunyai α besar karena mengikat banyak mol
 ![Gambar 4.9 Koefisien aktivitas terhadap $\sqrt{\mu}$ untuk ion bermuatan 1, 2, dan 3 menurut hukum pembatas (putus-putus), persamaan diperluas dengan α = 450, 600, dan 900 pm (garis tebal), dan persamaan Davies (titik-titik). Ion bermuatan tiga kehilangan lebih dari separuh "keefektifannya" pada μ = 0,02 M.](fig/aktivitas.png)
 
 ::: {.contoh}
-**Contoh 4.18 · Kelarutan BaSO₄ dalam larutan KNO₃**
+**Contoh 4.21 · Kelarutan BaSO₄ dalam larutan KNO₃**
 
 Hitung kelarutan BaSO₄ (*K*sp = $1{,}1 \times 10^{-10}$) dalam (a) air murni; (b) KNO₃ 0,050 M. Pakai persamaan (4.23) dengan α Ba²⁺ = 500 pm dan α SO₄²⁻ = 400 pm.
 

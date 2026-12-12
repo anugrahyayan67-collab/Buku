@@ -52,7 +52,7 @@ Satu hal penting: rumus ini menganggap galat hanya pada *y* dan sama besar untuk
 :::
 
 ::: {.contoh}
-**Contoh 3.7 · Kurva kalibrasi besi–fenantrolin**
+**Contoh 3.8 · Kurva kalibrasi besi–fenantrolin**
 
 Besi(II) membentuk kompleks merah jingga dengan 1,10-fenantrolin yang absorbansinya diukur pada 510 nm. Enam larutan standar memberi data berikut (absorbansi sudah dikoreksi terhadap sel kosong).
 
@@ -88,11 +88,11 @@ Titik potong dibandingkan dengan nol: $t = 0{,}0028/0{,}0028 = 1{,}0$, jauh di b
 **Memahami hasil.** Residu tersebar acak di sekitar nol, berganti tanda tanpa pola, dan semuanya lebih kecil daripada 2$s_y$: tidak ada tanda kelengkungan atau pencilan (Gambar 3.4). Kemiringan diketahui sampai sekitar 0,5 % relatif. Walaupun titik potongnya tidak berbeda nyata dari nol, kita tetap memakai garis lengkap dengan *b*; memaksa garis melalui nol hanya dibenarkan bila ada alasan fisika yang kuat dan blangkonya benar-benar nol.
 :::
 
-![Gambar 3.4 Kurva kalibrasi besi–fenantrolin dari Contoh 3.7 (atas) dan residunya (bawah). Residu yang tersebar acak dan kecil adalah tanda model garis lurus memadai. Garis putus-putus di panel bawah menandai ±2$s_y$.](fig/kalibrasi.png)
+![Gambar 3.4 Kurva kalibrasi besi–fenantrolin dari Contoh 3.8 (atas) dan residunya (bawah). Residu yang tersebar acak dan kecil adalah tanda model garis lurus memadai. Garis putus-putus di panel bawah menandai ±2$s_y$.](fig/kalibrasi.png)
 
 ### Koefisien korelasi bukan bukti kelurusan
 
-Program pengolah data hampir selalu menampilkan **koefisien korelasi** *r* atau **koefisien determinasi** *R*² untuk garis kalibrasi. Nilai *r* yang dekat 1 berarti titik-titik dekat dengan *suatu* garis lurus. Namun ia bukan ukuran yang baik untuk menilai kalibrasi. Data pada Contoh 3.7 memberi *r* = 0,999 96. Kurva yang jelas melengkung pun dapat memberi *r* = 0,995 atau lebih, karena *r* terutama dipengaruhi rentang *x* yang lebar. Sebaliknya, *r* tidak mengatakan apa pun tentang ketelitian konsentrasi yang akan dibaca dari kurva.
+Program pengolah data hampir selalu menampilkan **koefisien korelasi** *r* atau **koefisien determinasi** *R*² untuk garis kalibrasi. Nilai *r* yang dekat 1 berarti titik-titik dekat dengan *suatu* garis lurus. Namun ia bukan ukuran yang baik untuk menilai kalibrasi. Data pada Contoh 3.8 memberi *r* = 0,999 96. Kurva yang jelas melengkung pun dapat memberi *r* = 0,995 atau lebih, karena *r* terutama dipengaruhi rentang *x* yang lebar. Sebaliknya, *r* tidak mengatakan apa pun tentang ketelitian konsentrasi yang akan dibaca dari kurva.
 
 Cara yang benar untuk menilai kurva kalibrasi adalah **melihat residunya**. Residu yang membentuk pola lengkung (negatif di tengah, positif di kedua ujung, atau sebaliknya) menandakan model garis lurus tidak cocok. Residu yang makin lebar ke arah konsentrasi tinggi menandakan galat tidak seragam. Satu residu yang jauh lebih besar daripada yang lain menandakan pencilan.
 
@@ -139,9 +139,9 @@ Tiga suku di bawah akar memberi tahu cara merancang kalibrasi yang baik:
 - **Suku ketiga**: nol bila sinyal sampel tepat di pusat kurva kalibrasi, dan membesar ketika sampel jauh dari pusat. Ketidakpastian paling kecil di tengah kurva dan membesar ke kedua ujung, membentuk "pita kepercayaan" berbentuk dua hiperbola (Gambar 3.5). Karena itu standar harus disiapkan sedemikian rupa sehingga sampel jatuh di tengah rentangnya, dan **ekstrapolasi** di luar rentang standar tidak dapat dibenarkan.
 
 ::: {.contoh}
-**Contoh 3.8 · Konsentrasi besi dalam air sumur**
+**Contoh 3.9 · Konsentrasi besi dalam air sumur**
 
-Sampel air sumur yang diperlakukan sama dengan standar Contoh 3.7 diukur tiga kali: *A* = 0,452; 0,447; 0,455. Hitung konsentrasi besi dan selang kepercayaan 95 %-nya. Bandingkan dengan ketidakpastian bila sampel hanya diukur sekali.
+Sampel air sumur yang diperlakukan sama dengan standar Contoh 3.8 diukur tiga kali: *A* = 0,452; 0,447; 0,455. Hitung konsentrasi besi dan selang kepercayaan 95 %-nya. Bandingkan dengan ketidakpastian bila sampel hanya diukur sekali.
 
 **Penyelesaian.** $\bar{y}_\text{s}$ = 0,4513.
 $$x = \frac{0{,}4513 - 0{,}0028}{0{,}198\,54} = 2{,}259\ \text{mg/L}$$
@@ -158,7 +158,7 @@ Bila sampel hanya diukur sekali (*k* = 1), $s_x$ = 0,0214 mg/L, sekitar 50 % leb
 **Memahami hasil.** Sampel jatuh dekat pusat kurva, sehingga suku ketiga hanya 0,0033, sangat kecil dibandingkan 1/*k* + 1/*n* = 0,500. Ketidakpastian didominasi oleh sinyal sampel dan oleh jumlah standar. Seandainya sampel memberi *A* = 0,95, di dekat ujung atas, $s_x$ akan menjadi 0,0176 mg/L, sekitar 25 % lebih besar. Perhatikan pula bahwa selang ini hanya memuat galat acak kalibrasi dan pengukuran. Galat dari pengenceran sampel, kemurnian bahan standar, dan efek matriks harus ditambahkan secara terpisah (subbab 2.6).
 :::
 
-![Gambar 3.5 Pita kepercayaan 95 % garis kalibrasi Contoh 3.7 (diperbesar 20 kali agar terlihat) dan ketidakpastian $s_x$ konsentrasi yang dibaca dari kurva sebagai fungsi sinyal sampel (*k* = 3). Ketidakpastian paling kecil di pusat data $(\bar{x}, \bar{y})$ dan membesar ke kedua ujung, apalagi di luar rentang standar.](fig/pita.png)
+![Gambar 3.5 Pita kepercayaan 95 % garis kalibrasi Contoh 3.8 (diperbesar 20 kali agar terlihat) dan ketidakpastian $s_x$ konsentrasi yang dibaca dari kurva sebagai fungsi sinyal sampel (*k* = 3). Ketidakpastian paling kecil di pusat data $(\bar{x}, \bar{y})$ dan membesar ke kedua ujung, apalagi di luar rentang standar.](fig/pita.png)
 
 ::: {.kuis}
 **Kuis cepat 3.7**
@@ -189,7 +189,7 @@ $$s_{x_\text{E}} = \frac{s_y}{\lvert m\rvert}\sqrt{\frac{1}{n} + \frac{\bar{y}^2
 yang merupakan persamaan (3.10) dengan $\bar{y}_\text{s}$ = 0 dan tanpa suku 1/*k* (tidak ada pengukuran sampel yang terpisah). Karena titik yang dicari berada di luar rentang data, ketidakpastian adisi standar umumnya lebih besar daripada kalibrasi eksternal dengan jumlah titik yang sama. Itulah harga yang dibayar untuk bebas dari efek matriks.
 
 ::: {.contoh}
-**Contoh 3.9 · Tembaga dalam limbah industri yang kaya garam**
+**Contoh 3.10 · Tembaga dalam limbah industri yang kaya garam**
 
 Sampel limbah cair dari industri pelapisan logam dianalisis dengan AAS nyala. Ke lima labu takar 25,00 mL masing-masing dimasukkan 10,00 mL sampel, lalu 0; 1,00; 2,00; 3,00; dan 4,00 mL larutan standar Cu 10,0 mg/L, dan semuanya diencerkan sampai tanda. Absorbansinya 0,218; 0,316; 0,415; 0,509; 0,611. (a) Hitung kadar Cu dalam sampel limbah beserta selang kepercayaan 95 %. (b) Kurva kalibrasi eksternal dalam air suling mempunyai kemiringan 0,2950 L/mg. Berapa hasil yang akan diperoleh dengan kalibrasi eksternal, dan apa artinya?
 
@@ -207,7 +207,7 @@ $$c_\text{Cu} = 2{,}5 \times (0{,}891 \pm 0{,}035) = 2{,}23 \pm 0{,}09\ \text{mg
 **Memahami hasil.** Kemiringan dalam sampel (0,2448) lebih kecil daripada dalam air suling (0,2950): kadar garam yang tinggi menekan sinyal tembaga. Kalibrasi eksternal tidak dapat mengetahui hal ini, dan hasilnya bias tanpa tanda apa pun. Perbandingan kedua kemiringan sekaligus menjadi uji efek matriks: bila kemiringan adisi standar tidak berbeda nyata dari kemiringan kalibrasi eksternal, kalibrasi eksternal yang lebih murah boleh dipakai untuk sampel sejenis.
 :::
 
-![Gambar 3.6 Adisi standar pada Contoh 3.9. Garis adisi standar (biru) diekstrapolasikan ke kiri dan memotong sumbu-*x* pada −0,891 mg/L, yaitu konsentrasi Cu asli dalam labu. Garis kalibrasi eksternal dalam air suling (jingga putus-putus) lebih curam; membaca sinyal sampel dari garis itu memberi hasil yang terlalu rendah.](fig/adisi.png)
+![Gambar 3.6 Adisi standar pada Contoh 3.10. Garis adisi standar (biru) diekstrapolasikan ke kiri dan memotong sumbu-*x* pada −0,891 mg/L, yaitu konsentrasi Cu asli dalam labu. Garis kalibrasi eksternal dalam air suling (jingga putus-putus) lebih curam; membaca sinyal sampel dari garis itu memberi hasil yang terlalu rendah.](fig/adisi.png)
 
 ### Adisi standar tunggal
 
@@ -215,7 +215,7 @@ Bila waktu atau sampel terbatas, cukup satu tambahan. Misalkan sinyal sampel tan
 
 $$\frac{I_\text{X}}{I_\text{S+X}} = \frac{[\text{X}]_\text{f}}{[\text{X}]_\text{f} + [\text{S}]_\text{f}} \quad\Longrightarrow\quad [\text{X}]_\text{f} = \frac{I_\text{X}\,[\text{S}]_\text{f}}{I_\text{S+X} - I_\text{X}} \qquad \text{(3.13)}$$
 
-Dengan data Contoh 3.9, memakai labu tanpa tambahan dan labu dengan 2,00 mL standar ($[\text{S}]_\text{f}$ = 0,800 mg/L): $[\text{X}]_\text{f} = 0{,}218 \times 0{,}800/(0{,}415 - 0{,}218) = 0{,}885$ mg/L, atau 2,21 mg/L dalam limbah. Hasilnya mendekati adisi ganda, tetapi tanpa pemeriksaan kelurusan apa pun. Adisi tunggal menganggap respons lurus dan melalui nol pada konsentrasi nol (setelah blangko dikurangkan); adisi ganda memperlihatkan apakah anggapan itu benar.
+Dengan data Contoh 3.10, memakai labu tanpa tambahan dan labu dengan 2,00 mL standar ($[\text{S}]_\text{f}$ = 0,800 mg/L): $[\text{X}]_\text{f} = 0{,}218 \times 0{,}800/(0{,}415 - 0{,}218) = 0{,}885$ mg/L, atau 2,21 mg/L dalam limbah. Hasilnya mendekati adisi ganda, tetapi tanpa pemeriksaan kelurusan apa pun. Adisi tunggal menganggap respons lurus dan melalui nol pada konsentrasi nol (setelah blangko dikurangkan); adisi ganda memperlihatkan apakah anggapan itu benar.
 
 ::: {.kuis}
 **Kuis cepat 3.8**
@@ -238,7 +238,7 @@ dengan *A* sinyal (misalnya luas puncak). *F* ditentukan dari campuran yang kons
 ![Gambar 3.7 Prinsip standar internal pada kromatografi gas. Dua suntikan larutan yang sama, dengan volume yang berbeda 20 %: luas setiap puncak berubah, tetapi perbandingan luas puncak etanol (X) terhadap 1-propanol (S) tetap.](fig/standar-internal.png)
 
 ::: {.contoh}
-**Contoh 3.10 · Etanol dalam pembersih tangan**
+**Contoh 3.11 · Etanol dalam pembersih tangan**
 
 Kadar etanol dalam gel pembersih tangan ditentukan dengan kromatografi gas memakai 1-propanol sebagai standar internal. (a) Campuran standar yang mengandung 5,00 % v/v etanol dan 2,00 % v/v 1-propanol memberi luas puncak 41 250 (etanol) dan 18 910 (1-propanol). (b) Sebanyak 1,00 mL sampel dicampur dengan 1-propanol lalu diencerkan sampai 10,00 mL sehingga kadar 1-propanol dalam larutan ukur 2,00 % v/v; luas puncaknya 58 900 (etanol) dan 19 475 (1-propanol). Hitung kadar etanol dalam pembersih tangan.
 
@@ -273,5 +273,5 @@ Cara untuk memeriksa: bandingkan kemiringan kalibrasi eksternal dengan kemiringa
 ::: {.kuis}
 **Kuis cepat 3.9**
 
-Pada Contoh 3.10, analis lupa menambahkan 1-propanol ke satu sampel sehingga kadarnya dalam larutan ukur hanya 1,90 % v/v, tetapi ia tetap memakai 2,00 % dalam perhitungan. Berapa persen galat hasilnya, dan ke arah mana?
+Pada Contoh 3.11, analis lupa menambahkan 1-propanol ke satu sampel sehingga kadarnya dalam larutan ukur hanya 1,90 % v/v, tetapi ia tetap memakai 2,00 % dalam perhitungan. Berapa persen galat hasilnya, dan ke arah mana?
 :::

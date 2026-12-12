@@ -221,6 +221,24 @@ Wadah, alat sampling, dan pereaksi pengawet sendiri dapat menjadi sumber **konta
 
 Setiap sampel juga memerlukan **rantai pengawasan** (*chain of custody*): catatan tentang siapa mengambil, kapan, di mana, dengan cara apa, siapa memegangnya kemudian, dan bagaimana ia disimpan. Bagi sampel yang hasilnya dapat menjadi bukti hukum (sengketa pencemaran, kasus forensik, sengketa dagang), catatan ini sama pentingnya dengan hasil analisisnya.
 
+::: {.contoh}
+**Contoh 3.5 · Rerata lahan dari sampling berlapis**
+
+Lahan 4,0 ha dibagi dua lapis: lapis A (1,0 ha, berbatasan dengan jalan) dan lapis B (3,0 ha, sisanya). Dari setiap lapis diambil 4 sampel tanah secara acak. Rerata kadar kadmium lapis A 2,6 mg/kg dan lapis B 0,8 mg/kg. (a) Berapa rerata kadar seluruh lahan? (b) Seorang teknisi mencampur kedelapan sampel dengan massa sama menjadi satu komposit. Kadar berapa yang akan ia dapat, dan apa salahnya? (c) Sampel bruto lapis B seberat 25 kg akan dikecilkan dengan pemerempatan sampai kurang dari 1 kg. Berapa kali pemerempatan diperlukan?
+
+**Perkiraan.** Lapis B tiga kali lebih luas, jadi rerata lahan harus lebih dekat ke 0,8 daripada ke 2,6.
+
+**Penyelesaian.** (a) Rerata dibobot menurut luas lapis:
+
+$$\bar{x} = \frac{1{,}0 \times 2{,}6 + 3{,}0 \times 0{,}8}{4{,}0} = 1{,}25\ \text{mg/kg}$$
+
+(b) Komposit dengan massa sama dari 4 + 4 sampel memberi rerata tak berbobot $(2{,}6 + 0{,}8)/2 = 1{,}7$ mg/kg. Hasil ini terlalu tinggi 36 %, karena lapis A, yang hanya seperempat lahan, menyumbang separuh massa komposit. Komposit yang benar mengambil massa sebanding dengan luas: setiap sampel lapis A menyumbang 1 bagian massa dan setiap sampel lapis B 3 bagian.
+
+(c) Setiap pemerempatan membuang setengah bahan: 25 → 12,5 → 6,25 → 3,1 → 1,6 → 0,78 kg. Diperlukan 5 kali, dengan bahan digiling lebih halus sebelum langkah-langkah terakhir agar ukuran partikel sesuai dengan massa yang tersisa (persamaan (3.3)).
+
+**Memahami hasil.** Sampling berlapis sengaja mengambil lebih banyak sampel dari bagian yang menarik (dekat jalan), dan itu sah selama perhitungan rerata memberi setiap lapis bobot yang benar. Kesalahan (b) tidak dapat ditemukan dari hasil analisis komposit itu sendiri, seteliti apa pun analisisnya; ia hanya dapat dicegah oleh rencana yang ditulis sebelum sampel dicampur. Bila batas kadmium tanah misalnya 1,5 mg/kg, komposit yang salah membuat lahan "gagal", padahal rerata sebenarnya di bawah batas, sedangkan lapis A sendiri memang perlu ditangani.
+:::
+
 ::: {.awas}
 **Awas: sampel yang paling mudah diambil jarang mewakili**
 
@@ -265,7 +283,7 @@ Untuk menentukan logam dalam bahan organik (daun, ikan, darah, makanan), bahan o
 Bahan yang tidak larut dalam asam (silikat, banyak oksida logam seperti Al₂O₃, TiO₂, Cr₂O₃, mineral seperti kromit dan kasiterit) dilarutkan dengan **peleburan**: sampel dicampur dengan garam (fluks) berlebih 5–20 kali, lalu dipanaskan sampai fluks meleleh pada 300–1100 °C. Lelehan garam pada suhu setinggi itu adalah pelarut yang sangat agresif. Setelah dingin, leburan larut dalam air atau asam encer. Fluks yang umum: Na₂CO₃ untuk silikat (fluks basa); K₂S₂O₇ (kalium pirosulfat) untuk oksida logam (fluks asam); litium metaborat LiBO₂ untuk silikat yang akan dianalisis dengan ICP atau fluoresensi sinar-X; Na₂O₂ untuk mineral yang sukar dioksidasi seperti kromit. Kerugian peleburan: fluks dalam jumlah besar membawa kontaminasi dan menghasilkan larutan dengan kadar garam tinggi, yang dapat mengganggu pengukuran (efek matriks, subbab 3.8).
 
 ::: {.contoh}
-**Contoh 3.5 · Dari larutan destruksi kembali ke sampel**
+**Contoh 3.6 · Dari larutan destruksi kembali ke sampel**
 
 Sebanyak 0,5012 g tanah kering didestruksi dengan asam dalam gelombang mikro, lalu diencerkan sampai 50,00 mL. Pengukuran AAS memberi kadar timbal 0,842 mg/L dalam larutan itu. Blangko metode (seluruh prosedur tanpa sampel) memberi 0,012 mg/L. Hitung kadar timbal dalam tanah dalam mg/kg.
 
@@ -301,7 +319,7 @@ Setiap hasil analisis kuantitatif, pada akhirnya, adalah perbandingan dengan ses
 Contoh baku primer yang dipakai dalam buku ini: kalium hidrogen ftalat (KHP) dan asam benzoat untuk membakukan basa; natrium karbonat dan tris(hidroksimetil)aminometana (Tris) untuk membakukan asam; natrium oksalat untuk kalium permanganat; kalium dikromat dan kalium iodat sebagai pengoksidasi; natrium klorida dan perak nitrat untuk argentometri. Zat yang tidak memenuhi syarat, misalnya NaOH (higroskopis dan menyerap CO₂), KMnO₄ (mengandung MnO₂ dan terurai pelan), dan HCl (konsentrasinya tidak tetap), dibuat sebagai larutan dengan konsentrasi kira-kira lalu **dibakukan** terhadap baku primer. Larutan yang sudah dibakukan seperti itu disebut **baku sekunder**.
 
 ::: {.contoh}
-**Contoh 3.6 · Mengapa massa molar yang besar menguntungkan**
+**Contoh 3.7 · Mengapa massa molar yang besar menguntungkan**
 
 Larutan NaOH sekitar 0,1 M akan dibakukan dengan titrasi yang memerlukan sekitar 25 mL, yaitu 2,5 mmol NaOH. Dua baku primer yang dapat dipakai: KHP (*M* = 204,22 g/mol, satu proton asam) dan asam oksalat dihidrat H₂C₂O₄·2H₂O (*M* = 126,07 g/mol, dua proton). Neraca analitik mempunyai ketidakpastian pembacaan ±0,0001 g, dan setiap penimbangan memerlukan dua pembacaan. Bandingkan ketidakpastian relatif penimbangan.
 
@@ -325,7 +343,7 @@ Rantai pembanding dari hasil analisis sampai satuan SI (kilogram dan mol) melalu
 **Blangko** adalah sampel yang tidak mengandung analit (atau mengandungnya dalam jumlah yang dapat diabaikan) yang menjalani sebagian atau seluruh prosedur, untuk mengukur sinyal yang tidak berasal dari analit dalam sampel. Jenis blangko dibedakan menurut langkah yang dijalaninya:
 
 - **Blangko pereaksi** atau **blangko kalibrasi**: pelarut dan pereaksi yang dipakai untuk membuat larutan standar. Ia menetapkan titik nol kurva kalibrasi.
-- **Blangko metode** (blangko prosedur): menjalani **seluruh** prosedur penyiapan sampel (destruksi, pengenceran, ekstraksi) dengan pereaksi yang sama, tetapi tanpa sampel. Ia mengukur analit yang masuk dari pereaksi, wadah, dan udara laboratorium, seperti pada Contoh 3.5.
+- **Blangko metode** (blangko prosedur): menjalani **seluruh** prosedur penyiapan sampel (destruksi, pengenceran, ekstraksi) dengan pereaksi yang sama, tetapi tanpa sampel. Ia mengukur analit yang masuk dari pereaksi, wadah, dan udara laboratorium, seperti pada Contoh 3.6.
 - **Blangko lapangan**: wadah berisi air murni atau bahan bebas analit yang dibawa ke lapangan, dibuka di lokasi sampling, diawetkan, diangkut, dan disimpan bersama sampel. Ia mengukur kontaminasi selama sampling dan transportasi.
 
 Blangko tidak hanya dikurangkan. **Variasinya** sama pentingnya, karena ia menentukan konsentrasi terkecil yang dapat dibedakan dari nol (batas deteksi, subbab 3.10). Blangko yang besar tetapi tetap masih dapat dikoreksi; blangko yang berfluktuasi besar membuat analisis kelumit tidak mungkin.

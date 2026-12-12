@@ -4,7 +4,7 @@ Di subbab 1.6 kita mengenal ciri kinerja metode secara kualitatif. Dengan statis
 
 ### Kepekaan
 
-**Kepekaan kalibrasi** adalah kemiringan kurva kalibrasi, *m*: seberapa besar sinyal berubah untuk perubahan konsentrasi satu satuan. Pada Contoh 3.7, kepekaannya 0,1985 satuan absorbansi per mg/L. Kepekaan saja belum cukup untuk membandingkan metode. Alat yang kemiringannya dua kali lebih besar tetapi sinyalnya juga dua kali lebih bergoyang tidak lebih baik dalam membedakan dua konsentrasi yang berdekatan. Karena itu didefinisikan pula **kepekaan analitik** γ = *m*/*s*, perbandingan kemiringan terhadap simpangan baku sinyal; besaran ini tidak bergantung pada penguatan elektronik alat.
+**Kepekaan kalibrasi** adalah kemiringan kurva kalibrasi, *m*: seberapa besar sinyal berubah untuk perubahan konsentrasi satu satuan. Pada Contoh 3.8, kepekaannya 0,1985 satuan absorbansi per mg/L. Kepekaan saja belum cukup untuk membandingkan metode. Alat yang kemiringannya dua kali lebih besar tetapi sinyalnya juga dua kali lebih bergoyang tidak lebih baik dalam membedakan dua konsentrasi yang berdekatan. Karena itu didefinisikan pula **kepekaan analitik** γ = *m*/*s*, perbandingan kemiringan terhadap simpangan baku sinyal; besaran ini tidak bergantung pada penguatan elektronik alat.
 
 ### Batas deteksi
 
@@ -30,9 +30,9 @@ $$c_\text{BK} = \frac{10\,s_\text{bl}}{m} \qquad \text{(3.16)}$$
 yaitu konsentrasi yang memberi simpangan baku relatif sekitar 10 %. Hasil antara BD dan BK dilaporkan sebagai "terdeteksi, di bawah batas kuantitasi"; hasil di bawah BD dilaporkan sebagai "< BD" dengan nilai BD-nya (subbab 2.13).
 
 ::: {.contoh}
-**Contoh 3.11 · Batas deteksi dan batas kuantitasi metode fenantrolin**
+**Contoh 3.12 · Batas deteksi dan batas kuantitasi metode fenantrolin**
 
-Sepuluh pengukuran blangko metode fenantrolin (Contoh 3.7) memberi simpangan baku 0,0012 satuan absorbansi. Kemiringan kurva kalibrasi 0,1985 L/mg. Hitung BD dan BK. Apakah metode ini dapat dipakai untuk memeriksa apakah air minum memenuhi batas besi 0,3 mg/L?
+Sepuluh pengukuran blangko metode fenantrolin (Contoh 3.8) memberi simpangan baku 0,0012 satuan absorbansi. Kemiringan kurva kalibrasi 0,1985 L/mg. Hitung BD dan BK. Apakah metode ini dapat dipakai untuk memeriksa apakah air minum memenuhi batas besi 0,3 mg/L?
 
 **Penyelesaian.**
 $$c_\text{BD} = \frac{3 \times 0{,}0012}{0{,}1985} = 0{,}018\ \text{mg/L} \qquad c_\text{BK} = \frac{10 \times 0{,}0012}{0{,}1985} = 0{,}060\ \text{mg/L}$$
@@ -82,7 +82,7 @@ Bila bahan acuan dengan matriks yang sesuai tidak tersedia, akurasi sering diper
 $$\%\,\text{perolehan kembali} = \frac{c_\text{tambah+sampel} - c_\text{sampel}}{c_\text{ditambahkan}} \times 100 \qquad \text{(3.17)}$$
 
 ::: {.contoh}
-**Contoh 3.12 · Perolehan kembali timbal dalam beras**
+**Contoh 3.13 · Perolehan kembali timbal dalam beras**
 
 Beras dianalisis untuk timbal dengan destruksi gelombang mikro dan AAS tungku grafit. Sampel asli memberi 4,25 µg/kg (rerata ulangan). Porsi lain dari sampel yang sama ditambahi larutan standar sehingga kadarnya naik 5,00 µg/kg, lalu dianalisis dengan prosedur lengkap dan memberi 9,02 µg/kg. Hitung perolehan kembali.
 
@@ -122,7 +122,7 @@ Alat QC yang paling sederhana dan paling kuat adalah **kartu kendali** (*control
 Kartu kendali juga membaca **pola**, bukan hanya titik tunggal. Aturan yang umum dipakai menyatakan metode **tidak terkendali** bila: satu titik di luar batas tindakan; dua dari tiga titik berturut-turut di luar batas peringatan yang sama; sembilan titik berturut-turut di satu sisi garis tengah; atau enam titik berturut-turut terus naik atau terus turun. Aturan pola menangkap galat sistematik yang tumbuh pelan-pelan (larutan baku yang menguap, lampu yang melemah, kolom yang menua) jauh sebelum galat itu cukup besar untuk melampaui batas tindakan. Logikanya adalah peluang: bila metode terkendali, peluang satu titik di atas garis tengah ½, dan peluang sembilan titik berturut-turut di atas garis tengah $(1/2)^9 \approx 0{,}002$, sekecil peluang satu titik di luar batas tindakan.
 
 ::: {.contoh}
-**Contoh 3.13 · Membaca kartu kendali**
+**Contoh 3.14 · Membaca kartu kendali**
 
 Sampel kontrol dengan μ = 10,00 mg/L dan σ = 0,15 mg/L dianalisis setiap hari. Hasil 20 hari berturut-turut (mg/L):
 
@@ -141,7 +141,7 @@ Metode seharusnya dinyatakan tidak terkendali pada **hari ke-17**, tiga hari seb
 **Memahami hasil.** Delapan hari pertama berpusat di 10,01; dua belas hari terakhir di 10,17. Ada pergeseran sistematik sekitar +0,16 mg/L, kira-kira satu σ, sejak hari ke-9. Pergeseran sebesar itu tidak membuat satu titik pun keluar batas tindakan untuk waktu yang lama, tetapi ia menggeser *semua* hasil sampel 1,6 % ke atas. Penyebab yang patut diperiksa: larutan standar yang dibuat ulang pada hari ke-9, pelarut standar yang menguap sehingga standar makin pekat, atau perubahan lot pereaksi. Inilah jawaban pertanyaan pembuka keenam: sepuluh hari berturut-turut "sedikit di atas" memang patut dikhawatirkan.
 :::
 
-![Gambar 3.10 Kartu kendali dari Contoh 3.13. Garis tengah μ, batas peringatan (±2σ), dan batas tindakan (±3σ). Mulai hari ke-9 semua titik berada di atas garis tengah; aturan sembilan titik berturut-turut terpenuhi pada hari ke-17 (lingkaran), sebelum titik hari ke-20 melampaui batas tindakan.](fig/kartu-kendali.png)
+![Gambar 3.10 Kartu kendali dari Contoh 3.14. Garis tengah μ, batas peringatan (±2σ), dan batas tindakan (±3σ). Mulai hari ke-9 semua titik berada di atas garis tengah; aturan sembilan titik berturut-turut terpenuhi pada hari ke-17 (lingkaran), sebelum titik hari ke-20 melampaui batas tindakan.](fig/kartu-kendali.png)
 
 ::: {.ilmuwan}
 **Jejak ilmuwan · Walter Shewhart dan memo satu halaman, 1924**
@@ -162,7 +162,7 @@ $$z = \frac{x - X}{\sigma_\text{p}} \qquad \text{(3.18)}$$
 dengan *x* hasil laboratorium, *X* nilai yang ditetapkan penyelenggara (misalnya nilai acuan atau rerata kuat semua peserta), dan $\sigma_\text{p}$ simpangan baku untuk penilaian profisiensi (sering ditetapkan dari tujuan penggunaan atau dari persamaan Horwitz). Penilaian yang umum: |*z*| ≤ 2 memuaskan; 2 < |*z*| < 3 meragukan (tanda peringatan); |*z*| ≥ 3 tidak memuaskan (tanda tindakan). Batas ini sejajar dengan batas peringatan dan batas tindakan kartu kendali.
 
 ::: {.contoh}
-**Contoh 3.14 · Menilai hasil uji profisiensi**
+**Contoh 3.15 · Menilai hasil uji profisiensi**
 
 Dalam uji profisiensi seng dalam pakan ternak, nilai yang ditetapkan *X* = 52,3 mg/kg dan $\sigma_\text{p}$ = 2,1 mg/kg. Tiga laboratorium melaporkan 57,8; 49,6; dan 44,1 mg/kg. Nilailah kinerjanya.
 
@@ -174,7 +174,7 @@ Laboratorium 1: meragukan. Laboratorium 2: memuaskan. Laboratorium 3: tidak memu
 **Memahami hasil.** Laboratorium 3 harus menyelidiki penyebabnya dan mendokumentasikan tindakan perbaikan; hasil −16 % ini mungkin karena destruksi yang tidak lengkap atau kehilangan selama pengabuan kering (subbab 3.4). Laboratorium 1 belum tentu bermasalah, karena 1 dari 22 laboratorium yang baik pun wajar mendapat |*z*| > 2. Namun bila skor *z* yang meragukan berulang di beberapa putaran dengan tanda yang sama, itu tanda galat sistematik. Yang dilihat, sekali lagi, adalah polanya.
 :::
 
-![Gambar 3.11 Skor *z* dua puluh laboratorium peserta uji profisiensi seng dalam pakan (Contoh 3.14). Pita hijau: memuaskan; pita kuning: meragukan; di luar: tidak memuaskan. Laboratorium 1, 2, dan 3 dari contoh ditandai.](fig/skor-z.png)
+![Gambar 3.11 Skor *z* dua puluh laboratorium peserta uji profisiensi seng dalam pakan (Contoh 3.15). Pita hijau: memuaskan; pita kuning: meragukan; di luar: tidak memuaskan. Laboratorium 1, 2, dan 3 dari contoh ditandai.](fig/skor-z.png)
 
 ::: {.terapan}
 **Akreditasi laboratorium di Indonesia**
