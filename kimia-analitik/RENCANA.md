@@ -120,10 +120,8 @@ Status: ☐ belum · ◐ sedang · ☑ selesai
 
 *Catatan Bab 8:* 3 berkas isi (a-gagasan, b-baku, c-kurva), ± 9 700 kata, 18 contoh (setiap subbab minimal satu), gambar belum (penanda `<!-- GAMBAR NANTI -->`: kurva HCl 0,1/0,001 M, konduktometri, turunan, Gran), 2 Jejak ilmuwan (Mohr, Gran), 2 Otak-atik (kelengkapan lawan konsentrasi, lompatan pH lawan pengenceran), 59 soal (9 [P]), 25 pertanyaan. Angka: `alat/hitung_bab08.py`, `alat/hitung_soal08.py`. Kelengkapan reaksi: *K* = (1 − *f*)/(*f*²*C*).
 
-### ☑ Bab 9 Titrasi Asam–Basa
+### ☐ Bab 9 Titrasi Asam–Basa
 9.1 Indikator asam–basa: teori dan rentang perubahan warna · 9.2 Titrasi asam kuat dengan basa kuat · 9.3 Titrasi asam lemah dengan basa kuat · 9.4 Titrasi basa lemah dengan asam kuat · 9.5 Memilih indikator dan galat indikator · 9.6 Kurva titrasi dari neraca muatan (persamaan induk) · 9.7 Titrasi asam poliprotik dan campuran · 9.8 Campuran karbonat: metode dua indikator (Warder) · 9.9 Larutan baku asam dan basa; gangguan CO₂ · 9.10 Penerapan: nitrogen Kjeldahl, asam dalam makanan, alkalinitas air · 9.11 Titrasi dalam pelarut bukan air
-
-*Catatan Bab 9:* 4 berkas isi (a-indikator, b-lemah, c-poliprotik, d-terapan), ± 10 900 kata, 20 contoh (setiap subbab minimal satu), gambar belum (penanda `<!-- GAMBAR NANTI -->`: kurva asam asetat dan amonia, galat indikator, kurva H₃PO₄ + diagram α, kurva karbonat), 2 Jejak ilmuwan (Kolthoff, Kjeldahl), 3 Otak-atik (p*K*a dan konsentrasi lawan lompatan, ketajaman titik akhir karbonat, indikator pembakuan lawan pemakaian), 67 soal (9 [P]), 30 pertanyaan. Kait pembuka: melamin dalam susu 2008 (Kjeldahl mengukur N, bukan protein). Angka: `alat/hitung_bab09.py`, `alat/hitung_soal09.py`; persamaan induk de Levie (volume dari pH).
 
 ### ☐ Bab 10 Titrasi Pengendapan
 10.1 Argentometri dan syarat reaksi pengendapan · 10.2 Kurva titrasi pengendapan (pAg) · 10.3 Faktor yang menentukan ketajaman titik akhir · 10.4 Titrasi campuran halida · 10.5 Metode Mohr · 10.6 Metode Volhard · 10.7 Metode Fajans: indikator adsorpsi · 10.8 Penerapan: klorida dalam air dan makanan

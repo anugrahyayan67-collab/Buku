@@ -81,14 +81,3 @@ Setiap kisah di kotak *Jejak ilmuwan* dicek ke sumber yang dapat ditelusuri sebe
 | Daya hantar ionik molar (Contoh 8.15) | λ° pada 25 °C (S cm² mol⁻¹): H⁺ 349,65; Na⁺ 50,08; Cl⁻ 76,31; OH⁻ 198,0 | *CRC Handbook of Chemistry and Physics*, tabel daya hantar ionik |
 | Baku primer (8.4) | KHP stabil sampai ± 120 °C; Na₂CO₃ dikeringkan 270–300 °C; boraks dapat kehilangan air hidrat | Skoog dkk. ed. 10 Bab 13–16; Vogel ed. 6 |
 
-## Bab 9
-
-| Kotak / fakta | Yang dicek | Sumber |
-|---|---|---|
-| Kolthoff (9.1) | I. M. Kolthoff (1894–1993), lahir di Almelo, doktor Universitas Utrecht, mengajar di Utrecht sampai 1927, Universitas Minnesota 1927, pensiun resmi 1962 | National Academies, *Biographical Memoirs* (Kolthoff); en.wikipedia.org/wiki/Izaak_Kolthoff |
-| Kjeldahl (9.10) | J. Kjeldahl (1849–1900), kepala bagian kimia Laboratorium Carlsberg 1876–1900; metode dipaparkan 7 Maret 1883 di Perhimpunan Kimia Denmark; *Z. anal. Chem.* 22 (1883) 366–382 (doi 10.1007/BF01338151); latar: perubahan protein dalam pembuatan bir; perbaikan Gunning (K₂SO₄) dan Winkler (asam borat) | en.wikipedia.org/wiki/Johan_Kjeldahl; encyclopedia.com (Kjeldahl); doi.org/10.1007/BF01338151 |
-| Krisis melamin 2008 (pembuka, 9.10) | > 54 000 anak berobat, ± 12 900 dirawat inap, beberapa bayi meninggal (angka kematian berbeda antarlaporan, ditulis "beberapa"); batas Codex 2010: 1 mg/kg susu formula bubuk bayi, 2,5 mg/kg pangan lain | WHO Disease Outbreak News 22-09-2008 dan laporan lanjutan; FAO newsroom "Melamine milk crisis" |
-| Tabel indikator (9.1) | rentang dan p*K*In mengikuti tabel buku teks; merah metil kadang ditulis 4,4–6,2 | Skoog dkk. ed. 10 Bab 14; Harris & Lucy ed. 10 Bab 11 |
-| HCl didih tetap (9.9) | ± 20,2 % b/b HCl, komposisi bergantung tekanan (20,222 % pada 760 mmHg) | Vogel ed. 6; Harris & Lucy (baku primer) |
-| Asam asetat glasial (9.11) | koefisien muai volume ± 1,1 × 10⁻³ per °C (± 5 kali air); urutan kekuatan HClO₄ > HBr > H₂SO₄ > HCl > HNO₃ | Vogel ed. 6 (titrasi bukan air); Skoog dkk. |
-| Faktor protein (9.10) | 6,25 umum; 6,38 susu; 5,70 gandum | Codex/AOAC dan buku teks analisis pangan |
