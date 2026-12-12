@@ -277,3 +277,28 @@ titrator otomatis
 keasaman tertitrasi
 Mohr
 Gran
+indikator asam–basa
+rentang perubahan warna
+indikator campuran
+galat indikator
+persamaan induk kurva titrasi
+metode dua indikator
+metode Warder
+metode Winkler
+galat karbonat
+NaOH bebas karbonat
+HCl didih tetap
+metode Kjeldahl
+protein kasar
+faktor protein
+melamin
+alkalinitas
+alkalinitas fenolftalein
+alkalinitas total
+efek perataan
+efek pembeda
+titrasi bukan air
+kristal violet
+tetrabutilamonium hidroksida
+Kolthoff
+Kjeldahl
