@@ -103,3 +103,14 @@ Setiap kisah di kotak *Jejak ilmuwan* dicek ke sumber yang dapat ditelusuri sebe
 | Fajans (10.7) | Fajans dan Hassel 1923, indikator adsorpsi; fluoresein pH 7–10, diklorofluoresein 4–10 | en.wikipedia.org/wiki/Argentometry; bahan kuliah Fajans |
 | Liebig (menuju Bab 11) | titrasi sianida dengan Ag⁺ (1851), titik akhir kekeruhan pertama | buku teks (Skoog dkk.; Vogel) |
 
+## Bab 11
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Clark (pembuka) | uji sabun kesadahan dipatenkan 1841, titik akhir busa bertahan lima menit; derajat Clark = 1 grain CaCO₃ per galon Inggris (64,8 mg/4,546 L = 14,25 mg/L) | en.wikipedia.org/wiki/Thomas_Clark_(chemist); PMC5594871 (ulasan pamflet 1841) |
+| Biedermann & Schwarzenbach (pembuka, 11.7, 11.10) | titrasi kompleksometri logam alkali tanah dengan Eriochrome Black T, Chimia 1948; kesadahan total sampai sekitar 0,2 °fH | chimia.ch (pindaian artikel 1948, hlm. 56) |
+| Schwarzenbach (11.3) | 1945 memperkenalkan asam aminokarboksilat (kompleksona) sebagai ligan multidentat untuk titrasi; murexida 1946; Eriochrome Black T 1948 | encyclopedia.com (Schwarzenbach); LibreTexts Complexation Titration |
+| Münz (11.3) | EDTA pertama dibuat pertengahan 1930-an (I.G. Farben) untuk industri tekstil | buku teks (Harris; Schwarzenbach & Flaschka); belum dicek ke sumber primer |
+| Ringbom (11.4) | J. Chem. Educ. 35 (1958) 282 "The analyst and the inconstant constants"; buku 1963 | buku teks (Harris, Bacaan lanjut); belum dicek ke sumber primer |
+| Tetapan | p*K*a EDTA 0,0; 1,5; 2,00; 2,69; 6,13; 10,37 (μ 0,1); log *K*f Tabel D.2; EBT p*K*a 6,3 dan 11,6, MgIn 7,0, CaIn 5,4; Cd–metilamina/en (log β 6,55/10,62; Δ*H* −57,3/−56,5 kJ/mol) | Harris; Skoog; data efek kelat klasik |
+

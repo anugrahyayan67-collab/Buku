@@ -130,8 +130,10 @@ Status: ☐ belum · ◐ sedang · ☑ selesai
 
 *Catatan Bab 10:* 2 berkas isi (a-kurva, b-metode), ± 7 000 kata, 14 contoh (setiap subbab minimal satu), gambar belum (penanda `<!-- GAMBAR NANTI -->`: kurva pAg/pCl, campuran I⁻/Cl⁻), 2 Jejak ilmuwan (Gay-Lussac, Volhard), 2 Otak-atik (konsentrasi lawan *K*sp, pH metode Mohr), 45 soal (8 [P]), 22 pertanyaan. Kait pembuka: uji perak koin Gay-Lussac 1832 dan keberatan Stas. Angka: `alat/hitung_bab10.py`, `alat/hitung_soal10.py`; volume dari pAg lewat neraca massa.
 
-### ☐ Bab 11 Titrasi Kompleksometri
+### ☑ Bab 11 Titrasi Kompleksometri
 11.1 Kompleks dan kelat; efek kelat · 11.2 Titrasi dengan ligan anorganik (metode Liebig) · 11.3 EDTA: struktur, spesies, dan kompleks logam · 11.4 Fraksi αY⁴⁻ dan tetapan pembentukan bersyarat · 11.5 Kurva titrasi EDTA · 11.6 Pengaruh pH dan ligan bantu · 11.7 Indikator logam · 11.8 Cara titrasi: langsung, balik, penggantian, tidak langsung · 11.9 Selektivitas: pengaturan pH, penopengan, dan pembukaan topeng · 11.10 Kesadahan air dan penerapan lain
+
+*Catatan Bab 11:* 3 berkas isi (a-kelat, b-kurva, c-terapan), ± 9 200 kata, 15 contoh, gambar belum (penanda: spesies Cu–NH₃, log *K*′ terhadap pH, kurva Ca pada empat pH, transisi EBT untuk Mg dan Ca), 2 Jejak ilmuwan (Schwarzenbach, Ringbom), 2 Otak-atik (pengenceran dan efek kelat, pH minimum) + 1 Otak-atik ligan bantu (pH optimum Zn–NH₃), 48 soal (9 [P]), 24 pertanyaan. Kait pembuka: uji sabun Clark 1841 → Biedermann & Schwarzenbach 1948. Angka: `alat/hitung_bab11.py`, `alat/hitung_soal11.py`; p*K*a EDTA dan log *K*f pada μ = 0,1; satu persamaan volume dari pM (11.3).
 
 ### ☐ Bab 12 Sel Elektrokimia dan Potensial Elektrode
 12.1 Reaksi redoks dan setengah reaksi · 12.2 Sel galvani dan sel elektrolisis · 12.3 Potensial elektrode baku dan elektrode hidrogen baku · 12.4 Persamaan Nernst · 12.5 Potensial formal · 12.6 Tetapan kesetimbangan dari potensial baku · 12.7 Elektrode pembanding dan elektrode indikator · 12.8 Elektrode kaca dan pengukuran pH · 12.9 Elektrode selektif ion dan potensiometri langsung · 12.10 Elektrogravimetri dan pemisahan elektrolitik · 12.11 Kulometri
