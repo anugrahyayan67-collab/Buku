@@ -84,13 +84,17 @@ Status: ☐ belum · ◐ sedang · ☑ selesai
 
 *Catatan Bab 2:* 4 berkas isi (a-galat, b-angka, c-sebaran, d-uji), ± 12 100 kata, 21 contoh, 13 gambar (`alat/gambar/bab02.py`), 2 Jejak ilmuwan (Gosset "Student"; Rayleigh dan Ramsay, dengan data nitrogen asli; dicek di `SUMBER.md`), 3 Otak-atik, Tabel 2.1 (t) dan 2.2 (Q, G), 91 soal (8 [P]), 24 pertanyaan. Angka: `alat/hitung_bab02.py`, `alat/hitung_soal02.py`, `alat/tabel_statistika.py`. Lampiran F (tabel t, F, Q, Grubbs) dibuat bersama bab ini.
 
-### ☐ Bab 3 Sampling, Kalibrasi, dan Jaminan Mutu
+### ☑ Bab 3 Sampling, Kalibrasi, dan Jaminan Mutu
 3.1 Sampel dan populasi; galat sampling · 3.2 Berapa banyak sampel dan berapa besar: teori sampling sederhana · 3.3 Rencana sampling dan penanganan sampel · 3.4 Menyiapkan sampel: pelarutan, destruksi basah dan kering, peleburan · 3.5 Standar: baku primer, bahan acuan baku, blangko · 3.6 Kalibrasi eksternal dan metode kuadrat terkecil · 3.7 Ketidakpastian hasil dari kurva kalibrasi · 3.8 Adisi standar · 3.9 Standar internal · 3.10 Ciri kinerja metode: kepekaan, batas deteksi, batas kuantitasi, rentang linear, selektivitas · 3.11 Validasi metode dan uji perolehan kembali · 3.12 Jaminan mutu: kartu kendali dan uji banding antarlaboratorium
+
+*Catatan Bab 3:* 3 berkas isi (a-sampling, b-kalibrasi, c-mutu), ± 10 900 kata, 14 contoh, 11 gambar (`alat/gambar/bab03.py`), 2 Jejak ilmuwan (Gauss–Legendre dan Ceres; Shewhart dan kartu kendali; dicek di `SUMBER.md`), 2 Otak-atik, 68 soal (8 [P]), 26 pertanyaan. Angka: `alat/hitung_bab03.py`, `alat/hitung_soal03.py`.
 
 ## Bagian II · Kesetimbangan dalam Larutan
 
-### ☐ Bab 4 Kesetimbangan Kimia untuk Analisis
+### ☑ Bab 4 Kesetimbangan Kimia untuk Analisis
 4.1 Larutan elektrolit dan zat terlarut dalam air · 4.2 Tetapan kesetimbangan dan hubungannya dengan ΔG° · 4.3 Memanipulasi tetapan kesetimbangan; asas Le Châtelier · 4.4 Kesetimbangan kelarutan: Ksp, kelarutan molar, efek ion senama · 4.5 Kapan endapan terbentuk: Q lawan Ksp, pengendapan bertingkat · 4.6 Autoionisasi air dan skala pH · 4.7 Asam dan basa kuat; asam dan basa sangat encer · 4.8 Asam dan basa lemah: Ka, Kb, dan pendekatan yang diuji · 4.9 Pasangan asam–basa konjugat dan garam · 4.10 Kesetimbangan kompleks: tetapan bertahap dan keseluruhan · 4.11 Diagram tangga: membaca spesies dominan sekilas · 4.12 Aktivitas dan kekuatan ion · 4.13 Persamaan Debye–Hückel dan efek garam pada kesetimbangan
+
+*Catatan Bab 4:* 4 berkas isi (a-dasar, b-kelarutan, c-asambasa, d-kompleks-aktivitas), ± 9 300 kata, 18 contoh, 10 gambar (`alat/gambar/bab04.py`), Tabel 4.1 (parameter ukuran ion Kielland), 3 Jejak ilmuwan (Guldberg–Waage, Sørensen, Debye–Hückel; dicek di `SUMBER.md`), 2 Otak-atik, 67 soal (7 [P]), 26 pertanyaan. Angka: `alat/hitung_bab04.py`, `alat/hitung_soal04.py`; Kw = 1,0 × 10⁻¹⁴. Lampiran B (Ksp), C (pKa, pKw), D (tetapan kompleks, EDTA) dibuat bersama bab ini (`alat/lampiran_bcd.py`).
 
 ### ☐ Bab 5 Kesetimbangan Ganda dan Larutan Penyangga
 5.1 Mengapa satu persamaan tidak cukup · 5.2 Neraca massa dan neraca muatan · 5.3 Metode sistematis langkah demi langkah · 5.4 Kelarutan yang dipengaruhi pH · 5.5 Kelarutan yang dipengaruhi pembentukan kompleks · 5.6 Larutan penyangga: cara kerja dan persamaan Henderson–Hasselbalch · 5.7 Kapasitas penyangga; membuat penyangga · 5.8 Asam poliprotik: Ka bertahap · 5.9 Spesies amfoter: larutan NaHA · 5.10 Fraksi α dan diagram spesiasi · 5.11 Diagram logaritma konsentrasi · 5.12 Asam amino dan penyangga biologis · 5.13 Menyelesaikan kesetimbangan dengan komputer

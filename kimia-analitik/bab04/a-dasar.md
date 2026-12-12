@@ -66,12 +66,12 @@ Ketika kita melarutkan 0,1000 mol asam asetat dalam air sampai 1,000 L, kita mem
 
 Kedua konsentrasi dihubungkan oleh **neraca massa**: atom asetat tidak dapat hilang, hanya berganti bentuk, sehingga
 
-$$c_\text{HOAc} = [\text{CH}_3\text{COOH}] + [\text{CH}_3\text{COO}^-] \qquad \text{(4.eA)}$$
+$$c_\text{HOAc} = [\text{CH}_3\text{COOH}] + [\text{CH}_3\text{COO}^-] \qquad \text{(4.1)}$$
 
 Untuk elektrolit kuat, konsentrasi kesetimbangan ion dapat dibaca langsung dari stoikiometri.
 
 ::: {.contoh}
-**Contoh 4.kA · Konsentrasi ion dari garam yang larut**
+**Contoh 4.1 · Konsentrasi ion dari garam yang larut**
 
 Hitung konsentrasi kesetimbangan ion dalam larutan 0,020 M Al₂(SO₄)₃, dengan menganggap garam terurai sempurna dan ion tidak bereaksi lebih lanjut.
 
@@ -122,9 +122,9 @@ $$a\text{A} + b\text{B} \rightleftharpoons c\text{C} + d\text{D}$$
 
 hukum aksi massa menyatakan bahwa pada kesetimbangan
 
-$$K = \frac{[\text{C}]^c[\text{D}]^d}{[\text{A}]^a[\text{B}]^b} \qquad \text{(4.eB)}$$
+$$K = \frac{[\text{C}]^c[\text{D}]^d}{[\text{A}]^a[\text{B}]^b} \qquad \text{(4.2)}$$
 
-Secara tepat, setiap suku dalam persamaan (4.eB) adalah **aktivitas**, yaitu konsentrasi relatif terhadap keadaan standar yang dikoreksi oleh "keefektifan" zat itu. Untuk sementara kita memakai aturan sederhana berikut, dan baru di subbab 4.12 kembali ke aktivitas:
+Secara tepat, setiap suku dalam persamaan (4.2) adalah **aktivitas**, yaitu konsentrasi relatif terhadap keadaan standar yang dikoreksi oleh "keefektifan" zat itu. Untuk sementara kita memakai aturan sederhana berikut, dan baru di subbab 4.12 kembali ke aktivitas:
 
 - zat terlarut: konsentrasi molar (M), dibagi konsentrasi standar 1 M sehingga menjadi bilangan tanpa satuan;
 - gas: tekanan parsial dalam bar, dibagi 1 bar;
@@ -138,7 +138,7 @@ Aturan terakhir sering menimbulkan pertanyaan. Mengapa banyaknya endapan AgCl ti
 
 Mengapa reaksi berhenti di titik tertentu? Termodinamika menjawab: reaksi berjalan ke arah yang menurunkan energi bebas Gibbs sistem, dan berhenti ketika energi bebas mencapai minimum. Perubahan energi bebas untuk reaksi dengan komposisi sembarang adalah
 
-$$\Delta G = \Delta G^\circ + RT\ln Q \qquad \text{(4.eC)}$$
+$$\Delta G = \Delta G^\circ + RT\ln Q \qquad \text{(4.3)}$$
 
 dengan *Q* **kuosien reaksi**, yaitu ungkapan yang sama dengan *K* tetapi diisi konsentrasi saat itu (belum tentu kesetimbangan). ΔG° adalah perubahan energi bebas bila semua zat dalam keadaan standarnya. Tiga kemungkinan muncul:
 
@@ -146,14 +146,14 @@ dengan *Q* **kuosien reaksi**, yaitu ungkapan yang sama dengan *K* tetapi diisi 
 - *Q* > *K*: ΔG > 0, reaksi berjalan ke kiri;
 - *Q* = *K*: ΔG = 0, kesetimbangan.
 
-Dengan memasukkan ΔG = 0 dan *Q* = *K* ke persamaan (4.eC):
+Dengan memasukkan ΔG = 0 dan *Q* = *K* ke persamaan (4.3):
 
-$$\Delta G^\circ = -RT\ln K \qquad\text{atau}\qquad K = e^{-\Delta G^\circ/RT} \qquad \text{(4.eD)}$$
+$$\Delta G^\circ = -RT\ln K \qquad\text{atau}\qquad K = e^{-\Delta G^\circ/RT} \qquad \text{(4.4)}$$
 
-Persamaan (4.eD) adalah jembatan antara tabel termodinamika dan dunia larutan. Setiap perubahan ΔG° sebesar 5,7 kJ/mol pada 25 °C mengubah *K* dengan faktor 10.
+Persamaan (4.4) adalah jembatan antara tabel termodinamika dan dunia larutan. Setiap perubahan ΔG° sebesar 5,7 kJ/mol pada 25 °C mengubah *K* dengan faktor 10.
 
 ::: {.contoh}
-**Contoh 4.kB · Hasil kali kelarutan AgCl dari tabel termodinamika**
+**Contoh 4.2 · Hasil kali kelarutan AgCl dari tabel termodinamika**
 
 Energi bebas pembentukan standar pada 25 °C: Ag⁺(aq) +77,11 kJ/mol; Cl⁻(aq) −131,23 kJ/mol; AgCl(s) −109,79 kJ/mol. Hitung *K* untuk AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq).
 
@@ -168,17 +168,23 @@ $$K = \exp\left(-\frac{55\,670}{8{,}314 \times 298{,}15}\right) = 1{,}77 \times 
 **Memahami hasil.** Nilai yang diukur langsung dari kelarutan AgCl adalah $1{,}8 \times 10^{-10}$. Kecocokan ini bukan kebetulan: tabel energi bebas dan tabel *K*sp adalah dua wajah dari besaran yang sama. Perhatikan pula betapa peka *K* terhadap ΔG°: galat 1 kJ/mol pada ΔG° mengubah *K* sekitar 50 %. Itu sebabnya tetapan kesetimbangan dari sumber yang berbeda sering berbeda beberapa puluh persen, dan untuk *K*sp yang sangat kecil bahkan beberapa kali lipat.
 :::
 
-Persamaan (4.eC) juga menunjukkan apa yang terjadi bila larutan belum jenuh. Bila Ag⁺ dan Cl⁻ masing-masing $10^{-6}$ M, *Q* = 10⁻¹², sehingga ΔG = 55,67 + 8,314 × 298,15 × ln 10⁻¹² /1000 = −12,8 kJ/mol untuk pelarutan. Tanda negatif berarti AgCl padat yang dimasukkan ke larutan itu akan melarut. Bila keduanya $10^{-4}$ M, *Q* = 10⁻⁸ dan ΔG = +10,0 kJ/mol: pelarutan tidak mungkin, malah AgCl akan mengendap.
+Persamaan (4.3) juga menunjukkan apa yang terjadi bila larutan belum jenuh. Bila Ag⁺ dan Cl⁻ masing-masing $10^{-6}$ M, *Q* = 10⁻¹², sehingga ΔG = 55,67 + 8,314 × 298,15 × ln 10⁻¹² /1000 = −12,8 kJ/mol untuk pelarutan. Tanda negatif berarti AgCl padat yang dimasukkan ke larutan itu akan melarut. Bila keduanya $10^{-4}$ M, *Q* = 10⁻⁸ dan ΔG = +10,0 kJ/mol: pelarutan tidak mungkin, malah AgCl akan mengendap.
 
-![Gambar 4.gA Perubahan energi bebas pelarutan AgCl, ΔG = ΔG° + *RT* ln *Q*, terhadap log *Q*. Garis memotong nol tepat pada log *K*sp = −9,75. Di kiri titik itu (larutan belum jenuh) AgCl melarut; di kanan (lewat jenuh) AgCl mengendap.](fig/energi-bebas.png)
+![Gambar 4.1 Perubahan energi bebas pelarutan AgCl, ΔG = ΔG° + *RT* ln *Q*, terhadap log *Q*. Garis memotong nol tepat pada log *K*sp = −9,75. Di kiri titik itu (larutan belum jenuh) AgCl melarut; di kanan (lewat jenuh) AgCl mengendap.](fig/energi-bebas.png)
 
 ### Pengaruh suhu
 
 Tetapan kesetimbangan berubah dengan suhu menurut persamaan **van 't Hoff**:
 
-$$\ln\frac{K_2}{K_1} = -\frac{\Delta H^\circ}{R}\left(\frac{1}{T_2} - \frac{1}{T_1}\right) \qquad \text{(4.eE)}$$
+$$\ln\frac{K_2}{K_1} = -\frac{\Delta H^\circ}{R}\left(\frac{1}{T_2} - \frac{1}{T_1}\right) \qquad \text{(4.5)}$$
 
-Bila reaksi endoterm (ΔH° > 0), *K* naik dengan suhu. Pelarutan AgCl endoterm dengan ΔH° = +65,4 kJ/mol. Dengan persamaan (4.eE), *K*sp pada 50 °C sekitar $1{,}4 \times 10^{-9}$, dan pada 100 °C sekitar $3{,}6 \times 10^{-8}$, sehingga kelarutan pada 100 °C sekitar 14 kali kelarutan pada 25 °C. Inilah sebabnya endapan AgCl dalam gravimetri dicuci dengan larutan **dingin**, dan sebaliknya, sebagian endapan sengaja dibuat atau dimatangkan dalam larutan panas agar kristalnya tumbuh besar (Bab 7). Air juga mengikuti aturan yang sama: *K*w naik dengan suhu, sehingga pH air netral bergeser (subbab 4.6).
+Bila reaksi endoterm (ΔH° > 0), *K* naik dengan suhu. Pelarutan AgCl endoterm dengan ΔH° = +65,4 kJ/mol. Dengan persamaan (4.5), *K*sp pada 50 °C sekitar $1{,}4 \times 10^{-9}$, dan pada 100 °C sekitar $3{,}6 \times 10^{-8}$, sehingga kelarutan pada 100 °C sekitar 14 kali kelarutan pada 25 °C. Inilah sebabnya endapan AgCl dalam gravimetri dicuci dengan larutan **dingin**, dan sebaliknya, sebagian endapan sengaja dibuat atau dimatangkan dalam larutan panas agar kristalnya tumbuh besar (Bab 7). Air juga mengikuti aturan yang sama: *K*w naik dengan suhu, sehingga pH air netral bergeser (subbab 4.6).
+
+::: {.otak}
+**Otak-atik: berapa harga sepuluh kali lipat?**
+
+Dari $\Delta G^\circ = -RT\ln K$, menaikkan *K* sepuluh kali sama dengan menurunkan ΔG° sebesar $RT\ln 10 = 8{,}314 \times 298{,}15 \times 2{,}303 = 5{,}71$ kJ/mol pada 25 °C. Angka ini kecil. Satu ikatan hidrogen bernilai sekitar 20 kJ/mol, kira-kira 3,5 kali "harga" tersebut, sehingga satu ikatan hidrogen tambahan antara ligan dan ion logam, atau antara obat dan protein, dapat menaikkan tetapan ikatan sekitar 3000 kali. Sebaliknya, untuk mengubah *K* dari 10⁻¹⁰ (endapan sukar larut) menjadi 10¹⁰ (reaksi praktis sempurna) cukup diperlukan beda ΔG° sekitar 114 kJ/mol, kurang dari energi satu ikatan kovalen. Seluruh rentang kimia analitik, dari "tidak terjadi apa-apa" sampai "habis bereaksi", termuat dalam selisih energi sebesar itu.
+:::
 
 ::: {.kuis}
 **Kuis cepat 4.2**
@@ -194,10 +200,10 @@ Reaksi analitik jarang muncul dalam bentuk yang sama dengan tabel. Tabel memberi
 2. **Mengalikan reaksi dengan *n*** memangkatkan *K* dengan *n*: 2A ⇌ 2B mempunyai *K*². (Mengalikan dengan ½ memberi $\sqrt{K}$.)
 3. **Menjumlahkan reaksi** mengalikan tetapannya: bila reaksi 1 mempunyai *K*₁ dan reaksi 2 mempunyai *K*₂, reaksi jumlahnya mempunyai *K*₁*K*₂.
 
-Aturan 3 adalah akibat langsung dari persamaan (4.eD): ΔG° bersifat aditif, dan eksponen dari jumlah adalah hasil kali eksponen. Dalam bentuk logaritma, aturan-aturan ini menjadi penjumlahan dan pengurangan log *K*, yang lebih mudah dikerjakan di kepala.
+Aturan 3 adalah akibat langsung dari persamaan (4.4): ΔG° bersifat aditif, dan eksponen dari jumlah adalah hasil kali eksponen. Dalam bentuk logaritma, aturan-aturan ini menjadi penjumlahan dan pengurangan log *K*, yang lebih mudah dikerjakan di kepala.
 
 ::: {.contoh}
-**Contoh 4.kC · Melarutkan AgCl dengan amonia**
+**Contoh 4.3 · Melarutkan AgCl dengan amonia**
 
 Hitung *K* untuk AgCl(s) + 2NH₃ ⇌ Ag(NH₃)₂⁺ + Cl⁻. Data: *K*sp AgCl = $1{,}8 \times 10^{-10}$; Ag⁺ + 2NH₃ ⇌ Ag(NH₃)₂⁺, $\beta_2 = 10^{7{,}22}$.
 
@@ -214,7 +220,7 @@ $$\begin{aligned}
 :::
 
 ::: {.contoh}
-**Contoh 4.kD · Seberapa sempurna reaksi asam asetat dengan amonia?**
+**Contoh 4.4 · Seberapa sempurna reaksi asam asetat dengan amonia?**
 
 Hitung *K* untuk CH₃COOH + NH₃ ⇌ CH₃COO⁻ + NH₄⁺. Data: *K*a asam asetat = $1{,}75 \times 10^{-5}$; *K*a NH₄⁺ = $5{,}70 \times 10^{-10}$.
 

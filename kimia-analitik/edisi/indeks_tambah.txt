@@ -93,3 +93,75 @@ uji Grubbs
 pencilan
 galat jenis I
 galat jenis II
+sampling
+galat sampling
+konstanta sampling
+sampel komposit
+sampling acak
+sampling sistematik
+sampling berlapis
+rantai pengawasan
+destruksi basah
+pengabuan kering
+peleburan
+baku primer
+blangko metode
+blangko lapangan
+kalibrasi eksternal
+kuadrat terkecil
+kurva kalibrasi
+residu
+adisi standar
+standar internal
+efek matriks
+rentang linear
+validasi metode
+perolehan kembali
+kartu kendali
+batas peringatan
+batas tindakan
+ISO/IEC 17025
+Ingamells
+Horwitz
+Shewhart
+Anscombe
+elektrolit kuat
+elektrolit lemah
+nonelektrolit
+konsentrasi analitis
+neraca massa
+neraca muatan
+tetapan kesetimbangan
+hukum aksi massa
+energi bebas Gibbs
+asas Le Châtelier
+hasil kali kelarutan
+kelarutan molar
+efek ion senama
+pengendapan bertingkat
+autoionisasi air
+skala pH
+asam kuat
+asam lemah
+basa lemah
+derajat penguraian
+pasangan asam–basa konjugat
+tetapan pembentukan
+tetapan bertahap
+tetapan keseluruhan
+fraksi spesies
+diagram tangga
+kekuatan ion
+aktivitas
+koefisien aktivitas
+persamaan Debye–Hückel
+persamaan Davies
+hukum pembatas
+efek garam
+awan ion
+Guldberg
+Waage
+Sørensen
+Debye
+Hückel
+Kielland
