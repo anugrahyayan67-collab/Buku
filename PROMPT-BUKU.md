@@ -1,6 +1,6 @@
 # Prompt lengkap: menulis buku kuliah kimia seperti yang diinginkan penyusun
 
-Salin seluruh isi berkas ini ke sesi baru (atau minta sesi membaca berkas ini) sebelum menulis atau merevisi buku apa pun di repo ini. Contoh pelaksanaan terbaik saat ini: `kimia-organik/` Bab 1–3.
+Salin seluruh isi berkas ini ke sesi baru (atau minta sesi membaca berkas ini) sebelum menulis atau merevisi buku apa pun di repo ini. Contoh pelaksanaan terbaik saat ini: `kimia-organik/` Bab 1–3 (gaya penjelasan) dan `kimia-analitik/` Bab 1–4 (cara mengajar seperti ilmuwan, lihat bagian 3a).
 
 ---
 
@@ -31,6 +31,19 @@ Buku harus **selengkap buku teks standar internasional** untuk mata kuliah itu, 
 7. **Aturan dan pengecualian.** Bila ada aturan praktis (misalnya ARIO), tunjukkan juga kapan aturan itu gagal dan apa yang menjadi hakim terakhir (data).
 8. **Bahasa**: Indonesia baku tetapi enak dibaca, sapaan "kamu" dan "kita" (jangan "Anda"). Istilah baku seri: getaran, pendekatan, asas, rapat peluang, dsb. Ejaan baku (miliar, bukan milyar).
 9. **Kimia nyata.** Contoh dari obat, bahan alam, industri, laboratorium, lingkungan, tubuh manusia. Kotak `.terapan` untuk kaitan ini.
+
+## 3a. Mengajar dengan cara berpikir ilmuwan (permintaan penyusun, Desember 2026)
+
+Penyusun ingin pembaca tidak hanya tahu, tetapi **berpikir seperti ilmuwan yang menyusun ilmunya**: paham menyeluruh, bisa mengotak-atik, dan pertanyaan yang muncul di kepala terjawab. Pelaksanaannya (rincian dan contoh di `kimia-analitik/PEDOMAN.md`):
+
+1. **Prosedur dan rumus diturunkan dari masalahnya**, tidak diberikan: apa yang ingin diketahui, apa yang bisa salah, seberapa besar pengaruhnya.
+2. **Perkirakan dulu.** Contoh hitungan diberi langkah **Perkiraan.** (orde besaran) sebelum *Penyelesaian*, lalu hasil dibandingkan dengan perkiraan.
+3. **Setiap pendekatan diuji** dan galatnya dinyatakan dalam persen.
+4. **Otak-atik** (`.otak`): ubah satu besaran dan tunjukkan akibatnya dengan hitungan singkat; minimal dua per bab.
+5. **Jejak ilmuwan** (`.ilmuwan`): satu sampai tiga per bab, kisah nyata tentang masalah, kesulitan, cara berpikir, lalu *Pelajaran untuk kita*. Semua fakta sejarah dicek ke sumber yang dapat dipercaya dan dicatat di `SUMBER.md`; jangan mengarang kutipan.
+6. **Pertanyaan wajar ditulis terang-terangan lalu dijawab** ("Bukankah …?", "Mengapa tidak langsung …?").
+7. **Setiap subbab minimal satu kotak contoh**, termasuk subbab yang terasa teori.
+8. Ambil materi dari **banyak** buku acuan internasional dan cek setiap fakta ke sedikitnya satu di antaranya; teks, contoh, dan soal tetap ditulis sendiri.
 
 ## 4. Susunan setiap bab
 
@@ -77,7 +90,7 @@ Sebelum menyatakan sebuah bab selesai, periksa:
 1. Semua subbab di `RENCANA.md` ada, dan setiap topik buku acuan untuk bab itu tercakup.
 2. Teka-teki pembuka terjawab di "Menuju bab berikutnya".
 3. Jumlah: halaman, contoh, soal, gambar, pertanyaan sesuai target bagian 2.
-4. Setiap subbab mempunyai kuis cepat dan jawabannya ada di Ringkasan.
+4. Setiap subbab mempunyai minimal satu contoh dan satu kuis cepat, dan jawaban kuis ada di Ringkasan (`alat/periksa.py` tidak melaporkan "subbab tanpa contoh").
 5. Tidak ada loncatan langkah: baca ulang setiap penurunan dan tanyakan "dari mana baris ini?".
 6. Bagian yang sering membingungkan sudah diberi kotak `.awas` atau kalimat penjelas tambahan.
 7. Semua rujukan silang (subbab, contoh, gambar, bab lain, buku lain) benar.
@@ -92,7 +105,7 @@ Contoh pelengkapan yang pernah diminta penyusun (Kimia Organik Bab 1–2): menam
 2. Satu sesi = satu bab (paling banyak dua). Materi dulu, desain belakangan.
 3. Hitung angka → tulis `a-*.md`, `b-*.md`, `c-*.md` → gambar → `_soal.txt` dan `_akhir.md` → `python3 alat/nomor.py babNN N` → `python3 alat/soal.py babNN` → tambah istilah ke `edisi/indeks_tambah.txt` → cetak `python3 [folder]/edisi/cetak.py` → periksa visual.
 4. Tandai bab ☑ di `RENCANA.md` dan perbarui `RENCANA-SERI.md`.
-5. Commit, dorong ke cabang kerja, kirim PDF ke penyusun lewat SendUserFile. PDF hasil akhir buku utuh disimpan di `pdf/`; PDF lain tidak di-commit.
+5. Commit, dorong ke cabang kerja, kirim PDF ke penyusun lewat SendUserFile. PDF buku utuh (digital dan `-cetak`) disimpan di `pdf/` dan dicatat di `pdf/README.md`, termasuk draf buku yang sedang ditulis; PDF lain tidak di-commit.
 6. Kerjakan sendiri tanpa subagen. Hemat token: jangan membaca ulang berkas besar tanpa perlu, jangan menebak buku mana yang diminta (tanyakan bila ragu), dan jangan menulis buku yang tidak diminta.
 
 ## 10. Yang tidak diinginkan

@@ -1,4 +1,4 @@
-# Panduan dan templat buku (versi terbaru, November 2026)
+# Panduan dan templat buku (versi terbaru, Desember 2026)
 
 Panduan ini merangkum susunan isi, gaya penulisan, desain, dan alur kerja yang dipakai **Fisika Umum Edisi 1** dan **Kimia Kuantum Edisi 1**. Buku baru di repo ini mengikuti panduan ini supaya semua buku terlihat satu seri.
 
@@ -25,15 +25,15 @@ Contoh pelaksanaan paling lengkap: `kimia-kuantum/` (alat cetak di `kimia-kuantu
 1. **Halaman pembuka** (otomatis): nama Bagian, gambar sesuai isi bab beserta keterangan, "BAB" + nomor besar, judul bab kapital, kotak **Isi bab** berisi daftar subbab.
 2. Paragraf pembuka berupa teka-teki.
 3. Kotak **Pertanyaan pembuka** (`.kuis`), **Tujuan belajar** (`.tujuan`), **Prasyarat** (`.mat`, menunjuk bab/subbab).
-4. Subbab `## N.k Judul`, sub-subbab `### Judul`. Setiap subbab: penjelasan "mengapa", penurunan langkah demi langkah, 2–5 contoh, kotak, dan satu kuis cepat.
+4. Subbab `## N.k Judul`, sub-subbab `### Judul`. Setiap subbab: penjelasan "mengapa", penurunan langkah demi langkah, **minimal satu kotak contoh** (biasanya 1–3; `alat/periksa.py` melaporkan subbab tanpa contoh), kotak, dan satu kuis cepat.
 5. Paragraf penutup "Menuju bab berikutnya".
-6. **Akhir bab** (`z-akhir.md` / `c-akhir.md`, dibuat dari `_soal.txt` oleh `alat/soal.py`): Ringkasan (tabel rumus) · Pertanyaan konsep (± 20) · Soal per subbab (≥ 80; tingkat Dasar, Menengah, Tantangan ★; [P] = dibahas) · Jawaban semua soal (tabel) · Pembahasan soal terpilih · Bacaan lanjut (≤ 6 judul).
+6. **Akhir bab** (`z-akhir.md` / `c-akhir.md`, dibuat dari `_soal.txt` oleh `alat/soal.py`): Ringkasan (tabel rumus) · Pertanyaan konsep (± 20) · Soal per subbab (≥ 80; **tanpa label tingkat**; [P] = dibahas) · Jawaban semua soal (tabel) · Pembahasan soal terpilih · Bacaan lanjut (≤ 6 judul).
 
 ## 3. Kotak dan label (Markdown + div semantik saja)
 
 | Div | Dipakai untuk |
 |---|---|
-| `::: {.contoh}` | `**Contoh N.n1 · Judul**`, lalu **Gambaran fisis.** (opsional), **Rencana.** (opsional), **Penyelesaian.**, **Memahami hasil.** |
+| `::: {.contoh}` | `**Contoh N.n1 · Judul**`, lalu **Gambaran fisis.** (opsional), **Perkiraan.** (opsional, angka kasar sebelum menghitung), **Rencana.** (opsional), **Penyelesaian.**, **Memahami hasil.** |
 | `::: {.kuis}` | `**Kuis cepat N.k**` atau pertanyaan pembuka |
 | `::: {.inti}` | hasil terpenting |
 | `::: {.dalam}` | penurunan panjang / perluasan ("Lebih dalam") |
@@ -42,6 +42,8 @@ Contoh pelaksanaan paling lengkap: `kimia-kuantum/` (alat cetak di `kimia-kuantu
 | `::: {.terapan}` | kaitan kimia / terapan |
 | `::: {.strategi}` | langkah memecahkan soal |
 | `::: {.tujuan}` | tujuan belajar |
+| `::: {.ilmuwan}` | **Jejak ilmuwan · Nama, tahun**: kisah dan cara berpikir ilmuwan, diakhiri *Pelajaran untuk kita:*; fakta dicek dan dicatat di `SUMBER.md` (dipakai Kimia Analitik; boleh untuk buku baru) |
+| `::: {.otak}` | **Otak-atik**: "bagaimana jika …" dengan hitungan singkat (dipakai Kimia Analitik; boleh untuk buku baru) |
 
 Naskah **netral terhadap desain**: tanpa HTML, CSS, warna, atau rujukan ke letak halaman.
 
@@ -96,7 +98,7 @@ python3 <buku>/edisi/cetak.py --cetak --lewati-bab
 python3 <buku>/edisi/pembuka2.py && python3 <buku>/edisi/sampul.py
 ```
 
-Hasil: `<Buku>-Edisi-1.pdf` dan `<Buku>-Edisi-1-cetak.pdf`. Salin ke `pdf/`, commit, lalu kirim ke penyusun.
+Hasil: `<Buku>-Edisi-1.pdf` dan `<Buku>-Edisi-1-cetak.pdf`. Salin ke `pdf/` (berkas PDF diabaikan `.gitignore`, jadi pakai `git add -f pdf/<berkas>.pdf`), catat di `pdf/README.md`, commit, lalu kirim ke penyusun. Buku yang belum selesai boleh disimpan sebagai draf dengan keterangan jumlah bab di `pdf/README.md`.
 
 ## 7. Memulai buku baru
 

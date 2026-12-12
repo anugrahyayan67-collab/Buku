@@ -54,3 +54,13 @@ Bab 1 → 18 berurutan (Bab 6–13 memakai Bab 4–5; Bab 16 memakai Bab 4–5; 
 3. **Cara berpikir**: ada *Perkiraan* pada contoh hitungan, pendekatan selalu diuji, ada kotak *Otak-atik* dan *Jejak ilmuwan*, pertanyaan wajar dijawab.
 4. Kalimat penjelas, gambaran sebelum rumus, kotak *Awas* untuk kesalahan umum.
 5. Gambar diperiksa visual; PDF dicetak dan diperiksa.
+
+## Pelajaran dari Bab 1–4 (12-12-2026)
+- **Setiap subbab minimal satu kotak contoh**, termasuk subbab yang terasa "teori" (skala pH, asam sangat encer, rencana sampling). `alat/periksa.py` melaporkan "subbab tanpa contoh"; daftar itu harus kosong sebelum bab dianggap selesai.
+- **Kotak Otak-atik**: minimal dua per bab. **Jejak ilmuwan**: satu sampai tiga per bab, fakta dicatat di `SUMBER.md` sebelum ditulis.
+- **Tetapan**: Bab 4 dan seterusnya memakai *K*w = 1,0 × 10⁻¹⁴ (teks menyebut nilai lebih tepat 1,01 × 10⁻¹⁴, p*K*w 13,995). *K*sp, p*K*a, dan tetapan kompleks diambil dari Lampiran B, C, D (`alat/lampiran_bcd.py`, satu sumber angka untuk semua bab); bila sebuah contoh memakai nilai lain (misalnya *K*sp AgCl 1,77 × 10⁻¹⁰ dari ΔG°f), sebutkan asalnya.
+- **Aktivitas**: Debye–Hückel diperluas $\log\gamma = -0{,}51z^2\sqrt{\mu}/(1 + \alpha\sqrt{\mu}/305)$ dengan α dalam pm (Tabel 4.1, Kielland); Davies untuk μ sampai ± 0,5.
+- **Angka**: setiap bab punya `alat/hitung_babNN.py` (isi) dan `alat/hitung_soal0N.py` (soal); angka di soal, jawaban, kuis, dan pembahasan diambil dari keluaran skrip itu, lalu dicek ulang silang (misalnya jawaban kuis dengan rumus kuadrat, bukan hitungan tangan).
+- **Penomoran**: label sementara `Contoh 4.kX`, `Gambar 4.gX`, `\text{(4.eX)}`; rujukan subbab ditulis "subbab 4.6", jangan "(4.6)". Jangan menaruh label sementara di dalam teks gambar matplotlib (tidak ikut dinomori).
+- **Gambar**: Liberation Sans tidak punya glif ⁺ ⁻ ⇌; muatan ditulis mathtext `$^{2-}$`, `$^{+}$`, panah kesetimbangan dengan kata atau dua panah. Di skrip Python, string berisi `\t` (misalnya `\text`) harus raw string `r''`.
+- **Cetak**: `python3 edisi/cetak.py` (± 10 menit) lalu `--cetak --lewati-bab`; salin keduanya ke `../pdf/` dan perbarui `../pdf/README.md` (draf boleh disimpan dengan keterangan jumlah bab).

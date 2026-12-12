@@ -6,7 +6,7 @@ Berkas ini membuat sesi baru (akun lain, perangkat lain, atau sesi yang konteksn
 
 1. Kirim ke akun itu (unggah ke chat atau ke *Project knowledge*):
    - `sumber.zip`: semua berkas repo kecuali PDF (naskah Markdown, `_soal.txt`, `_akhir.md`, skrip `alat/` dan `edisi/`, gambar `fig/`, semua pedoman). Dibuat dengan `git ls-files | grep -v '\.pdf$' | zip -@ sumber.zip`.
-   - PDF akhir dari `pdf/` (Fisika Umum, Kimia Kuantum, Kimia Fisika 1, Kimia Organik 1) sebagai bacaan dan pembanding hasil.
+   - PDF dari `pdf/` (Fisika Umum, Kimia Kuantum, Kimia Fisika 1, Kimia Organik 1, Kimia Anorganik 1, Kimia Analitik 1 draf Bab 1–4) sebagai bacaan dan pembanding hasil.
    - `DESAIN-BUKU.md` (juga ada di dalam zip): spesifikasi lengkap huruf, ukuran, margin, warna, dan tata letak.
    - Berkas ini juga ada di dalam zip, tetapi boleh diunggah terpisah supaya langsung terbaca.
 2. Tempelkan blok "Teks untuk ditempel" ke pesan pertama, atau ke instruksi proyek/custom instructions akun itu.
@@ -48,7 +48,7 @@ Cara kerja:
 
 - **Isi repo**: naskah Markdown + alat cetak (pandoc → HTML → Playwright/Chromium → PDF) untuk seri buku S1 Kimia. Daftar buku, urutan, dan status: `RENCANA-SERI.md`. Keadaan terkini selalu dicek dengan `python3 status.py`.
 - **Penyusun**: mahasiswa kimia. Yang boleh ditulis di berkas hanya namanya (sudah ada di `README.md`); jangan menulis surel, tanggal lahir, atau data pribadi lain.
-- **Buku yang sudah ada** (per 21-11-2026):
+- **Buku yang sudah ada** (per 12-12-2026):
 
 | Buku | Folder | Keadaan |
 |---|---|---|
@@ -56,6 +56,8 @@ Cara kerja:
 | Kimia Kuantum | `kimia-kuantum/` | Edisi 1 selesai (17 bab) |
 | Kimia Fisika 1: Termodinamika Kimia | `termodinamika-kimia/` | Edisi 1.2: 15 bab selesai; sisa soal Bab 3, 6, 7, 8, baca ulang, dan cetak akhir |
 | Kimia Organik 1: Senyawa Monofungsi | `kimia-organik/` | 16 bab selesai; PDF digital di `pdf/` |
+| Kimia Anorganik 1: Teori Dasar | `kimia-anorganik/` | 13 bab selesai (26-11-2026) |
+| Kimia Analitik 1: Dasar Analisis dan Pemisahan | `kimia-analitik/` | **sedang ditulis**: Bab 1–4 selesai dari 18 (12-12-2026); draf PDF di `pdf/`; pedoman khusus (cara mengajar seperti ilmuwan, kotak Jejak ilmuwan dan Otak-atik, langkah Perkiraan) di `kimia-analitik/PEDOMAN.md` |
 | Persiapan TEP | `persiapan-tep/` | rancangan dan pedoman ada, bab belum |
 | Buku lain di `RENCANA-SERI.md` | belum ada | belum |
 
@@ -76,14 +78,15 @@ Cara kerja:
 
 Daftar pekerjaan yang belum selesai, **berurutan**. Bila tidak ada perintah khusus, kerjakan butir ☐ pertama. Setelah selesai, ubah menjadi ☑ (dengan tanggal) di daftar ini juga.
 
-1. ☑ (21-11-2026) **Kimia Fisika 1, Bab 15 Termodinamika Permukaan** (`termodinamika-kimia/`). Lihat catatan status di `termodinamika-kimia/RENCANA.md`; bila sudah ☑ di sana, lewati. Subbab: tegangan permukaan dan energi permukaan · persamaan Young–Laplace · kapilaritas dan sudut kontak · persamaan Kelvin dan nukleasi · persamaan adsorpsi Gibbs · surfaktan dan misel · isoterm adsorpsi (Langmuir, BET). Setelah selesai, "Penutup" buku ada di akhir Bab 15 (bukan Bab 14).
-2. ☐ **Kimia Fisika 1: soal Bab 3, 6, 7, 8 dilengkapi sampai ± 80** (pakai `alat/tebal.py`).
-3. ☐ **Kimia Fisika 1: baca ulang kejelasan Bab 1–15**, satu bab per putaran; catat temuan dan perbaikan di `termodinamika-kimia/REVISI.md`.
-4. ☐ **Kimia Fisika 1: cetak akhir** digital dan `--cetak`, salin ke `pdf/`, perbarui `pdf/README.md`, kirim PDF.
-5. ◐ **Kimia Organik 1**: versi digital dan cetak sudah di `pdf/` (21-11-2026); ilustrasi sampul diganti motif organik (☑ 24-11-2026: parasetamol + panah lengkung, halaman sampul di kedua PDF ditukar tanpa cetak ulang); belum: baca ulang kejelasan Bab 1–16.
-6. ☐ **Persiapan TEP** (`persiapan-tep/`): Bab 1–4 dulu, ikuti `persiapan-tep/PEDOMAN.md`; siapkan alat cetak dengan pola `kimia-organik/edisi/`.
-7. ☑ **Kimia Anorganik 1: Teori Dasar** (`kimia-anorganik/`, dimulai 25-11-2026 atas permintaan penyusun): Bab 1–13 ☑ (Bab 3 menambah Lampiran B tabel karakter dan mesin `alat/grup.py`; Bab 4 memakai PySCF di `alat/hitung_bab04.py`, `pip install pyscf`); buku selesai 26-11-2026. Revisi final 26-11-2026: audit semua gambar (cacat diperbaiki), rujukan silang dicek otomatis, data dicek ke sumber (Gutmann/Stenutz, Drago himpunan asli, Δo Cr(III), efek kelat Cd dari Greenwood–Earnshaw, ΔG hidrasi Marcus, termokimia XeFₙ). Belum dicek ke sumber: log K etilenadiamina (selisih ≤ 0,2 antarsumber), energi pemasangan P. Tambah gambar pembuka bab di `edisi/pembuka2.py` dan istilah di `edisi/indeks_tambah.txt` setiap bab.
-8. ☐ **Matematika untuk Kimia**, lalu buku berikutnya di `RENCANA-SERI.md` (rancangan dulu, lalu bab demi bab).
+1. ◐ **Kimia Analitik 1** (`kimia-analitik/`, prioritas saat ini atas permintaan penyusun 12-12-2026): Bab 1–4 ☑. Berikutnya **Bab 5 Kesetimbangan Ganda dan Larutan Penyangga**, lalu Bab 6, 7, … berurutan sesuai `kimia-analitik/RENCANA.md`. Ikuti `kimia-analitik/PEDOMAN.md` (termasuk "Pelajaran dari Bab 1–4"): setiap subbab minimal satu contoh, contoh hitungan diberi **Perkiraan.**, 2 kotak Otak-atik dan 1–3 Jejak ilmuwan per bab (fakta dicek dan dicatat di `kimia-analitik/SUMBER.md`), angka dari `alat/hitung_babNN.py` dan `alat/hitung_soal0N.py`, tetapan dari Lampiran B–D. Setiap bab: gambar pembuka di `edisi/pembuka2.py`, istilah di `edisi/indeks_tambah.txt`, cetak digital dan `--cetak`, salin ke `pdf/`, kirim PDF.
+2. ☑ (21-11-2026) **Kimia Fisika 1, Bab 15 Termodinamika Permukaan** (`termodinamika-kimia/`). Lihat catatan status di `termodinamika-kimia/RENCANA.md`; bila sudah ☑ di sana, lewati. Subbab: tegangan permukaan dan energi permukaan · persamaan Young–Laplace · kapilaritas dan sudut kontak · persamaan Kelvin dan nukleasi · persamaan adsorpsi Gibbs · surfaktan dan misel · isoterm adsorpsi (Langmuir, BET). Setelah selesai, "Penutup" buku ada di akhir Bab 15 (bukan Bab 14).
+3. ☐ **Kimia Fisika 1: soal Bab 3, 6, 7, 8 dilengkapi sampai ± 80** (pakai `alat/tebal.py`).
+4. ☐ **Kimia Fisika 1: baca ulang kejelasan Bab 1–15**, satu bab per putaran; catat temuan dan perbaikan di `termodinamika-kimia/REVISI.md`.
+5. ☐ **Kimia Fisika 1: cetak akhir** digital dan `--cetak`, salin ke `pdf/`, perbarui `pdf/README.md`, kirim PDF.
+6. ◐ **Kimia Organik 1**: versi digital dan cetak sudah di `pdf/` (21-11-2026); ilustrasi sampul diganti motif organik (☑ 24-11-2026: parasetamol + panah lengkung, halaman sampul di kedua PDF ditukar tanpa cetak ulang); belum: baca ulang kejelasan Bab 1–16.
+7. ☐ **Persiapan TEP** (`persiapan-tep/`): Bab 1–4 dulu, ikuti `persiapan-tep/PEDOMAN.md`; siapkan alat cetak dengan pola `kimia-organik/edisi/`.
+8. ☑ **Kimia Anorganik 1: Teori Dasar** (`kimia-anorganik/`, dimulai 25-11-2026 atas permintaan penyusun): Bab 1–13 ☑ (Bab 3 menambah Lampiran B tabel karakter dan mesin `alat/grup.py`; Bab 4 memakai PySCF di `alat/hitung_bab04.py`, `pip install pyscf`); buku selesai 26-11-2026. Revisi final 26-11-2026: audit semua gambar (cacat diperbaiki), rujukan silang dicek otomatis, data dicek ke sumber (Gutmann/Stenutz, Drago himpunan asli, Δo Cr(III), efek kelat Cd dari Greenwood–Earnshaw, ΔG hidrasi Marcus, termokimia XeFₙ). Belum dicek ke sumber: log K etilenadiamina (selisih ≤ 0,2 antarsumber), energi pemasangan P. Tambah gambar pembuka bab di `edisi/pembuka2.py` dan istilah di `edisi/indeks_tambah.txt` setiap bab.
+9. ☐ **Matematika untuk Kimia**, lalu buku berikutnya di `RENCANA-SERI.md` (rancangan dulu, lalu bab demi bab).
 
 Aturan memutuskan sendiri:
 - Perbaiki dulu hal yang rusak (build gagal, rujukan `??`, `{{kunci}}` yang tidak terganti, gambar terpotong), baru lanjut ke daftar.
@@ -121,8 +124,13 @@ Jebakan yang sudah pernah terjadi:
 - Setelah `nomor.py`, periksa `git status`: rujukan di bab lain (`_akhir.md`) mungkin ikut berubah dan harus ikut di-commit.
 - Sebelum menyerahkan PDF, cari teks `{{`, `??`, `Gambar N.g`, `Contoh N.x` di PDF dengan pypdf; hasilnya harus nol.
 - Periksa gambar dengan melihat PNG-nya (beberapa digabung dalam satu lembar); perbaiki teks yang menimpa garis sebelum dipakai.
+- `alat/periksa.py` melaporkan "subbab tanpa contoh"; tambahkan kotak contoh sampai daftar itu kosong (penyusun menagihnya).
+- Liberation Sans tidak punya glif ⁺, ⁻, ⇌: di gambar matplotlib tulis muatan dengan mathtext (`$^{2-}$`) dan hindari ⇌. Label sementara (`4.eJ`) jangan ditulis di dalam gambar karena tidak ikut dinomori.
+- Di skrip Python, string berisi `\t` atau `\b` (misalnya `\text`, `\beta`) harus raw string `r''`, kalau tidak berubah menjadi TAB atau backspace di naskah. Cari TAB dengan `grep -nP "\t" babNN/*.md` sebelum commit.
+- `alat/soal.py` mengganti `{{kunci}}` hanya di `z-akhir.md`; `_akhir.md` tetap berisi `{{kunci}}` dan itu normal.
+- Setelah menambah contoh di tengah bab, jalankan ulang `nomor.py`: semua nomor contoh sesudahnya bergeser, dan rujukan di bab lain ikut diperbarui.
 
-Git: commit dengan pesan yang menjelaskan isi, diakhiri baris atribusi yang diminta lingkungan sesi; push `git push -u origin kimia-kuantum-bab01` (ulangi bila gagal jaringan). Jangan menulis nama model di pesan commit.
+Git: commit dengan pesan yang menjelaskan isi, diakhiri baris atribusi yang diminta lingkungan sesi; push ke cabang kerja yang ditetapkan sesi (`git push -u origin <cabang>`, ulangi bila gagal jaringan), lalu buka atau perbarui PR draf. Jangan menulis nama model di pesan commit.
 
 ## 5. Plugin dan konektor Anthropic (anggap sudah tersambung)
 
