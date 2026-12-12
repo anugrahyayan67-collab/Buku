@@ -149,3 +149,13 @@ Setiap kisah di kotak *Jejak ilmuwan* dicek ke sumber yang dapat ditelusuri sebe
 | Johan Kjeldahl (15.10) | 1849–1900; kepala bagian kimia Laboratorium Carlsberg 1876–1900; dipaparkan di Perhimpunan Kimia Denmark 7 Maret 1883; Z. anal. Chem. 22 (1883) 366–382 (DOI 10.1007/BF01338151); latar: protein dalam biji-bijian untuk pembuatan bir | en.wikipedia.org/wiki/Johan_Kjeldahl; doi.org/10.1007/BF01338151; encyclopedia.com (Kjeldahl). Penambahan katalis dan K₂SO₄ oleh kimiawan lain (Wilfarth, Gunning) dari ingatan, tidak disebut nama di teks |
 | Tetapan dan prosedur | tetapan Antoine air/etanol/benzena/toluena (tabel baku, mis. Lange); azeotrop etanol–air 95,6 % massa 78,2 °C, hilang di bawah ± 70 mmHg (belum dicek ke sumber primer); HCl–air 20,2 % 108,6 °C, baku primer HCl bertitik didih tetap; aturan Trouton; faktor protein 6,25/6,38/5,7; NPN susu ± 5 % N total (perkiraan umum); Clevenger, Willard–Winter, sianida total dengan MgCl₂ | Atkins; McCabe–Smith–Harriott; Vogel; Skoog; Moore dkk. 2010 |
 | Terapan nilam | Indonesia pemasok utama minyak nilam dan cengkih; patchouli alkohol bertitik didih tinggi; ketel besi menaikkan kadar Fe | pengetahuan umum, belum dicek ke data statistik |
+
+## Bab 16
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Kurt Zosel dan kopi tanpa kafein (pembuka, Menuju, 16.10) | Institut Max Planck untuk Riset Batu Bara, Mülheim; 1967 mengamati kafein larut dalam CO₂ superkritis; paten beberapa tahun kemudian; ± 100 000 ton kopi per tahun didekafeinasi dengan cara ini; biji harus dibasahi; paten AS 4 260 639 | mpg.de/8365156/coffee-decaffeination-processes; uspto.report/patent/grant/4260639. Kadar kafein arabika ± 1 %, robusta ± 2 % (umum); kompleks kafein–klorogenat dan proses awal dengan benzena dari ingatan |
+| Lyman C. Craig (16.7) | 1906–1974; Rockefeller Institute sejak 1933; atabrin; distribusi lawan arus JBC 1944; alat kaca otomatis buatan Otto Post (Anal. Chem. 1949) | en.wikipedia.org/wiki/Lyman_C._Craig; en.wikipedia.org/wiki/Countercurrent_distribution; homepages.uc.edu/~jensenwb (Craig Countercurrent Train). Halaman JBC 155 (1944) 519 dari ingatan |
+| Soxhlet, SPME, QuEChERS (16.8, 16.10) | Soxhlet 1879 untuk lemak susu; SPME dikembangkan Pawliszyn (± 1990); QuEChERS Anastassiades dkk., J. AOAC Int. 86 (2003) 412–431 | dari ingatan, belum dicek ke sumber primer |
+| Tetapan | *K*D I₂ CCl₄/air ≈ 85; *K* I₃⁻ ≈ 710; titik kritis CO₂ 31,0 °C dan 73,8 bar; tabel pelarut (kerapatan, titik didih, kelarutan dalam air) | Harris; Christian; Lange; nilai *K*ex Cu/Ni-oksin, *D* Fe/eter = 50 ilustratif |
+

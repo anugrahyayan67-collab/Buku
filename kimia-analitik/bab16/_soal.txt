@@ -1,0 +1,74 @@
+## Subbab 16.1: Partisi di antara dua pelarut: koefisien distribusi
+
+> Data: p*K*a dari Lampiran C; *K*D dan *K*ex di soal bersifat ilustratif kecuali disebut lain. Volume fase sama bila tidak disebut. Soal bertanda **[P]** dibahas di akhir bab.
+
+@kd [P] Sebanyak 25,0 mL larutan zat netral 0,0500 M dalam air dikocok dengan 10,0 mL oktanol. Setelah setimbang, konsentrasi di air 0,00320 M. Hitung *K*D (oktanol/air) dan log *P*. ||| [A]org = 0,1170 M; *K*D = 36,6; log *P* = 1,56
+Untuk I₂ (*K*D CCl₄/air = 85), berapa persen terekstraksi bila 100 mL larutan air dikocok sekali dengan 5,0 mL CCl₄? Berapa faktor pemekatannya? ||| 81,0 %; konsentrasi di CCl₄ 16,2 kali konsentrasi awal
+Hitung Δ*G*°pindah I₂ dari air ke CCl₄ pada 25 °C dari *K*D = 85. ||| −11,0 kJ/mol
+Mengapa log *P* oktanol–air dipakai untuk meramalkan apakah suatu pestisida akan menumpuk dalam lemak ikan? ||| oktanol meniru lingkungan lipid; zat dengan log *P* besar lebih suka fase lemak, sehingga terakumulasi dalam jaringan berlemak (bioakumulasi)
+
+## Subbab 16.2: Perbandingan distribusi dan pengaruh reaksi samping
+
+Asam asetat (p*K*a 4,76) terdistribusi antara kloroform dan air dengan *K*D ≈ 0,4 (anggap tanpa dimerisasi). Hitung *D* pada pH 3,00; 4,76; dan 6,00. ||| 0,393; 0,200; 0,022
+Hitung *D* iodin (CCl₄/air, *K*D = 85) bila fase air mengandung KI 0,50 M (*K* I₃⁻ = 710). ||| *D* = 0,239
+Bila bentuk A⁻ juga sedikit terekstraksi sebagai pasangan ion, apakah *D* pada pH tinggi tetap turun tanpa batas? Jelaskan. ||| tidak; *D* turun sampai mendekati sumbangan pasangan ion (mendatar), karena bentuk A⁻ memberi jalur distribusi kedua
+Mengapa *K*D dapat ditentukan dari pengukuran *D* pada pH rendah? ||| pada pH jauh di bawah p*K*a, α_HA ≈ 1 sehingga *D* ≈ *K*D
+
+## Subbab 16.3: Ekstraksi tunggal dan berulang
+
+@ulang [P] Analit dengan *D* = 5,0 diekstraksi dari 100 mL air dengan total 60 mL pelarut. Hitung persen terekstraksi untuk 1 × 60, 2 × 30, 3 × 20, dan 6 × 10 mL, serta batasnya. ||| 75,0 %; 84,0 %; 87,5 %; 91,2 %; batas 95,0 %
+Analit dengan *D* = 2,0 diekstraksi dari 50 mL dengan bagian-bagian 20 mL. Berapa kali ekstraksi agar tertinggal < 0,1 %? ||| *q* = 0,5556; 12 kali
+Berapa *D* minimum agar 99 % analit terekstraksi dari 100 mL air dalam satu kali dengan 50 mL pelarut? ||| *D* ≥ 198
+Jelaskan bagaimana penggaraman menaikkan *D* zat organik netral. ||| garam mengikat banyak air untuk hidrasi ion, sehingga air bebas untuk melarutkan zat organik berkurang; koefisien keaktifan zat organik di air naik dan zat terdorong ke fase organik
+
+## Subbab 16.4: Ekstraksi asam dan basa lemah: pengaruh pH
+
+@asam [P] Fenol (*K*D eter/air ≈ 30, p*K*a 9,99). Hitung *D* pada pH 7,00; 10,00; dan 12,00, serta persen terekstraksi pada volume sama. ||| pH 7: *D* = 29,97 (96,8 %); pH 10: *D* = 14,83 (93,7 %); pH 12: *D* = 0,29 (22,5 %)
+Suatu amina alifatik (p*K*a BH⁺ 10,64, *K*D = 20). Hitung *D* pada pH 9,00 dan pada pH 12,64. ||| pH 9: 0,448; pH 12,64: 19,78
+Pada pH berapa *D* fenol (*K*D = 30) turun menjadi 1? ||| pH = 9,99 + log 29 = 11,45
+Rancang urutan ekstraksi untuk memisahkan campuran asam benzoat, fenol, dan naftalena dalam eter dengan larutan NaHCO₃ dan NaOH. ||| kocok dengan NaHCO₃ (pH ≈ 8,3): asam benzoat pindah ke air sebagai benzoat; lalu kocok eter dengan NaOH (pH ≈ 13): fenol pindah sebagai fenolat; naftalena (netral) tetap di eter; setiap lapisan air diasamkan untuk mengembalikan asamnya
+Mengapa ekstraksi pada pH = p*K*a jarang dipilih untuk analisis kuantitatif? ||| *D* = *K*D/2 berubah paling tajam terhadap pH di daerah ini (kemiringan besar); sedikit perubahan pH atau kapasitas penyangga mengubah perolehan kembali, sehingga hasil kurang dapat diulang
+
+## Subbab 16.5: Ekstraksi ion logam dengan pengkelat
+
+@kelat [P] Suatu ion M³⁺ diekstraksi dengan HL 0,050 M dalam kloroform (volume sama), log *K*ex = −1,0. Hitung pH½ dan rentang pH untuk 1 % sampai 99 % terekstraksi. ||| pH½ = 1,63; 1 %: pH 0,97; 99 %: pH 2,30
+Dengan log *K*ex = 1,8 untuk Cu²⁺ dan oksin 0,10 M, hitung *D* dan persen terekstraksi pada pH 2,00 (volume sama). ||| *D* = 63,1; 98,44 %
+Tunjukkan bahwa log *D* naik *n* satuan untuk setiap kenaikan satu satuan pH pada ekstraksi kelat. ||| log *D* = log *K*ex + *n* log [HL]org + *n* pH; turunan terhadap pH = *n*
+Bagaimana EDTA dapat dipakai untuk mencegah Ni ikut terekstraksi bersama Cu dengan oksin? ||| EDTA mengikat Ni dalam kompleks yang sangat stabil di fase air, menurunkan fraksi Ni²⁺ bebas (α) sehingga *D*Ni turun; pH dipilih sehingga Cu–oksin masih menang atas Cu–EDTA atau dipakai penopeng yang lebih selektif
+Mengapa APDC/MIBK sering dipakai sebelum spektrometri serapan atom nyala? ||| memekatkan logam renik dari volume besar air ke volume kecil MIBK, memisahkannya dari garam matriks, dan MIBK memperbaiki pengabutan dan efisiensi nyala sehingga kepekaan naik
+
+## Subbab 16.6: Ekstraksi pasangan ion
+
+@pasangan [P] Untuk ekstraksi ClO₄⁻ sebagai pasangan ion dengan Bu₄N⁺, *K*ex = 2,0 × 10³ M⁻¹. Hitung *D* dan persen terekstraksi (volume sama) bila [Bu₄N⁺] di air 1,0 × 10⁻³ M dan 5,0 × 10⁻³ M. ||| *D* = 2,0 (66,7 %); *D* = 10 (90,9 %)
+Pada metode MBAS, mengapa warna biru di lapisan kloroform sebanding dengan surfaktan anionik, bukan dengan biru metilena? ||| biru metilena diberikan berlebih; hanya biru metilena yang berpasangan dengan surfaktan anionik yang dapat pindah ke kloroform, sehingga jumlahnya dibatasi oleh surfaktan
+Fe(III) diekstraksi dari HCl 6 M ke eter, tetapi hampir tidak dari HCl 1 M. Jelaskan. ||| pada [Cl⁻] tinggi Fe(III) membentuk FeCl₄⁻ yang dapat berpasangan dengan H⁺ tersolvasi eter; pada HCl encer besi berupa kation terhidrasi yang tidak terekstraksi
+
+## Subbab 16.7: Distribusi lawan arus (Craig)
+
+@craig [P] Zat dengan *D* = 3 (*R* = 1) menjalani 30 pemindahan Craig. Hitung *p*, tabung puncak, simpangan baku, dan fraksi di tabung puncak. ||| *p* = 0,75; puncak tabung 22,5; σ = 2,37; T(30,22) = 0,159, T(30,23) = 0,166
+Dua zat dengan *p* = 0,50 dan 0,60. Berapa pemindahan diperlukan untuk *R*s = 1,5 (*R*s = jarak/(4 × lebar rata-rata))? ||| ≈ 882 pemindahan
+Mengapa distribusi lawan arus memisahkan dua zat yang *D*-nya berdekatan, sedangkan ekstraksi berulang biasa tidak? ||| pada distribusi lawan arus setiap zat bergerak dengan kecepatan *p* yang berbeda, sehingga jarak antarpuncak tumbuh sebanding *n* sementara lebar hanya √*n*; ekstraksi berulang biasa mengambil kedua zat ke fase organik yang sama
+
+## Subbab 16.8: Ekstraksi padat–cair dan Soxhlet
+
+Sebanyak 10,000 g kacang tanah halus diekstraksi Soxhlet dengan heksana; lemak yang diperoleh 4,862 g. Hitung kadar lemak kasar. Bila kadar air bahan 6,2 %, berapa kadar lemak atas dasar kering? ||| 48,6 %; atas dasar kering 51,8 %
+Mengapa Soxhlet disebut ekstraksi berulang "tanpa batas" dengan sedikit pelarut? ||| pelarut menguap dari labu dan mengembun kembali dalam keadaan murni setiap siklus; analit yang tidak atsiri tertinggal di labu, sehingga sampel selalu dicuci pelarut segar dengan volume pelarut yang sama
+Sebutkan dua keadaan ketika Soxhlet tidak cocok. ||| analit peka panas (lama di titik didih pelarut); analit atsiri (ikut menguap); atau bila waktu dan volume pelarut harus dihemat
+
+## Subbab 16.9: Ekstraksi fase padat
+
+@spe [P] Sebanyak 250 mL air minum dilewatkan kartrid SPE; analit dielusi dan ekstraknya dijadikan 0,500 mL (perolehan kembali 92 %). Batas deteksi alat 2,0 µg/L. Hitung faktor pemekatan dan batas deteksi metode. ||| *F* = 460; 4,3 ng/L
+Sebutkan empat langkah SPE dan fungsinya. ||| pengkondisian (membasahi sorben), pemuatan (menahan analit), pencucian (membuang matriks yang tertahan lemah), elusi (melepaskan analit dengan sedikit pelarut kuat)
+Sorben apa yang dipilih untuk (a) hidrokarbon aromatik polisiklik dari air; (b) asam organik bermuatan dari urine; (c) zat polar dari ekstrak heksana? ||| (a) C18 atau polimer fase terbalik; (b) penukar anion (atau campuran fase terbalik–penukar anion); (c) silika atau alumina (fase normal)
+
+## Subbab 16.10: Ekstraksi fluida superkritis dan teknik modern
+
+@spme [P] Serat SPME (*V*f = 0,612 µL, *K*fs = 500) dicelupkan ke 20,0 mL sampel berkadar 50 µg/L. Hitung fraksi dan massa analit terserap pada kesetimbangan. ||| 1,51 %; 15,1 ng
+Mengapa CO₂ superkritis memerlukan pengubah seperti metanol untuk mengekstraksi senyawa polar? ||| CO₂ nonpolar (momen dipol nol); pengubah polar menaikkan polaritas dan kemampuan berikatan hidrogen fluida sehingga zat polar larut
+Apa peran MgSO₄ dan NaCl dalam QuEChERS? ||| menarik air (MgSO₄ juga menghidrat dengan melepas panas) dan menggarami fase air sehingga asetonitril memisah membawa pestisida; NaCl mengatur polaritas dan mengurangi zat polar yang ikut
+
+## Subbab 16.11: Memilih pelarut dan merancang ekstraksi
+
+Rancang ekstraksi analit dengan *D* = 4 dari 80 mL air: bandingkan 3 × 20 mL dengan 4 × 15 mL pelarut. ||| 3 × 20: 87,5 %; 4 × 15: 89,3 %
+Mengapa etil asetat dan bukan dietil eter yang dianjurkan di laboratorium pengajaran, walaupun keduanya berada di lapisan atas? ||| eter sangat atsiri dan mudah terbakar (titik didih 35 °C) serta membentuk peroksida; etil asetat lebih aman walaupun lebih larut dalam air dan terhidrolisis dalam basa
+Sebutkan tiga cara memecah emulsi di corong pisah. ||| menambah NaCl (penggaraman), menyaring melalui wol kaca atau kertas berlapis Na₂SO₄, mensentrifus, atau membiarkan lebih lama/menghangatkan sedikit

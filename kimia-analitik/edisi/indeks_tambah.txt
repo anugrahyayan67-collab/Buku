@@ -437,3 +437,28 @@ nitrogen bukan protein
 melamin
 alat Clevenger
 Kjeldahl
+ekstraksi
+koefisien distribusi
+perbandingan distribusi
+hukum partisi
+log P
+penggaraman
+hipotesis partisi pH
+pengkelat
+tetapan ekstraksi
+pH½
+oksin
+ditizon
+APDC
+pasangan ion
+MBAS
+distribusi lawan arus
+sebaran binomial
+Soxhlet
+ekstraksi fase padat
+volume tembus
+SPME
+QuEChERS
+fluida superkritis
+Craig
+Zosel
