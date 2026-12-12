@@ -1,0 +1,135 @@
+## Subbab 1.1: Apa yang dikerjakan kimia analitik
+
+> Data: massa atom relatif dari Lampiran A; *N*_A = 6,022 × 10²³ mol⁻¹. Kerapatan udara 0,0012 g/mL, kerapatan anak timbangan baja 8,0 g/mL, kecuali disebut lain. Toleransi alat gelas dari Tabel 1.1. Soal bertanda **[P]** dibahas di akhir bab.
+
+Sebuah laboratorium melaporkan "kadar timbal dalam air minum 0,012 mg/L", sedangkan batas yang diizinkan 0,010 mg/L. Dapatkah kamu memutuskan bahwa air itu melanggar batas? Informasi apa yang kurang? ||| belum dapat; ketidakpastian hasil tidak disebut. Bila ketidakpastiannya ±0,003 mg/L, nilai sebenarnya bisa di bawah 0,010 mg/L
+Sebutkan empat bidang di luar laboratorium kimia yang keputusannya bergantung pada hasil kimia analitik, masing-masing dengan satu contoh analit. ||| misalnya kedokteran (glukosa darah), lingkungan (timbal dalam air), pangan (aflatoksin dalam kacang), forensik (etanol dalam darah), industri (kemurnian obat)
+Apa beda "kimia analitik" sebagai ilmu dengan "analisis kimia" sebagai pekerjaan rutin? ||| kimia analitik mengembangkan, memahami, dan menguji metode beserta batasnya; analisis kimia menerapkan metode yang sudah ada pada sampel
+Mengapa angka hasil analisis disebut lengkap hanya bila disertai satuan, ketidakpastian, dan basisnya? ||| tanpa satuan angkanya tak bermakna, tanpa ketidakpastian tak dapat dibandingkan dengan batas, tanpa basis (kering atau diterima) tak dapat dibandingkan antarlaboratorium
+
+## Subbab 1.2: Analisis kualitatif dan kuantitatif; analit, matriks, dan sampel
+
+Golongkan sebagai kualitatif atau kuantitatif: (a) apakah serbuk sitaan mengandung metamfetamin; (b) berapa persen emas dalam sebuah cincin; (c) apakah ada ion sulfat dalam air sumur; (d) kadar glukosa darah pasien. ||| (a) kualitatif; (b) kuantitatif; (c) kualitatif; (d) kuantitatif
+Tentukan analit dan sebutkan dua komponen matriks: (a) etanol dalam darah; (b) merkuri dalam daging ikan tuna; (c) kafein dalam minuman ringan. ||| (a) etanol; air, protein, sel darah; (b) merkuri; protein, lemak, air; (c) kafein; air, gula, asam, pewarna
+Mengapa yang benar adalah "air sumur dianalisis" dan "besi ditentukan", bukan "besi dianalisis"? ||| yang dianalisis adalah sampel (keseluruhan bahan); yang ditentukan atau diukur adalah analit di dalamnya
+Pada penentuan kalsium dengan titrasi EDTA, magnesium disebut pengganggu. Jelaskan apa artinya dan ke arah mana hasilnya bergeser bila gangguan diabaikan. ||| magnesium juga bereaksi dengan EDTA sehingga ikut menghabiskan titran; kadar kalsium terlalu tinggi
+Mengapa analisis kualitatif hampir selalu mendahului analisis kuantitatif, walaupun hanya secara tersirat? ||| kita harus tahu apa yang diukur dan zat apa yang mungkin mengganggu sebelum memilih metode kuantitatif
+
+## Subbab 1.3: Teknik, metode, prosedur, dan protokol
+
+Golongkan sebagai teknik, metode, prosedur, atau protokol: (a) spektrofotometri; (b) penentuan besi dalam air dengan 1,10-fenantrolin pada 510 nm; (c) dokumen standar nasional untuk besi dalam air minum yang diakui regulator; (d) "pipet 50,0 mL sampel ke labu 100 mL, tambahkan 1 mL hidroksilamina…". ||| (a) teknik; (b) metode; (c) protokol; (d) prosedur
+Sebutkan dua metode berbeda yang memakai teknik titrimetri untuk analit yang berbeda. ||| misalnya penentuan klorida dengan AgNO₃ (pengendapan) dan penentuan kalsium dengan EDTA (kompleksometri)
+Mengapa laboratorium yang hasilnya dipakai dalam perkara hukum harus mengikuti protokol, bukan sekadar metode yang "benar secara kimia"? ||| protokol memuat rincian yang disepakati dan diakui (sampling, kendali mutu, pelaporan), sehingga hasilnya dapat dipertanggungjawabkan dan dibandingkan
+
+## Subbab 1.4: Tahapan proses analisis: dari masalah sampai keputusan
+
+Urutkan tahapan proses analisis dan sebutkan satu galat besar yang khas pada setiap tahap. ||| masalah (pertanyaan salah), metode (tidak cukup peka), sampling (tidak mewakili), penyiapan (analit hilang atau tercemar), pengukuran (kalibrasi salah), perhitungan (stoikiometri keliru), keputusan (ketidakpastian diabaikan)
+Sebuah sampel memberi 0,20 µg timbal setelah seluruh prosedur, sedangkan blangko yang dijalankan sama persis memberi 0,05 µg. Berapa timbal yang berasal dari sampel? Berapa persen hasil mentah berasal dari blangko? ||| 0,15 µg; 25 %
+Mengapa sampel air untuk analisis logam biasanya diasamkan dengan asam nitrat segera setelah diambil? ||| supaya ion logam tidak mengendap sebagai hidroksida atau menempel pada dinding wadah selama penyimpanan
+Seorang teknisi mengambil air sumur dari lapisan paling atas sesaat setelah pompa dihidupkan. Mengapa sampel ini mungkin tidak mewakili? ||| air yang lama tertahan di pipa atau permukaan dapat berbeda komposisinya (teroksidasi, terkontaminasi pipa); air sumur harus dialirkan dulu sampai stabil
+Pada analisis tanah, galat sampling sering jauh lebih besar daripada galat pengukuran. Apa akibatnya bagi pilihan alat ukur? ||| alat yang jauh lebih teliti tidak memperbaiki hasil; lebih baik memperbanyak dan memperbaiki pengambilan sampel
+Apa yang dimaksud dengan analisis yang "berakhir dengan keputusan"? Berikan contoh ketika angka yang sama menghasilkan keputusan berbeda. ||| hasil dibandingkan dengan kebutuhan pengguna; misalnya 0,4 mg/L besi berarti perlu saringan bagi rumah tangga, tetapi hanya satu titik data bagi ahli geokimia
+
+## Subbab 1.5: Menggolongkan metode: klasik dan instrumental; skala sampel dan kadar analit
+
+Golongkan menurut ukuran sampel dan kadar analit: (a) 0,250 g tablet yang mengandung 5 % zat aktif; (b) 50 µL serum (kerapatan 1,03 g/mL) dengan litium 1,0 mmol/L; (c) 20 mg rambut dengan merkuri 1 ppm. ||| (a) makro, utama; (b) 0,0515 g: semimikro; 6,7 ppm: renik; (c) semimikro, renik
+Hitung jumlah mutlak analit: (a) 10 g tanah dengan kadmium 0,3 ppm; (b) 20 mg rambut dengan merkuri 1 ppm; (c) 2,0 mg serpih cat dengan 20 % timbal. Mana yang paling rawan kontaminasi? ||| (a) 3,0 µg; (b) 20 ng; (c) 0,40 mg; (b) paling rawan
+Air laut mengandung emas sekitar 10 ng/L. Golongkan kadarnya dan jelaskan mengapa analisisnya memerlukan prakonsentrasi. ||| sekitar 0,01 ppb: ultrarenik; jumlah emas dalam volume yang dapat diukur langsung terlalu kecil dibanding batas deteksi
+Golongkan sebagai metode klasik atau instrumental: gravimetri sulfat, titrasi asam–basa dengan indikator, spektrometri serapan atom, titrasi potensiometri, kromatografi gas. ||| klasik: gravimetri, titrasi indikator; instrumental: AAS, kromatografi gas; titrasi potensiometri memakai reaksi klasik tetapi titik akhirnya dideteksi alat
+Mengapa metode klasik tetap dipakai sebagai acuan walaupun metode instrumental lebih cepat? ||| metode klasik bergantung langsung pada massa dan stoikiometri, tidak perlu kalibrasi dengan standar lain, sehingga dapat dipakai untuk membakukan standar dan memeriksa metode instrumental
+
+## Subbab 1.6: Memilih metode: ciri kinerja
+
+Simpangan baku sinyal blangko sebuah metode 0,0021 dan kemiringan kurva kalibrasinya 0,0418 per ppm. Hitung batas deteksi dan batas kuantitasi. ||| 0,15 ppm; 0,50 ppm
+Dengan metode soal sebelumnya, sinyal sampel 0,112 dan sinyal blangko 0,008. Berapa kadar analit? Apakah angka ini dapat dilaporkan sebagai kadar? ||| 2,49 ppm; ya, jauh di atas batas kuantitasi
+Metode A mempunyai kemiringan 0,80 per ppm dan simpangan baku sinyal 0,010; metode B kemiringan 1,20 per ppm dan simpangan baku 0,030. Hitung kepekaan analitik keduanya. Mana yang lebih baik untuk membedakan dua sampel yang kadarnya hampir sama? ||| A 80 ppm⁻¹, B 40 ppm⁻¹; metode A
+@selektif [P] Pada penentuan kalsium dalam air laut, magnesium memberi sinyal dengan kepekaan 0,012 per ppm, sedangkan kalsium 0,30 per ppm. Air laut mengandung sekitar 412 mg/L Ca dan 1290 mg/L Mg. Hitung koefisien selektivitas dan galat relatif bila gangguan diabaikan. Berapa koefisien selektivitas paling besar supaya galatnya di bawah 1 %? ||| *k* = 0,040; galat +12,5 %; *k* < 0,0032
+Kurva kalibrasi sebuah metode linear sampai 5 ppm. Sampel diperkirakan mengandung 12 ppm. Apa yang harus dilakukan, dan berapa faktor pengenceran yang wajar? ||| encerkan sampai masuk rentang, sebaiknya di tengah kurva; faktor 5 (menjadi 2,4 ppm) lebih aman daripada faktor 2,5
+Empat mahasiswa menganalisis sampel yang kadar sebenarnya 10,0 %. Hasil mereka: A 10,1; 9,9; 10,0. B 10,8; 10,9; 10,8. C 9,2; 10,9; 10,1. D 8,1; 11,6; 9,0. Nilailah akurasi dan presisi masing-masing. ||| A akurat dan presisi; B presisi tetapi berbias (tidak akurat); C rata-rata dekat tetapi presisi buruk; D tidak akurat dan tidak presisi
+Mengapa metode yang paling peka tidak selalu metode terbaik untuk sebuah sampel? ||| sampel berkadar tinggi harus diencerkan banyak sehingga galat bertambah; metode peka biasanya lebih mahal, lambat, dan rawan kontaminasi
+Sebutkan dua cara menurunkan batas deteksi menurut persamaan (1.1). ||| memperkecil simpangan baku blangko (alat stabil, pereaksi bersih) atau memperbesar kemiringan (pereaksi lebih peka, prakonsentrasi, sel lebih panjang)
+
+## Subbab 1.7: Satuan, mol, dan massa molar
+
+Berapa milimol CaCO₃ dalam 250,0 mg? ||| 2,498 mmol
+Berapa miligram K₂Cr₂O₇ yang mengandung 1,500 mmol? ||| 441,3 mg
+Berapa milimol glukosa (C₆H₁₂O₆) dalam 5,00 g? ||| 27,8 mmol
+Berapa atom merkuri dalam 1,0 ng merkuri? Apa artinya bagi pernyataan "zat ini bebas merkuri"? ||| 3,0 × 10¹²; "bebas" hanya berarti di bawah batas deteksi
+Berapa miligram Na₂CO₃ harus ditimbang supaya mengandung 2,000 mmol? ||| 212,0 mg
+Hitung massa molar Fe₂O₃ dan BaSO₄. Sampai berapa angka di belakang koma kamu laporkan, dan mengapa? ||| 159,69 dan 233,39 g mol⁻¹; dua angka desimal, cukup untuk hasil empat angka penting dan sesuai ketelitian massa atom
+
+## Subbab 1.8: Menyatakan konsentrasi
+
+Sebanyak 4,000 g NaOH dilarutkan dan diencerkan sampai 250,0 mL. Hitung molaritasnya. ||| 0,4000 M
+Kadar kalsium serum dinyatakan 2,50 mmol/L. Nyatakan dalam mg/L dan mg/dL. ||| 100,2 mg/L; 10,0 mg/dL
+Larutan infus NaCl 0,9 % (b/v). Hitung molaritasnya. ||| 0,154 M
+Nyatakan dalam molaritas: (a) 5,0 ppm besi dalam air; (b) 10 ppb timbal dalam air. ||| (a) 9,0 × 10⁻⁵ M; (b) 4,8 × 10⁻⁸ M
+Asam sulfat pekat 96 % (b/b) mempunyai kerapatan 1,84 g/mL; amonia pekat 25 % (b/b) mempunyai kerapatan 0,91 g/mL. Hitung molaritas keduanya. ||| 18,0 M; 13,4 M
+Hitung: (a) pAg larutan dengan [Ag⁺] = 2,5 × 10⁻⁴ M; (b) [H⁺] larutan dengan pH 3,45; (c) pK, pMg, dan pCl larutan yang mengandung KCl 0,0100 M dan MgCl₂ 0,0250 M. ||| (a) 3,60; (b) 3,5 × 10⁻⁴ M; (c) pK 2,00; pMg 1,60; pCl 1,22
+Sebanyak 10,0 g glukosa dilarutkan dalam 200,0 g air. Hitung molalitasnya. Mengapa molalitas tidak berubah dengan suhu? ||| 0,278 mol/kg; massa tidak berubah dengan suhu, volume berubah
+Berapa ppm kalium dalam larutan KCl 0,0100 M (kerapatan larutan dianggap 1,00 g/mL)? ||| 391 ppm
+@hf [P] Asam fluorida 0,050 F mempunyai *K*ₐ = 6,8 × 10⁻⁴. Hitung [F⁻] dan [HF] kesetimbangan serta persen terdisosiasi. Mengapa pendekatan "0,050 − *x* ≈ 0,050" tidak boleh dipakai di sini? ||| [F⁻] = 5,5 × 10⁻³ M; [HF] = 0,0445 M; 11 %; *x* lebih dari 5 % dari 0,050
+Air laut mengandung 10,77 g natrium per kilogram dan kerapatannya 1,025 g/mL. Hitung konsentrasi natrium dalam mol/L. ||| 0,480 M
+Minuman beralkohol 40 % (v/v) etanol. Kerapatan etanol murni 0,789 g/mL. Hitung kadar etanol dalam g/100 mL dan dalam mol/L. ||| 31,6 g/100 mL; 6,85 M
+Mengapa ppm untuk larutan encer dalam air boleh disamakan dengan mg/L, tetapi tidak untuk larutan dalam etanol atau untuk air laut yang sangat pekat? ||| hanya larutan air encer yang kerapatannya ≈ 1,00 g/mL; etanol 0,79 g/mL, sehingga 1 mg/L ≈ 1,27 ppm
+
+## Subbab 1.9: Membuat larutan dan pengenceran
+
+Berapa gram AgNO₃ diperlukan untuk membuat 250,0 mL larutan 0,0500 M? ||| 2,123 g
+Asam nitrat pekat 70 % (b/b) mempunyai kerapatan 1,42 g/mL. Hitung molaritasnya dan volume yang diperlukan untuk membuat 500 mL HNO₃ sekitar 1,0 M. ||| 15,8 M; 31,7 mL
+Berapa gram CuSO₄·5H₂O harus ditimbang untuk membuat 500,0 mL larutan standar Cu 1000 ppm (mg/L)? ||| 1,965 g
+Berapa gram Pb(NO₃)₂ diperlukan untuk 1,000 L larutan standar Pb 1000 mg/L? ||| 1,598 g
+Sebanyak 20,0 mL NaCl 0,100 M dicampur dengan 30,0 mL NaCl 0,250 M. Berapa konsentrasi campuran (volume dianggap aditif)? ||| 0,190 M
+Larutan induk 1000 ppm diencerkan: 5,00 mL ke 250,0 mL, lalu 10,00 mL hasilnya ke 100,0 mL. Berapa konsentrasi akhirnya dan berapa faktor pengenceran total? ||| 2,000 ppm; 500 kali
+Berapa mL NaCl 1,00 M yang diperlukan untuk membuat 250 mL NaCl 0,10 M? ||| 25,0 mL
+@deret [P] Dari larutan induk 100 ppm akan dibuat deret standar 0,5; 1; 2; dan 4 ppm, masing-masing dalam labu takar 50 mL. Hitung volume induk yang diperlukan. Mengapa rencana ini kurang baik, dan bagaimana memperbaikinya? ||| 0,25; 0,50; 1,00; 2,00 mL; volume kecil bergalat relatif besar; buat larutan antara 10 ppm lalu ambil 2,5; 5,0; 10,0; 20,0 mL
+Mengapa larutan NaOH yang dibuat dari padatan tidak dapat langsung dianggap larutan baku? ||| NaOH higroskopis dan menyerap CO₂, sehingga massa yang ditimbang bukan NaOH murni; larutan harus dibakukan
+
+## Subbab 1.10: Stoikiometri dalam analisis
+
+Sebanyak 0,2215 g Na₂CO₃ murni dititrasi dengan HCl sampai menjadi CO₂ dan memerlukan 21,36 mL. Hitung molaritas HCl. ||| 0,1957 M
+Sebanyak 5,000 g ikan asin dilarutkan dan disaring ke labu takar 250,0 mL. Sebanyak 25,00 mL larutan itu dititrasi dengan AgNO₃ 0,1000 M dan memerlukan 12,84 mL. Hitung kadar garam sebagai NaCl. ||| 15,01 %
+Sebanyak 0,2100 g Na₂C₂O₄ dititrasi dalam asam dengan KMnO₄ dan memerlukan 31,25 mL. Tulis persamaan reaksinya dan hitung molaritas KMnO₄. ||| 2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O; 0,02006 M
+@serum [P] Kalsium dalam 2,00 mL serum diendapkan sebagai CaC₂O₄. Endapan dilarutkan dalam asam sulfat, dan oksalat yang dilepaskan dititrasi dengan KMnO₄ 0,001000 M sebanyak 1,95 mL. Hitung kadar kalsium dalam mg/dL dan mmol/L. ||| 9,77 mg/dL; 2,44 mmol/L
+Sebanyak 0,5000 g baja dilarutkan dan nikelnya diendapkan sebagai nikel dimetilglioksimat, Ni(C₄H₇N₂O₂)₂, seberat 0,1650 g. Hitung kadar nikel. ||| 6,704 %
+@balik [P] Sebanyak 0,2500 g batu kapur direaksikan dengan 50,00 mL HCl 0,1000 M. Setelah CO₂ dididihkan keluar, sisa HCl dititrasi dengan NaOH 0,1000 M sebanyak 6,20 mL. Hitung kadar CaCO₃. ||| 87,68 %
+Sebanyak 100,0 mL air sumur dititrasi dengan AgNO₃ 0,01410 M dan memerlukan 8,25 mL. Hitung kadar klorida dalam mg/L. ||| 41,2 mg/L
+Satu tablet aspirin (asam asetilsalisilat, C₉H₈O₄, satu proton asam) dititrasi dengan NaOH 0,1006 M dan memerlukan 19,10 mL. Berapa miligram aspirin dalam tablet? ||| 346 mg
+Sebanyak 1,0000 g bijih besi menghasilkan 0,4210 g Fe₂O₃ setelah pemijaran. Hitung kadar besi dan faktor gravimetri Fe/Fe₂O₃. ||| 29,45 %; 0,6994
+Mengapa titrasi balik dipakai untuk CaCO₃, padahal CaCO₃ bereaksi dengan HCl? ||| CaCO₃ padat larut lambat sehingga titik akhir titrasi langsung sulit diamati; asam berlebih memastikan reaksi sempurna
+
+## Subbab 1.11: Ekuivalen dan normalitas
+
+Hitung normalitas: (a) Na₂CO₃ 0,0500 M dititrasi sampai CO₂; (b) Ce⁴⁺ 0,0800 M (Ce⁴⁺ → Ce³⁺); (c) KMnO₄ 0,0200 M dalam asam (→ Mn²⁺) dan dalam larutan netral (→ MnO₂). ||| (a) 0,1000 N; (b) 0,0800 N; (c) 0,1000 N dan 0,0600 N
+Hitung bobot ekuivalen KMnO₄ dalam asam dan H₂C₂O₄·2H₂O (baik sebagai asam diprotik maupun sebagai reduktor). ||| 31,61; 63,03 untuk keduanya
+Sebanyak 22,50 mL K₂Cr₂O₇ 0,1000 N dipakai untuk mengoksidasi Fe²⁺ menjadi Fe³⁺. Berapa miligram besi dalam sampel? ||| 125,7 mg
+Nyatakan dalam mEq/L: Mg²⁺ 1,0 mmol/L, Cl⁻ 103 mmol/L, SO₄²⁻ 0,50 mmol/L. ||| 2,0; 103; 1,0 mEq/L
+Berapa gram KMnO₄ untuk membuat 1,000 L larutan 0,1000 N untuk titrasi dalam asam? ||| 3,161 g
+Mengapa IUPAC menganjurkan molaritas daripada normalitas? ||| normalitas bergantung pada reaksi yang dipakai, sehingga larutan yang sama dapat mempunyai beberapa normalitas; molaritas tidak
+
+## Subbab 1.12: Alat dasar: neraca analitik dan koreksi daya apung
+
+@kloroform [P] Sebanyak 25,000 g kloroform (kerapatan 1,48 g/mL) ditimbang dengan anak timbangan baja. Hitung massa sebenarnya dan selisihnya dalam miligram. ||| 25,0165 g; +16,5 mg
+Endapan AgCl (kerapatan 5,56 g/mL) seberat 0,4500 g. Berapa koreksi daya apungnya? Perlukah dikoreksi? ||| +0,03 mg; tidak perlu, lebih kecil daripada ketelitian neraca
+Hitung koreksi daya apung relatif untuk minyak (kerapatan 0,92 g/mL) dan aluminium (2,70 g/mL). ||| +0,115 %; +0,029 %
+Neraca tua memakai anak timbangan kuningan (8,4 g/mL). Hitung koreksi relatif untuk menimbang air pada 25 °C. Bandingkan dengan anak timbangan baja. ||| +0,106 %; hampir sama dengan baja (0,105 %)
+Botol timbang berisi sampel 15,3418 g. Setelah sebagian sampel dituang ke erlenmeyer, botol menjadi 14,8296 g. Berapa massa sampel? Mengapa cara ini lebih baik untuk zat higroskopis? ||| 0,5122 g; zat tetap di dalam botol tertutup sehingga tidak sempat menyerap air saat ditimbang
+Mengapa endapan gravimetri yang dibandingkan dengan sampel (keduanya padat rapat) jarang memerlukan koreksi daya apung? ||| koreksinya kecil karena kerapatannya besar, dan sebagian saling meniadakan dalam perbandingan massa
+
+## Subbab 1.13: Alat ukur volume: labu takar, pipet, buret, dan kalibrasinya
+
+Air yang dikeluarkan pipet 25 mL pada 25 °C ditimbang 24,9156 g. Berapa volume pipet? Apakah memenuhi toleransi kelas A? ||| 25,015 mL; ya, +0,015 mL di dalam ±0,03 mL
+Labu takar 250 mL diisi air sampai tanda pada 20 °C; massa airnya 248,75 g. Berapa volume labu? Apa kesimpulanmu? ||| 249,47 mL; menyimpang −0,53 mL, jauh di luar ±0,12 mL; labu tidak layak dipakai
+Bila ketidakpastian volume titran 0,03 mL, berapa ketidakpastian relatifnya pada volume 15 mL dan 40 mL? Apa pelajarannya bagi perancangan titrasi? ||| 0,20 % dan 0,075 %; rancang sampel supaya titran 20–40 mL
+Sampel diencerkan dengan pipet 10 mL ke labu takar 100 mL kelas A. Berapa galat relatif terburuk dari kedua alat? ||| 0,28 %
+Larutan 0,1000 M dibuat pada 20 °C (kerapatan air 0,998 20 g/mL) dan dipakai pada 30 °C (0,995 65 g/mL). Berapa konsentrasinya pada 30 °C? ||| 0,09974 M
+@buret [P] Dengan tabel koreksi buret di Contoh 1.21, pembacaan awal 0,05 mL dan akhir 27,62 mL. Berapa volume titran sebenarnya? ||| 27,56 mL
+Mengapa pipet volumetrik tidak boleh ditiup untuk mengeluarkan tetes terakhir (kecuali bertanda "tiup")? ||| pipet dikalibrasi dengan tetes terakhir tertinggal di ujung; meniupnya menambah volume yang keluar
+
+## Subbab 1.14: Pengeringan, penimbangan, dan buku catatan laboratorium
+
+Sebanyak 2,0153 g sampel menjadi 1,9620 g setelah dikeringkan sampai bobot tetap. Sampel sebagaimana diterima memberi kadar analit 12,4 %. Hitung kadar air dan kadar analit pada basis kering. ||| 2,64 %; 12,7 %
+@basis [P] Sebuah laboratorium melaporkan kadar protein 25,0 % pada basis kering, sedangkan sampel pembeli mengandung 8,0 % air. Berapa kadar protein sebagaimana diterima? Siapa yang dirugikan bila basisnya tidak disebut? ||| 23,0 %; pembeli, bila mengira 25,0 % berlaku untuk bahan yang ia terima
+Hitung kadar nitrogen urea murni, CO(NH₂)₂. ||| 46,65 %
+Tiga penimbangan cawan setelah pemanasan berulang: 15,3478 g; 15,3462 g; 15,3459 g. Apakah bobot tetap tercapai bila batasnya 0,3 mg? ||| ya; dua penimbangan terakhir berselisih 0,3 mg
+Seorang mahasiswa mencatat data di kertas lepas lalu menyalinnya ke buku catatan dengan rapi. Sebutkan dua bahaya kebiasaan ini. ||| kertas dapat hilang; salah salin tidak dapat dilacak karena catatan asli tidak ada
