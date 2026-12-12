@@ -338,3 +338,30 @@ merkurimetri
 Schwarzenbach
 Ringbom
 Clark
+potensiometri
+persamaan Nernst
+potensial formal
+potensial elektrode baku
+elektrode hidrogen baku
+sel galvani
+sel elektrolisis
+jembatan garam
+elektrode kalomel jenuh
+elektrode perak/perak klorida
+potensial sambungan cair
+elektrode kaca
+galat alkali
+elektrode selektif ion
+koefisien selektivitas
+TISAB
+adisi standar
+elektrogravimetri
+lewat-tegangan
+potensiostat
+kulometri
+titrasi kulometri
+Karl Fischer
+hukum Faraday
+Nernst
+Beckman
+Faraday

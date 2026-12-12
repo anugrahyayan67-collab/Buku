@@ -114,3 +114,13 @@ Setiap kisah di kotak *Jejak ilmuwan* dicek ke sumber yang dapat ditelusuri sebe
 | Ringbom (11.4) | J. Chem. Educ. 35 (1958) 282 "The analyst and the inconstant constants"; buku 1963 | buku teks (Harris, Bacaan lanjut); belum dicek ke sumber primer |
 | Tetapan | p*K*a EDTA 0,0; 1,5; 2,00; 2,69; 6,13; 10,37 (μ 0,1); log *K*f Tabel D.2; EBT p*K*a 6,3 dan 11,6, MgIn 7,0, CaIn 5,4; Cd–metilamina/en (log β 6,55/10,62; Δ*H* −57,3/−56,5 kJ/mol) | Harris; Skoog; data efek kelat klasik |
 
+
+## Bab 12
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Beckman (pembuka, 12.8) | Glen Joseph (California Fruit Growers Exchange) mengukur keasaman sari lemon yang diberi SO₂; elektrode kaca bersinyal lemah; Beckman membuat penguat tabung hampa, "acidimeter", paten dan produksi National Technologies Laboratories 1934–1935 | sciencehistory.org (Arnold O. Beckman); magazine.caltech.edu (origins: birth of the pH meter); americanhistory.si.edu (nmah_2500); beckman-foundation.org; lemelson.mit.edu. Sumber berbeda antara 1934 dan 1935. Masa kerja di Western Electric, tahun hidup 1900–2004, dan "kotak kayu" dari ingatan; belum dicek ke sumber primer |
+| Cremer, Haber & Klemensiewicz (12.8) | Cremer 1906 (Z. Biol. 47, 562) menemukan potensial membran kaca; Haber & Klemensiewicz 1909 (Z. Phys. Chem. 67, 385) elektrode kaca untuk titrasi | link.springer.com 10.1007/s10008-009-0962-7; dspace.uni.lodz.pl 11089/15564; Sella, UCL (Cremer) |
+| Nernst (12.4) | 1864–1941; persamaan 1889 di Leipzig (laboratorium Ostwald), konsep "tekanan larut"; Nobel Kimia 1920 (teorema panas) | buku teks (Harris; Skoog) dan nobelprize.org; judul makalah 1889 belum dicek ke sumber primer |
+| Faraday (12.11) | hukum elektrolisis 1833–1834; istilah electrode, anode, cathode, ion, anion, cation dibuat bersama William Whewell | buku teks (Harris; Bard & Faulkner); belum dicek ke sumber primer |
+| Tetapan | *E*° dan *E*°′ Lampiran E (Harris, Skoog, CRC); SCE 0,241 V, Ag/AgCl jenuh 0,197 V; bufer baku 4,005 / 6,865 / 9,180 (NIST) | Harris; Skoog; Bates |

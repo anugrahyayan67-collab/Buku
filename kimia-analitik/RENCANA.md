@@ -135,8 +135,10 @@ Status: ☐ belum · ◐ sedang · ☑ selesai
 
 *Catatan Bab 11:* 3 berkas isi (a-kelat, b-kurva, c-terapan), ± 9 200 kata, 15 contoh, gambar belum (penanda: spesies Cu–NH₃, log *K*′ terhadap pH, kurva Ca pada empat pH, transisi EBT untuk Mg dan Ca), 2 Jejak ilmuwan (Schwarzenbach, Ringbom), 2 Otak-atik (pengenceran dan efek kelat, pH minimum) + 1 Otak-atik ligan bantu (pH optimum Zn–NH₃), 48 soal (9 [P]), 24 pertanyaan. Kait pembuka: uji sabun Clark 1841 → Biedermann & Schwarzenbach 1948. Angka: `alat/hitung_bab11.py`, `alat/hitung_soal11.py`; p*K*a EDTA dan log *K*f pada μ = 0,1; satu persamaan volume dari pM (11.3).
 
-### ☐ Bab 12 Sel Elektrokimia dan Potensial Elektrode
+### ☑ Bab 12 Sel Elektrokimia dan Potensial Elektrode
 12.1 Reaksi redoks dan setengah reaksi · 12.2 Sel galvani dan sel elektrolisis · 12.3 Potensial elektrode baku dan elektrode hidrogen baku · 12.4 Persamaan Nernst · 12.5 Potensial formal · 12.6 Tetapan kesetimbangan dari potensial baku · 12.7 Elektrode pembanding dan elektrode indikator · 12.8 Elektrode kaca dan pengukuran pH · 12.9 Elektrode selektif ion dan potensiometri langsung · 12.10 Elektrogravimetri dan pemisahan elektrolitik · 12.11 Kulometri
+
+*Catatan Bab 12:* 3 berkas isi (a-sel, b-formal, c-ise), ± 8 100 kata, 20 contoh, gambar belum (penanda: sel Daniell, skala potensial, elektrode pembanding, elektrode kaca, ESI, sel elektrogravimetri tiga elektrode, sel kulometri), 3 Jejak ilmuwan (Nernst, Beckman, Faraday), 2 Otak-atik (59 mV dibagi *n*; peluruhan arus pada potensial terkendali), 1 Lebih dalam (potensial membran dari potensial elektrokimia), 47 soal (8 [P]), 26 pertanyaan. Kait pembuka: Beckman dan sari lemon Glen Joseph (1934) → pH meter. **Lampiran E Potensial Elektrode** baru (`alat/lampiran_e.py` → `lampiran/e-potensial.md`: 48 *E*°, potensial formal, elektrode pembanding). Angka: `alat/hitung_bab12.py`, `alat/hitung_soal12.py`.
 
 ### ☐ Bab 13 Titrasi Redoks
 13.1 Kurva titrasi redoks · 13.2 Titik ekuivalen pada titrasi simetris dan tak simetris · 13.3 Indikator redoks dan titik akhir potensiometri · 13.4 Pra-perlakuan analit: reduktor Jones dan Walden, oksidator bantu · 13.5 Permanganometri · 13.6 Dikromatometri dan serimetri · 13.7 Iodometri dan iodimetri · 13.8 Bromatometri dan titrasi Karl Fischer · 13.9 Penerapan: COD, oksigen terlarut (Winkler), vitamin C
