@@ -79,8 +79,10 @@ Status: ☐ belum · ◐ sedang · ☑ selesai
 
 *Catatan Bab 1:* 3 berkas isi (a-proses, b-konsentrasi, c-alat), ± 11 800 kata, 22 contoh (dengan label *Perkiraan*), 7 gambar (`alat/gambar/bab01.py`), 3 Jejak ilmuwan (Patterson, Gay-Lussac, Richards; dicek di `SUMBER.md`), 3 Otak-atik, 92 soal (8 [P]), 24 pertanyaan. Angka: `alat/hitung_bab01.py`, `alat/hitung_soal01.py`. Lampiran A (massa atom dan massa molar) dibuat bersama bab ini.
 
-### ☐ Bab 2 Galat, Angka Penting, dan Statistika Dasar
+### ☑ Bab 2 Galat, Angka Penting, dan Statistika Dasar
 2.1 Hasil analisis selalu disertai ketidakpastian · 2.2 Galat kasar, sistematik, dan acak · 2.3 Akurasi dan presisi; galat absolut dan relatif · 2.4 Sumber galat sistematik dan cara mendeteksinya (blangko, bahan acuan baku, metode bebas, variasi ukuran sampel) · 2.5 Angka penting dan pembulatan · 2.6 Rambatan galat · 2.7 Sebaran normal: rerata, simpangan baku, derajat kebebasan · 2.8 Selang kepercayaan dan t Student · 2.9 Uji hipotesis: membandingkan dengan nilai acuan (uji t) · 2.10 Membandingkan dua rerata dan data berpasangan · 2.11 Membandingkan presisi: uji F · 2.12 Data pencilan: uji Q dan uji Grubbs · 2.13 Melaporkan hasil analisis
+
+*Catatan Bab 2:* 4 berkas isi (a-galat, b-angka, c-sebaran, d-uji), ± 12 100 kata, 21 contoh, 13 gambar (`alat/gambar/bab02.py`), 2 Jejak ilmuwan (Gosset "Student"; Rayleigh dan Ramsay, dengan data nitrogen asli; dicek di `SUMBER.md`), 3 Otak-atik, Tabel 2.1 (t) dan 2.2 (Q, G), 91 soal (8 [P]), 24 pertanyaan. Angka: `alat/hitung_bab02.py`, `alat/hitung_soal02.py`, `alat/tabel_statistika.py`. Lampiran F (tabel t, F, Q, Grubbs) dibuat bersama bab ini.
 
 ### ☐ Bab 3 Sampling, Kalibrasi, dan Jaminan Mutu
 3.1 Sampel dan populasi; galat sampling · 3.2 Berapa banyak sampel dan berapa besar: teori sampling sederhana · 3.3 Rencana sampling dan penanganan sampel · 3.4 Menyiapkan sampel: pelarutan, destruksi basah dan kering, peleburan · 3.5 Standar: baku primer, bahan acuan baku, blangko · 3.6 Kalibrasi eksternal dan metode kuadrat terkecil · 3.7 Ketidakpastian hasil dari kurva kalibrasi · 3.8 Adisi standar · 3.9 Standar internal · 3.10 Ciri kinerja metode: kepekaan, batas deteksi, batas kuantitasi, rentang linear, selektivitas · 3.11 Validasi metode dan uji perolehan kembali · 3.12 Jaminan mutu: kartu kendali dan uji banding antarlaboratorium

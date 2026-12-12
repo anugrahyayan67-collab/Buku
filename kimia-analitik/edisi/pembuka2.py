@@ -59,3 +59,52 @@ ax.text(7.375, 3.0, 'angka yang\ndapat dipercaya', ha='center', fontsize=10.5, *
 ax.text(W / 2, 4.65, 'dari sampel sampai angka', ha='center', fontsize=14, fontweight='bold', family='Liberation Sans', color=TUA)
 simpan(1, f, 'Proses analisis klasik dalam tiga langkah: sampel ditimbang dengan neraca analitik, dititrasi sampai titik akhir, lalu hasilnya dilaporkan sebagai angka beserta ketidakpastiannya.')
 print('ok1')
+
+# Bab 2: dari ulangan sampai keputusan — titik-titik ulangan, kurva normal, selang kepercayaan
+f, ax = kanvas()
+ax.text(W / 2, 4.65, 'dari ulangan sampai keputusan', ha='center', fontsize=14, fontweight='bold', family='Liberation Sans', color=TUA)
+# kiri: lima tabung/hasil ulangan sebagai titik pada garis bilangan
+x0, x1, y0 = 0.45, 2.85, 1.2
+ax.plot([x0, x1], [y0, y0], color=TUA, lw=1.3)
+for i, v in enumerate(np.linspace(35.0, 35.2, 5)):
+    xx = x0 + (v - 34.95) / 0.3 * (x1 - x0)
+    ax.plot([xx, xx], [y0 - 0.06, y0 + 0.06], color=TUA, lw=0.9)
+    ax.text(xx, y0 - 0.25, f'{v:.2f}'.replace('.', ','), ha='center', fontsize=7.5, **F)
+data = sorted([35.08, 35.12, 35.03, 35.15, 35.09])
+for i, v in enumerate(data):
+    xx = x0 + (v - 34.95) / 0.3 * (x1 - x0)
+    # tabung reaksi kecil di atas titik
+    yb = 1.85 + 0.5 * (i % 2)
+    kotak(ax, xx - 0.09, yb, 0.18, 0.8, '#f3fbfc', ec=TUA, lw=1, r=0.06, z=3 + i)
+    ax.add_patch(Rectangle((xx - 0.07, yb + 0.03), 0.14, 0.38, fc=PINK, ec='none', alpha=0.9, zorder=3 + i))
+    ax.add_patch(FancyArrowPatch((xx, yb - 0.05), (xx, y0 + 0.12), arrowstyle='-|>', mutation_scale=9, color=UT, lw=1, ls=(0, (2, 2))))
+    ax.add_patch(Circle((xx, y0), 0.075, fc=UT, ec=TUA, lw=0.8, zorder=5))
+ax.text((x0 + x1) / 2, 3.35, 'lima ulangan', ha='center', fontsize=11, **F)
+ax.text((x0 + x1) / 2, 0.55, 'kadar Fe (%)', ha='center', fontsize=9, **F)
+# panah 1
+ax.add_patch(FancyArrowPatch((3.05, 2.0), (3.65, 2.0), arrowstyle='-|>', mutation_scale=18, color=EM, lw=2.5))
+# tengah: kurva normal dengan histogram dan selang
+cx, base, sc = 4.85, 1.0, 1.0
+xs = np.linspace(-3, 3, 200)
+ys = np.exp(-xs ** 2 / 2)
+ax.fill_between(cx + xs * 0.42 * sc, base, base + ys * 2.2, color=MU, alpha=0.35, lw=0)
+ax.plot(cx + xs * 0.42 * sc, base + ys * 2.2, color=UT, lw=2)
+for b, h in zip(np.arange(-2.5, 3, 1.0), [0.12, 0.6, 1.0, 0.62, 0.15, 0.03]):
+    ax.add_patch(Rectangle((cx + (b - 0.5) * 0.42, base), 0.42, h * 2.05, fc='none', ec=TUA, lw=0.8, alpha=0.6))
+ax.plot([cx - 1.4, cx + 1.4], [base, base], color=TUA, lw=1.3)
+ax.plot([cx, cx], [base, base + 2.35], color=EM, lw=1.6, ls='--')
+ax.text(cx, base + 2.5, 'μ', ha='center', fontsize=13, fontstyle='italic', **F)
+ax.add_patch(FancyArrowPatch((cx - 0.82, base - 0.25), (cx + 0.82, base - 0.25), arrowstyle='<|-|>', mutation_scale=10, color=TUA, lw=1.2))
+ax.text(cx, base - 0.52, '95 % hasil: μ ± 2σ', ha='center', fontsize=8.5, **F)
+ax.text(cx, 3.95, 'sebaran', ha='center', fontsize=11, **F)
+# panah 2
+ax.add_patch(FancyArrowPatch((6.05, 2.0), (6.6, 2.0), arrowstyle='-|>', mutation_scale=18, color=EM, lw=2.5))
+# kanan: kartu keputusan
+kotak(ax, 6.65, 1.15, 1.45, 1.6, '#fffaf0', ec=EM, lw=1.6, r=0.1)
+ax.text(7.375, 2.45, 'rerata', ha='center', fontsize=9.5, **F)
+ax.text(7.375, 2.05, '35,09 %', ha='center', fontsize=15, fontweight='bold', family='Liberation Sans', color=UT)
+ax.text(7.375, 1.72, '± 0,06 %', ha='center', fontsize=10, **F)
+ax.text(7.375, 1.35, 'acuan 35,24 %', ha='center', fontsize=8, **F)
+ax.text(7.375, 3.25, 'ada bias\nnyata?', ha='center', fontsize=10.5, **F)
+simpan(2, f, 'Lima ulangan tidak pernah sama persis. Sebarannya mengikuti kurva normal, rerata diberi selang kepercayaan, dan uji statistik memutuskan apakah selisih dengan nilai acuan nyata atau hanya kebetulan.')
+print('ok2')

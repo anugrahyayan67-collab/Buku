@@ -8,7 +8,7 @@ import re, glob, os, sys
 R = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 BAB = [int(a) for a in sys.argv[1:]] or list(range(1, 19))
 def teks(n, akhir=True):
-    s = ''.join(open(f).read() for f in sorted(glob.glob(f'{R}/bab{n:02d}/[a-c]-*.md')))
+    s = ''.join(open(f).read() for f in sorted(glob.glob(f'{R}/bab{n:02d}/[a-y]-*.md')))
     if akhir:
         for f in ('_akhir.md', '_soal.txt'):
             p = f'{R}/bab{n:02d}/{f}'

@@ -55,3 +55,41 @@ buku catatan laboratorium
 Patterson
 Gay-Lussac
 Richards
+galat kasar
+galat sistematik
+galat acak
+galat absolut
+galat relatif
+galat tetap
+galat metode
+galat alat
+galat pribadi
+bahan acuan bersertifikat
+uji profisiensi
+angka penting
+pembulatan
+rambatan galat
+ketidakpastian baku
+anggaran ketidakpastian
+kovarians
+faktor cakupan
+sebaran normal
+simpangan baku
+variansi
+simpangan baku relatif
+koefisien variasi
+derajat kebebasan
+simpangan baku gabungan
+galat baku
+selang kepercayaan
+tingkat kepercayaan
+sebaran t
+hipotesis nol
+uji t
+uji t berpasangan
+uji F
+uji Q
+uji Grubbs
+pencilan
+galat jenis I
+galat jenis II
