@@ -1,0 +1,67 @@
+## Subbab 13.1: Kurva titrasi redoks
+
+> Data: massa atom dari Lampiran A; potensial baku dan formal dari Lampiran E (25 °C); 0,05916 V = (*RT* ln 10)/*F*. Kecuali disebut lain, potensial terhadap SHE. Soal bertanda **[P]** dibahas di akhir bab.
+
+@kurva [P] Sebanyak 25,00 mL Fe²⁺ 0,1000 M dititrasi dengan Ce⁴⁺ 0,1000 M dalam H₂SO₄ 1 M. Hitung *E* (terhadap SHE) pada 10,00; 25,00; 25,05; dan 40,00 mL. ||| 10,00 mL: 0,670 V; 25,00 mL: 1,060 V; 25,05 mL: 1,280 V; 40,00 mL: 1,427 V
+Sebanyak 50,00 mL Sn²⁺ 0,0250 M dititrasi dengan Fe³⁺ 0,1000 M dalam HCl 1 M (*E*°′ Sn⁴⁺/Sn²⁺ 0,14 V, Fe³⁺/Fe²⁺ 0,70 V). Hitung volume ekuivalen dan *E* pada 5,00; 12,50; 24,00; 26,00; dan 30,00 mL. ||| 25,00 mL; 5,00 mL: 0,122 V; 12,50 mL: 0,140 V; 24,00 mL: 0,181 V; 26,00 mL: 0,617 V; 30,00 mL: 0,659 V
+Hitung log *K* reaksi Ce⁴⁺ + Fe²⁺ dalam H₂SO₄ 1 M dan fraksi Fe²⁺ yang belum bereaksi di titik ekuivalen. ||| log *K* = 12,85; fraksi 3,8 × 10⁻⁷
+Mengapa titik setengah jalan titrasi redoks memberi *E*°′ pasangan analit? Bandingkan dengan titrasi asam lemah. ||| di titik itu [bentuk teroksidasi] = [bentuk tereduksi] analit sehingga suku log nol; sama seperti pH = p*K*a di titik setengah netralisasi asam lemah
+
+## Subbab 13.2: Titik ekuivalen pada titrasi simetris dan tak simetris
+
+Hitung *E*ek titrasi Fe²⁺ dengan Ce⁴⁺ dalam HClO₄ 1 M (*E*°′ Ce 1,70 V, Fe 0,735 V). ||| 1,218 V
+@ek [P] Hitung *E*ek titrasi Sn²⁺ dengan Ce⁴⁺ (anggap *E*°′ Sn 0,14 V dan Ce 1,44 V). ||| 0,573 V
+Hitung *E*ek titrasi Fe²⁺ dengan MnO₄⁻ pada pH 1,50 (*E*° Mn 1,507 V; Fe 0,68 V). ||| 1,251 V
+Jelaskan mengapa *E*ek titrasi Fe²⁺ dengan dikromat bergantung pada konsentrasi Cr³⁺, sedangkan titrasi Fe²⁺ dengan Ce⁴⁺ tidak. ||| setengah reaksi dikromat tidak simetris (1 Cr₂O₇²⁻ → 2 Cr³⁺), sehingga suku log di titik ekuivalen tidak saling meniadakan dan tersisa 2[Cr³⁺] (serta [H⁺]¹⁴); pada Ce–Fe koefisien semua bentuk sama
+
+## Subbab 13.3: Indikator redoks dan titik akhir potensiometri
+
+@indikator [P] Difenilamina (*E*°′ 0,76 V) dipakai pada titrasi Fe²⁺ dengan dikromat. Hitung fraksi Fe²⁺ yang belum tertitrasi saat indikator berubah, dalam H₂SO₄ 1 M (*E*°′Fe 0,68 V) dan bila H₃PO₄ ditambahkan (0,44 V). ||| 4,3 %; 3,9 × 10⁻⁴ %
+Untuk titrasi Sn²⁺ dengan Fe³⁺ (subbab 13.1), tentukan rentang potensial dari 99,9 % sampai 100,1 % titrasi. Apakah metilena biru (*E*°′ 0,53 V, *n* = 2) cocok? ||| 0,229 V sampai 0,523 V; rentang metilena biru 0,50–0,56 V hanya bersinggungan dengan ujung atas lompatan, sehingga titik akhir cenderung lewat; titik akhir potensiometri lebih aman
+Berapa rentang perubahan warna asam difenilaminasulfonat (*n* = 2)? ||| 0,81 V sampai 0,87 V
+Kapan titik akhir potensiometri lebih baik dari indikator warna? Sebutkan tiga keadaan. ||| larutan berwarna atau keruh; lompatan potensial kecil sehingga tidak ada indikator yang cocok; titrasi otomatis atau berurutan dengan beberapa titik ekuivalen
+
+## Subbab 13.4: Pra-perlakuan analit: reduktor Jones dan Walden, oksidator bantu
+
+Dari Fe³⁺, Ti⁴⁺, Cr³⁺, Cu²⁺, dan VO₂⁺, mana yang direduksi oleh reduktor Jones dan mana oleh reduktor Walden? Tuliskan hasil reduksinya. ||| Jones: Fe²⁺, Ti³⁺, Cr²⁺, Cu (logam), V²⁺; Walden: Fe²⁺, Cu⁺ (CuCl), VO²⁺; Ti⁴⁺ dan Cr³⁺ tidak
+@reduktor [P] Sebanyak 0,4000 g paduan dilarutkan; dua alikuot yang masing-masing setara 0,2000 g direduksi dengan reduktor Jones dan Walden, ditampung di bawah Fe³⁺ berlebih, lalu dititrasi dengan Ce⁴⁺ 0,05000 M sampai 38,40 mL dan 30,10 mL. Hitung % Fe dan % Cr (Cr³⁺ → Cr²⁺ pada Jones). ||| Fe 42,02 %; Cr 10,79 %
+Mangan dalam 1,000 g baja dioksidasi menjadi MnO₄⁻ dengan peroksodisulfat dan Ag⁺; kelebihan oksidator didihkan. MnO₄⁻ dititrasi dengan Fe²⁺ 0,05000 M sampai 8,12 mL. Hitung % Mn. ||| 0,446 %
+Tuliskan reaksi penghilangan kelebihan SnCl₂ dengan HgCl₂. Mengapa endapan harus putih halus, dan mengapa endapan hitam membuat analisis harus diulang? ||| Sn²⁺ + 2HgCl₂ → Sn⁴⁺ + Hg₂Cl₂(s) + 2Cl⁻; endapan hitam berarti Hg logam terbentuk dari SnCl₂ yang terlalu banyak, dan Hg (serta Sn²⁺ sisa) ikut dioksidasi titran sehingga hasil terlalu tinggi
+
+## Subbab 13.5: Permanganometri
+
+@baku [P] Sebanyak 0,1520 g Na₂C₂O₄ memerlukan 30,25 mL KMnO₄ (blanko diabaikan). Hitung *C*KMnO₄. ||| 0,01500 M
+Sebanyak 0,5000 g bijih besi dilarutkan dalam HCl, direduksi dengan SnCl₂/HgCl₂, diberi pereaksi Zimmermann–Reinhardt, lalu dititrasi dengan KMnO₄ 0,02005 M sampai 38,40 mL. Hitung % Fe dan % Fe₂O₃. ||| Fe 43,00 %; Fe₂O₃ 61,47 %
+Sebanyak 2,000 mL larutan H₂O₂ pekat (bahan baku industri) diencerkan menjadi 100,0 mL; alikuot 10,00 mL memerlukan 17,60 mL KMnO₄ 0,02005 M. Hitung kadar H₂O₂ dalam g per 100 mL. ||| 15,00 g/100 mL
+Sebanyak 0,2500 g pirolusit dipanaskan dengan 0,4020 g Na₂C₂O₄ dalam H₂SO₄ (MnO₂ + H₂C₂O₄ + 2H⁺ → Mn²⁺ + 2CO₂ + 2H₂O). Kelebihan oksalat dititrasi dengan KMnO₄ 0,02005 M sampai 12,40 mL. Hitung % MnO₂. ||| 82,71 %
+Jelaskan mengapa tetes-tetes pertama KMnO₄ pada pembakuan dengan oksalat memudar lambat, sedangkan tetes berikutnya seketika. ||| reaksi dikatalisis oleh Mn²⁺ yang merupakan produknya sendiri (autokatalisis); di awal Mn²⁺ belum ada
+
+## Subbab 13.6: Dikromatometri dan serimetri
+
+@dikromat [P] Berapa gram K₂Cr₂O₇ untuk 1,000 L larutan yang setiap mL-nya setara 1,000 mg Fe? ||| 0,8780 g (0,002984 M)
+Sebanyak 0,3500 g bijih besi direduksi lalu dititrasi dengan K₂Cr₂O₇ 0,01667 M sampai 25,40 mL. Hitung % Fe. ||| 40,54 %
+Larutan Ce(IV) dibakukan dengan 0,4000 g Fe(NH₄)₂(SO₄)₂·6H₂O (392,13 g/mol) dan memerlukan 20,45 mL (feroin). Hitung *C*Ce. ||| 0,04988 M
+Sebutkan dua keunggulan dan dua kelemahan K₂Cr₂O₇ dibandingkan KMnO₄. ||| keunggulan: baku primer, larutan stabil, tidak mengoksidasi Cl⁻; kelemahan: lebih lemah, perlu indikator (Cr³⁺ hijau), beberapa reaksi lambat, Cr(VI) karsinogen
+
+## Subbab 13.7: Iodometri dan iodimetri
+
+@iodo [P] Sebanyak 0,1225 g K₂Cr₂O₇ diberi KI berlebih dalam asam, dan iodin yang terbentuk memerlukan 24,95 mL tiosulfat. Hitung *C*tiosulfat. ||| 0,10014 M
+Sebanyak 0,5000 g bijih tembaga diolah secara iodometri dan memerlukan 22,15 mL tiosulfat 0,1001 M. Hitung % Cu. ||| 28,18 %
+Larutan iodin dibakukan dengan 0,1500 g As₂O₃ yang dilarutkan sebagai H₃AsO₃ (H₃AsO₃ + I₂ + H₂O → H₃AsO₄ + 2I⁻ + 2H⁺) dan memerlukan 30,20 mL. Hitung *C*I₂. ||| 0,05021 M
+Sebanyak 50,00 mL anggur putih dititrasi langsung dengan iodin 0,01000 M (amilum) sampai 3,85 mL. Hitung SO₂ bebas dalam mg/L (SO₂ + I₂ + 2H₂O → SO₄²⁻ + 2I⁻ + 4H⁺). ||| 49,3 mg/L
+Mengapa titrasi iodometri tembaga dikerjakan pada pH sekitar 4, tidak dalam asam kuat dan tidak dalam larutan netral? ||| asam kuat mempercepat oksidasi I⁻ oleh udara (hasil tinggi); pada pH netral Cu²⁺ terhidrolisis dan reaksi lambat/tidak tuntas
+
+## Subbab 13.8: Bromatometri dan titrasi Karl Fischer
+
+@oksin [P] Aluminium diendapkan sebagai Al(C₉H₆NO)₃, endapan dilarutkan dalam HCl, lalu diberi 25,00 mL KBrO₃ 0,02000 M dan KBr. Setiap 8-hidroksikuinolina mengikat 2 Br₂. Kelebihan brom membebaskan iodin yang memerlukan 18,40 mL tiosulfat 0,1000 M. Hitung mg Al. ||| 2,608 mg
+Pereaksi KF dibakukan dengan 25,0 mg air murni dan memerlukan 5,12 mL. Sebanyak 0,8000 g gula memerlukan 2,64 mL. Hitung titer dan % air. ||| 4,883 mg/mL; 1,61 %
+@kf [P] Sebanyak 5,000 g minyak memerlukan 1,85 mL pereaksi KF bertiter 4,977 mg/mL. Hitung kadar air dalam % dan ppm. Apakah cara volumetri tepat untuk sampel ini? ||| 9,21 mg; 0,184 % = 1841 ppm; volume titran kecil (1,85 mL), cara kulometri lebih teliti
+Hitung jumlah Br₂ (mmol) yang dibangkitkan oleh 10,00 mL KBrO₃ 0,02000 M dengan KBr berlebih, dan setara berapa mmol fenol? ||| 0,600 mmol Br₂; 0,200 mmol fenol
+
+## Subbab 13.9: Penerapan: COD, oksigen terlarut (Winkler), vitamin C
+
+@cod [P] Sebanyak 25,00 mL air sungai direfluks dengan dikromat. Titrasi kembali memerlukan 19,85 mL FAS 0,0995 M; blanko 24,60 mL. Hitung COD. ||| 151 mg O₂/L
+@winkler [P] Pada metode Winkler, 200,0 mL sampel (setelah koreksi) memerlukan 8,10 mL tiosulfat 0,02500 M. Hitung DO dan persen kejenuhannya pada 25 °C (8,26 mg/L). ||| 8,10 mg/L; 98 %
+Untuk BOD₅, limbah diencerkan 20 kali (5 % sampel). DO awal 8,10 mg/L dan setelah lima hari 3,45 mg/L. Hitung BOD₅ (abaikan koreksi benih). ||| 93 mg/L
+Sebanyak 25,00 mL sari jeruk dititrasi dengan iodin 0,00500 M sampai 11,30 mL. Hitung vitamin C dalam mg per 100 mL. ||| 39,8 mg/100 mL
+Mengapa titrasi vitamin C dikerjakan dalam asam metafosfat atau asam asetat dan segera setelah sampel disiapkan? ||| asam memperlambat oksidasi askorbat oleh udara (yang dikatalisis logam dan pH tinggi); askorbat terus berkurang bila sampel didiamkan

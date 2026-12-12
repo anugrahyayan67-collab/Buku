@@ -124,3 +124,11 @@ Setiap kisah di kotak *Jejak ilmuwan* dicek ke sumber yang dapat ditelusuri sebe
 | Nernst (12.4) | 1864–1941; persamaan 1889 di Leipzig (laboratorium Ostwald), konsep "tekanan larut"; Nobel Kimia 1920 (teorema panas) | buku teks (Harris; Skoog) dan nobelprize.org; judul makalah 1889 belum dicek ke sumber primer |
 | Faraday (12.11) | hukum elektrolisis 1833–1834; istilah electrode, anode, cathode, ion, anion, cation dibuat bersama William Whewell | buku teks (Harris; Bard & Faulkner); belum dicek ke sumber primer |
 | Tetapan | *E*° dan *E*°′ Lampiran E (Harris, Skoog, CRC); SCE 0,241 V, Ag/AgCl jenuh 0,197 V; bufer baku 4,005 / 6,865 / 9,180 (NIST) | Harris; Skoog; Bates |
+
+## Bab 13
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Winkler (pembuka, 13.9) | Lajos Winkler (1863–1939), Budapest; "Die Bestimmung des im Wasser gelösten Sauerstoffes", Ber. Dtsch. Chem. Ges. 21 (1888) 2843–2855, bagian disertasi; Mn(OH)₂ dalam basa lalu iodometri; dibakukan ISO 5813, ASTM D888 | en.wikipedia.org/wiki/Lajos_Winkler; en.wikipedia.org/wiki/Winkler_titration; hipo.gov.hu (Lajos Winkler) |
+| Karl Fischer (13.8) | Angew. Chem. 48 (1935) 394–396; kimiawan minyak bumi yang memimpin laboratorium riset perusahaan minyak; pereaksi I₂–SO₂–piridina | en.wikipedia.org/wiki/Karl_Fischer_titration; collection.sciencemuseumgroup.org.uk (cp20198); paten US 4354853. Tahun hidup 1901–1958 dari Wikipedia, belum dicek ke sumber primer |
+| Tetapan dan prosedur | *E*°′ Lampiran E; feroin 1,06, difenilaminasulfonat 0,84, difenilamina 0,76, metilena biru 0,53 V; natrium tartrat dihidrat 15,66 % air; DO jenuh 25 °C ≈ 8,26 mg/L; COD refluks dikromat (Ag₂SO₄, HgSO₄, FAS/feroin) | Harris; Skoog; Vogel; Standard Methods (APHA) |

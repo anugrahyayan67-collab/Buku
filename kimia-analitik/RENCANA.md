@@ -140,8 +140,10 @@ Status: ☐ belum · ◐ sedang · ☑ selesai
 
 *Catatan Bab 12:* 3 berkas isi (a-sel, b-formal, c-ise), ± 8 100 kata, 20 contoh, gambar belum (penanda: sel Daniell, skala potensial, elektrode pembanding, elektrode kaca, ESI, sel elektrogravimetri tiga elektrode, sel kulometri), 3 Jejak ilmuwan (Nernst, Beckman, Faraday), 2 Otak-atik (59 mV dibagi *n*; peluruhan arus pada potensial terkendali), 1 Lebih dalam (potensial membran dari potensial elektrokimia), 47 soal (8 [P]), 26 pertanyaan. Kait pembuka: Beckman dan sari lemon Glen Joseph (1934) → pH meter. **Lampiran E Potensial Elektrode** baru (`alat/lampiran_e.py` → `lampiran/e-potensial.md`: 48 *E*°, potensial formal, elektrode pembanding). Angka: `alat/hitung_bab12.py`, `alat/hitung_soal12.py`.
 
-### ☐ Bab 13 Titrasi Redoks
+### ☑ Bab 13 Titrasi Redoks
 13.1 Kurva titrasi redoks · 13.2 Titik ekuivalen pada titrasi simetris dan tak simetris · 13.3 Indikator redoks dan titik akhir potensiometri · 13.4 Pra-perlakuan analit: reduktor Jones dan Walden, oksidator bantu · 13.5 Permanganometri · 13.6 Dikromatometri dan serimetri · 13.7 Iodometri dan iodimetri · 13.8 Bromatometri dan titrasi Karl Fischer · 13.9 Penerapan: COD, oksigen terlarut (Winkler), vitamin C
+
+*Catatan Bab 13:* 3 berkas isi (a-kurva, b-pereaksi, c-iodo), ± 6 900 kata, 12 contoh, gambar belum (penanda: kurva Ce–Fe), 2 Jejak ilmuwan (Karl Fischer, Lajos Winkler), 2 Otak-atik (besar lompatan dan selisih *E*°′; harga warna permanganat dan blanko), 1 Lebih dalam (stoikiometri tiosulfat), 1 Awas (tiga kebocoran iodin), 39 soal (11 [P]), 22 pertanyaan. Kait pembuka: Winkler 1888 dan oksigen terlarut, dijawab di Menuju. Angka: `alat/hitung_bab13.py`, `alat/hitung_soal13.py`.
 
 ## Bagian V · Pemisahan
 
