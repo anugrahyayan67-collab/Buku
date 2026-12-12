@@ -147,8 +147,10 @@ Status: ☐ belum · ◐ sedang · ☑ selesai
 
 ## Bagian V · Pemisahan
 
-### ☐ Bab 14 Dasar-dasar Pemisahan
+### ☑ Bab 14 Dasar-dasar Pemisahan
 14.1 Mengapa analit harus dipisahkan · 14.2 Faktor perolehan kembali dan faktor pemisahan · 14.3 Menggolongkan pemisahan menurut sifat yang dimanfaatkan · 14.4 Pemisahan mekanis: penyaringan, sentrifugasi, ayakan · 14.5 Pemisahan dengan pengendapan: mengatur pH dan pengendap · 14.6 Pengendapan sulfida dan hidroksida yang terkendali · 14.7 Penguapan, sublimasi, dan pembentukan zat atsiri · 14.8 Pemisahan sebagai pemekatan · 14.9 Satu gambaran untuk semua pemisahan: kesetimbangan dan perpindahan
+
+*Catatan Bab 14:* 3 berkas isi (a-dasar, b-endap, c-pekat), ± 6 400 kata, 9 contoh (setiap subbab satu), gambar belum (penanda: Stokes/sentrifus, tangga pH hidroksida dan sulfida, ekstraksi berulang), 1 Jejak ilmuwan (Martin dan Synge) ditambah kait pembuka Marie Curie dan radium, 2 Otak-atik (sentrifus tidak memisahkan larutan; sekali banyak atau berkali-kali sedikit), 1 Lebih dalam (asal persamaan *q*ⁿ dan batas pengayaan *D*A/*D*B), 1 Awas (jendela pH bukan jaminan), 39 soal (9 [P]), 23 pertanyaan. Kait pembuka: kristalisasi bertingkat radium–barium oleh Curie (1898–1902), dijawab di Menuju. Angka: `alat/hitung_bab14.py`, `alat/hitung_soal14.py`. *K*sp dari Lampiran B (konvensi sulfida Bab 6); Ni(OH)₂ 6 × 10⁻¹⁶ hanya di soal.
 
 ### ☐ Bab 15 Distilasi
 15.1 Tekanan uap dan titik didih · 15.2 Hukum Raoult dan diagram suhu–komposisi · 15.3 Volatilitas relatif · 15.4 Distilasi sederhana · 15.5 Distilasi fraksional dan pelat teoretis · 15.6 Jumlah pelat minimum dan perbandingan refluks · 15.7 Azeotrop dan cara melampauinya · 15.8 Distilasi vakum · 15.9 Distilasi uap · 15.10 Distilasi dalam analisis: Kjeldahl, sianida, fluorida, minyak atsiri
