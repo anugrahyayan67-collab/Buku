@@ -92,3 +92,14 @@ Setiap kisah di kotak *Jejak ilmuwan* dicek ke sumber yang dapat ditelusuri sebe
 | HCl didih tetap (9.9) | ± 20,2 % b/b HCl, komposisi bergantung tekanan (20,222 % pada 760 mmHg) | Vogel ed. 6; Harris & Lucy (baku primer) |
 | Asam asetat glasial (9.11) | koefisien muai volume ± 1,1 × 10⁻³ per °C (± 5 kali air); urutan kekuatan HClO₄ > HBr > H₂SO₄ > HCl > HNO₃ | Vogel ed. 6 (titrasi bukan air); Skoog dkk. |
 | Faktor protein (9.10) | 6,25 umum; 6,38 susu; 5,70 gandum | Codex/AOAC dan buku teks analisis pangan |
+
+## Bab 10
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Gay-Lussac (pembuka, 10.1) | *Instruction sur l'essai des matières d'argent par la voie humide*, Paris, Imprimerie royale, 1832, 88 halaman, diterbitkan Commission des monnaies et médailles; titrasi perak dengan larutan garam, titik akhir dari berhentinya kekeruhan, larutan normal dan desimal | Bibliothèque numérique Défense (katalog 1832); 911metallurgist (metode Gay-Lussac); Science Museum (alat Gay-Lussac) |
+| Stas (pembuka, menuju bab berikutnya) | Stas 1869: kelarutan AgCl dalam cairan uji menimbulkan galat beberapa per seribu; menyarankan bromida | PMC6910404 "Assaying Silver Compounds in the Wet Way" |
+| Volhard (10.6) | paparan 7 Februari 1874 di Akademi Ilmu Pengetahuan Bayern, "Ueber eine neue Methode der massanalytischen Bestimmung des Silbers"; Fe³⁺ tidak berwarna, dapat ditambahkan berapa pun; Mohr hanya dalam larutan netral; Volhard (1834–1910) murid Liebig | publikationen.badw.de (Sitzungsberichte 1874); chemie.de (Titration nach Volhard) |
+| Fajans (10.7) | Fajans dan Hassel 1923, indikator adsorpsi; fluoresein pH 7–10, diklorofluoresein 4–10 | en.wikipedia.org/wiki/Argentometry; bahan kuliah Fajans |
+| Liebig (menuju Bab 11) | titrasi sianida dengan Ag⁺ (1851), titik akhir kekeruhan pertama | buku teks (Skoog dkk.; Vogel) |
+

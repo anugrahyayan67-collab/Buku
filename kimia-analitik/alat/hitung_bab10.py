@@ -73,3 +73,9 @@ nCl3=(2.5-0.74)*10; pr('10.8 kecap NaCl g',nCl3*M(Na=1,Cl=1)/1000,' %',nCl3*M(Na
 nCl4=(16.92-0.08)*0.1*10; pr('10.8 garam %NaCl',nCl4*M(Na=1,Cl=1)/1000*100)
 # air: 100,0 mL, AgNO3 0,0141 M 6,85 mL blanko 0,20
 pr('10.8 air Cl mg/L',(6.85-0.20)*0.0141*A['Cl']/0.1)
+# --- tambahan ---
+nAg=41.70*0.1; pr('10.6 koin Ag mmol',nAg,' mg',nAg*A['Ag'],' %',nAg*A['Ag']/500*100)
+nC=15.38*0.05; pr('10.7 infus mmol',nC,' mg NaCl',nC*M(Na=1,Cl=1),' %',nC*M(Na=1,Cl=1)/5000*100)
+pr('10.1 larutan normal Gay-Lussac: NaCl g/L untuk 1 g Ag per 100 mL',1/A['Ag']*M(Na=1,Cl=1)*10)
+pr('hook: Ag terlarut di ek 100 mL mmol',math.sqrt(1.8e-10)*0.1,' thd 1 g Ag (mmol)',1000/A['Ag'],' %',math.sqrt(1.8e-10)*0.1/(1000/A['Ag'])*100)
+pr('air: 1 mL AgNO3 0,0141 M = mg Cl',0.0141*A['Cl'])

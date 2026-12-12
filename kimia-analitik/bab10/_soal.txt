@@ -1,0 +1,70 @@
+## Subbab 10.1: Argentometri dan syarat reaksi pengendapan
+
+> Data: massa atom dari Lampiran A; *K*sp dari Lampiran B dan p*K*a dari Lampiran C, semua pada 25 °C; *K*f FeSCN²⁺ = 10³·⁰³. Abaikan aktivitas kecuali disebut. Soal bertanda **[P]** dibahas di akhir bab.
+
+Sebanyak 4,2468 g AgNO₃ baku primer dilarutkan menjadi 250,0 mL. Hitung konsentrasinya. ||| 0,10000 M
+Sebanyak 0,2104 g NaCl memerlukan 35,62 mL AgNO₃. Hitung konsentrasi AgNO₃. ||| 0,1011 M
+Hitung fraksi analit yang belum mengendap di titik ekuivalen bila konsentrasi analit di titik ekuivalen 0,0100 M, untuk AgCl, AgBr, dan AgI. ||| AgCl 1,3 × 10⁻¹ %; AgBr 7,1 × 10⁻³ %; AgI 9,1 × 10⁻⁵ %
+Mengapa larutan AgNO₃ disimpan dalam botol cokelat, dan mengapa larutan KSCN harus dibakukan? ||| Ag⁺ tereduksi oleh cahaya menjadi perak logam; KSCN higroskopis dan tidak cukup murni untuk ditimbang sebagai baku primer, sehingga dibakukan terhadap AgNO₃
+Berapa gram AgNO₃ harus ditimbang untuk membuat 500,0 mL larutan yang 1,00 mL-nya setara dengan 1,00 mg Cl⁻? ||| 2,3959 g (0,02821 M)
+@rencana [P] Sampel klorida akan dititrasi dengan AgNO₃ 0,1000 M memakai buret 50 mL. Supaya galat baca buret (±0,028 mL) tidak lebih dari 0,1 %, berapa massa NaCl minimum dalam sampel? Bila sampel adalah garam dengan sekitar 98 % NaCl, berapa massa yang kamu timbang supaya volume titran sekitar 35 mL? ||| minimal 28 mL titran, 164 mg NaCl; untuk 35 mL: 209 mg garam
+
+## Subbab 10.2: Kurva titrasi pengendapan
+
+Sebanyak 25,00 mL NaBr 0,1000 M dititrasi dengan AgNO₃ 0,1000 M. Hitung pAg dan pBr pada 10,00; 20,00; 24,50; 25,00; 25,50; 30,00; dan 40,00 mL. ||| 10 mL: pAg 10,93, pBr 1,37; 20 mL: pAg 10,35, pBr 1,95; 24.5 mL: pAg 9,31, pBr 2,99; 25 mL: pAg 6,15, pBr 6,15; 25.5 mL: pAg 3,00, pBr 9,30; 30 mL: pAg 2,04, pBr 10,26; 40 mL: pAg 1,64, pBr 10,66
+Untuk titrasi soal sebelumnya, hitung dengan persamaan (10.2) volume yang memberi pAg 9,00; 7,00; dan 5,00. ||| 24,751 mL; 24,998 mL; 25,005 mL
+Sebanyak 40,00 mL KSCN 0,0500 M dititrasi dengan AgNO₃ 0,0800 M. Hitung pAg pada 10,00; 24,90; 25,00; dan 25,10 mL. ||| 10,34; 8,05; 5,98; 3,91
+@kurva [P] Sebanyak 50,00 mL NaCl 0,0200 M dititrasi dengan AgNO₃ 0,0200 M. Hitung pAg pada 49,50; 49,90; 50,00; 50,10; dan 50,50 mL. Bandingkan pAg pada 49,90 mL dengan hasil pendekatan stoikiometri, dan jelaskan selisihnya. ||| 5,75; 5,17; 4,87; 4,57; 3,99; pendekatan memberi [Cl⁻] = 0,002 mmol/99,9 mL = 2,0 × 10⁻⁵, pAg 5,05; neraca massa lengkap memperhitungkan AgCl yang larut kembali (√*K*sp sebanding dengan sisa Cl⁻)
+Mengapa pAg + pCl = p*K*sp berlaku di setiap titik kurva setelah tetes pertama titran, tetapi tidak sebelum titrasi dimulai? ||| hubungan *K*sp hanya berlaku bila larutan setimbang dengan endapan AgCl; sebelum ada endapan, [Ag⁺][Cl⁻] < *K*sp
+Turunkan persamaan (10.2) dari neraca massa perak dan klorida. ||| Ag total = [Ag⁺](V+V_X) + n(AgCl); Cl total = [Cl⁻](V+V_X) + n(AgCl); dikurangkan: C_Ag V − C_X V_X = ([Ag⁺] − [Cl⁻])(V + V_X); disusun untuk V
+
+## Subbab 10.3: Faktor yang menentukan ketajaman titik akhir
+
+Hitung lompatan pAg antara 99,8 % dan 100,2 % titik ekuivalen untuk titrasi 50,00 mL klorida *C*/2 dengan AgNO₃ *C*, untuk *C* = 0,2; 0,1; dan 0,05 M. ||| 0,20 M: 2,00; 0,10 M: 1,43; 0,05 M: 0,91
+Dalam campuran etanol–air, *K*sp AgCl turun menjadi sekitar 1/10 nilai dalam air. Bagaimana pengaruhnya terhadap pAg di titik ekuivalen dan terhadap lompatan pAg? ||| p*K*sp naik 1 satuan: pAg di titik ekuivalen naik 0,5 satuan, pAg sebelum titik ekuivalen naik sekitar 1 satuan, sesudah titik ekuivalen tidak berubah, sehingga lompatan membesar sekitar 1 satuan
+Mengapa titik akhir titrasi klorida dapat muncul terlalu dini bila titran ditambahkan cepat tanpa pengocokan? ||| AgCl menyerap Cl⁻ berlebih di permukaannya; Ag⁺ yang masuk bertemu larutan yang tampak sudah kehabisan Cl⁻ bebas sebelum Cl⁻ teradsorpsi sempat bereaksi, dan konsentrasi Ag⁺ setempat tinggi memicu indikator
+@encer [P] Titran AgNO₃ 0,00500 M dipakai untuk 50,00 mL halida 0,00250 M. Hitung lompatan pAg dari 99,8 % ke 100,2 % untuk Cl⁻, Br⁻, dan I⁻. Halida mana yang masih dapat dititrasi dengan indikator? ||| AgCl 0,11; AgBr 1,38; AgI 5,13; Br⁻ dan I⁻
+
+## Subbab 10.4: Titrasi campuran halida
+
+Larutan berisi I⁻ 0,0100 M dan Cl⁻ 0,1000 M. Abaikan perubahan volume. Berapa [Ag⁺] saat AgCl mulai mengendap, dan berapa persen I⁻ yang belum mengendap? ||| [Ag⁺] = 1,8 × 10⁻⁹ M; [I⁻] = 4,6 × 10⁻⁸ M, 4,6 × 10⁻⁴ %
+Larutan berisi Br⁻ 0,0500 M dan Cl⁻ 0,0500 M. Abaikan perubahan volume dan kristal campuran. Berapa persen Br⁻ tersisa saat AgCl mulai mengendap? Bila dalam praktik 1,5 % klorida ikut mengendap bersama AgBr, berapa galat penentuan bromida dan klorida? ||| 0,28 %; bromida terlalu tinggi +1,5 %, klorida terlalu rendah −1,5 % (jumlah keduanya tetap benar)
+@campuran [P] Sebanyak 25,00 mL campuran KI dan KCl dititrasi secara potensiometri dengan AgNO₃ 0,1000 M. Titik ekuivalen pertama 18,30 mL dan kedua 42,65 mL. Hitung konsentrasi I⁻ dan Cl⁻ dalam g/L sebagai KI dan KCl. ||| I⁻ 0,07320 M = 12,151 g/L KI; Cl⁻ 0,09740 M = 7,261 g/L KCl
+Sebanyak 0,5000 g campuran NaCl dan KBr dilarutkan dan dititrasi dengan AgNO₃ 0,1000 M (metode Mohr) sampai 58,40 mL. Hitung % NaCl dan % KBr, dengan anggapan sampel hanya berisi kedua garam itu. ||| NaCl 37,6 %; KBr 62,4 %
+Mengapa titik ekuivalen kedua pada titrasi campuran iodida dan klorida tidak dapat dideteksi dengan baik oleh metode Mohr, tetapi dapat dengan potensiometri? ||| kromat teradsorpsi kuat pada AgI sehingga warna kabur, dan indikator hanya memberi satu titik akhir; elektrode perak mengikuti pAg di seluruh kurva dan memperlihatkan kedua lompatan
+
+## Subbab 10.5: Metode Mohr
+
+Hitung [Ag⁺] saat Ag₂CrO₄ mulai mengendap bila [CrO₄²⁻] = 0,0010 M, dan galat (%) untuk 2,00 mmol Cl⁻ dalam 80 mL. ||| [Ag⁺] = 3,5 × 10⁻⁵ M; [Cl⁻] = 5,2 × 10⁻⁶ M; galat +0,118 %
+Titrasi 0,2500 g sampel memerlukan 32,15 mL AgNO₃ 0,1012 M dengan kromat; blanko indikator 0,10 mL. Hitung % Cl. ||| 45,99 %
+@mohrph [P] Pada pH 5,5, berapa fraksi kromat yang berbentuk CrO₄²⁻ (p*K*a HCrO₄⁻ 6,51)? Hitung galat titik akhir untuk kromat total 0,0025 M dan 2,50 mmol Cl⁻ dalam 100 mL. ||| α = 0,089; [Ag⁺] = 7,3 × 10⁻⁵ M; galat +0,28 %
+Mengapa metode Mohr tidak dapat dipakai dalam larutan beramonia? ||| Ag⁺ membentuk Ag(NH₃)₂⁺ sehingga [Ag⁺] bebas kecil; AgCl larut sebagian dan Ag₂CrO₄ baru mengendap jauh sesudah titik ekuivalen
+Bagaimana blanko indikator metode Mohr dibuat, dan mengapa ditambahkan CaCO₃? ||| air bebas klorida dengan jumlah kromat dan volume yang sama, dititrasi sampai warna yang sama; CaCO₃ (bebas klorida) meniru endapan putih AgCl sebagai latar sehingga warna yang dibandingkan sama
+Mengapa Ag⁺ tidak dapat dititrasi langsung dengan NaCl memakai indikator kromat? Usulkan cara agar metode Mohr tetap dapat dipakai untuk perak. ||| Ag₂CrO₄ langsung mengendap pada awal titrasi karena Ag⁺ berlebih, dan berubah lambat menjadi AgCl; tambahkan NaCl baku berlebih lalu titrasi balik sisa Cl⁻ dengan AgNO₃ memakai kromat
+
+## Subbab 10.6: Metode Volhard
+
+Sebanyak 25,00 mL larutan AgNO₃ dititrasi dengan KSCN 0,0950 M sampai 26,30 mL. Hitung konsentrasi AgNO₃. ||| 0,09994 M
+Sebanyak 0,3500 g sampel bromida dilarutkan, diasamkan, ditambah 40,00 mL AgNO₃ 0,1000 M, lalu dititrasi balik dengan KSCN 0,1000 M sampai 11,25 mL. Hitung % Br. Mengapa AgBr tidak perlu disaring? ||| 65,64 %; AgBr tidak lebih larut dari AgSCN, sehingga tidak bereaksi dengan SCN⁻
+@volhard [P] Ulangi Contoh 10.10 dengan [Fe³⁺] = 0,10 M (bukan 0,010 M). Berapa [Cl⁻] yang dilepaskan AgCl, dan berapa galatnya untuk 3,832 mmol Cl⁻ dalam 100 mL? Apa kesimpulanmu? ||| [SCN⁻] = 6,0 × 10⁻⁸ M; [Cl⁻] = 9,8 × 10⁻⁶ M; galat −0,026 %; menaikkan Fe³⁺ sepuluh kali mengecilkan galat sepuluh kali
+Sebanyak 10,00 mL larutan yang mengandung I⁻ ditambah 25,00 mL AgNO₃ 0,0500 M, lalu tawas besi(III) dan dititrasi dengan KSCN 0,0400 M sampai 8,60 mL. Hitung [I⁻]. Mengapa tawas besi baru ditambahkan setelah AgNO₃? ||| 0,09060 M; Fe³⁺ mengoksidasi I⁻ menjadi I₂, tetapi setelah semua I⁻ terikat sebagai AgI tidak ada lagi I⁻ bebas
+Sebutkan dua anion yang mengganggu metode Mohr tetapi tidak mengganggu metode Volhard, dan jelaskan mengapa. ||| misalnya karbonat, oksalat, fosfat, arsenat: dalam larutan netral membentuk garam perak yang sukar larut, dalam HNO₃ terprotonkan dan tidak mengendap
+Mengapa oksida nitrogen harus diusir dari larutan paduan perak dalam HNO₃ sebelum titrasi Volhard? ||| HNO₂ bereaksi dengan SCN⁻ membentuk senyawa merah yang meniru warna FeSCN²⁺, sehingga titik akhir muncul terlalu dini
+
+## Subbab 10.7: Metode Fajans
+
+Sebanyak 20,00 mL larutan KCl dititrasi dengan AgNO₃ 0,0500 M memakai diklorofluoresein sampai 18,75 mL. Hitung konsentrasi KCl dalam g/L. ||| 3,494 g/L
+Jelaskan perubahan muatan permukaan AgCl selama titrasi klorida dengan Ag⁺ dan hubungannya dengan perubahan warna fluoresein. ||| sebelum titik ekuivalen permukaan menyerap Cl⁻ (negatif), zat warna anion tetap di larutan (kuning kehijauan); sesudahnya permukaan menyerap Ag⁺ (positif), anion zat warna teradsorpsi sebagai ion lawan dan berwarna merah muda
+Mengapa eosin cocok untuk titrasi bromida tetapi tidak untuk klorida? ||| eosin teradsorpsi lebih kuat dari Cl⁻ pada AgCl sehingga menggeser Cl⁻ dan berubah warna sebelum titik ekuivalen; pada AgBr, Br⁻ teradsorpsi lebih kuat dari eosin
+Indikator Fajans mana yang kamu pilih untuk titrasi klorida pada pH 5? Pada pH 8? Jelaskan. ||| pH 5: diklorofluoresein (bekerja pada pH sekitar 4–10; fluoresein belum cukup terion); pH 8: fluoresein atau diklorofluoresein
+@fajans [P] Sebanyak 0,1532 g KBr murni dititrasi dengan AgNO₃ memakai eosin sampai 25,94 mL. Hitung konsentrasi AgNO₃, lalu jelaskan mengapa pembakuan ini cocok bila AgNO₃ akan dipakai untuk bromida dengan metode Fajans. ||| 0,0496 M; galat titik akhir indikator yang sama saling meniadakan
+Mengapa dekstrin ditambahkan pada titrasi Fajans? ||| dekstrin melindungi koloid AgX dari penggumpalan sehingga luas permukaan tetap besar dan perubahan warna di permukaan terlihat jelas
+
+## Subbab 10.8: Penerapan: klorida dalam air, garam, dan makanan
+
+Sebanyak 50,00 mL air payau dititrasi dengan AgNO₃ 0,0282 M (metode Mohr) sampai 21,45 mL; blanko 0,15 mL. Hitung klorida dalam mg/L. ||| 426 mg/L
+Sebanyak 2,000 g keju dihancurkan, dipanaskan dengan HNO₃ dan 25,00 mL AgNO₃ 0,1000 M, lalu sisa perak dititrasi dengan KSCN 0,1000 M sampai 13,30 mL. Hitung % NaCl. ||| 3,42 %
+Sebanyak 10,00 mL cairan infus KCl diencerkan menjadi 100,0 mL. Alikuot 25,00 mL memerlukan 20,10 mL AgNO₃ 0,1000 M (metode Fajans). Hitung kadar KCl dalam % b/v. ||| 5,994 %
+Salinitas air laut dahulu dihitung dari klorinitas Cl (‰) dengan S = 1,80655 Cl. Bila klorinitas 19,35 ‰, berapa salinitasnya? Apa yang sebenarnya diukur dengan titrasi perak pada air laut? ||| 34,96 ‰; halida total (Cl⁻ + Br⁻ + I⁻), dinyatakan sebagai klorida
+@yodium [P] Garam beryodium mengandung KIO₃ sekitar 30–80 mg/kg. Apakah iodat ikut terhitung pada penentuan NaCl dengan metode Mohr? Hitung galatnya bila garam mengandung 50 mg KIO₃/kg (anggap AgIO₃ ikut mengendap). ||| iodat dapat mengendap sebagai AgIO₃ (*K*sp 3,1 × 10⁻⁸), tetapi jumlahnya 0,0014 % dari mol NaCl, dapat diabaikan
+Pilih metode argentometri untuk: (a) klorida dalam air sumur netral yang jernih; (b) klorida dalam sampel asam yang mengandung fosfat; (c) bromida dalam sediaan obat yang jernih; (d) klorida dalam limbah berwarna gelap. Jelaskan singkat. ||| (a) Mohr; (b) Volhard (balik, AgCl disaring); (c) Fajans dengan eosin; (d) potensiometri dengan elektrode perak (atau Volhard setelah pengenceran bila warnanya cukup hilang)

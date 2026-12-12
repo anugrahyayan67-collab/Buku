@@ -125,8 +125,10 @@ Status: ☐ belum · ◐ sedang · ☑ selesai
 
 *Catatan Bab 9:* 4 berkas isi (a-indikator, b-lemah, c-poliprotik, d-terapan), ± 10 900 kata, 20 contoh (setiap subbab minimal satu), gambar belum (penanda `<!-- GAMBAR NANTI -->`: kurva asam asetat dan amonia, galat indikator, kurva H₃PO₄ + diagram α, kurva karbonat), 2 Jejak ilmuwan (Kolthoff, Kjeldahl), 3 Otak-atik (p*K*a dan konsentrasi lawan lompatan, ketajaman titik akhir karbonat, indikator pembakuan lawan pemakaian), 67 soal (9 [P]), 30 pertanyaan. Kait pembuka: melamin dalam susu 2008 (Kjeldahl mengukur N, bukan protein). Angka: `alat/hitung_bab09.py`, `alat/hitung_soal09.py`; persamaan induk de Levie (volume dari pH).
 
-### ☐ Bab 10 Titrasi Pengendapan
+### ☑ Bab 10 Titrasi Pengendapan
 10.1 Argentometri dan syarat reaksi pengendapan · 10.2 Kurva titrasi pengendapan (pAg) · 10.3 Faktor yang menentukan ketajaman titik akhir · 10.4 Titrasi campuran halida · 10.5 Metode Mohr · 10.6 Metode Volhard · 10.7 Metode Fajans: indikator adsorpsi · 10.8 Penerapan: klorida dalam air dan makanan
+
+*Catatan Bab 10:* 2 berkas isi (a-kurva, b-metode), ± 7 000 kata, 14 contoh (setiap subbab minimal satu), gambar belum (penanda `<!-- GAMBAR NANTI -->`: kurva pAg/pCl, campuran I⁻/Cl⁻), 2 Jejak ilmuwan (Gay-Lussac, Volhard), 2 Otak-atik (konsentrasi lawan *K*sp, pH metode Mohr), 45 soal (8 [P]), 22 pertanyaan. Kait pembuka: uji perak koin Gay-Lussac 1832 dan keberatan Stas. Angka: `alat/hitung_bab10.py`, `alat/hitung_soal10.py`; volume dari pAg lewat neraca massa.
 
 ### ☐ Bab 11 Titrasi Kompleksometri
 11.1 Kompleks dan kelat; efek kelat · 11.2 Titrasi dengan ligan anorganik (metode Liebig) · 11.3 EDTA: struktur, spesies, dan kompleks logam · 11.4 Fraksi αY⁴⁻ dan tetapan pembentukan bersyarat · 11.5 Kurva titrasi EDTA · 11.6 Pengaruh pH dan ligan bantu · 11.7 Indikator logam · 11.8 Cara titrasi: langsung, balik, penggantian, tidak langsung · 11.9 Selektivitas: pengaturan pH, penopengan, dan pembukaan topeng · 11.10 Kesadahan air dan penerapan lain
