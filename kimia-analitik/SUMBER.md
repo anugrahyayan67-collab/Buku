@@ -59,3 +59,25 @@ Setiap kisah di kotak *Jejak ilmuwan* dicek ke sumber yang dapat ditelusuri sebe
 | H₂S (6.10) | penciuman lelah mulai sekitar 100 ppm, saraf penciuman lumpuh sekitar 150 ppm; IDLH NIOSH 100 ppm; beberapa ratus ppm dapat fatal | NIOSH *Pocket Guide to Chemical Hazards*, hidrogen sulfida; OSHA, halaman Hydrogen Sulfide; NRC *Acute Exposure Guideline Levels* (NCBI Bookshelf) |
 | Tioasetamida (6.10) | IARC golongan 2B | daftar IARC Monographs |
 | Arsen (6.13) | pedoman WHO 10 µg/L; reaksi Gutzeit (AsH₃ pada kertas HgBr₂) sebagai dasar kit lapangan; kajian lapangan menemukan negatif palsu pada kadar dekat ambang | WHO *Guidelines for Drinking-water Quality*; Rahman dkk., "Effectiveness and reliability of arsenic field testing kits", *Environ. Sci. Technol.* 36 (2002) 5385–5394 |
+
+## Bab 7
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Willard dan PFHS (7.4) | H. H. Willard, Universitas Michigan; pengendapan dengan urea, Willard dan Tang 1937; monografi Gordon, Salutsky dan Willard, *Precipitation from Homogeneous Solution* (Wiley, 1959) | katalog ebusca.uv.mx (Record cern-109533); ulasan buku di *Physics Today* (physicstoday.aip.org/reviews/precipitation-from-homogeneous-solution); sejarah departemen kimia Universitas Michigan |
+| Chugaev dan DMG (7.8) | L. A. Chugaev (Tschugaeff) melaporkan reaksi Ni–dimetilglioksim 1905 (*Berichte*); O. Brunck memakainya untuk gravimetri nikel dalam baja 1907 | en.wikipedia.org/wiki/Lev_Chugaev; encyclopedia.com; arsip Zenodo makalah *Berichte* |
+| Pregl (7.9) | Fritz Pregl, Graz; Nobel Kimia 1923 untuk mikroanalisis organik; sampel 2–4 mg, neraca mikro ±0,001 mg | nobelprize.org/prizes/chemistry/1923/summary; kuliah Nobel Pregl (nobelprize.org) |
+| Liebig (7.9) | alat kaliapparat untuk analisis pembakaran C dan H, 1831 | buku teks sejarah kimia |
+| Honda (7.6) | K. Honda, timbangan termal (termogravimetri) 1915 | buku teks analisis termal |
+| Schulze–Hardy (Otak-atik 7.3) | konsentrasi koagulasi sol As₂S₃: KCl 49,5; BaCl₂ 0,691; AlCl₃ 0,093 mmol/L | ulasan Težak tentang koagulasi (hrcak.srce.hr), data klasik Freundlich |
+| Istilah inklusi/oklusi (kotak Awas 7.5) | Skoog memakai "inklusi" untuk kristal campuran dan "oklusi" untuk kantong larutan; Harris memakai "inklusi" untuk ion yang menempati posisi kisi | Skoog dkk. ed. 10, Bab 12; Harris dan Lucy ed. 10, Bab 27 |
+
+## Bab 8
+
+| Kotak / fakta | Yang dicek | Sumber |
+|---|---|---|
+| Mohr (8.1) | K. F. Mohr, apoteker Koblenz; buret berjepit dan pipet; *Lehrbuch der chemisch-analytischen Titrirmethode* (Braunschweig, 1855–1856) | Chemistry World (artikel sejarah buret Mohr); e-rara.ch (pindaian *Lehrbuch*) |
+| Gran (8.8) | G. Gran, kimiawan Swedia; Part I bersama rekan di *Acta Chem. Scand.* 4 (1950) 559–577; Part II "Determination of the equivalence point in potentiometric titrations", *Analyst* 77 (1952) 661–671; afiliasi tidak dicantumkan karena belum terkonfirmasi | pubs.rsc.org (doi 10.1039/AN9527700661); en.wikipedia.org/wiki/Gran_plot |
+| Daya hantar ionik molar (Contoh 8.15) | λ° pada 25 °C (S cm² mol⁻¹): H⁺ 349,65; Na⁺ 50,08; Cl⁻ 76,31; OH⁻ 198,0 | *CRC Handbook of Chemistry and Physics*, tabel daya hantar ionik |
+| Baku primer (8.4) | KHP stabil sampai ± 120 °C; Na₂CO₃ dikeringkan 270–300 °C; boraks dapat kehilangan air hidrat | Skoog dkk. ed. 10 Bab 13–16; Vogel ed. 6 |
+

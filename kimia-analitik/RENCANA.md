@@ -110,11 +110,15 @@ Status: ☐ belum · ◐ sedang · ☑ selesai
 
 ## Bagian IV · Analisis Kuantitatif Klasik
 
-### ☐ Bab 7 Gravimetri
+### ☑ Bab 7 Gravimetri
 7.1 Prinsip gravimetri dan sifat endapan yang diinginkan · 7.2 Ukuran partikel dan supersaturasi relatif · 7.3 Endapan koloid: koagulasi, peptisasi, pencernaan · 7.4 Endapan kristal dan pengendapan dari larutan homogen · 7.5 Kopresipitasi: adsorpsi permukaan, kristal campuran, oklusi, inklusi · 7.6 Penyaringan, pencucian, pengeringan, dan pemijaran; termogravimetri · 7.7 Menghitung hasil: faktor gravimetri · 7.8 Pengendap anorganik dan organik (DMG, 8-hidroksikuinolin) · 7.9 Gravimetri penguapan: air, CO₂, analisis pembakaran CHN · 7.10 Penerapan dan batas gravimetri
 
-### ☐ Bab 8 Dasar Titrimetri
+*Catatan Bab 7:* 4 berkas isi (a-dasar, b-endapan, c-prosedur, d-pengendap), ± 13 000 kata, 19 contoh (setiap subbab minimal satu), gambar belum (penanda `<!-- GAMBAR NANTI -->`), 3 Jejak ilmuwan (Willard dan PFHS, Chugaev dan DMG, Pregl), 3 Otak-atik (Schulze–Hardy, CaO pemijaran tak sempurna, penguat analisis tidak langsung), 69 soal (10 [P]), 28 pertanyaan. Angka: `alat/hitung_bab07.py`, `alat/hitung_soal07.py`. Istilah inklusi/oklusi berbeda antarbuku (kotak Awas, Skoog lawan Harris).
+
+### ☑ Bab 8 Dasar Titrimetri
 8.1 Gagasan titrasi: mengukur dengan reaksi yang diketahui · 8.2 Titik ekuivalen, titik akhir, dan galat titrasi · 8.3 Syarat reaksi titrasi · 8.4 Larutan baku: baku primer, standardisasi, baku sekunder · 8.5 Perhitungan volumetri: mol, titer, normalitas · 8.6 Titrasi langsung, balik, tidak langsung, dan penggantian · 8.7 Kurva titrasi: bentuk sigmoid dan segmen garis · 8.8 Mendeteksi titik akhir: indikator, potensiometri, turunan, plot Gran · 8.9 Titrasi gravimetri dan titrasi otomatis
+
+*Catatan Bab 8:* 3 berkas isi (a-gagasan, b-baku, c-kurva), ± 9 700 kata, 18 contoh (setiap subbab minimal satu), gambar belum (penanda `<!-- GAMBAR NANTI -->`: kurva HCl 0,1/0,001 M, konduktometri, turunan, Gran), 2 Jejak ilmuwan (Mohr, Gran), 2 Otak-atik (kelengkapan lawan konsentrasi, lompatan pH lawan pengenceran), 59 soal (9 [P]), 25 pertanyaan. Angka: `alat/hitung_bab08.py`, `alat/hitung_soal08.py`. Kelengkapan reaksi: *K* = (1 − *f*)/(*f*²*C*).
 
 ### ☐ Bab 9 Titrasi Asam–Basa
 9.1 Indikator asam–basa: teori dan rentang perubahan warna · 9.2 Titrasi asam kuat dengan basa kuat · 9.3 Titrasi asam lemah dengan basa kuat · 9.4 Titrasi basa lemah dengan asam kuat · 9.5 Memilih indikator dan galat indikator · 9.6 Kurva titrasi dari neraca muatan (persamaan induk) · 9.7 Titrasi asam poliprotik dan campuran · 9.8 Campuran karbonat: metode dua indikator (Warder) · 9.9 Larutan baku asam dan basa; gangguan CO₂ · 9.10 Penerapan: nitrogen Kjeldahl, asam dalam makanan, alkalinitas air · 9.11 Titrasi dalam pelarut bukan air

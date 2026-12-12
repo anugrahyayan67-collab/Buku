@@ -1,0 +1,87 @@
+## Subbab 8.1: Gagasan titrasi
+
+> Data: massa atom dari Lampiran A; *K*sp dari Lampiran B dan p*K*a dari Lampiran C, semua pada 25 °C; *K*w = 1,0 × 10⁻¹⁴. Abaikan aktivitas kecuali disebut. Soal bertanda **[P]** dibahas di akhir bab.
+
+Sebanyak 10,00 mL cuka diencerkan menjadi 100,0 mL. Alikuot 25,00 mL memerlukan 20,35 mL NaOH 0,1012 M. Hitung kadar asam asetat dalam cuka (% b/v). ||| 4,95 % b/v
+Sampel air 100,0 mL memerlukan 8,42 mL AgNO₃ 0,02005 M. Hitung kadar klorida dalam mg/L. ||| 59,8 mg/L
+Sebanyak 25,00 mL H₂SO₄ dititrasi sampai kedua protonnya habis dengan 31,24 mL NaOH 0,1000 M. Hitung konsentrasi H₂SO₄. ||| 0,06248 M
+Bijih besi 0,2500 g dilarutkan dan besinya direduksi menjadi Fe²⁺, lalu dititrasi dengan 22,15 mL KMnO₄ 0,02010 M (MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O). Hitung % Fe. ||| 49,73 %
+Gravimetri dan titrimetri sama-sama memakai reaksi yang diketahui stoikiometrinya. Apa yang diukur pada masing-masing, dan mengapa titrimetri jauh lebih cepat? ||| gravimetri menimbang hasil reaksi yang harus dikumpulkan murni; titrimetri mengukur jumlah pereaksi (volume atau massa titran) yang diperlukan, tanpa memisahkan hasil, sehingga tidak perlu pengendapan, pencernaan, penyaringan, dan pemijaran
+@rencana [P] Soda abu teknis (sekitar 95 % Na₂CO₃) akan dititrasi dengan HCl 0,1 M sampai titik ekuivalen kedua memakai buret 50 mL. (a) Berapa rentang massa sampel supaya volume titran 30–45 mL? (b) Mengapa volume di bawah sekitar 20 mL dan di atas 50 mL sama-sama dihindari? ||| (a) 167–251 mg; (b) volume kecil membuat galat baca buret relatif besar (0,028/20 = 0,14 %), volume di atas 50 mL memaksa mengisi ulang buret sehingga galat baca berlipat dan peluang salah bertambah
+
+## Subbab 8.2: Titik ekuivalen, titik akhir, dan galat titrasi
+
+Pembacaan awal buret 0,35 mL dan akhir 23,87 mL, masing-masing ±0,02 mL. Hitung volume, ketidakpastiannya, dan galat relatifnya. ||| 23,52 ± 0,028 mL; 0,12 %
+Berapa volume titran minimum supaya galat baca buret (±0,028 mL untuk selisih dua pembacaan) tidak lebih dari 0,1 %? ||| 28 mL
+Titrasi sampel memerlukan 18,64 mL dan blanko 0,06 mL. Berapa galat relatif bila blanko diabaikan? ||| +0,32 %
+Sebanyak 50,00 mL HCl 0,0500 M dititrasi dengan NaOH 0,0500 M. Hitung volume titran dan galat titrasi bila titik akhir terjadi pada (a) pH 4,0; (b) pH 10,0. ||| (a) 49,800 mL, −0,40 %; (b) 50,200 mL, +0,40 %
+Dapatkah titik akhir terjadi sebelum titik ekuivalen? Beri satu contoh dan jelaskan tanda galatnya. ||| dapat: indikator yang berubah sebelum titik ekuivalen, misalnya merah metil pada titrasi asam kuat encer oleh basa (pH 5 dicapai sebelum pH 7); galat negatif (volume terlalu kecil)
+@galat [P] Sebanyak 25,00 mL HCl 0,0100 M dititrasi dengan NaOH 0,0100 M. Indikator berubah pada pH 9,0, blanko 0,03 mL tidak dikurangkan, dan galat baca buret ±0,028 mL. (a) Hitung galat sistematik dari pH titik akhir. (b) Hitung galat sistematik total. (c) Bandingkan dengan galat acak. (d) Apa yang harus diperbaiki lebih dulu? ||| (a) titik akhir 25,050 mL, +0,20 %; (b) +0,32 %; (c) galat acak ±0,11 %; (d) galat sistematik tiga kali galat acak: kurangkan blanko dan pilih indikator yang berubah lebih dekat ke pH 7 (misalnya biru bromtimol), atau bakukan titran dengan indikator dan warna akhir yang sama
+
+## Subbab 8.3: Syarat reaksi titrasi
+
+Hitung tetapan reaksi HCOOH + OH⁻ → HCOO⁻ + H₂O (p*K*a asam format 3,745) dan fraksi asam yang belum bereaksi di titik ekuivalen bila konsentrasi garam di titik itu 0,050 M. ||| *K* = 1,8 × 10¹⁰; *f* = 3,3 × 10⁻⁵
+Ulangi untuk fenol (p*K*a 9,99). Dapatkah fenol dititrasi dengan NaOH dalam air? ||| *K* = 1,0 × 10⁴; *f* = 4,3 %; tidak, reaksi terlalu tidak lengkap
+Hitung fraksi analit yang tidak terendapkan di titik ekuivalen bila konsentrasi analit di titik itu dianggap 0,050 M untuk (a) AgBr (*K*sp 5,0 × 10⁻¹³) dan (b) SrSO₄ (*K*sp 3,2 × 10⁻⁷). Mana yang layak dititrasi? ||| (a) 1,4 × 10⁻⁵; (b) 1,1 × 10⁻² (1,1 %); AgBr layak, SrSO₄ tidak
+Berapa *K* minimum reaksi asam lemah dengan OH⁻ supaya fraksi tak bereaksi di titik ekuivalen tidak lebih dari 0,1 % bila konsentrasi di titik itu 0,0010 M? ||| *K* ≥ 1 × 10⁹
+Syarat reaksi titrasi mana yang dilanggar? (a) Tiosulfat dengan permanganat (hasil campuran sulfat dan tetrationat). (b) Oksalat dengan permanganat pada suhu kamar tanpa katalis. (c) NH₄⁺ dengan NaOH. (d) Reaksi cepat dan lengkap tetapi tanpa perubahan sifat apa pun yang dapat diamati. ||| (a) stoikiometri tidak tunggal; (b) laju terlalu lambat (dipanaskan sampai sekitar 60 °C dan diautokatalisis Mn²⁺); (c) kelengkapan (*K* terlalu kecil); (d) titik akhir tidak dapat dideteksi
+@lengkap [P] Turunkan rumus fraksi tak bereaksi *f* di titik ekuivalen untuk titrasi asam lemah HA dengan NaOH, lalu cari *K*a minimum dan p*K*a maksimum supaya *f* ≤ 0,1 % pada konsentrasi 0,050 M. Asam mana dari daftar ini yang memenuhi: asam benzoat (p*K*a 4,20), asam borat (9,24), ion amonium (9,24), H₂PO₄⁻ (7,20)? ||| dari *K* = (1 − *f*)/(*f*²*C*) dengan *K* = *K*a/*K*w, untuk *f* kecil *f* ≈ 1/√(*K*C); *K* ≥ 2 × 10⁷, *K*a ≥ 2 × 10⁻⁷, p*K*a ≤ 6,7; hanya asam benzoat
+
+## Subbab 8.4: Larutan baku: baku primer, standardisasi, baku sekunder
+
+Berapa gram KHP harus ditimbang supaya titrasi memerlukan sekitar 35 mL NaOH 0,08 M? ||| 0,5718 g
+KHP 0,8124 g memerlukan 38,62 mL NaOH; blanko 0,03 mL. Hitung konsentrasi NaOH. ||| 0,1031 M
+Na₂CO₃ 0,2516 g memerlukan 46,30 mL HCl sampai titik ekuivalen kedua. Hitung konsentrasi HCl. ||| 0,1025 M
+Tris (C₄H₁₁NO₃, satu proton per molekul) 0,6012 g memerlukan 48,24 mL HCl. Hitung konsentrasi HCl, lalu bandingkan galat relatif penimbangan (0,14 mg) dengan pembakuan memakai Na₂CO₃ pada soal sebelumnya. ||| 0,1029 M; Tris 0,023 %, Na₂CO₃ 0,056 %
+Sebanyak 25,00 mL HCl memerlukan 27,85 mL NaOH 0,0987 M. Hitung konsentrasi HCl. ||| 0,1100 M
+Mengapa KHP lebih disukai daripada asam oksalat dihidrat untuk membakukan NaOH, padahal keduanya murah dan murni? ||| massa molar per proton KHP jauh lebih besar (204 lawan 63 g), sehingga galat penimbangan lebih kecil; KHP tidak berhidrat dan stabil saat dikeringkan, sedangkan asam oksalat dihidrat dapat kehilangan sebagian air hidratnya
+Larutan NaOH yang dibiarkan terbuka menyerap CO₂. Apa akibatnya bila NaOH itu dibakukan dengan KHP memakai fenolftalein, lalu dipakai menitrasi asam kuat dengan merah metil? ||| dengan fenolftalein, CO₃²⁻ hanya bereaksi menjadi HCO₃⁻ (satu H⁺); dengan merah metil, CO₃²⁻ bereaksi menjadi H₂CO₃ (dua H⁺); jadi titran tampak lebih pekat saat dipakai daripada saat dibakukan, dan hasil analisis terlalu rendah
+@rambat [P] HCl dapat dibakukan langsung dengan 212 mg Na₂CO₃ (sekitar 40 mL titran) atau lewat NaOH yang sudah dibakukan dengan KHP (galat relatif 0,20 %, Contoh 8.8). Hitung galat relatif cara langsung (penimbangan ±0,14 mg, buret ±0,028 mL) dan simpulkan. ||| 0,096 %; cara langsung sekitar dua kali lebih teliti karena rantai bakunya lebih pendek
+
+## Subbab 8.5: Perhitungan volumetri: mol, titer, normalitas
+
+Hitung titer AgNO₃ 0,05000 M dalam mg NaCl/mL. ||| 2,922 mg/mL
+Hitung titer KMnO₄ 0,02000 M dalam mg H₂C₂O₄·2H₂O/mL (2MnO₄⁻ + 5H₂C₂O₄ + 6H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O). ||| 6,303 mg/mL
+Nyatakan normalitas: (a) KMnO₄ 0,02000 M dalam asam (menjadi Mn²⁺); (b) K₂Cr₂O₇ 0,01667 M (menjadi Cr³⁺); (c) H₃PO₄ 0,1000 M dititrasi sampai titik ekuivalen kedua. ||| (a) 0,1000 *N*; (b) 0,1000 *N*; (c) 0,2000 *N*
+Berapa gram sampel harus ditimbang supaya setiap 1,00 mL AgNO₃ 0,1000 M berarti 1,00 % Cl? ||| 0,3545 g
+Berapa mL HCl pekat (37,0 % b/b, massa jenis 1,19 g/mL) diperlukan untuk membuat 1,000 L HCl sekitar 0,1 M? ||| 8,28 mL
+Berapa mL NaOH 50 % b/b (massa jenis 1,52 g/mL) diperlukan untuk 1,000 L NaOH sekitar 0,1 M? Mengapa larutan NaOH 50 % justru dipakai untuk membuat NaOH bebas karbonat? ||| 5,26 mL; Na₂CO₃ hampir tidak larut dalam NaOH 50 % dan mengendap, sehingga cairan jernih di atasnya bebas karbonat
+@titer [P] Prosedur lama menyebut "KMnO₄ 0,1 *N*" untuk titrasi besi dalam asam. (a) Berapa molaritasnya? (b) Berapa mL larutan itu untuk 0,2000 g Fe? (c) Bila larutan yang sama dipakai dalam larutan netral, tempat MnO₄⁻ menjadi MnO₂, berapa normalitasnya? (d) Apa pelajaran tentang normalitas? ||| (a) 0,02 M; (b) 35,81 mL; (c) 0,06 *N*; (d) normalitas bergantung pada reaksi; tulis molaritas dan persamaan reaksi supaya tidak ambigu
+
+## Subbab 8.6: Titrasi langsung, balik, tidak langsung, dan penggantian
+
+Tablet antasida ditambah 50,00 mL HCl 0,5000 M; kelebihan asam memerlukan 18,40 mL NaOH 0,2000 M. Hitung massa Mg(OH)₂ dalam tablet. ||| 621,7 mg
+Amonia dari 0,5000 g sampel didistilasi ke dalam 50,00 mL HCl 0,1000 M; kelebihan HCl memerlukan 21,35 mL NaOH 0,1000 M. Hitung % N dan kadar protein (faktor 6,25). ||| 8,026 % N; 50,16 % protein
+Kalsium dari 0,3000 g sampel diendapkan sebagai oksalat; oksalatnya memerlukan 38,42 mL KMnO₄ 0,01985 M. Hitung % Ca. ||| 25,47 %
+Larutan 50,00 mL yang mengandung Ca²⁺ ditambah MgY²⁻ berlebih (Ca²⁺ + MgY²⁻ → CaY²⁻ + Mg²⁺). Mg²⁺ yang dilepaskan memerlukan 22,46 mL EDTA 0,01000 M. Hitung kadar Ca dalam mg/L. ||| 180,0 mg/L
+Etil asetat 0,4000 g disabunkan dengan 50,00 mL KOH sekitar 0,5 M. Kelebihan KOH memerlukan 41,10 mL HCl 0,5000 M; blanko memerlukan 49,92 mL. Hitung kemurnian etil asetat. ||| 97,14 %
+Pilih cara titrasi dan beri alasan: (a) CaCO₃ dalam tablet yang tidak larut; (b) Al³⁺ yang bereaksi lambat dengan EDTA; (c) sulfat (tidak bereaksi dengan titran baku yang umum); (d) HCl dalam asam lambung. ||| (a) balik dengan HCl berlebih; (b) balik: EDTA berlebih dipanaskan, sisanya dititrasi dengan Zn²⁺; (c) tidak langsung, misalnya diendapkan sebagai BaSO₄ dengan Ba²⁺ berlebih yang lalu dititrasi; (d) langsung dengan NaOH
+@balik [P] Analit ditentukan dengan menambahkan 50,00 mL HCl 0,1000 M (pipet ±0,05 mL) lalu menitrasi kelebihannya dengan NaOH 0,1000 M (buret ±0,028 mL). Hitung galat relatif hasil bila titrasi balik memerlukan (a) 45,00 mL; (b) 30,00 mL. Apa pelajarannya untuk merancang titrasi balik? ||| (a) analit 0,500 mmol, galat 1,15 %; (b) analit 2,000 mmol, galat 0,29 %; pereaksi berlebih jangan terlalu banyak dibanding analit, karena hasil adalah selisih dua bilangan besar dan galat mutlaknya tetap
+
+## Subbab 8.7: Kurva titrasi: sigmoid dan segmen garis
+
+Sebanyak 50,00 mL HCl 0,0500 M dititrasi dengan NaOH 0,0500 M. Hitung pH setelah penambahan (a) 25,00 mL; (b) 55,00 mL. ||| (a) 1,78; (b) 11,38
+Pada titrasi 50,00 mL HCl 0,1000 M dengan NaOH 0,1000 M, hitung pH pada 49,95 mL dan 50,05 mL. ||| 4,30 dan 9,70
+Hitung lompatan pH antara 49,9 dan 50,1 mL pada titrasi 50,00 mL HCl 0,0100 M dengan NaOH 0,0100 M, lalu periksa dengan rumus kasar Otak-atik subbab 8.7. ||| 4,00 satuan; rumus kasar 14 + 2 log(0,01 × 0,001) = 4
+Hitung daya hantar awal 100 mL HCl 0,00500 M dan daya hantar di titik ekuivalen (abaikan pengenceran) bila dititrasi dengan NaOH pekat. Gunakan λ dari Contoh 8.15. ||| 2,130 mS/cm dan 0,632 mS/cm
+Pada Contoh 8.15, berapa faktor koreksi pengenceran pada 16 mL? Apa yang terjadi pada titik ekuivalen hasil perpotongan bila koreksi itu dilupakan dan titran sama encernya dengan analit? ||| 1,16; kedua cabang melengkung dan perpotongan garis yang ditarik melalui titik-titik itu bergeser, sehingga titran yang jauh lebih pekat dari analit dianjurkan
+Gambarkan bentuk kasar kurva konduktometri titrasi asam asetat 0,01 M dengan NaOH dan jelaskan mengapa berbeda dari kurva HCl. ||| awalnya daya hantar rendah (asam lemah sedikit terionisasi), lalu naik landai karena Na⁺ dan CH₃COO⁻ terbentuk, sesudah titik ekuivalen naik lebih curam karena OH⁻ berlebih; tidak ada cabang turun yang tajam karena tidak ada H⁺ bebas dalam jumlah besar yang diganti
+@encer [P] Supaya indikator dengan rentang perubahan 2 satuan pH memberi titik akhir dalam ±0,1 % pada titrasi asam kuat oleh basa kuat dengan konsentrasi sama, lompatan pH antara 99,9 % dan 100,1 % harus sekurang-kurangnya 2 satuan. Perkirakan konsentrasi minimum dengan rumus kasar, lalu periksa dengan hitungan lengkap. ||| rumus kasar: 14 + 2 log(*C* × 0,0005) ≥ 2, *C* ≥ 2 × 10⁻³ M; hitungan lengkap 2,0 × 10⁻³ M
+
+## Subbab 8.8: Mendeteksi titik akhir: indikator, potensiometri, turunan, dan Gran
+
+Data titrasi 25,00 mL HCl dengan NaOH 0,1000 M: 24,80 mL pH 3,40; 24,90 mL pH 3,70; 25,00 mL pH 7,00; 25,10 mL pH 10,30; 25,20 mL pH 10,60. Hitung turunan pertama dan tentukan titik ekuivalen. ||| ΔpH/Δ*V* = 3,0 di 24,85 mL; 33,0 di 24,95 mL; 33,0 di 25,05 mL; 3,0 di 25,15 mL; puncak simetris di 25,00 mL
+Dari kurva Contoh 8.14 (0,1 M), indikator mana yang cocok: hijau bromkresol (3,8–5,4), biru timol bentuk basa (8,0–9,6), kuning alizarin (10,1–12,0)? ||| hijau bromkresol dan biru timol cocok (berubah di dalam lompatan 49,9–50,1 mL); kuning alizarin baru berubah penuh sekitar 51–60 mL, terlambat lebih dari 2 %
+Asam lemah 0,1 M dititrasi dengan NaOH; pada setengah titik ekuivalen pH 4,20. Perkirakan *K*a dan sebut anggapan yang dipakai. ||| *K*a ≈ 6,3 × 10⁻⁵; [HA] = [A⁻] dan konsentrasi tidak terlalu encer sehingga disosiasi asam dan hidrolisis dapat diabaikan
+Sebut tiga keadaan yang membuat titrasi potensiometri lebih baik daripada indikator visual. ||| larutan berwarna atau keruh; lompatan kecil (asam lemah atau encer); campuran dengan beberapa titik ekuivalen, atau kebutuhan otomatisasi dan rekaman data
+Mengapa turunan kedua dari data yang berderau dapat memberi beberapa titik nol palsu? Bagaimana mengatasinya? ||| setiap penurunan membagi selisih kecil dengan Δ*V* kecil sehingga derau diperbesar; atasi dengan pembacaan yang mantap (menunggu elektrode stabil), penghalusan data, mencocokkan kurva, atau memakai plot Gran dari data jauh dari titik ekuivalen
+@gran [P] Sebanyak 50,00 mL HCl dengan konsentrasi tidak diketahui dititrasi dengan NaOH 0,1000 M. Data sebelum titik ekuivalen: 10 mL pH 1,301; 20 mL pH 1,544; 30 mL pH 1,903. (a) Tunjukkan bahwa untuk asam kuat (*V*a + *V*b)·10⁻ᵖᴴ = *C*b(*V*e − *V*b). (b) Tentukan *V*e dengan plot Gran. (c) Hitung konsentrasi HCl. ||| (a) [H⁺] = (*C*a*V*a − *C*b*V*b)/(*V*a + *V*b) dan *C*a*V*a = *C*b*V*e; (b) *G* = 3,000; 2,000; 1,000 mmol; kemiringan −0,1000 M (= −*C*b), *V*e = 40,00 mL; (c) 0,0800 M
+
+## Subbab 8.9: Titrasi gravimetri dan titrator otomatis
+
+KHP 0,5106 g memerlukan 25,402 g larutan NaOH. Hitung konsentrasi NaOH dalam mmol/g (= mol/kg larutan). ||| 0,098426 mol/kg
+Ubah konsentrasi pada soal sebelumnya menjadi mol/L bila massa jenis larutan 1,0026 g/mL. ||| 0,098682 M
+Hitung galat relatif penimbangan 25 g titran bila ketidakpastian selisih dua penimbangan 0,14 mg, lalu bandingkan dengan buret 25 mL (±0,028 mL). ||| 0,00056 % lawan 0,112 %
+Koefisien muai volume air sekitar 2,1 × 10⁻⁴ per °C. Bila larutan dibakukan pada 20 °C dan dipakai pada 25 °C, berapa galat relatif titrasi volumetri? Berapa pada titrasi gravimetri? ||| sekitar 0,11 %; praktis nol, karena massa tidak bergantung suhu
+Sebut dua keuntungan titrator otomatis dan dua hal yang tetap harus diperiksa analis. ||| keuntungan: penambahan titran adaptif dan sangat teliti, kurva lengkap terekam dan dapat ditelusuri, kerja tanpa henti dan konsisten; yang diperiksa: kalibrasi dan waktu tanggap elektrode, kemurnian dan pembakuan titran, bentuk kurva dan titik ekuivalen yang dipilih algoritme
+@gravtitr [P] Pada titrasi gravimetri klorida dengan AgNO₃ 0,05023 mol/kg, 18,46 g titran diperlukan. (a) Hitung galat relatif dari satu tetes titik akhir bermassa 0,030 g. (b) Berapa bila titik akhir didekati dengan tetes 0,003 g dari alat suntik? (c) Bandingkan keduanya dengan galat penimbangan (0,2 mg) dan simpulkan bagian mana yang membatasi ketelitian. ||| (a) 0,16 %; (b) 0,016 %; (c) penimbangan 0,0011 %; ketelitian dibatasi deteksi titik akhir, bukan neraca
