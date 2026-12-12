@@ -10,7 +10,9 @@ Dialisis tidak didorong tekanan, melainkan **perbedaan konsentrasi**, dan berhen
 
 $$V_\text{e} = V_0 + K_\text{SEC}\,V_\text{i}, \qquad 0 \le K_\text{SEC} \le 1 \qquad \text{(17.4)}$$
 
-*K*SEC adalah fraksi volume pori yang dapat dimasuki molekul itu. Berbeda dengan semua pemisahan lain di Bab 14–17, di sini **tidak ada interaksi kimia** yang diinginkan: zat keluar sebelum *V*₀ + *V*i, tidak pernah sesudahnya, kecuali ada penyerapan yang tidak disengaja. Kurva log *M* terhadap *V*e untuk baku polimer dipakai untuk memperkirakan massa molar polimer yang tidak diketahui.
+*K*SEC adalah fraksi volume pori yang dapat dimasuki molekul itu.
+
+<!-- GAMBAR NANTI: kolom eksklusi ukuran: molekul besar melewati ruang antarbutiran, molekul kecil masuk pori; kromatogram dengan V₀ dan V₀ + Vi --> Berbeda dengan semua pemisahan lain di Bab 14–17, di sini **tidak ada interaksi kimia** yang diinginkan: zat keluar sebelum *V*₀ + *V*i, tidak pernah sesudahnya, kecuali ada penyerapan yang tidak disengaja. Kurva log *M* terhadap *V*e untuk baku polimer dipakai untuk memperkirakan massa molar polimer yang tidak diketahui.
 
 ::: {.contoh}
 **Contoh 17.5 · Membuang garam dari larutan protein**

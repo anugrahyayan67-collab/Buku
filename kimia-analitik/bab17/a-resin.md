@@ -57,6 +57,8 @@ $$\text{R–SO}_3^-\text{H}^+ + \text{Na}^+ \rightleftharpoons \text{R–SO}_3^-
 
 **Kapasitas** resin adalah jumlah gugus penukar per satuan massa resin kering (meq/g) atau per satuan volume resin yang mengembang di kolom (meq/mL atau eq/L). Untuk resin sulfonat X8, kapasitas teoretis dapat dihitung dari strukturnya: 100 g kopolimer berisi 92 g stirena (0,883 mol) dan 8 g DVB. Bila setiap cincin stirena membawa satu gugus –SO₃H (tambahan massa 80,06 g/mol), massa resin menjadi 170,7 g dan kapasitasnya 883 mmol/170,7 g = 5,17 meq/g. Resin komersial biasanya sekitar 4,8–5,0 meq/g kering, dan sekitar 1,8–2,0 meq/mL dalam keadaan mengembang di kolom.
 
+<!-- GAMBAR NANTI: struktur resin PS-DVB: rantai polistirena, jembatan DVB, gugus –SO₃⁻ dengan ion lawan H⁺/Na⁺ yang bergerak di dalam butiran yang mengembang -->
+
 ::: {.contoh}
 **Contoh 17.1 · Menentukan kapasitas resin**
 
@@ -121,6 +123,8 @@ Di kolom, setiap lapisan tipis resin menjadi satu tahap kesetimbangan baru, sepe
 $$V_\text{R} \approx D_\text{v}\,V_\text{b} \qquad \text{(17.3)}$$
 
 dengan *V*b volume unggun resin (dengan anggapan *D*v jauh lebih besar dari 1, sehingga volume ruang kosong di antara butiran dapat diabaikan). Dua ion terpisah bila volume retensinya cukup berbeda dibandingkan lebar pitanya; lebar pita ditentukan jumlah tahap kesetimbangan di kolom, gagasan yang akan kita rumuskan sebagai jumlah pelat teoretis di Bab 18.
+
+<!-- GAMBAR NANTI: kromatogram Na⁺ dan K⁺ pada kolom 5,0 mL dengan HCl 0,10 M: puncak di 142 dan 206 mL; sisipan log Dv terhadap log [H⁺] dengan kemiringan −1 (ion 1+) dan −2 (ion 2+) -->
 
 Pertukaran ion dipakai analis dengan tiga cara.
 
