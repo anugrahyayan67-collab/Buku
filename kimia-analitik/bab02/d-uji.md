@@ -229,7 +229,7 @@ Tabel 2.2 Nilai kritis uji *Q* (Dixon) dan uji Grubbs *G*, tingkat kepercayaan 9
 
 Untuk data klorida di atas (20,15; 20,22; 20,18; 20,61; 20,19; 20,24 %), tidak ada catatan laboratorium yang menjelaskan hasil 20,61. Uji dengan uji *Q* dan uji Grubbs pada 95 %.
 
-**Perkiraan.** Nilai 20,61 tampak terpisah. Bandingkan jaraknya ke tetangga terdekat dengan seluruh rentang sebelum menilai apakah pemisahan itu luar biasa.
+**Perkiraan.** Jarak 20,61 ke tetangga terdekatnya, 20,24, adalah 0,37, padahal kelima data lain hanya tersebar dalam 0,09. Celah sekitar empat kali sebaran data lainnya kemungkinan besar akan ditolak oleh kedua uji. Kita tetap perlu menghitung, karena dengan hanya enam data kebetulan semacam itu bisa saja terjadi.
 
 **Penyelesaian.** Urutkan: 20,15; 20,18; 20,19; 20,22; 20,24; 20,61.
 
@@ -304,7 +304,7 @@ Laboratorium terakreditasi umumnya melaporkan **ketidakpastian yang diperluas** 
 
 Empat pembakuan larutan NaOH dengan KHP memberi 0,1012; 0,1007; 0,1015; 0,1010 M. Catatan laboratorium tidak menunjukkan masalah. Susunlah laporan hasilnya.
 
-**Perkiraan.** Semua pembacaan berada di sekitar sepersepuluh molar. Lebar sebaran, ketidakpastian baku dan tingkat kepercayaan akan menentukan angka terakhir laporan.
+**Perkiraan.** Keempat hasil berbeda paling banyak 0,0008 M, kurang dari 1 % dari 0,101 M, jadi tidak ada yang tampak menyimpang dan simpangan bakunya hanya beberapa persepuluh persen. Dengan empat data, nilai *t* untuk 95 % sekitar 3, sehingga selang kepercayaannya kira-kira satu setengah kali simpangan baku, sekitar ±0,0005 M.
 
 **Penyelesaian.**
 

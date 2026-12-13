@@ -44,9 +44,9 @@ Stoikiometri, mol, dan normalitas (subbab 1.10–1.11); alat ukur volume, kalibr
 ::: {.strategi}
 **Jalur baca · 8.1, 8.2, 8.7**
 
-Pisahkan dua kejadian dalam titrasi, yaitu saat jumlah pereaksi tepat setara dan saat pengamatan menyuruhmu berhenti.
+Titrasi mengukur jumlah analit dengan menghitung berapa banyak pereaksi yang diketahui kadarnya tepat bereaksi dengannya. Subbab 8.1 memperkenalkan gagasan itu, subbab 8.2 memisahkan dua kejadian yang sering tertukar, yaitu saat jumlah pereaksi tepat setara (titik ekuivalen) dan saat pengamatan menyuruh kita berhenti (titik akhir), dan subbab 8.7 menunjukkan bentuk kurva yang menghubungkan keduanya. Semua bab titrasi berikutnya memakai kerangka ini.
 
-**Cek setelah contoh.** Letakkan keduanya pada sumbu volume. Membaca titik akhir di sebelah kanan titik ekuivalen berarti menggunakan titran berlebih. Telusuri akibatnya sampai hasil akhir.
+**Cek setelah contoh.** Letakkan titik ekuivalen dan titik akhir pada sumbu volume; bila titik akhir jatuh di sebelah kanan, titran yang terpakai berlebih dan kadar analit terbaca terlalu tinggi, jadi telusuri akibat itu sampai hasil akhir.
 :::
 
 ## 8.1 Gagasan titrasi: mengukur dengan reaksi yang diketahui

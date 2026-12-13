@@ -119,7 +119,7 @@ Bila larutan mengandung dua anion yang sama-sama membentuk endapan dengan satu k
 
 Larutan mengandung I⁻ dan Cl⁻, masing-masing 0,010 M. Ag⁺ ditambahkan sedikit demi sedikit (abaikan perubahan volume). (a) Endapan mana yang terbentuk lebih dulu? (b) Berapa [I⁻] ketika AgCl mulai mengendap? (c) Ulangi untuk campuran Br⁻ dan Cl⁻. *K*sp: AgI $8{,}3 \times 10^{-17}$; AgBr $5{,}0 \times 10^{-13}$; AgCl $1{,}8 \times 10^{-10}$.
 
-**Perkiraan.** Kedua halida mulai dengan konsentrasi sama. Halida yang membutuhkan Ag⁺ bebas paling sedikit akan lebih dahulu mencapai kejenuhan.
+**Perkiraan.** Dengan konsentrasi awal yang sama, garam yang *K*sp-nya terkecil mengendap lebih dulu, jadi AgI jelas duluan: *K*sp-nya sekitar dua juta kali lebih kecil daripada AgCl. Karena selisihnya sebesar itu, ketika AgCl baru mulai muncul, iodida yang tersisa pasti kurang dari sepersejuta bagian semula. Untuk bromida selisih *K*sp hanya sekitar 360 kali, jadi pemisahannya jauh kurang bersih.
 
 **Penyelesaian.** (a) [Ag⁺] yang diperlukan agar setiap garam mulai mengendap:
 
@@ -149,7 +149,7 @@ Hidroksida logam mengendap ketika [OH⁻] cukup besar, dan [OH⁻] diatur dengan
 
 Larutan mengandung Fe³⁺ dan Mg²⁺, masing-masing 0,010 M. *K*sp Fe(OH)₃ = $2 \times 10^{-39}$; *K*sp Mg(OH)₂ = $7{,}1 \times 10^{-12}$. (a) Pada pH berapa masing-masing mulai mengendap? (b) Pada pH berapa Fe³⁺ tinggal $1{,}0 \times 10^{-6}$ M (pengendapan 99,99 %)? (c) Rentang pH berapa yang memisahkan keduanya?
 
-**Perkiraan.** Fe³⁺ dapat mengendap sebagai hidroksida ketika larutan masih asam. Periksa apakah pada saat hampir semua besi terpisah, magnesium masih jauh dari ambang pengendapannya.
+**Perkiraan.** *K*sp Fe(OH)₃ luar biasa kecil, jadi besi sudah mengendap ketika larutan masih asam, kira-kira di bawah pH 2. Mg(OH)₂ jauh lebih larut dan baru mengendap di daerah basa, sekitar pH 9 sampai 10. Celah beberapa satuan pH di antara keduanya mestinya cukup lebar untuk mengendapkan besi tanpa menyentuh magnesium.
 
 **Penyelesaian.** (a) Fe(OH)₃: $[\text{OH}^-] = (2 \times 10^{-39}/0{,}010)^{1/3} = 5{,}8 \times 10^{-13}$ M, pOH 12,23, pH 1,77. Mg(OH)₂: $[\text{OH}^-] = \sqrt{7{,}1 \times 10^{-12}/0{,}010} = 2{,}7 \times 10^{-5}$ M, pH 9,43.
 

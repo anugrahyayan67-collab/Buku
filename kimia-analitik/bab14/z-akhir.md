@@ -188,7 +188,7 @@ Data: *K*sp dan tetapan asam dari Lampiran B–C (25 °C); massa atom dari Lampi
 
 **42.** [P] Toluena (tetapan Henry tak berdimensi 0,27) dilucuti dari 25,0 mL air dengan nitrogen 40 mL/menit. Berapa lama pelucutan agar 99 % toluena terambil, dengan anggapan setiap gelembung setimbang? Bila sampel hanya 5,0 mL, berapa lama?
 
-**43.** Mengapa pelucutan nyata dapat memerlukan volume gas lebih besar dari perhitungan persamaan (14.8), dan mengapa sampel sering dihangatkan untuk senyawa seperti MTBE?
+**43.** Mengapa pelucutan nyata biasanya memerlukan volume gas lebih besar dari perhitungan persamaan (14.8), dan mengapa sampel sering dihangatkan untuk senyawa seperti MTBE?
 
 ## Subbab 14.8: Pemisahan sebagai pemekatan
 
@@ -238,7 +238,7 @@ Data: *K*sp dan tetapan asam dari Lampiran B–C (25 °C); massa atom dari Lampi
 | 12 | pada kadar renik, kehilangan atau kontaminasi beberapa mikrogram (wadah, pereaksi, endapan) sudah merupakan bagian besar analit, dan ketidakpastian pengukurannya sendiri besar; pada kadar tinggi kehilangan yang sama tidak berarti | 40 | tekanan uap padatan cukup tinggi di bawah titik leleh; hanya sedikit zat yang memiliki sifat ini, dan kehilangan/penempelan pada dinding sulit dikendalikan secara kuantitatif |
 | 13 | (a) ukuran/kelarutan, kesetimbangan (kelarutan) lalu mekanis; (b) distribusi antara dua pelarut, kesetimbangan; (c) massa jenis dan ukuran, laju; (d) keatsirian, kesetimbangan uap–cair; (e) ukuran molekul terhadap pori, laju difusi | 41 | 0,46 %; sebagian klorida alkali menguap sehingga kadar abu terlalu rendah |
 | 14 | (a) penguapan/uap dingin setelah reduksi, atau destruksi tertutup; (b) dialisis/ultrafiltrasi (ukuran); (c) pengendapan hidroksida pada pH terkendali atau ekstraksi; (d) distilasi uap | 42 | *V*g = 426 mL, 10,7 menit; untuk 5,0 mL: 2,1 menit |
-| 15 | semua zat tetap bergerak, hanya dengan kecepatan berbeda; pita/kelompok saling tumpang tindih oleh difusi dan sebaran kecepatan, sehingga pemisahan sempurna perlu jarak/waktu yang cukup | 43 | gelembung yang besar dan naik cepat tidak sempat setimbang dengan cairan, sehingga setiap gelembung membawa uap kurang dari *H*cc*C*; pada contoh ini pemanasan dapat menaikkan *H*cc (kelarutan gas turun dan tekanan uap naik), sehingga eksponen membesar |
+| 15 | semua zat tetap bergerak, hanya dengan kecepatan berbeda; pita/kelompok saling tumpang tindih oleh difusi dan sebaran kecepatan, sehingga pemisahan sempurna perlu jarak/waktu yang cukup | 43 | gelembung yang besar dan naik cepat tidak sempat setimbang dengan cairan, sehingga setiap gelembung membawa uap kurang dari *H*cc*C*; pemanasan menaikkan *H*cc (kelarutan gas turun dan tekanan uap naik), sehingga eksponen membesar |
 | 16 | RCF = 2683 × *g*; 6105 rpm | 44 | *F* = 92; 0,0022 µg/L |
 | 17 | *v* = 1,1 × 10⁻⁵ m/s; 60 menit; dalam sentrifus 1,8 s | 45 | 526 mL |
 | 18 | 100 kali (*v* ∝ *d*²); endapan harus dibuat berbutir besar (pencernaan, pengendapan dari larutan encer dan panas) | 46 | 5,0 ng/mL = 5,0 µg/L dalam ekstrak; kontaminasi ikut dipekatkan dengan faktor yang sama, jadi blanko prosedur harus diukur dan pereaksi harus sangat murni |

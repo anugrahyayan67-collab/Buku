@@ -45,9 +45,9 @@ Setelah mempelajari bab ini, kamu mampu:
 ::: {.strategi}
 **Jalur baca · 6.3, 6.4, 6.5**
 
-Simpan dua catatan sejajar untuk setiap tahap pemisahan, satu untuk endapan dan satu untuk larutan.
+Analisis kualitatif adalah pekerjaan detektif: dari campuran yang tidak dikenal, kita menyisihkan ion satu kelompok demi satu kelompok sampai yang tersisa dapat dikenali dengan uji khusus. Subbab 6.3 menunjukkan bagaimana pH mengatur jumlah sulfida sehingga sulfida yang berbeda dapat diendapkan bergiliran, subbab 6.4 menyusun skema golongannya, dan subbab 6.5 menjalankan golongan pertama sebagai contoh lengkap. Untuk setiap tahap, simpan dua catatan sejajar: apa yang ada di endapan dan apa yang masih tinggal di larutan.
 
-**Cek setelah contoh.** Telusuri satu ion sampai uji pengenal. Jika jejaknya hilang, cari asumsi tentang kelarutan atau kompleksasi yang kamu pakai terlalu dini.
+**Cek setelah contoh.** Telusuri satu ion dari sampel asli sampai uji pengenalnya; bila jejaknya hilang di tengah jalan, biasanya ada anggapan tentang kelarutan atau pembentukan kompleks yang dipakai terlalu dini.
 :::
 
 ## 6.1 Dari reaksi ke identifikasi: cara berpikir analisis kualitatif
@@ -82,7 +82,7 @@ Sebuah larutan mungkin mengandung Ag⁺, Cu²⁺, Fe³⁺, dan Ba²⁺, masing-m
 
 **Rencana.** Untuk setiap pereaksi, tanyakan dua hal: ion mana yang **harus** mengendap, dan ion mana yang **tidak boleh** mengendap. Pilih urutan sehingga pereaksi yang paling sempit jangkauannya dipakai lebih dulu.
 
-**Perkiraan.** Mulailah dengan satu pereaksi yang dapat memindahkan sebagian kecil jenis ion ke endapan. Pilih langkah selanjutnya berdasarkan ion yang masih mungkin berada dalam larutan.
+**Perkiraan.** Dari keempat kation, hanya perak yang kloridanya sukar larut, jadi HCl hampir pasti menjadi pereaksi pertama karena ia hanya mengambil satu ion. Dengan *K*sp AgCl 1,8 × 10⁻¹⁰ dan Cl⁻ 0,10 M, perak yang tersisa mestinya sekitar 10⁻⁹ M, jauh di bawah 0,010 M semula. Urutan sisanya kita tentukan dengan pertanyaan yang sama: pereaksi mana yang paling sempit jangkauannya.
 
 **Penyelesaian.** *Langkah 1, HCl sampai [Cl⁻] = 0,10 M.* Hanya AgCl yang sukar larut; klorida Cu, Fe, dan Ba mudah larut. Sisa perak:
 

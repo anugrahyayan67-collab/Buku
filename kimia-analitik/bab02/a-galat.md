@@ -45,9 +45,9 @@ Bab 1, terutama ciri kinerja metode (subbab 1.6), toleransi alat gelas (Tabel 1.
 ::: {.strategi}
 **Jalur baca · 2.1, 2.7, 2.10**
 
-Bayangkan dua laboratorium mengukur bahan yang sama. Bedakan sebaran tiap pembacaan dari ketelitian reratanya.
+Mengapa dua laboratorium yang mengukur bahan yang sama hampir tidak pernah mendapat angka yang persis sama, dan kapan selisihnya patut dicurigai? Subbab 2.1 menunjukkan bahwa setiap hasil membawa ketidakpastian, subbab 2.7 menggambarkan sebaran pembacaan dengan rerata dan simpangan baku, dan subbab 2.10 memakai keduanya untuk memutuskan apakah dua rerata benar-benar berbeda. Bedakan sejak awal sebaran setiap pembacaan dari ketelitian reratanya, karena rerata dari banyak ulangan jauh lebih teliti daripada satu pembacaan.
 
-**Cek setelah contoh.** Gambar kedua rentang pada satu sumbu. Lalu tuliskan besaran yang perlu diuji. Jika pertanyaannya tentang perbedaan, pusat perhatianmu ialah selisih dua rerata.
+**Cek setelah contoh.** Gambarlah rentang kedua hasil pada satu sumbu sebelum memakai rumus uji; bila pertanyaannya tentang perbedaan, yang kamu uji adalah selisih dua rerata, bukan masing-masing angka.
 :::
 
 ## 2.1 Hasil analisis selalu disertai ketidakpastian
@@ -75,7 +75,7 @@ Ada tiga cara untuk memperkirakan ketidakpastian, dan analis yang baik memakai k
 
 (a) Dari enam hasil titrasi di awal subbab ini (24,85; 24,91; 24,80; 24,88; 24,93; 24,86 mL), hitung rerata dan selisih hasil terbesar dan terkecil. (b) Sebuah laboratorium melaporkan timbal 11,0 µg/L dalam air minum yang batasnya 10 µg/L. Apa kesimpulannya bila ketidakpastian (95 %) adalah ±0,5 µg/L, dan bila ±3 µg/L?
 
-**Perkiraan.** Hasil berkelompok di sekitar 25 mL. Amati jarak antara angka terkecil dan terbesar sebelum memutuskan berapa digit rerata yang layak dilaporkan.
+**Perkiraan.** Keenam hasil berkisar antara 24,8 dan 24,9 mL, jadi reratanya sekitar 24,87 mL dan selisih hasil terbesar dan terkecil kurang dari dua persepuluh mililiter. Pada (b), yang menentukan adalah apakah seluruh rentang ketidakpastian berada di atas 10 µg/L: rentang ±0,5 tidak menjangkau batas itu, sedangkan ±3 jelas menjangkaunya.
 
 **Penyelesaian.** (a) Rerata = 149,23/6 = 24,87 mL; hasil terkecil 24,80 dan terbesar 24,93 mL, selisihnya 0,13 mL. (b) Dengan ±0,5 µg/L, rentangnya 10,5 sampai 11,5 µg/L, seluruhnya di atas batas: menurut aturan tadi, hasil dinyatakan melampaui batas. Dengan ±3 µg/L, rentangnya 8 sampai 14 µg/L, mencakup nilai di bawah maupun di atas batas: data ini belum cukup untuk memutuskan.
 

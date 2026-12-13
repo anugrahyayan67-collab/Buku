@@ -5,7 +5,7 @@ Bila analit atau pengganggu dapat diubah menjadi zat yang mudah menguap, pemisah
 - **Pengganggu diuapkan dan dibuang.** Silikat dalam batuan dihilangkan sebagai SiF₄ dengan HF dan H₂SO₄; asam berlebih (HCl, HNO₃) diusir dengan penguapan hampir kering; karbonat diusir sebagai CO₂; amonium diusir dengan pemanasan dalam basa.
 - **Analit diuapkan dan ditangkap.** Amonia dari sampel Kjeldahl didistilasi ke dalam asam borat atau asam baku (Bab 15); karbonat ditentukan dari CO₂ yang diserap atau dari kehilangan massa; boron diusir sebagai trimetil borat B(OCH₃)₃; arsen, antimon, dan timah sebagai klorida atau bromida atsiri; arsen dan selenium sebagai hidrida (AsH₃, H₂Se) dalam spektrometri hidrida; raksa sebagai uap atom.
 
-**Pelucutan dengan gas: menguapkan tanpa memanaskan.** Zat organik atsiri dalam air (benzena, kloroform, trikloroetilena) atau uap raksa hasil reduksi Hg²⁺ oleh SnCl₂ dapat diusir dengan **mengalirkan gelembung gas pembawa** (misalnya N₂ atau He yang sesuai dengan sistem) melewati larutan. Setiap gelembung yang keluar membawa uap zat dengan konsentrasi yang setimbang dengan larutan menurut hukum Henry (Bab 15). Tulis tetapan Henry dalam bentuk tak berdimensi, *H*cc = *C*gas/*C*cair. Bila gelembung setimbang dan volume cairan *V*c tetap, gas sebanyak d*V*g membawa *H*cc*C* d*V*g mol zat, sehingga *V*c d*C* = −*H*cc*C* d*V*g, dan setelah volume gas total *V*g
+**Pelucutan dengan gas: menguapkan tanpa memanaskan.** Zat organik atsiri dalam air (benzena, kloroform, trikloroetilena) atau uap raksa hasil reduksi Hg²⁺ oleh SnCl₂ dapat diusir dengan **mengalirkan gelembung gas pembawa** (misalnya N₂ atau He) melewati larutan. Setiap gelembung yang keluar membawa uap zat dengan konsentrasi yang setimbang dengan larutan menurut hukum Henry (Bab 15). Tulis tetapan Henry dalam bentuk tak berdimensi, *H*cc = *C*gas/*C*cair. Bila gelembung setimbang dan volume cairan *V*c tetap, gas sebanyak d*V*g membawa *H*cc*C* d*V*g mol zat, sehingga *V*c d*C* = −*H*cc*C* d*V*g, dan setelah volume gas total *V*g
 
 $$\frac{C}{C_0} = \exp\left(-\frac{H_\text{cc}\,V_\text{g}}{V_\text{c}}\right) \qquad \text{(14.8)}$$
 
@@ -14,7 +14,7 @@ Bentuknya sama dengan limit ekstraksi tak terhingga kali dengan volume sangat ke
 ::: {.contoh}
 **Contoh 14.11 · Siapa yang terlucuti?**
 
-Misalkan sampel air 5,00 mL dilucuti dengan helium 40 mL/menit selama 11 menit. Untuk latihan ini, gunakan nilai pendekatan rasio konsentrasi gas terhadap cairan pada 25 °C berikut. benzena 0,23; kloroform 0,15; metil *tert*-butil eter (MTBE) 0,024; nitrobenzena 0,000 98. (a) Berapa fraksi masing-masing yang tersisa di air? (b) Berapa lama pelucutan diperlukan agar 99 % MTBE terambil?
+Misalkan sampel air 5,00 mL dilucuti dengan helium 40 mL/menit selama 11 menit. Tetapan Henry tak berdimensi pada 25 °C (nilai pendekatan): benzena 0,23; kloroform 0,15; metil *tert*-butil eter (MTBE) 0,024; nitrobenzena 0,000 98. (a) Berapa fraksi masing-masing yang tersisa di air? (b) Berapa lama pelucutan diperlukan agar 99 % MTBE terambil?
 
 **Perkiraan.** *V*g/*V*c = 440/5 = 88. Benzena: eksponen 0,23 × 88 ≈ 20, sisa e⁻²⁰ ≈ 10⁻⁹. MTBE: eksponen 2,1, sisa sekitar 12 %. Nitrobenzena: eksponen 0,09, hampir semuanya tersisa.
 

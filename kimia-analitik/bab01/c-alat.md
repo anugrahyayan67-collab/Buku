@@ -132,7 +132,7 @@ Air yang dikeluarkan pipet volumetrik 10 mL pada 25 °C ditimbang dan terbaca 9,
 
 Sebuah buret 50 mL dikalibrasi pada 25 °C dengan mengeluarkan air dari 0,00 mL ke beberapa pembacaan dan menimbangnya. Hasilnya: sampai 10,00 mL terbaca 9,9600 g; 20,00 mL, 19,9290 g; 30,00 mL, 29,8680 g; 40,00 mL, 39,8110 g; 50,00 mL, 49,7820 g. Buatlah tabel koreksi, lalu koreksi volume titran bila pembacaan awal 0,00 mL dan akhir 35,00 mL.
 
-**Perkiraan.** Sepuluh mililiter air pada suhu ruang bermassa sedikit di bawah 10 g. Periksa tanda koreksi sesudah mengubah massa ke volume. Selisih dua koreksi ujung menentukan koreksi volume yang dikeluarkan.
+**Perkiraan.** Sepuluh mililiter air pada suhu ruang bermassa sedikit di bawah 10 g, karena rapatan air pada 25 °C kurang dari 1 g/mL. Jadi volume sebenarnya sedikit lebih besar daripada angka massanya: 9,9600 g kira-kira sama dengan 10,00 mL. Koreksi buret yang baik mestinya hanya beberapa perseratus mililiter.
 
 **Penyelesaian.** Untuk memperoleh mL dari gram pada 25 °C, gunakan faktor $[1+0{,}0012(1/0{,}99705-1/8)]/0{,}99705$ atau sekitar 1,0040154 mL/g. Simpan faktor lengkap saat mengalikan. Misalnya, 29,8680 g memberi 29,98793 mL. Selisihnya terhadap 30,00 mL adalah −0,01207 mL, dibulatkan menjadi −0,012 mL.
 

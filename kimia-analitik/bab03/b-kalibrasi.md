@@ -143,7 +143,7 @@ Tiga suku di bawah akar memberi tahu cara merancang kalibrasi yang baik:
 
 Sampel air sumur yang diperlakukan sama dengan standar Contoh 3.8 diukur tiga kali: *A* = 0,452; 0,447; 0,455. Hitung konsentrasi besi dan selang kepercayaan 95 %-nya. Bandingkan dengan ketidakpastian bila sampel hanya diukur sekali.
 
-**Perkiraan.** Ketiga pembacaan berkumpul dekat 0,45. Temukan posisi sinyal itu di antara dua baku terdekat sebelum membalik persamaan garis kalibrasi.
+**Perkiraan.** Ketiga serapan berkumpul dekat 0,45. Dengan kemiringan sekitar 0,2 per mg/L, besinya kira-kira 0,45/0,2 ≈ 2,2 mg/L, dekat tengah deret standar. Sampel di tengah kurva memberi ketidakpastian paling kecil, dan tiga ulangan seharusnya menyusutkan ketidakpastian itu dibanding satu pengukuran.
 
 **Penyelesaian.** $\bar{y}_\text{s}$ = 0,4513.
 $$x = \frac{0{,}4513 - 0{,}0028}{0{,}198\,54} = 2{,}259\ \text{mg/L}$$

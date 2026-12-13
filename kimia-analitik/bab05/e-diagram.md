@@ -32,7 +32,7 @@ Dengan diagram log konsentrasi untuk sistem asetat *F* = 0,010 M (p*K*a = 4,756)
 | log [H⁺] | −2 | −3 | −4 | −4,76 | −6 | −8 | −10 |
 | log [OH⁻] | −12 | −11 | −10 | −9,24 | −8 | −6 | −4 |
 
-**Perkiraan.** Pada diagram yang sama, larutan asam asetat menempati sisi asam dan larutan natrium asetat sisi basa. Cari pasangan kurva yang memenuhi neraca muatan masing-masing.
+**Perkiraan.** Asam asetat 0,010 M hanya terurai sedikit, jadi pH-nya mestinya sekitar 3 sampai 3,5, jauh di bawah p*K*a 4,76. Natrium asetat dengan konsentrasi yang sama berada di sisi seberang, sedikit basa, kira-kira pH 8 sampai 8,5. Di diagram, kita mencari perpotongan dua garis yang memenuhi kondisi proton masing-masing larutan.
 
 **Penyelesaian.** (a) Bahan awal HOAc dan H₂O. Kondisi proton: [H⁺] = [OAc⁻] + [OH⁻]. Di daerah asam, garis OH⁻ jauh di bawah garis OAc⁻, jadi cari perpotongan garis H⁺ (turun, kemiringan −1) dengan garis OAc⁻ (naik, kemiringan +1). Keduanya bertemu di tengah antara pH 3 (−3 lawan −3,76) dan pH 4 (−4 lawan −2,83), tepatnya di pH 3,39. Di titik itu log [OH⁻] = −10,6, jauh lebih kecil: pendekatan sah. Penyelesaian aljabar lengkap memberi pH 3,387.
 

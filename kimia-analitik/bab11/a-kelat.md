@@ -47,9 +47,9 @@ Tetapan pembentukan bertahap dan keseluruhan, fraksi spesies kompleks (subbab 4.
 ::: {.strategi}
 **Jalur baca · 11.3, 11.4, 11.5**
 
-EDTA bebas dapat membawa jumlah proton yang berbeda. Telusuri bentuk yang muncul dalam definisi tetapan pembentukan.
+EDTA dapat menitrasi hampir semua ion logam karena ia memegang logam dengan enam atom donor sekaligus, tetapi kekuatan pegangannya bergantung pada pH. Subbab 11.3 memperkenalkan bentuk-bentuk EDTA yang membawa jumlah proton berbeda, subbab 11.4 merangkum pengaruh pH itu dalam fraksi αY⁴⁻ dan tetapan pembentukan bersyarat, dan subbab 11.5 memakai tetapan bersyarat untuk menghitung kurva titrasi. Tetapan bersyarat itulah alat utama bab ini.
 
-**Cek setelah contoh.** Turunkan pH pada model yang hanya memuat protonasi. Fraksi ligan aktif dan kekuatan pengikatan bersyarat seharusnya turun. Lihat pengaruhnya di kedua sisi ekuivalen.
+**Cek setelah contoh.** Turunkan pH pada modelmu: fraksi EDTA yang aktif dan tetapan bersyarat seharusnya turun, sehingga lompatan pLogam di sekitar titik ekuivalen mengecil; bila tidak, periksa kembali faktor αY⁴⁻ yang kamu pakai.
 :::
 
 ## 11.1 Kompleks, kelat, dan efek kelat

@@ -45,9 +45,9 @@ Bilangan oksidasi dan penyetaraan reaksi; Δ*G*° = −*RT* ln *K* dan aktivitas
 ::: {.strategi}
 **Jalur baca · 12.2, 12.4, 12.8**
 
-Ikuti elektron di kawat dan ion di dalam larutan. Beri tanda pada tempat oksidasi dan reduksi.
+Reaksi redoks dapat dipisahkan ke dua wadah sehingga elektronnya mengalir lewat kawat dan dapat diukur sebagai potensial. Subbab 12.2 membahas sel galvani dan elektrolisis, subbab 12.4 memakai persamaan Nernst untuk menghubungkan potensial dengan konsentrasi, dan subbab 12.8 menerapkannya pada elektrode kaca yang dipakai setiap hari untuk mengukur pH. Pada setiap sel, ikuti elektron di kawat dan ion di larutan, lalu tandai tempat oksidasi dan reduksi.
 
-**Cek setelah contoh.** Balik arah reaksi sel. Tanda potensial harus terbalik dan hasil bagi reaksi menjadi kebalikannya. Menggandakan semua koefisien tetap memberi potensial yang sama.
+**Cek setelah contoh.** Balik arah reaksi sel: tanda potensialnya harus ikut terbalik dan hasil bagi reaksi menjadi kebalikannya, sedangkan menggandakan semua koefisien tidak mengubah potensial sama sekali.
 :::
 
 ## 12.1 Reaksi redoks dan setengah reaksi

@@ -138,7 +138,7 @@ Sampel kontrol dengan μ = 10,00 mg/L dan σ = 0,15 mg/L dianalisis setiap hari.
 
 Tentukan batas-batasnya, dan kapan metode dinyatakan tidak terkendali.
 
-**Perkiraan.** Tandai garis tengah 10,00 mg/L dan jarak satu simpangan baku 0,15 mg/L. Perhatikan pula runutan titik pada satu sisi garis tengah.
+**Perkiraan.** Batas peringatan dan batas tindakan terletak dua dan tiga simpangan baku dari 10,00, yaitu ±0,30 dan ±0,45 mg/L. Sekilas, hanya dua hasil terakhir (10,33 dan 10,48) yang mendekati batas itu. Namun dua belas hasil terakhir semuanya di atas 10,00, dan deretan panjang di satu sisi garis tengah biasanya sudah menandakan masalah sebelum satu titik pun melewati batas tindakan.
 
 **Penyelesaian.** Batas peringatan: 10,00 ± 0,30 = 9,70 dan 10,30. Batas tindakan: 10,00 ± 0,45 = 9,55 dan 10,45.
 

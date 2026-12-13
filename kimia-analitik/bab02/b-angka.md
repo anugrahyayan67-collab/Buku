@@ -33,7 +33,7 @@ Dengan aturan ini, pH 4,37 mempunyai **dua** angka penting (bukan tiga), dan [H�
 
 Hitung dengan angka penting yang benar: (a) 12,11 + 18,0 + 1,013; (b) $\dfrac{3{,}26 \times 10^{-5} \times 1{,}78}{4{,}4}$; (c) massa molar KHC₈H₄O₄ dari *A*ᵣ: K 39,098; H 1,008; C 12,011; O 15,999.
 
-**Perkiraan.** Perhatikan dulu tempat desimal terakhir untuk penjumlahan dan pengurangan. Pada perkalian serta pembagian, tandai data dengan angka penting paling sedikit. Tunda pembulatan di tengah.
+**Perkiraan.** Pada (a), bilangan paling kasar adalah 18,0 yang hanya pasti sampai persepuluhan, jadi jawabannya akan berakhir di satu desimal, sekitar 31. Pada (b), 3 × 2/4 ≈ 1,5, jadi hasilnya berorde 10⁻⁵ dengan dua angka penting mengikuti 4,4. Massa molar KHP sudah kita kenal dari laboratorium, kira-kira 204 g/mol.
 
 **Penyelesaian.** (a) Jumlah mentahnya 31,123. Bilangan 18,0 hanya pasti sampai persepuluhan, jadi hasilnya **31,1**.
 

@@ -44,9 +44,9 @@ Stoikiometri dan persamaan reaksi dari kimia dasar; persamaan gas ideal untuk ke
 ::: {.strategi}
 **Jalur baca · 1.2, 1.4, 1.8**
 
-Menanyakan kadar garam belum cukup. Tandai zat yang diukur, bahan asal, dan dasar pelaporan kadarnya.
+Bab ini menjawab pertanyaan yang tampak sederhana: apa sebenarnya yang kita ukur, dari bahan apa, dan bagaimana menyatakannya? Subbab 1.2 memisahkan analit dari matriks dan sampel, subbab 1.4 menunjukkan bahwa pengukuran hanyalah satu tahap dari rantai panjang yang berawal dari keputusan, dan subbab 1.8 memberi bahasa untuk melaporkan kadar. Ketiganya menjadi pegangan sebelum kita masuk ke hitungan dan alat.
 
-**Cek setelah contoh.** Sebelum menghitung, lengkapilah kalimat “Saya akan melaporkan … per … dalam …”. Jika jumlah sampel digandakan pada kadar tetap, massa analit ikut berlipat tetapi kadarnya tetap.
+**Cek setelah contoh.** Sebelum menghitung, lengkapi kalimat "Saya akan melaporkan … per … dalam …". Bila kalimat itu sudah jelas, satuan dan dasar pelaporan jarang salah; ingat pula bahwa menggandakan jumlah sampel menggandakan massa analit, tetapi kadarnya tetap.
 :::
 
 ## 1.1 Apa yang dikerjakan kimia analitik
@@ -102,7 +102,7 @@ Supaya pembicaraan tentang analisis tidak membingungkan, kita perlu beberapa ist
 
 Sebuah laboratorium diminta memeriksa apakah lipstik impor mengandung timbal melebihi batas. Pada tahap awal, sampel dilarutkan dengan asam nitrat pekat lalu diukur dengan spektrometri serapan atom. Sebutkan jenis analisisnya, analit, matriks, dan satu kemungkinan gangguan.
 
-**Perkiraan.** Sebelum menyebut nama zat, lingkari dulu keputusan yang diminta. Zat yang menentukan keputusan itulah calon analit. Komponen lain baru disebut pengganggu jika memengaruhi hasil.
+**Perkiraan.** Pertanyaannya menyangkut batas kadar timbal, jadi jawabannya pasti analisis kuantitatif dan analitnya timbal. Semua bahan lain dalam lipstik, yaitu lilin, minyak, dan pigmen, adalah matriks. Karena bahan organik itu sukar terurai sempurna oleh asam, gangguan yang paling mungkin berasal dari sisanya di dalam nyala.
 
 **Penyelesaian.** Pertanyaannya "melebihi batas atau tidak", jadi ini analisis kuantitatif yang hasilnya dibandingkan dengan nilai batas. Analitnya timbal (semua bentuk timbal, karena asam nitrat panas melarutkan senyawa timbal menjadi ion Pb²⁺). Matriksnya lilin, minyak, pigmen (sering oksida besi dan titanium dioksida), dan pengawet. Gangguan yang mungkin: zat organik yang tidak terurai sempurna dapat menyerap atau menghamburkan cahaya di dalam nyala sehingga sinyal tampak lebih besar; garam dalam jumlah besar dapat mengubah efisiensi pengatoman.
 
@@ -137,7 +137,7 @@ Mengapa pembedaan ini berguna? Karena ketika sebuah hasil diragukan, kita tahu d
 
 Golongkan setiap pernyataan berikut sebagai teknik, metode, prosedur, atau protokol. (a) "Titrasi kompleksometri." (b) "Kesadahan total air ditentukan dengan titrasi EDTA pada pH 10 memakai indikator Eriochrome Black T." (c) "Pipet 50,00 mL sampel ke erlenmeyer 250 mL, tambahkan 2 mL penyangga NH₃/NH₄Cl pH 10 dan 3 tetes indikator, titrasi dengan EDTA 0,01 M sampai warna berubah dari merah anggur menjadi biru." (d) "Standar nasional untuk uji kesadahan air minum, yang mensyaratkan satu blangko dan satu bahan acuan setiap sepuluh sampel."
 
-**Perkiraan.** Bayangkan dua orang diberi petunjuk itu. Jika keduanya masih bebas memilih pereaksi dan urutan kerja, petunjuk tersebut masih bersifat umum.
+**Perkiraan.** Keempat pernyataan makin lama makin rinci, jadi urutannya kemungkinan besar teknik, metode, prosedur, lalu protokol. Ujinya sederhana: makin banyak keputusan yang sudah diambil oleh sebuah pernyataan (analit, pH, takaran, aturan mutu), makin tinggi tingkatnya.
 
 **Penyelesaian.** (a) Teknik: prinsip umum mengukur volume pereaksi pembentuk kompleks. (b) Metode: teknik itu diterapkan pada analit tertentu (Ca²⁺ dan Mg²⁺) dalam matriks tertentu (air), dengan kondisi kimia yang dipilih. (c) Prosedur: langkah rinci yang dapat diikuti di laboratorium. (d) Protokol: ketentuan resmi yang juga mengatur pengendalian mutu.
 
@@ -191,7 +191,7 @@ Seorang warga mengeluh air sumurnya berbau logam dan meninggalkan noda kuning ke
 
 **Rencana.** Ikuti sembilan tahap Gambar 1.1, mulai dari keputusan yang akan diambil.
 
-**Perkiraan.** Dua sumur bisa sama-sama meninggalkan noda dengan penyebab berbeda. Rencana yang baik perlu menghubungkan keluhan, sampel yang mewakili, dan pengukuran pembanding.
+**Perkiraan.** Noda kuning kecokelatan menunjuk ke besi, jadi besi hampir pasti analit utama, dan mangan perlu ikut diperiksa karena sering menyertai besi dalam air sumur. Keputusannya hanya ya atau tidak memasang saringan, sehingga ketelitian sedang sudah cukup asal kadar dapat dibandingkan dengan batas sekitar 0,3 mg/L. Galat terbesar kemungkinan datang dari sampling dan penyimpanan sampel, bukan dari alat ukurnya.
 
 **Penyelesaian.**
 
@@ -315,7 +315,7 @@ dan batas kuantitasi $10 \times 0{,}0012 / 0{,}155 = 0{,}077$ ppm.
 
 Pada metode yang sama, nikel juga memberi serapan dengan kemiringan 0,0062 per ppm. Sebuah sampel mengandung 2,0 ppm tembaga dan 10 ppm nikel. Hitung koefisien selektivitas dan galat relatif bila nikel diabaikan.
 
-**Perkiraan.** Nikel lima kali lebih banyak daripada tembaga. Kalikan perbandingan kepekaan dengan lima untuk menaksir seberapa besar sinyal tambahan terhadap sinyal tembaga.
+**Perkiraan.** Kepekaan nikel kira-kira seperdua puluh lima kepekaan tembaga (0,0062 lawan 0,155), tetapi nikel hadir lima kali lebih banyak. Sumbangannya terhadap sinyal karena itu sekitar 5/25, atau seperlima sinyal tembaga, sehingga kadar tembaga akan terbaca kira-kira 20 % terlalu tinggi.
 
 **Penyelesaian.** $k_\text{Ni,Cu} = 0{,}0062/0{,}155 = 0{,}040$. Sinyal tembaga $0{,}155 \times 2{,}0 = 0{,}310$; sumbangan nikel $0{,}0062 \times 10 = 0{,}062$. Bila seluruh sinyal 0,372 dianggap berasal dari tembaga, kadar yang dilaporkan $0{,}372/0{,}155 = 2{,}4$ ppm, terlalu tinggi 20 %.
 

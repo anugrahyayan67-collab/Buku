@@ -116,7 +116,7 @@ Bilangan *a* dan *b* dipilih supaya jumlah atom unsur kunci sama di pembilang da
 
 Hitung faktor gravimetri untuk pasangan berikut: Fe dari Fe₂O₃; S dan SO₃ dari BaSO₄; Ni dari Ni(C₄H₇N₂O₂)₂; P₂O₅, P, dan MgO dari Mg₂P₂O₇; Al dari Al(C₉H₆NO)₃ dan dari Al₂O₃; K dari KB(C₆H₅)₄; Cl dari AgCl; Ca dari CaO dan dari CaC₂O₄·H₂O.
 
-**Perkiraan.** Lingkari unsur yang harus dipertahankan saat mengubah bentuk timbang menjadi analit. Jika yang dilaporkan hanya satu unsur penyusun endapan, faktornya harus lebih kecil dari satu.
+**Perkiraan.** Setiap faktor adalah perbandingan massa analit terhadap massa bentuk timbang, jadi untuk satu unsur yang hanya sebagian dari endapan nilainya pasti di bawah satu. Endapan organik yang besar, seperti oksinat aluminium, memberi faktor sangat kecil, sedangkan oksida seperti CaO atau Fe₂O₃ memberi faktor sekitar 0,7 karena oksigen hanya menyumbang sebagian kecil massanya. Faktor kecil justru menguntungkan: satu miligram analit menjadi belasan miligram endapan.
 
 **Penyelesaian.** Dengan massa molar dari Lampiran A:
 

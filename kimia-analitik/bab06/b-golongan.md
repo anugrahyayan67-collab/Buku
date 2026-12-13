@@ -50,7 +50,7 @@ Sebuah sampel larutan mungkin mengandung salah satu atau beberapa dari Ag⁺, Cu
 
 **Rencana.** Ikuti pohon golongan. Pada setiap cabang, tanyakan ion mana dari daftar yang akan mengendap.
 
-**Perkiraan.** Coret hanya ion yang seharusnya memberikan respons pada kondisi uji. Hasil negatif kurang bermakna jika jumlah ion berada di bawah batas deteksi.
+**Perkiraan.** Daftarnya pendek, dan setiap golongan hanya berisi satu calon: Ag⁺ di golongan I, Cu²⁺ di II, Zn²⁺ di III, dan Ca²⁺ di IV. Jadi setiap hasil positif atau negatif langsung menunjuk satu ion. Yang tidak dapat diputuskan oleh skema ini hanya Na⁺, karena golongan V tidak mempunyai pereaksi pengendap.
 
 **Penyelesaian.** HCl negatif: Ag⁺ tidak terdeteksi (satu-satunya ion golongan I dalam daftar). H₂S dalam asam memberi endapan hitam: dari daftar, hanya Cu²⁺ yang masuk golongan II, dan CuS hitam. Jadi Cu²⁺ ada (penegasan dengan uji amonia di subbab 6.6 tetap perlu). Golongan III negatif: Zn²⁺ tidak terdeteksi. Karbonat memberi endapan putih: dari daftar, hanya Ca²⁺ yang masuk golongan IV. Jadi Ca²⁺ ada. Na⁺ belum diketahui: golongan V tidak mempunyai pereaksi golongan, sehingga natrium harus diuji tersendiri (uji nyala, subbab 6.9).
 

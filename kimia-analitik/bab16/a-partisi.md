@@ -43,9 +43,9 @@ Asam lemah, basa lemah, dan fraksi α (subbab 5.10); pembentukan kompleks dan te
 ::: {.strategi}
 **Jalur baca · 16.1, 16.2, 16.3**
 
-Ikuti jumlah analit di fase air dan fase organik setelah keduanya setimbang.
+Ekstraksi memindahkan analit dari satu pelarut ke pelarut lain yang tidak bercampur, dan jumlah yang pindah ditentukan oleh kesetimbangan pembagian di antara keduanya. Subbab 16.1 memperkenalkan koefisien distribusi, subbab 16.2 menunjukkan bagaimana reaksi samping seperti ionisasi mengubahnya menjadi perbandingan distribusi, dan subbab 16.3 menghitung berapa yang terambil dalam satu kali dan beberapa kali ekstraksi. Ikuti jumlah analit di fase air dan fase organik setelah keduanya setimbang.
 
-**Cek setelah contoh.** Kalikan setiap konsentrasi dengan volume fasenya dahulu. Jumlah mol di kedua fase harus kembali ke jumlah awal jika tidak ada kehilangan.
+**Cek setelah contoh.** Kalikan setiap konsentrasi dengan volume fasenya sebelum membandingkan; bila tidak ada kehilangan, jumlah mol di kedua fase harus kembali ke jumlah awal.
 :::
 
 ## 16.1 Partisi di antara dua pelarut: koefisien distribusi

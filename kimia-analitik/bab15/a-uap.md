@@ -45,9 +45,9 @@ Kesetimbangan dan tetapan kesetimbangan (Bab 4); titrasi asam basa dan indikator
 ::: {.strategi}
 **Jalur baca · 15.1, 15.2, 15.3**
 
-Bedakan komposisi cairan yang sedang mendidih dari komposisi uap yang baru terbentuk.
+Distilasi memisahkan cairan berdasarkan kemudahan menguap, dan seluruh bab ini bertumpu pada satu kenyataan: uap di atas cairan yang mendidih lebih kaya akan komponen yang mudah menguap. Subbab 15.1 membahas tekanan uap dan titik didih, subbab 15.2 memakai hukum Raoult untuk menghitung komposisi cairan dan uap pada diagram suhu–komposisi, dan subbab 15.3 meringkas mudah-sukarnya pemisahan dalam satu angka, volatilitas relatif. Selalu bedakan komposisi cairan yang sedang mendidih dari komposisi uap yang baru terbentuk.
 
-**Cek setelah contoh.** Pada diagram kesetimbangan, ikuti satu garis suhu tetap dari cairan ke uap. Periksa komponen mana yang diperkaya dan apakah kedua komposisi mungkin sama.
+**Cek setelah contoh.** Pada diagram suhu–komposisi, ikuti satu garis suhu tetap dari kurva cairan ke kurva uap; uap harus lebih kaya akan komponen yang titik didihnya lebih rendah, kecuali pada azeotrop, tempat kedua komposisi sama.
 :::
 
 ## 15.1 Tekanan uap dan titik didih

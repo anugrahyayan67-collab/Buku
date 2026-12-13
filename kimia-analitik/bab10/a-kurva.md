@@ -44,9 +44,9 @@ Setelah mempelajari bab ini, kamu mampu:
 ::: {.strategi}
 **Jalur baca · 10.1, 10.2, 10.5**
 
-Ikuti dua ion yang membentuk endapan. Salah satunya berlebih sebelum ekuivalen, yang lain sesudahnya.
+Titrasi pengendapan mengikuti dua ion yang saling menangkap menjadi endapan, misalnya perak dan klorida. Subbab 10.1 menyebut syarat reaksi yang layak dipakai, subbab 10.2 menghitung kurvanya, dan subbab 10.5 menunjukkan cara cerdik Mohr menandai titik akhir dengan endapan berwarna kedua. Sebelum titik ekuivalen, ion analit yang berlebih; sesudahnya, ion titran yang berlebih, dan pergantian itulah yang membuat kurva melompat.
 
-**Cek setelah contoh.** Selama endapan ada dan kesetimbangan tercapai, hasil kali aktivitas ion sesuai stoikiometri harus cocok dengan tetapan kelarutannya.
+**Cek setelah contoh.** Selama endapan ada dan kesetimbangan tercapai, hasil kali kedua ion harus sama dengan *K*sp; bila hitunganmu melanggarnya, ada langkah yang keliru.
 :::
 
 ## 10.1 Argentometri dan syarat reaksi pengendapan

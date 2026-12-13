@@ -132,7 +132,7 @@ Golongan terakhir berisi kation yang tidak diendapkan oleh pereaksi golongan man
 
 Satu mililiter sampel mengandung NH₄⁺ 0,010 M. Selama skema golongan, praktikan menambahkan, antara lain, 0,5 mL NH₄Cl 6 M (golongan III). Bandingkan jumlah amonium dari sampel dengan amonium dari pereaksi itu saja. Apa akibatnya bagi uji amonium di golongan V?
 
-**Perkiraan.** Volume pereaksi separuh volume sampel, tetapi konsentrasinya ratusan kali lebih tinggi. Sumbangan amonium pereaksi akan mendominasi uji berikutnya.
+**Perkiraan.** Sampel hanya 1 mL × 0,010 M, sekitar seperseratus milimol amonium, sedangkan setengah mililiter NH₄Cl 6 M membawa beberapa milimol. Pereaksi itu saja sudah ratusan kali lebih banyak, jadi amonium dari sampel akan tenggelam sepenuhnya di golongan V.
 
 **Penyelesaian.** Amonium dari sampel: 1 mL × 0,010 M = 0,010 mmol. Amonium dari NH₄Cl: 0,5 mL × 6 M = 3,0 mmol. Pereaksi menyumbang **300 kali** lebih banyak amonium daripada sampel, belum termasuk NH₃, (NH₄)₂S, dan (NH₄)₂CO₃ yang juga ditambahkan.
 

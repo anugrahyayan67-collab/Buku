@@ -43,9 +43,9 @@ Ekuivalen dan normalitas (subbab 2.5); kesetimbangan dan hukum aksi massa (Bab 5
 ::: {.strategi}
 **Jalur baca · 17.1, 17.3, 17.8**
 
-Pada resin, ikuti jumlah muatan yang tertukar. Pada membran, ikuti komponen yang dapat melintas.
+Bab ini membahas dua cara memisahkan yang tampak berbeda tetapi bekerja dengan gagasan serupa: resin penukar ion menukar ion menurut muatannya, sedangkan membran meloloskan zat menurut ukuran atau muatannya. Subbab 17.1 memperkenalkan struktur dan kapasitas resin, subbab 17.3 memakainya untuk memisahkan dan memekatkan, dan subbab 17.8 membahas osmosis balik yang menjernihkan air laut. Pada resin, ikuti jumlah muatan yang tertukar; pada membran, ikuti komponen yang dapat melintas.
 
-**Cek setelah contoh.** Untuk resin bentuk natrium, satu ion kalsium menggantikan dua ion natrium. Untuk membran ideal, periksa arah aliran air ketika beda tekanan melampaui beda tekanan osmotik.
+**Cek setelah contoh.** Pada resin bentuk natrium, satu ion kalsium menggantikan dua ion natrium karena muatan harus tetap seimbang; pada membran ideal, air baru mengalir dari larutan pekat ke larutan encer bila beda tekanan yang diberikan melampaui beda tekanan osmotik.
 :::
 
 ## 17.1 Resin penukar ion: struktur dan kapasitas

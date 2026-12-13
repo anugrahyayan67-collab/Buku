@@ -45,9 +45,9 @@ Konsentrasi molar dan stoikiometri (Bab 1). Logaritma dan penyelesaian persamaan
 ::: {.strategi}
 **Jalur baca · 4.2, 4.5, 4.12**
 
-Mulai dengan ion yang benar-benar ada sesudah pencampuran. Bedakan keadaan sesaat dan keadaan setimbang.
+Hampir semua metode di buku ini bergantung pada kesetimbangan dalam larutan: endapan yang terbentuk, asam yang terurai, atau kompleks yang stabil. Subbab 4.2 menghubungkan tetapan kesetimbangan dengan energi bebas, subbab 4.5 memakai perbandingan *Q* dan *K*sp untuk meramalkan kapan endapan muncul, dan subbab 4.12 menjelaskan mengapa ion lain dalam larutan menggeser semua tetapan itu. Mulailah setiap soal dengan ion yang benar-benar ada sesudah pencampuran, lalu bedakan keadaan sesaat dari keadaan setimbang.
 
-**Cek setelah contoh.** Untuk larutan yang semula jernih, bandingkan hasil kali aktivitas ion dengan tetapan kelarutan. Lewat jenuh menyatakan kecenderungan. Waktu munculnya kristal juga bergantung pada kinetika.
+**Cek setelah contoh.** Untuk larutan yang semula jernih, bandingkan hasil kali ion dengan *K*sp; nilai yang melewatinya berarti endapan seharusnya terbentuk, walaupun kapan kristal benar-benar muncul masih bergantung pada laju pembentukan inti.
 :::
 
 ## 4.1 Larutan elektrolit dan zat terlarut dalam air

@@ -45,9 +45,9 @@ Seluruh Bab 4, terutama tetapan kesetimbangan dan aljabarnya (subbab 4.2–4.3),
 ::: {.strategi}
 **Jalur baca · 5.2, 5.6, 5.10**
 
-Telusuri satu unsur ketika bentuk kimianya berubah. Jumlah totalnya memberi satu neraca yang harus selalu terpenuhi.
+Bab ini menjawab satu pertanyaan: bagaimana menghitung larutan yang di dalamnya beberapa kesetimbangan berjalan bersamaan? Kuncinya ada di subbab 5.2, tempat kita menulis neraca massa dan neraca muatan, yaitu dua aturan yang tetap berlaku seberapa pun rumit reaksinya. Subbab 5.6 memakai keduanya untuk larutan penyangga, dan subbab 5.10 untuk fraksi dan diagram spesiasi yang merangkum seluruh sistem dalam satu gambar.
 
-**Cek setelah contoh.** Jumlahkan fraksi semua bentuk yang dimasukkan. Hasilnya harus satu. Sesudah itu cek kembali keseimbangan muatan dan spesies yang sempat diabaikan.
+**Cek setelah contoh.** Jumlahkan fraksi semua bentuk zat yang kamu hitung; bila hasilnya tidak satu, ada spesies yang terlupa atau pendekatan yang tidak sah, dan neraca muatan adalah tempat pertama untuk memeriksanya.
 :::
 
 ## 5.1 Mengapa satu persamaan tidak cukup
@@ -139,7 +139,7 @@ Hasil analisis air sumur (mg/L): Ca²⁺ 48,1; Mg²⁺ 14,6; Na⁺ 18,4; K⁺ 3,
 
 **Rencana.** Ubah mg/L menjadi meq/L: bagi dengan massa molar (mmol/L), lalu kalikan dengan besar muatan.
 
-**Perkiraan.** Bandingkan muatan total setelah mengubah massa ke mol dan memperhitungkan valensi. Selisih besar memberi alasan untuk mencari ion yang belum diukur.
+**Perkiraan.** Kation terbesar adalah Ca²⁺, sekitar 2,4 meq/L, dan anion terbesar HCO₃⁻, sekitar 195/61 ≈ 3,2 meq/L. Karena ion lain kecil, jumlah kation mestinya sekitar 4,5 meq/L dan anion sekitar 5 meq/L. Kita sudah bisa menduga neraca ini meleset beberapa persen, bukan mendekati nol.
 
 **Penyelesaian.**
 

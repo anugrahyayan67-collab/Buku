@@ -43,9 +43,9 @@ Setengah reaksi, persamaan Nernst, potensial formal, dan log *K* dari potensial 
 ::: {.strategi}
 **Jalur baca · 13.1, 13.2, 13.5**
 
-Mulailah dengan pasangan yang menyerahkan elektron dan pasangan yang menerimanya.
+Titrasi redoks memindahkan elektron dari analit ke titran, dan potensial larutan memberi tahu seberapa jauh pemindahan itu sudah berjalan. Subbab 13.1 menghitung kurva titrasinya dengan persamaan Nernst, subbab 13.2 menentukan letak titik ekuivalen untuk reaksi yang jumlah elektronnya sama maupun berbeda, dan subbab 13.5 menerapkannya pada permanganometri, titrasi redoks yang paling banyak dipakai. Mulailah setiap soal dengan menentukan pasangan yang menyerahkan elektron dan pasangan yang menerimanya.
 
-**Cek setelah contoh.** Samakan elektron kedua setengah reaksi. Setelah digabung, periksa jumlah setiap atom dan muatan pada kedua sisi sebelum memakai perbandingan mol.
+**Cek setelah contoh.** Samakan jumlah elektron kedua setengah reaksi, gabungkan, lalu periksa jumlah setiap atom dan muatan di kedua sisi sebelum memakai perbandingan mol.
 :::
 
 ## 13.1 Kurva titrasi redoks

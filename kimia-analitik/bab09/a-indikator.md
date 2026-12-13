@@ -42,9 +42,9 @@ Dasar titrimetri: titik ekuivalen, titik akhir, galat titrasi, larutan baku, kur
 ::: {.strategi}
 **Jalur baca · 9.1, 9.3, 9.5**
 
-Bayangkan satu tetes basa masuk ke larutan asam lemah. Catat dahulu apa yang habis bereaksi dan apa yang masih tersisa.
+Bab ini menjawab dua pertanyaan: bagaimana pH berubah selama titrasi asam–basa, dan indikator mana yang berubah warna tepat pada saatnya? Subbab 9.1 menjelaskan mengapa indikator berubah warna dalam rentang sekitar dua satuan pH, subbab 9.3 menghitung kurva titrasi asam lemah, tempat penyangga dan hidrolisis bergantian menguasai pH, dan subbab 9.5 mencocokkan keduanya. Bayangkan setiap tetes basa yang masuk, lalu catat apa yang sudah habis bereaksi dan apa yang masih tersisa.
 
-**Cek setelah contoh.** Periksa pH awal, sekitar setengah ekuivalen, dan saat ekuivalen. Setiap titik dapat dikendalikan spesies berbeda. Cocokkan rentang indikator dengan bagian kurva yang curam.
+**Cek setelah contoh.** Periksa tiga titik pada setiap kurva, yaitu pH awal, setengah ekuivalen, dan ekuivalen, karena masing-masing dikendalikan oleh spesies yang berbeda; indikator yang baik berubah warna di bagian kurva yang paling curam.
 :::
 
 ## 9.1 Indikator asam–basa: teori dan rentang perubahan warna

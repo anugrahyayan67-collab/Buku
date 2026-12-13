@@ -45,9 +45,9 @@ Stoikiometri dan faktor gravimetri sederhana (subbab 1.10, Contoh 1.17); galat s
 ::: {.strategi}
 **Jalur baca · 7.1, 7.5, 7.7**
 
-Tuliskan rumus zat yang ditimbang dan lingkari unsur yang ingin dilaporkan.
+Gravimetri adalah cara tertua dan paling langsung untuk mengukur jumlah zat: ubah analit menjadi endapan murni, lalu timbang. Subbab 7.1 menjelaskan sifat endapan yang kita inginkan, subbab 7.5 membahas pengotor yang ikut terbawa ke dalam endapan dan menjadi sumber galat utama, dan subbab 7.7 mengubah massa endapan menjadi massa analit. Setiap kali menghitung, tuliskan rumus zat yang ditimbang dan tandai unsur yang ingin dilaporkan.
 
-**Cek setelah contoh.** Gunakan perbandingan mol untuk mengubah massa hasil timbang menjadi massa analit. Uji arah galat jika endapan masih menyimpan air.
+**Cek setelah contoh.** Pakai perbandingan mol untuk mengubah massa endapan menjadi massa analit, lalu tanyakan ke arah mana hasilnya bergeser bila endapan masih menyimpan air atau pengotor: keduanya menambah massa, sehingga kadar terbaca terlalu tinggi.
 :::
 
 ## 7.1 Prinsip gravimetri dan sifat endapan yang diinginkan

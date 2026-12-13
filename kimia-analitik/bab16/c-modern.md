@@ -203,7 +203,7 @@ Misalkan laboratorium mengukur satu pestisida dengan kromatografi cair dan spekt
 
 Berapa bagian analit yang pulih saat ekstraksi? Berapa pengaruh matriks terhadap respons?
 
-**Perkiraan.** Respons C tinggal 64 % dari A. Namun B juga lebih rendah daripada A padahal baku di B tidak pernah melewati ekstraksi.
+**Perkiraan.** Respons C hanya 64 % dari A, tetapi B, yang bakunya tidak pernah melewati ekstraksi, juga sudah turun menjadi 80 %. Jadi kehilangan 36 % itu bukan seluruhnya kesalahan ekstraksi; sebagian adalah matriks yang menekan sinyal di alat. Bila kedua pengaruh saling mengalikan, masing-masing kira-kira 0,8, karena 0,8 × 0,8 = 0,64.
 
 **Penyelesaian.** Bandingkan dahulu dua larutan yang hanya berbeda matriksnya. Faktor matriks *B/A* = 800/1 000 = **0,80**. Pada jumlah analit yang sama, respons dalam ekstrak turun 20 %. Sekarang bandingkan dua larutan dengan matriks serupa. Fraksi yang pulih dalam ekstraksi *C/B* = 640/800 = **0,80**. Pemeriksaan silang memberi (*C/B*)(*B/A*) = *C/A* = 0,80 × 0,80 = **0,64**.
 

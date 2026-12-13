@@ -45,9 +45,9 @@ Bab 2, terutama rambatan galat (subbab 2.6), simpangan baku dan derajat kebebasa
 ::: {.strategi}
 **Jalur baca · 3.1, 3.6, 3.11**
 
-Ikuti satu sampel dari tempat pengambilan sampai menjadi titik pada kurva kalibrasi.
+Satu angka di laporan berawal dari segenggam bahan di lapangan, dan setiap langkah di antaranya dapat menambah galat. Subbab 3.1 membahas mengapa sampel yang diambil belum tentu mewakili populasinya, subbab 3.6 mengubah sinyal alat menjadi kadar lewat kurva kalibrasi, dan subbab 3.11 menguji apakah seluruh rangkaian itu memberi hasil yang benar. Ikuti satu sampel dari tempat pengambilan sampai menjadi titik pada kurva kalibrasi, maka bab ini akan terasa sebagai satu cerita.
 
-**Cek setelah contoh.** Tandai langkah yang diuji oleh pengulangan pembacaan alat dan langkah yang luput. Ulangi penalaran itu bila sampel diambil kembali dari lokasi asal.
+**Cek setelah contoh.** Tanyakan langkah mana yang ikut diuji oleh pengulanganmu: mengukur ulang larutan yang sama hanya menguji alat, sedangkan mengambil ulang sampel dari lokasi asal menguji seluruh rantai, termasuk sampling.
 :::
 
 ## 3.1 Sampel dan populasi; galat sampling

@@ -45,9 +45,9 @@ Kesetimbangan kelarutan dan *K*sp (subbab 4.4–4.5); pengaruh pH pada kelarutan
 ::: {.strategi}
 **Jalur baca · 14.1, 14.2, 14.7**
 
-Bayangkan pengganggu hilang hampir seluruhnya, tetapi sebagian analit ikut hilang. Catat keduanya secara terpisah.
+Hampir tidak ada metode yang cukup selektif untuk mengukur analit di tengah semua pengganggunya, sehingga sering kali kita harus memisahkan dulu. Subbab 14.1 menjelaskan kapan pemisahan diperlukan, subbab 14.2 memberi dua ukuran mutunya, yaitu seberapa banyak analit yang pulih dan seberapa banyak pengganggu yang tersisih, dan subbab 14.7 membahas pemisahan lewat penguapan. Bayangkan pengganggu hilang hampir seluruhnya, tetapi sebagian analit ikut hilang, lalu catat keduanya secara terpisah.
 
-**Cek setelah contoh.** Bandingkan fraksi analit yang pulih dengan fraksi pengganggu yang terbawa. Perolehan analit yang tinggi saja belum menjamin hasil yang bebas bias.
+**Cek setelah contoh.** Bandingkan fraksi analit yang pulih dengan fraksi pengganggu yang terbawa; perolehan kembali analit yang tinggi saja belum menjamin hasilnya bebas bias, karena pengganggu yang ikut terbawa tetap menambah sinyal.
 :::
 
 ## 14.1 Mengapa analit harus dipisahkan

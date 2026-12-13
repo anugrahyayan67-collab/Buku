@@ -223,7 +223,7 @@ Satu tablet vitamin C dilarutkan dalam asam metafosfat menjadi 100,0 mL. Alikuot
 
 Misalkan hasil Contoh 13.19 dibulatkan menjadi 376 mg ekuivalen askorbat per tablet. Ada dua kemungkinan. Pada A, seluruh respons berasal dari 376 mg askorbat. Pada B, askorbat sebenarnya 352 mg dan zat lain juga menghabiskan iodin sebanyak yang diperlukan oleh 24 mg askorbat. Kedua larutan diberi tambahan baku setara 40 mg askorbat per tablet. Anggap respons linear, pengganggu tetap, dan semua angka telah dikembalikan ke basis satu tablet. Apakah penambahan baku membedakan A dan B?
 
-**Perkiraan.** Penambahan baku mengubah jumlah askorbat dengan nilai yang sama. Pengganggu di B sudah ada sebelum penambahan.
+**Perkiraan.** Pada kedua kemungkinan, tambahan 40 mg askorbat menghabiskan iodin dengan cara yang sama, sedangkan pengganggu di B sudah ada sebelum dan sesudah penambahan. Selisih kedua pembacaan karena itu sama-sama sekitar 40 mg, sehingga perolehan kembali keduanya sekitar 100 % dan penambahan baku tidak akan membedakan A dari B.
 
 **Penyelesaian.** A menghasilkan 376 + 40 = 416 mg ekuivalen. B menghasilkan 352 + 24 + 40 = 416 mg ekuivalen. Perolehan kembali tambahan pada keduanya ialah (416 − 376)/40 × 100 % = **100 %**. Untuk B, galat relatif laporan awal terhadap kadar sebenarnya ialah (376 − 352)/352 × 100 % = **+6,8 %**.
 

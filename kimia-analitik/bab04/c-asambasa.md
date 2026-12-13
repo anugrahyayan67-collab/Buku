@@ -116,7 +116,7 @@ Ke dalam 25,00 mL HCl 0,1000 M ditambahkan (a) 20,00 mL dan (b) 30,00 mL NaOH 0,
 
 **Rencana.** Hitung mol H⁺ dan OH⁻, kurangkan (reaksi praktis sempurna), lalu bagi sisa pereaksi yang berlebih dengan volume total.
 
-**Perkiraan.** Tandai jumlah mol awal asam. Saat basa yang masuk belum menyamai jumlah itu, larutan masih asam. Sesudah melewatinya, ion berlebih berganti.
+**Perkiraan.** Ada 2,5 mmol HCl. Pada (a) basa yang masuk baru 2,0 mmol, jadi sisa asam 0,5 mmol membuat larutan masih sangat asam, sekitar pH 2. Pada (b) basa berlebih 0,5 mmol, jadi pH-nya kira-kira cermin (a) di sisi basa, sekitar 12.
 
 **Penyelesaian.** H⁺ mula-mula: $25{,}00 \times 0{,}1000 = 2{,}500$ mmol.
 
@@ -246,7 +246,7 @@ Garam terurai sempurna, lalu ionnya dapat bereaksi dengan air. Ion dari asam kua
 
 Hitung pH larutan (a) CH₃COONa 0,10 M; (b) NH₄Cl 0,10 M; (c) Fe(NO₃)₃ 0,010 M (p*K*a Fe³⁺ = 2,19).
 
-**Perkiraan.** Asetat menerima proton dari air dan amonium dapat menyumbangkan proton ke air. Gunakan letak pH terhadap titik netral sebagai pemeriksaan pertama.
+**Perkiraan.** Asetat adalah basa konjugat asam lemah, jadi larutan (a) sedikit basa, kira-kira pH 9. Amonium adalah asam lemah dengan *K*a yang hampir sama besar dengan *K*b asetat, jadi larutan (b) kira-kira cerminnya, sekitar pH 5. Fe³⁺ terhidrat jauh lebih asam (p*K*a 2,19), sehingga larutan (c) mestinya mendekati pH 2.
 
 **Penyelesaian.** (a) $K_\text{b} = 1{,}0 \times 10^{-14}/1{,}75 \times 10^{-5} = 5{,}7 \times 10^{-10}$. $[\text{OH}^-] = \sqrt{5{,}7 \times 10^{-11}} = 7{,}6 \times 10^{-6}$ M (uji: 0,008 %). pOH 5,12, pH 8,88.
 

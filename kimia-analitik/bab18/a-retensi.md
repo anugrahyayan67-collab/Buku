@@ -43,9 +43,9 @@ Koefisien distribusi dan perbandingan distribusi (subbab 16.1 dan 16.2); distrib
 ::: {.strategi}
 **Jalur baca · 18.3, 18.5, 18.6**
 
-Amati posisi pusat puncak dan lebar masing-masing puncak secara terpisah.
+Kromatografi memisahkan zat karena setiap zat menghabiskan waktu yang berbeda di fase diam, dan mutu pemisahan bergantung pada dua hal yang berbeda: seberapa jauh pusat puncak berjauhan dan seberapa lebar setiap puncak. Subbab 18.3 membahas yang pertama melalui faktor retensi dan selektivitas, subbab 18.5 membahas yang kedua melalui persamaan van Deemter, dan subbab 18.6 menggabungkan keduanya menjadi resolusi. Amati posisi pusat puncak dan lebar puncak secara terpisah setiap kali membaca kromatogram.
 
-**Cek setelah contoh.** Bandingkan dua kromatogram dengan jarak pusat yang sama. Bila pita melebar, pemisahan memburuk. Lihat apakah perubahan itu berasal dari retensi, selektivitas, atau efisiensi.
+**Cek setelah contoh.** Bandingkan dua kromatogram dengan jarak pusat puncak yang sama: bila pitanya lebih lebar, pemisahan memburuk, dan tanyakan apakah perubahan itu berasal dari retensi, selektivitas, atau efisiensi kolom.
 :::
 
 ## 18.1 Dari pita warna Tswett ke kromatografi modern
@@ -147,7 +147,7 @@ Pilih sistem kromatografi yang masuk akal untuk setiap tugas, dan sebutkan alasa
 
 **Rencana.** Ajukan tiga pertanyaan secara berurutan: apakah zat itu atsiri dan tahan panas? apakah ia bermuatan? sifat apa yang membedakan zat-zat yang harus dipisahkan (polaritas, muatan, ukuran, kiralitas)?
 
-**Perkiraan.** Periksa lebih dulu apakah analit dapat diuapkan tanpa rusak. Untuk komponen yang tetap di fase cair, pertimbangkan muatan, kepolaran, dan ukuran sebelum memilih sistem.
+**Perkiraan.** Pestisida organoklorin cukup atsiri dan tahan panas, jadi kandidat kuat untuk KG, sedangkan gula dan ion anorganik jelas tidak dapat diuapkan sehingga harus dipisahkan dalam fase cair. Polistirena dan ibuprofen tidak dibedakan oleh kepolaran biasa: yang satu berbeda ukuran molekul, yang lain hanya berbeda susunan ruang, jadi keduanya memerlukan fase diam yang khusus.
 
 **Penyelesaian.** (a) Pestisida organoklorin atsiri, tahan panas, dan berhalogen: **KG** dengan detektor penangkap elektron yang sangat peka terhadap halogen (atau KG-SM). (b) Gula tidak atsiri, sangat polar, dan hampir tidak menyerap UV: **KCKT** dengan kolom amina, HILIC, atau pertukaran ligan, dengan detektor indeks bias (atau detektor hamburan cahaya). (c) Anion anorganik bermuatan dan tidak menyerap UV dengan baik: **kromatografi ion** dengan supresor dan detektor konduktivitas (Contoh 17.20). (d) Yang ditanyakan adalah ukuran: **eksklusi ukuran** (subbab 17.5). (e) Enansiomer hanya berbeda dalam lingkungan kiral: **KCKT dengan fase diam kiral**.
 

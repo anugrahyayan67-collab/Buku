@@ -202,7 +202,7 @@ Mengapa tidak langsung mengencerkan 1 mL larutan induk menjadi 1000 mL? Karena p
 
 Dari larutan induk Fe 1000 mg/L, buatlah larutan kerja 10,0 mg/L, lalu dari larutan kerja itu deret standar 0,50; 1,00; 2,00; dan 4,00 mg/L masing-masing 50,00 mL.
 
-**Perkiraan.** Dari 1 000 ke 10 mg/L sudah diperlukan pengenceran seratus kali. Cek apakah setiap langkah berikutnya masih memungkinkan volume dipindahkan dengan teliti.
+**Perkiraan.** Dari 1000 ke 10 mg/L diperlukan pengenceran seratus kali. Satu langkah 1 mL ke 100 mL memakai volume pipet yang kecil sehingga kurang teliti, jadi lebih aman dua langkah sepuluh kali dengan pipet 10 mL. Untuk standar 0,50 sampai 4,00 mg/L dalam 50 mL, larutan kerja yang diambil kira-kira 2,5 sampai 20 mL.
 
 **Penyelesaian.** *Langkah 1:* pipet 10,00 mL larutan induk ke labu 100 mL, encerkan: 100 mg/L. *Langkah 2:* pipet 10,00 mL larutan 100 mg/L ke labu 100 mL: 10,0 mg/L. *Langkah 3:* untuk setiap standar, $V = c_\text{standar} \times 50{,}00\ \text{mL} / 10{,}0\ \text{mg L}^{-1}$: 2,50; 5,00; 10,00; dan 20,00 mL larutan kerja, masing-masing diencerkan menjadi 50,00 mL dalam labu takar.
 

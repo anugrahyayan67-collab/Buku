@@ -93,7 +93,7 @@ Letakkan dua sistem pada satu tangga. Dua zat yang **daerah dominannya tidak ber
 
 Apakah asam asetat bereaksi dengan Na₂HPO₄ bila keduanya dicampur dalam jumlah mol sama? Berapa *K*-nya?
 
-**Perkiraan.** Bandingkan asam asetat dengan asam yang akan terbentuk ketika hidrogen fosfat menerima proton. Kesetimbangan cenderung menghasilkan asam yang lebih lemah.
+**Perkiraan.** Asam asetat (p*K*a 4,76) jauh lebih kuat daripada H₂PO₄⁻ (p*K*a 7,20) yang terbentuk bila HPO₄²⁻ menerima proton. Proton berpindah ke arah asam yang lebih lemah, jadi reaksi berjalan ke kanan, dan *K*-nya kira-kira 10 pangkat selisih p*K*a, sekitar 10²·⁴ atau beberapa ratus.
 
 **Penyelesaian.** Pada tangga pH, CH₃COOH dominan di bawah 4,76; HPO₄²⁻ dominan antara 7,20 dan 12,35. Daerah keduanya tidak bertumpang tindih: tidak ada pH tempat keduanya sama-sama dominan. Mereka bereaksi:
 
