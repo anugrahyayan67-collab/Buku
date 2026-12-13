@@ -26,7 +26,7 @@ Sebanyak 50,00 mL HCl dititrasi dengan NaOH yang konsentrasinya sama. Hitung pH 
 **Memahami hasil.** Untuk larutan 0,1 M, 40 mL pertama hanya menaikkan pH 0,95 satuan, sedangkan 0,2 mL di sekitar titik ekuivalen (49,9 → 50,1 mL) menaikkannya 6 satuan. Indikator apa pun yang berubah warna antara pH 4 dan 10 memberi titik akhir dalam rentang ±0,1 mL, yaitu ±0,2 %. Itulah sebabnya fenolftalein (berubah sekitar pH 8–10) dan merah metil (sekitar pH 4,4–6,2) sama-sama baik untuk titrasi ini, seperti yang sudah kita lihat di Contoh 8.4. Untuk larutan 0,001 M, lompatan dalam 0,2 mL tinggal 2 satuan pH; fenolftalein, yang baru berubah di atas pH 8, memberi titik akhir yang terlambat.
 :::
 
-<!-- GAMBAR NANTI: kurva titrasi HCl oleh NaOH pada 0,1 M dan 0,001 M (data Contoh 8.16), dengan pita perubahan warna fenolftalein dan merah metil -->
+![Gambar 8.1 Kurva titrasi 50,0 mL HCl oleh NaOH yang sama pekat, pada 0,1 M dan 0,001 M (Contoh 8.16). Pita warna menandai rentang perubahan warna fenolftalein dan merah metil. Pada 0,1 M lompatan pH melewati kedua pita; pada 0,001 M lompatan menyempit sehingga merah metil sudah mulai berubah sebelum titik ekuivalen.](fig/kurva-asam-kuat.png)
 
 ::: {.otak}
 **Otak-atik: berapa besar lompatan bila diencerkan?**
@@ -78,7 +78,7 @@ Garis lurus dari titik 0–4 mL (kemiringan −0,294), 7–9 mL (+0,087), dan 11
 **Memahami hasil.** Kurva pH pada tabel naik hanya 0,6 satuan antara 4 dan 5 mL dan 0,6 lagi antara 5 dan 6 mL: tidak ada lompatan yang dapat dikenali indikator di titik ekuivalen pertama, karena asam asetat 0,005 M sudah mulai bereaksi. Daya hantar memisahkan kedua asam dengan galat sekitar 1 % untuk HCl dan 0,2 % untuk total, hanya dari titik-titik yang **jauh** dari titik ekuivalen. Titik 5 dan 6 mL sendiri membulat (asam asetat sedikit terionisasi di awal cabang kedua), dan itulah sebabnya titik-titik itu tidak dipakai untuk menarik garis. Kemiringan cabang-cabangnya juga "menandatangani" ion yang terlibat, sehingga bentuk kurva sekaligus memeriksa apakah kimianya seperti yang kita kira.
 :::
 
-<!-- GAMBAR NANTI: kurva titrasi konduktometri Contoh 8.17 (data mentah dan terkoreksi), dua garis lurus berpotongan di 10,0 mL -->
+![Gambar 8.2 Titrasi konduktometri. Kiri: HCl 0,0100 M (Contoh 8.17), data apa adanya (lingkaran terbuka) dan terkoreksi pengenceran (titik penuh); dua garis lurus berpotongan di 10,0 mL. Kanan: campuran HCl dan asam asetat (Contoh 8.18); tiga cabang lurus memberi titik ekuivalen 5,04 mL (HCl) dan 9,98 mL (total asam).](fig/konduktometri.png)
 
 ::: {.kuis}
 **Kuis cepat 8.7**
@@ -136,7 +136,7 @@ Turunan kedua berganti tanda dari +128 (di 24,90 mL) ke −1,0 (di 25,00 mL). In
 **Apakah titik belok selalu sama dengan titik ekuivalen?** Tidak persis. Titik belok tepat sama dengan titik ekuivalen hanya bila kurvanya simetris di sekitar titik itu, yaitu untuk reaksi 1 : 1 dengan reaksi yang sangat lengkap. Pada reaksi yang stoikiometrinya tidak 1 : 1, misalnya MnO₄⁻ dengan lima Fe²⁺, kurva potensial tidak simetris dan titik belok sedikit bergeser dari titik ekuivalen (Bab 13). Pada titrasi asam lemah yang sangat encer atau sangat lemah, kelengkapan reaksi yang terbatas juga menggeser titik kemiringan maksimum sedikit ke depan titik ekuivalen. Untuk titrasi biasa pada konsentrasi sekitar 0,1 M pergeseran ini jauh lebih kecil daripada galat buret, sehingga titik belok aman dipakai. Untuk analisis yang sangat teliti, atau bila kurva jelas tidak simetris, titik ekuivalen lebih baik dicari dengan mencocokkan seluruh kurva dengan persamaan kesetimbangannya, atau dengan cara Gran yang tidak memakai titik belok sama sekali.
 :::
 
-<!-- GAMBAR NANTI: tiga panel bertumpuk dengan sumbu V yang sama: kurva pH, turunan pertama (puncak), dan turunan kedua (memotong nol) dari data Contoh 8.19 -->
+![Gambar 8.3 Data Contoh 8.19 (atas), turunan pertama yang memuncak di sekitar titik ekuivalen (tengah), dan turunan kedua yang memotong nol di 24,999 mL (bawah). Kurva tipis di panel atas adalah kurva teoretis yang tidak dibulatkan.](fig/turunan.png)
 
 ### Plot Gran: menemukan titik ekuivalen dari data jauh sebelumnya
 
@@ -176,7 +176,7 @@ Regresi linear (subbab 3.6) memberi kemiringan −1,759 × 10⁻⁵ dan perpoton
 **Memahami hasil.** Tidak ada satu pun titik data yang lebih dekat dari 3 mL ke titik ekuivalen, tetapi titik ekuivalen ditemukan dengan selisih 0,04 mL dari nilai sebenarnya (25,00 mL). Selisih kecil itu berasal dari pembulatan pH ke dua desimal: dengan pH yang tidak dibulatkan, regresi memberi 25,006 mL dan *K*a 1,75 × 10⁻⁵. Pelajaran praktisnya: pembacaan pH meter ke 0,01 satuan menentukan ketelitian plot Gran, karena setiap galat 0,01 pada pH mengubah *G* sekitar 2,3 %. Dan bonusnya, satu titrasi memberi dua hasil sekaligus: kadar dan tetapan keasaman.
 :::
 
-<!-- GAMBAR NANTI: plot Gran dari Contoh 8.20: titik G terhadap Vb, garis regresi diekstrapolasi memotong sumbu di 24,96 mL -->
+![Gambar 8.4 Plot Gran dari Contoh 8.20. Ketujuh titik, semuanya sedikitnya 3 mL sebelum titik ekuivalen, jatuh pada satu garis; ekstrapolasi garis memotong sumbu volume di 24,96 mL.](fig/gran.png)
 
 ::: {.ilmuwan}
 **Jejak ilmuwan · Gunnar Gran dan garis lurus dari kurva S**
