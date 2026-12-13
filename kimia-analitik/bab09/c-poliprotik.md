@@ -120,7 +120,7 @@ Hitung kurva titrasi 25,00 mL Na₂CO₃ 0,0500 M dengan HCl 0,1000 M (sistem te
 |---|---|---|---|---|---|---|---|---|---|
 | pH | 11,50 | 10,32 | 8,97 | 8,34 | 7,71 | 6,35 | 5,29 | 3,98 | 2,71 |
 
-Di sekitar titik ekuivalen pertama, pH hanya turun 1,26 satuan dalam 1 mL (12,0 → 13,0 mL). Fenolftalein memudar sepanjang beberapa persepuluh mililiter, dan *V*F biasanya hanya teliti sampai sekitar 1 %. Titik ekuivalen kedua lebih tajam (2,58 satuan dari 24 ke 26 mL), dan akan jauh lebih tajam bila larutan **dididihkan** sebentar menjelang titik akhir untuk mengusir CO₂ (Contoh 8.7): tanpa H₂CO₃, yang tersisa hanya HCO₃⁻ sedikit, dan pH turun curam.
+Di sekitar titik ekuivalen pertama, pH hanya turun 1,26 satuan dalam 1 mL (12,0 → 13,0 mL). Fenolftalein memudar sepanjang beberapa persepuluh mililiter, dan *V*F biasanya hanya teliti sampai sekitar 1 %. Titik ekuivalen kedua lebih tajam (2,58 satuan dari 24 ke 26 mL), dan akan jauh lebih tajam bila larutan **dididihkan** sebentar menjelang titik akhir untuk mengusir CO₂ (Contoh 8.8): tanpa H₂CO₃, yang tersisa hanya HCO₃⁻ sedikit, dan pH turun curam.
 
 Bagaimana bila kita perlu OH⁻ dan CO₃²⁻ dengan teliti? Ada jalan lain yang memakai kimia, bukan indikator yang lebih baik: **metode Winkler**. Satu alikuot dititrasi sampai jingga metil untuk basa total. Alikuot kedua ditambah BaCl₂ berlebih sehingga karbonat mengendap sebagai BaCO₃, lalu OH⁻ yang tersisa dititrasi dengan fenolftalein tanpa harus menyaring endapan. Titik akhir yang landai diganti dengan titik akhir asam kuat–basa kuat yang tajam.
 :::
@@ -135,7 +135,7 @@ Bagaimana bila kita perlu OH⁻ dan CO₃²⁻ dengan teliti? Ada jalan lain yan
 
 Subbab 8.4 menjelaskan mengapa larutan baku asam dan basa dibakukan terhadap baku primer. Di sini kita melihat hal-hal yang khas untuk titrasi asam–basa.
 
-**Asam baku.** Asam klorida adalah pilihan utama: semua garam kloridanya larut, ia bukan pengoksidasi, dan larutannya stabil bertahun-tahun bila tertutup. Larutan 0,1 M dibuat dengan mengencerkan HCl pekat lalu dibakukan dengan Na₂CO₃ (Contoh 8.7), Tris, atau boraks. HCl juga dapat dibuat sebagai baku primer dari **HCl didih tetap**, campuran azeotrop dengan air (sekitar 20 % HCl) yang komposisinya diketahui teliti sebagai fungsi tekanan udara saat distilasi. Asam sulfat dan asam perklorat dipakai bila klorida mengganggu, atau untuk titrasi yang dipanaskan, karena HCl menguap dari larutan panas.
+**Asam baku.** Asam klorida adalah pilihan utama: semua garam kloridanya larut, ia bukan pengoksidasi, dan larutannya stabil bertahun-tahun bila tertutup. Larutan 0,1 M dibuat dengan mengencerkan HCl pekat lalu dibakukan dengan Na₂CO₃ (Contoh 8.8), Tris, atau boraks. HCl juga dapat dibuat sebagai baku primer dari **HCl didih tetap**, campuran azeotrop dengan air (sekitar 20 % HCl) yang komposisinya diketahui teliti sebagai fungsi tekanan udara saat distilasi. Asam sulfat dan asam perklorat dipakai bila klorida mengganggu, atau untuk titrasi yang dipanaskan, karena HCl menguap dari larutan panas.
 
 **Basa baku.** Natrium hidroksida, dengan dua masalah: ia menyerap CO₂ dan, bila dibiarkan lama dalam botol kaca, ia melarutkan sedikit silikat dari kaca. Karena itu larutan NaOH disimpan dalam botol polietilena yang tertutup rapat dengan tabung pelindung berisi penyerap CO₂ (soda lime atau askarit). Karbonat yang sudah ada disingkirkan dengan membuat larutan dari NaOH 50 % b/b, tempat Na₂CO₃ hampir tidak larut dan mengendap; cairan jernih di atasnya diencerkan dengan air yang telah dididihkan untuk mengusir CO₂.
 

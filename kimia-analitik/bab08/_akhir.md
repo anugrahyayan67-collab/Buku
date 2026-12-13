@@ -4,11 +4,11 @@
 |---|---|---|
 | Gagasan titrasi | analit bereaksi dengan titran yang konsentrasinya diketahui; mmol = *V* (mL) × *c* (M); perbandingan stoikiometri dari persamaan setara; cepat (menit) dan cukup teliti (0,1–0,3 %); Mohr: buret berjepit dan bahasa titrasi modern | 8.1 |
 | Titik ekuivalen dan titik akhir | titik ekuivalen = konsep stoikiometri, titik akhir = pengamatan; galat titrasi = selisih keduanya; galat baca buret ±0,028 mL (dua pembacaan); blanko indikator; galat pH titik akhir membesar pada larutan encer (0,1 M: ±0,02 %; 0,001 M: ±2 %) | 8.2 |
-| Syarat reaksi | stoikiometri tunggal, cepat, lengkap, titik akhir dapat dideteksi; kelengkapan *K* = (1 − *f*)/(*f*²*C*); *f* ≤ 0,1 % pada 0,05 M menuntut *K* ≥ 2 × 10⁷; HOAc layak, NH₄⁺ dan borat tidak; pengendapan: *f* = √*K*sp/*C* | 8.3 |
+| Syarat reaksi | stoikiometri tunggal, cepat, lengkap, titik akhir dapat dideteksi; kelengkapan *K* = (1 − *f*)/(*f*²*C*); *f* ≤ 0,1 % pada 0,05 M menuntut *K* ≥ 2 × 10⁷; HOAc layak, NH₄⁺ dan borat tidak; pengendapan: *f* = √*K*sp/*C*; "cepat" kuantitatif: *t*½ = 1/(*kc*) naik seribu kali di dekat titik ekuivalen; reaksi lambat memerlukan panas, katalis, atau titrasi balik | 8.3 |
 | Larutan baku | baku primer: murni, stabil, tanpa hidrat tak pasti, massa molar besar; KHP, Na₂CO₃, Tris, boraks; NaOH higroskopis dan menyerap CO₂ → dibakukan; rantai baku menambah ketidakpastian (NaOH 0,12 %, HCl lewat NaOH 0,20 %) | 8.4 |
 | Perhitungan | selalu lewat mol; titer = mg analit per mL titran; berat faktor membuat mL = %; normalitas bergantung reaksi (KMnO₄ 0,02 M = 0,10 *N* dalam asam, 0,06 *N* netral) | 8.5 |
-| Cara titrasi | langsung; balik (pereaksi berlebih + blanko; hasil dari selisih); tidak langsung (Ca → oksalat → MnO₄⁻); penggantian (Ag⁺ membebaskan Ni²⁺ dari Ni(CN)₄²⁻, 2 : 1) | 8.6 |
-| Kurva titrasi | sigmoid (besaran logaritmik: pH, pAg, *E*) lawan segmen garis (besaran linear: κ, *A*); lompatan pH ±0,2 % ≈ 14 + 2 log(0,001*C*): turun 2 satuan setiap pengenceran sepuluh kali; konduktometri: koreksi pengenceran, kemiringan sebanding selisih λ | 8.7 |
+| Cara titrasi | langsung; balik (pereaksi berlebih + blanko; hasil dari selisih); tidak langsung (Ca → oksalat → MnO₄⁻); penggantian (Ag⁺ membebaskan Ni²⁺ dari Ni(CN)₄²⁻, 2 : 1); titrasi balik = selisih dua besaran; kelebihan pereaksi 20–100 %, kelebihan besar melipatgandakan ketidakpastian | 8.6 |
+| Kurva titrasi | sigmoid (besaran logaritmik: pH, pAg, *E*) lawan segmen garis (besaran linear: κ, *A*); lompatan pH ±0,2 % ≈ 14 + 2 log(0,001*C*): turun 2 satuan setiap pengenceran sepuluh kali; konduktometri: koreksi pengenceran, kemiringan sebanding selisih λ; konduktometri campuran asam kuat + asam lemah: tiga cabang lurus, dua titik ekuivalen dari titik yang jauh | 8.7 |
 | Deteksi titik akhir | indikator berubah dalam ±1 satuan pH di sekitar p*K*a-nya, harus jatuh dalam lompatan; potensiometri; turunan pertama (puncak) dan kedua (titik nol); Gran: *V*b·10⁻ᵖᴴ = *K*a(*V*e − *V*b) dari data jauh sebelum titik ekuivalen, memberi *V*e dan *K*a | 8.8 |
 | Gravimetri dan otomatis | titran ditimbang (mol/kg), galat baca ≈ 0,001 % lawan 0,15 % buret, bebas suhu; ketelitian lalu dibatasi titik akhir; titrator otomatis: buret bermotor, penambahan adaptif, kurva terekam | 8.9 |
 
@@ -33,40 +33,44 @@
 7. Sebutkan empat syarat reaksi titrasi. Mana yang dapat diatasi dengan mengubah kondisi (suhu, katalis, pelarut), dan mana yang tidak?
 8. Mengapa *K* minimum untuk titrasi makin besar bila larutan makin encer?
 9. Asam asetat dapat dititrasi dengan NaOH, tetapi ion amonium tidak. Jelaskan dengan tetapan reaksinya.
+10. Mengapa reaksi titrasi yang tampak seketika di awal titrasi dapat menjadi lambat di dekat titik ekuivalen?
+11. Sebutkan tiga cara mengatasi reaksi titrasi yang lambat, dan jelaskan apa yang dinaikkan masing-masing (*k* atau *c*).
 
 ## Subbab 8.4: Larutan baku
 
-10. Sebutkan syarat baku primer dan jelaskan mengapa massa molar besar termasuk di dalamnya.
-11. Mengapa larutan NaOH harus dibakukan ulang secara berkala, sedangkan larutan HCl cukup sekali?
-12. Mengapa larutan baku sekunder selalu kurang teliti daripada baku primer yang dipakai untuk membakukannya?
+12. Sebutkan syarat baku primer dan jelaskan mengapa massa molar besar termasuk di dalamnya.
+13. Mengapa larutan NaOH harus dibakukan ulang secara berkala, sedangkan larutan HCl cukup sekali?
+14. Mengapa larutan baku sekunder selalu kurang teliti daripada baku primer yang dipakai untuk membakukannya?
 
 ## Subbab 8.5: Perhitungan volumetri
 
-13. Apa keuntungan dan kerugian memakai titer dalam laboratorium rutin?
-14. Mengapa normalitas sebuah larutan dapat berbeda untuk dua reaksi yang berbeda? Beri contoh.
+15. Apa keuntungan dan kerugian memakai titer dalam laboratorium rutin?
+16. Mengapa normalitas sebuah larutan dapat berbeda untuk dua reaksi yang berbeda? Beri contoh.
 
 ## Subbab 8.6: Titrasi langsung, balik, tidak langsung, dan penggantian
 
-15. Sebutkan keadaan yang membuat titrasi balik lebih baik daripada titrasi langsung.
-16. Mengapa titrasi balik memerlukan blanko, dan apa saja yang ditangkap blanko itu?
-17. Jelaskan prinsip titrasi penggantian dengan contoh, dan sebutkan syarat kestabilan yang harus dipenuhi.
+17. Sebutkan keadaan yang membuat titrasi balik lebih baik daripada titrasi langsung.
+18. Mengapa titrasi balik memerlukan blanko, dan apa saja yang ditangkap blanko itu?
+19. Jelaskan prinsip titrasi penggantian dengan contoh, dan sebutkan syarat kestabilan yang harus dipenuhi.
+20. Mengapa titrasi balik hampir selalu sedikit kurang teliti daripada titrasi langsung, dan bagaimana kelebihan pereaksi memengaruhinya?
 
 ## Subbab 8.7: Kurva titrasi
 
-18. Mengapa kurva dengan sumbu logaritmik berbentuk sigmoid, sedangkan kurva dengan sumbu linear berbentuk segmen garis?
-19. Jelaskan tanpa rumus mengapa pengenceran memperkecil lompatan pH di titik ekuivalen.
-20. Mengapa titik-titik dekat titik ekuivalen kurang berguna pada titrasi konduktometri?
+21. Mengapa kurva dengan sumbu logaritmik berbentuk sigmoid, sedangkan kurva dengan sumbu linear berbentuk segmen garis?
+22. Jelaskan tanpa rumus mengapa pengenceran memperkecil lompatan pH di titik ekuivalen.
+23. Mengapa titik-titik dekat titik ekuivalen kurang berguna pada titrasi konduktometri?
+24. Mengapa daya hantar dapat memisahkan HCl dan asam asetat dalam satu titrasi, padahal kurva pH-nya hampir tidak menunjukkan titik ekuivalen pertama?
 
 ## Subbab 8.8: Mendeteksi titik akhir
 
-21. Bagaimana memilih indikator dari kurva titrasi?
-22. Bandingkan cara turunan dan cara Gran: data mana yang dipakai masing-masing, dan apa kelemahannya?
-23. Mengapa plot Gran memberi *K*a sekaligus titik ekuivalen?
+25. Bagaimana memilih indikator dari kurva titrasi?
+26. Bandingkan cara turunan dan cara Gran: data mana yang dipakai masing-masing, dan apa kelemahannya?
+27. Mengapa plot Gran memberi *K*a sekaligus titik ekuivalen?
 
 ## Subbab 8.9: Titrasi gravimetri dan titrator otomatis
 
-24. Mengapa titrasi gravimetri lebih teliti daripada titrasi volumetri, dan apa yang kemudian membatasi ketelitiannya?
-25. Apa yang tetap menjadi tanggung jawab analis ketika titrasi dikerjakan titrator otomatis?
+28. Mengapa titrasi gravimetri lebih teliti daripada titrasi volumetri, dan apa yang kemudian membatasi ketelitiannya?
+29. Apa yang tetap menjadi tanggung jawab analis ketika titrasi dikerjakan titrator otomatis?
 
 # Soal
 
@@ -90,7 +94,7 @@
 
 *Cara berpikir:* syarat titrasi bukan "asam kuat atau lemah", tetapi **hasil kali** *K*a dan *C*. Asam yang terlalu lemah dapat dititrasi bila dibuat lebih kuat secara kimia (asam borat dengan manitol, Bab 9) atau dititrasi dalam pelarut bukan air yang tidak bersaing sebagai asam (subbab 9.11).
 
-**Soal {{rambat}}.** Cara langsung: galat penimbangan 0,14/212 = 0,066 %, galat buret 0,028/40 = 0,070 %, gabungan √(0,066² + 0,070²) = 0,096 %. Lewat NaOH: 0,20 % (Contoh 8.8). Cara langsung kira-kira dua kali lebih teliti.
+**Soal {{rambat}}.** Cara langsung: galat penimbangan 0,14/212 = 0,066 %, galat buret 0,028/40 = 0,070 %, gabungan √(0,066² + 0,070²) = 0,096 %. Lewat NaOH: 0,20 % (Contoh 8.9). Cara langsung kira-kira dua kali lebih teliti.
 
 *Cara berpikir:* setiap mata rantai pembakuan menambahkan galatnya secara kuadrat. Karena itu laboratorium acuan membakukan setiap titran langsung terhadap baku primer bersertifikat, dan memakai buret yang lebih besar atau titrasi gravimetri untuk menekan galat volume.
 
@@ -113,6 +117,18 @@
 **Soal {{gravtitr}}.** (a) 0,030/18,46 = 0,16 %. (b) 0,003/18,46 = 0,016 %. (c) Penimbangan 0,0002/18,46 = 0,0011 %. Bahkan dengan tetes kecil, galat titik akhir masih lebih dari sepuluh kali galat penimbangan.
 
 *Cara berpikir:* mengganti buret dengan neraca memindahkan galat terbesar dari pembacaan volume ke deteksi titik akhir. Langkah berikutnya bukan neraca yang lebih baik, melainkan deteksi titik akhir yang lebih baik: tetes yang lebih kecil di dekat titik akhir, potensiometri, atau ekstrapolasi Gran.
+
+**Soal {{kinetika}}.** (a) *c* = 0,020 × 0,040/120 = 6,7 × 10⁻⁶ M; *t*½ = 1/(5,0 × 10³ × 6,7 × 10⁻⁶) = 30 s; 99 % bereaksi bila fraksi sisa 1/(1 + *kct*) = 0,01, yaitu *t* = 99/(*kc*) = 2,97 × 10³ s ≈ 50 menit. (b) *c* sepuluh kali lebih besar: 3 s dan 5,0 menit. (c) Warna muncul karena titran berlebih sesaat di sekitar tetes, lalu memudar ketika titran itu habis bereaksi dengan analit yang belum sempat bereaksi.
+
+*Cara berpikir:* yang menentukan bukan *k* saja, tetapi hasil kali *kc*. Di dekat titik ekuivalen *c* menjadi sangat kecil, sehingga titrasi harus diperlambat tepat di bagian akhirnya, atau *c* dibuat besar dengan cara lain.
+
+**Soal {{kelebihan}}.** HCl yang diperlukan CaCO₃ = 2,000 mmol. (a) 25,00 mL: HCl 2,500 mmol, sisa 0,500 mmol, NaOH 5,00 mL. Ketidakpastian suku HCl: √((0,0025)² + (0,1000 × 0,03)²) = 0,0039 mmol; suku NaOH: √((0,0005)² + (0,1000 × 0,028)²) = 0,0028 mmol; gabungan 0,0048 mmol, 0,24 % dari 2,000 mmol. (b) 50,00 mL: sisa 3,000 mmol, NaOH 30,00 mL; suku 0,0058 dan 0,0041 mmol, gabungan 0,0071 mmol, 0,36 %.
+
+*Cara berpikir:* tulis hasil sebagai selisih, lalu tanyakan seberapa besar masing-masing suku. Dengan 25,00 mL, ketidakpastian dari pembacaan volume dominan; dengan 50,00 mL, ketidakpastian konsentrasi yang sebanding dengan jumlah pereaksi mulai menguasai.
+
+**Soal {{konduktocampur}}.** Cabang 1: H⁺ diganti NH₄⁺, perubahan λ = 73,5 − 349,65 = −276,2; kemiringan 0,1 × (−276,2)/100 = −0,276 mS/cm per mL. Cabang 2: HOAc diganti NH₄⁺ + OAc⁻, +0,1 × 114,4/100 = +0,114. Cabang 3: NH₃ berlebih bukan elektrolit (hampir tidak terionisasi di hadapan NH₄⁺), kemiringan mendekati nol.
+
+*Cara berpikir:* untuk setiap cabang, tanyakan ion apa yang hilang dan ion apa yang datang per mililiter titran. Dengan NaOH, cabang ketiga tetap naik tajam karena OH⁻ sangat lincah; dengan NH₃, cabang itu datar, sehingga patahan di titik ekuivalen kedua lebih mudah dibaca.
 
 # Bacaan lanjut
 

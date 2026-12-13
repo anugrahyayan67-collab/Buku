@@ -81,6 +81,7 @@ Setiap kisah di kotak *Jejak ilmuwan* dicek ke sumber yang dapat ditelusuri sebe
 | Gran (8.8) | G. Gran, kimiawan Swedia; Part I bersama rekan di *Acta Chem. Scand.* 4 (1950) 559–577; Part II "Determination of the equivalence point in potentiometric titrations", *Analyst* 77 (1952) 661–671; afiliasi tidak dicantumkan karena belum terkonfirmasi | pubs.rsc.org (doi 10.1039/AN9527700661); en.wikipedia.org/wiki/Gran_plot |
 | Daya hantar ionik molar (Contoh 8.15) | λ° pada 25 °C (S cm² mol⁻¹): H⁺ 349,65; Na⁺ 50,08; Cl⁻ 76,31; OH⁻ 198,0 | *CRC Handbook of Chemistry and Physics*, tabel daya hantar ionik |
 | Baku primer (8.4) | KHP stabil sampai ± 120 °C; Na₂CO₃ dikeringkan 270–300 °C; boraks dapat kehilangan air hidrat | Skoog dkk. ed. 10 Bab 13–16; Vogel ed. 6 |
+| Pendalaman (remake 13 Des 2026) | tetapan laju H⁺ + OH⁻ ≈ 1,4 × 10¹¹ M⁻¹ s⁻¹ (nilai klasik Eigen, **belum dicek ke sumber primer**); nilai *k* lain di Contoh kinetika adalah **ilustrasi rekaan**; autokatalisis Mn²⁺ pada permanganat–oksalat dan suhu sekitar 60 °C (praktik baku); λ OAc⁻ 40,9 dan NH₄⁺ 73,5 S cm² mol⁻¹ (**belum dicek**); data titrasi balik dan konduktometri campuran dihitung di `alat/hitung_bab08.py` |
 
 ## Bab 9
 

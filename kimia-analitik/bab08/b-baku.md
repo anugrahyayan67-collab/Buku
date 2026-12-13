@@ -32,7 +32,7 @@ Gagasan baku primer sudah kita temui di subbab 3.5; di sini kita melihatnya dari
 Natrium hidroksida padat tidak dapat menjadi baku primer. Ia **higroskopis**, sehingga massa yang ditimbang selalu mengandung air dalam jumlah tidak tentu, dan ia **menyerap CO₂** dari udara membentuk Na₂CO₃. Larutannya pun terus menyerap CO₂ selama disimpan. Karena itu larutan NaOH dibuat dengan konsentrasi kira-kira, disimpan dalam botol plastik tertutup yang dilindungi tabung penyerap CO₂, lalu **dibakukan** dengan KHP, dan pembakuan diulang secara berkala. Asam klorida tidak menyerap CO₂ dan stabil, tetapi HCl pekat yang dijual tidak diketahui konsentrasinya dengan teliti, sehingga larutannya juga dibakukan (dengan Na₂CO₃, Tris, atau dengan NaOH yang sudah dibakukan). Kalium permanganat perlahan terurai menjadi MnO₂, natrium tiosulfat diuraikan bakteri dan asam, sehingga keduanya dibakukan secara berkala pula.
 
 ::: {.contoh}
-**Contoh 8.6 · Baku primer mana yang paling teliti untuk ditimbang?**
+**Contoh 8.7 · Baku primer mana yang paling teliti untuk ditimbang?**
 
 Analis ingin menimbang baku primer yang setara dengan 2,50 mmol H⁺ atau OH⁻ (cukup untuk sekitar 25 mL titran 0,1 M). Galat penimbangan (selisih dua penimbangan, masing-masing ±0,1 mg) adalah 0,14 mg. Hitung massa yang harus ditimbang dan galat relatif penimbangan untuk KHP, asam oksalat dihidrat (2 H⁺ per molekul), asam benzoat, Na₂CO₃ (2 H⁺ per molekul sampai titik ekuivalen kedua), Tris (1 H⁺), dan boraks (2 H⁺ per molekul).
 
@@ -53,7 +53,7 @@ Analis ingin menimbang baku primer yang setara dengan 2,50 mmol H⁺ atau OH⁻ 
 :::
 
 ::: {.contoh}
-**Contoh 8.7 · Membakukan HCl dengan natrium karbonat**
+**Contoh 8.8 · Membakukan HCl dengan natrium karbonat**
 
 Sebanyak 220,8 mg Na₂CO₃ (sudah dikeringkan) dilarutkan dan dititrasi dengan HCl sampai titik ekuivalen kedua (indikator merah metil, larutan dididihkan sebentar sebelum titik akhir untuk mengusir CO₂). Volume HCl 39,42 mL. Hitung konsentrasi HCl.
 
@@ -69,7 +69,7 @@ Sebanyak 220,8 mg Na₂CO₃ (sudah dikeringkan) dilarutkan dan dititrasi dengan
 Setiap larutan baku sekunder membawa ketidakpastian dari pembakuannya. Bila NaOH dibakukan dengan KHP, lalu NaOH itu dipakai untuk membakukan HCl, ketidakpastian KHP dan buret pertama terbawa ke HCl, ditambah ketidakpastian buret dan pipet kedua.
 
 ::: {.contoh}
-**Contoh 8.8 · Berapa teliti konsentrasi HCl yang dibakukan lewat NaOH?**
+**Contoh 8.9 · Berapa teliti konsentrasi HCl yang dibakukan lewat NaOH?**
 
 NaOH dibakukan dengan 510 mg KHP (galat penimbangan 0,14 mg) dengan volume titran sekitar 25 mL (galat volume 0,028 mL). Lalu 25,00 mL HCl (pipet, ±0,03 mL) dititrasi dengan NaOH itu (sekitar 25 mL, galat 0,028 mL). Perkirakan galat relatif konsentrasi NaOH dan HCl, dengan menganggap kemurnian KHP dan massa molar sangat teliti.
 
@@ -97,7 +97,7 @@ Di samping cara mol, laboratorium rutin sering memakai dua cara ringkas.
 **Titer** adalah massa analit (biasanya dalam mg) yang setara dengan 1,00 mL titran. Laboratorium yang menganalisis ratusan sampel dengan titran yang sama menghitung titer sekali, lalu setiap hasil cukup dihitung sebagai volume × titer. Titer menyembunyikan stoikiometri di dalam satu bilangan, sehingga cepat dan aman bagi analis rutin, asalkan titer dihitung ulang setiap kali titran dibakukan ulang.
 
 ::: {.contoh}
-**Contoh 8.9 · Titer permanganat untuk besi**
+**Contoh 8.10 · Titer permanganat untuk besi**
 
 Larutan KMnO₄ 0,02000 M dipakai untuk menitrasi Fe²⁺ dalam asam sulfat: MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O. Hitung titer larutan itu dalam mg Fe/mL dan mg Fe₂O₃/mL.
 
@@ -109,9 +109,9 @@ Larutan KMnO₄ 0,02000 M dipakai untuk menitrasi Fe²⁺ dalam asam sulfat: MnO
 Variasi yang lebih ringkas lagi adalah **berat faktor**: massa sampel dipilih sehingga volume titran (dalam mL) langsung sama dengan kadar (dalam %), atau kelipatan sederhana darinya.
 
 ::: {.contoh}
-**Contoh 8.10 · Berat faktor untuk analisis besi**
+**Contoh 8.11 · Berat faktor untuk analisis besi**
 
-Dengan titran Contoh 8.9, berapa gram sampel harus ditimbang supaya setiap 1,00 mL titran berarti 1,000 % Fe?
+Dengan titran Contoh 8.10, berapa gram sampel harus ditimbang supaya setiap 1,00 mL titran berarti 1,000 % Fe?
 
 **Penyelesaian.** Satu mililiter setara dengan 5,5845 mg Fe. Supaya 5,5845 mg Fe adalah 1,000 % dari sampel, massa sampel = 5,5845 mg/0,01000 = 558,45 mg = 0,5585 g.
 
@@ -142,7 +142,7 @@ Tidak setiap analit dapat dititrasi langsung. Ada analit yang bereaksi terlalu l
 Pada titrasi balik, kadar analit berasal dari **selisih** dua jumlah: pereaksi yang ditambahkan dikurangi pereaksi yang tersisa. Seperti setiap besaran yang dihitung dari selisih (Otak-atik subbab 7.7), galatnya dapat membesar, dan jumlah pereaksi yang ditambahkan harus diketahui dengan teliti. Cara terbaik untuk mengetahuinya adalah **titrasi blanko**: pereaksi berlebih dengan volume yang sama dititrasi balik tanpa sampel, dengan perlakuan yang sama (pemanasan, waktu). Blanko sekaligus menangkap perubahan pereaksi selama perlakuan, misalnya NaOH yang menyerap CO₂ saat dipanaskan.
 
 ::: {.contoh}
-**Contoh 8.11 · Asam asetilsalisilat (aspirin) dengan titrasi balik**
+**Contoh 8.12 · Asam asetilsalisilat (aspirin) dengan titrasi balik**
 
 Serbuk tablet aspirin 1,5020 g ditambah 50,00 mL NaOH 0,5000 M dan dipanaskan untuk menghidrolisis ester. Setiap molekul aspirin (C₉H₈O₄, *M* 180,16) mengonsumsi dua OH⁻: satu untuk gugus karboksil, satu untuk hidrolisis ester asetil. Setelah didinginkan, kelebihan NaOH dititrasi dengan HCl 0,5000 M dan memerlukan 16,62 mL. Blanko (50,00 mL NaOH yang sama, dipanaskan tanpa sampel) memerlukan 49,85 mL HCl. Hitung kadar aspirin dalam serbuk, dengan dan tanpa koreksi blanko.
 
@@ -155,8 +155,31 @@ Tanpa blanko (dengan anggapan NaOH yang ditambahkan setara 50,00 mL HCl): (50,00
 **Memahami hasil.** Blanko 49,85 mL, bukan 50,00 mL, menunjukkan bahwa sekitar 0,075 mmol NaOH "hilang" selama pemanasan tanpa sampel (CO₂ dari udara, reaksi dengan kaca). Tanpa koreksi, hasilnya melampaui 100 %, sebuah tanda bahaya yang jelas. Untuk serbuk yang mengandung bahan pengisi, galat yang sama akan tersembunyi sebagai hasil yang hanya sedikit terlalu tinggi. Titer untuk perhitungan rutin adalah 0,5000/2 × 180,16 = 45,04 mg aspirin per mL selisih volume HCl.
 :::
 
+**Berapa banyak pereaksi berlebih?** Titrasi balik menghitung analit sebagai **selisih** dua besaran: mol pereaksi yang ditambahkan dikurangi mol yang tersisa. Ketidakpastian selisih adalah gabungan ketidakpastian kedua suku (rambatan galat, subbab 2.6), sedangkan nilainya sendiri hanya sebesar analit. Makin besar kelebihan pereaksi, makin besar kedua suku dan ketidakpastiannya, padahal selisihnya tetap. Di sisi lain, kelebihan yang terlalu kecil membuat reaksi analit lambat dan mungkin tidak lengkap (Contoh 8.6). Pilihan praktis biasanya kelebihan sekitar 20–100 %.
+
 ::: {.contoh}
-**Contoh 8.12 · Kalsium dalam batu kapur secara tidak langsung**
+**Contoh 8.13 · Harga kelebihan pada titrasi balik**
+
+Analit 2,500 mmol direaksikan dengan pereaksi R 0,1000 M berlebih, lalu sisa R dititrasi dengan titran T 0,1000 M. Konsentrasi R dan T masing-masing mempunyai ketidakpastian relatif 0,10 %; volume R diantarkan dengan ketidakpastian 0,03 mL, dan volume T dibaca dari buret dengan 0,028 mL. Hitung ketidakpastian relatif hasil bila kelebihan R 10 %, 50 %, 100 %, dan 300 %. Bandingkan dengan titrasi langsung 25 mL dengan titran 0,1000 M yang sama telitinya.
+
+**Perkiraan.** Dengan kelebihan 300 %, R = 10 mmol dan sisa 7,5 mmol. Ketidakpastian 0,1 % dari 10 mmol saja sudah 0,010 mmol, 0,4 % dari analit.
+
+**Penyelesaian.** *n*A = *C*R*V*R − *C*T*V*T. Untuk setiap suku, *s*² = (0,0010 *n*)² + (0,1000 × *s*V)²; kedua suku digabung kuadratis.
+
+| Kelebihan | *V*R (mL) | *V*T (mL) | *s*(*n*A) (mmol) | Relatif |
+|---|---|---|---|---|
+| 10 % | 27,50 | 2,50 | 0,0049 | 0,20 % |
+| 50 % | 37,50 | 12,50 | 0,0057 | 0,23 % |
+| 100 % | 50,00 | 25,00 | 0,0069 | 0,28 % |
+| 300 % | 100,00 | 75,00 | 0,0132 | 0,53 % |
+
+Titrasi langsung: *s* = √((0,0025)² + (0,0028)²) = 0,0038 mmol, **0,15 %**.
+
+**Memahami hasil.** Titrasi balik selalu sedikit kurang teliti daripada titrasi langsung yang baik, karena dua konsentrasi dan dua volume ikut menyumbang. Kerugian itu kecil bila kelebihan sedang (0,20–0,28 %), tetapi berlipat bila pereaksi ditambahkan "banyak-banyak supaya aman". Dua siasat mengurangi kerugian ini. Pertama, bakukan R terhadap T secara langsung (blanko seperti pada Contoh 8.12), sehingga yang dipakai hanya **nisbah** keduanya dan sebagian ketidakpastian konsentrasi saling meniadakan. Kedua, pilih kelebihan berdasarkan kebutuhan kimia (laju dan kelengkapan reaksi), bukan kebiasaan.
+:::
+
+::: {.contoh}
+**Contoh 8.14 · Kalsium dalam batu kapur secara tidak langsung**
 
 Batu kapur 0,2500 g dilarutkan, kalsiumnya diendapkan sebagai CaC₂O₄·H₂O, endapan disaring, dicuci bebas oksalat, lalu dilarutkan dalam H₂SO₄ encer. Oksalat yang dilepaskan dititrasi panas dengan KMnO₄ 0,02000 M dan memerlukan 45,26 mL:
 
@@ -172,7 +195,7 @@ Hitung kadar kalsium dan kadar sebagai CaCO₃.
 :::
 
 ::: {.contoh}
-**Contoh 8.13 · Perak dengan titrasi penggantian**
+**Contoh 8.15 · Perak dengan titrasi penggantian**
 
 Paduan perak 0,2000 g dilarutkan dalam asam nitrat, larutannya dinetralkan dan ditambah larutan K₂Ni(CN)₄ berlebih. Perak menggantikan nikel:
 
@@ -188,7 +211,7 @@ Ni²⁺ yang dilepaskan dititrasi dengan EDTA 0,02500 M (1 : 1) dan memerlukan 3
 :::
 
 ::: {.terapan}
-**Terapan: titrasi di laboratorium mutu.** Keempat cara titrasi di subbab ini dipakai setiap hari di industri. Industri susu mengukur **keasaman tertitrasi**: 10 mL susu (sekitar 10,3 g) dititrasi dengan NaOH 0,1 M memakai fenolftalein, dan hasilnya dinyatakan sebagai persen asam laktat (*M* 90,08). Susu segar memerlukan sekitar 1,7 mL, yaitu 0,17 mmol × 90,08 = 15,3 mg atau sekitar 0,15 % asam laktat; nilai yang jauh lebih tinggi menandakan bakteri sudah mengubah laktosa menjadi asam. Kadar protein pangan ditentukan dengan metode Kjeldahl (Bab 9), yang memakai titrasi balik atau titrasi asam borat. Farmakope menetapkan kadar banyak bahan obat, termasuk asam asetilsalisilat, dengan titrasi balik seperti Contoh 8.11, dan kesadahan air ditentukan dengan titrasi EDTA langsung (Bab 11). Titrasi bertahan di zaman instrumen karena murah, cepat, tidak memerlukan kurva kalibrasi, dan hasilnya dapat ditelusuri langsung ke baku primer yang ditimbang.
+**Terapan: titrasi di laboratorium mutu.** Keempat cara titrasi di subbab ini dipakai setiap hari di industri. Industri susu mengukur **keasaman tertitrasi**: 10 mL susu (sekitar 10,3 g) dititrasi dengan NaOH 0,1 M memakai fenolftalein, dan hasilnya dinyatakan sebagai persen asam laktat (*M* 90,08). Susu segar memerlukan sekitar 1,7 mL, yaitu 0,17 mmol × 90,08 = 15,3 mg atau sekitar 0,15 % asam laktat; nilai yang jauh lebih tinggi menandakan bakteri sudah mengubah laktosa menjadi asam. Kadar protein pangan ditentukan dengan metode Kjeldahl (Bab 9), yang memakai titrasi balik atau titrasi asam borat. Farmakope menetapkan kadar banyak bahan obat, termasuk asam asetilsalisilat, dengan titrasi balik seperti Contoh 8.12, dan kesadahan air ditentukan dengan titrasi EDTA langsung (Bab 11). Titrasi bertahan di zaman instrumen karena murah, cepat, tidak memerlukan kurva kalibrasi, dan hasilnya dapat ditelusuri langsung ke baku primer yang ditimbang.
 :::
 
 ::: {.kuis}

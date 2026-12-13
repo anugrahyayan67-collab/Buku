@@ -10,7 +10,7 @@ Ada dua bentuk dasar.
 Mengapa skala logaritmik memberi lompatan? Bayangkan 50,00 mL HCl 0,1 M. Pada awal titrasi [H⁺] = 0,1 M. Setelah 90 % dititrasi, [H⁺] tinggal sekitar 0,005 M; pH baru naik sekitar 1,3 satuan walaupun 45 mL titran sudah ditambahkan. Tetapi antara 99,8 % dan 100,2 %, [H⁺] berubah dari sekitar 10⁻⁴ M menjadi 10⁻¹⁰ M: enam orde besaran dalam 0,2 mL. Logaritma memperbesar perubahan relatif yang raksasa ini, sehingga titik ekuivalen tampak sebagai tebing yang curam.
 
 ::: {.contoh}
-**Contoh 8.14 · Kurva titrasi asam kuat oleh basa kuat**
+**Contoh 8.16 · Kurva titrasi asam kuat oleh basa kuat**
 
 Sebanyak 50,00 mL HCl dititrasi dengan NaOH yang konsentrasinya sama. Hitung pH setelah penambahan 0; 10; 25; 40; 49; 49,9; 50; 50,1; 51; 60; dan 70 mL titran, untuk konsentrasi 0,1000 M dan 0,001000 M.
 
@@ -26,12 +26,12 @@ Sebanyak 50,00 mL HCl dititrasi dengan NaOH yang konsentrasinya sama. Hitung pH 
 **Memahami hasil.** Untuk larutan 0,1 M, 40 mL pertama hanya menaikkan pH 0,95 satuan, sedangkan 0,2 mL di sekitar titik ekuivalen (49,9 → 50,1 mL) menaikkannya 6 satuan. Indikator apa pun yang berubah warna antara pH 4 dan 10 memberi titik akhir dalam rentang ±0,1 mL, yaitu ±0,2 %. Itulah sebabnya fenolftalein (berubah sekitar pH 8–10) dan merah metil (sekitar pH 4,4–6,2) sama-sama baik untuk titrasi ini, seperti yang sudah kita lihat di Contoh 8.4. Untuk larutan 0,001 M, lompatan dalam 0,2 mL tinggal 2 satuan pH; fenolftalein, yang baru berubah di atas pH 8, memberi titik akhir yang terlambat.
 :::
 
-<!-- GAMBAR NANTI: kurva titrasi HCl oleh NaOH pada 0,1 M dan 0,001 M (data Contoh 8.14), dengan pita perubahan warna fenolftalein dan merah metil -->
+<!-- GAMBAR NANTI: kurva titrasi HCl oleh NaOH pada 0,1 M dan 0,001 M (data Contoh 8.16), dengan pita perubahan warna fenolftalein dan merah metil -->
 
 ::: {.otak}
 **Otak-atik: berapa besar lompatan bila diencerkan?**
 
-Dari tabel Contoh 8.14, lompatan pH dari 49,9 ke 50,1 mL adalah 6,0 satuan untuk 0,1 M dan 2,0 satuan untuk 0,001 M; dari 49 ke 51 mL, 8,0 dan 4,0 satuan. Pengenceran seribu kali mengurangi lompatan 4 satuan di kedua lebar jendela. Bisakah kamu meramalkan angka ini tanpa tabel?
+Dari tabel Contoh 8.16, lompatan pH dari 49,9 ke 50,1 mL adalah 6,0 satuan untuk 0,1 M dan 2,0 satuan untuk 0,001 M; dari 49 ke 51 mL, 8,0 dan 4,0 satuan. Pengenceran seribu kali mengurangi lompatan 4 satuan di kedua lebar jendela. Bisakah kamu meramalkan angka ini tanpa tabel?
 
 Sebelum titik ekuivalen, pH ≈ −log(*C* × sisa fraksi/2), karena volume hampir dua kali lipat; sesudahnya, pOH ≈ −log(*C* × kelebihan fraksi/2). Lompatan pH dari kekurangan 0,2 % ke kelebihan 0,2 % kira-kira 14 + 2 log(*C* × 0,001), selama hasilnya tidak mendekati nol. Untuk *C* = 0,1: 14 + 2 × (−4) = 6. Untuk *C* = 0,001: 14 + 2 × (−6) = 2. **Setiap pengenceran sepuluh kali memotong lompatan 2 satuan pH.** Pada 10⁻⁴ M, lompatan dalam jendela ±0,2 % hampir hilang (14 − 14 = 0, dan autoionisasi air meratakannya), dan titrasi dengan indikator menjadi tidak mungkin pada ketelitian itu. Rumus kasar ini menjelaskan aturan praktis yang sering ditulis tanpa alasan: "titrasi asam kuat perlu konsentrasi sekurang-kurangnya sekitar 10⁻³ M".
 :::
@@ -41,7 +41,7 @@ Sebelum titik ekuivalen, pH ≈ −log(*C* × sisa fraksi/2), karena volume hamp
 Pada **titrasi konduktometri**, daya hantar larutan diukur setelah setiap penambahan titran. Daya hantar adalah jumlah sumbangan semua ion, masing-masing sebanding dengan konsentrasinya dan **daya hantar ionik molar**-nya (λ). Ion H⁺ dan OH⁻ jauh lebih lincah dari ion lain, karena mereka berpindah dengan "melompat" dari satu molekul air ke molekul berikutnya (mekanisme Grotthuss), sehingga titrasi asam–basa memberi perubahan daya hantar yang besar.
 
 ::: {.contoh}
-**Contoh 8.15 · Titrasi konduktometri HCl oleh NaOH**
+**Contoh 8.17 · Titrasi konduktometri HCl oleh NaOH**
 
 Sebanyak 100,0 mL HCl 0,0100 M dititrasi dengan NaOH 0,100 M (titran sepuluh kali lebih pekat supaya pengenceran kecil). Daya hantar ionik molar pada pengenceran tak hingga (S cm² mol⁻¹, 25 °C): H⁺ 349,65; Na⁺ 50,08; Cl⁻ 76,31; OH⁻ 198,0. Hitung daya hantar κ (mS/cm) pada penambahan 0 sampai 16 mL, baik apa adanya maupun setelah dikoreksi untuk pengenceran (dikali (*V*₀ + *V*)/*V*₀), dengan menganggap λ tidak bergantung konsentrasi.
 
@@ -57,7 +57,28 @@ Sebanyak 100,0 mL HCl 0,0100 M dititrasi dengan NaOH 0,100 M (titran sepuluh kal
 **Memahami hasil.** Setelah dikoreksi untuk pengenceran, kedua cabang benar-benar lurus. Kemiringannya juga dapat dimengerti: cabang turun berkurang 0,300 mS/cm per mL, sebanding dengan λ(H⁺) − λ(Na⁺) = 299,6; cabang naik bertambah 0,248 mS/cm per mL, sebanding dengan λ(Na⁺) + λ(OH⁻) = 248,1. Perpotongan dua garis tepat di 10,0 mL. Karena titik ekuivalen didapat dari perpotongan garis yang ditarik melalui titik-titik **jauh** dari titik ekuivalen, konduktometri dapat dipakai untuk asam sangat lemah atau larutan sangat encer yang lompatan pH-nya terlalu kecil untuk indikator. Kelemahannya: ion lain yang tidak ikut bereaksi menambah daya hantar latar dan menurunkan kepekaan relatif, sehingga konduktometri buruk untuk sampel yang kaya garam.
 :::
 
-<!-- GAMBAR NANTI: kurva titrasi konduktometri Contoh 8.15 (data mentah dan terkoreksi), dua garis lurus berpotongan di 10,0 mL -->
+**Campuran asam kuat dan asam lemah.** Konduktometri sangat berguna justru ketika kurva pH sulit dibaca. Bila larutan berisi HCl dan asam asetat bersama-sama, kurva pH hanya menunjukkan lompatan kecil di titik ekuivalen pertama, karena asam asetat mulai menyangga sebelum HCl habis. Daya hantar, sebaliknya, berubah kemiringan dengan jelas: selama HCl dinetralkan, H⁺ yang sangat lincah diganti Na⁺; selama asam asetat dinetralkan, molekul HOAc yang hampir tidak menghantar diganti Na⁺ dan OAc⁻; sesudah semuanya habis, Na⁺ dan OH⁻ bertambah.
+
+::: {.contoh}
+**Contoh 8.18 · Satu kurva, dua titik ekuivalen**
+
+Sebanyak 100,0 mL larutan berisi HCl 0,00500 M dan asam asetat 0,00500 M (p*K*a 4,756) dititrasi dengan NaOH 0,100 M. Daya hantar ionik molar seperti Contoh 8.17, ditambah OAc⁻ 40,9 S cm² mol⁻¹. Hitung daya hantar terkoreksi pengenceran pada 0–15 mL, tarik garis lurus pada tiga cabangnya, dan tentukan kedua titik ekuivalen.
+
+**Perkiraan.** Titik ekuivalen di 5,0 mL (HCl) dan 10,0 mL (HOAc). Kemiringan cabang pertama sekitar −0,1 × (349,65 − 50,08)/100 ≈ −0,30 mS/cm per mL; cabang kedua +0,1 × (50,08 + 40,9)/100 ≈ +0,091; cabang ketiga +0,1 × (50,08 + 198,0)/100 ≈ +0,248.
+
+**Penyelesaian.** Pada setiap titik, [H⁺] dihitung dari neraca muatan dengan disosiasi asam asetat diperhitungkan, lalu κ = Σλ*c* dikali (100 + *V*)/100:
+
+| *V* (mL) | 0 | 2 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 13 | 15 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| κ terkoreksi (mS/cm) | 2,137 | 1,542 | 0,964 | 0,747 | 0,750 | 0,825 | 0,910 | 0,998 | 1,087 | 1,335 | 1,831 | 2,327 |
+| pH | 2,30 | 2,53 | 2,98 | 3,55 | 4,19 | 4,59 | 4,94 | 5,36 | 8,21 | 10,95 | 11,42 | 11,64 |
+
+Garis lurus dari titik 0–4 mL (kemiringan −0,294), 7–9 mL (+0,087), dan 11–15 mL (+0,248) berpotongan di **5,04 mL** dan **9,98 mL**.
+
+**Memahami hasil.** Kurva pH pada tabel naik hanya 0,6 satuan antara 4 dan 5 mL dan 0,6 lagi antara 5 dan 6 mL: tidak ada lompatan yang dapat dikenali indikator di titik ekuivalen pertama, karena asam asetat 0,005 M sudah mulai bereaksi. Daya hantar memisahkan kedua asam dengan galat sekitar 1 % untuk HCl dan 0,2 % untuk total, hanya dari titik-titik yang **jauh** dari titik ekuivalen. Titik 5 dan 6 mL sendiri membulat (asam asetat sedikit terionisasi di awal cabang kedua), dan itulah sebabnya titik-titik itu tidak dipakai untuk menarik garis. Kemiringan cabang-cabangnya juga "menandatangani" ion yang terlibat, sehingga bentuk kurva sekaligus memeriksa apakah kimianya seperti yang kita kira.
+:::
+
+<!-- GAMBAR NANTI: kurva titrasi konduktometri Contoh 8.17 (data mentah dan terkoreksi), dua garis lurus berpotongan di 10,0 mL -->
 
 ::: {.kuis}
 **Kuis cepat 8.7**
@@ -71,7 +92,7 @@ Sebanyak 100,0 mL HCl 0,0100 M dititrasi dengan NaOH 0,100 M (titran sepuluh kal
 
 **Indikator** adalah zat yang berubah warna (atau membentuk endapan, atau berpendar) sebagai tanggapan terhadap perubahan besaran yang dititrasi. Indikator asam–basa adalah asam atau basa lemah yang bentuk asam dan bentuk basanya berbeda warna; mata manusia melihat perubahan ketika perbandingan kedua bentuk bergeser dari sekitar 1 : 10 menjadi 10 : 1, yaitu dalam rentang sekitar 2 satuan pH di sekitar p*K*a indikator. Indikator untuk titrasi pengendapan, kompleks, dan redoks bekerja dengan gagasan serupa dan akan dibahas di bab masing-masing.
 
-Aturan memilih indikator mengikuti langsung dari kurva titrasi: **rentang perubahan warna indikator harus jatuh di dalam lompatan kurva**. Bila lompatan lebar (Contoh 8.14, 0,1 M), banyak indikator cocok. Bila lompatan sempit, pilihan menyempit dan galat titrasi membesar. Bila lompatan tidak ada, indikator visual tidak dapat dipakai, dan kita harus beralih ke deteksi instrumental.
+Aturan memilih indikator mengikuti langsung dari kurva titrasi: **rentang perubahan warna indikator harus jatuh di dalam lompatan kurva**. Bila lompatan lebar (Contoh 8.16, 0,1 M), banyak indikator cocok. Bila lompatan sempit, pilihan menyempit dan galat titrasi membesar. Bila lompatan tidak ada, indikator visual tidak dapat dipakai, dan kita harus beralih ke deteksi instrumental.
 
 ### Titrasi potensiometri
 
@@ -80,7 +101,7 @@ Pada **titrasi potensiometri**, potensial sebuah elektrode indikator (elektrode 
 Di mana titik ekuivalen pada kurva potensiometri? Untuk reaksi 1 : 1 dengan kurva simetris, titik ekuivalen adalah **titik belok**, yaitu titik dengan kemiringan terbesar. Untuk menemukannya dengan teliti dari data diskret, kita memakai turunan.
 
 ::: {.contoh}
-**Contoh 8.16 · Titik ekuivalen dari turunan pertama dan kedua**
+**Contoh 8.19 · Titik ekuivalen dari turunan pertama dan kedua**
 
 Asam asetat (25,00 mL, sekitar 0,1 M) dititrasi dengan NaOH 0,1000 M sambil diukur pH-nya. Data di sekitar titik ekuivalen:
 
@@ -115,7 +136,7 @@ Turunan kedua berganti tanda dari +128 (di 24,90 mL) ke −1,0 (di 25,00 mL). In
 **Apakah titik belok selalu sama dengan titik ekuivalen?** Tidak persis. Titik belok tepat sama dengan titik ekuivalen hanya bila kurvanya simetris di sekitar titik itu, yaitu untuk reaksi 1 : 1 dengan reaksi yang sangat lengkap. Pada reaksi yang stoikiometrinya tidak 1 : 1, misalnya MnO₄⁻ dengan lima Fe²⁺, kurva potensial tidak simetris dan titik belok sedikit bergeser dari titik ekuivalen (Bab 13). Pada titrasi asam lemah yang sangat encer atau sangat lemah, kelengkapan reaksi yang terbatas juga menggeser titik kemiringan maksimum sedikit ke depan titik ekuivalen. Untuk titrasi biasa pada konsentrasi sekitar 0,1 M pergeseran ini jauh lebih kecil daripada galat buret, sehingga titik belok aman dipakai. Untuk analisis yang sangat teliti, atau bila kurva jelas tidak simetris, titik ekuivalen lebih baik dicari dengan mencocokkan seluruh kurva dengan persamaan kesetimbangannya, atau dengan cara Gran yang tidak memakai titik belok sama sekali.
 :::
 
-<!-- GAMBAR NANTI: tiga panel bertumpuk dengan sumbu V yang sama: kurva pH, turunan pertama (puncak), dan turunan kedua (memotong nol) dari data Contoh 8.16 -->
+<!-- GAMBAR NANTI: tiga panel bertumpuk dengan sumbu V yang sama: kurva pH, turunan pertama (puncak), dan turunan kedua (memotong nol) dari data Contoh 8.19 -->
 
 ### Plot Gran: menemukan titik ekuivalen dari data jauh sebelumnya
 
@@ -127,14 +148,14 @@ $$[\text{A}^-] \approx \frac{C_b V_b}{V_a + V_b}, \qquad [\text{HA}] \approx \fr
 
 Substitusi ke tetapan kesetimbangan *K*a = [H⁺][A⁻]/[HA] memberi
 
-$$V_b \cdot 10^{-\text{pH}} = K_a (V_e - V_b) \qquad \text{(8.5)}$$
+$$V_b \cdot 10^{-\text{pH}} = K_a (V_e - V_b) \qquad \text{(8.6)}$$
 
 Bila **fungsi Gran** *G* = *V*b · 10⁻ᵖᴴ dialurkan terhadap *V*b, hasilnya garis lurus dengan kemiringan −*K*a yang memotong sumbu *V* tepat di *V*e. (Ketelitian yang lebih tinggi menuntut koefisien aktivitas, yang di sini kita anggap tetap selama titrasi.)
 
 ::: {.contoh}
-**Contoh 8.17 · Plot Gran untuk asam asetat**
+**Contoh 8.20 · Plot Gran untuk asam asetat**
 
-Dari titrasi yang sama dengan Contoh 8.16, data pH di daerah penyangga adalah:
+Dari titrasi yang sama dengan Contoh 8.19, data pH di daerah penyangga adalah:
 
 | *V*b (mL) | 10 | 12 | 14 | 16 | 18 | 20 | 22 |
 |---|---|---|---|---|---|---|---|
@@ -155,14 +176,14 @@ Regresi linear (subbab 3.6) memberi kemiringan −1,759 × 10⁻⁵ dan perpoton
 **Memahami hasil.** Tidak ada satu pun titik data yang lebih dekat dari 3 mL ke titik ekuivalen, tetapi titik ekuivalen ditemukan dengan selisih 0,04 mL dari nilai sebenarnya (25,00 mL). Selisih kecil itu berasal dari pembulatan pH ke dua desimal: dengan pH yang tidak dibulatkan, regresi memberi 25,006 mL dan *K*a 1,75 × 10⁻⁵. Pelajaran praktisnya: pembacaan pH meter ke 0,01 satuan menentukan ketelitian plot Gran, karena setiap galat 0,01 pada pH mengubah *G* sekitar 2,3 %. Dan bonusnya, satu titrasi memberi dua hasil sekaligus: kadar dan tetapan keasaman.
 :::
 
-<!-- GAMBAR NANTI: plot Gran dari Contoh 8.17: titik G terhadap Vb, garis regresi diekstrapolasi memotong sumbu di 24,96 mL -->
+<!-- GAMBAR NANTI: plot Gran dari Contoh 8.20: titik G terhadap Vb, garis regresi diekstrapolasi memotong sumbu di 24,96 mL -->
 
 ::: {.ilmuwan}
 **Jejak ilmuwan · Gunnar Gran dan garis lurus dari kurva S**
 
 Gunnar Gran, kimiawan Swedia, menerbitkan cara linearisasinya dalam dua tahap: bagian pertama bersama rekan-rekannya di *Acta Chemica Scandinavica* pada 1950 (volume 4, halaman 559–577), dan bagian kedua, "Determination of the equivalence point in potentiometric titrations. Part II", di *The Analyst* pada 1952 (volume 77, halaman 661–671). Masalah yang ia tangani sangat praktis. Cara turunan memerlukan data rapat tepat di sekitar titik ekuivalen, padahal di sanalah elektrode paling lambat mantap; dan untuk asam lemah atau larutan encer, lompatan potensial di titik ekuivalen landai, sehingga puncak turunan kabur.
 
-Gagasan Gran adalah membalik pertanyaan. Daripada mencari titik yang paling curam, ia bertanya: **besaran apa yang berubah secara linear terhadap volume titran?** Jawabannya diturunkan langsung dari kesetimbangan, seperti persamaan (8.5), dan berlaku untuk titrasi asam kuat, asam lemah, pengendapan, dan redoks dengan fungsi yang berbeda-beda. Karena data jauh dari titik ekuivalen dipakai, elektrode mantap lebih cepat, larutan lebih stabil, dan penyimpangan dari garis lurus langsung memperlihatkan bila ada sesuatu yang salah, misalnya karbonat dalam titran.
+Gagasan Gran adalah membalik pertanyaan. Daripada mencari titik yang paling curam, ia bertanya: **besaran apa yang berubah secara linear terhadap volume titran?** Jawabannya diturunkan langsung dari kesetimbangan, seperti persamaan (8.6), dan berlaku untuk titrasi asam kuat, asam lemah, pengendapan, dan redoks dengan fungsi yang berbeda-beda. Karena data jauh dari titik ekuivalen dipakai, elektrode mantap lebih cepat, larutan lebih stabil, dan penyimpangan dari garis lurus langsung memperlihatkan bila ada sesuatu yang salah, misalnya karbonat dalam titran.
 
 *Pelajaran untuk kita:* bila sebuah grafik melengkung dan sulit dibaca, cari transformasi yang membuatnya lurus. Garis lurus mudah diekstrapolasi, mudah diuji dengan regresi, dan penyimpangannya langsung terlihat. Cara berpikir ini muncul lagi di plot Lineweaver–Burk, plot Arrhenius, dan kurva kalibrasi.
 :::
@@ -170,19 +191,19 @@ Gagasan Gran adalah membalik pertanyaan. Daripada mencari titik yang paling cura
 ::: {.kuis}
 **Kuis cepat 8.8**
 
-(a) Hanya dengan dua titik data dari Contoh 8.17, (10 mL; pH 4,58) dan (20 mL; pH 5,36), perkirakan titik ekuivalen dengan plot Gran. (b) Mengapa titik nol turunan kedua sama dengan titik kemiringan maksimum kurva?
+(a) Hanya dengan dua titik data dari Contoh 8.20, (10 mL; pH 4,58) dan (20 mL; pH 5,36), perkirakan titik ekuivalen dengan plot Gran. (b) Mengapa titik nol turunan kedua sama dengan titik kemiringan maksimum kurva?
 :::
 
 ## 8.9 Titrasi gravimetri dan titrator otomatis
 
 ### Menimbang titran, bukan mengukur volumenya
 
-Contoh 8.8 memperlihatkan bahwa buret, bukan neraca, adalah sumber galat terbesar dalam titrasi. Buret 50 mL dibaca sampai ±0,02 mL, dan volume yang diantarkan juga bergantung pada suhu, kebersihan dinding, dan lapisan cairan yang tertinggal. Pada **titrasi gravimetri** (titrasi berbobot), titran dimasukkan ke botol semprot atau alat suntik, botol ditimbang sebelum dan sesudah titrasi, dan **massa** titran yang terpakai dicatat. Konsentrasi titran dinyatakan dalam mol per kilogram larutan (molalitas larutan, mol/kg).
+Contoh 8.9 memperlihatkan bahwa buret, bukan neraca, adalah sumber galat terbesar dalam titrasi. Buret 50 mL dibaca sampai ±0,02 mL, dan volume yang diantarkan juga bergantung pada suhu, kebersihan dinding, dan lapisan cairan yang tertinggal. Pada **titrasi gravimetri** (titrasi berbobot), titran dimasukkan ke botol semprot atau alat suntik, botol ditimbang sebelum dan sesudah titrasi, dan **massa** titran yang terpakai dicatat. Konsentrasi titran dinyatakan dalam mol per kilogram larutan (molalitas larutan, mol/kg).
 
 Keuntungannya banyak: neraca analitik membaca 0,1 mg dari belasan gram (ketelitian sekitar 0,001 %), massa tidak bergantung pada suhu, tidak ada koreksi kalibrasi alat gelas, dan tidak ada galat paralaks. Titrasi gravimetri adalah salah satu cara paling teliti untuk membakukan larutan dan dipakai lembaga metrologi untuk menetapkan kemurnian bahan acuan.
 
 ::: {.contoh}
-**Contoh 8.18 · Klorida dengan titrasi gravimetri**
+**Contoh 8.21 · Klorida dengan titrasi gravimetri**
 
 Larutan AgNO₃ yang dibakukan secara gravimetri mempunyai konsentrasi 0,05023 mol/kg larutan. Untuk menitrasi klorida dalam sampel diperlukan 18,4612 g larutan itu. Hitung mmol dan mg klorida. Bandingkan galat relatif pembacaan dengan titrasi volumetri biasa yang memerlukan volume sama (sekitar 18,5 mL), bila ketidakpastian penimbangan 0,2 mg dan ketidakpastian volume buret 0,028 mL.
 
@@ -215,6 +236,9 @@ Kekurangannya pun perlu diketahui. Titrator hanya sebaik elektrodenya dan algori
 - Bila titrasi langsung gagal, gunakan titrasi balik (dengan blanko), tidak langsung, atau penggantian.
 - Kurva sigmoid memberi lompatan di titik ekuivalen yang mengecil 2 satuan pH setiap pengenceran sepuluh kali; kurva segmen garis memberi titik ekuivalen dari perpotongan.
 - Titik ekuivalen dapat dicari dari indikator, turunan kurva potensiometri, atau ekstrapolasi plot Gran dari data jauh sebelum titik ekuivalen.
+
+- Syarat "cepat" kuantitatif: *t*½ = 1/(*kc*) membesar seribu kali di dekat titik ekuivalen; reaksi dengan *k* ≲ 10⁴ M⁻¹ s⁻¹ memerlukan panas, katalis, atau titrasi balik. Titrasi balik menghitung selisih dua besaran; kelebihan pereaksi yang terlalu besar melipatgandakan ketidakpastian.
+- Konduktometri memisahkan asam kuat dan asam lemah dalam satu kurva: tiga cabang lurus dengan kemiringan yang ditentukan daya hantar ion yang diganti; titik dekat titik ekuivalen tidak dipakai.
 :::
 
 ## Menuju bab berikutnya

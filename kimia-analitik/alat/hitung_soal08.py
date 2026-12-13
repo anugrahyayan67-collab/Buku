@@ -94,6 +94,9 @@ q('Turunkan rumus fraksi tak bereaksi *f* di titik ekuivalen untuk titrasi asam 
 print('8.3',Kf,ff,fp,fb,fs,Kamin)
 
 # ---------------- 8.4
+
+ck=0.020*0.040/120.0; kk=5.0e3
+q('Reaksi titrasi berorde dua dengan *k* = 5,0 × 10³ M⁻¹ s⁻¹. Titran 0,020 M ditambahkan setetes (0,040 mL) ke dalam 120 mL larutan yang sudah sangat dekat titik ekuivalen. (a) Hitung konsentrasi tetes itu setelah tercampur, waktu paruhnya, dan waktu sampai 99 % bereaksi. (b) Berapa waktu itu bila titran dan analit sepuluh kali lebih pekat? (c) Mengapa warna titik akhir pada titrasi seperti ini memudar?', f'(a) *c* = {e(ck,2)} M; *t*½ = {f(1/(kk*ck),0)} s; 99 %: {f(99/(kk*ck)/60,0)} menit; (b) sepuluh kali lebih singkat: *t*½ = {f(1/(kk*ck*10),0)} s, 99 % {f(99/(kk*ck*10)/60,1)} menit; (c) titran berlebih sesaat memberi warna, lalu habis dipakai analit yang masih bereaksi lambat', key='kinetika')
 sub('Larutan baku: baku primer, standardisasi, baku sekunder')
 q('Berapa gram KHP harus ditimbang supaya titrasi memerlukan sekitar 35 mL NaOH 0,08 M?', f'{f(0.035*0.08*KHP,4)} g')
 c1=812.4/KHP/(38.62-0.03)
@@ -141,6 +144,12 @@ q('Analit ditentukan dengan menambahkan 50,00 mL HCl 0,1000 M (pipet ±0,05 mL) 
 print('8.6',mMg,pN,nCa,nE,r1,r2)
 
 # ---------------- 8.7
+
+def sback(nA,VR,CR=0.1000):
+    nR=CR*VR; nT=nR-nA
+    sR=math.hypot(0.001*nR,CR*0.03); sT=math.hypot(0.001*nT,0.1000*0.028); s=math.hypot(sR,sT); return nT/0.1000, s, s/nA*100
+r1=sback(2.000,25.00); r2=sback(2.000,50.00)
+q('Batu kapur yang mengandung CaCO₃ 1,000 mmol dilarutkan dalam HCl 0,1000 M berlebih, lalu sisa HCl dititrasi dengan NaOH 0,1000 M. Ketidakpastian relatif kedua konsentrasi 0,10 %, volume HCl yang dipipet 0,03 mL, pembacaan buret 0,028 mL. Hitung volume NaOH dan ketidakpastian relatif mmol HCl yang dipakai CaCO₃ bila HCl yang ditambahkan 25,00 mL dan 50,00 mL. Mengapa HCl tetap harus berlebih?', f'25,00 mL: NaOH {f(r1[0],2)} mL, *s* = {e(r1[1],2)} mmol ({f(r1[2],2)} %); 50,00 mL: NaOH {f(r2[0],2)} mL, *s* = {e(r2[1],2)} mmol ({f(r2[2],2)} %); kelebihan asam diperlukan agar CaCO₃ larut sempurna dan CO₂ dapat diusir sebelum titrasi balik', key='kelebihan')
 sub('Kurva titrasi: sigmoid dan segmen garis')
 q('Sebanyak 50,00 mL HCl 0,0500 M dititrasi dengan NaOH 0,0500 M. Hitung pH setelah penambahan (a) 25,00 mL; (b) 55,00 mL.', f'(a) {f(pH_sa(0.05,50,0.05,25),2)}; (b) {f(pH_sa(0.05,50,0.05,55),2)}')
 q('Pada titrasi 50,00 mL HCl 0,1000 M dengan NaOH 0,1000 M, hitung pH pada 49,95 mL dan 50,05 mL.', f'{f(pH_sa(0.1,50,0.1,49.95),2)} dan {f(pH_sa(0.1,50,0.1,50.05),2)}')
@@ -154,6 +163,9 @@ q('Supaya indikator dengan rentang perubahan 2 satuan pH memberi titik akhir dal
 print('8.7',j,Cmin)
 
 # ---------------- 8.8
+
+lH,lNa,lCl,lOH,lOAc,lNH4=349.65,50.08,76.31,198.0,40.9,73.5
+q('Campuran HCl dan asam asetat (masing-masing 0,00500 M, 100,0 mL) dititrasi konduktometri dengan NH₃ 0,100 M, bukan NaOH. Perkirakan kemiringan ketiga cabang kurva terkoreksi pengenceran (mS/cm per mL; λ NH₄⁺ 73,5, OAc⁻ 40,9, H⁺ 349,65 S cm² mol⁻¹). Mengapa NH₃ memberi titik ekuivalen kedua yang lebih tajam daripada NaOH?', f'cabang 1: −0,1 × ({f(lH,2)} − {f(lNH4,1)})/100 = {f(-0.1*(lH-lNH4)/100,3)}; cabang 2: +0,1 × ({f(lNH4,1)} + {f(lOAc,1)})/100 = +{f(0.1*(lNH4+lOAc)/100,3)}; cabang 3: ≈ 0 (NH₃ berlebih hampir tidak terionisasi); perubahan dari naik ke datar lebih kontras daripada dari +0,087 ke +0,248, dan sisa amonia tidak menaikkan daya hantar', key='konduktocampur')
 sub('Mendeteksi titik akhir: indikator, potensiometri, turunan, dan Gran')
 pts=[(24.8,pH_sa(0.1,25,0.1,24.8)),(24.9,pH_sa(0.1,25,0.1,24.9)),(25.0,pH_sa(0.1,25,0.1,25.0)),(25.1,pH_sa(0.1,25,0.1,25.1)),(25.2,pH_sa(0.1,25,0.1,25.2))]
 pr=[(v,round(p,2)) for v,p in pts]

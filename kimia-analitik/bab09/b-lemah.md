@@ -34,7 +34,7 @@ Hitungan lengkap dengan persamaan induk (subbab 9.6) memberi:
 |---|---|---|---|---|---|---|---|---|---|---|
 | pH | 2,88 | 4,16 | 4,76 | 5,36 | 6,45 | 7,45 | 8,73 | 10,00 | 11,00 | 11,96 |
 
-**Memahami hasil.** Pendekatan per daerah dan hitungan lengkap sesuai sampai 0,01 satuan pH di semua titik yang kita hitung. Bandingkan dengan Contoh 8.14 (HCl 0,1 M): bagian awal kurva asam asetat jauh lebih tinggi (2,88 lawan 1,00) dan miring di daerah penyangga, sedangkan bagian sesudah titik ekuivalen **sama persis**, karena keduanya hanya bergantung pada NaOH berlebih. Akibatnya lompatan di titik ekuivalen lebih pendek: dari 49,9 ke 50,1 mL, pH naik 2,55 satuan, bukan 6. Dan titik ekuivalennya berada di pH 8,73. Indikator yang berubah di pH 4–6, yang sempurna untuk HCl, sama sekali tidak cocok di sini.
+**Memahami hasil.** Pendekatan per daerah dan hitungan lengkap sesuai sampai 0,01 satuan pH di semua titik yang kita hitung. Bandingkan dengan Contoh 8.16 (HCl 0,1 M): bagian awal kurva asam asetat jauh lebih tinggi (2,88 lawan 1,00) dan miring di daerah penyangga, sedangkan bagian sesudah titik ekuivalen **sama persis**, karena keduanya hanya bergantung pada NaOH berlebih. Akibatnya lompatan di titik ekuivalen lebih pendek: dari 49,9 ke 50,1 mL, pH naik 2,55 satuan, bukan 6. Dan titik ekuivalennya berada di pH 8,73. Indikator yang berubah di pH 4–6, yang sempurna untuk HCl, sama sekali tidak cocok di sini.
 :::
 
 <!-- GAMBAR NANTI: kurva titrasi 50,00 mL HOAc 0,1000 M dan HCl 0,1000 M dengan NaOH 0,1000 M pada satu grafik; tandai daerah penyangga, titik setengah ekuivalen (pH = pKa) dan titik ekuivalen pH 8,73; pita fenolftalein dan merah metil -->

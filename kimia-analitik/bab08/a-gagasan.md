@@ -213,6 +213,31 @@ Persamaan (8.3) mengandung *C* di penyebut: syarat kelengkapan bergantung pada k
 Setiap pengenceran seratus kali menaikkan *f* sepuluh kali (*f* ∝ 1/√*C*). Asam asetat 10⁻⁴ M sudah melewati batas 0,1 %, padahal *K* reaksinya 10⁹. Untuk pengendapan, ketergantungannya lebih tajam: *f* = √*K*sp/*C* ∝ 1/*C*. Klorida 10⁻⁴ M dengan AgNO₃ memberi *f* = 0,13, yaitu 13 % klorida belum mengendap di titik ekuivalen. Inilah mengapa titrasi klasik bekerja paling baik pada konsentrasi 10⁻³ M ke atas, dan analit kelumit memerlukan metode lain. Kebalikannya juga berguna: bila sebuah titrasi tampak "tidak tajam", menaikkan konsentrasi (sampel lebih banyak, titran lebih pekat) sering menolong lebih banyak daripada mencari indikator baru.
 :::
 
+**Syarat "cepat" dibuat kuantitatif.** Syarat kedua juga dapat dihitung. Kebanyakan reaksi titrasi berorde dua: laju = *k*[A][T]. Bila A dan T bersisa dalam jumlah sama *c*, waktu paruhnya
+
+$$t_{1/2} = \frac{1}{k\,c} \qquad \text{(8.5)}$$
+
+Perhatikan apa yang terjadi di sepanjang titrasi. Di awal, titran yang masuk bertemu analit berlebih yang pekat, dan reaksinya selesai seketika. Di dekat titik ekuivalen, analit tinggal sangat sedikit dan setetes titran hanya menambah sekitar 10⁻⁵–10⁻⁴ M: *c* di persamaan (8.5) turun seribu kali, dan waktu paruh naik seribu kali. **Reaksi yang tampak cepat di awal titrasi dapat menjadi lambat tepat di tempat yang paling penting.**
+
+::: {.contoh}
+**Contoh 8.6 · Seberapa cepat reaksi titrasi harus berjalan?**
+
+Misalkan reaksi titrasi berorde dua dengan tetapan laju *k* = 1,4 × 10¹¹ M⁻¹ s⁻¹ (seperti H⁺ + OH⁻, salah satu reaksi tercepat dalam air), 10⁶, 10⁴, dan 10² M⁻¹ s⁻¹. Hitung waktu paruh (a) di awal titrasi, dengan *c* = 0,050 M; (b) di dekat titik ekuivalen, dengan *c* = 5 × 10⁻⁵ M (kira-kira satu tetes titran 0,1 M dalam 100 mL). (c) Di dekat titik ekuivalen, berapa lama sampai 99,9 % tetes itu bereaksi?
+
+**Perkiraan.** Untuk *k* = 10² M⁻¹ s⁻¹: di awal 1/(10² × 0,05) = 0,2 s, terasa seketika; di dekat titik ekuivalen 1/(10² × 5 × 10⁻⁵) = 200 s, lebih dari tiga menit untuk separuh tetes saja.
+
+**Penyelesaian.** Untuk orde dua dengan konsentrasi sama, fraksi yang tersisa setelah waktu *t* adalah 1/(1 + *kct*), sehingga 99,9 % bereaksi pada *t* = 999/(*kc*).
+
+| *k* (M⁻¹ s⁻¹) | *t*½ awal | *t*½ dekat TE | 99,9 % dekat TE |
+|---|---|---|---|
+| 1,4 × 10¹¹ | 1,4 × 10⁻¹⁰ s | 1,4 × 10⁻⁷ s | 1,4 × 10⁻⁴ s |
+| 10⁶ | 2 × 10⁻⁵ s | 0,02 s | 20 s |
+| 10⁴ | 0,002 s | 2 s | 33 menit |
+| 10² | 0,2 s | 200 s | 2,3 hari |
+
+**Memahami hasil.** Reaksi asam–basa tidak pernah menjadi masalah. Reaksi dengan *k* sekitar 10⁶ masih cocok, asalkan titran ditambahkan pelan-pelan dan larutan diaduk di dekat titik akhir. Reaksi dengan *k* 10⁴ atau lebih kecil menimbulkan gejala yang khas: warna titik akhir muncul, lalu **memudar** setelah beberapa detik karena reaksi yang tertinggal masih berjalan, dan analis yang menambah titran lagi akan melewati titik ekuivalen. Ada tiga jalan keluar, semuanya menaikkan *k* atau *c*: memanaskan (permanganat dengan oksalat dititrasi pada sekitar 60 °C), menambah katalis (ion Mn²⁺ yang terbentuk sendiri mempercepat reaksi itu, sehingga tetes-tetes pertama lambat lalu reaksi makin cepat), atau beralih ke titrasi balik, tempat pereaksi berlebih yang pekat menjaga *c* tetap besar sampai reaksi selesai (subbab 8.6). Angka *k* di sini dipilih untuk ilustrasi; yang penting adalah ketergantungan *t*½ pada 1/*c*.
+:::
+
 ::: {.kuis}
 **Kuis cepat 8.3**
 

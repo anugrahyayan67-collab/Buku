@@ -121,7 +121,7 @@ Pada 1927 Kolthoff pindah ke Universitas Minnesota untuk membangun program kimia
 
 ## 9.2 Titrasi asam kuat dengan basa kuat
 
-Kurva titrasi HCl dengan NaOH sudah kita hitung di Contoh 8.14. Di sini kita melihatnya sebagai contoh paling sederhana dari cara berpikir yang akan dipakai sepanjang bab: **bagi kurva menjadi daerah, kenali soal kesetimbangan di setiap daerah, lalu selesaikan**.
+Kurva titrasi HCl dengan NaOH sudah kita hitung di Contoh 8.16. Di sini kita melihatnya sebagai contoh paling sederhana dari cara berpikir yang akan dipakai sepanjang bab: **bagi kurva menjadi daerah, kenali soal kesetimbangan di setiap daerah, lalu selesaikan**.
 
 Untuk titrasi asam kuat dengan basa kuat (atau sebaliknya), hanya ada satu reaksi, H⁺ + OH⁻ → H₂O, dengan *K* = 1/*K*w = 10¹⁴. Ada tiga daerah:
 

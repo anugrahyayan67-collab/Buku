@@ -117,3 +117,34 @@ G2=[(v,v*10**-pH_wa(v)) for v in gv]; x2=np.array([g[0] for g in G2]); y2=np.arr
 # 8.18 titrasi gravimetri
 cAg=0.05023; mt=18.4612; n=cAg*mt; print('8.18 mmol',n,' mg Cl',n*35.453)
 print('  rel massa',0.0002/mt*100,' rel volume',0.028/mt*100)
+
+# ===== Pendalaman (remake Des 2026) =====
+import math as _m
+import numpy as _np
+from scipy.optimize import brentq as _bq
+# n1 waktu paruh reaksi orde dua dengan konsentrasi sama c: t1/2 = 1/(k c)
+for k in (1.4e11,1e6,1e4,1e2):
+    print('n1 k',k,'awal (0,05 M)',1/(k*0.05),'dekat TE (5e-5 M)',1/(k*5e-5),'99,9 % pada 5e-5 M',999/(k*5e-5))
+# n2 titrasi balik: analit 2,500 mmol, R dan T 0,1000 M (rel 0,1 % masing-masing), V_R sd 0,03 (pipet/buret), V_T sd 0,028
+nA=2.500
+for ex in (0.10,0.50,1.00,3.00):
+    nR=nA*(1+ex); VR=nR/0.1; VT=nA*ex/0.1
+    sR=_m.hypot(0.001*nR, 0.1*0.03); sT=_m.hypot(0.001*nA*ex, 0.1*0.028)
+    s=_m.hypot(sR,sT); print('n2 ex',ex,'VR',VR,'VT',VT,'s mmol',s,'rel %',s/nA*100)
+# bandingkan titrasi langsung: 25 mL, rel 0,1 % konsentrasi + buret
+print('   langsung rel %',_m.hypot(0.001*nA,0.1*0.028)/nA*100)
+# n3 konduktometri campuran HCl 0,0050 + HOAc 0,0050 dalam 100 mL, NaOH 0,100 M
+lam=dict(H=349.65,Na=50.08,Cl=76.31,OH=198.0,OAc=40.9); Ka=10**-4.756; Kw=1e-14
+def kappa(V):
+    Vt=100+V; Cl=0.5/Vt; Ac=0.5/Vt; Na=0.1*V/Vt
+    f=lambda h: h+Na-(Cl+Ac*Ka/(Ka+h)+Kw/h)
+    h=10**-_bq(lambda pH: f(10**-pH),0,14,xtol=1e-12); OAc=Ac*Ka/(Ka+h); OH=Kw/h
+    k=lam['H']*h+lam['Na']*Na+lam['Cl']*Cl+lam['OAc']*OAc+lam['OH']*OH
+    return k, k*Vt/100, -_m.log10(h)
+for V in (0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15):
+    k,kc,pH=kappa(V); print('n3 V',V,'kappa',round(k,4),'terkoreksi',round(kc,4),'pH',round(pH,2))
+# n3b garis lurus dan perpotongan (data terkoreksi)
+VV=_np.arange(0,16); KC=_np.array([kappa(v)[1] for v in VV])
+a1=_np.polyfit(VV[0:5],KC[0:5],1); a2=_np.polyfit(VV[7:10],KC[7:10],1); a3=_np.polyfit(VV[11:16],KC[11:16],1)
+x12=(a2[1]-a1[1])/(a1[0]-a2[0]); x23=(a3[1]-a2[1])/(a2[0]-a3[0])
+print('n3b kemiringan',a1[0],a2[0],a3[0],'TE1',x12,'TE2',x23)
