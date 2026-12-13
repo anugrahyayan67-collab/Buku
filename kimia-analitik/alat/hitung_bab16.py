@@ -44,3 +44,62 @@ print('== 16.10 SPME')
 K=1000; Vf=0.612e-3; Vs=10
 fr=K*Vf/(K*Vf+Vs); print('fraksi',fr, 'K 1e5',1e5*Vf/(1e5*Vf+Vs))
 print('CO2 kritis 31.0 C 73.8 bar')
+
+print('\n######## Pendalaman (remake)')
+R=8.314; T=298.15
+print('dG pindah I2',-R*T*math.log(85)/1000)
+for lp in (0.88,): print('butanol logP',lp,'pentanol perkiraan +0.5',lp+0.5,'KD x',10**0.5)
+# mengukur KD
+Vaq,c0,Vo,caq=25.0,0.0200,10.0,0.00350
+norg=Vaq*(c0-caq); corg=norg/Vo; print('KD terukur',corg/caq,'corg',corg)
+# menentukan KD & pKa dari D-pH
+KDu,pKau=120,4.80
+for pH in (1.0,6.0):
+    h=10**-pH; print('pH',pH,'D',KDu*h/(h+10**-pKau))
+D6=KDu*1e-6/(1e-6+10**-4.8); Ka_est=1e-6*(120/round(D6,2)-1); print('Ka dari D6 dibulatkan',Ka_est,-L(Ka_est))
+# ekstraksi balik: asam benzoat + naftalena dalam eter 50 mL; kocok dengan 50 mL NaOH pH 12? lalu asamkan & ekstrak lagi
+KDb,Ka=100,10**-4.2
+def Dac(pH): h=10**-pH; return KDb*h/(h+Ka)
+DN=2000 # naftalena netral eter/air ilustratif
+# langkah 1: sampel di eter, kocok dgn NaOH pH 12 volume sama: fraksi benzoat ke air = 1/(1+D)
+fb=1/(1+Dac(12)); fn=1/(1+DN); print('pH12 D benzoat',Dac(12),'benzoat ke air',fb,'naftalena ke air',fn)
+# dua kali
+print('2x benzoat ke air',1-(1-fb)**2,'naftalena',1-(1-fn)**2)
+# langkah 2: air diasamkan pH 2, ekstrak eter 1x volume sama
+print('pH2 D',Dac(2),'ke eter',Dac(2)/(1+Dac(2)))
+# pemisahan benzoat vs fenol dengan pH
+for pH in (6,7,8,9):
+    h=10**-pH; Db=100*h/(h+10**-4.2); Df=30*h/(h+10**-9.99); print('pH',pH,'Dbenz',Db,'Dfenol',Df,'% benz di org',Db/(1+Db)*100,'% fenol org',Df/(1+Df)*100,'beta',Df/Db)
+# penopengan Ni dgn alpha 1e-3, Cu alpha 0.5
+for name,lk,al in (('Cu',1.8,0.5),('Ni',-2.2,1e-3)):
+    ph12=-(lk+L(al))/2-L(0.1); print(name,'pH1/2 dgn penopeng',ph12)
+# ion pair
+for Q in (1e-3,1e-2):
+    print('Q',Q,'D ClO4 Kex1e4',1e4*Q,'D Cl Kex 1',1*Q)
+# Craig potongan n=100
+from math import comb
+def T(n,r,p): return comb(n,r)*p**r*(1-p)**(n-r)
+n=100
+for cut in (58,):
+    a1=sum(T(n,r,0.5) for r in range(0,cut+1)); a2=sum(T(n,r,2/3) for r in range(0,cut+1))
+    print('potong 0..',cut,'zat1',a1,'zat2',a2,'kemurnian zat1 di potongan',a1/(a1+a2),'zat2 di sisanya',(1-a2)/((1-a1)+(1-a2)))
+n=300
+for cut in (174,):
+    a1=sum(T(n,r,0.5) for r in range(0,cut+1)); a2=sum(T(n,r,2/3) for r in range(0,cut+1))
+    print('n300 potong',cut,'zat1',a1,'zat2',a2,'kemurnian1',a1/(a1+a2))
+# cari potongan optimum n=100 (sama kemurnian)
+best=None
+for c in range(50,70):
+    a1=sum(T(100,r,0.5) for r in range(0,c+1)); a2=sum(T(100,r,2/3) for r in range(0,c+1))
+    print(c,round(a1,4),round(a2,4))
+print('-- Soxhlet siklus')
+Vch,laju=60,4.0; tc=Vch/laju; nc=6*60/tc; print('waktu siklus menit',tc,'siklus 6 jam',nc)
+for qc in (0.5,0.8,0.9): print('q per siklus',qc,'tersisa',qc**nc,'siklus utk 99.9%',math.log(1e-3)/math.log(qc))
+print('-- SPE volume tembus')
+V0,k=0.60,2000; VR=V0*(1+k); N=16
+print('VR',VR,'VB 1-2/sqrtN',VR*(1-2/math.sqrt(N)))
+for k2 in (200,50): print('k',k2,'VR',V0*(1+k2),'VB',V0*(1+k2)*(1-2/math.sqrt(N)))
+print('-- CO2 densitas 40C 100/200 bar 0.629/0.840, Chrastil k=5', (0.840/0.629)**5, 'k=8',(0.840/0.629)**8)
+print('-- validasi perolehan kembali')
+sp=50.0; found=41.5; ms=10.0; print('rec',found/sp*100); res=12.3; print('terkoreksi',res/(found/sp))
+print('-- penopengan jendela: Cu 99% pH>=',0.25+1,'Ni 1% pH<=',3.6-1)

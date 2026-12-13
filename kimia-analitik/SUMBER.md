@@ -162,6 +162,8 @@ Setiap kisah di kotak *Jejak ilmuwan* dicek ke sumber yang dapat ditelusuri sebe
 | Lyman C. Craig (16.7) | 1906–1974; Rockefeller Institute sejak 1933; atabrin; distribusi lawan arus JBC 1944; alat kaca otomatis buatan Otto Post (Anal. Chem. 1949) | en.wikipedia.org/wiki/Lyman_C._Craig; en.wikipedia.org/wiki/Countercurrent_distribution; homepages.uc.edu/~jensenwb (Craig Countercurrent Train). Halaman JBC 155 (1944) 519 dari ingatan |
 | Soxhlet, SPME, QuEChERS (16.8, 16.10) | Soxhlet 1879 untuk lemak susu; SPME dikembangkan Pawliszyn (± 1990); QuEChERS Anastassiades dkk., J. AOAC Int. 86 (2003) 412–431 | dari ingatan, belum dicek ke sumber primer |
 | Tetapan | *K*D I₂ CCl₄/air ≈ 85; *K* I₃⁻ ≈ 710; titik kritis CO₂ 31,0 °C dan 73,8 bar; tabel pelarut (kerapatan, titik didih, kelarutan dalam air) | Harris; Christian; Lange; nilai *K*ex Cu/Ni-oksin, *D* Fe/eter = 50 ilustratif |
+| Pendalaman (remake Des 2026) | log *P* 1-butanol 0,88 dan sumbangan CH₂ ≈ +0,5; p*K*a oksin ≈ 5,0 dan 9,8; ekstraksi sinergis TTA + TBP (U, lantanida); 18-mahkota-6 dan K⁺, Pedersen Nobel 1987; perkiraan volume tembus *V*B ≈ *V*R(1 − 2/√*N*) (Hennion); kerapatan CO₂ 40 °C: 0,63 g/mL (100 bar), 0,84 g/mL (200 bar); persamaan Chrastil dengan *k* 3–10; DLLME; kriteria perolehan kembali residu pestisida 70–120 %, RSD ≤ 20 % (pedoman SANTE). Dari ingatan buku teks, **belum dicek ke sumber primer**. | Harris; Skoog; Christian; NIST Webbook (CO₂); pedoman SANTE — perlu dicek |
+
 
 ## Bab 17
 
