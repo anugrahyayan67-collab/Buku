@@ -61,7 +61,7 @@ Buat diagram log konsentrasi sistem karbonat dengan *F* = 0,010 M (p*K*₁ = 6,3
 **Memahami hasil.** Satu sketsa menjawab tiga soal yang dengan aljabar memerlukan tiga cara berbeda (asam lemah, amfoter, basa lemah), dan sekaligus menunjukkan suku mana yang boleh diabaikan. Pada (b) terlihat mengapa pH NaHCO₃ tidak bergantung pada *F*: kedua garis yang berpotongan sama-sama ikut turun bila *F* turun, sehingga titik potongnya hanya bergeser ke bawah, bukan ke samping, sampai garis H⁺ dan OH⁻ ikut berperan. Selisih 0,04 pada (c) juga terbaca: titik potongnya hanya 0,8 satuan dari p*K*₂, tempat kurva HCO₃⁻ yang sebenarnya mulai membulat dan [CO₃²⁻] tidak lagi tepat sama dengan *F*.
 :::
 
-<!-- GAMBAR NANTI: diagram log konsentrasi asetat F = 0,010 M, titik sistem, garis H⁺ dan OH⁻, titik (a) dan (b) Contoh 5.19; juga diagram untuk H₂S/HS⁻/S²⁻ sebagai jembatan ke Bab 6. -->
+![Gambar 5.5 Diagram log konsentrasi. Kiri: asetat *F* = 0,010 M dengan titik sistem (kotak), garis H⁺ (putus-putus) dan OH⁻ (titik-garis); titik (a) dan (b) adalah pH HOAc dan NaOAc 0,010 M. Kanan: karbonat *F* = 0,010 M dengan dua titik sistem; titik-titik menandai pH H₂CO₃, NaHCO₃, dan Na₂CO₃ 0,010 M (Contoh 5.20).](fig/diagram-log.png)
 
 Diagram log konsentrasi akan sangat berguna di Bab 6, untuk sistem H₂S. Pada diagram itu, garis log [S²⁻] naik dengan kemiringan +2 di daerah asam: setiap satuan pH yang dinaikkan menaikkan [S²⁻] seratus kali. Satu garis lurus itu menjelaskan seluruh dasar pemisahan kation dengan sulfida.
 

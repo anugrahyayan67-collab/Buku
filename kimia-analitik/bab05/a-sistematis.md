@@ -200,7 +200,7 @@ dengan sebaran karbon: 70,8 % HCO₃⁻, 29,2 % CO₃²⁻, dan hanya 0,02 % H�
 Hasil ini hanya berlaku untuk larutan tertutup. Air yang bersentuhan dengan udara melarutkan CO₂, yang mengasamkan larutan dan menaikkan kelarutan CaCO₃ beberapa kali lipat lagi. Itulah sebabnya air hujan yang mengandung CO₂ dapat melarutkan batu kapur dan membentuk gua, dan itulah pula asal kesadahan air sumur di daerah kapur.
 :::
 
-<!-- GAMBAR NANTI: kelarutan CaCO₃ satu persamaan lawan sistematis; sebaran spesies karbon. -->
+![Gambar 5.1 Kelarutan CaCO₃ menurut tiga model (kiri): perhitungan satu persamaan, metode sistematis dalam wadah tertutup (Contoh 5.3), dan larutan terbuka ke udara (Otak-atik). Kanan: sebaran karbon terlarut pada larutan jenuh tertutup, pH 9,94; sebagian besar karbonat yang melarut berubah menjadi HCO₃⁻.](fig/caco3.png)
 
 ::: {.otak}
 **Otak-atik: bila CO₂ udara ikut bermain**

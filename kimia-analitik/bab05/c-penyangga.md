@@ -116,7 +116,7 @@ Pada pH 4,756, perubahan 0,10 satuan memerlukan sekitar β × 0,10 = 5,8 mmol HC
 **Memahami hasil.** Kapasitas turun cepat ketika pH menjauh dari p*K*a: satu satuan dari p*K*a, β tinggal sepertiga; dua satuan, tinggal 4 %. Inilah asal aturan praktis "**penyangga efektif dalam rentang p*K*a ± 1**". Aturan itu bukan batas tajam, tetapi di luar rentang itu sebagian besar kapasitas sudah hilang. Untuk memilih penyangga, cari asam lemah yang p*K*a-nya sedekat mungkin dengan pH yang diinginkan. Untuk menaikkan kapasitas, naikkan konsentrasi totalnya.
 :::
 
-<!-- GAMBAR NANTI: β terhadap pH untuk asetat 0,10 M (tiga suku terpisah) dan untuk fosfat; puncak di setiap pKa. -->
+![Gambar 5.3 Kapasitas penyangga β terhadap pH. Kiri: asetat 0,10 M dengan tiga suku persamaan (5.7); suku pasangan HA/A⁻ memuncak 0,058 M di pH = p*K*a, sedangkan suku H⁺ dan OH⁻ menguasai di ujung-ujung skala. Kanan: fosfat 0,10 M (puncak di setiap p*K*, lembah di pH 4,7 dan 9,8 tempat spesies amfoter murni) dan penyangga universal Britton–Robinson (Contoh 5.12), yang lebih rendah tetapi merata.](fig/kapasitas.png)
 
 ::: {.otak}
 **Otak-atik: mengencerkan penyangga sampai habis**

@@ -36,7 +36,7 @@ Hitung kelarutan CaF₂ (*K*sp = 3,9 × 10⁻¹¹) dalam larutan yang pH-nya dij
 **Memahami hasil.** Selama pH di atas sekitar p*K*a + 1 (4,2), asam hampir tidak berpengaruh. Di bawah p*K*a kelarutan naik dengan laju yang diramalkan perkiraan: dari pH 2 ke pH 1, naik 4,5 kali. Pada pH 1 (HCl 0,1 M), CaF₂ 28 kali lebih larut daripada dalam air: sekitar 0,47 g/L. Inilah sebabnya batuan fluorit dapat dilarutkan dengan asam kuat untuk analisis, sedangkan dalam air netral ia hampir tidak larut.
 :::
 
-<!-- GAMBAR NANTI: Logaritma kelarutan CaF₂ dan CaC₂O₄ terhadap pH. Garis putus-putus: kelarutan dalam air. Kelarutan mulai naik ketika pH turun di bawah p*K*a anion yang paling basa. -->
+![Gambar 5.2 Logaritma kelarutan CaF₂ dan CaC₂O₄ terhadap pH. Garis putus-putus: kelarutan dalam air tanpa pengaruh asam; garis titik-titik: p*K*a anion. Kelarutan mulai naik ketika pH turun di bawah p*K*a anion yang paling basa (HF 3,17; HC₂O₄⁻ 4,27).](fig/kelarutan-ph.png)
 
 Kalsium oksalat menunjukkan pola yang sama, tetapi dengan dua tahap protonasi (p*K*a₁ = 1,250, p*K*a₂ = 4,266). Kelarutannya dalam M adalah 4,1 × 10⁻⁵ pada pH 7, 7,0 × 10⁻⁵ pada pH 4, 1,8 × 10⁻⁴ pada pH 3, dan 6,1 × 10⁻⁴ pada pH 2. Fakta ini dipakai dalam penentuan gravimetri kalsium (Bab 7): oksalat ditambahkan ke larutan **asam**, sehingga belum ada endapan; lalu pH dinaikkan perlahan dengan urea yang terurai saat dipanaskan menghasilkan amonia. Karena [C₂O₄²⁻] bebas naik perlahan dan merata di seluruh larutan, kristal CaC₂O₄ tumbuh besar dan murni. Kendali pH di sini adalah kendali atas laju pengendapan.
 

@@ -180,7 +180,7 @@ Untuk fosfat total 0,10 M (p*K* 2,148; 7,199; 12,35), hitung *n̄* dan sumbangan
 
 Bila fraksi semua spesies digambar terhadap pH, diperoleh **diagram spesiasi** (diagram distribusi). Untuk asam karbonat, kurva H₂CO₃ turun dari 1 ke 0 di sekitar pH 6,35, kurva HCO₃⁻ naik lalu turun membentuk "bukit" yang puncaknya di pH 8,34, dan kurva CO₃²⁻ naik di sekitar pH 10,33. Kurva-kurva bertetangga berpotongan pada α = 0,5 tepat di setiap p*K*a. Diagram ini adalah versi lengkap dari diagram tangga Bab 4: diagram tangga hanya menunjukkan spesies mana yang dominan, diagram spesiasi menunjukkan **berapa banyak** setiap spesies.
 
-<!-- GAMBAR NANTI: diagram spesiasi asam karbonat dan asam fosfat (α terhadap pH), titik potong di pKa ditandai. -->
+![Gambar 5.4 Diagram spesiasi asam karbonat (kiri) dan asam fosfat (kanan): fraksi α setiap spesies terhadap pH. Titik: perpotongan di pH = p*K*, tempat dua spesies bertetangga masing-masing 0,5.](fig/spesiasi.png)
 
 ::: {.terapan}
 **Terapan: pengasaman laut.** Diagram spesiasi menjawab banyak pertanyaan praktis sekilas. Pada pH air laut (sekitar 8,1–8,2), karbon anorganik terlarut hampir 98 % berupa HCO₃⁻, sekitar 1 % CO₂ terlarut, dan kurang dari 1 % CO₃²⁻ (dengan p*K*a air tawar; dalam air laut nilai tetapannya berbeda karena kekuatan ionnya tinggi). Ketika lautan menyerap CO₂ dan pH-nya turun, fraksi CO₃²⁻ yang sudah kecil itu makin kecil, sehingga hewan bercangkang kapur lebih sulit membentuk CaCO₃. Inilah inti masalah **pengasaman laut**, dan ia dapat dipahami langsung dari persamaan (5.9).
