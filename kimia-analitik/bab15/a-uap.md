@@ -117,7 +117,7 @@ Distilasi biasanya dilakukan pada tekanan tetap (1 atm), bukan pada suhu tetap. 
 | *T* (°C) | 110,6 | 102,1 | 95,1 | 92,1 | 89,3 | 84,4 | 80,1 |
 | *y*B (uap) | 0 | 0,376 | 0,622 | 0,714 | 0,791 | 0,911 | 1 |
 
-<!-- GAMBAR NANTI: diagram T–x–y benzena–toluena pada 760 mmHg dari tabel di atas; kurva titik gelembung (bawah) dan titik embun (atas), daerah cair, dua fase, uap; garis horizontal (tie line) pada 92,1 °C dari x = 0,50 ke y = 0,714; anak tangga dua kali penguapan–pengembunan menuju benzena. -->
+![Gambar 15.1 Diagram suhu–komposisi benzena–toluena pada 760 mmHg, dihitung dari persamaan Antoine dengan anggapan larutan ideal. Garis hubung pada 92,1 °C menghubungkan cairan *x*B = 0,50 dengan uap pertamanya *y*B = 0,714; mengembunkan uap itu lalu menguapkannya lagi (anak tangga kedua, 86,4 °C) memberi uap *y*B = 0,864. Setiap anak tangga adalah satu "pelat teoretis".](fig/txy.png)
 
 Bacalah diagram ini seperti peta. Campuran *x*B = 0,50 mulai mendidih pada 92,1 °C, dan uap pertamanya *y*B = 0,714. Bila uap itu diembunkan, kita mendapat cairan *x*B = 0,714, yang mendidih pada suhu lebih rendah dan menghasilkan uap yang lebih kaya lagi. Setiap pasangan "uapkan lalu embunkan" adalah satu anak tangga pada diagram, satu **tahap kesetimbangan**. Distilasi fraksional (subbab 15.5) hanyalah cara mengulang anak tangga ini secara otomatis di dalam satu kolom.
 
