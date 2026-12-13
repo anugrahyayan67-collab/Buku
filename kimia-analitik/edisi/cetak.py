@@ -33,6 +33,7 @@ def md2html(md, out, css):
     s = re.sub(r'(<h2 id="[^"]*" class="sub">)\s*([A-E0-9]+\.\d+) ', r'\1<span class="nsub">\2</span>', s)
     s = re.sub(r'<strong>(Contoh \d+\.\d+) · ', r'<strong><span class="cno">\1</span>', s)
     s = s.replace('<strong class="lk">Memahami hasil.</strong>', '<strong class="lk periksa">Memahami hasil.</strong>')
+    s = re.sub(r'\n<p><strong>(\d+\. )', r'\n<p class="langkah"><strong>\1', s)   # langkah bernomor: indentasi gantung seragam
     open(out, 'w').write(s)
 def pembuka(n, out):
     s = open(out).read(); P = f'{E}/_kerja/pembuka'

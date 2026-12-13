@@ -191,3 +191,19 @@ div.ilmuwan { background: #fbf6e9; border-left: 1.6mm solid var(--jingga); borde
 div.ilmuwan > p:first-child > strong:first-child { font-family: Inter, "Liberation Sans", sans-serif; font-size: 9.8pt; font-weight: 700; color: var(--jingga); }
 div.otak { background: #fff; border: .35mm dashed var(--biru); border-radius: 2mm; }
 div.otak > p:first-child > strong:first-child { font-family: Inter, "Liberation Sans", sans-serif; font-size: 9.8pt; font-weight: 700; color: var(--biru); }
+
+/* kerapian paragraf (revisi 13-12): paragraf baru setelah gambar/kotak/tabel/daftar tetap menjorok,
+   langkah bernomor ("1. Merumuskan masalah.") memakai indentasi gantung yang seragam */
+body > :is(figure, div, table, ol, ul) + p { text-indent: 1.5em; }
+body > p.langkah { text-indent: -1.6em !important; padding-left: 1.6em; margin-bottom: .35em; }
+/* halaman depan (revisi 13-12): isi ringkas 18 bab muat satu halaman bersama judulnya;
+   judul subbab panjang di daftar isi turun rata kiri dengan indentasi gantung */
+.toc.halaman h1 { padding-top: 4mm; margin-bottom: 2mm; }
+.ringkas3 .bab { margin-top: .9mm; font-size: 10.4pt; }
+.ringkas3 .bab .no { font-size: 9.4pt; min-width: 7mm; }
+.ringkas3 .bagianbuku { margin-top: 3.4mm; margin-bottom: .6mm; }
+.toc .r { break-inside: avoid; }
+.toc .r .t { text-align: left; hyphens: none; }
+.toc .sub .t { padding-left: 10mm; text-indent: -10mm; max-width: 128mm; }
+.toc .sub .t b { min-width: 10mm; text-indent: 0; }
+.toc .akhir .t { padding-left: 10mm; }
