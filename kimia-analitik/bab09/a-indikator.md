@@ -39,6 +39,14 @@ Setelah mempelajari bab ini, kamu mampu:
 Dasar titrimetri: titik ekuivalen, titik akhir, galat titrasi, larutan baku, kurva titrasi, dan deteksi titik akhir (Bab 8). pH asam dan basa kuat dan lemah, garam (subbab 4.6–4.9); neraca massa dan muatan (subbab 5.2); penyangga dan persamaan Henderson–Hasselbalch (subbab 5.6–5.7); asam poliprotik, spesies amfoter, dan fraksi α (subbab 5.8–5.10). Tetapan dari Lampiran C, *K*w = 1,0 × 10⁻¹⁴, suhu 25 °C, aktivitas diabaikan kecuali disebut.
 :::
 
+::: {.strategi}
+**Jalur baca · 9.1, 9.3, 9.5**
+
+Bayangkan satu tetes basa masuk ke larutan asam lemah. Catat dahulu apa yang habis bereaksi dan apa yang masih tersisa.
+
+**Cek setelah contoh.** Periksa pH awal, sekitar setengah ekuivalen, dan saat ekuivalen. Setiap titik dapat dikendalikan spesies berbeda. Cocokkan rentang indikator dengan bagian kurva yang curam.
+:::
+
 ## 9.1 Indikator asam–basa: teori dan rentang perubahan warna
 
 Indikator asam–basa adalah asam atau basa organik lemah yang bentuk asamnya (HIn) dan bentuk basanya (In⁻) berbeda warna. Perbedaan warna itu berasal dari perubahan struktur: ketika proton lepas, susunan ikatan rangkap terkonjugasi dalam molekul berubah, sehingga panjang gelombang cahaya yang diserapnya bergeser. Fenolftalein, misalnya, tidak berwarna dalam bentuk asamnya karena sistem konjugasinya terputus oleh satu atom karbon sp³, dan menjadi merah keunguan ketika pelepasan proton membuat sistem konjugasi meliputi seluruh molekul.

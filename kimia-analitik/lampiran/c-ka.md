@@ -1,6 +1,6 @@
 # Lampiran C Tetapan Penguraian Asam
 
-Tabel C.1 Tetapan penguraian asam pada 25 °C dan kekuatan ion nol, dinyatakan sebagai p*K*a = −log *K*a. Untuk basa, tabel memuat p*K*a asam konjugatnya; *K*b dihitung dengan $K_\text{b} = K_\text{w}/K_\text{a}$ (subbab 4.9), dengan $K_\text{w} = 1{,}0 \times 10^{-14}$ (lebih tepat 1,01 × 10⁻¹⁴, p*K*w = 13,995). Untuk asam poliprotik, p*K*a ditulis berurutan dari proton pertama. Nilai p*K*a₂ H₂S sangat tidak pasti (perkiraan berkisar 12–19).
+Tabel C.1 Tetapan penguraian asam pada 25 °C dan kekuatan ion nol, dinyatakan sebagai p*K*a = −log *K*a. Untuk basa, tabel memuat p*K*a asam konjugatnya; *K*b dihitung dengan $K_\text{b} = K_\text{w}/K_\text{a}$ (subbab 4.9), dengan $K_\text{w} = 1{,}0 \times 10^{-14}$ (lebih tepat 1,01 × 10⁻¹⁴, p*K*w = 13,995). Untuk asam poliprotik, p*K*a ditulis berurutan dari proton pertama. Nilai p*K*a₂ H₂S dan interpretasi S²⁻ bebas di air diperdebatkan. Gunakan pasangan tetapan yang ditetapkan di subbab 6.3 hanya untuk model latihan di sana.
 
 | Asam | Rumus | p*K*a | *K*a |
 |---|---|---|---|
@@ -22,7 +22,7 @@ Tabel C.1 Tetapan penguraian asam pada 25 °C dan kekuatan ion nol, dinyatakan s
 | asam oksalat | H₂C₂O₄ | 1,250; 4,266 | 5,62 × 10⁻²; 5,42 × 10⁻⁵ |
 | asam ftalat | C₆H₄(COOH)₂ | 2,950; 5,408 | 1,12 × 10⁻³; 3,91 × 10⁻⁶ |
 | asam sitrat | C₃H₅O(COOH)₃ | 3,128; 4,761; 6,396 | 7,45 × 10⁻⁴; 1,73 × 10⁻⁵; 4,02 × 10⁻⁷ |
-| asam sulfida | H₂S | 7,02; sekitar 14 (tidak pasti) | 9,55 × 10⁻⁸; — |
+| asam sulfida | H₂S | 7,02 dan 13,89 (konvensi latihan 6.3) | 9,55 × 10⁻⁸ dan 1,3 × 10⁻¹⁴ (model) |
 | asam sulfit | H₂SO₃ | 1,86; 7,17 | 1,38 × 10⁻²; 6,76 × 10⁻⁸ |
 | asam tartrat | (CHOH)₂(COOH)₂ | 3,036; 4,366 | 9,20 × 10⁻⁴; 4,31 × 10⁻⁵ |
 | ion amonium | NH₄⁺ | 9,244 | 5,70 × 10⁻¹⁰ |

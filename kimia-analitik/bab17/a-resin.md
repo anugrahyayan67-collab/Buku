@@ -40,6 +40,14 @@ Setelah mempelajari bab ini, kamu mampu:
 Ekuivalen dan normalitas (subbab 2.5); kesetimbangan dan hukum aksi massa (Bab 5); konduktivitas molar ion (subbab 12.9); perbandingan distribusi dan ekstraksi berulang (Bab 14 dan 16); sifat koligatif dan tekanan osmotik dari kimia dasar.
 :::
 
+::: {.strategi}
+**Jalur baca · 17.1, 17.3, 17.8**
+
+Pada resin, ikuti jumlah muatan yang tertukar. Pada membran, ikuti komponen yang dapat melintas.
+
+**Cek setelah contoh.** Untuk resin bentuk natrium, satu ion kalsium menggantikan dua ion natrium. Untuk membran ideal, periksa arah aliran air ketika beda tekanan melampaui beda tekanan osmotik.
+:::
+
 ## 17.1 Resin penukar ion: struktur dan kapasitas
 
 Resin penukar ion yang paling banyak dipakai adalah kopolimer **stirena–divinilbenzena** (PS-DVB) berbentuk butiran bulat berdiameter 0,3–1,2 mm. Divinilbenzena memiliki dua gugus vinil, sehingga menautsilangkan rantai polistirena menjadi jaringan tiga dimensi yang tidak larut. Persen DVB menentukan derajat tautan silang: resin "X8" mengandung 8 % DVB. Tautan silang sedikit (2–4 %) membuat resin mudah mengembang dan cepat dimasuki ion besar; tautan silang banyak (12–16 %) membuat resin kaku, mengembang sedikit, dan lebih selektif.
@@ -61,7 +69,7 @@ Mengapa butiran resin mengembang, dan mengapa tautan silang mengubah selektivita
 
 Dua jenis resin lain penting bagi analis. **Resin makropori** dibuat dengan menambahkan pelarut yang tidak melarutkan polimer saat polimerisasi, sehingga butiran berisi saluran permanen berukuran puluhan nanometer; resin ini tidak bergantung pada pengembangan untuk dimasuki ion, tahan terhadap perubahan pelarut, dan cocok untuk ion organik besar. **Resin kelat** membawa gugus pengompleks, misalnya asam iminodiasetat –CH₂N(CH₂COO⁻)₂ pada resin yang dijual dengan nama Chelex 100. Gugus ini adalah "separuh EDTA" yang ditempelkan pada polimer, sehingga selektivitasnya mengikuti tetapan pembentukan kompleks, bukan muatan: Cu²⁺, Ni²⁺, dan Pb²⁺ ditahan ribuan kali lebih kuat daripada Ca²⁺ dan Mg²⁺, dan Na⁺ hampir tidak ditahan. Seperti EDTA, kekuatan ikatnya bergantung pada pH; pada pH di bawah sekitar 2 gugus karboksilatnya terprotonasi dan logam dilepas.
 
-<!-- GAMBAR NANTI: struktur resin PS-DVB: rantai polistirena, jembatan DVB, gugus –SO₃⁻ dengan ion lawan H⁺/Na⁺ yang bergerak di dalam butiran yang mengembang -->
+![Gambar 17.1 Skema jaringan polistirena yang diikat silang oleh divinilbenzena. Simbol sulfonat menunjukkan lokasi muatan tetap. Ion lawan bebas bertukar dengan larutan luar. Rangka aromatik dan molekul air disederhanakan.](fig/resin.png)
 
 ::: {.contoh}
 **Contoh 17.1 · Menentukan kapasitas resin**
@@ -128,7 +136,7 @@ Resin sulfonat dengan *Q* = 1,8 meq/mL dipakai dengan eluen HCl. (a) Hitung *D*v
 
 **Perkiraan.** Untuk ion 1+ sepuluh kali lebih pekat berarti *D*v sepuluh kali lebih kecil; untuk ion 2+, seratus kali.
 
-**Penyelesaian.** (a) Dengan persamaan (17.1) dan (17.2): pada HCl 0,10 M, *D*v(Na) = 1,57 × 1,8/0,10 = **28,3** dan *D*v(K) = 2,28 × 1,8/0,10 = **41,1**. Pada HCl 1,0 M: **2,83** dan **4,11**. (b) *D*v ∝ 1/[H⁺]²: pada 0,20 M, 500 × (0,10/0,20)² = **125**; pada 1,0 M, 500 × (0,10/1,0)² = **5,0**.
+**Penyelesaian.** (a) Dengan persamaan (17.1) dan (17.2): pada HCl 0,10 M, *D*v(Na) = 1,57 × 1,8/0,10 = **28,3** dan *D*v(K) = 2,28 × 1,8/0,10 = **41,0**. Pada HCl 1,0 M: **2,83** dan **4,10**. (b) *D*v ∝ 1/[H⁺]²: pada 0,20 M, 500 × (0,10/0,20)² = **125**; pada 1,0 M, 500 × (0,10/1,0)² = **5,0**.
 
 **Memahami hasil.** Perbandingan *D*v(K)/*D*v(Na) = 1,45 tidak bergantung pada konsentrasi eluen: konsentrasi eluen hanya menggeser kedua ion bersama-sama, sedangkan **selektivitas** ditentukan resin. Untuk ion bermuatan berbeda, keadaannya lain: Ca²⁺ yang pada HCl 0,10 M ditahan 18 kali lebih kuat daripada Na⁺ hanya ditahan 1,8 kali lebih kuat pada HCl 1,0 M. Pengaruh muatan ini disebut **elektroselektivitas**, dan akan muncul lagi ketika kita meregenerasi pelunak air.
 :::
@@ -167,7 +175,7 @@ $$V_\text{R} \approx D_\text{v}\,V_\text{b} \qquad \text{(17.4)}$$
 
 dengan *V*b volume unggun resin (dengan anggapan *D*v jauh lebih besar dari 1, sehingga volume ruang kosong di antara butiran dapat diabaikan). Dua ion terpisah bila volume retensinya cukup berbeda dibandingkan lebar pitanya; lebar pita ditentukan jumlah tahap kesetimbangan di kolom, gagasan yang akan kita rumuskan sebagai jumlah pelat teoretis di Bab 18.
 
-<!-- GAMBAR NANTI: kromatogram Na⁺ dan K⁺ pada kolom 5,0 mL dengan HCl 0,10 M: puncak di 142 dan 206 mL; sisipan log Dv terhadap log [H⁺] dengan kemiringan −1 (ion 1+) dan −2 (ion 2+) -->
+![Gambar 17.2 Posisi puncak mengikuti Contoh 17.5. Bentuk dan lebarnya ilustratif. Di kanan, kemiringan −1 dan −2 memperlihatkan perbedaan kepekaan retensi Na⁺ dan Ca²⁺ terhadap keasaman dalam model ion renik.](fig/retensi-ion.png)
 
 Pertukaran ion dipakai analis dengan tiga cara.
 
@@ -182,9 +190,9 @@ Pertukaran ion dipakai analis dengan tiga cara.
 
 **Perkiraan.** (a) *D*v sekitar 28 dan 41 dari Contoh 17.3; dikalikan 5 mL: sekitar 140 dan 200 mL. (b) Sekitar 1,2 meq dalam 10 mL: sekitar 120 meq/L.
 
-**Penyelesaian.** (a) Dengan persamaan (17.4): *V*R(Na) = 28,3 × 5,0 = **142 mL**; *V*R(K) = 41,1 × 5,0 = **206 mL**. (b) H⁺ yang dibebaskan = 24,30 × 0,0500 = 1,215 meq, sama dengan meq kation dalam sampel. Kation total = 1,215/0,01000 L = **121,5 meq/L**, setara dengan 121,5 × 58,44 = **7100 mg/L NaCl**.
+**Penyelesaian.** (a) Dengan persamaan (17.4): *V*R(Na) = 28,26 × 5,0 ≈ **141 mL**; *V*R(K) = 41,04 × 5,0 ≈ **205 mL**. (b) H⁺ yang dibebaskan = 24,30 × 0,0500 = 1,215 meq, sama dengan meq kation dalam sampel. Kation total = 1,215/0,01000 L = **121,5 meq/L**, setara dengan 121,5 × 58,44 = **7100 mg/L NaCl**.
 
-**Memahami hasil.** Pada (a), Na⁺ keluar lebih dulu, tetapi jarak kedua puncak, 64 mL, harus dibandingkan dengan lebar pita; dengan HCl 0,20 M, keduanya keluar dua kali lebih cepat (71 dan 103 mL) dengan perbandingan yang sama. Kromatografi ion modern melakukan pemisahan seperti ini dalam beberapa menit dengan butiran resin yang jauh lebih halus. Pada (b), air sumur ini jelas payau: 7100 mg/L jauh di atas batas rasa air minum. Cara ini tidak membedakan Na⁺ dari Ca²⁺; yang diukur adalah jumlah muatan, dan hasilnya dilaporkan "sebagai NaCl" hanya untuk kemudahan.
+**Memahami hasil.** Pada (a), kita menyimpan digit tambahan untuk membandingkan posisi puncak model. Na⁺ keluar lebih dulu, tetapi jarak kedua puncak, 64 mL, harus dibandingkan dengan lebar pita; dengan HCl 0,20 M, keduanya keluar dua kali lebih cepat (71 dan 103 mL) dengan perbandingan yang sama. Kromatografi ion modern melakukan pemisahan seperti ini dalam beberapa menit dengan butiran resin yang jauh lebih halus. Pada (b), kita mengandaikan semua kation tertukar dan asam yang terbentuk terukur seluruhnya. Jika sampel mengandung bikarbonat yang melepaskan CO₂, periksa kehilangan ekuivalen asam sebelum menafsirkan hasil. Cara ini tidak membedakan Na⁺ dari Ca²⁺; yang diukur adalah jumlah muatan, dan hasilnya dilaporkan "sebagai NaCl" hanya untuk kemudahan.
 :::
 
 Volume retensi hanya separuh cerita; separuh lainnya adalah lebar pita. Pita ion melebar karena ion di dalam butiran memerlukan waktu untuk berdifusi keluar-masuk, karena eluen mengalir lebih cepat di sebagian celah antarbutiran daripada di celah lain, dan karena difusi sepanjang kolom. Ketiga sumber itu makin kecil bila butiran makin halus. Resin 0,3–1,2 mm untuk pelunak air memberi kolom laboratorium yang setara dengan hanya puluhan tahap kesetimbangan per sentimeter; butiran 5–10 µm dalam kolom kromatografi ion modern memberi ribuan tahap dalam kolom 25 cm, tetapi memerlukan pompa bertekanan tinggi. Bab 18 merumuskan hubungan ini sebagai tinggi pelat. Bila ion yang dipisahkan berbeda sangat jauh retensinya, eluen yang konsentrasinya dinaikkan bertahap (**elusi bertingkat**) atau terus-menerus (**elusi gradien**) membawa ion yang lemah ditahan keluar lebih dulu dengan eluen encer, lalu ion yang kuat ditahan dengan eluen pekat, sehingga semua puncak keluar dalam waktu yang wajar.

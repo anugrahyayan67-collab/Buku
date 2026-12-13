@@ -181,14 +181,36 @@ Langkah terakhir merancang ekstraksi adalah **validasi**: menunjukkan dengan dat
 ::: {.contoh}
 **Contoh 16.21 · Perolehan kembali dan koreksi hasil**
 
-Sebanyak 10,0 g cabai blanko ditambah 50,0 ng pestisida lalu diekstraksi dengan QuEChERS; yang terukur 41,5 ng. Sampel cabai dari pasar memberi hasil 12,3 µg/kg dengan prosedur yang sama. (a) Hitung perolehan kembali. (b) Apakah prosedur memenuhi rentang 70–120 %? (c) Berapa kadar terkoreksi, dan kapan koreksi itu boleh dilakukan?
+Misalkan 10,0 g cabai blanko ditambah 50,0 ng pestisida lalu diekstraksi dengan QuEChERS; yang terukur 41,5 ng. Sampel cabai dari pasar memberi hasil 12,3 µg/kg dengan prosedur yang sama. (a) Hitung perolehan kembali. (b) Apakah hasil tunggal ini berada dalam rentang latihan 70–120 %? (c) Berapa kadar terkoreksi, dan kapan koreksi itu boleh dilakukan?
 
 **Perkiraan.** 41,5 dari 50 sekitar 83 %; koreksi menaikkan hasil sekitar seperlima.
 
 **Penyelesaian.** (a) Perolehan kembali = 41,5/50,0 × 100 = **83,0 %**. (b) Ya, di dalam 70–120 %. (c) Kadar terkoreksi = 12,3/0,830 = **14,8 µg/kg**.
 
-**Memahami hasil.** Koreksi hanya sah bila perolehan kembali **tetap**: diukur pada matriks dan kadar yang serupa, berulang kali, dengan simpangan kecil. Banyak peraturan meminta hasil dilaporkan bersama perolehan kembalinya, atau dikoreksi hanya bila perolehan kembali di luar rentang tertentu; aturan yang dipakai harus disebut dalam laporan. Bila hasil 12,3 µg/kg dibandingkan dengan batas 15 µg/kg, keputusan "aman" atau "dekat batas" bergantung pada koreksi itu. Itulah sebabnya perolehan kembali bukan catatan kaki, melainkan bagian dari hasil.
+**Memahami hasil.** Angka 83,0 % berasal dari satu penambahan. Besarnya penambahan 50,0 ng dalam 10,0 g setara dengan 5,00 µg/kg. Sampel pasar berada pada kadar berbeda. Sebelum memakai 14,8 µg/kg sebagai hasil laporan, periksa ulangan pada matriks dan rentang kadar yang sesuai, ketidakpastian koreksi, serta aturan metode. Pertimbangkan juga apakah baku tambahan berperilaku seperti residu yang sudah lama berada dalam sampel.
 :::
+
+::: {.contoh}
+**Contoh 16.22 · Hilang ketika diekstraksi atau kurang terbaca di alat?**
+
+Misalkan laboratorium mengukur satu pestisida dengan kromatografi cair dan spektrometri massa. Tiga larutan mempunyai volume akhir yang sama. Jumlah baku yang ditambahkan juga sama. Semua respons sudah dikurangi blangko yang sesuai. Anggap respons linear dan ekstrak B serta C memiliki komposisi matriks yang sebanding.
+
+| Larutan | Kapan baku masuk? | Respons bersih |
+|---|---|---|
+| A | Langsung ke pelarut murni | 1 000 |
+| B | Sesudah cabai blangko selesai diekstraksi | 800 |
+| C | Sebelum cabai blangko diekstraksi | 640 |
+
+Berapa bagian analit yang pulih saat ekstraksi? Berapa pengaruh matriks terhadap respons?
+
+**Perkiraan.** Respons C tinggal 64 % dari A. Namun B juga lebih rendah daripada A padahal baku di B tidak pernah melewati ekstraksi.
+
+**Penyelesaian.** Bandingkan dahulu dua larutan yang hanya berbeda matriksnya. Faktor matriks *B/A* = 800/1 000 = **0,80**. Pada jumlah analit yang sama, respons dalam ekstrak turun 20 %. Sekarang bandingkan dua larutan dengan matriks serupa. Fraksi yang pulih dalam ekstraksi *C/B* = 640/800 = **0,80**. Pemeriksaan silang memberi (*C/B*)(*B/A*) = *C/A* = 0,80 × 0,80 = **0,64**.
+
+**Memahami hasil.** Jika analis mengira seluruh kehilangan 36 % terjadi pada ekstraksi, ia mungkin terus mengganti pelarut sambil mengabaikan pengaruh matriks di alat. Sekarang ia punya dua pertanyaan terpisah. Dapatkah lebih banyak analit dipindahkan ke ekstrak? Dapatkah respons di dalam ekstrak dibandingkan dengan baku bermatriks serupa? Periksa keduanya pada beberapa sampel dan kadar sebelum menarik kesimpulan umum.
+:::
+
+![Gambar 16.3 Baca batang A ke B untuk menilai pengaruh matriks. Baca B ke C untuk menilai ekstraksi. Kedua penurunan relatif sama walaupun selisih tinggi batang berbeda. Data ilustrasi Contoh 16.22.](fig/matriks.png)
 
 ::: {.kuis}
 **Kuis cepat 16.11**

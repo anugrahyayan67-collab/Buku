@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Mencetak Kimia Analitik 1 Edisi 1 sebagai satu buku utuh.
-# Pakai: python3 kimia-kuantum/edisi/cetak.py [--lewati-bab]   (--lewati-bab: pakai PDF bab hasil render sebelumnya)
+# Pakai: python3 kimia-analitik/edisi/cetak.py [--lewati-bab]   (--lewati-bab: pakai PDF bab hasil render sebelumnya)
 import re, os, sys, glob, json, subprocess, html
 from pypdf import PdfReader, PdfWriter
 E = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(E); K = f'{E}/_kerja'
@@ -195,9 +195,9 @@ nsoal = sum(len(re.findall(r'^\*\*\d+\.\*\*', open(f'{R}/bab{n:02d}/z-akhir.md')
 open(f'{K}/judul.html', 'w').write(f'''<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../buku.css"><link rel="stylesheet" href="../../buku2.css"><link rel="stylesheet" href="../../buku3.css"><link rel="stylesheet" href="../kn.css"></head><body>
 <div class="judul-hal halaman"><div class="atas"><div class="j">KIMIA<br>ANALITIK 1</div><div class="s">Dasar Analisis dan Pemisahan · dari sampel sampai angka yang dapat dipercaya</div><div class="pen">Septian Anugrah Dwi Putra</div><div class="e">EDISI PERTAMA</div></div>
 <div class="bawah"></div></div>
-<div class="ket halaman"><p><b>Kimia Analitik 1: Dasar Analisis dan Pemisahan</b><br>Edisi Pertama, 2026<br>Penyusun: Septian Anugrah Dwi Putra</p>
+<div class="ket halaman"><p><b>Kimia Analitik 1: Dasar Analisis dan Pemisahan</b><br>Edisi pertama, 2026<br>Penyusun: Septian Anugrah Dwi Putra</p>
 <p>Isi: {nbab} bab, lampiran, serta indeks. Buku ini berjalan beriringan dengan <i>Termodinamika Kimia</i> (kesetimbangan dan elektrokimia) dan <i>Kimia Anorganik 1</i> karya penyusun yang sama.</p>
-<p>Naskah disusun oleh penyusun dengan bantuan Claude (Anthropic). Semua angka dalam contoh dan jawaban dihitung ulang dengan komputer. Gambar dibuat dengan Matplotlib; huruf isi Caladea, huruf judul Inter.</p>
+<p>Naskah disusun oleh penyusun dengan bantuan Claude (Anthropic). Telaah dan pengembangan naskah dengan bantuan ChatGPT. Semua soal Bab 1–4 sudah diperiksa satu per satu; pemeriksaan per soal Bab 5–18 masih berjalan, sehingga koreksi akan dimuat pada cetakan berikutnya. Gambar dibuat dengan Matplotlib.</p>
 <p>Tanda desimal mengikuti kaidah bahasa Indonesia (koma). Satuan mengikuti Sistem Internasional.</p></div>
 </body></html>''')
 open(f'{K}/isi.html', 'w').write(f'''<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../buku.css"><link rel="stylesheet" href="../../buku2.css"><link rel="stylesheet" href="../../buku3.css"><link rel="stylesheet" href="../kn.css"></head><body>

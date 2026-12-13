@@ -54,6 +54,8 @@ Contoh yang paling penting secara sosial adalah uji arsen dalam air tanah. Di se
 
 Kit lapangan memakai 50 mL sampel air. (a) Berapa mikrogram arsen yang terkandung bila kadar arsen tepat sama dengan pedoman WHO, 10 µg/L? (b) Jika noda pada kertas baru dapat dibedakan dari blanko untuk 0,5 µg arsen, dan hanya 80 % arsen dalam sampel berhasil diubah menjadi arsina dan sampai ke kertas, berapa kadar arsen terendah yang memberi hasil positif?
 
+**Perkiraan.** Lima puluh mililiter sama dengan seperdua puluh liter. Pada kadar yang diberikan, seluruh sampel pun hanya memuat sebagian kecil mikrogram arsen.
+
 **Penyelesaian.** (a) 10 µg/L × 0,050 L = 0,50 µg. (b) Arsen yang diperlukan dalam sampel = 0,5 µg/0,80 = 0,63 µg, sehingga kadar terendah = 0,625 µg/0,050 L = 12,5 µg/L.
 
 **Memahami hasil.** Dengan anggapan ini, kit tepat berada di batas kemampuannya pada kadar pedoman: sumur dengan 10 µg/L arsen dapat dinyatakan "negatif" dan sumur dengan 15 µg/L mungkin hanya memberi noda samar. Untuk keputusan "aman atau tidak", hasil **negatif palsu** jauh lebih berbahaya daripada positif palsu: keluarga terus meminum air beracun dengan rasa aman. Karena itu kit yang baik dirancang dengan batas deteksi jelas di bawah ambang keputusan (lebih banyak sampel, reaksi lebih lengkap, kertas lebih peka), dan hasil di dekat ambang selalu dikonfirmasi dengan metode laboratorium. Kajian lapangan terhadap kit-kit arsen memang menemukan bahwa sebagian kit sering memberi negatif palsu pada kadar dekat ambang. Batas deteksi bukan angka teknis yang netral; ia menentukan siapa yang terlindungi.

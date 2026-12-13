@@ -2,7 +2,7 @@
 
 | Gagasan | Isi pokok | Subbab |
 |---|---|---|
-| Elektrolit | kuat (terurai sempurna), lemah (sebagian), nonelektrolit; "kuat" tidak sama dengan "mudah larut"; neraca massa: konsentrasi analitis = jumlah semua spesies | 4.1 |
+| Elektrolit | kuat (terurai sempurna), lemah (sebagian), nonelektrolit; "kuat" tidak sama dengan "mudah larut"; neraca massa menjumlahkan konsentrasi setiap bentuk komponen dengan bobot stoikiometrinya | 4.1 |
 | Tetapan kesetimbangan | *K* dari hukum aksi massa; padatan murni dan pelarut tidak ditulis; $\Delta G = \Delta G^\circ + RT\ln Q$, $\Delta G^\circ = -RT\ln K$; *Q* < *K* reaksi maju | 4.2 |
 | Suhu | van 't Hoff: $\ln(K_2/K_1) = -(\Delta H^\circ/R)(1/T_2 - 1/T_1)$; reaksi endotermik makin jauh ke kanan bila dipanaskan | 4.2 |
 | Aljabar *K* | dibalik → 1/*K*; dikali *n* → *K*ⁿ; dijumlahkan → *K* dikalikan; Le Châtelier sebagai pembacaan *Q* lawan *K* | 4.3 |
@@ -14,7 +14,7 @@
 | Konjugat dan garam | $K_\text{a}K_\text{b} = K_\text{w}$; garam dari asam lemah bersifat basa, garam dari basa lemah dan ion logam terhidrasi bersifat asam | 4.9 |
 | Kompleks | tetapan bertahap $K_n$, keseluruhan $\beta_n = K_1K_2\cdots K_n$; fraksi $\alpha_n = \beta_n[\text{L}]^n/\sum\beta_i[\text{L}]^i$; ligan pengompleks melarutkan endapan | 4.10 |
 | Diagram tangga | spesies dominan di setiap daerah; batas pada p*K*a atau log *K*; daerah yang tidak bertumpang tindih bereaksi; $\log K = \Delta$p*K*a | 4.11 |
-| Kekuatan ion | $\mu = \tfrac12\sum c_iz_i^2$; aktivitas $a = \gamma[\;]$; *K* termodinamika ditulis dengan aktivitas | 4.12 |
+| Kekuatan ion | $\mu = \tfrac12\sum c_iz_i^2$; aktivitas $a_i = \gamma_i c_i/c^\circ$; *K* termodinamika ditulis dengan aktivitas | 4.12 |
 | Debye–Hückel | $\log\gamma = -0{,}51z^2\sqrt{\mu}/(1 + \alpha\sqrt{\mu}/305)$ sampai μ ≈ 0,1; Davies sampai ≈ 0,5; garam lembam menaikkan kelarutan dan penguraian | 4.13 |
 
 **Jawaban kuis cepat.** **4.1** (a) KCl kuat; HCOOH lemah; sukrosa nonelektrolit; HNO₃ kuat; NH₃ lemah; BaSO₄ kuat (sukar larut, tetapi bagian yang larut terurai sempurna). (b) 0,050 M = [NH₃] + [NH₄⁺]. **4.2** (a) $K = [\text{Ca}^{2+}]P_{\text{CO}_2}/[\text{H}^+]^2$; CaCO₃ dan H₂O tidak ditulis. (b) $K = e^{11\,400/(8{,}314 \times 298{,}15)} = 99$. **4.3** $K = K_\text{sp}/K_\text{a}^2 = 3{,}9 \times 10^{-11}/(6{,}8 \times 10^{-4})^2 = 8{,}4 \times 10^{-5}$. Angka ini jauh lebih besar daripada $K_\text{sp}$ sendiri, jadi CaF₂ larut cukup banyak dalam asam kuat: H⁺ menarik F⁻ menjadi HF. **4.4** (a) $s = (K_\text{sp}/4)^{1/3} = 2{,}1 \times 10^{-4}$ M. (b) $s = K_\text{sp}/(0{,}010)^2 = 3{,}9 \times 10^{-7}$ M; 2*s* jauh lebih kecil daripada 0,010, jadi pendekatan sah. **4.5** $[\text{F}^-] = \sqrt{3{,}9 \times 10^{-11}/0{,}050} = 2{,}8 \times 10^{-5}$ M. Setelah dicampur, [Ca²⁺] = 0,025 M dan [F⁻] = 1,0 × 10⁻⁴ M, sehingga $Q = 0{,}025 \times (1{,}0 \times 10^{-4})^2 = 2{,}5 \times 10^{-10} > K_\text{sp}$: CaF₂ mengendap. **4.6** (a) [H⁺] = 5,0 × 10⁻⁵ M; [OH⁻] = 2,0 × 10⁻¹⁰ M. (b) Pada 37 °C netral = 6,81. Darah sedikit basa; pOH = 13,62 − 7,40 = 6,22, sehingga [OH⁻]/[H⁺] = 10¹·¹⁸ ≈ 15. **4.7** (a) pOH 2,70, pH 11,30. (b) $[\text{H}^+] = (5{,}0 \times 10^{-8} + \sqrt{(5{,}0 \times 10^{-8})^2 + 4 \times 10^{-14}})/2 = 1{,}28 \times 10^{-7}$ M, pH 6,89; pendekatan sederhana memberi 7,30, larutan asam yang "basa", jelas mustahil. **4.8** Penyelesaian kuadrat: [H⁺] = 2,29 × 10⁻³ M, pH 2,64. Derajat penguraian 23 %, jauh di atas 5 %; pendekatan memberi 2,61 × 10⁻³ M (galat 14 %, pH 2,58). Pendekatan tidak boleh dipakai. **4.9** Fe(NO₃)₃ < NH₄Cl < NaCl < CH₃COONa < NaCN. Fe³⁺ terhidrasi adalah asam yang jauh lebih kuat (p*K*a ≈ 2,2) daripada NH₄⁺ (9,24); Cl⁻ dan Na⁺ netral; CN⁻ ($K_\text{b} = 1{,}6 \times 10^{-5}$) basa yang jauh lebih kuat daripada CH₃COO⁻ ($5{,}7 \times 10^{-10}$). **4.10** (a) log β₂ = 7,22. (b) $[\text{Ag(NH}_3)_2^+]/[\text{Ag}^+] = \beta_2[\text{NH}_3]^2 = 1$, jadi [NH₃] = 10⁻³·⁶¹ = 2,5 × 10⁻⁴ M. (c) Ag⁺ lebih suka koordinasi linear dua ligan; setelah satu NH₃ terikat, ion itu sudah "setengah jalan" ke bentuk yang stabil, sehingga ligan kedua terikat lebih kuat. Pada Cu²⁺ tidak ada kecenderungan semacam itu, dan faktor statistik membuat *K* menurun. **4.11** (a) Daerah NH₃ (pH > 9,24) dan HF (pH < 3,17) tidak bertumpang tindih: bereaksi hampir sempurna, log *K* = 9,24 − 3,17 = 6,07. (b) Daerah CH₃COO⁻ (pH > 4,76) dan NH₄⁺ (pH < 9,24) bertumpang tindih antara 4,76 dan 9,24: keduanya hidup berdampingan, log *K* = 4,76 − 9,24 = −4,49, hampir tidak bereaksi. **4.12** (a) $\tfrac12(0{,}030 \times 1^2 + 0{,}010 \times 3^2) = 0{,}060$ M. (b) $\tfrac12(0{,}050 + 0{,}070 + 0{,}010 \times 4) = 0{,}080$ M. **4.13** (a) 0,625; (b) 0,675; (c) 0,662. Pada μ = 0,010 persamaan diperluas dan Davies hampir sama dan lebih dapat dipercaya; hukum pembatas sudah meleset sekitar 7 % karena mengabaikan ukuran ion.
@@ -136,7 +136,7 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 
 **19.** Larutan jenuh AgIO₃ mengandung 0,050 g AgIO₃ per liter. Hitung *K*sp.
 
-**20.** Hitung kelarutan PbCl₂ dalam air murni (dalam g/L) dan dalam NaCl 0,10 M.
+**20.** [P] Hitung kelarutan PbCl₂ dalam air dan NaCl 0,10 M, masing-masing dalam mol/L dan g/L. Abaikan kompleks klorida dan aktivitas. Periksa pendekatan ion senama dengan memasukkan hasil ke persamaan semula.
 
 **21.** [P] Endapan BaSO₄ seberat 0,2500 g dicuci dengan 200 mL cairan. Hitung kehilangan endapan paling banyak (mg dan persen) bila cairan pencuci (a) air murni; (b) Na₂SO₄ 0,0010 M. Mengapa larutan pencuci (b) tidak dipakai bila endapan akan dipijarkan dan ditimbang?
 
@@ -176,7 +176,7 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 
 **36.** [P] Hitung pH (a) HCl 2,0 × 10⁻⁷ M; (b) NaOH 5,0 × 10⁻⁸ M. Bandingkan dengan hasil pendekatan sederhana dan jelaskan perbedaannya.
 
-**37.** Mengapa hanya sedikit asam yang tergolong asam kuat dalam air?
+**37.** Mengapa beberapa asam kuat sulit dibedakan kekuatannya dalam air?
 
 ## Subbab 4.8: Asam dan basa lemah: *K*a, *K*b, dan pendekatan yang diuji
 
@@ -230,7 +230,7 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 
 ## Subbab 4.12: Aktivitas dan kekuatan ion
 
-**59.** Hitung kekuatan ion (a) K₃PO₄ 0,010 M; (b) campuran CaCl₂ 0,020 M dan NaCl 0,010 M; (c) MgSO₄ 0,025 M.
+**59.** Abaikan hidrolisis dan pasangan ion. Hitung kekuatan ion (a) K₃PO₄ 0,010 M; (b) campuran CaCl₂ 0,020 M dan NaCl 0,010 M; (c) MgSO₄ 0,025 M.
 
 **60.** Mengapa muatan ion dikuadratkan dalam rumus kekuatan ion?
 
@@ -258,37 +258,37 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 |---|---|---|---|
 | 1 | (a) kuat; (b) lemah; (c) kuat; (d) nonelektrolit; (e) lemah; (f) kuat (yang larut terurai sempurna) meskipun sukar larut | 35 | 4,00; tidak, karena 10⁻⁴ ≫ 10⁻⁷ |
 | 2 | 0,0400 M; [Ca²⁺] = 0,0400 M; [Cl⁻] = 0,0800 M | 36 | (a) [H⁺] = 2,41 × 10⁻⁷ M, pH 6,62 (pendekatan 6,70); (b) [OH⁻] = 1,28 × 10⁻⁷ M, pH 7,11 (pendekatan 6,70, mustahil karena di bawah 7) |
-| 3 | (a) 0,020 = [HF] + [F⁻]; (b) 0,050 = [H₃PO₄] + [H₂PO₄⁻] + [HPO₄²⁻] + [PO₄³⁻] | 37 | air sendiri basa yang cukup kuat; semua asam yang lebih kuat dari H₃O⁺ terurai sempurna dan tampak sama kuat (efek perataan) |
-| 4 | "kuat" menyatakan tingkat penguraian bagian yang larut, bukan kelarutan; BaSO₄ yang larut seluruhnya berupa Ba²⁺ dan SO₄²⁻ | 38 | [H⁺] = 2,91 × 10⁻³ M; pH 2,54; α = 5,8 %; pendekatan √(*K*a*F*) memberi 3,0 × 10⁻³ (galat 3 %), di batas |
+| 3 | (a) 0,020 = [HF] + [F⁻]; (b) 0,050 = [H₃PO₄] + [H₂PO₄⁻] + [HPO₄²⁻] + [PO₄³⁻] | 37 | asam yang menyerahkan proton hampir sempurna kepada air menghasilkan H₃O⁺. Efek perataan menyulitkan pembedaan kekuatan asam tersebut dalam air |
+| 4 | dalam model encer bagian BaSO₄ yang larut dianggap terdisosiasi. Kuat menyatakan derajat disosiasi, sedangkan kelarutan menyatakan jumlah yang dapat larut | 38 | [H⁺] = 2,91 × 10⁻³ M, pH 2,54 dan α = 5,8 %. Ini melewati kriteria 5 %. Gunakan persamaan kuadrat lengkap. Rumus pendek memberi galat [H⁺] sekitar 3 % |
 | 5 | (a) [Pb²⁺][I⁻]²; (b) [NH₄⁺][OH⁻]/[NH₃]; (c) [Zn²⁺]/[Cu²⁺]; (d) [H⁺][HCO₃⁻]/*P*_CO₂ | 39 | pH 4,61 (α = 0,12 %) |
-| 6 | ΔG° = +56,9 kJ/mol; *K*sp = 1,07 × 10⁻¹⁰ | 40 | (a) pH 2,81 (α = 31 %; pendekatan 2,73, galat [H⁺] 21 %); (b) pH 2,51 (α = 31 %; pendekatan galat 20 %) |
+| 6 | ΔG° = +56,9 kJ/mol. Dengan R = 8,314 J mol⁻¹ K⁻¹ diperoleh 1,074 × 10⁻¹⁰, sekitar 1,1 × 10⁻¹⁰ | 40 | (a) pH 2,81 (α = 31 %; pendekatan 2,73, galat [H⁺] 21 %); (b) pH 2,51 (α = 31 %; pendekatan galat 20 %) |
 | 7 | 99; sekitar 10 | 41 | *K*a = 1,8 × 10⁻⁵; p*K*a 4,73; mirip asam asetat |
 | 8 | +52,9 kJ/mol | 42 | pH 11,81; 6,4 % |
 | 9 | (a) 1,08 × 10⁻⁸; 1,04 × 10⁻⁴ M; (b) 0,38 mg dan 3,0 mg | 43 | pH 8,61 |
 | 10 | ΔG = −7,1 kJ/mol; *Q* < *K*sp, AgCl melarut | 44 | pH 6,85; *K*a*F* = 1,0 × 10⁻¹⁴ ≈ *K*w, sehingga air menyumbang separuh H⁺ (tanpa *K*w: 7,00, keliru) |
-| 11 | *K* = *K*sp(Ag₂CrO₄)/*K*sp(AgCl)² = 3,7 × 10⁷; Ag₂CrO₄ berubah menjadi AgCl selama Cl⁻ masih ada, sehingga warna merah baru menetap setelah Cl⁻ habis | 45 | 1,5 × 10⁻¹¹; 1,6 × 10⁻⁵; 5,7 × 10⁻¹⁰; CN⁻ > CH₃COO⁻ > F⁻ |
+| 11 | *K* = *K*sp(Ag₂CrO₄)/*K*sp(AgCl)² ≈ 3,7 × 10⁷. Klorida menekan pembentukan warna merah menetap sampai konsentrasinya cukup kecil | 45 | 1,5 × 10⁻¹¹; 1,6 × 10⁻⁵; 5,7 × 10⁻¹⁰; CN⁻ > CH₃COO⁻ > F⁻ |
 | 12 | 39 | 46 | (a) 8,09; (b) 5,27; (c) 10,60 |
 | 13 | *K* = *K*sp/*K*b² = 0,023; NH₄⁺ menyerap OH⁻ (menurunkan [OH⁻]), sehingga hasil kali ion Mg(OH)₂ tetap di bawah *K*sp | 47 | 3,47 |
 | 14 | (a) kanan (CO₃²⁻ diprotonasi); (b) kiri; (c) tidak bergeser; (d) kanan | 48 | 3,51 |
-| 15 | katalis mempercepat reaksi maju dan balik sama besar, tidak mengubah ΔG°; suhu mengubah *RT* dan ΔG° (persamaan van 't Hoff) | 49 | netral; asam; basa; asam; hampir netral; asam |
-| 16 | 1,05 × 10⁻⁵ M; 2,4 mg/L | 50 | log β₄ = 8,89; α₄ = 0,911; α₃ = 0,085; α₂ = 0,0037; sisanya < 0,001 |
+| 15 | katalis menyediakan jalur yang mempercepat tercapainya kesetimbangan tanpa mengubah ΔG°. Pengaruh suhu pada *K* bergantung pada ΔH° menurut van ’t Hoff | 49 | netral; asam; basa; asam; hampir netral; asam |
+| 16 | 1,05 × 10⁻⁵ M; 2,4 mg/L | 50 | log β₄ = 8,89. Fraksi α₀ sampai α₄ berturut-turut 0,0000117, 0,000190, 0,00371, 0,0850 dan 0,911 |
 | 17 | 0,0118 M; pH 12,37 | 51 | [NH₃] bebas ≈ 0,98 M; [Ag⁺] ≈ 6,3 × 10⁻¹⁰ M |
 | 18 | 1,21 × 10⁻⁴ M; pH 10,38 | 52 | (a) *K* = 14; (b) 0,044 M (8,3 g/L) lawan 2,9 × 10⁻⁴ M; tiosulfat 150 kali lebih ampuh |
-| 19 | 3,1 × 10⁻⁸ | 53 | Ni(NH₃)₆²⁺ (46 %) dan Ni(NH₃)₅²⁺ (43 %) hampir sama, karena log *K*₆ = 0,03 ≈ p[NH₃] = 0 |
-| 20 | 0,0162 M (4,5 g/L); 1,7 × 10⁻³ M | 54 | faktor statistik (tempat kosong makin sedikit, ligan yang dapat lepas makin banyak), muatan efektif logam menurun, dan halangan ruang |
-| 21 | (a) 0,49 mg (0,20 %); (b) 0,0051 mg; Na₂SO₄ tidak menguap saat dipijarkan dan akan ikut tertimbang; dipakai H₂SO₄ encer atau air panas sedikit | 55 | H₂CO₃; HCO₃⁻; CO₃²⁻; keduanya sekitar 0,01 |
+| 19 | 3,1 × 10⁻⁸ | 53 | Ni(NH₃)₆²⁺ (46,55 %) dan Ni(NH₃)₅²⁺ (43,44 %) hampir sama. Rasio keduanya 10⁰·⁰³ ≈ 1,07 |
+| 20 | air 0,0162 M (4,5 g/L). Dalam NaCl, 1,60 × 10⁻³ M (0,44 g/L). Angka 1,7 × 10⁻³ M adalah perkiraan awal | 54 | situs kosong makin sedikit dan ligan yang berpotensi lepas makin banyak. Halangan ruang juga dapat meningkat. Penurunan muatan positif berlaku untuk ligan anionik. Ada pengecualian |
+| 21 | (a) 0,49 mg atau 0,20 % (b) 0,0051 mg atau 0,0021 %. Sisa Na₂SO₄ tidak mudah menguap dan menambah massa timbang | 55 | batas tangga pH 6,351 dan 10,329. Pada pH 4 dominan CO₂ terlarut bersama H₂CO₃, pada 8,3 HCO₃⁻, pada 12 CO₃²⁻. Rasio pada 8,3 berturut-turut 0,0112 dan 0,00935 |
 | 22 | ungkapan *K*sp berbeda bentuk (s² lawan 4s³); harus dibandingkan kelarutan molarnya | 56 | 0,63 |
 | 23 | *Q* = 4 × 10⁻⁹ < 1,7 × 10⁻⁵; tidak mengendap | 57 | daerah NH₄⁺ (pH < 9,24) dan CO₃²⁻ (pH > 10,33) tidak bertumpang tindih, jadi bereaksi, tetapi log *K* hanya 1,09 (*K* = 12), jauh dari sempurna |
 | 24 | *Q* = 2,5 × 10⁻⁸ > 1,7 × 10⁻⁹; mengendap | 58 | ya; *K* = 10²·⁷⁷ = 5,8 × 10² |
 | 25 | (a) 1,8 × 10⁻⁹ M dan 1,55 × 10⁻⁵ M; (b) [Cl⁻] = 1,16 × 10⁻⁵ M, 0,012 % | 59 | (a) 0,060 M; (b) 0,070 M; (c) 0,10 M |
-| 26 | antara pH 3,1 dan 5,3 | 60 | gaya antarion dan energi awan ion sebanding dengan hasil kali muatan; ion bermuatan dua berinteraksi empat kali lebih kuat dengan lingkungannya |
+| 26 | batas bawah pH ≈ 3,10034 dan batas atas ≈ 5,34062. Pilih pH di dalam rentang, misalnya 4,0 | 60 | dalam model atmosfer ionik, respons awan ion terhadap potensial membawa satu faktor muatan dan kontribusinya ke rapat muatan membawa faktor kedua. Karena itu kontribusi pada kekuatan ion sebanding dengan kuadrat muatan |
 | 27 | 3,4 × 10⁻⁶ M (0,034 %); ya, lebih dari 99,9 % Ba²⁺ sudah mengendap | 61 | molekul netral tidak membentuk awan ion bermuatan berlawanan; interaksinya dengan ion jauh lebih lemah |
 | 28 | pembentukan inti kristal memerlukan kelewatjenuhan tertentu dan waktu; larutan dapat tetap lewat jenuh (metastabil) | 62 | awan ion menyelubungi Ba²⁺ dan SO₄²⁻ sehingga aktivitasnya turun; agar hasil kali aktivitas tetap sama dengan *K*sp, konsentrasinya harus naik |
 | 29 | pOH 10,80; 1,6 × 10⁻¹¹ M | 63 | 0,23; 0,40; 0,37; hukum pembatas |
 | 30 | 1,8 × 10⁻¹⁰ M; 5,6 × 10⁻⁵ M | 64 | γ = 0,85; pH 1,37 (bukan 1,30) |
 | 31 | 1000 kali | 65 | 1,67 × 10⁻⁵ M (1,24 kali dalam air) |
 | 32 | 6,64; basa | 66 | 3,1 × 10⁻⁴ M lawan 2,1 × 10⁻⁴ M (naik 47 %) |
-| 33 | *K*w, pH larutan penyangga baku, dan kemiringan respons elektrode bergantung pada suhu | 67 | (a) *K*c = 2,7 × 10⁻⁵ (p*K*c 4,56); (b) [H⁺] = 1,64 × 10⁻³ M, pH (aktivitas) 2,87; (c) tanpa garam pH 2,88: [H⁺] naik 25 % tetapi pH hampir tidak berubah karena γ_H⁺ turun |
+| 33 | *K*w, pH larutan penyangga baku, dan kemiringan respons elektrode bergantung pada suhu | 67 | (a) *K*c = 2,7 × 10⁻⁵ (p*K*c 4,56); (b) [H⁺] = 1,64 × 10⁻³ M, pH (aktivitas) 2,87; (c) tanpa garam dalam model ideal pH 2,88: [H⁺] naik 25 % tetapi pH hampir tidak berubah karena γ_H⁺ turun |
 | 34 | (a) 1,60; (b) 11,78 |  |  |
 :::
 
@@ -301,13 +301,21 @@ $$\ln\frac{K_2}{K_1} = -\frac{65\,430}{8{,}314}\left(\frac{1}{353{,}15} - \frac{
 
 sehingga $K_2 = 1{,}77 \times 10^{-10} \times e^{4{,}11} = 1{,}08 \times 10^{-8}$, dan $s = \sqrt{K_2} = 1{,}04 \times 10^{-4}$ M.
 
-(b) Pada 25 °C, $s = 1{,}33 \times 10^{-5}$ M; dalam 0,200 L larut $1{,}33 \times 10^{-5} \times 0{,}200 \times 143{,}32 = 0{,}38$ mg. Pada 80 °C: $1{,}04 \times 10^{-4} \times 0{,}200 \times 143{,}32 = 3{,}0$ mg, delapan kali lebih banyak.
+(b) Pada 25 °C, $s = 1{,}33 \times 10^{-5}$ M; dalam 0,200 L larut $1{,}33 \times 10^{-5} \times 0{,}200 \times 143{,}32 \times 1000 = 0{,}38$ mg. Pada 80 °C: $1{,}04 \times 10^{-4} \times 0{,}200 \times 143{,}32 \times 1000 = 3{,}0$ mg, delapan kali lebih banyak.
 
 *Cara berpikir:* kelarutan naik delapan kali karena *K*sp naik enam puluh kali dan *s* adalah akarnya. Pada analisis 0,5 g AgCl, kehilangan 3 mg adalah 0,6 %, terlalu besar untuk gravimetri. Inilah alasan endapan AgCl dicuci dengan HNO₃ encer *dingin*, sedangkan banyak endapan lain (BaSO₄, misalnya) dicerna dan dicuci panas: pemanasan membuat butir lebih besar dan murni, dan untuk BaSO₄ kenaikan kelarutannya masih dapat diterima. Keputusan "panas atau dingin" adalah tawar-menawar antara kemurnian dan kehilangan, dan van 't Hoff memberi angka untuk tawar-menawar itu.
 
-**Soal 21.** (a) Dalam air murni $s = \sqrt{1{,}1 \times 10^{-10}} = 1{,}05 \times 10^{-5}$ M. Dalam 0,200 L: $1{,}05 \times 10^{-5} \times 0{,}200 \times 233{,}39 = 0{,}49$ mg, atau 0,20 % dari 250 mg.
+**Soal 20.** Setiap mol PbCl₂ yang larut menambah satu mol Pb²⁺ dan dua mol Cl⁻. Dalam air, $4s^3=1{,}7\times10^{-5}$ sehingga *s* = 0,0162 mol/L. Kalikan dengan 278,10 g/mol untuk memperoleh sekitar 4,5 g/L.
 
-(b) Dalam Na₂SO₄ 0,0010 M, $s = K_\text{sp}/0{,}0010 = 1{,}1 \times 10^{-7}$ M (jauh lebih kecil dari 0,0010, jadi pendekatan sah). Kehilangan $1{,}1 \times 10^{-7} \times 0{,}200 \times 233{,}39 = 0{,}0051$ mg, seratus kali lebih kecil.
+Dalam larutan NaCl, klorida datang dari dua sumber. Konsentrasi awalnya 0,10 M dan pelarutan PbCl₂ menambah 2*s*. Maka $s(0{,}10+2s)^2=1{,}7\times10^{-5}$. Jika 2*s* diabaikan, kita memperoleh 0,0017 M. Masukkan kembali nilai itu. Hasil kali ion menjadi 1,82 × 10⁻⁵, sekitar 7 % di atas target. Berarti tebakan awal terlalu tinggi.
+
+Coba 0,00160 M. Hasil kali ion menjadi 0,00160 × (0,10320)² ≈ 1,704 × 10⁻⁵. Akar numeriknya 0,0015964 M atau sekitar 0,44 g/L.
+
+*Cara berpikir:* cek dua hal. Adanya ion senama semestinya menurunkan kelarutan dalam model ini. Nilai yang kita pilih juga harus mengembalikan hasil kali ion ke *K*sp. Kedua pemeriksaan itu saling melengkapi.
+
+**Soal 21.** (a) Dalam air murni $s = \sqrt{1{,}1 \times 10^{-10}} = 1{,}05 \times 10^{-5}$ M. Dalam 0,200 L: $1{,}05 \times 10^{-5} \times 0{,}200 \times 233{,}39 \times 1000 = 0{,}49$ mg, atau 0,20 % dari 250 mg.
+
+(b) Dalam Na₂SO₄ 0,0010 M, $s = K_\text{sp}/0{,}0010 = 1{,}1 \times 10^{-7}$ M (jauh lebih kecil dari 0,0010, jadi pendekatan sah). Kehilangan $1{,}1 \times 10^{-7} \times 0{,}200 \times 233{,}39 \times 1000 = 0{,}0051$ mg, sekitar 0,0021 % dari massa awal. Faktor 1000 mengubah gram menjadi miligram.
 
 Namun Na₂SO₄ tidak menguap saat endapan dipijarkan. Larutan pencuci yang tertinggal di pori endapan akan meninggalkan Na₂SO₄ padat yang ikut tertimbang, sehingga hasilnya terlalu tinggi. Ion senama dalam larutan pencuci harus berasal dari zat yang hilang saat pemanasan, misalnya H₂SO₄ yang sangat encer.
 
@@ -329,17 +337,17 @@ pH 6,62. Pendekatan [H⁺] = *c* memberi 6,70.
 
 *Cara berpikir:* air sendiri menyumbang 10⁻⁷ M H⁺ dan OH⁻. Bila asam atau basa yang ditambahkan sebanding dengan sumbangan itu, keduanya harus diperhitungkan bersama; asam yang ditambahkan menekan penguraian air (Le Châtelier), sehingga sumbangan air turun dari 1,0 × 10⁻⁷ menjadi 0,41 × 10⁻⁷ M. Jawaban yang "melompat ke sisi lain dari 7" adalah tanda pasti ada spesies yang dilupakan.
 
-**Soal 40.** (a) HNO₂, $K_\text{a} = 7{,}1 \times 10^{-4}$, *F* = 0,0050: penyelesaian kuadrat $x^2 + K_\text{a}x - K_\text{a}F = 0$ memberi [H⁺] = 1,55 × 10⁻³ M, pH 2,81, α = 31 %. Pendekatan $\sqrt{K_\text{a}F} = 1{,}88 \times 10^{-3}$ M (pH 2,73) terlalu besar 21 %.
+**Soal 40.** (a) HNO₂, $K_\text{a} = 7{,}08 \times 10^{-4}$, *F* = 0,0050: penyelesaian kuadrat $x^2 + K_\text{a}x - K_\text{a}F = 0$ memberi [H⁺] = 1,56 × 10⁻³ M, pH 2,81, α = 31 %. Pendekatan $\sqrt{K_\text{a}F} = 1{,}88 \times 10^{-3}$ M (pH 2,73) terlalu besar 21 %.
 
-(b) Asam kloroasetat, $K_\text{a} = 1{,}36 \times 10^{-3}$, *F* = 0,010: [H⁺] = 3,09 × 10⁻³ M, pH 2,51, α = 31 %. Pendekatan memberi 3,69 × 10⁻³ M, galat 20 %.
+(b) Asam kloroasetat, $K_\text{a} = 1{,}36 \times 10^{-3}$, *F* = 0,010: [H⁺] = 3,07 × 10⁻³ M, pH 2,51, α = 31 %. Pendekatan memberi 3,69 × 10⁻³ M, galat 20 %.
 
-*Cara berpikir:* pendekatan menganggap *F* − *x* ≈ *F*, yaitu hampir tidak ada asam yang terurai. Bila sepertiga asam terurai, anggapan itu salah besar. Ukuran yang menentukan adalah perbandingan *K*a/*F*: bila lebih kecil dari sekitar 10⁻³, pendekatan aman (α < 3 %); bila mendekati 0,1, seperti pada soal ini, wajib memakai rumus kuadrat. Selalu hitung α setelah memakai pendekatan; kalau α > 5 %, ulangi dengan rumus lengkap.
+*Cara berpikir:* pendekatan menganggap *F* − *x* ≈ *F*, yaitu hampir tidak ada asam yang terurai. Bila sepertiga asam terurai, anggapan itu salah besar. Ukuran yang menentukan adalah perbandingan *K*a/*F*: bila lebih kecil dari sekitar 10⁻³, pendekatan aman (α sekitar 3 % atau lebih kecil); bila mendekati 0,1, seperti pada soal ini, wajib memakai rumus kuadrat. Selalu hitung α setelah memakai pendekatan; kalau α > 5 %, ulangi dengan rumus lengkap.
 
-**Soal 52.** (a) Reaksi ini adalah pelarutan AgBr ditambah pembentukan kompleks: $K = K_\text{sp}\beta_2 = 5{,}0 \times 10^{-13} \times 10^{13{,}46} = 14$.
+**Soal 52.** (a) Reaksi ini adalah pelarutan AgBr ditambah pembentukan kompleks: $K = K_\text{sp}\beta_2 = 5{,}0 \times 10^{-13} \times 10^{13{,}46} = 14{,}42$.
 
 (b) Misalkan *s* mol/L AgBr larut. Maka [Ag(S₂O₃)₂³⁻] = [Br⁻] = *s* dan [S₂O₃²⁻] = 0,10 − 2*s*:
 
-$$\frac{s^2}{(0{,}10 - 2s)^2} = 14 \quad\Rightarrow\quad \frac{s}{0{,}10 - 2s} = 3{,}79 \quad\Rightarrow\quad s = 0{,}044\ \text{M}$$
+$$\frac{s^2}{(0{,}10 - 2s)^2} = 14{,}42 \quad\Rightarrow\quad \frac{s}{0{,}10 - 2s} \approx 3{,}80 \quad\Rightarrow\quad s = 0{,}044\ \text{M}$$
 
 atau 8,3 g/L. Hampir 90 % tiosulfat terpakai. Dalam NH₃ 0,10 M, $K = K_\text{sp}\beta_2 = 8{,}3 \times 10^{-6}$ dan $s \approx \sqrt{K} \times 0{,}10 = 2{,}9 \times 10^{-4}$ M, 150 kali lebih kecil.
 
@@ -351,9 +359,9 @@ $$K_\text{c} = \frac{K_\text{a}}{\gamma_{\text{H}^+}\gamma_{\text{OAc}^-}} = \fr
 
 p*K*c = 4,56.
 
-(b) Dengan $K_\text{c}$ dan rumus kuadrat: [H⁺] = 1,64 × 10⁻³ M. pH meter mengukur aktivitas: $a_{\text{H}^+} = 0{,}83 \times 1{,}64 \times 10^{-3} = 1{,}36 \times 10^{-3}$, pH 2,87.
+(b) Dengan $K_\text{c}$ dan rumus kuadrat: [H⁺] = 1,64 × 10⁻³ M. Estimasi pH berdasarkan aktivitas dalam model ini: $a_{\text{H}^+} = 0{,}83 \times 1{,}64 \times 10^{-3} = 1{,}36 \times 10^{-3}$, pH 2,87.
 
-(c) Tanpa NaCl: [H⁺] = 1,31 × 10⁻³ M, pH 2,88. Garam menaikkan [H⁺] sebesar 25 %, tetapi pH yang terbaca hampir sama.
+(c) Tanpa NaCl, dengan pendekatan ideal, [H⁺] = 1,31 × 10⁻³ M, pH 2,88. Garam menaikkan [H⁺] sebesar 25 %, tetapi pH yang terbaca hampir sama.
 
 *Cara berpikir:* garam lembam bekerja di dua tempat yang hampir saling meniadakan. Awan ion menstabilkan H⁺ dan asetat, sehingga lebih banyak asam terurai (konsentrasi naik). Tetapi awan ion yang sama menurunkan aktivitas H⁺, dan elektrode hanya merasakan aktivitas. Bila yang ingin diketahui adalah *berapa mol asetat yang terurai*, misalnya untuk neraca massa atau titrasi, angka konsentrasi yang benar adalah 1,64 × 10⁻³ M, dan menghitungnya dari pH tanpa koreksi aktivitas akan meleset 20 %.
 

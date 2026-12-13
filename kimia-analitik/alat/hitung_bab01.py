@@ -62,7 +62,7 @@ print('\n# 1.13 kalibrasi pipet')
 rho25=0.99705; rho20=0.99820
 def vol(m,rho): return koreksi(m,rho)/rho
 print('mL per g @25', vol(1,rho25), '@20', vol(1,rho20))
-V25=vol(9.9814,rho25); print('pipet 10 mL: V@25', V25)
+V25=vol(9.9772,rho25); print('pipet 10 mL: V@25', V25)
 # coefficient expansion glass borosilicate 1.0e-5 /K: V@20 = V25*(1+1e-5*(20-25))
 print('V dikoreksi ke 20 C', V25*(1+1.0e-5*(20-25)))
 # buret: water delivered between readings

@@ -2,7 +2,7 @@
 
 Larutan sisa golongan II dididihkan untuk mengusir H₂S (yang selama pendidihan juga dapat dioksidasi udara), lalu ditambah NH₄Cl, kemudian NH₃ sampai basa, dan akhirnya (NH₄)₂S atau tioasetamida. Pada pH sekitar 9 dan [S²⁻] yang besar, tujuh kation mengendap, tetapi tidak semuanya sebagai sulfida. Al³⁺ dan Cr³⁺ mengendap sebagai **hidroksida**, karena hidroksidanya jauh lebih sukar larut daripada sulfidanya dan karena kedua ion ini terhidrolisis kuat. Fe²⁺, Mn²⁺, Co²⁺, Ni²⁺, dan Zn²⁺ mengendap sebagai sulfida. Fe³⁺, bila masih ada, direduksi oleh sulfida menjadi Fe²⁺ dan mengendap sebagai FeS hitam bersama sedikit belerang.
 
-Warnanya membantu: Al(OH)₃ putih seperti agar-agar, Cr(OH)₃ hijau keabu-abuan, ZnS putih, MnS merah muda seperti warna kulit, FeS, CoS, dan NiS hitam. Endapan putih murni berarti Fe, Co, dan Ni tidak ada (di atas batas deteksi), sebuah kesimpulan berguna yang dapat ditarik bahkan sebelum pemisahan.
+Warnanya membantu: Al(OH)₃ putih seperti agar-agar, Cr(OH)₃ hijau keabu-abuan, ZnS putih, MnS merah muda seperti warna kulit, FeS, CoS, dan NiS hitam. Jika endapan tampak putih, catat bahwa sulfida gelap belum terlihat. Sebelum menyimpulkan suatu ion tidak terdeteksi, pastikan kondisi pengendapan sesuai dan periksa dengan uji penegasan.
 
 ### Mengapa amonium klorida lebih dulu
 
@@ -49,7 +49,7 @@ Larutan amfoter diasamkan dengan HNO₃ lalu dibuat basa lemah dengan NH₃. Alu
 
 Endapan Fe(OH)₃ dan MnO₂ dilarutkan dalam HNO₃ dengan sedikit H₂O₂ (untuk mereduksi MnO₂). **Besi** ditegaskan dengan KSCN (merah darah Fe(SCN)²⁺) atau K₄[Fe(CN)₆] (biru Prusia). Uji ini sangat peka, sehingga besi dalam jumlah renik dari pereaksi atau dari alat sering memberi hasil positif lemah; blanko sangat penting. **Mangan** ditegaskan dengan natrium bismutat dalam HNO₃: Mn²⁺ dioksidasi menjadi MnO₄⁻ yang **ungu**, warna yang terlihat bahkan pada konsentrasi beberapa mg/L.
 
-<!-- GAMBAR NANTI: bagan alir golongan III: endapan → HCl 1 M → (CoS, NiS → air raja → DMG merah / SCN⁻ biru) | larutan Al, Cr, Fe, Mn, Zn → NaOH + H₂O₂ → (Fe(OH)₃, MnO₂) | (Al(OH)₄⁻, CrO₄²⁻, Zn(OH)₄²⁻) → uji penegasan. -->
+![Gambar 6.5 Baca baris pertama untuk padatan yang tahan asam encer. Dua baris berikutnya membagi filtrat yang sama berdasarkan perilaku dalam basa dan peroksida. Uji Ni dan Co memakai bagian terpisah.](fig/gol-iii.png)
 
 ::: {.kuis}
 **Kuis cepat 6.7**
@@ -131,6 +131,8 @@ Golongan terakhir berisi kation yang tidak diendapkan oleh pereaksi golongan man
 **Contoh 6.9 · Mengapa amonium diuji pada sampel asli**
 
 Satu mililiter sampel mengandung NH₄⁺ 0,010 M. Selama skema golongan, praktikan menambahkan, antara lain, 0,5 mL NH₄Cl 6 M (golongan III). Bandingkan jumlah amonium dari sampel dengan amonium dari pereaksi itu saja. Apa akibatnya bagi uji amonium di golongan V?
+
+**Perkiraan.** Volume pereaksi separuh volume sampel, tetapi konsentrasinya ratusan kali lebih tinggi. Sumbangan amonium pereaksi akan mendominasi uji berikutnya.
 
 **Penyelesaian.** Amonium dari sampel: 1 mL × 0,010 M = 0,010 mmol. Amonium dari NH₄Cl: 0,5 mL × 6 M = 3,0 mmol. Pereaksi menyumbang **300 kali** lebih banyak amonium daripada sampel, belum termasuk NH₃, (NH₄)₂S, dan (NH₄)₂CO₃ yang juga ditambahkan.
 

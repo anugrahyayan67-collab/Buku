@@ -44,7 +44,7 @@ Endapan AgCl sekitar 0,4 g di krus kaca masir menahan 0,5 mL larutan induk yang 
 Endapan yang tersaring masih basah oleh air pencuci, dan sebagian endapan juga mengikat air secara kimia. Tujuan pemanasan adalah mengubah endapan menjadi **bentuk timbang** dengan komposisi pasti. Ada dua jenis pemanasan:
 
 - **Pengeringan** pada 105–130 °C dalam oven, cukup untuk mengusir air yang menempel. Dipakai untuk AgCl, Ni(DMG)₂, kelat 8-hidroksikuinolin, dan KB(C₆H₅)₄.
-- **Pemijaran** pada 500–1200 °C dalam tanur atau di atas nyala pembakar, diperlukan bila endapan harus diubah secara kimia: Fe₂O₃·*x*H₂O → Fe₂O₃ (sekitar 1000 °C), MgNH₄PO₄·6H₂O → Mg₂P₂O₇ (sekitar 1000 °C atau lebih), Al₂O₃·*x*H₂O → Al₂O₃ (sekitar 1200 °C), dan CaC₂O₄·H₂O → CaO (di atas sekitar 900 °C).
+- **Pemijaran** pada 500–1200 °C dalam tanur atau di atas nyala pembakar, diperlukan bila endapan harus diubah secara kimia. Panah berikut hanya menunjukkan perubahan bentuk timbang, tanpa produk gas. Fe₂O₃·*x*H₂O → Fe₂O₃ (sekitar 1000 °C), MgNH₄PO₄·6H₂O → Mg₂P₂O₇ (sekitar 1000 °C atau lebih), Al₂O₃·*x*H₂O → Al₂O₃ (sekitar 1200 °C), dan CaC₂O₄·H₂O → CaO (di atas sekitar 900 °C).
 
 Setelah dipanaskan, krus didinginkan dalam **desikator** sampai suhu kamar, lalu ditimbang. Krus yang masih hangat tampak lebih ringan karena arus udara naik di sekitarnya (subbab 1.12). Pemanasan, pendinginan, dan penimbangan diulang sampai dua penimbangan berturut-turut berbeda kurang dari sekitar 0,2 mg: keadaan ini disebut **massa tetap**. Krus kosong pun diperlakukan dengan cara yang sama sebelum dipakai, supaya kita tahu bahwa perubahan massa berasal dari endapan, bukan dari krus.
 
@@ -57,7 +57,11 @@ Bagaimana kita tahu suhu berapa yang tepat untuk setiap endapan? Jawabannya data
 
 Sebanyak 25,00 mg CaC₂O₄·H₂O dipanaskan dari suhu kamar sampai 1000 °C. Termogram menunjukkan tiga anak tangga. Hitung massa sisa pada setiap dataran dan persentase massa yang hilang pada setiap tahap, untuk penguraian
 
-CaC₂O₄·H₂O → CaC₂O₄ + H₂O → CaCO₃ + CO → CaO + CO₂
+1. CaC₂O₄·H₂O(s) → CaC₂O₄(s) + H₂O(g)
+2. CaC₂O₄(s) → CaCO₃(s) + CO(g)
+3. CaCO₃(s) → CaO(s) + CO₂(g)
+
+Ikuti padatan yang tertinggal pada setiap tahap. Gas dari tahap sebelumnya sudah meninggalkan krus. Dalam atmosfer pengoksidasi, CO juga dapat teroksidasi lebih lanjut.
 
 **Perkiraan.** Massa molar CaC₂O₄·H₂O sekitar 146 g/mol. Air (18) sekitar 12 %, CO (28) sekitar 19 %, CO₂ (44) sekitar 30 % dari 146. Sisa akhir CaO (56) sekitar 38 %.
 
@@ -69,12 +73,12 @@ CaC₂O₄·H₂O → CaC₂O₄ + H₂O → CaCO₃ + CO → CaO + CO₂
 | 2 | CaCO₃ | 68,50 | 17,13 mg | kehilangan CO, 19,17 % |
 | 3 | CaO | 38,38 | 9,60 mg | kehilangan CO₂, 30,12 % |
 
-Contoh: sisa CaCO₃ = 100,09/146,11 × 100 = 68,50 %, dan 0,6850 × 25,00 = 17,13 mg.
+Untuk dataran kedua, fraksi massa CaCO₃ dari data di atas ialah 100,09/146,11 ≈ 0,685032. Sisa massanya 25,00 mg × 0,685032 ≈ 17,13 mg. Sebagai cek, jumlah kehilangan pada tiga tahap dan sisa akhir harus kembali ke 100 %.
 
-**Memahami hasil.** Pada termogram nyata, air lepas di bawah sekitar 200 °C, CO di sekitar 400–500 °C, dan CO₂ di sekitar 650–850 °C; suhu tepatnya bergantung pada laju pemanasan dan atmosfer. Kurva ini menjawab dua pertanyaan praktis. Pertama, kalsium dapat ditimbang dalam **tiga** bentuk, tergantung suhu yang dipilih; bentuk monohidrat atau oksalat anhidrat memberi massa timbang paling besar (faktor gravimetri lebih kecil), tetapi bentuk CaO paling pasti komposisinya bila pemijaran cukup tinggi. Kedua, karena persentase setiap anak tangga dapat dihitung dari rumus, termogram juga dapat dipakai **sebaliknya**: dari tinggi anak tangga kita mengenali zat dan mengukur kadarnya, misalnya kadar air hidrat obat atau kadar kalsium karbonat dalam polimer berpengisi.
+**Memahami hasil.** Pada termogram nyata, air lepas di bawah sekitar 200 °C, CO di sekitar 400–500 °C, dan CO₂ di sekitar 650–850 °C; suhu tepatnya bergantung pada laju pemanasan dan atmosfer. Kurva ini menjawab dua pertanyaan praktis. Pertama, kalsium dapat ditimbang dalam **tiga** bentuk, tergantung suhu yang dipilih; dari tiga dataran setelah pelepasan air, oksalat anhidrat memberi massa timbang paling besar dan faktor gravimetri terkecil. Jika memilih CaO, cegah penyerapan air dan CO₂ selama pendinginan dan penimbangan. Kedua, karena persentase setiap anak tangga dapat dihitung dari rumus, termogram juga dapat dipakai **sebaliknya**: dari tinggi anak tangga kita mengenali zat dan mengukur kadarnya, misalnya kadar air hidrat obat atau kadar kalsium karbonat dalam polimer berpengisi.
 :::
 
-![Gambar 7.2 Termogram skematis CaC₂O₄·H₂O. Tinggi ketiga anak tangga dihitung dari massa molar (sisa 87,67; 68,50; dan 38,38 %); letak suhunya hanya perkiraan, karena bergantung pada laju pemanasan dan atmosfer. Kurva bawah adalah turunan pertamanya (DTG): setiap anak tangga menjadi satu puncak, dan dataran di antaranya, tempat endapan dapat ditimbang, menjadi garis nol.](fig/termogram.png)
+![Gambar 7.2 Termogram skematis CaC₂O₄·H₂O. Tinggi ketiga anak tangga dihitung dari massa molar (sisa 87,67; 68,50; dan 38,38 %); letak suhunya hanya perkiraan, karena bergantung pada laju pemanasan dan atmosfer. Kurva bawah memperlihatkan negatif turunan massa terhadap suhu (−dm/dT). Dengan tanda ini, setiap anak tangga menjadi satu puncak, dan dataran di antaranya, tempat endapan dapat ditimbang, menjadi garis nol.](fig/termogram.png)
 
 ::: {.otak}
 **Otak-atik: bagaimana jika pemijaran CaO kurang lama?**
@@ -111,6 +115,8 @@ Bilangan *a* dan *b* dipilih supaya jumlah atom unsur kunci sama di pembilang da
 **Contoh 7.10 · Tabel faktor gravimetri**
 
 Hitung faktor gravimetri untuk pasangan berikut: Fe dari Fe₂O₃; S dan SO₃ dari BaSO₄; Ni dari Ni(C₄H₇N₂O₂)₂; P₂O₅, P, dan MgO dari Mg₂P₂O₇; Al dari Al(C₉H₆NO)₃ dan dari Al₂O₃; K dari KB(C₆H₅)₄; Cl dari AgCl; Ca dari CaO dan dari CaC₂O₄·H₂O.
+
+**Perkiraan.** Lingkari unsur yang harus dipertahankan saat mengubah bentuk timbang menjadi analit. Jika yang dilaporkan hanya satu unsur penyusun endapan, faktornya harus lebih kecil dari satu.
 
 **Penyelesaian.** Dengan massa molar dari Lampiran A:
 

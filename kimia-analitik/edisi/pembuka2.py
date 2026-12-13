@@ -194,6 +194,6 @@ xm = x0 + 2.88 * (x1 - x0) / 14
 ax.add_patch(FancyArrowPatch((xm, yy + 1.2), (xm, yy + 0.5), arrowstyle='-|>', mutation_scale=12, color=TUA, lw=1.3))
 ax.text(xm, yy + 1.28, 'cuka encer', ha='center', fontsize=8.5, **F)
 ax.text((x0 + x1) / 2, 3.85, 'skala pH', ha='center', fontsize=11, **F)
-ax.text((x0 + x1) / 2, 1.05, 'pH = −log [H$^{+}$]', ha='center', fontsize=10, **F)
+ax.text((x0 + x1) / 2, 1.05, 'pH = −log a(H$^{+}$)', ha='center', fontsize=10, **F)
 simpan(4, f, 'Satu gelas larutan menyimpan banyak kesetimbangan sekaligus: endapan yang larut dan terbentuk kembali, arah reaksi yang ditentukan perbandingan Q dan K, serta keasaman yang dinyatakan dengan skala pH.')
 print('ok4')

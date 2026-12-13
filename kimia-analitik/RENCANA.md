@@ -1,3 +1,5 @@
+> **Pembaruan untuk Kimia Analitik 1.** Rujuk BACA-DULU.md, kimia-analitik/PEDOMAN.md bagian awal dan kimia-analitik/audit/TELAAH.md. Status dan petunjuk terbaru di sana didahulukan. Informasi jumlah halaman, jumlah gambar, jadwal, lokasi repositori dan target lama di bawah merupakan catatan perencanaan.
+
 # Rencana buku *Kimia Analitik 1: Dasar Analisis dan Pemisahan*
 
 Buku pegangan dua mata kuliah S1 Kimia Unesa: **Dasar-dasar Kimia Analisis** (kode 4720103180, 3 SKS, semester 2) dan **Dasar-dasar Pemisahan Kimia** (kode 4720103189, 2 SKS). Cakupan: proses analisis dan alat dasar, galat dan statistika, sampling dan kalibrasi, kesetimbangan dalam larutan (asam–basa, kelarutan, kompleks, aktivitas), analisis kualitatif kation dan anion, gravimetri, titrimetri (asam–basa, pengendapan, kompleksometri, redoks), dasar elektrokimia analitik, serta pemisahan (pengendapan, distilasi, ekstraksi, pertukaran ion, membran, kromatografi). Teks, contoh, dan soal ditulis sendiri.

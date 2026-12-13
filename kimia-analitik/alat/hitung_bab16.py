@@ -103,3 +103,8 @@ print('-- CO2 densitas 40C 100/200 bar 0.629/0.840, Chrastil k=5', (0.840/0.629)
 print('-- validasi perolehan kembali')
 sp=50.0; found=41.5; ms=10.0; print('rec',found/sp*100); res=12.3; print('terkoreksi',res/(found/sp))
 print('-- penopengan jendela: Cu 99% pH>=',0.25+1,'Ni 1% pH<=',3.6-1)
+
+# Contoh 16.22, respons bersih, basis penambahan sama
+A,B,C=1000,800,640
+print('Faktor matriks, pemulihan ekstraksi, faktor seluruh proses',B/A,C/B,C/A)
+print('Dua ekstraksi, D = 4',1-25/(25+4*30),1-(25/(25+4*15))**2)

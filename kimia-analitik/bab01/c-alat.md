@@ -39,6 +39,8 @@ Gambar 1.5 memperlihatkan besar koreksi itu. Untuk air dan larutan encer (*d* �
 
 Air dalam botol timbang terbaca 9,9814 g pada neraca yang dikalibrasi dengan anak timbangan baja tahan karat. Kerapatan air pada 25 °C 0,997 05 g/mL. Hitung massa sebenarnya.
 
+**Perkiraan.** Untuk massa sama, air menempati volume lebih besar daripada baja. Gaya apung udara pada air lebih besar, sehingga massa yang dikoreksi perlu sedikit dinaikkan.
+
 **Penyelesaian.** Dengan persamaan (1.10):
 $$m = 9{,}9814\left[1 + 0{,}0012\left(\frac{1}{0{,}997\,05} - \frac{1}{8{,}0}\right)\right] = 9{,}9814 \times 1{,}001\,054 = 9{,}9919\ \text{g}$$
 
@@ -111,7 +113,7 @@ Alat gelas volumetrik harus bersih sampai air membasahinya sebagai lapisan rata.
 
 ### Kalibrasi dengan air
 
-Toleransi kelas A sudah cukup untuk sebagian besar pekerjaan. Untuk pekerjaan yang lebih teliti, atau untuk memeriksa alat yang dicurigai, alat dikalibrasi: air yang dikeluarkan (atau ditampung) **ditimbang**, lalu massanya diubah menjadi volume dengan kerapatan air pada suhu itu. Dua koreksi harus diterapkan: koreksi daya apung pada penimbangan air (persamaan 1.10) dan kerapatan air yang bergantung pada suhu (0,998 20 g/mL pada 20 °C; 0,997 05 g/mL pada 25 °C). Digabungkan, setiap gram air yang terbaca pada neraca berarti 1,0029 mL pada 20 °C dan 1,0040 mL pada 25 °C.
+Toleransi kelas A sudah cukup untuk sebagian besar pekerjaan. Untuk pekerjaan yang lebih teliti, atau untuk memeriksa alat yang dicurigai, alat dikalibrasi: air yang dikeluarkan (atau ditampung) **ditimbang**, lalu massanya diubah menjadi volume dengan kerapatan air pada suhu itu. Dua koreksi harus diterapkan: koreksi daya apung pada penimbangan air (persamaan 1.10) dan kerapatan air yang bergantung pada suhu (0,998 20 g/mL pada 20 °C; 0,997 05 g/mL pada 25 °C). Dengan mengabaikan pemuaian kaca dalam latihan ini, setiap gram air yang terbaca pada neraca berarti sekitar 1,00286 mL pada 20 °C dan 1,00402 mL pada 25 °C. Simpan angka penjaga sampai akhir. Pada kalibrasi formal, perhitungkan suhu acuan alat serta ketidakpastian sesuai prosedur.
 
 ::: {.contoh}
 **Contoh 1.21 · Mengkalibrasi pipet 10 mL**
@@ -130,7 +132,9 @@ Air yang dikeluarkan pipet volumetrik 10 mL pada 25 °C ditimbang dan terbaca 9,
 
 Sebuah buret 50 mL dikalibrasi pada 25 °C dengan mengeluarkan air dari 0,00 mL ke beberapa pembacaan dan menimbangnya. Hasilnya: sampai 10,00 mL terbaca 9,9600 g; 20,00 mL, 19,9290 g; 30,00 mL, 29,8680 g; 40,00 mL, 39,8110 g; 50,00 mL, 49,7820 g. Buatlah tabel koreksi, lalu koreksi volume titran bila pembacaan awal 0,00 mL dan akhir 35,00 mL.
 
-**Penyelesaian.** Kalikan setiap massa dengan 1,0040 mL/g (25 °C, sudah termasuk daya apung).
+**Perkiraan.** Sepuluh mililiter air pada suhu ruang bermassa sedikit di bawah 10 g. Periksa tanda koreksi sesudah mengubah massa ke volume. Selisih dua koreksi ujung menentukan koreksi volume yang dikeluarkan.
+
+**Penyelesaian.** Untuk memperoleh mL dari gram pada 25 °C, gunakan faktor $[1+0{,}0012(1/0{,}99705-1/8)]/0{,}99705$ atau sekitar 1,0040154 mL/g. Simpan faktor lengkap saat mengalikan. Misalnya, 29,8680 g memberi 29,98793 mL. Selisihnya terhadap 30,00 mL adalah −0,01207 mL, dibulatkan menjadi −0,012 mL.
 
 | Pembacaan (mL) | Volume sebenarnya (mL) | Koreksi (mL) |
 |---|---|---|
@@ -140,7 +144,7 @@ Sebuah buret 50 mL dikalibrasi pada 25 °C dengan mengeluarkan air dari 0,00 mL 
 | 40,00 | 39,971 | −0,029 |
 | 50,00 | 49,982 | −0,018 |
 
-Untuk pembacaan 35,00 mL, koreksi diinterpolasi linear di antara −0,012 dan −0,029: −0,020 mL. Volume sebenarnya 34,98 mL.
+Untuk pembacaan 35,00 mL, koreksi diinterpolasi linear di antara −0,012 dan −0,029 sehingga diperoleh −0,0205 mL. Volume sebenarnya 34,98 mL.
 
 **Memahami hasil.** Koreksinya berubah tanda di sepanjang buret, karena diameter tabung tidak benar-benar seragam. Semua koreksi masih di dalam toleransi ±0,05 mL, tetapi untuk pembakuan teliti koreksi 0,02 mL pada 35 mL (0,06 %) tetap layak dipakai.
 :::
@@ -165,7 +169,7 @@ Sebuah labu takar 250 mL kelas A dan sebuah pipet 25 mL kelas A dipakai untuk me
 
 ### Bobot tetap dan pengeringan
 
-Sampel padat dan baku primer hampir selalu mengandung air yang terserap dari udara. Supaya hasil analisis dapat dibandingkan, zat dikeringkan dulu, biasanya dalam oven pada 105–110 °C selama satu sampai dua jam, lalu didinginkan dalam **desikator** (wadah tertutup berisi zat pengering seperti silika gel atau kalsium klorida anhidrat) sebelum ditimbang. Pengeringan, pendinginan, dan penimbangan diulang sampai **bobot tetap**, yaitu sampai dua penimbangan berturut-turut berselisih tidak lebih dari batas yang ditetapkan prosedur (sering 0,2–0,3 mg). Bobot tetap adalah cara praktis untuk memastikan bahwa air yang dapat dihilangkan pada suhu itu sudah habis dan zat tidak berubah lebih jauh.
+Sebagian padatan menyerap air dari udara. Periksa dulu basis hasil yang diminta dan petunjuk untuk zat itu. Pemanasan dapat menghilangkan air kristal, menguapkan analit atau menguraikan bahan. Bila metode memang mensyaratkan pengeringan, gunakan suhu dan durasi yang ditetapkan, lalu dinginkan bahan dalam **desikator** (wadah tertutup berisi zat pengering seperti silika gel atau kalsium klorida anhidrat) sebelum ditimbang. Pengeringan, pendinginan, dan penimbangan diulang sampai **bobot tetap**, yaitu sampai dua penimbangan berturut-turut berselisih tidak lebih dari batas yang ditetapkan prosedur (sering 0,2–0,3 mg). Bobot tetap menunjukkan bahwa perubahan massa pada siklus itu sudah cukup kecil. Air yang terikat kuat masih mungkin ada.
 
 Pengeringan tidak selalu sesederhana itu. Sebagian zat terurai sebelum airnya habis (misalnya garam hidrat dan banyak zat organik), sehingga perlu suhu yang lebih rendah atau pengeringan dengan vakum. Sebagian zat lain justru dipanaskan jauh lebih tinggi untuk mengubahnya menjadi bentuk yang tetap, seperti endapan gravimetri yang dipijarkan (Bab 7).
 
@@ -181,6 +185,8 @@ karena analit yang sama kini dibagi dengan massa yang lebih kecil (massa tanpa a
 **Contoh 1.23 · Kadar air dan basis kering**
 
 Sebanyak 1,5034 g tepung dikeringkan sampai bobot tetap; massanya menjadi 1,4672 g. Sampel lain dari tepung yang sama, tanpa dikeringkan, dianalisis dan memberi kadar protein 18,6 %. (a) Berapa kadar air? (b) Berapa kadar protein pada basis kering?
+
+**Perkiraan.** Massa berkurang sekitar 0,04 g dari 1,5 g, hanya beberapa persen. Untuk analit yang tetap tertinggal, kadar berbasis kering mestinya sedikit lebih tinggi.
 
 **Penyelesaian.** (a) Air yang hilang 1,5034 − 1,4672 = 0,0362 g; kadar air $0{,}0362 / 1{,}5034 \times 100 = 2{,}41\,\%$. (b) $P_\text{kering} = 18{,}6\,\% / (1 - 0{,}0241) = 19{,}1\,\%$.
 

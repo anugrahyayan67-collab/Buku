@@ -140,7 +140,7 @@ print('abu',ab)
 
 Vg99=math.log(100)*25.0/0.27
 q('Toluena (tetapan Henry tak berdimensi 0,27) dilucuti dari 25,0 mL air dengan nitrogen 40 mL/menit. Berapa lama pelucutan agar 99 % toluena terambil, dengan anggapan setiap gelembung setimbang? Bila sampel hanya 5,0 mL, berapa lama?', f'*V*g = {f(Vg99,0)} mL, {f(Vg99/40,1)} menit; untuk 5,0 mL: {f(Vg99/5/40,1)} menit', key='lucut')
-q('Mengapa pelucutan nyata selalu memerlukan volume gas lebih besar dari perhitungan persamaan (14.8), dan mengapa sampel sering dihangatkan untuk senyawa seperti MTBE?', 'gelembung yang besar dan naik cepat tidak sempat setimbang dengan cairan, sehingga setiap gelembung membawa uap kurang dari *H*cc*C*; pemanasan menaikkan *H*cc (kelarutan gas turun dan tekanan uap naik), sehingga eksponen membesar')
+q('Mengapa pelucutan nyata dapat memerlukan volume gas lebih besar dari perhitungan persamaan (14.8), dan mengapa sampel sering dihangatkan untuk senyawa seperti MTBE?', 'gelembung yang besar dan naik cepat tidak sempat setimbang dengan cairan, sehingga setiap gelembung membawa uap kurang dari *H*cc*C*; pada contoh ini pemanasan dapat menaikkan *H*cc (kelarutan gas turun dan tekanan uap naik), sehingga eksponen membesar')
 sub('Pemisahan sebagai pemekatan')
 R,Vs,Vf=0.92,500.0,5.00; F=R*Vs/Vf
 q('Cd dalam 500,0 mL air laut dipekatkan dengan kolom penukar ion lalu dielusi menjadi 5,00 mL; perolehan kembali 92 %. Hitung faktor pemekatan. Bila batas deteksi alat 0,20 µg/L, berapa batas deteksi metode untuk air laut?', f'*F* = {f(F,0)}; {f(0.20/F,4)} µg/L', key='pekat')

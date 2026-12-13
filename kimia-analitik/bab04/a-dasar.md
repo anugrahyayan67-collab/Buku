@@ -42,6 +42,14 @@ Setelah mempelajari bab ini, kamu mampu:
 Konsentrasi molar dan stoikiometri (Bab 1). Logaritma dan penyelesaian persamaan kuadrat. Dari kimia dasar: konsep kesetimbangan dinamis, asam dan basa menurut Brønsted–Lowry, dan energi bebas Gibbs. Tetapan kesetimbangan dalam bab ini diambil dari Lampiran B (*K*sp), Lampiran C (*K*a), dan Lampiran D (tetapan pembentukan kompleks), semuanya pada 25 °C.
 :::
 
+::: {.strategi}
+**Jalur baca · 4.2, 4.5, 4.12**
+
+Mulai dengan ion yang benar-benar ada sesudah pencampuran. Bedakan keadaan sesaat dan keadaan setimbang.
+
+**Cek setelah contoh.** Untuk larutan yang semula jernih, bandingkan hasil kali aktivitas ion dengan tetapan kelarutan. Lewat jenuh menyatakan kecenderungan. Waktu munculnya kristal juga bergantung pada kinetika.
+:::
+
 ## 4.1 Larutan elektrolit dan zat terlarut dalam air
 
 Hampir semua analisis klasik berlangsung dalam air. Air adalah pelarut yang luar biasa bagi zat ionik karena dua sifatnya. Molekul air **polar**: oksigen membawa muatan parsial negatif dan hidrogen muatan parsial positif, sehingga molekul air mengerumuni kation dengan sisi oksigennya dan mengerumuni anion dengan sisi hidrogennya. Ion yang terselubung molekul air ini disebut **ion terhidrasi**. Selain itu, air mempunyai **tetapan dielektrik** yang besar (sekitar 78 pada 25 °C), yang berarti gaya tarik antara dua ion berlawanan muatan di dalam air hanya sekitar 1/78 dari gaya tariknya di ruang hampa. Karena itu kristal ionik dapat "terurai" menjadi ion yang bergerak bebas.
@@ -74,6 +82,8 @@ Untuk elektrolit kuat, konsentrasi kesetimbangan ion dapat dibaca langsung dari 
 **Contoh 4.1 · Konsentrasi ion dari garam yang larut**
 
 Hitung konsentrasi kesetimbangan ion dalam larutan 0,020 M Al₂(SO₄)₃, dengan menganggap garam terurai sempurna dan ion tidak bereaksi lebih lanjut.
+
+**Perkiraan.** Setiap satuan garam menghasilkan dua kation dan tiga anion. Jumlah partikel bermuatan negatif lebih banyak, tetapi besar muatan total kedua kelompok harus sama.
 
 **Penyelesaian.** Setiap satuan rumus Al₂(SO₄)₃ menghasilkan 2 Al³⁺ dan 3 SO₄²⁻:
 
@@ -207,6 +217,8 @@ Aturan 3 adalah akibat langsung dari persamaan (4.4): ΔG° bersifat aditif, dan
 
 Hitung *K* untuk AgCl(s) + 2NH₃ ⇌ Ag(NH₃)₂⁺ + Cl⁻. Data: *K*sp AgCl = $1{,}8 \times 10^{-10}$; Ag⁺ + 2NH₃ ⇌ Ag(NH₃)₂⁺, $\beta_2 = 10^{7{,}22}$.
 
+**Perkiraan.** Pada skala logaritma, pelarutan menyumbang sekitar −10 dan pembentukan kompleks sekitar +7. Hasil kali keduanya berada di sekitar 10⁻³.
+
 **Penyelesaian.** Reaksi yang dicari adalah jumlah kedua reaksi:
 
 $$\begin{aligned}
@@ -223,6 +235,8 @@ $$\begin{aligned}
 **Contoh 4.4 · Seberapa sempurna reaksi asam asetat dengan amonia?**
 
 Hitung *K* untuk CH₃COOH + NH₃ ⇌ CH₃COO⁻ + NH₄⁺. Data: *K*a asam asetat = $1{,}75 \times 10^{-5}$; *K*a NH₄⁺ = $5{,}70 \times 10^{-10}$.
+
+**Perkiraan.** Asam asetat lebih mudah melepaskan proton daripada amonium. Perbandingan kedua tetapan asam melebihi sepuluh ribu, sehingga produk diunggulkan.
 
 **Penyelesaian.** Reaksi itu adalah penguraian asam asetat (*K*a) ditambah kebalikan penguraian NH₄⁺ (1/*K*a,NH₄⁺):
 

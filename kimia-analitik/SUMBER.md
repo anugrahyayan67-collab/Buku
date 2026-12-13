@@ -1,3 +1,21 @@
+# Rujukan telaah tambahan · Desember 2026
+
+Rujukan ini mendukung konsep yang disebut pada tiap baris. Soal dan data contoh tambahan ditulis sendiri. Daftar catatan lama setelah bagian ini menunjukkan asal draf, termasuk dugaan dan hal yang belum ditelusuri. Jangan menganggap semua baris historis sudah diperiksa ulang.
+
+| Bagian | Acuan yang dapat ditelusuri | Batas pemeriksaan |
+|---|---|---|
+| 2.1 | JCGM, [VIM 3 §2.26](https://jcgm.bipm.org/vim/en/2.26.html) | Definisi ketidakpastian pengukuran sebagai parameter sebaran nilai. |
+| 2.1, 13.9, 16.11 | Eurachem/CITAC, [Use of uncertainty information in compliance assessment](https://www.eurachem.org/images/stories/Guides/pdf/MUC2021_P1_EN.pdf) | Aturan keputusan dan ketidakpastian. Batas latihan tidak menetapkan persyaratan produk. |
+| 2.10 | Cornell Statistical Consulting Unit, [Overlapping Confidence Intervals and Statistical Significance](https://cscu.cornell.edu/wp-content/uploads/ci.pdf) | Pengujian selisih rerata dan keterbatasan penilaian lewat irisan selang. Angka ilustrasi baru diperiksa terpisah. |
+| 4.6 | IUPAC, [Gold Book P04524](https://goldbook.iupac.org/terms/view/P04524) | pH didefinisikan menggunakan aktivitas ion hidrogen. |
+| 11.4–11.5 | Harvey, [Complexation Titrations §9.3](https://chem.libretexts.org/Courses/Montana_State_University/MSU%3A_CHMY311_Fundamental_Analytical_Chemistry/09%3A_Titrimetric_Methods/9.03%3A_Complexation_Titrations) | Prinsip fraksi EDTA dan tetapan bersyarat. Grafik mengikuti angka dalam buku ini. |
+| 14.7 | IUPAC, [Gold Book 09019](https://goldbook.iupac.org/terms/view/09019) | Tetapan volatilitas tak berdimensi berupa konsentrasi gas dibagi konsentrasi cairan. Jangan menukarnya dengan kebalikannya. |
+| 14.7 | US EPA, [Method 524.2](https://19january2021snapshot.epa.gov/sites/static/files/2015-06/documents/epa-524.2.pdf), bagian 11.1.1 dan 11.2.1 | Pilihan volume 5 atau 25 mL, helium 40 mL/menit dan waktu 11 menit sesuai dokumen ini. Nilai H dan hasil teoritis pada Contoh 14.11 bukan data perolehan EPA. |
+| 16.11 | Matuszewski, Constanzer dan Chavez-Eng (2003), [Analytical Chemistry, PMID 12964746](https://pubmed.ncbi.nlm.nih.gov/12964746/) | Pemisahan efek matriks dan pemulihan dalam LC-MS/MS. Contoh pada cabai merupakan ilustrasi dengan respons rekaan. |
+| 17.5 | IUPAC, [Gold Book 11550](https://goldbook.iupac.org/terms/view/11550) | Hubungan volume retensi, volume antarbutir, dan volume intrapartikel dalam eksklusi ukuran. |
+
+## Catatan sumber versi terdahulu
+
 # Sumber kotak Jejak ilmuwan dan fakta sejarah
 
 Setiap kisah di kotak *Jejak ilmuwan* dicek ke sumber yang dapat ditelusuri sebelum ditulis. Teks buku ditulis sendiri; sumber di bawah hanya untuk memeriksa fakta.

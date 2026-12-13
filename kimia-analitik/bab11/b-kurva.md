@@ -25,15 +25,15 @@ Sebanyak 50,00 mL Ca²⁺ 0,0100 M dalam bufer pH 10,00 dititrasi dengan EDTA 0,
 - 10,00 mL: Ca sisa = 0,5000 − 0,2000 = 0,3000 mmol dalam 60,00 mL, [Ca²⁺] = 5,00 × 10⁻³ M, pCa = **2,30**.
 - 24,90 mL: Ca sisa = 0,5000 − 0,4980 = 0,0020 mmol dalam 74,90 mL, [Ca²⁺] = 2,67 × 10⁻⁵ M, pCa = **4,57**.
 - 25,00 mL: *C*CaY = 0,5000/75,00 = 6,67 × 10⁻³ M; [Ca²⁺] = √(6,67 × 10⁻³/1,34 × 10¹⁰) = 7,1 × 10⁻⁷ M, pCa = **6,15**.
-- 25,10 mL: [Y′] = 0,0020/75,10, [CaY] = 0,5000/75,10; [Ca²⁺] = [CaY]/(*K*′f[Y′]) = 250/1,34 × 10¹⁰ = 1,87 × 10⁻⁸ M, pCa = **7,73**.
-- 26,00 mL: [CaY]/[Y′] = 0,5000/0,0200 = 25; [Ca²⁺] = 25/1,34 × 10¹⁰ = 1,87 × 10⁻⁹ M, pCa = **8,73**.
+- 25,10 mL: [Y′] = 0,0020/75,10, [CaY] = 0,5000/75,10; [Ca²⁺] = [CaY]/(*K*′f[Y′]) = 250/(1,34 × 10¹⁰) = 1,87 × 10⁻⁸ M, pCa = **7,73**.
+- 26,00 mL: [CaY]/[Y′] = 0,5000/0,0200 = 25; [Ca²⁺] = 25/(1,34 × 10¹⁰) = 1,87 × 10⁻⁹ M, pCa = **8,73**.
 
 Persamaan (11.5) dengan pencarian akar memberi angka yang sama di semua titik.
 
 **Memahami hasil.** Lompatan pCa antara 24,90 dan 25,10 mL (±0,4 %) adalah 3,2 satuan, cukup untuk indikator. Perhatikan bahwa sesudah titik ekuivalen kurva hanya bergantung pada *K*′f dan perbandingan [MY]/[Y′]: pada 50,00 mL EDTA (dua kali titik ekuivalen) [MY] = [Y′] dan pCa = log *K*′f = 10,13. Di bagian ini kurva EDTA mirip kurva bufer, dengan "p*K*a" diganti log *K*′f.
 :::
 
-Karena *K*′f bergantung pada pH, bagian kurva **sesudah** titik ekuivalen naik makin tinggi bila pH naik, sedangkan bagian sebelum titik ekuivalen tidak berubah (ditentukan oleh logam berlebih saja). Ini persis analog dengan pengaruh *K*sp pada titrasi pengendapan (subbab 10.3).
+Karena *K*′f bergantung pada pH, bagian kurva **sesudah** titik ekuivalen naik makin tinggi bila pH naik, sedangkan jauh sebelum titik ekuivalen, kurva hampir berimpit bila pengikatan cukup kuat. Dekat titik ekuivalen, pengaruh pH sudah terlihat di kedua sisi. Bandingkan pCa pada 24,90 mL di tabel berikut. Ini persis analog dengan pengaruh *K*sp pada titrasi pengendapan (subbab 10.3).
 
 | pH | log *K*′f | pCa pada 24,90 mL | 25,00 mL | 25,10 mL | lompatan ±0,10 mL |
 |---|---|---|---|---|---|
@@ -44,7 +44,7 @@ Karena *K*′f bergantung pada pH, bagian kurva **sesudah** titik ekuivalen naik
 
 Pada pH 6 lompatannya praktis lenyap; pada pH 8 lompatan 1,3 satuan sudah cukup untuk titik akhir instrumental tetapi sempit untuk indikator; pada pH 10–12 titrasi tajam. Dari pH 10 ke 12 keuntungannya kecil, karena αY⁴⁻ sudah mendekati 1.
 
-<!-- GAMBAR NANTI: kurva titrasi 50,00 mL Ca2+ 0,0100 M dengan EDTA 0,0200 M (0–40 mL) pada pH 6, 8, 10, 12; pCa terhadap V; bagian sebelum titik ekuivalen berimpit, bagian sesudahnya mendatar pada log K'f masing-masing; tandai titik ekuivalen 25 mL -->
+![Gambar 11.3 Kurva model Contoh 11.10 pada empat pH. Perhatikan perbedaan ketajaman di sekitar 25,00 mL. Model ini mengabaikan pengendapan dan reaksi samping logam.](fig/ca-ph.png)
 
 ::: {.kuis}
 **Kuis cepat 11.5**
@@ -129,7 +129,7 @@ Log *K*f MgIn⁻ = 7,0 dan CaIn⁻ = 5,4 (terhadap In³⁻). Hitung pMg dan pCa 
 **Penyelesaian.** αIn³⁻ = *K*₂*K*₃/([H⁺]² + [H⁺]*K*₂ + *K*₂*K*₃) = 2,45 × 10⁻² (log −1,61). Perubahan warna terjadi pada pM = log *K*′MIn:
 
 - Mg: pMg = 7,0 − 1,61 = **5,39**. Kurva Mg pada pH 10 (log *K*′MgY = 8,27): pMg = 4,55 pada 24,90 mL; 5,22 pada 25,00 mL; 5,89 pada 25,10 mL. Titik akhir jatuh hampir tepat di titik ekuivalen.
-- Ca: pCa = 5,4 − 1,61 = **3,79**. Kurva Ca: pCa = 3,57 pada 24,00 mL; 3,87 pada 24,50 mL; 4,57 pada 24,90 mL; 6,15 pada 25,00 mL. Warna sudah mulai berubah sekitar 0,5 mL (2 %) sebelum titik ekuivalen.
+- Ca: pCa = 5,4 − 1,61 = **3,79**. Kurva Ca: pCa = 3,57 pada 24,00 mL; 3,87 pada 24,50 mL; 4,57 pada 24,90 mL; 6,15 pada 25,00 mL. Titik tengah perubahan warna tercapai sekitar 0,6 mL sebelum titik ekuivalen. Warna mulai bergeser lebih awal lagi.
 
 **Memahami hasil.** EBT adalah indikator yang baik untuk magnesium tetapi buruk untuk kalsium: kompleks CaIn⁻ terlalu lemah, sehingga warnanya pudar perlahan sebelum titik ekuivalen dan perubahan ke biru murni tidak tajam. Inilah yang dihadapi Schwarzenbach pada 1948.
 :::
@@ -143,7 +143,7 @@ Pakai persamaan galat titrasi (11.3) dengan angka Contoh 11.12 (pH 10, *C*MY di 
 
 **Penyelesaian.** Mg: Δ*p*M = 5,39 − 5,22 = +0,17; *E*t = (10⁰·¹⁷ − 10⁻⁰·¹⁷)/√(10⁸·²⁷ × 6,67 × 10⁻³) = **+0,07 %**. Ca: Δ*p*M = 3,79 − 6,15 = −2,36; *E*t = (10⁻²·³⁶ − 10²·³⁶)/√(10¹⁰·¹³ × 6,67 × 10⁻³) = **−2,4 %**.
 
-**Memahami hasil.** Untuk magnesium galatnya jauh di bawah galat buret; EBT praktis ideal. Untuk kalsium, titik akhir datang 2,4 % terlalu dini, persis seperti pengamatan Contoh 11.12 bahwa warna mulai berubah sekitar 0,5 mL sebelum titik ekuivalen. Galat sebesar ini tidak dapat diperbaiki dengan "menitrasi lebih hati-hati", karena warnanya memang berubah di tempat yang salah. Ada dua jalan: memilih indikator lain yang log *K*′MIn-nya lebih dekat ke pCa titik ekuivalen, atau mengganti logam yang dilihat indikator. Schwarzenbach memilih jalan kedua.
+**Memahami hasil.** Untuk magnesium, galat model ini setara dengan sekitar 0,018 mL pada titrasi 25,00 mL. Bandingkan dengan ketidakpastian buret yang kamu gunakan. Untuk kalsium, titik akhir datang 2,4 % terlalu dini, persis seperti pengamatan Contoh 11.12 bahwa titik tengah perubahan warna tercapai sekitar 0,6 mL sebelum titik ekuivalen. Galat sebesar ini tidak dapat diperbaiki dengan "menitrasi lebih hati-hati", karena warnanya memang berubah di tempat yang salah. Ada dua jalan: memilih indikator lain yang log *K*′MIn-nya lebih dekat ke pCa titik ekuivalen, atau mengganti logam yang dilihat indikator. Schwarzenbach memilih jalan kedua.
 :::
 
 **Trik magnesium.** Jalan keluar Schwarzenbach adalah menambahkan sedikit kompleks MgY²⁻ ke dalam larutan EDTA (atau sedikit Mg²⁺ ke sampel lalu memperhitungkannya dengan blanko). Kalsium membentuk kompleks EDTA yang lebih kuat dari magnesium, sehingga Ca²⁺ dalam sampel menggeser Mg²⁺ dari MgY²⁻:
@@ -165,7 +165,7 @@ Mg²⁺ yang terlepas mengikat EBT sebagai MgIn⁻ yang merah anggur. EDTA menit
 Indikator mengikat sebagian logam. Bila konsentrasi indikator terlalu besar (misalnya larutan sangat encer dan indikator ditambahkan "secukupnya" dengan sendok penuh), logam yang terikat sebagai MIn menjadi bagian berarti dari sampel, dan perubahan warnanya juga menjadi lambat karena banyak MIn yang harus diubah. Pakai indikator sesedikit mungkin yang warnanya masih jelas, biasanya beberapa tetes larutan 0,1–0,5 % atau sejumput campuran padat dengan NaCl, dan titrasi blanko bila sampel sangat encer.
 :::
 
-<!-- GAMBAR NANTI: kurva titrasi Mg2+ dan Ca2+ (50,00 mL 0,0100 M, EDTA 0,0200 M, pH 10) pada satu grafik pM terhadap V (20–30 mL); pita mendatar pM transisi EBT (log K'MIn ± 1) untuk Mg (5,4) dan Ca (3,8); terlihat pita Mg di dalam lompatan dan pita Ca di bawahnya -->
+![Gambar 11.4 Dua titrasi terpisah pada pH 10. Pita menunjukkan transisi warna EBT. Untuk Ca, pusat pita berada sebelum titik ekuivalen. Untuk Mg, pusatnya hampir tepat pada bagian kurva yang curam.](fig/ebt.png)
 
 ::: {.kuis}
 **Kuis cepat 11.7**

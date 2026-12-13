@@ -80,6 +80,8 @@ Endapan campuran AgCl, AgBr, dan AgI dikocok dengan larutan amonia. Hitung kelar
 
 **Rencana.** Seperti AgCl dalam amonia di subbab 5.5, reaksi keseluruhannya AgX + 2NH₃ ⇌ Ag(NH₃)₂⁺ + X⁻ dengan *K* = *K*sp β₂. Bila hampir semua perak terlarut berupa kompleks diamina, *s*² = *K*sp β₂[NH₃]², sehingga *s* ≈ $\sqrt{K_\text{sp}\beta_2}\,[\text{NH}_3]$.
 
+**Perkiraan.** Saat amonia mengikat perak bebas, AgCl lebih dahulu larut. Periksa apakah amonia yang tersisa cukup untuk melarutkan AgBr tanpa banyak mengubah AgI.
+
 **Penyelesaian.** Hasil perhitungan (dengan [NH₃] bebas dikoreksi untuk amonia yang terikat):
 
 | Garam | NH₃ 1,0 M | | NH₃ 6,0 M | |
@@ -102,7 +104,7 @@ Endapan campuran AgCl, AgBr, dan AgI dikocok dengan larutan amonia. Hitung kelar
 
 **Sulfat** sudah ditegaskan dengan BaSO₄ yang tidak larut dalam HCl. **Karbonat** ditegaskan dengan CO₂ yang mengeruhkan air kapur, pada sampel asli. **Asetat** memberi bau etil asetat (seperti buah) bila dipanaskan dengan etanol dan sedikit asam sulfat pekat.
 
-<!-- GAMBAR NANTI: diagram ringkas analisis anion: sampel → uji pendahuluan (H₂SO₄ encer/pekat; gas CO₂, SO₂, H₂S, NO₂, HX, Br₂, I₂) → ekstrak soda → uji golongan BaCl₂ (lalu HCl) dan AgNO₃/HNO₃ (lalu NH₃) → uji khusus. -->
+![Gambar 6.6 Bagian sampel terpisah menjaga agar ion yang ditambahkan pada satu uji tidak merancukan uji berikutnya. Misalnya, BaCl₂ memasukkan klorida yang juga memberi endapan dengan Ag⁺.](fig/anion.png)
 
 ::: {.kuis}
 **Kuis cepat 6.11**
@@ -137,6 +139,8 @@ Sebuah larutan tidak berwarna, tidak berbau, dengan pH sekitar 3. Pengamatan ber
 7. Anion: BaCl₂ tidak memberi endapan; AgNO₃/HNO₃ tidak memberi endapan; uji cincin coklat positif.
 
 Tentukan kation dan anion yang terdeteksi, dan periksa kesesuaiannya.
+
+**Perkiraan.** Banyak ion tidak berwarna. Catat terlebih dahulu beberapa kemungkinan yang masih cocok dengan pengamatan awal. Setiap uji selanjutnya seharusnya mempersempit daftar itu.
 
 **Penyelesaian.** *Kation.* (1) NH₄⁺ tidak terdeteksi. (2) Endapan golongan I larut seluruhnya dalam air panas dan memberi kromat kuning: Pb²⁺ ada; Ag⁺ dan Hg₂²⁺ tidak terdeteksi (tidak ada sisa endapan). (3) Endapan hitam di golongan II yang tidak larut dalam polisulfida termasuk subgolongan tembaga; larut sempurna dalam HNO₃ panas (bukan HgS); memberi PbSO₄ putih: ini **timbal yang bocor** dari golongan I (Contoh 6.5). Tidak ada Bi, Cu, Cd; tidak ada As, Sb, Sn. (4) Endapan golongan III putih tanpa Fe, Mn, Cr (tidak ada endapan dengan NaOH/H₂O₂, larutan tidak kuning), dengan aluminon positif: Al³⁺ ada; Zn²⁺ tidak terdeteksi; Co²⁺ dan Ni²⁺ tidak mungkin ada karena endapan putih. (5) Golongan IV: tidak ada Ba²⁺; sulfat putih dengan nyala merah tua: Sr²⁺ ada; Ca²⁺ tidak terdeteksi. (6) Mg²⁺, K⁺ tidak terdeteksi; Na⁺ tidak dapat disimpulkan lebih dari "tidak lebih dari blanko".
 

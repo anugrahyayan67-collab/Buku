@@ -4,20 +4,20 @@
 |---|---|---|
 | Rantai analisis | sampel → penyiapan → pengukuran → kalibrasi → hasil; rantai sekuat mata rantai terlemahnya | 3.1 |
 | Variansi bertambah | $s_\text{o}^2 = s_\text{s}^2 + s_\text{m}^2$; sumber yang besar menentukan; bila $s_\text{m} < s_\text{s}/3$, analisis hampir tidak menambah ketidakpastian | 3.1 |
-| Jumlah sampel | $n = t^2 s_\text{s}^2/e^2$, diulang karena *t* bergantung pada *n* | 3.2 |
+| Jumlah sampel | $n = t^2 s_\text{s}^2/e^2$, pilih *n* terkecil yang memenuhi syarat karena *t* bergantung pada *n* | 3.2 |
 | Massa sampel | $mR^2 = K_\text{s}$ (Ingamells); $K_\text{s}$ turun sebanding pangkat tiga ukuran partikel; teori partikel $\sigma_\text{r} = \sqrt{(1-p)/(np)}$ | 3.2 |
 | Rencana sampling | acak, sistematik, berlapis, tertuju; komposit untuk rata-rata, terpisah untuk keragaman; pengecilan (riffle, pemerempatan); pengawetan; rantai pengawasan | 3.3 |
 | Penyiapan sampel | pelarutan asam, destruksi basah (terbuka, gelombang mikro tertutup), pengabuan kering, peleburan; waspadai kehilangan (penguapan, endapan) dan kontaminasi; nyatakan basis (kering udara, kering) | 3.4 |
 | Standar | baku primer (murni, stabil, massa molar besar); CRM untuk akurasi dan ketertelusuran; blangko pereaksi, metode, lapangan | 3.5 |
 | Kuadrat terkecil | $m = S_{xy}/S_{xx}$, $b = \bar{y} - m\bar{x}$, $s_y$, $s_m$, $s_b$; *r* tinggi bukan bukti linearitas, lihat residu | 3.6 |
 | Ketidakpastian hasil | $s_x = (s_y/\lvert m\rvert)\sqrt{1/k + 1/n + (\bar{y}_\text{s} - \bar{y})^2/(m^2S_{xx})}$; terkecil di dekat titik tengah; jangan ekstrapolasi | 3.7 |
-| Adisi standar | kalibrasi di dalam matriks sampel; $x = b/m$ dari titik potong sumbu *x*; mengoreksi efek matriks sebanding, tidak mengoreksi gangguan aditif | 3.8 |
+| Adisi standar | kalibrasi di dalam matriks sampel; titik potong sumbu *x* adalah $-b/m$. Kadar dalam labu adalah $b/m$; mengoreksi efek matriks sebanding, tidak mengoreksi gangguan aditif | 3.8 |
 | Standar internal | rasio sinyal analit terhadap standar internal; $A_\text{X}/[\text{X}] = F\,A_\text{S}/[\text{S}]$; mengoreksi volume suntikan dan perubahan kondisi alat | 3.9 |
 | Ciri kinerja | kepekaan = kemiringan; $c_\text{BD} = 3s_\text{bl}/m$; $c_\text{BK} = 10s_\text{bl}/m$; rentang linear dan dinamis; selektivitas | 3.10 |
 | Validasi | selektivitas, linearitas, akurasi (CRM, metode pembanding, perolehan kembali), presisi, BD/BK, ketangguhan; Horwitz $\text{RSD}_R = 2^{1 - 0{,}5\log C}$ | 3.11 |
 | Jaminan mutu | kartu kendali (±2σ peringatan, ±3σ tindakan, aturan pola); uji profisiensi $z = (x - X)/\sigma_\text{p}$; akreditasi ISO/IEC 17025 | 3.12 |
 
-**Jawaban kuis cepat.** **3.1** $s_\text{s} = \sqrt{2{,}5^2 - 0{,}8^2} = 2{,}37\,\%$. Hampir seluruh sebaran berasal dari perbedaan antartablet. **3.2** (a) $R = \sqrt{40/0{,}50} = 8{,}9\,\%$. (b) Mulai dengan *z*: $(1{,}96 \times 10/5)^2 = 15{,}4$; diulang dengan *t* sampai stabil: 18 sampel. **3.3** Kadmium dari kendaraan menumpuk di dekat jalan, jadi lahan tidak homogen. Pilih sampling berlapis: lapis dekat jalan (misalnya 0–20 m) dan lapis sisanya, masing-masing dengan titik acak atau kisi. Sampel boleh dikompositkan *di dalam* setiap lapis untuk mendapatkan rerata lapis, lalu rerata lahan dihitung dengan bobot luas lapis. Mengompositkan seluruh lahan menghapus informasi bahwa sisi utara mungkin melampaui batas. **3.4** (a) Destruksi basah HNO₃ dalam wadah tertutup pada suhu sedang; bahaya: raksa menguap bila pengabuan kering atau wadah terbuka. (b) Peleburan dengan Na₂CO₃ atau litium metaborat; HF tidak boleh karena silikon hilang sebagai SiF₄; bahaya: kontaminasi dari cawan dan garam fluks. (c) Gerus, larutkan dalam HCl atau HNO₃ panas, saring bahan pengisi yang tak larut; bahaya: besi oksida yang tidak larut sempurna, kontaminasi besi dari alat gerus baja. (d) HNO₃ (1+1); bahaya: percikan saat reaksi berbuih, dan timah (bila ada) membentuk endapan asam metastanat yang dapat menyerap sedikit tembaga. **3.5** Kontaminasi terjadi di luar laboratorium: pada botol, pengawet, udara lapangan, atau pengangkutan. Hasil sampel yang mendekati 0,3 µg/L tidak dapat dipercaya. Selidiki dengan blangko botol dan blangko pengawet terpisah, ganti botol atau asam yang tercemar, dan ulangi sampling. **3.6** $\bar{x}$ = 2,0, $\bar{y}$ = 4,0, $S_{xy}$ = 3,9, $S_{xx}$ = 2,0, sehingga *m* = 1,95 dan *b* = 0,10. **3.7** Suku 1/*n* dan suku ketiga, juga faktor $s_y/m$. Keduanya diperkecil dengan lebih banyak standar, rentang standar yang lebar, sinyal sampel yang dekat dengan $\bar{y}$ (encerkan atau pekatkan sampel), dan teknik yang menurunkan $s_y$. **3.8** Adisi standar hanya mengoreksi perubahan kemiringan, yaitu efek matriks yang sebanding dengan konsentrasi. Zat yang memberi sinyal sendiri menambah sinyal tetap ke semua titik, sehingga garis tergeser ke atas, titik potong dengan sumbu *x* bergeser makin jauh dari nol, dan hasilnya terlalu tinggi. Gangguan semacam ini harus diatasi dengan blangko matriks, koreksi latar, atau pemisahan. **3.9** Luas propanol hanya 1,90/2,00 dari yang seharusnya, sehingga rasio $A_\text{X}/A_\text{S}$ terlalu besar dengan faktor 2,00/1,90. Hasil +5,3 % terlalu tinggi. **3.10** A: $3 \times 0{,}010/0{,}50 = 0{,}060$; B: $3 \times 0{,}001/0{,}10 = 0{,}030$. B lebih rendah meskipun kepekaannya lima kali lebih kecil. **3.11** $(21{,}1 - 12{,}4)/10{,}0 \times 100 = 87\,\%$. Untuk 12 mg/kg (*C* = 1,2 × 10⁻⁵): $\text{RSD}_R = 2^{1 - 0{,}5\log C} = 11\,\%$. **3.12** Batas peringatan 24,2 dan 25,8. Dua dari tiga titik (25,9 dan 25,9) melampaui batas peringatan atas yang sama: tidak terkendali, meskipun tidak ada titik di luar batas tindakan (26,2).
+**Jawaban kuis cepat.** **3.1** $s_\text{s} = \sqrt{2{,}5^2 - 0{,}8^2} = 2{,}37\,\%$. Hampir seluruh sebaran berasal dari perbedaan antartablet. **3.2** (a) $R = \sqrt{40/0{,}50} = 8{,}9\,\%$. (b) Mulai dengan *z*: $(1{,}96 \times 10/5)^2 = 15{,}4$; uji syarat dengan *t* hingga terpenuhi: 18 sampel. **3.3** Kadmium dari kendaraan menumpuk di dekat jalan, jadi lahan tidak homogen. Pilih sampling berlapis: lapis dekat jalan (misalnya 0–20 m) dan lapis sisanya, masing-masing dengan titik acak atau kisi. Sampel boleh dikompositkan *di dalam* setiap lapis untuk mendapatkan rerata lapis, lalu rerata lahan dihitung dengan bobot luas lapis. Mengompositkan seluruh lahan menghapus informasi bahwa sisi utara mungkin melampaui batas. **3.4** (a) Destruksi basah HNO₃ dalam wadah tertutup pada suhu sedang; bahaya: raksa menguap bila pengabuan kering atau wadah terbuka. (b) Peleburan dengan Na₂CO₃ atau litium metaborat; HF tidak boleh karena silikon hilang sebagai SiF₄; bahaya: kontaminasi dari cawan dan garam fluks. (c) Gerus, larutkan dalam HCl atau HNO₃ panas, saring bahan pengisi yang tak larut; bahaya: besi oksida yang tidak larut sempurna, kontaminasi besi dari alat gerus baja. (d) HNO₃ (1+1); bahaya: percikan saat reaksi berbuih, dan timah (bila ada) membentuk endapan asam metastanat yang dapat menyerap sedikit tembaga. **3.5** Kontaminasi terjadi di luar laboratorium: pada botol, pengawet, udara lapangan, atau pengangkutan. Hasil sampel yang mendekati 0,3 µg/L tidak dapat dipercaya. Selidiki dengan blangko botol dan blangko pengawet terpisah, ganti botol atau asam yang tercemar, dan ulangi sampling. **3.6** $\bar{x}$ = 2,0, $\bar{y}$ = 4,0, $S_{xy}$ = 3,9, $S_{xx}$ = 2,0, sehingga *m* = 1,95 dan *b* = 0,10. **3.7** Suku 1/*n* dan suku ketiga, juga faktor $s_y/m$. Keduanya diperkecil dengan lebih banyak standar, rentang standar yang lebar, sinyal sampel yang dekat dengan $\bar{y}$ (encerkan atau pekatkan sampel), dan teknik yang menurunkan $s_y$. **3.8** Adisi standar hanya mengoreksi perubahan kemiringan, yaitu efek matriks yang sebanding dengan konsentrasi. Zat yang memberi sinyal sendiri menambah sinyal tetap ke semua titik, sehingga garis tergeser ke atas, titik potong dengan sumbu *x* bergeser makin jauh dari nol, dan hasilnya terlalu tinggi. Gangguan semacam ini harus diatasi dengan blangko matriks, koreksi latar, atau pemisahan. **3.9** Luas propanol hanya 1,90/2,00 dari yang seharusnya, sehingga rasio $A_\text{X}/A_\text{S}$ terlalu besar dengan faktor 2,00/1,90. Hasil +5,3 % terlalu tinggi. **3.10** A: $3 \times 0{,}010/0{,}50 = 0{,}060$; B: $3 \times 0{,}001/0{,}10 = 0{,}030$. B lebih rendah meskipun kepekaannya lima kali lebih kecil. **3.11** $(21{,}1 - 12{,}4)/10{,}0 \times 100 = 87\,\%$. Untuk 12 mg/kg (*C* = 1,2 × 10⁻⁵): $\text{RSD}_R = 2^{1 - 0{,}5\log C} = 11\,\%$. **3.12** Batas peringatan 24,2 dan 25,8. Dua dari tiga titik (25,9 dan 25,9) melampaui batas peringatan atas yang sama: tidak terkendali, meskipun tidak ada titik di luar batas tindakan (26,2).
 
 # Pertanyaan
 
@@ -91,7 +91,7 @@ Data: nilai kritis *t* dari Tabel 2.1 dan Lampiran F; massa atom dari Lampiran A
 
 **1.** Jelaskan dengan contoh beras di gudang: apa yang dimaksud populasi, sampel bruto, sampel laboratorium, dan porsi uji?
 
-**2.** Sepuluh sampel pupuk dari satu kiriman, masing-masing dianalisis sekali, memberi simpangan baku relatif 8,2 % untuk kadar kaliumnya. Ulangan analisis satu larutan memberi 1,5 %. Hitung simpangan baku relatif sampling. Apa yang harus diperbaiki lebih dulu?
+**2.** Sepuluh sampel pupuk dari satu kiriman, masing-masing dianalisis sekali, memberi simpangan baku relatif 8,2 % untuk kadar kaliumnya. Pengulangan seluruh tahap analisis pada bahan homogen sebanding memberi 1,5 %. Anggap variasi analisis dan sampling independen. Hitung simpangan baku relatif sampling. Apa yang harus diperbaiki lebih dulu?
 
 **3.** Setiap sampel tanah dianalisis tiga kali dan reratanya dipakai. Simpangan baku relatif satu analisis 0,9 %, sedangkan simpangan baku relatif rerata-rerata itu antarsampel 3,1 %. Hitung simpangan baku relatif sampling.
 
@@ -113,7 +113,7 @@ Data: nilai kritis *t* dari Tabel 2.1 dan Lampiran F; massa atom dari Lampiran A
 
 **11.** Suatu bijih mengandung 5 % (dalam jumlah partikel) butir mineral berharga. Anggap semua partikel bulat, berdiameter 75 µm, dan bermassa jenis 3,0 g/cm³. Berapa partikel dan berapa gram sampel diperlukan agar simpangan baku relatif sampling 0,5 %?
 
-**12.** Butir emas merupakan 1 dari 10 000 partikel dalam suatu bijih. (a) Berapa partikel diperlukan untuk simpangan baku relatif 5 %? (b) Berapa gram bila partikel bulat berdiameter 0,10 mm dan bermassa jenis 2,7 g/cm³? (c) Berapa gram bila bijih digiling hingga 0,05 mm?
+**12.** Butir emas merupakan 1 dari 10 000 partikel dalam suatu bijih. (a) Berapa partikel diperlukan untuk simpangan baku relatif 5 %? (b) Berapa gram bila partikel bulat berdiameter 0,10 mm dan bermassa jenis efektif sama, 2,7 g/cm³? Anggap partikel pembawa emas mempunyai sifat fisik rata-rata bijih. (c) Berapa gram bila bijih digiling hingga 0,05 mm dengan fraksi jumlah partikel pembawa emas tetap?
 
 **13.** Jelaskan mengapa analisis emas dalam bijih memerlukan porsi uji jauh lebih besar daripada analisis besi dalam bijih yang sama kehalusannya.
 
@@ -125,7 +125,7 @@ Data: nilai kritis *t* dari Tabel 2.1 dan Lampiran F; massa atom dari Lampiran A
 
 **16.** Kapan sampel komposit boleh dipakai dan kapan tidak? Beri satu contoh untuk masing-masing.
 
-**17.** Untuk setiap analit, sebutkan wadah dan cara pengawetan yang tepat: (a) logam renik dalam air sungai; (b) oksigen terlarut; (c) amonium dalam air limbah; (d) raksa.
+**17.** Untuk setiap analit, sebutkan wadah dan cara pengawetan yang tepat: (a) logam renik dalam air sungai; (b) oksigen terlarut; (c) nitrogen amonia dalam air limbah; (d) raksa.
 
 **18.** Apa itu rantai pengawasan dan mengapa penting untuk sampel yang dapat menjadi bukti hukum?
 
@@ -151,9 +151,9 @@ Data: nilai kritis *t* dari Tabel 2.1 dan Lampiran F; massa atom dari Lampiran A
 
 **27.** Sebutkan syarat baku primer. Mengapa NaOH padat tidak dapat dipakai sebagai baku primer?
 
-**28.** Larutan HCl sekitar 0,1 M akan dibakukan sehingga titrasi memakai sekitar 25 mL (2,5 mmol HCl). Hitung massa Na₂CO₃ (105,99 g/mol, bereaksi dengan 2 H⁺) dan Tris (121,14 g/mol, 1 H⁺) yang diperlukan, serta galat relatif penimbangan bila setiap penimbangan ±0,0001 g dan massa diperoleh dari dua penimbangan.
+**28.** Larutan HCl sekitar 0,1 M akan dibakukan sehingga titrasi memakai sekitar 25 mL (2,5 mmol HCl). Hitung massa Na₂CO₃ (105,99 g/mol, bereaksi dengan 2 H⁺) dan Tris (121,14 g/mol, 1 H⁺) yang diperlukan, serta ketidakpastian baku relatif penimbangan bila setiap penimbangan independen dengan ketidakpastian baku ±0,0001 g dan massa diperoleh dari dua penimbangan.
 
-**29.** Massa asam benzoat (122,12 g/mol) untuk membakukan sekitar 25 mL NaOH 0,1 M? Bandingkan galat penimbangannya dengan KHP (204,22 g/mol).
+**29.** Massa asam benzoat (122,12 g/mol) untuk membakukan sekitar 25 mL NaOH 0,1 M? Gunakan ketidakpastian dua penimbangan seperti soal sebelumnya. Bandingkan dengan KHP (204,22 g/mol).
 
 **30.** Jelaskan perbedaan bahan acuan (RM) dan bahan acuan bersertifikat (CRM). Mengapa CRM mahal?
 
@@ -171,7 +171,7 @@ Data: nilai kritis *t* dari Tabel 2.1 dan Lampiran F; massa atom dari Lampiran A
 
 **36.** Mengapa *r* yang mendekati 1 bukan bukti linearitas? Bagaimana memeriksa linearitas yang benar?
 
-**37.** Sebuah titik standar tertinggi memberi residu 5 kali $s_y$, sedangkan titik lain kecil. Apa yang harus kamu lakukan?
+**37.** Sebuah standar pemeriksaan independen di ujung atas rentang memberi selisih sinyal lima kali simpangan baku residu kurva kalibrasi. Apa yang harus diperiksa?
 
 **38.** Mengapa standar harus mencakup rentang konsentrasi sampel dan sebaiknya tersebar merata?
 
@@ -209,7 +209,7 @@ Data: nilai kritis *t* dari Tabel 2.1 dan Lampiran F; massa atom dari Lampiran A
 
 ## Subbab 3.10: Ciri kinerja metode: kepekaan, batas deteksi, batas kuantitasi, rentang linear, selektivitas
 
-**52.** [P] Sepuluh blangko memberi rerata absorbansi 0,012 dan simpangan baku 0,0021. Kemiringan kalibrasi 0,0748 L/mg. (a) Hitung ambang keputusan (positif palsu 5 %), sinyal batas deteksi $y_\text{BD}$, batas deteksi, dan batas kuantitasi. (b) Sampel memberi absorbansi 0,026. Bagaimana kamu melaporkannya?
+**52.** [P] Sepuluh blangko memberi rerata absorbansi 0,012 dan simpangan baku 0,0021. Kemiringan kalibrasi 0,0748 L/mg. (a) Hitung ambang keputusan (model normal pendekatan, positif palsu sekitar 5 %), sinyal batas deteksi $y_\text{BD}$, batas deteksi, dan batas kuantitasi. (b) Sampel memberi absorbansi 0,026. Bagaimana kamu melaporkannya?
 
 **53.** Metode voltametri: simpangan baku blangko 0,15 µA, kepekaan 2,48 µA/µM. Hitung batas deteksi dan batas kuantitasi.
 
@@ -221,7 +221,7 @@ Data: nilai kritis *t* dari Tabel 2.1 dan Lampiran F; massa atom dari Lampiran A
 
 ## Subbab 3.11: Validasi metode dan uji perolehan kembali
 
-**57.** Sampel air memberi 1,92 mg/L nitrat. Porsi lain ditambah 4,00 mg/L dan memberi 6,15 mg/L. Hitung perolehan kembali dan nilai apakah dapat diterima.
+**57.** Sampel air memberi 1,92 mg/L nitrat. Porsi lain ditambah setara 4,00 mg/L tanpa perubahan volume yang berarti dan memberi 6,15 mg/L. Hitung perolehan kembali dan nilai apakah dapat diterima.
 
 **58.** Dengan persamaan Horwitz, hitung $\text{RSD}_R$ yang diharapkan untuk kadar 10 %, 0,1 %, 0,1 mg/kg, dan 10 µg/kg.
 
@@ -241,7 +241,7 @@ Data: nilai kritis *t* dari Tabel 2.1 dan Lampiran F; massa atom dari Lampiran A
 
 **65.** Pada uji profisiensi, nilai yang ditetapkan 124,0 mg/kg dan $\sigma_\text{p}$ = 3,1 mg/kg. Hitung skor *z* dan nilailah hasil: 128,4; 119,0; 135,5; 124,9 mg/kg.
 
-**66.** Mengapa aturan "sembilan titik berturut-turut di satu sisi garis tengah" dipakai, padahal semua titik masih di dalam batas peringatan?
+**66.** Pada satu kelompok sembilan titik independen, berapa peluang semuanya berada di atas atau semuanya di bawah garis tengah jika kedua sisi sama mungkin? Mengapa pola ini diperiksa meskipun setiap titik masih dalam batas peringatan?
 
 **67.** Berapa peluang satu titik berada di luar batas peringatan (±2σ) dan di luar batas tindakan (±3σ) bila metode terkendali?
 
@@ -253,40 +253,40 @@ Data: nilai kritis *t* dari Tabel 2.1 dan Lampiran F; massa atom dari Lampiran A
 ::: {.panjang}
 | No. | Jawaban | No. | Jawaban |
 |---|---|---|---|
-| 1 | populasi = seluruh beras di gudang; sampel bruto = gabungan beras dari banyak karung; sampel laboratorium = bagian sampel bruto yang sudah diperkecil dan dikirim ke laboratorium; porsi uji = bagian yang ditimbang untuk satu analisis | 35 | kuadrat terkecil menganggap seluruh galat ada di *y*; konsentrasi standar (x) dibuat dengan galat jauh lebih kecil daripada galat sinyal |
-| 2 | $s_\text{s}$ = 8,1 %; sampling, karena hampir seluruh variansi (97 %) berasal dari sana | 36 | *r* tinggi juga diperoleh dari data melengkung atau dengan satu titik jauh; periksa plot residu (harus acak), uji ketidaksesuaian, atau Anscombe |
+| 1 | populasi = seluruh beras di gudang; sampel bruto = gabungan beras dari banyak karung; sampel laboratorium = bagian sampel bruto yang sudah diperkecil dan dikirim ke laboratorium; porsi uji = bagian yang ditimbang untuk satu analisis | 35 | pada regresi biasa, ketidakpastian *x* dianggap dapat diabaikan setelah dikonversi ke skala sinyal. Jika kedua sumbu sama-sama penting, model perlu disesuaikan |
+| 2 | $s_\text{s}$ = 8,1 %; sampling, karena hampir seluruh variansi (97 %) berasal dari sana | 36 | kurva yang melengkung dapat memiliki korelasi tinggi. Periksa residu terhadap konsentrasi. Dengan ulangan pada kadar yang sama, bandingkan ketidaksesuaian model dengan galat murni |
 | 3 | simpangan baku rerata tiga analisis 0,52 %; $s_\text{s}$ = 3,06 % | 37 | periksa catatan pembuatan standar itu (galat kasar?) dan kemungkinan kelengkungan di ujung atas; buat ulang standar atau persempit rentang; jangan dibuang tanpa alasan |
 | 4 | 1,9 % | 38 | ekstrapolasi tidak terjamin lurus dan ketidakpastiannya besar; titik yang merata membuat $S_{xx}$ cukup besar dan linearitas teruji di seluruh rentang |
 | 5 | 6,32 % (naik 5,4 %); 6,02 % (naik 0,35 %); bila $s_\text{m}$ < $s_\text{s}$/3, analisis hampir tidak menambah ketidakpastian | 39 | (a) 5,04 mg/L; $s_x$ = 0,031; 5,04 ± 0,09 mg/L; (b) $s_x$ = 0,025; ± 0,07; (c) 0,61 ± 0,10 mg/L dan 9,34 ± 0,10 mg/L; ketidakpastian terkecil di dekat titik tengah, dan relatifnya besar pada konsentrasi rendah |
-| 6 | galat sampling berasal dari perbedaan komposisi bahan yang diambil, bukan dari pengukuran; ia hanya berkurang dengan lebih banyak atau lebih besar sampel, atau bahan yang lebih homogen | 40 | ulangi sampel (1/*k*); tambah standar (1/*n*); perlebar rentang atau dekatkan sinyal sampel ke $\bar{y}$ ($S_{xx}$ dan suku ketiga); turunkan $s_y$ dengan teknik lebih cermat |
-| 7 | (a) 13; (b) 42; (c) *t* bergantung pada *n* yang belum diketahui, jadi dimulai dengan *z* = 1,96 lalu diulang sampai *n* tidak berubah | 41 | linearitas tidak teruji di luar rentang dan suku ketiga (3.10) membesar cepat; encerkan sampel agar masuk rentang |
+| 6 | alat yang lebih teliti tidak dapat memperbaiki porsi yang tidak mewakili. Periksa rancangan, stratifikasi dan homogenitas. Ulangan independen mengurangi komponen acak pada rerata | 40 | ulangi sampel (1/*k*); tambah standar (1/*n*); perlebar rentang atau dekatkan sinyal sampel ke $\bar{y}$ ($S_{xx}$ dan suku ketiga); turunkan $s_y$ dengan teknik lebih cermat |
+| 7 | (a) 13 (b) 42 (c) nilai *t* bergantung pada *n*. Pilih *n* terkecil yang memenuhi syarat, lalu periksa *n* − 1 | 41 | model belum diuji di luar rentang. Encerkan jika terlalu tinggi. Jika terlalu rendah, pertimbangkan pemekatan atau metode dengan BK lebih rendah |
 | 8 | 18 dan 31 | 42 | $s_y$ diperkirakan dari residu kurva kalibrasi dengan *n* − 2 derajat kebebasan |
 | 9 | (a) 18 g; (b) 2,1 %; (c) 18 g; (d) 13 % | 43 | (a) 8,2 ± 0,5 µg/L (8,25; $s$ = 0,15); (b) 8,1 µg/L |
 | 10 | 0,39 g; 0,39 g | 44 | −16 %; hasil kalibrasi eksternal 16 % terlalu rendah |
 | 11 | 7,6 × 10⁵ partikel; 0,50 g | 45 | 5,62 mg/L |
-| 12 | (a) 4,0 × 10⁶; (b) 5,7 g; (c) 0,71 g | 46 | sinyal sebanding konsentrasi tanpa titik potong dari blangko (blangko sudah dikoreksi); hubungan lurus sampai konsentrasi tertinggi; bila tidak, ekstrapolasi memberi hasil bias |
+| 12 | (a) 4,0 × 10⁶; (b) 5,7 g; (c) 0,71 g | 46 | respons tambahan dan analit asli harus setara dalam matriks yang relatif tetap. Sinyal setelah koreksi blangko harus sebanding dengan kadar total. Gangguan aditif atau perubahan kemiringan membiaskan ekstrapolasi |
 | 13 | partikel emas sangat jarang (*p* sangat kecil), sehingga $\sigma_\text{r} = \sqrt{(1-p)/(np)}$ menuntut jumlah partikel sangat besar; besi tersebar di banyak partikel | 47 | titik yang dicari (sinyal nol) berada di luar rentang data, sehingga suku ketiga (3.12) besar |
 | 14 | (a) acak; (b) tertuju (berdasarkan pengetahuan lokasi bocoran); (c) sistematik (grid sepanjang jalan); (d) berlapis menurut pemasok | 48 | *F* = 0,9163; 0,339 mg/mL dalam larutan ukur; 1,69 mg/mL dalam sampel |
 | 15 | 5 kali (32 → 16 → 8 → 4 → 2 → 1); menggiling menurunkan $K_\text{s}$ sehingga massa yang lebih kecil tetap mewakili | 49 | kedua luas turun 15 %, rasionya tetap, hasil tidak berubah |
 | 16 | boleh untuk rata-rata (kadar rata-rata pupuk satu truk); tidak untuk keragaman atau titik panas (mencari titik tanah tercemar) | 50 | tidak ada dalam sampel; mirip sifat kimia dan perilakunya dengan analit; sinyalnya terpisah jelas; stabil dan tidak bereaksi; sinyal sebanding konsentrasi |
-| 17 | (a) botol polietilena cuci asam, diasamkan HNO₃ hingga pH < 2; (b) difiksasi di tempat (Winkler) atau diukur langsung; (c) didinginkan sekitar 4 °C, diasamkan H₂SO₄, dianalisis cepat; (d) botol kaca atau fluoropolimer, diasamkan, tidak memakai polietilena biasa yang tembus uap raksa | 51 | bila sinyal berubah karena volume suntikan, kondisi alat, atau kehilangan dalam penyiapan; kromatografi gas, ICP-OES/ICP-MS, spektrometri massa (standar isotop) |
+| 17 | (a) misalnya wadah polietilena bersih, saring dahulu untuk logam terlarut, lalu awetkan filtrat sesuai EPA 200.8 (b) botol kaca bertutup tanpa gelembung, fiksasi di tempat untuk Winkler dan simpan gelap (c) wadah plastik atau kaca, pendinginan dan pengasaman sesuai metode nitrogen amonia (d) kaca atau fluoropolimer khusus dan pengawetan sesuai EPA 1631E. Persyaratan satu metode tidak otomatis berlaku pada metode lain | 51 | bila sinyal berubah karena volume suntikan, kondisi alat, atau kehilangan dalam penyiapan; kromatografi gas, ICP-OES/ICP-MS, spektrometri massa (standar isotop) |
 | 18 | catatan siapa, kapan, di mana, dengan cara apa sampel diambil, dipegang, dan disimpan; tanpa catatan itu hasil dapat ditolak karena sampel mungkin tertukar atau berubah | 52 | (a) 0,0155; 0,0183; 0,084 mg/L; 0,28 mg/L; (b) sinyal di atas ambang (terdeteksi) tetapi konsentrasi 0,19 mg/L di bawah batas kuantitasi: laporkan "terdeteksi, < 0,28 mg/L" |
-| 19 | deterjen mengandung fosfat yang tertinggal di botol (kontaminasi); botol harus dicuci asam dan dibilas air bebas fosfat | 53 | 0,18 µM dan 0,60 µM |
+| 19 | residu deterjen yang mengandung fosfat dapat mencemari sampel. Uji blangko wadah, gunakan bahan pembersih bebas fosfat dan bilas sesuai prosedur | 53 | 0,18 µM dan 0,60 µM |
 | 20 | 23,1 mg/kg (kering udara); 26,3 mg/kg (kering) | 54 | kepekaan = kemiringan; batas deteksi = 3 $s_\text{bl}$/kemiringan; ya, bila derau blangkonya jauh lebih besar |
 | 21 | 2,42 × 10³ mg/kg; 0,242 % | 55 | rentang linear: sinyal sebanding konsentrasi; rentang dinamis: seluruh rentang tempat sinyal masih bertambah dengan konsentrasi sehingga dapat dipakai (boleh melengkung), sampai sinyal jenuh |
-| 22 | (a) 7,75 %; (b) 0,921 % | 56 | kemampuan mengukur analit tanpa gangguan zat lain; pemisahan (ekstraksi, kromatografi), penopeng (*masking*), pengaturan pH, pemilihan panjang gelombang lain |
-| 23 | (a) peleburan Na₂CO₃ (atau destruksi HF bila Si tidak diukur); (b) air raja atau *fire assay*; (c) pengabuan kering atau destruksi basah HNO₃; (d) destruksi basah dalam wadah tertutup, karena pengabuan kering dapat menguapkan arsen | 57 | 105,8 %; dapat diterima untuk kadar mg/L (rentang umum sekitar 90–110 %) |
+| 22 | (a) 7,75 % bila hanya air yang hilang (b) 0,92 % jika sulfur tidak ikut hilang | 56 | kemampuan mengukur analit tanpa gangguan zat lain; pemisahan (ekstraksi, kromatografi), penopeng (*masking*), pengaturan pH, pemilihan panjang gelombang lain |
+| 23 | (a) peleburan Na₂CO₃ (atau destruksi HF bila Si tidak diukur); (b) air raja atau *fire assay*; (c) pengabuan kering atau destruksi basah HNO₃; (d) destruksi basah dalam wadah tertutup, karena pengabuan kering dapat menguapkan arsen | 57 | 105,8 %. Jika kriteria latihan yang ditetapkan sebelumnya 90–110 %, hasil memenuhi. Tanpa kriteria metode, keputusan penerimaan belum dapat dibuat |
 | 24 | raksa dan senyawanya mudah menguap pada suhu pengabuan sehingga hilang; kalsium membentuk oksida atau karbonat yang tidak menguap | 58 | 2,8 %; 5,7 %; 23 %; 32 % |
 | 25 | fluks dalam jumlah besar menambah garam (dan pengotor) ke larutan; suhu tinggi dapat melarutkan sebagian wadah (kontaminasi); lebih sulit untuk analisis renik | 59 | ramalan 16 %; HorRat 1,1; wajar (umumnya 0,5–2) |
-| 26 | uap tidak dapat keluar dari wadah tertutup, dan suhu lebih tinggi pada tekanan tinggi membuat destruksi lebih cepat dan sempurna | 60 | selektivitas (blangko matriks, pengganggu), linearitas dan rentang (kalibrasi, residu), akurasi (CRM, metode pembanding, perolehan kembali), presisi (keterulangan, presisi antara, ketertiruan), batas deteksi dan kuantitasi, ketangguhan (ubah kondisi sedikit) |
-| 27 | kemurnian tinggi dan diketahui, stabil di udara, tidak higroskopis, massa molar besar, mudah larut, bereaksi stoikiometris; NaOH higroskopis dan menyerap CO₂ | 61 | analit tambahan berada di permukaan dalam bentuk mudah larut, analit asli mungkin terikat kuat dalam matriks |
-| 28 | Na₂CO₃ 0,1325 g (0,107 %); Tris 0,3029 g (0,047 %) | 62 | apakah hasil tetap bila kondisi berubah sedikit; pH ±0,2, suhu kolom ±2 °C, waktu destruksi ±10 %, pemasok pereaksi lain |
+| 26 | wadah tertutup mengurangi keluarnya uap. Tetap periksa perolehan kembali karena kehilangan saat membuka atau memindahkan larutan masih mungkin terjadi | 60 | selektivitas (blangko matriks, pengganggu), linearitas dan rentang (kalibrasi, residu), akurasi (CRM, metode pembanding, perolehan kembali), presisi (keterulangan, presisi antara, ketertiruan), batas deteksi dan kuantitasi, ketangguhan (ubah kondisi sedikit) |
+| 27 | kemurnian diketahui, stabil, dapat dilarutkan dalam medium yang sesuai dan bereaksi stoikiometris. Massa molar besar menguntungkan. NaOH menyerap air dan CO₂ | 61 | analit tambahan berada di permukaan dalam bentuk mudah larut, analit asli mungkin terikat kuat dalam matriks |
+| 28 | Na₂CO₃ 0,1325 g (0,107 %). Tris 0,30285 g atau 0,3028 g dengan pembulatan ke genap (0,047 %) | 62 | apakah hasil tetap bila kondisi berubah sedikit; pH ±0,2, suhu kolom ±2 °C, waktu destruksi ±10 %, pemasok pereaksi lain |
 | 29 | 0,3053 g (0,046 %); KHP 0,5106 g (0,028 %) | 63 | (a) 48,8 dan 51,2; 48,2 dan 51,8; (b) (i) tidak terkendali (dua dari tiga di atas batas peringatan); (ii) tidak terkendali (enam titik berturut-turut naik); (iii) terkendali, satu titik di zona peringatan; (iv) tidak terkendali (di luar batas tindakan) |
-| 30 | CRM disertai sertifikat nilai, ketidakpastian, dan ketertelusuran, yang ditetapkan lewat banyak metode dan laboratorium; RM hanya homogen dan stabil | 64 | 24,2 dan 25,8; 23,8 dan 26,2 |
+| 30 | RM harus cukup homogen dan stabil untuk tujuan tertentu. CRM disertai dokumentasi nilai tersertifikasi, ketidakpastian dan ketertelusuran. Karakterisasi serta uji homogenitas dan stabilitas menambah biaya | 64 | 24,2 dan 25,8; 23,8 dan 26,2 |
 | 31 | blangko pereaksi (pengotor pereaksi), blangko metode (seluruh prosedur laboratorium), blangko lapangan (kontaminasi saat sampling, pengangkutan, penyimpanan) | 65 | 1,42 memuaskan; −1,61 memuaskan; 3,71 tidak memuaskan; 0,29 memuaskan |
-| 32 | 0,07 mg/L; blangko mencapai 40 % dari sinyal sampel, sehingga ketidakpastian hasil besar; perlu pereaksi yang lebih bersih | 66 | peluangnya hanya (1/2)⁹ ≈ 0,002 bila metode terkendali; aturan ini menangkap galat sistematik kecil yang tumbuh pelan |
+| 32 | 0,07 mg/L. Blangko menyumbang sekitar 42 % dari sinyal awal. Periksa variasi dan sumber blangko, jumlah ulangan serta batas kuantitasi sebelum melaporkan angka | 66 | untuk sembilan titik independen yang sama mungkin di kedua sisi, peluang semua di atas atau semua di bawah ialah 2 × (1/2)⁹ = 1/256 ≈ 0,39 %. Pola ini peka terhadap pergeseran pusat yang kecil |
 | 33 | (a) *m* = 0,074 49 L/mg; *b* = 0,0042; $s_y$ = 0,0029; $s_m$ = 0,000 34; $s_b$ = 0,0021; *r* = 0,999 96; (b) residu ≤ 0,005 tanpa pola; (c) *t* = 2,04 < 2,776, tidak berbeda nyata | 67 | sekitar 4,6 % dan 0,27 % |
-| 34 | *m* = 0,169; *b* = 0,037; *r* = 0,9956; residu −0,035; +0,006; +0,029; +0,029; +0,008; −0,037 berpola lengkung; tidak layak, pakai rentang lebih sempit atau fungsi kuadrat | 68 | menyelidiki penyebab (perhitungan, kalibrasi, standar, penyiapan sampel), melakukan tindakan perbaikan, mendokumentasikannya, dan memeriksa hasil rutin yang mungkin terpengaruh |
+| 34 | *m* = 0,169; *b* = 0,037; *r* = 0,9956; residu −0,035; +0,006; +0,029; +0,029; +0,008; −0,037 berpola lengkung; tidak layak, pakai rentang lebih sempit atau fungsi kuadrat | 68 | telusuri penyebab, periksa hasil rutin yang terdampak, dokumentasikan tindakan perbaikan dan pastikan efektivitasnya dengan pengujian baru |
 :::
 
 
@@ -306,9 +306,9 @@ Berat kering sampel $0{,}7520 \times (1 - 0{,}120) = 0{,}6618$ g, sehingga kadar
 
 **Soal 33.** (a) $\bar{x}$ = 5,00, $\bar{y}$ = 0,376 67, $S_{xx}$ = 70,0. Kuadrat terkecil memberi *m* = 0,074 49 L/mg dan *b* = 0,0042. Residu: −0,0012; −0,0012; +0,0048; −0,0022; +0,0009; −0,0011. Dari residu, $s_y = \sqrt{\sum d_i^2/(n-2)} = 0{,}0029$; $s_m = s_y/\sqrt{S_{xx}} = 0{,}000\,34$; $s_b = 0{,}0021$; *r* = 0,999 96.
 
-(b) Residu kecil (paling besar 1,7 $s_y$) dan tandanya tidak berpola: tidak ada tanda kelengkungan. (c) $t = b/s_b = 0{,}0042/0{,}0021 = 2{,}04$, lebih kecil daripada $t_{4} = 2{,}776$. Titik potong tidak berbeda nyata dari nol.
+(b) Residu kecil (paling besar 1,7 $s_y$) dan tandanya tidak berpola: tidak ada tanda kelengkungan. (c) $t = b/s_b = 0{,}004238/0{,}002073 \approx 2{,}04$, lebih kecil daripada $t_{4} = 2{,}776$. Titik potong tidak berbeda nyata dari nol.
 
-*Cara berpikir:* *r* yang sangat dekat 1 menyenangkan, tetapi residulah yang memberi informasi. Bandingkan dengan soal berikutnya: data melengkung masih memberi *r* = 0,9956, tetapi residunya berpola negatif–positif–negatif yang tidak mungkin acak. Titik potong yang tidak nol secara nyata juga tidak otomatis buruk; itu dapat berasal dari blangko pereaksi. Yang penting, titik potong itu dipakai (bukan dipaksakan nol), karena memaksakan garis melalui titik asal akan menggeser kemiringan.
+*Cara berpikir:* *r* yang sangat dekat 1 menyenangkan, tetapi residulah yang memberi informasi. Bandingkan dengan soal berikutnya: data melengkung masih memberi *r* = 0,9956, tetapi residunya berpola negatif–positif–negatif yang patut dicurigai sebagai kelengkungan. Titik potong yang tidak nol secara nyata juga tidak otomatis buruk; itu dapat berasal dari blangko pereaksi. Yang penting, titik potong itu dipakai (bukan dipaksakan nol), karena memaksakan garis melalui titik asal akan menggeser kemiringan.
 
 **Soal 39.** (a) $x = (0{,}380 - 0{,}0042)/0{,}074\,49 = 5{,}04$ mg/L. Dengan persamaan (3.10), *k* = 2, *n* = 6:
 
@@ -318,7 +318,7 @@ Dengan $t_4$ = 2,776: 5,04 ± 0,09 mg/L. (b) Dengan *k* = 4, akar menjadi 0,646:
 
 *Cara berpikir:* tulis setiap suku di bawah akar dan lihat mana yang besar. Untuk sampel di dekat titik tengah, suku 1/*k* mendominasi, sehingga menambah ulangan sampel paling bermanfaat. Untuk sampel di ujung, suku ketiga ikut besar, dan cara terbaik adalah memindahkan sampel ke tengah dengan mengencerkan atau memekatkan. Ketidakpastian absolut di kedua ujung hampir sama, tetapi ketidakpastian relatif pada konsentrasi rendah jauh lebih besar: itulah sebabnya ada batas kuantitasi.
 
-**Soal 43.** (a) Konsentrasi Pb tambahan dalam labu: $V_\text{std} \times 50{,}0/10{,}00$ = 0; 2,50; 5,00; 7,50; 10,00 µg/L. Kuadrat terkecil: *m* = 0,1988 µA·L/µg, *b* = 0,820 µA, $s_y$ = 0,012 µA. Dengan persamaan (3.11), $x_\text{labu} = 0{,}820/0{,}1988 = 4{,}12$ µg/L. Sampel diencerkan dua kali (5,00 → 10,00 mL), sehingga kadar sampel **8,25 µg/L**.
+**Soal 43.** (a) Konsentrasi Pb tambahan dalam labu: $V_\text{std} \times 50{,}0/10{,}00$ = 0; 2,50; 5,00; 7,50; 10,00 µg/L. Kuadrat terkecil: *m* = 0,1988 µA·L/µg, *b* = 0,820 µA, $s_y$ = 0,012 µA. Dengan persamaan (3.11), $x_\text{labu} = 0{,}820/0{,}1988 = 4{,}125$ µg/L. Sampel diencerkan dua kali (5,00 → 10,00 mL), sehingga kadar sampel **8,25 µg/L**.
 
 Dengan persamaan (3.12), *n* = 5, $\bar{y}$ = 1,814, $S_{xx}$ = 62,5:
 
@@ -328,7 +328,7 @@ Dalam sampel asli 0,149 µg/L; dengan $t_3$ = 3,182: ±0,47 µg/L. Hasil: Pb = 8
 
 (b) Dengan persamaan (3.13), $[\text{X}]_\text{f} = 0{,}82 \times 5{,}00/(1{,}83 - 0{,}82) = 4{,}06$ µg/L, sehingga sampel 8,1 µg/L.
 
-*Cara berpikir:* adisi tunggal memberi angka yang dekat, tetapi tidak memberi cara memeriksa apakah hubungan sinyal–konsentrasi lurus, dan tidak memberi ketidakpastian dari data itu sendiri. Lima titik yang segaris (residu terbesar sekitar 0,016 µA) adalah bukti bahwa anggapan kelinearan berlaku di dalam matriks sampel. Perhatikan pula bahwa faktor 1,238 di bawah akar lebih besar daripada nilai yang biasa pada kalibrasi eksternal: titik nol sinyal berada jauh di luar data, dan ekstrapolasi selalu dibayar dengan ketidakpastian.
+*Cara berpikir:* adisi tunggal memberi angka yang dekat, tetapi tidak memberi cara memeriksa apakah hubungan sinyal–konsentrasi lurus, dan tidak memberi ketidakpastian dari data itu sendiri. Lima titik yang segaris (residu terbesar sekitar 0,016 µA) mendukung anggapan kelinearan di dalam matriks sampel. Perhatikan pula bahwa faktor 1,238 hasil pengakaran lebih besar daripada nilai yang biasa pada kalibrasi eksternal: titik nol sinyal berada jauh di luar data, dan ekstrapolasi selalu dibayar dengan ketidakpastian.
 
 **Soal 48.** Dari campuran standar dengan persamaan (3.14):
 
@@ -336,7 +336,7 @@ $$F = \frac{A_\text{X}/[\text{X}]}{A_\text{S}/[\text{S}]} = \frac{12\,450/0{,}50
 
 Dalam larutan sampel: $[\text{X}] = \dfrac{A_\text{X}}{A_\text{S}} \cdot \dfrac{[\text{S}]}{F} = \dfrac{8720}{11\,230} \times \dfrac{0{,}400}{0{,}9163} = 0{,}339$ mg/mL. Sampel diencerkan 5 kali (5,00 → 25,00 mL), sehingga kadar metanol dalam sampel 1,69 mg/mL.
 
-*Cara berpikir:* luas puncak mutlak tidak dipakai sama sekali, hanya rasionya. Karena itu galat yang mengenai kedua zat dengan faktor yang sama (volume suntikan, penguapan pelarut, perubahan kepekaan detektor) saling meniadakan. Galat yang *tidak* ditiadakan adalah galat dalam [S] sendiri: bila standar internal ditambahkan dengan pipet yang salah, hasilnya salah dengan persentase yang sama (lihat Kuis cepat 3.9). Pipet standar internal adalah langkah yang harus paling teliti.
+*Cara berpikir:* luas puncak mutlak tidak dipakai sama sekali, hanya rasionya. Karena itu galat yang mengenai kedua zat dengan faktor yang sama (volume suntikan, penguapan pelarut, perubahan kepekaan detektor) saling meniadakan. Galat yang *tidak* ditiadakan adalah galat dalam [S] sendiri: bila standar internal ditambahkan dengan pipet yang salah, kadar hitung berubah menurut rasio kadar standar yang diasumsikan terhadap yang sebenarnya (lihat Kuis cepat 3.9). Pipet standar internal adalah langkah yang harus paling teliti.
 
 **Soal 52.** (a) Ambang keputusan: $0{,}012 + 1{,}645 \times 0{,}0021 = 0{,}0155$. Sinyal batas deteksi: $y_\text{BD} = 0{,}012 + 3 \times 0{,}0021 = 0{,}0183$. Batas deteksi $3 \times 0{,}0021/0{,}0748 = 0{,}084$ mg/L; batas kuantitasi $10 \times 0{,}0021/0{,}0748 = 0{,}28$ mg/L.
 
@@ -346,9 +346,9 @@ Dalam larutan sampel: $[\text{X}] = \dfrac{A_\text{X}}{A_\text{S}} \cdot \dfrac{
 
 **Soal 63.** (a) Batas peringatan $50{,}0 \pm 2 \times 0{,}6$ = 48,8 dan 51,2; batas tindakan $50{,}0 \pm 3 \times 0{,}6$ = 48,2 dan 51,8.
 
-(b) (i) 51,3 dan 51,4 berada di atas batas peringatan atas, dua dari tiga titik berturut-turut: **tidak terkendali**. Peluangnya bila metode terkendali hanya sekitar 0,0015. (ii) Tidak ada titik di luar batas peringatan, tetapi 49,1 → 50,8 naik terus selama tujuh titik, melewati aturan enam titik naik berturut-turut: **tidak terkendali**, ada pergeseran yang terus bertambah. (iii) 51,7 berada di zona peringatan, tetapi titik berikutnya kembali normal: **terkendali**; peluang satu titik di zona peringatan sekitar 4,6 %, sehingga sekali dalam sekitar 20 hari wajar terjadi. (iv) 48,1 di bawah batas tindakan: **tidak terkendali**, hentikan analisis rutin.
+(b) (i) 51,3 dan 51,4 berada di atas batas peringatan atas, dua dari tiga titik berturut-turut: **tidak terkendali**. Untuk tiga titik independen dengan distribusi normal, peluang sedikitnya dua titik di atas +2σ sekitar 0,00153. Bila aturan juga memeriksa sisi bawah, peluangnya sekitar 0,00306 per kelompok tiga titik. (ii) Tidak ada titik di luar batas peringatan, tetapi 49,1 → 50,8 naik terus selama tujuh titik, melewati aturan enam titik naik berturut-turut: **tidak terkendali**, ada pergeseran yang terus bertambah. (iii) 51,7 berada di zona peringatan, tetapi titik berikutnya kembali normal: **terkendali**; peluang satu titik di antara 2σ dan 3σ dari pusat, dihitung untuk kedua sisi, sekitar 4,28 %. (iv) 48,1 di bawah batas tindakan: **tidak terkendali**, hentikan analisis rutin.
 
-*Cara berpikir:* setiap aturan adalah pernyataan peluang. Kejadian yang peluangnya di bawah sekitar 0,3 % bila metode terkendali dianggap bukti bahwa metode tidak terkendali. Satu titik di luar ±3σ memenuhi syarat itu; begitu juga dua titik di luar ±2σ yang berdekatan, atau rangkaian yang teratur naik. Aturan pola (ii) paling berharga: ia menangkap kerusakan pelan, misalnya larutan baku yang menguap atau lampu yang melemah, sebelum satu pun titik melewati batas.
+*Cara berpikir:* setiap aturan adalah pernyataan peluang. Satu titik melampaui ±3σ dengan peluang sekitar 0,27 % pada model normal. Enam titik independen dari sebaran kontinu yang sama mempunyai 6! urutan yang sama mungkin. Dua urutan, terus naik atau terus turun, memicu alarm dengan peluang 2/720 atau 0,28 %. Tiap aturan memiliki peluang sendiri. Alarm perlu ditelusuri untuk mencari penyebabnya. Aturan pola (ii) paling berharga: ia menangkap kerusakan pelan, misalnya larutan baku yang menguap atau lampu yang melemah, sebelum satu pun titik melewati batas.
 
 # Bacaan lanjut
 

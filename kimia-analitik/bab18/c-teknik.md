@@ -11,7 +11,7 @@ Susunan dasar KG:
 
 Batas utama KG: zat harus dapat **menguap tanpa terurai** pada suhu kolom. Gula, asam amino, protein, garam, dan banyak obat tidak memenuhinya. Sebagian dapat diubah menjadi turunan yang atsiri (**derivatisasi**, misalnya gugus –OH diubah menjadi eter trimetilsilil), tetapi untuk zat seperti itu KCKT biasanya lebih tepat.
 
-<!-- GAMBAR NANTI: skema KG: tabung gas, injektor split/splitless, kolom kapiler dalam oven, detektor FID, pencatat -->
+![Gambar 18.6 Aliran dalam kromatografi gas dengan detektor ionisasi nyala. Sampel masuk melalui injektor. Komponen dipisahkan di kolom dan menghasilkan sinyal saat keluar menuju detektor. Garis putus-putus membawa informasi.](fig/kg.png)
 
 Waktu retensi bergantung pada kolom, aliran, dan program suhu, sehingga sulit dibandingkan antarlaboratorium. Kovats mengusulkan **indeks retensi** yang membandingkan zat dengan deret alkana normal: alkana C*n* diberi indeks 100*n* (oktana 800, nonana 900), dan zat X yang keluar di antara alkana C*n* dan C*n*+1 pada pemisahan isotermal diberi indeks:
 
@@ -57,7 +57,7 @@ Ketergantungan retensi pada suhu di KG mengikuti persamaan (18.4) dari subbab 18
 
 **Kromatografi cair kinerja tinggi** (KCKT, *high-performance liquid chromatography*, HPLC) memakai butiran fase diam yang sangat kecil (1,7–5 µm). Butiran kecil memperkecil suku *A* dan *C* dalam persamaan van Deemter, tetapi menuntut tekanan tinggi untuk mendorong fase gerak: 100–400 bar untuk butiran 3–5 µm, dan lebih dari 1000 bar untuk butiran di bawah 2 µm (sering disebut UHPLC).
 
-<!-- GAMBAR NANTI: skema KCKT: botol pelarut, pompa, injektor lingkar, kolom C18, detektor UV, limbah -->
+![Gambar 18.7 Kromatografi cair dengan detektor ultraviolet. Pompa menggerakkan pelarut. Sampel masuk sesudah pompa. Eluat melewati sel detektor dan menuju limbah. Pencatat menerima sinyal listrik.](fig/kckt.png)
 
 Susunan dasar KCKT: **pompa** yang memberi aliran tetap (biasanya 0,2–2 mL/menit), **injektor** dengan lingkar sampel (5–20 µL), **kolom** baja tahan karat (misalnya 150 mm × 4,6 mm berisi C18 5 µm), dan **detektor**: UV–tampak (paling umum, untuk zat yang menyerap cahaya), fluoresensi (sangat peka dan selektif), indeks bias (untuk gula, tidak peka), atau spektrometer massa.
 

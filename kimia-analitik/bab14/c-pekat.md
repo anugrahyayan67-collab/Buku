@@ -5,7 +5,7 @@ Bila analit atau pengganggu dapat diubah menjadi zat yang mudah menguap, pemisah
 - **Pengganggu diuapkan dan dibuang.** Silikat dalam batuan dihilangkan sebagai SiF₄ dengan HF dan H₂SO₄; asam berlebih (HCl, HNO₃) diusir dengan penguapan hampir kering; karbonat diusir sebagai CO₂; amonium diusir dengan pemanasan dalam basa.
 - **Analit diuapkan dan ditangkap.** Amonia dari sampel Kjeldahl didistilasi ke dalam asam borat atau asam baku (Bab 15); karbonat ditentukan dari CO₂ yang diserap atau dari kehilangan massa; boron diusir sebagai trimetil borat B(OCH₃)₃; arsen, antimon, dan timah sebagai klorida atau bromida atsiri; arsen dan selenium sebagai hidrida (AsH₃, H₂Se) dalam spektrometri hidrida; raksa sebagai uap atom.
 
-**Pelucutan dengan gas: menguapkan tanpa memanaskan.** Zat organik atsiri dalam air (benzena, kloroform, trikloroetilena) atau uap raksa hasil reduksi Hg²⁺ oleh SnCl₂ dapat diusir dengan **mengalirkan gelembung gas inert** (N₂, He, udara) melewati larutan. Setiap gelembung yang keluar membawa uap zat dengan konsentrasi yang setimbang dengan larutan menurut hukum Henry (Bab 15). Tulis tetapan Henry dalam bentuk tak berdimensi, *H*cc = *C*gas/*C*cair. Bila gelembung setimbang dan volume cairan *V*c tetap, gas sebanyak d*V*g membawa *H*cc*C* d*V*g mol zat, sehingga *V*c d*C* = −*H*cc*C* d*V*g, dan setelah volume gas total *V*g
+**Pelucutan dengan gas: menguapkan tanpa memanaskan.** Zat organik atsiri dalam air (benzena, kloroform, trikloroetilena) atau uap raksa hasil reduksi Hg²⁺ oleh SnCl₂ dapat diusir dengan **mengalirkan gelembung gas pembawa** (misalnya N₂ atau He yang sesuai dengan sistem) melewati larutan. Setiap gelembung yang keluar membawa uap zat dengan konsentrasi yang setimbang dengan larutan menurut hukum Henry (Bab 15). Tulis tetapan Henry dalam bentuk tak berdimensi, *H*cc = *C*gas/*C*cair. Bila gelembung setimbang dan volume cairan *V*c tetap, gas sebanyak d*V*g membawa *H*cc*C* d*V*g mol zat, sehingga *V*c d*C* = −*H*cc*C* d*V*g, dan setelah volume gas total *V*g
 
 $$\frac{C}{C_0} = \exp\left(-\frac{H_\text{cc}\,V_\text{g}}{V_\text{c}}\right) \qquad \text{(14.8)}$$
 
@@ -14,7 +14,7 @@ Bentuknya sama dengan limit ekstraksi tak terhingga kali dengan volume sangat ke
 ::: {.contoh}
 **Contoh 14.11 · Siapa yang terlucuti?**
 
-Sampel air 5,00 mL dilucuti dengan helium 40 mL/menit selama 11 menit. Tetapan Henry tak berdimensi pada 25 °C: benzena 0,23; kloroform 0,15; metil *tert*-butil eter (MTBE) 0,024; nitrobenzena 0,000 98. (a) Berapa fraksi masing-masing yang tersisa di air? (b) Berapa lama pelucutan diperlukan agar 99 % MTBE terambil?
+Misalkan sampel air 5,00 mL dilucuti dengan helium 40 mL/menit selama 11 menit. Untuk latihan ini, gunakan nilai pendekatan rasio konsentrasi gas terhadap cairan pada 25 °C berikut. benzena 0,23; kloroform 0,15; metil *tert*-butil eter (MTBE) 0,024; nitrobenzena 0,000 98. (a) Berapa fraksi masing-masing yang tersisa di air? (b) Berapa lama pelucutan diperlukan agar 99 % MTBE terambil?
 
 **Perkiraan.** *V*g/*V*c = 440/5 = 88. Benzena: eksponen 0,23 × 88 ≈ 20, sisa e⁻²⁰ ≈ 10⁻⁹. MTBE: eksponen 2,1, sisa sekitar 12 %. Nitrobenzena: eksponen 0,09, hampir semuanya tersisa.
 
@@ -29,8 +29,16 @@ Sampel air 5,00 mL dilucuti dengan helium 40 mL/menit selama 11 menit. Tetapan H
 
 (b) 0,01 = exp(−0,024*V*g/5,00), sehingga *V*g = 5,00 ln 100/0,024 = 959 mL, yaitu **24 menit** pada 40 mL/menit.
 
-**Memahami hasil.** Persamaan (14.8) membagi senyawa organik menjadi dua golongan yang jelas: yang *H*cc-nya di atas sekitar 0,1 terlucuti tuntas dalam beberapa menit, sedangkan yang di bawah 0,01 hampir tidak tersentuh. Inilah dasar pembagian resmi senyawa organik dalam analisis air menjadi "dapat dilucuti" (*purgeable*, ditentukan dengan purge-and-trap) dan "semiatsiri" (ditentukan dengan ekstraksi, Bab 16). MTBE, aditif bensin yang larut baik dalam air, berada di daerah peralihan: perolehan kembalinya peka terhadap volume gas dan suhu, sehingga prosedur sering memanaskan sampel sedikit untuk menaikkan *H*cc. Persamaan ini menganggap setiap gelembung mencapai kesetimbangan; gelembung besar yang naik cepat tidak setimbang, sehingga pelucutan nyata selalu lebih lambat daripada perhitungan, dan perolehan kembali harus diukur dengan standar yang dilucuti dengan cara sama.
+**Memahami hasil.** Mengapa MTBE baru terambil sekitar 88 % walaupun volume gas 88 kali volume air? Setiap gelembung yang lewat membawa zat lebih sedikit karena konsentrasi dalam air terus turun. Yang menentukan fraksi terambil ialah hasil kali *H*cc dengan perbandingan volume gas terhadap volume air. Angka ini juga bergantung pada suhu melalui *H*cc. Hasil model menyatakan bagian yang meninggalkan air. Untuk mengetahui berapa banyak yang terukur, periksa pula penangkapan, pelepasan kembali, serta respons alat dengan standar yang diperlakukan seperti sampel.
 :::
+
+::: {.otak}
+**Otak-atik · Bisakah zat dengan rasio kecil ikut terambil?**
+
+Pertahankan volume sampel 5,00 mL dan volume gas 440 mL. Misalkan *H*cc = 0,009. Besar eksponennya hanya 0,792, tetapi fraksi terambil sudah 1 − exp(−0,792) = 0,547 atau **54,7 %**. Bila volume gas dilipatduakan, fraksi yang tersisa menjadi kuadrat fraksi semula. Kamu bisa memeriksa modelnya dengan dua batas sederhana. Tanpa aliran gas, seluruh analit tetap di air. Bila volume gas terus bertambah dan *H*cc positif, fraksi tersisa mendekati nol.
+:::
+
+![Gambar 14.1 Garis vertikal menandai rasio volume 88. Pada garis yang sama, tiga nilai tetapan memberi tiga perolehan teoretis. Ikuti satu kurva ke kanan untuk melihat akibat menambah volume gas.](fig/terambil.png)
 
 **Pengabuan.** Untuk menganalisis unsur logam dalam bahan organik (pangan, tumbuhan, jaringan), bahan organiknya harus dihilangkan lebih dahulu: karbon, hidrogen, dan nitrogen diubah menjadi gas. **Pengabuan kering** dilakukan dalam tanur pada 450–550 °C; sederhana dan dapat menampung sampel besar, tetapi unsur yang atsiri (Hg, As, Se, sebagian Cd dan Pb) dapat hilang. **Pengabuan basah** atau **destruksi** memakai asam pengoksidasi (HNO₃, dengan H₂SO₄, H₂O₂, atau HClO₄) pada suhu lebih rendah; kini sering dilakukan dalam bejana tertutup yang dipanaskan gelombang mikro, sehingga unsur atsiri tidak lolos. Asam perklorat panas dengan bahan organik dapat meledak, sehingga selalu didahului HNO₃ dan hanya dipakai di lemari asam khusus.
 
@@ -234,7 +242,7 @@ Perhatikan juga apa yang terjadi bila dua zat dipisahkan dengan satu tahap: perb
 - Pemisahan menambah risiko: tahap berurutan mengalikan perolehan kembali; pencucian dan pengendapan ulang mengikuti matematika yang sama dengan ekstraksi; setelah pemekatan, blanko prosedur (bukan alat) sering menentukan batas deteksi; jumlah tahap ideal *n* = log (pengayaan)/log α.
 
 - Kesetimbangan sedimentasi: tinggi skala *H* = *k*B*T*/(*m*ef*g*); partikel ≲ 10–100 nm tidak pernah mengendap dengan gaya berat dan lolos penyaring 0,45 μm. Hidroksida amfoter: *S* = *K*sp/[OH⁻]³ + *K*₄[OH⁻], dengan minimum Al(OH)₃ sekitar pH 6 dan Al larut kembali di atas pH 12,5, sedangkan Fe tidak.
-- Pelucutan gas: *C*/*C*₀ = exp(−*H*cc*V*g/*V*c), dasar purge-and-trap dan uap dingin Hg; *H*cc > 0,1 terlucuti tuntas, < 0,01 hampir tidak. Renik dalam kristal pembawa: distribusi homogen (*D*, kristal setimbang ulang) atau logaritmik Doerner–Hoskins (λ, kristal berlapis); pengendapan lambat mengumpulkan renik lebih efisien.
+- Pelucutan gas: *C*/*C*₀ = exp(−*H*cc*V*g/*V*c), dasar purge-and-trap dan uap dingin Hg; fraksi terambil ditentukan oleh *H*cc*V*g/*V*c dan kesetimbangan antarfase. Renik dalam kristal pembawa: distribusi homogen (*D*, kristal setimbang ulang) atau logaritmik Doerner–Hoskins (λ, kristal berlapis); pengendapan lambat mengumpulkan renik lebih efisien.
 :::
 
 ::: {.terapan}

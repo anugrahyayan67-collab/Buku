@@ -123,3 +123,10 @@ print('neraca nitrit',(5*0.582-2*0.75)/2)
 print('fumarat label 200 mg %',201.33/200*100)
 print('logK Ce-As n=2',2*(1.44-0.56)/0.05916)
 print('Sn/Fe pemisahan 1%: dE n=1 untuk K>=1e4',4*0.05916)
+
+# Tinjauan Contoh 13.19 dan contoh lanjutan. Respon dalam mg ekuivalen.
+print('Vit C, alikuot dan tablet',21.35*.025*176.12,21.35*.025*176.12*4)
+for askorbat,pengganggu in [(376,0),(352,24)]:
+    awal=askorbat+pengganggu
+    akhir=awal+40
+    print(awal,akhir,100*(akhir-awal)/40,100*(awal/askorbat-1))

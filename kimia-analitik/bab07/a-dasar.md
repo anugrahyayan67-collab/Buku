@@ -42,6 +42,14 @@ Setelah mempelajari bab ini, kamu mampu:
 Stoikiometri dan faktor gravimetri sederhana (subbab 1.10, Contoh 1.17); galat sistematik dan acak (Bab 2); *K*sp, kelarutan, dan pengaruh ion senama (subbab 4.4–4.5); kelarutan yang dipengaruhi pH dan pembentukan kompleks (subbab 5.4–5.5); fraksi α (subbab 5.10); teknik pencucian endapan (subbab 6.2). Tetapan dari Lampiran B dan C pada 25 °C; massa atom dari Lampiran A.
 :::
 
+::: {.strategi}
+**Jalur baca · 7.1, 7.5, 7.7**
+
+Tuliskan rumus zat yang ditimbang dan lingkari unsur yang ingin dilaporkan.
+
+**Cek setelah contoh.** Gunakan perbandingan mol untuk mengubah massa hasil timbang menjadi massa analit. Uji arah galat jika endapan masih menyimpan air.
+:::
+
 ## 7.1 Prinsip gravimetri dan sifat endapan yang diinginkan
 
 Gagasan gravimetri dapat ditulis dalam satu kalimat: **ubah analit menjadi padatan murni yang rumusnya diketahui, lalu timbang padatan itu**. Contoh yang sudah kita temui di Bab 1 adalah sulfat dalam pupuk yang diendapkan sebagai BaSO₄. Contoh tertua dan paling terkenal adalah klorida yang diendapkan sebagai perak klorida:

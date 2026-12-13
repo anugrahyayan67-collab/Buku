@@ -3,7 +3,7 @@
 | Gagasan | Isi pokok | Subbab |
 |---|---|---|
 | Kompleks dan kelat | ligan monodentat terikat bertahap dan melemah tajam pada pengenceran (∝ [L]ⁿ); kelat lebih stabil (efek kelat, terutama entropi: Cd(en)₂²⁺ 10⁴ kali Cd(CH₃NH₂)₄²⁺ dengan Δ*H* sama); titrasi memerlukan satu kompleks yang terbentuk dalam satu langkah | 11.1 |
-| Metode Liebig | 2CN⁻ + Ag⁺ → Ag(CN)₂⁻; titik akhir kekeruhan Ag[Ag(CN)₂] (Denigès: NH₃ + KI); larutan basa; merkurimetri Cl⁻ → HgCl₂ | 11.2 |
+| Metode Liebig | 2CN⁻ + Ag⁺ → Ag(CN)₂⁻; titik akhir kekeruhan Ag[Ag(CN)₂] (Denigès: NH₃ + KI); larutan basa; model merkurimetri Hg²⁺ + 2Cl⁻ ⇌ HgCl₂(aq) | 11.2 |
 | EDTA | asam heksaprotik H₆Y²⁺ (p*K*a 0,0; 1,5; 2,00; 2,69; 6,13; 10,37); kompleks 1 : 1 dengan semua logam M²⁺ ke atas; Na₂H₂Y·2H₂O (372,24) baku primer, dibakukan dengan CaCO₃ atau Zn; simpan dalam polietilena; deret Irving–Williams Mn < Fe < Co < Ni < Cu > Zn (medan ligan); Ca > Mg karena hidrasi dan rongga; M²⁺ + H₂Y²⁻ → MY²⁻ + 2H⁺, bufer harus cukup | 11.3 |
 | Tetapan bersyarat | *K*′f = αY⁴⁻*K*f; αY⁴⁻ = 0,30 pada pH 10, 2,9 × 10⁻⁷ pada pH 5; syarat log *K*′ ≳ 8 → pH minimum: Fe³⁺ 1,2, Cu 3,0, Zn 4,0, Ca 7,7, Mg 9,7; galat Ringbom *E*t = (10^Δ*p*M^ − 10^−Δ*p*M^)/√(*K*′*C*); syarat log (*K*′*C*) ≥ 6 (pH minimum Ca 8,0 pada 5 mM, 9,8 pada 0,1 mM) | 11.4 |
 | Kurva titrasi | pM: logam berlebih → √(*C*MY/*K*′) → [MY]/(*K*′[Y′]); persamaan (11.5) *V* = *V*M*g*(*C*M − *m*)/(*C*E + *gm*); Ca pH 10: lompatan 3,2 satuan pada ±0,4 % | 11.5 |

@@ -42,6 +42,14 @@ Setelah mempelajari bab ini, kamu mampu:
 Seluruh Bab 4, terutama tetapan kesetimbangan dan aljabarnya (subbab 4.2–4.3), kelarutan (subbab 4.4–4.5), asam–basa lemah dan pasangan konjugat (subbab 4.8–4.9), kompleks (subbab 4.10), dan diagram tangga (subbab 4.11). Tetapan diambil dari Lampiran B, C, dan D pada 25 °C dengan *K*w = 1,0 × 10⁻¹⁴. Aktivitas diabaikan kecuali disebut lain; akibat mengabaikannya dibahas di akhir subbab 5.6.
 :::
 
+::: {.strategi}
+**Jalur baca · 5.2, 5.6, 5.10**
+
+Telusuri satu unsur ketika bentuk kimianya berubah. Jumlah totalnya memberi satu neraca yang harus selalu terpenuhi.
+
+**Cek setelah contoh.** Jumlahkan fraksi semua bentuk yang dimasukkan. Hasilnya harus satu. Sesudah itu cek kembali keseimbangan muatan dan spesies yang sempat diabaikan.
+:::
+
 ## 5.1 Mengapa satu persamaan tidak cukup
 
 Mari mulai dengan soal yang tampaknya sudah kita kuasai: berapa kelarutan kalsium karbonat dalam air murni? Di Bab 4 kita akan menulis CaCO₃(s) ⇌ Ca²⁺ + CO₃²⁻, memisalkan [Ca²⁺] = [CO₃²⁻] = *s*, dan memperoleh $s = \sqrt{K_\text{sp}}$. Perhitungan itu memuat anggapan diam-diam: ion karbonat yang dilepas padatan **tetap** sebagai CO₃²⁻.
@@ -131,6 +139,8 @@ Hasil analisis air sumur (mg/L): Ca²⁺ 48,1; Mg²⁺ 14,6; Na⁺ 18,4; K⁺ 3,
 
 **Rencana.** Ubah mg/L menjadi meq/L: bagi dengan massa molar (mmol/L), lalu kalikan dengan besar muatan.
 
+**Perkiraan.** Bandingkan muatan total setelah mengubah massa ke mol dan memperhitungkan valensi. Selisih besar memberi alasan untuk mencari ion yang belum diukur.
+
 **Penyelesaian.**
 
 | Ion | mg/L | *M* (g/mol) | meq/L | Ion | mg/L | *M* (g/mol) | meq/L |
@@ -175,6 +185,8 @@ Mengapa tidak selalu langsung ke komputer? Karena langkah 1–5 adalah bagian *k
 **Contoh 5.3 · Kelarutan CaCO₃ dengan metode sistematis**
 
 Hitung kelarutan CaCO₃ dalam air murni dan pH larutan jenuhnya. Anggap larutan tertutup (tidak bertukar CO₂ dengan udara). *K*sp = 4,5 × 10⁻⁹; p*K*a₁ = 6,351 dan p*K*a₂ = 10,329.
+
+**Perkiraan.** Karbonat menerima proton dari air sehingga larutan menjadi basa. Konsentrasi karbonat bebas turun, memberi ruang bagi lebih banyak padatan untuk larut.
 
 **Penyelesaian.** *Langkah 1–2.* Reaksi dan tetapannya:
 

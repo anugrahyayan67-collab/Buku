@@ -41,6 +41,14 @@ Setelah mempelajari bab ini, kamu mampu:
 *K*sp, kelarutan, efek ion senama, dan pengendapan bertingkat (subbab 4.4–4.5); tetapan pembentukan kompleks (subbab 4.10); endapan koloid, adsorpsi, dan kopresipitasi (subbab 7.3 dan 7.5); dasar titrimetri: galat titrasi, syarat reaksi, kurva titrasi, larutan baku (Bab 8); fraksi α asam lemah (subbab 5.10). Tetapan dari Lampiran B dan C pada 25 °C; aktivitas diabaikan kecuali disebut.
 :::
 
+::: {.strategi}
+**Jalur baca · 10.1, 10.2, 10.5**
+
+Ikuti dua ion yang membentuk endapan. Salah satunya berlebih sebelum ekuivalen, yang lain sesudahnya.
+
+**Cek setelah contoh.** Selama endapan ada dan kesetimbangan tercapai, hasil kali aktivitas ion sesuai stoikiometri harus cocok dengan tetapan kelarutannya.
+:::
+
 ## 10.1 Argentometri dan syarat reaksi pengendapan
 
 Syarat reaksi titrasi dari subbab 8.3 berlaku juga di sini: stoikiometri tunggal, cepat, lengkap, dan titik akhirnya dapat dideteksi. Untuk reaksi pengendapan, syarat-syarat itu menjadi sangat membatasi.

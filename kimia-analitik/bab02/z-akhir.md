@@ -16,9 +16,9 @@
 | Selang kepercayaan | $\mu = \bar{x} \pm z\sigma/\sqrt{N}$ (σ diketahui) atau $\bar{x} \pm ts/\sqrt{N}$; jumlah ulangan $N = (z\sigma/E)^2$ | 2.8 |
 | Uji hipotesis | H₀ (tidak ada perbedaan), α, statistik uji lawan nilai kritis; satu atau dua sisi ditetapkan sebelum melihat data; galat jenis I (α) dan II (β) | 2.9 |
 | Uji *t* | terhadap nilai acuan $t = \lvert\bar{x} - \mu\rvert\sqrt{N}/s$; dua rerata dengan *s*_gab (atau Welch); berpasangan $t = \lvert\bar{d}\rvert\sqrt{N}/s_d$ | 2.9–2.10 |
-| Uji *F* | $F = s_1^2/s_2^2$ (yang besar di atas); membandingkan presisi dan syarat penggabungan | 2.11 |
+| Uji *F* | $F = s_1^2/s_2^2$ untuk membandingkan presisi. Pada uji satu sisi urutan ditentukan oleh H₁. Pada uji dua sisi dengan Tabel F.3, variansi lebih besar di atas | 2.11 |
 | Pencilan | catatan laboratorium dulu; $Q = \text{celah}/\text{rentang}$; $G = \lvert x - \bar{x}\rvert/s$; jangan diulang; median sebagai alternatif | 2.12 |
-| Laporan | nilai terbaik, ketidakpastian (1–2 angka penting) dan tingkat kepercayaan, *N*, satuan dan basis, metode, data yang dibuang; "< BD" untuk sinyal di bawah batas deteksi; ketidakpastian yang diperluas *U* = *k* × *u*_c | 2.13 |
+| Laporan | nilai terbaik, ketidakpastian (1–2 angka penting) dan tingkat kepercayaan, *N*, satuan dan basis, metode, data yang dibuang; laporkan tidak terdeteksi beserta BD bila sinyal tidak melewati ambang keputusan; ketidakpastian yang diperluas *U* = *k* × *u*_c | 2.13 |
 
 **Jawaban kuis cepat.** **2.1** Hasil B dapat dibandingkan dengan batas atau dengan hasil laboratorium lain (apakah selangnya memuat nilai itu), dan dapat dipakai untuk menilai apakah perbedaan dua hasil nyata. Juga diketahui banyaknya ulangan, sehingga keandalan *s* dapat dinilai. **2.2** (a) Sistematik tetap: setiap volume 0,05 mL terlalu besar, berapa pun volumenya. (b) Sistematik sebanding: konsentrasi basa efektif berubah, sehingga semua hasil bergeser dengan faktor yang sama. (c) Acak. (d) Kasar. **2.3** Ani: rerata 20,005 %, rentang 0,15: akurat tetapi kurang presisi. Budi: rerata 20,315 %, rentang 0,03: presisi tetapi bias +0,32. Budi lebih mudah diperbaiki bila penyebab biasnya ditemukan (misalnya larutan baku yang salah atau titik akhir yang terlambat); setelah dikoreksi, hasilnya akan akurat sekaligus presisi. Presisi Ani hanya dapat diperbaiki dengan teknik yang lebih cermat atau ulangan yang jauh lebih banyak. **2.4** Belum. Bahan acuan hanya membuktikan metode benar untuk matriks bahan acuan itu. Sampel pupuk dari pabrik mungkin mengandung pengganggu atau bentuk analit yang berbeda. Perlu dicek dengan bahan acuan yang matriksnya mirip, metode bebas, atau uji perolehan kembali pada sampel pabrik. **2.5** (a) 4; (b) 4; (c) 2; (d) eksak (tak terhingga). $25{,}00 \times 0{,}1052/1{,}2 = 2{,}19…$, ditulis 2,2. **2.6** $\sqrt{0{,}15^2 + 0{,}12^2 + 0{,}02^2} = 0{,}19\,\%$. Faktor 5 adalah bilangan eksak dari stoikiometri dan tidak menambah ketidakpastian. **2.7** $\bar{x}$ = 20,185 %; *s* = 0,029 %; RSD = 0,14 %; $s_{\bar{x}}$ = 0,014 %. Untuk separuhnya diperlukan empat kali lebih banyak ulangan, yaitu 16. **2.8** $20{,}185 \pm 3{,}182 \times 0{,}029/\sqrt{4} = 20{,}19 \pm 0{,}05\,\%$. Selangnya lebih lebar karena untuk ν = 3, *t* = 3,18, jauh lebih besar daripada 2 (atau 1,96): *s* dari empat data sendiri tidak pasti. **2.9** $t = 0{,}08/(0{,}05/\sqrt{3}) = 2{,}77 < 4{,}303$: tidak nyata. Dengan enam ulangan, $t = 3{,}92 > 2{,}571$: nyata. Data yang sama menjadi bukti bias bila jumlahnya cukup. **2.10** Setiap sampel tepung mempunyai kadar abu sendiri; selisih antaranalis per sampel menghilangkan variasi antarsampel. Uji dua rerata tepat bila kedua analis menganalisis sampel homogen yang sama berulang-ulang. **2.11** $F = 0{,}12^2/0{,}08^2 = 2{,}25 < 4{,}03$: presisinya tidak berbeda nyata. **2.12** $Q = (43{,}6 - 42{,}5)/(43{,}6 - 41{,}9) = 0{,}65 < 0{,}710$; dengan semua data $\bar{x}$ = 42,48, *s* = 0,66, $G = 1{,}68 < 1{,}715$. Data 43,6 tidak ditolak oleh keduanya. **2.13** (a) Fe = 35,09 ± 0,06 %. (b) Pb < 0,005 mg/L. (c) Kadar air = 12,3 ± 1,0 % (95 %, *N* = 3), karena $4{,}303 \times 0{,}4/\sqrt{3} = 1{,}0$.
 
@@ -77,7 +77,7 @@
 
 ## Subbab 2.11: Membandingkan presisi: uji F
 
-22. Mengapa uji *F* sering dikerjakan sebelum uji *t* dua rerata?
+22. Apa yang diuji oleh uji *F*, dan mengapa hasil yang tidak nyata belum cukup untuk memilih uji *t* gabungan?
 
 ## Subbab 2.12: Data pencilan: uji Q dan uji Grubbs
 
@@ -91,13 +91,13 @@
 
 ## Subbab 2.1: Hasil analisis selalu disertai ketidakpastian
 
-Data: nilai kritis *t*, *F*, *Q*, dan Grubbs dari Tabel 2.1, Tabel 2.2, dan Lampiran F; massa atom dari Lampiran A. Kecuali disebut lain, tingkat kepercayaan 95 % dan uji dua sisi. Soal bertanda **[P]** dibahas di akhir bab.
+Data: nilai kritis *t*, *F*, *Q*, dan Grubbs dari Tabel 2.1, Tabel 2.2, dan Lampiran F; massa atom dari Lampiran A. Untuk soal rambatan, gunakan ketidakpastian baku independen kecuali disebut lain. Untuk latihan pH, gunakan pendekatan larutan ideal. Pada uji terhadap acuan, abaikan ketidakpastian nilai acuan. Kecuali disebut lain, tingkat kepercayaan 95 % dan uji dua sisi. Soal bertanda **[P]** dibahas di akhir bab.
 
-**1.** Batas timbal dalam air minum 10 µg/L. Laboratorium melaporkan 11 µg/L. Apa yang dapat kamu simpulkan bila ketidakpastiannya (95 %) (a) ±0,5 µg/L; (b) ±3 µg/L?
+**1.** Misalkan batas timbal 10 µg/L dan hasil dinyatakan melebihi batas hanya jika seluruh selang berada di atasnya. Laboratorium melaporkan 11 µg/L. Apa yang dapat kamu simpulkan bila ketidakpastiannya (95 %) (a) ±0,5 µg/L; (b) ±3 µg/L?
 
 **2.** Sebutkan tiga cara memperkirakan ketidakpastian hasil analisis dan satu kelemahan masing-masing.
 
-**3.** Jelaskan beda "galat" dan "ketidakpastian". Mana yang dilaporkan dan mana yang dicari serta dihilangkan?
+**3.** Jelaskan beda "galat" dan "ketidakpastian". Bagaimana analis menanganinya?
 
 **4.** Laboratorium A melaporkan 12,4 ± 0,2 % dan laboratorium B 12,9 ± 0,2 % untuk sampel yang sama (95 %). Dapatkah keduanya benar? Apa kemungkinan penjelasannya?
 
@@ -115,7 +115,7 @@ Data: nilai kritis *t*, *F*, *Q*, dan Grubbs dari Tabel 2.1, Tabel 2.2, dan Lamp
 
 **10.** Sampel kapur mengandung magnesium dengan perbandingan Mg : Ca hampir tetap, dan magnesium ikut terhitung sebagai kalsium. Jenis galat apa? Mengapa memperbesar sampel tidak menolong?
 
-**11.** Empat sumber galat acak masing-masing dapat menambah atau mengurangi hasil sebesar *U* dengan peluang sama. Hitung peluang galat total 0, ±2*U*, dan ±4*U*. Apa hubungannya dengan sebaran normal?
+**11.** Empat sumber galat acak independen masing-masing dapat menambah atau mengurangi hasil sebesar *U* dengan peluang sama. Hitung peluang galat total 0, ±2*U*, dan ±4*U*. Apa hubungannya dengan sebaran normal?
 
 **12.** Apa yang dimaksud prasangka angka? Berikan satu contoh di laboratorium dan cara mencegahnya.
 
@@ -131,7 +131,7 @@ Data: nilai kritis *t*, *F*, *Q*, dan Grubbs dari Tabel 2.1, Tabel 2.2, dan Lamp
 
 **17.** Jelaskan beda keterulangan, presisi antara, dan ketertiruan. Mana yang biasanya paling kecil simpangan bakunya?
 
-**18.** Apakah mungkin suatu metode akurat tetapi tidak presisi? Apakah satu hasil dari metode itu dapat dipercaya?
+**18.** Dapatkah rerata sederet pengukuran dekat dengan acuan meski presisinya buruk? Bagaimana menilai keterandalan satu hasil?
 
 **19.** Dua titrasi masing-masing bergalat −0,10 mL. Titrasi pertama memakai 10,00 mL titran, yang kedua 40,00 mL. Hitung galat relatif masing-masing.
 
@@ -147,9 +147,9 @@ Data: nilai kritis *t*, *F*, *Q*, dan Grubbs dari Tabel 2.1, Tabel 2.2, dan Lamp
 
 **24.** Mengapa uji variasi ukuran sampel dapat mendeteksi galat tetap tetapi tidak galat sebanding?
 
-**25.** Sebutkan satu pasangan metode bebas untuk menentukan besi dalam bijih, dan jelaskan mengapa keduanya disebut bebas.
+**25.** Sebutkan satu pasangan metode independen untuk menentukan besi dalam bijih, dan jelaskan mengapa keduanya disebut bebas.
 
-**26.** Blangko suatu analisis timbal memberi 0,8 µg, sedangkan sampel memberi 1,0 µg. Mengapa hasil yang dikoreksi (0,2 µg) sangat tidak pasti, walaupun pengurangannya benar?
+**26.** Blangko memberi 0,8 µg dan sampel 1,0 µg. Mengapa hasil bersih 0,2 µg bisa mempunyai ketidakpastian relatif besar? Apakah nilainya dapat ditentukan dari kedua angka ini saja?
 
 ## Subbab 2.5: Angka penting dan pembulatan
 
@@ -179,11 +179,11 @@ Data: nilai kritis *t*, *F*, *Q*, dan Grubbs dari Tabel 2.1, Tabel 2.2, dan Lamp
 
 **38.** Volume bola dihitung dari diameternya, $V = \pi d^3/6$. Bila *d* = 2,00 ± 0,02 mm, berapa ketidakpastian relatif *V*?
 
-**39.** [P] (a) Darah mempunyai pH 7,40 ± 0,02. Hitung [H⁺] dan ketidakpastiannya. (b) Sebaliknya, bila [H⁺] = (4,0 ± 0,2) × 10⁻⁸ M, berapa pH dan ketidakpastiannya?
+**39.** [P] (a) Larutan model mempunyai pH 7,40 ± 0,02. Hitung [H⁺] dan ketidakpastiannya. (b) Sebaliknya, bila [H⁺] = (4,0 ± 0,2) × 10⁻⁸ M, berapa pH dan ketidakpastiannya?
 
 **40.** Pada titrasi balik, 25,00 ± 0,03 mL HCl 0,1000 ± 0,0002 M ditambahkan, dan sisanya dititrasi dengan 5,20 ± 0,03 mL NaOH 0,1000 ± 0,0002 M. Hitung mmol HCl yang bereaksi dengan analit dan ketidakpastian relatifnya.
 
-**41.** Larutan induk diencerkan tiga kali berturut-turut, setiap kali dengan pipet (ketidakpastian relatif 0,20 %) ke labu takar (0,05 %). Berapa ketidakpastian relatif konsentrasi akhir?
+**41.** Larutan induk diencerkan tiga kali berturut-turut dengan pipet (ketidakpastian baku relatif 0,20 %) dan labu takar (0,05 %). Abaikan ketidakpastian larutan induk. Hitung ketidakpastian relatif akhir jika kontribusi tiap tahap independen. Bagaimana bila penyimpangan setiap alat berulang identik dan kedua alat saling independen?
 
 **42.** Fraksi *x* = *A*/(*A* + *B*) dengan *A* = 10,0 ± 0,2 dan *B* = 5,0 ± 0,2 (bebas). Hitung *x* dan ketidakpastiannya dengan rumus umum (turunan parsial).
 
@@ -207,7 +207,7 @@ Data: nilai kritis *t*, *F*, *Q*, dan Grubbs dari Tabel 2.1, Tabel 2.2, dan Lamp
 
 **51.** Galat sampling sebuah tanah mempunyai σ = 0,8 % dan galat analisisnya σ = 0,3 %. Berapa simpangan baku total? Bila metode analisis diganti dengan yang σ-nya 0,1 %, berapa simpangan baku totalnya? Apa pelajarannya?
 
-**52.** Jelaskan dengan kata-kata sendiri mengapa simpangan baku sampel dibagi *N* − 1. Mengapa satu data tidak dapat memberi simpangan baku?
+**52.** Mengapa jumlah kuadrat simpangan dibagi *N* − 1 untuk menaksir variansi populasi? Mengapa satu data tidak cukup?
 
 ## Subbab 2.8: Selang kepercayaan dan t Student
 
@@ -231,7 +231,7 @@ Data: nilai kritis *t*, *F*, *Q*, dan Grubbs dari Tabel 2.1, Tabel 2.2, dan Lamp
 
 **61.** [P] Bahan acuan bersertifikat 2,50 % Cu. Empat ulangan memberi 2,47; 2,53; 2,49; 2,55 %. Apakah metode bias pada 95 %? Apa arti kesimpulanmu?
 
-**62.** Batas timbal dalam air 10 µg/L. Lima ulangan sampel memberi 10,6; 11,2; 10,9; 10,4; 11,0 µg/L. Apakah kadar timbal *melebihi* batas pada 95 %? Uji satu sisi atau dua sisi?
+**62.** Dalam latihan ini batas timbal dalam air 10 µg/L. Lima ulangan sampel memberi 10,6; 11,2; 10,9; 10,4; 11,0 µg/L. Apakah kadar timbal *melebihi* batas pada 95 %? Uji satu sisi atau dua sisi?
 
 **63.** Tablet bertuliskan 500 mg parasetamol. Enam tablet memberi 496; 489; 502; 493; 491; 498 mg. Apakah kandungannya berbeda nyata dari label?
 
@@ -239,7 +239,7 @@ Data: nilai kritis *t*, *F*, *Q*, dan Grubbs dari Tabel 2.1, Tabel 2.2, dan Lamp
 
 **65.** Jelaskan galat jenis I dan jenis II dengan contoh uji timbal dalam air minum. Mana yang lebih merugikan bagi konsumen?
 
-**66.** Mengapa laboratorium forensik biasanya memilih α = 0,01 atau lebih kecil? Apa akibatnya pada kemampuan mendeteksi?
+**66.** Dalam latihan pengujian bukti, analis menurunkan α dari 0,05 menjadi 0,01. Apa manfaat dan akibatnya terhadap kemampuan mendeteksi perbedaan?
 
 **67.** "Uji *t* tidak menolak H₀, jadi metode kami terbukti bebas bias." Apa yang salah dari kalimat ini?
 
@@ -269,7 +269,7 @@ Data: nilai kritis *t*, *F*, *Q*, dan Grubbs dari Tabel 2.1, Tabel 2.2, dan Lamp
 
 **78.** Dua neraca diuji: A *s* = 0,12 mg, B *s* = 0,08 mg, masing-masing sepuluh kali. Apakah presisinya berbeda nyata (dua sisi)? Pakai *F*_kritis(9, 9) = 4,03.
 
-**79.** Mengapa variansi yang lebih besar selalu diletakkan di pembilang pada uji *F*? Mengapa simpangan baku yang berbeda dua kali belum tentu berbeda nyata?
+**79.** Dalam uji *F* dua sisi dengan Tabel F.3, mengapa variansi yang lebih besar boleh ditempatkan di pembilang? Apa yang berubah pada uji satu sisi? Mengapa simpangan baku dua kali lipat belum tentu berbeda nyata?
 
 ## Subbab 2.12: Data pencilan: uji Q dan uji Grubbs
 
@@ -289,7 +289,7 @@ Data: nilai kritis *t*, *F*, *Q*, dan Grubbs dari Tabel 2.1, Tabel 2.2, dan Lamp
 
 **86.** Tulis ulang dengan jumlah angka yang benar: (a) 0,256 438 ± 0,001 82 M; (b) 1534,7 ± 26,3 mg/kg; (c) 7,4196 ± 0,0123; (d) 98,153 ± 0,6 %.
 
-**87.** [P] Enam penentuan kadar asam asetat dalam cuka (% b/v): 18,42; 18,37; 18,45; 18,39; 17,96; 18,44. Catatan laboratorium tidak menyebut masalah apa pun. Susun laporan lengkap dengan memeriksa pencilan lebih dulu.
+**87.** [P] Enam penentuan kadar asam asetat dalam cuka dengan titrasi NaOH baku dan indikator fenolftalein (% b/v): 18,42; 18,37; 18,45; 18,39; 17,96; 18,44. Catatan laboratorium tidak menyebut masalah apa pun. Susun laporan lengkap dengan memeriksa pencilan lebih dulu.
 
 **88.** Sinyal sampel tidak berbeda dari blangko; batas deteksi metode 0,005 mg/L. Bagaimana melaporkannya? Mengapa "0,000 mg/L" menyesatkan?
 
@@ -307,49 +307,49 @@ Data: nilai kritis *t*, *F*, *Q*, dan Grubbs dari Tabel 2.1, Tabel 2.2, dan Lamp
 |---|---|---|---|
 | 1 | (a) melanggar batas (selang 10,5–11,5 di atas 10); (b) belum dapat disimpulkan (selang 8–14 memuat 10) | 47 | 90 %; 0,6 % |
 | 2 | ulangan (tidak melihat galat sistematik); rambatan dari setiap langkah (bisa melewatkan sumber yang tak terduga); pembanding luar seperti bahan acuan (mahal, matriks belum tentu sama) | 48 | 81,9 % |
-| 3 | galat = hasil − nilai sebenarnya (biasanya tak diketahui); ketidakpastian = perkiraan besar galat yang mungkin; ketidakpastian dilaporkan, galat dicari dan dihilangkan | 49 | 0,20; 0,13; 0,080; 25 ulangan |
-| 4 | selang tidak bertumpang tindih; sedikitnya satu laboratorium mempunyai galat sistematik atau ketidakpastiannya diremehkan | 50 | rentang 0,15; *s* ≈ 0,053; *s* hitung 0,049 |
+| 3 | galat = hasil − nilai sebenarnya (biasanya tak diketahui); ketidakpastian mencirikan sebaran nilai yang dapat diberikan kepada besaran ukur. Laporkan bersama hasil. Koreksi bias yang diketahui dan perhitungkan ketidakpastian koreksinya | 49 | 0,20; 0,13; 0,080; 25 ulangan |
+| 4 | selang tidak bertumpang tindih; keduanya tidak dapat sekaligus mencakup nilai acuan yang sama. Periksa bias, ketidakpastian dan kesetaraan sampel. Fluktuasi acak pun bisa menghasilkan selang yang meleset | 50 | rentang 0,15; *s* ≈ 0,053; *s* hitung 0,049 |
 | 5 | satu data tidak memberi informasi sebaran (ν = 0); ketidakpastian harus diambil dari pengalaman metode atau dari anggaran ketidakpastian | 51 | 0,85 %; 0,81 %; perbaikan analisis hampir tidak berarti bila sampling mendominasi |
-| 6 | (a) sistematik (tetap pada suhu); (b) acak; (c) kasar; (d) sistematik tetap; (e) sistematik sebanding; (f) acak | 52 | simpangan dihitung dari $\bar{x}$ yang dihitung dari data yang sama sehingga cenderung terlalu kecil; hanya *N* − 1 simpangan yang bebas; dengan *N* = 1, ν = 0 |
+| 6 | (a) bias tetap (b) acak (c) kasar (d) tetap jika kondisi pencucian dan massa yang larut sama (e) bias sebanding pada hasil berikutnya (f) acak bila waktu pembacaan bebas dari fase kedipan | 52 | simpangan dihitung dari $\bar{x}$ yang dihitung dari data yang sama sehingga cenderung terlalu kecil; hanya *N* − 1 simpangan yang bebas; dengan *N* = 1, ν = 0 |
 | 7 | +0,80 %; +0,20 %; +0,10 %; rancang volume titran besar (30–45 mL) atau lakukan koreksi blangko indikator | 53 | 12,64 ± 0,07; ± 0,09; ± 0,16 % |
-| 8 | −0,16 %; sistematik sebanding (alat) | 54 | 12,67 ± 0,57 %; *t* untuk ν = 1 sangat besar (12,7) karena *s* dari dua data sangat tidak pasti |
+| 8 | −0,16 %; sistematik sebanding (alat) | 54 | 12,66 ± 0,57 % dengan pembulatan ke genap dari 12,665. Hanya satu derajat bebas sehingga *t* kritis mencapai 12,706 |
 | 9 | 300 mg | 55 | (a) 12,64 ± 0,05 %; (b) 11 ulangan; (c) 12,64 ± 0,08 % |
 | 10 | sistematik sebanding (metode); galat relatifnya sama berapa pun ukuran sampel | 56 | 10; 17 |
 | 11 | 6/16 = 37,5 %; 8/16 = 50 %; 2/16 = 12,5 %; galat kecil paling sering; dengan banyak sumber sebarannya mendekati normal | 57 | kadar sebenarnya tetap, bukan acak; yang benar: 95 % selang yang dibuat dengan prosedur ini memuat nilai sebenarnya |
 | 12 | kecenderungan membaca skala ke arah nilai yang diharapkan atau angka bulat; misalnya membaca buret 25,00 padahal 24,98; catat pembacaan sebelum menghitung, minta orang lain membaca | 58 | 4,303; 2,571; 2,228; 2,086; mendekati *z* = 1,96 |
-| 13 | galat sistematik tidak berkurang dengan mengulang dan tidak tampak dari sebaran; hasil yang konsisten memberi rasa yakin palsu | 59 | selang tidak bertumpang tindih, kemungkinan nyata; pakai uji *t* dua rerata |
+| 13 | galat sistematik tidak berkurang dengan mengulang dan tidak tampak dari sebaran; hasil yang konsisten memberi rasa yakin palsu | 59 | selang 5,13–5,29 dan 5,28–5,40 beririsan pada 5,28–5,29. Perbedaan masih mungkin nyata. Untuk data independen, gunakan uji *t* Welch dengan ukuran sampel dan simpangan baku tiap kelompok. Untuk pasangan, uji selisih tiap pasangan |
 | 14 | +0,0007 M; +0,68 %; +6,8 ppt | 60 | dengan σ diketahui dipakai *z* = 1,96 alih-alih *t* = 4,30; ketidakpastian *s* tidak perlu ditebus |
 | 15 | −0,08 mg/L; −1,7 % | 61 | $\bar{x}$ = 2,51; *s* = 0,037; *t* = 0,55 < 3,182; tidak ada bias yang terdeteksi (bukan terbukti tidak bias) |
 | 16 | A: 10,08; rentang 0,06; galat +0,08; B: 9,97; rentang 0,62; galat −0,03; B lebih akurat (reratanya), A jauh lebih presisi | 62 | satu sisi; $\bar{x}$ = 10,82; *s* = 0,32; *t* = 5,7 > 2,132; melebihi batas |
 | 17 | analis/alat/waktu sama; laboratorium sama tetapi hari/analis berbeda; laboratorium berbeda; keterulangan paling kecil | 63 | $\bar{x}$ = 494,8; *s* = 4,8; *t* = 2,64 > 2,571; berbeda nyata (lebih rendah), walaupun hanya 1 % |
-| 18 | mungkin (rerata dekat nilai sebenarnya tetapi tersebar); satu hasil tidak dapat dipercaya; perlu banyak ulangan | 64 | *t* = 2,77 < 4,303: tidak nyata; dengan *N* = 6, *t* = 3,92 > 2,571: nyata |
-| 19 | −1,0 %; −0,25 % | 65 | jenis I: menyatakan air melanggar padahal tidak; jenis II: menyatakan air aman padahal melanggar; jenis II lebih merugikan konsumen |
-| 20 | 17,58; 18,05; 18,23; 18,35 %; garis 184,4 m − 0,95 mg; galat tetap −0,95 mg (kehilangan); kadar 18,44 % | 66 | untuk memperkecil peluang tuduhan palsu (jenis I); akibatnya β naik, sehingga perlu data lebih banyak atau metode lebih presisi |
+| 18 | rerata dapat dekat dengan acuan meski satu hasil sangat tersebar. Nilai kegunaan satu hasil dari ketidakpastiannya dibandingkan dengan tujuan pengukuran | 64 | *t* = 2,77 < 4,303: tidak nyata; dengan *N* = 6, *t* = 3,92 > 2,571: nyata |
+| 19 | −1,0 %; −0,25 % | 65 | bila H₀ menyatakan kadar tidak melebihi batas, galat jenis I berarti menyatakan terjadi pelampauan padahal tidak. Galat jenis II berarti gagal mendeteksi pelampauan. Yang kedua lebih merugikan konsumen dalam skenario ini. Gagal menolak H₀ belum membuktikan air aman |
+| 20 | 17,58; 18,05; 18,23; 18,35 %; garis 184,4 m − 0,95 mg; galat tetap −0,95 mg (kehilangan); kadar 18,44 % | 66 | pada ukuran sampel dan efek tetap, α lebih kecil mengurangi peluang galat jenis I dan dapat menurunkan daya uji. Tambah data atau perbaiki presisi |
 | 21 | 2,330 mmol; tanpa koreksi 2,345 mmol; +0,64 % | 67 | tidak menolak H₀ bukan bukti H₀ benar; mungkin datanya terlalu sedikit atau terlalu tersebar untuk mendeteksi bias |
-| 22 | kurang cocok; matriks berbeda (protein, lemak, laktosa lawan mineral), sehingga gangguan dan pelarutannya berbeda; perlu bahan acuan susu atau metode bebas | 68 | *F* = 1,22 (tidak nyata); *s*_gab = 0,000 32; *t* = 4,0 > 2,365; berbeda nyata |
+| 22 | kurang cocok; matriks berbeda (protein, lemak, laktosa lawan mineral), sehingga gangguan dan pelarutannya berbeda; perlu bahan acuan susu atau metode independen | 68 | *F* = 1,22 (tidak nyata); *s*_gab = 0,000 32; *t* = 4,0 > 2,365; berbeda nyata |
 | 23 | galat yang hanya muncul bila ada analit atau matriks, misalnya analit yang menguap atau pengganggu dari matriks; blangko matriks, bahan acuan, uji perolehan kembali | 69 | $\bar{d}$ = 0,090; *s*_d = 0,041; *t* = 5,8 > 2,447; berbeda nyata (Gerber lebih tinggi); sebagai dua kelompok *t* = 0,21, tidak terdeteksi |
-| 24 | galat tetap menggeser titik potong dari nol; galat sebanding hanya mengubah kemiringan, sehingga garis tetap melalui nol | 70 | *F* = 20,3 > 9,60: tidak boleh digabung; uji Welch: *t* = 2,06, ν ≈ 4, *t*_kritis ≈ 2,78: tidak nyata |
-| 25 | misalnya titrasi permanganat dan spektrofotometri fenantrolin (atau AAS); prinsip kimia dan sumber galat sistematiknya berbeda | 71 | *F* = 1,49 (boleh digabung); *s*_gab = 0,10; *t* = 3,27 > 2,228; berbeda nyata |
-| 26 | selisih dua angka yang hampir sama: ketidakpastian absolut keduanya dijumlahkan sedangkan hasilnya kecil, sehingga galat relatifnya besar; blangko harus diperkecil | 72 | sebaran antarsampel sangat besar dan akan menutupi perbedaan antarmetode; uji berpasangan menghilangkannya dengan memakai selisih per sampel |
+| 24 | galat tetap menggeser titik potong dari nol; galat sebanding hanya mengubah kemiringan, sehingga garis tetap melalui nol | 70 | *F* = 20,25 > 9,60. Gunakan Welch, *t* = 2,06 dan ν ≈ 4,39. Dengan tabel konservatif ν = 4, nilai kritis 2,776. Perbedaan belum nyata |
+| 25 | misalnya titrasi permanganat dan spektrofotometri fenantrolin (atau AAS); prinsip kimia dan sumber galat sistematiknya berbeda | 71 | *F* = 1,49. Dengan asumsi variansi sama, *s* gabungan 0,1005 dan *t* = 3,27 > 2,228. Welch juga memberi perbedaan nyata |
+| 26 | variansi selisih dua hasil independen adalah jumlah variansinya. Selisih 0,2 µg membuat ketidakpastian relatif dapat besar. Nilai pastinya memerlukan ketidakpastian kedua pembacaan | 72 | sebaran antarsampel sangat besar dan akan menutupi perbedaan antarmetode; uji berpasangan menghilangkannya dengan memakai selisih per sampel |
 | 27 | (a) 4; (b) 4; (c) ambigu, 1 sampai 4; (d) 2; (e) 5 | 73 | ketidakpastian selisih dua rerata $\sqrt{s^2/N_1 + s^2/N_2} = s\sqrt{(N_1 + N_2)/(N_1N_2)}$; *t* = selisih dibagi ketidakpastian itu |
 | 28 | (a) 99 (dua angka penting); (b) 107,6; (c) −3,220; (d) 4,0 × 10⁻⁸ | 74 | uji *t* satu rerata; tetapi 2,2990 sendiri adalah rerata dengan ketidakpastian, bukan nilai acuan pasti, sehingga ketidakpastian kedua kelompok harus diperhitungkan |
 | 29 | [H⁺] = 5,5 × 10⁻¹⁰ M; [OH⁻] = 1,8 × 10⁻⁵ M | 75 | *F* = 3,06 < 5,12; tidak berbeda nyata |
 | 30 | 2,34; 2,36; 0,465; 18,2; 7,05 | 76 | *F* = 4,10 > 3,18; ya, alat baru nyata lebih presisi |
-| 31 | 105,988 g mol⁻¹; enam angka penting (tiga desimal) | 77 | *F* = 2,66 < 4,72; boleh digabung |
+| 31 | 105,988 g mol⁻¹; enam angka penting (tiga desimal) | 77 | *F* = 2,66 < 4,72. Perbedaan belum terdeteksi. Gabungkan hanya jika kondisi pengukuran juga mendukung asumsi variansi sama |
 | 32 | 0,034 22 M (empat angka penting) | 78 | *F* = 2,25 < 4,03; tidak berbeda nyata |
-| 33 | galat relatif 9,8 sekitar 1 %; 10,3 bergalat relatif sekitar 1 % sedangkan "10" menyiratkan 10 %; yang dipertahankan adalah galat relatif | 79 | supaya *F* ≥ 1 dan cukup satu ekor tabel; variansi dari sedikit data sangat tidak pasti |
+| 33 | hasil mentah 10,29. Nilai 10,3 mempertahankan resolusi relatif sekitar 1 % jika satu unit digit terakhir dipakai sebagai patokan. Aturan dua angka penting secara kaku memberi 1,0 × 10¹. Jika ketidakpastian diketahui, gunakan nilainya untuk menentukan pembulatan | 79 | untuk dua sisi dengan Tabel F.3, posisi itu memungkinkan kita memakai batas atas 97,5 % dengan urutan derajat bebas yang sesuai. Pada satu sisi arah H₁ menentukan pembilang. Variansi sampel kecil sangat berfluktuasi |
 | 34 | nol di belakang tanpa koma tidak jelas penting atau tidak; tulis 5,00 × 10² mL | 80 | *Q* = 0,84 > 0,710; *G* = 1,77 > 1,715; ditolak oleh keduanya |
-| 35 | 0,5105 ± 0,000 14 g | 81 | *Q* = 0,59 > 0,466; *G* = 2,54 > 2,290; ditolak; 54,44 ± 0,18 mg/L (*N* = 9) |
+| 35 | 0,51050 ± 0,00014 g | 81 | *Q* = 0,59 > 0,466; *G* = 2,54 > 2,290; ditolak; 54,44 ± 0,18 mg/L (*N* = 9) |
 | 36 | 0,085 % | 82 | *Q* = 0,74 < 0,829; tidak boleh; tambah ulangan atau laporkan median (0,5165) |
 | 37 | 35,24 ± 0,08 %; *c* 71 %, *V* 27 %, *m* 2 % dari variansi; bakukan permanganat lebih teliti | 83 | *Q* = 0,65 < 0,710; *G* = 1,68 < 1,715; tidak ditolak |
-| 38 | 3,0 % | 84 | setelah membuang data, simpangan baku mengecil sehingga data berikutnya selalu tampak menyimpang; uji tidak boleh diulang-ulang |
+| 38 | 3,0 % | 84 | pemilihan dan pengujian berulang dapat menaikkan risiko membuang data yang sah. Tentukan dulu aturan dan metode yang sesuai untuk jumlah pencilan yang dicurigai |
 | 39 | (a) (4,0 ± 0,2) × 10⁻⁸ M (4,6 %); (b) 7,40 ± 0,02 | 85 | periksa catatan laboratorium; bila ada sebab teknis, data dibuang karena sebab itu; uji statistik hanya bila tidak ada sebab yang diketahui |
-| 40 | 1,980 ± 0,0066 mmol (0,34 %) | 86 | (a) 0,2564 ± 0,0018 M; (b) 1535 ± 26 mg/kg; (c) 7,420 ± 0,012; (d) 98,2 ± 0,6 % |
-| 41 | 0,36 % | 87 | 17,96 ditolak (*Q* = 0,84, *G* = 2,01); 18,41 ± 0,04 % b/v (95 %, *N* = 5), RSD 0,18 % |
+| 40 | 1,9800 ± 0,0066 mmol (0,34 %) | 86 | (a) 0,2564 ± 0,0018 M; (b) 1535 ± 26 mg/kg; (c) 7,420 ± 0,012; (d) 98,2 ± 0,6 % |
+| 41 | 0,36 % bila semua kontribusi independen. Jika setiap alat membawa komponen yang sama persis pada ketiga tahap, dan kedua alat saling independen, hasilnya 0,62 % | 87 | 17,96 ditolak (*Q* = 0,84, *G* = 2,01); 18,41 ± 0,04 % b/v (95 %, *N* = 5), RSD 0,18 % |
 | 42 | 0,667 ± 0,010 (1,5 %) | 88 | "< 0,005 mg/L"; "0" menyiratkan tidak ada sama sekali, padahal metode tidak dapat melihat di bawah 0,005 mg/L |
-| 43 | tidak; untuk satu pipet galatnya sistematik (sama di setiap alikuot), sehingga tidak berkurang dengan merata-ratakan; kalibrasi pipet atau pakai pipet berbeda | 89 | 35,24 ± 0,06 % (*k* = 2) |
-| 44 | 12,1 ± 0,2 M (1,6 %) | 90 | ada sumber galat acak yang belum masuk anggaran; cari sumbernya (misalnya titik akhir, suhu, sampling) |
-| 45 | 0,4312 M; 0,0010 M; 0,24 % = 2,4 ppt; 0,000 47 M | 91 | nilai terbaik; ketidakpastian dan tingkat kepercayaan; banyaknya ulangan; satuan dan basis; metode; data yang dibuang atau dikoreksi |
+| 43 | komponen kalibrasi yang sama pada seluruh alikuot tidak berkurang. Komponen acak independen dapat berkurang. Kalibrasi pipet dan perhitungkan ketidakpastian koreksinya | 89 | 35,24 ± 0,06 % (*k* = 2) |
+| 44 | 12,1 ± 0,2 M (1,6 %) | 90 | periksa apakah kondisi dan sumber variasi sebanding, banyaknya ulangan, serta kemungkinan komponen yang terlewat seperti titik akhir atau suhu. RSD sampel juga berfluktuasi |
+| 45 | 0,4312 M; 0,0010 M; 0,24 % = 2,4 ppt; 0,000 47 M | 91 | (1) besaran, satuan dan basis (2) nilai terbaik (3) ketidakpastian beserta jenis dan cakupannya (4) jumlah ulangan dan data yang dikeluarkan beserta alasannya (5) metode |
 | 46 | 0,22 %; ν = 6 |  |  |
 :::
 
@@ -370,7 +370,7 @@ $$\%\text{Fe} = \frac{5 \times 0{,}020\,00 \times 28{,}40 \times 55{,}845}{450{,
 
 Ketidakpastian relatif: *c*: $0{,}000\,04/0{,}020\,00 = 0{,}200\,\%$; *V*: $0{,}035/28{,}40 = 0{,}123\,\%$; *m*: $0{,}000\,14/0{,}4500 = 0{,}031\,\%$. Totalnya
 
-$$\sqrt{0{,}200^2 + 0{,}123^2 + 0{,}031^2} = 0{,}237\,\% \quad\Rightarrow\quad u = 0{,}0024 \times 35{,}24 = 0{,}08\,\%\,\text{Fe}$$
+$$\sqrt{0{,}200^2 + 0{,}123^2 + 0{,}031^2} = 0{,}237\,\% \quad\Rightarrow\quad u = 0{,}00237 \times 35{,}24 = 0{,}08\,\%\,\text{Fe}$$
 
 Sumbangan pada variansi: konsentrasi permanganat 71 %, volume 27 %, massa 2 %. Hasil: Fe = 35,24 ± 0,08 %.
 
@@ -416,13 +416,13 @@ Setelah 53,1 dibuang: $\bar{x}$ = 54,44 mg/L, *s* = 0,23 mg/L, *N* = 9, *t* = 2,
 
 $$54{,}44 \pm \frac{2{,}306 \times 0{,}23}{\sqrt{9}} = 54{,}44 \pm 0{,}18\ \text{mg/L}$$
 
-*Cara berpikir:* dengan sepuluh data, gambaran sebarannya cukup jelas, sehingga kedua uji tegas. Bandingkan dengan medianya, 54,4 mg/L: hampir sama dengan rerata setelah pencilan dibuang. Median adalah pemeriksaan yang bagus, karena ia tidak terpengaruh satu nilai ekstrem. Laporan harus menyebut bahwa satu hasil (53,1 mg/L) ditolak dengan uji Grubbs, supaya pembaca dapat menilai sendiri keputusan itu.
+*Cara berpikir:* dengan sepuluh data, gambaran sebarannya cukup jelas, sehingga kedua uji tegas. Bandingkan dengan medianya, 54,4 mg/L: hampir sama dengan rerata setelah pencilan dibuang. Median adalah pemeriksaan yang berguna karena tidak peka terhadap besar penyimpangan satu nilai yang tetap berada di ujung data. Laporan harus menyebut bahwa satu hasil (53,1 mg/L) ditolak dengan uji Grubbs, supaya pembaca dapat menilai sendiri keputusan itu.
 
 **Soal 87.** *Pencilan:* urutan 17,96; 18,37; 18,39; 18,42; 18,44; 18,45. $Q = (18{,}37 - 17{,}96)/(18{,}45 - 17{,}96) = 0{,}84 > 0{,}625$. Dengan semua data $\bar{x}$ = 18,338, *s* = 0,188, $G = (18{,}338 - 17{,}96)/0{,}188 = 2{,}01 > 1{,}887$. Data 17,96 ditolak oleh kedua uji.
 
 *Statistik dari lima data:* $\bar{x}$ = 18,414 %; *s* = 0,034 %; RSD = 0,18 %. Selang 95 %: $2{,}776 \times 0{,}034/\sqrt{5} = 0{,}042$.
 
-*Laporan:* **Asam asetat = 18,41 ± 0,04 % b/v** (rerata ± selang kepercayaan 95 %, *N* = 5; titrasi dengan NaOH baku, indikator fenolftalein; satu hasil, 17,96 %, ditolak dengan uji *Q* dan Grubbs pada 95 %).
+*Laporan:* **Asam asetat = 18,41 ± 0,04 % b/v** (rerata ± selang kepercayaan 95 %, *N* = 5; metode titrasi dengan NaOH baku dan indikator fenolftalein; satu hasil, 17,96 %, ditolak dengan uji *Q* dan Grubbs pada 95 %).
 
 *Cara berpikir:* perhatikan betapa besar pengaruh satu pencilan: dengan 17,96, rerata 18,34 dan *s* 0,19; tanpa itu 18,41 dan 0,034. Karena keputusan itu sangat berpengaruh, ia harus diambil dengan aturan yang diumumkan dan dilaporkan terbuka. Langkah berikutnya yang dilakukan analis yang baik: mencari tahu mengapa satu titrasi menghasilkan nilai rendah. Kemungkinan alikuot cuka yang diambil kurang (gelembung di pipet) atau titik akhir dinilai terlalu cepat. Bila sebabnya ditemukan, ia dicatat untuk mencegahnya terulang. Kadar 18,4 % b/v juga perlu diperiksa masuk akal: cuka dapur biasa sekitar 4–25 % asam asetat, jadi ini cuka pekat; cuka makan biasa perlu diencerkan dulu sebelum dikonsumsi.
 

@@ -8,11 +8,9 @@ for sm, ss in [(2.0, 6.0), (1.0, 6.0), (2.0, 3.0), (0.5, 6.0)]:
     p('kA', sm, ss, 'so', round(np.hypot(sm, ss), 2))
 # kB jumlah sampel n = (t s_s / e)^2 iterasi
 def nsampel(ss, e, cl=0.95):
-    n = (1.96*ss/e)**2
-    for _ in range(50):
-        nn = (stats.t.ppf(1-(1-cl)/2, max(int(np.ceil(n))-1, 1))*ss/e)**2
-        if abs(nn-n) < 1e-9: break
-        n = nn
+    n = max(2, int(np.ceil((stats.norm.isf((1-cl)/2)*ss/e)**2)))
+    while stats.t.isf((1-cl)/2,n-1)*ss/np.sqrt(n)>e:
+        n+=1
     return n
 for ss, e in [(6.0, 4.0), (6.0, 2.0)]:
     n0 = (1.96*ss/e)**2; p('kB', ss, e, 'z', round(n0, 2), 'iter', round(nsampel(ss, e), 2))

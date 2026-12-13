@@ -50,12 +50,14 @@ Sebuah sampel larutan mungkin mengandung salah satu atau beberapa dari Ag⁺, Cu
 
 **Rencana.** Ikuti pohon golongan. Pada setiap cabang, tanyakan ion mana dari daftar yang akan mengendap.
 
+**Perkiraan.** Coret hanya ion yang seharusnya memberikan respons pada kondisi uji. Hasil negatif kurang bermakna jika jumlah ion berada di bawah batas deteksi.
+
 **Penyelesaian.** HCl negatif: Ag⁺ tidak terdeteksi (satu-satunya ion golongan I dalam daftar). H₂S dalam asam memberi endapan hitam: dari daftar, hanya Cu²⁺ yang masuk golongan II, dan CuS hitam. Jadi Cu²⁺ ada (penegasan dengan uji amonia di subbab 6.6 tetap perlu). Golongan III negatif: Zn²⁺ tidak terdeteksi. Karbonat memberi endapan putih: dari daftar, hanya Ca²⁺ yang masuk golongan IV. Jadi Ca²⁺ ada. Na⁺ belum diketahui: golongan V tidak mempunyai pereaksi golongan, sehingga natrium harus diuji tersendiri (uji nyala, subbab 6.9).
 
 **Memahami hasil.** Kesimpulan "Cu²⁺ ada" di sini hanya sah karena daftar kemungkinan sudah dibatasi. Dalam sampel yang benar-benar tidak dikenal, endapan hitam di golongan II dapat berasal dari Hg, Pb, Bi, atau Cu, dan harus dipisahkan lagi. Hasil negatif juga hanya berarti "di bawah batas deteksi", dan hanya bermakna bila langkahnya dikerjakan dengan benar (keasaman benar, pereaksi baik, kontrol positif memberi hasil). Pohon keputusan sama kuatnya dengan setiap cabangnya.
 :::
 
-<!-- GAMBAR NANTI: bagan alir skema golongan kation I–V: sampel → HCl → (endapan gol. I | larutan) → H₂S/0,3 M HCl → (gol. II | larutan) → NH₄Cl/NH₃/(NH₄)₂S → (gol. III | larutan) → (NH₄)₂CO₃ → (gol. IV | larutan gol. V). -->
+![Gambar 6.2 Ikuti larutan ke bawah dan endapan ke kanan. Amonium diuji pada bagian sampel awal yang terpisah karena pereaksi golongan juga dapat menambahkan ion amonium. Bagan ini menjelaskan pemisahan konseptual.](fig/alur-ion.png)
 
 ::: {.kuis}
 **Kuis cepat 6.4**
@@ -113,7 +115,7 @@ Uji ini sangat meyakinkan karena memakai dua sifat perak sekaligus: larut dalam 
 **Kesalahan yang sering terjadi di golongan I.** (1) PbCl₂ tidak sempurna dicuci dengan air panas, sehingga sebagian masih tertinggal ketika amonia ditambahkan; timbal lalu membentuk Pb(OH)Cl putih yang tidak larut dan "menutupi" warna hitam merkurium. Cuci dengan air panas dua kali. (2) Larutan amonia tidak diasamkan cukup: AgCl tidak muncul karena masih ada NH₃ bebas. Periksa dengan kertas lakmus bahwa larutan sudah asam. (3) Hg₂²⁺ sering teroksidasi menjadi Hg²⁺ oleh udara atau asam nitrat dalam sampel; Hg²⁺ tidak mengendap dengan klorida dan baru muncul di golongan II sebagai HgS.
 :::
 
-<!-- GAMBAR NANTI: bagan alir golongan I: endapan AgCl/Hg₂Cl₂/PbCl₂ → air panas → (larutan Pb²⁺ → K₂CrO₄ → PbCrO₄ kuning) | endapan → NH₃ → (Ag(NH₃)₂⁺ → HNO₃ → AgCl putih) | (Hg + HgNH₂Cl abu-abu hitam). -->
+![Gambar 6.3 Ikuti endapan golongan I. Pada pemisahan pertama, sebagian besar PbCl₂ masuk ke dalam air panas. Perilaku sisa padatan terhadap amonia membantu membedakan perak dari merkurium(I).](fig/gol-i.png)
 
 ::: {.kuis}
 **Kuis cepat 6.5**
@@ -163,7 +165,7 @@ Warna **biru tua** Cu(NH₃)₄²⁺ dalam larutan amonia sudah merupakan petunj
 
 **Subgolongan arsen.** Larutan tioanion diasamkan dengan HCl: sulfida mengendap kembali. Endapan dipanaskan dengan HCl pekat. Sb₂S₃ dan SnS₂ melarut sebagai kompleks kloro, sedangkan As₂S₃ kuning tidak melarut. Arsen ditegaskan setelah endapannya dilarutkan dengan NH₃ dan H₂O₂ (yang mengoksidasinya menjadi arsenat): penambahan "campuran magnesia" (MgCl₂, NH₄Cl, NH₃) memberi kristal putih MgNH₄AsO₄·6H₂O, atau amonium molibdat dalam HNO₃ panas memberi endapan kuning. Larutan kloro antimon dan timah dibagi dua. Pada bagian pertama, Sn(IV) direduksi menjadi Sn(II) dengan logam besi atau aluminium, lalu ditambah HgCl₂: endapan putih Hg₂Cl₂ yang menjadi abu-abu menegaskan timah (ini kebalikan dari uji merkurium di atas: kini timah yang mereduksi merkurium). Pada bagian kedua, larutan diencerkan dan diberi H₂S: endapan **jingga** Sb₂S₃, warna yang tidak dimiliki sulfida lain, menegaskan antimon.
 
-<!-- GAMBAR NANTI: bagan alir golongan II: endapan sulfida → (NH₄)₂Sₓ → subgolongan Cu (HgS, PbS, Bi₂S₃, CuS, CdS) dan subgolongan As (tioanion As, Sb, Sn); cabang masing-masing dengan uji penegasan dan warna endapan. -->
+![Gambar 6.4 Kuning tampak pada dua fraksi berbeda. Bedakan asal fraksinya sebelum menafsirkan warna. Satu warna saja belum menetapkan identitas ion.](fig/gol-ii.png)
 
 ::: {.kuis}
 **Kuis cepat 6.6**

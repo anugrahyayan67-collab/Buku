@@ -32,6 +32,8 @@ Dengan diagram log konsentrasi untuk sistem asetat *F* = 0,010 M (p*K*a = 4,756)
 | log [H⁺] | −2 | −3 | −4 | −4,76 | −6 | −8 | −10 |
 | log [OH⁻] | −12 | −11 | −10 | −9,24 | −8 | −6 | −4 |
 
+**Perkiraan.** Pada diagram yang sama, larutan asam asetat menempati sisi asam dan larutan natrium asetat sisi basa. Cari pasangan kurva yang memenuhi neraca muatan masing-masing.
+
 **Penyelesaian.** (a) Bahan awal HOAc dan H₂O. Kondisi proton: [H⁺] = [OAc⁻] + [OH⁻]. Di daerah asam, garis OH⁻ jauh di bawah garis OAc⁻, jadi cari perpotongan garis H⁺ (turun, kemiringan −1) dengan garis OAc⁻ (naik, kemiringan +1). Keduanya bertemu di tengah antara pH 3 (−3 lawan −3,76) dan pH 4 (−4 lawan −2,83), tepatnya di pH 3,39. Di titik itu log [OH⁻] = −10,6, jauh lebih kecil: pendekatan sah. Penyelesaian aljabar lengkap memberi pH 3,387.
 
 (b) Bahan awal OAc⁻ dan H₂O. Kondisi proton: [H⁺] + [HOAc] = [OH⁻]. Di daerah basa, garis H⁺ jauh di bawah garis HOAc, sehingga cari perpotongan garis HOAc (turun) dengan garis OH⁻ (naik). Dari tabel, pada pH 8, log [HOAc] = −5,24 dan log [OH⁻] = −6; titik temu sedikit di atas 8, yaitu pH 8,38. Penyelesaian lengkap: 8,378.
@@ -51,6 +53,8 @@ Buat diagram log konsentrasi sistem karbonat dengan *F* = 0,010 M (p*K*₁ = 6,3
 | log [H₂CO₃] | −2,00 | −2,16 | −3,66 | −4,00 | −5,82 | −9,33 |
 | log [HCO₃⁻] | −4,35 | −2,51 | −2,01 | −2,01 | −2,17 | −3,68 |
 | log [CO₃²⁻] | −10,68 | −6,84 | −4,34 | −4,00 | −2,50 | −2,01 |
+
+**Perkiraan.** Pada pH rendah bentuk paling terprotonasi dominan. Ke arah basa, bikarbonat kemudian karbonat mengambil alih. Peralihan bentuk berdekatan terjadi di sekitar masing-masing pKa.
 
 **Penyelesaian.** (a) Bahan awal H₂CO₃: [H⁺] = [HCO₃⁻] + 2[CO₃²⁻] + [OH⁻]. Di daerah asam hanya [HCO₃⁻] yang berarti; garisnya log [HCO₃⁻] = −2 − 6,351 + pH memotong log [H⁺] = −pH di **pH 4,18** (lengkap: 4,177).
 

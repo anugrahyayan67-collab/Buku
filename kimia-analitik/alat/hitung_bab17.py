@@ -112,3 +112,9 @@ print('fu',0.80/10.0)
 print('SEC check Ve unknown 13.4 -> K',(13.4-8)/12)
 print('kap Cu vs Ca: Cu meq di 1 L',50e-3/63.55*2,'fraksi',(50e-3/63.55*2)/Ca)
 print('CP film eksak: faktor',math.exp(48/1000/3600/2e-5),'cm',12+188*math.exp(48/1000/3600/2e-5),'R sejati',1-12/(12+188*math.exp(48/1000/3600/2e-5)))
+
+# Contoh 17.3 & 17.5. Pertahankan digit antara sampai hasil terakhir.
+for s, koef in [('Na',1.57), ('K',2.28)]:
+    for c in (.1,.2,1.):
+        dv=koef*1.8/c
+        print(s,'HCl',c,'Dv',dv,'VR (mL)',dv*5)

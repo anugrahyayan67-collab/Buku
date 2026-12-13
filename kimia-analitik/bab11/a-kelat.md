@@ -44,6 +44,14 @@ Setelah mempelajari bab ini, kamu mampu:
 Tetapan pembentukan bertahap dan keseluruhan, fraksi spesies kompleks (subbab 4.10–4.11); fraksi α asam poliprotik (subbab 5.10 dan 6.4); bufer (Bab 5); dasar titrimetri, titrasi balik, dan galat titrasi (Bab 8); titrasi pengendapan dan neraca massa kurva titrasi (Bab 10). Tetapan dari Lampiran C dan D pada 25 °C; untuk EDTA dipakai tetapan pada kekuatan ion 0,1 M (Tabel D.2), sesuai kondisi titrasi yang lazim.
 :::
 
+::: {.strategi}
+**Jalur baca · 11.3, 11.4, 11.5**
+
+EDTA bebas dapat membawa jumlah proton yang berbeda. Telusuri bentuk yang muncul dalam definisi tetapan pembentukan.
+
+**Cek setelah contoh.** Turunkan pH pada model yang hanya memuat protonasi. Fraksi ligan aktif dan kekuatan pengikatan bersyarat seharusnya turun. Lihat pengaruhnya di kedua sisi ekuivalen.
+:::
+
 ## 11.1 Kompleks, kelat, dan efek kelat
 
 Ion logam dalam air tidak pernah "telanjang". Ca²⁺ dikelilingi enam sampai delapan molekul air; Cu²⁺ membawa empat air dekat dan dua lebih jauh. Pembentukan kompleks adalah **pertukaran ligan**: molekul air diganti oleh ligan lain yang mempunyai pasangan elektron bebas. Ion logam adalah asam Lewis, ligan adalah basa Lewis, dan jumlah ikatan logam–ligan disebut **bilangan koordinasi** (umumnya 2, 4, atau 6).
@@ -99,7 +107,7 @@ Ada alasan kedua, dan ini yang menentukan bagi titrasi. Ligan monodentat terikat
 
 Larutan Cu²⁺ 0,0100 M diberi amonia sampai konsentrasi total NH₃ 0,0400 M (perbandingan 1 : 4). Dengan log *K*₁…*K*₄ = 4,04; 3,43; 2,80; 1,48 (Lampiran D), hitung NH₃ bebas, fraksi tiap spesies Cu(NH₃)ₙ²⁺, dan pCu. Abaikan protonasi amonia. Bandingkan dengan pCu pada NH₃ total 0,0300 M dan 0,0500 M.
 
-**Perkiraan.** *K*₄ hanya 10¹·⁴⁸ = 30. Supaya ligan keempat terikat separuhnya, NH₃ bebas harus sekitar 1/30 = 0,03 M, padahal ammonia total hanya 0,04 M dan sebagian besar dipakai tiga ligan pertama. Kompleks Cu(NH₃)₄²⁺ tidak mungkin dominan.
+**Perkiraan.** *K*₄ hanya 10¹·⁴⁸ = 30. Supaya ligan keempat terikat separuhnya, NH₃ bebas harus sekitar 1/30 = 0,03 M, padahal amonia total hanya 0,04 M dan sebagian besar dipakai tiga ligan pertama. Kompleks Cu(NH₃)₄²⁺ tidak mungkin dominan.
 
 **Penyelesaian.** Neraca massa ligan: [NH₃] + *C*Cu·*n̄* = 0,0400, dengan *n̄* = Σ*n*β*ₙ*[NH₃]ⁿ/Σβ*ₙ*[NH₃]ⁿ jumlah ligan rata-rata. Diselesaikan secara numerik, [NH₃] = 9,3 × 10⁻³ M, dan fraksi Cu²⁺, CuL, CuL₂, CuL₃, CuL₄ = 0,000; 0,005; 0,117; 0,686; 0,193 (*n̄* = 3,07); pCu = 6,34. Dengan cara yang sama, pada NH₃ total 0,0300 M pCu = 4,99 dan pada 0,0500 M pCu = 7,20.
 
@@ -108,7 +116,7 @@ Larutan Cu²⁺ 0,0100 M diberi amonia sampai konsentrasi total NH₃ 0,0400 M (
 
 Kedua alasan itu membawa kita ke ligan yang bergigi banyak sekaligus terikat dengan perbandingan 1 : 1. Sebelum sampai ke sana, ada satu pengecualian lama yang menarik: titrasi kompleksometri dengan ligan monodentat yang berhasil, karena kompleksnya terbentuk dalam satu langkah yang sangat kuat.
 
-<!-- GAMBAR NANTI: fraksi spesies Cu(NH3)n2+ terhadap log[NH3] bebas (n = 0–4), garis tegak pada [NH3] bebas di titik stoikiometri 1:4 untuk Cu 0,0100 M; panel kecil pCu terhadap perbandingan NH3/Cu (0–8) yang landai dibanding kurva EDTA -->
+![Gambar 11.1 Di kiri, L menyatakan NH₃. Garis putus-putus menandai empat mol amonia total per mol Cu. CuL₃ masih dominan. Di kanan, angka 1 menandai empat ekuivalen NH₃ atau satu ekuivalen EDTA per Cu. Model NH₃ memakai volume tetap. Model EDTA memakai volume titrasi yang berubah, pH 10 dan tanpa reaksi samping logam. Bandingkan bentuk kurvanya.](fig/cu-amonia.png)
 
 ::: {.kuis}
 **Kuis cepat 11.1**
@@ -327,7 +335,7 @@ Cari pH yang membuat log *K*f + log αY⁴⁻ = 8. Hasilnya (dari tetapan Tabel 
 Tiga pelajaran. Pertama, logam bermuatan tiga dengan *K*f besar (Fe³⁺, juga Bi³⁺, Th⁴⁺) dapat dititrasi dalam larutan asam, pH 1–2, ketika hampir semua logam lain belum bereaksi; ini dasar titrasi selektif di subbab 11.9. Kedua, logam alkali tanah memerlukan larutan basa: Ca dari pH sekitar 8, Mg dari pH sekitar 10. Ketiga, tabel ini hanya memperhitungkan persaingan dengan proton. Di larutan basa muncul persaingan sebaliknya: ion logam diambil OH⁻ dan mengendap sebagai hidroksida (Fe(OH)₃, Al(OH)₃, Zn(OH)₂, bahkan Mg(OH)₂ di atas pH sekitar 11). Batas atas pH ini yang membuat kita memerlukan ligan bantu (subbab 11.6).
 :::
 
-<!-- GAMBAR NANTI: log K'f terhadap pH (2–13) untuk Fe3+, Cu2+, Zn2+, Al3+, Ca2+, Mg2+ (garis lurus patah dari log Kf + log alphaY4-), garis mendatar log K' = 8 dan titik potong sebagai pH minimum; panel kecil log alphaY4- terhadap pH dengan kemiringan 1, 2, 3 di antara pKa -->
+![Gambar 11.2 Potongan dengan garis log K′ = 8 memberi batas perkiraan bila hanya protonasi EDTA yang bersaing. Kurva Zn dan Al hampir berimpit. Panel kanan menunjukkan perubahan fraksi EDTA aktif.](fig/logk-ph.png)
 
 ::: {.ilmuwan}
 **Jejak ilmuwan · Ringbom dan "tetapan yang tidak tetap"**

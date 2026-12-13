@@ -13,13 +13,17 @@ Konsentrasi berapa yang masih dapat dikatakan "ada"? Pertanyaan ini adalah perta
 - **Positif palsu** (galat jenis I): blangko murni kebetulan memberi sinyal tinggi, dan kita menyatakan analit ada.
 - **Negatif palsu** (galat jenis II): sampel benar-benar mengandung analit, tetapi sinyalnya kebetulan rendah, dan kita menyatakan tidak terdeteksi.
 
-Bila **ambang keputusan** ditetapkan pada $\bar{y}_\text{bl} + 1{,}645\,s_\text{bl}$, hanya 5 % blangko yang melampauinya (positif palsu 5 %, uji satu sisi). Namun sampel yang sinyal sebenarnya tepat di ambang itu hanya terdeteksi separuh kali. Agar negatif palsu juga hanya 5 %, sinyal sebenarnya harus berada 1,645*s* lagi di atas ambang, yaitu $\bar{y}_\text{bl} + 3{,}29\,s_\text{bl}$. Pembulatan angka itu menjadi 3 memberi definisi yang paling umum dipakai:
+Bayangkan 100 pengukuran blangko. Kita bersedia menghadapi sekitar lima sinyal tinggi yang keliru dianggap sebagai deteksi. Dengan model normal dan simpangan baku σ yang diketahui, **ambang keputusan** satu sisi berada 1,645σ di atas rerata blangko. Yang dibandingkan dengan ambang ini adalah satu sinyal hasil pengamatan.
+
+Sekarang bayangkan 100 pengukuran sampel encer yang sama. Jika rerata sinyalnya tepat di ambang tadi, kira-kira 50 hasil berada di bawah ambang. Agar hanya sekitar lima hasil yang luput, pusat sebaran sampel harus berada 1,645σ lebih tinggi lagi bila simpangan bakunya sama. Jarak kedua pusat menjadi **3,29σ**. Inilah model pada Gambar 3.8.
+
+Dalam latihan, kita juga memakai taksiran praktis **3*s*** dengan *s* dari pengulangan blangko. Pada model ideal tadi, jarak 3σ memberi peluang negatif palsu sekitar 8,8 % karena luas di kiri ambang adalah $\Phi(1{,}645-3)$. Huruf Φ menyatakan luas kumulatif di bawah kurva normal baku. Untuk jumlah blangko terbatas, rerata dan simpangan baku pun ditaksir, sehingga angka risiko ideal ini tidak berlaku persis. Dengan respons naik dan kemiringan positif, taksiran praktisnya adalah
 
 $$y_\text{BD} = \bar{y}_\text{bl} + 3s_\text{bl} \qquad c_\text{BD} = \frac{3s_\text{bl}}{m} \qquad \text{(3.15)}$$
 
 **Batas deteksi** (BD, *limit of detection*, LOD) adalah konsentrasi terendah yang dapat dibedakan dari blangko dengan keyakinan yang wajar. Ia **bukan** konsentrasi yang dapat diukur dengan teliti. Pada konsentrasi sebesar batas deteksi, simpangan baku relatif hasilnya sekitar 1/3, yaitu 33 %.
 
-![Gambar 3.8 Logika batas deteksi. Sebaran sinyal blangko (kiri) dan sebaran sinyal sampel yang konsentrasinya tepat di batas deteksi (kanan), keduanya dengan simpangan baku $s_\text{bl}$. Ambang keputusan di $\bar{y}_\text{bl} + 1{,}645\,s$ membuat 5 % blangko tampak positif (luas jingga); batas deteksi di sekitar $\bar{y}_\text{bl} + 3{,}29\,s$ (dibulatkan menjadi 3*s*) membuat hanya 5 % sampel tersebut tampak negatif (luas biru).](fig/batas-deteksi.png)
+![Gambar 3.8 Ambang keputusan tetap di 1,645σ di atas rerata blangko. Luas jingga adalah peluang positif palsu. Luas biru adalah peluang negatif palsu. Ketika rerata sinyal sampel bergeser dari 3,29σ ke 3σ, luas biru bertambah meskipun ambang tetap.](fig/batas-deteksi.png)
 
 ### Batas kuantitasi
 
@@ -27,17 +31,19 @@ Untuk **mengukur** konsentrasi dengan ketelitian yang memadai, sinyal harus jauh
 
 $$c_\text{BK} = \frac{10\,s_\text{bl}}{m} \qquad \text{(3.16)}$$
 
-yaitu konsentrasi yang memberi simpangan baku relatif sekitar 10 %. Hasil antara BD dan BK dilaporkan sebagai "terdeteksi, di bawah batas kuantitasi"; hasil di bawah BD dilaporkan sebagai "< BD" dengan nilai BD-nya (subbab 2.13).
+yaitu konsentrasi yang memberi simpangan baku relatif sekitar 10 %. Pisahkan keputusan deteksi dan kuantitasi. Jika sinyal melewati ambang keputusan namun taksiran kadar di bawah BK, laporkan terdeteksi di bawah BK menurut aturan metode ini. Jika sinyal tidak melewati ambang, laporkan tidak terdeteksi disertai BD metode. Selalu ikuti aturan pelaporan metode tervalidasi.
 
 ::: {.contoh}
 **Contoh 3.12 · Batas deteksi dan batas kuantitasi metode fenantrolin**
 
-Sepuluh pengukuran blangko metode fenantrolin (Contoh 3.8) memberi simpangan baku 0,0012 satuan absorbansi. Kemiringan kurva kalibrasi 0,1985 L/mg. Hitung BD dan BK. Apakah metode ini dapat dipakai untuk memeriksa apakah air minum memenuhi batas besi 0,3 mg/L?
+Sepuluh pengukuran blangko metode fenantrolin (Contoh 3.8) memberi simpangan baku 0,0012 satuan absorbansi. Kemiringan kurva kalibrasi 0,1985 L/mg. Hitung BD dan BK. Apakah BK cukup rendah untuk menilai kadar di sekitar sasaran latihan 0,3 mg/L Fe?
+
+**Perkiraan.** Satu simpangan baku blangko setara dengan sekitar 0,006 mg/L. Batas deteksi harus beberapa kali nilai itu dan batas kuantitasi lebih tinggi lagi.
 
 **Penyelesaian.**
 $$c_\text{BD} = \frac{3 \times 0{,}0012}{0{,}1985} = 0{,}018\ \text{mg/L} \qquad c_\text{BK} = \frac{10 \times 0{,}0012}{0{,}1985} = 0{,}060\ \text{mg/L}$$
 
-**Memahami hasil.** Batas air minum 0,3 mg/L berada lima kali di atas batas kuantitasi, sehingga hasil di sekitar batas itu dapat diukur dengan simpangan baku relatif sekitar 2 % (0,0012/(0,1985 × 0,3) ≈ 2 %). Metode ini memadai. Pedoman praktis: batas kuantitasi sebaiknya tidak lebih dari sepertiga atau seperlima nilai yang harus diputuskan. Perhatikan juga bahwa batas deteksi bergantung pada $s_\text{bl}$, bukan pada besar sinyal blangko; blangko 0,050 yang stabil lebih baik daripada blangko 0,005 yang bergoyang ±0,005.
+**Memahami hasil.** Sasaran latihan 0,3 mg/L berada lima kali di atas batas kuantitasi, sehingga hasil di sekitar batas itu dapat diukur dengan simpangan baku relatif sekitar 2 % (0,0012/(0,1985 × 0,3) ≈ 2 %). Dari segi BK, metode ini menjanjikan. Sebelum mengambil keputusan, periksa pula bias, gangguan matriks dan ketidakpastian di sekitar sasaran. Pedoman praktis: batas kuantitasi sebaiknya tidak lebih dari sepertiga atau seperlima nilai yang harus diputuskan. Perhatikan juga bahwa batas deteksi bergantung pada $s_\text{bl}$, bukan pada besar sinyal blangko; blangko 0,050 yang stabil lebih baik daripada blangko 0,005 yang bergoyang ±0,005.
 :::
 
 ::: {.otak}
@@ -86,6 +92,8 @@ $$\%\,\text{perolehan kembali} = \frac{c_\text{tambah+sampel} - c_\text{sampel}}
 
 Beras dianalisis untuk timbal dengan destruksi gelombang mikro dan AAS tungku grafit. Sampel asli memberi 4,25 µg/kg (rerata ulangan). Porsi lain dari sampel yang sama ditambahi larutan standar sehingga kadarnya naik 5,00 µg/kg, lalu dianalisis dengan prosedur lengkap dan memberi 9,02 µg/kg. Hitung perolehan kembali.
 
+**Perkiraan.** Sampel asli sudah mengandung timbal. Jika seluruh tambahan tertangkap, kenaikan hasil terhadap sampel asli seharusnya sama dengan kadar tambahan setelah penyamaan basis.
+
 **Penyelesaian.**
 $$\%\,\text{perolehan kembali} = \frac{9{,}02 - 4{,}25}{5{,}00} \times 100 = 95{,}4\,\%$$
 
@@ -119,7 +127,7 @@ Alat QC yang paling sederhana dan paling kuat adalah **kartu kendali** (*control
 - **Batas peringatan** pada μ ± 2σ. Bila metode terkendali, sekitar 1 dari 22 hasil (4,6 %) wajar berada di luar batas ini.
 - **Batas tindakan** pada μ ± 3σ. Hanya sekitar 3 dari 1000 hasil (0,27 %) berada di luar batas ini bila metode terkendali. Hasil di luar batas tindakan berarti analisis kelompok itu dihentikan, penyebabnya dicari, dan sampel-sampelnya dianalisis ulang.
 
-Kartu kendali juga membaca **pola**, bukan hanya titik tunggal. Aturan yang umum dipakai menyatakan metode **tidak terkendali** bila: satu titik di luar batas tindakan; dua dari tiga titik berturut-turut di luar batas peringatan yang sama; sembilan titik berturut-turut di satu sisi garis tengah; atau enam titik berturut-turut terus naik atau terus turun. Aturan pola menangkap galat sistematik yang tumbuh pelan-pelan (larutan baku yang menguap, lampu yang melemah, kolom yang menua) jauh sebelum galat itu cukup besar untuk melampaui batas tindakan. Logikanya adalah peluang: bila metode terkendali, peluang satu titik di atas garis tengah ½, dan peluang sembilan titik berturut-turut di atas garis tengah $(1/2)^9 \approx 0{,}002$, sekecil peluang satu titik di luar batas tindakan.
+Kartu kendali juga membaca **pola**, bukan hanya titik tunggal. Aturan yang umum dipakai menyatakan metode **tidak terkendali** bila: satu titik di luar batas tindakan; dua dari tiga titik berturut-turut di luar batas peringatan yang sama; sembilan titik berturut-turut di satu sisi garis tengah; atau enam titik berturut-turut terus naik atau terus turun. Aturan pola menangkap galat sistematik yang tumbuh pelan-pelan (larutan baku yang menguap, lampu yang melemah, kolom yang menua) jauh sebelum galat itu cukup besar untuk melampaui batas tindakan. Ambil satu kelompok sembilan titik independen yang sudah ditetapkan. Jika setiap titik sama mungkin berada di atas atau di bawah garis tengah, peluang sembilan titik semuanya di atas ialah (½)⁹ = 1/512. Aturan kita juga berbunyi bila sembilan titik semuanya di bawah. Kedua kejadian itu saling lepas, sehingga peluangnya 2/512 = 1/256 atau sekitar 0,39 %. Memantau banyak kelompok yang saling tumpang tindih dan beberapa aturan sekaligus mengubah peluang alarm palsu secara keseluruhan.
 
 ::: {.contoh}
 **Contoh 3.14 · Membaca kartu kendali**
@@ -130,6 +138,8 @@ Sampel kontrol dengan μ = 10,00 mg/L dan σ = 0,15 mg/L dianalisis setiap hari.
 
 Tentukan batas-batasnya, dan kapan metode dinyatakan tidak terkendali.
 
+**Perkiraan.** Tandai garis tengah 10,00 mg/L dan jarak satu simpangan baku 0,15 mg/L. Perhatikan pula runutan titik pada satu sisi garis tengah.
+
 **Penyelesaian.** Batas peringatan: 10,00 ± 0,30 = 9,70 dan 10,30. Batas tindakan: 10,00 ± 0,45 = 9,55 dan 10,45.
 
 - Hari ke-18 (10,33) di atas batas peringatan, tetapi hari ke-17 dan ke-19 tidak; satu titik di luar batas peringatan masih wajar.
@@ -138,7 +148,7 @@ Tentukan batas-batasnya, dan kapan metode dinyatakan tidak terkendali.
 
 Metode seharusnya dinyatakan tidak terkendali pada **hari ke-17**, tiga hari sebelum batas tindakan terlampaui (Gambar 3.10).
 
-**Memahami hasil.** Delapan hari pertama berpusat di 10,01; dua belas hari terakhir di 10,17. Ada pergeseran sistematik sekitar +0,16 mg/L, kira-kira satu σ, sejak hari ke-9. Pergeseran sebesar itu tidak membuat satu titik pun keluar batas tindakan untuk waktu yang lama, tetapi ia menggeser *semua* hasil sampel 1,6 % ke atas. Penyebab yang patut diperiksa: larutan standar yang dibuat ulang pada hari ke-9, pelarut standar yang menguap sehingga standar makin pekat, atau perubahan lot pereaksi. Inilah jawaban pertanyaan pembuka keenam: sepuluh hari berturut-turut "sedikit di atas" memang patut dikhawatirkan.
+**Memahami hasil.** Delapan hari pertama berpusat di 10,01; dua belas hari terakhir di 10,17. Ada pergeseran sistematik sekitar +0,16 mg/L, kira-kira satu σ, sejak hari ke-9. Pergeseran sebesar itu tidak membuat satu titik pun keluar batas tindakan untuk waktu yang lama, dan setara dengan 1,6 % dari nilai kontrol. Periksa sampel lain sebelum menganggap semuanya mengalami bias relatif yang sama. Penyebab yang patut diperiksa: larutan standar yang dibuat ulang pada hari ke-9, pelarut standar yang menguap sehingga standar makin pekat, atau perubahan lot pereaksi. Inilah jawaban pertanyaan pembuka keenam: sepuluh hari berturut-turut "sedikit di atas" memang patut dikhawatirkan.
 :::
 
 ![Gambar 3.10 Kartu kendali dari Contoh 3.14. Garis tengah μ, batas peringatan (±2σ), dan batas tindakan (±3σ). Mulai hari ke-9 semua titik berada di atas garis tengah; aturan sembilan titik berturut-turut terpenuhi pada hari ke-17 (lingkaran), sebelum titik hari ke-20 melampaui batas tindakan.](fig/kartu-kendali.png)
@@ -166,6 +176,8 @@ dengan *x* hasil laboratorium, *X* nilai yang ditetapkan penyelenggara (misalnya
 
 Dalam uji profisiensi seng dalam pakan ternak, nilai yang ditetapkan *X* = 52,3 mg/kg dan $\sigma_\text{p}$ = 2,1 mg/kg. Tiga laboratorium melaporkan 57,8; 49,6; dan 44,1 mg/kg. Nilailah kinerjanya.
 
+**Perkiraan.** Setiap selisih sekitar 2,1 mg/kg menyumbang satu satuan skor. Hasil di atas nilai acuan harus memberi skor positif, hasil di bawahnya negatif.
+
 **Penyelesaian.**
 $$z_1 = \frac{57{,}8 - 52{,}3}{2{,}1} = 2{,}62 \qquad z_2 = \frac{49{,}6 - 52{,}3}{2{,}1} = -1{,}29 \qquad z_3 = \frac{44{,}1 - 52{,}3}{2{,}1} = -3{,}90$$
 
@@ -179,13 +191,13 @@ Laboratorium 1: meragukan. Laboratorium 2: memuaskan. Laboratorium 3: tidak memu
 ::: {.terapan}
 **Akreditasi laboratorium di Indonesia**
 
-Laboratorium penguji dan kalibrasi di Indonesia diakreditasi oleh Komite Akreditasi Nasional (KAN) menurut standar SNI ISO/IEC 17025. Standar ini tidak menetapkan metode tertentu. Yang dituntutnya adalah sistem: metode yang divalidasi atau diverifikasi, alat yang terkalibrasi dan tertelusur ke satuan SI, ketidakpastian pengukuran yang diperkirakan, kendali mutu rutin seperti kartu kendali, partisipasi dalam uji profisiensi, rekaman yang dapat ditelusuri, dan audit berkala. Hasil dari laboratorium terakreditasi diterima oleh pengatur, pengadilan, dan mitra dagang, termasuk di luar negeri melalui pengakuan bersama antarbadan akreditasi. Hampir semua yang dipelajari di Bab 2 dan Bab 3 buku ini adalah bahan sehari-hari laboratorium seperti itu.
+Laboratorium penguji dan kalibrasi di Indonesia diakreditasi oleh Komite Akreditasi Nasional (KAN) menurut standar SNI ISO/IEC 17025. Standar ini tidak menetapkan metode tertentu. Yang dituntutnya adalah sistem: metode yang divalidasi atau diverifikasi, alat yang terkalibrasi dan tertelusur ke satuan SI, ketidakpastian pengukuran yang diperkirakan, kendali mutu rutin seperti kartu kendali, partisipasi dalam uji profisiensi, rekaman yang dapat ditelusuri, dan audit berkala. Periksa apakah pengujian yang dimaksud tercantum dalam ruang lingkup akreditasi serta memenuhi persyaratan pihak yang akan memakai hasilnya. Hampir semua yang dipelajari di Bab 2 dan Bab 3 buku ini adalah bahan sehari-hari laboratorium seperti itu.
 :::
 
 ::: {.inti}
 **Inti**
 
-Kalibrasi menerjemahkan sinyal menjadi konsentrasi. Garis kuadrat terkecil melalui pusat data; ketidakpastian konsentrasi yang dibaca dari kurva paling kecil di pusat dan membesar ke ujung, dan residu (bukan *r*) adalah alat untuk menilai kurva. Adisi standar mengatasi efek matriks dengan mengkalibrasi di dalam sampel; standar internal mengatasi sinyal yang tidak stabil dengan memakai perbandingan. Batas deteksi (3*s*/*m*) adalah batas untuk mengatakan "ada", batas kuantitasi (10*s*/*m*) batas untuk mengukur. Validasi membuktikan metode layak; kartu kendali membuktikannya setiap hari; uji profisiensi membuktikannya di hadapan laboratorium lain.
+Kalibrasi menerjemahkan sinyal menjadi konsentrasi. Garis kuadrat terkecil melalui pusat data; ketidakpastian konsentrasi yang dibaca dari kurva paling kecil di pusat dan membesar ke ujung, dan residu (bukan *r*) adalah alat untuk menilai kurva. Adisi standar mengatasi efek matriks dengan mengkalibrasi di dalam sampel; standar internal mengatasi sinyal yang tidak stabil dengan memakai perbandingan. Gunakan ambang keputusan untuk menilai sinyal teramati. BD memperkirakan kemampuan deteksi metode, sedangkan BK berkaitan dengan ketelitian pengukuran kadar. Validasi membuktikan metode layak; kartu kendali membuktikannya setiap hari; uji profisiensi membuktikannya di hadapan laboratorium lain.
 :::
 
 ::: {.kuis}

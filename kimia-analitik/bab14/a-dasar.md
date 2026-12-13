@@ -42,6 +42,14 @@ Setelah mempelajari bab ini, kamu mampu:
 Kesetimbangan kelarutan dan *K*sp (subbab 4.4–4.5); pengaruh pH pada kelarutan dan pemisahan sulfida (subbab 6.3); kopresipitasi dan kemurnian endapan (Bab 7); penopengan dan pengaturan pH pada titrasi (subbab 11.9); galat sistematis dan acak (Bab 2); batas deteksi (Bab 3). *K*sp dari Lampiran B, p*K*a dari Lampiran C.
 :::
 
+::: {.strategi}
+**Jalur baca · 14.1, 14.2, 14.7**
+
+Bayangkan pengganggu hilang hampir seluruhnya, tetapi sebagian analit ikut hilang. Catat keduanya secara terpisah.
+
+**Cek setelah contoh.** Bandingkan fraksi analit yang pulih dengan fraksi pengganggu yang terbawa. Perolehan analit yang tinggi saja belum menjamin hasil yang bebas bias.
+:::
+
 ## 14.1 Mengapa analit harus dipisahkan
 
 Hampir tidak ada metode pengukuran yang **spesifik**, yaitu hanya menanggapi analit dan tidak menanggapi zat lain sama sekali. Yang ada adalah metode yang **selektif**: menanggapi analit jauh lebih kuat dari zat lain. EDTA bereaksi dengan hampir semua logam (Bab 11); elektrode kalsium sedikit menanggapi magnesium (subbab 12.9); permanganat mengoksidasi apa pun yang cukup mudah dioksidasi (Bab 13). Semua zat dalam sampel selain analit disebut **matriks**, dan zat matriks yang ikut menanggapi metode disebut **pengganggu**.
@@ -100,7 +108,7 @@ Suku pertama selalu negatif (analit hilang), suku kedua selalu positif (penggang
 
 Persyaratan *R*A bergantung pada kadar analit. Untuk analit utama (di atas 1 %), biasanya diperlukan *R*A ≥ 0,999; untuk analit sekitar 0,01–1 %, *R*A ≥ 0,99; untuk analit renik, *R*A 0,90–0,95 sering diterima, karena galat pengukurannya sendiri sudah sebesar itu.
 
-Pedoman validasi yang banyak dipakai, misalnya dari AOAC, menuliskan rentang perolehan kembali yang dapat diterima sebagai fungsi kadar: sekitar 98–102 % untuk kadar 10–100 %, 97–103 % untuk 1 %, 95–105 % untuk 0,1 %, 90–107 % untuk 100 ppm, 80–110 % untuk 1–10 ppm dan 100 ppb, dan makin lebar untuk kadar yang lebih rendah (sekitar 60–115 % pada 10 ppb). Pola ini masuk akal. Makin sedikit analit, makin besar pengaruh setiap mikrogram yang hilang di dinding wadah, yang tertinggal di endapan, atau yang terbawa dari pereaksi.
+Rentang perolehan kembali yang diterima bergantung pada analit, matriks, kadar, dan tujuan pengukuran. Tetapkan kriteria sebelum membaca hasil dengan merujuk persyaratan metode yang sesuai. Pada kadar renik, rentang yang diizinkan sering lebih lebar. Makin sedikit analit, makin besar pengaruh setiap mikrogram yang hilang di dinding wadah, yang tertinggal di endapan, atau yang terbawa dari pereaksi.
 
 **Pemisahan bertahap.** Banyak prosedur menggabungkan beberapa pemisahan berurutan, misalnya pengendapan, lalu ekstraksi, lalu pertukaran ion. Faktor perolehan kembali dan faktor pemisahan setiap tahap **dikalikan**: *R*A,total = *R*A,1 × *R*A,2 × … dan *R*I,total = *R*I,1 × *R*I,2 × … Dua pemisahan sedang dapat menghasilkan pemisahan yang sangat bersih, tetapi dengan harga: analit hilang di setiap tahap. Dua tahap dengan *R*A 0,98 dan 0,97 serta *R*I 0,02 dan 0,05 memberi *R*A,total = 0,951 dan *R*I,total = 0,001, sehingga *S*I,A ≈ 1,05 × 10⁻³. Pengganggu turun seribu kali, tetapi hampir 5 % analit hilang. Itulah sebabnya prosedur analisis renik dirancang dengan tahap sesedikit mungkin, dan perolehan kembali diukur untuk **seluruh** prosedur, bukan per tahap.
 

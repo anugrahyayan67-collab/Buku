@@ -34,6 +34,8 @@ dengan $\beta_0 = 1$ untuk ion logam bebas. Hal yang penting: semua fraksi hanya
 
 Larutan mengandung Cu²⁺ $1{,}0 \times 10^{-3}$ M dalam amonia yang konsentrasi bebasnya 0,10 M. Hitung fraksi setiap spesies dan konsentrasi Cu²⁺ bebas.
 
+**Perkiraan.** Jika amonia bebas cukup banyak, sebagian besar tembaga terikat. Konsentrasi ion Cu²⁺ bebas harus lebih kecil daripada konsentrasi analitis tembaga.
+
 **Penyelesaian.** Suku-suku penyebut dengan [NH₃] = 0,10:
 
 $$1 \;+\; 10^{4{,}04}(0{,}1) \;+\; 10^{7{,}47}(0{,}1)^2 \;+\; 10^{10{,}27}(0{,}1)^3 \;+\; 10^{11{,}75}(0{,}1)^4$$
@@ -50,6 +52,8 @@ Fraksi: α₄ = 0,748; α₃ = 0,248; α₂ = 0,0039; α₁ = $1{,}5 \times 10^{
 **Contoh 4.18 · AgCl, AgBr, dan AgI dalam amonia 1,0 M**
 
 Dengan *K* = *K*sp β₂ dari Contoh 4.3, hitung kelarutan AgCl, AgBr, dan AgI dalam larutan amonia 1,0 M. *K*sp: AgCl $1{,}8 \times 10^{-10}$, AgBr $5{,}0 \times 10^{-13}$, AgI $8{,}3 \times 10^{-17}$; log β₂ = 7,22.
+
+**Perkiraan.** Kompleks perak yang sama terbentuk pada ketiga garam. Perbedaan hasil kali kelarutan membuat AgCl paling mudah dilarutkan dan AgI paling sukar.
 
 **Penyelesaian.** Untuk AgCl, *K* = $3{,}0 \times 10^{-3}$. Bila *s* mol AgCl melarut, [Ag(NH₃)₂⁺] = [Cl⁻] = *s* dan [NH₃] = 1,0 − 2*s* (bagian kecil berupa Ag⁺ bebas atau Ag(NH₃)⁺ diabaikan):
 
@@ -88,6 +92,8 @@ Letakkan dua sistem pada satu tangga. Dua zat yang **daerah dominannya tidak ber
 **Contoh 4.19 · Asam asetat dan hidrogen fosfat**
 
 Apakah asam asetat bereaksi dengan Na₂HPO₄ bila keduanya dicampur dalam jumlah mol sama? Berapa *K*-nya?
+
+**Perkiraan.** Bandingkan asam asetat dengan asam yang akan terbentuk ketika hidrogen fosfat menerima proton. Kesetimbangan cenderung menghasilkan asam yang lebih lemah.
 
 **Penyelesaian.** Pada tangga pH, CH₃COOH dominan di bawah 4,76; HPO₄²⁻ dominan antara 7,20 dan 12,35. Daerah keduanya tidak bertumpang tindih: tidak ada pH tempat keduanya sama-sama dominan. Mereka bereaksi:
 
@@ -133,6 +139,8 @@ dengan $c_i$ konsentrasi molar ion *i* dan $z_i$ muatannya. Muatan dikuadratkan:
 
 Hitung μ untuk (a) NaCl 0,10 M; (b) Na₂SO₄ 0,010 M; (c) MgCl₂ 0,10 M; (d) campuran KNO₃ 0,010 M dan Na₂SO₄ 0,020 M.
 
+**Perkiraan.** Pada konsentrasi ion yang sama, satu ion bermuatan dua menyumbang empat kali pengaruh ion bermuatan satu karena muatannya dikuadratkan.
+
 **Penyelesaian.** (a) $\tfrac{1}{2}(0{,}10 \times 1 + 0{,}10 \times 1) = 0{,}10$ M.
 
 (b) [Na⁺] = 0,020, [SO₄²⁻] = 0,010: $\tfrac{1}{2}(0{,}020 \times 1 + 0{,}010 \times 4) = 0{,}030$ M.
@@ -146,11 +154,13 @@ Hitung μ untuk (a) NaCl 0,10 M; (b) Na₂SO₄ 0,010 M; (c) MgCl₂ 0,10 M; (d)
 
 ### Aktivitas dan koefisien aktivitas
 
-Konsentrasi "efektif" ion disebut **aktivitas**:
+Misalkan konsentrasi ion bebas 0,050 mol/L dan koefisien aktivitasnya 0,85. Untuk membandingkan keadaan ion dengan acuan, bagi konsentrasi itu dengan konsentrasi standar 1 mol/L, lalu kalikan dengan 0,85. Hasilnya 0,0425. Satuan konsentrasi saling menghapus.
 
-$$a_i = \gamma_i[i] \qquad \text{(4.20)}$$
+Pada skala konsentrasi, **aktivitas** ditulis
 
-dengan $\gamma_i$ **koefisien aktivitas**, bilangan antara 0 dan 1 (untuk larutan encer) yang mengukur seberapa jauh ion menyimpang dari perilaku ideal. Dalam larutan yang sangat encer γ → 1 dan aktivitas sama dengan konsentrasi. Makin tinggi kekuatan ion, makin kecil γ, terlebih untuk ion bermuatan besar. Molekul netral (HOAc, NH₃, glukosa) mempunyai γ yang mendekati 1 sampai kekuatan ion sekitar 0,1 M.
+$$a_i = \gamma_i\frac{c_i}{c^\circ} \qquad \text{(4.20)}$$
+
+Di sini *c*ᵢ merupakan konsentrasi spesies bebas, $c^\circ$ konsentrasi standar dan γᵢ koefisien aktivitas. Dalam persamaan berikut, tanda kurung siku pada ungkapan aktivitas menyatakan nilai numerik konsentrasi dalam mol/L dibagi nilai standar itu. Dalam batas pengenceran tak terhingga, γᵢ mendekati satu. Model larutan encer sering memberi γᵢ di bawah satu untuk ion. Pada medium lain nilainya dapat melampaui satu. Koefisien aktivitas ion tunggal bergantung pada konvensi. Dalam praktik, pH ditentukan melalui kalibrasi terhadap larutan penyangga acuan.
 
 Tetapan kesetimbangan yang sejati, yang dihitung dari ΔG°, ditulis dengan aktivitas. Untuk BaSO₄:
 
@@ -214,6 +224,8 @@ Ion kecil seperti H⁺ dan Al³⁺ mempunyai α besar karena mengikat banyak mol
 **Contoh 4.21 · Kelarutan BaSO₄ dalam larutan KNO₃**
 
 Hitung kelarutan BaSO₄ (*K*sp = $1{,}1 \times 10^{-10}$) dalam (a) air murni; (b) KNO₃ 0,050 M. Pakai persamaan (4.23) dengan α Ba²⁺ = 500 pm dan α SO₄²⁻ = 400 pm.
+
+**Perkiraan.** Dalam larutan garam latar yang cukup encer, koefisien aktivitas ion bervalensi dua turun. Konsentrasi jenuh yang diperlukan untuk mencapai hasil kali aktivitas tetap pun meningkat.
 
 **Penyelesaian.** (a) Dalam air murni, μ dari BaSO₄ sendiri hanya sekitar $4 \times 10^{-5}$ M, sehingga γ ≈ 1 dan $s = \sqrt{1{,}1 \times 10^{-10}} = 1{,}05 \times 10^{-5}$ M.
 

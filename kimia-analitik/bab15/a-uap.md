@@ -42,6 +42,14 @@ Setelah mempelajari bab ini, kamu mampu:
 Kesetimbangan dan tetapan kesetimbangan (Bab 4); titrasi asam basa dan indikator (Bab 9); faktor perolehan kembali dan satu tahap kesetimbangan antara dua fase (subbab 14.2 dan 14.9); hukum gas ideal, tekanan parsial, dan energi Gibbs dari kimia dasar. Logaritma natural dan persamaan dengan eksponen.
 :::
 
+::: {.strategi}
+**Jalur baca · 15.1, 15.2, 15.3**
+
+Bedakan komposisi cairan yang sedang mendidih dari komposisi uap yang baru terbentuk.
+
+**Cek setelah contoh.** Pada diagram kesetimbangan, ikuti satu garis suhu tetap dari cairan ke uap. Periksa komponen mana yang diperkaya dan apakah kedua komposisi mungkin sama.
+:::
+
 ## 15.1 Tekanan uap dan titik didih
 
 Dalam wadah tertutup, sebagian molekul cairan selalu cukup berenergi untuk lepas ke fase gas, dan sebagian molekul gas kembali ke cairan. Ketika kedua laju sama, tekanan gas di atas cairan tetap: itulah **tekanan uap** *p*\*. Ia hanya bergantung pada zat dan suhu, tidak pada berapa banyak cairan atau besar wadah. Cairan **mendidih** ketika tekanan uapnya sama dengan tekanan luar; **titik didih normal** adalah suhu ketika *p*\* = 1 atm = 760 mmHg.

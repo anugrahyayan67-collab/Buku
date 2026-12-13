@@ -6,7 +6,7 @@ $$\pi = i\,c\,R\,T \qquad \text{(17.11)}$$
 
 dengan *c* konsentrasi molar zat terlarut dan *i* jumlah partikel per satuan rumus (2 untuk NaCl yang terurai sempurna). Bila tekanan pada sisi larutan dibuat **lebih besar** dari π, arah aliran berbalik: air dipaksa keluar dari larutan melewati membran, meninggalkan garam. Itulah **osmosis balik** (*reverse osmosis*, RO), dan persamaan (17.7) menunjukkan bahwa fluks hanya positif bila Δ*P* > Δπ.
 
-<!-- GAMBAR NANTI: osmosis dan osmosis balik: dua tabung U dengan membran, arah aliran air untuk ΔP < π dan ΔP > π -->
+![Gambar 17.4 Panah biru menunjukkan aliran bersih air. Selisih tekanan didefinisikan dari sisi larutan dikurangi sisi air murni. Pada ΔP = Δπ aliran bersih nol.](fig/osmosis.png)
 
 Membran RO tidak memiliki pori dalam arti biasa. Air larut dalam lapisan poliamida yang sangat tipis, berdifusi menembusnya, dan keluar di sisi lain; ion terhidrasi hampir tidak larut dalam lapisan itu. Mekanisme ini disebut **difusi–larutan**, dan rejeksi garam membran RO modern mencapai 99,5–99,8 %. Molekul netral kecil seperti CO₂, NH₃, dan beberapa pelarut organik kecil larut dalam membran sama mudahnya dengan air dan ikut lolos.
 
@@ -92,7 +92,7 @@ Dua kesimpulan penting. Pertama, eksklusi Donnan bekerja baik pada larutan encer
 
 **Elektrodialisis** (ED) menyusun membran kation dan anion berselang-seling di antara dua elektrode, membentuk ratusan bilik sempit. Ketika arus dialirkan, kation bergerak ke katode dan anion ke anode. Di satu bilik, kation keluar melalui membran kation di satu sisi dan anion keluar melalui membran anion di sisi lain: bilik itu menjadi encer (**diluat**). Di bilik sebelahnya, ion masuk tetapi tidak dapat keluar karena terhalang membran bermuatan sama: bilik itu menjadi pekat (**konsentrat**). Satu pasangan bilik disebut **pasangan sel**.
 
-<!-- GAMBAR NANTI: tumpukan elektrodialisis: membran kation (K) dan anion (A) berselang-seling, gerak Na⁺ ke katode dan Cl⁻ ke anode, bilik diluat dan konsentrat -->
+![Gambar 17.5 Telusuri satu ion dari bilik tengah. Na⁺ keluar ke kanan melalui membran kation. Cl⁻ keluar ke kiri melalui membran anion. Kedua bilik tetangga mendapat tambahan garam dari pasangan bilik di kedua sisinya.](fig/elektrodialisis.png)
 
 Setiap ekuivalen garam yang dipindahkan dari diluat memerlukan satu faraday muatan **per pasangan sel**. Karena arus yang sama mengalir melewati semua *n* pasangan sel secara seri, arus yang diperlukan untuk memindahkan garam dari aliran diluat dengan laju *Q* (L/s), menurunkan konsentrasinya sebesar Δ*c* (mol/L), adalah:
 

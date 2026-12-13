@@ -213,10 +213,24 @@ Satu tablet vitamin C dilarutkan dalam asam metafosfat menjadi 100,0 mL. Alikuot
 
 **Perkiraan.** 21,35 × 0,025 ≈ 0,53 mmol × 176 ≈ 94 mg per alikuot; ×4 ≈ 376 mg per tablet, sekitar 94 % dari label.
 
-**Penyelesaian.** Askorbat = I₂ = 21,35 × 0,02500 = 0,5338 mmol; 0,5338 × 176,12 = 94,01 mg per alikuot; per tablet **376,0 mg**, yaitu **94,0 %** dari label.
+**Penyelesaian.** Askorbat = I₂ = 21,35 × 0,02500 = 0,53375 mmol (sebelum pembulatan). Massa askorbat = 0,53375 × 176,12 ≈ 94,00 mg per alikuot; per tablet **376,0 mg**, yaitu **94,0 %** dari label.
 
-**Memahami hasil.** Farmakope biasanya mengizinkan rentang sekitar 90–110 % kadar yang tertera; hasil ini masih di dalamnya, tetapi di bagian bawah, sesuai dengan sifat askorbat yang perlahan teroksidasi udara selama penyimpanan. Pada sari buah berwarna, titik akhir biru sulit dilihat, dan cara potensiometri atau titrasi dengan 2,6-diklorofenolindofenol lebih cocok; zat pereduksi lain dalam buah (misalnya sulfit pengawet) ikut terhitung.
+**Memahami hasil.** Angka 94,0 % membandingkan hasil dengan klaim pada label. Untuk menyatakan kesesuaian, analis masih perlu memeriksa monografi produk, aturan keputusan, dan ketidakpastian metode. Titrasi ini juga menghitung zat lain yang mereduksi iodin. Bagaimana membedakan gangguan itu dari askorbat?
 :::
+
+::: {.contoh}
+**Contoh 13.20 · Perolehan kembali sempurna, kadar masih keliru**
+
+Misalkan hasil Contoh 13.19 dibulatkan menjadi 376 mg ekuivalen askorbat per tablet. Ada dua kemungkinan. Pada A, seluruh respons berasal dari 376 mg askorbat. Pada B, askorbat sebenarnya 352 mg dan zat lain juga menghabiskan iodin sebanyak yang diperlukan oleh 24 mg askorbat. Kedua larutan diberi tambahan baku setara 40 mg askorbat per tablet. Anggap respons linear, pengganggu tetap, dan semua angka telah dikembalikan ke basis satu tablet. Apakah penambahan baku membedakan A dan B?
+
+**Perkiraan.** Penambahan baku mengubah jumlah askorbat dengan nilai yang sama. Pengganggu di B sudah ada sebelum penambahan.
+
+**Penyelesaian.** A menghasilkan 376 + 40 = 416 mg ekuivalen. B menghasilkan 352 + 24 + 40 = 416 mg ekuivalen. Perolehan kembali tambahan pada keduanya ialah (416 − 376)/40 × 100 % = **100 %**. Untuk B, galat relatif laporan awal terhadap kadar sebenarnya ialah (376 − 352)/352 × 100 % = **+6,8 %**.
+
+**Memahami hasil.** Selisih dua pembacaan menghilangkan sumbangan tetap pengganggu. Uji itu memperlihatkan bahwa tambahan askorbat terukur dengan baik. Identitas seluruh zat yang menghabiskan iodin masih terbuka. Bandingkan dengan metode yang memisahkan askorbat dari pereduksi lain. Jika kedua hasil tetap berbeda, selidiki pula apakah penyiapan sampel mengubah askorbat.
+:::
+
+![Gambar 13.2 Dua sampel memberi kenaikan yang sama. Pada B, bagian jingga masuk ke dua pembacaan dan hilang sewaktu selisih dihitung. Semua nilai merupakan data ilustrasi.](fig/bias-tetap.png)
 
 ::: {.kuis}
 **Kuis cepat 13.9**

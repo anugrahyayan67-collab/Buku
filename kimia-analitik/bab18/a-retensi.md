@@ -40,6 +40,14 @@ Setelah mempelajari bab ini, kamu mampu:
 Koefisien distribusi dan perbandingan distribusi (subbab 16.1 dan 16.2); distribusi lawan arus Craig (subbab 16.7); pelat teoretis pada distilasi (subbab 15.5); pertukaran ion dan eksklusi ukuran (subbab 17.2 dan 17.5); kalibrasi dan baku internal (Bab 3 dan 4); sebaran normal (Bab 3).
 :::
 
+::: {.strategi}
+**Jalur baca · 18.3, 18.5, 18.6**
+
+Amati posisi pusat puncak dan lebar masing-masing puncak secara terpisah.
+
+**Cek setelah contoh.** Bandingkan dua kromatogram dengan jarak pusat yang sama. Bila pita melebar, pemisahan memburuk. Lihat apakah perubahan itu berasal dari retensi, selektivitas, atau efisiensi.
+:::
+
 ## 18.1 Dari pita warna Tswett ke kromatografi modern
 
 Pada awal abad ke-20, ahli botani Rusia Mikhail Tswett ingin mengetahui berapa macam pigmen yang ada di daun hijau. Ekstraksi biasa memberinya campuran yang hijau kecokelatan. Ia lalu mengisi tabung kaca dengan serbuk kalsium karbonat, menuangkan ekstrak daun dalam petroleum eter di puncaknya, dan terus mengalirkan pelarut. Campuran itu terurai menjadi pita-pita berwarna yang bergerak turun dengan kecepatan berbeda: kuning, hijau kekuningan, hijau kebiruan. Tswett menamai cara ini **kromatografi**, "menulis dengan warna".
@@ -58,7 +66,7 @@ Metodenya hampir dilupakan selama dua puluh lima tahun. Baru sekitar 1930–1931
 
 Semua kromatografi modern memiliki unsur yang sama dengan kolom kapur Tswett: **fase diam** (padatan atau cairan yang terikat pada padatan) dan **fase gerak** (gas atau cairan) yang mengalir melewatinya. Setiap molekul analit berganti-ganti antara kedua fase ribuan kali. Ketika berada di fase gerak, ia bergerak maju; ketika berada di fase diam, ia diam. Zat yang lebih menyukai fase diam menghabiskan lebih banyak waktu diam, dan tertinggal. Inilah tabung-tabung Craig (subbab 16.7) yang menjadi kontinu: alih-alih 30 atau 300 pemindahan, kolom kromatografi menyediakan ribuan sampai ratusan ribu tahap kesetimbangan.
 
-<!-- GAMBAR NANTI: kolom Tswett dengan pita-pita pigmen daun (karoten kuning di depan, klorofil a hijau kebiruan, klorofil b hijau kekuningan, xantofil) pada beberapa waktu berturut-turut -->
+![Gambar 18.1 Ilustrasi pemisahan pigmen daun. Kolom yang sama digambarkan pada tiga waktu. Urutan dan lebar pita bergantung pada fase diam dan pelarut. Skema ini tidak merekonstruksi data eksperimen asli Tswett.](fig/pita.png)
 
 ::: {.contoh}
 **Contoh 18.1 · Waktu tinggal di fase gerak**
@@ -139,6 +147,8 @@ Pilih sistem kromatografi yang masuk akal untuk setiap tugas, dan sebutkan alasa
 
 **Rencana.** Ajukan tiga pertanyaan secara berurutan: apakah zat itu atsiri dan tahan panas? apakah ia bermuatan? sifat apa yang membedakan zat-zat yang harus dipisahkan (polaritas, muatan, ukuran, kiralitas)?
 
+**Perkiraan.** Periksa lebih dulu apakah analit dapat diuapkan tanpa rusak. Untuk komponen yang tetap di fase cair, pertimbangkan muatan, kepolaran, dan ukuran sebelum memilih sistem.
+
 **Penyelesaian.** (a) Pestisida organoklorin atsiri, tahan panas, dan berhalogen: **KG** dengan detektor penangkap elektron yang sangat peka terhadap halogen (atau KG-SM). (b) Gula tidak atsiri, sangat polar, dan hampir tidak menyerap UV: **KCKT** dengan kolom amina, HILIC, atau pertukaran ligan, dengan detektor indeks bias (atau detektor hamburan cahaya). (c) Anion anorganik bermuatan dan tidak menyerap UV dengan baik: **kromatografi ion** dengan supresor dan detektor konduktivitas (Contoh 17.20). (d) Yang ditanyakan adalah ukuran: **eksklusi ukuran** (subbab 17.5). (e) Enansiomer hanya berbeda dalam lingkungan kiral: **KCKT dengan fase diam kiral**.
 
 **Memahami hasil.** Tidak ada satu teknik yang terbaik; yang ada adalah kecocokan antara sifat zat dan mekanisme pemisahan. Perhatikan bahwa pertanyaan pertama selalu tentang sifat fisika (atsiri, bermuatan), bukan tentang alat yang tersedia di laboratorium. Analis yang memulai dari alat yang kebetulan ada sering menghabiskan minggu untuk memaksakan metode yang tidak cocok.
@@ -212,7 +222,7 @@ Ketika zat bergerak melewati kolom, pitanya melebar. Pada kolom yang baik, punca
 
 Di kromatogram, σ tidak diukur langsung. Lebar alas *W*, yang diperoleh dengan menarik garis singgung di titik belok kedua sisi puncak sampai memotong garis dasar, sama dengan 4σ; lebar pada setengah tinggi *W*½ sama dengan 2,355σ. Karena itu:
 
-<!-- GAMBAR NANTI: kromatogram satu puncak Gauss dengan tM, tR, lebar alas W (garis singgung titik belok) dan lebar setengah tinggi W½ -->
+![Gambar 18.2 Puncak kecil menandai waktu lewat spesies tak tertahan. Untuk puncak utama, lebar alas diperoleh dengan memperpanjang garis singgung di dua titik belok. Lebar setengah tinggi dibaca pada separuh tinggi puncak.](fig/gauss.png)
 
 $$N = 16\left(\frac{t_\text{R}}{W}\right)^2 \qquad \text{(18.5)}$$
 

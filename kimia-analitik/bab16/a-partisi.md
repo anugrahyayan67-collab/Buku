@@ -40,6 +40,14 @@ Setelah mempelajari bab ini, kamu mampu:
 Asam lemah, basa lemah, dan fraksi α (subbab 5.10); pembentukan kompleks dan tetapan pembentukan (Bab 11); faktor perolehan kembali, faktor pemisahan, dan ekstraksi berulang (subbab 14.2 dan 14.9); keatsirian dan penguap putar (subbab 15.8). p*K*a dari Lampiran C.
 :::
 
+::: {.strategi}
+**Jalur baca · 16.1, 16.2, 16.3**
+
+Ikuti jumlah analit di fase air dan fase organik setelah keduanya setimbang.
+
+**Cek setelah contoh.** Kalikan setiap konsentrasi dengan volume fasenya dahulu. Jumlah mol di kedua fase harus kembali ke jumlah awal jika tidak ada kehilangan.
+:::
+
 ## 16.1 Partisi di antara dua pelarut: koefisien distribusi
 
 Kocok larutan iodin dalam air dengan karbon tetraklorida, lalu biarkan memisah. Lapisan bawah (CCl₄, lebih rapat) menjadi ungu, lapisan atas (air) hampir tak berwarna. Iodin, molekul nonpolar, lebih "betah" di pelarut nonpolar. Pada kesetimbangan, potensial kimia iodin sama di kedua fase, dan akibatnya perbandingan konsentrasinya tetap:

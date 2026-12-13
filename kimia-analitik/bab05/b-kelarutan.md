@@ -101,6 +101,8 @@ Larutan berisi Zn²⁺ dan Fe³⁺ masing-masing 0,010 M diberi penyangga NH₃/
 
 **Rencana.** Hitung [OH⁻] dari pH. Hitung [M] bebas terbesar yang masih dapat ada tanpa endapan, lalu kalikan dengan 1/α (untuk Zn) untuk mendapat konsentrasi total yang dapat tetap larut.
 
+**Perkiraan.** Amonia dapat menerima proton sekaligus mengikat logam. Perkirakan dua pengaruh yang bersaing, kenaikan OH⁻ dan penurunan ion logam bebas.
+
 **Penyelesaian.** pOH = 14,00 − 9,24 = 4,76; [OH⁻] = 1,75 × 10⁻⁵ M.
 
 *Seng.* [Zn²⁺] bebas paling banyak = 3,0 × 10⁻¹⁶/(1,75 × 10⁻⁵)² = 9,8 × 10⁻⁷ M. Tanpa amonia, hanya sebanyak itu seng yang dapat larut, jadi 0,010 M seng akan mengendap hampir seluruhnya. Dengan amonia 0,50 M:

@@ -26,7 +26,9 @@ s=0.050/282.77; p('44 AgIO3 Ksp',s*s)
 s=(7.1e-12/4)**(1/3); p('44 Mg(OH)2 s',s,'pH',14+L(2*s))
 s=np.sqrt(1.1e-10); p('44 cuci BaSO4 air mg',s*0.2*233.39e3,'%',s*0.2*233.39e3/250*100,'Na2SO4 1e-3 s',1.1e-10/1e-3,'mg',1.1e-10/1e-3*0.2*233.39e3)
 s=(1.7e-5/4)**(1/3); p('44 PbCl2 s',s,'g/L',s*278.1)
-p('44 PbCl2 in 0,10 NaCl', 1.7e-5/0.01)
+from scipy.optimize import brentq
+s=brentq(lambda x:x*(.10+2*x)**2-1.7e-5,0,.1)
+p('44 PbCl2 NaCl 0,10 M',s,s*278.10,'g/L')
 # 4.5
 ag1=1.8e-10/0.10; ag2=np.sqrt(1.2e-12/0.0050); p('45 Mohr Ag AgCl',ag1,'Ag2CrO4',ag2,'[Cl] sisa',1.8e-10/ag2,'%',1.8e-10/ag2/0.10*100)
 p('45 Cu(OH)2 mulai pH',14+L(np.sqrt(4.8e-20/0.010)))

@@ -42,6 +42,14 @@ Setelah mempelajari bab ini, kamu mampu:
 Bab 1, terutama ciri kinerja metode (subbab 1.6), toleransi alat gelas (Tabel 1.1), dan stoikiometri (subbab 1.10). Turunan parsial dari kalkulus dipakai di subbab 2.6, tetapi rumus-rumus praktisnya dapat dipakai tanpa menurunkannya. Tabel nilai kritis *t*, *F*, *Q*, dan Grubbs ada di Lampiran F.
 :::
 
+::: {.strategi}
+**Jalur baca · 2.1, 2.7, 2.10**
+
+Bayangkan dua laboratorium mengukur bahan yang sama. Bedakan sebaran tiap pembacaan dari ketelitian reratanya.
+
+**Cek setelah contoh.** Gambar kedua rentang pada satu sumbu. Lalu tuliskan besaran yang perlu diuji. Jika pertanyaannya tentang perbedaan, pusat perhatianmu ialah selisih dua rerata.
+:::
+
 ## 2.1 Hasil analisis selalu disertai ketidakpastian
 
 Mari mulai dari percobaan yang hampir semua mahasiswa kimia pernah lakukan. Enam mahasiswa diberi larutan sampel yang sama, buret yang sama jenisnya, dan larutan NaOH baku yang sama. Mereka masing-masing menitrasi 25,00 mL sampel asam. Hasilnya tidak akan sama persis. Mungkin 24,85; 24,91; 24,80; 24,88; 24,93; 24,86 mL. Tidak ada yang curang, dan tidak ada yang ceroboh. Perbedaan itu datang dari banyak sebab kecil yang tidak dapat dikendalikan sepenuhnya: tetes terakhir yang ukurannya berbeda, mata yang membaca meniskus sedikit lebih tinggi atau lebih rendah, warna indikator yang dinilai "sudah merah muda" sedikit lebih awal atau lebih lambat, suhu larutan yang bergeser setengah derajat.
@@ -52,22 +60,24 @@ $$V = 24{,}87 \pm 0{,}05\ \text{mL}$$
 
 kita membuat dua pernyataan sekaligus: nilai terbaik kita 24,87 mL, dan kita cukup yakin (dengan tingkat keyakinan yang harus disebut, misalnya 95 %) bahwa nilai sebenarnya berada di antara 24,82 dan 24,92 mL.
 
-Mengapa analis repot dengan rentang ini? Karena keputusan diambil dari perbandingan. Bila batas timbal dalam air minum 10 µg/L dan laboratorium melaporkan 11 µg/L, airnya melanggar batas atau tidak? Bila ketidakpastiannya ±0,5 µg/L, hampir pasti ya. Bila ±3 µg/L, kita tidak dapat memastikannya; nilai sebenarnya mungkin 9 µg/L. Angka tanpa ketidakpastian ibarat peta tanpa skala: tampak informatif, tetapi tidak dapat dipakai untuk menentukan jarak.
+Misalkan batas kadar timbal yang dipakai dalam suatu latihan adalah 10 µg/L. Sebelum membaca hasilnya, sepakati aturan keputusan. Dalam contoh ini kita menyatakan kadar melampaui batas hanya bila seluruh selang berada di atas 10 µg/L. Hasil 11 ± 0,5 µg/L memenuhi syarat itu. Hasil 11 ± 3 µg/L masih mencakup nilai di kedua sisi batas. Laboratorium harus memakai aturan keputusan yang berlaku untuk tugasnya.
 
 Ada tiga cara untuk memperkirakan ketidakpastian, dan analis yang baik memakai ketiganya:
 
-1. **Mengulang pengukuran** dan melihat sebaran hasilnya (subbab 2.7). Cara ini menangkap semua galat acak yang benar-benar terjadi, tetapi tidak dapat melihat galat yang sama besar pada setiap ulangan.
-2. **Menjumlahkan ketidakpastian setiap langkah** dari spesifikasi alat dan pengalaman (subbab 2.6). Cara ini memperlihatkan langkah mana yang paling banyak menyumbang, sehingga kita tahu di mana harus memperbaiki.
-3. **Membandingkan dengan sesuatu yang nilainya diketahui**: bahan acuan baku, metode lain, laboratorium lain (subbab 2.4 dan 2.9). Hanya cara ini yang dapat mengungkap galat sistematik.
+1. **Mengulang pengukuran** dan melihat sebaran hasilnya (subbab 2.7). Ulangan memperlihatkan variasi yang terjadi pada kondisi pengulangan. Bias tetap dapat luput dari pengamatan.
+2. **Menggabungkan komponen ketidakpastian** dari spesifikasi alat dan pengalaman (subbab 2.6). Cara ini memperlihatkan langkah mana yang paling banyak menyumbang, sehingga kita tahu di mana harus memperbaiki.
+3. **Membandingkan dengan sesuatu yang nilainya diketahui**: bahan acuan baku, metode lain, laboratorium lain (subbab 2.4 dan 2.9). Perbandingan ini membantu mengungkap bias.
 
-Perlu dibedakan dua kata yang sering tertukar. **Galat** (*error*) adalah selisih antara hasil dan nilai sebenarnya. Karena nilai sebenarnya hampir tidak pernah diketahui, galat juga hampir tidak pernah diketahui secara pasti. **Ketidakpastian** (*uncertainty*) adalah perkiraan seberapa besar galat itu mungkin terjadi, dan inilah yang dapat kita hitung dan laporkan. Kata "galat" dalam bab ini kadang dipakai secara longgar untuk keduanya, tetapi bedanya penting: kita *melaporkan ketidakpastian*, dan *mencari serta menghilangkan galat*.
+**Galat** adalah selisih hasil pengukuran terhadap nilai acuan. **Ketidakpastian pengukuran** mencirikan sebaran nilai yang, berdasarkan informasi yang tersedia, dapat diberikan kepada besaran yang diukur. Bayangkan neraca yang selalu menunjukkan 2 mg terlalu tinggi. Kita dapat mengoreksi bacaan dengan mengurangi 2 mg. Seberapa baik kita mengetahui angka koreksi itu? Ketidakpastian kalibrasi tetap ikut menyumbang pada ketidakpastian hasil setelah koreksi.
 
 ::: {.contoh}
 **Contoh 2.1 · Satu angka atau satu rentang?**
 
 (a) Dari enam hasil titrasi di awal subbab ini (24,85; 24,91; 24,80; 24,88; 24,93; 24,86 mL), hitung rerata dan selisih hasil terbesar dan terkecil. (b) Sebuah laboratorium melaporkan timbal 11,0 µg/L dalam air minum yang batasnya 10 µg/L. Apa kesimpulannya bila ketidakpastian (95 %) adalah ±0,5 µg/L, dan bila ±3 µg/L?
 
-**Penyelesaian.** (a) Rerata = 149,23/6 = 24,87 mL; hasil terkecil 24,80 dan terbesar 24,93 mL, selisihnya 0,13 mL. (b) Dengan ±0,5 µg/L, rentangnya 10,5 sampai 11,5 µg/L, seluruhnya di atas batas: air melanggar batas. Dengan ±3 µg/L, rentangnya 8 sampai 14 µg/L, mencakup nilai di bawah maupun di atas batas: data ini belum cukup untuk memutuskan.
+**Perkiraan.** Hasil berkelompok di sekitar 25 mL. Amati jarak antara angka terkecil dan terbesar sebelum memutuskan berapa digit rerata yang layak dilaporkan.
+
+**Penyelesaian.** (a) Rerata = 149,23/6 = 24,87 mL; hasil terkecil 24,80 dan terbesar 24,93 mL, selisihnya 0,13 mL. (b) Dengan ±0,5 µg/L, rentangnya 10,5 sampai 11,5 µg/L, seluruhnya di atas batas: menurut aturan tadi, hasil dinyatakan melampaui batas. Dengan ±3 µg/L, rentangnya 8 sampai 14 µg/L, mencakup nilai di bawah maupun di atas batas: data ini belum cukup untuk memutuskan.
 
 **Memahami hasil.** Angka 11,0 µg/L yang sama mendukung dua kesimpulan berbeda, bergantung pada ketidakpastiannya. Karena itu ketidakpastian bukan hiasan di belakang angka, tetapi bagian dari hasil itu sendiri. Pada kasus kedua, jalan keluarnya adalah mengurangi ketidakpastian (mengulang pengukuran, memakai metode yang lebih teliti), dan subbab 2.7–2.9 menunjukkan berapa banyak ulangan yang diperlukan. Selisih 0,13 mL pada bagian (a) adalah bahan mentah untuk menghitung ketidakpastian itu.
 :::
@@ -124,6 +134,8 @@ $$\frac{-0{,}40}{50} \times 100 = -0{,}80\,\% \qquad \frac{-0{,}40}{200} \times 
 
 Seorang analis memakai larutan KMnO₄ yang di labelnya tertulis 0,020 00 M, padahal konsentrasinya sudah naik menjadi 0,020 20 M karena sebagian air menguap. Ke arah mana dan berapa persen hasil kadar besinya bergeser? Apakah bergantung pada massa sampel?
 
+**Perkiraan.** Setiap mililiter membawa lebih banyak permanganat daripada yang diduga. Jika konsentrasi di label dipakai, jumlah analit akan ditaksir terlalu rendah, kira-kira satu persen.
+
 **Penyelesaian.** Jumlah permanganat yang benar-benar bereaksi adalah $0{,}020\,20 \times V$, sedangkan analis menghitung $0{,}020\,00 \times V$. Hasilnya dikalikan faktor
 $$\frac{0{,}020\,00}{0{,}020\,20} = 0{,}9901, \qquad \text{galat relatif} = -0{,}99\,\%$$
 
@@ -178,6 +190,8 @@ Keterulangan selalu yang paling baik (simpangan bakunya paling kecil), karena pa
 **Contoh 2.4 · Galat absolut dan relatif terhadap bahan acuan**
 
 Sebuah bahan acuan bijih besi bersertifikat mengandung 35,24 % Fe. Seorang mahasiswa memperoleh rerata 35,09 % dari lima ulangan. Hitung galat absolut dan relatifnya dalam persen dan dalam ppt.
+
+**Perkiraan.** Rerata berada di bawah nilai acuan. Galatnya harus negatif. Selisih sekitar 0,15 terhadap 35 memberi besar galat relatif kurang dari satu persen.
 
 **Penyelesaian.**
 $$E = 35{,}09 - 35{,}24 = -0{,}15\ \text{(satuan \%Fe)} \qquad E_\text{r} = \frac{-0{,}15}{35{,}24} \times 100 = -0{,}43\,\% = -4{,}3\ \text{ppt}$$

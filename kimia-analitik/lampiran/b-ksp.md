@@ -1,6 +1,6 @@
 # Lampiran B Hasil Kali Kelarutan
 
-Tabel B.1 Hasil kali kelarutan *K*sp pada 25 °C dan kekuatan ion nol, diurutkan menurut kation. Nilai untuk endapan yang sangat sukar larut (hidroksida, sulfida) bergantung pada umur dan bentuk kristal endapan, dan di berbagai sumber dapat berbeda sampai beberapa kali lipat; anggap angkanya tepat hanya sampai orde besarnya. Cara memakainya: subbab 4.4–4.5 dan 4.13. *K*sp sulfida memakai konvensi $K_\text{a1}K_\text{a2}$(H₂S) = 1,24 × 10⁻²¹ (p*K*a₂ ≈ 13,9) dan hanya bermakna bila dipakai dengan konvensi yang sama (subbab 6.3); yang dapat dipercaya adalah perbandingan antarlogam, bukan nilai mutlaknya.
+Tabel B.1 Hasil kali kelarutan *K*sp pada 25 °C dan kekuatan ion nol, diurutkan menurut kation. Nilai untuk endapan yang sangat sukar larut (hidroksida, sulfida) bergantung pada umur dan bentuk kristal endapan, dan di berbagai sumber dapat berbeda sampai beberapa kali lipat; anggap angkanya tepat hanya sampai orde besarnya. Cara memakainya: subbab 4.4–4.5 dan 4.13. Dalam latihan Bab 6, *K*sp sulfida dipasangkan dengan konvensi $K_\text{a1}K_\text{a2}$(H₂S) = 1,24 × 10⁻²¹ (p*K*a₂ ≈ 13,9) dan hanya bermakna bila dipakai dengan konvensi yang sama (subbab 6.3); perbandingan antarlogam juga bergantung pada bentuk padatan, stoikiometri dan spesiasi. Angka latihan tidak menetapkan satu nilai termodinamik universal.
 
 | Senyawa | *K*sp | p*K*sp | Senyawa | *K*sp | p*K*sp |
 |---|---|---|---|---|---|

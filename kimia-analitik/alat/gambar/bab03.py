@@ -106,18 +106,29 @@ for a, fv, jud in ((axs[0], 1.0, 'suntikan 1,0 µL'), (axs[1], 0.8, 'suntikan 0,
     a.set_xlabel('waktu retensi (menit)'); a.set_yticks([]); a.spines['left'].set_visible(False); sumbu(a, y=False)
 axs[0].set_ylim(0, 1.25); simpan(f, 'standar-internal')
 
-# 8. Batas deteksi
-f, ax = plt.subplots(figsize=(6.8, 3.2)); z = np.linspace(-4, 8, 600)
-b0 = stats.norm.pdf(z); b1 = stats.norm.pdf(z, 3.29)
-ax.plot(z, b0, color=TUA, lw=1.6); ax.plot(z, b1, color=BIRU, lw=1.6, ls='--')
-ax.fill_between(z[z >= 1.645], b0[z >= 1.645], color=JG, alpha=0.8, lw=0); ax.fill_between(z[z <= 1.645], b1[z <= 1.645], color=MUDA, alpha=0.6, lw=0)
-ax.axvline(1.645, color=TUA, lw=0.9, ls=':')
-ax.text(0, 0.42, 'blangko', ha='center', fontsize=9, color=TUA); ax.text(4.9, 0.36, 'sampel di\nbatas deteksi', ha='center', fontsize=9, color=BIRU)
-ax.text(1.75, 0.47, 'ambang keputusan', fontsize=8.5, color=TUA)
-ax.annotate('positif palsu 5 %', (2.1, 0.02), xytext=(4.9, 0.20), fontsize=8.5, color=JGT, arrowprops=dict(arrowstyle='-', color=JGT, lw=0.7))
-ax.annotate('negatif palsu 5 %', (1.2, 0.02), xytext=(-3.8, 0.16), fontsize=8.5, color=BIRU, arrowprops=dict(arrowstyle='-', color=BIRU, lw=0.7))
-ax.set_xticks([0, 1.645, 3.29]); ax.set_xticklabels(['$\\bar{y}_{bl}$', '+1,645s', '+3,29s']); ax.set_yticks([]); ax.spines['left'].set_visible(False)
-ax.set_xlabel('sinyal'); ax.set_ylim(0, 0.5); simpan(f, 'batas-deteksi')
+# 8. Batas deteksi. Pakai distribusi acuan, ambang sama.
+f, axes=plt.subplots(2,1,figsize=(7.4,4.9),sharex=True)
+f.subplots_adjust(hspace=.45, bottom=.17)
+cut=stats.norm.ppf(.95)
+z=np.sort(np.r_[np.linspace(-3.3,6.4,1000),cut])
+for ax,mu,ttl in zip(axes,[2*cut,3],['A   Model dengan dua risiko 5 %','B   Pendekatan praktis 3σ']):
+    y0=stats.norm.pdf(z); y1=stats.norm.pdf(z,mu)
+    ax.plot(z,y0,color=TUA,lw=1.7)
+    ax.plot(z,y1,color=BIRU,lw=1.9,ls='--')
+    ax.fill_between(z,0,y0,where=z>=cut,color=JG,alpha=.95,lw=0)
+    ax.fill_between(z,0,y1,where=z<=cut,color=MUDA,alpha=.95,lw=0)
+    ax.axvline(cut,color=TUA,ls=':',lw=1)
+    ax.text(cut,.425,'ambang',ha='center',color=TUA,fontsize=9,bbox=dict(fc='white',ec='none',pad=1))
+    ax.text(-.04,.422,'blangko',ha='center',color=TUA,fontsize=9)
+    ax.text(mu,.422,'sampel +'+k(mu,2)+'σ',ha='center',color=BIRU,fontsize=9)
+    ax.set_title(ttl,loc='left',fontsize=11,color=TUA,fontweight='bold',pad=4)
+    for sign,err,xx,tx,co in [('negatif',stats.norm.cdf(cut-mu),1.35,-2.30,BIRU),('positif',stats.norm.sf(cut),1.98,5.22,JGT)]:
+        ax.annotate(sign+' palsu\n'+k(100*err,1)+' %',(xx,.022),xytext=(tx,.205),ha='center',fontsize=9.5,color=co,arrowprops=dict(arrowstyle='-',color=co,lw=1,connectionstyle='angle,angleA=-90,angleB=180,rad=4'))
+    ax.set(xlim=(-3.3,6.4),ylim=(0,.5),yticks=[])
+    ax.spines['left'].set_visible(False)
+    ax.set_xticks([-2,0,cut,3,5]);ax.set_xticklabels(['−2','0','1,645','3','5'])
+axes[1].set_xlabel('Jarak sinyal dari rerata blangko dalam satuan σ',labelpad=5)
+simpan(f,'batas-deteksi')
 
 # 9. Rentang
 f, ax = plt.subplots(figsize=(6.4, 3.4)); c = np.linspace(0, 10, 300); resp = 1.6*np.tanh(c/6.0)*6.0/1.6*0.27

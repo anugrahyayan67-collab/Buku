@@ -42,6 +42,14 @@ Setelah mempelajari bab ini, kamu mampu:
 Bab 2, terutama rambatan galat (subbab 2.6), simpangan baku dan derajat kebebasan (2.7), selang kepercayaan dan *t* (2.8), serta uji *t* (2.9). Konsentrasi dan pengenceran (subbab 1.8–1.9). Nilai *t* ada di Tabel 2.1 dan Lampiran F.
 :::
 
+::: {.strategi}
+**Jalur baca · 3.1, 3.6, 3.11**
+
+Ikuti satu sampel dari tempat pengambilan sampai menjadi titik pada kurva kalibrasi.
+
+**Cek setelah contoh.** Tandai langkah yang diuji oleh pengulangan pembacaan alat dan langkah yang luput. Ulangi penalaran itu bila sampel diambil kembali dari lokasi asal.
+:::
+
 ## 3.1 Sampel dan populasi; galat sampling
 
 Kimiawan analitik memakai dua kata yang sering dicampuradukkan. **Populasi** (atau *lot*, *bahan ruahan*) adalah seluruh bahan yang ingin kita ketahui komposisinya: 5000 ton bijih, satu danau, semua tablet dalam satu kali produksi, darah seorang pasien. **Sampel** adalah bagian kecil yang benar-benar diambil dan dianalisis. Seluruh tujuan sampling adalah memperoleh sampel yang **mewakili** (representatif): komposisinya sama dengan komposisi rata-rata populasi, sejauh yang dapat dicapai.
@@ -102,7 +110,7 @@ Bila setiap sampel dianalisis dan hasilnya dirata-ratakan, ketidakpastian rerata
 
 $$n = \frac{t^2 s_\text{s}^2}{e^2} \qquad \text{(3.2)}$$
 
-dengan $s_\text{s}$ dan *e* dinyatakan dalam satuan yang sama (keduanya relatif, atau keduanya absolut). Ada satu kesulitan: *t* bergantung pada *n*, yang belum diketahui. Pemecahannya adalah **iterasi**: mulai dengan *z* = 1,96 untuk mendapat tebakan pertama, pakai *t* untuk *n* itu, hitung lagi, dan ulangi sampai *n* tidak berubah.
+dengan $s_\text{s}$ dan *e* dinyatakan dalam satuan yang sama (keduanya relatif, atau keduanya absolut). Ada satu kesulitan: *t* bergantung pada *n*, yang belum diketahui. Dalam perencanaan ini kita memakai taksiran variasi terdahulu sebagai perkiraan *s* yang akan dihitung dari sampel baru. Mulailah dengan *z* = 1,96 untuk tingkat kepercayaan 95 %, bulatkan *n* ke atas, lalu periksa apakah $t_{0{,}975,\,n-1}s_\text{s}/\sqrt{n} \leq e$. Naikkan *n* satu per satu sampai syarat terpenuhi. Periksa juga bahwa satu sampel lebih sedikit belum cukup. Jika langsung mengganti *n* dengan hasil perhitungan yang dibulatkan setiap kali, dua nilai bisa muncul bergantian. Jika σ populasi memang diketahui, gunakan *z* langsung. Hasil perencanaan ini tidak menjamin bahwa *s* pada data baru akan tepat sama.
 
 ::: {.contoh}
 **Contoh 3.2 · Berapa titik sampling?**
@@ -119,7 +127,7 @@ Iterasi ketiga: untuk *n* = 12, ν = 11, *t* = 2,201: $n = (2{,}201 \times 1{,}5
 
 Periksa *n* = 11: ν = 10, *t* = 2,228, $n = (2{,}228 \times 1{,}5)^2 = 11{,}2$; ini sedikit lebih dari 11, jadi 11 belum cukup. Dengan 12 sampel syaratnya terpenuhi (10,9 ≤ 12). Diperlukan **12 sampel**.
 
-**Memahami hasil.** Tebakan dengan *z* (9 sampel) terlalu optimistis karena tidak memperhitungkan bahwa $s_\text{s}$ sendiri diperkirakan dari data. Perhatikan juga betapa mahalnya ketelitian: untuk ±2 % alih-alih ±4 %, *n* menjadi sekitar empat kali lipat (perhitungan yang sama memberi 37 sampel). Itulah sebabnya tujuan ketelitian harus ditetapkan sesuai keperluan, bukan "seteliti mungkin".
+**Memahami hasil.** Tebakan dengan *z* (9 sampel) terlalu optimistis karena tidak memperhitungkan bahwa $s_\text{s}$ sendiri diperkirakan dari data. Perhatikan juga betapa mahalnya ketelitian: untuk ±2 % alih-alih ±4 %, *n* meningkat dari 12 menjadi 38 sampel (untuk 37 sampel, 2,028 × 6/√37 ≈ 2,0005 %, sedikit di atas target). Itulah sebabnya tujuan ketelitian harus ditetapkan sesuai keperluan, bukan "seteliti mungkin".
 :::
 
 ### Ukuran sampel: konstanta sampling Ingamells
@@ -134,6 +142,8 @@ $$m R^2 = K_\text{s} \qquad \text{(3.3)}$$
 **Contoh 3.3 · Berapa gram yang harus ditimbang?**
 
 Serangkaian porsi 1,0 g dari bijih yang sudah digiling dan dicampur memberi simpangan baku relatif 5,0 % untuk kadar tembaganya, jauh lebih besar daripada simpangan baku metode. (a) Hitung $K_\text{s}$. (b) Berapa massa porsi agar *R* = 2,0 %? (c) Seorang analis ingin memakai porsi 0,25 g untuk menghemat pereaksi. Berapa *R* yang ia dapat?
+
+**Perkiraan.** Dari 5 % menuju 2 % berarti simpangan relatif perlu diperkecil 2,5 kali. Bila bervariasi menurut kebalikan akar massa, porsi perlu diperbesar lebih dari enam kali.
 
 **Penyelesaian.** (a) $K_\text{s} = 1{,}0 \times 5{,}0^2 = 25$ g.
 
@@ -212,8 +222,8 @@ Setiap kali bahan dibagi, ukuran partikel harus cukup kecil untuk massa yang ter
 
 Sampel mulai berubah sejak diambil. Air sungai berisi bakteri yang memakan nitrat dan fosfat. Logam dalam air menempel pada dinding wadah atau mengendap sebagai hidroksida. Senyawa organik yang mudah menguap lolos ke ruang udara di atas cairan. Sayuran kehilangan vitamin C karena oksidasi. Karena itu prosedur baku menetapkan wadah, cara pengawetan, dan waktu simpan maksimum. Beberapa contoh yang umum:
 
-- Logam dalam air: wadah polietilena yang sudah dicuci asam, diasamkan dengan HNO₃ sampai pH < 2 untuk menjaga logam tetap larut dan mencegah penempelan pada dinding.
-- Nutrien (nitrat, fosfat, amonia): didinginkan sekitar 4 °C dan dianalisis secepatnya untuk memperlambat kerja mikroorganisme.
+- Untuk banyak logam dalam air, contoh metode EPA 200.8 membedakan fraksi terlarut dan yang dapat diperoleh kembali dari sampel utuh. Untuk fraksi terlarut, penyaringan 0,45 µm mendahului pengawetan filtrat dengan HNO₃ hingga pH < 2. Ikuti syarat wadah khusus metode. Raksa pada kadar sangat rendah memerlukan perhatian tersendiri.
+- Bentuk nutrien yang diukur menentukan pengawetan. Pendinginan memperlambat perubahan biologis, tetapi persyaratan penyaringan, keasaman dan lama simpan untuk ortofosfat, fosfor total dan amonia berbeda.
 - Senyawa organik mudah menguap: botol kaca diisi penuh tanpa ruang udara, ditutup septum, didinginkan.
 - Oksigen terlarut: diikat langsung di lapangan (cara Winkler, Bab 13) karena kadarnya berubah begitu wadah dibuka.
 
@@ -323,6 +333,8 @@ Contoh baku primer yang dipakai dalam buku ini: kalium hidrogen ftalat (KHP) dan
 
 Larutan NaOH sekitar 0,1 M akan dibakukan dengan titrasi yang memerlukan sekitar 25 mL, yaitu 2,5 mmol NaOH. Dua baku primer yang dapat dipakai: KHP (*M* = 204,22 g/mol, satu proton asam) dan asam oksalat dihidrat H₂C₂O₄·2H₂O (*M* = 126,07 g/mol, dua proton). Neraca analitik mempunyai ketidakpastian pembacaan ±0,0001 g, dan setiap penimbangan memerlukan dua pembacaan. Bandingkan ketidakpastian relatif penimbangan.
 
+**Perkiraan.** Untuk jumlah ekuivalen yang sama, massa yang ditimbang bertambah sebanding dengan massa per ekuivalen. Galat penimbangan yang sama dalam miligram menjadi lebih kecil secara relatif.
+
 **Penyelesaian.** Massa yang ditimbang:
 $$m_\text{KHP} = 2{,}5 \times 10^{-3}\ \text{mol} \times 204{,}22\ \text{g/mol} = 0{,}5106\ \text{g}$$
 $$m_\text{oksalat} = \tfrac{1}{2} \times 2{,}5 \times 10^{-3}\ \text{mol} \times 126{,}07\ \text{g/mol} = 0{,}1576\ \text{g}$$
@@ -334,9 +346,11 @@ Ketidakpastian massa dari dua pembacaan: $0{,}0001\sqrt{2} = 0{,}000\,14$ g. Ket
 
 ### Bahan acuan baku
 
-**Bahan acuan baku** atau **bahan acuan bersertifikat** (CRM, *certified reference material*) adalah bahan yang komposisinya, biasanya dalam matriks yang nyata seperti tanah, sedimen, daun, susu bubuk, atau serum darah, ditetapkan dengan teliti oleh lembaga metrologi dan disertai sertifikat yang menyebut nilai dan ketidakpastiannya. Bahan seperti ini dipakai bukan untuk membuat kurva kalibrasi, melainkan untuk **memeriksa akurasi** seluruh prosedur, termasuk penyiapan sampel (subbab 2.4 dan 2.9). Sebuah prosedur yang memberi hasil benar untuk larutan baku murni tetapi salah untuk CRM tanah memberi tahu kita bahwa masalahnya ada di destruksi atau di efek matriks.
+Bayangkan dua laboratorium menguji seng dalam daun. Larutan seng murni dapat menguji respons alat. Serbuk daun yang nilai kadar sengnya sudah ditetapkan dapat sekaligus menguji apakah seng berhasil dilepaskan dari jaringan daun. Pilih pembanding sesuai bagian prosedur yang ingin diperiksa.
 
-Rantai pembanding dari hasil analisis sampai satuan SI (kilogram dan mol) melalui baku primer, CRM, dan kalibrasi alat yang terdokumentasi disebut **ketertelusuran metrologis**. Laboratorium yang terakreditasi harus dapat menunjukkan rantai itu untuk setiap hasilnya.
+**Bahan acuan** (RM) cukup homogen dan stabil untuk sifat serta kegunaan yang ditentukan. Pada **bahan acuan bersertifikat** (CRM), dokumen dari badan berwenang juga menyatakan nilai sifat tertentu, ketidakpastian dan ketertelusurannya berdasarkan prosedur yang sah. Periksa sifat mana yang benar-benar disertifikasi. CRM dapat digunakan untuk kalibrasi atau pemeriksaan kebenaran sesuai tujuan pada sertifikat. Untuk menilai kebenaran kalibrasi secara independen, gunakan pembanding terpisah.
+
+**Ketertelusuran metrologis** ialah sifat hasil ukur yang memungkinkan kita menghubungkannya dengan acuan melalui rantai kalibrasi terdokumentasi yang tidak terputus. Setiap langkah turut menyumbang ketidakpastian.
 
 ### Blangko
 

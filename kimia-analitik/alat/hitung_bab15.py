@@ -129,3 +129,14 @@ Nt=0.502; npn=0.026; mN=1.74*0.666/1000*100
 print('asli kasar',Nt*6.38,'sejati',(Nt-npn)*6.38,'NPN%',npn/Nt*100)
 Nt2=Nt/1.3+mN; npn2=npn/1.3+mN; print('mN',mN,'Nt2',Nt2,'npn2',npn2,'frac',npn2/Nt2*100,'kasar',Nt2*6.38,'sejati',(Nt2-npn2)*6.38)
 print('H2SO4 20 mL 96% mol',20*1.84*0.96/98.08)
+
+# Contoh dua fraksi. Neraca mol pada dua waktu, parameter Contoh 15.6.
+from scipy.optimize import brentq
+from math import log
+def mol_benzena_tertampung(d):
+    x=brentq(lambda t:(log(t/.5)+2.5*log(.5/(1-t)))/1.5-log(1-d/100),1e-12,.5)
+    return 50-(100-d)*x
+for d in [10,20,30,50,70,80,90]:
+    b=mol_benzena_tertampung(d)
+    print(d,b,b/d,b/50,(50-b)/(100-d))
+print('komposisi fraksi kedua',(mol_benzena_tertampung(80)-mol_benzena_tertampung(50))/30)

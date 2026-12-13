@@ -14,7 +14,7 @@ Mengapa skala logaritmik memberi lompatan? Bayangkan 50,00 mL HCl 0,1 M. Pada aw
 
 Sebanyak 50,00 mL HCl dititrasi dengan NaOH yang konsentrasinya sama. Hitung pH setelah penambahan 0; 10; 25; 40; 49; 49,9; 50; 50,1; 51; 60; dan 70 mL titran, untuk konsentrasi 0,1000 M dan 0,001000 M.
 
-**Perkiraan.** Sebelum titik ekuivalen, pH ditentukan oleh H⁺ sisa; sesudahnya, oleh OH⁻ berlebih; tepat di titik ekuivalen, pH 7. Pada konsentrasi seribu kali lebih kecil, setiap nilai pH di luar titik ekuivalen bergeser sekitar 2 satuan ke arah 7.
+**Perkiraan.** Sebelum titik ekuivalen, pH ditentukan oleh H⁺ sisa; sesudahnya, oleh OH⁻ berlebih; tepat di titik ekuivalen, pH 7. Kedua larutan diencerkan **100 kali** (0,1000/0,001000). Selama ion berlebih masih mendominasi autoionisasi air, pH di setiap sisi bergeser sekitar log 100 = 2 satuan ke arah 7.
 
 **Penyelesaian.** Sebelum titik ekuivalen, [H⁺] = (mmol HCl − mmol NaOH)/volume total. Sesudah titik ekuivalen, [OH⁻] = (mmol NaOH − mmol HCl)/volume total. Misalnya untuk 0,1000 M pada 49,0 mL: [H⁺] = (5,000 − 4,900)/99,0 = 1,01 × 10⁻³ M, pH 3,00. Pada 51,0 mL: [OH⁻] = 0,100/101,0 = 9,9 × 10⁻⁴ M, pOH 3,00, pH 11,00. Hasil lengkap (dihitung dengan memperhitungkan autoionisasi air, yang penting hanya sangat dekat titik ekuivalen):
 
@@ -31,9 +31,9 @@ Sebanyak 50,00 mL HCl dititrasi dengan NaOH yang konsentrasinya sama. Hitung pH 
 ::: {.otak}
 **Otak-atik: berapa besar lompatan bila diencerkan?**
 
-Dari tabel Contoh 8.16, lompatan pH dari 49,9 ke 50,1 mL adalah 6,0 satuan untuk 0,1 M dan 2,0 satuan untuk 0,001 M; dari 49 ke 51 mL, 8,0 dan 4,0 satuan. Pengenceran seribu kali mengurangi lompatan 4 satuan di kedua lebar jendela. Bisakah kamu meramalkan angka ini tanpa tabel?
+Dari tabel Contoh 8.16, lompatan pH dari 49,9 ke 50,1 mL adalah 6,0 satuan untuk 0,1 M dan 2,0 satuan untuk 0,001 M; dari 49 ke 51 mL, 8,0 dan 4,0 satuan. Pengenceran 100 kali memperkecil lompatan sekitar 4 satuan. Dua satuan hilang dari sisi asam dan dua dari sisi basa. Bisakah kamu meramalkan angka ini tanpa tabel?
 
-Sebelum titik ekuivalen, pH ≈ −log(*C* × sisa fraksi/2), karena volume hampir dua kali lipat; sesudahnya, pOH ≈ −log(*C* × kelebihan fraksi/2). Lompatan pH dari kekurangan 0,2 % ke kelebihan 0,2 % kira-kira 14 + 2 log(*C* × 0,001), selama hasilnya tidak mendekati nol. Untuk *C* = 0,1: 14 + 2 × (−4) = 6. Untuk *C* = 0,001: 14 + 2 × (−6) = 2. **Setiap pengenceran sepuluh kali memotong lompatan 2 satuan pH.** Pada 10⁻⁴ M, lompatan dalam jendela ±0,2 % hampir hilang (14 − 14 = 0, dan autoionisasi air meratakannya), dan titrasi dengan indikator menjadi tidak mungkin pada ketelitian itu. Rumus kasar ini menjelaskan aturan praktis yang sering ditulis tanpa alasan: "titrasi asam kuat perlu konsentrasi sekurang-kurangnya sekitar 10⁻³ M".
+Sebelum titik ekuivalen, pH ≈ −log(*C* × sisa fraksi/2), karena volume hampir dua kali lipat; sesudahnya, pOH ≈ −log(*C* × kelebihan fraksi/2). Lompatan pH dari kekurangan 0,2 % ke kelebihan 0,2 % kira-kira 14 + 2 log(*C* × 0,001), selama hasilnya tidak mendekati nol. Untuk *C* = 0,1: 14 + 2 × (−4) = 6. Untuk *C* = 0,001: 14 + 2 × (−6) = 2. **Setiap pengenceran sepuluh kali memotong lompatan 2 satuan pH.** Pada 10⁻⁴ M rumus kasar memberi nol. Di sinilah pendekatan itu gagal. Dengan memasukkan autoionisasi air pada 25 °C, pH pada 49,9 dan 50,1 mL menjadi 6,79 dan 7,21. Lompatan 0,42 satuan ini terlalu sempit untuk kebanyakan indikator visual pada ketelitian tersebut. Rumus kasar ini menjelaskan aturan praktis yang sering ditulis tanpa alasan: "titrasi asam kuat perlu konsentrasi sekurang-kurangnya sekitar 10⁻³ M".
 :::
 
 ### Kurva segmen garis: konduktometri

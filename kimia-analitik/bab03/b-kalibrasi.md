@@ -143,6 +143,8 @@ Tiga suku di bawah akar memberi tahu cara merancang kalibrasi yang baik:
 
 Sampel air sumur yang diperlakukan sama dengan standar Contoh 3.8 diukur tiga kali: *A* = 0,452; 0,447; 0,455. Hitung konsentrasi besi dan selang kepercayaan 95 %-nya. Bandingkan dengan ketidakpastian bila sampel hanya diukur sekali.
 
+**Perkiraan.** Ketiga pembacaan berkumpul dekat 0,45. Temukan posisi sinyal itu di antara dua baku terdekat sebelum membalik persamaan garis kalibrasi.
+
 **Penyelesaian.** $\bar{y}_\text{s}$ = 0,4513.
 $$x = \frac{0{,}4513 - 0{,}0028}{0{,}198\,54} = 2{,}259\ \text{mg/L}$$
 
@@ -241,6 +243,8 @@ dengan *A* sinyal (misalnya luas puncak). *F* ditentukan dari campuran yang kons
 **Contoh 3.11 · Etanol dalam pembersih tangan**
 
 Kadar etanol dalam gel pembersih tangan ditentukan dengan kromatografi gas memakai 1-propanol sebagai standar internal. (a) Campuran standar yang mengandung 5,00 % v/v etanol dan 2,00 % v/v 1-propanol memberi luas puncak 41 250 (etanol) dan 18 910 (1-propanol). (b) Sebanyak 1,00 mL sampel dicampur dengan 1-propanol lalu diencerkan sampai 10,00 mL sehingga kadar 1-propanol dalam larutan ukur 2,00 % v/v; luas puncaknya 58 900 (etanol) dan 19 475 (1-propanol). Hitung kadar etanol dalam pembersih tangan.
+
+**Perkiraan.** Jika volume injeksi berubah, luas kedua puncak ikut berubah. Rasio keduanya lebih stabil selama respons masing-masing tetap sebanding dengan jumlah yang masuk.
 
 **Penyelesaian.** (a) Dari persamaan (3.14):
 $$F = \frac{A_\text{X}/[\text{X}]}{A_\text{S}/[\text{S}]} = \frac{41\,250/5{,}00}{18\,910/2{,}00} = \frac{8250}{9455} = 0{,}8726$$

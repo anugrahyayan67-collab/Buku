@@ -16,9 +16,9 @@
 | Selang kepercayaan | $\mu = \bar{x} \pm z\sigma/\sqrt{N}$ (σ diketahui) atau $\bar{x} \pm ts/\sqrt{N}$; jumlah ulangan $N = (z\sigma/E)^2$ | 2.8 |
 | Uji hipotesis | H₀ (tidak ada perbedaan), α, statistik uji lawan nilai kritis; satu atau dua sisi ditetapkan sebelum melihat data; galat jenis I (α) dan II (β) | 2.9 |
 | Uji *t* | terhadap nilai acuan $t = \lvert\bar{x} - \mu\rvert\sqrt{N}/s$; dua rerata dengan *s*_gab (atau Welch); berpasangan $t = \lvert\bar{d}\rvert\sqrt{N}/s_d$ | 2.9–2.10 |
-| Uji *F* | $F = s_1^2/s_2^2$ (yang besar di atas); membandingkan presisi dan syarat penggabungan | 2.11 |
+| Uji *F* | $F = s_1^2/s_2^2$ untuk membandingkan presisi. Pada uji satu sisi urutan ditentukan oleh H₁. Pada uji dua sisi dengan Tabel F.3, variansi lebih besar di atas | 2.11 |
 | Pencilan | catatan laboratorium dulu; $Q = \text{celah}/\text{rentang}$; $G = \lvert x - \bar{x}\rvert/s$; jangan diulang; median sebagai alternatif | 2.12 |
-| Laporan | nilai terbaik, ketidakpastian (1–2 angka penting) dan tingkat kepercayaan, *N*, satuan dan basis, metode, data yang dibuang; "< BD" untuk sinyal di bawah batas deteksi; ketidakpastian yang diperluas *U* = *k* × *u*_c | 2.13 |
+| Laporan | nilai terbaik, ketidakpastian (1–2 angka penting) dan tingkat kepercayaan, *N*, satuan dan basis, metode, data yang dibuang; laporkan tidak terdeteksi beserta BD bila sinyal tidak melewati ambang keputusan; ketidakpastian yang diperluas *U* = *k* × *u*_c | 2.13 |
 
 **Jawaban kuis cepat.** **2.1** Hasil B dapat dibandingkan dengan batas atau dengan hasil laboratorium lain (apakah selangnya memuat nilai itu), dan dapat dipakai untuk menilai apakah perbedaan dua hasil nyata. Juga diketahui banyaknya ulangan, sehingga keandalan *s* dapat dinilai. **2.2** (a) Sistematik tetap: setiap volume 0,05 mL terlalu besar, berapa pun volumenya. (b) Sistematik sebanding: konsentrasi basa efektif berubah, sehingga semua hasil bergeser dengan faktor yang sama. (c) Acak. (d) Kasar. **2.3** Ani: rerata 20,005 %, rentang 0,15: akurat tetapi kurang presisi. Budi: rerata 20,315 %, rentang 0,03: presisi tetapi bias +0,32. Budi lebih mudah diperbaiki bila penyebab biasnya ditemukan (misalnya larutan baku yang salah atau titik akhir yang terlambat); setelah dikoreksi, hasilnya akan akurat sekaligus presisi. Presisi Ani hanya dapat diperbaiki dengan teknik yang lebih cermat atau ulangan yang jauh lebih banyak. **2.4** Belum. Bahan acuan hanya membuktikan metode benar untuk matriks bahan acuan itu. Sampel pupuk dari pabrik mungkin mengandung pengganggu atau bentuk analit yang berbeda. Perlu dicek dengan bahan acuan yang matriksnya mirip, metode bebas, atau uji perolehan kembali pada sampel pabrik. **2.5** (a) 4; (b) 4; (c) 2; (d) eksak (tak terhingga). $25{,}00 \times 0{,}1052/1{,}2 = 2{,}19…$, ditulis 2,2. **2.6** $\sqrt{0{,}15^2 + 0{,}12^2 + 0{,}02^2} = 0{,}19\,\%$. Faktor 5 adalah bilangan eksak dari stoikiometri dan tidak menambah ketidakpastian. **2.7** $\bar{x}$ = 20,185 %; *s* = 0,029 %; RSD = 0,14 %; $s_{\bar{x}}$ = 0,014 %. Untuk separuhnya diperlukan empat kali lebih banyak ulangan, yaitu 16. **2.8** $20{,}185 \pm 3{,}182 \times 0{,}029/\sqrt{4} = 20{,}19 \pm 0{,}05\,\%$. Selangnya lebih lebar karena untuk ν = 3, *t* = 3,18, jauh lebih besar daripada 2 (atau 1,96): *s* dari empat data sendiri tidak pasti. **2.9** $t = 0{,}08/(0{,}05/\sqrt{3}) = 2{,}77 < 4{,}303$: tidak nyata. Dengan enam ulangan, $t = 3{,}92 > 2{,}571$: nyata. Data yang sama menjadi bukti bias bila jumlahnya cukup. **2.10** Setiap sampel tepung mempunyai kadar abu sendiri; selisih antaranalis per sampel menghilangkan variasi antarsampel. Uji dua rerata tepat bila kedua analis menganalisis sampel homogen yang sama berulang-ulang. **2.11** $F = 0{,}12^2/0{,}08^2 = 2{,}25 < 4{,}03$: presisinya tidak berbeda nyata. **2.12** $Q = (43{,}6 - 42{,}5)/(43{,}6 - 41{,}9) = 0{,}65 < 0{,}710$; dengan semua data $\bar{x}$ = 42,48, *s* = 0,66, $G = 1{,}68 < 1{,}715$. Data 43,6 tidak ditolak oleh keduanya. **2.13** (a) Fe = 35,09 ± 0,06 %. (b) Pb < 0,005 mg/L. (c) Kadar air = 12,3 ± 1,0 % (95 %, *N* = 3), karena $4{,}303 \times 0{,}4/\sqrt{3} = 1{,}0$.
 
@@ -77,7 +77,7 @@
 
 ## Subbab 2.11: Membandingkan presisi: uji F
 
-22. Mengapa uji *F* sering dikerjakan sebelum uji *t* dua rerata?
+22. Apa yang diuji oleh uji *F*, dan mengapa hasil yang tidak nyata belum cukup untuk memilih uji *t* gabungan?
 
 ## Subbab 2.12: Data pencilan: uji Q dan uji Grubbs
 
@@ -111,7 +111,7 @@ $$\%\text{Fe} = \frac{5 \times 0{,}020\,00 \times 28{,}40 \times 55{,}845}{450{,
 
 Ketidakpastian relatif: *c*: $0{,}000\,04/0{,}020\,00 = 0{,}200\,\%$; *V*: $0{,}035/28{,}40 = 0{,}123\,\%$; *m*: $0{,}000\,14/0{,}4500 = 0{,}031\,\%$. Totalnya
 
-$$\sqrt{0{,}200^2 + 0{,}123^2 + 0{,}031^2} = 0{,}237\,\% \quad\Rightarrow\quad u = 0{,}0024 \times 35{,}24 = 0{,}08\,\%\,\text{Fe}$$
+$$\sqrt{0{,}200^2 + 0{,}123^2 + 0{,}031^2} = 0{,}237\,\% \quad\Rightarrow\quad u = 0{,}00237 \times 35{,}24 = 0{,}08\,\%\,\text{Fe}$$
 
 Sumbangan pada variansi: konsentrasi permanganat 71 %, volume 27 %, massa 2 %. Hasil: Fe = 35,24 ± 0,08 %.
 
@@ -157,13 +157,13 @@ Setelah 53,1 dibuang: $\bar{x}$ = 54,44 mg/L, *s* = 0,23 mg/L, *N* = 9, *t* = 2,
 
 $$54{,}44 \pm \frac{2{,}306 \times 0{,}23}{\sqrt{9}} = 54{,}44 \pm 0{,}18\ \text{mg/L}$$
 
-*Cara berpikir:* dengan sepuluh data, gambaran sebarannya cukup jelas, sehingga kedua uji tegas. Bandingkan dengan medianya, 54,4 mg/L: hampir sama dengan rerata setelah pencilan dibuang. Median adalah pemeriksaan yang bagus, karena ia tidak terpengaruh satu nilai ekstrem. Laporan harus menyebut bahwa satu hasil (53,1 mg/L) ditolak dengan uji Grubbs, supaya pembaca dapat menilai sendiri keputusan itu.
+*Cara berpikir:* dengan sepuluh data, gambaran sebarannya cukup jelas, sehingga kedua uji tegas. Bandingkan dengan medianya, 54,4 mg/L: hampir sama dengan rerata setelah pencilan dibuang. Median adalah pemeriksaan yang berguna karena tidak peka terhadap besar penyimpangan satu nilai yang tetap berada di ujung data. Laporan harus menyebut bahwa satu hasil (53,1 mg/L) ditolak dengan uji Grubbs, supaya pembaca dapat menilai sendiri keputusan itu.
 
 **Soal {{laporan}}.** *Pencilan:* urutan 17,96; 18,37; 18,39; 18,42; 18,44; 18,45. $Q = (18{,}37 - 17{,}96)/(18{,}45 - 17{,}96) = 0{,}84 > 0{,}625$. Dengan semua data $\bar{x}$ = 18,338, *s* = 0,188, $G = (18{,}338 - 17{,}96)/0{,}188 = 2{,}01 > 1{,}887$. Data 17,96 ditolak oleh kedua uji.
 
 *Statistik dari lima data:* $\bar{x}$ = 18,414 %; *s* = 0,034 %; RSD = 0,18 %. Selang 95 %: $2{,}776 \times 0{,}034/\sqrt{5} = 0{,}042$.
 
-*Laporan:* **Asam asetat = 18,41 ± 0,04 % b/v** (rerata ± selang kepercayaan 95 %, *N* = 5; titrasi dengan NaOH baku, indikator fenolftalein; satu hasil, 17,96 %, ditolak dengan uji *Q* dan Grubbs pada 95 %).
+*Laporan:* **Asam asetat = 18,41 ± 0,04 % b/v** (rerata ± selang kepercayaan 95 %, *N* = 5; metode titrasi dengan NaOH baku dan indikator fenolftalein; satu hasil, 17,96 %, ditolak dengan uji *Q* dan Grubbs pada 95 %).
 
 *Cara berpikir:* perhatikan betapa besar pengaruh satu pencilan: dengan 17,96, rerata 18,34 dan *s* 0,19; tanpa itu 18,41 dan 0,034. Karena keputusan itu sangat berpengaruh, ia harus diambil dengan aturan yang diumumkan dan dilaporkan terbuka. Langkah berikutnya yang dilakukan analis yang baik: mencari tahu mengapa satu titrasi menghasilkan nilai rendah. Kemungkinan alikuot cuka yang diambil kurang (gelembung di pipet) atau titik akhir dinilai terlalu cepat. Bila sebabnya ditemukan, ia dicatat untuk mencegahnya terulang. Kadar 18,4 % b/v juga perlu diperiksa masuk akal: cuka dapur biasa sekitar 4–25 % asam asetat, jadi ini cuka pekat; cuka makan biasa perlu diencerkan dulu sebelum dikonsumsi.
 

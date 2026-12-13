@@ -35,6 +35,8 @@ Arah sebaliknya juga berguna: *K*sp sering ditentukan dari kelarutan yang diukur
 
 Larutan jenuh PbI₂ pada 25 °C mengandung 0,58 g PbI₂ per liter. Hitung *K*sp.
 
+**Perkiraan.** Massa satu mol PbI₂ beberapa ratus gram. Kadar di bawah satu gram per liter berarti kelarutan sekitar milimolar. Tiga faktor konsentrasi membuat hasil kali kelarutannya sangat kecil.
+
 **Penyelesaian.** $s = 0{,}58/461{,}0 = 1{,}26 \times 10^{-3}$ M. Dengan [Pb²⁺] = *s* dan [I⁻] = 2*s*:
 
 $$K_\text{sp} = s(2s)^2 = 4s^3 = 4 \times (1{,}26 \times 10^{-3})^3 = 8{,}0 \times 10^{-9}$$
@@ -50,6 +52,8 @@ Bila larutan sudah mengandung salah satu ion garam, misalnya Cl⁻ dari NaCl, ke
 **Contoh 4.7 · Mencuci dan mengendapkan dengan ion senama**
 
 (a) Hitung kelarutan molar AgCl dalam NaCl 0,010 M. (b) Hitung kelarutan Ag₂CrO₄ dalam K₂CrO₄ 0,010 M dan dalam AgNO₃ 0,010 M.
+
+**Perkiraan.** Klorida sudah tersedia sebelum AgCl larut. Setiap tambahan kecil Ag⁺ segera menaikkan hasil kali ion. Dalam model tanpa kompleks, kelarutannya turun.
 
 **Penyelesaian.** (a) Misalkan *s* mol AgCl melarut per liter. Maka [Ag⁺] = *s* dan [Cl⁻] = 0,010 + *s*. Karena *s* pasti jauh lebih kecil dari 0,010 (dalam air murni pun hanya $1{,}3 \times 10^{-5}$), [Cl⁻] ≈ 0,010:
 
@@ -95,6 +99,8 @@ Kata "dapat" penting. Larutan lewat jenuh bisa bertahan lama sebelum inti krista
 
 Sebanyak 10,0 mL BaCl₂ 0,0010 M dicampur dengan 10,0 mL Na₂SO₄ 0,0010 M. Apakah BaSO₄ (*K*sp = $1{,}1 \times 10^{-10}$) mengendap?
 
+**Perkiraan.** Volume yang sama membuat konsentrasi masing-masing zat tinggal separuh saat dicampur. Mengalikan kedua konsentrasi awal tanpa koreksi akan memberi hasil empat kali terlalu besar.
+
 **Penyelesaian.** Setelah dicampur, volume menjadi dua kali lipat, sehingga [Ba²⁺] = [SO₄²⁻] = 5,0 × 10⁻⁴ M (sebelum reaksi apa pun).
 
 $$Q_\text{sp} = (5{,}0 \times 10^{-4})^2 = 2{,}5 \times 10^{-7} > 1{,}1 \times 10^{-10}$$
@@ -112,6 +118,8 @@ Bila larutan mengandung dua anion yang sama-sama membentuk endapan dengan satu k
 **Contoh 4.9 · Memisahkan iodida dari klorida dengan Ag⁺**
 
 Larutan mengandung I⁻ dan Cl⁻, masing-masing 0,010 M. Ag⁺ ditambahkan sedikit demi sedikit (abaikan perubahan volume). (a) Endapan mana yang terbentuk lebih dulu? (b) Berapa [I⁻] ketika AgCl mulai mengendap? (c) Ulangi untuk campuran Br⁻ dan Cl⁻. *K*sp: AgI $8{,}3 \times 10^{-17}$; AgBr $5{,}0 \times 10^{-13}$; AgCl $1{,}8 \times 10^{-10}$.
+
+**Perkiraan.** Kedua halida mulai dengan konsentrasi sama. Halida yang membutuhkan Ag⁺ bebas paling sedikit akan lebih dahulu mencapai kejenuhan.
 
 **Penyelesaian.** (a) [Ag⁺] yang diperlukan agar setiap garam mulai mengendap:
 
@@ -140,6 +148,8 @@ Hidroksida logam mengendap ketika [OH⁻] cukup besar, dan [OH⁻] diatur dengan
 **Contoh 4.10 · Memisahkan Fe³⁺ dari Mg²⁺**
 
 Larutan mengandung Fe³⁺ dan Mg²⁺, masing-masing 0,010 M. *K*sp Fe(OH)₃ = $2 \times 10^{-39}$; *K*sp Mg(OH)₂ = $7{,}1 \times 10^{-12}$. (a) Pada pH berapa masing-masing mulai mengendap? (b) Pada pH berapa Fe³⁺ tinggal $1{,}0 \times 10^{-6}$ M (pengendapan 99,99 %)? (c) Rentang pH berapa yang memisahkan keduanya?
+
+**Perkiraan.** Fe³⁺ dapat mengendap sebagai hidroksida ketika larutan masih asam. Periksa apakah pada saat hampir semua besi terpisah, magnesium masih jauh dari ambang pengendapannya.
 
 **Penyelesaian.** (a) Fe(OH)₃: $[\text{OH}^-] = (2 \times 10^{-39}/0{,}010)^{1/3} = 5{,}8 \times 10^{-13}$ M, pOH 12,23, pH 1,77. Mg(OH)₂: $[\text{OH}^-] = \sqrt{7{,}1 \times 10^{-12}/0{,}010} = 2{,}7 \times 10^{-5}$ M, pH 9,43.
 

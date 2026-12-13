@@ -41,6 +41,14 @@ Setelah mempelajari bab ini, kamu mampu:
 Stoikiometri dan persamaan reaksi dari kimia dasar; persamaan gas ideal untuk kerapatan udara. Kesetimbangan asam lemah hanya disinggung di subbab 1.8 dan dibahas lengkap di Bab 4. Kerapatan dan ekspansi termal cairan dibahas di *Fisika Umum* Bab 10.
 :::
 
+::: {.strategi}
+**Jalur baca · 1.2, 1.4, 1.8**
+
+Menanyakan kadar garam belum cukup. Tandai zat yang diukur, bahan asal, dan dasar pelaporan kadarnya.
+
+**Cek setelah contoh.** Sebelum menghitung, lengkapilah kalimat “Saya akan melaporkan … per … dalam …”. Jika jumlah sampel digandakan pada kadar tetap, massa analit ikut berlipat tetapi kadarnya tetap.
+:::
+
 ## 1.1 Apa yang dikerjakan kimia analitik
 
 Bayangkan sederet pertanyaan yang datang ke sebuah laboratorium dalam satu minggu. Seorang petani bertanya apakah pupuk yang dibelinya benar mengandung nitrogen 46 % seperti tertulis di karung. Sebuah pabrik air minum dalam kemasan perlu memastikan kadar timbal di bawah batas aman sebelum produksi hari itu dikirim. Seorang dokter menunggu kadar glukosa dan kalium darah pasien untuk memutuskan dosis obat. Polisi membawa serbuk putih dan bertanya apakah isinya narkotika. Seorang peneliti ingin tahu apakah ekstrak daun yang ia buat mengandung senyawa yang sama dengan obat paten. Pertanyaannya berbeda-beda, tetapi semuanya bermuara pada dua hal: **apa** yang ada di dalam suatu bahan, dan **berapa banyak**.
@@ -94,6 +102,8 @@ Supaya pembicaraan tentang analisis tidak membingungkan, kita perlu beberapa ist
 
 Sebuah laboratorium diminta memeriksa apakah lipstik impor mengandung timbal melebihi batas. Pada tahap awal, sampel dilarutkan dengan asam nitrat pekat lalu diukur dengan spektrometri serapan atom. Sebutkan jenis analisisnya, analit, matriks, dan satu kemungkinan gangguan.
 
+**Perkiraan.** Sebelum menyebut nama zat, lingkari dulu keputusan yang diminta. Zat yang menentukan keputusan itulah calon analit. Komponen lain baru disebut pengganggu jika memengaruhi hasil.
+
 **Penyelesaian.** Pertanyaannya "melebihi batas atau tidak", jadi ini analisis kuantitatif yang hasilnya dibandingkan dengan nilai batas. Analitnya timbal (semua bentuk timbal, karena asam nitrat panas melarutkan senyawa timbal menjadi ion Pb²⁺). Matriksnya lilin, minyak, pigmen (sering oksida besi dan titanium dioksida), dan pengawet. Gangguan yang mungkin: zat organik yang tidak terurai sempurna dapat menyerap atau menghamburkan cahaya di dalam nyala sehingga sinyal tampak lebih besar; garam dalam jumlah besar dapat mengubah efisiensi pengatoman.
 
 **Memahami hasil.** Langkah pelarutan dengan asam bukan sekadar "persiapan". Langkah itu menentukan apakah seluruh timbal benar-benar masuk ke larutan dan apakah matriks yang mengganggu sudah dihancurkan. Bila pelarutan tidak sempurna, alat sepeka apa pun akan memberi angka yang terlalu kecil.
@@ -127,6 +137,8 @@ Mengapa pembedaan ini berguna? Karena ketika sebuah hasil diragukan, kita tahu d
 
 Golongkan setiap pernyataan berikut sebagai teknik, metode, prosedur, atau protokol. (a) "Titrasi kompleksometri." (b) "Kesadahan total air ditentukan dengan titrasi EDTA pada pH 10 memakai indikator Eriochrome Black T." (c) "Pipet 50,00 mL sampel ke erlenmeyer 250 mL, tambahkan 2 mL penyangga NH₃/NH₄Cl pH 10 dan 3 tetes indikator, titrasi dengan EDTA 0,01 M sampai warna berubah dari merah anggur menjadi biru." (d) "Standar nasional untuk uji kesadahan air minum, yang mensyaratkan satu blangko dan satu bahan acuan setiap sepuluh sampel."
 
+**Perkiraan.** Bayangkan dua orang diberi petunjuk itu. Jika keduanya masih bebas memilih pereaksi dan urutan kerja, petunjuk tersebut masih bersifat umum.
+
 **Penyelesaian.** (a) Teknik: prinsip umum mengukur volume pereaksi pembentuk kompleks. (b) Metode: teknik itu diterapkan pada analit tertentu (Ca²⁺ dan Mg²⁺) dalam matriks tertentu (air), dengan kondisi kimia yang dipilih. (c) Prosedur: langkah rinci yang dapat diikuti di laboratorium. (d) Protokol: ketentuan resmi yang juga mengatur pengendalian mutu.
 
 **Memahami hasil.** Perhatikan bahwa pilihan pH 10 dan indikator EBT berada di tingkat metode, karena keduanya hasil penalaran kimia (EDTA hanya mengikat Ca²⁺ dan Mg²⁺ dengan kuat bila cukup terdeprotonasi; Bab 11). Prosedur hanya menerjemahkan pilihan itu menjadi takaran.
@@ -144,7 +156,7 @@ Sekarang kita kembali ke teka-teki Patterson. Pertanyaannya: di mana dalam rangk
 
 ![Gambar 1.1 Proses analisis sebagai rantai tahap. Panah balik menunjukkan bahwa hasil yang tidak menjawab masalah (atau gagal uji mutu) membawa kita kembali ke tahap sebelumnya. Kotak jingga menandai tahap yang paling sering menjadi sumber galat terbesar.](fig/proses.png){width=96%}
 
-**1. Merumuskan masalah.** Analisis selalu melayani sebuah keputusan. Sebelum memilih metode kita bertanya: keputusan apa yang akan diambil dari hasil ini, seberapa teliti hasil yang diperlukan, berapa banyak sampel, berapa cepat, berapa biaya yang wajar? Pertanyaan "berapa kadar besi dalam air sumur ini?" akan dijawab berbeda bila tujuannya memutuskan perlu tidaknya saringan pasir (cukup tahu apakah di atas atau di bawah sekitar 0,3 mg/L, nilai yang sering dipakai sebagai batas rasa dan noda pada pakaian) dibanding bila tujuannya penelitian geokimia (perlu angka teliti beserta bentuk Fe(II) dan Fe(III)).
+**1. Merumuskan masalah.** Analisis selalu melayani sebuah keputusan. Sebelum memilih metode kita bertanya: keputusan apa yang akan diambil dari hasil ini, seberapa teliti hasil yang diperlukan, berapa banyak sampel, berapa cepat, berapa biaya yang wajar? Pertanyaan "berapa kadar besi dalam air sumur ini?" akan dijawab berbeda bila tujuannya memutuskan perlu tidaknya saringan pasir (cukup tahu apakah di atas atau di bawah sekitar 0,3 mg/L, sasaran ilustratif untuk noda dalam contoh ini) dibanding bila tujuannya penelitian geokimia (perlu angka teliti beserta bentuk Fe(II) dan Fe(III)).
 
 **2. Memilih metode.** Pilihan ditentukan oleh kadar analit yang diharapkan, matriks, ketelitian yang diperlukan, jumlah sampel, dan sarana yang ada. Subbab 1.6 membahas ciri kinerja yang menjadi dasar pilihan.
 
@@ -154,7 +166,7 @@ Sekarang kita kembali ke teka-teki Patterson. Pertanyaannya: di mana dalam rangk
 
 **5. Menghilangkan gangguan.** Bila matriks mengandung zat yang mengganggu, zat itu dipisahkan (pengendapan, ekstraksi, kromatografi; Bab 14–18) atau ditopengi secara kimia (Bab 11). Tidak ada metode yang benar-benar spesifik untuk satu analit; yang ada hanyalah metode yang cukup selektif untuk matriks tertentu.
 
-**6. Kalibrasi dan pengukuran.** Hampir semua metode mengukur suatu sifat *X* (massa endapan, volume titran, serapan cahaya, beda potensial) yang sebanding dengan jumlah analit. Hubungan antara sinyal dan jumlah analit ditetapkan dengan **kalibrasi** memakai standar yang diketahui kadarnya. Gravimetri dan titrimetri disebut metode **absolut** karena hubungan ini dihitung dari stoikiometri dan massa molar; metode instrumental umumnya **relatif** dan memerlukan kurva kalibrasi.
+**6. Kalibrasi dan pengukuran.** Kita mencari hubungan antara besaran yang diukur dan analit. Massa endapan murni dengan komposisi tetap sebanding dengan jumlah analit yang mengendap. Beda potensial elektrode tertentu justru berhubungan linear dengan logaritma aktivitas ion. Hubungan antara sinyal dan jumlah analit ditetapkan dengan **kalibrasi** memakai standar yang diketahui kadarnya. Dalam gravimetri dan titrimetri, stoikiometri dapat menggantikan kurva kalibrasi analit. Kita tetap memerlukan neraca terkalibrasi, pengukuran volume yang sesuai dan, untuk titrasi, konsentrasi titran yang diketahui secara teliti.
 
 **7. Menghitung hasil.** Data mentah diubah menjadi konsentrasi analit dalam sampel asal, memperhitungkan semua pengenceran dan faktor stoikiometri.
 
@@ -179,17 +191,19 @@ Seorang warga mengeluh air sumurnya berbau logam dan meninggalkan noda kuning ke
 
 **Rencana.** Ikuti sembilan tahap Gambar 1.1, mulai dari keputusan yang akan diambil.
 
+**Perkiraan.** Dua sumur bisa sama-sama meninggalkan noda dengan penyebab berbeda. Rencana yang baik perlu menghubungkan keluhan, sampel yang mewakili, dan pengukuran pembanding.
+
 **Penyelesaian.**
 
 1. *Masalah.* Keputusan: pasang saringan atau tidak. Analit yang dicurigai: besi (noda kuning cokelat khas Fe(III) hidroksida) dan mungkin mangan (noda hitam). Ketelitian cukup untuk membedakan apakah kadar besi jauh di atas atau di bawah sekitar 0,3 mg/L. Galat yang diwaspadai: salah memilih analit (misalnya hanya mengukur besi padahal mangan juga tinggi).
-2. *Metode.* Spektrofotometri Fe(II)–1,10-fenantrolin cocok untuk kadar 0,05–5 mg/L, murah, dan selektif. Galat: memilih metode yang tidak peka untuk kadar rendah.
+2. *Metode.* Spektrofotometri Fe(II)–1,10-fenantrolin dalam latihan ini sudah diuji pada 0,05–4 mg/L untuk matriks yang sesuai. Galat: memilih metode yang tidak peka untuk kadar rendah.
 3. *Sampling.* Air dialirkan beberapa menit dulu supaya yang terambil air dari sumur, bukan air yang lama diam di pipa. Botol bersih dibilas dengan air sampel. Galat: air diam di pipa besi dapat memberi kadar terlalu tinggi.
-4. *Pengawetan dan persiapan.* Sampel diasamkan dengan sedikit HNO₃ supaya Fe(III) tidak mengendap menempel di dinding botol. Galat: tanpa pengasaman, sebagian besi hilang ke dinding botol.
+4. *Pengawetan dan persiapan.* Untuk menilai besi terlarut, saring sampel sebelum mengawetkan filtrat sesuai metode. Jika yang ditanyakan mencakup partikel, simpan juga sampel utuh dan gunakan tahap pelarutan yang sesuai. Mengasamkan air sebelum penyaringan bisa melarutkan sebagian besi dari partikel, sehingga kadar yang disebut terlarut menjadi terlalu tinggi.
 5. *Gangguan.* Besi(III) direduksi menjadi besi(II) dengan hidroksilamina agar semua besi terukur; pH diatur sekitar 3–4 agar kompleks terbentuk sempurna. Galat: reduksi tak sempurna memberi hasil rendah.
 6. *Kalibrasi dan pengukuran.* Deret standar besi 0–4 mg/L dibuat dari larutan induk (subbab 1.9) dan diukur bersama blangko. Galat: larutan standar dibuat salah atau kuvet kotor.
 7. *Perhitungan.* Kadar dari kurva kalibrasi, dikali faktor pengenceran. Galat: lupa faktor pengenceran.
 8. *Penilaian.* Ukur sampel duplo dan satu standar kontrol. Galat: menerima satu angka tanpa pengulangan.
-9. *Laporan.* "Besi total 1,6 ± 0,1 mg/L; jauh di atas 0,3 mg/L; saringan dianjurkan." Galat: melaporkan angka tanpa menjawab pertanyaan warga.
+9. *Laporan.* "Besi terlarut 1,6 ± 0,1 mg/L (selang kepercayaan 95 %), melebihi sasaran contoh 0,3 mg/L. Uji efektivitas pengolahan dengan membandingkan air sebelum dan sesudah pengolahan." Galat: melaporkan angka tanpa menjawab pertanyaan warga.
 
 **Memahami hasil.** Hanya tahap 6 yang melibatkan alat ukur, tetapi galat terbesar justru mungkin terjadi di tahap 3 dan 4 yang tampak sepele. Pola ini berlaku hampir di setiap analisis, dan inilah alasan seorang analis berpikir tentang seluruh rantai, bukan hanya tentang alatnya.
 :::
@@ -236,9 +250,9 @@ Golongan kedua didasarkan pada dua ukuran yang sering tertukar: **seberapa banya
 
 ![Gambar 1.2 Dua skala yang berbeda. Atas: penggolongan menurut massa sampel. Bawah: penggolongan menurut kadar analit dalam sampel. Batas-batasnya mengikuti penggunaan umum (Skoog dkk., 2022).](fig/skala.png){width=92%}
 
-Menurut massa sampel, analisis disebut **makro** bila sampel lebih dari 0,1 g, **semimikro** bila 0,01–0,1 g, **mikro** bila 10⁻⁴–10⁻² g (0,1–10 mg), dan **ultramikro** bila kurang dari 10⁻⁴ g. Menurut kadar analit, komponen disebut **utama** (mayor) bila 1–100 % massa, **minor** bila 0,01–1 %, **renik** (*trace*) bila antara 1 ppb dan 100 ppm (0,01 %), dan **ultrarenik** bila kurang dari 1 ppb. Satuan ppm dan ppb dijelaskan di subbab 1.8.
+Untuk menghindari tumpang tindih di titik batas, buku ini memakai konvensi berikut. Menurut massa sampel, analisis disebut **makro** bila sampel lebih dari 0,1 g, **semimikro** bila 0,01–0,1 g, **mikro** bila 0,1 mg sampai kurang dari 10 mg, dan **ultramikro** bila kurang dari 10⁻⁴ g. Menurut kadar analit, komponen disebut **utama** (mayor) bila 1–100 % massa, **minor** bila 0,01 % sampai kurang dari 1 %, **renik** (*trace*) bila mulai 1 ppb sampai kurang dari 100 ppm (0,01 %), dan **ultrarenik** bila kurang dari 1 ppb. Satuan ppm dan ppb dijelaskan di subbab 1.8.
 
-Kedua skala ini bebas satu sama lain. Menentukan merkuri pada tingkat ppb dalam 1 mL air sungai adalah analisis *semimikro* (1 g sampel) untuk komponen *renik*. Menentukan kadar kalsium dalam 5 mg tulang adalah analisis *mikro* untuk komponen *utama*. Analisis yang paling sulit adalah yang menggabungkan sampel kecil dengan kadar sangat rendah, karena jumlah mutlak analit menjadi sangat kecil, sedangkan sumbangan kontaminasi tidak ikut mengecil.
+Kedua skala ini bebas satu sama lain. Menentukan merkuri pada kadar 5 ppb dalam 1 mL air sungai adalah analisis *makro* untuk komponen *renik*. Coba pisahkan dua pertanyaannya. Berapa massa air yang diambil? Sekitar 1 g, sepuluh kali batas 0,1 g. Berapa bagian massa air itu berupa merkuri? Hanya 5 ng per gram. Jika dari air yang sama kita ambil 50 µL, massa sampel turun menjadi sekitar 50 mg sehingga skalanya berubah menjadi *semimikro*. Kadarnya tetap 5 ppb. Menentukan kadar kalsium dalam 5 mg tulang adalah analisis *mikro* untuk komponen *utama*. Analisis yang paling sulit adalah yang menggabungkan sampel kecil dengan kadar sangat rendah, karena jumlah mutlak analit menjadi sangat kecil, sedangkan sumbangan kontaminasi tidak ikut mengecil.
 
 ::: {.contoh}
 **Contoh 1.5 · Berapa banyak analit yang sebenarnya ditimbang?**
@@ -274,7 +288,7 @@ $$c_\text{BD} = \frac{3\,s_\text{bl}}{m} \qquad \text{(1.1)}$$
 
 **Batas kuantitasi** (biasanya 10*s*_bl/*m*) adalah konsentrasi terkecil yang dapat diukur dengan presisi yang memadai. Antara batas deteksi dan batas kuantitasi, kita dapat berkata "ada", tetapi angkanya belum dapat dipercaya.
 
-**Rentang dinamis** (rentang linear) adalah selang konsentrasi tempat hubungan sinyal–konsentrasi berlaku, dari batas kuantitasi sampai konsentrasi tempat garis mulai melengkung. Gambar 1.4 merangkum keempat ciri ini dalam satu kurva kalibrasi.
+**Rentang linear** adalah daerah tempat model garis lurus memadai untuk tujuan pengukuran. **Rentang dinamis** dapat mencakup daerah respons yang melengkung. Untuk melaporkan kadar dengan persamaan garis, pastikan hasil berada di atas batas kuantitasi dan di dalam rentang linear yang sudah diuji. Gambar 1.4 merangkum keempat ciri ini dalam satu kurva kalibrasi.
 
 ![Gambar 1.4 Ciri kinerja pada kurva kalibrasi (data Contoh 1.6: *s*_bl = 0,0012, *m* = 0,155 ppm⁻¹). Kiri: kemiringan adalah kepekaan; rentang linear berakhir ketika kurva mulai melengkung. Kanan: perbesaran dekat nol. Pita jingga adalah sebaran sinyal blangko (±3*s*_bl); batas deteksi (BD) dan batas kuantitasi (BK) adalah konsentrasi yang sinyalnya 3*s*_bl dan 10*s*_bl di atas blangko.](fig/kalibrasi.png){width=96%}
 
@@ -300,6 +314,8 @@ dan batas kuantitasi $10 \times 0{,}0012 / 0{,}155 = 0{,}077$ ppm.
 **Contoh 1.7 · Seberapa besar gangguan sebuah zat lain?**
 
 Pada metode yang sama, nikel juga memberi serapan dengan kemiringan 0,0062 per ppm. Sebuah sampel mengandung 2,0 ppm tembaga dan 10 ppm nikel. Hitung koefisien selektivitas dan galat relatif bila nikel diabaikan.
+
+**Perkiraan.** Nikel lima kali lebih banyak daripada tembaga. Kalikan perbandingan kepekaan dengan lima untuk menaksir seberapa besar sinyal tambahan terhadap sinyal tembaga.
 
 **Penyelesaian.** $k_\text{Ni,Cu} = 0{,}0062/0{,}155 = 0{,}040$. Sinyal tembaga $0{,}155 \times 2{,}0 = 0{,}310$; sumbangan nikel $0{,}0062 \times 10 = 0{,}062$. Bila seluruh sinyal 0,372 dianggap berasal dari tembaga, kadar yang dilaporkan $0{,}372/0{,}155 = 2{,}4$ ppm, terlalu tinggi 20 %.
 

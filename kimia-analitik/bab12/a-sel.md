@@ -42,6 +42,14 @@ Setelah mempelajari bab ini, kamu mampu:
 Bilangan oksidasi dan penyetaraan reaksi; Δ*G*° = −*RT* ln *K* dan aktivitas (subbab 4.2 dan 4.13); pH dan bufer (Bab 5); kurva titrasi pengendapan dan pAg (Bab 10); kompleks dan koefisien α (Bab 11). Potensial baku dan formal dari Lampiran E pada 25 °C. Konstanta: *F* = 96 485 C/mol, *R* = 8,314 J/(mol·K); pada 25 °C (*RT* ln 10)/*F* = 0,05916 V.
 :::
 
+::: {.strategi}
+**Jalur baca · 12.2, 12.4, 12.8**
+
+Ikuti elektron di kawat dan ion di dalam larutan. Beri tanda pada tempat oksidasi dan reduksi.
+
+**Cek setelah contoh.** Balik arah reaksi sel. Tanda potensial harus terbalik dan hasil bagi reaksi menjadi kebalikannya. Menggandakan semua koefisien tetap memberi potensial yang sama.
+:::
+
 ## 12.1 Reaksi redoks dan setengah reaksi
 
 **Reaksi redoks** adalah reaksi pemindahan elektron. Zat yang menerima elektron **tereduksi** dan disebut **oksidator** (pengoksidasi); zat yang melepas elektron **teroksidasi** dan disebut **reduktor**. Karena elektron tidak hilang ke mana-mana, setiap reaksi redoks dapat dipecah menjadi dua **setengah reaksi**, satu reduksi dan satu oksidasi, yang jumlah elektronnya sama.
@@ -110,6 +118,8 @@ Di dalam larutan, muatan dibawa **ion**, bukan elektron. Bila kedua elektrode be
 **Notasi sel** menuliskan anode di kiri dan katode di kanan; garis tegak "|" menandai batas fase, dan garis ganda "‖" menandai jembatan garam. Sel Daniell, misalnya:
 
 $$\text{Zn(s)}\,|\,\text{ZnSO}_4(aq)\,\|\,\text{CuSO}_4(aq)\,|\,\text{Cu(s)}$$
+
+![Gambar 12.1 Sel Daniell saat menghasilkan arus. Elektron mengalir melalui kawat dari Zn ke Cu. Anion jembatan garam bergerak ke ruang Zn untuk mengimbangi Zn²⁺ yang terbentuk. Kation bergerak ke ruang Cu saat Cu²⁺ dikonsumsi.](fig/daniell.png)
 
 **Potensial sel** didefinisikan sebagai potensial elektrode kanan dikurangi elektrode kiri:
 

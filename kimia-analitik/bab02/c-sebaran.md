@@ -33,6 +33,8 @@ Peluang untuk setiap nilai *z* dapat dibaca dari tabel sebaran normal atau dihit
 
 Dari pengalaman panjang, metode titrasi vitamin C di sebuah laboratorium mempunyai σ = 0,40 mg/100 mL. Untuk jus dengan μ = 48,15 mg/100 mL, berapa peluang satu hasil lebih besar daripada 49,0? Berapa persen hasil yang menyimpang lebih dari 2σ ke arah mana pun?
 
+**Perkiraan.** Batas 49,0 berada sedikit lebih dari dua simpangan baku di atas rerata. Luas ekor kanan seharusnya hanya beberapa persen dan lebih kecil daripada luas dua ekor di luar dua simpangan baku.
+
 **Penyelesaian.**
 $$z = \frac{49{,}0 - 48{,}15}{0{,}40} = 2{,}12$$
 Luas kurva normal di kanan *z* = 2,12 adalah 0,017, jadi hanya sekitar **1,7 %** hasil melebihi 49,0. Luas di luar ±2σ (kedua ekor) adalah 0,046, atau **4,6 %**.
@@ -89,6 +91,8 @@ Simpangan setiap data dihitung dari rerata set-nya sendiri, dan satu derajat keb
 **Contoh 2.14 · Simpangan baku gabungan dari tiga sampel pupuk**
 
 Kadar kalium (% K) tiga sampel pupuk ditentukan dengan metode yang sama: sampel 1: 2,31; 2,27; 2,35. Sampel 2: 4,82; 4,90; 4,85; 4,87. Sampel 3: 1,12; 1,09; 1,15. Hitung simpangan baku gabungan.
+
+**Perkiraan.** Tiga sampel mungkin mempunyai kadar rata-rata berbeda. Ukur penyebaran di sekitar rerata masing-masing. Hasil gabungan harus berada di antara simpangan baku terkecil dan terbesar.
 
 **Penyelesaian.** Rerata masing-masing 2,310; 4,860; 1,120. Jumlah kuadrat simpangan dari reratanya sendiri: sampel 1: 0,0032; sampel 2: 0,0034; sampel 3: 0,0018. Totalnya 0,0084, dengan derajat kebebasan $10 - 3 = 7$.
 $$s_\text{gab} = \sqrt{\frac{0{,}0084}{7}} = 0{,}035\ \%\,\text{K}$$
@@ -158,6 +162,8 @@ Tabel 2.1 Nilai *t* Student untuk selang kepercayaan dua sisi (ν = *N* − 1). 
 
 Dari data Contoh 2.13 ($\bar{x}$ = 48,15; *s* = 0,464; *N* = 6), hitung selang kepercayaan 90 %, 95 %, dan 99 % untuk μ.
 
+**Perkiraan.** Ketiga selang berpusat pada 48,15. Selang 99 % harus paling lebar karena prosedurnya perlu lebih sering mencakup rerata populasi.
+
 **Penyelesaian.** ν = 5; dari Tabel 2.1, *t* = 2,015; 2,571; 4,032. Galat baku $s/\sqrt{6} = 0{,}189$.
 
 | Tingkat kepercayaan | $t\,s/\sqrt{N}$ | Selang kepercayaan |
@@ -197,6 +203,8 @@ Bila hanya *s* yang diketahui, *t* bergantung pada *N* yang belum diketahui, seh
 **Contoh 2.16 · Berapa ulangan yang diperlukan?**
 
 Metode vitamin C laboratorium mempunyai σ = 0,40 mg/100 mL (dari ratusan data kendali mutu). Pelanggan meminta hasil dengan selang kepercayaan 95 % tidak lebih lebar daripada ±0,30 mg/100 mL. Berapa ulangan harus dikerjakan?
+
+**Perkiraan.** Lebar selang menyusut menurut kebalikan akar jumlah ulangan. Untuk membagi dua lebarnya kita perlu kira-kira empat kali jumlah pengukuran.
 
 **Penyelesaian.**
 $$N = \left(\frac{1{,}96 \times 0{,}40}{0{,}30}\right)^2 = 6{,}8$$

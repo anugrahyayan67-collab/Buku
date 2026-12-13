@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Pemeriksaan otomatis naskah Kimia Anorganik 1.
+# Pemeriksaan otomatis naskah Kimia Analitik 1.
 # python3 alat/periksa.py          -> semua bab
 # python3 alat/periksa.py 3 4      -> bab tertentu
 # Memeriksa: rujukan silang, kelengkapan contoh/kuis, sebaran tingkat soal,
@@ -48,11 +48,11 @@ for n in BAB:
     for m in re.finditer(r'\bAnda\b', isi): print('  sapaan "Anda" (pakai "kamu"/"kita"):', isi[max(0, m.start()-30):m.end()+20].replace('\n', ' '))
     for m in re.finditer(r'(?<![\d.\\{])\d+\.\d+(?![\d.])', re.sub(r'```.*?```|\$[^$]*\$|\(\d+\.\d+\)|Gambar \d+\.\d+|Tabel \d+\.\d+|Contoh \d+\.\d+|subbab \d+\.\d+|Kuis cepat \d+\.\d+|## \d+\.\d+|Bab \d+\.\d+|\d+\.\d+ [A-Z]', '', isi, flags=re.S)):
         a, b = m.group(0).split('.')
-        if int(a) <= 13 and len(b) <= 2 and int(b) <= 25: continue   # hampir pasti nomor subbab/persamaan
+        if (int(a),int(b)) in ada['subbab'] or (int(a),int(b)) in ada['Contoh']: continue   # hampir pasti nomor subbab/persamaan
         print('  kemungkinan desimal bertitik:', m.group(0))
     so = open(f'{R}/bab{n:02d}/_soal.txt').read()
     tk = [len(re.findall(rf'^\*\*{k}', so, re.M)) for k in ('Dasar', 'Menengah', 'Tantangan')]
     w = len(re.sub(r'\$\$.*?\$\$|\$[^$]*\$', '', isi, flags=re.S).split())
-    print(f'  statistik: {w} kata, {isi.count("**Contoh ")} contoh, {so.count("|||")} soal ({so.count("★ ")} tantangan), '
+    print(f'  statistik: {w} kata, {isi.count("**Contoh ")} contoh, {so.count("|||")} soal ({sum("[P]" in row and "|||" in row for row in so.splitlines())} dibahas), '
           f'{isi.count("![Gambar")} gambar, kotak inti/dalam/terapan/awas = '
           + '/'.join(str(isi.count("{." + k + "}")) for k in ("inti", "dalam", "terapan", "awas")))

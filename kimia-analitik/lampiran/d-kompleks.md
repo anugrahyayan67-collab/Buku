@@ -13,7 +13,7 @@ Tabel D.1 Logaritma tetapan pembentukan bertahap (log *K*₁, log *K*₂, …) d
 | Hg²⁺ | Cl⁻ | 6,74; 6,48; 0,85; 1,05 | 15,12 |
 | Fe³⁺ | SCN⁻ | 3,03 | 3,03 |
 
-Tabel D.2 log *K*f kompleks logam–EDTA (M + Y⁴⁻ ⇌ MY), 25 °C, kekuatan ion 0,1 M. Pemakaiannya dibahas di Bab 11.
+Tabel D.2 log *K*f kompleks logam–EDTA ($\mathrm{M}^{z+} + \mathrm{Y}^{4-} \rightleftharpoons \mathrm{MY}^{(z-4)}$, dengan muatan kompleks sebesar *z* − 4), 25 °C, kekuatan ion 0,1 M. Pemakaiannya dibahas di Bab 11.
 
 | Ion | log *K*f | Ion | log *K*f |
 |---|---|---|---|

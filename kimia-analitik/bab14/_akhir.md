@@ -69,7 +69,7 @@
 31. Mengapa penentuan silika dengan HF disebut penentuan "dengan selisih"?
 32. Bandingkan pengabuan kering dan destruksi basah dalam hal blanko, ukuran sampel, dan kehilangan unsur atsiri.
 33. Mengapa pelucutan gas dapat dipandang sebagai ekstraksi tak terhingga kali dengan volume sangat kecil?
-34. Senyawa organik dengan tetapan Henry tak berdimensi 0,001 tidak dapat ditentukan dengan purge-and-trap. Cara pemisahan apa yang lebih cocok, dan mengapa?
+34. Pada rasio volume gas terhadap air 88, senyawa dengan *H*cc = 0,001 hanya terambil sekitar 8,4 % menurut model ideal. Cara pemisahan apa yang lebih cocok, dan mengapa?
 
 ## Subbab 14.8: Pemisahan sebagai pemekatan
 

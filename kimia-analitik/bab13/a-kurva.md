@@ -40,6 +40,14 @@ Setelah mempelajari bab ini, kamu mampu:
 Setengah reaksi, persamaan Nernst, potensial formal, dan log *K* dari potensial (subbab 12.1–12.6); elektrode indikator platina dan elektrode pembanding (subbab 12.7); stoikiometri dan pembakuan titrasi (Bab 8); bentuk umum kurva titrasi (Bab 9–11). Potensial baku dan formal dari Lampiran E pada 25 °C; 0,05916 V = (*RT* ln 10)/*F*.
 :::
 
+::: {.strategi}
+**Jalur baca · 13.1, 13.2, 13.5**
+
+Mulailah dengan pasangan yang menyerahkan elektron dan pasangan yang menerimanya.
+
+**Cek setelah contoh.** Samakan elektron kedua setengah reaksi. Setelah digabung, periksa jumlah setiap atom dan muatan pada kedua sisi sebelum memakai perbandingan mol.
+:::
+
 ## 13.1 Kurva titrasi redoks
 
 Pada titrasi redoks, besaran yang berubah tajam di sekitar titik ekuivalen adalah perbandingan bentuk teroksidasi dan tereduksi dari analit atau titran. Perbandingan itu terbaca sebagai **potensial** sebuah elektrode inert (kawat platina) terhadap elektrode pembanding. Kurva titrasi redoks adalah grafik *E* terhadap volume titran, mirip grafik pH pada Bab 9 atau pAg pada Bab 10.

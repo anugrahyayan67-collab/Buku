@@ -1,6 +1,6 @@
 # Lampiran F Tabel Statistika
 
-Semua nilai dihitung ulang dengan Python (pustaka SciPy) dari sebaran *t*, *F*, dan normal; nilai *Q* diambil dari Rorabacher (1991) dan diperiksa ulang dengan simulasi Monte Carlo. Cara memakai tabel-tabel ini dijelaskan di subbab 2.8–2.12.
+Nilai pada F.1–F.3 dan F.5 diperiksa dengan distribusi acuan menggunakan SciPy. Nilai *Q* dicocokkan dengan Tabel I Rorabacher (1991), kolom uji dua sisi. Cara memakai tabel-tabel ini dijelaskan di subbab 2.8–2.12.
 
 Tabel F.1 Nilai *t* Student. Kolom adalah tingkat kepercayaan untuk selang dua sisi (atau uji dua sisi dengan α = 1 − tingkat kepercayaan); ν = derajat kebebasan.
 
@@ -33,7 +33,7 @@ Tabel F.1 Nilai *t* Student. Kolom adalah tingkat kepercayaan untuk selang dua s
 | 120 | 1,289 | 1,658 | 1,980 | 2,358 | 2,617 | 3,373 |
 | ∞ | 1,282 | 1,645 | 1,960 | 2,326 | 2,576 | 3,291 |
 
-Tabel F.2 Nilai kritis *F* pada tingkat kepercayaan 95 % untuk **uji satu sisi** (H₁: σ₁² > σ₂²). ν₁ = derajat kebebasan pembilang (variansi yang lebih besar), ν₂ = derajat kebebasan penyebut.
+Tabel F.2 Nilai kritis *F* pada tingkat kepercayaan 95 % untuk **uji satu sisi** (H₁: σ₁² > σ₂²). ν₁ = derajat kebebasan pembilang (kelompok 1 yang ditetapkan oleh arah H₁ sebelum melihat hasil), ν₂ = derajat kebebasan penyebut.
 
 | ν₂ \ ν₁ | 2 | 3 | 4 | 5 | 6 | 8 | 10 | 15 | 20 | ∞ |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -51,7 +51,7 @@ Tabel F.2 Nilai kritis *F* pada tingkat kepercayaan 95 % untuk **uji satu sisi**
 | 20 | 3,49 | 3,10 | 2,87 | 2,71 | 2,60 | 2,45 | 2,35 | 2,20 | 2,12 | 1,84 |
 | ∞ | 3,00 | 2,60 | 2,37 | 2,21 | 2,10 | 1,94 | 1,83 | 1,67 | 1,57 | 1,00 |
 
-Tabel F.3 Nilai kritis *F* pada tingkat kepercayaan 95 % untuk **uji dua sisi** (H₁: σ₁² ≠ σ₂²), yaitu titik 97,5 % sebaran *F*. Lambang sama dengan Tabel F.2.
+Tabel F.3 Nilai kritis *F* pada tingkat kepercayaan 95 % untuk **uji dua sisi** (H₁: σ₁² ≠ σ₂²), yaitu titik 97,5 % sebaran *F*. Jika variansi yang lebih besar diletakkan di atas, gunakan ν₁ kelompok tersebut untuk kolom dan ν₂ kelompok lainnya untuk baris.
 
 | ν₂ \ ν₁ | 2 | 3 | 4 | 5 | 6 | 8 | 10 | 15 | 20 | ∞ |
 |---|---|---|---|---|---|---|---|---|---|---|

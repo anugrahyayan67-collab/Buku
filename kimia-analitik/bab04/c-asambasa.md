@@ -116,6 +116,8 @@ Ke dalam 25,00 mL HCl 0,1000 M ditambahkan (a) 20,00 mL dan (b) 30,00 mL NaOH 0,
 
 **Rencana.** Hitung mol H⁺ dan OH⁻, kurangkan (reaksi praktis sempurna), lalu bagi sisa pereaksi yang berlebih dengan volume total.
 
+**Perkiraan.** Tandai jumlah mol awal asam. Saat basa yang masuk belum menyamai jumlah itu, larutan masih asam. Sesudah melewatinya, ion berlebih berganti.
+
 **Penyelesaian.** H⁺ mula-mula: $25{,}00 \times 0{,}1000 = 2{,}500$ mmol.
 
 (a) OH⁻ ditambahkan 2,000 mmol. Sisa H⁺ = 0,500 mmol dalam 45,00 mL: [H⁺] = 0,01111 M, pH 1,95.
@@ -174,6 +176,8 @@ Namun sering ada jalan pintas. Bila asam terurai sedikit, *x* ≪ *F*, dan persa
 
 Hitung pH dan derajat penguraian α = [A⁻]/*F* untuk asam asetat (*K*a = $1{,}75 \times 10^{-5}$) dengan konsentrasi 0,100 M dan 0,0010 M. Bandingkan pendekatan $x \approx \sqrt{K_\text{a}F}$ dengan penyelesaian tepat.
 
+**Perkiraan.** Ketika larutan makin encer, konsentrasi H⁺ dari asam berkurang tetapi bagian molekul yang terurai bertambah. Kedua besaran ini dapat bergerak berlawanan.
+
 **Penyelesaian.** *F* = 0,100 M: pendekatan memberi $x = \sqrt{1{,}75 \times 10^{-6}} = 1{,}32 \times 10^{-3}$ M. Uji: *x*/*F* = 1,3 % < 5 %, pendekatan diterima. Penyelesaian tepat: $x = 1{,}31 \times 10^{-3}$ M, pH 2,88, α = 1,3 %. Galat pendekatan 0,7 %.
 
 *F* = 0,0010 M: pendekatan memberi $x = 1{,}32 \times 10^{-4}$ M. Uji: *x*/*F* = 13 %, terlalu besar. Penyelesaian tepat:
@@ -197,6 +201,8 @@ Perhitungannya sama, dengan OH⁻ menggantikan H⁺.
 **Contoh 4.15 · Amonia 0,10 M**
 
 Hitung pH larutan NH₃ 0,10 M. *K*a NH₄⁺ = $5{,}70 \times 10^{-10}$.
+
+**Perkiraan.** Amonia adalah basa lemah. Konsentrasi OH⁻ mestinya jauh di bawah 0,10 M, dengan pH di atas netral dan di bawah pH basa kuat yang sama pekat.
 
 **Penyelesaian.** $K_\text{b} = K_\text{w}/K_\text{a} = 1{,}0 \times 10^{-14}/5{,}70 \times 10^{-10} = 1{,}75 \times 10^{-5}$ (hubungan ini dibahas di subbab 4.9). Dengan *x* = [OH⁻]: $x \approx \sqrt{1{,}75 \times 10^{-6}} = 1{,}32 \times 10^{-3}$ M. Uji: 1,3 %, diterima. pOH 2,88, pH 11,12.
 
@@ -239,6 +245,8 @@ Garam terurai sempurna, lalu ionnya dapat bereaksi dengan air. Ion dari asam kua
 **Contoh 4.16 · pH larutan garam**
 
 Hitung pH larutan (a) CH₃COONa 0,10 M; (b) NH₄Cl 0,10 M; (c) Fe(NO₃)₃ 0,010 M (p*K*a Fe³⁺ = 2,19).
+
+**Perkiraan.** Asetat menerima proton dari air dan amonium dapat menyumbangkan proton ke air. Gunakan letak pH terhadap titik netral sebagai pemeriksaan pertama.
 
 **Penyelesaian.** (a) $K_\text{b} = 1{,}0 \times 10^{-14}/1{,}75 \times 10^{-5} = 5{,}7 \times 10^{-10}$. $[\text{OH}^-] = \sqrt{5{,}7 \times 10^{-11}} = 7{,}6 \times 10^{-6}$ M (uji: 0,008 %). pOH 5,12, pH 8,88.
 

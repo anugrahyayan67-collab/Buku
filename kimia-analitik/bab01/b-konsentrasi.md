@@ -19,6 +19,8 @@ Massa molar dalam g mol⁻¹ sama angkanya dengan mg mmol⁻¹. Begitu pula 1 M 
 
 (a) Berapa milimol dan berapa ion Na⁺ dalam 2,500 g NaCl? (b) Berapa mikromol besi dalam 0,250 mg Fe?
 
+**Perkiraan.** Satu milimol NaCl bermassa hampir 60 mg. Dari 2 500 mg kita mengharapkan sedikit lebih dari 40 mmol. Untuk besi, ubah dahulu massa ke mikrogram agar hasil pembagian langsung dalam mikromol.
+
 **Penyelesaian.** (a) $n = 2{,}500\ \text{g} / 58{,}44\ \text{g mol}^{-1} = 0{,}042\,78$ mol = 42,78 mmol. Setiap satuan rumus NaCl memberi satu Na⁺, jadi jumlah ion $0{,}042\,78 \times 6{,}022 \times 10^{23} = 2{,}576 \times 10^{22}$. (b) $n = 0{,}250\ \text{mg} / 55{,}845\ \text{mg mmol}^{-1} = 4{,}477 \times 10^{-3}$ mmol = 4,477 µmol.
 
 **Memahami hasil.** Seperempat miligram besi, jumlah yang sulit dilihat, masih berisi sekitar $2{,}7 \times 10^{18}$ atom. Itulah sebabnya metode kimia dapat mendeteksi jumlah zat yang jauh di bawah batas kemampuan mata dan neraca.
@@ -27,7 +29,7 @@ Massa molar dalam g mol⁻¹ sama angkanya dengan mg mmol⁻¹. Begitu pula 1 M 
 ::: {.awas}
 **Awas: jumlah angka penting massa molar**
 
-Massa molar harus mempunyai angka penting setidaknya sebanyak data lain. Memakai 58 untuk NaCl ketika massa ditimbang 2,500 g memasukkan galat 0,8 %, delapan puluh kali lebih besar daripada galat penimbangan. Gunakan massa atom dengan empat sampai lima angka penting (Lampiran A).
+Massa molar harus mempunyai angka penting setidaknya sebanyak data lain. Memakai 58 untuk NaCl ketika massa ditimbang 2,500 g membuat hasil hitung jumlah mol sekitar 0,76 % terlalu tinggi. Sebagai pembanding, perubahan 0,001 g pada penimbangan 2,500 g hanya setara dengan 0,04 %. Gunakan massa atom dengan empat sampai lima angka penting (Lampiran A).
 :::
 
 ::: {.kuis}
@@ -116,6 +118,8 @@ pH adalah contoh yang paling terkenal, tetapi kita akan sering bertemu pAg (titr
 
 Larutan dibuat dengan melarutkan NaCl dan CaCl₂ sehingga konsentrasi analitiknya 0,0200 M NaCl dan 0,005 00 M CaCl₂. Hitung pNa, pCa, dan pCl.
 
+**Perkiraan.** Setiap satuan CaCl₂ menyumbangkan dua klorida. Jika tidak ada ion lain yang bereaksi, konsentrasi klorida harus lebih tinggi daripada konsentrasi setiap kation, sehingga nilai p untuk klorida paling kecil.
+
 **Penyelesaian.** Kedua garam larut dan terurai sempurna. [Na⁺] = 0,0200 M, [Ca²⁺] = 0,005 00 M, dan klorida berasal dari keduanya: [Cl⁻] = 0,0200 + 2(0,005 00) = 0,0300 M. Maka pNa = −log 0,0200 = 1,699; pCa = −log 0,005 00 = 2,301; pCl = −log 0,0300 = 1,523.
 
 **Memahami hasil.** Faktor 2 untuk klorida dari CaCl₂ adalah stoikiometri yang paling sering dilupakan. Perhatikan juga bahwa ion dengan konsentrasi lebih besar (Cl⁻) mempunyai fungsi p lebih kecil.
@@ -168,6 +172,8 @@ Persamaan ini berlaku untuk satuan konsentrasi apa pun yang berbasis volume (M, 
 
 Bagaimana membuat 500,0 mL Na₂CO₃ 0,1000 M dari padatan murni yang sudah dikeringkan (*M* = 105,99 g mol⁻¹)?
 
+**Perkiraan.** Setengah liter larutan 0,1 M memerlukan 0,05 mol. Massa molar natrium karbonat sedikit di atas 100 g/mol, jadi kita perlu sedikit di atas 5 g.
+
 **Penyelesaian.** $m = 0{,}1000\ \text{mol L}^{-1} \times 0{,}5000\ \text{L} \times 105{,}99\ \text{g mol}^{-1} = 5{,}299$ g. Timbang sekitar 5,30 g dengan teliti (catat massanya sampai 0,1 mg), larutkan dalam ±200 mL air di gelas kimia, pindahkan ke labu takar 500 mL, bilas gelas kimia tiga kali, tambahkan air sampai tanda batas, kocok. Bila yang tertimbang ternyata 5,3127 g, konsentrasinya $5{,}3127 / 105{,}99 / 0{,}5000 = 0{,}1003$ M.
 
 **Memahami hasil.** Dalam praktik kita tidak perlu menimbang *tepat* 5,299 g; yang penting massa yang ditimbang *diketahui* dengan tepat, lalu konsentrasinya dihitung. Menimbang tepat pada angka tertentu membuang waktu dan sering membuat orang mengembalikan zat ke botol, yang mencemari isi botol.
@@ -177,6 +183,8 @@ Bagaimana membuat 500,0 mL Na₂CO₃ 0,1000 M dari padatan murni yang sudah dik
 **Contoh 1.13 · Larutan encer dari asam pekat**
 
 Berapa mL HCl pekat (12,1 M, Contoh 1.11) yang diperlukan untuk membuat 1,00 L HCl sekitar 0,100 M?
+
+**Perkiraan.** Larutan asal sekitar 120 kali lebih pekat. Volume yang menyumbang jumlah mol yang diperlukan sekitar seperatus liter, sedikit di bawah 10 mL.
 
 **Penyelesaian.** $V_\text{pekat} = (0{,}100\ \text{M})(1000\ \text{mL})/(12{,}1\ \text{M}) = 8{,}28$ mL. Ambil sekitar 8,3 mL dengan gelas ukur, masukkan ke dalam ±500 mL air (asam ke air, bukan sebaliknya), lalu encerkan sampai sekitar 1 L.
 
@@ -193,6 +201,8 @@ Mengapa tidak langsung mengencerkan 1 mL larutan induk menjadi 1000 mL? Karena p
 **Contoh 1.14 · Deret standar dengan pengenceran berseri**
 
 Dari larutan induk Fe 1000 mg/L, buatlah larutan kerja 10,0 mg/L, lalu dari larutan kerja itu deret standar 0,50; 1,00; 2,00; dan 4,00 mg/L masing-masing 50,00 mL.
+
+**Perkiraan.** Dari 1 000 ke 10 mg/L sudah diperlukan pengenceran seratus kali. Cek apakah setiap langkah berikutnya masih memungkinkan volume dipindahkan dengan teliti.
 
 **Penyelesaian.** *Langkah 1:* pipet 10,00 mL larutan induk ke labu 100 mL, encerkan: 100 mg/L. *Langkah 2:* pipet 10,00 mL larutan 100 mg/L ke labu 100 mL: 10,0 mg/L. *Langkah 3:* untuk setiap standar, $V = c_\text{standar} \times 50{,}00\ \text{mL} / 10{,}0\ \text{mg L}^{-1}$: 2,50; 5,00; 10,00; dan 20,00 mL larutan kerja, masing-masing diencerkan menjadi 50,00 mL dalam labu takar.
 
@@ -231,6 +241,8 @@ $$n_\text{KHP} = \frac{510{,}5\ \text{mg}}{204{,}22\ \text{mg mmol}^{-1}} = 2{,}
 
 Sebanyak 0,4500 g bijih besi dilarutkan, seluruh besinya direduksi menjadi Fe²⁺, lalu dititrasi dengan KMnO₄ 0,020 00 M; diperlukan 28,40 mL. Hitung persen besi.
 
+**Perkiraan.** Sekitar 0,6 mmol permanganat menerima elektron dari sekitar 3 mmol besi. Massanya sekitar 0,16 g dari 0,45 g bijih, jadi kadarnya mendekati sepertiga.
+
 **Penyelesaian.** Reaksinya: $\text{MnO}_4^- + 5\,\text{Fe}^{2+} + 8\,\text{H}^+ \rightarrow \text{Mn}^{2+} + 5\,\text{Fe}^{3+} + 4\,\text{H}_2\text{O}$. Satu mol permanganat mengoksidasi lima mol besi(II).
 $$n_{\text{MnO}_4^-} = 0{,}020\,00 \times 28{,}40 = 0{,}5680\ \text{mmol} \qquad n_\text{Fe} = 5 \times 0{,}5680 = 2{,}840\ \text{mmol}$$
 $$m_\text{Fe} = 2{,}840\ \text{mmol} \times 55{,}845\ \text{mg mmol}^{-1} = 158{,}6\ \text{mg} \qquad \%\text{Fe} = \frac{158{,}6}{450{,}0} \times 100 = 35{,}24\,\%$$
@@ -242,6 +254,8 @@ $$m_\text{Fe} = 2{,}840\ \text{mmol} \times 55{,}845\ \text{mg mmol}^{-1} = 158{
 **Contoh 1.17 · Sulfat dalam pupuk sebagai barium sulfat**
 
 Sebanyak 0,6000 g pupuk dilarutkan dan sulfatnya diendapkan dengan BaCl₂ berlebih. Endapan BaSO₄ yang sudah dipijarkan beratnya 0,7354 g. Hitung persen SO₄²⁻ dan persen S.
+
+**Perkiraan.** Sulfat menyumbang sekitar dua perlima massa BaSO₄. Dari 0,74 g endapan kita mengharapkan kira-kira 0,3 g sulfat, sekitar setengah massa pupuk.
 
 **Penyelesaian.** Setiap mol BaSO₄ berasal dari satu mol sulfat. $M(\text{BaSO}_4) = 233,39$ g mol⁻¹, $M(\text{SO}_4^{2-}) = 96{,}06$ g mol⁻¹, $M(\text{S}) = 32{,}06$ g mol⁻¹.
 $$m_{\text{SO}_4} = 0{,}7354\ \text{g} \times \frac{96{,}06}{233{,}39} = 0{,}3027\ \text{g} \qquad \%\,\text{SO}_4^{2-} = \frac{0{,}3027}{0{,}6000} \times 100 = 50{,}45\,\%$$
@@ -318,6 +332,8 @@ untuk reaksi apa pun, tanpa perbandingan stoikiometri.
 **Contoh 1.19 · Mengubah molaritas ke normalitas**
 
 (a) KMnO₄ 0,020 00 M dalam titrasi Fe²⁺ dalam suasana asam. (b) H₂SO₄ 0,0500 M dalam titrasi dengan NaOH. (c) K₂Cr₂O₇ yang berlabel 0,1000 N untuk titrasi redoks (Cr₂O₇²⁻ → 2Cr³⁺).
+
+**Perkiraan.** Tandai dahulu apa yang dipertukarkan. Jika satu mol pereaksi menerima beberapa mol elektron, nilai numerik normalitasnya lebih besar daripada molaritasnya.
 
 **Penyelesaian.** (a) MnO₄⁻ → Mn²⁺ menerima 5 elektron, *z* = 5: *N* = 0,1000 N. (b) Dua proton, *z* = 2: *N* = 0,1000 N. (c) Dua atom Cr masing-masing dari +6 ke +3 berarti 6 elektron, *z* = 6: *c* = 0,1000/6 = 0,016 67 M, yaitu 4,903 g K₂Cr₂O₇ per liter.
 

@@ -2,7 +2,7 @@
 
 Pada **distilasi sederhana**, cairan di labu dididihkan, uapnya langsung diembunkan di pendingin, dan distilat ditampung. Uap tidak dikembalikan ke labu, sehingga hanya ada satu tahap kesetimbangan antara cairan yang mendidih dan uap yang meninggalkannya. Tetapi tahap itu terus bergeser: komponen atsiri pergi lebih cepat, cairan di labu makin miskin komponen atsiri, dan uap yang keluar kemudian juga makin miskin.
 
-Untuk mengikuti pergeseran itu, tulis neraca massa komponen atsiri ketika sejumlah kecil d*L* mol cairan menguap dengan komposisi uap *y*: *x* d*L* + *L* d*x* = *y* d*L*. Dengan memisahkan variabel dan mengintegralkan dari jumlah awal *L*₀ (komposisi *x*₀) sampai sisa *L* (komposisi *x*), diperoleh **persamaan Rayleigh**:
+Untuk mengikuti pergeseran itu, tulis neraca massa komponen atsiri ketika jumlah cairan dalam labu berubah sebesar d*L* < 0. Uap yang keluar berjumlah −d*L* mol dengan komposisi *y*. Perubahan jumlah mol komponen atsiri dalam labu adalah d(*Lx*) = *y* d*L*. Dengan aturan turunan hasil kali: *x* d*L* + *L* d*x* = *y* d*L*. Dengan memisahkan variabel dan mengintegralkan dari jumlah awal *L*₀ (komposisi *x*₀) sampai sisa *L* (komposisi *x*), diperoleh **persamaan Rayleigh**:
 
 $$\ln\frac{L}{L_0} = \int_{x_0}^{x}\frac{\mathrm{d}x}{y - x} = \frac{1}{\alpha - 1}\left[\ln\frac{x}{x_0} + \alpha\ln\frac{1 - x_0}{1 - x}\right] \qquad \text{(15.7)}$$
 
@@ -28,7 +28,9 @@ Persamaan Rayleigh membuat kompromi itu dapat dihitung. Untuk *x*₀ = 0,50 dan 
 | Benzena awal yang tertampung | 14 % | 28 % | 41 % | 65 % | 86 % | 94 % | 99 % |
 | *x*B residu | 0,477 | 0,451 | 0,422 | 0,346 | 0,237 | 0,162 | 0,074 |
 
-Setiap baris tabel adalah satu keputusan analis: makin lama menampung, makin banyak analit terkumpul, makin encer kemurniannya. Karena itu distilat sering ditampung dalam beberapa **fraksi** dalam penampung terpisah: **prafraksi** (*forerun*) yang membawa pengotor paling atsiri dan sisa air, **fraksi jantung** (*heart cut*) yang suhunya stabil, dan **ekor** yang dibuang atau didistilasi ulang. Termometer di kepala distilasi adalah penunjuk kapan mengganti penampung.
+![Gambar 15.2 Fraksi benzena dalam distilat gabungan dan fraksi benzena awal yang diperoleh kembali memakai penyebut berbeda. Keduanya kebetulan sama saat separuh campuran awal tertampung karena campuran awal mengandung 50 % mol benzena.](fig/fraksi.png)
+
+Setiap kolom tabel menunjukkan satu pilihan kapan penampungan dihentikan. Makin lama menampung, makin banyak benzena terkumpul, tetapi kemurnian rata-ratanya makin rendah. Karena itu distilat sering ditampung dalam beberapa **fraksi** dalam penampung terpisah: **prafraksi** (*forerun*) yang membawa pengotor paling atsiri dan sisa air, **fraksi jantung** (*heart cut*) yang suhunya stabil, dan **ekor** yang dibuang atau didistilasi ulang. Termometer di kepala distilasi adalah penunjuk kapan mengganti penampung.
 
 ::: {.contoh}
 **Contoh 15.7 · Kapan berhenti menampung?**
@@ -40,6 +42,18 @@ Dari campuran benzena–toluena *x*₀ = 0,50 (α = 2,5), seorang analis memerlu
 **Penyelesaian.** (a) Pada 30 % tertampung, *x*D = 0,683: analis boleh menampung sekitar **30 %** campuran, dan hanya **41 %** benzena yang terkumpul. (b) Mol benzena di A = 0,20 × 0,695 = 0,139; mol benzena di A dan B bersama (50 % tertampung) = 0,50 × 0,654 = 0,327. Isi B = (0,327 − 0,139)/0,30 = **0,627**.
 
 **Memahami hasil.** Syarat kemurnian 68 % memaksa analis membuang 59 % benzenanya di residu. Fraksi B (62,7 %) bahkan lebih buruk dari campuran yang ditampung sampai 50 %, karena ia tidak lagi "dibantu" oleh uap pertama yang kaya. Distilasi sederhana dengan α = 2,5 tidak dapat memberi kemurnian dan perolehan kembali yang tinggi sekaligus. Untuk itu diperlukan banyak tahap, yaitu kolom.
+:::
+
+::: {.otak}
+**Otak-atik · Mana komposisi botol kedua?**
+
+Pada Contoh 15.6, misalkan campuran awal berjumlah 100 mol. Ketika 50 mol sudah tertampung, analis mengganti botol. Ia berhenti setelah jumlah keseluruhan distilat mencapai 80 mol. Apakah botol kedua mengandung 58,4 % mol benzena?
+
+Buat neraca mol untuk kedua botol secara terpisah. Angka 58,4 % berlaku untuk campuran keduanya. Kita perlu mengurangi **jumlah mol benzena** lalu membaginya dengan mol cairan dalam botol kedua.
+
+Dari penyelesaian Rayleigh sebelum pembulatan, pada batas pertama tertampung 32,70 mol benzena dan pada batas kedua 46,75 mol. Botol kedua berisi 46,75 − 32,70 = 14,05 mol benzena dalam 80 − 50 = 30 mol distilat. Fraksi molnya 14,05/30 ≈ **0,468**.
+
+Cek balik dengan mencampur kedua botol. Hasilnya (32,70 + 14,05)/80 ≈ 0,584. Fraksi terakhir lebih miskin benzena daripada campuran awal walaupun distilat gabungan masih lebih kaya. Selama proses berjalan, cairan di labu terus berubah.
 :::
 
 ::: {.kuis}

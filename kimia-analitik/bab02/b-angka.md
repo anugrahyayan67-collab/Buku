@@ -33,6 +33,8 @@ Dengan aturan ini, pH 4,37 mempunyai **dua** angka penting (bukan tiga), dan [H�
 
 Hitung dengan angka penting yang benar: (a) 12,11 + 18,0 + 1,013; (b) $\dfrac{3{,}26 \times 10^{-5} \times 1{,}78}{4{,}4}$; (c) massa molar KHC₈H₄O₄ dari *A*ᵣ: K 39,098; H 1,008; C 12,011; O 15,999.
 
+**Perkiraan.** Perhatikan dulu tempat desimal terakhir untuk penjumlahan dan pengurangan. Pada perkalian serta pembagian, tandai data dengan angka penting paling sedikit. Tunda pembulatan di tengah.
+
 **Penyelesaian.** (a) Jumlah mentahnya 31,123. Bilangan 18,0 hanya pasti sampai persepuluhan, jadi hasilnya **31,1**.
 
 (b) Hasil mentah 1,318… × 10⁻⁵. Faktor paling lemah, 4,4, mempunyai dua angka penting, jadi hasilnya **1,3 × 10⁻⁵**.
@@ -46,6 +48,8 @@ Hitung dengan angka penting yang benar: (a) 12,11 + 18,0 + 1,013; (b) $\dfrac{3{
 **Contoh 2.7 · pH dan konsentrasi ion hidrogen**
 
 (a) pH larutan diukur 4,37. Berapa [H⁺]? (b) [H⁺] = 2,0 × 10⁻³ M. Berapa pH?
+
+**Perkiraan.** pH 4,37 berada di antara 4 dan 5. Dalam pendekatan ideal, konsentrasi ion hidrogen harus terletak di antara 10⁻⁵ dan 10⁻⁴ M.
 
 **Penyelesaian.** (a) $[\text{H}^+] = 10^{-4{,}37} = 4{,}265… \times 10^{-5}$. Mantisa ,37 mempunyai dua angka, jadi [H⁺] = **4,3 × 10⁻⁵ M**.
 
@@ -115,7 +119,7 @@ Masuk akal: bila *a* naik 1 %, *y* juga naik 1 %, berapa pun nilai *b* dan *c*. 
 ::: {.contoh}
 **Contoh 2.9 · Anggaran ketidakpastian pembakuan NaOH**
 
-Pada Contoh 1.15, 0,5105 g KHP memerlukan 24,85 mL NaOH, sehingga *c* = 0,1006 M. Massa KHP diperoleh dengan penimbangan selisih (dua kali menimbang, masing-masing ±0,0001 g). Volume memiliki ketidakpastian ±0,035 mL (Contoh 2.8). Kemurnian KHP menurut sertifikat 100,00 ± 0,05 %. Ketidakpastian massa molar dapat diabaikan. Hitung ketidakpastian *c* dan tentukan sumber terbesarnya.
+Pada Contoh 1.15, 0,5105 g KHP memerlukan 24,85 mL NaOH, sehingga *c* = 0,1006 M. Massa KHP diperoleh dengan penimbangan selisih (dua kali menimbang, masing-masing ±0,0001 g). Seperti di Contoh 2.8, ketidakpastian baku volume dari tiga kontribusi independen adalah √3 × 0,02 mL. Angka 0,035 mL hanya bentuk pembulatannya. Kemurnian KHP menurut sertifikat 100,00 ± 0,05 %. Ketidakpastian massa molar dapat diabaikan. Hitung ketidakpastian *c* dan tentukan sumber terbesarnya.
 
 **Perkiraan.** Volume ±0,035 dari 25 mL sekitar 0,14 %; massa ±0,00014 dari 0,51 g sekitar 0,03 %; kemurnian 0,05 %. Volume tampaknya paling besar.
 
@@ -123,8 +127,8 @@ Pada Contoh 1.15, 0,5105 g KHP memerlukan 24,85 mL NaOH, sehingga *c* = 0,1006 M
 
 | Sumber | Ketidakpastian relatif | Kuadrat (× 10⁻⁷) | Sumbangan pada variansi |
 |---|---|---|---|
-| massa KHP | 0,000 14/0,5105 = 0,028 % | 0,77 | 3 % |
-| volume NaOH | 0,035/24,85 = 0,139 % | 19,4 | 86 % |
+| massa KHP | (√2 × 0,0001)/0,5105 ≈ 0,028 % | 0,77 | 3 % |
+| volume NaOH | (√3 × 0,02)/24,85 ≈ 0,139 % | 19,4 | 86 % |
 | kemurnian KHP | 0,050 % | 2,50 | 11 % |
 | **jumlah** | $\sqrt{22{,}7 \times 10^{-7}} = 0{,}151\,\%$ | 22,7 | 100 % |
 
@@ -140,7 +144,7 @@ $$u_c = 0{,}001\,51 \times 0{,}100\,59 = 0{,}000\,15\ \text{M} \qquad c = 0{,}10
 
 Seorang mahasiswa ingin menghemat KHP dan hanya menimbang 0,1021 g, sehingga titran yang diperlukan 4,97 mL. Konsentrasi yang dihitung sama, 0,1006 M. Ketidakpastiannya?
 
-Massa: 0,000 14/0,1021 = 0,139 %. Volume: 0,035/4,97 = 0,697 %. Kemurnian: 0,050 %. Total $\sqrt{0{,}139^2 + 0{,}697^2 + 0{,}050^2} = 0{,}71\,\%$, hampir **lima kali** prosedur baku (0,15 %). Penghematan 0,4 g KHP dibayar dengan konsentrasi yang jauh kurang pasti, dan galat itu akan terbawa ke setiap analisis yang memakai NaOH ini. Kesimpulan umumnya: ketidakpastian pembacaan yang tetap (neraca ±0,1 mg, buret ±0,02 mL) membuat **besaran yang diukur harus cukup besar**.
+Massa: (√2 × 0,0001)/0,1021 ≈ 0,139 %. Volume: (√3 × 0,02)/4,97 ≈ 0,697 %. Kemurnian: 0,050 %. Total $\sqrt{0{,}139^2 + 0{,}697^2 + 0{,}050^2} = 0{,}71\,\%$, hampir **lima kali** prosedur baku (0,15 %). Penghematan 0,4 g KHP dibayar dengan konsentrasi yang jauh kurang pasti, dan galat itu akan terbawa ke setiap analisis yang memakai NaOH ini. Kesimpulan umumnya: ketidakpastian pembacaan yang tetap (neraca ±0,1 mg, buret ±0,02 mL) membuat **besaran yang diukur harus cukup besar**.
 :::
 
 ### Pangkat dan logaritma
@@ -164,6 +168,8 @@ Persamaan (2.7) menjelaskan mengapa angka penting logaritma dihitung dari mantis
 
 Elektrode pH yang dikalibrasi dengan baik dapat membaca pH dengan ketidakpastian sekitar ±0,03 (karena ketidakpastian penyangga kalibrasi dan potensial sambungan, Bab 12). Sebuah larutan terbaca pH 4,37. Berapa ketidakpastian relatif [H⁺]?
 
+**Perkiraan.** Kenaikan pH mengurangi aktivitas ion hidrogen. Perubahan 0,03 pada skala logaritma menghasilkan faktor sekitar 1,07, sehingga ketidakpastian relatifnya beberapa persen.
+
 **Penyelesaian.** Dengan persamaan (2.7):
 $$\frac{u_{[\text{H}^+]}}{[\text{H}^+]} = 2{,}303 \times 0{,}03 = 0{,}069 = 6{,}9\,\% \qquad [\text{H}^+] = (4{,}3 \pm 0{,}3) \times 10^{-5}\ \text{M}$$
 
@@ -182,6 +188,8 @@ Turunan parsial $\partial y/\partial x_i$ disebut **koefisien kepekaan**: ia men
 **Contoh 2.11 · Ketidakpastian pada titrasi balik**
 
 Pada Contoh 1.18, CaCO₃ dihitung dari $n_\text{CaCO}_3 = \tfrac12(c_1V_1 - c_2V_2)$ dengan HCl $c_1 = 0{,}2000 \pm 0{,}0002$ M, $V_1 = 50{,}00 \pm 0{,}05$ mL (pipet kelas A), NaOH $c_2 = 0{,}1000 \pm 0{,}0002$ M, dan $V_2 = 21{,}40 \pm 0{,}03$ mL. Hitung ketidakpastian $n_\text{CaCO}_3$.
+
+**Perkiraan.** Mengurangkan dua jumlah yang hampir sama menyisakan jawaban kecil. Ketidakpastian mutlak keduanya tetap berperan, sehingga ketidakpastian relatif sisa dapat membesar.
 
 **Penyelesaian.** Kerjakan dari dalam ke luar. Setiap hasil kali dihitung dengan aturan relatif (2.4):
 $$c_1V_1 = 10{,}000\ \text{mmol};\quad \frac{u}{c_1V_1} = \sqrt{(0{,}10\,\%)^2 + (0{,}10\,\%)^2} = 0{,}141\,\% \Rightarrow u = 0{,}0141\ \text{mmol}$$

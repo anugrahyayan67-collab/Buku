@@ -1,3 +1,41 @@
+# Panduan penyuntingan · revisi isi dan gambar
+
+## Prinsip untuk jilid ini
+
+Satu unit belajar berakhir ketika pembaca dapat menjelaskan suatu keputusan, memperkirakan arah hasil dan memeriksa jawabannya dengan alasan lain. Bagian ini memperbarui pedoman seri di bawah. Jika sasaran jumlah halaman, soal, atau gambar berbenturan dengan penjelasan yang baik, utamakan kebutuhan konsep. Jadikan RPS alat untuk memeriksa cakupan. Susunan buku mengikuti prasyarat ilmiah dan tetap dapat dibaca oleh mahasiswa di kampus lain.
+
+### Alur satu subbab
+
+1. Buka dengan masalah konkret. Sebutkan sampel, apa yang diamati dan apa yang ingin diketahui. Jika pembuka berupa pertanyaan, ajak pembaca menyimpannya sampai ada contoh.
+2. Tunjukkan apa yang berubah. Hubungkan pengamatan, spesies kimia dan besaran yang dihitung. Misalnya, endapan berkurang, ion bebas terikat dalam kompleks, lalu konsentrasi ion bebas turun. Jika salah satu langkah bergantung pada asumsi, sebutkan asumsi itu.
+3. Telusuri dari hasil yang dicari. Tentukan satuannya, hubungan yang mengubah pembacaan menjadi hasil dan alasan memilih model itu. Tulis batas berlaku sebelum memasukkan angka.
+4. Kerjakan contoh lengkap. **Perkiraan** menaksir tanda, rentang, urutan atau bukti yang semestinya terlihat. **Rencana** dipakai bila perlu memilih jalur. **Penyelesaian** membedakan data, model, hitungan dan satuan. **Memahami hasil** menilai apakah jawaban layak dipercaya.
+5. Variasikan satu syarat di *Otak-atik*. Minta pembaca meramalkan arahnya sebelum melihat hasilnya. Jelaskan tanda bahwa model lama mulai gagal. Tempatkan uraian tambahan di *Lebih dalam* jika tidak dibutuhkan untuk mengikuti bagian utama.
+6. Sesudah contoh, kuis cepat menguji alasan. Sertakan jawabannya dalam ringkasan. Pembahasan terpilih mengungkap keputusan sulit, cara mengecek, dan letak kesalahan yang masuk akal.
+
+### Cara memberi umpan balik
+
+| Bila pembaca tersandung pada… | Perbaikan yang membantu | Contoh di buku |
+|---|---|---|
+| Arti angka | Beri satuan dan dua penyebut berbeda | Persen kemurnian dan persen pemulihan pada 15.4 |
+| Arah perubahan | Pertahankan sumbu, ubah satu parameter | Pengenceran pada 8.7 |
+| Dua konsep yang mirip | Gambar kedua keadaan dan perubahan selisihnya | Selang rerata dan selang selisih pada 2.10 |
+| Keputusan dari uji | Buat dua sampel yang memberi sinyal sama melalui sebab berbeda | Contoh 13.20 |
+| Asumsi tersembunyi | Beri kasus yang melanggar kesimpulan terlalu luas | Contoh 14.11 dan Otak-atik setelahnya |
+| Sumber kehilangan | Sisipkan kontrol pada dua tahap berbeda | Contoh 16.22 |
+
+### Standar pemeriksaan isi
+
+- Tandai data rekaan dengan “Misalkan” atau “data ilustrasi”. Bedakan hasil ukur terbitan, konstanta acuan, angka model dan angka latihan. Cantumkan edisi, halaman, tabel atau DOI bila tersedia. Beri status belum terverifikasi untuk data yang belum terlacak.
+- Setiap persamaan memerlukan definisi besaran, kondisi, satuan dan cara memeriksa. Cek batas ekstrem, kekekalan atom, muatan, jumlah analit, atau pengembalian hasil ke model. Simpan digit antara. Hindari membulatkan data yang akan dipakai lagi.
+- Untuk kasus kualitatif, tulis kemungkinan penyebab lain, asal fraksi, blangko, pengganggu, dan bukti penegasan. Warna saja sering belum cukup.
+- Untuk simpulan kepatuhan, nyatakan dokumen khusus metode dan aturan keputusan. Tanpa itu, gunakan batas hipotetis untuk latihan dan hindari vonis tentang produk atau kesehatan.
+- Pertahankan identitas setiap kotak. Gunakan **Jalur baca** melalui kelas .strategi setelah prasyarat. Pilih tiga rujukan untuk bacaan awal, lalu beri pemeriksaan mandiri yang dilakukan sesudah contoh. Jangan menambah kelas visual bila kotak lama sudah menjalankan fungsinya.
+- Untuk gambar, tulis apa yang harus dilihat, apa yang dijaga tetap, dan apa arti satu titik, cabang atau warna. Bedakan diagram skematis, grafik model dan data pengukuran. Angka sumbu harus mengikuti perhitungan dan menggunakan koma desimal. Hindari makna yang hanya dapat dibedakan melalui warna. Bagan proses perlu membedakan aliran materi dari sinyal atau informasi.
+- Satu angka yang sudah dihitung oleh skrip penulis belum otomatis terverifikasi. Cek juga secara independen. Catat hasil per bab dalam audit. Jangan memberi status final jika klaim teknis atau rujukan utama belum tertelusuri.
+
+## Pedoman asli yang masih menjadi acuan gaya
+
 # Pedoman penulisan *Kimia Analitik 1: Dasar Analisis dan Pemisahan*
 
 Ikuti `../PANDUAN-BUKU.md`, `../PROMPT-BUKU.md`, dan `../DESAIN-BUKU.md`. Hal khusus buku ini:

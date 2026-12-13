@@ -12,7 +12,9 @@ $$V_\text{e} = V_0 + K_\text{SEC}\,V_\text{i}, \qquad 0 \le K_\text{SEC} \le 1 \
 
 *K*SEC adalah fraksi volume pori yang dapat dimasuki molekul itu.
 
-<!-- GAMBAR NANTI: kolom eksklusi ukuran: molekul besar melewati ruang antarbutiran, molekul kecil masuk pori; kromatogram dengan V₀ dan V₀ + Vi --> Berbeda dengan semua pemisahan lain di Bab 14–17, di sini **tidak ada interaksi kimia** yang diinginkan: zat keluar sebelum *V*₀ + *V*i, tidak pernah sesudahnya, kecuali ada penyerapan yang tidak disengaja. Kurva log *M* terhadap *V*e untuk baku polimer dipakai untuk memperkirakan massa molar polimer yang tidak diketahui.
+![Gambar 17.3 Molekul besar yang sepenuhnya tertolak dari pori keluar lebih awal. Molekul kecil yang menjangkau seluruh cairan pori keluar mendekati V₀ + Vᵢ. Kromatogram skematis ini mengandaikan tidak ada adsorpsi.](fig/eksklusi.png)
+
+Berbeda dengan semua pemisahan lain di Bab 14–17, di sini **tidak ada interaksi kimia** yang diinginkan: pada model eksklusi murni, volume elusi berada dari *V*₀ hingga *V*₀ + *V*i. Nilai yang melampaui batas atas perlu diperiksa, misalnya kemungkinan adsorpsi atau kekeliruan dalam menaksir volume kolom. Kurva log *M* terhadap *V*e untuk baku polimer dipakai untuk memperkirakan massa molar polimer yang tidak diketahui.
 
 ::: {.contoh}
 **Contoh 17.10 · Membuang garam dari larutan protein**

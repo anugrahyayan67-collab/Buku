@@ -101,6 +101,8 @@ Di samping cara mol, laboratorium rutin sering memakai dua cara ringkas.
 
 Larutan KMnO₄ 0,02000 M dipakai untuk menitrasi Fe²⁺ dalam asam sulfat: MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O. Hitung titer larutan itu dalam mg Fe/mL dan mg Fe₂O₃/mL.
 
+**Perkiraan.** Satu mililiter memuat 0,020 mmol permanganat, setara dengan 0,10 mmol besi. Titernya sekitar 5,6 mg Fe per mililiter.
+
 **Penyelesaian.** Satu mL titran berisi 0,02000 mmol MnO₄⁻, setara dengan 5 × 0,02000 = 0,1000 mmol Fe. Titer = 0,1000 × 55,845 = 5,5845 mg Fe/mL. Karena 1 mmol Fe setara dengan 0,5 mmol Fe₂O₃, titer = 0,1000 × 0,5 × 159,69 = 7,984 mg Fe₂O₃/mL.
 
 **Memahami hasil.** Analis bijih yang menghabiskan 32,15 mL titran cukup menghitung 32,15 × 5,5845 = 179,5 mg Fe. Perhatikan bahwa titer bergantung pada bentuk yang dilaporkan: titran yang sama mempunyai titer berbeda untuk Fe, FeO, dan Fe₂O₃.
@@ -112,6 +114,8 @@ Variasi yang lebih ringkas lagi adalah **berat faktor**: massa sampel dipilih se
 **Contoh 8.11 · Berat faktor untuk analisis besi**
 
 Dengan titran Contoh 8.10, berapa gram sampel harus ditimbang supaya setiap 1,00 mL titran berarti 1,000 % Fe?
+
+**Perkiraan.** Jika sekitar 5,6 mg besi mewakili seperatus massa sampel, massa sampel yang dibutuhkan sekitar 560 mg.
 
 **Penyelesaian.** Satu mililiter setara dengan 5,5845 mg Fe. Supaya 5,5845 mg Fe adalah 1,000 % dari sampel, massa sampel = 5,5845 mg/0,01000 = 558,45 mg = 0,5585 g.
 

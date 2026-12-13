@@ -70,8 +70,8 @@ Tabel E.3 Potensial elektrode pembanding pada 25 °C terhadap elektrode hidrogen
 
 | Elektrode | *E* (V) |
 |---|---|
-| Kalomel jenuh (SCE), Hg|Hg₂Cl₂|KCl jenuh | 0,241 |
+| Kalomel jenuh (SCE), Hg ∣ Hg₂Cl₂ ∣ KCl jenuh | 0,241 |
 | Kalomel, KCl 1 M | 0,280 |
-| Ag|AgCl|KCl jenuh | 0,197 |
-| Ag|AgCl|KCl 3 M | 0,210 |
-| Ag|AgCl|KCl 3,5 M | 0,205 |
+| Ag ∣ AgCl ∣ KCl jenuh | 0,197 |
+| Ag ∣ AgCl ∣ KCl 3 M | 0,210 |
+| Ag ∣ AgCl ∣ KCl 3,5 M | 0,205 |

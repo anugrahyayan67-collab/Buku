@@ -41,6 +41,14 @@ Setelah mempelajari bab ini, kamu mampu:
 Stoikiometri, mol, dan normalitas (subbab 1.10–1.11); alat ukur volume, kalibrasinya, dan neraca (subbab 1.12–1.13); rambatan galat (Bab 2); asam–basa kuat dan lemah, *K*w, dan larutan penyangga (subbab 4.6–4.9 dan Bab 5); *K*sp (subbab 4.4). *K*w = 1,0 × 10⁻¹⁴ dan tetapan dari Lampiran B dan C pada 25 °C.
 :::
 
+::: {.strategi}
+**Jalur baca · 8.1, 8.2, 8.7**
+
+Pisahkan dua kejadian dalam titrasi, yaitu saat jumlah pereaksi tepat setara dan saat pengamatan menyuruhmu berhenti.
+
+**Cek setelah contoh.** Letakkan keduanya pada sumbu volume. Membaca titik akhir di sebelah kanan titik ekuivalen berarti menggunakan titran berlebih. Telusuri akibatnya sampai hasil akhir.
+:::
+
 ## 8.1 Gagasan titrasi: mengukur dengan reaksi yang diketahui
 
 Bayangkan kamu ingin tahu berapa banyak asam asetat dalam cuka. Kamu dapat memisahkan asam itu dan menimbangnya, tetapi asam asetat mudah menguap dan sulit dipisahkan dari air. Cara yang jauh lebih sederhana: tambahkan basa yang konsentrasinya diketahui, sedikit demi sedikit, sampai semua asam tepat habis bereaksi. Bila kita tahu berapa mol basa yang ditambahkan dan tahu bahwa satu mol basa bereaksi dengan satu mol asam, kita tahu berapa mol asam yang ada.
@@ -127,6 +135,8 @@ Pembacaan buret 50 mL mempunyai ketidakpastian ±0,02 mL. Volume titran adalah s
 **Contoh 8.3 · Blanko indikator**
 
 Titrasi sampel memerlukan 24,56 mL titran. Titrasi blanko (air suling dengan volume dan jumlah indikator yang sama) memerlukan 0,04 mL sampai warna yang sama. Berapa volume yang dipakai untuk perhitungan, dan berapa galatnya bila blanko diabaikan?
+
+**Perkiraan.** Sebagian kecil titran diperlukan untuk mencapai warna indikator pada blangko. Volume yang mewakili reaksi dengan analit mestinya sedikit di bawah 24,56 mL.
 
 **Penyelesaian.** Volume terkoreksi = 24,56 − 0,04 = 24,52 mL. Bila blanko diabaikan, hasil terlalu tinggi sebesar 0,04/24,52 × 100 = 0,16 %.
 

@@ -12,7 +12,7 @@ $$H = A + \frac{B}{u} + C\,u \qquad \text{(18.8)}$$
 
 dengan *u* kecepatan linear fase gerak. Kurva *H* terhadap *u* berbentuk lengkung dengan minimum. Dengan menurunkan *H* terhadap *u* dan menyamakan dengan nol, laju optimum adalah *u*opt = √(*B*/*C*) dan tinggi pelat minimum *H*min = *A* + 2√(*BC*).
 
-<!-- GAMBAR NANTI: kurva van Deemter H terhadap u (data Contoh 18.9) dengan tiga suku A, B/u, Cu digambar terpisah dan titik minimum -->
+![Gambar 18.3 Kurva total adalah jumlah ketiga suku pada Contoh 18.9. Di titik minimum, B/u sama dengan Cu. Kontribusi A tetap sepanjang kurva.](fig/van-deemter.png)
 
 ::: {.dalam}
 **Lebih dalam: mengapa varians dijumlahkan?**
@@ -76,7 +76,9 @@ $$R_\text{s} = \frac{2\,(t_\text{R2} - t_\text{R1})}{W_1 + W_2} \qquad \text{(18
 
 Untuk dua puncak Gauss setinggi sama, *R*s = 1,0 berarti tumpang tindih sekitar 2 % (cukup untuk banyak keperluan), dan *R*s = 1,5 berarti **pemisahan garis dasar** (tumpang tindih sekitar 0,1 %).
 
-<!-- GAMBAR NANTI: pasangan puncak Gauss dengan Rs 0,5; 0,75; 1,0; 1,5 --> Bila kita menyatakan selisih *t*R dengan *k* dan α, dan lebar dengan *N*, diperoleh **persamaan resolusi** (sering disebut persamaan Purnell):
+![Gambar 18.4 Dua puncak Gauss dengan lebar dan tinggi yang sama. Garis utuh menunjukkan respons gabungan. Jarak pusat meningkat dari dua sampai enam simpangan baku. Skala kedua sumbu tetap agar kamu dapat membandingkan kedalaman lembah.](fig/resolusi.png)
+
+Bila kita menyatakan selisih *t*R dengan *k* dan α, dan lebar dengan *N*, diperoleh **persamaan resolusi** (sering disebut persamaan Purnell):
 
 $$R_\text{s} = \frac{\sqrt{N}}{4}\cdot\frac{\alpha - 1}{\alpha}\cdot\frac{k_2}{1 + k_2} \qquad \text{(18.10)}$$
 
@@ -156,7 +158,7 @@ Pada **kromatografi kertas**, fase diam adalah air yang terikat pada selulosa, d
 
 Langkah KLT: sampel ditotolkan sekitar 1–1,5 cm dari tepi bawah (garis awal), pelat dimasukkan ke bejana tertutup yang dijenuhkan uap pelarut, dan pelarut dibiarkan naik sampai mendekati tepi atas. Garis depan pelarut ditandai, pelat dikeringkan, dan bercak dideteksi dengan lampu UV 254 nm (pada pelat berindikator fluoresen, bercak tampak gelap), uap iodin, atau pereaksi penyemprot (ninhidrin untuk asam amino, Dragendorff untuk alkaloid, vanilin–asam sulfat untuk terpenoid).
 
-<!-- GAMBAR NANTI: pelat KLT: garis awal, garis depan pelarut, bercak sampel, baku, dan totolan campuran; jarak untuk Rf -->
+![Gambar 18.5 Ukur dari garis awal ke pusat bercak. Bercak pada 3,2 cm bergerak 40 % dari jarak depan pelarut. Posisi yang sama pada jalur baku dan sampel mendukung dugaan identitas, tetapi dua senyawa berbeda dapat bergerak bersama.](fig/klt.png)
 
 Posisi bercak dinyatakan sebagai **faktor retardasi**:
 

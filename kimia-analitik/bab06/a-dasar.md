@@ -42,6 +42,14 @@ Setelah mempelajari bab ini, kamu mampu:
 *K*sp, hasil kali ion *Q*, dan pengaruh ion senama (subbab 4.4–4.5); asam–basa lemah dan poliprotik (subbab 4.8 dan 5.8); kelarutan yang dipengaruhi pH dan kompleks (subbab 5.4–5.5); fraksi α (subbab 5.10). Tetapan dari Lampiran B, C, dan D pada 25 °C. Untuk H₂S dipakai p*K*a₁ = 7,02 dan *K*a₂ = 1,3 × 10⁻¹⁴, konvensi yang sesuai dengan nilai *K*sp sulfida di Lampiran B (lihat subbab 6.3).
 :::
 
+::: {.strategi}
+**Jalur baca · 6.3, 6.4, 6.5**
+
+Simpan dua catatan sejajar untuk setiap tahap pemisahan, satu untuk endapan dan satu untuk larutan.
+
+**Cek setelah contoh.** Telusuri satu ion sampai uji pengenal. Jika jejaknya hilang, cari asumsi tentang kelarutan atau kompleksasi yang kamu pakai terlalu dini.
+:::
+
 ## 6.1 Dari reaksi ke identifikasi: cara berpikir analisis kualitatif
 
 Bayangkan kamu diberi larutan yang mungkin mengandung salah satu atau beberapa dari 25 kation umum. Kamu dapat mencari setiap kation satu per satu dengan uji khususnya. Masalahnya, hampir tidak ada uji yang benar-benar khusus. Pereaksi yang memberi endapan merah dengan nikel juga memberi warna dengan paladium; pereaksi yang memberi warna merah darah dengan besi(III) juga bereaksi dengan kobalt dan merkurium. Ion yang satu sering **mengganggu** uji ion yang lain: menutupi warnanya, menghabiskan pereaksinya, atau memberi endapan serupa.
@@ -73,6 +81,8 @@ Pada akhirnya kesimpulan analisis kualitatif berbentuk "ion X **terdeteksi**" at
 Sebuah larutan mungkin mengandung Ag⁺, Cu²⁺, Fe³⁺, dan Ba²⁺, masing-masing sekitar 0,010 M. Rancang urutan tiga pereaksi (HCl, H₂SO₄, NH₃) untuk memisahkan keempatnya, dan periksa urutannya dengan *K*sp. *K*sp: AgCl 1,8 × 10⁻¹⁰; BaSO₄ 1,1 × 10⁻¹⁰; Ag₂SO₄ 1,5 × 10⁻⁵; Fe(OH)₃ 2 × 10⁻³⁹.
 
 **Rencana.** Untuk setiap pereaksi, tanyakan dua hal: ion mana yang **harus** mengendap, dan ion mana yang **tidak boleh** mengendap. Pilih urutan sehingga pereaksi yang paling sempit jangkauannya dipakai lebih dulu.
+
+**Perkiraan.** Mulailah dengan satu pereaksi yang dapat memindahkan sebagian kecil jenis ion ke endapan. Pilih langkah selanjutnya berdasarkan ion yang masih mungkin berada dalam larutan.
 
 **Penyelesaian.** *Langkah 1, HCl sampai [Cl⁻] = 0,10 M.* Hanya AgCl yang sukar larut; klorida Cu, Fe, dan Ba mudah larut. Sisa perak:
 
@@ -157,7 +167,7 @@ Skala kecil tidak berarti bebas bahaya. Beberapa pereaksi dalam bab ini sangat b
 
 ## 6.3 Mengatur [S²⁻] dengan pH: dasar pemisahan sulfida
 
-Jantung skema kation klasik adalah satu pereaksi: **hidrogen sulfida**. Kekuatannya terletak pada kenyataan bahwa sulfida logam mempunyai *K*sp yang terbentang lebih dari 40 orde besaran, dari MnS (sekitar 10⁻¹³ sampai 10⁻¹⁰) sampai HgS (sekitar 10⁻⁵²), dan konsentrasi ion sulfida dapat diatur dalam rentang yang sama lebarnya hanya dengan mengubah pH.
+Jantung skema kation klasik adalah satu pereaksi: **hidrogen sulfida**. Kekuatannya terletak pada kenyataan bahwa sulfida logam mempunyai *K*sp yang terbentang lebih dari 40 orde besaran, dari MnS (sekitar 10⁻¹³ sampai 10⁻¹⁰) sampai HgS (sekitar 10⁻⁵²), dan perubahan pH mengubah fraksi sulfida yang tersedia untuk mengendap.
 
 ### [S²⁻] sebagai fungsi pH
 
@@ -165,19 +175,25 @@ H₂S adalah asam diprotik lemah. Larutan yang dijenuhkan dengan gas H₂S pada 
 
 $$\text{H}_2\text{S} \rightleftharpoons 2\text{H}^+ + \text{S}^{2-} \qquad K_\text{a1}K_\text{a2} = \frac{[\text{H}^+]^2[\text{S}^{2-}]}{[\text{H}_2\text{S}]}$$
 
-Dalam larutan asam, hampir semua sulfida berbentuk H₂S, sehingga [H₂S] tetap sekitar 0,10 M dan
+Selama konsentrasi **H₂S molekuler** dipertahankan sekitar 0,10 M, misalnya dalam model kesetimbangan dengan reservoir gas pada tekanan parsial tetap, berlaku
 
 $$[\text{S}^{2-}] = \frac{K_\text{a1}K_\text{a2}[\text{H}_2\text{S}]}{[\text{H}^+]^2} = \frac{1{,}24 \times 10^{-22}}{[\text{H}^+]^2} \qquad \text{(6.3)}$$
 
 dengan *K*a₁*K*a₂ = 9,55 × 10⁻⁸ × 1,3 × 10⁻¹⁴ = 1,24 × 10⁻²¹. Persamaan ini mengatakan sesuatu yang sangat kuat: **[S²⁻] berbanding terbalik dengan kuadrat [H⁺]**. Dalam diagram log konsentrasi (subbab 5.11), log[S²⁻] = −21,91 + 2pH, sebuah garis dengan kemiringan +2. Menaikkan pH satu satuan menaikkan [S²⁻] seratus kali. Dari pH 0 ke pH 7, [S²⁻] naik dari 1,2 × 10⁻²² M ke 1,2 × 10⁻⁸ M: empat belas orde besaran, hanya dengan mengubah keasaman.
 
 ::: {.awas}
-**Hati-hati dengan angka *K*a₂ dan *K*sp sulfida.** Nilai *K*a₂ H₂S sulit diukur karena S²⁻ hampir tidak ada dalam air; nilai yang dilaporkan berkisar dari sekitar 10⁻¹⁴ sampai 10⁻¹⁹. Nilai *K*sp sulfida yang beredar di tabel klasik dihitung dengan *K*a₂ di ujung atas rentang itu, dan sebagian sulfida juga mempunyai beberapa bentuk padatan dengan kelarutan berbeda (ZnS segar dan sfalerit, MnS merah muda dan hijau). Akibatnya nilai mutlak [S²⁻] dan *K*sp sulfida tidak dapat dipercaya sampai beberapa orde besaran. Yang tetap dapat dipercaya adalah **hasil gabungannya** dan **perbandingan antarlogam**: selama *K*a₂ dan *K*sp diambil dari konvensi yang sama (seperti di Lampiran B), perhitungan "pada pH berapa logam ini mulai mengendap" tetap bermakna. Itulah cara kita memakai angka-angka ini dalam bab ini.
+**Mengapa memakai sepasang tetapan?** Dalam model buku, campuran tepat jenuh bila $[\mathrm{M}^{2+}][\mathrm{S}^{2-}]=K_\mathrm{sp}$ untuk padatan MS. Ganti konsentrasi sulfida dengan hasil kesetimbangan asam. Yang tersisa ialah
+
+$$\frac{[\mathrm{M}^{2+}][\mathrm{H_2S}]}{[\mathrm{H}^+]^2}=\frac{K_\mathrm{sp}}{K_\mathrm{a1}K_\mathrm{a2}}.$$
+
+Ruas kanan memadukan dua jenis data. Jika hanya *K*a₂ diganti dengan nilai seratus kali lebih kecil sementara *K*sp dibiarkan, pH ambang yang dihitung naik satu satuan. Perubahan itu dapat berasal dari cara kita menggabungkan tabel. Karena itu, contoh di sini selalu memakai pasangan angka yang disebutkan dalam buku.
+
+Keberadaan S²⁻ bebas pada kadar yang bermakna dalam air diperdebatkan dalam literatur. Gunakan [S²⁻] sebagai besaran dalam model klasik ini. Periksa bentuk kristal, aktivitas dan kompleks samping sebelum menerapkan hasil pada sampel nyata. Dalam sistem tertutup dengan jumlah sulfida total tetap, hitung pula distribusi H₂S, HS⁻ dan S²⁻ menurut pH. Konsentrasi H₂S molekuler dapat turun jauh di bawah 0,10 M.
 :::
 
 ### Pada pH berapa sebuah sulfida mulai mengendap?
 
-Untuk sulfida MS dengan ion logam pada konsentrasi *C*, pengendapan mulai bila [S²⁻] > *K*sp/*C*. Gabungkan dengan persamaan (6.3):
+Untuk sulfida MS dengan konsentrasi ion logam bebas *C*, pengendapan mulai bila [S²⁻] > *K*sp/*C*. Gabungkan dengan persamaan (6.3):
 
 $$[\text{H}^+]_\text{batas} = \sqrt{\frac{1{,}24 \times 10^{-22}\, C}{K_\text{sp}}} \qquad \text{(6.4)}$$
 
@@ -202,12 +218,12 @@ Untuk ion logam 0,010 M dalam larutan H₂S jenuh, hitung pH pada saat pengendap
 | FeS | 6,3 × 10⁻¹⁸ | 6,3 × 10⁻¹⁶ | 3,35 |
 | MnS (merah muda) | 2,5 × 10⁻¹⁰ | 2,5 × 10⁻⁸ | 7,15 |
 
-pH negatif berarti logam itu mengendap **bahkan** dalam asam 1 M atau lebih pekat.
+Nilai negatif di tabel merupakan hasil ekstrapolasi model. Angka itu menunjukkan betapa mudahnya ambang pengendapan terlampaui dalam suasana asam. Pada keasaman ekstrem, aktivitas ion, kompleksasi, dan kelarutan gas perlu ditinjau kembali. Jika jumlah sulfida total tetap, [H₂S] juga tidak dapat dianggap konstan saat pH mendekati atau melampaui p*K*a₁.
 
-**Memahami hasil.** Tabel terbelah menjadi dua kelompok besar. CuS dan CdS (bersama PbS, HgS, Bi₂S₃, SnS, dan sulfida arsen–antimon, yang *K*sp-nya juga sangat kecil) mengendap pada pH berapa pun yang masuk akal. ZnS, CoS, NiS, FeS, dan MnS baru mengendap bila pH di atas sekitar 1 sampai 7. Di antara kedua kelompok itu ada "jendela" keasaman: jika larutan dibuat cukup asam, misalnya [H⁺] = 0,3 M (pH 0,5), kelompok pertama mengendap dan kelompok kedua tidak. Itulah pemisahan golongan II dari golongan III. Jika kemudian pH dinaikkan ke sekitar 9 dengan amonia, kelompok kedua mengendap pula. Satu pereaksi, H₂S, memisahkan dua golongan hanya dengan mengubah pH.
+**Memahami hasil.** Tabel terbelah menjadi dua kelompok besar. CuS dan CdS (bersama PbS, HgS, Bi₂S₃, SnS, dan sulfida arsen–antimon, yang *K*sp-nya juga sangat kecil) dapat mengendap dalam suasana asam pada kondisi contoh ini. ZnS, CoS, NiS, FeS, dan MnS baru mengendap bila pH di atas sekitar 1 sampai 7. Di antara kedua kelompok itu ada "jendela" keasaman: jika larutan dibuat cukup asam, misalnya [H⁺] = 0,3 M (pH 0,5), kelompok pertama mengendap dan kelompok kedua tidak. Itulah pemisahan golongan II dari golongan III. Jika kemudian pH dinaikkan ke sekitar 9 dengan amonia, kelompok kedua mengendap pula. Satu pereaksi, H₂S, memisahkan dua golongan hanya dengan mengubah pH.
 :::
 
-<!-- GAMBAR NANTI: diagram log [S²⁻] terhadap pH (garis kemiringan +2) dengan garis datar log(Ksp/0,010) untuk tiap sulfida; titik potong = pH mulai mengendap; jendela golongan II/III pada pH 0,5 diarsir. -->
+![Gambar 6.1 Setiap perpotongan menandai kejenuhan menurut Contoh 6.3. Pada pH 0,5 ambang CdS telah terlampaui, sedangkan ambang ZnS belum tercapai. Bagian berarsir mengingatkan bahwa batas ekstrem memerlukan peninjauan asumsi aktivitas serta konsentrasi H₂S.](fig/ambang-sulfida.png)
 
 Contoh itu menyimpan satu kejanggalan yang jujur harus kita akui. Jika dipakai *K*sp ZnS bentuk **sfalerit** (1,6 × 10⁻²⁴, bentuk kristal yang stabil), pH batasnya 0,06, artinya pada [H⁺] = 0,3 M seharusnya sebagian seng ikut mengendap: *Q*/*K*sp sekitar 9. Dalam praktik seng tidak mengendap pada keasaman itu. Penjelasannya kinetik. Endapan yang pertama terbentuk dari larutan bukan kristal sfalerit yang sempurna, tetapi padatan halus yang kurang teratur dan lebih mudah larut (bentuk "segar", *K*sp sekitar 10⁻²² dalam konvensi yang sama). Untuk membentuk inti endapan diperlukan lewat jenuh, dan pada *Q*/*K*sp yang hanya beberapa kali, pengintian berjalan sangat lambat. Pemisahan golongan II dan III dengan demikian bergantung pada **termodinamika dan kinetika sekaligus**, dan inilah salah satu alasan mengapa keasaman harus diatur cukup cermat: terlalu sedikit asam, dan lewat jenuh ZnS menjadi cukup besar untuk mengendap.
 
