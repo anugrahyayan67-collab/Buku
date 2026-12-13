@@ -128,7 +128,7 @@ $$T_{n,r} = \frac{n!}{r!\,(n-r)!}\,p^r q^{n-r} \qquad \text{(16.9)}$$
 
 Puncak sebaran berada di tabung *r* ≈ *np* dan lebarnya (simpangan baku) √(*npq*). Kedua zat bergerak sepanjang deret tabung dengan "kecepatan" *p* yang berbeda. Jarak antarpuncak naik sebanding *n*, sedangkan lebar puncak hanya naik sebanding √*n*: makin banyak pemindahan, makin terpisah.
 
-<!-- GAMBAR NANTI: sebaran binomial dua zat (D = 1 dan D = 2, R = 1) setelah n = 20 dan n = 100 pemindahan; batang fraksi per tabung, dua puncak yang tumpang tindih pada n = 20 dan hampir terpisah pada n = 100. -->
+![Gambar 16.2 Distribusi lawan arus dua zat dengan *D* = 1 dan *D* = 2 (*R* = 1). Setelah 20 pemindahan (kiri) kedua sebaran tumpang tindih lebar; setelah 100 pemindahan (kanan) puncaknya di tabung 50 dan 67, sedangkan simpangan bakunya hanya 5,0 dan 4,7 tabung, sehingga keduanya hampir terpisah.](fig/craig.png)
 
 ::: {.contoh}
 **Contoh 16.13 · Berapa pemindahan untuk memisahkan D = 1 dan D = 2?**

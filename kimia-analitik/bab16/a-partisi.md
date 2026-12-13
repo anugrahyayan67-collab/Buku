@@ -186,7 +186,7 @@ $$D = K_\text{D}\,\frac{K_\text{a}}{[\text{H}^+] + K_\text{a}} \qquad \text{(16.
 
 Basa terekstraksi baik pada pH tinggi dan tertahan di air pada pH rendah, kebalikan dari asam.
 
-<!-- GAMBAR NANTI: log D terhadap pH untuk asam benzoat (KD 100, pKa 4,20) dan suatu amina (KD 50, pKa BH+ 9,5): dua kurva berbentuk tangga terbalik; daerah pH 2 tempat asam terekstraksi dan basa tertahan, daerah pH 12 sebaliknya, daerah tengah tempat keduanya tertahan. -->
+![Gambar 16.1 log *D* terhadap pH untuk asam benzoat (*K*D 100, p*K*a 4,20) dan sebuah amina (*K*D 50, p*K*a BH⁺ 9,5), dari persamaan (16.3) dan (16.6). Pada pH 2 asam terekstraksi (log *D* 2,0) sementara amina tertahan (log *D* −5,8); pada pH 12 kebalikannya. Di sekitar pH 7 keduanya sebagian besar bermuatan dan *D*-nya di bawah 1. Garis putus tegak menandai p*K*a masing-masing.](fig/logd-ph.png)
 
 ::: {.contoh}
 **Contoh 16.7 · Memisahkan asam dari basa dengan pH**
