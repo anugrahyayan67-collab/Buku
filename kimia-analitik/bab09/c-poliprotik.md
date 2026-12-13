@@ -32,7 +32,7 @@ Lompatan pH dari 24 ke 26 mL adalah 2,24 satuan; dari 49 ke 51 mL, 2,16 satuan; 
 Dalam praktik, titik ekuivalen pertama dideteksi dengan hijau bromkresol atau jingga metil (berubah di sekitar pH 4–5), dan yang kedua dengan timolftalein (pH sekitar 9,3–10,5); fenolftalein sedikit terlalu dini untuk titik kedua. Kedua lompatan sekitar 2 satuan pH dalam ±1 mL, jauh lebih landai daripada titrasi asam kuat, sehingga indikator memberi ketelitian sekitar 0,5 %; untuk hasil yang lebih baik dipakai titrasi potensiometri.
 :::
 
-<!-- GAMBAR NANTI: kurva titrasi H3PO4 25,00 mL 0,1000 M dengan NaOH 0,1000 M (0–80 mL) dengan diagram fraksi alfa H3PO4/H2PO4-/HPO4 2-/PO4 3- di panel bawah pada sumbu V yang sama; tandai dua titik ekuivalen dan pH = pKa1, pKa2 -->
+![Gambar 9.2 Atas: titrasi 25,00 mL H₃PO₄ 0,1000 M dengan NaOH 0,1000 M, dengan dua titik ekuivalen yang terlihat (pH 4,70 dan 9,66); titik ekuivalen ketiga di 75 mL tidak menghasilkan lompatan. Pada 12,5 mL pH 2,28, bukan p*K*a1 2,15, karena H₃PO₄ sudah terurai cukup banyak; pada 37,5 mL pH tepat sama dengan p*K*a2. Bawah: fraksi keempat spesies fosfat pada sumbu volume yang sama.](fig/fosfat.png)
 
 ::: {.contoh}
 **Contoh 9.11 · Kapan tahap-tahap terlihat terpisah?**

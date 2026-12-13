@@ -13,7 +13,8 @@ koma = FuncFormatter(lambda v, p: (f'{v:g}').replace('.', ',').replace('-', '−
 def k(v, d=2): return f'{v:.{d}f}'.replace('.', ',').replace('-', '−')
 def simpan(f, nama): f.savefig(f'{D}/{nama}.png', dpi=220, bbox_inches='tight'); plt.close(f); print('ok', nama)
 def sumbu(ax, x=True, y=True):
-    if x: ax.xaxis.set_major_formatter(koma)
+    if x: ax.xaxis.set_major_formatter(FuncFormatter(lambda v, p: (f'{v:g}').replace('.', ',').replace('-', '−')))
+    if y: ax.yaxis.set_major_formatter(FuncFormatter(lambda v, p: (f'{v:g}').replace('.', ',').replace('-', '−')))
 import math
 from scipy.optimize import brentq
 Kw = 1e-14

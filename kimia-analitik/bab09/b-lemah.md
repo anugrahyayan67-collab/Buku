@@ -37,7 +37,7 @@ Hitungan lengkap dengan persamaan induk (subbab 9.6) memberi:
 **Memahami hasil.** Pendekatan per daerah dan hitungan lengkap sesuai sampai 0,01 satuan pH di semua titik yang kita hitung. Bandingkan dengan Contoh 8.16 (HCl 0,1 M): bagian awal kurva asam asetat jauh lebih tinggi (2,88 lawan 1,00) dan miring di daerah penyangga, sedangkan bagian sesudah titik ekuivalen **sama persis**, karena keduanya hanya bergantung pada NaOH berlebih. Akibatnya lompatan di titik ekuivalen lebih pendek: dari 49,9 ke 50,1 mL, pH naik 2,55 satuan, bukan 6. Dan titik ekuivalennya berada di pH 8,73. Indikator yang berubah di pH 4–6, yang sempurna untuk HCl, sama sekali tidak cocok di sini.
 :::
 
-<!-- GAMBAR NANTI: kurva titrasi 50,00 mL HOAc 0,1000 M dan HCl 0,1000 M dengan NaOH 0,1000 M pada satu grafik; tandai daerah penyangga, titik setengah ekuivalen (pH = pKa) dan titik ekuivalen pH 8,73; pita fenolftalein dan merah metil -->
+![Gambar 9.1 Titrasi 50,00 mL asam asetat 0,1000 M (garis tebal) dan HCl 0,1000 M (garis putus) dengan NaOH 0,1000 M. Di daerah penyangga kurva asam lemah landai; pada setengah titik ekuivalen pH = p*K*a = 4,76; titik ekuivalen jatuh di pH 8,73, di dalam pita fenolftalein, sedangkan merah metil sudah berubah jauh sebelum titik ekuivalen.](fig/asam-lemah.png)
 
 Mengapa daerah penyangga begitu landai? Di sekitar titik setengah ekuivalen, penambahan basa mengubah perbandingan [A⁻]/[HA] tetapi tidak mengubah logaritmanya banyak: dari 10 ke 40 mL, perbandingan berubah enam belas kali (1/4 menjadi 4/1), tetapi pH hanya naik 1,2 satuan. Ini kapasitas penyangga yang bekerja (subbab 5.7), dan kapasitas itu terbesar tepat di pH = p*K*a.
 
