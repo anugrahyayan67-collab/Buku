@@ -79,3 +79,106 @@ nC=15.38*0.05; pr('10.7 infus mmol',nC,' mg NaCl',nC*M(Na=1,Cl=1),' %',nC*M(Na=1
 pr('10.1 larutan normal Gay-Lussac: NaCl g/L untuk 1 g Ag per 100 mL',1/A['Ag']*M(Na=1,Cl=1)*10)
 pr('hook: Ag terlarut di ek 100 mL mmol',math.sqrt(1.8e-10)*0.1,' thd 1 g Ag (mmol)',1000/A['Ag'],' %',math.sqrt(1.8e-10)*0.1/(1000/A['Ag'])*100)
 pr('air: 1 mL AgNO3 0,0141 M = mg Cl',0.0141*A['Cl'])
+# ===================== Pendalaman (remake) =====================
+import numpy as np
+L=math.log10
+# n1 aktivitas: Davies, s = sqrt(Ksp)/gamma
+def gam(I,z=1): sI=math.sqrt(I); return 10**(-0.51*z*z*(sI/(1+sI)-0.3*I))
+for I in (0,0.01,0.05,0.10,0.50):
+    g=gam(I) if I else 1.0; s=math.sqrt(Ksp['AgCl'])/g
+    pr('n1 I',I,' gamma',round(g,3),' s',s,' naik %',(s/math.sqrt(Ksp['AgCl'])-1)*100)
+# n2 kompleks klorida: K1 10^3.31, K2 10^2.00, K3 10^0.04 (Ag+ + Cl -> AgCl(aq) ...)
+K1,K2,K3=10**3.31,10**2.00,10**0.04
+b1=K1; b2=K1*K2; b3=b2*K3
+def sAg(cl): ag=Ksp['AgCl']/cl; return ag*(1+b1*cl+b2*cl**2+b3*cl**3), ag, ag*b1*cl, ag*b2*cl**2, ag*b3*cl**3
+for cl in (1e-5,1.34e-5,1e-4,1e-3,3e-3,1e-2,0.1,1.0):
+    s=sAg(cl); pr('n2 [Cl]',cl,' s total',s[0],' Ag+',s[1],' AgCl(aq)',s[2],' AgCl2',s[3],' AgCl3',s[4])
+from scipy.optimize import minimize_scalar
+r=minimize_scalar(lambda x: sAg(10**x)[0],bounds=(-5,0),method='bounded'); pr('n2 minimum [Cl]',10**r.x,' s',sAg(10**r.x)[0], ' analitik sqrt(Ksp/b2)', math.sqrt(1/b2))
+pr('n2 AgCl(aq) intrinsik',Ksp['AgCl']*b1)
+# pada 1 M Cl, relatif thd air murni
+pr('n2 rasio s(1M)/s(air)',sAg(1.0)[0]/math.sqrt(Ksp['AgCl']))
+# n3/n4 potensiometri: E = 0.558 + 0.05916 log[Ag] (vs SCE); Cl 50,00 mL, Ve sebenarnya 24,62 (Cb 0,1000)
+Cb=0.1; Va=50.0; Ve=24.62; Ca=Cb*Ve/Va
+def Ecell(V): p=pAg_at(V,Ca,Va,Cb,Ksp['AgCl']); return 0.558-0.05916*p
+data=[]
+for V in (24.40,24.50,24.60,24.70,24.80):
+    E=round(Ecell(V)*1000,1); data.append((V,E)); pr('n3 V',V,' E mV',E)
+# turunan pertama & kedua
+d1=[((data[i][0]+data[i+1][0])/2,(data[i+1][1]-data[i][1])/(data[i+1][0]-data[i][0])) for i in range(4)]
+pr('n3 d1',[(round(a,3),round(b,1)) for a,b in d1])
+d2=[((d1[i][0]+d1[i+1][0])/2,(d1[i+1][1]-d1[i][1])/(d1[i+1][0]-d1[i][0])) for i in range(3)]
+pr('n3 d2',[(round(a,3),round(b,0)) for a,b in d2])
+# interpolasi linear titik nol d2
+for i in range(2):
+    (x1,y1),(x2,y2)=d2[i],d2[i+1]
+    if y1*y2<0: pr('n3 Ve dari d2',x1+(0-y1)*(x2-x1)/(y2-y1))
+# Gran sesudah titik ekuivalen
+gd=[]
+for V in (26.00,27.00,28.00,29.00):
+    E=round(Ecell(V)*1000,1); G=(Va+V)*10**((E/1000-0.558)/0.05916)  # = (Va+V)[Ag]
+    gd.append((V,E,G)); pr('n4 V',V,' E',E,' (V0+V)10^(E/S) relatif',G)
+x=np.array([g[0] for g in gd]); y=np.array([g[2] for g in gd]); m,c=np.polyfit(x,y,1); pr('n4 Gran Ve',-c/m,' slope',m,' (harus Cb=0,1)')
+# Gran dengan E0 salah 10 mV (konstanta tidak perlu tepat)
+y2=np.array([(Va+g[0])*10**((g[1]/1000-0.568)/0.05916) for g in gd]); m2,c2=np.polyfit(x,y2,1); pr('n4 E0 salah 10 mV: Ve',-c2/m2,' slope',m2)
+# Gran sebelum ek (Cl berlebih): (Va+V)*10^(-E/S) ~ (Va+V)/[Ag] ~ (Va+V)[Cl]/Ksp
+gb=[]
+for V in (20.00,21.00,22.00,23.00):
+    E=round(Ecell(V)*1000,1); G=(Va+V)*10**(-(E/1000-0.558)/0.05916)*Ksp['AgCl']; gb.append((V,E,G))
+x=np.array([g[0] for g in gb]); y=np.array([g[2] for g in gb]); m,c=np.polyfit(x,y,1); pr('n4 Gran sebelum Ve',-c/m, gb)
+# n5 galat titik akhir sebagai fungsi pAg akhir: 50,00 mL Cl 0,0500 M, Ag 0,1000 M, V tot ~75 mL
+for p in (3.5,4.0,4.5,4.87,5.0,5.5,6.0,6.5):
+    ag=10**-p; cl=Ksp['AgCl']/ag; Et=(ag-cl)*75/2.5*100; pr('n5 pAg',p,' galat %',round(Et,3))
+for tgt in (0.1,-0.1):
+    pp=brentq(lambda p: (10**-p-Ksp['AgCl']/10**-p)*75/2.5*100-tgt,2,8); pr('n5 pAg untuk galat',tgt,pp)
+# sama untuk 0,005 M (encer)
+for tgt in (0.1,-0.1):
+    pp=brentq(lambda p: (10**-p-Ksp['AgCl']/10**-p)*75/0.25*100-tgt,2,8); pr('n5 encer (0,25 mmol) pAg galat',tgt,pp)
+# n6 campuran Cl/Br tak langsung
+AgClM=M(Ag=1,Cl=1); AgBrM=M(Ag=1,Br=1); NaClM=M(Na=1,Cl=1); NaBrM=M(Na=1,Br=1)
+pr('n6 massa molar AgCl AgBr',AgClM,AgBrM,' selisih',AgBrM-AgClM)
+nT=40.00*0.1000; mP=626.6  # mg endapan
+y=(mP-nT*AgClM)/(AgBrM-AgClM); xx=nT-y
+pr('n6 Br mmol',y,' Cl mmol',xx,' NaCl mg',xx*NaClM,' NaBr mg',y*NaBrM,' % (400 mg)',xx*NaClM/4,y*NaBrM/4)
+# kepekaan
+pr('n6 dy per 0,1 mg',0.1/(AgBrM-AgClM),' rel %',0.1/(AgBrM-AgClM)/y*100)
+pr('n6 dy per 0,02 mL',0.002*AgClM/(AgBrM-AgClM),' rel %',0.002*AgClM/(AgBrM-AgClM)/y*100)
+# n7 Mohr batas pH atas dan amonia
+agE=math.sqrt(Ksp['Ag2CrO4']/0.0025); KAgOH=10**-7.71
+pr('n7 [Ag] titik akhir',agE,' [OH] batas',KAgOH/agE,' pH',14+L(KAgOH/agE))
+for agl in (1e-3,1e-2):
+    pr('n7 Ag setempat',agl,' pH batas',14+L(KAgOH/agl))
+bN1,bN2=10**3.31,10**7.22
+for pH in (7.0,8.0,9.0):
+    fr=10**-9.25/(10**-pH+10**-9.25); nh3=0.010*fr; alfa=1/(1+bN1*nh3+bN2*nh3**2)
+    agtot=agE/alfa; err=(agtot-Ksp['AgCl']/agE)*100/2.5*100
+    pr('n7 pH',pH,' [NH3]',nh3,' alfa_Ag',alfa,' Ag total M',agtot,' galat %',err)
+# n8 ketidakpastian titrasi balik
+def ub(nCl,VAg=50.0,cAg=0.1,cS=0.08):
+    nAg=VAg*cAg; nS=nAg-nCl; VS=nS/cS
+    u=math.sqrt((0.05*cAg)**2+(nAg*0.001)**2+(0.02*cS)**2+(nS*0.001)**2)
+    return VS,u,u/nCl*100
+for nCl in (4.6,3.832,2.5,1.0):
+    pr('n8 nCl',nCl,' VS, u mmol, u%',ub(nCl))
+# langsung (Mohr): V = nCl/0.1, u: buret 0.02 mL & c 0.1 %
+for nCl in (3.832,1.0):
+    u=math.sqrt((0.02*0.1)**2+(nCl*0.001)**2); pr('n8 langsung',nCl,u/nCl*100)
+# pembakuan KSCN: 25,00 mL AgNO3 0,1000 -> 31,28 mL KSCN
+cS=25*0.1/31.28; pr('n8 c KSCN',cS)
+# n9 Fajans pKa indikator
+for pH in (4,5,6,7,8):
+    pr('n9 pH',pH,' fluoresein (6,4)',round(10**-6.4/(10**-6.4+10**-pH),3),' DCF (4,0)',round(10**-4.0/(10**-4.0+10**-pH),3))
+# luas permukaan AgCl 2,5 mmol
+mA=2.5e-3*AgClM; rho=5.56e6  # g/m3
+for d in (0.05e-6,1e-6,10e-6):
+    a=6/(rho*d); pr('n9 d',d,' m2/g',a,' total m2',a*mA,' mol zat warna 1 per nm2',a*mA/1e-18/6.022e23)
+# n10 Liebig sianida
+nAg=4.35*0.0100; nCN=2*nAg; pr('n10 CN mmol',nCN,' mg',nCN*26.017,' mg/L (100 mL)',nCN*26.017/0.1)
+pr('n10 1 mL AgNO3 0,0100 = mg CN',0.0100*2*26.017)
+# n11 klorinitas
+nX=19.70*0.2800; mCl=nX*A['Cl']; ms=10.00*1.025
+pr('n11 mmol',nX,' mg Cl',mCl,' g/kg',mCl/ms,' S',1.80655*mCl/ms)
+# Gran dengan acuan 400 mV supaya angka mudah dibaca: G = (V0+V)*10^((E-400)/59,16)
+gg=[(V,E,(Va+V)*10**((E-400)/59.16)) for V,E,_ in gd]
+x=np.array([g[0] for g in gg]); y=np.array([g[2] for g in gg]); m,c=np.polyfit(x,y,1)
+pr('n4b',[(V,E,round(G,2)) for V,E,G in gg],' slope',m,' Ve',-c/m)

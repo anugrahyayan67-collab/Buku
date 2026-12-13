@@ -121,7 +121,7 @@ Keduanya tetap karena [Cl⁻] dibuat tetap (biasanya jenuh). Elektrolitnya merem
 ::: {.contoh}
 **Contoh 12.11 · Melihat kurva titrasi Bab 10 dengan voltmeter**
 
-Titrasi 50,00 mL NaCl 0,0500 M dengan AgNO₃ 0,1000 M (Contoh 10.3) diikuti dengan kawat perak terhadap SCE. Hitung potensial sel pada pAg 8,31; 5,87; 4,87; 3,87; dan 2,20.
+Titrasi 50,00 mL NaCl 0,0500 M dengan AgNO₃ 0,1000 M (Contoh 10.5) diikuti dengan kawat perak terhadap SCE. Hitung potensial sel pada pAg 8,31; 5,87; 4,87; 3,87; dan 2,20.
 
 **Perkiraan.** *E* = 0,7996 − 0,0592 pAg − 0,241 = 0,559 − 0,0592 pAg. Lompatan pAg dua satuan di dekat titik ekuivalen menjadi sekitar 0,12 V.
 

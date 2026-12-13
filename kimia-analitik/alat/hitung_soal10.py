@@ -59,20 +59,35 @@ q('Sampel klorida akan dititrasi dengan AgNO₃ 0,1000 M memakai buret 50 mL. Su
 print('10.1',c)
 
 # 10.2
+
+def gD(I): sI=math.sqrt(I); return 10**(-0.51*(sI/(1+sI)-0.3*I))
+q('Hitung kelarutan AgBr (*K*sp 5,0 × 10⁻¹³) dalam air murni dan dalam HNO₃ 0,10 M (μ = 0,10), memakai persamaan Davies. Berapa persen kenaikannya?', f'air: {e(math.sqrt(5e-13),3)} M; μ 0,10: γ = {f(gD(0.1),3)}, *s* = {e(math.sqrt(5e-13)/gD(0.1),3)} M; naik {f((1/gD(0.1)-1)*100,0)} %', key='aktivitas')
+b1_,b2_,b3_=10**3.31,10**5.31,10**5.35
+sT=lambda c: K['AgCl']*(1/c+b1_+b2_*c+b3_*c*c)
+q('Dengan tetapan kompleks perak–klorida subbab 10.1 (log β₁ 3,31; log β₂ 5,31; log β₃ 5,35), hitung kelarutan total AgCl bila [Cl⁻] = 0,050 M dan 0,50 M. Spesies apa yang dominan pada masing-masing? Berapa kali kelarutan pada 0,50 M dibanding kelarutan minimum?', f'0,050 M: {e(sT(0.05),2)} M (AgCl₂⁻ dominan, AgCl(aq) masih berarti); 0,50 M: {e(sT(0.5),2)} M (AgCl₂⁻ dan AgCl₃²⁻); {f(sT(0.5)/sT(1/math.sqrt(b2_)),0)} kali minimum ({e(sT(1/math.sqrt(b2_)),2)} M)', key='kompleks')
+q('Pada gravimetri perak sebagai AgCl, seorang praktikan menambahkan HCl pekat sangat berlebih "supaya pasti semua mengendap". Apa yang terjadi dan mengapa?', 'kelarutan AgCl justru naik karena terbentuk AgCl₂⁻ dan AgCl₃²⁻ (di atas sekitar 10⁻² M Cl⁻); hasil terlalu rendah. Kelebihan secukupnya, [Cl⁻] sekitar 10⁻³–10⁻² M')
 sub('Kurva titrasi pengendapan')
 vs=(0,10,20,24.5,25,25.5,30,40)
 r=[pA(v,0.1,25,0.1,K['AgBr']) if v>0 else None for v in vs]
 q('Sebanyak 25,00 mL NaBr 0,1000 M dititrasi dengan AgNO₃ 0,1000 M. Hitung pAg dan pBr pada 10,00; 20,00; 24,50; 25,00; 25,50; 30,00; dan 40,00 mL.', '; '.join(f'{v} mL: pAg {f(p,2)}, pBr {f(12.30-p,2)}' for v,p in zip(vs[1:],r[1:])))
-q('Untuk titrasi soal sebelumnya, hitung dengan persamaan (10.e2) volume yang memberi pAg 9,00; 7,00; dan 5,00.', '; '.join(f(Vp(p,0.1,25,0.1,K['AgBr']),3)+' mL' for p in (9,7,5)))
+q('Untuk titrasi soal sebelumnya, hitung dengan persamaan (10.3) volume yang memberi pAg 9,00; 7,00; dan 5,00.', '; '.join(f(Vp(p,0.1,25,0.1,K['AgBr']),3)+' mL' for p in (9,7,5)))
 r2=[pA(v,0.05,40,0.08,K['AgSCN']) for v in (10,24.9,25,25.1)]
 q('Sebanyak 40,00 mL KSCN 0,0500 M dititrasi dengan AgNO₃ 0,0800 M. Hitung pAg pada 10,00; 24,90; 25,00; dan 25,10 mL.', '; '.join(f(x,2) for x in r2))
 r3=[pA(v,0.02,50,0.02,K['AgCl']) for v in (49.5,49.9,50,50.1,50.5)]
 q('Sebanyak 50,00 mL NaCl 0,0200 M dititrasi dengan AgNO₃ 0,0200 M. Hitung pAg pada 49,50; 49,90; 50,00; 50,10; dan 50,50 mL. Bandingkan pAg pada 49,90 mL dengan hasil pendekatan stoikiometri, dan jelaskan selisihnya.', '; '.join(f(x,2) for x in r3)+f'; pendekatan memberi [Cl⁻] = 0,002 mmol/99,9 mL = 2,0 × 10⁻⁵, pAg {f(9.745-(-math.log10(0.002/99.9)),2)}; neraca massa lengkap memperhitungkan AgCl yang larut kembali (√*K*sp sebanding dengan sisa Cl⁻)', key='kurva')
 q('Mengapa pAg + pCl = p*K*sp berlaku di setiap titik kurva setelah tetes pertama titran, tetapi tidak sebelum titrasi dimulai?', 'hubungan *K*sp hanya berlaku bila larutan setimbang dengan endapan AgCl; sebelum ada endapan, [Ag⁺][Cl⁻] < *K*sp')
-q('Turunkan persamaan (10.e2) dari neraca massa perak dan klorida.', 'Ag total = [Ag⁺](V+V_X) + n(AgCl); Cl total = [Cl⁻](V+V_X) + n(AgCl); dikurangkan: C_Ag V − C_X V_X = ([Ag⁺] − [Cl⁻])(V + V_X); disusun untuk V')
+q('Turunkan persamaan (10.3) dari neraca massa perak dan klorida.', 'Ag total = [Ag⁺](V+V_X) + n(AgCl); Cl total = [Cl⁻](V+V_X) + n(AgCl); dikurangkan: C_Ag V − C_X V_X = ([Ag⁺] − [Cl⁻])(V + V_X); disusun untuk V')
 print('10.2',r,r2,r3)
 
 # 10.3
+
+gk=[]
+for V in (33.0,34.0,35.0,36.0):
+    E=round((558-59.16*pA(V,0.05*31.40/40,40,0.05,K['AgCl'])),1); gk.append((V,E,(40+V)*10**((E-400)/59.16)))
+n_=len(gk); sx=sum(g[0] for g in gk); sy=sum(g[2] for g in gk); sxx=sum(g[0]**2 for g in gk); sxy=sum(g[0]*g[2] for g in gk)
+mg=(n_*sxy-sx*sy)/(n_*sxx-sx*sx); cg=(sy-mg*sx)/n_
+q('Sebanyak 40,00 mL larutan klorida dititrasi dengan AgNO₃ 0,0500 M memakai elektrode perak. Sesudah titik ekuivalen terbaca: '+'; '.join(f'{f(V,2)} mL, {f(E,1)} mV' for V,E,_ in gk)+'. Dengan $G = (40{,}00 + V)\\cdot 10^{(E - 400)/59{,}16}$ (*E* dalam mV), tentukan *V*e dan [Cl⁻].', 'G = '+'; '.join(f(g[2],2) for g in gk)+f'; *V*e = {f(-cg/mg,2)} mL; [Cl⁻] = {f(-cg/mg*0.05/40,5)} M', key='gran')
+q('Elektrode perak dengan *E*°′ = 0,558 V (terhadap kalomel jenuh). Hitung *E* di titik ekuivalen titrasi klorida dan titrasi iodida (pAg 4,87 dan 8,04). Mengapa nilai *E*°′ yang tepat tidak diperlukan untuk menemukan titik ekuivalen?', f'{f(558-59.16*4.87,0)} mV dan {f(558-59.16*8.04,0)} mV; titik ekuivalen ditentukan dari bentuk kurva (titik belok) atau perpotongan garis Gran, dan *E*°′ hanya menggeser kurva atau mengubah kemiringan garis')
 sub('Faktor yang menentukan ketajaman titik akhir')
 jj=[(C,pA(24.95,C/2,50,C,K['AgCl'])-pA(25.05,C/2,50,C,K['AgCl'])) for C in (0.2,0.1,0.05)]
 q('Hitung lompatan pAg antara 99,8 % dan 100,2 % titik ekuivalen untuk titrasi 50,00 mL klorida *C*/2 dengan AgNO₃ *C*, untuk *C* = 0,2; 0,1; dan 0,05 M.', '; '.join(f'{f(C,2)} M: {f(j,2)}' for C,j in jj))
@@ -83,6 +98,12 @@ q('Titran AgNO₃ 0,00500 M dipakai untuk 50,00 mL halida 0,00250 M. Hitung lomp
 print('10.3',jj,jb)
 
 # 10.4
+
+rows=[]
+for p in (7.0,6.0,5.0,4.0):
+    ag=10**-p; x=K['AgBr']/ag; rows.append(f'pAg {f(p,1)}: {f((ag-x)*75/2.5*100,3)} %')
+q('Sebanyak 50,00 mL NaBr 0,0500 M dititrasi dengan AgNO₃ 0,1000 M (volume di titik akhir sekitar 75 mL). Hitung galat titik akhir bila titrasi dihentikan pada pAg 7,0; 6,0; 5,0; dan 4,0. Bandingkan jendela pAg untuk ±0,1 % dengan jendela klorida pada Contoh 10.9.', '; '.join(rows)+f'; jendela ±0,1 %: pAg {f(brentq(lambda p:(10**-p-K["AgBr"]/10**-p)*75/2.5*100-0.1,2,10),2)}–{f(brentq(lambda p:(10**-p-K["AgBr"]/10**-p)*75/2.5*100+0.1,2,12),2)}, jauh lebih lebar dari klorida (4,42–5,33) karena *K*sp AgBr lebih kecil', key='galatpag')
+q('Mengapa titik akhir yang terlalu dini dan terlalu lambat sebesar satu satuan pAg dari titik ekuivalen tidak memberi galat yang sama besar?', 'sebelum titik ekuivalen galat ditentukan oleh [X⁻] = *K*sp/[Ag⁺], sesudahnya oleh [Ag⁺]; kurva tidak simetris dalam galat kecuali di sekitar pAg = ½p*K*sp, dan pada pAg jauh dari titik ekuivalen suku yang satu tumbuh sepuluh kali per satuan pAg')
 sub('Titrasi campuran halida')
 ag=K['AgCl']/0.1; i=K['AgI']/ag
 q('Larutan berisi I⁻ 0,0100 M dan Cl⁻ 0,1000 M. Abaikan perubahan volume. Berapa [Ag⁺] saat AgCl mulai mengendap, dan berapa persen I⁻ yang belum mengendap?', f'[Ag⁺] = {e(ag,2)} M; [I⁻] = {e(i,2)} M, {e(i/0.01*100,2)} %')
@@ -101,6 +122,12 @@ q('Mengapa titik ekuivalen kedua pada titrasi campuran iodida dan klorida tidak 
 print('10.4',ag,i,b2,x,y)
 
 # 10.5
+
+fK=AgCl/KCl; fB=AgBr/KBr
+import numpy as _np
+a_,b_=_np.linalg.solve([[1,1],[fK,fB]],[0.3000,0.5200])
+q('Sebanyak 0,3000 g campuran yang hanya berisi KCl dan KBr menghasilkan 0,5200 g endapan AgCl + AgBr. Hitung % KCl dan % KBr. Berapa faktor pembesar galat penimbangan endapan terhadap massa KBr?', f'KCl {f(a_/0.3*100,1)} %; KBr {f(b_/0.3*100,1)} %; faktor gravimetri {f(fK,4)} dan {f(fB,4)}, pembesar 1/({f(fK,4)} − {f(fB,4)}) = {f(1/(fK-fB),2)}', key='taklangsung')
+q('Mengapa analisis tidak langsung Cl⁻/Br⁻ dari mol dan massa tetap memberi hasil yang benar walaupun bromida dan klorida membentuk kristal campuran?', 'kedua pengukuran (mol Ag⁺ total dan massa endapan total) tidak bergantung pada bagaimana Cl dan Br tersusun dalam endapan; kristal campuran hanya mengganggu pemisahan dua titik ekuivalen')
 sub('Metode Mohr')
 for cr in (0.0050,0.0010):
     pass
@@ -115,6 +142,12 @@ q('Mengapa Ag⁺ tidak dapat dititrasi langsung dengan NaCl memakai indikator kr
 print('10.5',ag5,a)
 
 # 10.6
+
+agE=math.sqrt(K['Ag2CrO4']/0.0025); rr=[]
+for pH in (7.0,7.5,8.0):
+    nh=0.050*10**-9.25/(10**-pH+10**-9.25); al=1/(1+10**3.31*nh+10**7.22*nh*nh); rr.append((pH,nh,al,(agE/al-K['AgCl']/agE)*100/2.5*100))
+q('Air limbah mengandung amonium total 0,050 M. Titrasi Mohr: kromat 0,0025 M, 2,50 mmol Cl⁻, 100 mL di titik akhir. Hitung galat titik akhir pada pH 7,0; 7,5; dan 8,0 (p*K*a NH₄⁺ 9,25; log β₁ 3,31; log β₂ 7,22). Sampai pH berapa titrasi masih dapat diterima?', '; '.join(f'pH {f(p,1)}: [NH₃] {e(n,2)} M, α_Ag {f(a,3)}, galat +{f(g,2)} %' for p,n,a,g in rr)+'; hanya sekitar pH 7 atau lebih rendah (atau pakai Volhard)', key='amonium')
+q('Dengan kromat 0,0050 M, pada pH berapa Ag₂O mulai mengendap ketika [Ag⁺] mencapai nilai titik akhir ([Ag⁺][OH⁻] = 2,0 × 10⁻⁸)?', f'[Ag⁺] = {e(math.sqrt(K["Ag2CrO4"]/0.005),2)} M; pH {f(14+math.log10(2e-8/math.sqrt(K["Ag2CrO4"]/0.005)),2)}')
 sub('Metode Volhard')
 q('Sebanyak 25,00 mL larutan AgNO₃ dititrasi dengan KSCN 0,0950 M sampai 26,30 mL. Hitung konsentrasi AgNO₃.', f'{f(26.30*0.095/25,5)} M')
 q('Sebanyak 0,3500 g sampel bromida dilarutkan, diasamkan, ditambah 40,00 mL AgNO₃ 0,1000 M, lalu dititrasi balik dengan KSCN 0,1000 M sampai 11,25 mL. Hitung % Br. Mengapa AgBr tidak perlu disaring?', f'{f((4.0-1.125)*Br/350*100,2)} %; AgBr tidak lebih larut dari AgSCN, sehingga tidak bereaksi dengan SCN⁻')
@@ -122,13 +155,19 @@ fescn=6.4e-6
 res=[]
 for fe in (0.010,0.10):
     scn=fescn/(10**3.03*fe); ag=K['AgSCN']/scn; cl=K['AgCl']/ag; res.append((fe,scn,cl))
-q('Ulangi Contoh 10.10 dengan [Fe³⁺] = 0,10 M (bukan 0,010 M). Berapa [Cl⁻] yang dilepaskan AgCl, dan berapa galatnya untuk 3,832 mmol Cl⁻ dalam 100 mL? Apa kesimpulanmu?', f'[SCN⁻] = {e(res[1][1],2)} M; [Cl⁻] = {e(res[1][2],2)} M; galat {f(-res[1][2]*100/3.832*100,3)} %; menaikkan Fe³⁺ sepuluh kali mengecilkan galat sepuluh kali', key='volhard')
+q('Ulangi Contoh 10.16 dengan [Fe³⁺] = 0,10 M (bukan 0,010 M). Berapa [Cl⁻] yang dilepaskan AgCl, dan berapa galatnya untuk 3,832 mmol Cl⁻ dalam 100 mL? Apa kesimpulanmu?', f'[SCN⁻] = {e(res[1][1],2)} M; [Cl⁻] = {e(res[1][2],2)} M; galat {f(-res[1][2]*100/3.832*100,3)} %; menaikkan Fe³⁺ sepuluh kali mengecilkan galat sepuluh kali', key='volhard')
 q('Sebanyak 10,00 mL larutan yang mengandung I⁻ ditambah 25,00 mL AgNO₃ 0,0500 M, lalu tawas besi(III) dan dititrasi dengan KSCN 0,0400 M sampai 8,60 mL. Hitung [I⁻]. Mengapa tawas besi baru ditambahkan setelah AgNO₃?', f'{f((1.25-8.60*0.04)/10,5)} M; Fe³⁺ mengoksidasi I⁻ menjadi I₂, tetapi setelah semua I⁻ terikat sebagai AgI tidak ada lagi I⁻ bebas')
 q('Sebutkan dua anion yang mengganggu metode Mohr tetapi tidak mengganggu metode Volhard, dan jelaskan mengapa.', 'misalnya karbonat, oksalat, fosfat, arsenat: dalam larutan netral membentuk garam perak yang sukar larut, dalam HNO₃ terprotonkan dan tidak mengendap')
 q('Mengapa oksida nitrogen harus diusir dari larutan paduan perak dalam HNO₃ sebelum titrasi Volhard?', 'HNO₂ bereaksi dengan SCN⁻ membentuk senyawa merah yang meniru warna FeSCN²⁺, sehingga titik akhir muncul terlalu dini')
 print('10.6',res)
 
 # 10.7
+
+def ub_(VAg,nCl):
+    nAg=VAg*0.1; nS=nAg-nCl; u=math.sqrt((0.03*0.1)**2+(nAg*0.001)**2+(0.02*0.1)**2+(nS*0.001)**2); return nS/0.1,u/nCl*100
+r25=ub_(25,2.0); r50=ub_(50,2.0)
+q('Sampel diperkirakan mengandung 2,0 mmol Cl⁻ dan dianalisis dengan metode Volhard (AgNO₃ 0,1000 M dan KSCN 0,1000 M, masing-masing ±0,1 %; pipet ±0,03 mL; buret ±0,02 mL). Bandingkan ketidakpastian relatif hasil bila AgNO₃ yang ditambahkan 25,00 mL dan 50,00 mL. Mana yang kamu pilih?', f'25,00 mL: KSCN {f(r25[0],2)} mL, ±{f(r25[1],2)} %; 50,00 mL: KSCN {f(r50[0],2)} mL, ±{f(r50[1],2)} %; pilih 25,00 mL (25 % berlebih)', key='balik')
+q('Pada titrasi langsung Ag⁺ dengan SCN⁻, warna merah muncul lalu hilang lagi ketika labu dikocok. Jelaskan dan sebutkan akibatnya bila analis berhenti pada warna pertama.', 'AgSCN menyerap Ag⁺ berlebih di permukaannya sebelum titik ekuivalen; SCN⁻ yang membentuk FeSCN²⁺ setempat kemudian bereaksi dengan Ag⁺ yang dilepaskan saat dikocok. Berhenti pada warna pertama memberi titik akhir terlalu dini (hasil perak terlalu rendah)')
 sub('Metode Fajans')
 q('Sebanyak 20,00 mL larutan KCl dititrasi dengan AgNO₃ 0,0500 M memakai diklorofluoresein sampai 18,75 mL. Hitung konsentrasi KCl dalam g/L.', f'{f(18.75*0.05/20*KCl,3)} g/L')
 q('Jelaskan perubahan muatan permukaan AgCl selama titrasi klorida dengan Ag⁺ dan hubungannya dengan perubahan warna fluoresein.', 'sebelum titik ekuivalen permukaan menyerap Cl⁻ (negatif), zat warna anion tetap di larutan (kuning kehijauan); sesudahnya permukaan menyerap Ag⁺ (positif), anion zat warna teradsorpsi sebagai ion lawan dan berwarna merah muda')
@@ -140,6 +179,10 @@ q('Mengapa dekstrin ditambahkan pada titrasi Fajans?', 'dekstrin melindungi kolo
 print('10.7',nn/25.94)
 
 # 10.8
+
+q('Hitung fraksi anion fluoresein (p*K*a ≈ 6,4) dan diklorofluoresein (p*K*a ≈ 4,0) pada pH 6,5. Indikator mana yang aman dipakai, dan mengapa fluoresein di sini berisiko memberi titik akhir yang kabur?', f'fluoresein {f(1/(1+10**(6.4-6.5)),2)}; diklorofluoresein {f(1/(1+10**(4.0-6.5)),3)}; diklorofluoresein; hanya sekitar separuh fluoresein berupa anion yang teradsorpsi, sehingga perubahan warna lemah dan bergeser', key='indikator')
+q('Endapan AgBr (massa jenis 6,47 g/cm³) berupa butiran kubus 0,10 µm. Hitung luas permukaan per gram. Berapa kali lebih besar dibanding butiran 5 µm?', f'{f(6/(6.47e6*0.1e-6),1)} m²/g; {f(5/0.1,0)} kali')
+q('Mengapa ion nitrat tidak teradsorpsi kuat pada AgCl yang bermuatan positif, sedangkan anion fluoresein teradsorpsi?', 'menurut kaidah Paneth–Fajans–Hahn, ion yang membentuk senyawa paling sukar larut dengan ion kisi teradsorpsi paling kuat; AgNO₃ sangat larut, sedangkan garam perak zat warna itu sukar larut')
 sub('Penerapan: klorida dalam air, garam, dan makanan')
 q('Sebanyak 50,00 mL air payau dititrasi dengan AgNO₃ 0,0282 M (metode Mohr) sampai 21,45 mL; blanko 0,15 mL. Hitung klorida dalam mg/L.', f'{f((21.45-0.15)*0.0282*Cl/0.05,0)} mg/L')
 q('Sebanyak 2,000 g keju dihancurkan, dipanaskan dengan HNO₃ dan 25,00 mL AgNO₃ 0,1000 M, lalu sisa perak dititrasi dengan KSCN 0,1000 M sampai 13,30 mL. Hitung % NaCl.', f'{f((2.5-1.33)*NaCl/2000*100,2)} %')
@@ -149,6 +192,10 @@ q('Salinitas air laut dahulu dihitung dari klorinitas Cl (‰) dengan S = 1,8065
 q('Garam beryodium mengandung KIO₃ sekitar 30–80 mg/kg. Apakah iodat ikut terhitung pada penentuan NaCl dengan metode Mohr? Hitung galatnya bila garam mengandung 50 mg KIO₃/kg (anggap AgIO₃ ikut mengendap).', f'iodat dapat mengendap sebagai AgIO₃ (*K*sp 3,1 × 10⁻⁸), tetapi jumlahnya {f(50/M("KIO3")/(1e6/NaCl)*100,4)} % dari mol NaCl, dapat diabaikan', key='yodium')
 q('Pilih metode argentometri untuk: (a) klorida dalam air sumur netral yang jernih; (b) klorida dalam sampel asam yang mengandung fosfat; (c) bromida dalam sediaan obat yang jernih; (d) klorida dalam limbah berwarna gelap. Jelaskan singkat.', '(a) Mohr; (b) Volhard (balik, AgCl disaring); (c) Fajans dengan eosin; (d) potensiometri dengan elektrode perak (atau Volhard setelah pengenceran bila warnanya cukup hilang)')
 print('10.8')
+
+mS=5.00*1.024; nX=18.10*0.1500
+q('Sebanyak 5,00 mL air laut (massa jenis 1,024 g/mL) memerlukan 18,10 mL AgNO₃ 0,1500 M. Hitung klorinitas (g/kg) dan salinitas (*S* = 1,80655 Cl). Bila buret hanya teliti ±0,02 mL, berapa ketidakpastian salinitas dari buret saja? Apakah cukup untuk oseanografi?', f'Cl = {f(nX*Cl/mS,2)} g/kg; *S* = {f(1.80655*nX*Cl/mS,2)}; ±{f(1.80655*nX*Cl/mS*0.02/18.10,3)} dari buret saja, terlalu besar (diperlukan sekitar ±0,003)', key='salinitas')
+q('Mengapa titrasi perak pada air laut disebut menentukan "klorinitas", bukan kadar klorida?', 'titrasi juga mengendapkan Br⁻ dan I⁻; hasilnya halida total yang dinyatakan sebagai klorida setara')
 
 NOTE='> Data: massa atom dari Lampiran A; *K*sp dari Lampiran B dan p*K*a dari Lampiran C, semua pada 25 °C; *K*f FeSCN²⁺ = 10³·⁰³. Abaikan aktivitas kecuali disebut. Soal bertanda **[P]** dibahas di akhir bab.'
 lines=[]

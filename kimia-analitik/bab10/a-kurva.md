@@ -73,8 +73,64 @@ Hitung tetapan reaksi titrasi, [Ag⁺] di titik ekuivalen, dan fraksi analit yan
 **Memahami hasil.** Semuanya memenuhi batas 0,1 % dari subbab 8.3, bahkan AgCl yang paling larut. Bandingkan dengan Contoh 8.5: untuk pengendapan 1 : 1 syaratnya *K*sp ≤ (0,001*C*)², yaitu 2,5 × 10⁻⁹ pada 0,05 M. AgCl lolos dengan selisih sekitar 14 kali, tidak banyak. Karena *f* = √*K*sp/*C* sebanding dengan 1/*C*, mengencerkan sepuluh kali sudah membuat klorida mendekati batas. Itu sebabnya klorida dalam air minum yang encer (sekitar 10⁻³ M) dititrasi dengan titran encer dan memerlukan koreksi blanko yang cermat (subbab 10.8).
 :::
 
+**Kelarutan yang sebenarnya: aktivitas dan kompleks.** Rumus *f* = √*K*sp/*C* memakai dua penyederhanaan, dan seorang analis perlu tahu kapan keduanya mulai menipu. Yang pertama: *K*sp termodinamika ditulis dengan **aktivitas** (subbab 4.12 dan 4.13). Larutan di titik ekuivalen bukan air murni. Titrasi NaCl dengan AgNO₃ menghasilkan NaNO₃ dalam jumlah setara dengan analit, dan metode Volhard bekerja dalam HNO₃ sekitar 0,5–1 M. Dalam larutan seperti itu koefisien aktivitas Ag⁺ dan Cl⁻ lebih kecil dari satu, sehingga hasil kali **konsentrasi** yang setimbang dengan endapan lebih besar dari *K*sp: [Ag⁺][Cl⁻] = *K*sp/(γ_Ag γ_Cl). Yang kedua: perak dalam larutan tidak hanya berada sebagai Ag⁺. Dengan klorida ia membentuk serangkaian kompleks, dengan tetapan bertahap kira-kira
+
+$$\begin{aligned}
+\text{Ag}^+ + \text{Cl}^- &\rightleftharpoons \text{AgCl(aq)} & \log K_1 &= 3{,}31\\
+\text{AgCl(aq)} + \text{Cl}^- &\rightleftharpoons \text{AgCl}_2^- & \log K_2 &= 2{,}00\\
+\text{AgCl}_2^- + \text{Cl}^- &\rightleftharpoons \text{AgCl}_3^{2-} & \log K_3 &= 0{,}04
+\end{aligned}$$
+
+Kelarutan total perak adalah jumlah semua spesies itu, persis seperti gagasan umum di subbab 5.5. Setiap suku dapat ditulis dengan *K*sp dan tetapan keseluruhan β (subbab 4.10), karena [Ag⁺] = *K*sp/[Cl⁻]:
+
+$$s = \frac{K_\text{sp}}{[\text{Cl}^-]} + K_\text{sp}\beta_1 + K_\text{sp}\beta_2[\text{Cl}^-] + K_\text{sp}\beta_3[\text{Cl}^-]^2 \qquad \text{(10.1)}$$
+
+Suku pertama turun ketika klorida bertambah (efek ion senama), suku kedua tetap (AgCl(aq) adalah "molekul" netral yang konsentrasinya tidak bergantung pada [Cl⁻] selama ada endapan), dan suku ketiga dan keempat naik. Akibatnya kelarutan punya **minimum**. Dua contoh berikut menghitung seberapa besar kedua koreksi itu.
+
 ::: {.contoh}
-**Contoh 10.2 · Membakukan perak nitrat dengan natrium klorida**
+**Contoh 10.2 · AgCl dalam larutan bergaram**
+
+Hitung kelarutan AgCl (*s* = [Ag⁺] = [Cl⁻], abaikan kompleks) dalam air murni dan dalam larutan berkekuatan ion 0,010; 0,10; dan 0,50 M (misalnya NaNO₃ atau HNO₃). Pakai persamaan Davies, log γ = −0,51*z*²[√μ/(1 + √μ) − 0,3μ], untuk kedua ion. Apa artinya bagi titik ekuivalen titrasi klorida?
+
+**Perkiraan.** Pada μ = 0,1, γ ion bermuatan satu sekitar 0,8. Maka *s* = √*K*sp/γ naik sekitar 1/0,8, yaitu sekitar 25 %.
+
+**Penyelesaian.** Karena γ_Ag = γ_Cl = γ, *s*² γ² = *K*sp, sehingga *s* = √*K*sp/γ.
+
+| μ (M) | 0 | 0,010 | 0,10 | 0,50 |
+|---|---|---|---|---|
+| γ (Davies) | 1 | 0,902 | 0,781 | 0,733 |
+| *s* (M) | 1,34 × 10⁻⁵ | 1,49 × 10⁻⁵ | 1,72 × 10⁻⁵ | 1,83 × 10⁻⁵ |
+| kenaikan | | 11 % | 28 % | 36 % |
+
+**Memahami hasil.** Kenaikan sepertiga dari kelarutan terdengar besar, tetapi lihat ukuran yang penting bagi analis: fraksi yang tidak mengendap. Pada 0,05 M, *f* naik dari 0,027 % menjadi sekitar 0,034 % (μ 0,1). Masih jauh di bawah 0,1 %. Jadi untuk titrasi pada konsentrasi biasa, mengabaikan aktivitas menggeser pAg titik ekuivalen hanya sekitar 0,1 satuan (dari 4,87 ke sekitar 4,76) dan tidak mengubah kesimpulan. Koreksi aktivitas menjadi penting pada dua keadaan: larutan yang sangat encer (karena *f* sudah dekat batas) dan pengukuran pAg dengan elektrode, yang menanggapi **aktivitas** Ag⁺, bukan konsentrasinya (Bab 12).
+:::
+
+::: {.contoh}
+**Contoh 10.3 · Mengapa klorida berlebih justru melarutkan AgCl**
+
+Dengan (10.1) dan tetapan di atas (*K*sp 1,8 × 10⁻¹⁰), hitung kelarutan total perak dalam larutan yang setimbang dengan AgCl padat bila [Cl⁻] = 1,0 × 10⁻⁴; 1,0 × 10⁻³; 1,0 × 10⁻²; 0,10; dan 1,0 M. Pada [Cl⁻] berapa kelarutannya minimum? Bandingkan dengan kelarutan dalam air murni.
+
+**Rencana.** Hitung β₁ = 10³·³¹, β₂ = 10⁵·³¹, β₃ = 10⁵·³⁵, lalu jumlahkan keempat suku. Minimum terjadi ketika turunan *s* terhadap [Cl⁻] nol; bila suku β₃ diabaikan, −*K*sp/[Cl⁻]² + *K*sp β₂ = 0, sehingga [Cl⁻]min = 1/√β₂.
+
+**Perkiraan.** 1/√β₂ = 10⁻²·⁶⁶ ≈ 2 × 10⁻³ M. Suku AgCl(aq) tetap *K*sp β₁ ≈ 1,8 × 10⁻¹⁰ × 2000 ≈ 4 × 10⁻⁷ M, jadi kelarutan minimum tidak mungkin di bawah itu.
+
+**Penyelesaian.**
+
+| [Cl⁻] (M) | [Ag⁺] | [AgCl(aq)] | [AgCl₂⁻] | [AgCl₃²⁻] | *s* total |
+|---|---|---|---|---|---|
+| 1,0 × 10⁻⁴ | 1,8 × 10⁻⁶ | 3,7 × 10⁻⁷ | 3,7 × 10⁻⁹ | 4 × 10⁻¹³ | 2,2 × 10⁻⁶ |
+| 1,0 × 10⁻³ | 1,8 × 10⁻⁷ | 3,7 × 10⁻⁷ | 3,7 × 10⁻⁸ | 4 × 10⁻¹¹ | 5,8 × 10⁻⁷ |
+| 1,0 × 10⁻² | 1,8 × 10⁻⁸ | 3,7 × 10⁻⁷ | 3,7 × 10⁻⁷ | 4,0 × 10⁻⁹ | 7,6 × 10⁻⁷ |
+| 0,10 | 1,8 × 10⁻⁹ | 3,7 × 10⁻⁷ | 3,7 × 10⁻⁶ | 4,0 × 10⁻⁷ | 4,4 × 10⁻⁶ |
+| 1,0 | 1,8 × 10⁻¹⁰ | 3,7 × 10⁻⁷ | 3,7 × 10⁻⁵ | 4,0 × 10⁻⁵ | 7,7 × 10⁻⁵ |
+
+Minimum berada pada [Cl⁻] = 2,2 × 10⁻³ M dengan *s* = 5,3 × 10⁻⁷ M, sekitar 25 kali lebih kecil dari kelarutan dalam air murni (1,34 × 10⁻⁵ M). Dalam NaCl 1 M, kelarutannya 7,7 × 10⁻⁵ M, hampir **enam kali lebih besar** dari dalam air murni.
+
+**Memahami hasil.** Grafik log *s* terhadap log [Cl⁻] berbentuk huruf V yang lebar: sisi kiri turun dengan kemiringan −1 (Ag⁺ bebas), dasar datar ditentukan oleh AgCl(aq), dan sisi kanan naik dengan kemiringan +1 lalu +2 (kompleks anion). Ada tiga pelajaran praktis. (1) Pada gravimetri klorida, perak ditambahkan **sedikit** berlebih; pada gravimetri perak, klorida juga hanya sedikit berlebih (sekitar 10⁻³ M), karena kelebihan besar melarutkan endapan kembali. (2) Larutan AgCl dalam HCl pekat atau air laut tidak bisa dihitung dengan *K*sp saja; perak di air laut hampir seluruhnya berupa kompleks klorida. (3) Pada titrasi, sebelum titik ekuivalen klorida berlebih, sehingga sedikit perak tersembunyi sebagai AgCl(aq) dan AgCl₂⁻. Jumlahnya, sekitar 4 × 10⁻⁷ M, kecil terhadap 1,34 × 10⁻⁵ M di titik ekuivalen, sehingga kurva subbab 10.2 tetap sah. Tetapan kompleks ini berbeda beberapa persepuluh satuan log antara sumber yang satu dan yang lain, tetapi bentuk huruf V dan letak minimumnya tidak berubah.
+:::
+
+::: {.contoh}
+**Contoh 10.4 · Membakukan perak nitrat dengan natrium klorida**
 
 Sebanyak 0,1462 g NaCl baku primer (*M* = 58,44 g/mol) dilarutkan dalam air dan dititrasi dengan larutan AgNO₃ sampai titik akhir pada 24,85 mL. Hitung konsentrasi AgNO₃. Gay-Lussac memakai "larutan normal" NaCl yang 100 mL-nya tepat mengendapkan 1 g perak. Berapa gram NaCl per liter larutan itu?
 
@@ -112,20 +168,20 @@ Seperti pada Bab 9, kurva dibagi menjadi daerah dengan soal kesetimbangan yang b
 
 Pendekatan di daerah 2 dan 4 mengabaikan endapan yang larut kembali. Di dekat titik ekuivalen, sumbangan itu menjadi sebanding dengan sisa stoikiometri, dan pendekatan gagal. Neraca massa memberi persamaan yang berlaku di seluruh kurva. Semua perak dan semua X⁻ yang tidak berada dalam endapan berada dalam larutan, dan endapan mengandung Ag dan X dalam jumlah yang sama. Maka selisih perak total dan X total sama dengan selisih keduanya dalam larutan:
 
-$$\frac{C_\text{Ag}V - C_\text{X}V_\text{X}}{V + V_\text{X}} = [\text{Ag}^+] - [\text{X}^-] \qquad \text{(10.1)}$$
+$$\frac{C_\text{Ag}V - C_\text{X}V_\text{X}}{V + V_\text{X}} = [\text{Ag}^+] - [\text{X}^-] \qquad \text{(10.2)}$$
 
 Seperti persamaan induk Bab 9, persamaan ini paling mudah dipakai dengan pAg sebagai masukan. Bila *d* = [Ag⁺] − *K*sp/[Ag⁺],
 
-$$V = V_\text{X}\,\frac{C_\text{X} + d}{C_\text{Ag} - d} \qquad \text{(10.2)}$$
+$$V = V_\text{X}\,\frac{C_\text{X} + d}{C_\text{Ag} - d} \qquad \text{(10.3)}$$
 
 ::: {.contoh}
-**Contoh 10.3 · Kurva titrasi klorida dengan perak nitrat**
+**Contoh 10.5 · Kurva titrasi klorida dengan perak nitrat**
 
 Sebanyak 50,00 mL NaCl 0,0500 M dititrasi dengan AgNO₃ 0,1000 M. Hitung pAg dan pCl pada 5,00; 10,00; 20,00; 24,00; 24,90; 25,00; 25,10; 26,00; dan 30,00 mL.
 
 **Perkiraan.** Titik ekuivalen di 25,00 mL, pAg = ½ × 9,74 = 4,87. Pada 20 mL tersisa 0,5 mmol Cl⁻ dalam 70 mL, [Cl⁻] ≈ 0,007, pCl ≈ 2,15, pAg ≈ 9,74 − 2,15 = 7,6. Pada 30 mL kelebihan 0,5 mmol Ag⁺ dalam 80 mL, pAg ≈ 2,2.
 
-**Penyelesaian.** p*K*sp AgCl = 9,74. Dengan pendekatan per daerah (dan diperiksa dengan (10.2)):
+**Penyelesaian.** p*K*sp AgCl = 9,74. Dengan pendekatan per daerah (dan diperiksa dengan (10.3)):
 
 | *V* AgNO₃ (mL) | 5,00 | 10,00 | 20,00 | 24,00 | 24,90 | 25,00 | 25,10 | 26,00 | 30,00 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -138,9 +194,9 @@ Contoh satu titik: pada 24,90 mL, Cl⁻ sisa = 2,500 − 2,490 = 0,010 mmol dala
 :::
 
 ::: {.contoh}
-**Contoh 10.4 · Volume dari pAg**
+**Contoh 10.6 · Volume dari pAg**
 
-Untuk titrasi Contoh 10.3, hitung dengan (10.2) volume AgNO₃ yang memberi pAg 6,00; 5,00; 4,87; 4,50; dan 3,00.
+Untuk titrasi Contoh 10.5, hitung dengan (10.3) volume AgNO₃ yang memberi pAg 6,00; 5,00; 4,87; 4,50; dan 3,00.
 
 **Perkiraan.** pAg 4,87 adalah titik ekuivalen, 25,00 mL. pAg 3,00 berarti kelebihan Ag⁺ 10⁻³ M dalam sekitar 75 mL, yaitu 0,075 mmol = 0,75 mL lewat titik ekuivalen.
 
@@ -149,12 +205,48 @@ Untuk titrasi Contoh 10.3, hitung dengan (10.2) volume AgNO₃ yang memberi pAg 
 **Memahami hasil.** Antara pAg 6 dan pAg 4,5 hanya ada 0,15 mL. Bila sebuah indikator mengubah warna di mana pun dalam rentang pAg itu, galatnya tidak lebih dari 0,5 %; bila di rentang 5,0–4,5, galatnya tidak lebih dari 0,1 %. Inilah cara memilih indikator untuk argentometri: cari pAg tempat indikator bekerja, lalu baca volumenya. Pada subbab 10.5–10.7 kita akan melihat bahwa ketiga indikator klasik masing-masing "mengukur" pAg dengan cara yang berbeda.
 :::
 
+**Mengukur pAg secara langsung.** Kurva di atas bukan hanya hasil hitungan. Kawat perak yang dicelupkan ke larutan adalah elektrode yang potensialnya mengikuti persamaan Nernst untuk Ag⁺ + e⁻ ⇌ Ag(s) (Bab 12). Terhadap elektrode pembanding kalomel jenuh, potensial sel pada 25 °C adalah
+
+$$E = E^{\circ\prime} + 0{,}05916 \log [\text{Ag}^+] = E^{\circ\prime} - 0{,}05916\,\text{pAg} \qquad \text{(10.4)}$$
+
+dengan *E*°′ sekitar 0,558 V (0,799 V untuk Ag⁺/Ag dikurangi 0,241 V untuk kalomel jenuh, ditambah koreksi aktivitas dan potensial sambungan cair yang tidak kita ketahui dengan tepat). Setiap penurunan pAg satu satuan menaikkan *E* sebesar 59,16 mV, sehingga lompatan 2 satuan pAg pada Contoh 10.5 terbaca sebagai lompatan sekitar 120 mV. Karena itu titrasi potensiometri dengan elektrode perak menjadi cara utama argentometri modern: elektrode tidak peduli warna sampel, bekerja pada sampel keruh, dan memperlihatkan semua titik ekuivalen pada campuran halida.
+
+Titik ekuivalen dicari dengan dua cara yang sudah kita kenal dari subbab 8.8: titik belok (turunan) dan plot Gran. Untuk pengendapan, fungsi Gran diperoleh dari neraca massa (10.2). Sesudah titik ekuivalen, [Cl⁻] dapat diabaikan terhadap [Ag⁺], sehingga (*V*X + *V*)[Ag⁺] = *C*Ag(*V* − *V*e). Mengganti [Ag⁺] dengan potensial dari (10.4) memberi
+
+$$G = (V_\text{X} + V)\,10^{E/S} = 10^{E^{\circ\prime}/S}\,C_\text{Ag}\,(V - V_\text{e}) \qquad \text{(10.5)}$$
+
+dengan *S* = 0,05916 V. Alur *G* terhadap *V* adalah garis lurus yang memotong sumbu *V* tepat di *V*e. Perhatikan bahwa *E*°′ hanya muncul dalam kemiringan. **Kita tidak perlu mengetahuinya** untuk menemukan *V*e, dan itu kebetulan yang sangat menguntungkan, karena *E*°′ elektrode perak yang nyata memang tidak pernah diketahui dengan tepat. Sebelum titik ekuivalen, cara yang sama dengan $(V_\text{X} + V)\cdot 10^{-E/S}$ memberi garis lain yang memotong sumbu di *V*e yang sama.
+
+::: {.contoh}
+**Contoh 10.7 · Titik ekuivalen argentometri dari turunan dan dari plot Gran**
+
+Sebanyak 50,00 mL larutan klorida dititrasi dengan AgNO₃ 0,1000 M memakai elektrode perak dan elektrode kalomel jenuh. Data di sekitar titik ekuivalen dan sesudahnya:
+
+| *V* (mL) | 24,40 | 24,50 | 24,60 | 24,70 | 24,80 | 26,00 | 27,00 | 28,00 | 29,00 |
+|---|---|---|---|---|---|---|---|---|---|
+| *E* (mV) | 190,2 | 205,7 | 247,1 | 323,5 | 344,0 | 395,8 | 409,5 | 418,2 | 424,5 |
+
+(a) Tentukan *V*e dari turunan kedua memakai lima titik pertama. (b) Tentukan *V*e dengan plot Gran dari empat titik terakhir. Untuk memudahkan angka, pakai $G = (50{,}00 + V)\cdot 10^{(E - 400\ \text{mV})/59{,}16\ \text{mV}}$; geseran 400 mV hanya mengalikan *G* dengan tetapan. (c) Hitung konsentrasi klorida.
+
+**Perkiraan.** Lompatan terbesar terjadi antara 24,60 dan 24,70 mL (76 mV), jadi *V*e sekitar 24,65 mL dan [Cl⁻] sekitar 24,6 × 0,1/50 ≈ 0,049 M.
+
+**Penyelesaian.** (a) Turunan pertama Δ*E*/Δ*V* pada titik tengah 24,45; 24,55; 24,65; 24,75 mL adalah 155; 414; 764; 205 mV/mL. Turunan kedua pada 24,50; 24,60; 24,70 mL adalah +2590; +3500; −5590 mV/mL². Tanda berubah antara 24,60 dan 24,70; interpolasi linear: *V*e = 24,60 + 0,10 × 3500/(3500 + 5590) = **24,64 mL**. (b) Nilai *G*:
+
+| *V* (mL) | 26,00 | 27,00 | 28,00 | 29,00 |
+|---|---|---|---|---|
+| *G* | 64,54 | 111,45 | 158,39 | 205,00 |
+
+Regresi linear memberi kemiringan 46,83 per mL dan perpotongan sumbu *V* di **24,62 mL**. (c) [Cl⁻] = 24,62 × 0,1000/50,00 = 0,04924 M.
+
+**Memahami hasil.** Kedua cara berselisih 0,02 mL, sekitar satu tetes kecil. Data ini dibuat dari *V*e sebenarnya 24,62 mL; turunan kedua meleset karena data diambil tiap 0,10 mL dan potensial di sekitar titik ekuivalen berubah sangat tajam sehingga interpolasi linear kasar. Plot Gran tidak memakai satu titik pun di dekat titik ekuivalen, tempat elektrode paling lambat mantap, dan tetap tepat. Uji yang menarik: bila kita salah menganggap *E*°′ 10 mV lebih besar, nilai *G* semua berubah dengan faktor yang sama, kemiringan berubah, tetapi perpotongannya tetap 24,62 mL. Kemiringan sendiri berguna sebagai pemeriksaan: kemiringan harus sebanding dengan *C*Ag menurut (10.5), sehingga garis yang melengkung menandakan masalah, misalnya kelebihan Ag⁺ yang teradsorpsi pada endapan atau elektrode yang belum mantap.
+:::
+
 <!-- GAMBAR NANTI: kurva titrasi 50,00 mL NaCl 0,0500 M dengan AgNO3 0,1000 M (0–35 mL), pAg (kiri) dan pCl (kanan) dengan cerminan terhadap pAg 4,87; tandai titik ekuivalen dan daerah stoikiometri -->
 
 ::: {.kuis}
 **Kuis cepat 10.2**
 
-(a) Berapa pAg pada 12,50 mL dalam titrasi Contoh 10.3? (b) Mengapa pAg sebelum titrasi tidak dapat dihitung, sedangkan pCl dapat?
+(a) Berapa pAg pada 12,50 mL dalam titrasi Contoh 10.5? (b) Mengapa pAg sebelum titrasi tidak dapat dihitung, sedangkan pCl dapat?
 :::
 
 ## 10.3 Faktor yang menentukan ketajaman titik akhir
@@ -185,15 +277,39 @@ Selain dua faktor itu, ada faktor yang khas endapan.
 - **Kecepatan pembentukan dan koagulasi.** Endapan koloid yang tetap tersebar memberi permukaan besar; ini merugikan pada metode Mohr dan Volhard, tetapi justru diperlukan pada metode Fajans (subbab 10.7).
 
 ::: {.contoh}
-**Contoh 10.5 · Seberapa kecil klorida yang masih dapat dititrasi?**
+**Contoh 10.8 · Seberapa kecil klorida yang masih dapat dititrasi?**
 
 Gunakan aturan bahwa titrasi dengan indikator memerlukan lompatan pAg sekitar 1 satuan antara 99,8 % dan 100,2 % titik ekuivalen. Dari tabel Otak-atik, perkirakan konsentrasi AgNO₃ terendah untuk klorida dan untuk iodida.
 
 **Perkiraan.** Klorida: 1,43 satuan pada 0,1 M, 0,21 pada 0,01 M. Batasnya di antara keduanya, lebih dekat ke 0,1 M. Iodida: masih 3,7 satuan pada 0,001 M, jadi jauh di bawahnya.
 
-**Penyelesaian.** Hitungan dengan (10.2) yang sama memberi lompatan 1,0 satuan untuk klorida pada AgNO₃ sekitar 0,057 M (analit sekitar 0,029 M); pada 0,05 M lompatannya 0,91. Untuk iodida, lompatan 1 satuan baru tercapai pada titran sekitar 4 × 10⁻⁵ M, konsentrasi yang begitu kecil sehingga masalah lain (adsorpsi, blanko, pengotor) lebih membatasi.
+**Penyelesaian.** Hitungan dengan (10.3) yang sama memberi lompatan 1,0 satuan untuk klorida pada AgNO₃ sekitar 0,057 M (analit sekitar 0,029 M); pada 0,05 M lompatannya 0,91. Untuk iodida, lompatan 1 satuan baru tercapai pada titran sekitar 4 × 10⁻⁵ M, konsentrasi yang begitu kecil sehingga masalah lain (adsorpsi, blanko, pengotor) lebih membatasi.
 
 **Memahami hasil.** Untuk klorida, "aturan praktis" titran sekitar 0,1 M bukan kebiasaan, tetapi akibat langsung *K*sp AgCl. Bila sampel lebih encer, analis punya tiga pilihan: memekatkan sampel (menguapkan), menurunkan kelarutan AgCl (menambahkan etanol), atau memakai deteksi potensiometri yang dapat menemukan titik belok kurva walaupun lompatannya kecil.
+:::
+
+**Dari pAg titik akhir ke galat titrasi.** Contoh 10.6 membaca volume dari pAg. Untuk memilih indikator, lebih berguna membalik pertanyaannya: bila titik akhir terjadi pada pAg tertentu, berapa galatnya? Neraca massa (10.2) menjawabnya langsung. Selisih Ag dan X total di titik akhir dibagi X yang dititrasi adalah galat relatif:
+
+$$E_\text{t} = \frac{([\text{Ag}^+] - [\text{X}^-])_\text{akhir}\,(V_\text{X} + V_\text{akhir})}{C_\text{X}V_\text{X}} \qquad \text{(10.6)}$$
+
+Galat positif berarti titik akhir **sesudah** titik ekuivalen (perak berlebih), negatif berarti sebelumnya. Gagasannya sama dengan galat indikator asam–basa di subbab 9.5: zat yang "salah tempat" di titik akhir dibagi jumlah analit. Di sana yang salah tempat adalah H⁺ atau OH⁻ berlebih; di sini Ag⁺ atau X⁻ yang masih dalam larutan.
+
+::: {.contoh}
+**Contoh 10.9 · Jendela pAg untuk galat 0,1 %**
+
+Untuk titrasi Contoh 10.5 (2,500 mmol Cl⁻, volume di titik akhir sekitar 75 mL), hitung galat titik akhir bila indikator berubah pada pAg 3,5; 4,0; 4,5; 5,0; 5,5; dan 6,0. Pada rentang pAg berapa galatnya tidak lebih dari ±0,1 %? Ulangi untuk klorida sepuluh kali lebih encer (0,2500 mmol dalam volume yang sama).
+
+**Perkiraan.** Galat 0,1 % berarti selisih 0,0025 mmol dalam 75 mL, yaitu 3,3 × 10⁻⁵ M. [Ag⁺] sebesar itu berarti pAg sekitar 4,5; [Cl⁻] sebesar itu berarti pCl 4,5 atau pAg sekitar 5,3. Jendelanya kira-kira pAg 4,5–5,3.
+
+**Penyelesaian.** Dengan (10.6), [Cl⁻] = 1,8 × 10⁻¹⁰/[Ag⁺]:
+
+| pAg akhir | 3,5 | 4,0 | 4,5 | 5,0 | 5,5 | 6,0 |
+|---|---|---|---|---|---|---|
+| galat (%) | +0,95 | +0,29 | +0,08 | −0,02 | −0,16 | −0,54 |
+
+Menyelesaikan *E*t = ±0,1 % memberi pAg **4,42 sampai 5,33**. Untuk 0,2500 mmol, selisih yang sama hanya boleh sepersepuluhnya, dan jendelanya menyempit menjadi pAg **4,82 sampai 4,93**, hampir hanya titik ekuivalen itu sendiri.
+
+**Memahami hasil.** Jendela 0,9 satuan pAg untuk larutan 0,05 M cukup lebar untuk ditemukan indikator; jendela 0,1 satuan untuk larutan 0,005 M praktis mustahil. Inilah cara kuantitatif mengatakan apa yang terlihat pada tabel Otak-atik dan Contoh 10.8. Sekarang kita punya ukuran untuk menilai setiap indikator: metode Mohr akan kita periksa dengan [Ag⁺] saat Ag₂CrO₄ mulai mengendap, metode Volhard dengan [SCN⁻] saat FeSCN²⁺ terlihat, dan keduanya diubah menjadi galat dengan persamaan yang sama ini.
 :::
 
 ::: {.kuis}
@@ -207,7 +323,7 @@ Gunakan aturan bahwa titrasi dengan indikator memerlukan lompatan pAg sekitar 1 
 Bila larutan mengandung dua halida, Ag⁺ mengendapkan lebih dulu halida yang membentuk endapan **paling tidak larut** (dalam ukuran [Ag⁺] yang diperlukan), persis seperti pengendapan bertingkat di subbab 4.5. Endapan kedua baru mulai terbentuk ketika [Ag⁺] cukup besar untuk melampaui *K*sp-nya. Bila *K*sp berbeda cukup jauh, kurva memperlihatkan dua lompatan dan kedua halida dapat ditentukan dari satu titrasi, biasanya secara potensiometri dengan elektrode perak.
 
 ::: {.contoh}
-**Contoh 10.6 · Iodida dan klorida dalam satu titrasi**
+**Contoh 10.10 · Iodida dan klorida dalam satu titrasi**
 
 Sebanyak 50,00 mL larutan berisi I⁻ 0,0500 M dan Cl⁻ 0,0800 M dititrasi dengan AgNO₃ 0,1000 M. (a) Pada volume berapa AgCl mulai mengendap, dan berapa fraksi iodida yang masih tersisa saat itu? (b) Hitung pAg pada 15,00; 24,90; 25,00; 40,00; 64,90; 65,00; dan 65,10 mL.
 
@@ -223,6 +339,22 @@ Sebanyak 50,00 mL larutan berisi I⁻ 0,0500 M dan Cl⁻ 0,0800 M dititrasi deng
 :::
 
 <!-- GAMBAR NANTI: kurva titrasi campuran I- 0,0500 M + Cl- 0,0800 M (50,00 mL) dengan AgNO3 0,1000 M, pAg terhadap V (0–75 mL); tandai titik ekuivalen I- (25 mL), dataran pAg 8,47 tempat AgCl mulai mengendap, dan titik ekuivalen Cl- (65 mL) -->
+
+**Bila titrasi tidak dapat memisahkan: analisis tidak langsung.** Bila dua halida tidak terpisah pada kurva (misalnya Br⁻ dan Cl⁻ karena kristal campuran, lihat kotak Awas berikut), kita masih dapat menentukan keduanya dengan **dua pengukuran yang bergantung pada keduanya secara berbeda**. Cara klasik: satu porsi sampel dititrasi untuk mendapatkan jumlah mol halida total, porsi lain diendapkan dan endapan campuran AgCl + AgBr ditimbang. Mol menghitung setiap halida sama; massa memberi bobot berbeda karena massa molar AgBr lebih besar 44,45 g/mol. Dua persamaan, dua yang tidak diketahui. Gagasan ini adalah pola umum analisis tidak langsung (subbab 7.7), dan kelemahannya juga umum: hasilnya bergantung pada **selisih** kecil, sehingga galat pengukuran diperbesar.
+
+::: {.contoh}
+**Contoh 10.11 · Klorida dan bromida dari mol dan massa**
+
+Sebanyak 0,4000 g sampel yang mengandung NaCl, NaBr, dan zat lembam dilarutkan. Satu porsi yang sama besarnya memerlukan 40,00 mL AgNO₃ 0,1000 M sampai titik ekuivalen (potensiometri); porsi lain diendapkan dengan AgNO₃ berlebih dan menghasilkan 626,6 mg endapan AgCl + AgBr kering. Hitung % NaCl dan % NaBr. Seberapa peka hasil bromida terhadap galat penimbangan 0,1 mg dan galat buret 0,02 mL?
+
+**Rencana.** Misalkan *x* mmol Cl⁻ dan *y* mmol Br⁻. Titrasi: *x* + *y* = 4,000. Massa: 143,32*x* + 187,77*y* = 626,6. Kurangkan 143,32 × (persamaan pertama): 44,45*y* = 626,6 − 573,3.
+
+**Perkiraan.** Seandainya semuanya AgCl, endapan 4,000 × 143,3 ≈ 573 mg. Kelebihan 53 mg dibagi 44,5 mg/mmol ≈ 1,2 mmol Br⁻; sisanya 2,8 mmol Cl⁻.
+
+**Penyelesaian.** *y* = (626,6 − 4,000 × 143,318)/44,454 = 1,1996 mmol Br⁻; *x* = 4,000 − 1,1996 = 2,8004 mmol Cl⁻. NaCl = 2,8004 × 58,44 = 163,7 mg (**40,9 %**); NaBr = 1,1996 × 102,89 = 123,4 mg (**30,9 %**). Kepekaan: galat 0,1 mg pada massa endapan mengubah *y* sebesar 0,1/44,45 = 0,0022 mmol (0,19 % dari *y*). Galat 0,02 mL pada titrasi mengubah mol total 0,0020 mmol, dan karena dikalikan 143,32/44,45, mengubah *y* sebesar 0,0064 mmol (**0,54 %**).
+
+**Memahami hasil.** Penimbangan dan titrasi masing-masing teliti sampai sekitar 0,05 %, tetapi bromida yang dihitung hanya teliti sampai sekitar 0,6 %: faktor pembesar 143,32/44,45 ≈ 3,2 muncul karena kita mencari perbedaan kecil antara dua bilangan besar. Makin kecil bagian bromida, makin buruk ketelitiannya; untuk bromida 1 % dari halida total, cara ini hampir tidak bermakna. Seorang analis yang berpikir sebelum mengukur akan menghitung faktor pembesar ini dulu, lalu memutuskan apakah metode tidak langsung layak dipakai atau perlu metode yang mengukur bromida secara langsung (misalnya oksidasi selektif bromida, atau kromatografi ion, Bab 17).
+:::
 
 ::: {.awas}
 **Awas: bromida dan klorida membentuk kristal campuran**

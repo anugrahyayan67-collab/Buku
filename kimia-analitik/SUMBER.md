@@ -102,6 +102,7 @@ Setiap kisah di kotak *Jejak ilmuwan* dicek ke sumber yang dapat ditelusuri sebe
 | Volhard (10.6) | paparan 7 Februari 1874 di Akademi Ilmu Pengetahuan Bayern, "Ueber eine neue Methode der massanalytischen Bestimmung des Silbers"; Fe³⁺ tidak berwarna, dapat ditambahkan berapa pun; Mohr hanya dalam larutan netral; Volhard (1834–1910) murid Liebig | publikationen.badw.de (Sitzungsberichte 1874); chemie.de (Titration nach Volhard) |
 | Fajans (10.7) | Fajans dan Hassel 1923, indikator adsorpsi; fluoresein pH 7–10, diklorofluoresein 4–10 | en.wikipedia.org/wiki/Argentometry; bahan kuliah Fajans |
 | Liebig (menuju Bab 11) | titrasi sianida dengan Ag⁺ (1851), titik akhir kekeruhan pertama | buku teks (Skoog dkk.; Vogel) |
+| Pendalaman (remake Des 2026) | tetapan Ag⁺–Cl⁻ bertahap log *K* 3,31; 2,00; 0,04 (beda beberapa persepuluh antarsumber); persamaan Davies untuk γ; *E*°′ Ag/SCE ≈ 0,558 V; [Ag⁺][OH⁻] ≈ 10⁻⁷·⁷¹ untuk Ag₂O; Ag–NH₃ log *K*₁ 3,31, log β₂ 7,22 (sama dengan Bab 4–5); adsorpsi Ag⁺ pada AgSCN membuat titik akhir dini sampai ± 1 %; kaidah adsorpsi Paneth–Fajans–Hahn; p*K*a fluoresein ≈ 6,4, diklorofluoresein ≈ 4,0, eosin ≈ 2; massa jenis AgCl 5,56 dan AgBr 6,47 g/cm³; *S* = 1,80655 Cl (definisi 1969) dan salinitas praktis berbasis daya hantar sejak 1978; air laut baku Kopenhagen | pengetahuan umum buku teks (Harris, Skoog, Kolthoff–Sandell, Vogel), belum dicek satu per satu ke sumber primer |
 
 ## Bab 11
 
