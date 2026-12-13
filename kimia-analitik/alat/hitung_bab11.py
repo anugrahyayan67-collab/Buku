@@ -122,3 +122,60 @@ for unit,fac in (('dH',10/56.077*100.087),('fH',10),('Clark',64.8/4.546)):
     print(unit,tot*100.087/fac)
 # suplemen kalsium: tablet 1,2486 g -> 250 mL; 10,00 mL alikuot 23,18 mL EDTA 0,01000? 
 print('Ca per tablet mg',23.18*0.01*40.078*25)
+
+# ===== Pendalaman (remake Des 2026) =====
+import math
+from scipy.optimize import brentq
+pK=[0.0,1.5,2.00,2.69,6.13,10.37]
+def aY(pH,pK=pK):
+    h=10**-pH; Ks=[10**-p for p in pK]; terms=[]; n=len(Ks)
+    for i in range(n+1):
+        t=h**(n-i)
+        for j in range(i): t*=Ks[j]
+        terms.append(t)
+    return terms[-1]/sum(terms)
+RTl=8.314462*298.15*math.log(10)/1000
+print('n0 Irving-Williams dG (kJ/mol):',{m:round(-RTl*v,1) for m,v in dict(Mn=13.89,Fe=14.30,Co=16.45,Ni=18.4,Cu=18.78,Zn=16.5,Mg=8.79,Ca=10.65).items()})
+print('   Ca-Mg dlogK', 10.65-8.79, 'ddG', RTl*(10.65-8.79))
+# n1 proton release, buffer
+def pHbuf(nNH3,nNH4): return 9.24+math.log10(nNH3/nNH4)
+for Vb in (2.0,10.0):
+    a=Vb*1.0; b=Vb*0.175; p0=pHbuf(a,b); p1=pHbuf(a-1.0,b+1.0)
+    print('n1 buffer',Vb,'mL pH',round(p0,2),'->',round(p1,2),'logK Ca',round(10.65+math.log10(aY(p1)),2),'Mg',round(8.79+math.log10(aY(p1)),2))
+print('   Na2H2Y pH approx', (2.69+6.13)/2)
+# n2 Ringbom error
+def Et(dpM,K,C): return (10**dpM-10**-dpM)/math.sqrt(K*C)*100
+print('n2 crit logCK >=', math.log10(((10**0.2-10**-0.2)/0.001)**2))
+for C in (0.005,1e-4):
+    need=2*math.log10((10**0.2-10**-0.2)/0.001)-math.log10(C)
+    pHmin=brentq(lambda p:10.65+math.log10(aY(p))-need,4,13)
+    print('   C',C,'need logK',round(need,2),'pHmin Ca',round(pHmin,2))
+for pH in (8.0,10.0):
+    K=10**(10.65+math.log10(aY(pH))); print('   Ca pH',pH,'Et dpM 0.5',round(Et(0.5,K,0.005),3),'%')
+# n3 EBT errors
+aIn=lambda pH: 1/(1+10**(11.6-pH)+10**(11.6+6.3-2*pH))
+lI=math.log10(aIn(10)); print('n3 log aIn',lI)
+for m,lk,lkin in (('Mg',8.79,7.0),('Ca',10.65,5.4)):
+    K=10**(lk+math.log10(aY(10))); pMeq=0.5*(math.log10(K)-math.log10(0.5/75)); pMe=lkin+lI
+    print('   ',m,'pMeq',round(pMeq,2),'pMend',round(pMe,2),'Et %',round(Et(pMe-pMeq,K,0.5/75),3))
+# n4 BaSO4 in EDTA
+for pH in (10.0,12.0):
+    Kp=10**(7.88+math.log10(aY(pH))); Kd=1.1e-10*Kp
+    s=brentq(lambda s:s*s/(0.05-s)-Kd,0,0.05*(1-1e-12)); print('n4 pH',pH,'logK',round(math.log10(Kp),2),'Kd',Kd,'s',s,'g/L',s*233.39)
+# n5 cyanide masking
+fCN=1/(1+10**(9.21-10)); free=(0.10-4*0.005)*fCN
+for nm,lb,lk in (('Zn',19.6,16.5),('Ni',30.2,18.4),('Cd',18.8,16.5)):
+    la=lb+4*math.log10(free); print('n5',nm,'free CN',round(free,4),'log aM',-round(la,2),'logK2',round(lk-0.52-la,2))
+# n6 EGTA Ca vs Mg seawater
+pKg=[2.0,2.68,8.85,9.46]
+for pH in (9.0,10.0):
+    ag=aY(pH,pKg); KCa=10**(10.97+math.log10(ag)); KMg=10**(5.21+math.log10(ag))
+    # 10,00 mL seawater: Ca 0.0103, Mg 0.0532 M; titrant EGTA 0.0100 M, at Ca eq V=10.30 mL, total 20.30 mL (+ buffer neglected)
+    Vt=20.30; cCa=0.0103*10/Vt; cMg=0.0532*10/Vt; cY=0.0103*10/Vt
+    f=lambda y: y + cCa*KCa*y/(1+KCa*y) + cMg*KMg*y/(1+KMg*y) - cY
+    y=brentq(f,1e-20,cY); bCa=cCa*KCa*y/(1+KCa*y); bMg=cMg*KMg*y/(1+KMg*y)
+    print('n6 pH',pH,'logK Ca',round(math.log10(KCa),2),'Mg',round(math.log10(KMg),2),'Ca bound frac',round(bCa/cCa,4),'Mg bound/Ca',round(bMg/cCa*100,2),'%')
+    # with EDTA instead
+    KCaE=10**(10.65+math.log10(aY(pH))); KMgE=10**(8.79+math.log10(aY(pH)))
+    f=lambda y: y + cCa*KCaE*y/(1+KCaE*y) + cMg*KMgE*y/(1+KMgE*y) - cY
+    y=brentq(f,1e-20,cY); print('   EDTA Ca bound',round(cCa*KCaE*y/(1+KCaE*y)/cCa,4),'Mg bound/Ca %',round(cMg*KMgE*y/(1+KMgE*y)/cCa*100,1))

@@ -14,7 +14,7 @@ Karena EDTA bereaksi 1 : 1 dengan hampir semua logam, persoalannya jarang "dapat
 Logam kedua harus membentuk kompleks EDTA yang lebih lemah atau lebih lambat dari analit, supaya ia tidak merebut EDTA dari kompleks analit.
 
 ::: {.contoh}
-**Contoh 11.10 · Aluminium hidroksida dalam tablet antasid**
+**Contoh 11.14 · Aluminium hidroksida dalam tablet antasid**
 
 Satu tablet antasid dilarutkan dalam HCl dan diencerkan menjadi 100,0 mL. Alikuot 10,00 mL diberi 25,00 mL EDTA 0,05000 M, didihkan beberapa menit pada pH sekitar 4,5, didinginkan, dibufer pada pH 5–6, lalu kelebihan EDTA dititrasi dengan Zn²⁺ 0,02000 M memakai jingga xilenol sampai 44,62 mL. Hitung massa Al(OH)₃ per tablet.
 
@@ -42,7 +42,7 @@ Mg²⁺ yang terlepas, yang jumlahnya sama dengan analit, lalu dititrasi dengan 
 **Titrasi tidak langsung.** Anion dan zat yang tidak membentuk kompleks dengan EDTA dapat ditentukan lewat logam yang mengendapkannya. Sulfat diendapkan dengan Ba²⁺ berlebih, lalu kelebihan Ba²⁺ dititrasi; fosfat diendapkan sebagai MgNH₄PO₄, endapannya dilarutkan, lalu Mg²⁺ dititrasi; sianida dapat ditentukan dengan menambahkan Ni²⁺ berlebih (membentuk Ni(CN)₄²⁻) dan menitrasi kelebihan nikel.
 
 ::: {.contoh}
-**Contoh 11.11 · Sulfat dalam air sumur secara tidak langsung**
+**Contoh 11.15 · Sulfat dalam air sumur secara tidak langsung**
 
 Sebanyak 50,00 mL air sumur (setelah kation dihilangkan dengan penukar ion) diasamkan dan dipanaskan dengan 25,00 mL BaCl₂ 0,02000 M. Setelah BaSO₄ mengendap, larutan dibufer pada pH 10, diberi sedikit MgY²⁻ dan EBT, lalu kelebihan Ba²⁺ dititrasi dengan EDTA 0,01000 M sampai 18,40 mL. Hitung sulfat dalam mg/L.
 
@@ -51,6 +51,20 @@ Sebanyak 50,00 mL air sumur (setelah kation dihilangkan dengan penukar ion) dias
 **Penyelesaian.** mol Ba²⁺ = 25,00 × 0,02000 = 0,5000 mmol; Ba sisa = 18,40 × 0,01000 = 0,1840 mmol; sulfat = 0,3160 mmol; konsentrasi = 0,3160 × 96,06/0,05000 L = **607 mg/L**.
 
 **Memahami hasil.** Dua hal membuat cara ini bekerja. Kation sampel (terutama Ca²⁺ dan Mg²⁺) harus dihilangkan dahulu, karena mereka akan ikut dititrasi sebagai "barium sisa". Dan barium sendiri kompleks EDTA-nya lemah (log *K*′ 7,4 pada pH 10, tabel subbab 11.4), sehingga trik MgY²⁻ diperlukan supaya EBT memberi titik akhir yang jelas. Air dengan sulfat di atas sekitar 250 mg/L mulai terasa pahit dan bersifat pencahar bagi orang yang tidak terbiasa.
+:::
+
+**Melarutkan endapan dengan EDTA.** Titrasi balik untuk padatan bekerja karena EDTA dapat "menarik" logam keluar dari endapannya. Untuk endapan MA, reaksinya adalah MA(s) + Y′ ⇌ MY + A, dengan tetapan *K* = *K*sp·*K*′f: hasil kali dua tetapan yang sudah kita kenal. Endapan larut berarti bila *K*sp·*K*′f tidak terlalu kecil dibanding konsentrasi EDTA yang dipakai.
+
+::: {.contoh}
+**Contoh 11.16 · Berapa banyak BaSO₄ yang dapat dilarutkan EDTA?**
+
+Endapan BaSO₄ (*K*sp 1,1 × 10⁻¹⁰) dikocok dengan EDTA 0,0500 M berlebih dalam bufer amonia pH 10,0, lalu dalam NaOH pH 12,0. Hitung tetapan reaksi BaSO₄(s) + Y′ ⇌ BaY²⁻ + SO₄²⁻ dan kelarutan BaSO₄ (mol/L dan g/L) pada kedua pH.
+
+**Perkiraan.** Pada pH 10, log *K*′BaY = 7,88 − 0,52 = 7,36; *K* ≈ 10⁻⁹·⁹⁶ × 10⁷·³⁶ = 10⁻²·⁶ ≈ 2,5 × 10⁻³. Dengan *s*² ≈ *K* × 0,05: *s* ≈ 0,011 M, sekitar 2,5 g/L.
+
+**Penyelesaian.** pH 10,0: *K* = 1,1 × 10⁻¹⁰ × 10⁷·³⁶ = **2,5 × 10⁻³**. Dari *s*²/(0,0500 − *s*) = *K*: *s* = **0,0100 M**, yaitu **2,33 g/L** BaSO₄. pH 12,0 (log *K*′ = 7,87): *K* = **8,2 × 10⁻³**, *s* = **0,0165 M** = **3,86 g/L**.
+
+**Memahami hasil.** BaSO₄ yang di dalam air hanya larut sekitar 2,4 mg/L larut seribu kali lebih banyak dalam EDTA 0,05 M. Dua hal perlu dicatat. Pertama, di pH 10 hanya sekitar 20 % EDTA terpakai (0,0100 dari 0,0500 M) ketika kesetimbangan tercapai: EDTA harus berlebih jauh supaya pelarutan cukup cepat dan lengkap, dan pemanasan membantu. Kedua, ini cara menentukan sulfat **tanpa** menimbang endapan: BaSO₄ dilarutkan dalam EDTA berlebih yang diketahui jumlahnya, lalu kelebihan EDTA dititrasi balik dengan Mg²⁺. Gagasan yang sama menjelaskan pemakaian EDTA untuk membersihkan kerak CaCO₃ dan CaSO₄ di ketel dan untuk melarutkan kerak barit di sumur minyak.
 :::
 
 ::: {.kuis}
@@ -66,7 +80,7 @@ EDTA hampir tidak memilih. Untuk menitrasi satu logam di tengah logam lain, kita
 **Pengaturan pH.** Logam dengan *K*f sangat besar dapat dititrasi dalam larutan asam, ketika logam lain belum bereaksi dengan EDTA (Otak-atik subbab 11.4). Syarat kasarnya: log *K*′ analit ≳ 8 dan log *K*′ pengganggu ≲ 1–2 pada pH yang sama.
 
 ::: {.contoh}
-**Contoh 11.12 · Besi(III) di samping seng pada pH 2**
+**Contoh 11.17 · Besi(III) di samping seng pada pH 2**
 
 Larutan mengandung Fe³⁺ dan Zn²⁺, masing-masing sekitar 0,01 M. Fe³⁺ dititrasi pada pH 2,0 (indikator asam sulfosalisilat, ungu → kuning pucat, larutan dihangatkan). (a) Hitung log *K*′ FeY⁻ dan ZnY²⁻ pada pH 2. (b) Di titik ekuivalen besi (*C*FeY sekitar 0,005 M), berapa perbandingan [ZnY]/[Zn′]? (c) Bagaimana seng kemudian ditentukan?
 
@@ -87,6 +101,20 @@ Larutan mengandung Fe³⁺ dan Zn²⁺, masing-masing sekitar 0,01 M. Fe³⁺ di
 | iodida, I⁻ | Hg | HgI₄²⁻ |
 | 2,3-dimerkaptopropanol | Hg, Cd, Zn, Pb, Bi | ligan belerang |
 
+**Seberapa dalam topeng itu? Hitung dengan α.** Zat penopeng bukan sihir; ia hanyalah ligan bantu yang sangat kuat. Dengan pembukuan Ringbom, efek penopengan dapat dihitung: αM = 1/(1 + Σβ*ₙ*[L]ⁿ) untuk pengganggu, lalu *K*″ = αMαY*K*f. Topeng berhasil bila *K*″ pengganggu jatuh begitu rendah sehingga di titik ekuivalen analit hampir tidak ada pengganggu yang ikut terikat.
+
+::: {.contoh}
+**Contoh 11.18 · Topeng sianida untuk seng dan nikel**
+
+Larutan pada pH 10 mengandung Mg²⁺, Zn²⁺ 0,0050 M, dan KCN total 0,10 M. Ambil log β₄ Zn(CN)₄²⁻ = 19,6 dan Ni(CN)₄²⁻ = 30,2, p*K*a HCN 9,21. (a) Hitung CN⁻ bebas (anggap seng terikat sebagai Zn(CN)₄²⁻), log αZn, dan log *K*″ ZnY²⁻. (b) Ulangi log *K*″ untuk Ni²⁺ dengan CN⁻ bebas yang sama. (c) Pada titik ekuivalen magnesium (*C*MgY ≈ 5 × 10⁻³ M, log *K*′MgY 8,27), berapa fraksi seng yang ikut terikat EDTA?
+
+**Perkiraan.** (a) Seng memakai 0,020 M sianida; sisa 0,080 M, sebagian kecil sebagai HCN: sekitar 0,07 M CN⁻. log (β₄[CN⁻]⁴) ≈ 19,6 + 4 × (−1,15) ≈ 15. log *K*″ ≈ 16,5 − 0,5 − 15 ≈ 1. (b) Untuk nikel sekitar 30 − 4,6 = 25,6; *K*″ ≈ 10⁻⁸.
+
+**Penyelesaian.** (a) Fraksi CN⁻ pada pH 10 = 1/(1 + 10⁹·²¹⁻¹⁰) = 0,860; CN⁻ bebas = 0,080 × 0,860 = **0,0688 M**; log αZn = −(19,6 + 4 log 0,0688) = **−14,95**; log *K*″ZnY = 16,5 − 0,52 − 14,95 = **1,03**. (b) log αNi = −25,55; log *K*″NiY = 18,4 − 0,52 − 25,55 = **−7,67**. (c) [Y′] di titik ekuivalen Mg = √(5 × 10⁻³/10⁸·²⁷) = 5,2 × 10⁻⁶ M; perbandingan ZnY/Zn′ = 10¹·⁰³ × 5,2 × 10⁻⁶ = **5,6 × 10⁻⁵**, yaitu kurang dari 0,01 % seng ikut terikat.
+
+**Memahami hasil.** Topeng sianida menurunkan tetapan seng sekitar 10¹⁵ kali, dari salah satu kompleks EDTA yang paling kuat menjadi lebih lemah dari BaY²⁻. Magnesium sama sekali tidak terpengaruh karena tidak membentuk kompleks sianida. Perhatikan juga perbedaan seng dan nikel: topeng nikel 10⁸ kali lebih dalam dari topeng seng. Itulah sebabnya formaldehida dapat "membuka" seng (cukup menurunkan CN⁻ bebas beberapa dekade) tetapi tidak nikel (Contoh 11.19). Satu peringatan: pH harus tetap di atas sekitar 9. Pada pH 8, fraksi CN⁻ tinggal 6 %, topeng melemah, dan HCN yang beracun mulai lepas ke udara.
+:::
+
 **Pembukaan topeng.** Beberapa topeng dapat dilepas dengan reagen yang menghancurkan zat penopengnya. Yang paling terkenal adalah formaldehida yang membebaskan seng dan kadmium dari kompleks sianidanya, karena formaldehida bereaksi dengan sianida membentuk glikolonitril:
 
 $$\text{Zn(CN)}_4^{2-} + 4\,\text{HCHO} + 4\,\text{H}_2\text{O} \longrightarrow \text{Zn}^{2+} + 4\,\text{HOCH}_2\text{CN} + 4\,\text{OH}^-$$
@@ -94,7 +122,7 @@ $$\text{Zn(CN)}_4^{2-} + 4\,\text{HCHO} + 4\,\text{H}_2\text{O} \longrightarrow 
 Tembaga dan nikel tidak dibebaskan oleh formaldehida dalam kondisi yang sama, sehingga mereka tetap tertopengi.
 
 ::: {.contoh}
-**Contoh 11.13 · Magnesium dan seng dalam satu alikuot**
+**Contoh 11.19 · Magnesium dan seng dalam satu alikuot**
 
 Sebanyak 25,00 mL larutan berisi Mg²⁺ dan Zn²⁺ dibufer pada pH 10 dengan amonia, diberi KCN berlebih (menopengi seng) dan EBT, lalu dititrasi dengan EDTA 0,01000 M sampai biru pada 12,40 mL. Kemudian ditambahkan formaldehida; warna kembali merah anggur, dan titrasi dilanjutkan sampai biru lagi dengan tambahan 8,75 mL. Hitung Mg dan Zn dalam mg/L.
 
@@ -134,7 +162,7 @@ Klasifikasi yang sering dipakai: lunak di bawah 60 mg CaCO₃/L, agak sadah 60�
 - **Magnesium**: selisih keduanya.
 
 ::: {.contoh}
-**Contoh 11.14 · Kesadahan air sumur kapur**
+**Contoh 11.20 · Kesadahan air sumur kapur**
 
 Sebanyak 50,00 mL air sumur dititrasi pada pH 10 (EBT) dengan EDTA 0,01000 M sampai 21,38 mL. Alikuot 50,00 mL lain, pada pH 12,5 dengan kalkon, memerlukan 14,06 mL. Hitung kesadahan total dalam mg CaCO₃/L, °dH, °fH, dan derajat Clark, serta Ca dan Mg dalam mg/L.
 
@@ -157,7 +185,7 @@ Sebanyak 50,00 mL air sumur dititrasi pada pH 10 (EBT) dengan EDTA 0,01000 M sam
 - sulfat, fosfat, dan sianida secara tidak langsung.
 
 ::: {.contoh}
-**Contoh 11.15 · Kalsium dalam tablet suplemen**
+**Contoh 11.21 · Kalsium dalam tablet suplemen**
 
 Satu tablet suplemen kalsium (dengan label 500 mg Ca sebagai CaCO₃) dilarutkan dalam HCl encer dan diencerkan menjadi 250,0 mL. Alikuot 10,00 mL dibasakan sampai pH 12,5 dan dititrasi dengan EDTA 0,02000 M memakai kalkon sampai 24,92 mL. Apakah kadar sesuai label?
 
@@ -166,6 +194,20 @@ Satu tablet suplemen kalsium (dengan label 500 mg Ca sebagai CaCO₃) dilarutkan
 **Penyelesaian.** mol Ca per alikuot = 24,92 × 0,02000 = 0,4984 mmol; per tablet 0,4984 × 25,00 = 12,46 mmol; massa Ca = 12,46 × 40,078 = **499,4 mg**, yaitu 99,9 % dari label.
 
 **Memahami hasil.** Titrasi pada pH 12,5 dipilih supaya magnesium (yang kadang ditambahkan ke suplemen) tidak terhitung. Merencanakan alikuot sehingga volume titran sekitar 25 mL, seperti di sini, adalah kebiasaan yang baik: galat baca buret menjadi sekitar 0,1 %.
+:::
+
+**Kelat lain: EGTA dan CDTA.** EDTA bukan satu-satunya kompleksona. **EGTA** (asam etilenglikol-bis(2-aminoetileter)-*N*,*N*,*N*′,*N*′-tetraasetat) mempunyai rantai penghubung yang lebih panjang di antara kedua nitrogen, dengan dua oksigen eter tambahan. Rongga yang lebih besar itu cocok untuk Ca²⁺ tetapi terlalu longgar untuk Mg²⁺ yang kecil: log *K*f CaEGTA sekitar 11,0 dan MgEGTA hanya sekitar 5,2, selisih hampir 6 satuan log, dibanding selisih 1,9 untuk EDTA. **CDTA** (asam 1,2-sikloheksanadiamintetraasetat) mempunyai kerangka sikloheksana yang kaku dan memberi kompleks yang umumnya lebih kuat dari EDTA, tetapi terbentuk lebih lambat. Ahli biologi memakai EGTA untuk mengatur Ca²⁺ bebas di dalam sel tanpa mengganggu magnesium; ahli kimia analitik memakainya untuk kalsium di samping magnesium berlebih.
+
+::: {.contoh}
+**Contoh 11.22 · Kalsium dalam air laut: EDTA atau EGTA?**
+
+Air laut mengandung Ca²⁺ sekitar 0,0103 M dan Mg²⁺ 0,0532 M. Sebanyak 10,00 mL air laut dibufer pada pH 10 dan dititrasi dengan larutan kelat 0,0100 M; titik ekuivalen kalsium di 10,30 mL (volume total 20,30 mL, abaikan volume bufer). Hitung fraksi kalsium yang terikat dan jumlah magnesium yang ikut terikat (sebagai persen dari kalsium) di titik itu, untuk (a) EDTA dan (b) EGTA (log *K*f Ca 10,97, Mg 5,21; p*K*a 2,0; 2,68; 8,85; 9,46).
+
+**Perkiraan.** (a) EDTA: magnesium lima kali lebih banyak dari kalsium dan log *K*′ keduanya hanya berbeda 1,9 (faktor 72). Persaingan Ca : Mg sekitar 72 : 5, jadi magnesium mengambil sebagian berarti EDTA. (b) EGTA: faktor 10⁵·⁸ dibagi 5 tetap sekitar 10⁵; magnesium hampir tidak terikat.
+
+**Penyelesaian.** Neraca massa kelat: [Y′] + [CaY] + [MgY] = *C*Y, dengan [CaY] = *C*Ca*K*′Ca[Y′]/(1 + *K*′Ca[Y′]) dan serupa untuk Mg, diselesaikan untuk [Y′]. (a) EDTA (log *K*′ Ca 10,13; Mg 8,27): kalsium terikat hanya **77 %**, magnesium terikat setara **23 %** kalsium. (b) EGTA (log αY = −0,12; log *K*′ Ca 10,85; Mg 5,09): kalsium terikat **99,7 %**, magnesium terikat setara **0,3 %** kalsium.
+
+**Memahami hasil.** Dengan EDTA, "kalsium air laut" yang terukur pada pH 10 adalah campuran kalsium dan magnesium yang tidak dapat dipisahkan; titrasi pada pH 12,5 menyelamatkan dengan mengendapkan Mg(OH)₂, tetapi endapan Mg(OH)₂ yang begitu banyak menyerap sebagian kalsium dan mengaburkan titik akhir. EGTA menyelesaikan masalahnya dengan kimia koordinasi, bukan dengan pengendapan. Galat 0,3 % masih dapat dikurangi dengan titik akhir instrumental (elektrode selektif Ca²⁺) yang tidak dipengaruhi magnesium. Pelajarannya: bila pengganggu jauh lebih banyak dari analit, yang penting adalah **selisih** log *K*′ dibanding log perbandingan konsentrasinya, dan ligan dapat dipilih (atau dirancang) untuk memperbesar selisih itu.
 :::
 
 ::: {.terapan}
@@ -185,12 +227,14 @@ EDTA dan garamnya diproduksi dalam jumlah besar untuk keperluan yang semuanya me
 
 - Titrasi kompleksometri memerlukan satu kompleks yang terbentuk dalam satu langkah kuat. Ligan monodentat memberi kompleks bertahap dan melemah tajam pada pengenceran; kelat, terutama EDTA (1 : 1, bergigi enam), mengatasi keduanya. Efek kelat terutama efek entropi.
 - EDTA adalah asam heksaprotik; hanya Y⁴⁻ yang dihitung dalam *K*f. Dalam bufer dipakai *K*′f = αY⁴⁻*K*f; titrasi memerlukan log *K*′ ≳ 8, yang memberi pH minimum setiap logam (Fe³⁺ sekitar 1, Zn sekitar 4, Ca sekitar 8, Mg sekitar 10).
-- Kurva pM: logam berlebih → √(*C*MY/*K*′) → [MY]/(*K*′[Y′]); satu persamaan neraca massa (11.3) mencakup seluruhnya. pH menaikkan bagian sesudah titik ekuivalen.
+- Kurva pM: logam berlebih → √(*C*MY/*K*′) → [MY]/(*K*′[Y′]); satu persamaan neraca massa (11.5) mencakup seluruhnya. pH menaikkan bagian sesudah titik ekuivalen.
 - Ligan bantu mencegah hidroksida mengendap tetapi melemahkan titrasi: *K*″ = αMαY*K*f. Setiap reaksi samping masuk sebagai faktor α (Ringbom).
 - Indikator logam berubah warna pada pM ≈ log *K*′MIn, yang harus jatuh di lompatan kurva; EBT baik untuk Mg tetapi buruk untuk Ca, sehingga dipakai trik MgY²⁻. Logam seperti Cu, Ni, Fe, Al menghalangi EBT.
 - Titrasi langsung, balik (reaksi lambat, indikator terhalang, padatan), penggantian (MgY²⁻), dan tidak langsung (anion lewat logam pengendap).
 - Selektivitas dari pengaturan pH, penopengan (CN⁻, trietanolamina, F⁻), dan pembukaan topeng (formaldehida).
 - Kesadahan total pada pH 10 (EBT), kalsium pada pH 12–13 (murexida/kalkon), magnesium dari selisih; dinyatakan sebagai mg CaCO₃/L atau derajat.
+- Galat titrasi Ringbom *E*t = (10^Δ*p*M^ − 10^−Δ*p*M^)/√(*K*′*C*); syarat log (*K*′*C*) ≥ 6, sehingga larutan encer memerlukan pH lebih tinggi. EBT: galat Mg +0,07 %, Ca −2,4 %. Bufer harus menampung 2 H⁺ per logam (M²⁺ + H₂Y²⁻ → MY²⁻ + 2H⁺).
+- Urutan tetapan punya alasan: deret Irving–Williams (Mn < Fe < Co < Ni < Cu > Zn), hidrasi dan ukuran rongga (Ca > Mg untuk EDTA; EGTA memperbesar selisihnya sampai hampir 6 satuan log). Penopengan dihitung dengan α (sianida menurunkan *K* seng 10¹⁵ kali, nikel 10²⁶ kali); endapan dapat dilarutkan EDTA bila *K*sp*K*′ cukup besar (BaSO₄).
 :::
 
 ## Menuju bab berikutnya

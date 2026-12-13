@@ -196,10 +196,24 @@ Tetapan pembentukannya didefinisikan terhadap Y⁴⁻:
 
 $$\text{M}^{n+} + \text{Y}^{4-} \rightleftharpoons \text{MY}^{n-4} \qquad K_\text{f} = \frac{[\text{MY}^{n-4}]}{[\text{M}^{n+}][\text{Y}^{4-}]} \qquad \text{(11.1)}$$
 
+**Membaca Tabel D.2 seperti ahli kimia anorganik.** Tetapan pembentukan bukan sekadar angka untuk dihafal; urutannya punya alasan. Untuk ion logam transisi bervalensi dua, kestabilan kompleks dengan hampir semua ligan mengikuti **deret Irving–Williams** (1953): Mn²⁺ < Fe²⁺ < Co²⁺ < Ni²⁺ < Cu²⁺ > Zn²⁺. Dua hal bekerja bersama. Jari-jari ion mengecil dari Mn ke Cu, sehingga tarikan elektrostatik ke ligan makin kuat. Selain itu, elektron d pada Fe²⁺ sampai Cu²⁺ mendapat tambahan energi stabilisasi dari medan ligan, yang nol untuk Mn²⁺ (d⁵ spin tinggi) dan Zn²⁺ (d¹⁰). Cu²⁺ mendapat bonus tambahan dari distorsi Jahn–Teller. Untuk logam golongan utama berlaku pertimbangan lain: makin kecil dan makin tinggi muatan ion, makin kuat ia **juga** terikat pada air, sehingga yang menentukan adalah selisih antara ikatan dengan ligan dan ikatan dengan air yang harus dilepas.
+
+::: {.contoh}
+**Contoh 11.5 · Mengapa Cu di puncak dan Ca di atas Mg?**
+
+(a) Nyatakan log *K*f EDTA untuk Mn²⁺, Fe²⁺, Co²⁺, Ni²⁺, Cu²⁺, dan Zn²⁺ (Tabel D.2) sebagai Δ*G*° pembentukan pada 25 °C, dan periksa apakah urutannya mengikuti deret Irving–Williams. (b) Mg²⁺ (jari-jari 72 pm) lebih kecil dari Ca²⁺ (100 pm), tetapi log *K*f MgY²⁻ 8,79 lebih kecil dari CaY²⁻ 10,65. Berapa selisih Δ*G*°-nya, dan bagaimana kamu menjelaskannya?
+
+**Perkiraan.** (a) Δ*G*° = −5,71 log *K* kJ/mol; log *K* 14–19 berarti −80 sampai −107 kJ/mol. (b) Selisih 1,9 satuan log ≈ 11 kJ/mol.
+
+**Penyelesaian.** (a) Δ*G*° (kJ/mol): Mn **−79,3**; Fe **−81,6**; Co **−93,9**; Ni **−105,0**; Cu **−107,2**; Zn **−94,2**. Urutannya persis Mn < Fe < Co < Ni < Cu > Zn. (b) Δ(Δ*G*°) = 5,71 × (10,65 − 8,79) = **10,6 kJ/mol** lebih menguntungkan untuk Ca²⁺.
+
+**Memahami hasil.** (a) Penurunan tajam dari Cu ke Zn adalah tanda bahwa bukan hanya ukuran ion yang bekerja: Zn²⁺ sedikit lebih besar dari Cu²⁺, tetapi kehilangan seluruh stabilisasi medan ligan. Deret ini berguna secara praktis. Bila sebuah ligan baru diketahui mengikat Ni²⁺ kuat, hampir pasti ia mengikat Cu²⁺ lebih kuat lagi, dan Cu²⁺ akan menjadi pengganggu utama. (b) Mg²⁺ yang kecil memegang enam molekul airnya jauh lebih erat dari Ca²⁺ (entalpi hidrasi Mg²⁺ sekitar 340 kJ/mol lebih negatif), sehingga "harga" melepas air lebih mahal. Selain itu, rongga yang dibentuk enam atom donor EDTA lebih cocok untuk ion sebesar Ca²⁺. Selisih kecil ini, hanya 11 kJ/mol, adalah dasar trik magnesium (subbab 11.7) dan dasar kalsium dapat digeser dari air sadah oleh EDTA lebih dahulu dari magnesium. Ligan yang dirancang dengan rongga lebih besar, seperti EGTA, memperbesar selisih itu (subbab 11.10).
+:::
+
 **Reagen.** EDTA sebagai asam bebas H₄Y sukar larut. Yang dipakai adalah garam dinatrium dihidrat, Na₂H₂Y·2H₂O (*M* = 372,24 g/mol), yang dapat diperoleh dengan kemurnian baku primer bila dikeringkan pada 80 °C (dihidratnya tetap utuh). Dalam praktik, larutan EDTA sering tetap dibakukan terhadap CaCO₃ baku primer atau logam seng murni, karena air suling dan wadah kaca dapat melepas sedikit ion logam. Larutan EDTA sebaiknya disimpan dalam botol polietilena, bukan kaca: EDTA perlahan melarutkan ion logam dari kaca.
 
 ::: {.contoh}
-**Contoh 11.5 · Membuat dan membakukan EDTA 0,01 M**
+**Contoh 11.6 · Membuat dan membakukan EDTA 0,01 M**
 
 (a) Berapa gram Na₂H₂Y·2H₂O diperlukan untuk 1,000 L larutan 0,01000 M? (b) Sebanyak 0,1001 g CaCO₃ baku primer dilarutkan dalam HCl encer dan diencerkan menjadi 100,0 mL. Alikuot 25,00 mL, pada pH 10, memerlukan 24,85 mL larutan EDTA. Hitung konsentrasi EDTA.
 
@@ -208,6 +222,24 @@ $$\text{M}^{n+} + \text{Y}^{4-} \rightleftharpoons \text{MY}^{n-4} \qquad K_\tex
 **Penyelesaian.** (a) 0,01000 × 372,24 = **3,722 g**. (b) mol CaCO₃ dalam alikuot = 0,1001/100,09 × 25,00/100,0 = 0,2500 mmol; *C*EDTA = 0,2500/24,85 = **0,01006 M**.
 
 **Memahami hasil.** Konsentrasi hasil pembakuan 0,6 % lebih tinggi dari nilai timbangan. Selisih semacam ini biasa, dan sebagian berasal dari air yang sudah mengandung sedikit Ca²⁺ dan Mg²⁺. Karena alasan inilah larutan EDTA dibuat dengan air yang sangat murni dan dibakukan dengan cara yang sama dengan analisis sampel.
+:::
+
+**Proton yang dilepaskan.** Larutan Na₂H₂Y bersifat agak asam (pH sekitar ½(p*K*a₄ + p*K*a₅) = 4,4), dan setiap ion logam yang terikat melepaskan proton yang tadinya terikat pada EDTA:
+
+$$\text{M}^{2+} + \text{H}_2\text{Y}^{2-} \longrightarrow \text{MY}^{2-} + 2\,\text{H}^+$$
+
+Dua mol H⁺ untuk setiap mol logam. Inilah pengamatan Schwarzenbach yang membuka jalan bagi titrasi EDTA, dan sekaligus alasan mengapa titrasi EDTA **selalu** memerlukan bufer yang berkapasitas cukup. Bufer yang terlalu sedikit akan "habis" di tengah titrasi, pH turun, *K*′f turun, dan lompatan kurva menyusut tepat ketika kita memerlukannya.
+
+::: {.contoh}
+**Contoh 11.7 · Berapa banyak bufer amonia?**
+
+Sebanyak 50,00 mL Ca²⁺ 0,0100 M dititrasi dengan Na₂H₂Y 0,0200 M. Sebelumnya ditambahkan bufer pH 10,00 yang berisi NH₃ 1,00 M dan NH₄Cl 0,175 M (p*K*a NH₄⁺ 9,24). Hitung pH di titik ekuivalen bila bufer yang ditambahkan 2,0 mL dan 10,0 mL, dan hitung log *K*′f CaY²⁻ dan MgY²⁻ pada pH itu.
+
+**Perkiraan.** Kalsium 0,500 mmol melepaskan 1,0 mmol H⁺. Bufer 2,0 mL hanya berisi 2 mmol NH₃; perbandingan NH₃/NH₄⁺ turun dari 5,7 menjadi sekitar 0,7: pH turun hampir satu satuan. Bufer 10 mL berisi 10 mmol NH₃; pH turun hanya sekitar 0,25.
+
+**Penyelesaian.** Bufer 2,0 mL: NH₃ 2,00 mmol, NH₄⁺ 0,35 mmol. Sesudah menetralkan 1,00 mmol H⁺: NH₃ 1,00, NH₄⁺ 1,35 mmol; pH = 9,24 + log (1,00/1,35) = **9,11**; log αY⁴⁻ = −1,28; log *K*′CaY = **9,37**; log *K*′MgY = **7,51**. Bufer 10,0 mL: NH₃ 9,00, NH₄⁺ 2,75 mmol; pH = **9,75**; log *K*′CaY = **9,94**; log *K*′MgY = **8,08**.
+
+**Memahami hasil.** Untuk kalsium, kedua jumlah bufer masih memberi tetapan yang cukup. Untuk magnesium, 2 mL bufer menurunkan log *K*′ ke 7,5, di bawah syarat titrasi tajam (subbab 11.4), dan perubahan warna EBT menjadi lambat. Aturan praktisnya: jumlah basa bufer harus beberapa kali lebih besar dari dua kali jumlah logam yang dititrasi. Bila larutan sampel asam (misalnya sampel yang dilarutkan dalam HCl), asam itu juga harus dinetralkan lebih dahulu, kalau tidak seluruh bufer habis sebelum titrasi dimulai.
 :::
 
 ::: {.kuis}
@@ -235,7 +267,7 @@ $$K_\text{f} = \frac{[\text{MY}]}{[\text{M}]\,\alpha_{\text{Y}^{4-}}[\text{Y}']}
 Di bawah pH 10, log αY⁴⁻ turun sekitar satu satuan per satuan pH (karena satu proton menempel pada N), lalu sekitar dua satuan per satuan pH di bawah pH 6 (proton kedua), dan seterusnya makin curam. Setiap penurunan pH membayar mahal.
 
 ::: {.contoh}
-**Contoh 11.6 · Ca²⁺ pada pH 10 dan pH 5**
+**Contoh 11.8 · Ca²⁺ pada pH 10 dan pH 5**
 
 Hitung *K*′f CaY²⁻ pada pH 10,00 dan pH 5,00, lalu hitung fraksi kalsium yang tidak terikat bila larutan mengandung CaY²⁻ 0,0100 M tanpa EDTA atau Ca berlebih.
 
@@ -252,6 +284,28 @@ Untuk CaY²⁻ yang terdisosiasi sendiri, [Ca²⁺] = [Y′] = *x* dan *x*²/(0,
 :::
 
 Berapa besar *K*′f yang cukup? Dengan alasan yang sama seperti titrasi asam–basa dan pengendapan (subbab 8.3), untuk titrasi dengan galat sekitar 0,1 % dan konsentrasi sekitar 0,01 M diperlukan **log *K*′f ≳ 8**. Dari syarat ini kita dapat menghitung **pH minimum** untuk setiap logam.
+
+**Dari mana angka 8? Galat titrasi menurut Ringbom.** Misalkan titik akhir jatuh pada pM yang berbeda Δ*p*M = pM(titik akhir) − pM(titik ekuivalen) dari titik ekuivalen. Di titik ekuivalen [M′] = [Y′] = √(*C*/*K*′), dengan *C* konsentrasi formal MY di titik ekuivalen. Di titik akhir, [M′] = [M′]ek·10^−Δ*p*M^ dan, karena [MY] praktis tetap, [Y′] = [M′]ek·10^Δ*p*M^. Galat relatif adalah kelebihan EDTA bebas dikurangi logam yang belum terikat, dibagi *C*:
+
+$$E_t = \frac{10^{\Delta p\text{M}} - 10^{-\Delta p\text{M}}}{\sqrt{K'_\text{f}\,C}} \qquad \text{(11.3)}$$
+
+Mata manusia biasanya meleset sekitar Δ*p*M = ±0,2 dari titik perubahan warna yang sebenarnya. Supaya galatnya tidak lebih dari 0,1 %, √(*K*′*C*) harus paling sedikit (10^0,2^ − 10^−0,2^)/0,001 = 954, yaitu
+
+$$\log\left(K'_\text{f}\,C\right) \geq 6 \qquad \text{(11.4)}$$
+
+Pada *C* sekitar 0,01 M, syarat ini menjadi log *K*′ ≳ 8, angka yang kita pakai. Bentuk (11.4) lebih jujur: ia menunjukkan bahwa larutan yang lebih encer memerlukan tetapan yang lebih besar.
+
+::: {.contoh}
+**Contoh 11.9 · pH minimum kalsium bergantung pada konsentrasi**
+
+(a) Dengan syarat (11.4), hitung pH minimum titrasi kalsium bila konsentrasi CaY²⁻ di titik ekuivalen 5,0 × 10⁻³ M dan bila 1,0 × 10⁻⁴ M (misalnya air hujan atau air yang sangat lunak). (b) Untuk *C* = 5,0 × 10⁻³ M, hitung galat titrasi pada pH 8,0 dan pH 10,0 bila titik akhir terlambat Δ*p*M = +0,5.
+
+**Perkiraan.** (a) *C* = 5 × 10⁻³: log *K*′ ≥ 6 + 2,3 = 8,3, dan log *K*f Ca 10,65, jadi log αY⁴⁻ ≥ −2,35: sekitar pH 8. *C* = 10⁻⁴: log *K*′ ≥ 10, log αY⁴⁻ ≥ −0,65: sekitar pH 10. (b) 10^0,5^ − 10^−0,5^ ≈ 2,8; di pH 10, √(10¹⁰·¹³ × 0,005) ≈ 8000, galat ≈ 0,035 %.
+
+**Penyelesaian.** (a) *C* = 5,0 × 10⁻³ M: log *K*′ ≥ 8,26, pH minimum **8,0**. *C* = 1,0 × 10⁻⁴ M: log *K*′ ≥ 9,96, pH minimum **9,8**. (b) pH 8,0 (log *K*′ = 8,27): *E*t = 2,846/√(10⁸·²⁷ × 0,005) = **+0,29 %**. pH 10,0 (log *K*′ = 10,13): *E*t = **+0,035 %**.
+
+**Memahami hasil.** Mengencerkan sampel lima puluh kali menaikkan pH minimum hampir dua satuan. Itulah sebabnya air yang sangat lunak dititrasi dengan EDTA yang lebih encer, volume sampel yang lebih besar, dan pada pH 10 yang ketat. Persamaan (11.3) juga menjelaskan mengapa titik akhir yang terlambat 0,5 satuan pM hampir tidak berarti pada pH 10, tetapi mulai terasa pada pH 8: galat titrasi berbanding terbalik dengan √(*K*′*C*), jadi setiap satuan log *K*′ yang hilang memperbesar galat sekitar tiga kali.
+:::
 
 ::: {.otak}
 **Otak-atik: pH minimum titrasi setiap logam**

@@ -142,7 +142,7 @@ Mengukur potensial sel pada beberapa suhu adalah salah satu cara paling teliti u
 ::: {.contoh}
 **Contoh 12.4 · Sel Daniell yang sedikit melemah ketika dipanaskan**
 
-Potensial baku sel Daniell terukur 1,1011 V pada 15 °C dan 1,0989 V pada 35 °C, dan 1,1000 V pada 25 °C (sedikit di bawah 1,104 V dari tabel; data termodinamika yang berbeda sumber jarang cocok sampai milivolt terakhir). Hitung Δ*S*°, Δ*G*°, dan Δ*H*° reaksi Zn + Cu²⁺ → Zn²⁺ + Cu pada 25 °C. Berapa kalor yang dilepaskan sel ke lingkungan bila bekerja secara reversibel (arus sangat kecil), dan berapa bila Zn dimasukkan langsung ke larutan Cu²⁺?
+Misalkan potensial baku sel Daniell terukur 1,1011 V pada 15 °C dan 1,0989 V pada 35 °C, dan 1,1000 V pada 25 °C (sedikit di bawah 1,104 V dari tabel; data termodinamika yang berbeda sumber jarang cocok sampai milivolt terakhir). Hitung Δ*S*°, Δ*G*°, dan Δ*H*° reaksi Zn + Cu²⁺ → Zn²⁺ + Cu pada 25 °C. Berapa kalor yang dilepaskan sel ke lingkungan bila bekerja secara reversibel (arus sangat kecil), dan berapa bila Zn dimasukkan langsung ke larutan Cu²⁺?
 
 **Perkiraan.** *E* turun 2,2 mV per 20 K, sekitar −1,1 × 10⁻⁴ V/K. Δ*S* = 2 × 96 485 × (−1,1 × 10⁻⁴) ≈ −21 J/K. Suku *T*Δ*S* ≈ −6 kJ, kecil dibanding Δ*G* ≈ −212 kJ.
 

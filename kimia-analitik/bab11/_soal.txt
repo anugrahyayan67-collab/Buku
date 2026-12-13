@@ -22,6 +22,9 @@ Berapa gram Na₂H₂Y·2H₂O (372,24 g/mol) untuk 500,0 mL EDTA 0,02000 M? |||
 @baku [P] Sebanyak 0,2512 g CaCO₃ dilarutkan dan diencerkan menjadi 250,0 mL. Alikuot 25,00 mL memerlukan 24,35 mL EDTA. Hitung konsentrasi EDTA dan nyatakan juga sebagai mg CaCO₃ per mL titran. ||| 0,01031 M; 1,0316 mg CaCO₃/mL
 Logam seng murni 0,1635 g dilarutkan dalam HCl dan diencerkan menjadi 250,0 mL. Alikuot 25,00 mL memerlukan 20,44 mL EDTA. Hitung konsentrasi EDTA. ||| 0,01223 M
 Mengapa larutan EDTA disimpan dalam botol polietilena? ||| EDTA perlahan melarutkan ion logam (Ca, Mg, Al) dari kaca sehingga konsentrasi efektifnya turun
+@irving [P] Hitung Δ*G*° pembentukan kompleks EDTA untuk Co²⁺, Ni²⁺, Cu²⁺, dan Zn²⁺ (Tabel D.2). Berapa selisih Δ*G*° Cu–Zn, dan mengapa selisih itu tidak dapat dijelaskan dengan ukuran ion saja? ||| Co −93,9, Ni −105,0, Cu −107,2, Zn −94,2 kJ/mol; Cu − Zn = −13,0 kJ/mol; Zn²⁺ (d¹⁰) tidak mendapat energi stabilisasi medan ligan, sedangkan Cu²⁺ (d⁹) mendapatnya ditambah distorsi Jahn–Teller
+@proton [P] Sebanyak 25,00 mL Zn²⁺ 0,0200 M dititrasi dengan Na₂H₂Y 0,0200 M dalam 5,0 mL bufer amonia (NH₃ 1,00 M, NH₄Cl 0,175 M, pH 10,00; p*K*a 9,24). Berapa mmol H⁺ dilepaskan sampai titik ekuivalen, dan berapa pH akhirnya? Berapa log αY⁴⁻ pada pH itu? ||| 1,00 mmol H⁺; pH 9,57; log αY⁴⁻ = −0,86
+Mengapa larutan Na₂H₂Y·2H₂O dalam air ber-pH sekitar 4,4? Spesies apa yang dominan? ||| H₂Y²⁻ adalah amfiprotik di antara p*K*a₄ (2,69) dan p*K*a₅ (6,13); pH ≈ ½(2,69 + 6,13) = 4,4, dan H₂Y²⁻ dominan (sekitar 93 % pada pH 4–5)
 
 ## Subbab 11.4: Fraksi αY⁴⁻ dan tetapan pembentukan bersyarat
 
@@ -30,11 +33,13 @@ Hitung log *K*′f NiY²⁻ dan PbY²⁻ pada pH 4,00 dan 5,00. ||| Ni pH 4: 9,8
 @phmin [P] Hitung pH minimum (log *K*′f = 8) untuk titrasi Co²⁺, Cd²⁺, Mn²⁺, Fe²⁺, dan Sr²⁺. ||| Co 4,0, Cd 4,0, Mn 5,3, Sr 9,7, Fe²⁺ 5,1
 Larutan MgY²⁻ 0,0050 M dibufer pada pH 9,00. Hitung [Mg²⁺] bebas dan persen disosiasinya. ||| log *K*′ = 7,40; [Mg²⁺] = 1,4 × 10⁻⁵ M; 0,28 %
 Mengapa logam dengan muatan +3 umumnya dapat dititrasi pada pH yang lebih rendah dari logam +2? ||| muatan tinggi memberi *K*f yang jauh lebih besar (log 16–25), sehingga masih ≳ 10⁸ walaupun αY⁴⁻ sangat kecil
+@galat [P] Dengan syarat log (*K*′*C*) ≥ 6, hitung pH minimum titrasi magnesium bila *C*MgY di titik ekuivalen 5,0 × 10⁻³ M dan 5,0 × 10⁻⁴ M. Apa masalah praktis pH yang diperoleh untuk larutan yang lebih encer? ||| *C* 5 × 10⁻³ M: log *K*′ ≥ 8,26, pH ≥ 9,99; *C* 5 × 10⁻⁴ M: log *K*′ ≥ 9,26, tidak pernah tercapai (log *K*f MgY hanya 8,79); magnesium yang sangat encer tidak dapat dititrasi dengan galat 0,1 % pada pH berapa pun; selain itu di atas pH sekitar 11 Mg(OH)₂ mengendap dan EBT berubah menjadi jingga
+Turunkan persamaan galat titrasi (11.3) dari [M′] = [M′]ek·10^−Δ*p*M^ dan [Y′] = [M′]ek·10^Δ*p*M^. Mengapa galat sama dengan ([Y′] − [M′])/*C*? ||| EDTA total = [Y′] + [MY] dan logam total = [M′] + [MY]; kelebihan titran relatif = (EDTA total − logam total)/logam total = ([Y′] − [M′])/*C*; dengan [M′]ek = √(*C*/*K*′) diperoleh (11.3)
 
 ## Subbab 11.5: Kurva titrasi EDTA
 
 @kurva [P] Sebanyak 25,00 mL Mg²⁺ 0,0200 M dititrasi dengan EDTA 0,0200 M pada pH 10,00. Hitung pMg pada 5,00; 12,50; 24,90; 25,00; 25,10; dan 30,00 mL. ||| 5,00 mL: 1,88; 12,50 mL: 2,18; 24,90 mL: 4,38; 25,00 mL: 5,13; 25,10 mL: 5,88; 30,00 mL: 7,57
-Pada titrasi Contoh 11.7 (50,00 mL Ca²⁺ 0,0100 M, EDTA 0,0200 M, pH 10), pada volume berapa pCa = 5,00 dan pCa = 7,00? Berapa galat titrasinya bila titik akhir diambil di masing-masing pCa? ||| 24,963 mL (−0,15 %); 25,018 mL (0,073 %)
+Pada titrasi Contoh 11.10 (50,00 mL Ca²⁺ 0,0100 M, EDTA 0,0200 M, pH 10), pada volume berapa pCa = 5,00 dan pCa = 7,00? Berapa galat titrasinya bila titik akhir diambil di masing-masing pCa? ||| 24,963 mL (−0,15 %); 25,018 mL (0,073 %)
 Hitung pZn di titik ekuivalen titrasi 50,00 mL Zn²⁺ 0,00500 M dengan EDTA 0,0100 M pada pH 5,50 (tanpa ligan bantu). ||| log *K*′ = 10,91; pZn = 6,69
 Mengapa bagian kurva titrasi EDTA sebelum titik ekuivalen tidak bergantung pada pH, sedangkan bagian sesudahnya bergantung? ||| sebelum titik ekuivalen [M] ditentukan oleh logam berlebih saja; sesudahnya [M] = [MY]/(*K*′[Y′]) dan *K*′ bergantung pada αY⁴⁻
 
@@ -52,6 +57,8 @@ Hitung pMg transisi EBT pada pH 9,50 dan 10,50 (log *K*f MgIn⁻ = 7,0; p*K*a₂
 Jelaskan mengapa sedikit MgY²⁻ ditambahkan ke larutan EDTA untuk titrasi kalsium dengan EBT, dan mengapa tidak menimbulkan galat. ||| Ca menggeser Mg dari MgY (K = 72); Mg²⁺ membentuk MgIn merah dan baru dilepas di titik ekuivalen, sehingga perubahan warna tajam; MgY mengandung Mg dan Y sama banyak sehingga tidak mengubah stoikiometri
 Apa yang dimaksud dengan penghalangan indikator? Sebutkan tiga logam yang menghalangi EBT dan cara mengatasinya. ||| kompleks logam–indikator terlalu kuat atau terlalu lambat terurai sehingga EDTA tidak dapat merebut logamnya; Cu, Ni, Co, Fe, Al; titrasi balik atau penopengan
 Indikator mana yang kamu pilih untuk (a) Ca di samping Mg, (b) Bi³⁺ pada pH 1,5, (c) Mg dalam air? Jelaskan. ||| (a) murexida atau kalkon pada pH 12–13 (Mg mengendap); (b) jingga xilenol (bekerja dalam asam); (c) EBT atau kalmagit pada pH 10
+@ebtgalat [P] Sebanyak 25,00 mL Mg²⁺ 1,00 × 10⁻³ M dititrasi dengan EDTA 1,00 × 10⁻³ M pada pH 10 memakai EBT (log *K*f MgIn 7,0; p*K*a 6,3 dan 11,6). Hitung pMg di titik ekuivalen, pMg perubahan warna, dan galat titrasi. Bandingkan dengan titrasi Mg 0,0100 M (+0,07 %). ||| pMg ek = 5,78; pMg warna = 5,39; Δ*p*M = −0,39; galat −0,68 %
+Mengapa pengenceran sepuluh kali dapat membalik tanda galat indikator logam (dari sedikit terlambat menjadi terlalu dini)? ||| pM transisi indikator tetap (log *K*′MIn), sedangkan pM titik ekuivalen = ½(log *K*′ + p*C*) naik setengah satuan untuk setiap pengenceran sepuluh kali; titik ekuivalen bergeser melewati titik transisi
 
 ## Subbab 11.8: Cara titrasi: langsung, balik, penggantian, tidak langsung
 
@@ -60,6 +67,8 @@ Sebanyak 25,00 mL larutan Ni²⁺ diberi 50,00 mL EDTA 0,01000 M; kelebihannya d
 Sebanyak 0,1250 g amalgam dilarutkan, diberi MgY²⁻ berlebih dalam bufer pH 10, lalu Mg²⁺ yang terlepas dititrasi dengan EDTA 0,02000 M sampai 18,22 mL (EBT). Hitung % Hg. Apa nama cara titrasi ini? ||| 58,48 %; titrasi penggantian
 Fosfat dalam 0,5000 g pupuk diendapkan sebagai MgNH₄PO₄·6H₂O, disaring, dicuci, dan dilarutkan dalam HCl. Mg²⁺ dalam larutan dititrasi dengan EDTA 0,05000 M sampai 24,60 mL. Hitung % P₂O₅. ||| 17,46 %
 Sebanyak 100,0 mL air diberi 20,00 mL BaCl₂ 0,01500 M (dengan MgY²⁻ dalam titran). Setelah BaSO₄ mengendap, kelebihan Ba²⁺ memerlukan 11,85 mL EDTA 0,01000 M. Hitung sulfat dalam mg/L. Mengapa kation sampel harus dihilangkan dahulu? ||| 174,3 mg/L; Ca²⁺ dan Mg²⁺ sampel ikut dititrasi sebagai barium sisa
+@barit [P] Hitung tetapan pelarutan endapan oleh EDTA (*K* = *K*sp*K*′f) pada pH 10 dan kelarutan dalam EDTA 0,050 M untuk PbSO₄ (*K*sp 1,6 × 10⁻⁸), CaC₂O₄ (1,7 × 10⁻⁹), dan BaSO₄ (1,1 × 10⁻¹⁰). Endapan mana yang praktis larut habis? ||| PbSO₄: *K* = 4,8 × 10⁹, *s* = 0,0500 M; CaC₂O₄: *K* = 2,3 × 10¹, *s* = 0,0499 M; BaSO₄: *K* = 2,5 × 10⁻³, *s* = 0,0100 M; PbSO₄ dan CaC₂O₄ larut hampir habis (EDTA hampir seluruhnya terpakai), BaSO₄ hanya sebagian
+Mengapa sulfat dapat ditentukan dengan melarutkan BaSO₄ dalam EDTA berlebih lalu menitrasi balik, padahal titrasi langsung Ba²⁺ dengan EDTA tidak tajam? ||| pada titrasi balik yang dititrasi adalah EDTA berlebih dengan Mg²⁺ (titik akhir EBT yang tajam); BaY²⁻ cukup stabil untuk menahan barium selama titrasi balik, dan jumlah EDTA terpakai sama dengan jumlah barium (sulfat)
 
 ## Subbab 11.9: Selektivitas: pengaturan pH, penopengan, dan pembukaan topeng
 
@@ -68,6 +77,8 @@ Hitung log *K*′ BiY⁻ (log *K*f 27,8) dan PbY²⁻ pada pH 1,50. Apakah Bi³�
 Sebanyak 50,00 mL larutan berisi Zn²⁺ dan Ca²⁺. Titrasi pada pH 10 (EBT, tanpa penopeng) memerlukan 32,40 mL EDTA 0,01000 M. Alikuot kedua diberi KCN lalu dititrasi sampai 12,15 mL. Hitung konsentrasi Zn²⁺ dan Ca²⁺. ||| Ca 0,002430 M; Zn 0,004050 M
 Sebutkan zat penopeng yang cocok untuk (a) Al³⁺ pada titrasi Mg, (b) Cu²⁺ pada titrasi Ca, (c) Fe³⁺ pada titrasi kesadahan air. ||| (a) fluorida atau trietanolamina; (b) sianida; (c) trietanolamina (atau sianida dengan askorbat)
 Mengapa formaldehida membebaskan Zn²⁺ dari Zn(CN)₄²⁻ tetapi tidak membebaskan Cu dan Ni dari kompleks sianidanya? ||| formaldehida bereaksi dengan CN⁻ bebas membentuk glikolonitril; Zn(CN)₄²⁻ labil dan relatif lemah sehingga terurai, sedangkan kompleks sianida Cu(I) dan Ni jauh lebih kuat dan tidak cukup terurai
+@topeng [P] Raksa(II) ditopengi dengan iodida berlebih (I⁻ bebas 0,10 M, log β₄ HgI₄²⁻ = 29,8) pada pH 10. Hitung log αHg dan log *K*″ HgY²⁻. Apakah Hg²⁺ ikut terhitung bila seng dititrasi dengan EDTA (log *K*′ZnY 15,98)? ||| log αHg = −25,80; log *K*″HgY = −4,82; tidak, kompleks HgY hampir tidak terbentuk, sedangkan seng tetap dapat dititrasi
+Mengapa KCN dapat menopengi Zn²⁺ dan Ni²⁺ tetapi tidak Mg²⁺ dan Ca²⁺? ||| CN⁻ adalah ligan lunak yang terikat kuat pada logam transisi (dengan ikatan balik π), sedangkan Mg²⁺ dan Ca²⁺ adalah asam keras yang hampir tidak membentuk kompleks sianida
 
 ## Subbab 11.10: Kesadahan air dan penerapan lain
 
@@ -77,3 +88,4 @@ Air dari contoh yang sama dididihkan 30 menit, didinginkan, disaring, dan dience
 Berapa mL EDTA 0,01000 M diperlukan untuk 100,0 mL air berkesadahan 85 mg CaCO₃/L? ||| 8,49 mL
 Sebanyak 5,000 g susu bubuk diabukan, abunya dilarutkan dalam HCl dan diencerkan menjadi 100,0 mL. Alikuot 25,00 mL pada pH 12,5 (kalkon) memerlukan 15,38 mL EDTA 0,01000 M. Hitung Ca dalam mg per 100 g susu. ||| 493 mg/100 g
 Mengapa pada pH 12,5 magnesium tidak ikut terhitung, padahal *K*′MgY lebih besar dari pada pH 10? ||| Mg²⁺ mengendap sebagai Mg(OH)₂ dan endapannya bereaksi sangat lambat dengan EDTA, sehingga tidak tertitrasi
+@egta [P] EGTA mempunyai log *K*f Ca 10,97 dan Mg 5,21; p*K*a 2,0; 2,68; 8,85; 9,46. Hitung log *K*′ CaEGTA dan MgEGTA pada pH 8, 9, dan 10. Pada pH berapa kalsium (*C* di titik ekuivalen 5 × 10⁻³ M) memenuhi syarat log (*K*′*C*) ≥ 6? Bandingkan selisih log *K*′ Ca–Mg dengan EDTA. ||| pH 8: Ca 8,60, Mg 2,84; pH 9: Ca 10,20, Mg 4,44; pH 10: Ca 10,85, Mg 5,09; syarat dipenuhi di atas pH 7,8; selisih 5,76 (EDTA 1,86)

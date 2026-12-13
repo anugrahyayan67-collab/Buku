@@ -92,6 +92,13 @@ q('Logam seng murni 0,1635 g dilarutkan dalam HCl dan diencerkan menjadi 250,0 m
 q('Mengapa larutan EDTA disimpan dalam botol polietilena?', 'EDTA perlahan melarutkan ion logam (Ca, Mg, Al) dari kaca sehingga konsentrasi efektifnya turun')
 print('11.3',c,cz)
 
+
+RTl=8.314462*298.15*math.log(10)/1000
+q('Hitung Δ*G*° pembentukan kompleks EDTA untuk Co²⁺, Ni²⁺, Cu²⁺, dan Zn²⁺ (Tabel D.2). Berapa selisih Δ*G*° Cu–Zn, dan mengapa selisih itu tidak dapat dijelaskan dengan ukuran ion saja?', ', '.join(f'{m} {f(-RTl*lKf[m],1)}' for m in ('Co','Ni','Cu','Zn'))+f' kJ/mol; Cu − Zn = {f(-RTl*(lKf["Cu"]-lKf["Zn"]),1)} kJ/mol; Zn²⁺ (d¹⁰) tidak mendapat energi stabilisasi medan ligan, sedangkan Cu²⁺ (d⁹) mendapatnya ditambah distorsi Jahn–Teller', key='irving')
+nb=5.0*1.0; nh_=5.0*0.175; nH=2*25.00*0.0200
+pH2=9.24+L((nb-nH)/(nh_+nH))
+q('Sebanyak 25,00 mL Zn²⁺ 0,0200 M dititrasi dengan Na₂H₂Y 0,0200 M dalam 5,0 mL bufer amonia (NH₃ 1,00 M, NH₄Cl 0,175 M, pH 10,00; p*K*a 9,24). Berapa mmol H⁺ dilepaskan sampai titik ekuivalen, dan berapa pH akhirnya? Berapa log αY⁴⁻ pada pH itu?', f'{f(nH,2)} mmol H⁺; pH {f(pH2,2)}; log αY⁴⁻ = {f(L(aY(pH2)),2)}', key='proton')
+q('Mengapa larutan Na₂H₂Y·2H₂O dalam air ber-pH sekitar 4,4? Spesies apa yang dominan?', 'H₂Y²⁻ adalah amfiprotik di antara p*K*a₄ (2,69) dan p*K*a₅ (6,13); pH ≈ ½(2,69 + 6,13) = 4,4, dan H₂Y²⁻ dominan (sekitar 93 % pada pH 4–5)')
 sub('Fraksi αY⁴⁻ dan tetapan pembentukan bersyarat')
 q('Hitung αY⁴⁻ pada pH 7,00, 9,00, dan 11,00.', ', '.join(e(aY(p),3) for p in (7,9,11)))
 q('Hitung log *K*′f NiY²⁻ dan PbY²⁻ pada pH 4,00 dan 5,00.', '; '.join(f'{mm} pH {p}: {f(lKf[mm]+L(aY(p)),2)}' for mm in ('Ni','Pb') for p in (4,5)))
@@ -102,12 +109,19 @@ q('Larutan MgY²⁻ 0,0050 M dibufer pada pH 9,00. Hitung [Mg²⁺] bebas dan pe
 q('Mengapa logam dengan muatan +3 umumnya dapat dititrasi pada pH yang lebih rendah dari logam +2?', 'muatan tinggi memberi *K*f yang jauh lebih besar (log 16–25), sehingga masih ≳ 10⁸ walaupun αY⁴⁻ sangat kecil')
 print('11.4',pm)
 
+
+crit=2*L((10**0.2-10**-0.2)/0.001)
+rr=[]
+for C_ in (5e-3,5e-4):
+    need=crit-L(C_); rr.append((C_,need,brentq(lambda p: lKf['Mg']+L(aY(p))-need,6,14) if need<lKf['Mg'] else None))
+q('Dengan syarat log (*K*′*C*) ≥ 6, hitung pH minimum titrasi magnesium bila *C*MgY di titik ekuivalen 5,0 × 10⁻³ M dan 5,0 × 10⁻⁴ M. Apa masalah praktis pH yang diperoleh untuk larutan yang lebih encer?', '; '.join(f'*C* {e(c_,1)} M: log *K*′ ≥ {f(nd,2)}, '+(f'pH ≥ {f(pm,2)}' if pm else f'tidak pernah tercapai (log *K*f MgY hanya {f(lKf["Mg"],2)})') for c_,nd,pm in rr)+'; magnesium yang sangat encer tidak dapat dititrasi dengan galat 0,1 % pada pH berapa pun; selain itu di atas pH sekitar 11 Mg(OH)₂ mengendap dan EBT berubah menjadi jingga', key='galat')
+q('Turunkan persamaan galat titrasi (11.3) dari [M′] = [M′]ek·10^−Δ*p*M^ dan [Y′] = [M′]ek·10^Δ*p*M^. Mengapa galat sama dengan ([Y′] − [M′])/*C*?', 'EDTA total = [Y′] + [MY] dan logam total = [M′] + [MY]; kelebihan titran relatif = (EDTA total − logam total)/logam total = ([Y′] − [M′])/*C*; dengan [M′]ek = √(*C*/*K*′) diperoleh (11.3)')
 sub('Kurva titrasi EDTA')
 K=Kp('Mg',10)
 vals=[(V,pMat(V,0.0200,25,0.0200,K)) for V in (5,12.5,24.9,25,25.1,30)]
 q('Sebanyak 25,00 mL Mg²⁺ 0,0200 M dititrasi dengan EDTA 0,0200 M pada pH 10,00. Hitung pMg pada 5,00; 12,50; 24,90; 25,00; 25,10; dan 30,00 mL.', '; '.join(f'{f(V,2)} mL: {f(p,2)}' for V,p in vals),key='kurva')
 K=Kp('Ca',10); v=Vp(5.0,0.01,50,0.02,K); v2=Vp(7.0,0.01,50,0.02,K)
-q('Pada titrasi Contoh 11.7 (50,00 mL Ca²⁺ 0,0100 M, EDTA 0,0200 M, pH 10), pada volume berapa pCa = 5,00 dan pCa = 7,00? Berapa galat titrasinya bila titik akhir diambil di masing-masing pCa?', f'{f(v,3)} mL ({f((v-25)/25*100,2)} %); {f(v2,3)} mL ({f((v2-25)/25*100,3)} %)')
+q('Pada titrasi Contoh 11.10 (50,00 mL Ca²⁺ 0,0100 M, EDTA 0,0200 M, pH 10), pada volume berapa pCa = 5,00 dan pCa = 7,00? Berapa galat titrasinya bila titik akhir diambil di masing-masing pCa?', f'{f(v,3)} mL ({f((v-25)/25*100,2)} %); {f(v2,3)} mL ({f((v2-25)/25*100,3)} %)')
 K=Kp('Zn',5.5)
 q('Hitung pZn di titik ekuivalen titrasi 50,00 mL Zn²⁺ 0,00500 M dengan EDTA 0,0100 M pada pH 5,50 (tanpa ligan bantu).', f'log *K*′ = {f(L(K),2)}; pZn = {f(pMat(25,0.005,50,0.01,K),2)}')
 q('Mengapa bagian kurva titrasi EDTA sebelum titik ekuivalen tidak bergantung pada pH, sedangkan bagian sesudahnya bergantung?', 'sebelum titik ekuivalen [M] ditentukan oleh logam berlebih saja; sesudahnya [M] = [MY]/(*K*′[Y′]) dan *K*′ bergantung pada αY⁴⁻')
@@ -136,6 +150,11 @@ q('Apa yang dimaksud dengan penghalangan indikator? Sebutkan tiga logam yang men
 q('Indikator mana yang kamu pilih untuk (a) Ca di samping Mg, (b) Bi³⁺ pada pH 1,5, (c) Mg dalam air? Jelaskan.', '(a) murexida atau kalkon pada pH 12–13 (Mg mengendap); (b) jingga xilenol (bekerja dalam asam); (c) EBT atau kalmagit pada pH 10')
 print('11.7',vt)
 
+
+lI=L(1/(1+10**(11.6-10)+10**(11.6+6.3-20)))
+Kmg=Kp('Mg',10); Cq=0.0005; peq=0.5*(L(Kmg)-L(Cq)); pend=7.0+lI
+q('Sebanyak 25,00 mL Mg²⁺ 1,00 × 10⁻³ M dititrasi dengan EDTA 1,00 × 10⁻³ M pada pH 10 memakai EBT (log *K*f MgIn 7,0; p*K*a 6,3 dan 11,6). Hitung pMg di titik ekuivalen, pMg perubahan warna, dan galat titrasi. Bandingkan dengan titrasi Mg 0,0100 M (+0,07 %).', f'pMg ek = {f(peq,2)}; pMg warna = {f(pend,2)}; Δ*p*M = {f(pend-peq,2)}; galat {f((10**(pend-peq)-10**(peq-pend))/math.sqrt(Kmg*Cq)*100,2)} %', key='ebtgalat')
+q('Mengapa pengenceran sepuluh kali dapat membalik tanda galat indikator logam (dari sedikit terlambat menjadi terlalu dini)?', 'pM transisi indikator tetap (log *K*′MIn), sedangkan pM titik ekuivalen = ½(log *K*′ + p*C*) naik setengah satuan untuk setiap pengenceran sepuluh kali; titik ekuivalen bergeser melewati titik transisi')
 sub('Cara titrasi: langsung, balik, penggantian, tidak langsung')
 nn=(50*0.0100-21.40*0.0100)/25
 q('Sebanyak 25,00 mL larutan Ni²⁺ diberi 50,00 mL EDTA 0,01000 M; kelebihannya dititrasi dengan Mg²⁺ 0,01000 M sampai 21,40 mL. Hitung [Ni²⁺] dan mg Ni per liter.', f'{f(nn,5)} M; {f(nn*A["Ni"]*1000,1)} mg/L')
@@ -147,6 +166,12 @@ q('Fosfat dalam 0,5000 g pupuk diendapkan sebagai MgNH₄PO₄·6H₂O, disaring
 q('Sebanyak 100,0 mL air diberi 20,00 mL BaCl₂ 0,01500 M (dengan MgY²⁻ dalam titran). Setelah BaSO₄ mengendap, kelebihan Ba²⁺ memerlukan 11,85 mL EDTA 0,01000 M. Hitung sulfat dalam mg/L. Mengapa kation sampel harus dihilangkan dahulu?', f'{f((20*0.015-11.85*0.01)*SO4/0.1,1)} mg/L; Ca²⁺ dan Mg²⁺ sampel ikut dititrasi sebagai barium sisa')
 print('11.8',nn,al*10/341.2*100)
 
+
+rs=[]
+for nm,Ks,lk in (('PbSO₄',1.6e-8,lKf['Pb']),('CaC₂O₄',1.7e-9,lKf['Ca']),('BaSO₄',1.1e-10,lKf['Ba'])):
+    Kd=Ks*10**(lk+L(aY(10))); s_=brentq(lambda s:s*s/(0.050-s)-Kd,0,0.050*(1-1e-12)); rs.append((nm,Kd,s_))
+q('Hitung tetapan pelarutan endapan oleh EDTA (*K* = *K*sp*K*′f) pada pH 10 dan kelarutan dalam EDTA 0,050 M untuk PbSO₄ (*K*sp 1,6 × 10⁻⁸), CaC₂O₄ (1,7 × 10⁻⁹), dan BaSO₄ (1,1 × 10⁻¹⁰). Endapan mana yang praktis larut habis?', '; '.join(f'{nm}: *K* = {e(Kd,2)}, *s* = {f(s_,4)} M' for nm,Kd,s_ in rs)+'; PbSO₄ dan CaC₂O₄ larut hampir habis (EDTA hampir seluruhnya terpakai), BaSO₄ hanya sebagian', key='barit')
+q('Mengapa sulfat dapat ditentukan dengan melarutkan BaSO₄ dalam EDTA berlebih lalu menitrasi balik, padahal titrasi langsung Ba²⁺ dengan EDTA tidak tajam?', 'pada titrasi balik yang dititrasi adalah EDTA berlebih dengan Mg²⁺ (titik akhir EBT yang tajam); BaY²⁻ cukup stabil untuk menahan barium selama titrasi balik, dan jumlah EDTA terpakai sama dengan jumlah barium (sulfat)')
 sub('Selektivitas: pengaturan pH, penopengan, dan pembukaan topeng')
 q('Hitung log *K*′ BiY⁻ (log *K*f 27,8) dan PbY²⁻ pada pH 1,50. Apakah Bi³⁺ dapat dititrasi tanpa gangguan Pb²⁺ pada pH ini?', f'Bi {f(27.8+L(aY(1.5)),2)}, Pb {f(lKf["Pb"]+L(aY(1.5)),2)}; ya')
 bi=15.20*0.02000*208.98; pb=7.50*0.02000*207.2
@@ -155,6 +180,10 @@ q('Sebanyak 50,00 mL larutan berisi Zn²⁺ dan Ca²⁺. Titrasi pada pH 10 (EBT
 q('Sebutkan zat penopeng yang cocok untuk (a) Al³⁺ pada titrasi Mg, (b) Cu²⁺ pada titrasi Ca, (c) Fe³⁺ pada titrasi kesadahan air.', '(a) fluorida atau trietanolamina; (b) sianida; (c) trietanolamina (atau sianida dengan askorbat)')
 q('Mengapa formaldehida membebaskan Zn²⁺ dari Zn(CN)₄²⁻ tetapi tidak membebaskan Cu dan Ni dari kompleks sianidanya?', 'formaldehida bereaksi dengan CN⁻ bebas membentuk glikolonitril; Zn(CN)₄²⁻ labil dan relatif lemah sehingga terurai, sedangkan kompleks sianida Cu(I) dan Ni jauh lebih kuat dan tidak cukup terurai')
 
+
+lHg=-(29.8+4*L(0.10)); lKHg=lKf['Hg']+L(aY(10))+lHg
+q('Raksa(II) ditopengi dengan iodida berlebih (I⁻ bebas 0,10 M, log β₄ HgI₄²⁻ = 29,8) pada pH 10. Hitung log αHg dan log *K*″ HgY²⁻. Apakah Hg²⁺ ikut terhitung bila seng dititrasi dengan EDTA (log *K*′ZnY 15,98)?', f'log αHg = {f(lHg,2)}; log *K*″HgY = {f(lKHg,2)}; tidak, kompleks HgY hampir tidak terbentuk, sedangkan seng tetap dapat dititrasi', key='topeng')
+q('Mengapa KCN dapat menopengi Zn²⁺ dan Ni²⁺ tetapi tidak Mg²⁺ dan Ca²⁺?', 'CN⁻ adalah ligan lunak yang terikat kuat pada logam transisi (dengan ikatan balik π), sedangkan Mg²⁺ dan Ca²⁺ adalah asam keras yang hampir tidak membentuk kompleks sianida')
 sub('Kesadahan air dan penerapan lain')
 tot=14.62*0.01/100*1000; ca=10.05*0.01/100*1000
 q('Sebanyak 100,0 mL air memerlukan 14,62 mL EDTA 0,01000 M pada pH 10 (EBT), dan alikuot 100,0 mL lain memerlukan 10,05 mL pada pH 12,5 (murexida). Hitung kesadahan total (mg CaCO₃/L dan °dH), Ca (mg/L), dan Mg (mg/L).', f'{f(tot*100.087,1)} mg CaCO₃/L; {f(tot*100.087/17.85,2)} °dH; Ca {f(ca*40.078,1)} mg/L; Mg {f((tot-ca)*24.305,1)} mg/L',key='sadah')
@@ -164,6 +193,16 @@ q('Berapa mL EDTA 0,01000 M diperlukan untuk 100,0 mL air berkesadahan 85 mg CaC
 q('Sebanyak 5,000 g susu bubuk diabukan, abunya dilarutkan dalam HCl dan diencerkan menjadi 100,0 mL. Alikuot 25,00 mL pada pH 12,5 (kalkon) memerlukan 15,38 mL EDTA 0,01000 M. Hitung Ca dalam mg per 100 g susu.', f'{f(15.38*0.01*40.078*4/5*100,0)} mg/100 g')
 q('Mengapa pada pH 12,5 magnesium tidak ikut terhitung, padahal *K*′MgY lebih besar dari pada pH 10?', 'Mg²⁺ mengendap sebagai Mg(OH)₂ dan endapannya bereaksi sangat lambat dengan EDTA, sehingga tidak tertitrasi')
 print('11.10',tot,ca)
+
+def aG(pH):
+    h=10**-pH; pk=[2.0,2.68,8.85,9.46]; t=[]
+    for n in range(5):
+        pr=1
+        for k in pk[:n]: pr*=10**-k
+        t.append(h**(4-n)*pr)
+    return t[-1]/sum(t)
+ge=[(p_, 10.97+L(aG(p_)), 5.21+L(aG(p_))) for p_ in (8.0,9.0,10.0)]
+q('EGTA mempunyai log *K*f Ca 10,97 dan Mg 5,21; p*K*a 2,0; 2,68; 8,85; 9,46. Hitung log *K*′ CaEGTA dan MgEGTA pada pH 8, 9, dan 10. Pada pH berapa kalsium (*C* di titik ekuivalen 5 × 10⁻³ M) memenuhi syarat log (*K*′*C*) ≥ 6? Bandingkan selisih log *K*′ Ca–Mg dengan EDTA.', '; '.join(f'pH {f(p_,0)}: Ca {f(a_,2)}, Mg {f(b_,2)}' for p_,a_,b_ in ge)+f'; syarat dipenuhi di atas pH {f(brentq(lambda p:10.97+L(aG(p))+L(5e-3)-crit,5,12),1)}; selisih {f(10.97-5.21,2)} (EDTA {f(lKf["Ca"]-lKf["Mg"],2)})', key='egta')
 
 NOTE='> Data: massa atom dari Lampiran A; log *K*f kompleks EDTA dari Tabel D.2 (25 °C, kekuatan ion 0,1 M); p*K*a EDTA 0,0; 1,5; 2,00; 2,69; 6,13; 10,37; tetapan lain dari Lampiran C dan D. EBT: p*K*a₂ 6,3, p*K*a₃ 11,6, log *K*f MgIn⁻ 7,0, CaIn⁻ 5,4. Soal bertanda **[P]** dibahas di akhir bab.'
 lines=[]

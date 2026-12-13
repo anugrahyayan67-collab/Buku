@@ -8,14 +8,14 @@ Kurva titrasi EDTA digambar sebagai **pM = −log [M]** terhadap volume EDTA, se
 
 Seperti di Bab 10, ketiga daerah dapat disatukan dengan neraca massa. Untuk *V*M mL logam berkonsentrasi *C*M yang dititrasi dengan EDTA *C*E, pada volume EDTA *V*: logam total = [M] + [MY], EDTA total = [Y′] + [MY], dan [Y′] = [MY]/(*K*′f[M]). Bila *m* = [M], hasil penyelesaiannya adalah
 
-$$V = V_\text{M}\,\frac{g\,(C_\text{M} - m)}{C_\text{E} + g\,m}, \qquad g = 1 + \frac{1}{K'_\text{f}\,m} \qquad \text{(11.3)}$$
+$$V = V_\text{M}\,\frac{g\,(C_\text{M} - m)}{C_\text{E} + g\,m}, \qquad g = 1 + \frac{1}{K'_\text{f}\,m} \qquad \text{(11.5)}$$
 
 Persamaan ini memberi volume dari pM secara langsung; untuk mendapat pM dari volume, cari akar persamaan secara numerik (cukup beberapa baris Python, seperti di Bab 10). Perhatikan bentuknya: bila *K*′f*m* ≫ 1 (logam berlebih), *g* ≈ 1 dan persamaan menjadi neraca logam biasa; bila *K*′f*m* ≪ 1 (EDTA berlebih), suku 1/(*K*′f*m*) mendominasi dan *m* turun sebanding dengan 1/*K*′f.
 
 ::: {.contoh}
-**Contoh 11.7 · Kurva titrasi kalsium pada pH 10**
+**Contoh 11.10 · Kurva titrasi kalsium pada pH 10**
 
-Sebanyak 50,00 mL Ca²⁺ 0,0100 M dalam bufer pH 10,00 dititrasi dengan EDTA 0,0200 M. Hitung pCa pada 0; 10,00; 24,90; 25,00; 25,10; dan 26,00 mL. Gunakan log *K*′f = 10,13 (Contoh 11.6).
+Sebanyak 50,00 mL Ca²⁺ 0,0100 M dalam bufer pH 10,00 dititrasi dengan EDTA 0,0200 M. Hitung pCa pada 0; 10,00; 24,90; 25,00; 25,10; dan 26,00 mL. Gunakan log *K*′f = 10,13 (Contoh 11.8).
 
 **Perkiraan.** Titik ekuivalen di 25,00 mL. Sebelumnya pCa sekitar 2–4,6; di titik ekuivalen sekitar ½(log *K*′ + p*C*) ≈ ½(10,1 + 2,2) ≈ 6,2; sesudahnya pCa sekitar log *K*′ − log([MY]/[Y′]).
 
@@ -28,7 +28,7 @@ Sebanyak 50,00 mL Ca²⁺ 0,0100 M dalam bufer pH 10,00 dititrasi dengan EDTA 0,
 - 25,10 mL: [Y′] = 0,0020/75,10, [CaY] = 0,5000/75,10; [Ca²⁺] = [CaY]/(*K*′f[Y′]) = 250/1,34 × 10¹⁰ = 1,87 × 10⁻⁸ M, pCa = **7,73**.
 - 26,00 mL: [CaY]/[Y′] = 0,5000/0,0200 = 25; [Ca²⁺] = 25/1,34 × 10¹⁰ = 1,87 × 10⁻⁹ M, pCa = **8,73**.
 
-Persamaan (11.3) dengan pencarian akar memberi angka yang sama di semua titik.
+Persamaan (11.5) dengan pencarian akar memberi angka yang sama di semua titik.
 
 **Memahami hasil.** Lompatan pCa antara 24,90 dan 25,10 mL (±0,4 %) adalah 3,2 satuan, cukup untuk indikator. Perhatikan bahwa sesudah titik ekuivalen kurva hanya bergantung pada *K*′f dan perbandingan [MY]/[Y′]: pada 50,00 mL EDTA (dua kali titik ekuivalen) [MY] = [Y′] dan pCa = log *K*′f = 10,13. Di bagian ini kurva EDTA mirip kurva bufer, dengan "p*K*a" diganti log *K*′f.
 :::
@@ -49,7 +49,7 @@ Pada pH 6 lompatannya praktis lenyap; pada pH 8 lompatan 1,3 satuan sudah cukup 
 ::: {.kuis}
 **Kuis cepat 11.5**
 
-(a) Dalam Contoh 11.7, hitung pCa pada 20,00 mL dan 30,00 mL. (b) Pada pH 10, mengapa kurva titrasi Mg²⁺ 0,0100 M dengan EDTA mempunyai lompatan yang lebih kecil dari kurva Ca²⁺?
+(a) Dalam Contoh 11.10, hitung pCa pada 20,00 mL dan 30,00 mL. (b) Pada pH 10, mengapa kurva titrasi Mg²⁺ 0,0100 M dengan EDTA mempunyai lompatan yang lebih kecil dari kurva Ca²⁺?
 :::
 
 ## 11.6 Pengaruh pH dan ligan bantu
@@ -62,12 +62,12 @@ $$[\text{M}'] = [\text{M}] + [\text{ML}] + [\text{ML}_2] + \cdots, \qquad \alpha
 
 Bila L jauh berlebih, [L] praktis tetap selama titrasi, dan αM juga tetap. Tetapan bersyaratnya menjadi
 
-$$K''_\text{f} = \alpha_\text{M}\,\alpha_{\text{Y}^{4-}}\,K_\text{f} = \frac{[\text{MY}]}{[\text{M}'][\text{Y}']} \qquad \text{(11.4)}$$
+$$K''_\text{f} = \alpha_\text{M}\,\alpha_{\text{Y}^{4-}}\,K_\text{f} = \frac{[\text{MY}]}{[\text{M}'][\text{Y}']} \qquad \text{(11.6)}$$
 
-Persamaan (11.3) tetap berlaku dengan *K*″f menggantikan *K*′f dan *m* = [M′]. Konsentrasi ion logam bebas yang sebenarnya diperoleh dari [M] = αM[M′].
+Persamaan (11.5) tetap berlaku dengan *K*″f menggantikan *K*′f dan *m* = [M′]. Konsentrasi ion logam bebas yang sebenarnya diperoleh dari [M] = αM[M′].
 
 ::: {.contoh}
-**Contoh 11.8 · Titrasi seng dalam bufer amonia**
+**Contoh 11.11 · Titrasi seng dalam bufer amonia**
 
 Sebanyak 50,00 mL Zn²⁺ 1,00 × 10⁻³ M dalam bufer pH 10,00 dengan NH₃ bebas 0,100 M dititrasi dengan EDTA 1,00 × 10⁻³ M. Log β Zn(NH₃)ₙ²⁺ = 2,21; 4,50; 6,86; 8,89 (Lampiran D). Hitung αZn, log *K*″f, dan pZn′ serta pZn pada 49,90; 50,00; dan 50,10 mL. Ulangi untuk NH₃ bebas 1,00 M.
 
@@ -120,7 +120,7 @@ $$\underset{\text{merah}}{\text{H}_2\text{In}^-} \;\overset{6,3}{\rightleftharpo
 Kompleks logamnya, MgIn⁻ dan CaIn⁻, berwarna **merah anggur**. Supaya perubahan merah anggur → biru terlihat, indikator bebas harus berada sebagai HIn²⁻ yang biru, yaitu pada pH antara sekitar 7 dan 11. Itulah salah satu alasan titrasi Ca–Mg dikerjakan pada pH 10.
 
 ::: {.contoh}
-**Contoh 11.9 · Di pMg berapa EBT berubah warna?**
+**Contoh 11.12 · Di pMg berapa EBT berubah warna?**
 
 Log *K*f MgIn⁻ = 7,0 dan CaIn⁻ = 5,4 (terhadap In³⁻). Hitung pMg dan pCa saat perubahan warna EBT pada pH 10,00, lalu bandingkan dengan kurva titrasi 50,00 mL Mg²⁺ (atau Ca²⁺) 0,0100 M dengan EDTA 0,0200 M pada pH 10.
 
@@ -132,6 +132,18 @@ Log *K*f MgIn⁻ = 7,0 dan CaIn⁻ = 5,4 (terhadap In³⁻). Hitung pMg dan pCa 
 - Ca: pCa = 5,4 − 1,61 = **3,79**. Kurva Ca: pCa = 3,57 pada 24,00 mL; 3,87 pada 24,50 mL; 4,57 pada 24,90 mL; 6,15 pada 25,00 mL. Warna sudah mulai berubah sekitar 0,5 mL (2 %) sebelum titik ekuivalen.
 
 **Memahami hasil.** EBT adalah indikator yang baik untuk magnesium tetapi buruk untuk kalsium: kompleks CaIn⁻ terlalu lemah, sehingga warnanya pudar perlahan sebelum titik ekuivalen dan perubahan ke biru murni tidak tajam. Inilah yang dihadapi Schwarzenbach pada 1948.
+:::
+
+::: {.contoh}
+**Contoh 11.13 · Berapa persen galat EBT untuk Mg dan untuk Ca?**
+
+Pakai persamaan galat titrasi (11.3) dengan angka Contoh 11.12 (pH 10, *C*MY di titik ekuivalen = 0,5000/75,00 = 6,67 × 10⁻³ M) untuk menghitung galat bila titrasi dihentikan tepat pada pM perubahan warna EBT, untuk magnesium dan untuk kalsium.
+
+**Perkiraan.** Mg: Δ*p*M ≈ 5,39 − 5,22 ≈ +0,2, √(*K*′*C*) ≈ √(10⁸·³ × 0,007) ≈ 1100: galat sekitar +0,07 %. Ca: Δ*p*M ≈ 3,8 − 6,2 ≈ −2,4; 10²·⁴ ≈ 250; √(10¹⁰·¹ × 0,007) ≈ 9000: galat sekitar −2,5 %.
+
+**Penyelesaian.** Mg: Δ*p*M = 5,39 − 5,22 = +0,17; *E*t = (10⁰·¹⁷ − 10⁻⁰·¹⁷)/√(10⁸·²⁷ × 6,67 × 10⁻³) = **+0,07 %**. Ca: Δ*p*M = 3,79 − 6,15 = −2,36; *E*t = (10⁻²·³⁶ − 10²·³⁶)/√(10¹⁰·¹³ × 6,67 × 10⁻³) = **−2,4 %**.
+
+**Memahami hasil.** Untuk magnesium galatnya jauh di bawah galat buret; EBT praktis ideal. Untuk kalsium, titik akhir datang 2,4 % terlalu dini, persis seperti pengamatan Contoh 11.12 bahwa warna mulai berubah sekitar 0,5 mL sebelum titik ekuivalen. Galat sebesar ini tidak dapat diperbaiki dengan "menitrasi lebih hati-hati", karena warnanya memang berubah di tempat yang salah. Ada dua jalan: memilih indikator lain yang log *K*′MIn-nya lebih dekat ke pCa titik ekuivalen, atau mengganti logam yang dilihat indikator. Schwarzenbach memilih jalan kedua.
 :::
 
 **Trik magnesium.** Jalan keluar Schwarzenbach adalah menambahkan sedikit kompleks MgY²⁻ ke dalam larutan EDTA (atau sedikit Mg²⁺ ke sampel lalu memperhitungkannya dengan blanko). Kalsium membentuk kompleks EDTA yang lebih kuat dari magnesium, sehingga Ca²⁺ dalam sampel menggeser Mg²⁺ dari MgY²⁻:
