@@ -15,7 +15,7 @@ Mengapa setiap tetapan jauh lebih kecil dari sebelumnya? Proton kedua harus lepa
 Selisih besar antara *K*a₁ dan *K*a₂ memberi jalan pintas yang sangat berguna: **untuk menghitung pH larutan asam poliprotik, perlakukan sebagai asam monoprotik dengan *K*a₁**. Tahap kedua menambah H⁺ yang sangat sedikit, karena ia harus berlangsung di dalam larutan yang sudah asam oleh tahap pertama (Le Châtelier lagi). Seperti setiap pendekatan, ini harus diuji.
 
 ::: {.contoh}
-**Contoh 5.12 · Asam fosfat 0,10 M**
+**Contoh 5.14 · Asam fosfat 0,10 M**
 
 Hitung pH dan konsentrasi semua spesies fosfat dalam larutan H₃PO₄ 0,10 M.
 
@@ -37,7 +37,7 @@ karena [H₂PO₄⁻] = [H⁺]. H⁺ dari tahap kedua sebanyak ini tidak berarti
 Garam yang terdeprotonasi penuh, misalnya Na₃PO₄ atau Na₂CO₃, adalah basa poliprotik. Caranya cermin dari asam: perlakukan sebagai basa monoprotik dengan $K_\text{b1} = K_\text{w}/K_\text{a}$ yang **terakhir**. Untuk PO₄³⁻, *K*b₁ = *K*w/*K*a₃; untuk CO₃²⁻, *K*b₁ = *K*w/*K*a₂.
 
 ::: {.contoh}
-**Contoh 5.13 · Natrium karbonat dan natrium fosfat**
+**Contoh 5.15 · Natrium karbonat dan natrium fosfat**
 
 Hitung pH larutan (a) Na₂CO₃ 0,050 M; (b) Na₃PO₄ 0,10 M.
 
@@ -83,7 +83,7 @@ $$[\text{H}^+] \approx \sqrt{K_1K_2} \qquad \text{pH} \approx \tfrac{1}{2}(\text
 pH larutan NaHA tidak bergantung pada konsentrasinya, selama larutan tidak terlalu encer. Ini menjelaskan pertanyaan pembuka nomor 4.
 
 ::: {.contoh}
-**Contoh 5.14 · NaHCO₃ dan NaH₂PO₄ pada berbagai konsentrasi**
+**Contoh 5.16 · NaHCO₃ dan NaH₂PO₄ pada berbagai konsentrasi**
 
 Hitung pH larutan NaHCO₃ dan NaH₂PO₄ masing-masing 0,10 M; 0,010 M; dan 0,0010 M dengan persamaan (5.8). Bandingkan dengan rata-rata p*K*a.
 
@@ -130,7 +130,7 @@ Tiga sifat fraksi α patut diingat:
 Kita sudah memakai fraksi ini diam-diam: $\alpha_{\text{F}^-}$ di subbab 5.4 dan $\alpha_{\text{CO}_3}$ di Contoh 5.3 adalah persamaan (5.9) untuk asam monoprotik dan diprotik.
 
 ::: {.contoh}
-**Contoh 5.15 · Fosfat dalam darah dan oksalat dalam jus**
+**Contoh 5.17 · Fosfat dalam darah dan oksalat dalam jus**
 
 (a) Hitung fraksi semua spesies fosfat pada pH 7,40. (b) Hitung fraksi semua spesies oksalat pada pH 4,00.
 
@@ -145,6 +145,35 @@ Kita sudah memakai fraksi ini diam-diam: $\alpha_{\text{F}^-}$ di subbab 5.4 dan
 (b) Dengan [H⁺] = 1,0 × 10⁻⁴ M: α(H₂C₂O₄) = 0,0012; α(HC₂O₄⁻) = 0,648; α(C₂O₄²⁻) = 0,351.
 
 **Memahami hasil.** Dalam darah, fosfat anorganik terbagi kira-kira 40:60 antara H₂PO₄⁻ dan HPO₄²⁻, dua spesies yang membentuk pasangan penyangga dengan p*K*a dekat pH fisiologis. Hasil (b) adalah angka yang kita pakai di subbab 5.4: hanya 35 % oksalat berupa C₂O₄²⁻ pada pH 4, sehingga kelarutan CaC₂O₄ naik menjadi $\sqrt{1/0{,}351} = 1{,}7$ kali kelarutannya pada pH netral.
+:::
+
+### Jumlah proton rata-rata dan makna kapasitas penyangga
+
+Fraksi α dapat diringkas menjadi satu bilangan: **jumlah proton rata-rata** yang terikat pada setiap molekul asam (fungsi pembentukan Bjerrum),
+
+$$\bar{n} = \sum_j j\,\alpha_j \qquad \text{(5.10)}$$
+
+dengan *j* jumlah proton yang masih dimiliki spesies itu (untuk fosfat: H₃PO₄ *j* = 3, H₂PO₄⁻ *j* = 2, dan seterusnya). Kurva *n̄* terhadap pH adalah kurva titrasi asam itu dibaca terbalik: setiap mol NaOH per mol asam yang ditambahkan menurunkan *n̄* satu satuan (selama H⁺ dan OH⁻ bebas dapat diabaikan). Mendiferensialkan persamaan (5.10) memberi hasil yang indah: kemiringan kurva itu sebanding dengan **ragam** (varians) jumlah proton di antara spesies,
+
+$$\beta = 2{,}303\left([\text{OH}^-] + [\text{H}^+] + C\sum_j \alpha_j\,(j - \bar{n})^2\right) \qquad \text{(5.11)}$$
+
+Untuk asam monoprotik, ragam itu α(1 − α) = *K*a[H⁺]/(*K*a + [H⁺])², sehingga (5.11) kembali menjadi persamaan (5.7). Maknanya: larutan menyangga paling kuat ketika molekul asamnya paling "tidak sepakat" tentang berapa proton yang mereka pegang. Bila hampir semua molekul berada dalam satu bentuk, ragamnya nol, dan sedikit asam atau basa tambahan langsung mengubah pH.
+
+::: {.contoh}
+**Contoh 5.18 · Fosfat: jumlah proton rata-rata dan kapasitasnya**
+
+Untuk fosfat total 0,10 M (p*K* 2,148; 7,199; 12,35), hitung *n̄* dan sumbangan fosfat pada β pada pH 2,15; 4,67; 7,20; 7,40; 9,77; dan 12,35. Mengapa larutan NaH₂PO₄ dan Na₂HPO₄ murni tidak dapat dipakai sebagai penyangga?
+
+**Perkiraan.** Pada pH = p*K*, dua spesies masing-masing separuh, *n̄* berada di tengah (2,5; 1,5; 0,5) dan ragamnya ¼, sehingga β ≈ 2,303 × 0,10/4 = 0,058. Pada pH 4,67 dan 9,77, satu spesies amfoter mendominasi (*n̄* ≈ 2 dan 1), ragamnya hampir nol.
+
+**Penyelesaian.**
+
+| pH | 2,15 | 4,67 | 7,20 | 7,40 | 9,77 | 12,35 |
+|---|---|---|---|---|---|---|
+| *n̄* | 2,500 | 2,000 | 1,500 | 1,386 | 1,000 | 0,500 |
+| β fosfat (M) | 0,0576 | 0,0014 | 0,0576 | 0,0546 | 0,0012 | 0,0576 |
+
+**Memahami hasil.** Larutan NaH₂PO₄ (pH 4,67) dan Na₂HPO₄ (pH 9,77) berada tepat di **lembah** kurva β: kapasitasnya empat puluh kali lebih kecil daripada campuran keduanya, sehingga setetes asam atau basa menggesernya jauh. Spesies amfoter murni menentukan pH yang stabil terhadap **pengenceran** (subbab 5.9), tetapi tidak terhadap **penambahan asam atau basa**. Itu dua sifat yang berbeda dan sering tertukar. Darah pada pH 7,40 berada dekat puncak fosfat, *n̄* = 1,39: kira-kira 61 % fosfat darah berupa HPO₄²⁻ dan 39 % H₂PO₄⁻, sesuai Contoh 5.17. Bab 9 akan membaca kurva titrasi asam poliprotik sebagai kurva *n̄* yang dibalik, dan gagasan yang sama untuk logam (jumlah ligan rata-rata yang terikat) adalah cara klasik Bjerrum mengukur tetapan kompleks bertahap.
 :::
 
 ### Diagram spesiasi

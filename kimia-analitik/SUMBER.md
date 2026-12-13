@@ -47,6 +47,7 @@ Setiap kisah di kotak *Jejak ilmuwan* dicek ke sumber yang dapat ditelusuri sebe
 | Penyangga fosfat NIST (5.7) | pH 6,865 pada 25 °C untuk KH₂PO₄/Na₂HPO₄ 0,025 mol/kg | NIST SRM 186 (sertifikat) |
 | Galat neraca ion (5.2) | kriteria penerimaan sekitar ± 2 % untuk air dengan jumlah anion 3–10 meq/L | *Standard Methods for the Examination of Water and Wastewater*, 1030E |
 | Darah (pembuka, akhir) | pH normal 7,35–7,45; p*K*' 6,1 pada 37 °C; [HCO₃⁻] ≈ 24 mM, CO₂ terlarut ≈ 1,2 mM (*P*CO₂ 40 mmHg) | buku teks fisiologi asam–basa standar |
+| Pendalaman (remake 13 Des 2026) | log β Ag–NH₃ dan Ksp AgCl dari Lampiran B/D; komposisi penyangga Britton–Robinson (asetat, fosfat, borat masing-masing 0,04 M; **belum dicek ke sumber primer**); fungsi pembentukan Bjerrum dan hubungan β = 2,303·C·ragam (penurunan sendiri, cocok dengan persamaan Van Slyke untuk asam monoprotik); p*K*₃ sitrat 6,4 (perkiraan, **belum dicek**); semua contoh numerik dihitung di `alat/hitung_bab05.py` |
 
 ## Bab 6
 

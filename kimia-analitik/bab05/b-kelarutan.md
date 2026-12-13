@@ -114,6 +114,30 @@ Total seng yang dapat larut = 9,8 × 10⁻⁷ × 4,9 × 10⁷ = 48 M. Angka itu 
 **Memahami hasil.** "48 M" tentu bukan kelarutan nyata (tidak ada larutan seng 48 M); angka itu hanya berarti batas kelarutan jauh di atas konsentrasi yang ada, sehingga endapan tidak mungkin terbentuk. Pemisahan Fe dari Zn di sini sangat bersih karena dua alasan yang saling menguatkan: hidroksida besi(III) jauh lebih sukar larut, dan seng diselamatkan oleh amonia. NH₄Cl dalam penyangga juga penting: tanpa NH₄⁺, pH larutan amonia 0,5 M sekitar 11,5, [OH⁻] sekitar 170 kali lebih besar, dan Mg(OH)₂ ikut mengendap.
 :::
 
+### Ligan yang juga basa
+
+Amonia pada Contoh 5.7 punya peran ganda yang perlu diperhatikan baik-baik: ia ligan, tetapi ia juga basa. Yang mengikat logam hanya bentuk NH₃, bukan NH₄⁺, sehingga [L] bebas dalam persamaan (5.4) adalah $\alpha_\text{L}$ kali konsentrasi total ligan yang tidak terikat logam, dengan $\alpha_\text{L} = K_\text{a}/(K_\text{a} + [\text{H}^+])$ untuk pasangan NH₄⁺/NH₃. Hal yang sama berlaku untuk hampir semua ligan penting dalam analisis (CN⁻, EDTA, oksalat, sitrat, tiosulfat dalam asam): **kekuatan pengompleks bergantung pada pH**, dan ketergantungan itu sering lebih besar daripada perbedaan β antarlogam. Bab 11 membangun titrasi kompleksometri di atas gagasan ini.
+
+::: {.contoh}
+**Contoh 5.8 · AgCl dalam amonia pada tiga pH**
+
+Larutan mengandung amonia total (NH₃ + NH₄⁺) 0,50 M dan pH-nya dijaga dengan penyangga pada (a) 8,00; (b) 9,24; (c) 11,00. Hitung kelarutan AgCl pada masing-masing pH dan bandingkan dengan kelarutannya dalam air murni. *K*sp AgCl = 1,8 × 10⁻¹⁰; log β₁ = 3,31, log β₂ = 7,22 untuk Ag–NH₃; p*K*a NH₄⁺ = 9,244.
+
+**Perkiraan.** Bila Ag(NH₃)₂⁺ dominan, AgCl + 2NH₃ ⇌ Ag(NH₃)₂⁺ + Cl⁻ dengan *K* = *K*sp β₂ = 1,8 × 10⁻¹⁰ × 1,7 × 10⁷ = 3,0 × 10⁻³, sehingga *s*² = *K*[NH₃]² dan *s* ≈ 0,055[NH₃]. Pada pH 8, hanya sekitar 5 % amonia berupa NH₃ (0,027 M), jadi *s* ≈ 1,5 × 10⁻³ M. Pada pH 11 hampir semua berupa NH₃, *s* ≈ 0,025 M.
+
+**Penyelesaian.** Dengan *s* = [Cl⁻] = *c*Ag, [NH₃] = $\alpha_{\text{NH}_3}$(0,50 − 2*s*), dan $K_\text{sp} = s^2\alpha_\text{Ag}$, diselesaikan secara numerik:
+
+| pH | $\alpha_{\text{NH}_3}$ | [NH₃] bebas (M) | *s* (M) | mg AgCl/L |
+|---|---|---|---|---|
+| 8,00 | 0,054 | 0,0268 | 1,47 × 10⁻³ | 211 |
+| 9,24 | 0,50 | 0,237 | 1,30 × 10⁻² | 1860 |
+| 11,00 | 0,983 | 0,444 | 2,43 × 10⁻² | 3480 |
+
+Dalam air murni *s* = √(1,8 × 10⁻¹⁰) = 1,34 × 10⁻⁵ M. Jadi amonia 0,50 M menaikkan kelarutan 110 kali pada pH 8 dan 1800 kali pada pH 11.
+
+**Memahami hasil.** Dengan amonia total yang sama, menaikkan pH dari 8 ke 11 menaikkan kelarutan 16,5 kali, hanya karena makin banyak amonia berada dalam bentuk yang dapat mengikat Ag⁺. Inilah kimia di balik uji klorida klasik: endapan AgCl putih larut dalam amonia encer, lalu muncul kembali ketika larutan diasamkan dengan HNO₃, karena asam mengubah NH₃ menjadi NH₄⁺ dan "melepaskan" Ag⁺ dari kompleksnya. AgBr dan AgI, yang *K*sp-nya ribuan sampai jutaan kali lebih kecil, hampir tidak larut dalam amonia encer pada pH berapa pun; perbedaan itulah yang dipakai untuk membedakan ketiga halida dalam analisis kualitatif.
+:::
+
 ### Kompleks dengan anion endapannya sendiri
 
 Ligan tidak harus zat asing. Banyak ion logam membentuk kompleks dengan **anion endapannya sendiri**: Ag⁺ dengan Cl⁻ membentuk AgCl(aq) dan AgCl₂⁻; Pb²⁺ dengan I⁻ membentuk PbI₃⁻ dan PbI₄²⁻; Al³⁺, Zn²⁺, Pb²⁺, dan Sn²⁺ dengan OH⁻ berlebih membentuk anion hidrokso seperti Al(OH)₄⁻ dan Zn(OH)₄²⁻. Akibatnya kelarutan mula-mula turun ketika anion senama ditambahkan (efek ion senama, Bab 4), mencapai **minimum**, lalu naik lagi ketika kompleks mulai dominan. Hidroksida yang larut kembali dalam basa berlebih disebut **amfoter**. Dua akibat praktisnya: pengendap tidak boleh ditambahkan "sebanyak-banyaknya" dalam gravimetri (Bab 7), dan NaOH berlebih dapat memisahkan Al, Zn, Pb, dan Sn dari Fe, Mn, dan Mg dalam analisis kualitatif (Bab 6).

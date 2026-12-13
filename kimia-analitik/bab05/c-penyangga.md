@@ -27,7 +27,7 @@ Setahun kemudian Sørensen memperkenalkan skala pH (Bab 4). Karl Albert Hasselba
 :::
 
 ::: {.contoh}
-**Contoh 5.8 · Penyangga asetat menahan asam**
+**Contoh 5.9 · Penyangga asetat menahan asam**
 
 (a) Hitung pH larutan yang mengandung asam asetat 0,100 M dan natrium asetat 0,080 M. (b) Ke dalam 100,0 mL penyangga itu ditambahkan 1,00 mL HCl 1,00 M. Hitung pH baru. (c) Bandingkan dengan menambahkan 1,00 mL HCl 1,00 M ke 100,0 mL air. p*K*a = 4,756.
 
@@ -55,7 +55,7 @@ $$[\text{HA}] = F_\text{a} - [\text{H}^+] + [\text{OH}^-] \qquad [\text{A}^-] = 
 Pada larutan asam, [OH⁻] dapat diabaikan, sehingga penguraian asam memindahkan [H⁺] dari kolom HA ke kolom A⁻.
 
 ::: {.contoh}
-**Contoh 5.9 · Menguji Henderson–Hasselbalch pada penyangga fluorida**
+**Contoh 5.10 · Menguji Henderson–Hasselbalch pada penyangga fluorida**
 
 Hitung pH campuran HF dan NaF yang masing-masing (a) 0,10 M; (b) 0,010 M; (c) 0,0010 M, dengan Henderson–Hasselbalch dan dengan persamaan (5.6). p*K*a HF = 3,17.
 
@@ -99,7 +99,7 @@ $$\beta = 2{,}303\left(\frac{K_\text{w}}{[\text{H}^+]} + [\text{H}^+] + \frac{CK
 Tiga suku itu mempunyai arti yang jelas. Suku pertama dan kedua adalah sumbangan OH⁻ dan H⁺ sendiri: larutan yang sangat basa atau sangat asam juga "menyangga", karena menambah sedikit asam ke larutan pH 1 tidak banyak mengubah [H⁺] yang sudah besar. Suku ketiga adalah sumbangan pasangan HA/A⁻, yang mencapai **maksimum tepat pada pH = p*K*a**, dengan nilai $2{,}303C/4 = 0{,}576C$.
 
 ::: {.contoh}
-**Contoh 5.10 · Kapasitas penyangga asetat pada berbagai pH**
+**Contoh 5.11 · Kapasitas penyangga asetat pada berbagai pH**
 
 Hitung β untuk penyangga asetat dengan konsentrasi total 0,10 M pada pH 3,76; 4,26; 4,756; 5,26; 5,76; dan 6,76. Berapa mmol HCl, kira-kira, yang menurunkan pH satu liter penyangga pada pH 4,756 sebesar 0,10 satuan?
 
@@ -111,7 +111,7 @@ Hitung β untuk penyangga asetat dengan konsentrasi total 0,10 M pada pH 3,76; 4
 |---|---|---|---|---|---|---|
 | β (M per satuan pH) | 0,0196 | 0,0424 | 0,0576 | 0,0418 | 0,0189 | 0,0022 |
 
-Pada pH 4,756, perubahan 0,10 satuan memerlukan sekitar β × 0,10 = 5,8 mmol HCl per liter. Perhitungan tepat dengan perbandingan mol (seperti Contoh 5.8) memberi 5,7 mmol.
+Pada pH 4,756, perubahan 0,10 satuan memerlukan sekitar β × 0,10 = 5,8 mmol HCl per liter. Perhitungan tepat dengan perbandingan mol (seperti Contoh 5.9) memberi 5,7 mmol.
 
 **Memahami hasil.** Kapasitas turun cepat ketika pH menjauh dari p*K*a: satu satuan dari p*K*a, β tinggal sepertiga; dua satuan, tinggal 4 %. Inilah asal aturan praktis "**penyangga efektif dalam rentang p*K*a ± 1**". Aturan itu bukan batas tajam, tetapi di luar rentang itu sebagian besar kapasitas sudah hilang. Untuk memilih penyangga, cari asam lemah yang p*K*a-nya sedekat mungkin dengan pH yang diinginkan. Untuk menaikkan kapasitas, naikkan konsentrasi totalnya.
 :::
@@ -122,6 +122,27 @@ Pada pH 4,756, perubahan 0,10 satuan memerlukan sekitar β × 0,10 = 5,8 mmol HC
 **Otak-atik: mengencerkan penyangga sampai habis**
 
 Ambil penyangga asetat yang asam dan basanya masing-masing *c*, sehingga *C* = 2*c*. Seperti dilihat di subbab 5.6, pH-nya hampir tidak berubah ketika diencerkan. Tetapi kapasitasnya turun sebanding *C*: β = 0,115 M pada *c* = 0,10 M; 0,0116 M pada 0,010 M; 0,0012 M pada 0,0010 M; dan 1,4 × 10⁻⁴ M pada 10⁻⁴ M. Penyangga 10⁻⁴ M masih "ber-pH 4,87", tetapi 0,1 mmol HCl per liter sudah cukup untuk menghabiskan basanya. Pelajaran praktisnya: label "pH 4,8" pada botol penyangga tidak memberi tahu apa-apa tentang kekuatannya; konsentrasi totallah yang menentukan berapa banyak gangguan yang dapat ditahan. Sel hidup memilih jalan tengah: penyangga cukup pekat untuk menahan beban asam metabolisme, tetapi tidak terlalu pekat sampai kekuatan ionnya mengganggu protein.
+:::
+
+### Penyangga campuran: lebar, tetapi tidak setinggi
+
+Satu pasangan asam–basa hanya menyangga dengan baik di sekitar p*K*a ± 1. Untuk percobaan yang harus menjelajahi pH lebar dengan satu macam larutan, misalnya mengukur laju reaksi atau sifat zat pada pH 3 sampai 11, dipakai **penyangga universal**: campuran beberapa asam lemah yang p*K*a-nya tersebar, lalu pH diatur dengan NaOH. Karena setiap pasangan memberi sumbangan sendiri pada β, kapasitas campuran adalah jumlah suku ketiga persamaan (5.7) untuk semua pasangan, ditambah suku H⁺ dan OH⁻. Untuk asam poliprotik yang p*K*-nya berjarak lebih dari sekitar 2 satuan, setiap tahap boleh dihitung sebagai pasangan monoprotik tersendiri.
+
+::: {.contoh}
+**Contoh 5.12 · Penyangga universal asetat–fosfat–borat**
+
+Penyangga Britton–Robinson dibuat dari asam asetat, asam fosfat, dan asam borat, masing-masing 0,040 M, lalu pH-nya diatur dengan NaOH. (a) Hitung β pada pH 3, 4, 5, 6, 7, 8, 9, 10, dan 11. (b) Bandingkan dengan penyangga asetat yang konsentrasi totalnya sama, 0,12 M. (p*K*a: asetat 4,756; fosfat 2,148; 7,199; 12,35; borat 9,24.)
+
+**Perkiraan.** Setiap pasangan 0,040 M memberi paling banyak 0,576 × 0,040 = 0,023 M di p*K*a-nya. Ada lima p*K*a yang tersebar dari 2,1 sampai 12,4, sehingga β sekitar 0,01–0,02 hampir di seluruh rentang, dengan lembah di antara p*K*a yang berjauhan (antara 4,76 dan 7,20). Asetat 0,12 M memberi puncak 0,069 di pH 4,76, tetapi hampir nol di pH 7–10.
+
+**Penyelesaian.** Menjumlahkan suku-suku persamaan (5.7):
+
+| pH | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+|---|---|---|---|---|---|---|---|---|---|
+| β campuran (M) | 0,0138 | 0,0132 | 0,0220 | 0,0099 | 0,0229 | 0,0157 | 0,0228 | 0,0124 | 0,0076 |
+| β asetat 0,12 M (M) | 0,0070 | 0,0353 | 0,0639 | 0,0141 | 0,0016 | 0,000 16 | 0,000 04 | 0,000 23 | 0,0023 |
+
+**Memahami hasil.** Penyangga universal menukar **tinggi** dengan **lebar**: tidak pernah sekuat asetat di puncaknya, tetapi kapasitasnya tidak pernah jatuh di bawah sepertiga puncaknya di seluruh rentang pH 3–11. Asetat 0,12 M lebih baik di pH 4–5, tetapi praktis tidak berguna di pH 7–10, tempat kapasitasnya ratusan kali lebih kecil. Lembah pada pH 6 dan 11 menunjukkan di mana campuran itu paling lemah; menambah asam ketiga dengan p*K*a sekitar 6 (misalnya sitrat, p*K*₃ 6,4) akan mengisinya. Harga kelebaran ini juga perlu diingat: setiap komponen dapat mengompleks ion logam (fosfat dan sitrat) atau mengganggu reaksi yang diteliti, sehingga penyangga universal dipakai untuk penjelajahan, sedangkan percobaan akhir memakai satu pasangan yang paling cocok.
 :::
 
 ### Membuat penyangga
@@ -136,7 +157,7 @@ Merancang penyangga adalah soal empat keputusan berurutan:
 Ada dua cara mendapatkan perbandingan. Cara pertama mencampur asam dan garamnya dalam perbandingan yang dihitung. Cara kedua melarutkan satu bentuk saja lalu **menitrasinya** dengan asam atau basa kuat sampai pH sasaran. Cara kedua lebih disukai di laboratorium biokimia karena penyesuaian akhir dapat dilakukan langsung dengan pH meter.
 
 ::: {.contoh}
-**Contoh 5.11 · Dua resep penyangga**
+**Contoh 5.13 · Dua resep penyangga**
 
 (a) Buat 500,0 mL penyangga fosfat pH 7,00 dengan konsentrasi fosfat total 0,100 M dari Na₂HPO₄ (*M* = 141,96) dan NaH₂PO₄·H₂O (*M* = 137,99). (b) Buat 1,000 L penyangga Tris 0,050 M pH 8,00 dari Tris basa (*M* = 121,14) dan HCl 1,00 M. Abaikan aktivitas. p*K*a₂ H₃PO₄ = 7,199; p*K*a Tris-H⁺ = 8,07.
 

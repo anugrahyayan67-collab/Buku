@@ -39,6 +39,7 @@ Hitung *K*′sp AgCl dalam NH₃ 0,10 M bila $\alpha_{\text{Ag}^+}$ = 7,4 × 10�
 @cuamonia [P] Larutan berisi Cu²⁺ dan Fe³⁺ masing-masing 0,010 M diberi penyangga NH₃/NH₄Cl pada pH 9,24. (a) Bila [NH₃] bebas 0,50 M, apakah Cu(OH)₂ (*K*sp = 4,8 × 10⁻²⁰) mengendap? (b) Bagaimana bila [NH₃] bebas hanya 0,050 M (pH sama)? (c) Apakah Fe(OH)₃ mengendap? ||| (a) tidak; batas total Cu terlarut 5,8 M; (b) ya; batas hanya 9,2 × 10⁻⁴ M; (c) ya, [Fe³⁺] ≤ 3,7 × 10⁻²⁵ M
 Mengapa Al(OH)₃ larut dalam NaOH berlebih tetapi Fe(OH)₃ tidak? Apa kegunaannya dalam analisis? ||| Al(OH)₃ amfoter, membentuk Al(OH)₄⁻; Fe(OH)₃ tidak membentuk kompleks hidrokso larut yang berarti; dipakai memisahkan Al dari Fe
 Kelarutan AgCl dalam NH₃ 2,0 M adalah 0,0985 M. Bandingkan dengan dalam NH₃ 1,0 M dan jelaskan mengapa perbandingannya sedikit di bawah 2. ||| 0,0985/0,0493 = 2,0; sedikit di bawah karena sebagian NH₃ terpakai menjadi kompleks (*L* = *F* − 2*s*)
+@ligbasa [P] Hitung kelarutan AgCl dalam larutan berisi amonia total (NH₃ + NH₄⁺) 1,0 M yang pH-nya dijaga 9,0 dan 10,5 (*K*sp 1,8 × 10⁻¹⁰; log β₁ 3,31, log β₂ 7,22; p*K*a NH₄⁺ 9,244). Mengapa larutan perak–amonia diasamkan dengan HNO₃, bukan dengan HCl, dalam uji klorida? ||| pH 9,0: α(NH₃) = 0,363, *s* = 1,9 × 10⁻² M; pH 10,5: α = 0,947, *s* = 4,7 × 10⁻² M; HCl sendiri membawa Cl⁻ sehingga endapan yang muncul tidak membuktikan klorida berasal dari sampel
 
 ## Subbab 5.6: Larutan penyangga: cara kerja dan persamaan Henderson–Hasselbalch
 
@@ -57,6 +58,7 @@ Buat 500,0 mL penyangga Tris 0,100 M pH 7,80. Berapa gram Tris (*M* = 121,14) da
 @kapasitas [P] Sebanyak 50,0 mL penyangga asetat (HOAc dan NaOAc masing-masing 0,100 M) akan menerima asam kuat. (a) Berapa mmol HCl menurunkan pH satu satuan? (b) Berapa mmol yang diramalkan dari β pada pH awal? Mengapa berbeda? ||| (a) 4,09 mmol; (b) β = 0,576 × 0,20 = 0,115 M per satuan pH, × 0,0500 L × 1 = 5,8 mmol; ramalan terlalu besar karena β maksimum di pH awal dan makin kecil ketika pH menjauh dari p*K*a
 Buat 1,000 L penyangga fosfat 0,050 M pH 7,40 dari KH₂PO₄ (*M* = 136,09) dan K₂HPO₄ (*M* = 174,18). ||| K₂HPO₄ 5,34 g; KH₂PO₄ 2,63 g
 Mengapa penyangga yang dibuat dengan menitrasi satu bentuk (misalnya Tris dengan HCl) sambil memantau pH lebih disukai daripada mencampur dua garam dalam perbandingan hasil hitungan? ||| koreksi aktivitas, ketakmurnian, dan suhu otomatis tercakup karena pH diukur langsung; tidak bergantung pada tetapan yang sedikit meleset
+@universal [P] Penyangga dibuat dari asam asetat 0,050 M dan asam borat 0,050 M (p*K*a 4,756 dan 9,24), pH diatur dengan NaOH. Hitung β pada pH 4,76; 7,0; dan 9,24. Pada pH berapa campuran ini paling lemah, dan bagaimana memperbaikinya? ||| 0,0288; 0,0013; 0,0288 M; paling lemah sekitar pH 7,0 (tengah kedua p*K*a); tambahkan pasangan dengan p*K*a sekitar 7, misalnya fosfat (7,20) atau HEPES
 
 ## Subbab 5.8: Asam poliprotik: *K*a bertahap
 
@@ -82,6 +84,7 @@ Hitung fraksi keempat spesies asam sitrat pada pH 5,00. ||| H₃Cit 0,0048; H₂
 Pada pH berapa HC₂O₄⁻ mencapai fraksi terbesar, dan berapa fraksinya? ||| pH 2,76; 0,94
 Berapa fraksi terbesar yang dapat dicapai HPO₄²⁻, dan pada pH berapa? ||| 0,995 pada pH 9,77
 Tunjukkan dari persamaan (5.9) bahwa jumlah semua fraksi selalu 1, dan bahwa fraksi tidak bergantung pada *F*. ||| semua pembilang dijumlahkan sama dengan penyebut *D*; *F* tidak muncul di rumus
+@nbar [P] Untuk oksalat total 0,050 M (p*K* 1,250 dan 4,266), hitung jumlah proton rata-rata *n̄* dan sumbangan oksalat pada β pada pH 1,25; 2,76; dan 4,27. Mengapa larutan NaHC₂O₄ masih menyangga lumayan, sedangkan NaH₂PO₄ hampir tidak? ||| *n̄* = 1,50; 1,00; 0,50; β = 0,0289; 0,0067; 0,0289 M; p*K* oksalat hanya berjarak 3 sehingga pada pH 2,76 masih ada H₂C₂O₄ dan C₂O₄²⁻ yang berarti (ragam jumlah proton tidak nol), sedangkan p*K* fosfat berjarak 5
 
 ## Subbab 5.11: Diagram logaritma konsentrasi
 
@@ -89,6 +92,7 @@ Sketsa diagram log konsentrasi untuk HF 0,010 M (p*K*a 3,17). Tentukan pH HF 0,0
 Dari diagram asetat *F* = 0,010 M, berapa log [HOAc] pada pH 9,00? Periksa dengan rumus. ||| −6,24
 Berapa kemiringan garis log [A²⁻] di sebelah kiri p*K*₁ pada diagram asam diprotik? Jelaskan. ||| +2; di daerah itu H₂A dominan, dan A²⁻ kekurangan dua proton, sehingga [A²⁻] ∝ 1/[H⁺]²
 Dari diagram NH₄⁺/NH₃ dengan *F* = 0,10 M, tentukan pH NH₄Cl 0,10 M dan NH₃ 0,10 M. ||| 5,12 dan 11,12
+@diagramfosfat [P] Sketsa diagram log konsentrasi fosfat *F* = 0,010 M di sekitar pH 3–7. Tentukan pH larutan NaH₂PO₄ 0,010 M dari perpotongan garis H₃PO₄ dan HPO₄²⁻, lalu periksa apakah garis H⁺ boleh diabaikan. Bandingkan dengan penyelesaian lengkap. ||| perpotongan di pH 4,67 dengan log *C* = −4,53; log [H⁺] = −4,67 hampir sama besar, jadi tidak boleh diabaikan; kondisi proton lengkap [H⁺] + [H₃PO₄] = [HPO₄²⁻] + 2[PO₄³⁻] + [OH⁻] memberi pH 4,79
 
 ## Subbab 5.12: Asam amino dan penyangga biologis
 

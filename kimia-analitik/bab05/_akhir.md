@@ -6,13 +6,13 @@
 | Neraca | neraca massa: total yang dimasukkan = jumlah semua bentuk (perhatikan stoikiometri); neraca muatan: $\sum z[\text{kation}] = \sum \lvert z\rvert[\text{anion}]$, termasuk H⁺, OH⁻, dan ion penonton; galat neraca ion untuk memeriksa data | 5.2 |
 | Metode sistematis | reaksi → tetapan → neraca massa → neraca muatan → hitung persamaan = tak diketahui → selesaikan (pendekatan diuji atau komputer); tanyakan dulu: sistem tertutup atau terbuka? | 5.3 |
 | Kelarutan dan pH | $s = \sqrt{K_\text{sp}/\alpha_\text{A}}$ (MA), $s = (K_\text{sp}/4\alpha_\text{A}^2)^{1/3}$ (MA₂); tetapan bersyarat $K'_\text{sp} = K_\text{sp}/\alpha$; kelarutan naik di bawah p*K*a anion | 5.4 |
-| Kelarutan dan kompleks | $\alpha_\text{M} = 1/(1 + \sum\beta_n[\text{L}]^n)$, $s = \sqrt{K_\text{sp}/\alpha_\text{M}}$; penyangga amonia memisahkan Fe, Al (mengendap) dari Zn, Cu (kompleks amina); hidroksida amfoter larut dalam OH⁻ berlebih | 5.5 |
+| Kelarutan dan kompleks | $\alpha_\text{M} = 1/(1 + \sum\beta_n[\text{L}]^n)$, $s = \sqrt{K_\text{sp}/\alpha_\text{M}}$; penyangga amonia memisahkan Fe, Al (mengendap) dari Zn, Cu (kompleks amina); hidroksida amfoter larut dalam OH⁻ berlebih; ligan yang juga basa: [L] bebas = α_L × ligan total, sehingga kekuatan pengompleks bergantung pada pH (AgCl larut dalam amonia dan mengendap lagi bila diasamkan) | 5.5 |
 | Henderson–Hasselbalch | $\text{pH} = \text{p}K_\text{a} + \log([\text{A}^-]/[\text{HA}])$; dengan *F*ᵦ/*F*ₐ sah bila [H⁺], [OH⁻] ≪ *F*; gagal untuk larutan encer atau p*K*a ekstrem, pakai $[\text{HA}] = F_\text{a} - [\text{H}^+] + [\text{OH}^-]$; aktivitas menggeser pH terukur | 5.6 |
-| Kapasitas penyangga | $\beta = dc_\text{b}/d\text{pH}$, maksimum $0{,}576C$ pada pH = p*K*a; efektif dalam p*K*a ± 1; sebanding dengan konsentrasi total; membuat penyangga: pilih p*K*a, konsentrasi, hitung perbandingan, ukur dan sesuaikan | 5.7 |
+| Kapasitas penyangga | $\beta = dc_\text{b}/d\text{pH}$, maksimum $0{,}576C$ pada pH = p*K*a; efektif dalam p*K*a ± 1; sebanding dengan konsentrasi total; membuat penyangga: pilih p*K*a, konsentrasi, hitung perbandingan, ukur dan sesuaikan; penyangga campuran (universal): β = jumlah sumbangan semua pasangan; lebar tetapi lebih rendah | 5.7 |
 | Asam poliprotik | *K*a bertahap menurun; pH asam ≈ monoprotik dengan *K*a₁ (diuji); [A²⁻] ≈ *K*a₂; basa penuh ≈ monoprotik dengan *K*b₁ = *K*w/*K*a terakhir | 5.8 |
 | Spesies amfoter | kondisi proton $[\text{H}^+] + [\text{H}_2\text{A}] = [\text{A}^{2-}] + [\text{OH}^-]$; $[\text{H}^+] = \sqrt{(K_1K_2F + K_1K_\text{w})/(K_1 + F)}$; pH ≈ ½(p*K*₁ + p*K*₂) bila *F* ≫ *K*₁ | 5.9 |
-| Fraksi α | $\alpha$ = suku/*D*, $D = [\text{H}^+]^n + K_1[\text{H}^+]^{n-1} + \cdots$; hanya bergantung pada pH; kurva bertetangga berpotongan di p*K*a | 5.10 |
-| Diagram log | garis datar di daerah dominan, kemiringan ±1, ±2 di luar; titik sistem (p*K*a, log *F*); pH dari perpotongan kondisi proton | 5.11 |
+| Fraksi α | $\alpha$ = suku/*D*, $D = [\text{H}^+]^n + K_1[\text{H}^+]^{n-1} + \cdots$; hanya bergantung pada pH; kurva bertetangga berpotongan di p*K*a; jumlah proton rata-rata *n̄* = Σ*j*α*j*; β = 2,303([OH⁻] + [H⁺] + *C*·ragam jumlah proton); spesies amfoter murni berada di lembah β | 5.10 |
+| Diagram log | garis datar di daerah dominan, kemiringan ±1, ±2 di luar; titik sistem (p*K*a, log *F*); pH dari perpotongan kondisi proton; asam diprotik: dua titik sistem; satu diagram memberi pH H₂A, NaHA, dan Na₂A | 5.11 |
 | Asam amino | zwiter ion = bentuk amfoter; pI = ½(p*K* di kedua sisi bentuk netral); histidina dan protein sebagai penyangga; penyangga Good (MES, MOPS, HEPES); Tris peka suhu | 5.12 |
 | Komputer | persamaan induk dari neraca muatan dengan satu peubah [H⁺]; bisection atau Goal Seek; iterasi aktivitas; komputer tidak memilih reaksi | 5.13 |
 
@@ -46,44 +46,50 @@
 
 11. Mengapa kelarutan AgCl dalam amonia kira-kira sebanding dengan [NH₃], bukan dengan [NH₃]²?
 12. Jelaskan mengapa kelarutan suatu garam dapat mencapai minimum ketika anion senama ditambahkan berangsur-angsur.
+13. Mengapa kemampuan amonia melarutkan AgCl bergantung pada pH, padahal β kompleks Ag(NH₃)₂⁺ tetap?
 
 ## Subbab 5.6: Larutan penyangga: cara kerja dan persamaan Henderson–Hasselbalch
 
-13. Bagian mana dari persamaan Henderson–Hasselbalch yang tepat dan bagian mana yang pendekatan?
-14. Mengapa pH penyangga hampir tidak berubah ketika diencerkan sepuluh kali?
-15. Mengapa resep penyangga selalu diakhiri dengan pengukuran pH dan penyesuaian?
+14. Bagian mana dari persamaan Henderson–Hasselbalch yang tepat dan bagian mana yang pendekatan?
+15. Mengapa pH penyangga hampir tidak berubah ketika diencerkan sepuluh kali?
+16. Mengapa resep penyangga selalu diakhiri dengan pengukuran pH dan penyesuaian?
 
 ## Subbab 5.7: Kapasitas penyangga; membuat penyangga
 
-16. Jelaskan arti fisis tiga suku dalam persamaan kapasitas penyangga.
-17. Dari mana asal aturan "penyangga efektif dalam p*K*a ± 1"? Apakah itu batas tajam?
+17. Jelaskan arti fisis tiga suku dalam persamaan kapasitas penyangga.
+18. Dari mana asal aturan "penyangga efektif dalam p*K*a ± 1"? Apakah itu batas tajam?
+19. Apa keuntungan dan kerugian penyangga universal dibandingkan penyangga satu pasangan?
+20. Mengapa kapasitas penyangga campuran sama dengan jumlah kapasitas masing-masing pasangan?
 
 ## Subbab 5.8: Asam poliprotik: *K*a bertahap
 
-18. Berikan dua alasan mengapa *K*a₂ selalu lebih kecil daripada *K*a₁.
-19. Mengapa [A²⁻] dalam larutan asam diprotik murni kira-kira sama dengan *K*a₂, tidak bergantung pada konsentrasi asam?
+21. Berikan dua alasan mengapa *K*a₂ selalu lebih kecil daripada *K*a₁.
+22. Mengapa [A²⁻] dalam larutan asam diprotik murni kira-kira sama dengan *K*a₂, tidak bergantung pada konsentrasi asam?
 
 ## Subbab 5.9: Spesies amfoter: larutan NaHA
 
-20. Apa yang dimaksud kondisi proton? Tuliskan untuk larutan NaHCO₃.
-21. Mengapa pH larutan amonium asetat sekitar 7, padahal kedua ionnya bereaksi dengan air?
+23. Apa yang dimaksud kondisi proton? Tuliskan untuk larutan NaHCO₃.
+24. Mengapa pH larutan amonium asetat sekitar 7, padahal kedua ionnya bereaksi dengan air?
 
 ## Subbab 5.10: Fraksi α dan diagram spesiasi
 
-22. Apa beda informasi yang diberikan diagram tangga (Bab 4) dan diagram spesiasi?
-23. Jelaskan dengan fraksi α mengapa pengasaman laut menyulitkan hewan bercangkang kapur.
+25. Apa beda informasi yang diberikan diagram tangga (Bab 4) dan diagram spesiasi?
+26. Jelaskan dengan fraksi α mengapa pengasaman laut menyulitkan hewan bercangkang kapur.
+27. Apa arti fisis jumlah proton rata-rata *n̄*, dan bagaimana hubungannya dengan kurva titrasi?
+28. Mengapa larutan NaH₂PO₄ murni mempunyai pH yang stabil terhadap pengenceran tetapi tidak stabil terhadap penambahan asam?
 
 ## Subbab 5.11: Diagram logaritma konsentrasi
 
-24. Mengapa diagram log konsentrasi lebih berguna daripada diagram spesiasi untuk sistem H₂S?
+29. Mengapa diagram log konsentrasi lebih berguna daripada diagram spesiasi untuk sistem H₂S?
+30. Pada diagram log konsentrasi, bagaimana kamu melihat sekilas bahwa suatu suku boleh diabaikan dalam kondisi proton?
 
 ## Subbab 5.12: Asam amino dan penyangga biologis
 
-25. Mengapa gugus karboksil glisin lebih asam daripada asam asetat? Mengapa protein paling sukar larut di dekat titik isoelektriknya?
+31. Mengapa gugus karboksil glisin lebih asam daripada asam asetat? Mengapa protein paling sukar larut di dekat titik isoelektriknya?
 
 ## Subbab 5.13: Menyelesaikan kesetimbangan dengan komputer
 
-26. Program komputer memberikan pH 8,7 untuk larutan asam asetat. Langkah apa yang kamu periksa lebih dulu?
+32. Program komputer memberikan pH 8,7 untuk larutan asam asetat. Langkah apa yang kamu periksa lebih dulu?
 
 # Soal
 
@@ -148,6 +154,22 @@ $$0{,}020 + [\text{H}^+] = 0{,}0050 + \frac{K_\text{w}}{[\text{H}^+]} + 0{,}010(
 diselesaikan dengan bisection: pH 10,29. (c) Pada pH 10,3, [OH⁻] ≈ 2 × 10⁻⁴ M, yaitu 4 % dari [CO₃²⁻] = 0,005 M. Reaksi CO₃²⁻ + H₂O → HCO₃⁻ + OH⁻ mengubah perbandingan dari 1:1 menjadi sekitar 0,0048:0,0052, dan pH turun 0,04.
 
 *Cara berpikir:* HH gagal di ujung basa karena alasan yang sama dengan kegagalannya di ujung asam (Soal {{hhgagal}}): [OH⁻] tidak lagi kecil dibanding konsentrasi penyangga. Pada p*K*a 10,3, [OH⁻] sudah 10⁻³·⁷ M, dan penyangga 5 mM terlalu encer untuk mengabaikannya. Persamaan induk tidak perlu tahu di mana HH gagal; ia memuat semuanya sejak awal. Itulah nilai utama komputer: ia tidak memerlukan keputusan pendekatan, sehingga juga tidak dapat salah memutuskannya.
+
+**Soal {{ligbasa}}.** Pada pH 9,0, α(NH₃) = *K*a/(*K*a + [H⁺]) = 10⁻⁹·²⁴⁴/(10⁻⁹·²⁴⁴ + 10⁻⁹) = 0,363. Kelarutan diselesaikan dari *s*²α_Ag = *K*sp dengan [NH₃] = 0,363(1,0 − 2*s*): *s* = 1,9 × 10⁻² M. Pada pH 10,5, α = 0,947 dan *s* = 4,7 × 10⁻² M. Pemeriksaan cepat: bila Ag(NH₃)₂⁺ dominan, *s* ≈ √(*K*sp β₂)[NH₃] = 0,055[NH₃], dan memang 0,055 × 0,363 × (1,0 − 0,038) = 0,019.
+
+*Cara berpikir:* pisahkan dua pertanyaan. "Seberapa kuat Ag⁺ mengikat NH₃?" dijawab β, yang tetap. "Berapa NH₃ yang tersedia?" dijawab pH. Hampir semua pengaruh pH pada kompleks berjalan lewat pertanyaan kedua.
+
+**Soal {{universal}}.** Dengan persamaan (5.7) untuk dua pasangan: pada pH 4,756, suku asetat 0,576 × 0,050 = 0,0288, suku borat dapat diabaikan; pada pH 9,24 sebaliknya; pada pH 7,0, asetat menyumbang 2,303 × 0,050 × *K*a[H⁺]/(*K*a + [H⁺])² = 6,4 × 10⁻⁴ dan borat 6,6 × 10⁻⁴, jumlahnya 0,0013 M, dua puluh kali lebih kecil dari puncaknya.
+
+*Cara berpikir:* p*K*a yang berjarak 4,5 satuan meninggalkan lembah yang dalam di tengahnya. Penyangga universal yang baik memerlukan p*K*a yang tersebar kira-kira setiap 2 satuan.
+
+**Soal {{nbar}}.** Pada pH 1,25 dan 4,27 dua spesies bertetangga sama banyak, sehingga *n̄* = 1,50 dan 0,50 dengan β = 0,0289 M. Pada pH 2,76 (rata-rata p*K*), *n̄* = 1,00, tetapi H₂C₂O₄ dan C₂O₄²⁻ masing-masing masih sekitar 3 % dari total, sehingga ragam jumlah proton 0,058 dan β = 2,303 × 0,050 × 0,058 = 0,0067 M.
+
+*Cara berpikir:* ragam jumlah proton pada titik amfoter kira-kira 2 × 10^(−ΔpK/2) bila ΔpK besar. Untuk oksalat (ΔpK = 3) itu 0,06; untuk fosfat (ΔpK = 5) hanya 0,006.
+
+**Soal {{diagramfosfat}}.** Garis H₃PO₄ di kanan p*K*₁: log = −2 + 2,148 − pH; garis HPO₄²⁻ di kiri p*K*₂: log = −2 − 7,199 + pH. Keduanya bertemu di pH 4,67 pada log *C* = −4,53. Garis H⁺ di pH itu −4,67, hanya 0,14 di bawahnya, sehingga [H⁺] tidak dapat diabaikan terhadap [H₃PO₄]. Kondisi proton lengkap memberi pH 4,79.
+
+*Cara berpikir:* diagram tidak hanya memberi jawaban, tetapi juga memberi tahu kapan rumus sederhana pH = ½(p*K*₁ + p*K*₂) gagal: bila garis H⁺ (atau OH⁻) lewat dekat titik potong, rumus itu meleset. Itulah pesan persamaan (5.8) yang terbaca tanpa aljabar.
 
 # Bacaan lanjut
 

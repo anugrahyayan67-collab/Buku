@@ -146,3 +146,61 @@ def f(h):
 pH=solve(f); h=10**-pH; hco3=C[0]*CO2/h; co3=C[1]*hco3/h; ca=4.5e-9/co3; p('CO2aq',CO2,'pH',pH,'Ca',ca,'x tertutup',ca/1.2417e-4,'mg/L',ca*100.09e3)
 p('Kb2 karbonat',Kw/C[0])
 s=(3.9e-11/4)**(1/3); p('CaF2 s',s,'F',2*s,'Kb',Kw/Ka_hf,'Kb/F',Kw/Ka_hf/(2*s))
+
+# ===== Pendalaman (remake Des 2026) =====
+import math as _m
+from scipy.optimize import brentq as _bq
+_Kw=1e-14
+# n1 AgCl dalam amonia total 0,50 M pada berbagai pH (Ksp 1,8e-10; log b1 3,31, b2 7,22; pKa NH4+ 9,244)
+b1,b2=10**3.31,10**7.22; KspAgCl=1.8e-10; KaN=10**-9.244
+for pH in (8.0,9.244,11.0):
+    h=10**-pH; aN=KaN/(KaN+h)
+    def g(s):
+        L=aN*(0.50-2*s)  # amonia terikat kira-kira 2 per Ag
+        aM=1/(1+b1*L+b2*L*L); return s*s*aM-KspAgCl
+    s=_bq(g,1e-12,0.2); L=aN*(0.50-2*s); print('n1 pH',pH,'aNH3',aN,'[NH3]',L,'s',s,'mg AgCl/L',s*143.32e3)
+print('   air murni s',_m.sqrt(KspAgCl))
+# n2 asam ftalat 0,010 M: monoprotik vs lengkap
+K1,K2=10**-2.950,10**-5.408; F=0.010
+hm=(-K1+_m.sqrt(K1*K1+4*K1*F))/2
+def cb(h): D=h*h+K1*h+K1*K2; return h-_Kw/h-F*(K1*h+2*K1*K2)/D
+hf=_bq(cb,1e-12,1); print('n2 mono pH',-_m.log10(hm),'lengkap',-_m.log10(hf),'[A2-]',F*K1*K2/(hf*hf+K1*hf+K1*K2),'K2',K2)
+for nm,a,b in (('suksinat',4.21,5.64),('maleat',1.92,6.27)):
+    k1,k2=10**-a,10**-b
+    hm=(-k1+_m.sqrt(k1*k1+4*k1*F))/2
+    def cb2(h): D=h*h+k1*h+k1*k2; return h-_Kw/h-F*(k1*h+2*k1*k2)/D
+    hf=_bq(cb2,1e-12,1); print('  ',nm,'mono',-_m.log10(hm),'lengkap',-_m.log10(hf))
+# n3 Britton-Robinson: asetat, fosfat, borat masing-masing 0,040 M
+def beta_mix(pH,acids):
+    h=10**-pH; s=_Kw/h+h
+    for C,Ks in acids:
+        # beta = 2,303 C * sum_i alpha_i (n_i - nbar)^2
+        terms=[1.0]; 
+        for K in Ks: terms.append(terms[-1]*K/h)
+        D=sum(terms); al=[t/D for t in terms]  # al[i] = fraksi spesies yang sudah melepas i proton
+        nb=sum(i*a for i,a in enumerate(al)); s+=C*sum(a*(i-nb)**2 for i,a in enumerate(al))
+    return 2.303*s
+BR=[(0.040,[10**-4.756]),(0.040,[10**-2.148,10**-7.199,10**-12.35]),(0.040,[10**-9.24])]
+for pH in (3,4,5,6,7,8,9,10,11):
+    print('n3 pH',pH,'beta BR',beta_mix(pH,BR),'asetat 0,12',beta_mix(pH,[(0.12,[10**-4.756])]))
+# n4 Bjerrum nbar fosfat
+Ks=[10**-2.148,10**-7.199,10**-12.35]
+def nbar(pH):
+    h=10**-pH; terms=[1.0]
+    for K in Ks: terms.append(terms[-1]*K/h)
+    D=sum(terms); al=[t/D for t in terms]; return 3-sum(i*a for i,a in enumerate(al)), al
+for pH in (2.148,4.67,7.199,7.40,9.77,12.35):
+    nb,al=nbar(pH); print('n4 pH',pH,'nbar',nb,'beta 0,10 M (tanpa air)',2.303*0.10*sum(a*((3-i)-nb)**2 for i,a in enumerate(al)))
+# n3b BR dengan penjumlahan suku pasangan (5.7) -- cek pendekatan
+def pairsum(pH,pairs):
+    h=10**-pH; return 2.303*(_Kw/h+h+sum(C*K*h/(K+h)**2 for C,K in pairs))
+prs=[(0.04,10**-4.756),(0.04,10**-2.148),(0.04,10**-7.199),(0.04,10**-12.35),(0.04,10**-9.24)]
+print('n3b',[round(pairsum(p,prs),4) for p in (3,5,7,9,11)])
+# n5 diagram karbonat F=0,010
+c1,c2=10**-6.351,10**-10.329; F=0.010
+def sp(h): D=h*h+c1*h+c1*c2; return F*h*h/D,F*c1*h/D,F*c1*c2/D
+for pH in (2,4,6,6.351,8,8.34,10,10.329,12):
+    h=10**-pH; a=sp(h); print('n5 pH',pH,[round(_m.log10(x),2) for x in a])
+for nm,cond in (('H2CO3',lambda h: h-(sp(h)[1]+2*sp(h)[2]+_Kw/h)),('NaHCO3',lambda h: h+sp(h)[0]-(sp(h)[2]+_Kw/h)),('Na2CO3',lambda h: h+2*sp(h)[0]+sp(h)[1]-_Kw/h)):
+    hh=_bq(cond,1e-14,1); print('n5',nm,'pH tepat',-_m.log10(hh))
+print('   garis: H2CO3 pH',(6.351+2)/2,'Na2CO3 pH',(10.329-2+14)/2,'NaHCO3',(6.351+10.329)/2)

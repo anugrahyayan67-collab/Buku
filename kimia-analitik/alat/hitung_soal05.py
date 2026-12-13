@@ -108,3 +108,19 @@ p('K5.3 CaF2 Kb/F',Kw/HF/(2*(3.9e-11/4)**(1/3)))
 p('K5.4 CaC2O4 pH4',np.sqrt(1.7e-9/al(1e-4,Ox)[2]),'pH7',np.sqrt(1.7e-9/al(1e-7,Ox)[2]))
 p('K5.5 AgBr 1 M', np.sqrt(5.0e-13*b2))
 p('K5.11 NH4Cl',solve(lambda h: h+0.10*h/(h+NH4)-(Kw/h+0.10)))
+# ===== Pendalaman (remake Des 2026) =====
+b1a,b2a=10**3.31,10**7.22
+for pH_ in (9.0,10.5):
+    aN=NH4/(NH4+10**-pH_)
+    def g_(s): Lf=aN*(1.0-2*s); return s*s/(1+b1a*Lf+b2a*Lf*Lf)-1.8e-10
+    s_=brentq(g_,1e-12,0.4); p('ligbasa pH',pH_,'aNH3',aN,'s',s_)
+def bpair(pH_,pairs):
+    h=10**-pH_; return 2.303*(Kw/h+h+sum(c_*K_*h/(K_+h)**2 for c_,K_ in pairs))
+for pH_ in (4.756,7.0,9.24):
+    p('universal pH',pH_,bpair(pH_,[(0.050,Ac),(0.050,k(9.24))]))
+p('   minimum antara',min((bpair(x/100,[(0.050,Ac),(0.050,k(9.24))]),x/100) for x in range(476,925)))
+def var_(pH_,K,Ct):
+    a=al(10**-pH_,K); m=nb(10**-pH_,K); return len(K)-m, 2.303*Ct*sum(a[i]*(i-m)**2 for i in range(len(a)))
+p('nbar oksalat pH 2,758',var_(2.758,Ox,0.050),'pH 1,25',var_(1.25,Ox,0.050),'pH 4,266',var_(4.266,Ox,0.050))
+pHx=solve(lambda h: h+0.010*al(h,P)[0]-(Kw/h+0.010*(al(h,P)[2]+2*al(h,P)[3])))
+p('diagram NaH2PO4 0,010 lengkap',pHx,'garis', (2.148+7.199)/2,'log H3PO4 garis',-2-(7.199-4.6735))

@@ -19,7 +19,7 @@ Untuk asam diprotik, kemiringan dapat menjadi ±2: di sebelah kanan p*K*₂, [H�
 Kegunaan terbesar diagram ini adalah menemukan pH larutan tanpa aljabar. Tuliskan kondisi proton (subbab 5.9), lalu cari titik pada diagram tempat kedua ruasnya sama. Karena sumbu tegaknya logaritma, suku yang lebih kecil sepuluh kali atau lebih praktis tidak terlihat, dan pendekatan mana yang sah terbaca sekilas.
 
 ::: {.contoh}
-**Contoh 5.16 · Asam asetat dan natrium asetat 0,010 M dari diagram**
+**Contoh 5.19 · Asam asetat dan natrium asetat 0,010 M dari diagram**
 
 Dengan diagram log konsentrasi untuk sistem asetat *F* = 0,010 M (p*K*a = 4,756), tentukan pH larutan (a) HOAc 0,010 M; (b) NaOAc 0,010 M.
 
@@ -39,7 +39,29 @@ Dengan diagram log konsentrasi untuk sistem asetat *F* = 0,010 M (p*K*a = 4,756)
 **Memahami hasil.** Kedua larutan bercermin terhadap titik sistem: asam 0,010 M jatuh 1,37 satuan di bawah p*K*a, garamnya 3,62 di atas p*K*a. Diagram juga menunjukkan apa yang terjadi bila larutan diencerkan: titik sistem turun, garis-garis HOAc dan OAc⁻ ikut turun, dan perpotongan dengan garis H⁺ bergeser ke kanan. Ketika *F* turun mendekati 10⁻⁶ M, perpotongan berada di dekat garis OH⁻, dan sumbangan air tidak lagi dapat diabaikan; diagram memperingatkannya secara visual.
 :::
 
-<!-- GAMBAR NANTI: diagram log konsentrasi asetat F = 0,010 M, titik sistem, garis H⁺ dan OH⁻, titik (a) dan (b) Contoh 5.16; juga diagram untuk H₂S/HS⁻/S²⁻ sebagai jembatan ke Bab 6. -->
+::: {.contoh}
+**Contoh 5.20 · Tiga larutan karbonat, satu diagram**
+
+Buat diagram log konsentrasi sistem karbonat dengan *F* = 0,010 M (p*K*₁ = 6,351; p*K*₂ = 10,329). Dari diagram, tentukan pH larutan (a) CO₂ 0,010 M dalam wadah tertutup (H₂CO₃); (b) NaHCO₃ 0,010 M; (c) Na₂CO₃ 0,010 M. Bandingkan dengan penyelesaian lengkap.
+
+**Rencana.** Ada dua titik sistem, di (6,351; −2) dan (10,329; −2). Tiap garis berkemiringan 0 di daerah tempat spesiesnya dominan, ±1 di daerah tetangga, ±2 dua daerah jauhnya. Tulis kondisi proton untuk setiap bahan awal.
+
+| pH | 4 | 6 | 8 | 8,34 | 10 | 12 |
+|---|---|---|---|---|---|---|
+| log [H₂CO₃] | −2,00 | −2,16 | −3,66 | −4,00 | −5,82 | −9,33 |
+| log [HCO₃⁻] | −4,35 | −2,51 | −2,01 | −2,01 | −2,17 | −3,68 |
+| log [CO₃²⁻] | −10,68 | −6,84 | −4,34 | −4,00 | −2,50 | −2,01 |
+
+**Penyelesaian.** (a) Bahan awal H₂CO₃: [H⁺] = [HCO₃⁻] + 2[CO₃²⁻] + [OH⁻]. Di daerah asam hanya [HCO₃⁻] yang berarti; garisnya log [HCO₃⁻] = −2 − 6,351 + pH memotong log [H⁺] = −pH di **pH 4,18** (lengkap: 4,177).
+
+(b) Bahan awal HCO₃⁻: [H⁺] + [H₂CO₃] = [CO₃²⁻] + [OH⁻]. Garis H₂CO₃ (turun, −2 + 6,351 − pH) memotong garis CO₃²⁻ (naik, −2 − 10,329 + pH) di **pH 8,34**, pada log *C* = −4,0. Pada pH itu log [H⁺] = −8,34 dan log [OH⁻] = −5,66, keduanya di bawah −4,0, sehingga sah diabaikan (lengkap: 8,335).
+
+(c) Bahan awal CO₃²⁻: [H⁺] + [HCO₃⁻] + 2[H₂CO₃] = [OH⁻]. Garis HCO₃⁻ di kanan p*K*₂ (−2 + 10,329 − pH) memotong garis OH⁻ (pH − 14) di **pH 11,16** (lengkap: 11,12).
+
+**Memahami hasil.** Satu sketsa menjawab tiga soal yang dengan aljabar memerlukan tiga cara berbeda (asam lemah, amfoter, basa lemah), dan sekaligus menunjukkan suku mana yang boleh diabaikan. Pada (b) terlihat mengapa pH NaHCO₃ tidak bergantung pada *F*: kedua garis yang berpotongan sama-sama ikut turun bila *F* turun, sehingga titik potongnya hanya bergeser ke bawah, bukan ke samping, sampai garis H⁺ dan OH⁻ ikut berperan. Selisih 0,04 pada (c) juga terbaca: titik potongnya hanya 0,8 satuan dari p*K*₂, tempat kurva HCO₃⁻ yang sebenarnya mulai membulat dan [CO₃²⁻] tidak lagi tepat sama dengan *F*.
+:::
+
+<!-- GAMBAR NANTI: diagram log konsentrasi asetat F = 0,010 M, titik sistem, garis H⁺ dan OH⁻, titik (a) dan (b) Contoh 5.19; juga diagram untuk H₂S/HS⁻/S²⁻ sebagai jembatan ke Bab 6. -->
 
 Diagram log konsentrasi akan sangat berguna di Bab 6, untuk sistem H₂S. Pada diagram itu, garis log [S²⁻] naik dengan kemiringan +2 di daerah asam: setiap satuan pH yang dinaikkan menaikkan [S²⁻] seratus kali. Satu garis lurus itu menjelaskan seluruh dasar pemisahan kation dengan sulfida.
 
@@ -68,7 +90,7 @@ $$\text{pI} = \tfrac{1}{2}(\text{p}K_1 + \text{p}K_2)$$
 Ini adalah pH yang sama dengan pH larutan zwiter ion murni (subbab 5.9). Pada pI, molekul tidak bergerak dalam medan listrik. Sifat inilah yang dipakai dalam **elektroforesis** dan **pemfokusan isoelektrik**, yang memisahkan protein menurut pI-nya. Protein juga paling sukar larut di dekat pI-nya, karena tidak ada tolakan muatan yang menjauhkan satu molekul dari yang lain; susu yang diasamkan sampai pH sekitar 4,6 menggumpalkan kasein, protein utama susu, menjadi keju.
 
 ::: {.contoh}
-**Contoh 5.17 · Glisin dalam air dan dalam darah**
+**Contoh 5.21 · Glisin dalam air dan dalam darah**
 
 (a) Hitung pH larutan glisin 0,10 M dan titik isoelektriknya. (b) Hitung fraksi ketiga bentuk glisin pada pH 7,40.
 
@@ -117,7 +139,7 @@ Contoh-contoh di bab ini, betapapun berbeda, dapat diselesaikan dengan satu rese
 
 Hasilnya adalah satu persamaan dengan satu tak diketahui, yang oleh Robert de Levie dan penulis lain disebut **persamaan induk**. Untuk larutan yang dibuat dari asam fosfat (total *P*) dan NaOH (konsentrasi Na⁺ = *N*), persamaan induknya adalah
 
-$$N + [\text{H}^+] = \frac{K_\text{w}}{[\text{H}^+]} + P(\alpha_1 + 2\alpha_2 + 3\alpha_3) \qquad \text{(5.10)}$$
+$$N + [\text{H}^+] = \frac{K_\text{w}}{[\text{H}^+]} + P(\alpha_1 + 2\alpha_2 + 3\alpha_3) \qquad \text{(5.12)}$$
 
 dengan α₁, α₂, α₃ fraksi H₂PO₄⁻, HPO₄²⁻, dan PO₄³⁻. Ruas kanan dikurangi ruas kiri adalah fungsi pH yang naik terus (monoton), sehingga ia mempunyai tepat satu akar. Komputer dapat mencarinya dengan cara yang sangat sederhana: **bisection**, yaitu membagi dua selang pH berulang kali dan memilih belahan tempat tanda fungsi berubah. Dua puluh kali pembagian dari selang 0–14 sudah memberi pH sampai empat desimal.
 
@@ -140,13 +162,13 @@ print(brentq(selisih, 0, 14))     # pH = 7,023
 Fungsi `brentq` adalah versi bisection yang lebih cepat. Program yang sama dapat diperluas: tambahkan suku untuk asam atau basa lain, untuk kompleks (dengan α logam), atau untuk endapan.
 
 ::: {.contoh}
-**Contoh 5.18 · Campuran asam fosfat dan NaOH**
+**Contoh 5.22 · Campuran asam fosfat dan NaOH**
 
 Sebanyak 25,0 mL H₃PO₄ 0,100 M dicampur dengan 35,0 mL NaOH 0,100 M lalu diencerkan menjadi 100,0 mL. (a) Hitung pH dengan persamaan induk dan bandingkan dengan Henderson–Hasselbalch. (b) Ke dalam larutan itu ditambahkan NH₄Cl sampai 0,020 M. Berapa pH-nya sekarang?
 
 **Perkiraan.** 2,50 mmol H₃PO₄ dan 3,50 mmol NaOH: 2,50 mmol menetralkan proton pertama, 1,00 mmol sisanya mengubah H₂PO₄⁻ menjadi HPO₄²⁻. Hasilnya 1,50 mmol H₂PO₄⁻ dan 1,00 mmol HPO₄²⁻, penyangga dengan pH sedikit di bawah p*K*a₂, sekitar 7,0.
 
-**Penyelesaian.** (a) *P* = 0,0250 M, *N* = 0,0350 M. Persamaan induk (5.10), diselesaikan seperti program di atas: pH 7,023, dengan α(H₂PO₄⁻) = 0,600 dan α(HPO₄²⁻) = 0,400. Henderson–Hasselbalch: pH = 7,199 + log(1,00/1,50) = 7,023. Keduanya sama sampai tiga desimal.
+**Penyelesaian.** (a) *P* = 0,0250 M, *N* = 0,0350 M. Persamaan induk (5.12), diselesaikan seperti program di atas: pH 7,023, dengan α(H₂PO₄⁻) = 0,600 dan α(HPO₄²⁻) = 0,400. Henderson–Hasselbalch: pH = 7,199 + log(1,00/1,50) = 7,023. Keduanya sama sampai tiga desimal.
 
 (b) Tambahkan dua suku: Cl⁻ (0,020 M) di ruas anion dan NH₄⁺ = 0,020 × [H⁺]/([H⁺] + *K*a) di ruas kation. Hasilnya pH 7,014.
 
