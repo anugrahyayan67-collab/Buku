@@ -7,12 +7,12 @@ Persamaan Nernst memakai aktivitas, tetapi yang kita ketahui di laboratorium ada
 
 Seperti tetapan bersyarat di Bab 11, kedua lapis itu dikumpulkan ke dalam satu tetapan yang berlaku untuk medium tertentu. Bila *C*Ox dan *C*Red konsentrasi analitik bentuk teroksidasi dan tereduksi, dan αOx, αRed fraksi masing-masing yang berada sebagai ion bebas, maka
 
-$$E = \underbrace{E^\circ + 0{,}05916\log\frac{\gamma_\text{Ox}\,\alpha_\text{Ox}}{\gamma_\text{Red}\,\alpha_\text{Red}}}_{E^{\circ\prime}} - \frac{0{,}05916}{n}\log\frac{C_\text{Red}}{C_\text{Ox}} \qquad \text{(12.4)}$$
+$$E = \underbrace{E^\circ + 0{,}05916\log\frac{\gamma_\text{Ox}\,\alpha_\text{Ox}}{\gamma_\text{Red}\,\alpha_\text{Red}}}_{E^{\circ\prime}} - \frac{0{,}05916}{n}\log\frac{C_\text{Red}}{C_\text{Ox}} \qquad \text{(12.6)}$$
 
 (untuk *n* = 1; secara umum faktor di depan log pertama juga dibagi *n*). *E*°′ disebut **potensial formal**: potensial yang terukur bila *C*Ox = *C*Red = 1 M dalam medium yang disebutkan. Untuk perhitungan analitik, potensial formal hampir selalu lebih baik dari potensial baku. Lampiran E.2 memuat beberapa nilai.
 
 ::: {.contoh}
-**Contoh 12.6 · Mengapa besi(III) menjadi oksidator lemah dalam asam fosfat**
+**Contoh 12.9 · Mengapa besi(III) menjadi oksidator lemah dalam asam fosfat**
 
 *E*° Fe³⁺/Fe²⁺ = 0,771 V. (a) Perkirakan pengaruh koefisien aktivitas saja pada kekuatan ion 0,1 M (γFe³⁺ = 0,18, γFe²⁺ = 0,40). (b) Dalam H₃PO₄ 0,3 M, *E*°′ = 0,44 V. Berapa perbandingan αFe³⁺/αFe²⁺ yang tersirat?
 
@@ -26,7 +26,7 @@ $$E = \underbrace{E^\circ + 0{,}05916\log\frac{\gamma_\text{Ox}\,\alpha_\text{Ox
 Logika yang sama menjelaskan potensial **elektrode jenis kedua**, yaitu logam yang dilapisi garamnya yang sukar larut. Elektrode perak–perak klorida adalah elektrode Ag⁺/Ag yang [Ag⁺]-nya diatur oleh *K*sp AgCl.
 
 ::: {.contoh}
-**Contoh 12.7 · *E*° AgCl/Ag dari Ag⁺/Ag dan *K*sp**
+**Contoh 12.10 · *E*° AgCl/Ag dari Ag⁺/Ag dan *K*sp**
 
 Hitung *E*° untuk AgCl(s) + e⁻ ⇌ Ag(s) + Cl⁻ dari *E*° Ag⁺/Ag = 0,7996 V dan *K*sp AgCl = 1,8 × 10⁻¹⁰.
 
@@ -47,12 +47,12 @@ Hitung *E*° untuk AgCl(s) + e⁻ ⇌ Ag(s) + Cl⁻ dari *E*° Ag⁺/Ag = 0,7996
 
 Di kesetimbangan, reaksi tidak lagi mempunyai dorongan: Δ*G* = 0, sehingga *E*sel = 0. Kedua setengah reaksi mempunyai potensial yang **sama**. Dari Δ*G*° = −*nFE*°sel dan Δ*G*° = −*RT* ln *K*:
 
-$$\log K = \frac{n\,E^\circ_\text{sel}}{0{,}05916} = \frac{n\,(E^\circ_\text{katode} - E^\circ_\text{anode})}{0{,}05916} \quad (25\ ^\circ\text{C}) \qquad \text{(12.5)}$$
+$$\log K = \frac{n\,E^\circ_\text{sel}}{0{,}05916} = \frac{n\,(E^\circ_\text{katode} - E^\circ_\text{anode})}{0{,}05916} \quad (25\ ^\circ\text{C}) \qquad \text{(12.7)}$$
 
 dengan *n* jumlah elektron dalam reaksi yang sudah disetarakan. Setiap 0,0592/*n* V selisih potensial bernilai satu satuan log *K*. Selisih yang tampak kecil, misalnya 0,5 V untuk *n* = 1, sudah memberi *K* = 10⁸·⁵.
 
 ::: {.contoh}
-**Contoh 12.8 · Seberapa lengkap reaksi Ce⁴⁺ dengan Fe²⁺?**
+**Contoh 12.11 · Seberapa lengkap reaksi Ce⁴⁺ dengan Fe²⁺?**
 
 Hitung *K* untuk Ce⁴⁺ + Fe²⁺ ⇌ Ce³⁺ + Fe³⁺ dalam H₂SO₄ 1 M (*E*°′ Ce 1,44 V; Fe 0,68 V), lalu hitung fraksi Fe²⁺ yang tersisa di titik ekuivalen.
 
@@ -63,14 +63,14 @@ Hitung *K* untuk Ce⁴⁺ + Fe²⁺ ⇌ Ce³⁺ + Fe³⁺ dalam H₂SO₄ 1 M (*
 **Memahami hasil.** Hanya empat dari sepuluh juta Fe²⁺ yang belum bereaksi: reaksi ini jauh lebih lengkap dari syarat 0,1 % untuk titrasi. Bandingkan dengan permanganat (*n* = 5, log *K* = 62,2) dan dikromat (*n* = 6, log *K* = 56,7) terhadap besi: bila *n* besar, selisih potensial yang sama memberi *K* yang sangat besar. Bab 13 akan memakai angka ini untuk memilih titran dan indikator.
 :::
 
-Hubungan (12.5) bekerja dua arah. Potensial yang diukur dengan teliti adalah salah satu cara terbaik menentukan tetapan kesetimbangan yang sangat kecil atau sangat besar, yang tidak dapat diukur dengan analisis langsung.
+Hubungan (12.7) bekerja dua arah. Potensial yang diukur dengan teliti adalah salah satu cara terbaik menentukan tetapan kesetimbangan yang sangat kecil atau sangat besar, yang tidak dapat diukur dengan analisis langsung.
 
 ::: {.contoh}
-**Contoh 12.9 · *K*sp AgCl dari dua potensial**
+**Contoh 12.12 · *K*sp AgCl dari dua potensial**
 
 Hitung *K*sp AgCl dari *E*° Ag⁺/Ag = 0,7996 V dan *E*° AgCl/Ag = 0,2223 V.
 
-**Perkiraan.** Kebalikan Contoh 12.7: selisih 0,577 V setara dengan 9,75 satuan log.
+**Perkiraan.** Kebalikan Contoh 12.10: selisih 0,577 V setara dengan 9,75 satuan log.
 
 **Penyelesaian.** Reaksi pelarutan AgCl(s) ⇌ Ag⁺ + Cl⁻ adalah (AgCl + e⁻ → Ag + Cl⁻) dikurangi (Ag⁺ + e⁻ → Ag). log *K*sp = (0,2223 − 0,7996)/0,05916 = −9,758; *K*sp = **1,74 × 10⁻¹⁰**.
 
@@ -100,8 +100,26 @@ Keduanya tetap karena [Cl⁻] dibuat tetap (biasanya jenuh). Elektrolitnya merem
 
 **Potensial sambungan cair.** Di batas antara dua larutan yang berbeda, ion berdifusi dengan laju berbeda (H⁺ jauh lebih cepat dari Cl⁻; K⁺ dan Cl⁻ hampir sama cepat). Muatan sedikit terpisah dan menimbulkan beda potensial beberapa milivolt yang tidak dapat diukur atau dihitung dengan tepat. KCl pekat dipakai karena K⁺ dan Cl⁻ bergerak hampir sama cepat, sehingga potensial sambungannya kecil, tetapi tidak nol. Potensial sambungan cair adalah batas dasar ketelitian potensiometri langsung: 1 mV yang tidak diketahui setara dengan 0,017 satuan pH, atau 4 % konsentrasi untuk ion bermuatan satu.
 
+**Seberapa besar, dan mengapa KCl pekat menolong?** Untuk kasus paling sederhana, dua larutan elektrolit 1 : 1 dengan konsentrasi sama dan satu ion bersama (misalnya HCl | KCl), Lewis dan Sargent memberi perkiraan
+
+$$E_j \approx \frac{RT}{F}\ln\frac{\Lambda_1}{\Lambda_2} \qquad \text{(12.8)}$$
+
+dengan Λ daya hantar molar kedua larutan. Gagasannya: ion yang bergerak lebih cepat "berlari mendahului" pasangannya, dan beda potensial terbentuk sampai cukup besar untuk memperlambat ion cepat dan mempercepat ion lambat, sehingga keduanya bergerak bersama. Jembatan KCl pekat bekerja karena dua hal sekaligus: K⁺ dan Cl⁻ hampir sama cepat, dan konsentrasinya jauh lebih besar dari larutan sampel, sehingga **ion jembatanlah** yang membawa hampir seluruh arus difusi di batas itu. Pengaruh ion sampel yang cepat seperti H⁺ dan OH⁻ menjadi kecil.
+
 ::: {.contoh}
-**Contoh 12.10 · Berpindah antara skala potensial**
+**Contoh 12.13 · Milivolt tersembunyi di sambungan**
+
+(a) Perkirakan potensial sambungan HCl 0,1 M | KCl 0,1 M dan HCl 0,1 M | NaCl 0,1 M dengan persamaan (12.8). Daya hantar molar ionik (S cm² mol⁻¹, pengenceran tak hingga): H⁺ 349,8; K⁺ 73,5; Na⁺ 50,1; Cl⁻ 76,3. (b) Dengan jembatan KCl jenuh (sekitar 3,5 M), potensial sambungan terhadap HCl 0,1 M tinggal sekitar 3 mV. Bila sampel HCl 0,1 M diukur dengan elektrode yang dikalibrasi dalam bufer yang sambungannya hampir nol, berapa galat pH dan galat aktivitas H⁺ yang ditimbulkan 3,1 mV itu?
+
+**Perkiraan.** (a) Λ(HCl) ≈ 426, Λ(KCl) ≈ 150, perbandingan hampir 3; ln 3 ≈ 1,1; dikali 25,7 mV ≈ 28 mV. Untuk NaCl perbandingannya 3,4: sekitar 31 mV. (b) 3 mV/59 ≈ 0,05 satuan pH, sekitar 12 % aktivitas.
+
+**Penyelesaian.** (a) Λ(HCl) = 426,1; Λ(KCl) = 149,8; Λ(NaCl) = 126,4. *E*j(KCl) = 25,69 × ln (426,1/149,8) = **26,8 mV**; *E*j(NaCl) = 25,69 × ln (426,1/126,4) = **31,2 mV**. (b) 3,1/59,16 = **0,052 satuan pH**; 10^0,052^ − 1 = **13 %** galat aktivitas.
+
+**Memahami hasil.** Puluhan milivolt di sambungan antara dua larutan encer adalah besar, setara hampir setengah satuan pH. Jembatan KCl pekat menurunkannya sekitar sepuluh kali, tetapi tidak menghilangkannya, dan sisa beberapa milivolt itu **berbeda** untuk setiap jenis sampel. Karena itulah pengukuran pH yang paling teliti pun jarang lebih baik dari ±0,02 satuan pH, dan larutan sangat asam, sangat basa, atau berkekuatan ion sangat tinggi memberi galat paling besar: di sanalah ion H⁺ atau OH⁻ yang sangat cepat masih ikut berperan di sambungan. Persamaan (12.8) sendiri hanya perkiraan kasar (memakai daya hantar pengenceran tak hingga dan mengabaikan aktivitas), tetapi ia cukup untuk menunjukkan **arah** dan **ukuran** masalahnya.
+:::
+
+::: {.contoh}
+**Contoh 12.14 · Berpindah antara skala potensial**
 
 (a) Potensial formal Fe³⁺/Fe²⁺ dalam HCl 1 M adalah 0,70 V terhadap SHE. Berapa nilainya terhadap SCE dan terhadap Ag/AgCl (KCl jenuh)? (b) Suatu elektrode terukur −0,367 V terhadap SCE. Berapa terhadap SHE?
 
@@ -115,11 +133,11 @@ Keduanya tetap karena [Cl⁻] dibuat tetap (biasanya jenuh). Elektrolitnya merem
 **Elektrode indikator logam.**
 
 - **Jenis pertama**: logam dalam larutan ionnya sendiri, misalnya kawat perak untuk Ag⁺ (*E* = 0,7996 − 0,05916 pAg). Hanya sedikit logam yang berperilaku baik (Ag, Cu, Hg, Pb, Cd); banyak logam lain terlapisi oksida atau bereaksi dengan asam.
-- **Jenis kedua**: logam yang dilapisi garamnya, merespons anion: Ag/AgCl untuk Cl⁻ (Contoh 12.7).
+- **Jenis kedua**: logam yang dilapisi garamnya, merespons anion: Ag/AgCl untuk Cl⁻ (Contoh 12.10).
 - **Elektrode inert** (redoks): platina atau emas yang tidak ikut bereaksi, hanya menyerahkan atau menerima elektron. Potensialnya ditentukan oleh perbandingan bentuk teroksidasi dan tereduksi dalam larutan, misalnya Fe³⁺/Fe²⁺ atau Ce⁴⁺/Ce³⁺. Inilah elektrode untuk titrasi redoks potensiometri di Bab 13.
 
 ::: {.contoh}
-**Contoh 12.11 · Melihat kurva titrasi Bab 10 dengan voltmeter**
+**Contoh 12.15 · Melihat kurva titrasi Bab 10 dengan voltmeter**
 
 Titrasi 50,00 mL NaCl 0,0500 M dengan AgNO₃ 0,1000 M (Contoh 10.5) diikuti dengan kawat perak terhadap SCE. Hitung potensial sel pada pAg 8,31; 5,87; 4,87; 3,87; dan 2,20.
 
@@ -148,7 +166,7 @@ Titrasi 50,00 mL NaCl 0,0500 M dengan AgNO₃ 0,1000 M (Contoh 10.5) diikuti den
 
 Hasilnya, potensial sel pH meter adalah
 
-$$E_\text{sel} = \text{konstanta} - \beta\,(0{,}05916)\,\text{pH} \quad (25\ ^\circ\text{C}) \qquad \text{(12.6)}$$
+$$E_\text{sel} = \text{konstanta} - \beta\,(0{,}05916)\,\text{pH} \quad (25\ ^\circ\text{C}) \qquad \text{(12.9)}$$
 
 dengan β, **efisiensi elektrode**, biasanya 0,98–1,00. Konstanta memuat potensial elektrode pembanding dalam dan luar, potensial sambungan cair, dan **potensial asimetri** (beda kecil antara permukaan dalam dan luar kaca yang berubah dengan umur dan perlakuan elektrode). Karena konstanta dan β tidak diketahui dari teori, **setiap elektrode harus dikalibrasi** dengan bufer yang pH-nya diketahui.
 
@@ -167,7 +185,7 @@ $$\text{pH}(X) = \text{pH}(S) + \frac{(E_S - E_X)\,F}{RT\ln 10}$$
 Bufer baku primer yang umum (25 °C): kalium hidrogen ftalat 0,05 mol/kg (pH 4,005), fosfat ekuimolar KH₂PO₄–Na₂HPO₄ 0,025 mol/kg (pH 6,865), dan boraks 0,01 mol/kg (pH 9,180).
 
 ::: {.contoh}
-**Contoh 12.12 · Kalibrasi dua titik**
+**Contoh 12.16 · Kalibrasi dua titik**
 
 Elektrode kombinasi memberi +176,4 mV dalam bufer pH 4,005 dan +9,4 mV dalam bufer pH 6,865 (25 °C). Hitung kemiringan dan efisiensinya, lalu pH sampel yang memberi −112,3 mV.
 
@@ -187,7 +205,7 @@ Elektrode kombinasi memberi +176,4 mV dalam bufer pH 4,005 dan +9,4 mV dalam buf
 - **Bufer kalibrasi yang tercemar** atau kedaluwarsa (bufer basa menyerap CO₂), dan **waktu kesetimbangan** yang terlalu pendek pada sampel encer atau tidak berbufer.
 
 ::: {.contoh}
-**Contoh 12.13 · Galat natrium pada pH tinggi**
+**Contoh 12.17 · Galat natrium pada pH tinggi**
 
 Respons elektrode kaca terhadap campuran H⁺ dan Na⁺ dapat ditulis seolah-olah aktivitasnya *a*H + *k*H,Na*a*Na, dengan *k*H,Na koefisien selektivitas (subbab 12.9). Untuk sebuah elektrode serbaguna, *k*H,Na = 10⁻¹². Berapa pH yang terbaca untuk larutan pH 12,50 yang mengandung Na⁺ 1,0 M?
 
@@ -196,6 +214,20 @@ Respons elektrode kaca terhadap campuran H⁺ dan Na⁺ dapat ditulis seolah-ola
 **Penyelesaian.** Aktivitas tampak = 3,16 × 10⁻¹³ + 1,0 × 10⁻¹² = 1,32 × 10⁻¹²; pH terbaca = **11,88**; galat −0,62 satuan pH.
 
 **Memahami hasil.** Selektivitas 10¹² kali terdengar luar biasa, tetapi pada pH 12,5 dalam NaOH 1 M, Na⁺ lebih banyak 10¹² kali dari H⁺. Untuk pengukuran di atas pH sekitar 11, dipakai kaca khusus berbasis litium dengan *k*H,Na jauh lebih kecil. Pelajaran umumnya: selektivitas suatu elektrode selalu harus dibandingkan dengan **perbandingan aktivitas** pengganggu dan analit dalam sampel.
+:::
+
+**Kompensasi suhu.** Kemiringan elektrode sebanding dengan suhu mutlak, 0,1984*T* mV per satuan pH. Hampir semua elektrode pH dirancang sehingga garis kalibrasi pada berbagai suhu berpotongan di sekitar pH 7, **titik isopotensial**. Pengukur pH dengan kompensasi suhu otomatis (ATC) membaca suhu dengan sensor dan mengganti kemiringan; yang **tidak** dapat dikoreksinya adalah perubahan pH sampel sendiri karena suhu (kesetimbangan asam–basa dan *K*w bergantung suhu).
+
+::: {.contoh}
+**Contoh 12.18 · Mengukur pH pada 37 °C dengan kalibrasi 25 °C**
+
+Sebuah pH meter dikalibrasi pada 25 °C dan tidak mempunyai kompensasi suhu. Elektrodenya ideal dengan titik isopotensial pH 7,00. Dua sampel diukur pada 37 °C: pH sebenarnya 4,00 dan 9,50. Berapa pH yang terbaca?
+
+**Perkiraan.** Kemiringan sebenarnya 61,5 mV, sedangkan meter menganggap 59,2 mV: perbandingan 1,04. Jarak dari pH 7 dibaca 4 % terlalu jauh: 3 × 0,04 = 0,12 untuk sampel asam, 2,5 × 0,04 = 0,10 untuk sampel basa.
+
+**Penyelesaian.** Kemiringan pada 37 °C = 59,16 × 310,15/298,15 = 61,54 mV. pH terbaca = 7,00 + (pH − 7,00) × 61,54/59,16. Sampel pH 4,00 terbaca **3,88** (−0,12); sampel pH 9,50 terbaca **9,60** (+0,10).
+
+**Memahami hasil.** Galat akibat suhu nol di titik isopotensial dan tumbuh sebanding dengan jarak dari pH 7. Untuk sampel netral hampir tidak ada masalah; untuk cairan lambung atau larutan basa, 0,1 satuan pH sudah lebih besar dari semua galat lain. Kompensasi suhu menghapus galat ini, tetapi ada dua catatan. Pertama, bufer kalibrasi juga harus diberi nilai pH **pada suhunya** (bufer fosfat 6,865 pada 25 °C bernilai sekitar 6,84 pada 37 °C). Kedua, pH darah yang diukur pada 37 °C tidak sama dengan pH sampel yang sama setelah didinginkan ke 25 °C; yang berubah adalah kimia sampel, bukan elektrode.
 :::
 
 ::: {.kuis}

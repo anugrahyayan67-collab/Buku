@@ -125,6 +125,7 @@ Setiap kisah di kotak *Jejak ilmuwan* dicek ke sumber yang dapat ditelusuri sebe
 | Nernst (12.4) | 1864–1941; persamaan 1889 di Leipzig (laboratorium Ostwald), konsep "tekanan larut"; Nobel Kimia 1920 (teorema panas) | buku teks (Harris; Skoog) dan nobelprize.org; judul makalah 1889 belum dicek ke sumber primer |
 | Faraday (12.11) | hukum elektrolisis 1833–1834; istilah electrode, anode, cathode, ion, anion, cation dibuat bersama William Whewell | buku teks (Harris; Bard & Faulkner); belum dicek ke sumber primer |
 | Tetapan | *E*° dan *E*°′ Lampiran E (Harris, Skoog, CRC); SCE 0,241 V, Ag/AgCl jenuh 0,197 V; bufer baku 4,005 / 6,865 / 9,180 (NIST) | Harris; Skoog; Bates |
+| Pendalaman (remake Des 2026) | data suhu sel Daniell (1,1011 V pada 15 °C, 1,0989 V pada 35 °C) adalah data rekaan yang disesuaikan dengan Δ*S*° tabel (−21 J/K) dan Δ*H*° (Δ*f**H* Zn²⁺ −153,9, Cu²⁺ +64,8 kJ/mol); data suhu Ag/AgCl (0,2160 V pada 35 °C) dibulatkan dari koefisien ≈ −0,6 mV/K; *E*°′ Ce⁴⁺ 1,44 (H₂SO₄) dan 1,70 V (HClO₄), Co³⁺ 1,92 V; dikromat pada alat uji napas generasi pertama; daya hantar ionik pengenceran tak hingga (H⁺ 349,8; Li⁺ 38,7; Na⁺ 50,1; K⁺ 73,5; Cl⁻ 76,3); potensial sambungan HCl 0,1 M | KCl jenuh ≈ 3 mV; bufer fosfat ≈ 6,84 pada 37 °C; definisi IUPAC batas deteksi ESI; elektrode CO₂ Severinghaus (p*K*a′ 6,10, α 0,0307 mM/mmHg pada 37 °C, HCO₃⁻ ± 10 mM, waktu tanggap ± 1 menit); *D* Cu²⁺ ≈ 7 × 10⁻⁶ cm²/s | Harris; Skoog; Bard & Faulkner; Bates; buku fisiologi untuk konstanta CO₂ darah. Dari ingatan, belum dicek ke sumber primer |
 
 ## Bab 13
 

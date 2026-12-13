@@ -11,7 +11,7 @@ Jenis-jenis utamanya:
 
 Respons ESI terhadap analit A (muatan *z*A) di hadapan ion pengganggu B (muatan *z*B) diberikan oleh **persamaan Nikolsky–Eisenman**:
 
-$$E = \text{konstanta} + \frac{0{,}05916}{z_\text{A}}\log\left(a_\text{A} + \sum_\text{B} k_{\text{A},\text{B}}\,a_\text{B}^{\,z_\text{A}/z_\text{B}}\right) \qquad \text{(12.7)}$$
+$$E = \text{konstanta} + \frac{0{,}05916}{z_\text{A}}\log\left(a_\text{A} + \sum_\text{B} k_{\text{A},\text{B}}\,a_\text{B}^{\,z_\text{A}/z_\text{B}}\right) \qquad \text{(12.10)}$$
 
 *k*A,B adalah **koefisien selektivitas**: makin kecil, makin baik elektrode menolak B. Untuk anion, tanda kemiringannya negatif (*z*A < 0).
 
@@ -23,10 +23,10 @@ Di permukaan membran tidak ada elektron yang berpindah; yang terjadi hanyalah io
 Jadi persamaan Nernst tidak memerlukan reaksi redoks: ia adalah pernyataan bahwa kerja listrik memindahkan muatan *zF* harus mengimbangi perbedaan energi bebas karena perbedaan aktivitas. Itulah sebabnya elektrode kaca, ESI, dan elektrode logam mematuhi kemiringan yang sama.
 :::
 
-**Potensiometri langsung.** Karena konstanta pada persamaan (12.7) tidak diketahui, analisis memakai **kurva kalibrasi** dengan larutan baku. Supaya koefisien aktivitas sama dalam baku dan sampel, keduanya diencerkan dengan larutan pengatur kekuatan ion yang sama. Untuk fluorida, larutan ini disebut **TISAB** (*total ionic strength adjustment buffer*): NaCl pekat untuk kekuatan ion tetap, bufer asetat pH 5–5,5 (pada pH rendah F⁻ menjadi HF; pada pH tinggi OH⁻ mengganggu membran LaF₃), dan zat pengompleks seperti CDTA yang membebaskan F⁻ dari kompleks Al³⁺ dan Fe³⁺.
+**Potensiometri langsung.** Karena konstanta pada persamaan (12.10) tidak diketahui, analisis memakai **kurva kalibrasi** dengan larutan baku. Supaya koefisien aktivitas sama dalam baku dan sampel, keduanya diencerkan dengan larutan pengatur kekuatan ion yang sama. Untuk fluorida, larutan ini disebut **TISAB** (*total ionic strength adjustment buffer*): NaCl pekat untuk kekuatan ion tetap, bufer asetat pH 5–5,5 (pada pH rendah F⁻ menjadi HF; pada pH tinggi OH⁻ mengganggu membran LaF₃), dan zat pengompleks seperti CDTA yang membebaskan F⁻ dari kompleks Al³⁺ dan Fe³⁺.
 
 ::: {.contoh}
-**Contoh 12.14 · Fluorida dalam air minum**
+**Contoh 12.19 · Fluorida dalam air minum**
 
 Larutan baku NaF dalam TISAB (1 : 1) memberi potensial berikut terhadap Ag/AgCl:
 
@@ -45,10 +45,10 @@ Sampel air yang dicampur TISAB dengan cara yang sama memberi 195,0 mV. Hitung fl
 
 **Adisi standar.** Bila matriks sampel sulit ditiru dalam larutan baku (darah, makanan, limbah), cara yang lebih aman adalah **adisi standar**: potensial sampel diukur, lalu sejumlah kecil larutan baku pekat ditambahkan ke sampel itu sendiri, dan potensial diukur lagi. Matriksnya tetap, sehingga koefisien aktivitas dan potensial sambungan hampir tidak berubah. Untuk kation dengan kemiringan *S* = 0,05916/*z* V per dekade, kenaikan potensial Δ*E* setelah penambahan *V*s mL baku *C*s ke *V*x mL sampel memberi
 
-$$C_x = \frac{C_s\,V_s/(V_x + V_s)}{10^{\Delta E/S} - V_x/(V_x + V_s)} \qquad \text{(12.8)}$$
+$$C_x = \frac{C_s\,V_s/(V_x + V_s)}{10^{\Delta E/S} - V_x/(V_x + V_s)} \qquad \text{(12.11)}$$
 
 ::: {.contoh}
-**Contoh 12.15 · Kalsium dengan adisi standar**
+**Contoh 12.20 · Kalsium dengan adisi standar**
 
 Elektrode Ca²⁺ dalam 50,00 mL air sumur memberi potensial tertentu; setelah ditambahkan 0,50 mL CaCl₂ 0,100 M, potensial naik 12,8 mV. Anggap kemiringan teoretis (29,58 mV/dekade). Hitung Ca²⁺ dalam mg/L.
 
@@ -60,7 +60,7 @@ Elektrode Ca²⁺ dalam 50,00 mL air sumur memberi potensial tertentu; setelah d
 :::
 
 ::: {.contoh}
-**Contoh 12.16 · Seberapa selektif yang cukup?**
+**Contoh 12.21 · Seberapa selektif yang cukup?**
 
 Elektrode K⁺ dengan membran valinomisin mempunyai *k*K,Na = 2 × 10⁻⁴. Serum darah mengandung K⁺ sekitar 4,0 × 10⁻³ M dan Na⁺ sekitar 0,14 M. Hitung galat akibat natrium (anggap aktivitas ≈ konsentrasi).
 
@@ -69,6 +69,44 @@ Elektrode K⁺ dengan membran valinomisin mempunyai *k*K,Na = 2 × 10⁻⁴. Ser
 **Penyelesaian.** *a*K + *k*K,Na*a*Na = 4,0 × 10⁻³ + 2,8 × 10⁻⁵ = 4,028 × 10⁻³; galat **+0,70 %**.
 
 **Memahami hasil.** Walaupun Na⁺ 35 kali lebih banyak dari K⁺, valinomisin cukup selektif sehingga galatnya kecil dan dapat dikoreksi. Elektrode K⁺ yang hanya 10 kali lebih selektif terhadap K⁺ dari Na⁺ (*k* = 0,1) akan memberi galat 350 % dan tidak berguna untuk darah. Pertanyaan selektivitas selalu: berapa *k* dikali perbandingan pengganggu terhadap analit dalam sampel?
+:::
+
+**Batas deteksi ESI.** Pada aktivitas analit yang sangat rendah, kurva kalibrasi ESI melengkung dan akhirnya mendatar. Penyebabnya: membran sendiri melepas sedikit ion analit (kristal LaF₃ sedikit larut; membran polimer membocorkan ion dari larutan dalam), atau ada pengganggu dengan aktivitas tetap. Respons elektrode lalu dapat ditulis
+
+$$E = K + \frac{S}{z}\log\left(a + a_0\right) \qquad \text{(12.12)}$$
+
+dengan *S* kemiringan Nernst dan *a*₀ aktivitas "latar" yang dilihat elektrode walaupun analit tidak ada. Menurut IUPAC, **batas deteksi** ESI adalah aktivitas pada **perpotongan** garis Nernst (ekstrapolasi bagian lurus) dengan garis datar di aktivitas rendah. Definisi ini berbeda dari batas deteksi 3*s* yang biasa (subbab 3.10), karena kurva kalibrasi ESI tidak lurus di dekat batasnya.
+
+::: {.contoh}
+**Contoh 12.22 · Di mana ESI fluorida berhenti melihat?**
+
+Data kalibrasi ESI fluorida dalam TISAB (*a* dalam mol/L, *E* dalam mV):
+
+| *a*F | 10⁻⁷ | 10⁻⁶ | 10⁻⁵ | 10⁻⁴ | 10⁻³ | 10⁻² |
+|---|---|---|---|---|---|---|
+| *E* | 255,0 | 245,8 | 210,3 | 155,5 | 96,9 | 38,0 |
+
+(a) Tentukan garis Nernst dari tiga titik tertinggi, lalu batas deteksi sebagai perpotongannya dengan garis datar 255,0 mV. (b) Seorang analis memakai garis Nernst itu untuk dua sampel yang memberi 232,8 mV dan 210,3 mV (aktivitas sebenarnya 3,0 × 10⁻⁶ dan 1,0 × 10⁻⁵ M). Berapa hasilnya dan berapa galatnya?
+
+**Perkiraan.** (a) Tiga titik atas turun sekitar 59 mV per dekade. Dari 155,5 mV di 10⁻⁴, garis mencapai 255 mV setelah turun (255 − 155,5)/59 ≈ 1,7 dekade lagi: sekitar 2 × 10⁻⁶ M. (b) Di dekat batas deteksi, kurva nyata lebih datar dari garis Nernst, sehingga potensial yang sama dibaca sebagai aktivitas yang lebih besar: hasil terlalu tinggi.
+
+**Penyelesaian.** (a) Regresi tiga titik atas: *E* = −79,45 − 58,75 log *a*. Perpotongan dengan 255,0 mV: log *a* = −(255,0 + 79,45)/58,75 = −5,693; batas deteksi **2,0 × 10⁻⁶ M** (sekitar 0,04 mg/L F⁻). (b) Sampel 232,8 mV: log *a* = −(232,8 + 79,45)/58,75 = −5,315, *a* = **4,8 × 10⁻⁶ M**, galat **+61 %**. Sampel 210,3 mV: *a* = **1,17 × 10⁻⁵ M**, galat **+17 %**.
+
+**Memahami hasil.** Kurva ini persis mengikuti persamaan (12.12) dengan *a*₀ = 2,0 × 10⁻⁶ M, dan perpotongan garis memang memberi kembali *a*₀. Pelajarannya ada dua. Pertama, batas deteksi ESI ditentukan oleh **kimia membran**, bukan oleh voltmeter; aktivitas di bawah sekitar *a*₀ tidak dapat dibedakan. Kedua, di atas batas deteksi pun, sampai sekitar sepuluh kali *a*₀, garis lurus memberi galat besar. Untuk sampel encer, kalibrasi harus memakai baku yang mengapit sampel dan dicocokkan dengan kurva lengkung (12.12), bukan dengan garis yang diekstrapolasi dari baku pekat.
+:::
+
+**Elektrode penginderaan gas.** Elektrode CO₂ jenis Severinghaus terdiri atas elektrode pH datar yang ditutup lapisan tipis larutan NaHCO₃ (sekitar 10 mM) dan membran tipis yang dilalui gas tetapi tidak dilalui ion. CO₂ dari sampel berdifusi menembus membran sampai tekanannya sama di kedua sisi, lalu mengasamkan lapisan tipis itu. Karena [HCO₃⁻] di lapisan tetap, persamaan Henderson–Hasselbalch memberi pH = p*K*a′ + log ([HCO₃⁻]/α*p*CO₂), dengan α kelarutan CO₂: pH lapisan berubah tepat satu satuan untuk setiap perubahan sepuluh kali *p*CO₂. Elektrode NH₃ bekerja dengan cara yang sama, tetapi lapisan dalamnya berisi NH₄Cl dan pH-nya **naik** dengan *p*NH₃.
+
+::: {.contoh}
+**Contoh 12.23 · Elektrode CO₂ di analisator gas darah**
+
+Lapisan elektrolit elektrode CO₂ berisi HCO₃⁻ 10,0 mM. Pada 37 °C, p*K*a′ = 6,10 dan kelarutan CO₂ α = 0,0307 mM per mmHg. (a) Hitung pH lapisan untuk *p*CO₂ darah 20, 40 (normal), dan 80 mmHg. (b) Berapa perubahan potensial elektrode bila *p*CO₂ naik dari 40 ke 80 mmHg? (c) Mengapa ion H⁺ dalam darah tidak mengganggu, sedangkan asam asetat yang mudah menguap mengganggu?
+
+**Perkiraan.** (a) Pada 40 mmHg, CO₂ terlarut sekitar 1,2 mM; perbandingan 10/1,2 ≈ 8, log 8 ≈ 0,9; pH sekitar 7,0. Setiap penggandaan *p*CO₂ menurunkan pH 0,3. (b) 0,3 × 61,5 ≈ 18 mV.
+
+**Penyelesaian.** (a) CO₂ terlarut = 0,614; 1,228; 2,456 mM. pH = 6,10 + log (10,0/0,614) = **7,31**; 6,10 + log (10,0/1,228) = **7,01**; 6,10 + log (10,0/2,456) = **6,71**. (b) ΔpH = log 2 = 0,301; kemiringan pada 37 °C 61,54 mV; Δ*E* = **18,5 mV**. (c) Membran hanya dilalui molekul netral bertekanan uap; H⁺, HCO₃⁻, dan ion lain dalam darah tertahan. Asam lemah yang mudah menguap (asam asetat, SO₂, H₂S) dapat menembus membran dan mengubah pH lapisan, sehingga mengganggu.
+
+**Memahami hasil.** Elektrode gas adalah contoh cara berpikir yang sangat berguna: bila tidak ada elektrode yang selektif untuk suatu zat, **ubah zat itu** menjadi sesuatu yang dapat diukur dengan baik (di sini perubahan pH), dan pakai membran untuk membuang pengganggu. Harga yang dibayar adalah waktu tanggap: gas harus berdifusi menembus membran dan lapisan tipis, sehingga elektrode CO₂ memerlukan sekitar satu menit untuk mencapai keadaan tunak, jauh lebih lambat dari elektrode kaca telanjang. Kemiringan yang hanya 61 mV per dekade *p*CO₂ juga berarti galat 0,1 mV setara 0,4 % *p*CO₂, cukup untuk keperluan klinis.
 :::
 
 ::: {.awas}
@@ -89,7 +127,7 @@ Sekarang arus dialirkan. Pada **elektrogravimetri**, analit diendapkan secara ku
 
 Untuk menjalankan elektrolisis, tegangan yang diberikan pada sel harus lebih besar dari potensial kesetimbangannya, karena tiga hal:
 
-$$E_\text{diberikan} = E_\text{katode} - E_\text{anode} - IR - \eta \qquad \text{(12.9)}$$
+$$E_\text{diberikan} = E_\text{katode} - E_\text{anode} - IR - \eta \qquad \text{(12.13)}$$
 
 - *E*katode − *E*anode: potensial sel dari persamaan Nernst (negatif untuk sel elektrolisis).
 - ***IR***: **penurunan ohmik**, arus dikali hambatan larutan. Untuk arus 0,5 A melalui hambatan 1,2 Ω, sudah 0,6 V.
@@ -98,7 +136,7 @@ $$E_\text{diberikan} = E_\text{katode} - E_\text{anode} - IR - \eta \qquad \text
 **Mengatur potensial katode, bukan tegangan sel.** Bila tegangan sel dibuat tetap, arus turun sementara analit habis, *IR* mengecil, dan potensial katode bergeser makin negatif dengan sendirinya, sampai logam lain atau hidrogen ikut terendapkan. Cara yang selektif adalah **elektrolisis potensial katode terkendali**: elektrode ketiga (pembanding) ditempatkan di dekat katode, dan sebuah **potensiostat** mengatur tegangan sel terus-menerus sehingga potensial katode terhadap pembanding tetap. Untuk analit tunggal tanpa pengganggu, elektrolisis arus tetap yang lebih sederhana sudah cukup.
 
 ::: {.contoh}
-**Contoh 12.17 · Memisahkan tembaga dari timbal**
+**Contoh 12.24 · Memisahkan tembaga dari timbal**
 
 Larutan mengandung Cu²⁺ 0,10 M dan Pb²⁺ 0,010 M dalam asam. Tembaga dianggap terendapkan tuntas bila [Cu²⁺] tinggal 1,0 × 10⁻⁶ M (99,999 %). (a) Pada potensial katode berapa tembaga mulai dan selesai mengendap? (b) Pada potensial berapa timbal mulai mengendap? (c) Rentang potensial katode mana yang dapat dipakai? Abaikan lewat-tegangan logam.
 
@@ -110,7 +148,7 @@ Larutan mengandung Cu²⁺ 0,10 M dan Pb²⁺ 0,010 M dalam asam. Tembaga diangg
 :::
 
 ::: {.contoh}
-**Contoh 12.18 · Analisis kuningan bertimbal**
+**Contoh 12.25 · Analisis kuningan bertimbal**
 
 Sebanyak 0,5000 g kuningan dilarutkan dalam HNO₃ dan dielektrolisis dengan kasa platina. Katode bertambah 0,3214 g (Cu), dan anode bertambah 0,0142 g (PbO₂). Hitung % Cu dan % Pb.
 
@@ -131,7 +169,7 @@ Sebanyak 0,5000 g kuningan dilarutkan dalam HNO₃ dan dielektrolisis dengan kas
 
 Pada **kulometri**, yang diukur adalah muatan listrik yang diperlukan untuk mengubah analit secara tuntas. Hubungannya diberikan oleh **hukum Faraday**:
 
-$$Q = n F N, \qquad Q = I t \ \text{(arus tetap)} \qquad \text{(12.10)}$$
+$$Q = n F N, \qquad Q = I t \ \text{(arus tetap)} \qquad \text{(12.14)}$$
 
 dengan *Q* muatan (coulomb), *n* elektron per molekul analit, dan *N* mol analit. Satu faraday, 96 485 C, mengubah satu mol elektron. Kulometri adalah **metode absolut**: tidak ada larutan baku yang perlu dibakukan; "titrannya" adalah elektron, dan arus serta waktu dapat diukur dengan ketelitian sangat tinggi. Syaratnya, efisiensi arus harus 100 %: setiap elektron harus dipakai untuk reaksi yang dimaksud, tidak untuk reaksi samping.
 
@@ -154,8 +192,26 @@ Dua jenis kulometri:
 Pada potensial terkendali, arus sebanding dengan konsentrasi analit yang tersisa, dan analit berkurang sebanding dengan arus. Akibatnya arus meluruh secara eksponensial: *I* = *I*₀ e^(−*kt*), dengan *k* bergantung pada luas elektrode, volume larutan, dan kecepatan pengadukan. Coba hitung: bila *k* = 0,010 s⁻¹, berapa lama sampai 99,99 % analit habis? Jawabannya ln (10⁴)/*k* = 9,21/0,010 = 921 s, sekitar 15 menit. Setiap tambahan "angka 9" (99,999 %) memerlukan ln 10/*k* = 230 s lagi, tidak peduli berapa banyak analit di awal. Sekarang ubah satu hal: gandakan luas elektrode atau kecepatan pengadukan. Apa yang terjadi pada waktu itu, dan mengapa elektrode kasa dan pengaduk cepat menjadi ciri khas sel kulometri?
 :::
 
+**Dari mana tetapan laju itu?** Pada elektrolisis potensial terkendali dengan pengadukan, analit hanya dapat mencapai elektrode dengan berdifusi menembus **lapisan difusi** setebal δ di dekat permukaan, sedangkan di luar lapisan itu larutan teraduk rata. Pada potensial yang cukup jauh, konsentrasi di permukaan elektrode nol, sehingga arus sebanding dengan konsentrasi ruah. Neraca massa larutan bervolume *V* lalu memberi
+
+$$I = I_0\,e^{-kt}, \qquad k = \frac{DA}{V\delta}, \qquad Q = \int_0^\infty I\,dt = \frac{I_0}{k} \qquad \text{(12.15)}$$
+
+dengan *D* koefisien difusi dan *A* luas elektrode. Muatan total dapat diperoleh dengan mengintegralkan arus secara elektronik, atau dari dua titik pada kurva peluruhan tanpa menunggu elektrolisis selesai.
+
 ::: {.contoh}
-**Contoh 12.19 · Arsen(III) dengan iodin yang dibangkitkan**
+**Contoh 12.26 · Tembaga dengan kulometri potensial terkendali**
+
+Tembaga dalam 200 mL larutan direduksi di katode kasa platina (luas 150 cm²) pada potensial tetap. Arus terukur 120,0 mA pada *t* = 60 s dan 48,0 mA pada *t* = 300 s. (a) Hitung *k*, *I*₀, muatan total, dan massa tembaga. (b) Berapa lama sampai 99,9 % tembaga tereduksi? (c) Bila *D* Cu²⁺ = 7 × 10⁻⁶ cm²/s, berapa tebal lapisan difusi?
+
+**Perkiraan.** Arus turun 2,5 kali dalam 240 s; ln 2,5 ≈ 0,9, jadi *k* ≈ 0,004 s⁻¹. *I*₀ sedikit di atas 120 mA, sekitar 150 mA. *Q* ≈ 0,15/0,004 ≈ 40 C ≈ 2 × 10⁻⁴ mol Cu ≈ 13 mg.
+
+**Penyelesaian.** (a) *k* = ln (120,0/48,0)/240 = **3,82 × 10⁻³ s⁻¹**; *I*₀ = 120,0 e^(*k*·60)^ = **150,9 mA**; *Q* = 0,1509/3,818 × 10⁻³ = **39,52 C**; Cu = 39,52/(2 × 96 485) = 2,048 × 10⁻⁴ mol = **13,01 mg**. (b) *t* = ln 1000/*k* = **1809 s**, sekitar 30 menit. (c) δ = *DA*/(*Vk*) = 7 × 10⁻⁶ × 150/(200 × 3,818 × 10⁻³) = 1,4 × 10⁻³ cm, sekitar **14 μm**.
+
+**Memahami hasil.** Muatan total dapat dihitung dari dua pengukuran arus pada lima menit pertama, jauh sebelum elektrolisis selesai, asalkan peluruhannya benar-benar eksponensial; kelengkungan pada grafik ln *I* terhadap *t* adalah tanda arus latar (misalnya reduksi O₂ terlarut atau pengotor) yang harus dikurangkan. Persamaan *k* = *DA*/(*V*δ) menjelaskan rancangan sel kulometri: elektrode kasa yang luas, volume larutan kecil, dan pengadukan kuat yang menipiskan δ. Lapisan difusi belasan mikrometer adalah ukuran khas larutan yang diaduk kuat; dalam larutan diam ia tumbuh sampai ratusan mikrometer dalam beberapa detik, dan elektrolisis menjadi sangat lambat.
+:::
+
+::: {.contoh}
+**Contoh 12.27 · Arsen(III) dengan iodin yang dibangkitkan**
 
 Larutan As(III) dalam bufer hidrogenkarbonat yang mengandung KI dititrasi dengan I₂ yang dibangkitkan di anode platina dengan arus tetap 10,00 mA. Titik akhir (warna biru amilum, atau secara amperometri) tercapai setelah 245,6 s. Reaksi: 2I⁻ → I₂ + 2e⁻; H₃AsO₃ + I₂ + H₂O → H₃AsO₄ + 2I⁻ + 2H⁺. Hitung massa As₂O₃ dalam sampel.
 
@@ -169,7 +225,7 @@ Larutan As(III) dalam bufer hidrogenkarbonat yang mengandung KI dititrasi dengan
 **Titrasi Karl Fischer kulometri.** Penerapan kulometri yang paling luas adalah penentuan air. Dalam pereaksi Karl Fischer (iodida, belerang dioksida, dan basa dalam metanol), iodin bereaksi dengan air dengan perbandingan 1 : 1: I₂ + SO₂ + H₂O + CH₃OH + 3 basa → 2 basa·HI + basa·HSO₄CH₃. Iodin dibangkitkan dari iodida dengan dua elektron, sehingga setiap mol air memerlukan 2 *F*: **10,71 C per miligram air**.
 
 ::: {.contoh}
-**Contoh 12.20 · Air dalam minyak transformator**
+**Contoh 12.28 · Air dalam minyak transformator**
 
 Sebanyak 0,5012 g minyak disuntikkan ke sel Karl Fischer kulometri. Sampai titik akhir dialirkan 12,43 C. Hitung kadar air dalam ppm (μg/g).
 
@@ -199,6 +255,8 @@ Sebanyak 0,5012 g minyak disuntikkan ke sel Karl Fischer kulometri. Sampai titik
 - ESI: persamaan Nikolsky–Eisenman, koefisien selektivitas, TISAB, kurva kalibrasi, adisi standar; ESI mengukur ion bebas.
 - Elektrogravimetri: *E* = *E*katode − *E*anode − *IR* − η; potensial katode terkendali untuk pemisahan (selisih *E* ≳ 0,15–0,2 V).
 - Kulometri: *Q* = *nFN*, metode absolut; titrasi kulometri dengan titran yang dibangkitkan; Karl Fischer 10,71 C per mg air.
+- Voltmeter sebagai alat termodinamika: (∂*E*/∂*T*) = Δ*S*/*nF*, Δ*H* dari *E* dan koefisien suhunya; jendela air *E* = 1,229 − 0,05916 pH dan −0,05916 pH. Tabel potensial menjawab "mungkinkah", kinetika menjawab "seberapa cepat" (Ce⁴⁺ dan MnO₄⁻ stabil dalam air walaupun log *K* oksidasi air positif).
+- Batas nyata potensiometri dan elektrolisis: potensial sambungan (Lewis–Sargent: puluhan mV antara larutan encer, beberapa mV dengan KCl pekat), kemiringan bergantung suhu (galat tumbuh dengan jarak dari titik isopotensial), batas deteksi ESI di perpotongan garis Nernst dan garis datar (*a*₀), elektrode gas (pH lapisan tipis, satu satuan per dekade *p*CO₂); kulometri potensial terkendali *I* = *I*₀e^−*kt*^, *k* = *DA*/(*V*δ), *Q* = *I*₀/*k*.
 :::
 
 ::: {.terapan}
@@ -211,4 +269,4 @@ Glukometer yang dipakai penderita diabetes adalah sel elektrokimia kecil: enzim 
 
 Sekarang kita dapat menjawab pertanyaan di awal bab. Membran kaca menghasilkan beda potensial karena permukaannya bertukar H⁺ dengan larutan di kedua sisi, dan potensial yang timbul adalah bentuk listrik dari Δ*G* pemindahan H⁺ dari satu aktivitas ke aktivitas lain: tepat (*RT* ln 10)/*F* = 59,16 mV per satuan pH pada 25 °C, karena muatannya satu. Elektrode tetap harus dikalibrasi karena "konstanta" dalam persamaannya memuat potensial asimetri dan potensial sambungan cair yang tidak dapat dihitung dan berubah dari hari ke hari, dan karena efisiensinya tidak pernah persis 100 %. Batas 0,02 satuan pH adalah batas potensial sambungan cair, bukan batas voltmeter. Dan masalah Glen Joseph, sari lemon yang memucatkan indikator, terjawab karena elektrode kaca tidak peduli warna dan tidak bereaksi dengan SO₂; ia hanya bertukar proton.
 
-Ada satu hal yang baru kita sentuh sekilas. Di subbab 12.6 kita menghitung bahwa reaksi Ce⁴⁺ dengan Fe²⁺ begitu lengkap sehingga hanya empat dari sepuluh juta Fe²⁺ yang tersisa di titik ekuivalen, dan di Contoh 12.11 kita melihat voltmeter mengikuti kurva titrasi pengendapan. Gabungkan keduanya, dan kamu mendapat **titrasi redoks**: titrasi yang kurvanya adalah potensial elektrode platina terhadap volume titran, yang titik ekuivalennya dapat dihitung dari potensial formal, dan yang indikatornya adalah zat warna yang berubah warna pada potensial tertentu. Itulah Bab 13: permanganometri, dikromatometri, serimetri, dan iodometri.
+Ada satu hal yang baru kita sentuh sekilas. Di subbab 12.6 kita menghitung bahwa reaksi Ce⁴⁺ dengan Fe²⁺ begitu lengkap sehingga hanya empat dari sepuluh juta Fe²⁺ yang tersisa di titik ekuivalen, dan di Contoh 12.15 kita melihat voltmeter mengikuti kurva titrasi pengendapan. Gabungkan keduanya, dan kamu mendapat **titrasi redoks**: titrasi yang kurvanya adalah potensial elektrode platina terhadap volume titran, yang titik ekuivalennya dapat dihitung dari potensial formal, dan yang indikatornya adalah zat warna yang berubah warna pada potensial tertentu. Itulah Bab 13: permanganometri, dikromatometri, serimetri, dan iodometri.

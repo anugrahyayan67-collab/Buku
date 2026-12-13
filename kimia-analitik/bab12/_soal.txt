@@ -6,6 +6,9 @@ Setarakan reaksi permanganat dengan asam oksalat dalam larutan asam. Berapa elek
 Setarakan reaksi dikromat dengan iodida dalam asam, lalu tentukan oksidator dan reduktornya. ||| Cr₂O₇²⁻ + 6I⁻ + 14H⁺ → 2Cr³⁺ + 3I₂ + 7H₂O; oksidator Cr₂O₇²⁻, reduktor I⁻
 Setarakan reaksi iodat dengan iodida dalam asam. Zat apa yang menjadi oksidator dan reduktor, dan apa yang khas dari reaksi ini? ||| IO₃⁻ + 5I⁻ + 6H⁺ → 3I₂ + 3H₂O; iodium dalam IO₃⁻ (+5) dioksidator, I⁻ (−1) reduktor; keduanya menghasilkan zat yang sama, I₂ (komproporsionasi)
 Hidrogen peroksida dapat bertindak sebagai oksidator dan reduktor. Tuliskan kedua setengah reaksinya dan reaksi H₂O₂ dengan MnO₄⁻ dalam asam. ||| H₂O₂ + 2H⁺ + 2e⁻ → 2H₂O (oksidator); H₂O₂ → O₂ + 2H⁺ + 2e⁻ (reduktor); 2MnO₄⁻ + 5H₂O₂ + 6H⁺ → 2Mn²⁺ + 5O₂ + 8H₂O
+@basa [P] Setarakan reaksi berikut dengan cara setengah reaksi: (a) MnO₄⁻ + SO₃²⁻ → MnO₂ + SO₄²⁻ dalam basa; (b) H₂O₂ + Cr(OH)₄⁻ → CrO₄²⁻ dalam basa. Periksa neraca muatannya. ||| (a) 2MnO₄⁻ + 3SO₃²⁻ + H₂O → 2MnO₂ + 3SO₄²⁻ + 2OH⁻ (muatan −8 = −8); (b) 3H₂O₂ + 2Cr(OH)₄⁻ + 2OH⁻ → 2CrO₄²⁻ + 8H₂O (muatan −4 = −4)
+@etanol [P] Sebanyak 1,000 mL darah didistilasi; seluruh etanol distilat dioksidasi dengan 25,00 mL K₂Cr₂O₇ 0,02000 M dalam asam, lalu sisa dikromat dititrasi dengan Fe²⁺ 0,1000 M sampai 27,50 mL. Hitung kadar etanol dalam g per 100 mL darah. ||| dikromat total 0,5000 mmol, sisa 0,4583 mmol, etanol 0,0625 mmol = 2,88 mg; 0,288 g/100 mL
+Dalam titrasi yang sama, seorang mahasiswa menghitung dengan anggapan permanganat menerima lima elektron, padahal titrasi dikerjakan dalam larutan hampir netral sehingga MnO₄⁻ berhenti di MnO₂. Berapa faktor galat hasilnya? ||| yang benar 3 elektron; hasil terlalu besar 5/3 = 1,67 kali
 
 ## Subbab 12.2: Sel galvani dan sel elektrolisis
 
@@ -13,6 +16,8 @@ Untuk sel Zn | Zn²⁺ (1 M) ‖ Ag⁺ (1 M) | Ag, tuliskan reaksi sel, hitung *
 Sel Pt | Fe²⁺, Fe³⁺ ‖ Ce⁴⁺, Ce³⁺ | Pt (semua 1 M, *E*° Ce⁴⁺/Ce³⁺ 1,72 V). Hitung *E*°sel dan tulis reaksi spontannya. ||| 0,949 V; Ce⁴⁺ + Fe²⁺ → Ce³⁺ + Fe³⁺
 Sebatang timbal dicelupkan ke dalam larutan Cu²⁺ 1 M. Apakah reaksi terjadi? Hitung *E*°sel dan Δ*G*° untuk reaksinya. ||| ya, Pb + Cu²⁺ → Pb²⁺ + Cu; 0,468 V; −90,3 kJ
 Pada sel elektrolisis larutan CuSO₄ dengan elektrode platina, di mana oksidasi terjadi dan apa tanda elektrode itu? Bandingkan dengan sel galvani. ||| oksidasi di anode (O₂ dari air), yang dihubungkan ke kutub positif sumber; pada sel galvani anode juga tempat oksidasi tetapi bertanda negatif. Definisi anode/katode mengikuti reaksi, bukan tanda
+@suhusel [P] Sel Pt | H₂ (1 bar) | HCl (*a* = 1) | AgCl | Ag mempunyai *E*° = 0,2223 V pada 25 °C dan 0,2160 V pada 35 °C. Untuk reaksi ½H₂ + AgCl → Ag + H⁺ + Cl⁻, hitung Δ*G*°, Δ*S*°, dan Δ*H*° pada 25 °C. Mengapa Δ*S*° negatif? ||| Δ*G*° = −21,45 kJ/mol; (∂*E*°/∂*T*) = −6,3 × 10⁻⁴ V/K; Δ*S*° = −60,8 J/(mol K); Δ*H*° = −39,6 kJ/mol; gas H₂ hilang dan ion terhidrasi menata molekul air di sekitarnya
+Sebuah sel galvani mempunyai (∂*E*/∂*T*) positif. Apakah sel itu menyerap atau melepas kalor ketika bekerja secara reversibel? Apa artinya bagi baterai yang dipakai di daerah dingin? ||| Δ*S* > 0, sel menyerap kalor *T*Δ*S* dari lingkungan (kerja listrik lebih besar dari −Δ*H*); potensialnya sedikit turun ketika dingin. Pada baterai nyata, penurunan unjuk kerja di suhu dingin lebih banyak berasal dari kinetika dan hambatan dalam yang naik
 
 ## Subbab 12.3: Potensial elektrode baku dan SHE
 
@@ -28,6 +33,8 @@ Hitung potensial kawat platina dalam larutan Fe³⁺ 0,0200 M dan Fe²⁺ 0,0050
 Sel konsentrasi Ag | Ag⁺ (0,00100 M) ‖ Ag⁺ (0,100 M) | Ag. Hitung *E*sel dan tentukan elektrode mana yang menjadi katode. ||| 0,1183 V; elektrode dalam Ag⁺ 0,100 M
 Hitung potensial elektrode hidrogen (*p*H₂ = 1 bar) pada pH 4,00 dan pH 10,00. ||| −0,237 V; −0,592 V
 Hitung potensial Pt dalam larutan Cr₂O₇²⁻ 0,0100 M dan Cr³⁺ 0,0050 M pada pH 2,00. ||| 1,080 V
+@jendela [P] Hitung potensial O₂/H₂O dan H⁺/H₂ pada pH 4,0 dan 10,0. Lalu hitung log *K* oksidasi air oleh Cl₂ (*E*° = 1,358 V) pada pH 0 dan pH 7, dan jelaskan mengapa air klorin tetap dapat disimpan beberapa hari. ||| pH 4: 0,992 dan −0,237 V; pH 10: 0,637 dan −0,592 V; log *K* = 8,7 (pH 0) dan 36,7 (pH 7); oksidasi air sangat lambat tanpa katalis atau cahaya
+Hitung log *K* untuk Zn + 2H⁺ → Zn²⁺ + H₂ pada pH 7 (*E*° Zn²⁺/Zn = −0,762 V). Mengapa seng di air netral hanya bereaksi sangat pelan? ||| *E*(H⁺/H₂) pada pH 7 = −0,414 V; log *K* = 11,8; lapisan oksida/hidroksida seng dan lewat-tegangan H₂ yang besar pada seng membuat reaksinya lambat
 
 ## Subbab 12.5: Potensial formal
 
@@ -49,6 +56,8 @@ Kawat tembaga berlebih dicelupkan ke dalam AgNO₃ 0,0100 M. Hitung [Ag⁺] pada
 Kawat perak dalam larutan sampel memberi 0,405 V terhadap SCE. Hitung [Ag⁺]. ||| 0,646 V terhadap SHE; 2,5 × 10⁻³ M
 Elektrode Ag/AgCl dalam larutan sampel memberi 0,087 V terhadap SCE. Hitung [Cl⁻]. ||| 1,63 × 10⁻² M
 Berikan satu contoh elektrode indikator jenis pertama, jenis kedua, dan inert, beserta ion yang dapat diukur dengannya. ||| jenis pertama: Ag dalam Ag⁺ (Cu dalam Cu²⁺); jenis kedua: Ag/AgCl untuk Cl⁻; inert: Pt untuk pasangan Fe³⁺/Fe²⁺ atau Ce⁴⁺/Ce³⁺
+@sambungan [P] Dengan persamaan Lewis–Sargent, hitung potensial sambungan HCl 0,01 M | LiCl 0,01 M dan HCl 0,01 M | KCl 0,01 M (λ: H⁺ 349,8; Li⁺ 38,7; K⁺ 73,5; Cl⁻ 76,3 S cm² mol⁻¹). Nyatakan selisih keduanya dalam satuan pH. Mengapa jembatan LiCl tidak dipakai untuk elektrode pembanding? ||| 33,7 mV dan 26,9 mV; selisih 6,8 mV = 0,115 satuan pH; Li⁺ jauh lebih lambat dari Cl⁻ sehingga sambungannya sendiri menimbulkan potensial besar
+Mengapa potensial sambungan cair tidak dapat diukur secara terpisah, sedangkan potensial sel dapat? ||| setiap pengukuran memerlukan dua elektrode, sehingga potensial sambungan selalu muncul bersama potensial elektrode lain dan tidak dapat dipisahkan tanpa anggapan termodinamika tambahan (aktivitas ion tunggal tidak terukur)
 
 ## Subbab 12.8: Elektrode kaca dan pengukuran pH
 
@@ -56,6 +65,8 @@ Berikan satu contoh elektrode indikator jenis pertama, jenis kedua, dan inert, b
 Hitung kemiringan teoretis elektrode pH pada 15 °C dan 50 °C. ||| 57,18 mV; 64,12 mV
 Elektrode kaca dengan *k*H,Na = 1 × 10⁻¹¹ dipakai dalam larutan pH 12,00 yang mengandung Na⁺ 0,50 M. pH berapa yang terbaca? ||| 11,22
 Mengapa kalibrasi elektrode pH harus memakai dua bufer yang mengapit pH sampel, dan mengapa elektrode kaca harus disimpan basah? ||| dua bufer menentukan konstanta dan kemiringan; mengapit sampel agar tidak ekstrapolasi; lapisan kaca terhidrasi (gel) diperlukan agar pertukaran H⁺ di permukaan berlangsung
+@suhuph [P] pH meter tanpa kompensasi suhu dikalibrasi pada 25 °C (titik isopotensial pH 7,00). Sampel air sungai bersuhu 10 °C dengan pH sebenarnya 11,00 dan 2,00 diukur tanpa menunggu suhunya sama. Berapa pH yang terbaca? ||| kemiringan 10 °C = 56,18 mV/pH; terbaca 10,80 dan 2,25
+Pengukur pH dengan kompensasi suhu otomatis menunjukkan pH bufer amonia 9,25 pada 25 °C dan 8,9 pada 40 °C. Apakah meternya rusak? ||| tidak; kompensasi suhu hanya memperbaiki kemiringan elektrode, sedangkan pH bufer amonia memang turun karena p*K*a NH₄⁺ (dan p*K*w) mengecil saat suhu naik
 
 ## Subbab 12.9: Elektrode selektif ion dan potensiometri langsung
 
@@ -64,6 +75,9 @@ ESI kalsium (kemiringan 28,6 mV/dekade) memberi +12,5 mV dalam baku Ca²⁺ 1,00
 ESI Ca²⁺ dengan *k*Ca,Mg = 0,010 dan *k*Ca,Na = 1,0 × 10⁻³. Hitung galat untuk sampel dengan *a*Ca 1,0 × 10⁻³, *a*Mg 5,0 × 10⁻⁴, dan *a*Na 0,14. ||| Mg 0,5 %; Na 2,0 %; total 2,5 %
 Berapa galat relatif konsentrasi bila potensial ESI fluorida meleset 0,3 mV? Bagaimana bila elektrodenya untuk Ca²⁺? ||| 1,17 %; 2,36 %
 Sebutkan tiga fungsi TISAB pada penentuan fluorida. ||| menetapkan kekuatan ion (koefisien aktivitas sama), menahan pH sekitar 5–5,5 (mencegah HF dan gangguan OH⁻), dan membebaskan F⁻ dari kompleks Al³⁺/Fe³⁺ (CDTA)
+@batasdeteksi [P] Kalibrasi ESI kalsium memberi garis Nernst *E* = 200,0 + 29,1 log *a*Ca (mV) untuk baku 10⁻⁵–10⁻² M, sedangkan pada aktivitas sangat rendah potensial mendatar di 18,5 mV. Hitung batas deteksi (mol/L dan mg/L Ca). Berapa *a*₀ dalam persamaan (12.12)? ||| log *a* = (18,5 − 200,0)/29,1 = −6,237; batas deteksi 5,8 × 10⁻⁷ M = 0,023 mg/L; *a*₀ ≈ 6 × 10⁻⁷ M
+@gas [P] Elektrode amonia berisi lapisan NH₄Cl 0,10 M (p*K*a 9,25). Sampel berisi amonia total 2,0 × 10⁻⁴ M. Hitung pH lapisan bila sampel diukur pada pH 9,25 dan pada pH 12,0 (anggap [NH₃] lapisan sama dengan [NH₃] sampel). Berapa galat hasil bila kalibrasi dilakukan pada pH 12 tetapi sampel tidak dibasakan? ||| pH 9,25: fraksi NH₃ 0,500, [NH₃] 1,0 × 10⁻⁴ M, pH lapisan 6,25; pH 12,00: fraksi NH₃ 0,998, [NH₃] 2,0 × 10⁻⁴ M, pH lapisan 6,55; hasil terlalu rendah 50 %
+Mengapa ion amonium dalam sampel tidak terbaca oleh elektrode amonia, padahal ion H⁺ dalam lapisan tipis justru yang diukur? ||| membran hidrofobik hanya dilalui molekul netral yang mudah menguap (NH₃); ion NH₄⁺ tertahan. Elektrode kaca di dalam hanya melihat pH lapisan, yang berubah karena NH₃ yang masuk
 
 ## Subbab 12.10: Elektrogravimetri dan pemisahan elektrolitik
 
@@ -79,3 +93,5 @@ Sikloheksena dalam sampel dititrasi dengan Br₂ yang dibangkitkan dengan arus 4
 @kf [P] Tablet 0,2135 g dianalisis dengan Karl Fischer kulometri; muatan sampai titik akhir 3,482 C. Hitung mg air dan % air. ||| 0,3251 mg; 0,152 %
 Asam dalam 10,00 mL larutan dititrasi dengan OH⁻ yang dibangkitkan di katode (20,00 mA, 425,0 s). Hitung konsentrasi H⁺. ||| 8,810 × 10⁻³ M
 Berapa detik arus 50,0 mA diperlukan untuk menitrasi 1,00 mg air secara Karl Fischer kulometri? Mengapa efisiensi arus harus 100 %? ||| 214 s; muatan dipakai sebagai ukuran jumlah analit, sehingga setiap elektron yang dipakai reaksi samping langsung menjadi galat
+@potkendali [P] Perak dalam 100 mL larutan direduksi pada potensial terkendali. Arus 85,0 mA pada *t* = 120 s dan 21,3 mA pada *t* = 600 s. Hitung *k*, *I*₀, muatan total, massa perak, dan waktu sampai 99,99 % perak tereduksi. ||| *k* = 2,88 × 10⁻³ s⁻¹; *I*₀ = 120,1 mA; *Q* = 41,67 C; Ag = 46,6 mg; 3194 s
+Grafik ln *I* terhadap *t* pada kulometri potensial terkendali mula-mula lurus, lalu mendatar pada arus 0,4 mA yang tidak turun lagi. Apa artinya, dan bagaimana muatan analit dihitung dengan benar? ||| ada arus latar (reduksi O₂ terlarut, pengotor, atau pelarut); kurangkan arus latar dari setiap titik (atau kurangkan 0,4 mA × waktu dari muatan total) sebelum menghitung *Q*; lebih baik hilangkan O₂ dengan gas N₂ dan lakukan pra-elektrolisis blangko

@@ -70,6 +70,28 @@ Muatan kiri: −1 + 10 + 8 = +17. Muatan kanan: +2 + 15 = +17. Setara.
 **Memahami hasil.** Delapan proton dikonsumsi untuk setiap permanganat. Reaksi ini memerlukan asam yang cukup dan, seperti akan kita lihat di subbab 12.4, potensialnya sangat bergantung pada pH. Perbandingan 1 : 5 adalah dasar perhitungan titrasi permanganometri di Bab 13.
 :::
 
+**Cara setengah reaksi, langkah demi langkah.** Untuk reaksi yang lebih rumit, terutama yang melibatkan oksigen dan hidrogen, cara setengah reaksi memberi urutan kerja yang tidak pernah gagal: (1) tulis pasangan zat yang berubah bilangan oksidasinya; (2) setarakan atom selain O dan H; (3) setarakan O dengan H₂O; (4) setarakan H dengan H⁺; (5) setarakan muatan dengan elektron; (6) samakan jumlah elektron kedua setengah reaksi, lalu jumlahkan. Dalam larutan **basa**, kerjakan dulu seolah-olah asam, lalu tambahkan OH⁻ ke kedua ruas sebanyak H⁺ yang ada sehingga H⁺ + OH⁻ menjadi H₂O. Langkah 5 adalah pemeriksaan bilangan oksidasi yang otomatis: jumlah elektron harus sama dengan perubahan bilangan oksidasi.
+
+::: {.contoh}
+**Contoh 12.2 · Reaksi dalam basa dan reaksi alat uji napas**
+
+(a) Setarakan oksidasi sianida oleh permanganat dalam larutan basa, yang menghasilkan MnO₂ dan sianat (CNO⁻). (b) Setarakan oksidasi etanol menjadi asam asetat oleh dikromat dalam asam, reaksi yang dipakai pada alat uji napas pertama. (c) Sebanyak 5,00 mL anggur didistilasi dan distilatnya diencerkan menjadi 500,0 mL. Alikuot 10,00 mL dipanaskan dengan 25,00 mL K₂Cr₂O₇ 0,01667 M dalam H₂SO₄, lalu sisa dikromat dititrasi dengan Fe²⁺ 0,1000 M sampai 16,85 mL. Hitung kadar etanol dalam % v/v (massa jenis etanol 0,789 g/mL).
+
+**Perkiraan.** (a) Mn turun dari +7 ke +4 (3 e⁻), C pada CN⁻ naik dari +2 ke +4 (2 e⁻): perbandingan 2 MnO₄⁻ : 3 CN⁻. (b) Cr turun 3 per atom, 6 per dikromat; C pada etanol rata-rata −2, pada asam asetat 0, jadi 4 e⁻ per etanol: 2 dikromat : 3 etanol. (c) Dikromat 0,42 mmol; sisa sekitar 1,7/6 = 0,28 mmol; terpakai 0,14 mmol, etanol sekitar 0,2 mmol ≈ 9 mg per alikuot, dikali 50 ≈ 470 mg dalam 5 mL anggur, sekitar 0,6 mL etanol: sekitar 12 %.
+
+**Penyelesaian.** (a) Dalam "asam": MnO₄⁻ + 4H⁺ + 3e⁻ → MnO₂ + 2H₂O dan CN⁻ + H₂O → CNO⁻ + 2H⁺ + 2e⁻. Kalikan 2 dan 3 lalu jumlahkan: 2MnO₄⁻ + 3CN⁻ + 2H⁺ → 2MnO₂ + 3CNO⁻ + H₂O. Tambahkan 2OH⁻ ke kedua ruas:
+
+$$2\,\text{MnO}_4^- + 3\,\text{CN}^- + \text{H}_2\text{O} \longrightarrow 2\,\text{MnO}_2 + 3\,\text{CNO}^- + 2\,\text{OH}^-$$
+
+Muatan: −5 = −5. (b) Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O dan C₂H₅OH + H₂O → CH₃COOH + 4H⁺ + 4e⁻. Kalikan 2 dan 3:
+
+$$2\,\text{Cr}_2\text{O}_7^{2-} + 3\,\text{C}_2\text{H}_5\text{OH} + 16\,\text{H}^+ \longrightarrow 4\,\text{Cr}^{3+} + 3\,\text{CH}_3\text{COOH} + 11\,\text{H}_2\text{O}$$
+
+Muatan: +12 = +12. (c) Dikromat total = 25,00 × 0,01667 = 0,4168 mmol; sisa = 1,685 mmol Fe²⁺/6 = 0,2808 mmol; terpakai 0,1359 mmol; etanol = 0,1359 × 3/2 = 0,2039 mmol = 9,39 mg. Seluruh distilat: 9,39 × 50 = 469,6 mg = 0,595 mL etanol dari 5,00 mL anggur: **11,9 % v/v**.
+
+**Memahami hasil.** Jumlah elektron per molekul (3 untuk MnO₄⁻ → MnO₂, 6 untuk dikromat, 4 untuk etanol → asam asetat) adalah satu-satunya informasi stoikiometri yang diperlukan dalam perhitungan titrasi redoks; persamaan lengkap hanya diperlukan untuk memeriksa bahwa reaksinya mungkin (proton cukup, produk benar). Perhatikan juga bahwa hasil oksidasi bergantung pada kondisi: permanganat dalam basa berhenti di MnO₂ (3 e⁻), dalam asam sampai Mn²⁺ (5 e⁻). Menghitung dengan bilangan elektron yang salah adalah galat stoikiometri yang paling sering dalam analisis redoks. Alat uji napas generasi pertama memanfaatkan perubahan warna jingga dikromat menjadi hijau Cr³⁺; alat modern memakai sel bahan bakar yang mengoksidasi etanol di elektrode, sehingga arusnya sebanding dengan etanol, gagasan yang akan kita temui lagi di subbab 12.11.
+:::
+
 ::: {.kuis}
 **Kuis cepat 12.1**
 
@@ -100,7 +122,7 @@ $$\Delta G = -nFE_\text{sel} \qquad \text{(12.2)}$$
 dengan *n* jumlah mol elektron yang dipindahkan per mol reaksi dan *F* tetapan Faraday, 96 485 C/mol. Sel adalah cara mengukur Δ*G* reaksi kimia secara langsung, dengan voltmeter.
 
 ::: {.contoh}
-**Contoh 12.2 · Sel Daniell**
+**Contoh 12.3 · Sel Daniell**
 
 Hitung *E*° sel Daniell dan Δ*G*° reaksinya. *E*° Cu²⁺/Cu = 0,3419 V; Zn²⁺/Zn = −0,762 V.
 
@@ -109,6 +131,24 @@ Hitung *E*° sel Daniell dan Δ*G*° reaksinya. *E*° Cu²⁺/Cu = 0,3419 V; Zn�
 **Penyelesaian.** *E*°sel = 0,3419 − (−0,762) = **1,104 V**. Δ*G*° = −2 × 96 485 × 1,104 = **−213 kJ/mol** (reaksi Zn + Cu²⁺ → Zn²⁺ + Cu).
 
 **Memahami hasil.** Potensial adalah besaran **intensif**: menggandakan semua koefisien reaksi menggandakan Δ*G* dan *n*, tetapi *E* tetap 1,104 V. Itulah mengapa sebuah baterai kecil dan besar dari kimia yang sama memiliki tegangan yang sama; yang berbeda adalah jumlah muatan yang dapat dialirkannya.
+:::
+
+**Potensial juga membawa entropi dan entalpi.** Karena Δ*G* = Δ*H* − *T*Δ*S* dan Δ*G* = −*nFE*, turunan potensial terhadap suhu memberi entropi reaksi, dan dari keduanya diperoleh entalpi:
+
+$$\left(\frac{\partial E}{\partial T}\right)_p = \frac{\Delta S}{nF}, \qquad \Delta H = -nF\left[E - T\left(\frac{\partial E}{\partial T}\right)_p\right] \qquad \text{(12.3)}$$
+
+Mengukur potensial sel pada beberapa suhu adalah salah satu cara paling teliti untuk memperoleh data termodinamika ion dalam larutan. Banyak nilai entropi dan entalpi pembentukan ion dalam tabel berasal dari pengukuran semacam ini.
+
+::: {.contoh}
+**Contoh 12.4 · Sel Daniell yang sedikit melemah ketika dipanaskan**
+
+Potensial baku sel Daniell terukur 1,1011 V pada 15 °C dan 1,0989 V pada 35 °C, dan 1,1000 V pada 25 °C (sedikit di bawah 1,104 V dari tabel; data termodinamika yang berbeda sumber jarang cocok sampai milivolt terakhir). Hitung Δ*S*°, Δ*G*°, dan Δ*H*° reaksi Zn + Cu²⁺ → Zn²⁺ + Cu pada 25 °C. Berapa kalor yang dilepaskan sel ke lingkungan bila bekerja secara reversibel (arus sangat kecil), dan berapa bila Zn dimasukkan langsung ke larutan Cu²⁺?
+
+**Perkiraan.** *E* turun 2,2 mV per 20 K, sekitar −1,1 × 10⁻⁴ V/K. Δ*S* = 2 × 96 485 × (−1,1 × 10⁻⁴) ≈ −21 J/K. Suku *T*Δ*S* ≈ −6 kJ, kecil dibanding Δ*G* ≈ −212 kJ.
+
+**Penyelesaian.** (∂*E*/∂*T*) = (1,0989 − 1,1011)/20 = −1,10 × 10⁻⁴ V/K; Δ*S*° = 2 × 96 485 × (−1,10 × 10⁻⁴) = **−21,2 J/(mol K)**. Δ*G*° = −2 × 96 485 × 1,100 = **−212,3 kJ/mol**. Δ*H*° = Δ*G*° + *T*Δ*S*° = −212,3 + 298,15 × (−0,0212) = **−218,6 kJ/mol**. Secara reversibel, sel melepas kalor *T*Δ*S* = 6,3 kJ per mol ke lingkungan dan menyerahkan 212,3 kJ sebagai kerja listrik. Bila Zn dicelupkan langsung, tidak ada kerja listrik, dan seluruh 218,6 kJ menjadi kalor.
+
+**Memahami hasil.** Nilai Δ*H*° ini cocok dengan selisih entalpi pembentukan dalam tabel (Zn²⁺ −153,9 kJ/mol; Cu²⁺ +64,8 kJ/mol), dan Δ*S*° cocok dengan entropi molar baku keempat zat. Dua pelajaran. Pertama, potensial sel memberi Δ*G*, bukan Δ*H*: reaksi yang sangat eksotermik belum tentu memberi potensial yang besar bila entropinya turun banyak, dan sebaliknya. Kedua, karena (∂*E*/∂*T*) biasanya hanya puluhan sampai ratusan mikrovolt per kelvin, potensial sel baku relatif tidak peka suhu, tetapi faktor 2,303*RT*/*F* dalam persamaan Nernst berubah 0,2 mV per kelvin. Kepekaan suhu potensiometri terutama berasal dari kemiringan itu, bukan dari *E*°.
 :::
 
 Bila sel Daniell dihubungkan ke sumber listrik yang tegangannya lebih besar dari 1,104 V dengan arah berlawanan, reaksinya berbalik: tembaga larut dan seng mengendap. Sel yang sama menjadi sel elektrolisis. Elektrode tempat seng mengendap sekarang adalah katode.
@@ -136,7 +176,7 @@ Cara membaca tabel:
 **Menggabungkan setengah reaksi.** Dua setengah reaksi dapat dijumlahkan menjadi setengah reaksi ketiga, tetapi potensialnya **tidak** dijumlahkan langsung. Yang dijumlahkan adalah Δ*G*° = −*nFE*°, karena energi bebas bersifat aditif.
 
 ::: {.contoh}
-**Contoh 12.3 · *E*° Cu⁺/Cu dari dua setengah reaksi lain**
+**Contoh 12.5 · *E*° Cu⁺/Cu dari dua setengah reaksi lain**
 
 Dari Cu²⁺ + 2e⁻ ⇌ Cu (*E*° = 0,3419 V) dan Cu²⁺ + e⁻ ⇌ Cu⁺ (*E*° = 0,153 V), hitung *E*° untuk Cu⁺ + e⁻ ⇌ Cu.
 
@@ -161,7 +201,7 @@ $$a\,\text{A} + b\,\text{B} + \cdots + ne^- \rightleftharpoons c\,\text{C} + d\,
 
 potensialnya pada keadaan sembarang diberikan oleh **persamaan Nernst**:
 
-$$E = E^\circ - \frac{RT}{nF}\ln\frac{a_\text{C}^c\,a_\text{D}^d\cdots}{a_\text{A}^a\,a_\text{B}^b\cdots} = E^\circ - \frac{0{,}05916}{n}\log Q \quad (25\ ^\circ\text{C}) \qquad \text{(12.3)}$$
+$$E = E^\circ - \frac{RT}{nF}\ln\frac{a_\text{C}^c\,a_\text{D}^d\cdots}{a_\text{A}^a\,a_\text{B}^b\cdots} = E^\circ - \frac{0{,}05916}{n}\log Q \quad (25\ ^\circ\text{C}) \qquad \text{(12.4)}$$
 
 Persamaan ini tidak memerlukan postulat baru. Ia hanyalah Δ*G* = Δ*G*° + *RT* ln *Q* (subbab 4.2) yang dibagi −*nF*. Seluruh potensiometri adalah termodinamika yang diukur dengan voltmeter.
 
@@ -180,7 +220,7 @@ Walther Nernst (1864–1941) baru berusia 25 tahun ketika pada 1889 ia menerbitk
 :::
 
 ::: {.contoh}
-**Contoh 12.4 · Permanganat bergantung pada pH**
+**Contoh 12.6 · Permanganat bergantung pada pH**
 
 Hitung potensial elektrode platina dalam larutan yang mengandung MnO₄⁻ 0,010 M dan Mn²⁺ 0,0010 M pada pH 0, 1, 2, 3, dan 5.
 
@@ -198,7 +238,7 @@ Hitung potensial elektrode platina dalam larutan yang mengandung MnO₄⁻ 0,010
 **Potensial sel dari persamaan Nernst.** Untuk sel, hitung *E* setiap elektrode dengan persamaan Nernst sebagai reduksi, lalu pakai persamaan (12.1). Cara ini lebih aman dari menuliskan satu persamaan Nernst untuk reaksi sel, karena setiap elektrode diperlakukan dengan setengah reaksinya sendiri.
 
 ::: {.contoh}
-**Contoh 12.5 · Sel dengan konsentrasi tidak baku**
+**Contoh 12.7 · Sel dengan konsentrasi tidak baku**
 
 Hitung potensial sel Zn | Zn²⁺ (0,10 M) ‖ Cu²⁺ (0,0010 M) | Cu.
 
@@ -215,6 +255,24 @@ Hitung potensial sel Zn | Zn²⁺ (0,10 M) ‖ Cu²⁺ (0,0010 M) | Cu.
 Hitung pergeseran potensial elektrode Fe³⁺/Fe²⁺ bila [Fe³⁺]/[Fe²⁺] = 100; 10; 1; 0,1; 0,01. Hasilnya: 0,653; 0,712; 0,771; 0,830; 0,889 V. Setiap perubahan sepuluh kali menggeser 59,2 mV. Untuk Cu²⁺/Cu (*n* = 2), pergeseran per dekade hanya 29,6 mV; untuk ion bermuatan tiga yang diukur dengan elektrode selektif, 19,7 mV.
 
 Mengapa dibagi *n*? Karena *RT* ln *Q* adalah energi per mol reaksi, sedangkan potensial adalah energi per coulomb. Bila setiap reaksi memindahkan dua elektron, energi yang sama terbagi pada dua kali lebih banyak muatan. Akibat praktisnya besar: elektrode untuk ion bermuatan dua (Ca²⁺, Cu²⁺) dua kali kurang peka dari elektrode untuk ion bermuatan satu (H⁺, Na⁺, F⁻). Potensiometri ion bervalensi tinggi selalu lebih sulit.
+:::
+
+**Jendela kestabilan air.** Air sendiri adalah zat redoks: ia dapat dioksidasi menjadi O₂ dan direduksi menjadi H₂. Kedua setengah reaksi melibatkan H⁺, sehingga batasnya bergantung pada pH dengan kemiringan yang sama:
+
+$$E(\text{O}_2/\text{H}_2\text{O}) = 1{,}229 - 0{,}05916\,\text{pH}, \qquad E(\text{H}^+/\text{H}_2) = -0{,}05916\,\text{pH} \qquad \text{(12.5)}$$
+
+(pada tekanan O₂ dan H₂ 1 bar). Di antara kedua garis, air stabil secara termodinamika. Oksidator dengan potensial di atas garis atas dapat mengoksidasi air; reduktor dengan potensial di bawah garis bawah dapat mereduksinya. Ini batas yang harus diingat setiap kali kita memilih titran redoks atau menyimpan larutannya.
+
+::: {.contoh}
+**Contoh 12.8 · Titran mana yang seharusnya menguraikan air?**
+
+(a) Hitung batas jendela air pada pH 0, 7, dan 14. (b) Hitung log *K* untuk oksidasi air pada pH 0 (4M⁽ⁿ⁺¹⁾⁺ + 2H₂O → 4Mⁿ⁺ + O₂ + 4H⁺) oleh Ce⁴⁺ dalam H₂SO₄ 1 M (*E*°′ 1,44 V), Ce⁴⁺ dalam HClO₄ 1 M (*E*°′ 1,70 V), MnO₄⁻ (1,507 V), dan Co³⁺ (1,92 V). (c) Larutan serium(IV) sulfat dan permanganat dipakai sebagai titran baku selama berminggu-minggu, sedangkan larutan Co³⁺ tidak pernah. Jelaskan.
+
+**Perkiraan.** (a) Pada pH 7 garis bergeser 7 × 0,059 = 0,41 V. (b) log *K* = 4(*E*°′ − 1,229)/0,05916; untuk Ce⁴⁺ dalam sulfat sekitar 4 × 0,21/0,059 ≈ 14.
+
+**Penyelesaian.** (a) pH 0: 1,229 dan 0,000 V; pH 7: **0,815 dan −0,414 V**; pH 14: 0,401 dan −0,828 V. Lebar jendela selalu 1,229 V. (b) log *K*: Ce⁴⁺ (sulfat) **14**; Ce⁴⁺ (perklorat) **32**; MnO₄⁻ **19**; Co³⁺ **47**. Semuanya sangat positif: secara termodinamika, **semua** oksidator ini seharusnya menguraikan air.
+
+**Memahami hasil.** (c) Termodinamika berkata "dapat", tetapi kinetika berkata "seberapa cepat". Pembentukan O₂ dari air memerlukan pemindahan empat elektron dan pembentukan ikatan O–O, reaksi yang sangat lambat tanpa katalis. Ce⁴⁺ dalam sulfat dan MnO₄⁻ terurai sangat pelan (permanganat dipercepat oleh cahaya dan MnO₂, sehingga disimpan dalam botol gelap dan disaring), sedangkan Co³⁺ dengan selisih hampir 0,7 V bereaksi cukup cepat sehingga tidak stabil dalam air. Pelajaran ini berlaku di seluruh kimia redoks analitik: tabel potensial memberi tahu apa yang **mungkin**, dan kita harus selalu bertanya apa yang **cukup cepat**. Kelambatan reaksi air di elektrode juga menguntungkan elektroanalisis: lewat-tegangan O₂ dan H₂ memperlebar jendela kerja nyata elektrode, terutama elektrode merkuri dan karbon (subbab 12.10).
 :::
 
 ::: {.kuis}
