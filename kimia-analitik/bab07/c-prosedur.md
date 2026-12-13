@@ -74,7 +74,7 @@ Contoh: sisa CaCO₃ = 100,09/146,11 × 100 = 68,50 %, dan 0,6850 × 25,00 = 17,
 **Memahami hasil.** Pada termogram nyata, air lepas di bawah sekitar 200 °C, CO di sekitar 400–500 °C, dan CO₂ di sekitar 650–850 °C; suhu tepatnya bergantung pada laju pemanasan dan atmosfer. Kurva ini menjawab dua pertanyaan praktis. Pertama, kalsium dapat ditimbang dalam **tiga** bentuk, tergantung suhu yang dipilih; bentuk monohidrat atau oksalat anhidrat memberi massa timbang paling besar (faktor gravimetri lebih kecil), tetapi bentuk CaO paling pasti komposisinya bila pemijaran cukup tinggi. Kedua, karena persentase setiap anak tangga dapat dihitung dari rumus, termogram juga dapat dipakai **sebaliknya**: dari tinggi anak tangga kita mengenali zat dan mengukur kadarnya, misalnya kadar air hidrat obat atau kadar kalsium karbonat dalam polimer berpengisi.
 :::
 
-<!-- GAMBAR NANTI: termogram CaC2O4·H2O (massa % terhadap suhu, 25–1000 °C) dengan tiga anak tangga 87,67 / 68,50 / 38,38 %, label zat pada tiap dataran dan zat yang lepas pada tiap tangga; kurva turunan DTG di bawahnya. -->
+![Gambar 7.2 Termogram skematis CaC₂O₄·H₂O. Tinggi ketiga anak tangga dihitung dari massa molar (sisa 87,67; 68,50; dan 38,38 %); letak suhunya hanya perkiraan, karena bergantung pada laju pemanasan dan atmosfer. Kurva bawah adalah turunan pertamanya (DTG): setiap anak tangga menjadi satu puncak, dan dataran di antaranya, tempat endapan dapat ditimbang, menjadi garis nol.](fig/termogram.png)
 
 ::: {.otak}
 **Otak-atik: bagaimana jika pemijaran CaO kurang lama?**
