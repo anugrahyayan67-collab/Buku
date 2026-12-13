@@ -87,6 +87,11 @@ q('Larutan untuk analisis logam jejak disaring melalui membran 0,45 µm. Jelaska
 Vr=0.50; q1=Vr/(Vr+20); q4=(Vr/(Vr+5))**4
 q('Endapan basah menahan 0,50 mL larutan induk. Bandingkan fraksi pengotor yang tersisa bila endapan dicuci dengan 20 mL sekaligus dan dengan 4 × 5 mL. Mengapa pencucian tidak mengurangi pengotor yang terperangkap di dalam kristal?', f'sekali: {e(q1)}; 4 × 5 mL: {e(q4)} ({f(q1/q4,0)} kali lebih bersih); pencuci hanya mencapai larutan di permukaan dan pori, bukan ion yang terperangkap di kisi kristal', key='cuci')
 print('cuci',q1,q4)
+
+vk=v_st(0.20e-6,5560); tk=0.05/vk; rk=0.05/(vk*600)
+kT=1.380649e-23*298.15
+def Hsk(d,rho,G=1): return kT/(4/3*math.pi*(d/2)**3*(rho-997)*g*G)
+q('Endapan AgCl yang baru terbentuk (ρ = 5560 kg/m³) berupa koloid dengan diameter 0,20 µm dan 20 nm. (a) Hitung waktu partikel 0,20 µm turun 5,0 cm dengan gaya berat dan RCF yang diperlukan agar waktu itu 10 menit. (b) Hitung tinggi skala sedimentasi (25 °C) kedua ukuran dengan gaya berat. (c) Mengapa pencernaan dan penambahan elektrolit (koagulasi) lebih praktis daripada sentrifus untuk gravimetri?', f'(a) *v* = {e(vk,2)} m/s, {f(tk/86400,1)} hari; RCF ≈ {f(rk,0)}; (b) *H* = {e(Hsk(0.2e-6,5560),2)} m dan {f(Hsk(20e-9,5560)*100,1)} cm; (c) koagulasi menggabungkan partikel menjadi gumpalan mikrometer yang mengendap dan tersaring biasa, sedangkan sentrifus tidak memperbesar partikel dan endapan tetap sukar dicuci', key='koloid')
 sub('Pemisahan dengan pengendapan: mengatur pH dan pengendap')
 KFe=2e-39; KNi=6e-16
 def pHs(K,c,n): return 14+L((K/c)**(1/n))
@@ -100,6 +105,12 @@ q('Bagaimana kromium dapat dipisahkan dari besi dengan NaOH berlebih ditambah H�
 q('Mengapa hasil perhitungan jendela pH dari *K*sp hanya menjadi titik awal, bukan jaminan pemisahan?', 'kopresipitasi/adsorpsi pada endapan gelatinus, pembentukan kompleks hidrokso dan kompleks lain, kekuatan ion, laju pengendapan, dan nilai *K*sp yang berbeda antar-sumber dan bentuk endapan')
 
 q('Pada pengendapan pertama Fe(OH)₃, 4,0 % Mn²⁺ ikut terseret. Bila jumlah yang terseret sebanding dengan konsentrasinya di larutan, berapa persen Mn semula yang tersisa pada endapan setelah dua dan tiga kali pengendapan?', f'{f(0.04**2*100,2)} %; {f(0.04**3*100,4)} %')
+
+K4Al=Ksp['AlOH3']*1e33; C=0.0050; tol=C*1e-3
+lo=14+math.log10((Ksp['AlOH3']/tol)**(1/3)); hi=14+math.log10(tol/K4Al); up=14+math.log10(C/K4Al)
+S10=Ksp['AlOH3']/1e-12+K4Al*1e-4
+q('Larutan Al³⁺ 0,0050 M (*K*sp Al(OH)₃ = 3 × 10⁻³⁴, log *β*₄ Al(OH)₄⁻ = 33,0). (a) Tentukan rentang pH tempat sedikitnya 99,9 % Al mengendap. (b) Di atas pH berapa semua Al larut kembali? (c) Berapa persen Al hilang bila pengendapan dilakukan pada pH 10,0?', f'(a) pH {f(lo,1)}–{f(hi,1)}; (b) pH {f(up,1)}; (c) *S* = {e(S10,2)} M, {f(S10/C*100,1)} % hilang', key='amfoter')
+q('Mengapa Zn²⁺ dapat dipisahkan dari Fe³⁺ baik dengan NaOH berlebih maupun dengan amonia berlebih, sedangkan Mg²⁺ tidak dapat dipisahkan dari Fe³⁺ dengan NaOH berlebih?', 'Zn(OH)₂ amfoter (larut sebagai Zn(OH)₄²⁻ dalam NaOH) dan membentuk kompleks Zn(NH₃)₄²⁺ dalam amonia; Mg(OH)₂ tidak amfoter dan tidak membentuk kompleks amina yang berarti, sehingga dalam NaOH berlebih ia mengendap bersama Fe(OH)₃')
 sub('Pengendapan sulfida dan hidroksida yang terkendali')
 KK=1.24e-21
 def S2(h): return KK*0.10/h**2
@@ -126,6 +137,10 @@ q('Iodin dapat dimurnikan dengan sublimasi. Sifat apa yang membuat sublimasi mun
 ab=(31.2240-31.2011)/(36.2318-31.2011)*100
 q('Krus kosong 31,2011 g; krus + susu bubuk 36,2318 g; krus + abu 31,2240 g. Hitung kadar abu, dan sebutkan satu akibat bila suhu tanur dinaikkan ke 800 °C.', f'{f(ab,2)} %; sebagian klorida alkali menguap sehingga kadar abu terlalu rendah')
 print('abu',ab)
+
+Vg99=math.log(100)*25.0/0.27
+q('Toluena (tetapan Henry tak berdimensi 0,27) dilucuti dari 25,0 mL air dengan nitrogen 40 mL/menit. Berapa lama pelucutan agar 99 % toluena terambil, dengan anggapan setiap gelembung setimbang? Bila sampel hanya 5,0 mL, berapa lama?', f'*V*g = {f(Vg99,0)} mL, {f(Vg99/40,1)} menit; untuk 5,0 mL: {f(Vg99/5/40,1)} menit', key='lucut')
+q('Mengapa pelucutan nyata selalu memerlukan volume gas lebih besar dari perhitungan persamaan (14.8), dan mengapa sampel sering dihangatkan untuk senyawa seperti MTBE?', 'gelembung yang besar dan naik cepat tidak sempat setimbang dengan cairan, sehingga setiap gelembung membawa uap kurang dari *H*cc*C*; pemanasan menaikkan *H*cc (kelarutan gas turun dan tekanan uap naik), sehingga eksponen membesar')
 sub('Pemisahan sebagai pemekatan')
 R,Vs,Vf=0.92,500.0,5.00; F=R*Vs/Vf
 q('Cd dalam 500,0 mL air laut dipekatkan dengan kolom penukar ion lalu dielusi menjadi 5,00 mL; perolehan kembali 92 %. Hitung faktor pemekatan. Bila batas deteksi alat 0,20 µg/L, berapa batas deteksi metode untuk air laut?', f'*F* = {f(F,0)}; {f(0.20/F,4)} µg/L', key='pekat')
@@ -152,6 +167,9 @@ q('Apa gagasan kunci Martin dan Synge yang membuat ekstraksi lawan arus berkemba
 import math as _m
 nt=[_m.log(1e4)/_m.log(a) for a in (1.05,1.2)]
 q('Berapa tahap ideal diperlukan untuk memperkaya perbandingan dua zat sepuluh ribu kali bila faktor pemisahan per tahap 1,05 dan 1,20?', f'{f(nt[0],0)} tahap; {f(nt[1],1)} tahap', key='tahap')
+fDH=1-0.01**(1/3); fBN=99/(3+99)
+q('Ion renik mengendap bersama pembawa dengan λ = *D* = 3. Berapa fraksi pembawa yang harus mengendap agar 99 % renik terkumpul bila distribusinya (a) logaritmik, (b) homogen? Pengendapan mana yang lebih hemat pembawa, dan bagaimana kamu mengusahakannya di laboratorium?', f'(a) {pc(fDH)}; (b) {pc(fBN)}; logaritmik lebih hemat; endapkan pembawa perlahan (pengendapan homogen) tanpa pencernaan panjang yang menyeimbangkan ulang kristal', key='doerner')
+
 NOTE='> Data: *K*sp dan tetapan asam dari Lampiran B–C (25 °C); massa atom dari Lampiran A; *g* = 9,81 m/s²; RCF = 1,118 × 10⁻⁵ *r* (cm) × rpm². Soal bertanda **[P]** dibahas di akhir bab.'
 lines=[]
 for i,(t,qs) in enumerate(S):

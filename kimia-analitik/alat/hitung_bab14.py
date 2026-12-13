@@ -67,3 +67,40 @@ m=30.4318-25.4312; abu=25.4583-25.4312; print('sampel',m,'abu',abu,'%',abu/m*100
 print('--- LOD metode dari blanko: s_blanko larutan ukur 0,30 ug/L, rata 0,80; F=95')
 sb=0.30; F=95; print('LOD larutan ukur 3s',3*sb,'LOD metode',3*sb/F, 'blanko setara sampel',0.80/F)
 print('LOD alat 5/95',5/95)
+
+# ===== Pendalaman 2 (remake Des 2026) =====
+import math
+# n1 koloid Fe(OH)3 / ferihidrit: d = 0,10 um, rho 3,8 g/cm3, air 25 C eta 0,89 mPa s
+def stokes(d,rho,g=9.81,eta=0.89e-3,rf=997): a=d/2; return 2*a*a*(rho-rf)*g/(9*eta)
+for d in (0.10e-6,0.45e-6,2e-6):
+    v=stokes(d,3800); print('n1 d',d,'v 1g',v,'t 3cm (hari)',0.03/v/86400,'v 10000g',v*1e4,'t 3cm (s)',0.03/(v*1e4))
+# n2 Doerner-Hoskins vs Berthelot-Nernst, D = lambda = 5
+for fBa in (0.5,0.9):
+    lam=5; RaLeft=(1-fBa)**lam; D=5
+    # homogen: Ra_s/Ba_s = D Ra_l/Ba_l ; Ba_s=fBa, Ba_l=1-fBa ; Ra_s + Ra_l = 1
+    r=D*fBa/(1-fBa); RaS=r/(1+r)
+    print('n2 fBa',fBa,'DH Ra kristal',1-RaLeft,'BN Ra kristal',RaS, 'pengayaan DH',(1-RaLeft)/fBa,'BN',RaS/fBa)
+# n3 Al(OH)3 amfoter
+Ksp=3e-34; b4=1e33; K4=Ksp*b4
+oh=(3*Ksp/K4)**0.25; S=lambda oh: Ksp/oh**3+K4*oh
+print('n3 K4',K4,'pH min',14+math.log10(oh),'Smin',S(oh))
+for pH in (4.0,5.4,7.0,9.0,12.0,13.0): o=10**(pH-14); print('   pH',pH,'S',S(o),'mg Al/L',S(o)*26.98e3)
+print('   Fe(OH)3 di pH 12 (Ksp 2e-39, abaikan Fe(OH)4-):',2e-39/1e-6)
+# n4 pelucutan gas
+for nm,H in (('benzena',0.23),('kloroform',0.15),('MTBE',0.024),('Hg0',0.32)):
+    print('n4',nm,'tersisa',math.exp(-H*440/5.0))
+print('   Vg untuk 99 % MTBE',math.log(100)*5/0.024,'mL; menit pada 40 mL/min',math.log(100)*5/0.024/40)
+# n5 tinggi skala sedimentasi (gerak Brown) h = kT/(m_eff g)
+kT=1.380649e-23*298.15
+for d in (1e-8,1e-7,4.5e-7):
+    a=d/2; m=4/3*math.pi*a**3*(3800-997); print('n5 d',d,'h (m)',kT/(m*9.81),'h pada 10000 g',kT/(m*9.81e4))
+# n6 Al: pH agar 0,010 M larut lagi; Fe ikut larut di pH 13 (log b4 Fe(OH)4- = 34,4)
+print('n6 pH Al larut 0,010 M',14+math.log10(0.010/K4))
+KFe4=2e-39*10**34.4; print('   K Fe',KFe4,'Fe larut pH 13',KFe4*0.1,'% dari 0,010 M',KFe4*0.1/0.01*100)
+# rentang pH Al >= 99,9 % mengendap (0,010 M -> S <= 1e-5)
+lo=14+math.log10((Ksp/1e-5)**(1/3)); hi=14+math.log10(1e-5/K4); print('   jendela 99,9 % Al',lo,hi)
+# n7 pengumpul Doerner-Hoskins: fraksi pembawa mengendap agar 99,9 % renik terkumpul
+for lam in (5,20):
+    f=1-0.001**(1/lam); print('n7 lam',lam,'pembawa mengendap',f)
+# homogen D=5: renik terkumpul bila pembawa 75 %
+fb=0.749; r=5*fb/(1-fb); print('   BN D=5 pembawa 0,749 -> renik',r/(1+r))

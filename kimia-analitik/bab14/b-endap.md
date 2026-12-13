@@ -37,12 +37,40 @@ Endapan BaSO₄ (ρ = 4,5 g/cm³) terdiri dari partikel berdiameter 1 μm dalam 
 Bila sentrifus 1000 *g* mengendapkan BaSO₄ dalam setengah menit, mengapa ion Ba²⁺ dan SO₄²⁻ yang terlarut tidak ikut terkumpul di dasar tabung? Coba masukkan ukuran ion (jari-jari sekitar 0,3 nm, termasuk selubung hidrasi) ke persamaan Stokes: kecepatannya jutaan kali lebih kecil dari partikel 1 μm, sedangkan gerak Brown ion menyebar jauh lebih cepat dari itu. Yang terjadi adalah **kesetimbangan sedimentasi**: konsentrasi sedikit lebih tinggi di dasar, tetapi jauh dari terpisah. Untuk memisahkan molekul besar (protein, DNA) dengan sentrifus, diperlukan ultrasentrifus sekitar 10⁵ *g*, dan bahkan di sana yang dimanfaatkan adalah perbedaan **laju** pengendapan, bukan pengendapan tuntas. Pertanyaan untukmu: mengapa laju sedimentasi protein dapat dipakai untuk memperkirakan massa molekulnya?
 :::
 
-**Ayakan.** Padatan kasar (tanah, bijih, bahan pangan) dipisahkan menurut ukuran butir dengan ayakan baku yang dinyatakan dengan nomor *mesh* (jumlah lubang per inci) atau ukuran lubang dalam μm. Pengayakan sering menjadi bagian penyiapan sampel (Bab 3): sampel tanah biasanya diayak lolos 2 mm sebelum dianalisis.
+**Kesetimbangan sedimentasi: di mana batas "mengendap".** Otak-atik di atas dapat dibuat kuantitatif. Partikel bermassa efektif *m*ef = ⁴⁄₃π*a*³(ρp − ρf) (massa dikurangi daya apung) ditarik ke bawah oleh gaya berat, sementara gerak Brown menyebarkannya ke atas. Setelah lama, kedua kecenderungan setimbang dan konsentrasi partikel berkurang secara eksponensial dengan ketinggian, persis seperti tekanan udara di atmosfer, *C*(*h*) = *C*(0) e^(−*h*/*H*), dengan **tinggi skala**
 
-**Mencuci endapan: matematika yang sama dengan ekstraksi.** Endapan yang sudah disaring tidak pernah kering; pori-porinya menahan sedikit larutan induk yang mengandung pengganggu. Pencucian mengencerkan larutan yang tertahan itu lalu membuangnya. Bila endapan menahan volume *V*r larutan dan dicuci dengan *V*c pencuci yang bercampur rata dengannya, fraksi pengganggu yang tersisa setelah satu kali pencucian adalah *V*r/(*V*r + *V*c), dan setelah *n* kali, (*V*r/(*V*r + *V*c))ⁿ. Bentuknya persis persamaan (14.6) dengan *D* = 1, dan kesimpulannya sama: **banyak kali sedikit lebih baik dari sekali banyak**. Ada dua syarat agar pencucian tidak merusak. Larutan pencuci tidak boleh melarutkan endapan (dipakai elektrolit yang mengandung ion sejenis atau zat yang menekan peptisasi, Bab 7), dan setiap porsi harus dibiarkan tiris sempurna sebelum porsi berikutnya ditambahkan.
+$$H = \frac{k_\text{B}T}{m_\text{ef}\,g} \qquad \text{(14.6)}$$
+
+Bila *H* jauh lebih kecil dari tinggi cairan di dalam wadah, partikel praktis terkumpul di dasar: ia "mengendap". Bila *H* sebanding atau lebih besar dari tinggi cairan, partikel tersebar di seluruh cairan selamanya, berapa pun lama didiamkan. Karena *m*ef ∝ *a*³, batas itu sangat tajam terhadap ukuran.
 
 ::: {.contoh}
-**Contoh 14.6 · Mencuci dengan 30 mL: sekali atau beberapa kali?**
+**Contoh 14.6 · Mengapa koloid tidak pernah mengendap?**
+
+Partikel hidroksida besi (ρ = 3,8 g/cm³) dalam air 25 °C (ρ = 0,997 g/cm³, η = 0,89 mPa·s) berdiameter 10 nm, 100 nm, dan 450 nm. (a) Hitung tinggi skala sedimentasi masing-masing dengan gaya berat dan dengan sentrifus 10 000 *g*. (b) Hitung waktu partikel 100 nm dan 450 nm turun 3 cm menurut persamaan (14.4), dengan gaya berat dan dengan 10 000 *g*. (c) Apa artinya bagi besi "terlarut" yang ditentukan sesudah penyaringan 0,45 μm?
+
+**Perkiraan.** *k*B*T* ≈ 4 × 10⁻²¹ J. Partikel 100 nm: *m*ef ≈ 4 × (5 × 10⁻⁸)³ × 2800 ≈ 1,4 × 10⁻¹⁸ kg, sehingga *H* ≈ 4 × 10⁻²¹/(1,4 × 10⁻¹⁸ × 10) ≈ 3 × 10⁻⁴ m, sepersekian milimeter. Partikel 10 nm seribu kali lebih ringan, sehingga *H* ≈ 30 cm, lebih tinggi dari tabung mana pun.
+
+**Penyelesaian.** (a) *k*B*T* = 1,381 × 10⁻²³ × 298,15 = 4,12 × 10⁻²¹ J.
+
+| Diameter | *H* (1 *g*) | *H* (10 000 *g*) |
+|---|---|---|
+| 10 nm | 0,29 m | 29 μm |
+| 100 nm | 0,29 mm | 0,029 μm |
+| 450 nm | 3,1 μm | 0,000 31 μm |
+
+(b) Partikel 100 nm: *v* = 1,72 × 10⁻⁸ m/s; 3 cm memerlukan **20 hari** dengan gaya berat dan **175 s** pada 10 000 *g*. Partikel 450 nm: *v* = 3,48 × 10⁻⁷ m/s; **1,0 hari** dan **8,6 s**.
+
+(c) Partikel 10 nm tidak pernah mengendap dengan gaya berat (*H* 29 cm), dan partikel 100 nm mengendap hanya setelah berminggu-minggu. Keduanya lolos penyaring 0,45 μm dan dihitung sebagai "terlarut".
+
+**Memahami hasil.** Batas antara "larutan" dan "suspensi" tidak ditentukan oleh hukum alam yang tajam, tetapi oleh perbandingan *H* dengan ukuran wadah dan oleh kesabaran analis. Hasil (c) menjelaskan mengapa besi, aluminium, dan mangan "terlarut" dalam air sungai sering jauh di atas kelarutan termodinamika hidroksidanya: sebagian besar berupa koloid oksida yang lolos penyaring. Untuk membedakan keduanya diperlukan pemisahan yang lebih halus, misalnya ultrafiltrasi dengan pori beberapa nanometer, dan laporan harus selalu menyebut ukuran pori yang dipakai. Perhatikan juga bahwa sentrifus 10 000 *g* menurunkan *H* partikel 10 nm menjadi 29 μm: itulah sebabnya koloid dapat dipisahkan dengan sentrifus kecepatan tinggi, sedangkan ion (Otak-atik di atas) tidak.
+:::
+
+**Ayakan.** Padatan kasar (tanah, bijih, bahan pangan) dipisahkan menurut ukuran butir dengan ayakan baku yang dinyatakan dengan nomor *mesh* (jumlah lubang per inci) atau ukuran lubang dalam μm. Pengayakan sering menjadi bagian penyiapan sampel (Bab 3): sampel tanah biasanya diayak lolos 2 mm sebelum dianalisis.
+
+**Mencuci endapan: matematika yang sama dengan ekstraksi.** Endapan yang sudah disaring tidak pernah kering; pori-porinya menahan sedikit larutan induk yang mengandung pengganggu. Pencucian mengencerkan larutan yang tertahan itu lalu membuangnya. Bila endapan menahan volume *V*r larutan dan dicuci dengan *V*c pencuci yang bercampur rata dengannya, fraksi pengganggu yang tersisa setelah satu kali pencucian adalah *V*r/(*V*r + *V*c), dan setelah *n* kali, (*V*r/(*V*r + *V*c))ⁿ. Bentuknya persis persamaan (14.9) dengan *D* = 1, dan kesimpulannya sama: **banyak kali sedikit lebih baik dari sekali banyak**. Ada dua syarat agar pencucian tidak merusak. Larutan pencuci tidak boleh melarutkan endapan (dipakai elektrolit yang mengandung ion sejenis atau zat yang menekan peptisasi, Bab 7), dan setiap porsi harus dibiarkan tiris sempurna sebelum porsi berikutnya ditambahkan.
+
+::: {.contoh}
+**Contoh 14.7 · Mencuci dengan 30 mL: sekali atau beberapa kali?**
 
 Endapan di atas penyaring menahan 1,0 mL larutan induk yang mengandung pengotor 0,10 M. Bandingkan jumlah pengotor yang tersisa bila endapan dicuci dengan (a) 30 mL sekaligus, (b) 3 × 10 mL, (c) 6 × 5 mL. Anggap pencuci bercampur sempurna dengan larutan yang tertahan.
 
@@ -93,7 +121,7 @@ Untuk menjaga pH di dalam jendela itu, dipakai **bufer**, bukan basa kuat. Bufer
 **Pengendap organik.** Dimetilglioksim (Ni²⁺ dalam amonia, Pd²⁺ dalam asam), 8-hidroksikuinolina (banyak logam, dengan selektivitas diatur pH), kupferon, dan natrium tetrafenilborat (K⁺, NH₄⁺) memberi selektivitas yang tidak dapat dicapai hidroksida atau sulfida (Bab 7).
 
 ::: {.contoh}
-**Contoh 14.7 · Memisahkan Fe³⁺ dari Mg²⁺**
+**Contoh 14.8 · Memisahkan Fe³⁺ dari Mg²⁺**
 
 Larutan mengandung Fe³⁺ 0,010 M dan Mg²⁺ 0,010 M. (a) Tentukan jendela pH untuk mengendapkan Fe(OH)₃ tuntas tanpa mengendapkan Mg(OH)₂. (b) Apakah bufer NH₃ 0,10 M + NH₄Cl 1,0 M cocok? Bagaimana dengan NH₃ 1,0 M + NH₄Cl 0,10 M? (p*K*a NH₄⁺ 9,24.)
 
@@ -110,6 +138,32 @@ Larutan mengandung Fe³⁺ 0,010 M dan Mg²⁺ 0,010 M. (a) Tentukan jendela pH 
 **Awas: jendela pH yang dihitung bukan jaminan**
 
 Tabel pH pengendapan menganggap ion berada dalam keadaan yang dituliskan. Tiga hal sering menggagalkannya. **Oksidasi oleh udara**: Mn²⁺ dalam bufer amonia teroksidasi perlahan menjadi MnO(OH)₂ coklat yang mengendap jauh di bawah pH 8,6; Fe²⁺ menjadi Fe³⁺ dan mengendap di pH yang jauh lebih rendah. **Kompleks**: sitrat, tartrat, atau fluorida dalam sampel mencegah Fe(OH)₃ dan Al(OH)₃ mengendap sama sekali (inilah sebabnya pengompleks dipakai untuk penopengan). **Kopresipitasi**: endapan hidroksida yang bergelatin menyeret ion lain, bahkan ion yang secara termodinamika tidak mengendap; jumlah yang terseret dapat mencapai beberapa persen. Periksa pemisahan dengan uji perolehan kembali, jangan hanya dengan perhitungan.
+:::
+
+**Hidroksida amfoter: kelarutan yang punya minimum.** Al(OH)₃, Zn(OH)₂, Cr(OH)₃, Pb(OH)₂, dan Sn(OH)₂ larut lagi dalam basa kuat karena membentuk anion hidrokso, misalnya Al(OH)₃(s) + OH⁻ ⇌ Al(OH)₄⁻ dengan tetapan *K*₄ = *K*sp*β*₄. Kelarutan total adalah jumlah dua suku yang bergerak berlawanan arah terhadap pH:
+
+$$S = [\text{Al}^{3+}] + [\text{Al(OH)}_4^-] = \frac{K_\text{sp}}{[\text{OH}^-]^3} + K_4[\text{OH}^-] \qquad \text{(14.7)}$$
+
+(spesies hidrokso antara diabaikan). Suku pertama turun seribu kali setiap naik satu satuan pH; suku kedua naik sepuluh kali. Kelarutan paling kecil terjadi saat turunan *S* terhadap [OH⁻] nol, yaitu pada [OH⁻]⁴ = 3*K*sp/*K*₄. Pengendapan hidroksida amfoter dengan demikian mempunyai **jendela atas** selain jendela bawah, dan pH yang terlalu tinggi sama buruknya dengan pH yang terlalu rendah.
+
+::: {.contoh}
+**Contoh 14.9 · Memisahkan Al dari Fe dengan NaOH: seberapa basa?**
+
+Larutan mengandung Al³⁺ dan Fe³⁺ masing-masing 0,010 M. Gunakan *K*sp Al(OH)₃ = 3 × 10⁻³⁴, log *β*₄ Al(OH)₄⁻ = 33,0, *K*sp Fe(OH)₃ = 2 × 10⁻³⁹, log *β*₄ Fe(OH)₄⁻ = 34,4. (a) Pada pH berapa Al(OH)₃ paling sukar larut, dan berapa kelarutannya? (b) Pada rentang pH berapa sedikitnya 99,9 % Al mengendap? (c) Di atas pH berapa seluruh Al larut kembali, dan berapa persen Fe ikut larut pada pH 13?
+
+**Perkiraan.** *K*₄ = 3 × 10⁻³⁴ × 10³³ = 0,3. Minimum ada di tempat kedua suku sebanding, kira-kira 3 × 10⁻³⁴/[OH⁻]³ ≈ 0,3[OH⁻], sehingga [OH⁻]⁴ ≈ 10⁻³³, [OH⁻] ≈ 10⁻⁸, pH sekitar 6. Al larut kembali seluruhnya bila 0,3[OH⁻] ≈ 0,01, [OH⁻] ≈ 0,03, pH sekitar 12,5.
+
+**Penyelesaian.** (a) [OH⁻] = (3 × 3 × 10⁻³⁴/0,3)^¼ = 7,4 × 10⁻⁹ M, **pH 5,9**; *S*min = **3,0 × 10⁻⁹ M** (sekitar 0,08 μg Al/L).
+
+| pH | 4,0 | 7,0 | 9,0 | 12,0 | 13,0 |
+|---|---|---|---|---|---|
+| *S* (M) | 3,0 × 10⁻⁴ | 3,0 × 10⁻⁸ | 3,0 × 10⁻⁶ | 3,0 × 10⁻³ | 0,030 |
+
+(b) 99,9 % mengendap berarti *S* ≤ 1,0 × 10⁻⁵ M. Batas bawah dari suku pertama: pH **4,5**; batas atas dari suku kedua: [OH⁻] = 10⁻⁵/0,3, pH **9,5**.
+
+(c) Al larut seluruhnya bila *K*₄[OH⁻] ≥ 0,010, yaitu di atas **pH 12,5**. Untuk Fe, *K*₄ = 2 × 10⁻³⁹ × 10³⁴·⁴ = 5,0 × 10⁻⁵, sehingga pada pH 13 [Fe(OH)₄⁻] = 5,0 × 10⁻⁶ M, hanya **0,05 %** dari Fe.
+
+**Memahami hasil.** Hasil (c) adalah dasar kuantitatif resep "NaOH berlebih memisahkan Al dari Fe": dengan NaOH 0,1 M, Al masuk ke larutan dan Fe tinggal dalam endapan, karena *K*₄ keduanya berbeda empat ribu kali. Hasil (b) memberi peringatan sebaliknya untuk Contoh 14.8: bufer amonia dengan pH 10,24 (bufer kedua) bukan hanya mengendapkan Mg(OH)₂, tetapi juga melarutkan kembali sekitar 5 × 10⁻⁵ M Al, yaitu 0,5 % dari 0,010 M. Kesalahan sebesar itu cukup untuk gravimetri Al yang teliti. Resep klasik gravimetri Al(OH)₃ memang menyebut "tambahkan amonia sampai metil merah tepat berubah warna", sekitar pH 6, tepat di dasar kurva kelarutan ini. Angka-angka di atas hanya perkiraan: *K*sp dan *β*₄ hidroksida aluminium bergantung pada bentuk kristal (gibsit, bayerit, endapan amorf yang baru), tetapi letak minimum di sekitar pH 6 dan kenaikan tajam di kedua sisinya berlaku umum.
 :::
 
 ::: {.kuis}
@@ -144,7 +198,7 @@ Dalam praktik, sulfida sering diendapkan dari larutan **homogen**: tioasetamida 
 Pengendapan hidroksida pun dapat dikendalikan dengan cara serupa: **urea** yang dipanaskan terhidrolisis perlahan menjadi NH₃ dan CO₂, sehingga pH naik merata dan perlahan. Endapan hidroksida yang terbentuk dengan cara ini lebih padat dan menjerap lebih sedikit ion lain dari endapan yang dibuat dengan menuang amonia.
 
 ::: {.contoh}
-**Contoh 14.8 · Memisahkan Cu dan Cd dari Zn dengan sulfida**
+**Contoh 14.10 · Memisahkan Cu dan Cd dari Zn dengan sulfida**
 
 Larutan mengandung Cu²⁺, Cd²⁺, dan Zn²⁺, masing-masing 0,010 M, dan dijenuhkan dengan H₂S (0,10 M). (a) Pada pH 0,5, hitung [Cu²⁺] dan [Cd²⁺] yang tersisa, dan periksa apakah ZnS mengendap. (b) Ulangi pada pH 1,0. Pada pH mana pemisahan lebih baik?
 
