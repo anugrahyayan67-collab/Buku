@@ -56,6 +56,10 @@ Kuncinya adalah satu fakta dari Bab 12: setelah setiap penambahan titran, reaksi
 
 Karena yang masuk ke persamaan Nernst adalah **perbandingan** dua bentuk pasangan yang sama, volume larutan saling meniadakan: kurva titrasi redoks tidak bergantung pada pengenceran, berbeda dengan titrasi pengendapan dan kompleksometri.
 
+**Apa yang sebenarnya dibaca kawat platina?** Platina tidak ikut bereaksi. Ia hanya menjadi tempat elektron berpindah antara logam dan ion di larutan, sehingga ia mengambil potensial pasangan redoks di sekitarnya. Bacaan itu bermakna bila dua syarat dipenuhi. Pertama, **kedua bentuk pasangan harus ada**. Sebelum tetes titran pertama, larutan hanya berisi Fe²⁺ dan sedikit Fe³⁺ dari oksidasi udara yang jumlahnya tidak diketahui; potensial awal tidak dapat dihitung, dan dalam praktik bacaannya melayang. Itulah sebabnya kurva tidak pernah dihitung tepat pada *V* = 0. Kedua, **pertukaran elektron di permukaan platina harus cepat**; pasangan seperti ini disebut *reversibel*. Fe³⁺/Fe²⁺ dan Ce⁴⁺/Ce³⁺ memenuhinya. Cr₂O₇²⁻/Cr³⁺ dan MnO₄⁻/Mn²⁺ tidak: setengah reaksinya memutus ikatan logam–oksigen dan memindahkan banyak elektron, sehingga elektrode lambat mencapai potensial Nernst. Pada titrasi dengan dikromat, cabang kurva sesudah titik ekuivalen terbaca lebih rendah dan lebih lambat stabil daripada hitungan. Titik ekuivalennya tetap terlihat jelas, karena sebagian besar lompatan dibentuk oleh cabang besi yang reversibel.
+
+**Apakah reaksinya cukup cepat?** Seluruh perhitungan di atas menganggap setiap tetes titran langsung bereaksi sampai kesetimbangan. Pada titrasi asam–basa anggapan ini hampir selalu benar, karena perpindahan proton berlangsung sangat cepat. Pada titrasi redoks anggapan ini harus diperiksa: *K* yang besar hanya menjamin ke mana reaksi berakhir, bukan seberapa cepat ia sampai ke sana. Reaksi Ce⁴⁺ dengan As(III) mempunyai log *K* hampir 30, tetapi tanpa katalis (sedikit OsO₄ atau ICl) reaksinya praktis tidak berjalan pada suhu kamar. Reaksi MnO₄⁻ dengan oksalat memerlukan pemanasan dan ion Mn²⁺ (subbab 13.5), dan dikromat bereaksi lambat dengan banyak zat organik sehingga uji COD memerlukan refluks dua jam (subbab 13.9). Aturan kasarnya: reaksi satu elektron antara ion yang tidak perlu mengubah banyak ikatan (Fe³⁺/Fe²⁺, Ce⁴⁺/Ce³⁺, I₃⁻/I⁻) cepat; reaksi yang memindahkan banyak elektron atau memutus ikatan dengan oksigen cenderung lambat. Bila warna titik akhir memudar atau potensial terus bergeser setelah beberapa detik, curigai kinetika lebih dahulu, bukan stoikiometri.
+
 ::: {.contoh}
 **Contoh 13.1 · Kurva titrasi Fe²⁺ dengan Ce⁴⁺**
 
@@ -78,6 +82,29 @@ Di titik ekuivalen (subbab 13.2) *E* = (0,68 + 1,44)/2 = **1,060 V**. Sesudahnya
 :::
 
 <!-- GAMBAR NANTI: kurva titrasi Fe²⁺ dengan Ce⁴⁺ (E terhadap volume), dengan titik setengah (0,68 V), titik ekuivalen (1,06 V), dua kali volume ekuivalen (1,44 V), dan rentang warna feroin -->
+
+::: {.contoh}
+**Contoh 13.2 · Kurva tak simetris: Fe²⁺ dengan permanganat**
+
+Sebanyak 50,00 mL Fe²⁺ 0,0500 M dititrasi dengan KMnO₄ 0,0100 M dalam asam dengan [H⁺] = 1 M (anggap tetap). Hitung *E* pada 10,00; 25,00; 49,90; 50,00; 50,10; dan 60,00 mL, lalu bandingkan bentuk kurvanya dengan Contoh 13.1.
+
+**Perkiraan.** Fe²⁺ 2,500 mmol memerlukan 2,500/5 = 0,500 mmol MnO₄⁻, yaitu 50,00 mL. Sebelum titik ekuivalen, kurva sama dengan Contoh 13.1, karena dihitung dari pasangan besi. Sesudahnya, setiap kenaikan sepuluh kali perbandingan [MnO₄⁻]/[Mn²⁺] hanya menaikkan *E* sebanyak 59/5 ≈ 12 mV. Cabang permanganat karena itu jauh lebih datar dan cepat mendekati 1,51 V.
+
+**Penyelesaian.** Sebelum titik ekuivalen, setiap mmol MnO₄⁻ menghasilkan 5 mmol Fe³⁺:
+
+- 10,00 mL: Fe³⁺ = 5 × 10,00 × 0,0100 = 0,500 mmol, Fe²⁺ = 2,000 mmol, *E* = 0,68 + 0,05916 log (0,500/2,000) = **0,644 V**;
+- 25,00 mL: 1,250/1,250 → **0,680 V**;
+- 49,90 mL: 2,495/0,005 → *E* = 0,68 + 0,160 = **0,840 V**.
+
+Di titik ekuivalen pada pH 0 (Contoh 13.3): **1,369 V**. Sesudahnya, dengan Mn²⁺ = 0,500 mmol dan [H⁺] = 1,
+
+$$E = 1{,}507 - \frac{0{,}05916}{5}\log\frac{[\text{Mn}^{2+}]}{[\text{MnO}_4^-]}$$
+
+- 50,10 mL: MnO₄⁻ berlebih 0,001 mmol → *E* = 1,507 − 0,0118 × 2,699 = **1,475 V**;
+- 60,00 mL: berlebih 0,100 mmol → **1,499 V**.
+
+**Memahami hasil.** Lompatan dari 49,90 ke 50,10 mL sangat besar (0,64 V), tetapi tidak simetris. Dari titik ekuivalen kurva hanya naik 0,11 V ke 50,10 mL, sedangkan ke 49,90 mL ia turun 0,53 V. Titik tengah lompatan (1,16 V) berada jauh di bawah titik ekuivalen (1,37 V). Akibatnya, pada kurva tak simetris titik belok tidak tepat jatuh di titik ekuivalen. Untuk lompatan sebesar ini selisihnya jauh lebih kecil dari satu tetes, sehingga titik belok tetap aman dipakai; kehati-hatian baru diperlukan bila lompatannya kecil. Perhatikan juga apa yang terjadi bila indikator dengan *E*°′ sekitar 1,1 V dipakai: warnanya berubah ketika larutan masih di cabang besi, tetapi karena cabang itu sangat curam di 0,84–1,37 V, sisa Fe²⁺ pada 1,1 V hanya sekitar 10⁻⁷ bagian.
+:::
 
 ::: {.otak}
 **Otak-atik: apa yang membuat lompatan besar?**
@@ -105,8 +132,10 @@ dengan *n*₁ dan *n*₂ elektron masing-masing setengah reaksi. Titik ekuivalen
 
 Bila H⁺ ikut dalam setengah reaksi, potensial titik ekuivalen bergantung pada pH. Bila koefisien bentuk teroksidasi dan tereduksi tidak sama (seperti Cr₂O₇²⁻ → 2Cr³⁺), ia juga bergantung pada konsentrasi. Titrasi seperti ini disebut **tak simetris**, dan titik ekuivalennya tidak berada di titik belok kurva, tetapi sedikit bergeser.
 
+**Dua reduktor dalam satu larutan.** Bila sampel berisi dua reduktor, titran lebih dahulu menghabiskan reduktor yang lebih kuat (yang *E*°′-nya lebih rendah), baru kemudian yang lebih lemah. Ini persis seperti basa yang menitrasi asam lebih kuat lebih dahulu pada campuran dua asam (Bab 9). Kurva menunjukkan dua lompatan, dan selisih volume antara keduanya memberi jumlah reduktor kedua. Syaratnya juga serupa: *E*°′ kedua reduktor harus cukup berjauhan agar reduktor kedua belum ikut teroksidasi ketika yang pertama habis. Untuk dua pasangan satu elektron dan ketelitian sekitar 1 %, *K* reaksi silangnya harus minimal sekitar 10⁴, yaitu selisih *E*°′ minimal 4 × 0,059 ≈ 0,24 V. Contoh klasiknya adalah Sn²⁺ (*E*°′ 0,14 V) dan Fe²⁺ (0,70 V) dalam HCl yang dititrasi dengan Ce⁴⁺: lompatan pertama muncul setelah semua timah menjadi Sn⁴⁺, lompatan kedua setelah semua besi menjadi Fe³⁺. Indikator warna hanya dapat menangkap satu lompatan; potensiometri menangkap keduanya.
+
 ::: {.contoh}
-**Contoh 13.2 · Titik ekuivalen permanganat dan dikromat**
+**Contoh 13.3 · Titik ekuivalen permanganat dan dikromat**
 
 (a) Hitung *E*ek untuk titrasi Fe²⁺ dengan MnO₄⁻ (*E*° 1,507 V; Fe 0,68 V dalam H₂SO₄) pada [H⁺] = 1, 0,3, dan 0,1 M. (b) Untuk titrasi 50,00 mL Fe²⁺ 0,0500 M dengan Cr₂O₇²⁻ 0,00833 M, hitung *E*ek pada [H⁺] = 1 M (*E*° 1,33 V).
 
@@ -154,8 +183,10 @@ Beberapa indikator penting:
 
 Indikator lain bukan indikator redoks sejati. **Amilum** membentuk kompleks biru tua dengan I₃⁻ (subbab 13.7); warnanya bergantung pada keberadaan iodin, bukan langsung pada potensial. **Permanganat** berwarna sendiri. Untuk larutan berwarna, keruh, atau titrasi yang lompatannya kecil, titik akhir ditentukan secara **potensiometri**: elektrode platina dan pembanding dibaca sepanjang titrasi, lalu titik ekuivalen diambil dari titik belok kurva (turunan pertama atau kedua), seperti pada Bab 9 dan 10.
 
+**Seberapa besar galat indikator?** Galat titrasi dihitung seperti pada indikator asam–basa. Tentukan potensial ketika warna terlihat berubah, lalu hitung dengan cabang kurva yang sesuai berapa analit yang masih tersisa atau berapa titran yang sudah berlebih pada potensial itu. Dua hal sering terlupa. Pertama, indikator sendiri adalah oksidator atau reduktor, sehingga ia ikut memakai titran. Jumlahnya kecil bila indikator encer, tetapi untuk titran encer perlu titrasi blanko indikator. Kedua, beberapa indikator berubah secara **tak terbalikkan**. Metil jingga dan metil merah, misalnya, dihancurkan oleh brom pada bromatometri: warnanya hilang begitu ada brom berlebih dan tidak kembali. Indikator seperti ini hanya dapat dipakai sekali, dan titran harus ditambahkan perlahan menjelang akhir, karena brom yang menumpuk di tempat tetes jatuh dapat menghancurkan indikator sebelum titik ekuivalen.
+
 ::: {.contoh}
-**Contoh 13.3 · Mengapa asam fosfat ditambahkan pada titrasi dikromat**
+**Contoh 13.4 · Mengapa asam fosfat ditambahkan pada titrasi dikromat**
 
 Fe²⁺ dititrasi dengan dikromat memakai asam difenilaminasulfonat (*E*°′ 0,84 V). Hitung fraksi Fe²⁺ yang belum tertitrasi ketika indikator mulai berubah warna (*E* = 0,84 V), (a) dalam H₂SO₄ 1 M (*E*°′Fe 0,68 V), dan (b) bila H₃PO₄ ditambahkan (*E*°′Fe 0,44 V).
 
@@ -164,6 +195,18 @@ Fe²⁺ dititrasi dengan dikromat memakai asam difenilaminasulfonat (*E*°′ 0,
 **Penyelesaian.** [Fe³⁺]/[Fe²⁺] = 10^((0,84 − *E*°′)/0,05916). (a) 10^(0,16/0,05916) = 503; fraksi Fe²⁺ sisa = 1/504 = **0,20 %**: titik akhir terlalu awal, galat −0,2 %. (b) 10^(0,40/0,05916) = 5,8 × 10⁶; sisa **1,7 × 10⁻⁵ %**.
 
 **Memahami hasil.** Kita tidak memindahkan indikator; kita memindahkan **kurvanya**. Fosfat mengikat Fe³⁺ lebih kuat dari Fe²⁺, sehingga *E*°′Fe turun dan seluruh cabang kurva sebelum titik ekuivalen bergeser ke bawah, menjauhi titik perubahan indikator. Bonus: kompleks besi(III) fosfat tidak berwarna, sehingga warna kuning FeCl₄⁻ tidak mengganggu pengamatan ungu. Feroin pada titrasi Ce–Fe tidak memerlukan trik ini: *E*°′-nya (1,06 V) tepat sama dengan *E*ek (Contoh 13.1).
+:::
+
+::: {.contoh}
+**Contoh 13.5 · Galat feroin pada titrasi Fe²⁺ dengan Ce⁴⁺**
+
+Pada titrasi Contoh 13.1, feroin (*E*°′ 1,06 V, *n* = 1) berubah dari merah ke biru pucat. Anggap warna biru baru terlihat bila [Inoks]/[Inred] = 10. Hitung galat titrasinya. Hitung juga galatnya bila titrasi dibalik (Fe²⁺ ditambahkan ke Ce⁴⁺), sehingga warna yang ditunggu adalah merah, yang terlihat bila [Inred]/[Inoks] = 10.
+
+**Perkiraan.** Warna biru muncul pada 1,06 + 0,06 ≈ 1,12 V. Itu sudah di cabang serium, 0,32 V di bawah *E*°′Ce: lebih dari lima dekade, sehingga Ce⁴⁺ berlebih hanya sekitar 10⁻⁵·⁵ bagian.
+
+**Penyelesaian.** Warna biru: *E* = 1,06 + 0,05916 = 1,119 V. Pada cabang serium, [Ce⁴⁺]/[Ce³⁺] = 10^((1,119 − 1,44)/0,05916) = 3,8 × 10⁻⁶. Karena [Ce³⁺] sama dengan besi semula, kelebihan titran adalah **+3,8 × 10⁻⁴ %**. Pada titrasi terbalik, warna merah muncul pada 1,06 − 0,05916 = 1,001 V; pada cabang besi, [Fe²⁺]/[Fe³⁺] = 10^((0,68 − 1,001)/0,05916) = 3,8 × 10⁻⁶, sehingga galatnya **−3,8 × 10⁻⁴ %**.
+
+**Memahami hasil.** Kedua galat ratusan kali lebih kecil dari ketelitian buret (sekitar 0,02 mL dari 25 mL, atau 0,08 %). Feroin sempurna untuk titrasi ini karena dua hal: *E*°′-nya tepat sama dengan *E*ek, dan lompatannya sangat lebar. Bandingkan dengan Contoh 13.4, ketika indikator berada di tepi lompatan dan galatnya 0,2 %. Pada titrasi simetris dengan *n* = 1, galat kedua arah sama besar; pada titrasi tak simetris (Contoh 13.2) tidak.
 :::
 
 ::: {.kuis}

@@ -76,3 +76,50 @@ print('kuis13.8 tartrat %',2*(2*1.008+15.999)/230.08*100)
 print('DO % jenuh',6.45/8.26*100)
 print('dikromat pengenceran 10x',k/7)
 print('otak warna: mmol',1e-5*100,'mL 0.02M',1e-3/0.02,'mL 0.002M',1e-3/0.002,'galat 40mL',0.05/40*100,'galat 20mL',0.5/20*100)
+
+# ===== Pendalaman (remake) =====
+import math
+L=math.log10; s=0.05916
+print('--- Fe dengan MnO4 0,0100 M, 50 mL Fe 0,0500 M, [H+]=1')
+nFe=2.5; CMn=0.0100; Ve=nFe/5/CMn
+print('Ve',Ve)
+for V in [10,25,49.9,49.95]:
+    fe3=5*V*CMn; fe2=nFe-fe3; print(V, 0.68+s*L(fe3/fe2))
+Eek=(5*1.507+0.68)/6; print('Eek',Eek)
+for V in [50.05,50.1,60,100]:
+    ex=(V-Ve)*CMn; mn2=nFe/5; print(V, 1.507-s/5*L(mn2/ex))
+print('tengah lompatan 49.9-50.1',(0.68+s*L(2.495/0.005)+1.507-s/5*L(0.5/0.001))/2)
+print('--- galat feroin Ce-Fe: warna biru pada 1.06+0.059')
+Eox=1.06+s; f=10**((Eox-1.44)/s); print('Eox',Eox,'Ce4+/Ce3+',f,'galat %',f*100)
+Ered=1.06-s; g=10**((0.68-Ered)/s); print('Ered',Ered,'Fe2+/Fe3+',g,'galat %',-g*100)
+print('--- nitrit dengan permanganat berlebih, titrasi balik oksalat')
+# 25,00 mL KMnO4 0,02000 M + 20,00 mL sampel nitrit; sisa MnO4 dititrasi dengan 10,00 mL Na2C2O4 0,05000 M berlebih? simpler: sisa MnO4 + 15,00 mL oksalat 0,05000 M (berlebih), sisa oksalat dititrasi KMnO4 4,10 mL
+Mn_tot=25.00*0.02000+4.10*0.02000; ox=15.00*0.05000
+Mn_ox=ox*2/5; Mn_no2=Mn_tot-Mn_ox; no2=Mn_no2*5/2
+print('Mn tot',Mn_tot,'Mn utk oksalat',Mn_ox,'Mn utk nitrit',Mn_no2,'NO2 mmol',no2,'mg N per L', no2*14.007/20.00*1000, 'mg NaNO2', no2*68.995)
+print('--- Ce(IV) tablet besi(II) fumarat: FeC4H2O4 169,90')
+# 1 tablet dilarutkan, ditit Ce 0,1000 M 11,85 mL
+fe=11.85*0.1000; print('Fe mmol',fe,'Fe mg',fe*55.845,'fumarat mg',fe*169.90)
+print('--- iodin: I2+I- = I3-, K=710; I2 larut air 1,33e-3 M')
+K=710
+for I in [0.05,0.1,0.3]:
+    print('KI',I,'fraksi I2 bebas', 1/(1+K*I))
+print('--- As(III)/I2 terhadap pH (abaikan disosiasi H3AsO4)')
+for pH in [0,1,4,7,8]:
+    E=0.560-s*pH; print(pH,E, 'logK I3- oks As(III)', 2*(0.536-E)/s)
+print('--- pembakuan iodin dengan As2O3 197,84')
+m=0.1250; As=2*m/197.84*1000; print('As mmol',As,'I2 mmol',As, 'V 0,05M?')
+V=24.65; print('C I2',As/V)
+print('--- BOD')
+DO0=8.10; DO5=3.70; P=15/300; print('BOD5',(DO0-DO5)/P)
+print('DO jenuh 0,20,25,30 (literatur) 14,62 9,09 8,26 7,56')
+print('--- KF: titer dengan air murni 20,0 mg -> 4,05 mL', 20.0/4.05)
+print('--- dikromat potensial campuran: E awal tidak terdefinisi')
+print('--- Fe(II)+Sn(II) campuran titrasi Ce: Sn tidak; skip')
+print('--- COD/BOD rasio', 342/88)
+print('--- Mn baja bismutat + FAS berlebih')
+fas=25.00*0.1000; sisa=12.30*0.02000*5; mno4=(fas-sisa)/5; print('Fe dipakai',fas-sisa,'Mn mmol',mno4,'mg',mno4*54.938,'%',mno4*54.938/1000*100)
+print('neraca nitrit',(5*0.582-2*0.75)/2)
+print('fumarat label 200 mg %',201.33/200*100)
+print('logK Ce-As n=2',2*(1.44-0.56)/0.05916)
+print('Sn/Fe pemisahan 1%: dE n=1 untuk K>=1e4',4*0.05916)

@@ -19,8 +19,16 @@ $$\text{IO}_3^- + 5\,\text{I}^- + 6\,\text{H}^+ \rightarrow 3\,\text{I}_2 + 3\,\
 
 Satu iodat menghasilkan tiga I₂, yang memerlukan enam tiosulfat.
 
+**Mengapa iodin selalu dilarutkan dalam KI?** Iodin hampir tidak larut dalam air, hanya sekitar 1,3 × 10⁻³ M pada 25 °C, dan uapnya mudah lepas. Dengan iodida ia membentuk ion triiodida:
+
+$$\text{I}_2 + \text{I}^- \rightleftharpoons \text{I}_3^-, \qquad K \approx 7 \times 10^2$$
+
+Dalam KI 0,1 M, perbandingan [I₂]/[I₃⁻] = 1/(*K*[I⁻]) = 1/71, sehingga hanya sekitar 1,4 % iodin berada sebagai I₂ bebas; dalam KI 0,3 M tinggal sekitar 0,5 %. Iodida berlebih sekaligus menaikkan kelarutan dan menekan penguapan. Secara kimia I₃⁻ bereaksi seperti I₂, sehingga dalam persamaan reaksi keduanya dipakai bergantian.
+
+**Jendela pH.** Titrasi dengan iodin hanya bekerja pada rentang pH tertentu, dan batasnya datang dari dua arah. Di atas pH sekitar 8–9, iodin bereaksi dengan OH⁻ menjadi hipoiodit dan iodat (I₂ + 2OH⁻ → IO⁻ + I⁻ + H₂O), yang mengoksidasi tiosulfat sebagian sampai sulfat, sehingga stoikiometrinya berubah. Di sisi asam, potensial banyak pasangan analit bergantung pada pH, sehingga arah reaksinya dapat berbalik. Arsen adalah contoh terkenal, dan contoh berikut memperlihatkannya dengan angka.
+
 ::: {.contoh}
-**Contoh 13.7 · Pembakuan tiosulfat dan tembaga dalam kuningan**
+**Contoh 13.12 · Pembakuan tiosulfat dan tembaga dalam kuningan**
 
 (a) Sebanyak 0,1200 g KIO₃ (214,00 g/mol) dilarutkan menjadi 100,0 mL. Alikuot 25,00 mL diberi KI berlebih dan asam, lalu dititrasi dengan tiosulfat sampai 33,65 mL. Hitung *C*tiosulfat. (b) Sebanyak 0,3000 g kuningan dilarutkan dalam HNO₃, nitrogen oksida diusir, pH diatur sekitar 4 dengan bufer, lalu diberi KI berlebih: 2Cu²⁺ + 4I⁻ → 2CuI(s) + I₂. Iodin yang terbentuk memerlukan 29,80 mL tiosulfat 0,1000 M. Hitung % Cu.
 
@@ -29,6 +37,26 @@ Satu iodat menghasilkan tiga I₂, yang memerlukan enam tiosulfat.
 **Penyelesaian.** (a) IO₃⁻ per alikuot = 120,0/213,999 × 25,00/100,0 = 0,14019 mmol; tiosulfat = 6 × 0,14019 = 0,8411 mmol; *C* = 0,8411/33,65 = **0,02500 M**. (b) Cu = S₂O₃²⁻ = 29,80 × 0,1000 = 2,980 mmol; 2,980 × 63,546 = 189,4 mg → **63,12 %**.
 
 **Memahami hasil.** Pasangan Cu²⁺/Cu⁺ (0,153 V) seharusnya terlalu lemah untuk mengoksidasi iodida (0,536 V). Yang membuat reaksi berjalan adalah endapan CuI yang sangat sukar larut: *E*°′ Cu²⁺/CuI naik menjadi sekitar 0,86 V, seperti potensial formal yang digeser endapan pada subbab 12.5. Endapan CuI menyerap I₃⁻ di permukaannya, sehingga menjelang titik akhir ditambahkan tiosianat: CuSCN yang lebih sukar larut menggantikan lapisan CuI dan melepaskan iodin yang terserap. Bufer pH 4 (biasanya NH₄HF₂) mencegah oksidasi iodida oleh udara (terlalu asam) dan hidrolisis Cu²⁺ (terlalu basa), sementara fluorida menopeng Fe³⁺ yang ikut mengoksidasi iodida.
+:::
+
+::: {.contoh}
+**Contoh 13.13 · Arah reaksi arsen–iodin ditentukan pH**
+
+Untuk pasangan H₃AsO₄ + 2H⁺ + 2e⁻ ⇌ H₃AsO₃ + H₂O, *E*° = 0,560 V; untuk I₃⁻ + 2e⁻ ⇌ 3I⁻, *E*° = 0,536 V. (a) Dengan mengabaikan disosiasi asam arsenat, hitung *E* pasangan arsen (pada perbandingan 1 : 1) dan log *K* reaksi H₃AsO₃ + I₃⁻ + H₂O → H₃AsO₄ + 3I⁻ + 2H⁺ pada pH 0, 4, dan 8. (b) Sebanyak 0,1250 g As₂O₃ (197,84 g/mol) dilarutkan dalam NaOH, dinetralkan, diberi NaHCO₃ berlebih (pH sekitar 8), lalu dititrasi dengan larutan iodin sampai biru pada 24,65 mL. Hitung *C*I₂.
+
+**Perkiraan.** (a) Setiap satuan pH menurunkan *E* arsen sebanyak 2 × 59/2 = 59 mV. Pada pH 0 arsen sedikit lebih kuat sebagai oksidator daripada iodin; pada pH 8 potensialnya sekitar 0,47 V lebih rendah, sehingga iodin menang telak. (b) 0,125/198 × 2 ≈ 1,26 mmol As(III) dalam 24,65 mL: sekitar 0,051 M.
+
+**Penyelesaian.** (a) *E*As = 0,560 − 0,05916 pH dan log *K* = 2(0,536 − *E*As)/0,05916:
+
+| pH | *E*As (V) | log *K* |
+|---|---|---|
+| 0 | 0,560 | −0,81 |
+| 4 | 0,323 | 7,19 |
+| 8 | 0,087 | 15,19 |
+
+(b) As(III) = 2 × 125,0/197,84 = 1,2636 mmol = I₂; *C* = 1,2636/24,65 = **0,05126 M**.
+
+**Memahami hasil.** Pada pH 0 log *K* negatif: reaksinya berjalan ke kiri, dan arsenat mengoksidasi iodida menjadi iodin. Pada pH 8 log *K* = 15, sehingga As(III) teroksidasi tuntas oleh iodin. Pasangan yang sama dapat dipakai dua arah: As(III) ditentukan secara iodimetri dalam bufer bikarbonat, dan As(V) secara iodometri dalam asam kuat. NaHCO₃ juga dipilih karena ia menyerap H⁺ yang dihasilkan reaksi tanpa menaikkan pH di atas jendela iodin. As₂O₃ dahulu baku primer favorit untuk iodin karena murni dan stabil; karena sangat beracun, kini banyak laboratorium membakukan iodin terhadap tiosulfat yang sudah dibakukan dengan KIO₃.
 :::
 
 ::: {.awas}
@@ -58,7 +86,7 @@ $$\text{BrO}_3^- + 5\,\text{Br}^- + 6\,\text{H}^+ \rightarrow 3\,\text{Br}_2 + 3
 Brom yang terbentuk mensubstitusi atau mengadisi senyawa organik dengan stoikiometri tetap: fenol menjadi 2,4,6-tribromofenol (3 Br₂), anilina menjadi tribromoanilina (3 Br₂), 8-hidroksikuinolina menjadi turunan dibromo (2 Br₂), ikatan rangkap C=C mengadisi satu Br₂. Kelebihan brom kemudian ditentukan secara iodometri (Br₂ + 2I⁻ → 2Br⁻ + I₂). Larutan brom sendiri tidak dipakai sebagai titran karena terlalu mudah menguap; bromat menyimpan brom dalam bentuk yang stabil dan dapat ditimbang.
 
 ::: {.contoh}
-**Contoh 13.8 · Fenol dalam air limbah**
+**Contoh 13.14 · Fenol dalam air limbah**
 
 Sebanyak 25,00 mL air limbah diberi 25,00 mL KBrO₃ 0,01667 M, KBr berlebih, dan HCl, lalu dikocok dalam labu bertutup. Setelah bromisasi selesai, ditambahkan KI berlebih, dan iodin yang terbentuk memerlukan 15,30 mL tiosulfat 0,1000 M. Hitung fenol (94,11 g/mol) dalam mg/L.
 
@@ -71,6 +99,16 @@ Sebanyak 25,00 mL air limbah diberi 25,00 mL KBrO₃ 0,01667 M, KBr berlebih, da
 
 **Titrasi Karl Fischer volumetri.** Pereaksi Karl Fischer (KF) berisi iodin, belerang dioksida, dan basa dalam metanol (dahulu piridina; kini imidazol dan pelarut lain yang kurang berbau dan beracun). Dengan air, iodin bereaksi 1 : 1, seperti pada kulometri subbab 12.11. Pada versi volumetri, pereaksi KF menjadi titran, dan titik akhirnya biasanya dideteksi secara elektrometri dengan dua elektrode platina berpolarisasi (biamperometri): selama air masih ada, iodin langsung habis dan arus kecil; begitu ada kelebihan iodin, pasangan I₂/I⁻ membuat arus naik tajam.
 
+**Apa yang terjadi di dalam labu?** Dalam metanol, SO₂ dan basa (ditulis RN) lebih dahulu membentuk garam metil sulfit, lalu iodin mengoksidasinya hanya bila ada air:
+
+$$\text{CH}_3\text{OH} + \text{SO}_2 + \text{RN} \rightarrow [\text{RNH}]^+[\text{CH}_3\text{SO}_3]^-$$
+
+$$[\text{RNH}]^+[\text{CH}_3\text{SO}_3]^- + \text{I}_2 + \text{H}_2\text{O} + 2\,\text{RN} \rightarrow [\text{RNH}]^+[\text{CH}_3\text{SO}_4]^- + 2\,[\text{RNH}]^+\text{I}^-$$
+
+Satu I₂ untuk satu H₂O. Basa menangkap asam yang terbentuk; tanpa basa, reaksinya berhenti di tengah jalan, dan itulah sumbangan Fischer. Laju reaksi paling baik pada pH semu sekitar 5–7. Terlalu asam, reaksinya lambat dan titik akhir menyeret; terlalu basa (di atas sekitar 8), iodin mulai bereaksi dengan zat lain dan titik akhir melayang.
+
+Gangguan KF mudah ditebak dari reaksinya. **Aldehida dan keton** bereaksi dengan metanol membentuk asetal dan ketal sambil **melepaskan air**, sehingga hasilnya terlalu tinggi dan titik akhir tidak pernah stabil; untuk sampel seperti ini dipakai pereaksi tanpa metanol. **Reduktor** (askorbat, tiol, sulfida) memakai iodin, sehingga ikut terhitung sebagai air. **Oksidator** (peroksida, Cu²⁺, Fe³⁺) mengoksidasi iodida menjadi iodin, sehingga hasilnya terlalu rendah. Dan karena udara lembap adalah sumber air terbesar di laboratorium, sel titrasi harus tertutup dan dilindungi pengering.
+
 Pereaksi KF menyerap air dari udara, sehingga **titernya** (mg air per mL pereaksi) dibakukan setiap hari dengan zat yang kadar airnya pasti: air murni yang ditimbang, atau **natrium tartrat dihidrat** (Na₂C₄H₄O₆·2H₂O, 15,66 % air, stabil dan tidak higroskopis).
 
 ::: {.ilmuwan}
@@ -82,7 +120,7 @@ Karl Fischer (1901–1958) adalah kimiawan minyak bumi Jerman yang memimpin labo
 :::
 
 ::: {.contoh}
-**Contoh 13.9 · Titer pereaksi KF dan air dalam serbuk obat**
+**Contoh 13.15 · Titer pereaksi KF dan air dalam serbuk obat**
 
 (a) Sebanyak 0,1500 g natrium tartrat dihidrat (15,66 % air) memerlukan 4,72 mL pereaksi KF. Hitung titernya. (b) Sebanyak 1,250 g serbuk obat memerlukan 3,15 mL pereaksi itu. Hitung % air.
 
@@ -108,7 +146,7 @@ $$\text{COD (mg O}_2\text{/L)} = \frac{(V_\text{blanko} - V_\text{sampel})\,C_\t
 dengan semua volume dalam mL.
 
 ::: {.contoh}
-**Contoh 13.10 · COD limbah industri pangan**
+**Contoh 13.16 · COD limbah industri pangan**
 
 Sebanyak 20,00 mL limbah direfluks dengan 10,00 mL K₂Cr₂O₇ 0,04167 M dan asam sulfat–perak sulfat. Titrasi kembali dengan FAS 0,1000 M memerlukan 16,30 mL; blanko memerlukan 24,85 mL. Hitung COD.
 
@@ -137,7 +175,7 @@ Lajos Winkler (1863–1939) adalah kimiawan Hongaria di Budapest yang dikenal te
 :::
 
 ::: {.contoh}
-**Contoh 13.11 · Oksigen terlarut di kolam ikan**
+**Contoh 13.17 · Oksigen terlarut di kolam ikan**
 
 Sampel air kolam diolah menurut Winkler, dan 200,0 mL larutan hasil (setara 200,0 mL sampel setelah koreksi volume pereaksi) memerlukan 6,45 mL tiosulfat 0,02500 M. Hitung DO dalam mg/L. Air jenuh udara pada 25 °C mengandung sekitar 8,3 mg O₂/L; berapa persen kejenuhannya?
 
@@ -148,10 +186,28 @@ Sampel air kolam diolah menurut Winkler, dan 200,0 mL larutan hasil (setara 200,
 **Memahami hasil.** Dengan tiosulfat 0,02500 M dan 200 mL sampel, setiap mL titran setara tepat 1,00 mg O₂/L: konsentrasi dan volume itu dipilih supaya pembacaan buret langsung menjadi hasil. Angka 6,45 mg/L cukup untuk kebanyakan ikan; di bawah sekitar 4–5 mg/L banyak spesies mulai tertekan, dan kolam dengan banyak bahan organik (COD tinggi) dapat jatuh ke angka itu pada malam hari, ketika fotosintesis berhenti dan respirasi terus berlangsung.
 :::
 
+**Dari DO ke BOD.** Oksigen terlarut juga menjadi dasar parameter air yang paling terkenal: **kebutuhan oksigen biokimiawi** (BOD). Sampel diencerkan dengan air pengencer yang jenuh oksigen dan berisi nutrien, dimasukkan ke botol BOD yang tertutup rapat, lalu DO diukur pada awal dan setelah lima hari inkubasi pada 20 °C dalam gelap. Mikroba memakai oksigen untuk menguraikan bahan organik yang dapat mereka cerna, sehingga penurunan DO mengukur bahan organik yang **dapat diurai secara biologis**:
+
+$$\text{BOD}_5 = \frac{\text{DO}_0 - \text{DO}_5}{P}$$
+
+dengan *P* fraksi sampel dalam botol. Agar hasilnya sahih, penurunan DO harus cukup besar (sekitar 2 mg/L atau lebih) dan DO akhir tidak boleh habis (minimal sekitar 1 mg/L); karena itu beberapa pengenceran dikerjakan sekaligus dan hanya yang memenuhi syarat dipakai. Kelarutan oksigen juga harus diingat: air jenuh udara mengandung sekitar 14,6 mg/L pada 0 °C, 9,1 mg/L pada 20 °C, 8,3 mg/L pada 25 °C, dan 7,6 mg/L pada 30 °C. Sungai tropis yang hangat menyimpan oksigen jauh lebih sedikit daripada sungai beriklim dingin.
+
+::: {.contoh}
+**Contoh 13.18 · BOD₅ dan apa artinya dibanding COD**
+
+Sebanyak 15,0 mL limbah dari Contoh 13.16 dimasukkan ke botol BOD 300 mL dan dipenuhi air pengencer. DO awal 8,10 mg/L dan DO setelah lima hari 3,70 mg/L. Hitung BOD₅, periksa syarat kesahihannya, dan bandingkan dengan COD limbah itu (342 mg/L).
+
+**Perkiraan.** *P* = 15/300 = 0,05. Penurunan DO sekitar 4,4 mg/L dibagi 0,05 ≈ 90 mg/L.
+
+**Penyelesaian.** BOD₅ = (8,10 − 3,70)/0,0500 = **88 mg/L**. Penurunan DO 4,40 mg/L (≥ 2) dan DO akhir 3,70 mg/L (≥ 1): syarat terpenuhi. BOD₅/COD = 88/342 = **0,26**.
+
+**Memahami hasil.** COD mengukur hampir semua yang dapat dioksidasi dikromat; BOD hanya yang dimakan mikroba dalam lima hari. Perbandingannya memberi tahu jenis limbahnya. Sebagai aturan praktis, BOD₅/COD di atas sekitar 0,5 menandakan limbah yang mudah diolah secara biologis (misalnya limbah domestik dan banyak limbah pangan segar), sedangkan angka sekitar 0,2–0,3 menunjukkan bahwa sebagian besar bahan organiknya sukar diurai, atau ada zat yang menghambat mikroba. Untuk limbah ini, pengolahan biologis saja kemungkinan tidak cukup. Dua angka dari dua metode yang berbeda memberi informasi yang tidak dapat diberikan oleh salah satunya.
+:::
+
 **Vitamin C.** Asam askorbat (C₆H₈O₆, 176,12 g/mol) adalah reduktor yang dioksidasi oleh iodin menjadi asam dehidroaskorbat dengan dua elektron: C₆H₈O₆ + I₃⁻ → C₆H₆O₆ + 3I⁻ + 2H⁺. Titrasi iodimetri langsung dikerjakan dalam asam lemah (asam metafosfat atau asetat) untuk memperlambat oksidasi askorbat oleh udara; amilum boleh ditambahkan di awal.
 
 ::: {.contoh}
-**Contoh 13.12 · Vitamin C dalam tablet**
+**Contoh 13.19 · Vitamin C dalam tablet**
 
 Satu tablet vitamin C dilarutkan dalam asam metafosfat menjadi 100,0 mL. Alikuot 25,00 mL dititrasi dengan iodin 0,02500 M sampai biru pada 21,35 mL. Hitung mg vitamin C per tablet. Labelnya menyatakan 400 mg.
 
@@ -178,7 +234,8 @@ Satu tablet vitamin C dilarutkan dalam asam metafosfat menjadi 100,0 mL. Alikuot
 - KMnO₄: 5 e⁻ dalam asam, indikator sendiri, dibakukan dengan Na₂C₂O₄ (autokatalisis Mn²⁺, panas). K₂Cr₂O₇: baku primer, stabil, tidak mengoksidasi Cl⁻, 6 e⁻. Ce(IV): 1 e⁻, bersih, potensial bergantung asam.
 - Iodimetri (reduktor + I₂) dan iodometri (oksidator + I⁻ berlebih → I₂ + tiosulfat): 1 e⁻ = 1 S₂O₃²⁻; tiosulfat dibakukan dengan KIO₃; amilum menjelang akhir; awasi udara, penguapan, dan asam.
 - Bromat membangkitkan Br₂ yang tepat jumlahnya (fenol = 3 Br₂); titer pereaksi KF dibakukan dengan natrium tartrat dihidrat (15,66 % air).
-- COD = (*V*b − *V*s)*C*FAS × 8000/*V*; Winkler: O₂ = 2 I₂ = 4 S₂O₃²⁻; vitamin C: 1 askorbat = 1 I₂.
+- Reaksi redoks bisa lambat walaupun *K* besar: katalis (OsO₄, Mn²⁺), pemanasan, dan reaksi terinduksi harus diperhitungkan; titrasi kembali berlapis paling aman dihitung dengan neraca elektron.
+- COD = (*V*b − *V*s)*C*FAS × 8000/*V*; Winkler: O₂ = 2 I₂ = 4 S₂O₃²⁻; BOD₅ = (DO₀ − DO₅)/*P*, dan BOD/COD menilai keteruraian biologis; vitamin C: 1 askorbat = 1 I₂.
 :::
 
 ::: {.terapan}

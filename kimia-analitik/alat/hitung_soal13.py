@@ -64,6 +64,14 @@ q('Hitung log *K* reaksi Ce⁴⁺ + Fe²⁺ dalam H₂SO₄ 1 M dan fraksi Fe²�
 q('Mengapa titik setengah jalan titrasi redoks memberi *E*°′ pasangan analit? Bandingkan dengan titrasi asam lemah.', 'di titik itu [bentuk teroksidasi] = [bentuk tereduksi] analit sehingga suku log nol; sama seperti pH = p*K*a di titik setengah netralisasi asam lemah')
 print('13.1',vals,vs)
 
+def EMnFe(V,n0=2.0,c=0.02):
+    x=5*c*V
+    if x<n0-1e-12: return 0.68+k*L(x/(n0-x))
+    return 1.507-k/5*L((n0/5)/((x-n0)/5))
+vm=[(V,EMnFe(V)) for V in (10,19.9,20.1,30)]
+q('Sebanyak 40,00 mL Fe²⁺ 0,0500 M dititrasi dengan KMnO₄ 0,0200 M ([H⁺] = 1 M, tetap). Hitung volume ekuivalen dan *E* pada 10,00; 19,90; 20,10; dan 30,00 mL. Mengapa cabang sesudah titik ekuivalen jauh lebih datar daripada cabang sebelumnya?', '20,00 mL; '+'; '.join(f'{f(V,2)} mL: {f(E,3)} V' for V,E in vm)+'; sesudah titik ekuivalen *E* ditentukan pasangan Mn yang memindahkan 5 elektron, sehingga setiap dekade perbandingan hanya mengubah *E* 0,0118 V', key='taksimetris')
+q('Reaksi Ce⁴⁺ dengan As(III) mempunyai log *K* hampir 30, tetapi tidak dapat dititrasi pada suhu kamar tanpa OsO₄. Jelaskan, dan sebutkan dua tanda di laboratorium bahwa sebuah titrasi redoks dibatasi kinetika.', '*K* hanya menentukan keadaan akhir, bukan laju; reaksi yang melibatkan perpindahan dua elektron dan perubahan ikatan As–O lambat tanpa katalis; tanda: warna titik akhir memudar setelah beberapa detik, potensial terus bergeser setelah penambahan titran, hasil bergantung pada kecepatan titrasi atau suhu')
+print('13.1b',vm)
 sub('Titik ekuivalen pada titrasi simetris dan tak simetris')
 q('Hitung *E*ek titrasi Fe²⁺ dengan Ce⁴⁺ dalam HClO₄ 1 M (*E*°′ Ce 1,70 V, Fe 0,735 V).', f'{f((1.70+0.735)/2,3)} V')
 q('Hitung *E*ek titrasi Sn²⁺ dengan Ce⁴⁺ (anggap *E*°′ Sn 0,14 V dan Ce 1,44 V).', f'{f((2*0.14+1.44)/3,3)} V', key='ek')
@@ -79,6 +87,8 @@ q('Berapa rentang perubahan warna asam difenilaminasulfonat (*n* = 2)?', f'{f(0.
 q('Kapan titik akhir potensiometri lebih baik dari indikator warna? Sebutkan tiga keadaan.', 'larutan berwarna atau keruh; lompatan potensial kecil sehingga tidak ada indikator yang cocok; titrasi otomatis atau berurutan dengan beberapa titik ekuivalen')
 print('13.3',fr1,fr2,up,lo)
 
+Eb=1.06+k; gal=10**((Eb-1.70)/k)
+q('Fe²⁺ dititrasi dengan Ce⁴⁺ dalam HClO₄ 1 M (*E*°′ Ce 1,70 V, Fe 0,735 V) memakai feroin (*E*°′ 1,06 V). Anggap biru terlihat pada [Inoks]/[Inred] = 10. Apakah titik akhir terlalu awal atau terlambat, dan berapa galatnya? Bandingkan *E*°′In dengan *E*ek.', f'warna biru pada {f(Eb,3)} V; *E*ek = {f((1.70+0.735)/2,3)} V, jadi titik akhir sebelum titik ekuivalen, masih di cabang besi: sisa Fe²⁺ = {e(10**((0.735-Eb)/k)*100)} %, praktis nol karena lompatan sangat lebar')
 sub('Pra-perlakuan analit: reduktor Jones dan Walden, oksidator bantu')
 q('Dari Fe³⁺, Ti⁴⁺, Cr³⁺, Cu²⁺, dan VO₂⁺, mana yang direduksi oleh reduktor Jones dan mana oleh reduktor Walden? Tuliskan hasil reduksinya.', 'Jones: Fe²⁺, Ti³⁺, Cr²⁺, Cu (logam), V²⁺; Walden: Fe²⁺, Cu⁺ (CuCl), VO²⁺; Ti⁴⁺ dan Cr³⁺ tidak')
 eJ=38.40*0.05; eW=30.10*0.05
@@ -88,6 +98,10 @@ q('Mangan dalam 1,000 g baja dioksidasi menjadi MnO₄⁻ dengan peroksodisulfat
 q('Tuliskan reaksi penghilangan kelebihan SnCl₂ dengan HgCl₂. Mengapa endapan harus putih halus, dan mengapa endapan hitam membuat analisis harus diulang?', 'Sn²⁺ + 2HgCl₂ → Sn⁴⁺ + Hg₂Cl₂(s) + 2Cl⁻; endapan hitam berarti Hg logam terbentuk dari SnCl₂ yang terlalu banyak, dan Hg (serta Sn²⁺ sisa) ikut dioksidasi titran sehingga hasil terlalu tinggi')
 print('13.4',eW*Fe/2,(eJ-eW)*A['Cr']/2, mn)
 
+fas=25.00*0.1000; sisa=9.80*0.02000*5; mn=(fas-sisa)/5
+q('Sebanyak 1,000 g baja diolah dengan bismutat sehingga Mn menjadi MnO₄⁻; filtrat diberi 25,00 mL FAS 0,1000 M, dan sisa Fe²⁺ dititrasi dengan KMnO₄ 0,02000 M sampai 9,80 mL. Hitung % Mn. Mengapa bismutat harus disaring dengan gelas sinter, bukan kertas saring?', f'{f(mn*A["Mn"]/1000*100,3)} %; kelebihan bismutat akan mengoksidasi Fe²⁺ yang ditambahkan, dan kertas saring (selulosa) mereduksi MnO₄⁻')
+q('Mengapa larutan Ti³⁺ yang keluar dari reduktor Jones ditampung di bawah permukaan larutan Fe³⁺?', 'Ti³⁺ cepat dioksidasi udara; Fe³⁺ langsung mengubahnya menjadi Fe²⁺ setara yang stabil terhadap udara selama titrasi, sehingga tidak ada reduktor yang hilang')
+print('13.4b',mn*A['Mn']/5)
 sub('Permanganometri')
 c=152.0/Na2Ox*2/5/30.25
 q('Sebanyak 0,1520 g Na₂C₂O₄ memerlukan 30,25 mL KMnO₄ (blanko diabaikan). Hitung *C*KMnO₄.', f'{f(c,5)} M', key='baku')
@@ -99,6 +113,10 @@ q('Sebanyak 0,2500 g pirolusit dipanaskan dengan 0,4020 g Na₂C₂O₄ dalam H�
 q('Jelaskan mengapa tetes-tetes pertama KMnO₄ pada pembakuan dengan oksalat memudar lambat, sedangkan tetes berikutnya seketika.', 'reaksi dikatalisis oleh Mn²⁺ yang merupakan produknya sendiri (autokatalisis); di awal Mn²⁺ belum ada')
 print('13.5',c,h,mno2/250*100)
 
+mnt=(30.00+2.35)*0.02000; oks=10.00*0.05000; no2=(5*mnt-2*oks)/2
+q('Sebanyak 25,00 mL larutan nitrit dialirkan ke 30,00 mL KMnO₄ 0,02000 M yang diasamkan; lalu ditambahkan 10,00 mL Na₂C₂O₄ 0,05000 M, dan sisa oksalat dititrasi dengan KMnO₄ yang sama sampai 2,35 mL. Hitung mg NO₂⁻ per liter. Mengapa nitrit tidak dititrasi langsung?', f'{f(no2*46.005/25.00*1000,0)} mg/L (NO₂⁻ = {f(no2,4)} mmol); HNO₂ terurai dan menguap dalam asam sebelum bereaksi dengan titran', key='nitrit')
+q('Jelaskan apa yang dimaksud reaksi terinduksi pada titrasi Fe²⁺ dengan KMnO₄ dalam HCl dan bagaimana pereaksi Zimmermann–Reinhardt mengatasinya.', 'Cl⁻ sendiri lambat dioksidasi MnO₄⁻, tetapi spesies Mn antara yang terbentuk selama reaksi Fe²⁺–MnO₄⁻ mengoksidasi Cl⁻ menjadi Cl₂ (hasil tinggi); Mn²⁺ berlebih menurunkan potensial Mn(III)/Mn(II) dan H₃PO₄ mengompleks Fe³⁺ serta Mn(III)')
+print('13.5b',no2)
 sub('Dikromatometri dan serimetri')
 g=1.000/Fe/6*294.181 if False else (1/Fe)/6*K2Cr
 q('Berapa gram K₂Cr₂O₇ untuk 1,000 L larutan yang setiap mL-nya setara 1,000 mg Fe?', f'{f(g,4)} g ({f((1/Fe)/6,6)} M)', key='dikromat')
@@ -108,6 +126,9 @@ q('Larutan Ce(IV) dibakukan dengan 0,4000 g Fe(NH₄)₂(SO₄)₂·6H₂O (392,
 q('Sebutkan dua keunggulan dan dua kelemahan K₂Cr₂O₇ dibandingkan KMnO₄.', 'keunggulan: baku primer, larutan stabil, tidak mengoksidasi Cl⁻; kelemahan: lebih lemah, perlu indikator (Cr³⁺ hijau), beberapa reaksi lambat, Cr(VI) karsinogen')
 print('13.6',g,fas/20.45, M('FeN2H20S2O14'))
 
+fu=12.20*0.1000*169.90
+q('Satu tablet berlabel 200 mg besi(II) fumarat (169,90 g/mol) dititrasi dengan Ce(IV) 0,1000 M (feroin) sampai 12,20 mL. Hitung persen terhadap label, dan jelaskan mengapa KMnO₄ hangat tidak dipakai.', f'{f(fu,1)} mg, {f(fu/200*100,1)} %; permanganat ikut mengoksidasi ikatan rangkap C=C fumarat sehingga hasil terlalu tinggi')
+q('Mengapa *E*°′ Ce⁴⁺/Ce³⁺ lebih rendah dalam H₂SO₄ daripada dalam HClO₄?', 'sulfat membentuk kompleks yang jauh lebih stabil dengan Ce(IV) daripada dengan Ce(III), sehingga bentuk teroksidasi distabilkan dan potensialnya turun; perklorat hampir tidak membentuk kompleks')
 sub('Iodometri dan iodimetri')
 st=122.5/K2Cr*6/24.95
 q('Sebanyak 0,1225 g K₂Cr₂O₇ diberi KI berlebih dalam asam, dan iodin yang terbentuk memerlukan 24,95 mL tiosulfat. Hitung *C*tiosulfat.', f'{f(st,5)} M', key='iodo')
@@ -119,6 +140,9 @@ q('Sebanyak 50,00 mL anggur putih dititrasi langsung dengan iodin 0,01000 M (ami
 q('Mengapa titrasi iodometri tembaga dikerjakan pada pH sekitar 4, tidak dalam asam kuat dan tidak dalam larutan netral?', 'asam kuat mempercepat oksidasi I⁻ oleh udara (hasil tinggi); pada pH netral Cu²⁺ terhidrolisis dan reaksi lambat/tidak tuntas')
 print('13.7',st,cI,so2)
 
+q('Dengan *K* = 7 × 10² untuk I₂ + I⁻ ⇌ I₃⁻, hitung persen iodin yang berada sebagai I₂ bebas dalam KI 0,05 M dan 0,20 M. Apa gunanya KI berlebih?', f'{f(100/(1+700*0.05),1)} %; {f(100/(1+700*0.20),2)} %; menaikkan kelarutan iodin dan menekan penguapannya')
+EpH=0.560-k*7.0; lk=2*(0.536-EpH)/k
+q('Hitung log *K* oksidasi H₃AsO₃ oleh I₃⁻ pada pH 7,0 (abaikan disosiasi asam arsenat; *E*° As 0,560 V, I₃⁻/I⁻ 0,536 V). Mengapa titrasi ini tidak dikerjakan pada pH 11?', f'log *K* = {f(lk,1)}; pada pH 11 iodin bereaksi dengan OH⁻ menjadi hipoiodit/iodat sehingga stoikiometri berubah', key='arsen')
 sub('Bromatometri dan titrasi Karl Fischer')
 br=3*25*0.02; ex=18.40*0.1/2; ox8=(br-ex)/2; al=ox8/3*A['Al'] if 'Al' in A else ox8/3*26.982
 q('Aluminium diendapkan sebagai Al(C₉H₆NO)₃, endapan dilarutkan dalam HCl, lalu diberi 25,00 mL KBrO₃ 0,02000 M dan KBr. Setiap 8-hidroksikuinolina mengikat 2 Br₂. Kelebihan brom membebaskan iodin yang memerlukan 18,40 mL tiosulfat 0,1000 M. Hitung mg Al.', f'{f(al,3)} mg', key='oksin')
@@ -128,6 +152,7 @@ q('Sebanyak 5,000 g minyak memerlukan 1,85 mL pereaksi KF bertiter 4,977 mg/mL. 
 q('Hitung jumlah Br₂ (mmol) yang dibangkitkan oleh 10,00 mL KBrO₃ 0,02000 M dengan KBr berlebih, dan setara berapa mmol fenol?', f'{f(3*10*0.02,3)} mmol Br₂; {f(10*0.02,3)} mmol fenol')
 print('13.8',al,w)
 
+q('Sampel aseton akan ditentukan kadar airnya dengan pereaksi KF biasa (bermetanol). Ramalkan galatnya dan jelaskan cara mengatasinya.', 'aseton bereaksi dengan metanol membentuk ketal dan melepaskan air, sehingga hasil terlalu tinggi dan titik akhir tidak stabil; pakai pereaksi KF tanpa metanol khusus keton')
 sub('Penerapan: COD, oksigen terlarut (Winkler), vitamin C')
 cod=(24.60-19.85)*0.0995*8000/25
 q('Sebanyak 25,00 mL air sungai direfluks dengan dikromat. Titrasi kembali memerlukan 19,85 mL FAS 0,0995 M; blanko 24,60 mL. Hitung COD.', f'{f(cod,0)} mg O₂/L', key='cod')
@@ -137,7 +162,9 @@ q('Untuk BOD₅, limbah diencerkan 20 kali (5 % sampel). DO awal 8,10 mg/L dan s
 vc=11.30*0.005*176.12/25*100
 q('Sebanyak 25,00 mL sari jeruk dititrasi dengan iodin 0,00500 M sampai 11,30 mL. Hitung vitamin C dalam mg per 100 mL.', f'{f(vc,1)} mg/100 mL')
 q('Mengapa titrasi vitamin C dikerjakan dalam asam metafosfat atau asam asetat dan segera setelah sampel disiapkan?', 'asam memperlambat oksidasi askorbat oleh udara (yang dikatalisis logam dan pH tinggi); askorbat terus berkurang bila sampel didiamkan')
-print('13.9',cod,bod,vc)
+bd=(7.85-4.10)/(10/300)
+q('Sebanyak 10,0 mL limbah dimasukkan ke botol BOD 300 mL. DO awal 7,85 mg/L, setelah lima hari 4,10 mg/L. Hitung BOD₅, periksa syarat kesahihannya, dan tafsirkan bila COD limbah itu 160 mg/L.', f'{f(bd,1)} mg/L; penurunan 3,75 mg/L (≥ 2) dan sisa 4,10 mg/L (≥ 1) sah; BOD/COD = {f(bd/160,2)}, limbah cukup mudah diurai secara biologis')
+print('13.9',cod,bod,vc,bd)
 
 NOTE='> Data: massa atom dari Lampiran A; potensial baku dan formal dari Lampiran E (25 °C); 0,05916 V = (*RT* ln 10)/*F*. Kecuali disebut lain, potensial terhadap SHE. Soal bertanda **[P]** dibahas di akhir bab.'
 lines=[]
