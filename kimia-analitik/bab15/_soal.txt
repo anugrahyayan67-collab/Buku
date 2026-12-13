@@ -7,6 +7,9 @@ Etanol mendidih pada 78,3 °C pada 1 atm dengan Δ*H*uap 38,6 kJ/mol. Perkirakan
 Panci presto bekerja pada suhu 121 °C. Berapa tekanan uap air pada suhu itu (Δ*H*uap 40,7 kJ/mol)? Nyatakan dalam atm. ||| 1529 mmHg ≈ 2,01 atm (nilai terukur ≈ 2,0 atm)
 Perkirakan Δ*H*uap benzena (*T*b 80,1 °C) dengan aturan Trouton, dan bandingkan dengan nilai terukur 30,7 kJ/mol. ||| 31,1 kJ/mol; selisih ≈ 1 %
 Mengapa titik didih normal tidak sama dengan "suhu tertinggi yang dapat dicapai cairan"? ||| titik didih bergantung pada tekanan luar; dalam wadah bertekanan (autoklaf, panci presto) cairan dapat lebih panas tanpa mendidih, dan pada tekanan rendah mendidih lebih dingin
+Dengan persamaan Antoine, tekanan uap toluena 291 mmHg pada 80,0 °C dan 747 mmHg pada 110,0 °C. Hitung Δ*H*uap rata-rata dan perbandingan Trouton (*T*b 110,6 °C). ||| 35,3 kJ/mol; 92 J mol⁻¹ K⁻¹, dekat 88
+Entropi penguapan asam asetat pada titik didihnya hanya sekitar 60 J mol⁻¹ K⁻¹, jauh di bawah 88. Jelaskan. ||| asam asetat menguap sebagian sebagai dimer berikatan hidrogen; ikatan hidrogen itu tidak putus saat menguap dan jumlah partikel di uap lebih sedikit, sehingga pertambahan ketidakteraturan lebih kecil
+Mengapa batu didih tidak boleh dimasukkan ke cairan yang sudah panas? ||| cairan mungkin sudah lewat-didih; inti gelembung yang tiba-tiba tersedia memicu pendidihan mendadak dan semburan
 
 ## Subbab 15.2: Hukum Raoult dan diagram suhu–komposisi
 
@@ -15,6 +18,8 @@ Pada 25 °C, berapa fraksi mol benzena dalam cairan yang tekanan uap totalnya 50
 Dengan persamaan Antoine, titik gelembung campuran *x*B = 0,70 pada 1 atm adalah 86,8 °C, ketika *p*\*B = 929 dan *p*\*T = 366 mmHg. Periksa bahwa tekanan totalnya 760 mmHg dan hitung *y*B. ||| 0,70 × 929 + 0,30 × 366 = 760 mmHg; *y*B = 0,856
 Pada diagram *T*–*x*–*y*, apa arti daerah di antara kurva titik gelembung dan kurva titik embun? ||| daerah dua fase: cairan dan uap hidup berdampingan; komposisi masing-masing dibaca pada kedua ujung garis horizontal (tie line) di suhu itu, dan jumlah relatifnya dari aturan tuas
 Hukum Raoult berlaku baik untuk benzena–toluena tetapi buruk untuk aseton–kloroform. Jelaskan dari sisi interaksi molekul. ||| benzena dan toluena berinteraksi hampir sama satu sama lain seperti dengan sesamanya; aseton dan kloroform membentuk ikatan hidrogen C–H···O yang lebih kuat daripada interaksi masing-masing, sehingga tekanan parsial lebih rendah dari Raoult (penyimpangan negatif)
+Uap benzena–toluena *y*B = 0,70 didinginkan pada 1 atm. Titik embunnya 92,6 °C, ketika *p*\*B = 1099 dan *p*\*T = 442 mmHg. Periksa bahwa jumlah fraksi mol cairan sama dengan 1 dan hitung komposisi tetes pertama. ||| *x*B = 0,484, *x*T = 0,516; jumlah 1,000
+@tuas [P] Campuran benzena–toluena *z*B = 0,60 dipanaskan sampai 90,0 °C pada 1 atm (*p*\*B = 1021, *p*\*T = 407 mmHg). Hitung komposisi cairan dan uap yang setimbang, lalu fraksi mol campuran yang berada di uap. ||| *x*B = 0,575; *y*B = 0,773; *V*/*F* = 0,13
 
 ## Subbab 15.3: Volatilitas relatif
 
@@ -22,6 +27,8 @@ Dari tabel subbab 15.2, hitung α benzena/toluena pada *x*B = 0,60 (*y*B = 0,791
 Hitung α etanol/air pada 90 °C bila larutan dianggap ideal (*p*\* etanol 1187 mmHg, *p*\* air 526 mmHg). Mengapa nilai nyata pada larutan etanol encer jauh lebih besar? ||| α ideal = 2,26; dalam larutan encer koefisien keaktifan etanol jauh di atas 1 (penyimpangan positif), sehingga α nyata bisa lebih dari 10
 @alpha [P] Dengan α = 2,0, hitung *y* untuk *x* = 0,20; 0,50; dan 0,80. ||| 0,333; 0,667; 0,889
 Berapa tahap kesetimbangan diperlukan untuk menaikkan perbandingan A/B 100 kali bila α = 1,5? Dan bila α = 1,1? ||| 11,4 tahap; 48,3 tahap
+Hukum Raoult berlaku untuk pelarut, hukum Henry untuk zat terlarut encer. Mengapa keduanya tidak bertentangan? ||| pelarut dikelilingi molekul sejenis sehingga lingkungannya hampir seperti cairan murni (tetapan = *p*\*); zat terlarut encer dikelilingi pelarut, sehingga kecenderungan lepasnya ditentukan interaksi dengan pelarut (tetapan *K*H ≠ *p*\*); keduanya linear terhadap fraksi mol
+Bagaimana α campuran tak ideal ditentukan secara eksperimen? ||| campuran dididihkan dalam alat kesetimbangan yang mengembalikan kondensat sampai komposisi tetap, lalu uap (kondensat) dan cairan dicuplik dan dianalisis, misalnya dengan kromatografi gas; α = (*y*A/*y*B)/(*x*A/*x*B)
 
 ## Subbab 15.4: Distilasi sederhana
 
@@ -29,6 +36,7 @@ Berapa tahap kesetimbangan diperlukan untuk menaikkan perbandingan A/B 100 kali 
 Ulangi soal sebelumnya sampai 90 % tertampung. Apa yang terjadi pada perolehan kembali dan kemurnian? ||| residu *x* = 0,0176; distilat *x*D = 0,442; perolehan kembali naik ke 99,6 %, kemurnian turun
 Turunkan neraca massa diferensial *L* d*x* = (*y* − *x*) d*L* untuk distilasi sederhana. ||| mol komponen atsiri di labu *Lx*; bila d*L* mol menguap dengan komposisi *y*: d(*Lx*) = *y* d*L*, sehingga *L* d*x* + *x* d*L* = *y* d*L*
 Kapan distilasi sederhana sudah cukup untuk keperluan analitik? ||| bila komponen yang ditinggalkan praktis tidak atsiri (α sangat besar): pelarut dari zat padat, NH₃ atau HCN dari matriks, air suling dari garam
+Campuran *x*₀ = 0,40 (α = 3,0) didistilasi sederhana. 20 % pertama ditampung di penampung A, 20 % berikutnya di penampung B. Hitung komposisi isi A dan isi B. ||| A: *x*D = 0,639; B: *x*D = 0,567
 
 ## Subbab 15.5: Distilasi fraksional dan pelat teoretis
 
@@ -36,6 +44,9 @@ Kolom Vigreux 25 cm setara 3 pelat teoretis, sedangkan kolom isian spiral 25 cm 
 Pemisahan memerlukan 12 tahap kesetimbangan termasuk labu pendidih. Berapa panjang minimum kolom dengan HETP 2,5 cm? ||| 11 pelat di kolom × 2,5 = 27,5 cm
 Mengapa kolom fraksionasi perlu diselubungi (isolasi atau selubung vakum)? ||| kehilangan panas di dinding mengembunkan uap terlalu banyak (refluks tak terkendali) atau tidak merata, sehingga kesetimbangan di setiap ketinggian terganggu dan HETP memburuk
 Jelaskan mengapa cairan yang turun dan uap yang naik di kolom bertukar komponen. ||| uap yang lebih panas mengembunkan komponen kurang atsirinya ke cairan, dan panas pengembunan itu menguapkan komponen atsiri dari cairan; pertukaran ini membawa sistem ke kesetimbangan di setiap ketinggian
+@operasi [P] Distilat *x*D = 0,98 diambil dengan *R* = 4,0 pada α = 2,0. Hitung pelat demi pelat dari puncak (garis operasi dan kurva kesetimbangan) sampai cairan berkomposisi di bawah 0,50. ||| 8 tahap: 0,961; 0,932; 0,889; 0,830; 0,755; 0,667; 0,574; 0,487
+Tulis garis operasi bagian atas kolom untuk *R* = 4 dan *x*D = 0,95. Apa kemiringan dan titik potongnya dengan sumbu *y*? ||| *y* = 0,80*x* + 0,19; kemiringan *R*/(*R* + 1) = 0,80, titik potong *x*D/(*R* + 1) = 0,19
+Mengapa cairan tertahan (holdup) yang besar merugikan mikrodistilasi sampel kecil? ||| sebagian besar sampel berada di isian kolom, bukan di labu; komposisi distilat terganggu dan perolehan kembali turun karena cairan tertahan tidak pernah sampai ke penampung
 
 ## Subbab 15.6: Jumlah pelat minimum dan perbandingan refluks
 
@@ -43,6 +54,7 @@ Jelaskan mengapa cairan yang turun dan uap yang naik di kolom bertukar komponen.
 Dengan α = 1,10, berapa *N*min untuk *x*D = 0,95 dan *x*W = 0,05? Apa artinya bagi analis yang ingin memisahkan dua isomer? ||| 62 tahap; terlalu banyak untuk kolom laboratorium biasa, sehingga dipilih kromatografi atau metode lain
 Kolom yang tersedia hanya memberi 8 tahap pada refluks total. Berapa α minimum agar pemisahan 95/5 masih dapat dicapai? ||| α ≥ 361^(1/8) = 2,09
 Apa yang terjadi pada jumlah pelat yang diperlukan bila *R* diturunkan mendekati *R*min? Dan bila *R* sangat besar? ||| mendekati *R*min jumlah pelat naik tanpa batas; pada *R* sangat besar jumlah pelat mendekati *N*min (refluks total), tetapi distilat diperoleh sangat lambat
+Untuk pemisahan *x*F = 0,40 → *x*D = 0,98, *x*W = 0,02 (α = 2,0; *N*min = 11,2, *R*min = 2,38), perkirakan jumlah tahap dengan korelasi Gilliland pada *R* = 1,3 *R*min dan *R* = 2 *R*min. ||| 22,1 tahap dan 16,4 tahap
 
 ## Subbab 15.7: Azeotrop dan cara melampauinya
 
@@ -50,18 +62,24 @@ Apa yang terjadi pada jumlah pelat yang diperlukan bila *R* diturunkan mendekati
 Sebanyak 25,00 mL NaOH dititrasi dengan HCl bertitik didih tetap (20,22 % massa, ρ = 1,098 g/mL) yang diencerkan 10 kali, menghabiskan 20,55 mL. Hitung konsentrasi NaOH. ||| HCl encer = 0,6089 M; NaOH = 0,5005 M
 Larutan HCl 10 % dididihkan di labu terbuka cukup lama. Apa yang tertinggal? Bagaimana bila dimulai dari HCl 30 %? ||| pada keduanya residu menuju azeotrop ± 20 % HCl: dari 10 % airnya lebih cepat pergi; dari 30 % gas HCl yang lebih cepat pergi
 Sebutkan tiga cara memperoleh etanol mutlak dari etanol 95 %. ||| distilasi azeotrop dengan zat ketiga (sikloheksana, benzena) yang membawa air; distilasi ekstraktif dengan glikol; pengeringan dengan penyaring molekul 3 Å (atau distilasi tekanan berubah)
+Berapa gram penyaring molekul 3 Å (kapasitas 20 % massa) minimum untuk mengeringkan 500 mL etanol 95,6 % massa (ρ 0,804 g/mL)? ||| air = 17,7 g; penyaring ≥ 88 g
+Jelaskan dengan aturan Konovalov mengapa komposisi azeotrop harus terletak di titik minimum atau maksimum kurva titik didih. ||| uap lebih kaya komponen yang penambahannya menurunkan titik didih; di titik ekstrem penambahan komponen mana pun tidak mengubah titik didih, sehingga uap tidak lebih kaya komponen mana pun (*y* = *x*)
 
 ## Subbab 15.8: Distilasi vakum
 
 @vakum [P] Dengan aturan Trouton, perkirakan titik didih zat bertitik didih normal 300 °C pada 1,0 mmHg dan pada 10 mmHg. ||| 79 °C dan 134 °C
 Zat bertitik didih normal 200 °C harus didistilasi tanpa melebihi 130 °C. Berapa tekanan maksimum yang boleh dipakai? ||| ≈ 121 mmHg
 Mengapa distilasi vakum sering memakai kapiler udara atau pengaduk magnet? ||| mencegah lewat didih dan semburan (bumping): gelembung kecil atau pengadukan menyediakan inti pendidihan; batu didih kurang efektif di bawah vakum
+Ekstrak dalam toluena akan dipekatkan dengan penguap putar dengan suhu uap 50 °C. Dengan Antoine, *p*\* toluena pada 50 °C = 92 mmHg. Pada tekanan berapa pompa diatur, dan berapa suhu penangas serta pendingin menurut aturan selisih 20? ||| ≈ 92 mmHg; penangas ≈ 70 °C, pendingin ≤ 30 °C
+Mengapa distilasi molekuler hanya bekerja pada tekanan sangat rendah? ||| jarak tempuh rata-rata molekul gas harus lebih panjang dari jarak permukaan panas–dingin, sehingga molekul yang lepas langsung mengembun tanpa bertumbukan dan kembali; itu memerlukan tekanan di bawah sekitar 10⁻³ mmHg
 
 ## Subbab 15.9: Distilasi uap
 
 @uap [P] Nitrobenzena (*T*b 211 °C, *M* = 123,1 g/mol) didistilasi uap. Dengan aturan Trouton untuk nitrobenzena dan Antoine untuk air, campuran mendidih pada 98,8 °C, ketika *p*\*air = 729 mmHg. Hitung *p*\* nitrobenzena dan perkirakan massa nitrobenzena per gram air di distilat. ||| *p*\* = 31 mmHg; 0,293 g per g air
 Mengapa distilat distilasi uap berupa dua lapisan, dan bagaimana analit diambil? ||| kedua zat tidak bercampur, sehingga setelah mengembun memisah lagi; lapisan organik dipisahkan dengan corong pisah atau dikumpulkan di tabung berskala (Clevenger), sisa yang larut dapat diekstraksi
 Daun nilam kering 50,0 g didistilasi uap dalam alat Clevenger dan menghasilkan 1,20 mL minyak (ρ = 0,96 g/mL). Hitung kadar minyak dalam % v/b dan % b/b. ||| 2,40 % v/b; 2,30 % b/b
+Rimpang jahe 100,0 g (kadar air 85,0 %) didistilasi dalam alat Clevenger dan menghasilkan 0,42 mL minyak. Nyatakan kadar minyak dalam % v/b basah dan % v/b kering. Mengapa basis kering lebih berguna untuk membandingkan panen? ||| 0,42 % v/b basah; 2,8 % v/b kering; kadar air berubah dengan umur panen dan penyimpanan, basis kering menghilangkan pengaruh itu
+Sebutkan kelebihan distilasi uap langsung dibanding distilasi air untuk minyak yang mengandung ester. ||| bahan tidak terendam air mendidih sehingga hidrolisis ester dan gosong berkurang; suhu dan laju uap dapat diatur
 
 ## Subbab 15.10: Distilasi dalam analisis: Kjeldahl, sianida, fluorida, minyak atsiri
 
@@ -70,3 +88,7 @@ Pada cara lama, amonia dari 0,8000 g pakan ditangkap dalam 50,00 mL HCl 0,1000 M
 Urea (CO(NH₂)₂) ditambahkan ke pakan ternak. Berapa "protein semu" (faktor 6,25) yang dihasilkan oleh 1,00 % urea? ||| urea 46,6 % N → 2,92 % protein semu
 Sianida dari 500,0 mL limbah didistilasi ke dalam NaOH dan dititrasi dengan AgNO₃ 0,01000 M (cara Liebig: 2CN⁻ + Ag⁺ → Ag(CN)₂⁻), menghabiskan 4,25 mL. Hitung CN⁻ dalam mg/L. ||| CN⁻ = 2,212 mg; 4,42 mg/L
 Mengapa nitrogen nitrat tidak terukur pada Kjeldahl biasa, dan bagaimana mengatasinya? ||| nitrat tidak tereduksi menjadi NH₄⁺ (sebagian hilang sebagai oksida nitrogen) dalam H₂SO₄ panas; tambahkan asam salisilat dan tiosulfat (atau paduan Devarda) untuk mereduksinya lebih dulu
+Berapa persen nitrogen amonia masih berbentuk NH₄⁺ (tidak atsiri) pada pH 10,5? Berapa pH minimum agar bentuk ion kurang dari 0,1 %? ||| 5,3 %; pH ≥ 12,25
+@npn [P] Susu A: N total 0,540 %, NPN 0,031 %. Susu B: N total 0,540 %, NPN 0,148 %. Hitung protein kasar dan protein sejati (faktor 6,38) serta persen NPN terhadap N total, lalu nilailah susu B. ||| A: kasar 3,45 %, sejati 3,25 %, NPN 5,7 %; B: kasar 3,45 %, sejati 2,50 %, NPN 27,4 %: mencurigakan, nitrogen bukan protein ditambahkan (misalnya urea atau melamin)
+Mengapa metode Dumas biasanya memberi %N sedikit lebih tinggi dari Kjeldahl untuk sampel yang sama, dan apakah Dumas dapat mendeteksi melamin? ||| pembakaran mengubah semua bentuk nitrogen, termasuk nitrat dan nitrit, menjadi N₂; Kjeldahl biasa tidak menangkapnya. Dumas tetap mengukur nitrogen total, jadi melamin juga terbaca sebagai "protein"
+Pada Kjeldahl, mengapa K₂SO₄ ditambahkan, dan mengapa tidak boleh berlebihan? ||| menaikkan titik didih campuran asam sehingga destruksi lebih cepat; suhu terlalu tinggi (garam berlebih) menguraikan amonium sulfat sehingga nitrogen hilang

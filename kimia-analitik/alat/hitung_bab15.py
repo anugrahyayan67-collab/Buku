@@ -67,3 +67,65 @@ print('1 g melamin per kg susu -> protein semu %',mel*1*6.38/1000*100)
 p_dil=3.2/1.3; need=(3.2-p_dil)/100*1000/(mel*6.38); print('protein setelah encer',p_dil,'melamin g/kg perlu',need)
 # glisina %N
 gly=14.007/(2*12.011+5*1.008+2*15.999+14.007); print('%N glisina',gly*100, 'faktor 6.25 -> N 16%')
+
+print('\n######## Pendalaman (remake)')
+# 15.1 dH dari dua titik tekanan uap benzena (Antoine) 50 dan 80 C
+T1,T2=50,80; p1,p2=p('benzena',T1),p('benzena',T2)
+dHb=R*math.log(p2/p1)/(1/(T1+273.15)-1/(T2+273.15)); print('benzena p50',p1,'p80',p2,'dH',dHb,'dS=dH/Tb',dHb/(Tb('benzena')+273.15))
+# air
+T1,T2=60,95; p1,p2=p('air',T1),p('air',T2)
+dHw=R*math.log(p2/p1)/(1/(T1+273.15)-1/(T2+273.15)); print('air p60',p1,'p95',p2,'dH',dHw,'dS',dHw/373.15)
+p1e,p2e=p('etanol',50),p('etanol',78.3); dHe=R*math.log(p2e/p1e)/(1/323.15-1/(78.3+273.15)); print('etanol dH',dHe,'dS',dHe/(Tb('etanol')+273.15))
+# 15.2 titik embun y=0.50 benzena
+dew=brentq(lambda T: 0.5*760/p('benzena',T)+0.5*760/p('toluena',T)-1,80,111)
+xdew=0.5*760/p('benzena',dew); print('titik embun y0.5',dew,'cair pertama x',xdew)
+# flash/aturan tuas z=0.5 pada 95 C
+Tf=95; pb,pt=p('benzena',Tf),p('toluena',Tf); x=(760-pt)/(pb-pt); y=x*pb/760; V=(0.5-x)/(y-x)
+print('95C x',x,'y',y,'fraksi uap',V)
+Tf=98; pb,pt=p('benzena',Tf),p('toluena',Tf); x=(760-pt)/(pb-pt); y=x*pb/760; V=(0.5-x)/(y-x)
+print('98C x',x,'y',y,'fraksi uap',V)
+# 15.4 tabel Rayleigh perolehan vs kemurnian
+for d in (0.1,0.2,0.3,0.5,0.7,0.8,0.9):
+    xr,xD=rayleigh(0.5,2.5,1-d); rec=d*xD/0.5; print('tertampung',d,'xD',round(xD,3),'perolehan B',round(rec,3),'residu',round(xr,3))
+# fraksi jantung: tampung 0-0.2 (buang), 0.2-0.5 (jantung)
+xr1,xD1=rayleigh(0.5,2.5,0.8); xr2,xD2=rayleigh(0.5,2.5,0.5)
+heart=(0.5*xD2-0.2*xD1)/0.3; print('potongan 0.2-0.5 xD',heart, 'potongan pertama',xD1)
+# 15.5 McCabe-Thiele seksi atas R=3, xD=0.95 alpha 2.5: berapa tahap sampai x<=0.5
+def steps(R,xD,a,xstop):
+    n=0; y=xD; xs=[]
+    while True:
+        x=y/(a-(a-1)*y); n+=1; xs.append(x)
+        if x<=xstop or n>100: return n,xs
+        y=R/(R+1)*x+xD/(R+1)
+for Rr in (1.5,2,3,5,1000):
+    n,xs=steps(Rr,0.95,2.5,0.5); print('R',Rr,'tahap',n,[round(v,3) for v in xs])
+# 15.6 Gilliland (Eduljee)
+def gill(R,Rm,Nm):
+    X=(R-Rm)/(R+1); Y=0.75*(1-X**0.5668); return (Nm+Y)/(1-Y)
+Nm=fenske(0.95,0.05,2.5); Rm=rmin(0.95,0.5,2.5)
+for f_ in (1.1,1.3,1.5,2,3):
+    print('R/Rmin',f_,'R',f_*Rm,'N',gill(f_*Rm,Rm,Nm))
+# 15.7 penyaring molekul
+rho=0.804; m=1000*rho; w=m*0.044; print('etanol 95.6 1 L massa',m,'air g',w,'sieve 20%',w/0.20)
+# 15.8 penguap putar: tekanan agar pelarut mendidih 40 C
+for s in ('etanol','air','benzena','toluena'): print(s,'p 40C',p(s,40))
+# 15.9 Clevenger
+mb=50.0; Vm=1.35; rh=0.95; kad=0.12
+print('%v/b',Vm/mb*100,'%b/b',Vm*rh/mb*100,'kering v/b',Vm/(mb*(1-kad))*100)
+# 15.10 fraksi NH3 vs pH
+for pH in (7,9.25,10,11,12,13): print('pH',pH,'fraksi NH3',1/(1+10**(9.25-pH)))
+# titrasi balik HCl berlebih
+VHCl,cH,VN,cN,VbN=50.00,0.1000,35.30,0.1000,0.0
+mmolN=VHCl*cH-VN*cN; print('mmol N',mmolN,'mg',mmolN*14.007, '%N m=0.7500',mmolN*14.007/750*100, 'prot 6.25',mmolN*14.007/750*100*6.25)
+# blanko: titrasi balik blanko 49.85
+VNb=49.85; mm=(VNb-VN)*cN; print('dgn blanko mmol',mm,'%N',mm*14.007/750*100,'prot',mm*14.007/750*100*6.25)
+# NPN susu
+Nt=0.530; npn=0.028; print('protein sejati',(Nt-npn)*6.38,'protein kasar',Nt*6.38,'NPN %',npn/Nt*100)
+# susu encer + melamin 1.74 g/kg: N total ~0.530 ; N asli setelah encer 0.530/1.3, NPN asli 0.028/1.3, melamin N 0.1157 %
+Nt2=0.530/1.3+1.74*0.666/1000*100; npn2=0.028/1.3+1.74*0.666/1000*100
+print('Nt2',Nt2,'npn2',npn2,'NPN frac',npn2/Nt2*100,'prot sejati',(Nt2-npn2)*6.38,'kasar',Nt2*6.38)
+print('-- NPN konsisten dgn Contoh melamin')
+Nt=0.502; npn=0.026; mN=1.74*0.666/1000*100
+print('asli kasar',Nt*6.38,'sejati',(Nt-npn)*6.38,'NPN%',npn/Nt*100)
+Nt2=Nt/1.3+mN; npn2=npn/1.3+mN; print('mN',mN,'Nt2',Nt2,'npn2',npn2,'frac',npn2/Nt2*100,'kasar',Nt2*6.38,'sejati',(Nt2-npn2)*6.38)
+print('H2SO4 20 mL 96% mol',20*1.84*0.96/98.08)

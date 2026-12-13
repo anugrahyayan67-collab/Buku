@@ -58,6 +58,11 @@ tr=88*(80.1+273.15)
 q('Perkirakan Δ*H*uap benzena (*T*b 80,1 °C) dengan aturan Trouton, dan bandingkan dengan nilai terukur 30,7 kJ/mol.', f'{f(tr/1000,1)} kJ/mol; selisih ≈ {f((tr/1000-30.7)/30.7*100,0)} %')
 q('Mengapa titik didih normal tidak sama dengan "suhu tertinggi yang dapat dicapai cairan"?', 'titik didih bergantung pada tekanan luar; dalam wadah bertekanan (autoklaf, panci presto) cairan dapat lebih panas tanpa mendidih, dan pada tekanan rendah mendidih lebih dingin')
 
+p1t,p2t=p('toluena',80),p('toluena',110); dHt=R*math.log(p2t/p1t)/(1/353.15-1/383.15)
+q(f'Dengan persamaan Antoine, tekanan uap toluena {f(p1t,0)} mmHg pada 80,0 °C dan {f(p2t,0)} mmHg pada 110,0 °C. Hitung Δ*H*uap rata-rata dan perbandingan Trouton (*T*b 110,6 °C).', f'{f(dHt/1000,1)} kJ/mol; {f(dHt/383.75,0)} J mol⁻¹ K⁻¹, dekat 88')
+q('Entropi penguapan asam asetat pada titik didihnya hanya sekitar 60 J mol⁻¹ K⁻¹, jauh di bawah 88. Jelaskan.', 'asam asetat menguap sebagian sebagai dimer berikatan hidrogen; ikatan hidrogen itu tidak putus saat menguap dan jumlah partikel di uap lebih sedikit, sehingga pertambahan ketidakteraturan lebih kecil')
+q('Mengapa batu didih tidak boleh dimasukkan ke cairan yang sudah panas?', 'cairan mungkin sudah lewat-didih; inti gelembung yang tiba-tiba tersedia memicu pendidihan mendadak dan semburan')
+
 sub('Hukum Raoult dan diagram suhu–komposisi')
 pb,pt=p('benzena',25),p('toluena',25); x=0.30; P=x*pb+(1-x)*pt; y=x*pb/P
 q(f'Pada 25 °C, *p*\\*benzena = {f(pb,1)} mmHg dan *p*\\*toluena = {f(pt,1)} mmHg. Hitung tekanan uap total dan fraksi mol benzena dalam uap di atas campuran *x*B = 0,30.', f'*P* = {f(P,1)} mmHg; *y*B = {f(y,3)}', key='raoult')
@@ -69,6 +74,11 @@ q(f'Dengan persamaan Antoine, titik gelembung campuran *x*B = 0,70 pada 1 atm ad
 q('Pada diagram *T*–*x*–*y*, apa arti daerah di antara kurva titik gelembung dan kurva titik embun?', 'daerah dua fase: cairan dan uap hidup berdampingan; komposisi masing-masing dibaca pada kedua ujung garis horizontal (tie line) di suhu itu, dan jumlah relatifnya dari aturan tuas')
 q('Hukum Raoult berlaku baik untuk benzena–toluena tetapi buruk untuk aseton–kloroform. Jelaskan dari sisi interaksi molekul.', 'benzena dan toluena berinteraksi hampir sama satu sama lain seperti dengan sesamanya; aseton dan kloroform membentuk ikatan hidrogen C–H···O yang lebih kuat daripada interaksi masing-masing, sehingga tekanan parsial lebih rendah dari Raoult (penyimpangan negatif)')
 
+dw=brentq(lambda T: 0.7*760/p('benzena',T)+0.3*760/p('toluena',T)-1,80,111); xw=0.7*760/p('benzena',dw)
+q(f'Uap benzena–toluena *y*B = 0,70 didinginkan pada 1 atm. Titik embunnya {f(dw,1)} °C, ketika *p*\\*B = {f(p("benzena",dw),0)} dan *p*\\*T = {f(p("toluena",dw),0)} mmHg. Periksa bahwa jumlah fraksi mol cairan sama dengan 1 dan hitung komposisi tetes pertama.', f'*x*B = {f(xw,3)}, *x*T = {f(0.3*760/p("toluena",dw),3)}; jumlah {f(xw+0.3*760/p("toluena",dw),3)}')
+pb9,pt9=p('benzena',90),p('toluena',90); x9=(760-pt9)/(pb9-pt9); y9=x9*pb9/760; V9=(0.6-x9)/(y9-x9)
+q(f'Campuran benzena–toluena *z*B = 0,60 dipanaskan sampai 90,0 °C pada 1 atm (*p*\\*B = {f(pb9,0)}, *p*\\*T = {f(pt9,0)} mmHg). Hitung komposisi cairan dan uap yang setimbang, lalu fraksi mol campuran yang berada di uap.', f'*x*B = {f(x9,3)}; *y*B = {f(y9,3)}; *V*/*F* = {f(V9,2)}', key='tuas')
+
 sub('Volatilitas relatif')
 a=(0.791/0.209)/(0.6/0.4)
 q('Dari tabel subbab 15.2, hitung α benzena/toluena pada *x*B = 0,60 (*y*B = 0,791).', f'α = {f(a,2)}')
@@ -78,6 +88,9 @@ ys=[2.0*x/(1+x) for x in (0.2,0.5,0.8)]
 q('Dengan α = 2,0, hitung *y* untuk *x* = 0,20; 0,50; dan 0,80.', '; '.join(f(v,3) for v in ys), key='alpha')
 n=math.log(100)/math.log(1.5)
 q('Berapa tahap kesetimbangan diperlukan untuk menaikkan perbandingan A/B 100 kali bila α = 1,5? Dan bila α = 1,1?', f'{f(n,1)} tahap; {f(math.log(100)/math.log(1.1),1)} tahap')
+
+q('Hukum Raoult berlaku untuk pelarut, hukum Henry untuk zat terlarut encer. Mengapa keduanya tidak bertentangan?', 'pelarut dikelilingi molekul sejenis sehingga lingkungannya hampir seperti cairan murni (tetapan = *p*\\*); zat terlarut encer dikelilingi pelarut, sehingga kecenderungan lepasnya ditentukan interaksi dengan pelarut (tetapan *K*H ≠ *p*\\*); keduanya linear terhadap fraksi mol')
+q('Bagaimana α campuran tak ideal ditentukan secara eksperimen?', 'campuran dididihkan dalam alat kesetimbangan yang mengembalikan kondensat sampai komposisi tetap, lalu uap (kondensat) dan cairan dicuplik dan dianalisis, misalnya dengan kromatografi gas; α = (*y*A/*y*B)/(*x*A/*x*B)')
 
 sub('Distilasi sederhana')
 def rayleigh(x0,a,fl):
@@ -90,11 +103,26 @@ q('Ulangi soal sebelumnya sampai 90 % tertampung. Apa yang terjadi pada peroleha
 q('Turunkan neraca massa diferensial *L* d*x* = (*y* − *x*) d*L* untuk distilasi sederhana.', 'mol komponen atsiri di labu *Lx*; bila d*L* mol menguap dengan komposisi *y*: d(*Lx*) = *y* d*L*, sehingga *L* d*x* + *x* d*L* = *y* d*L*')
 q('Kapan distilasi sederhana sudah cukup untuk keperluan analitik?', 'bila komponen yang ditinggalkan praktis tidak atsiri (α sangat besar): pelarut dari zat padat, NH₃ atau HCN dari matriks, air suling dari garam')
 
+xa,xDa=rayleigh(0.40,3.0,0.80); xb_,xDb=rayleigh(0.40,3.0,0.60)
+cut=(0.40*xDb-0.20*xDa)/0.20
+q('Campuran *x*₀ = 0,40 (α = 3,0) didistilasi sederhana. 20 % pertama ditampung di penampung A, 20 % berikutnya di penampung B. Hitung komposisi isi A dan isi B.', f'A: *x*D = {f(xDa,3)}; B: *x*D = {f(cut,3)}')
+
 sub('Distilasi fraksional dan pelat teoretis')
 q('Kolom Vigreux 25 cm setara 3 pelat teoretis, sedangkan kolom isian spiral 25 cm setara 15 pelat. Hitung HETP masing-masing.', f'{f(25/3,1)} cm dan {f(25/15,2)} cm')
 q('Pemisahan memerlukan 12 tahap kesetimbangan termasuk labu pendidih. Berapa panjang minimum kolom dengan HETP 2,5 cm?', f'11 pelat di kolom × 2,5 = {f(11*2.5,1)} cm')
 q('Mengapa kolom fraksionasi perlu diselubungi (isolasi atau selubung vakum)?', 'kehilangan panas di dinding mengembunkan uap terlalu banyak (refluks tak terkendali) atau tidak merata, sehingga kesetimbangan di setiap ketinggian terganggu dan HETP memburuk')
 q('Jelaskan mengapa cairan yang turun dan uap yang naik di kolom bertukar komponen.', 'uap yang lebih panas mengembunkan komponen kurang atsirinya ke cairan, dan panas pengembunan itu menguapkan komponen atsiri dari cairan; pertukaran ini membawa sistem ke kesetimbangan di setiap ketinggian')
+
+def langkah(Rr,xD,a,xs):
+    n=0; y=xD; out=[]
+    while True:
+        x=y/(a-(a-1)*y); n+=1; out.append(x)
+        if x<=xs or n>60: return n,out
+        y=Rr/(Rr+1)*x+xD/(Rr+1)
+nn,oo=langkah(4.0,0.98,2.0,0.50)
+q('Distilat *x*D = 0,98 diambil dengan *R* = 4,0 pada α = 2,0. Hitung pelat demi pelat dari puncak (garis operasi dan kurva kesetimbangan) sampai cairan berkomposisi di bawah 0,50.', f'{nn} tahap: ' + '; '.join(f(v,3) for v in oo), key='operasi')
+q('Tulis garis operasi bagian atas kolom untuk *R* = 4 dan *x*D = 0,95. Apa kemiringan dan titik potongnya dengan sumbu *y*?', f'*y* = 0,80*x* + 0,19; kemiringan *R*/(*R* + 1) = 0,80, titik potong *x*D/(*R* + 1) = 0,19')
+q('Mengapa cairan tertahan (holdup) yang besar merugikan mikrodistilasi sampel kecil?', 'sebagian besar sampel berada di isian kolom, bukan di labu; komposisi distilat terganggu dan perolehan kembali turun karena cairan tertahan tidak pernah sampai ke penampung')
 
 sub('Jumlah pelat minimum dan perbandingan refluks')
 def fen(xD,xW,a): return math.log((xD/(1-xD))*((1-xW)/xW))/math.log(a)
@@ -106,6 +134,10 @@ an=math.exp(math.log(361)/8)
 q('Kolom yang tersedia hanya memberi 8 tahap pada refluks total. Berapa α minimum agar pemisahan 95/5 masih dapat dicapai?', f'α ≥ 361^(1/8) = {f(an,2)}')
 q('Apa yang terjadi pada jumlah pelat yang diperlukan bila *R* diturunkan mendekati *R*min? Dan bila *R* sangat besar?', 'mendekati *R*min jumlah pelat naik tanpa batas; pada *R* sangat besar jumlah pelat mendekati *N*min (refluks total), tetapi distilat diperoleh sangat lambat')
 
+def gil(Rr,Rm_,Nm):
+    X=(Rr-Rm_)/(Rr+1); Y=0.75*(1-X**0.5668); return (Nm+Y)/(1-Y)
+q(f'Untuk pemisahan *x*F = 0,40 → *x*D = 0,98, *x*W = 0,02 (α = 2,0; *N*min = {f(N1,1)}, *R*min = {f(Rm,2)}), perkirakan jumlah tahap dengan korelasi Gilliland pada *R* = 1,3 *R*min dan *R* = 2 *R*min.', f'{f(gil(1.3*Rm,Rm,N1),1)} tahap dan {f(gil(2*Rm,Rm,N1),1)} tahap')
+
 sub('Azeotrop dan cara melampauinya')
 wE=0.956; nE=wE/46.07; nW=(1-wE)/18.015
 q('Hitung fraksi mol etanol dalam azeotrop 95,6 % massa dan konsentrasinya dalam % volume (ρ etanol 0,789; ρ air 0,997 g/mL; abaikan perubahan volume pencampuran).', f'*x* = {f(nE/(nE+nW),3)}; ≈ {f((95.6/0.789)/((95.6/0.789)+(4.4/0.997))*100,1)} % v/v (nilai terukur ≈ 97 % v/v pada 20 °C karena volume menyusut saat pencampuran)', key='azeotrop')
@@ -113,6 +145,9 @@ c=1.098*1000*0.2022/36.46
 q('Sebanyak 25,00 mL NaOH dititrasi dengan HCl bertitik didih tetap (20,22 % massa, ρ = 1,098 g/mL) yang diencerkan 10 kali, menghabiskan 20,55 mL. Hitung konsentrasi NaOH.', f'HCl encer = {f(c/10,4)} M; NaOH = {f(c/10*20.55/25,4)} M')
 q('Larutan HCl 10 % dididihkan di labu terbuka cukup lama. Apa yang tertinggal? Bagaimana bila dimulai dari HCl 30 %?', 'pada keduanya residu menuju azeotrop ± 20 % HCl: dari 10 % airnya lebih cepat pergi; dari 30 % gas HCl yang lebih cepat pergi')
 q('Sebutkan tiga cara memperoleh etanol mutlak dari etanol 95 %.', 'distilasi azeotrop dengan zat ketiga (sikloheksana, benzena) yang membawa air; distilasi ekstraktif dengan glikol; pengeringan dengan penyaring molekul 3 Å (atau distilasi tekanan berubah)')
+
+q('Berapa gram penyaring molekul 3 Å (kapasitas 20 % massa) minimum untuk mengeringkan 500 mL etanol 95,6 % massa (ρ 0,804 g/mL)?', f'air = {f(500*0.804*0.044,1)} g; penyaring ≥ {f(500*0.804*0.044/0.20,0)} g')
+q('Jelaskan dengan aturan Konovalov mengapa komposisi azeotrop harus terletak di titik minimum atau maksimum kurva titik didih.', 'uap lebih kaya komponen yang penambahannya menurunkan titik didih; di titik ekstrem penambahan komponen mana pun tidak mengubah titik didih, sehingga uap tidak lebih kaya komponen mana pun (*y* = *x*)')
 
 sub('Distilasi vakum')
 def tr(TbC,P):
@@ -122,6 +157,9 @@ Pn=760*math.exp(-88*(200+273.15)/R*(1/(130+273.15)-1/(473.15)))
 q('Zat bertitik didih normal 200 °C harus didistilasi tanpa melebihi 130 °C. Berapa tekanan maksimum yang boleh dipakai?', f'≈ {f(Pn,0)} mmHg')
 q('Mengapa distilasi vakum sering memakai kapiler udara atau pengaduk magnet?', 'mencegah lewat didih dan semburan (bumping): gelembung kecil atau pengadukan menyediakan inti pendidihan; batu didih kurang efektif di bawah vakum')
 
+q(f'Ekstrak dalam toluena akan dipekatkan dengan penguap putar dengan suhu uap 50 °C. Dengan Antoine, *p*\\* toluena pada 50 °C = {f(p("toluena",50),0)} mmHg. Pada tekanan berapa pompa diatur, dan berapa suhu penangas serta pendingin menurut aturan selisih 20?', f'≈ {f(p("toluena",50),0)} mmHg; penangas ≈ 70 °C, pendingin ≤ 30 °C')
+q('Mengapa distilasi molekuler hanya bekerja pada tekanan sangat rendah?', 'jarak tempuh rata-rata molekul gas harus lebih panjang dari jarak permukaan panas–dingin, sehingga molekul yang lepas langsung mengembun tanpa bertumbukan dan kembali; itu memerlukan tekanan di bawah sekitar 10⁻³ mmHg')
+
 sub('Distilasi uap')
 def po(T,TbC): Tb=TbC+273.15; return 760*math.exp(-88*Tb/R*(1/(T+273.15)-1/Tb))
 T1=brentq(lambda T: p('air',T)+po(T,211)-760,60,100.5); p1=po(T1,211); w1=p('air',T1)
@@ -129,6 +167,9 @@ q('Nitrobenzena (*T*b 211 °C, *M* = 123,1 g/mol) didistilasi uap. Dengan aturan
 q('Mengapa distilat distilasi uap berupa dua lapisan, dan bagaimana analit diambil?', 'kedua zat tidak bercampur, sehingga setelah mengembun memisah lagi; lapisan organik dipisahkan dengan corong pisah atau dikumpulkan di tabung berskala (Clevenger), sisa yang larut dapat diekstraksi')
 vol=(2.35/50.0)*100
 q('Daun nilam kering 50,0 g didistilasi uap dalam alat Clevenger dan menghasilkan 1,20 mL minyak (ρ = 0,96 g/mL). Hitung kadar minyak dalam % v/b dan % b/b.', f'{f(1.20/50*100,2)} % v/b; {f(1.20*0.96/50*100,2)} % b/b')
+
+q('Rimpang jahe 100,0 g (kadar air 85,0 %) didistilasi dalam alat Clevenger dan menghasilkan 0,42 mL minyak. Nyatakan kadar minyak dalam % v/b basah dan % v/b kering. Mengapa basis kering lebih berguna untuk membandingkan panen?', f'{f(0.42/100*100,2)} % v/b basah; {f(0.42/15.0*100,1)} % v/b kering; kadar air berubah dengan umur panen dan penyimpanan, basis kering menghilangkan pengaruh itu')
+q('Sebutkan kelebihan distilasi uap langsung dibanding distilasi air untuk minyak yang mengandung ester.', 'bahan tidak terendam air mendidih sehingga hidrolisis ester dan gosong berkurang; suhu dan laju uap dapat diatur')
 
 sub('Distilasi dalam analisis: Kjeldahl, sianida, fluorida, minyak atsiri')
 N=(25.60-0.20)*0.1000*14.007/1000; m=0.5000
@@ -140,6 +181,13 @@ q('Urea (CO(NH₂)₂) ditambahkan ke pakan ternak. Berapa "protein semu" (fakto
 cn=(4.25*0.01000*2*26.02)
 q('Sianida dari 500,0 mL limbah didistilasi ke dalam NaOH dan dititrasi dengan AgNO₃ 0,01000 M (cara Liebig: 2CN⁻ + Ag⁺ → Ag(CN)₂⁻), menghabiskan 4,25 mL. Hitung CN⁻ dalam mg/L.', f'CN⁻ = {f(cn,3)} mg; {f(cn/0.5,2)} mg/L')
 q('Mengapa nitrogen nitrat tidak terukur pada Kjeldahl biasa, dan bagaimana mengatasinya?', 'nitrat tidak tereduksi menjadi NH₄⁺ (sebagian hilang sebagai oksida nitrogen) dalam H₂SO₄ panas; tambahkan asam salisilat dan tiosulfat (atau paduan Devarda) untuk mereduksinya lebih dulu')
+
+fr=1/(1+10**(9.25-10.5))
+q('Berapa persen nitrogen amonia masih berbentuk NH₄⁺ (tidak atsiri) pada pH 10,5? Berapa pH minimum agar bentuk ion kurang dari 0,1 %?', f'{f((1-fr)*100,1)} %; pH ≥ {f(9.25+3,2)}')
+Nt=0.540; npn=0.031; Nt2=0.540
+q('Susu A: N total 0,540 %, NPN 0,031 %. Susu B: N total 0,540 %, NPN 0,148 %. Hitung protein kasar dan protein sejati (faktor 6,38) serta persen NPN terhadap N total, lalu nilailah susu B.', f'A: kasar {f(Nt*6.38,2)} %, sejati {f((Nt-npn)*6.38,2)} %, NPN {f(npn/Nt*100,1)} %; B: kasar {f(Nt*6.38,2)} %, sejati {f((Nt-0.148)*6.38,2)} %, NPN {f(0.148/Nt*100,1)} %: mencurigakan, nitrogen bukan protein ditambahkan (misalnya urea atau melamin)', key='npn')
+q('Mengapa metode Dumas biasanya memberi %N sedikit lebih tinggi dari Kjeldahl untuk sampel yang sama, dan apakah Dumas dapat mendeteksi melamin?', 'pembakaran mengubah semua bentuk nitrogen, termasuk nitrat dan nitrit, menjadi N₂; Kjeldahl biasa tidak menangkapnya. Dumas tetap mengukur nitrogen total, jadi melamin juga terbaca sebagai "protein"')
+q('Pada Kjeldahl, mengapa K₂SO₄ ditambahkan, dan mengapa tidak boleh berlebihan?', 'menaikkan titik didih campuran asam sehingga destruksi lebih cepat; suhu terlalu tinggi (garam berlebih) menguraikan amonium sulfat sehingga nitrogen hilang')
 
 NOTE='> Data: tetapan Antoine (mmHg, °C): air 8,07131/1730,63/233,426; etanol 8,20417/1642,89/230,300; benzena 6,90565/1211,033/220,790; toluena 6,95464/1344,8/219,482. Aturan Trouton 88 J mol⁻¹ K⁻¹; *R* = 8,314 J mol⁻¹ K⁻¹; massa atom dari Lampiran A. Soal bertanda **[P]** dibahas di akhir bab.'
 lines=[]

@@ -70,6 +70,28 @@ sehingga *T*₂ = 366,55 K = **93,4 °C**, hanya 0,1 °C dari hasil Antoine.
 **Memahami hasil.** Penurunan tekanan 21 % hanya menurunkan titik didih 6,6 °C, karena tekanan uap naik secara eksponensial dengan suhu. Sebaliknya, menurunkan tekanan menjadi seperseratus dapat menurunkan titik didih lebih dari 100 °C (subbab 15.8). Clausius–Clapeyron dengan Δ*H*uap tetap cukup teliti untuk rentang beberapa puluh derajat; untuk rentang lebar, Δ*H*uap sendiri berubah dengan suhu.
 :::
 
+Persamaan (15.1) juga dapat dibaca terbalik. Bila tekanan uap suatu zat diukur pada dua suhu, kemiringan garis ln *p*\* terhadap 1/*T* langsung memberi Δ*H*uap. Begitulah sebagian besar entalpi penguapan dalam tabel diperoleh: bukan dengan kalorimeter, tetapi dengan manometer dan termometer.
+
+::: {.contoh}
+**Contoh 15.2 · Entalpi penguapan dari dua pengukuran tekanan uap**
+
+Tekanan uap benzena terukur 271 mmHg pada 50,0 °C dan 758 mmHg pada 80,0 °C. Hitung Δ*H*uap rata-rata dalam rentang ini, lalu periksa aturan Trouton dengan titik didih normal 80,1 °C.
+
+**Perkiraan.** Tekanan naik hampir tiga kali dalam 30 °C. Untuk air, kenaikan serupa (dari 60 ke 95 °C, empat kali) memerlukan Δ*H*uap sekitar 40 kJ/mol; benzena tidak berikatan hidrogen, jadi Δ*H*uap-nya mungkin sekitar 30 kJ/mol.
+
+**Penyelesaian.** Dari persamaan (15.1):
+
+$$\Delta H_\text{uap} = \frac{R\ln(p_2/p_1)}{1/T_1 - 1/T_2} = \frac{8{,}314 \times \ln(758/271)}{1/323{,}15 - 1/353{,}15} = \frac{8{,}55}{2{,}63\times10^{-4}} = 32{,}5\ \text{kJ/mol}$$
+
+Perbandingan Trouton: 32 500/353,25 = **92 J mol⁻¹ K⁻¹**, dekat dengan 88.
+
+**Memahami hasil.** Nilai tabel pada titik didih adalah 30,7 kJ/mol, sedikit lebih kecil, karena Δ*H*uap berkurang ketika suhu naik (pada suhu kritis ia menjadi nol, sebab cairan dan uap tidak lagi berbeda). Garis "lurus" Clausius–Clapeyron sebenarnya sedikit melengkung; kemiringan rata-rata dari dua titik memberi Δ*H*uap rata-rata di rentang itu. Dengan cara yang sama, data air pada 60 dan 95 °C memberi 42,2 kJ/mol dan perbandingan Trouton 113, jauh di atas 88.
+:::
+
+Mengapa aturan Trouton berlaku untuk begitu banyak cairan? Perbandingan Δ*H*uap/*T*b adalah **entropi penguapan** pada titik didih. Ketika satu mol cairan berubah menjadi gas pada 1 atm, volumenya membesar sekitar seribu kali, dan pertambahan "kebebasan" molekul ini hampir sama untuk cairan apa pun yang molekulnya tidak saling mengikat secara khusus. Penyimpangan memberi informasi struktur. Cairan berikatan hidrogen (air, etanol) lebih teratur daripada cairan biasa, sehingga penguapannya membebaskan lebih banyak keteraturan: entropinya lebih besar (air sekitar 109–113, etanol sekitar 110–117). Sebaliknya, asam asetat menguap sebagian sebagai dimer berikatan hidrogen; ikatan itu tidak putus saat menguap, sehingga entropi penguapannya jauh di bawah 88. Jadi angka Trouton bukan sekadar jalan pintas: ia adalah alat diagnosis.
+
+Satu catatan praktis. Cairan dapat dipanaskan di atas titik didihnya tanpa mendidih (**lewat-didih**, *superheating*), karena gelembung uap memerlukan inti untuk mulai terbentuk. Ketika akhirnya gelembung muncul, cairan mendidih tiba-tiba dan dapat menyembur (*bumping*). **Batu didih** berpori menyediakan inti gelembung itu. Dua aturannya: masukkan sebelum pemanasan (batu didih yang dimasukkan ke cairan panas dapat memicu didih mendadak), dan ganti setelah cairan pernah dingin, karena pori-porinya sudah terisi cairan.
+
 ::: {.kuis}
 **Kuis cepat 15.1**
 
@@ -100,7 +122,7 @@ Distilasi biasanya dilakukan pada tekanan tetap (1 atm), bukan pada suhu tetap. 
 Bacalah diagram ini seperti peta. Campuran *x*B = 0,50 mulai mendidih pada 92,1 °C, dan uap pertamanya *y*B = 0,714. Bila uap itu diembunkan, kita mendapat cairan *x*B = 0,714, yang mendidih pada suhu lebih rendah dan menghasilkan uap yang lebih kaya lagi. Setiap pasangan "uapkan lalu embunkan" adalah satu anak tangga pada diagram, satu **tahap kesetimbangan**. Distilasi fraksional (subbab 15.5) hanyalah cara mengulang anak tangga ini secara otomatis di dalam satu kolom.
 
 ::: {.contoh}
-**Contoh 15.2 · Titik gelembung dan uap pertama**
+**Contoh 15.3 · Titik gelembung dan uap pertama**
 
 Campuran benzena–toluena dengan *x*B = 0,50 dipanaskan pada 1 atm. Tunjukkan bahwa titik gelembungnya 92,1 °C bila pada suhu itu *p*\*B = 1085 mmHg dan *p*\*T = 435 mmHg, lalu hitung komposisi uap pertama.
 
@@ -119,6 +141,24 @@ Coba kerjakan dengan persamaan (15.3). Agar uap benzena murni (*y*B = 1), tekana
 Sekarang ubah pertanyaannya: bagaimana bila *p*\*T sangat kecil, misalnya zat padat terlarut yang praktis tidak menguap (garam dalam air)? Maka *y*air ≈ 1 dan satu kali distilasi sudah memberi air hampir murni. Inilah alasan distilasi air, distilasi amonia dari larutan Kjeldahl, dan distilasi HCN dari limbah bekerja dalam satu tahap: komponen lainnya **tidak atsiri sama sekali**. Distilasi sulit hanya ketika kedua komponen sama-sama atsiri. Subbab berikutnya memberi ukuran "seberapa sama".
 :::
 
+Diagram suhu–komposisi juga menjawab pertanyaan sebaliknya: bila kita mulai dari **uap** dan mendinginkannya, kapan tetes pertama muncul? Untuk uap berkomposisi *y*, tetes pertama terbentuk ketika jumlah *y*ᵢ*P*/*p*ᵢ\*(*T*) sama dengan 1 (jumlah fraksi mol di cairan yang setimbang harus 1). Suhu itu adalah **titik embun**. Di antara titik gelembung dan titik embun, sistem terdiri atas dua fase. Bila komposisi keseluruhan *z* dan pada suhu *T* cairan berkomposisi *x* serta uap berkomposisi *y*, neraca massa memberi fraksi mol yang berada di fase uap:
+
+$$\frac{V}{F} = \frac{z - x}{y - x} \qquad \text{(15.4)}$$
+
+Ini **aturan tuas**: pada garis horizontal di diagram, titik *z* membagi garis antara *x* dan *y* seperti titik tumpu tuas, dan jumlah setiap fase berbanding terbalik dengan jaraknya ke titik tumpu.
+
+::: {.contoh}
+**Contoh 15.4 · Titik embun dan aturan tuas**
+
+(a) Uap benzena–toluena dengan *y*B = 0,50 didinginkan pada 1 atm. Pada 98,8 °C, *p*\*B = 1306 mmHg dan *p*\*T = 536 mmHg. Tunjukkan bahwa suhu ini titik embun, dan hitung komposisi tetes pertama. (b) Campuran *z*B = 0,50 dipanaskan sampai 95,0 °C, ketika cairan setimbang berkomposisi *x*B = 0,404 dan uapnya *y*B = 0,626. Berapa bagian campuran yang sudah menjadi uap?
+
+**Perkiraan.** (a) Titik embun harus di atas titik gelembung campuran 1 : 1 (92,1 °C), karena uap 50 % benzena setimbang dengan cairan yang lebih miskin benzena. (b) 95 °C hanya sedikit di atas titik gelembung, jadi kurang dari separuh yang menguap.
+
+**Penyelesaian.** (a) *x*B = 0,50 × 760/1306 = 0,291 dan *x*T = 0,50 × 760/536 = 0,709; jumlahnya **1,000**, jadi 98,8 °C memang titik embun. Tetes pertama berkomposisi *x*B = **0,29**. (b) *V*/*F* = (0,50 − 0,404)/(0,626 − 0,404) = **0,43**: 43 % mol campuran berada di uap.
+
+**Memahami hasil.** Campuran 1 : 1 tidak mendidih pada satu suhu, tetapi dalam rentang 92,1–98,8 °C. Di dalam rentang itu, komposisi kedua fase ditentukan oleh suhu, sedangkan **jumlah** masing-masing ditentukan oleh aturan tuas. Pada 98 °C, 87 % sudah menjadi uap, dan cairan sisanya (*x*B = 0,31) sudah jauh lebih miskin benzena. Penguapan sebagian dalam satu langkah seperti ini (*flash*) adalah dasar kolom distilasi industri dan juga dasar analisis ruang-atas (*headspace*) pada kromatografi gas.
+:::
+
 ::: {.kuis}
 **Kuis cepat 15.2**
 
@@ -129,18 +169,18 @@ Sekarang ubah pertanyaannya: bagaimana bila *p*\*T sangat kecil, misalnya zat pa
 
 Perbandingan dua zat dalam uap dibagi perbandingannya dalam cairan disebut **volatilitas relatif**:
 
-$$\alpha_\text{AB} = \frac{y_\text{A}/y_\text{B}}{x_\text{A}/x_\text{B}} = \frac{p_\text{A}^*}{p_\text{B}^*}\ \ \text{(larutan ideal)} \qquad \text{(15.4)}$$
+$$\alpha_\text{AB} = \frac{y_\text{A}/y_\text{B}}{x_\text{A}/x_\text{B}} = \frac{p_\text{A}^*}{p_\text{B}^*}\ \ \text{(larutan ideal)} \qquad \text{(15.5)}$$
 
 Bandingkan dengan Bab 14: α adalah faktor pengayaan satu tahap, sama perannya dengan *D*A/*D*B pada ekstraksi. Untuk larutan ideal, α hanyalah perbandingan tekanan uap murni, yang berubah sedikit dengan suhu. Untuk benzena–toluena, α = 2,35 pada 110 °C dan 2,60 pada 80 °C; nilai rata-rata ≈ 2,5 cukup untuk perhitungan biasa.
 
-Untuk campuran biner, persamaan (15.4) dapat ditulis ulang menjadi hubungan langsung antara uap dan cairan:
+Untuk campuran biner, persamaan (15.5) dapat ditulis ulang menjadi hubungan langsung antara uap dan cairan:
 
-$$y = \frac{\alpha x}{1 + (\alpha - 1)x} \qquad \text{(15.5)}$$
+$$y = \frac{\alpha x}{1 + (\alpha - 1)x} \qquad \text{(15.6)}$$
 
 dengan *x* dan *y* fraksi mol komponen yang lebih atsiri. Bila α = 1, *y* = *x* dan distilasi tidak memisahkan apa pun. Makin besar α, makin besar lompatan dari *x* ke *y* pada setiap tahap.
 
 ::: {.contoh}
-**Contoh 15.3 · Seberapa besar satu tahap memperkaya?**
+**Contoh 15.5 · Seberapa besar satu tahap memperkaya?**
 
 Dengan α = 2,5, hitung *y* untuk *x* = 0,10; 0,50; dan 0,90. Lalu jelaskan mengapa memurnikan dari 0,90 ke 0,99 jauh lebih sulit dari menaikkan 0,10 ke 0,50.
 
@@ -158,6 +198,12 @@ Dengan α = 2,5, hitung *y* untuk *x* = 0,10; 0,50; dan 0,90. Lalu jelaskan meng
 :::
 
 Bila larutan tidak ideal, α tidak sama dengan *p*\*A/*p*\*B, karena tekanan parsial menyimpang dari Raoult. Penyimpangan itu dinyatakan dengan **koefisien keaktifan** γ: *p*ᵢ = γᵢ*x*ᵢ*p*ᵢ\*, sehingga α = γA*p*\*A/(γB*p*\*B). Untuk etanol–air, γ etanol dalam air encer dapat lebih dari 5, karena molekul air lebih suka berikatan hidrogen satu sama lain daripada dengan gugus etil. Akibat paling dramatis dari penyimpangan ini adalah azeotrop (subbab 15.7).
+
+Dari mana penyimpangan itu berasal secara molekuler? Bayangkan menukar satu molekul A di cairan A murni dengan satu molekul B. Bila interaksi A–B **lebih lemah** dari rata-rata interaksi A–A dan B–B, molekul lebih mudah lepas dari campuran daripada dari cairan murninya: tekanan parsial di atas garis Raoult, γ > 1, penyimpangan positif. Ini terjadi pada etanol–air, dan lebih kuat lagi pada pasangan polar–nonpolar seperti heksana–etanol. Bila interaksi A–B **lebih kuat**, misalnya ikatan hidrogen C–H···O antara kloroform dan aseton yang tidak ada di masing-masing cairan murni, molekul tertahan: γ < 1, penyimpangan negatif. Campuran aseton–kloroform bahkan mendidih di atas titik didih kedua komponennya (aseton 56 °C, kloroform 61 °C).
+
+Untuk zat yang sangat encer, ada hukum lain yang lebih tepat. Molekul terlarut yang jarang dikelilingi sepenuhnya oleh pelarut, sehingga tekanan parsialnya tetap sebanding fraksi molnya, tetapi dengan tetapan yang bukan *p*\* murninya: *p*ᵢ = *K*H*x*ᵢ, **hukum Henry**. Pelarut mengikuti Raoult, zat terlarut mengikuti Henry. Hukum Henry inilah yang menentukan seberapa banyak analit atsiri (pelarut organik dalam darah, senyawa aroma dalam minuman) berpindah ke ruang-atas botol sampel pada kromatografi gas ruang-atas, dan seberapa mudah NH₃ atau HCN keluar dari larutan berair (subbab 15.10).
+
+Lalu bagaimana α diukur untuk campuran yang tidak ideal? Campuran dididihkan dalam **alat kesetimbangan** (misalnya alat Othmer) yang mengembunkan uap dan mengembalikannya terus-menerus ke labu sampai komposisi uap dan cairan tidak berubah lagi; keduanya lalu dicuplik dan dianalisis, biasanya dengan kromatografi gas atau indeks bias. Data *x*–*y* hasil pengukuran ini, bukan tekanan uap murni, yang dipakai untuk merancang kolom.
 
 ::: {.kuis}
 **Kuis cepat 15.3**
