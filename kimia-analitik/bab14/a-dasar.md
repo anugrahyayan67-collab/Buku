@@ -60,6 +60,10 @@ Ada tiga cara menghadapi pengganggu:
 
 Pemisahan juga diperlukan untuk dua alasan lain: **memekatkan** analit yang terlalu encer untuk diukur (subbab 14.8), dan **mengubah matriks** menjadi bentuk yang cocok untuk alat ukur (misalnya mengganti pelarut organik dengan air).
 
+**Gangguan yang tidak berupa tanggapan.** Persamaan di atas menganggap pengganggu menambah sinyal. Banyak matriks merusak hasil dengan cara lain: ia **mengubah kepekaan** metode terhadap analit itu sendiri. Garam berkadar tinggi menekan ionisasi analit dalam nyala atau plasma, kekuatan ion yang besar mengubah koefisien keaktifan sehingga elektrode selektif ion membaca lain (subbab 12.9), dan zat organik dapat mengompleks analit sehingga sebagian tidak bereaksi dengan pereaksi. Gangguan seperti ini disebut **efek matriks**: ia mengalikan sinyal, tidak menambahkannya. Efek matriks tidak dapat dikoreksi dengan blanko. Ada tiga jalan keluar: kalibrasi dengan baku yang matriksnya disamakan (*matrix matching*), adisi standar (Bab 3 dan subbab 12.9), atau memisahkan analit dari matriksnya. Dua jalan pertama lebih murah, tetapi hanya bekerja bila efek matriksnya sama di semua sampel. Pemisahan adalah satu-satunya jalan bila matriksnya berubah-ubah dari sampel ke sampel.
+
+**Kapan tidak perlu memisahkan?** Pemisahan selalu menambah waktu, biaya, dan risiko kehilangan analit atau kontaminasi. Ilmuwan analitik yang baik bertanya dulu: apakah gangguan itu benar-benar ada pada sampel saya, dan sebesar apa? Pertanyaan itu dijawab dengan data, bukan dugaan: bandingkan hasil kalibrasi biasa dengan adisi standar, ukur bahan acuan yang matriksnya mirip, atau ukur sampel setelah diencerkan beberapa kali. Bila pengenceran mengubah hasil yang sudah dikoreksi faktor pengenceran, ada efek matriks.
+
 ::: {.contoh}
 **Contoh 14.1 · Seberapa banyak pengganggu yang harus dibuang?**
 
@@ -96,6 +100,10 @@ Suku pertama selalu negatif (analit hilang), suku kedua selalu positif (penggang
 
 Persyaratan *R*A bergantung pada kadar analit. Untuk analit utama (di atas 1 %), biasanya diperlukan *R*A ≥ 0,999; untuk analit sekitar 0,01–1 %, *R*A ≥ 0,99; untuk analit renik, *R*A 0,90–0,95 sering diterima, karena galat pengukurannya sendiri sudah sebesar itu.
 
+Pedoman validasi yang banyak dipakai, misalnya dari AOAC, menuliskan rentang perolehan kembali yang dapat diterima sebagai fungsi kadar: sekitar 98–102 % untuk kadar 10–100 %, 97–103 % untuk 1 %, 95–105 % untuk 0,1 %, 90–107 % untuk 100 ppm, 80–110 % untuk 1–10 ppm dan 100 ppb, dan makin lebar untuk kadar yang lebih rendah (sekitar 60–115 % pada 10 ppb). Pola ini masuk akal. Makin sedikit analit, makin besar pengaruh setiap mikrogram yang hilang di dinding wadah, yang tertinggal di endapan, atau yang terbawa dari pereaksi.
+
+**Pemisahan bertahap.** Banyak prosedur menggabungkan beberapa pemisahan berurutan, misalnya pengendapan, lalu ekstraksi, lalu pertukaran ion. Faktor perolehan kembali dan faktor pemisahan setiap tahap **dikalikan**: *R*A,total = *R*A,1 × *R*A,2 × … dan *R*I,total = *R*I,1 × *R*I,2 × … Dua pemisahan sedang dapat menghasilkan pemisahan yang sangat bersih, tetapi dengan harga: analit hilang di setiap tahap. Dua tahap dengan *R*A 0,98 dan 0,97 serta *R*I 0,02 dan 0,05 memberi *R*A,total = 0,951 dan *R*I,total = 0,001, sehingga *S*I,A ≈ 1,05 × 10⁻³. Pengganggu turun seribu kali, tetapi hampir 5 % analit hilang. Itulah sebabnya prosedur analisis renik dirancang dengan tahap sesedikit mungkin, dan perolehan kembali diukur untuk **seluruh** prosedur, bukan per tahap.
+
 **Mengukur perolehan kembali.** Karena *Q*A° tidak diketahui untuk sampel nyata, *R*A diperkirakan dengan **uji perolehan kembali** (*spike recovery*): sejumlah analit yang diketahui ditambahkan ke sampel, dan seluruh prosedur dikerjakan pada sampel asli dan sampel yang ditambah. Atau memakai **bahan acuan bersertifikat** dengan matriks yang mirip (Bab 3).
 
 ::: {.contoh}
@@ -116,6 +124,18 @@ Persyaratan *R*A bergantung pada kadar analit. Untuk analit utama (di atas 1 %),
 (b) *R* = (7,12 − 2,35)/5,00 = **95,4 %**.
 
 **Memahami hasil.** Pemisahan kedua paling bersih, tetapi galatnya didominasi analit yang hilang; pemisahan ketiga hampir tidak kehilangan analit, tetapi membawa terlalu banyak pengganggu. Yang terbaik adalah yang pertama, yang seimbang. Uji perolehan kembali memberi perkiraan *R*A yang berguna, dengan satu catatan: analit yang **ditambahkan** sering lebih mudah diperoleh kembali dari analit yang sudah lama terikat di dalam matriks (misalnya Pb di dalam mineral tanah), sehingga 95,4 % adalah batas atas perolehan kembali yang sebenarnya.
+:::
+
+::: {.contoh}
+**Contoh 14.3 · Mengoreksi hasil dengan perolehan kembali, atau tidak?**
+
+Tanah pada Contoh 14.2 dianalisis rutin dengan prosedur yang perolehan kembalinya 95,4 %. Sampel baru memberi 3,80 mg Pb/kg. (a) Berapa hasilnya bila dikoreksi dengan perolehan kembali? (b) Kapan koreksi itu sebaiknya dikerjakan, dan kapan tidak?
+
+**Perkiraan.** Membagi dengan 0,954 menaikkan hasil sekitar 5 %: dari 3,8 menjadi sekitar 4,0 mg/kg.
+
+**Penyelesaian.** (a) Hasil terkoreksi = 3,80/0,954 = **3,98 mg/kg**. (b) Koreksi masuk akal bila perolehan kembali diukur dengan cara yang mewakili sampel (bahan acuan bermatriks sama, atau penambahan analit yang dibiarkan menyatu dengan matriks), bila perolehan kembalinya stabil dari hari ke hari, dan bila aturan yang dipakai memang meminta hasil terkoreksi. Koreksi tidak dikerjakan bila perolehan kembali hanya diukur sekali, bila nilainya berubah-ubah, atau bila hasil dibandingkan dengan batas peraturan yang ditetapkan untuk metode tanpa koreksi.
+
+**Memahami hasil.** Koreksi perolehan kembali memindahkan sebagian galat sistematis, tetapi menambah ketidakpastian, karena *R*A sendiri mempunyai ketidakpastian. Yang paling penting adalah **kejujuran laporan**: tuliskan apakah hasil dikoreksi atau tidak, dan berapa *R*A yang dipakai. Hasil 3,80 dan 3,98 mg/kg sama-sama benar sebagai angka; yang salah adalah membandingkan keduanya tanpa tahu mana yang mana. Ingat juga catatan Contoh 14.2: analit yang ditambahkan sering lebih mudah diperoleh kembali dari analit asli, sehingga koreksi dengan 95,4 % bisa masih terlalu kecil.
 :::
 
 ::: {.kuis}
@@ -147,7 +167,7 @@ Penggolongan kedua yang berguna adalah menurut **cara kerjanya**:
 Kromatografi menggabungkan keduanya: distribusi kesetimbangan antara dua fase, dan aliran yang membawa satu fase melewati yang lain.
 
 ::: {.contoh}
-**Contoh 14.3 · Memilih sifat yang dimanfaatkan**
+**Contoh 14.4 · Memilih sifat yang dimanfaatkan**
 
 Untuk setiap masalah berikut, sebutkan sifat yang berbeda antara analit dan pengganggu dan usulkan satu metode: (a) amonia dalam sampel pupuk yang mengandung urea dan fosfat; (b) protein dari garam-garam kecil dalam serum; (c) Fe³⁺ dari Ca²⁺ dan Mg²⁺ dalam batu kapur; (d) kafein dari teh; (e) Na⁺ dari K⁺ dalam jumlah renik.
 
@@ -159,6 +179,8 @@ Untuk setiap masalah berikut, sebutkan sifat yang berbeda antara analit dan peng
 
 **Memahami hasil.** Masalah (e) mengingatkan kita pada masalah Curie: bila analit dan pengganggu sangat mirip, satu tahap kesetimbangan tidak cukup, dan kita memerlukan pemisahan bertahap banyak seperti kromatografi. Semakin kecil perbedaan sifatnya, semakin banyak tahap yang diperlukan (subbab 14.9).
 :::
+
+**Memilih pemisahan seperti ilmuwan.** Tabel sifat di atas membantu, tetapi pilihan nyata juga ditentukan oleh beberapa pertanyaan praktis. **Berapa banyak sampelnya** (miligram atau kilogram)? **Berapa banyak komponen** yang harus dipisahkan: satu analit dari matriks, atau puluhan zat sekaligus? **Untuk apa hasilnya**: diukur saja (analitis), atau diambil sebagai zat murni (preparatif)? **Seberapa mirip** analit dan pengganggu? Bila perbedaan sifatnya besar, satu tahap kesetimbangan cukup, dan metode sederhana seperti pengendapan atau satu kali ekstraksi adalah pilihan terbaik. Bila perbedaannya kecil, diperlukan metode bertahap banyak, dan di sinilah kromatografi tidak tergantikan. Bila banyak komponen harus dipisahkan sekaligus, hanya kromatografi dan elektroforesis yang praktis. Aturan sederhana yang sering dipakai analis berpengalaman: pilih sifat dengan perbedaan terbesar, lalu pilih metode paling sederhana yang memanfaatkan sifat itu.
 
 ::: {.kuis}
 **Kuis cepat 14.3**

@@ -20,7 +20,7 @@ $$\text{RCF} = 1{,}118 \times 10^{-5}\, r\,N^2 \qquad \text{(14.5)}$$
 dengan *r* jari-jari putaran dalam cm dan *N* kecepatan dalam putaran per menit (rpm). Karena RCF bergantung pada *r*, prosedur yang baik menyebutkan RCF (misalnya "1000 *g* selama 10 menit"), bukan rpm saja.
 
 ::: {.contoh}
-**Contoh 14.4 · Didiamkan atau disentrifus?**
+**Contoh 14.5 · Didiamkan atau disentrifus?**
 
 Endapan BaSO₄ (ρ = 4,5 g/cm³) terdiri dari partikel berdiameter 1 μm dalam air (ρ = 0,997 g/cm³, η = 0,89 × 10⁻³ Pa·s, *g* = 9,81 m/s²). (a) Berapa lama partikel itu mengendap 5 cm bila didiamkan? (b) Hitung RCF sentrifus dengan *r* = 10 cm pada 3000 rpm, dan waktu mengendap 5 cm di dalamnya.
 
@@ -38,6 +38,26 @@ Bila sentrifus 1000 *g* mengendapkan BaSO₄ dalam setengah menit, mengapa ion B
 :::
 
 **Ayakan.** Padatan kasar (tanah, bijih, bahan pangan) dipisahkan menurut ukuran butir dengan ayakan baku yang dinyatakan dengan nomor *mesh* (jumlah lubang per inci) atau ukuran lubang dalam μm. Pengayakan sering menjadi bagian penyiapan sampel (Bab 3): sampel tanah biasanya diayak lolos 2 mm sebelum dianalisis.
+
+**Mencuci endapan: matematika yang sama dengan ekstraksi.** Endapan yang sudah disaring tidak pernah kering; pori-porinya menahan sedikit larutan induk yang mengandung pengganggu. Pencucian mengencerkan larutan yang tertahan itu lalu membuangnya. Bila endapan menahan volume *V*r larutan dan dicuci dengan *V*c pencuci yang bercampur rata dengannya, fraksi pengganggu yang tersisa setelah satu kali pencucian adalah *V*r/(*V*r + *V*c), dan setelah *n* kali, (*V*r/(*V*r + *V*c))ⁿ. Bentuknya persis persamaan (14.6) dengan *D* = 1, dan kesimpulannya sama: **banyak kali sedikit lebih baik dari sekali banyak**. Ada dua syarat agar pencucian tidak merusak. Larutan pencuci tidak boleh melarutkan endapan (dipakai elektrolit yang mengandung ion sejenis atau zat yang menekan peptisasi, Bab 7), dan setiap porsi harus dibiarkan tiris sempurna sebelum porsi berikutnya ditambahkan.
+
+::: {.contoh}
+**Contoh 14.6 · Mencuci dengan 30 mL: sekali atau beberapa kali?**
+
+Endapan di atas penyaring menahan 1,0 mL larutan induk yang mengandung pengotor 0,10 M. Bandingkan jumlah pengotor yang tersisa bila endapan dicuci dengan (a) 30 mL sekaligus, (b) 3 × 10 mL, (c) 6 × 5 mL. Anggap pencuci bercampur sempurna dengan larutan yang tertahan.
+
+**Perkiraan.** Sekali 30 mL mengencerkan sekitar 31 kali: sisa sekitar 3 %. Tiga kali 10 mL: (1/11)³ ≈ 1/1300. Enam kali 5 mL: (1/6)⁶ ≈ 1/47 000.
+
+**Penyelesaian.** Pengotor semula 0,10 mmol.
+
+| Cara | Fraksi tersisa | Pengotor tersisa |
+|---|---|---|
+| 1 × 30 mL | 1/31 = 3,2 × 10⁻² | 3,2 × 10⁻³ mmol |
+| 3 × 10 mL | (1/11)³ = 7,5 × 10⁻⁴ | 7,5 × 10⁻⁵ mmol |
+| 6 × 5 mL | (1/6)⁶ = 2,1 × 10⁻⁵ | 2,1 × 10⁻⁶ mmol |
+
+**Memahami hasil.** Dengan pencuci yang sama banyaknya, membaginya enam kali membuat endapan sekitar 1500 kali lebih bersih daripada sekali tuang. Kenyataannya tidak seideal ini: pencuci tidak bercampur sempurna dengan larutan di pori yang dalam, dan pengotor yang **terjerap** atau **terperangkap di dalam kristal** (Bab 7) tidak tercuci sama sekali. Pencucian hanya membersihkan permukaan dan pori; ia tidak menolong kopresipitasi di dalam kristal. Uji kebersihan cucian yang klasik, misalnya filtrat terakhir tidak lagi memberi kekeruhan dengan AgNO₃ bila pengotornya klorida, menguji tepat apa yang dapat diperbaiki pencucian.
+:::
 
 ::: {.kuis}
 **Kuis cepat 14.4**
@@ -73,7 +93,7 @@ Untuk menjaga pH di dalam jendela itu, dipakai **bufer**, bukan basa kuat. Bufer
 **Pengendap organik.** Dimetilglioksim (Ni²⁺ dalam amonia, Pd²⁺ dalam asam), 8-hidroksikuinolina (banyak logam, dengan selektivitas diatur pH), kupferon, dan natrium tetrafenilborat (K⁺, NH₄⁺) memberi selektivitas yang tidak dapat dicapai hidroksida atau sulfida (Bab 7).
 
 ::: {.contoh}
-**Contoh 14.5 · Memisahkan Fe³⁺ dari Mg²⁺**
+**Contoh 14.7 · Memisahkan Fe³⁺ dari Mg²⁺**
 
 Larutan mengandung Fe³⁺ 0,010 M dan Mg²⁺ 0,010 M. (a) Tentukan jendela pH untuk mengendapkan Fe(OH)₃ tuntas tanpa mengendapkan Mg(OH)₂. (b) Apakah bufer NH₃ 0,10 M + NH₄Cl 1,0 M cocok? Bagaimana dengan NH₃ 1,0 M + NH₄Cl 0,10 M? (p*K*a NH₄⁺ 9,24.)
 
@@ -83,6 +103,8 @@ Larutan mengandung Fe³⁺ 0,010 M dan Mg²⁺ 0,010 M. (a) Tentukan jendela pH 
 
 **Memahami hasil.** Inilah alasan resep klasik selalu menyebut "tambahkan NH₄Cl, lalu NH₃": amonium klorida yang banyak menahan pH di bawah titik pengendapan magnesium. Jendela termodinamika sangat lebar, tetapi pemisahan nyata tidak sempurna karena alasan lain: endapan Fe(OH)₃ yang bergelatin dan luas permukaannya besar **menjerap** sebagian Mg²⁺ (kopresipitasi, Bab 7). Untuk hasil terbaik, endapan dilarutkan kembali dan diendapkan ulang: Mg yang terjerap kini berada dalam larutan yang jauh lebih encer, sehingga jumlah yang terjerap pada pengendapan kedua jauh lebih kecil.
 :::
+
+**Pengendapan ulang.** Jumlah ion lain yang ikut terseret endapan kira-kira sebanding dengan konsentrasinya di larutan saat endapan terbentuk. Bila pada pengendapan pertama 3 % Mg ikut terjerap pada Fe(OH)₃, endapan itu dilarutkan kembali dalam asam, dan sekarang larutan baru hanya mengandung 3 % Mg semula. Pengendapan kedua kembali menjerap sekitar 3 % dari Mg yang ada, sehingga yang terbawa tinggal 0,03 × 0,03 = 0,09 % dari Mg semula. Dengan sekali kerja tambahan, pengotoran turun lebih dari tiga puluh kali. Perlu dicatat, analit sendiri juga sedikit hilang setiap kali dilarutkan dan diendapkan ulang, sehingga dua kali biasanya cukup.
 
 ::: {.awas}
 **Awas: jendela pH yang dihitung bukan jaminan**
@@ -122,7 +144,7 @@ Dalam praktik, sulfida sering diendapkan dari larutan **homogen**: tioasetamida 
 Pengendapan hidroksida pun dapat dikendalikan dengan cara serupa: **urea** yang dipanaskan terhidrolisis perlahan menjadi NH₃ dan CO₂, sehingga pH naik merata dan perlahan. Endapan hidroksida yang terbentuk dengan cara ini lebih padat dan menjerap lebih sedikit ion lain dari endapan yang dibuat dengan menuang amonia.
 
 ::: {.contoh}
-**Contoh 14.6 · Memisahkan Cu dan Cd dari Zn dengan sulfida**
+**Contoh 14.8 · Memisahkan Cu dan Cd dari Zn dengan sulfida**
 
 Larutan mengandung Cu²⁺, Cd²⁺, dan Zn²⁺, masing-masing 0,010 M, dan dijenuhkan dengan H₂S (0,10 M). (a) Pada pH 0,5, hitung [Cu²⁺] dan [Cd²⁺] yang tersisa, dan periksa apakah ZnS mengendap. (b) Ulangi pada pH 1,0. Pada pH mana pemisahan lebih baik?
 
@@ -132,6 +154,10 @@ Larutan mengandung Cu²⁺, Cd²⁺, dan Zn²⁺, masing-masing 0,010 M, dan dij
 
 **Memahami hasil.** Pada pH 1,0 kadmium tuntas dan seng belum mengendap, tetapi cadangannya hanya dua kali: sedikit saja pH naik, atau sedikit lewat jenuh, ZnS mulai ikut mengendap. Pada pH 0,5 seng aman tetapi kadmium tidak tuntas. Inilah dilema klasik golongan II: keasaman harus dijaga dalam rentang sempit, dan dalam praktik larutan diencerkan selama pengendapan supaya keasaman turun perlahan. Karena *K*sp sulfida hanya tepat sampai orde besarnya (Lampiran B), angka-angka ini adalah panduan untuk memahami **arah** dan **kepekaan** pemisahan, bukan resep yang tepat.
 :::
+
+**Termodinamika bukan satu-satunya penentu.** Dua gejala pada pengendapan sulfida memperlihatkan bahwa kinetika ikut menentukan. Yang pertama adalah **pengendapan susulan** (*post-precipitation*). ZnS seharusnya tidak mengendap pada pH 0,5, tetapi bila endapan CuS atau HgS dibiarkan lama bersama larutan berisi Zn²⁺ dan H₂S, ZnS perlahan terbentuk **di permukaan** endapan itu. Larutan sebetulnya sedikit lewat jenuh terhadap ZnS, tetapi ZnS sulit membentuk inti kristal sendiri. Permukaan sulfida lain menyediakan tempat tumbuh. Cara mencegahnya sederhana: saring segera setelah pengendapan selesai, jangan dicerna lama. Yang kedua adalah sulfida yang berubah setelah terbentuk. NiS dan CoS tidak mengendap dalam HCl 0,3 M, tetapi setelah diendapkan dalam suasana basa dan didiamkan, keduanya tidak lagi larut dalam HCl encer. Bentuk α yang mula-mula terbentuk berubah menjadi bentuk yang jauh lebih sukar larut. Tabel *K*sp di atas berlaku untuk bentuk segar; endapan tua mengikuti aturan lain.
+
+**Selektivitas dengan pengompleks.** pH bukan satu-satunya kenop. Ion yang sulfidanya sama-sama sukar larut dapat dipisahkan dengan **menopeng** salah satunya. Contoh klasiknya adalah Cu dan Cd. Dalam larutan amonia dengan sianida berlebih, tembaga direduksi menjadi Cu(I) dan terikat sangat kuat sebagai Cu(CN)₄³⁻, sehingga [Cu⁺] bebas terlalu kecil untuk membentuk Cu₂S. Kompleks sianida kadmium jauh lebih lemah, sehingga H₂S tetap mengendapkan CdS kuning. Gagasan yang sama, yaitu memakai *K*f untuk menurunkan konsentrasi ion bebas di bawah batas *K*sp, sudah kita kenal dari subbab 11.9; di sini ia dipakai untuk pemisahan, bukan untuk titrasi.
 
 ::: {.kuis}
 **Kuis cepat 14.6**

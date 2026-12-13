@@ -10,7 +10,7 @@ Bila analit atau pengganggu dapat diubah menjadi zat yang mudah menguap, pemisah
 **Sublimasi.** Beberapa padatan berubah langsung menjadi gas di bawah titik lelehnya pada tekanan biasa atau rendah: iodin, naftalena, kafein, asam benzoat. Sublimasi memisahkan mereka dari pengotor yang tidak atsiri dan sering memberi kristal yang sangat murni.
 
 ::: {.contoh}
-**Contoh 14.7 · Silika dengan penguapan HF**
+**Contoh 14.9 · Silika dengan penguapan HF**
 
 Silika tak murni yang diperoleh dari 1,0000 g batuan dipijarkan dalam krus platina: krus + silika tak murni 20,4562 g, krus kosong 19,9874 g. Setelah diberi HF dan beberapa tetes H₂SO₄, diuapkan, dan dipijarkan lagi, massanya 19,9986 g. Hitung % SiO₂.
 
@@ -19,6 +19,20 @@ Silika tak murni yang diperoleh dari 1,0000 g batuan dipijarkan dalam krus plati
 **Penyelesaian.** Silika tak murni = 20,4562 − 19,9874 = 0,4688 g. Sisa = 19,9986 − 19,9874 = 0,0112 g. SiO₂ = 0,4688 − 0,0112 = 0,4576 g → **45,76 %**.
 
 **Memahami hasil.** Analisis ini mengukur silika dari **apa yang hilang** (SiO₂ + 4HF → SiF₄↑ + 2H₂O), bukan dari apa yang tertinggal, sehingga pengotor yang ikut mengendap bersama silika (oksida Fe, Al, Ti) tidak mengganggu, asalkan massanya sama sebelum dan sesudah HF. H₂SO₄ ditambahkan justru untuk menjamin syarat itu: tanpa asam sulfat, sebagian oksida logam dapat berubah menjadi fluorida yang atsiri atau berbeda massanya. Krus platina diperlukan karena HF melarutkan kaca dan porselen.
+:::
+
+**Memilih cara menghilangkan bahan organik.** Pilihan antara pengabuan kering dan destruksi basah adalah contoh baik cara menimbang untung-rugi. Pengabuan kering hampir tidak memakai pereaksi, sehingga blankonya rendah dan sampelnya dapat besar (puluhan gram), hal yang penting untuk unsur renik. Kelemahannya, suhu tinggi menguapkan unsur atsiri, dan sebagian unsur dapat terikat ke dinding krus atau membentuk silikat yang sukar larut kembali. Destruksi basah bekerja pada suhu lebih rendah dan dalam bejana tertutup tidak ada yang lolos, tetapi memakai asam dalam jumlah besar, sehingga kemurnian asam menentukan blanko, dan jumlah sampelnya terbatas (biasanya di bawah 1 g per bejana). Untuk raksa, hanya destruksi basah dalam bejana tertutup yang aman. Untuk kalsium dan magnesium dalam pangan, pengabuan kering sudah sangat memadai dan bahkan menjadi dasar parameter mutu tersendiri, yaitu **kadar abu**.
+
+::: {.contoh}
+**Contoh 14.10 · Kadar abu tepung terigu**
+
+Krus porselen yang sudah dipijarkan sampai bobot tetap: 25,4312 g. Krus + tepung: 30,4318 g. Setelah diarangkan perlahan di atas pembakar, lalu dipijarkan di tanur 550 °C sampai abu putih keabu-abuan dan bobot tetap, krus + abu: 25,4583 g. Hitung kadar abu.
+
+**Perkiraan.** Sampel sekitar 5,0 g; abu sekitar 27 mg; kadar sekitar 0,54 %.
+
+**Penyelesaian.** Sampel = 30,4318 − 25,4312 = 5,0006 g. Abu = 25,4583 − 25,4312 = 0,0271 g. Kadar abu = 0,0271/5,0006 × 100 = **0,54 %**.
+
+**Memahami hasil.** Kadar abu mengukur mineral total sebagai oksida, karbonat, dan fosfat yang tertinggal. Pada tepung terigu angka ini dipakai sebagai petunjuk **tingkat ekstraksi** penggilingan: lapisan dedak kaya mineral, sehingga tepung yang lebih banyak membawa dedak berkadar abu lebih tinggi. Tiga hal kecil menentukan mutu hasil. Pengarangan harus perlahan, karena sampel yang langsung dimasukkan ke tanur panas dapat menyala dan memercikkan partikel. Abu yang masih hitam berarti karbon belum habis, sehingga perlu dibasahi sedikit air atau HNO₃ lalu dipijarkan lagi. Suhu di atas sekitar 600 °C mulai menguapkan sebagian klorida alkali, sehingga kadar abu menjadi terlalu rendah. Dengan 0,0271 g abu dan ketidakpastian penimbangan sekitar ±0,2 mg, ketidakpastian relatifnya sekitar 1 %: sampel 5 g dipilih justru supaya abunya cukup banyak untuk ditimbang.
 :::
 
 ::: {.kuis}
@@ -44,7 +58,7 @@ Cara-cara pemekatan yang umum:
 - **Pertukaran ion**: logam renik ditahan resin kelat lalu dielusi dengan asam (Bab 17).
 
 ::: {.contoh}
-**Contoh 14.8 · Timbal dalam air minum**
+**Contoh 14.11 · Timbal dalam air minum**
 
 Alat yang tersedia mempunyai batas deteksi Pb 5 μg/L dalam larutan ukur. Sebanyak 1,000 L air dipekatkan dengan kopresipitasi pada Fe(OH)₃, endapan dilarutkan dan diencerkan menjadi 10,00 mL, dengan perolehan kembali 95 %. (a) Hitung faktor pemekatan dan batas deteksi metode. (b) Dapatkah metode ini memeriksa kepatuhan terhadap batas Pb 10 μg/L?
 
@@ -53,6 +67,20 @@ Alat yang tersedia mempunyai batas deteksi Pb 5 μg/L dalam larutan ukur. Sebany
 **Penyelesaian.** (a) *F* = 0,95 × 1000/10,00 = **95**; batas deteksi metode = 5/95 = **0,053 μg/L**. (b) Ya. Tanpa pemekatan, batas deteksi (5 μg/L) terlalu dekat dengan batas 10 μg/L untuk penilaian yang dapat dipercaya; sesudah pemekatan, sampel pada 10 μg/L memberi 950 μg/L dalam larutan ukur, jauh di atas batas deteksi dan batas penentuan alat.
 
 **Memahami hasil.** Pemekatan menurunkan batas deteksi, tetapi tidak gratis: kontaminasi dari pereaksi (besi, asam) dan wadah ikut dipekatkan, sehingga **blanko** menjadi sangat penting, dan *R*A harus diukur karena kesalahan kecil di sini terbawa ke hasil akhir. Batas deteksi metode yang sebenarnya sering ditentukan oleh variasi blanko, bukan oleh alat.
+:::
+
+**Batas deteksi metode sesudah pemekatan.** Contoh 14.11 memberi batas deteksi metode 0,053 μg/L dengan membagi batas deteksi alat dengan *F*. Itu hanya benar bila blanko prosedur bersih. Pada analisis renik yang sebenarnya, besi, asam, air, dan wadah membawa sedikit timbal, dan jumlah itu berubah-ubah dari satu blanko ke blanko lain. Batas deteksi metode yang jujur dihitung dari **simpangan baku blanko prosedur**, yaitu blanko yang menjalani seluruh langkah pemekatan, bukan dari blanko alat.
+
+::: {.contoh}
+**Contoh 14.12 · Ketika blanko, bukan alat, yang membatasi**
+
+Pada prosedur Contoh 14.11, tujuh blanko prosedur (1 L air murni yang dipekatkan dengan cara sama) memberi Pb dalam larutan ukur rata-rata 4,0 μg/L dengan simpangan baku 3,0 μg/L. (a) Hitung batas deteksi metode memakai 3*s* blanko. (b) Bandingkan dengan 0,053 μg/L dari Contoh 14.11. (c) Berapa yang harus dikurangkan dari hasil setiap sampel?
+
+**Perkiraan.** 3 × 3 = 9 μg/L dalam larutan ukur, hampir dua kali batas deteksi alat; dibagi 95 ≈ 0,09 μg/L.
+
+**Penyelesaian.** (a) Batas deteksi dalam larutan ukur = 3 × 3,0 = 9,0 μg/L; dalam sampel = 9,0/95 = **0,095 μg/L**. (b) Hampir dua kali lebih buruk dari perkiraan yang hanya memakai alat (0,053 μg/L). (c) Blanko rata-rata setara 4,0/95 = **0,042 μg/L** dalam sampel, dan nilai ini dikurangkan dari setiap hasil.
+
+**Memahami hasil.** Membeli alat yang sepuluh kali lebih peka tidak akan menurunkan batas deteksi metode ini sama sekali, karena yang membatasi adalah **variasi kontaminasi**. Perbaikannya ada di tempat lain: asam yang lebih murni, wadah yang dicuci asam, pengendap pembawa dengan Pb lebih sedikit, dan ruang kerja yang bersih. Ini pelajaran umum analisis renik: setelah pemekatan, musuh utama analis bukan lagi alat yang kurang peka, tetapi timbal, seng, atau besi yang masuk dari lingkungannya sendiri.
 :::
 
 ::: {.kuis}
@@ -74,7 +102,7 @@ $$q = \frac{V_1}{V_1 + D V_2}, \qquad q_n = q^n \qquad \text{(14.6)}$$
 dengan *qₙ* fraksi yang tersisa setelah *n* kali kesetimbangan dengan fase 2 yang baru. Persamaan sederhana ini mengatur ekstraksi, kristalisasi bertingkat, dan banyak lagi; Bab 16 memakainya untuk ekstraksi, dan Bab 15 serta 18 memakai bentuk lanjutnya.
 
 ::: {.contoh}
-**Contoh 14.9 · Mengulang tidak sama dengan memurnikan**
+**Contoh 14.13 · Mengulang tidak sama dengan memurnikan**
 
 Dua zat A (*D* = 10) dan B (*D* = 0,10), masing-masing 1 mmol, terbagi antara fase 1 dan fase 2 dengan volume sama. (a) Hitung fraksi A dan B yang berpindah ke fase 2 setelah 1, 2, 3, dan 5 kali kesetimbangan dengan fase 2 yang baru (fase-fase 2 digabung). (b) Bagaimana kemurnian A dalam gabungan fase 2 setelah 1 dan 3 kali?
 
@@ -92,6 +120,24 @@ Dua zat A (*D* = 10) dan B (*D* = 0,10), masing-masing 1 mmol, terbagi antara fa
 (b) Kemurnian A = A/(A + B): satu kali 0,909/(0,909 + 0,091) = **90,9 %**; tiga kali 0,9992/(0,9992 + 0,2487) = **80,1 %**.
 
 **Memahami hasil.** Mengulang ekstraksi menaikkan *R*A mendekati satu, tetapi pengganggu yang sedikit demi sedikit ikut terambil terus bertambah, sehingga **kemurnian turun**. Untuk mendapat keduanya sekaligus, pemisahan harus disusun lain: fase 2 yang membawa A dicuci lagi dengan fase 1 yang baru untuk mengembalikan B, dan seterusnya. Pola "ambil lalu cuci" yang diulang berkali-kali inilah ekstraksi lawan arus, dan dalam bentuk yang berkesinambungan, kromatografi. Curie mengerjakan hal yang sama dengan kristal: setiap fraksi kristal dilarutkan lagi dan dikristalkan ulang, sedangkan setiap larutan induk digabung dengan fraksi tetangganya.
+:::
+
+::: {.contoh}
+**Contoh 14.14 · Berapa tahap yang diperlukan Curie?**
+
+Andaikan setiap kristalisasi memperkaya perbandingan Ra/Ba di dalam kristal dengan faktor α dibandingkan larutannya (α adalah faktor pemisahan satu tahap). Berapa tahap ideal diperlukan untuk menaikkan perbandingan Ra/Ba seribu kali dan sejuta kali, untuk α = 1,1; 1,5; dan 2,0?
+
+**Perkiraan.** Setiap tahap mengalikan perbandingan dengan α, sehingga setelah *n* tahap faktornya αⁿ. Untuk α = 2, 2¹⁰ ≈ 1000, jadi sekitar 10 tahap. Untuk α = 1,1, ln 1000/0,095 ≈ 70 tahap.
+
+**Penyelesaian.** *n* = log (pengayaan)/log α:
+
+| α | 10³ kali | 10⁶ kali |
+|---|---|---|
+| 1,1 | 72,5 | 145 |
+| 1,5 | 17,0 | 34,1 |
+| 2,0 | 10,0 | 19,9 |
+
+**Memahami hasil.** Jumlah tahap bergantung pada **logaritma** pengayaan yang diinginkan, tetapi berbanding terbalik dengan log α, sehingga sangat peka terhadap α yang mendekati satu: ketika α turun dari 2,0 ke 1,1, jumlah tahap naik lebih dari tujuh kali. Angka ini adalah tahap **ideal**. Dalam kenyataan, setiap kristalisasi tidak mencapai kesetimbangan sempurna, dan Curie harus mengolah berton-ton bijih karena kadar radium dalam bijihnya hanya berorde sepersepuluh juta bagian, sehingga tahap-tahap itu harus disusun bertingkat agar radium tidak terbuang di larutan induk. Rumus yang sama muncul lagi sebagai persamaan Fenske untuk distilasi (Bab 15) dan sebagai jumlah pelat teoretis pada kromatografi (Bab 18).
 :::
 
 ::: {.otak}
@@ -134,6 +180,7 @@ Perhatikan juga apa yang terjadi bila dua zat dipisahkan dengan satu tahap: perb
 - Penguapan (SiF₄, CO₂, NH₃, hidrida), pengabuan kering dan basah, sublimasi.
 - Pemekatan: *F* = *R*A*V*sampel/*V*akhir; batas deteksi metode = batas alat/*F*; blanko menjadi penting.
 - Distribusi: *q* = *V*₁/(*V*₁ + *DV*₂), *qⁿ* setelah *n* tahap; mengulang menaikkan perolehan tetapi bukan kemurnian; satu tahap memperkaya paling banyak *D*A/*D*B; pemisahan zat yang mirip memerlukan banyak tahap bertingkat.
+- Pemisahan menambah risiko: tahap berurutan mengalikan perolehan kembali; pencucian dan pengendapan ulang mengikuti matematika yang sama dengan ekstraksi; setelah pemekatan, blanko prosedur (bukan alat) sering menentukan batas deteksi; jumlah tahap ideal *n* = log (pengayaan)/log α.
 :::
 
 ::: {.terapan}

@@ -47,3 +47,23 @@ for n in (1,2,3,5):
 for n in (1,3):
     qa=q(10)**n; qb=q(0.1)**n; print('kemurnian A di fase 2 (A:B=1:1)',(1-qa)/((1-qa)+(1-qb)))
 print('Martin-Synge 1 extraction with D10 vs 5 x V/5',1-q(10,1), 1-q(10,0.2)**5)
+
+# ===== Pendalaman (remake) =====
+import math
+print('--- pencucian endapan: endapan basah menahan 1,0 mL larutan induk; pengotor 0,10 M')
+Vr=1.0
+for (n,v) in [(1,30),(3,10),(6,5)]:
+    q=Vr/(Vr+v); print(n,v,'sisa fraksi',q**n,'mmol tersisa',0.10*Vr*q**n)
+print('--- dua tahap: R dan S berlipat')
+RA=[0.98,0.97]; RI=[0.02,0.05]
+print('RA',RA[0]*RA[1],'RI',RI[0]*RI[1],'S',RI[0]*RI[1]/(RA[0]*RA[1]))
+print('--- pengendapan ulang: 3 % Mg terjerap tiap kali (anggap sebanding)')
+f=0.03; print('sekali',f,'dua kali',f*f)
+print('--- Curie: faktor pengayaan per tahap alpha; jumlah tahap untuk mengayakan 1e3, 1e6')
+for a in [1.1,1.5,2.0]:
+    print(a, math.log(1e3)/math.log(a), math.log(1e6)/math.log(a))
+print('--- kadar abu tepung: krus 25,4312; krus+sampel 30,4318; krus+abu 25,4583')
+m=30.4318-25.4312; abu=25.4583-25.4312; print('sampel',m,'abu',abu,'%',abu/m*100)
+print('--- LOD metode dari blanko: s_blanko larutan ukur 0,30 ug/L, rata 0,80; F=95')
+sb=0.30; F=95; print('LOD larutan ukur 3s',3*sb,'LOD metode',3*sb/F, 'blanko setara sampel',0.80/F)
+print('LOD alat 5/95',5/95)

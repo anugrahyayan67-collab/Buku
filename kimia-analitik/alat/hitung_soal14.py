@@ -49,6 +49,7 @@ q('Metode yang sama dipakai untuk sampel dengan Co/Ni = 0,5. Berapa galatnya? Ap
 q('Pemisahan tidak gratis. Sebutkan tiga "biaya" yang ditambahkan setiap langkah pemisahan, sehingga analis hanya memisahkan bila perlu.', 'waktu dan pereaksi; kehilangan analit (*R*A < 1); kontaminasi dari pereaksi dan peralatan; tambahan ketidakpastian dari setiap langkah')
 q('Sebutkan tiga alasan lain, selain gangguan, mengapa analis memisahkan analit dari matriksnya.', 'memekatkan analit di bawah batas deteksi; menyesuaikan bentuk/pelarut dengan alat ukur (mis. dari tanah ke larutan); membuang matriks yang merusak alat atau mengubah kepekaan (efek matriks)')
 
+q('Hasil analisis Na dalam larutan berkadar garam tinggi berubah dari 12,0 mg/L (tanpa pengenceran) menjadi 14,6 mg/L setelah diencerkan lima kali lalu hasilnya dikalikan lima. Apa yang ditunjukkan data ini, dan bagaimana mengatasinya tanpa pemisahan?', 'ada efek matriks yang menekan sinyal (hasil bergantung pada pengenceran); atasi dengan adisi standar atau baku dengan matriks yang disamakan, atau encerkan sampai hasil tidak berubah lagi')
 sub('Faktor perolehan kembali dan faktor pemisahan')
 QA0,QI0,QA,QI=10.00,250.0,9.85,0.40
 RA,RI=QA/QA0,QI/QI0; SIA=RI/RA; kk=0.010
@@ -62,6 +63,10 @@ q('Kepekaan metode terhadap pengganggu 2 % kepekaan terhadap analit, dan penggan
 q('Mengapa perolehan kembali analit yang mendekati 1 sama penting dengan perolehan kembali pengganggu yang mendekati 0?', 'galat total = (*R*A − 1) + *S*I,A·(kepekaan relatif)·(*Q*I/*Q*A); kehilangan analit dan sisa pengganggu sama-sama masuk ke hasil')
 q('Dua galat dalam persamaan (14.3) dapat saling meniadakan. Mengapa analis tidak boleh mengandalkan pembatalan semacam itu?', 'kedua suku bergantung pada sampel (jumlah pengganggu, matriks) yang berbeda tiap kali; pembatalan pada satu sampel tidak berulang pada sampel lain')
 
+RA=0.96*0.95*0.99; RI=0.05*0.10*0.20
+q('Prosedur terdiri atas tiga tahap dengan *R*A 0,96; 0,95; 0,99 dan *R*I 0,05; 0,10; 0,20. Hitung *R*A, *R*I, dan *S*I,A total. Bila *k*I*C*I°/*C*A° = 50, berapa galat totalnya?', f'*R*A = {f(RA,3)}; *R*I = {e(RI)}; *S* = {e(RI/RA)}; *E* = {f((RA-1)*100,1)} % + {f(RI/RA*50*100,2)} % = {f(((RA-1)+RI/RA*50)*100,1)} %', key='bertahap')
+q('Pedoman validasi menerima perolehan kembali 80–110 % untuk kadar 1 ppm, tetapi 98–102 % untuk kadar 10 %. Jelaskan mengapa.', 'pada kadar renik, kehilangan atau kontaminasi beberapa mikrogram (wadah, pereaksi, endapan) sudah merupakan bagian besar analit, dan ketidakpastian pengukurannya sendiri besar; pada kadar tinggi kehilangan yang sama tidak berarti')
+print('bertahap',RA,RI)
 sub('Menggolongkan pemisahan menurut sifat yang dimanfaatkan')
 q('Untuk setiap pemisahan berikut, sebutkan sifat yang dimanfaatkan dan apakah pemisahan itu berbasis kesetimbangan atau laju: (a) penyaringan BaSO₄; (b) ekstraksi I₂ ke heksana; (c) sentrifugasi sel darah; (d) distilasi etanol; (e) dialisis.', '(a) ukuran/kelarutan, kesetimbangan (kelarutan) lalu mekanis; (b) distribusi antara dua pelarut, kesetimbangan; (c) massa jenis dan ukuran, laju; (d) keatsirian, kesetimbangan uap–cair; (e) ukuran molekul terhadap pori, laju difusi')
 q('Pilih pemisahan yang cocok: (a) Hg dari limbah organik; (b) protein dari garam; (c) ion Fe³⁺ dari Ni²⁺ dalam larutan; (d) minyak atsiri dari daun.', '(a) penguapan/uap dingin setelah reduksi, atau destruksi tertutup; (b) dialisis/ultrafiltrasi (ukuran); (c) pengendapan hidroksida pada pH terkendali atau ekstraksi; (d) distilasi uap')
@@ -79,6 +84,9 @@ q('Partikel endapan diperkecil diameternya sepuluh kali (dari 10 µm ke 1 µm). 
 q('Kertas saring "bebas abu" dipakai untuk gravimetri. Mengapa "bebas abu", dan mengapa kertas saring tidak dipakai untuk endapan AgCl yang harus dikeringkan pada 110 °C saja?', 'kertas dibakar habis bersama endapan sehingga abunya tidak menambah massa; AgCl tidak dipijarkan (terurai/tereduksi oleh karbon kertas), jadi dipakai cawan saring kaca masir atau porselen berpori yang massanya tetap')
 q('Larutan untuk analisis logam jejak disaring melalui membran 0,45 µm. Jelaskan mengapa hasil yang disebut "terlarut" sebenarnya didefinisikan oleh prosedur.', 'koloid dan partikel halus < 0,45 µm ikut lolos dan terhitung "terlarut"; batas 0,45 µm adalah kesepakatan operasional, bukan batas fisika antara larut dan tidak larut')
 
+Vr=0.50; q1=Vr/(Vr+20); q4=(Vr/(Vr+5))**4
+q('Endapan basah menahan 0,50 mL larutan induk. Bandingkan fraksi pengotor yang tersisa bila endapan dicuci dengan 20 mL sekaligus dan dengan 4 × 5 mL. Mengapa pencucian tidak mengurangi pengotor yang terperangkap di dalam kristal?', f'sekali: {e(q1)}; 4 × 5 mL: {e(q4)} ({f(q1/q4,0)} kali lebih bersih); pencuci hanya mencapai larutan di permukaan dan pori, bukan ion yang terperangkap di kisi kristal', key='cuci')
+print('cuci',q1,q4)
 sub('Pemisahan dengan pengendapan: mengatur pH dan pengendap')
 KFe=2e-39; KNi=6e-16
 def pHs(K,c,n): return 14+L((K/c)**(1/n))
@@ -91,6 +99,7 @@ q('Mg²⁺ diendapkan sebagai Mg(OH)₂ (*K*sp 7,1 × 10⁻¹²). Hitung [Mg²�
 q('Bagaimana kromium dapat dipisahkan dari besi dengan NaOH berlebih ditambah H₂O₂?', 'Cr(III) dioksidasi menjadi kromat CrO₄²⁻ yang larut dalam basa, sedangkan Fe(OH)₃ tetap mengendap; kelebihan H₂O₂ diuraikan dengan pendidihan')
 q('Mengapa hasil perhitungan jendela pH dari *K*sp hanya menjadi titik awal, bukan jaminan pemisahan?', 'kopresipitasi/adsorpsi pada endapan gelatinus, pembentukan kompleks hidrokso dan kompleks lain, kekuatan ion, laju pengendapan, dan nilai *K*sp yang berbeda antar-sumber dan bentuk endapan')
 
+q('Pada pengendapan pertama Fe(OH)₃, 4,0 % Mn²⁺ ikut terseret. Bila jumlah yang terseret sebanding dengan konsentrasinya di larutan, berapa persen Mn semula yang tersisa pada endapan setelah dua dan tiga kali pengendapan?', f'{f(0.04**2*100,2)} %; {f(0.04**3*100,4)} %')
 sub('Pengendapan sulfida dan hidroksida yang terkendali')
 KK=1.24e-21
 def S2(h): return KK*0.10/h**2
@@ -103,6 +112,8 @@ q('Pb²⁺ dan Ni²⁺ masing-masing 0,010 M dalam HCl dengan pH 0,30, dijenuhka
 q('Mengapa CuS, PbS, dan CdS diendapkan dari HCl encer (pH ≈ 0,5), sedangkan ZnS, NiS, CoS, dan MnS baru mengendap dalam larutan amonia/amonium sulfida?', 'sulfida golongan pertama punya *K*sp sangat kecil sehingga [S²⁻] yang kecil dalam asam sudah cukup; golongan kedua punya *K*sp jauh lebih besar dan perlu [S²⁻] yang hanya tercapai pada pH tinggi ([S²⁻] ∝ [H⁺]⁻²)')
 q('Jelaskan bagaimana urea dipakai untuk mengendapkan Al(OH)₃ atau Fe(OH)₃ secara homogen.', 'urea terhidrolisis perlahan saat dipanaskan (CO(NH₂)₂ + 3H₂O → CO₂ + 2NH₄⁺ + 2OH⁻), sehingga pH naik merata dan endapan tumbuh lambat, padat, dan mudah disaring')
 
+q('Mengapa ZnS dapat ditemukan pada endapan CuS yang dibiarkan semalam dalam larutan H₂S pada pH 0,5, padahal perhitungan *K*sp menyatakan ZnS tidak mengendap? Bagaimana mencegahnya?', 'pengendapan susulan: larutan sedikit lewat jenuh terhadap ZnS dan permukaan CuS menjadi tempat tumbuh inti ZnS; saring segera setelah pengendapan, jangan dicerna lama')
+q('Bagaimana Cd dapat dipisahkan dari Cu sebagai sulfida padahal keduanya mengendap pada pH yang sama? Jelaskan dengan *K*f dan *K*sp.', 'tambahkan sianida berlebih dalam amonia: Cu terikat sangat kuat sebagai Cu(CN)₄³⁻ sehingga [Cu⁺] bebas di bawah batas *K*sp Cu₂S; kompleks sianida Cd lemah sehingga CdS tetap mengendap')
 sub('Penguapan, sublimasi, dan pembentukan zat atsiri')
 w0=21.3374-20.8650; w1=20.8771-20.8650
 q('Cawan platina kosong 20,8650 g. Setelah residu silika tak murni dari 0,7500 g batuan dipijarkan, massa 21,3374 g. Setelah diuapkan dengan HF + H₂SO₄ dan dipijarkan lagi: 20,8771 g. Hitung % SiO₂ dalam batuan.', f'SiO₂ = {f(w0-w1,4)} g = {f((w0-w1)/0.75*100,2)} %', key='silika')
@@ -112,6 +123,9 @@ ash=0.0418/3.1250*100
 q('Abu 3,1250 g daun setelah pengabuan kering pada 550 °C adalah 0,0418 g. Hitung kadar abu. Sebutkan dua unsur yang mungkin hilang pada pengabuan kering ini.', f'{f(ash,2)} %; Hg, As, Se, Cd, Pb (sebagian), dan halogen dapat menguap')
 q('Iodin dapat dimurnikan dengan sublimasi. Sifat apa yang membuat sublimasi mungkin, dan mengapa teknik ini jarang dipakai untuk pemisahan kuantitatif?', 'tekanan uap padatan cukup tinggi di bawah titik leleh; hanya sedikit zat yang memiliki sifat ini, dan kehilangan/penempelan pada dinding sulit dikendalikan secara kuantitatif')
 
+ab=(31.2240-31.2011)/(36.2318-31.2011)*100
+q('Krus kosong 31,2011 g; krus + susu bubuk 36,2318 g; krus + abu 31,2240 g. Hitung kadar abu, dan sebutkan satu akibat bila suhu tanur dinaikkan ke 800 °C.', f'{f(ab,2)} %; sebagian klorida alkali menguap sehingga kadar abu terlalu rendah')
+print('abu',ab)
 sub('Pemisahan sebagai pemekatan')
 R,Vs,Vf=0.92,500.0,5.00; F=R*Vs/Vf
 q('Cd dalam 500,0 mL air laut dipekatkan dengan kolom penukar ion lalu dielusi menjadi 5,00 mL; perolehan kembali 92 %. Hitung faktor pemekatan. Bila batas deteksi alat 0,20 µg/L, berapa batas deteksi metode untuk air laut?', f'*F* = {f(F,0)}; {f(0.20/F,4)} µg/L', key='pekat')
@@ -121,6 +135,8 @@ blank=0.050*Vs/Vf
 q('Pereaksi untuk prosedur pemekatan 500,0 mL → 5,00 mL ternyata membawa Cd 0,050 ng per mL sampel yang diolah. Berapa kontribusi blanko dalam ekstrak (ng/mL)? Apa pelajarannya?', f'{f(blank,1)} ng/mL = {f(blank,1)} µg/L dalam ekstrak; kontaminasi ikut dipekatkan dengan faktor yang sama, jadi blanko prosedur harus diukur dan pereaksi harus sangat murni')
 q('Jelaskan prinsip kopresipitasi pengumpul (mis. jejak Pb dikumpulkan dengan sedikit Fe(OH)₃).', 'analit jejak terlalu encer untuk mengendap sendiri; endapan pengumpul yang dibuat sengaja menyerap/menjebak analit, lalu dilarutkan dalam volume kecil sehingga analit terpekatkan')
 
+lod=3*1.2/((0.92*500/5))
+q('Pada prosedur pemekatan dengan *F* = 92, simpangan baku blanko prosedur dalam larutan ukur 1,2 μg/L, sedangkan batas deteksi alat 2,0 μg/L. Hitung batas deteksi metode menurut blanko dan menurut alat. Mana yang membatasi?', f'blanko: {f(3*1.2,1)}/92 = {f(3*1.2/92,3)} μg/L; alat: {f(2.0/92,3)} μg/L; blanko yang membatasi', key='blanko')
 sub('Satu gambaran untuk semua pemisahan: kesetimbangan dan perpindahan')
 D,V1,V2=5.0,50.0,25.0; qq=V1/(V1+D*V2)
 n=math.ceil(math.log(0.001)/math.log(qq))
@@ -133,6 +149,9 @@ q('Bandingkan satu ekstraksi 100 mL dengan empat ekstraksi 25 mL untuk *D* = 4 d
 q('Mengapa ekstraksi berulang tidak dapat memisahkan dua zat yang *D*-nya sama, berapa pun banyaknya pengulangan?', 'kedua zat terbagi dengan perbandingan yang sama pada setiap langkah; nisbah keduanya di setiap fase tetap sama dengan nisbah awal, sehingga faktor pemisahan = 1')
 q('Apa gagasan kunci Martin dan Synge yang membuat ekstraksi lawan arus berkembang menjadi kromatografi?', 'membuat satu fase diam (ditahan pada padatan) dan fase lain mengalir terus, sehingga ratusan sampai ribuan langkah kesetimbangan terjadi berurutan di dalam satu kolom')
 
+import math as _m
+nt=[_m.log(1e4)/_m.log(a) for a in (1.05,1.2)]
+q('Berapa tahap ideal diperlukan untuk memperkaya perbandingan dua zat sepuluh ribu kali bila faktor pemisahan per tahap 1,05 dan 1,20?', f'{f(nt[0],0)} tahap; {f(nt[1],1)} tahap', key='tahap')
 NOTE='> Data: *K*sp dan tetapan asam dari Lampiran B–C (25 °C); massa atom dari Lampiran A; *g* = 9,81 m/s²; RCF = 1,118 × 10⁻⁵ *r* (cm) × rpm². Soal bertanda **[P]** dibahas di akhir bab.'
 lines=[]
 for i,(t,qs) in enumerate(S):
