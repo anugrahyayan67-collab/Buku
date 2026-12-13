@@ -57,6 +57,10 @@ $$\text{R–SO}_3^-\text{H}^+ + \text{Na}^+ \rightleftharpoons \text{R–SO}_3^-
 
 **Kapasitas** resin adalah jumlah gugus penukar per satuan massa resin kering (meq/g) atau per satuan volume resin yang mengembang di kolom (meq/mL atau eq/L). Untuk resin sulfonat X8, kapasitas teoretis dapat dihitung dari strukturnya: 100 g kopolimer berisi 92 g stirena (0,883 mol) dan 8 g DVB. Bila setiap cincin stirena membawa satu gugus –SO₃H (tambahan massa 80,06 g/mol), massa resin menjadi 170,7 g dan kapasitasnya 883 mmol/170,7 g = 5,17 meq/g. Resin komersial biasanya sekitar 4,8–5,0 meq/g kering, dan sekitar 1,8–2,0 meq/mL dalam keadaan mengembang di kolom.
 
+Mengapa butiran resin mengembang, dan mengapa tautan silang mengubah selektivitas? Bayangkan butiran sebagai kantong yang sangat pekat: gugus sulfonat dan ion lawannya mencapai beberapa mol per liter air di dalam butiran, jauh lebih pekat daripada larutan di luar. Air terdorong masuk karena alasan yang sama dengan osmosis (subbab 17.8), dan jaringan polimer meregang sampai gaya elastisnya mengimbangi tekanan osmotik di dalam. Resin dengan tautan silang sedikit mengembang banyak, ruang di dalamnya encer dan longgar, dan ion bergerak hampir seperti di air biasa; perbedaan antara ion kecil dan besar pun kecil. Resin dengan tautan silang banyak kaku, ruang dalamnya sempit, dan ion yang selubung airnya besar harus "membayar" untuk masuk; itulah sebabnya selektivitas antara Na⁺, K⁺, dan Cs⁺ makin tajam pada resin X12–X16 tetapi laju pertukarannya makin lambat. Tidak ada resin yang terbaik untuk semua keperluan; yang ada adalah tawar-menawar antara selektivitas, laju, dan kekuatan mekanis.
+
+Dua jenis resin lain penting bagi analis. **Resin makropori** dibuat dengan menambahkan pelarut yang tidak melarutkan polimer saat polimerisasi, sehingga butiran berisi saluran permanen berukuran puluhan nanometer; resin ini tidak bergantung pada pengembangan untuk dimasuki ion, tahan terhadap perubahan pelarut, dan cocok untuk ion organik besar. **Resin kelat** membawa gugus pengompleks, misalnya asam iminodiasetat –CH₂N(CH₂COO⁻)₂ pada resin yang dijual dengan nama Chelex 100. Gugus ini adalah "separuh EDTA" yang ditempelkan pada polimer, sehingga selektivitasnya mengikuti tetapan pembentukan kompleks, bukan muatan: Cu²⁺, Ni²⁺, dan Pb²⁺ ditahan ribuan kali lebih kuat daripada Ca²⁺ dan Mg²⁺, dan Na⁺ hampir tidak ditahan. Seperti EDTA, kekuatan ikatnya bergantung pada pH; pada pH di bawah sekitar 2 gugus karboksilatnya terprotonasi dan logam dilepas.
+
 <!-- GAMBAR NANTI: struktur resin PS-DVB: rantai polistirena, jembatan DVB, gugus –SO₃⁻ dengan ion lawan H⁺/Na⁺ yang bergerak di dalam butiran yang mengembang -->
 
 ::: {.contoh}
@@ -69,6 +73,25 @@ Sebanyak 1,000 g resin penukar kation kering dalam bentuk H⁺ dimasukkan ke kol
 **Penyelesaian.** H⁺ yang dilepaskan = 48,60 × 0,1000 = 4,860 mmol = 4,860 meq. Kapasitas = 4,860 meq/1,000 g = **4,86 meq/g**, atau 94 % dari nilai teoretis.
 
 **Memahami hasil.** Selisihnya masuk akal: tidak semua cincin tersulfonasi, sebagian cincin adalah DVB, dan resin "kering" masih menyimpan sedikit air. Cara ini sekaligus menunjukkan inti pertukaran ion: Na⁺ masuk dan H⁺ keluar dalam jumlah ekuivalen yang sama, sehingga cukup satu titrasi asam basa untuk mengukur kapasitas. Untuk resin anion dalam bentuk OH⁻, dielusi dengan NaCl, eluatnya dititrasi dengan HCl.
+:::
+
+::: {.contoh}
+**Contoh 17.2 · Kapasitas resin asam lemah bergantung pada pH**
+
+Resin karboksilat (akrilat) memiliki kapasitas total 4,0 meq/mL dan pKa semu gugus –COOH di dalam resin sekitar 6,0. Hitung kapasitas yang benar-benar dapat dipakai untuk menukar Na⁺ pada pH 4, 5, 6, 7, dan 8.
+
+**Rencana.** Hanya gugus –COO⁻ yang dapat memegang Na⁺. Fraksi gugus yang terion mengikuti persamaan Henderson–Hasselbalch yang sama dengan asam lemah biasa (subbab 5.6): α = 1/(1 + 10^(pKa − pH)).
+
+**Perkiraan.** Pada pH = pKa separuh gugus terion: 2,0 meq/mL. Dua satuan pH di bawahnya hanya sekitar 1 %.
+
+**Penyelesaian.**
+
+| pH | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|
+| fraksi terion | 0,0099 | 0,091 | 0,50 | 0,91 | 0,99 |
+| kapasitas efektif (meq/mL) | 0,040 | 0,36 | 2,0 | 3,6 | 3,96 |
+
+**Memahami hasil.** Resin asam lemah praktis "mati" pada pH 4 dan hampir penuh pada pH 8. Sifat yang tampak sebagai kelemahan ini justru dimanfaatkan: resin karboksilat bentuk H⁺ sangat mudah diregenerasi dengan asam yang hanya sedikit berlebih, karena H⁺ adalah ion yang paling disukainya (gugus –COOH tidak terion). Resin sulfonat sebaliknya hampir tidak membedakan H⁺ dari Na⁺, sehingga regenerasinya memerlukan asam jauh berlebih. Pilihan antara resin asam kuat dan asam lemah adalah pilihan antara kapasitas yang tidak bergantung pada pH dan regenerasi yang hemat. Angka pKa "semu" ini juga tidak setetap pKa asam asetat: makin banyak gugus yang sudah terion, makin sulit gugus berikutnya melepas H⁺ karena tolakan muatan di sekitarnya, sehingga kurva titrasi resin lebih landai daripada kurva asam lemah biasa.
 :::
 
 ::: {.kuis}
@@ -99,7 +122,7 @@ $$D_\text{v} = \frac{[\text{A}]_\text{r}}{[\text{A}]} = K_\text{E}^\text{A}\left
 dengan *z* muatan ion. Untuk ion bermuatan satu dengan eluen bermuatan satu, *D*v berbanding terbalik dengan [E]: eluen sepuluh kali lebih pekat menurunkan *D*v sepuluh kali. Untuk ion bermuatan dua, *D*v berbanding terbalik dengan [E]²: penurunan **seratus** kali. Inilah kunci yang membuat pertukaran ion begitu mudah dikendalikan: dengan sekadar mengubah konsentrasi eluen, ion bermuatan tinggi dapat dibuat "terkunci" di resin atau dilepas seluruhnya.
 
 ::: {.contoh}
-**Contoh 17.2 · Pengaruh konsentrasi eluen**
+**Contoh 17.3 · Pengaruh konsentrasi eluen**
 
 Resin sulfonat dengan *Q* = 1,8 meq/mL dipakai dengan eluen HCl. (a) Hitung *D*v untuk Na⁺ dan K⁺ pada HCl 0,10 M dan 1,0 M. (b) Untuk Ca²⁺, *D*v = 500 pada HCl 0,10 M. Berapa *D*v pada 0,20 M dan 1,0 M?
 
@@ -108,6 +131,26 @@ Resin sulfonat dengan *Q* = 1,8 meq/mL dipakai dengan eluen HCl. (a) Hitung *D*v
 **Penyelesaian.** (a) Dengan persamaan (17.1) dan (17.2): pada HCl 0,10 M, *D*v(Na) = 1,57 × 1,8/0,10 = **28,3** dan *D*v(K) = 2,28 × 1,8/0,10 = **41,1**. Pada HCl 1,0 M: **2,83** dan **4,11**. (b) *D*v ∝ 1/[H⁺]²: pada 0,20 M, 500 × (0,10/0,20)² = **125**; pada 1,0 M, 500 × (0,10/1,0)² = **5,0**.
 
 **Memahami hasil.** Perbandingan *D*v(K)/*D*v(Na) = 1,45 tidak bergantung pada konsentrasi eluen: konsentrasi eluen hanya menggeser kedua ion bersama-sama, sedangkan **selektivitas** ditentukan resin. Untuk ion bermuatan berbeda, keadaannya lain: Ca²⁺ yang pada HCl 0,10 M ditahan 18 kali lebih kuat daripada Na⁺ hanya ditahan 1,8 kali lebih kuat pada HCl 1,0 M. Pengaruh muatan ini disebut **elektroselektivitas**, dan akan muncul lagi ketika kita meregenerasi pelunak air.
+:::
+
+Persamaan (17.2) berlaku bila analit renik. Pada pelunak air dan dalam tanah, kedua ion hadir dalam jumlah sebanding, dan kita perlu kurva lengkap: berapa bagian resin yang ditempati Ca²⁺ bila larutan berisi campuran Ca²⁺ dan Na⁺ dengan perbandingan tertentu. Kurva ini disebut **isoterm pertukaran**. Nyatakan komposisi dengan **fraksi ekuivalen**: *x* bagian dari muatan positif di larutan yang dibawa Ca²⁺, dan *y* bagian dari kapasitas resin yang ditempati Ca²⁺. Dengan *C* normalitas total larutan (eq/L) dan *Q* kapasitas resin (eq/L), persamaan (17.1) yang ditulis untuk Ca²⁺ dan Na⁺ menjadi:
+
+$$\frac{y}{(1-y)^2} = K_\text{Na}^\text{Ca}\,\frac{Q}{C}\,\frac{x}{(1-x)^2} \qquad \text{(17.3)}$$
+
+Faktor *Q*/*C* inilah elektroselektivitas dalam bentuk paling jelas: makin encer larutan, makin besar *Q*/*C*, dan makin kuat resin memihak ion bermuatan dua, walaupun *K* tidak berubah sedikit pun.
+
+::: {.contoh}
+**Contoh 17.4 · Isoterm Ca–Na dalam air sadah dan dalam air garam**
+
+Untuk resin sulfonat dengan *Q* = 1,9 eq/L dan *K*ᶜᵃ_Na ≈ 5,2/2,0 = 2,6, hitung *y* (fraksi resin yang ditempati Ca²⁺) bila (a) larutan berisi 0,010 eq/L kation dengan *x* = 0,05 dan *x* = 0,50 (air sadah encer); (b) larutan berisi 1,7 eq/L kation (air garam regenerasi) dengan *x* = 0,01, 0,05, dan 0,50. (c) Hitung faktor pemisahan α = *y*(1 − *x*)/[*x*(1 − *y*)] untuk *x* = 0,05 pada kedua konsentrasi.
+
+**Rencana.** Ruas kanan persamaan (17.3) dapat dihitung; *y* dicari dari ruas kiri secara numerik (atau dengan rumus kuadrat).
+
+**Perkiraan.** Pada (a), *Q*/*C* = 190, sehingga ruas kanan sangat besar dan *y* mendekati 1. Pada (b), *Q*/*C* ≈ 1,1, sehingga resin hanya sedikit memihak Ca²⁺.
+
+**Penyelesaian.** (a) Untuk *x* = 0,05: ruas kanan = 2,6 × 190 × 0,05/0,95² = 27,4, dan *y* = **0,83**. Untuk *x* = 0,50: *y* = **0,97**. (b) Dengan *Q*/*C* = 1,12: *x* = 0,01 memberi *y* = **0,028**; *x* = 0,05 memberi *y* = **0,12**; *x* = 0,50 memberi *y* = **0,66**. (c) α = **90** dalam air encer dan **2,7** dalam air garam.
+
+**Memahami hasil.** Dalam air sadah encer, larutan yang muatannya hanya 5 % dibawa Ca²⁺ sudah membuat 83 % resin berisi Ca²⁺: resin "menyedot" kalsium, dan itulah mengapa air yang keluar dari pelunak hampir bebas kesadahan sampai resin hampir jenuh. Dalam air garam, larutan dengan 5 % Ca²⁺ hanya menyisakan 12 % resin sebagai Ca²⁺: Na⁺ pekat menang. Faktor pemisahan turun dari 90 menjadi 2,7 hanya karena pengenceran berubah, sementara resinnya sama. Hasil ini juga menjelaskan mengapa larutan regenerasi harus dibuang setelah dipakai: begitu larutan itu sendiri memuat banyak Ca²⁺ (*x* = 0,5), resin kembali menahan dua pertiga kapasitasnya sebagai Ca²⁺, dan regenerasi tidak tuntas. Pada nilai *x* yang kecil, *y* > *x*, sehingga isoterm melengkung ke atas (cembung); ion yang disukai membentuk muka pita yang tajam di kolom, ion yang tidak disukai membentuk muka yang landai.
 :::
 
 ::: {.kuis}
@@ -120,7 +163,7 @@ Resin sulfonat dengan *Q* = 1,8 meq/mL dipakai dengan eluen HCl. (a) Hitung *D*v
 
 Di kolom, setiap lapisan tipis resin menjadi satu tahap kesetimbangan baru, seperti tabung-tabung Craig di subbab 16.7 yang dirapatkan menjadi kontinu. Ion yang dimasukkan di puncak kolom bergerak turun lebih lambat daripada eluen, dan volume eluen yang diperlukan untuk membawa puncaknya keluar, **volume retensi**, kira-kira:
 
-$$V_\text{R} \approx D_\text{v}\,V_\text{b} \qquad \text{(17.3)}$$
+$$V_\text{R} \approx D_\text{v}\,V_\text{b} \qquad \text{(17.4)}$$
 
 dengan *V*b volume unggun resin (dengan anggapan *D*v jauh lebih besar dari 1, sehingga volume ruang kosong di antara butiran dapat diabaikan). Dua ion terpisah bila volume retensinya cukup berbeda dibandingkan lebar pitanya; lebar pita ditentukan jumlah tahap kesetimbangan di kolom, gagasan yang akan kita rumuskan sebagai jumlah pelat teoretis di Bab 18.
 
@@ -133,21 +176,51 @@ Pertukaran ion dipakai analis dengan tiga cara.
 3. **Mengganti ion.** Garam dilewatkan resin bentuk H⁺ sehingga setiap kation diganti H⁺ yang dapat dititrasi. Ini cara sederhana menentukan **garam total** atau kapasitas tukar kation tanah, dan cara menyiapkan larutan baku basa bebas karbonat.
 
 ::: {.contoh}
-**Contoh 17.3 · Na⁺ dan K⁺ di kolom; garam total dalam air**
+**Contoh 17.5 · Na⁺ dan K⁺ di kolom; garam total dalam air**
 
 (a) Kolom berisi 5,0 mL resin sulfonat (*Q* = 1,8 meq/mL). Na⁺ dan K⁺ dalam jumlah renik dimuat, lalu dielusi dengan HCl 0,10 M. Perkirakan volume retensi keduanya. (b) Sebanyak 10,00 mL air sumur dilewatkan resin yang sama dalam bentuk H⁺, kolom dibilas dengan air, dan seluruh eluat dititrasi dengan NaOH 0,0500 M sampai 24,30 mL. Hitung kation total dalam meq/L dan nyatakan sebagai mg/L NaCl.
 
-**Perkiraan.** (a) *D*v sekitar 28 dan 41 dari Contoh 17.2; dikalikan 5 mL: sekitar 140 dan 200 mL. (b) Sekitar 1,2 meq dalam 10 mL: sekitar 120 meq/L.
+**Perkiraan.** (a) *D*v sekitar 28 dan 41 dari Contoh 17.3; dikalikan 5 mL: sekitar 140 dan 200 mL. (b) Sekitar 1,2 meq dalam 10 mL: sekitar 120 meq/L.
 
-**Penyelesaian.** (a) Dengan persamaan (17.3): *V*R(Na) = 28,3 × 5,0 = **142 mL**; *V*R(K) = 41,1 × 5,0 = **206 mL**. (b) H⁺ yang dibebaskan = 24,30 × 0,0500 = 1,215 meq, sama dengan meq kation dalam sampel. Kation total = 1,215/0,01000 L = **121,5 meq/L**, setara dengan 121,5 × 58,44 = **7100 mg/L NaCl**.
+**Penyelesaian.** (a) Dengan persamaan (17.4): *V*R(Na) = 28,3 × 5,0 = **142 mL**; *V*R(K) = 41,1 × 5,0 = **206 mL**. (b) H⁺ yang dibebaskan = 24,30 × 0,0500 = 1,215 meq, sama dengan meq kation dalam sampel. Kation total = 1,215/0,01000 L = **121,5 meq/L**, setara dengan 121,5 × 58,44 = **7100 mg/L NaCl**.
 
 **Memahami hasil.** Pada (a), Na⁺ keluar lebih dulu, tetapi jarak kedua puncak, 64 mL, harus dibandingkan dengan lebar pita; dengan HCl 0,20 M, keduanya keluar dua kali lebih cepat (71 dan 103 mL) dengan perbandingan yang sama. Kromatografi ion modern melakukan pemisahan seperti ini dalam beberapa menit dengan butiran resin yang jauh lebih halus. Pada (b), air sumur ini jelas payau: 7100 mg/L jauh di atas batas rasa air minum. Cara ini tidak membedakan Na⁺ dari Ca²⁺; yang diukur adalah jumlah muatan, dan hasilnya dilaporkan "sebagai NaCl" hanya untuk kemudahan.
+:::
+
+Volume retensi hanya separuh cerita; separuh lainnya adalah lebar pita. Pita ion melebar karena ion di dalam butiran memerlukan waktu untuk berdifusi keluar-masuk, karena eluen mengalir lebih cepat di sebagian celah antarbutiran daripada di celah lain, dan karena difusi sepanjang kolom. Ketiga sumber itu makin kecil bila butiran makin halus. Resin 0,3–1,2 mm untuk pelunak air memberi kolom laboratorium yang setara dengan hanya puluhan tahap kesetimbangan per sentimeter; butiran 5–10 µm dalam kolom kromatografi ion modern memberi ribuan tahap dalam kolom 25 cm, tetapi memerlukan pompa bertekanan tinggi. Bab 18 merumuskan hubungan ini sebagai tinggi pelat. Bila ion yang dipisahkan berbeda sangat jauh retensinya, eluen yang konsentrasinya dinaikkan bertahap (**elusi bertingkat**) atau terus-menerus (**elusi gradien**) membawa ion yang lemah ditahan keluar lebih dulu dengan eluen encer, lalu ion yang kuat ditahan dengan eluen pekat, sehingga semua puncak keluar dalam waktu yang wajar.
+
+Dalam pemekatan ion renik, resin sulfonat biasa mempunyai kelemahan yang sering dilupakan: kapasitasnya dibagi rata kepada semua kation, dan ion matriks jauh lebih banyak daripada analit. Contoh berikut menunjukkan masalahnya dengan angka.
+
+::: {.contoh}
+**Contoh 17.6 · Siapa yang menghabiskan kapasitas kolom?**
+
+Kolom berisi 2,0 mL resin sulfonat (1,9 meq/mL) dipakai untuk memekatkan Cu²⁺ 50 µg/L dari air sumur yang mengandung Ca²⁺ 40 mg/L. (a) Berapa miliekuivalen Cu dan Ca dalam 1 L sampel? (b) Setelah berapa liter sampel, kapasitas kolom habis oleh Ca²⁺ saja? (c) Apa akibatnya bagi perolehan Cu, dan bagaimana resin kelat mengatasinya?
+
+**Perkiraan.** Ca: 40 mg/L ÷ 20 mg/meq ≈ 2 meq/L. Cu: 50 µg/L ÷ 32 mg/meq ≈ 0,0016 meq/L, sekitar seperseribu kalsium.
+
+**Penyelesaian.** (a) Cu = 0,050/63,55 × 2 = **0,0016 meq/L**; Ca = 40/40,08 × 2 = **2,00 meq/L**. Cu hanya 0,08 % dari muatan yang bersaing. (b) Kapasitas = 2,0 × 1,9 = 3,8 meq; volume = 3,8/2,00 = **1,9 L**. (c) Setelah sekitar 1,9 L, muka pita Ca²⁺ mencapai ujung kolom. Karena selektivitas Cu²⁺ dan Ca²⁺ pada resin sulfonat hampir sama (keduanya 2+), muka pita Cu²⁺ bergerak bersama muka Ca²⁺, dan Cu mulai bocor pada saat yang sama. Dengan resin iminodiasetat, Cu²⁺ ditahan ribuan kali lebih kuat daripada Ca²⁺ pada pH sekitar 5–6; Ca²⁺ menempati kapasitas sementara, tetapi terus diusir oleh Cu²⁺ yang datang, sehingga Cu menumpuk di puncak kolom dan perolehannya tetap tinggi meskipun sampel puluhan liter.
+
+**Memahami hasil.** Kapasitas kolom adalah sumber daya yang diperebutkan, dan pemenangnya ditentukan oleh selektivitas, bukan oleh siapa yang dicari analis. Inilah alasan resin kelat menjadi pilihan baku untuk memekatkan logam renik dari air laut dan air sadah, dan alasan resin sulfonat cukup baik untuk air hujan yang hampir tanpa Ca²⁺. Pola berpikir yang sama muncul lagi pada SPE (subbab 16.9): selalu hitung berapa matriks yang ikut tertahan, bukan hanya berapa analit.
+:::
+
+Penggunaan pertukaran ion untuk mengganti ion juga menjadi dasar pengukuran yang sangat penting di pertanian: **kapasitas tukar kation** (KTK) tanah, yaitu jumlah muatan negatif tetap yang dapat memegang kation hara. Tanah dijenuhkan dengan NH₄⁺ (larutan amonium asetat 1 M pH 7), kelebihan larutan dibilas dengan etanol, lalu NH₄⁺ yang terikat diusir dengan KCl dan ditentukan dengan distilasi Kjeldahl (subbab 15.10). Setiap ion NH₄⁺ yang terukur mewakili satu muatan negatif tanah.
+
+::: {.contoh}
+**Contoh 17.7 · Kapasitas tukar kation tanah**
+
+Sebanyak 10,00 g tanah kering udara dijenuhkan dengan NH₄⁺, dibilas, lalu NH₄⁺ terikat diusir dengan KCl. Amonia hasil distilasi ditampung dalam asam borat dan dititrasi dengan HCl 0,0500 M sampai 18,60 mL. Hitung KTK dalam cmol(+)/kg.
+
+**Perkiraan.** Sekitar 19 × 0,05 ≈ 0,9 mmol dari 10 g, atau 9 mmol/100 g: sekitar 9 cmol/kg.
+
+**Penyelesaian.** NH₄⁺ = 18,60 × 0,0500 = 0,930 mmol = 0,930 mmol(+). Per 100 g tanah: 9,30 mmol(+) = **9,3 cmol(+)/kg** (satuan ini sama dengan "meq/100 g" yang lama).
+
+**Memahami hasil.** KTK 9,3 cmol/kg khas tanah berpasir atau tanah tropis yang lapuk lanjut dengan lempung kaolinit; tanah dengan lempung montmorilonit dan bahan organik tinggi dapat mencapai 30–60 cmol/kg. Perhatikan mengapa prosedurnya dibuat begitu: pH 7 dipatok karena sebagian muatan tanah (dari bahan organik dan tepi lempung) bergantung pada pH, persis seperti resin karboksilat di Contoh 17.2, sehingga KTK yang dilaporkan selalu harus menyebut pH-nya. Etanol dipakai untuk membilas karena air akan mulai mengusir NH₄⁺ yang terikat. Ini satu lagi hasil yang didefinisikan oleh prosedur.
 :::
 
 ::: {.kuis}
 **Kuis cepat 17.3**
 
-(a) Bila HCO₃⁻ ada dalam sampel Contoh 17.3(b), apa yang terjadi padanya di dalam resin bentuk H⁺, dan bagaimana ini memengaruhi titrasi? (b) Mengapa glukosa dan Na⁺ mudah dipisahkan dengan resin kation, sedangkan Na⁺ dan K⁺ memerlukan kolom panjang?
+(a) Bila HCO₃⁻ ada dalam sampel Contoh 17.5(b), apa yang terjadi padanya di dalam resin bentuk H⁺, dan bagaimana ini memengaruhi titrasi? (b) Mengapa glukosa dan Na⁺ mudah dipisahkan dengan resin kation, sedangkan Na⁺ dan K⁺ memerlukan kolom panjang?
 :::
 
 ## 17.4 Pelunakan dan deionisasi air
@@ -161,7 +234,7 @@ Karena resin lebih menyukai Ca²⁺ dan Mg²⁺ (muatan 2+) daripada Na⁺, dan 
 **Deionisasi** memakai dua resin: penukar kation bentuk H⁺ dan penukar anion bentuk OH⁻. Kation diganti H⁺, anion diganti OH⁻, dan keduanya bergabung menjadi air. Dalam **unggun campuran**, kedua resin bercampur sehingga air melewati ribuan pasangan tahap kation–anion berselang-seling, dan dapat mencapai kemurnian sangat tinggi. Batas teoretisnya adalah air yang hanya berisi H⁺ dan OH⁻ dari autoionisasi: dengan *K*w = 1,008 × 10⁻¹⁴ pada 25 °C, [H⁺] = [OH⁻] = 1,00 × 10⁻⁷ M, dan konduktivitasnya (1,00 × 10⁻⁷ mol/L)(349,8 + 198,6) S cm² mol⁻¹ = 0,055 µS/cm, atau resistivitas **18,2 MΩ cm**. Angka 18,2 yang tertera di alat pemurni air laboratorium adalah batas fisika ini, bukan angka pemasaran.
 
 ::: {.contoh}
-**Contoh 17.4 · Berapa liter yang dapat dilunakkan?**
+**Contoh 17.8 · Berapa liter yang dapat dilunakkan?**
 
 Pelunak air berisi 20 L resin dengan kapasitas 1,9 eq/L. Air baku memiliki kesadahan 250 mg/L sebagai CaCO₃. (a) Berapa liter air yang dapat dilunakkan sebelum resin jenuh? (b) Berapa NaCl secara stoikiometri untuk meregenerasinya, dan berapa bila pabrik memakai tiga kali jumlah itu?
 
@@ -192,6 +265,20 @@ Thompson menceritakan pengamatannya kepada John Thomas Way, kimiawan konsultan R
 Butuh lebih dari setengah abad sebelum gagasan ini menjadi teknologi: zeolit alam dan sintetis untuk pelunak air pada awal abad ke-20, lalu resin organik sintetis pada tahun 1930-an, dan resin PS-DVB yang kita kenal sekarang pada 1940-an.
 
 *Pelajaran untuk kita:* Thompson dan Way tidak hanya mengukur berapa amonia yang hilang; mereka juga menganalisis **apa yang muncul**. Neraca bahan yang lengkap, bukan hanya pengukuran analit, sering mengungkap mekanisme. Kalsium yang tidak diminta untuk diukur itulah yang memberi tahu bahwa yang terjadi adalah pertukaran.
+:::
+
+Pelunak dan penghilang ion di lapangan tidak dioperasikan sampai jenuh penuh. Air yang keluar dipantau, dan kurva konsentrasi ion di keluaran terhadap volume yang sudah lewat, **kurva tembus** (*breakthrough curve*), datar mendekati nol lalu naik membentuk huruf S ketika muka pita ion mencapai ujung kolom. Unit dihentikan pada titik tembus yang ditetapkan, misalnya ketika kesadahan keluaran melewati 1 mg/L sebagai CaCO₃, jauh sebelum resin benar-benar jenuh; kapasitas yang terpakai sampai titik itu disebut **kapasitas operasional**, biasanya hanya 50–70 % kapasitas total. Pada deionisasi, ion yang paling lemah ditahan resin anion basa kuat, yaitu silikat (HSiO₃⁻) dan borat, adalah ion pertama yang bocor; karena itu pabrik air ultramurni memantau silika, bukan hanya daya hantar, sebab silika sudah bocor ketika daya hantar masih tampak sempurna. Resin anion basa lemah bahkan tidak dapat menahan silikat dan CO₂ sama sekali, karena keduanya asam yang terlalu lemah untuk memprotonasi gugus amina.
+
+::: {.contoh}
+**Contoh 17.9 · Air 18,2 MΩ cm yang dibiarkan terbuka**
+
+Air dari unggun campuran (18,2 MΩ cm) dituang ke gelas piala dan dibiarkan setimbang dengan udara (*p*CO₂ = 4,2 × 10⁻⁴ atm, *K*H = 0,034 M/atm, *K*a1 = 4,45 × 10⁻⁷). Perkirakan konduktivitas dan resistivitasnya. Konduktivitas molar H⁺ 349,8 dan HCO₃⁻ 44,5 S cm² mol⁻¹.
+
+**Perkiraan.** pH air yang setimbang dengan udara sekitar 5,6 (Otak-atik di subbab 17.8), jadi [H⁺] = [HCO₃⁻] ≈ 2,5 × 10⁻⁶ M, sekitar 25 kali [H⁺] air murni.
+
+**Penyelesaian.** [H⁺] = [HCO₃⁻] = √(4,45 × 10⁻⁷ × 0,034 × 4,2 × 10⁻⁴) = 2,52 × 10⁻⁶ M. κ = 2,52 × 10⁻⁶ mol/L × (349,8 + 44,5) S cm² mol⁻¹ × 10⁻³ L/cm³ = 9,9 × 10⁻⁷ S/cm = **0,99 µS/cm**. Resistivitas = **1,0 MΩ cm**.
+
+**Memahami hasil.** Dalam beberapa menit di udara terbuka, resistivitas turun delapan belas kali tanpa satu pun "kotoran" yang masuk selain gas dari udara. Karena itu air ultramurni diukur di dalam aliran tertutup, langsung pada titik keluar alat, dan dipakai segera. Bagi analis renik, pelajaran ini lebih umum: kemurnian air bukan sifat botolnya, melainkan sifat sejarahnya sejak keluar dari alat.
 :::
 
 ::: {.kuis}

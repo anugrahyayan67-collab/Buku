@@ -61,3 +61,54 @@ for c in (0.01,0.10,0.50):
     cl=(-2.0+math.sqrt(4.0+4*c*c))/2; print(" c",c," Cl_m",cl," rasio c/Cl_m",c/cl," t_Na mem", (cl+2.0)/(2*cl+2.0))
 print(" kuis 17.7b", 0.01**0.02, " kuis17.8: pi 0,10 M NaCl", 2*0.10*R*298.15, " 3000 mg/L", 2*3.0/58.44*R*298.15)
 print(" kuis RO 0,20 M glukosa", 0.20*R*298.15)
+
+print('\n######## Pendalaman (remake)')
+import math
+from scipy.optimize import brentq
+# resin karboksilat: kapasitas total 4.0 meq/mL? pKa semu 6.0
+for pH in (4,5,6,7,8): print('pH',pH,'fraksi terion',1/(1+10**(6.0-pH)),'kapasitas efektif',4.0/(1+10**(6.0-pH)))
+# Ca/Na isoterm heterovalen
+def yCa(K,Q,C,x):
+    rhs=K*(Q/C)*x/(1-x)**2
+    return brentq(lambda y: y/(1-y)**2-rhs,1e-12,1-1e-12)
+K=2.6; Q=1.9
+for C,x in ((0.010,0.5),(0.010,0.05),(1.7,0.5),(1.7,0.01),(1.7,0.05)):
+    print('C',C,'xCa',x,'yCa',yCa(K,Q,C,x))
+# KTK tanah
+V,c,m=18.60,0.0500,10.00; mmol=V*c; print('KTK mmol',mmol,'cmol/kg',mmol/m*100)
+# pemekatan Cu dengan Ca bersaing
+Vb=2.0; cap=Vb*1.9; Ca=40/40.08*2; print('kapasitas meq',cap,'Ca meq/L',Ca,'volume jenuh Ca L',cap/Ca)
+print('Cu 50 ug/L meq per L',50e-3/63.55*2)
+# air DI + CO2
+H=math.sqrt(4.45e-7*0.034*4.2e-4); kap=H*1e3*(349.8+44.5); print('H',H,'kappa uS/cm',kap,'rho MOhm cm',1/kap)
+# SEC kalibrasi
+V0,Vi=8.0,12.0
+K1,M1,K2,M2=0.25,150e3,0.65,13.7e3
+b=(math.log10(M1)-math.log10(M2))/(K2-K1); a=math.log10(M1)+b*K1
+Ku=0.45; print('b',b,'a',a,'M unknown',10**(a-b*Ku),'Ve',V0+Ku*Vi)
+Ku2=(14.0-8.0)/12.0; print('Ksec 14 mL',Ku2,'M',10**(a-b*Ku2))
+# polarisasi konsentrasi
+J=48/1000/3600; k=2.0e-5; f=math.exp(J/k); print('J m/s',J,'faktor',f)
+cf,cp=200,12; cm=cf*f; print('cm',cm,'R sejati',1-cp/cm)
+# diafiltrasi kontinu
+for N in (3,5,7): print('diavolume',N,'garam tersisa',math.exp(-N),'protein R0.99',math.exp(-N*0.01))
+# RO payau
+cfeed=3.0; pi=2*cfeed/58.44*0.08314*298.15; A=1.0; B=0.15
+for dP in (10,15,20):
+    Jw=A*(dP-pi); cpm=B*cfeed*1000/Jw; print('dP',dP,'pi',pi,'Jw',Jw,'cp mg/L',cpm,'R',1-cpm/3000)
+# faktor pemekatan RO
+for r in (0.5,0.75,0.9): print('recovery',r,'CF',1/(1-r))
+# energi ED
+I=13.4; Vpair=1.0; n=100; P=I*Vpair*n; print('daya W',P,'kWh/m3',P/1000)
+# TDS meter
+print('TDS',450*0.65)
+print('-- tambahan')
+for C,x in ((0.010,0.05),(1.7,0.05)):
+    y=yCa(K,Q,C,x); print('alfa',C,x,y*(1-x)/(x*(1-y)))
+cfeed=2.0; pi=2*cfeed/58.44*0.08314*298.15; print('pi 2 g/L',pi)
+for dP in (8,12,16):
+    Jw=1.0*(dP-pi); cpm=0.15*cfeed*1000/Jw; print('dP',dP,'Jw',Jw,'cp',cpm,'R',1-cpm/2000)
+print('fu',0.80/10.0)
+print('SEC check Ve unknown 13.4 -> K',(13.4-8)/12)
+print('kap Cu vs Ca: Cu meq di 1 L',50e-3/63.55*2,'fraksi',(50e-3/63.55*2)/Ca)
+print('CP film eksak: faktor',math.exp(48/1000/3600/2e-5),'cm',12+188*math.exp(48/1000/3600/2e-5),'R sejati',1-12/(12+188*math.exp(48/1000/3600/2e-5)))

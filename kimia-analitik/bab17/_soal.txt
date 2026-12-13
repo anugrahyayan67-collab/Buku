@@ -6,6 +6,8 @@
 Hitung kapasitas teoretis (meq/g) resin polistirena tersulfonasi dengan 4 % DVB, bila setiap cincin stirena membawa satu gugus –SO₃H dan cincin DVB tidak. ||| 5,30 meq/g
 Kolom berisi 10,0 mL resin dengan kapasitas 1,9 meq/mL. Berapa mL larutan CuSO₄ 0,020 M yang dapat dilewatkan sebelum resin jenuh (anggap penahanan sempurna)? ||| 475 mL
 Mengapa resin penukar kation asam kuat dapat dipakai pada semua pH, sedangkan resin asam lemah tidak? ||| gugus sulfonat (asam kuat) selalu terion; gugus karboksilat hanya terion di atas pH ≈ 5–6, sehingga kapasitasnya bergantung pada pH
+Resin karboksilat berkapasitas total 3,5 meq/mL dengan p*K*a semu 5,8. Hitung kapasitas efektif pada pH 4,5; 5,5; dan 6,5. Mengapa resin ini mudah diregenerasi dengan asam? ||| pH 4,5: 0,17 meq/mL; pH 5,5: 1,17 meq/mL; pH 6,5: 2,92 meq/mL; gugus –COOH tidak terion, H⁺ adalah ion yang paling disukai sehingga asam sedikit berlebih sudah cukup
+Mengapa resin kelat iminodiasetat menahan Cu²⁺ jauh lebih kuat daripada Ca²⁺, padahal muatannya sama? ||| ikatannya kompleks koordinasi, bukan tarikan elektrostatik semata; selektivitas mengikuti tetapan pembentukan kompleks (Cu jauh lebih besar dari Ca), seperti EDTA
 
 ## Subbab 17.2: Kesetimbangan pertukaran ion dan selektivitas
 
@@ -13,6 +15,8 @@ Mengapa resin penukar kation asam kuat dapat dipakai pada semua pH, sedangkan re
 Ion La³⁺ renik memiliki *D*v = 2000 pada HCl 0,20 M. Hitung *D*v pada HCl 1,0 M. ||| 16
 Urutkan kekuatan penahanan pada resin sulfonat: Li⁺, Na⁺, K⁺, Mg²⁺, Ca²⁺, Ba²⁺, La³⁺. Jelaskan aturannya. ||| La³⁺ > Ba²⁺ > Ca²⁺ > Mg²⁺ > K⁺ > Na⁺ > Li⁺: muatan lebih besar lebih kuat; untuk muatan sama, jari-jari terhidrasi lebih kecil lebih kuat
 Mengapa *K*ᴬ_B disebut koefisien selektivitas, bukan tetapan kesetimbangan? ||| nilainya berubah dengan komposisi resin (fraksi A dan B di resin), kekuatan ion, dan derajat pengembangan, karena dinyatakan dengan konsentrasi, bukan keaktifan
+@isoterm [P] Dengan persamaan (17.3), *K*ᶜᵃ_Na = 2,6, dan *Q* = 1,9 eq/L, hitung fraksi resin yang ditempati Ca²⁺ bila larutan memiliki *x* = 0,20 pada normalitas total 0,0050 eq/L dan 0,50 eq/L. Jelaskan perbedaannya. ||| *y* = 0,945 dan 0,570; larutan encer (*Q*/*C* besar) memihak ion bermuatan dua (elektroselektivitas)
+Mengapa fraksi resin *y* yang ditempati satu ion tidak bergantung pada konsentrasi total pada pertukaran dua ion bermuatan satu (misalnya Na⁺–K⁺)? ||| untuk dua ion bermuatan sama, faktor *Q*/*C* tidak muncul: *y*/(1 − *y*) = *K x*/(1 − *x*); hanya pertukaran ion bermuatan berbeda yang peka terhadap pengenceran
 
 ## Subbab 17.3: Pemisahan dan pemekatan dengan pertukaran ion
 
@@ -20,6 +24,8 @@ Mengapa *K*ᴬ_B disebut koefisien selektivitas, bukan tetapan kesetimbangan? ||
 @garam [P] Sebanyak 25,00 mL air dilewatkan resin bentuk H⁺; eluat dan air bilasan memerlukan 18,65 mL NaOH 0,1000 M. Hitung kation total (meq/L) dan nyatakan sebagai mg/L NaCl. ||| 74,6 meq/L; 4360 mg/L NaCl
 Tanah 5,00 g dijenuhkan dengan NH₄⁺, dicuci dari kelebihan NH₄⁺, lalu NH₄⁺ yang terikat dipindahkan dengan KCl dan didistilasi seperti Kjeldahl ke asam borat, dan dititrasi dengan 12,40 mL HCl 0,0500 M. Hitung kapasitas tukar kation tanah dalam cmol(+)/kg. ||| 12,4 cmol(+)/kg
 Dalam HCl 9 M, Fe(III), Co(II), dan Zn(II) ditahan resin anion, sedangkan Ni(II) tidak. Jelaskan, dan bagaimana ketiga logam itu dielusi satu per satu? ||| Fe, Co, Zn membentuk kompleks klorida bermuatan negatif (FeCl₄⁻, CoCl₄²⁻, ZnCl₄²⁻); Ni tidak. Dengan menurunkan [HCl] bertahap, kompleks terurai: Co keluar pada HCl ≈ 4 M, Fe pada ≈ 0,5 M, Zn pada HCl sangat encer
+@ktk [P] Sebanyak 5,00 g tanah dijenuhkan dengan NH₄⁺, dibilas etanol, lalu NH₄⁺ diusir dengan KCl, didistilasi, ditampung dalam asam borat, dan dititrasi dengan HCl 0,1000 M sampai 12,85 mL. Hitung KTK dalam cmol(+)/kg. Mengapa pH larutan penjenuh harus dicantumkan? ||| 25,7 cmol(+)/kg; sebagian muatan tanah (bahan organik, tepi lempung) bergantung pada pH
+Kolom 1,5 mL resin sulfonat (1,9 meq/mL) dipakai memekatkan Pb²⁺ dari air yang mengandung Ca²⁺ 25 mg/L dan Mg²⁺ 8 mg/L. Setelah berapa liter kapasitas habis oleh Ca²⁺ dan Mg²⁺? Usulkan resin yang lebih tepat. ||| 1,50 L; resin kelat iminodiasetat, yang menahan Pb²⁺ jauh lebih kuat daripada Ca²⁺ dan Mg²⁺
 
 ## Subbab 17.4: Pelunakan dan deionisasi air
 
@@ -27,6 +33,8 @@ Dalam HCl 9 M, Fe(III), Co(II), dan Zn(II) ditahan resin anion, sedangkan Ni(II)
 Air murni (0,0551 µS/cm) tercemar NaCl 1,0 × 10⁻⁶ M. Hitung konduktivitas dan resistivitasnya (λ Na⁺ 50,1; Cl⁻ 76,3 S cm² mol⁻¹). ||| 0,182 µS/cm; 5,51 MΩ cm
 Air mengandung Ca²⁺ 60 mg/L dan Mg²⁺ 24 mg/L. Nyatakan kesadahan totalnya dalam meq/L dan mg/L CaCO₃. ||| 4,97 meq/L; 249 mg/L CaCO₃
 Mengapa deionisasi unggun campuran menghasilkan air lebih murni daripada dua kolom kation dan anion yang dipasang berurutan? ||| dalam unggun campuran H⁺ dan OH⁻ yang dilepas langsung bergabung menjadi air, sehingga tidak menumpuk dan menghambat pertukaran; air melewati banyak pasangan tahap kation–anion berselang-seling
+Air hasil unggun campuran dibiarkan terbuka sampai setimbang dengan udara yang *p*CO₂-nya 8,4 × 10⁻⁴ atm (ruang berventilasi buruk). Dengan *K*H = 0,034 M/atm dan *K*a1 = 4,45 × 10⁻⁷, hitung pH dan resistivitasnya (λ H⁺ 349,8; HCO₃⁻ 44,5 S cm² mol⁻¹). ||| [H⁺] = 3,6 × 10⁻⁶ M, pH 5,45; resistivitas 0,71 MΩ cm
+Mengapa silika, bukan daya hantar, yang dipantau untuk mendeteksi kebocoran pertama unggun deionisasi? ||| silikat adalah anion yang paling lemah ditahan resin basa kuat dan sedikit terion, sehingga bocor lebih dulu tanpa menaikkan daya hantar secara berarti
 
 ## Subbab 17.5: Pemisahan berdasarkan ukuran: dialisis dan eksklusi ukuran
 
@@ -34,6 +42,9 @@ Mengapa deionisasi unggun campuran menghasilkan air lebih murni daripada dua kol
 Pada kolom eksklusi ukuran dengan *V*₀ = 7,5 mL dan *V*i = 15,0 mL, dua protein keluar pada 9,0 mL dan 13,5 mL. Hitung *K*SEC masing-masing. ||| 0,10 dan 0,40
 Baku protein 150 kDa keluar pada 10,0 mL dan 15 kDa pada 16,0 mL. Anggap log *M* linear terhadap *V*e. Perkirakan massa molar protein yang keluar pada 13,0 mL. ||| ≈ 47 kDa
 Mengapa zat yang keluar setelah *V*₀ + *V*i pada kromatografi eksklusi ukuran menandakan masalah? ||| pada eksklusi ukuran murni tidak ada zat yang keluar setelah *V*₀ + *V*i; keterlambatan berarti ada penyerapan atau interaksi ionik dengan bahan kolom
+@sec [P] Kolom SEC (*V*₀ = 7,5 mL, *V*i = 14,0 mL) dikalibrasi dengan albumin serum sapi (66,5 kDa, *K*SEC = 0,34) dan mioglobin (17,0 kDa, *K*SEC = 0,62). Taksir massa molar protein globular yang keluar pada 15,2 mL. ||| *K*SEC = 0,550; log *M* = 5,54 − 2,12*K*; *M* ≈ 24 kDa
+Mengapa protein yang memanjang keluar lebih awal dari kolom SEC daripada protein globular bermassa sama? ||| kolom memilah menurut volume hidrodinamik; molekul memanjang menyapu volume lebih besar sehingga lebih sedikit pori yang dapat dimasukinya
+Dialisis larutan protein bermuatan negatif terhadap air murni menggeser pH dan kekuatan ion di dalam kantong. Jelaskan dengan efek Donnan. ||| protein bermuatan yang tertahan menahan kation lawannya di dalam kantong; ion bergerak tidak terdistribusi sama di kedua sisi, sehingga komposisi ion di dalam berbeda dari luar
 
 ## Subbab 17.6: Membran: jenis dan gaya dorong
 
@@ -41,12 +52,16 @@ Membran ultrafiltrasi seluas 0,020 m² menghasilkan 3,6 L permeat dalam 1,5 jam 
 Umpan mengandung NaCl 800 mg/L dan permeat 6 mg/L. Hitung rejeksi. ||| 0,9925 (99,25 %)
 Membran RO dengan *L*p = 1,5 L m⁻² h⁻¹ bar⁻¹ bekerja pada Δ*P* = 60 bar, dengan Δπ rata-rata 45 bar. Hitung fluksnya. Bagaimana fluks bila Δ*P* diturunkan menjadi 45 bar? ||| 22,5 L m⁻² h⁻¹; nol
 Sebutkan gaya dorong untuk ultrafiltrasi, dialisis, dan elektrodialisis. ||| beda tekanan; beda konsentrasi; beda potensial listrik
+@polar [P] Membran NF menghasilkan permeat 5 mg/L dari umpan 150 mg/L pada fluks 30 LMH; *k* = 1,5 × 10⁻⁵ m/s. Hitung faktor polarisasi, konsentrasi di permukaan, rejeksi semu, dan rejeksi sejati. Apa yang terjadi bila fluks dinaikkan menjadi 60 LMH dengan *k* tetap? ||| exp(*J*/*k*) = 1,74; *c*m = 258 mg/L; semu 0,967, sejati 0,981; pada 60 LMH faktornya 3,04 (dikuadratkan)
+Mengapa menaikkan kecepatan aliran silang memperbaiki kinerja membran tetapi menaikkan tekanan saja tidak selalu? ||| aliran silang menipiskan lapisan batas dan menaikkan *k*; tekanan menaikkan fluks yang justru memperparah polarisasi secara eksponensial
 
 ## Subbab 17.7: Mikrofiltrasi, ultrafiltrasi, dan nanofiltrasi
 
 @uf [P] Sebanyak 250 mL larutan protein 0,20 mg/mL dipekatkan dengan ultrafiltrasi menjadi 10 mL (rejeksi 0,995). Hitung konsentrasi akhir dan perolehan kembali. ||| 4,92 mg/mL; 98,4 %
 Pada diafiltrasi dengan volume tetap, konsentrasi garam yang tidak ditahan (*R* = 0) turun menurut exp(−*N*), dengan *N* jumlah diavolume. Berapa diavolume untuk membuang 99,9 % garam? ||| *N* = ln 1000 = 6,9
 Mengapa nanofiltrasi dapat melunakkan air tanpa membuang sebagian besar NaCl? ||| NF menahan ion bermuatan dua (Ca²⁺, Mg²⁺, SO₄²⁻) karena ukuran dan muatan permukaan membran (eksklusi Donnan lebih kuat untuk ion bermuatan dua), sedangkan Na⁺ dan Cl⁻ sebagian besar lolos
+@diaf [P] Larutan 20 mL protein dalam NaCl 0,15 M didiafiltrasi pada volume tetap. Rejeksi NaCl 0,05 dan rejeksi protein 0,995. Berapa diavolume agar NaCl turun di bawah 1 mM, dan berapa perolehan protein? ||| *N* = ln(150)/0,95 = 5,27, jadi 6 diavolume; NaCl 0,50 mM; protein 97,0 %
+Pemekatan dengan ultrafiltrasi lalu diafiltrasi sering dilakukan berurutan. Mengapa diafiltrasi biasanya dilakukan setelah volume diperkecil, bukan sebelumnya? ||| volume retentat yang kecil berarti satu diavolume memerlukan penyangga lebih sedikit dan waktu lebih singkat untuk penurunan garam yang sama
 
 ## Subbab 17.8: Osmosis balik
 
@@ -54,15 +69,22 @@ Mengapa nanofiltrasi dapat melunakkan air tanpa membuang sebagian besar NaCl? ||
 Dengan koefisien osmotik 0,90, berapa tekanan osmotik air laut setara NaCl 35 g/L pada 25 °C? ||| 26,7 bar
 Hitung tekanan osmotik larutan glukosa 0,30 M dan NaCl 0,15 M pada 25 °C. Apa artinya untuk cairan infus? ||| keduanya 7,44 bar (0,30 osmol/L); larutan setara isotonik dengan darah (≈ 0,29–0,30 osmol/L)
 Mengapa membran RO tidak dapat menahan CO₂ dan NH₃ dengan baik? ||| keduanya molekul netral kecil yang larut dan berdifusi dalam lapisan poliamida seperti air; mekanisme difusi–larutan menahan ion terhidrasi, bukan molekul netral kecil
+@rotekanan [P] Membran RO (*A* = 1,2 L m⁻² h⁻¹ bar⁻¹; *B* = 0,10 L m⁻² h⁻¹) mengolah air payau NaCl 5,0 g/L. Hitung π umpan, lalu fluks dan konsentrasi permeat pada 15 dan 25 bar. ||| π = 4,24 bar; 15 bar: *J*w = 12,9 LMH, *c*p = 39 mg/L; 25 bar: *J*w = 24,9 LMH, *c*p = 20 mg/L
+Air tanah dipekatkan oleh RO dengan perolehan 80 %. Berapa faktor pemekatan konsentrat? Bila umpan berisi Ca²⁺ 1,5 × 10⁻³ M dan SO₄²⁻ 2,0 × 10⁻³ M, apakah CaSO₄ (*K*sp ≈ 2,4 × 10⁻⁵, abaikan koefisien keaktifan) melewati jenuh di konsentrat? ||| faktor 5,0; hasil kali ion = 7,5 × 10⁻⁵, melewati *K*sp, berisiko kerak
+Mengapa permeat RO yang pertama keluar setelah instalasi dihidupkan kembali sebaiknya dibuang? ||| selama berhenti, garam terus berdifusi melalui membran tanpa aliran air yang mengencerkannya; permeat awal lebih asin
 
 ## Subbab 17.9: Elektrodialisis dan membran penukar ion
 
 @ed [P] Air payau NaCl 0,040 M diturunkan menjadi 0,004 M dengan laju 0,50 m³/jam, memakai 50 pasangan sel dengan efisiensi arus 85 %. Hitung arus. ||| 11,4 A
 Membran penukar kation dengan muatan tetap 3,0 M direndam dalam NaCl 0,050 M. Hitung [Cl⁻] di dalam membran dan faktor eksklusinya. ||| 8,3 × 10⁻⁴ M; 60 kali lebih encer
 Mengapa NaOH dari sel membran klor-alkali hampir bebas klorida? ||| membran perfluorosulfonat bermuatan negatif meloloskan Na⁺ dari ruang anode tetapi menolak Cl⁻ (eksklusi Donnan), dan menahan OH⁻ di ruang katode
+Tumpukan elektrodialisis 150 pasangan sel menawarkan 2,0 m³/jam air dari 0,040 M menjadi 0,010 M NaCl dengan efisiensi arus 0,88 dan tegangan 0,9 V per pasangan sel. Hitung arus, daya, dan energi per m³. ||| *I* = 12,2 A; daya 1,64 kW; 0,82 kWh/m³
+Apa yang terjadi bila elektrodialisis dijalankan di atas rapat arus batas, dan bagaimana elektrodeionisasi memanfaatkan gejala yang sama? ||| ion di permukaan membran sisi diluat habis; arus dibawa H⁺ dan OH⁻ dari penguraian air, pH bergeser, kerak dapat terbentuk; EDI memakai H⁺ dan OH⁻ itu untuk terus meregenerasi resin di bilik diluat
 
 ## Subbab 17.10: Membran dalam analisis dan industri
 
 Eluen kromatografi anion NaOH 20 mM diubah supresor menjadi air. Hitung konduktivitas eluen sebelum supresor (λ Na⁺ 50,1; OH⁻ 198,6) dan bandingkan dengan air murni (0,055 µS/cm). ||| 4974 µS/cm; turun sekitar 9 × 10⁴ kali
 Fraksi amonia dalam bentuk NH₃ (p*K*a NH₄⁺ 9,25) pada pH 11,00 dan pada pH 8,00. Apa artinya untuk elektrode difusi gas amonia? ||| pH 11: 0,983; pH 8: 0,053; sampel harus dibasakan (pH > 11) agar hampir semua amonium menjadi NH₃ yang dapat menembus membran
 Mengapa ultrafiltrasi plasma dipakai untuk mengukur kadar obat "bebas", bukan kadar total? ||| protein plasma (albumin) dan obat yang terikat padanya ditahan membran; hanya obat bebas yang lolos ke ultrafiltrat, dan fraksi bebas inilah yang aktif secara farmakologis
+@bebas [P] Plasma mengandung asam valproat total 80 µg/mL; ultrafiltrat mengandung 7,2 µg/mL. Uji larutan baku dalam penyangga memberi perolehan filtrat 90 %. Hitung fraksi bebas sebelum dan sesudah koreksi penyerapan membran. ||| tanpa koreksi 9,0 %; terkoreksi 10,0 %
+Alat TDS membaca 35 mg/L pada air isi ulang. Apa yang dapat dan tidak dapat disimpulkan? ||| garam terlarut rendah, membran RO menahan ion; tidak ada informasi tentang mikroba, pestisida, atau logam renik yang terlalu sedikit untuk mengubah daya hantar
