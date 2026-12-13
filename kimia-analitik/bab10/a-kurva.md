@@ -241,7 +241,7 @@ Regresi linear memberi kemiringan 46,83 per mL dan perpotongan sumbu *V* di **24
 **Memahami hasil.** Kedua cara berselisih 0,02 mL, sekitar satu tetes kecil. Data ini dibuat dari *V*e sebenarnya 24,62 mL; turunan kedua meleset karena data diambil tiap 0,10 mL dan potensial di sekitar titik ekuivalen berubah sangat tajam sehingga interpolasi linear kasar. Plot Gran tidak memakai satu titik pun di dekat titik ekuivalen, tempat elektrode paling lambat mantap, dan tetap tepat. Uji yang menarik: bila kita salah menganggap *E*°′ 10 mV lebih besar, nilai *G* semua berubah dengan faktor yang sama, kemiringan berubah, tetapi perpotongannya tetap 24,62 mL. Kemiringan sendiri berguna sebagai pemeriksaan: kemiringan harus sebanding dengan *C*Ag menurut (10.5), sehingga garis yang melengkung menandakan masalah, misalnya kelebihan Ag⁺ yang teradsorpsi pada endapan atau elektrode yang belum mantap.
 :::
 
-<!-- GAMBAR NANTI: kurva titrasi 50,00 mL NaCl 0,0500 M dengan AgNO3 0,1000 M (0–35 mL), pAg (kiri) dan pCl (kanan) dengan cerminan terhadap pAg 4,87; tandai titik ekuivalen dan daerah stoikiometri -->
+![Gambar 10.1 Titrasi 50,00 mL NaCl 0,0500 M dengan AgNO₃ 0,1000 M. Kurva pAg (biru) dan pCl (hijau) adalah cerminan satu sama lain terhadap garis pAg = pCl = 4,87, karena pAg + pCl = p*K*sp = 9,74 di setiap titik. Sebelum titik ekuivalen [Cl⁻] diatur oleh stoikiometri, sesudahnya [Ag⁺] diatur oleh kelebihan titran.](fig/pag-pcl.png)
 
 ::: {.kuis}
 **Kuis cepat 10.2**
@@ -338,7 +338,7 @@ Sebanyak 50,00 mL larutan berisi I⁻ 0,0500 M dan Cl⁻ 0,0800 M dititrasi deng
 **Memahami hasil.** Titik ekuivalen iodida tampak sebagai lompatan pAg dari sekitar 12 ke 8,5, lalu pAg **berhenti** di 8,47 karena AgCl mulai mengendap dan menyangga [Ag⁺], sama seperti penyangga pada titrasi asam poliprotik. Lompatan kedua di 65 mL adalah titik ekuivalen klorida. Secara teori, pemisahannya nyaris sempurna. Dalam praktik, titik ekuivalen pertama sedikit terlambat karena endapan AgI yang baru terbentuk menyerap Cl⁻ dan Ag⁺, dan sebagian AgCl terbentuk di daerah yang konsentrasi Ag⁺-nya setempat tinggi dekat ujung buret. Hasilnya tetap cukup baik untuk banyak keperluan.
 :::
 
-<!-- GAMBAR NANTI: kurva titrasi campuran I- 0,0500 M + Cl- 0,0800 M (50,00 mL) dengan AgNO3 0,1000 M, pAg terhadap V (0–75 mL); tandai titik ekuivalen I- (25 mL), dataran pAg 8,47 tempat AgCl mulai mengendap, dan titik ekuivalen Cl- (65 mL) -->
+![Gambar 10.2 Titrasi 50,00 mL campuran I⁻ 0,0500 M dan Cl⁻ 0,0800 M dengan AgNO₃ 0,1000 M. AgI mengendap lebih dulu; lompatan pertama berhenti di dataran pAg 8,47, tempat AgCl mulai mengendap, praktis tepat di 25,00 mL. Lompatan kedua menandai titik ekuivalen total di 65,00 mL.](fig/campuran-halida.png)
 
 **Bila titrasi tidak dapat memisahkan: analisis tidak langsung.** Bila dua halida tidak terpisah pada kurva (misalnya Br⁻ dan Cl⁻ karena kristal campuran, lihat kotak Awas berikut), kita masih dapat menentukan keduanya dengan **dua pengukuran yang bergantung pada keduanya secara berbeda**. Cara klasik: satu porsi sampel dititrasi untuk mendapatkan jumlah mol halida total, porsi lain diendapkan dan endapan campuran AgCl + AgBr ditimbang. Mol menghitung setiap halida sama; massa memberi bobot berbeda karena massa molar AgBr lebih besar 44,45 g/mol. Dua persamaan, dua yang tidak diketahui. Gagasan ini adalah pola umum analisis tidak langsung (subbab 7.7), dan kelemahannya juga umum: hasilnya bergantung pada **selisih** kecil, sehingga galat pengukuran diperbesar.
 

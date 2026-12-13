@@ -81,7 +81,7 @@ Di titik ekuivalen (subbab 13.2) *E* = (0,68 + 1,44)/2 = **1,060 V**. Sesudahnya
 **Memahami hasil.** Antara 24,90 dan 25,10 mL (±0,4 % dari titik ekuivalen) potensial naik 0,48 V. Lompatan ini sangat besar karena *E*°′ kedua pasangan berselisih 0,76 V, yang setara dengan log *K* = 0,76/0,05916 = 12,85. Bagian kurva sebelum titik ekuivalen mirip daerah bufer pada titrasi asam–basa: "titik setengah" memberi *E*°′ analit, seperti titik setengah netralisasi memberi p*K*a. Terhadap SCE semua angka berkurang 0,241 V; bentuk kurvanya sama.
 :::
 
-<!-- GAMBAR NANTI: kurva titrasi Fe²⁺ dengan Ce⁴⁺ (E terhadap volume), dengan titik setengah (0,68 V), titik ekuivalen (1,06 V), dua kali volume ekuivalen (1,44 V), dan rentang warna feroin -->
+![Gambar 13.1 Titrasi 50,00 mL Fe²⁺ 0,0500 M dengan Ce⁴⁺ 0,1000 M dalam H₂SO₄ 1 M. Pada setengah volume ekuivalen *E* sama dengan *E*°′ pasangan besi (0,68 V), di titik ekuivalen 1,06 V, dan pada dua kali volume ekuivalen sama dengan *E*°′ pasangan serium (1,44 V). Pita biru menandai rentang perubahan warna feroin, yang jatuh tepat di tengah lompatan.](fig/ce-fe.png)
 
 ::: {.contoh}
 **Contoh 13.2 · Kurva tak simetris: Fe²⁺ dengan permanganat**
