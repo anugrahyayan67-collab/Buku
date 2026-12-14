@@ -6,7 +6,7 @@ from matplotlib.patches import Rectangle, Ellipse, FancyBboxPatch
 root = Path(__file__).resolve().parents[2] / 'bab17' / 'fig'
 TUA, BIRU, MUDA, JG, JGT, HIJ = '#0e2748', '#1b75bc', '#7fc0f0', '#f0a060', '#b5541c', '#1a8a6a'
 plt.rcParams.update({'font.family': 'Liberation Sans', 'font.size': 11, 'text.color': TUA})
-f, a = plt.subplots(figsize=(9.6, 4.9)); a.axis('off'); a.set(xlim=(-1.25, 4.25), ylim=(-1.35, 3.75)); a.set_aspect('auto')
+f, a = plt.subplots(figsize=(7.4, 3.9)); a.axis('off'); a.set(xlim=(-1.25, 4.25), ylim=(-1.5, 3.75)); a.set_aspect('auto')
 y0, y1 = 0, 2.9
 # bilik
 isi = {(-1, 0): '#e8f2fa', (0, 1): '#cfe5f6', (1, 2): '#f4fafe', (2, 3): '#cfe5f6', (3, 4): '#e8f2fa'}
@@ -31,7 +31,7 @@ for i in range(4):
     a.text(i, -.2, 'K' if k else 'A', color=c, ha='center', va='top', fontsize=12, weight='bold')
 def ion(x, y, q):
     c = BIRU if q > 0 else JGT
-    a.add_patch(Ellipse((x, y), .2, .2 * 1.82, fc=c, ec='white', lw=1, zorder=8))
+    a.add_patch(Ellipse((x, y), .2, .2 * 1.79, fc=c, ec='white', lw=1, zorder=8))
     a.text(x, y, '+' if q > 0 else '−', color='white', ha='center', va='center', fontsize=10, weight='bold', zorder=9)
 def panah(x0, x1, y, q, ls='-'):
     c = BIRU if q > 0 else JGT
@@ -47,14 +47,14 @@ def tahan(x, y, q, xb):
     ion(x, y, q); c = BIRU if q > 0 else JGT
     a.annotate('', (xb, y), (x + (.12 if xb > x else -.12), y), arrowprops=dict(arrowstyle='-[', lw=1.6, color=c, mutation_scale=7), zorder=7)
 tahan(2.55, 2.35, +1, 2.9); tahan(.45, .55, -1, .1)
-a.text(2.55, 2.0, 'tertahan', color=BIRU, fontsize=8.5, ha='center', va='top')
-a.text(.45, .9, 'tertahan', color=JGT, fontsize=8.5, ha='center', va='bottom')
+a.text(2.55, 2.0, 'tertahan', color=BIRU, fontsize=9.5, ha='center', va='top')
+a.text(.45, .3, 'tertahan', color=JGT, fontsize=9.5, ha='center', va='top')
 for xc, t in [(.5, 'pekat'), (1.5, 'diluat'), (2.5, 'pekat')]:
     a.text(xc, 2.7, t, ha='center', fontsize=10.5, weight='bold')
 # aliran keluar
 for xc, t, c in [(.5, 'air lebih asin', JGT), (1.5, 'air tawar', BIRU), (2.5, 'air lebih asin', JGT)]:
     a.annotate('', (xc, -.78), (xc, -.32), arrowprops=dict(arrowstyle='-|>', lw=1.6, color=c, mutation_scale=12))
     a.text(xc, -.86, t, ha='center', va='top', color=c, fontsize=9.5)
-a.text(-1, -1.3, 'K  membran penukar kation (muatan tetap −)', color=TUA, fontsize=9.5, va='bottom')
-a.text(4, -1.3, 'A  membran penukar anion (muatan tetap +)', color=HIJ, fontsize=9.5, va='bottom', ha='right')
+a.text(-1, -1.47, 'K  membran penukar kation (muatan tetap −)', color=TUA, fontsize=9.5, va='bottom')
+a.text(4, -1.47, 'A  membran penukar anion (muatan tetap +)', color=HIJ, fontsize=9.5, va='bottom', ha='right')
 f.tight_layout(pad=.2); f.savefig(root / 'elektrodialisis.png', dpi=220); plt.close(f)

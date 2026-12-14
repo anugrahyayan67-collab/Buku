@@ -120,7 +120,7 @@ Perubahan dari 200 menjadi 4,2 memperlihatkan mengapa membran yang sangat selekt
 
 **Elektrodialisis** (ED) menyusun membran kation dan anion berselang-seling di antara dua elektrode, membentuk ratusan bilik sempit. Ketika arus dialirkan, kation bergerak ke katode dan anion ke anode. Di satu bilik, kation keluar melalui membran kation di satu sisi dan anion keluar melalui membran anion di sisi lain: bilik itu menjadi encer (**diluat**). Di bilik sebelahnya, ion masuk tetapi tidak dapat keluar karena terhalang membran bermuatan sama: bilik itu menjadi pekat (**konsentrat**). Satu pasangan bilik disebut **pasangan sel**.
 
-![Gambar 17.5 Tanda pada setiap membran menyatakan muatan tetapnya. Ikuti kedua ion dari bilik tengah yang diarsir. Na⁺ keluar ke kanan melalui membran kation. Cl⁻ keluar ke kiri melalui membran anion. Kedua bilik tetangga mendapat tambahan garam dari pasangan bilik di kedua sisinya.](fig/elektrodialisis.png)
+![Gambar 17.5 Tanda pada setiap membran menyatakan muatan tetapnya. Ikuti kedua ion dari bilik tengah (diluat). Na⁺ keluar ke kanan melalui membran kation. Cl⁻ keluar ke kiri melalui membran anion. Kedua bilik tetangga mendapat tambahan garam dari pasangan bilik di kedua sisinya.](fig/elektrodialisis.png)
 
 Sekarang kita hitung arus yang harus disediakan. Misalkan *Q* adalah debit total semua aliran diluat dalam L/s. Simbol *Q* di sini menyatakan debit, sedangkan dalam pembahasan resin tadi *Q* menyatakan kapasitas. Jika perubahan volume akibat perpindahan air dapat diabaikan, penurunan konsentrasi Δ*c* mol/L berarti setiap detik kita memindahkan *Q*Δ*c* mol garam.
 
