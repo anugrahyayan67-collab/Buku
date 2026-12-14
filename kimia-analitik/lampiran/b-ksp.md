@@ -1,5 +1,11 @@
 # Lampiran B Hasil Kali Kelarutan
 
+Dua larutan dapat sama-sama jenuh meskipun jumlah garam yang larut berbeda. Dalam air murni, setiap mol AgCl yang larut memberi satu mol Ag⁺ dan satu mol Cl⁻. Jika kelarutan molarnya *s*, hasil kali kedua konsentrasi ialah *s*². Untuk AgCl pada 25 °C, *s* ≈ √(1,8 × 10⁻¹⁰) = 1,34 × 10⁻⁵ mol/L.
+
+Jika larutan sudah mengandung 0,010 M Cl⁻, tuliskan *s*(0,010 + *s*) = 1,8 × 10⁻¹⁰. Dengan *s* jauh lebih kecil daripada 0,010 M, kita memperoleh [Ag⁺] ≈ 1,8 × 10⁻⁸ M. Nilai itu membenarkan pengabaian *s* dalam suku kedua. Kedua contoh memakai konsentrasi sebagai pendekatan aktivitas dan mengabaikan pembentukan kompleks. Jika kompleks perak terbentuk, konsentrasi perak total dapat melebihi konsentrasi Ag⁺ bebas.
+
+**Cek rumus padatan.** Untuk Ag₂CrO₄ dalam air murni, [Ag⁺] = 2*s* dan [CrO₄²⁻] = *s* bila reaksi samping diabaikan. Hasil kali kelarutannya menjadi (2*s*)² × *s* = 4*s*³. Pangkat dan koefisien itu perlu diperhitungkan sebelum membandingkan kelarutan dua garam.
+
 Tabel B.1 Hasil kali kelarutan *K*sp pada 25 °C dan kekuatan ion nol, diurutkan menurut kation. Nilai untuk endapan yang sangat sukar larut (hidroksida, sulfida) bergantung pada umur dan bentuk kristal endapan, dan di berbagai sumber dapat berbeda sampai beberapa kali lipat; anggap angkanya tepat hanya sampai orde besarnya. Cara memakainya: subbab 4.4–4.5 dan 4.13. Dalam latihan Bab 6, *K*sp sulfida dipasangkan dengan konvensi $K_\text{a1}K_\text{a2}$(H₂S) = 1,24 × 10⁻²¹ (p*K*a₂ ≈ 13,9) dan hanya bermakna bila dipakai dengan konvensi yang sama (subbab 6.3); perbandingan antarlogam juga bergantung pada bentuk padatan, stoikiometri dan spesiasi. Angka latihan tidak menetapkan satu nilai termodinamik universal.
 
 | Senyawa | *K*sp | p*K*sp | Senyawa | *K*sp | p*K*sp |

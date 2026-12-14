@@ -5,18 +5,44 @@
 | Cara berpikir | pisahkan dulu, baru uji; pereaksi golongan (sengaja tidak selektif), selektif, spesifik (cita-cita); setiap pereaksi harus mengendapkan golongannya dan tidak mengendapkan golongan berikutnya; blanko dan kontrol positif; "tidak terdeteksi", bukan "tidak ada" | 6.1 |
 | Semimikro | tetes ≈ 0,05 mL; RCF = 1,118 × 10⁻⁵ *r N*²; pencucian: sisa = [*v*/(*v* + *V*)]ⁿ, beberapa cucian kecil jauh lebih baik; penangas air; keselamatan gas beracun | 6.2 |
 | Sulfida dan pH | [S²⁻] = 1,24 × 10⁻²²/[H⁺]² (H₂S jenuh); kemiringan +2 pada diagram log; pH mulai mengendap dari [H⁺] = √(1,24 × 10⁻²²*C*/*K*sp); jendela [H⁺] ≈ 0,3 M memisahkan gol. II dari III; nilai mutlak *K*sp sulfida tidak pasti, perbandingannya kokoh; ZnS segar dan kinetika | 6.3 |
-| Skema golongan | I HCl; II H₂S/0,3 M HCl; III (NH₄)₂S dalam NH₃/NH₄Cl; IV (NH₄)₂CO₃; V tanpa pereaksi; urutan dari pereaksi tersempit ke terluas; kondisi ada untuk mencegah golongan berikutnya ikut | 6.4 |
-| Golongan I | Ag⁺, Hg₂²⁺, Pb²⁺; PbCl₂ tidak lengkap (17 % sisa pada Cl⁻ 0,10 M, Pb juga di gol. II); air panas → Pb (PbCrO₄ kuning); NH₃ → AgCl larut, Hg₂Cl₂ + 2NH₃ → Hg + HgNH₂Cl + NH₄⁺ + Cl⁻ (campuran tampak gelap karena Hg halus); HNO₃ → AgCl kembali | 6.5 |
+| Skema golongan | Pisahkan klorida, sulfida dalam asam, sulfida dan hidroksida dalam penyangga amonia, lalu karbonat. Uji ion tersisa secara terpisah. Lacak ion yang ikut terbawa cairan. | 6.4 |
+| Golongan I | Ag⁺, Hg₂²⁺, Pb²⁺; PbCl₂ tidak lengkap (17 % sisa dari 0,010 M pada Cl⁻ 0,10 M, Pb juga di gol. II); air panas → Pb (PbCrO₄ kuning); NH₃ → AgCl larut, Hg₂Cl₂ + 2NH₃ → Hg + HgNH₂Cl + NH₄⁺ + Cl⁻ (campuran tampak gelap karena Hg halus); HNO₃ → AgCl kembali | 6.5 |
 | Golongan II | sulfida dalam asam; polisulfida memisahkan subgolongan Cu (Hg, Pb, Bi, Cu, Cd) dari subgolongan As (As, Sb, Sn, sulfida asam → tioanion); HgS tidak larut HNO₃; PbSO₄; Bi + stanit hitam; Cu biru tua; Cd kuning setelah Cu disingkirkan; As₂S₃ tidak larut HCl pekat; Sb₂S₃ jingga; Fe³⁺ memberi belerang | 6.6 |
-| Golongan III | NH₄Cl menjaga pH ≈ 9 (Mg tetap larut, Al tidak melarut); Al, Cr sebagai hidroksida, lainnya sulfida; CoS, NiS tidak larut HCl 1 M (DMG merah, SCN⁻ biru); NaOH + H₂O₂: Fe(OH)₃, MnO₂ lawan Al(OH)₄⁻, CrO₄²⁻, Zn(OH)₄²⁻ | 6.7 |
-| Golongan IV | karbonat pada pH 9,2 (α ≈ 0,08); kromat dalam penyangga asetat memisahkan Ba dari Sr (jendela pH ≈ 3,8–6,0); SrSO₄ dan CaC₂O₄; uji nyala; Mg dapat sebagian ikut | 6.8 |
+| Golongan III | NH₃ bersama NH₄Cl menjaga pH ≈ 9 (Mg tetap larut, Al tidak melarut); Al, Cr sebagai hidroksida, lainnya sulfida; CoS, NiS tidak larut HCl 1 M (DMG merah, SCN⁻ biru); NaOH + H₂O₂: Fe(OH)₃, MnO₂ lawan Al(OH)₄⁻, CrO₄²⁻, Zn(OH)₄²⁻ | 6.7 |
+| Golongan IV | Karbonat memisahkan Ba, Sr dan Ca. Dengan Cr(VI) terlarut tetap 0,010 M dan kadar awal Ba serta Sr masing-masing 0,010 M, rentang pemisahan pada Contoh 6.8 sekitar pH 3,83–5,96. Bila yang diketahui dosis awal, hitung kromat yang masuk ke padatan. | 6.8 |
 | Golongan V | Mg (MgNH₄PO₄·6H₂O), Na (nyala 589 nm, terlalu peka; bandingkan blanko), K (kaca kobalt, kobaltinitrit; NH₄⁺ mengganggu), NH₄⁺ diuji pada sampel asli; garis spektrum; Bunsen–Kirchhoff | 6.9 |
-| Tanpa H₂S | H₂S sangat beracun (penciuman lelah mulai sekitar 100 ppm, lumpuh sekitar 150 ppm); tioasetamida (pengendapan homogen, IARC 2B); skema asam–basa (HCl, H₂SO₄, NaOH/H₂O₂, NH₃) | 6.10 |
+| Sumber sulfida | Tioasetamida dapat menghasilkan sulfida dalam larutan. Risiko H₂S tetap ada. Skema bebas sulfida memanfaatkan reaksi pengendapan, asam–basa dan pembentukan kompleks lain. | 6.10 |
 | Anion | ekstrak soda; uji pendahuluan dengan H₂SO₄ encer/pekat (CO₂, SO₂, H₂S, NO₂, HX, Br₂, I₂); BaCl₂ lalu HCl (sulfat); AgNO₃/HNO₃ lalu NH₃ (AgCl larut, AgBr sebagian, AgI tidak); air klor; cincin coklat; molibdat | 6.11 |
 | Sampel tak dikenal | amati → uji pada sampel asli → larutkan (catat pelarut) → kation → anion → periksa kesesuaian (kelarutan, muatan, warna, pH); tanyakan dulu apa yang tidak mungkin | 6.12 |
 | Uji modern | uji bintik, pereaksi organik, penopeng; batas identifikasi (µg), batas pengenceran 1 : *G*, p*D* = −log *c* (g/mL); kertas uji semimikuantitatif; Gutzeit untuk arsen; positif dan negatif palsu; penegasan dengan prinsip berbeda | 6.13 |
 
-**Jawaban kuis cepat.** **6.1** (a) Tugasnya memisahkan sekelompok ion sekaligus dari sisanya, bukan mengenali satu ion; makin sedikit pereaksi golongan yang diperlukan untuk membagi 25 kation, makin sederhana skemanya. (b) Kerjakan kontrol positif (larutan Fe³⁺ encer yang diketahui) dengan pereaksi dan kondisi yang sama, serta blanko; hanya bila kontrol positif memberi warna merah, hasil negatif sampel berarti "besi tidak terdeteksi". **6.2** (a) 1,118 × 10⁻⁵ × 8 × 2000² ≈ 360*g*. (b) (0,10/1,10)² = 0,0083, yaitu 0,83 %. **6.3** (a) pH 2: 1,2 × 10⁻¹⁸ M; pH 4: 1,2 × 10⁻¹⁴ M. (b) [H⁺] = √(1,24 × 10⁻²² × 0,0010/6,3 × 10⁻¹⁸) = 1,4 × 10⁻⁴ M, pH 3,85. **6.4** (a) Karbonat mengendapkan hampir semua kation kecuali logam alkali dan amonium, sehingga tidak ada yang terpisah. (b) Misalnya keasaman 0,3 M di golongan II (mencegah ZnS, CoS, NiS) dan NH₄Cl di golongan III (mencegah Mg(OH)₂). **6.5** (a) Pb²⁺ saja; Ag⁺ dan Hg₂²⁺ tidak terdeteksi. (b) Ag(NH₃)₂⁺ + Cl⁻ + 2H⁺ → AgCl(s) + 2NH₄⁺. **6.6** (a) *K*sp HgS (sekitar 10⁻⁵²) begitu kecil sehingga bahkan [S²⁻] yang sangat rendah dalam asam nitrat panas masih cukup untuk menahan Hg²⁺ dalam endapan; untuk CuS (10⁻³⁶) oksidasi sulfida menjadi belerang sudah cukup menurunkan [S²⁻] sehingga endapan melarut. Kompleks klorida dalam air raja diperlukan untuk HgS. (b) Cu²⁺ tidak terdeteksi (tidak biru); Cd²⁺ masih mungkin, karena kompleks aminanya tidak berwarna. **6.7** (a) Fe, Co, Ni (sulfida hitam), Mn (merah muda), dan Cr (hijau keabu-abuan) tidak terdeteksi; hanya Al dan Zn yang mungkin. (b) H₂O₂ dalam basa mengoksidasi Cr(III) menjadi CrO₄²⁻, sebuah anion yang larut. **6.8** (a) Amonium karbonat terurai menjadi NH₃ dan CO₂ sehingga karbonatnya hilang. (b) α = 0,32, [CO₃²⁻] = 0,032 M, sekitar empat kali nilai pada pH 9,24. **6.9** (a) NH₄⁺ memberi endapan kuning yang sama dengan kobaltinitrit. (b) Belum dapat disimpulkan; nyala samar dan singkat dapat berasal dari cemaran natrium. Bandingkan dengan blanko; hanya nyala yang jelas lebih kuat dan lebih lama dari blanko yang menunjukkan natrium. **6.10** (a) Mulai sekitar 100 ppm penciuman lelah dan pada sekitar 150 ppm saraf penciuman lumpuh, sehingga bau hilang tepat ketika gas berbahaya. (b) H₂S terbentuk di dalam larutan sehingga yang lepas jauh lebih sedikit; pengendapan homogen memberi endapan yang lebih kasar dan mudah disentrifus. **6.11** (a) CO₃²⁻ adalah basa yang diprotonasi asam menjadi H₂CO₃ (CO₂ lepas), sehingga [CO₃²⁻] turun dan BaCO₃ melarut; SO₄²⁻ basa yang terlalu lemah untuk diprotonasi asam encer. (b) Ekstrak soda dibuat dengan Na₂CO₃, sehingga selalu mengandung karbonat. **6.12** (a) AgCl dan BaSO₄. (b) Pelarut menambahkan anion (Cl⁻ dari HCl, NO₃⁻ dari HNO₃) yang kemudian tidak dapat diuji dari larutan itu. **6.13** (a) 1 µg/0,05 mL = 20 µg/mL = 2,0 × 10⁻⁵ g/mL, p*D* 4,70. (b) Negatif palsu: sumur yang tercemar dinyatakan aman dan airnya terus diminum.
+**Jawaban kuis cepat.**
+
+**6.1** (a) Tugasnya memisahkan sekelompok ion sekaligus dari sisanya, bukan mengenali satu ion; makin sedikit pereaksi golongan yang diperlukan untuk membagi 25 kation, makin sederhana skemanya. (b) Kerjakan kontrol positif (larutan Fe³⁺ encer yang diketahui) dengan pereaksi dan kondisi yang sama, serta blanko; hanya bila kontrol positif memberi warna merah, hasil negatif sampel berarti "besi tidak terdeteksi".
+
+**6.2** (a) 1,118 × 10⁻⁵ × 8 × 2000² ≈ 360*g*. (b) (0,10/1,10)² = 0,0083, yaitu 0,83 %.
+
+**6.3** (a) pH 2: 1,2 × 10⁻¹⁸ M; pH 4: 1,2 × 10⁻¹⁴ M. (b) [H⁺] = √(1,24 × 10⁻²² × 0,0010/6,3 × 10⁻¹⁸) = 1,4 × 10⁻⁴ M, pH 3,85.
+
+**6.4** (a) Karbonat mengendapkan hampir semua kation kecuali logam alkali dan amonium, sehingga tidak ada yang terpisah. (b) Misalnya keasaman 0,3 M di golongan II (mencegah ZnS, CoS, NiS) dan NH₄Cl di golongan III (mencegah Mg(OH)₂).
+
+**6.5** (a) Pb²⁺ saja; Ag⁺ dan Hg₂²⁺ tidak terdeteksi. (b) Ag(NH₃)₂⁺ + Cl⁻ + 2H⁺ → AgCl(s) + 2NH₄⁺.
+
+**6.6** (a) HgS jauh lebih sukar larut dan lebih tahan terhadap pelarutan oksidatif pada kondisi uji dibanding CuS. Pengikatan Hg(II) oleh klorida dapat membantu pelarutan dalam medium pengoksidasi. Nilai Ksp saja tidak menentukan laju proses. (b) Warna biru khas Cu tidak tampak. Cd²⁺ masih mungkin karena kompleks amonianya tidak berwarna.
+
+**6.7** (a) Fe, Co, Ni (sulfida hitam), Mn (merah muda), dan Cr (hijau keabu-abuan) tidak terdeteksi; hanya Al dan Zn yang mungkin. (b) H₂O₂ dalam basa mengoksidasi Cr(III) menjadi CrO₄²⁻, sebuah anion yang larut.
+
+**6.8** (a) Amonium karbonat terurai menjadi NH₃ dan CO₂ sehingga karbonatnya hilang. (b) α = 0,32, [CO₃²⁻] = 0,032 M, sekitar empat kali nilai pada pH 9,24.
+
+**6.9** (a) NH₄⁺ memberi endapan kuning yang sama dengan kobaltinitrit. (b) Belum dapat disimpulkan; nyala samar dan singkat dapat berasal dari cemaran natrium. Bandingkan dengan blanko; hanya nyala yang jelas lebih kuat dan lebih lama dari blanko yang menunjukkan natrium.
+
+**6.10** (a) Kepekaan penciuman dapat menurun cepat saat terpapar H₂S. (b) Pembentukan sulfida di dalam larutan mengurangi kebutuhan penyaluran gas dari luar dan memungkinkan pembentukan endapan secara merata. Bahaya paparan tetap perlu dikendalikan.
+
+**6.11** (a) CO₃²⁻ adalah basa yang diprotonasi asam menjadi H₂CO₃ (CO₂ lepas), sehingga [CO₃²⁻] turun dan BaCO₃ melarut; SO₄²⁻ juga dapat menerima proton, tetapi BaSO₄ masih sangat sukar larut pada kondisi uji. (b) Ekstrak soda dibuat dengan Na₂CO₃, sehingga selalu mengandung karbonat.
+
+**6.12** (a) AgCl dan BaSO₄. (b) Pelarut menambahkan anion (Cl⁻ dari HCl, NO₃⁻ dari HNO₃) yang kemudian tidak dapat diuji dari larutan itu.
+
+**6.13** (a) 1 µg/0,05 mL = 20 µg/mL = 2,0 × 10⁻⁵ g/mL, p*D* 4,70. (b) Negatif palsu: sumur yang tercemar dinyatakan aman dan airnya terus diminum.
 
 # Pertanyaan
 
@@ -70,7 +96,7 @@
 22. Rumuskan prinsip umum yang menjelaskan mengapa amonium diuji pada sampel asli, dan beri satu contoh lain penerapannya.
 23. Mengapa spektroskop dapat membedakan unsur yang warna nyalanya bercampur, sedangkan mata tidak?
 
-## Subbab 6.10: Skema tanpa H₂S
+## Subbab 6.10: Skema tanpa pasokan gas H₂S dan skema bebas sulfida
 
 24. Apa kelebihan dan kekurangan tioasetamida dibanding gas H₂S?
 
@@ -99,15 +125,19 @@
 
 # Pembahasan soal terpilih
 
-**Soal {{rancang}}.** (a) Dengan *C* = 0,010 M, PbCl₂ baru mulai mengendap bila [Cl⁻] > √(1,7 × 10⁻⁵/0,010) = 0,041 M, dan pada [Cl⁻] = 0,10 M timbal yang tersisa masih 1,7 × 10⁻⁵/(0,10)² = 1,7 × 10⁻³ M (17 %). (b) Sulfat lebih baik: dengan [SO₄²⁻] = 0,10 M, sisa Pb²⁺ = 1,6 × 10⁻⁸/0,10 = 1,6 × 10⁻⁷ M (0,0016 %); CuSO₄ dan Al₂(SO₄)₃ mudah larut. Sentrifugat lalu diberi NH₄Cl dan NH₃ berlebih (pH 9,24, [OH⁻] = 1,75 × 10⁻⁵ M). Al(OH)₃ mengendap: [Al³⁺] ≤ 3 × 10⁻³⁴/(1,75 × 10⁻⁵)³ = 5,6 × 10⁻²⁰ M. Tembaga tetap larut sebagai Cu(NH₃)₄²⁺ biru tua (batas sekitar 6 M dalam NH₃ 0,5 M, Bab 5).
+**Soal {{rancang}}.** (a) Dengan *C* = 0,010 M, PbCl₂ baru mulai mengendap bila [Cl⁻] > √(1,7 × 10⁻⁵/0,010) = 0,041 M, dan pada [Cl⁻] = 0,10 M timbal yang tersisa masih 1,7 × 10⁻⁵/(0,10)² = 1,7 × 10⁻³ M (17 %). (b) Sulfat lebih baik: dengan [SO₄²⁻] = 0,10 M, sisa Pb²⁺ = 1,6 × 10⁻⁸/0,10 = 1,6 × 10⁻⁷ M (0,0016 %); CuSO₄ dan Al₂(SO₄)₃ mudah larut. Sentrifugat lalu diberi NH₄Cl dan NH₃ berlebih (pH 9,24, [OH⁻] = 1,74 × 10⁻⁵ M). Al(OH)₃ mengendap: [Al³⁺] ≤ 3 × 10⁻³⁴/(1,74 × 10⁻⁵)³ = 5,7 × 10⁻²⁰ M. Tembaga tetap larut sebagai Cu(NH₃)₄²⁺ biru tua (lihat pemeriksaan ion bebas pada Soal 23 Bab 5).
 
 *Cara berpikir:* untuk setiap ion yang harus mengendap, cari anion yang membentuk senyawa **paling** sukar larut dengannya dan **mudah** larut dengan ion lain. Kata "sukar larut" saja tidak cukup; yang menentukan adalah apakah *Q* pada konsentrasi yang ada jauh melampaui *K*sp. PbCl₂ "sukar larut" di tabel kelarutan, tetapi *K*sp-nya terlalu besar untuk pemisahan kuantitatif dari larutan 0,01 M. Urutan juga penting: amonia lebih dulu akan mengendapkan Pb(OH)₂ bersama Al(OH)₃.
 
-**Soal {{cuci}}.** (a) Tembaga yang tertahan = 0,05 mL × 0,10 M = 5,0 × 10⁻³ mmol. Setelah dua pencucian dengan 1,0 mL: 5,0 × 10⁻³ × (0,05/1,05)² = 1,1 × 10⁻⁵ mmol. (b) Dalam air: *s* = (*K*sp/4)^(1/3) = (1,7 × 10⁻⁵/4)^(1/3) = 0,016 M, yaitu 0,016 × 278,1 = 4,5 mg/mL. Dalam HCl 0,10 M: *s* = 1,7 × 10⁻⁵/(0,10)² = 1,7 × 10⁻³ M, yaitu 0,47 mg/mL, hampir sepuluh kali lebih kecil.
+**Soal {{cuci}}.** (a) Mula-mula ada 0,05 mL × 0,10 mmol/mL = 0,0050 mmol tembaga dalam cairan yang tertahan. Setiap pencucian menyisakan 0,05/(1,00 + 0,05) = 1/21 bagian. Dua pencucian menyisakan 0,0050/441 = 1,13 × 10⁻⁵ mmol.
 
-*Cara berpikir:* pencucian mempunyai dua tujuan yang saling tarik: membuang pengotor (makin banyak cairan, makin baik) dan tidak melarutkan endapan (makin sedikit cairan, makin baik). Ion senama menyelesaikan tarik-menarik itu: cairan pencuci yang mengandung Cl⁻ tetap membuang tembaga sama baiknya, tetapi melarutkan PbCl₂ jauh lebih sedikit. Kelarutan dari *K*sp ini hanya perkiraan (kelarutan PbCl₂ terukur sekitar dua kali lebih besar, karena pasangan ion dan kompleks PbCl⁺), tetapi kesimpulan arahnya tetap. Mencuci dengan **air** dingin setara dengan membuang hampir 5 mg timbal per mL, sebanding dengan seluruh endapan semimikro.
+(b) Untuk setiap mol PbCl₂ yang larut, terbentuk dua mol Cl⁻. Dalam air, $K_\mathrm{sp}=s(2s)^2$, sehingga *s* = 0,0162 mol/L. Kalikan dengan 278,1 g/mol untuk memperoleh sekitar 4,50 g/L atau 4,50 mg/mL.
 
-**Soal {{sulfida}}.** (a) Kadmium 99,9 % mengendap bila sisa ≤ 1,0 × 10⁻⁵ M, sehingga [S²⁻] ≥ 8,0 × 10⁻²⁷/1,0 × 10⁻⁵ = 8,0 × 10⁻²² M, dan [H⁺] ≤ √(1,24 × 10⁻²²/8,0 × 10⁻²²) = 0,39 M. ZnS segar tidak mengendap bila [S²⁻] < 2,5 × 10⁻²²/0,010 = 2,5 × 10⁻²⁰ M, sehingga [H⁺] > √(1,24 × 10⁻²²/2,5 × 10⁻²⁰) = 0,070 M. Jendelanya 0,070 < [H⁺] ≤ 0,39 M, atau pH 0,40 sampai 1,15. (b) Dengan sfalerit, syaratnya [S²⁻] < 1,6 × 10⁻²²: [H⁺] > 0,88 M. Syarat ini bertentangan dengan syarat kadmium ([H⁺] ≤ 0,39 M): tidak ada jendela termodinamika.
+Dalam HCl 0,10 M sudah ada Cl⁻ sebelum padatan larut. Setelah setimbang, [Cl⁻] = 0,10 + 2*s*. Maka $s(0{,}10+2s)^2=1{,}7\times10^{-5}$. Jika kita abaikan 2*s* dahulu, hasilnya 0,00170 M. Masukkan kembali nilai ini ke ruas kiri. Hasilnya 1,82 × 10⁻⁵, sedikit terlalu besar. Seperti di Soal 20 Bab 4, akar yang memenuhi persamaan ialah 0,001596 M atau **0,444 mg/mL**.
+
+*Cara berpikir.* HCl encer dingin lebih cocok untuk menekan kehilangan PbCl₂ dalam model ini. Hasil tadi menyatakan kemampuan satu mililiter cairan melarutkan padatan hingga jenuh. Jumlah nyata yang hilang juga dipengaruhi suhu, waktu kontak, banyaknya padatan, aktivitas dan kompleks kloro.
+
+**Soal {{sulfida}}.** (a) Kadmium 99,9 % mengendap bila sisa ≤ 1,0 × 10⁻⁵ M, sehingga [S²⁻] ≥ 8,0 × 10⁻²⁷/1,0 × 10⁻⁵ = 8,0 × 10⁻²² M, dan [H⁺] ≤ √(1,24 × 10⁻²²/8,0 × 10⁻²²) = 0,39 M. ZnS segar tidak mengendap bila [S²⁻] < 2,5 × 10⁻²²/0,010 = 2,5 × 10⁻²⁰ M, sehingga [H⁺] > √(1,24 × 10⁻²²/2,5 × 10⁻²⁰) = 0,07047 M. Jendelanya 0,07047 < [H⁺] ≤ 0,39 M, atau pH 0,40 sampai 1,15. (b) Dengan sfalerit, syaratnya [S²⁻] < 1,6 × 10⁻²²: [H⁺] > 0,88 M. Syarat ini bertentangan dengan syarat kadmium ([H⁺] ≤ 0,39 M): tidak ada jendela termodinamika.
 
 *Cara berpikir:* jendela pemisahan selalu dibatasi dua syarat, satu dari ion yang harus mengendap dan satu dari ion yang tidak boleh. Nilai 0,3 M yang dipakai buku petunjuk jatuh di dalam jendela (a), sedikit di bawah batas atas, sehingga kadmium hampir lengkap dan seng aman dengan cadangan sekitar empat kali. Bagian (b) menunjukkan sesuatu yang lebih dalam: secara termodinamika murni, pemisahan Cd dan Zn dengan H₂S tidak seharusnya bekerja. Ia bekerja karena padatan yang **pertama** terbentuk bukan bentuk yang paling stabil, dan pengintian pada lewat jenuh kecil sangat lambat. Kimia analitik yang nyata sering bersandar pada kinetika, dan analis yang baik tahu kapan ia sedang memanfaatkannya.
 
@@ -119,17 +149,39 @@
 
 *Cara berpikir:* keasaman golongan II mempunyai batas bawah dan batas atas. Soal ini menyelidiki batas bawah: terlalu sedikit asam, dan ion golongan III mulai "naik kelas". Perhatikan urutan yang menyerang lebih dulu: ZnS (segar), lalu CoS, lalu NiS, persis urutan pH mulai mengendap di Contoh 6.3. Tanda awal yang berguna: endapan golongan II yang lebih banyak atau lebih putih dari dugaan.
 
-**Soal {{magnesium}}.** (a) [OH⁻] maksimum = √(7,1 × 10⁻¹²/0,010) = 2,66 × 10⁻⁵ M, pOH 4,574, pH 9,43. Dengan Henderson–Hasselbalch, [NH₃]/[NH₄⁺] ≤ 10^(9,43 − 9,24) = 1,52, sehingga [NH₄⁺] ≥ 0,50/1,52 = 0,33 M. (b) pH = 9,244 + log(0,50/1,0) = 8,94; [OH⁻] = 8,8 × 10⁻⁶ M. [Mg²⁺] maksimum = 7,1 × 10⁻¹²/(8,8 × 10⁻⁶)² = 0,092 M. [Al³⁺] maksimum = 3 × 10⁻³⁴/(8,8 × 10⁻⁶)³ = 4,4 × 10⁻¹⁹ M: aluminium tetap mengendap lengkap.
+**Soal {{magnesium}}.** (a) Agar Mg(OH)₂ belum melewati batas jenuh, [OH⁻] tidak boleh melebihi √[(7,1 × 10⁻¹²)/0,010] = 2,665 × 10⁻⁵ M. Nilai itu setara dengan pH 9,426. Dari *K*b = [NH₄⁺][OH⁻]/[NH₃] kita peroleh [NH₄⁺] minimum = (10⁻⁴·⁷⁵⁶)(0,50)/(2,665 × 10⁻⁵) = 0,329 M.
 
-*Cara berpikir:* menambah NH₄Cl menurunkan pH, dan karena *K*sp Mg(OH)₂ bergantung pada [OH⁻]², penurunan pH 0,3 satuan menaikkan batas magnesium empat kali. Untuk Al(OH)₃ (bergantung [OH⁻]³), penurunan yang sama menaikkan batas aluminium delapan kali, tetapi dari angka yang sangat kecil (10⁻²⁰), sehingga tidak berarti apa-apa. Inilah ciri pemisahan yang baik: tuas yang sama menggeser dua batas, tetapi satu batas jauh dari bahaya dan yang lain digeser keluar dari bahaya. Itu juga alasan buku petunjuk berani menyuruh NH₄Cl "berlebih".
+(b) Pada [NH₄⁺] = 1,0 M, pH = 9,244 + log(0,50/1,0) = 8,943. Jadi [OH⁻] = 8,77 × 10⁻⁶ M. Batas [Mg²⁺] adalah (7,1 × 10⁻¹²)/[OH⁻]² = 0,0923 M. Untuk Al³⁺, gunakan pangkat tiga. Hasilnya (3 × 10⁻³⁴)/[OH⁻]³ = 4,45 × 10⁻¹⁹ M.
 
-**Soal {{kromat}}.** (a) Batas atas (strontium tidak mengendap): [CrO₄²⁻] < 2,2 × 10⁻⁵/0,050 = 4,4 × 10⁻⁴ M, α < 0,044, pH < 6,51 + log(0,044/0,956) = 5,17. Batas bawah (sisa barium ≤ 1,0 × 10⁻⁶ M): [CrO₄²⁻] ≥ 2,1 × 10⁻¹⁰/1,0 × 10⁻⁶ = 2,1 × 10⁻⁴ M, α ≥ 0,021, pH ≥ 6,51 + log(0,021/0,979) = 4,84. Jendela: pH 4,84 sampai 5,17. (b) Pada pH 4,7, α = 0,0153, [CrO₄²⁻] = 1,53 × 10⁻⁴ M, sisa barium 1,4 × 10⁻⁶ M (0,14 %), dan *Q*/*K*sp SrCrO₄ = 0,050 × 1,53 × 10⁻⁴/2,2 × 10⁻⁵ = 0,35.
+*Cara berpikir.* Kadar magnesium awal masih jauh di bawah batas jenuh. Sebaliknya, batas Al³⁺ bebas sangat kecil. Kita memperkirakan pembentukan Al(OH)₃, tetapi tidak boleh menyamakan kadar Al³⁺ bebas dengan aluminium total yang masih larut. Untuk menghitung persentase pengendapan secara teliti, masukkan pula kompleks hidroksi ke dalam neraca aluminium.
 
-*Cara berpikir:* bandingkan dengan Otak-atik di subbab 6.8. Dengan barium sepuluh kali lebih encer dan strontium lima kali lebih pekat, jendela menyempit dari sekitar dua satuan pH menjadi sepertiga satuan. Penyangga asetat baku (pH 4,7) jatuh sedikit di luar jendela. Untuk barium, kekurangan itu kecil (0,14 % lawan 0,1 %) dan uji kualitatif tetap positif; tetapi pada sampel yang lebih ekstrem, analis yang hanya mengikuti resep akan gagal. Pengaturan pH ke sekitar 5,0 (perbandingan asetat/asam asetat sekitar 1,7) memusatkan kembali kondisi di tengah jendela.
+**Soal {{kromat}}.** (a) Misalkan *b* adalah konsentrasi Ba²⁺ tersisa dan *x* konsentrasi CrO₄²⁻ bebas. Selama SrCrO₄ belum mengendap, kita mempunyai dua hubungan.
 
-**Soal {{halida}}.** (a) Dari Contoh 6.11, NH₃ 1,0 M melarutkan sampai 7,1 mg AgCl per mL, jadi 2 mg AgCl larut seluruhnya; AgI hanya 0,0087 mg per mL, yaitu 0,4 % dari 2 mg. (b) HNO₃ memecah Ag(NH₃)₂⁺; Cl⁻ yang ikut larut mengendapkan AgCl putih. Jejak AgI (0,009 mg) yang ikut larut mengendap kembali pula, tetapi terlalu sedikit untuk terlihat. (c) NH₃ 6,0 M melarutkan 0,052 mg AgI per mL, 2,6 % dari 2 mg. Setelah diasamkan, endapan AgCl mengandung sekitar 0,05 mg AgI dan mungkin tampak sedikit kekuningan.
+$$bx=2{,}1\times10^{-10},\qquad C_\mathrm{Cr,larut}=0{,}010-(0{,}0010-b)=0{,}0090+b.$$
 
-*Cara berpikir:* pereaksi yang lebih kuat tidak selalu lebih baik. Amonia encer sudah cukup untuk tugasnya (melarutkan AgCl) dan sekaligus cukup lemah untuk tidak menyentuh AgI. Memilih konsentrasi pereaksi adalah memilih di mana pada skala *K*sp kita menarik garis. Prinsip ini sama dengan memilih keasaman di golongan II dan pH di golongan IV: kekuatan pereaksi diatur supaya jatuh **di antara** dua spesies yang hendak dipisahkan.
+Pada batas bawah, sisa barium 0,1 % × 0,0010 = 1,0 × 10⁻⁶ M. Kita memerlukan *x* = 2,1 × 10⁻⁴ M sehingga α = *x*/0,009001 = 0,02333. Dengan pH = 6,51 + log[α/(1 − α)], batas bawahnya 4,8882.
+
+Pada batas atas, strontium tepat jenuh. Jadi *x* = (2,2 × 10⁻⁵)/0,050 = 4,4 × 10⁻⁴ M. Kadar *b* saat itu 4,77 × 10⁻⁷ M. Hitung kembali α = (4,4 × 10⁻⁴)/(0,0090 + 4,77 × 10⁻⁷) = 0,04889. Batas atas sekitar 5,2210. Gunakan pH di bawah batas ini untuk menjaga larutan belum jenuh terhadap SrCrO₄.
+
+(b) Pada pH 4,70, α = 0,01525. Substitusi $x=\alpha(0{,}0090+b)$ ke dalam *bx* = *K*sp memberi persamaan kuadrat. Akar positifnya *b* = 1,53 × 10⁻⁶ M. Jadi sisa barium 0,153 % dan *Q*/*K*sp SrCrO₄ = 0,312.
+
+*Cara berpikir.* Syarat strontium sudah terpenuhi pada pH 4,70. Kadar barium yang tertinggal masih terlalu besar. Pada pH 5,00, sisa barium turun menjadi sekitar 0,078 % dan *Q*/*K*sp strontium masih di bawah satu. Periksa kedua syarat secara terpisah setiap kali pH diubah.
+
+**Soal {{halida}}.** (a) Satu mililiter amonia 1,0 M mampu melarutkan sekitar 7,1 mg AgCl jika garam itu sendirian. Kita duga seluruh 2,00 mg AgCl larut, lalu kita uji dugaan tersebut. Jumlah AgCl adalah 2,00 mg dibagi 143,32 mg/mmol, yaitu 0,01395 mmol. Dalam 1,00 mL, kontribusi ini setara dengan *c* = 0,01395 M perak terlarut dan 0,01395 M Cl⁻.
+
+Misalkan *i* mol AgI larut per liter. Kini [I⁻] = *i*, sedangkan konsentrasi perak total = *c* + *i*. Jika *L* adalah kadar NH₃ bebas, faktor kompleksasi $D=1+\beta_1 L+\beta_2 L^2$ memberi [Ag⁺] = (*c* + *i*)/*D*. Syarat jenuh AgI menjadi
+
+$$i(c+i)=K_\mathrm{sp}(\mathrm{AgI})D.$$
+
+Sebagai perkiraan awal, *L* ≈ 1,0 − 2(0,01395) = 0,9721 M. Dengan log β₁ = 3,31 dan log β₂ = 7,22 diperoleh *D* ≈ 1,57 × 10⁷. Jika *i* sangat kecil terhadap *c*, kita dapat memakai $i\approx K_\mathrm{sp}D/c$. Hasilnya 9,33 × 10⁻⁸ M, memang jauh lebih kecil daripada 0,01395 M.
+
+Massa AgI terlarut = (9,33 × 10⁻⁸ mol/L)(0,00100 L)(234,77 g/mol)(1000 mg/g) = **2,19 × 10⁻⁵ mg**. Cek dugaan awal dengan [Ag⁺][Cl⁻] = 1,24 × 10⁻¹¹, lebih kecil daripada *K*sp AgCl sebesar 1,8 × 10⁻¹⁰. Jadi seluruh AgCl dapat larut.
+
+(b) Setelah cairan dipisahkan, pengasaman yang cukup memprotonasi NH₃. Kadar Ag⁺ bebas naik dan endapan yang tampak terutama AgCl putih. Warna saja tidak memadai untuk menilai jejak AgI.
+
+(c) Untuk amonia 6,0 M, neraca amonia Contoh 5.6 dengan perak total *c* + *i* memberi *L* ≈ 5,972 M dan *i* ≈ 3,52 × 10⁻⁶ M. Jumlah AgI terlarut menjadi 8,26 × 10⁻⁴ mg. Hasil kali ion AgCl tetap di bawah *K*sp, sehingga seluruh 2,00 mg AgCl masih larut.
+
+*Cara berpikir.* Saat AgI sendirian, setiap ion iodida yang masuk ke larutan membawa satu ion perak. Dalam campuran, AgCl sudah menyumbang hampir seluruh perak terlarut. Itu sebabnya faktor *i*² pada hitungan garam tunggal berubah menjadi *i*(*c* + *i*) di sini. Kita dapat mengenali pengaruh ion senama meskipun sebagian besar peraknya terikat amonia.
 
 **Soal {{sampel}}.** Kation: NH₄⁺ (lakmus, sampel asli) dan K⁺ (nyala lila melalui kaca kobalt) terdeteksi; golongan I tidak terdeteksi; endapan kuning golongan II yang tidak larut dalam polisulfida adalah subgolongan tembaga, dan satu-satunya sulfida kuning di sana adalah CdS: Cd²⁺ terdeteksi (uji penegasan kadmium tetap dianjurkan). Endapan hitam golongan III yang tidak larut dalam HCl 1 M adalah CoS atau NiS; DMG merah menegaskan Ni²⁺, SCN⁻ negatif: Co²⁺ tidak terdeteksi. Golongan IV tidak terdeteksi. Anion: endapan BaCl₂ yang tidak larut dalam HCl adalah BaSO₄: SO₄²⁻ terdeteksi; halida tidak terdeteksi. Kesesuaian: semua sulfat dari NH₄⁺, K⁺, Cd²⁺, dan Ni²⁺ mudah larut; warna hijau sangat pucat cocok dengan Ni²⁺ encer; satu anion menyeimbangkan semua kation.
 
@@ -143,5 +195,6 @@
 - D. A. Skoog, D. M. West, F. J. Holler, dan S. R. Crouch, *Fundamentals of Analytical Chemistry*, ed. 10 (Cengage, 2022), Bab 11–12: kelarutan yang dipengaruhi pH dan pemisahan dengan pengendapan.
 - D. C. Harris dan C. A. Lucy, *Quantitative Chemical Analysis*, ed. 10 (Macmillan, 2020), Bab 6: kelarutan, pemisahan dengan pengendapan, dan kompleks.
 - C. R. Fresenius, *Anleitung zur qualitativen chemischen Analyse* (1841, banyak edisi dan terjemahan): sumber sejarah skema golongan.
-- World Health Organization, *Guidelines for Drinking-water Quality* (edisi terbaru, tersedia di who.int): nilai pedoman arsen 10 µg/L dan pembahasan metode uji lapangan.
-- NIOSH, *Pocket Guide to Chemical Hazards*, entri hidrogen sulfida (tersedia di cdc.gov/niosh): batas paparan dan nilai IDLH.
+- World Health Organization (2022). [Arsenic, dalam Guidelines for Drinking-water Quality](https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/arsenic-fact-sheet-2022.pdf). Nilai pedoman sementara untuk arsen.
+- NIOSH. [Pocket Guide to Chemical Hazards, Hydrogen sulfide](https://www.cdc.gov/niosh/npg/npgd0337.html). Informasi paparan dan IDLH.
+- Chemistry LibreTexts. [Halide ions](https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Supplemental_Modules_%28Analytical_Chemistry%29/Qualitative_Analysis/Properties_of_Select_Nonmetal_Ions/Halide_Ions_%28Cl_Br_I%29). Sifat dan perbandingan kelarutan perak halida.

@@ -1,6 +1,8 @@
 ## 6.13 Uji kualitatif modern: uji bintik, kertas uji, dan batas deteksi
 
-Skema golongan menjawab pertanyaan "ion apa saja yang ada dalam sampel ini?" untuk sampel yang benar-benar tidak dikenal. Dalam praktik sehari-hari pertanyaannya sering lebih sempit: *apakah air ini mengandung arsen? apakah cat ini mengandung timbal? apakah limbah ini masih mengandung kromat?* Untuk pertanyaan semacam itu, menjalankan seluruh skema adalah pemborosan. Yang diperlukan adalah satu uji yang cepat, cukup selektif, dan cukup peka, yang dapat dikerjakan dengan beberapa tetes sampel, kadang di lapangan.
+Jika komposisi sampel sama sekali belum diketahui, skema golongan membantu kita mencari ion yang ada di dalamnya. Dalam pemeriksaan air, kita mungkin sudah tahu sejak awal bahwa zat yang dicari adalah arsen. Begitu pula ketika kita memeriksa timbal dalam cat atau kromat dalam limbah.
+
+Dengan sasaran yang sudah jelas, kita bisa langsung memilih uji yang mampu mengenali analit pada kadar yang kita perlukan di tengah zat lain dalam sampel. Beberapa uji semacam ini cukup menggunakan beberapa tetes sampel dan dapat dilakukan di lapangan.
 
 ### Uji bintik
 
@@ -23,11 +25,11 @@ Setelah Austria dicaplok Jerman pada 1938, Feigl, yang berdarah Yahudi, kehilang
 Feigl juga membakukan cara melaporkan **kepekaan** uji. Dua besaran dipakai bersama:
 
 - **Batas identifikasi** (*limit of identification*): massa terkecil zat yang masih memberi hasil positif yang jelas, biasanya dalam mikrogram (µg).
-- **Batas pengenceran**: konsentrasi terkecil yang masih memberi hasil positif dengan volume tetes tertentu, dinyatakan sebagai perbandingan 1 : *G* (1 g zat dalam *G* g, atau mL, larutan), atau sebagai
+- **Batas pengenceran** menyatakan pengenceran terbesar yang masih memberi respons pada volume uji tertentu. Dalam bab ini, 1 : *G* menyatakan 1 g analit dalam *G* mL larutan. Untuk menyatakan angka yang besar secara ringkas, kita pakai p*D* = log *G*. Karena nilai numerik konsentrasi batas dalam g/mL adalah 1/*G*, kita memperoleh
 
 $$\text{p}D = -\log c \qquad (c \text{ dalam g/mL}) \qquad \text{(6.5)}$$
 
-Keduanya dihubungkan oleh volume tetes: konsentrasi batas = batas identifikasi/volume tetes. Kedua besaran perlu disebut bersama, karena uji dengan batas identifikasi sangat kecil tetapi memerlukan tetes yang besar belum tentu peka secara konsentrasi.
+Contohnya, jika noda pertama tampak ketika 1 µg analit mencapai kertas, tetes 0,050 mL harus mengandung 1/0,050 = 20 µg/mL. Dengan volume 0,100 mL, kadar 10 µg/mL sudah memasok massa yang sama. Jadi untuk batas massa yang sama, volume lebih besar menurunkan kadar minimum yang diperlukan, asalkan respons dan perolehan kembali tetap sama. Pada kertas nyata, luas sebaran noda juga dapat berubah. Karena itu laporkan massa, volume dan kondisi pembacaan bersama-sama.
 
 ::: {.contoh}
 **Contoh 6.13 · Menerjemahkan kepekaan uji bintik**
@@ -36,9 +38,13 @@ Sebuah uji bintik untuk nikel memberi hasil positif yang jelas untuk 0,16 µg Ni
 
 **Perkiraan.** 0,16 µg dalam 0,05 mL sekitar 3 µg/mL, yaitu 3 × 10⁻⁶ g/mL, sehingga p*D* sekitar 5,5.
 
-**Penyelesaian.** Konsentrasi batas = 0,16 µg/0,050 mL = 3,2 µg/mL = 3,2 × 10⁻⁶ g/mL. Batas pengenceran: *G* = 1/(3,2 × 10⁻⁶) = 312 500, jadi 1 : 312 500. p*D* = −log(3,2 × 10⁻⁶) = 5,49. Dalam mol/L: 3,2 × 10⁻³ g/L ÷ 58,69 g/mol = 5,5 × 10⁻⁵ M.
+**Penyelesaian.** Kita mencari konsentrasi dalam tetes paling encer yang masih menunjukkan nikel. Bagilah massa analit dengan volume tetes. Hasilnya 0,16 µg/0,050 mL = 3,2 µg/mL.
 
-Larutan Ni²⁺ 1,0 × 10⁻³ M (59 µg/mL) mengandung sekitar 18 kali konsentrasi batas: uji akan positif dengan jelas.
+Untuk menghitung p*D*, ubah mikrogram menjadi gram. Angka 3,2 µg/mL menjadi 3,2 × 10⁻⁶ g/mL. Kebalikannya, 312 500 mL per gram, memberi batas pengenceran 1 : 312 500. Logaritmanya adalah p*D* = 5,49.
+
+Untuk membandingkannya dengan sampel dalam mol/L, gunakan 3,2 µg/mL = 3,2 mg/L = 3,2 × 10⁻³ g/L. Membagi dengan massa molar nikel 58,69 g/mol menghasilkan 5,45 × 10⁻⁵ mol/L.
+
+Sampel 1,0 × 10⁻³ M mengandung nikel sekitar 18 kali kadar batas. Jika kondisi uji sama dan matriks tidak mengganggu, kita mengharapkan respons positif yang jelas.
 
 **Memahami hasil.** Uji bintik yang baik bekerja pada kadar beberapa µg/mL (sekitar 10⁻⁵ sampai 10⁻⁴ M), cukup untuk sebagian besar keperluan analisis kualitatif dan uji kemurnian. Sebagai pembanding, spektrometri massa plasma (ICP-MS) dapat mengukur banyak unsur di bawah 1 µg/L, seribu kali lebih encer lagi, sekaligus untuk puluhan unsur. Tetapi uji bintik dapat dikerjakan dalam satu menit, tanpa listrik, dengan biaya hampir nol. Pertanyaan yang tepat bukan "metode mana yang lebih peka?", tetapi "**berapa kepekaan yang diperlukan untuk keputusan ini?**"
 :::
@@ -47,18 +53,20 @@ Larutan Ni²⁺ 1,0 × 10⁻³ M (59 µg/mL) mengandung sekitar 18 kali konsentr
 
 Gagasan uji bintik hidup terus dalam **kertas uji** dan **kit lapangan**: strip kertas atau plastik yang sudah diresapi pereaksi, dicelupkan ke sampel, dan warnanya dibandingkan dengan bagan. Kertas pH adalah contoh yang paling akrab. Strip nitrit memakai reaksi Griess (nitrit membentuk garam diazonium dengan sulfanilamida, yang lalu bergabung dengan pereaksi kedua menjadi zat warna azo merah muda); strip lain mengukur kesadahan, besi, klorin bebas, atau nitrat. Hasilnya **semikuantitatif**: tidak sekadar "ada atau tidak", tetapi "sekitar 10, 25, atau 50 mg/L".
 
-Contoh yang paling penting secara sosial adalah uji arsen dalam air tanah. Di sejumlah wilayah dunia, jutaan sumur dangkal mengandung arsen alami di atas pedoman WHO, 10 µg/L. Kit lapangan untuk menyaring sumur-sumur itu sebagian besar didasarkan pada **reaksi Gutzeit**, uji arsen dari abad ke-19: arsen dalam sampel direduksi oleh seng dalam asam menjadi gas arsina (AsH₃), yang dialirkan ke kertas berisi raksa(II) bromida dan meninggalkan noda kuning sampai coklat. H₂S yang juga dapat terbentuk ditangkap lebih dulu oleh kapas timbal asetat agar tidak memberi noda palsu.
+Ambil contoh penyaringan awal arsen dalam air tanah. WHO menetapkan nilai pedoman sementara 10 µg/L untuk arsen dalam air minum. Sebagian kit lapangan menggunakan prinsip Gutzeit, yaitu mengubah arsen menjadi bentuk yang bereaksi pada kertas indikator. Reaksi ini melibatkan arsina yang sangat beracun. Contoh berikut hanya memakai data massa dan respons kit. Pertanyaan analitiknya ialah apakah arsen pada kadar sasaran menghasilkan noda yang dapat dibedakan dari blanko.
 
 ::: {.contoh}
 **Contoh 6.14 · Seberapa peka kit arsen harus dibuat?**
 
 Kit lapangan memakai 50 mL sampel air. (a) Berapa mikrogram arsen yang terkandung bila kadar arsen tepat sama dengan pedoman WHO, 10 µg/L? (b) Jika noda pada kertas baru dapat dibedakan dari blanko untuk 0,5 µg arsen, dan hanya 80 % arsen dalam sampel berhasil diubah menjadi arsina dan sampai ke kertas, berapa kadar arsen terendah yang memberi hasil positif?
 
-**Perkiraan.** Sampel 50 mL adalah seperdua puluh liter, jadi pada kadar 10 µg/L isinya kira-kira 10/20 = 0,5 µg arsen, tepat sebesar noda terkecil yang masih terbaca. Karena seperlima arsen hilang sebelum sampai ke kertas, kit ini baru memberi hasil positif sedikit di atas batas WHO, bukan tepat di 10 µg/L.
+**Perkiraan.** Pada kadar 10 µg/L, sampel 50 mL mengandung 0,5 µg arsen. Jumlah itu tepat cukup untuk menghasilkan noda terkecil yang masih terbaca jika seluruh arsen mencapai kertas. Bila seperlimanya hilang, hanya 0,4 µg yang sampai ke kertas, sehingga ambang deteksi kit akan lebih tinggi dari 10 µg/L.
 
-**Penyelesaian.** (a) 10 µg/L × 0,050 L = 0,50 µg. (b) Arsen yang diperlukan dalam sampel = 0,5 µg/0,80 = 0,63 µg, sehingga kadar terendah = 0,625 µg/0,050 L = 12,5 µg/L.
+**Penyelesaian.** (a) Volume 50 mL sama dengan 0,050 L. Pada kadar pedoman, massa arsen dalam sampel ialah (10 µg/L)(0,050 L) = 0,50 µg. Karena hanya 80 % yang sampai ke kertas, massa yang membentuk noda hanya 0,80 × 0,50 = 0,40 µg. Angka ini masih di bawah batas pembacaan 0,50 µg.
 
-**Memahami hasil.** Dengan anggapan ini, kit tepat berada di batas kemampuannya pada kadar pedoman: sumur dengan 10 µg/L arsen dapat dinyatakan "negatif" dan sumur dengan 15 µg/L mungkin hanya memberi noda samar. Untuk keputusan "aman atau tidak", hasil **negatif palsu** jauh lebih berbahaya daripada positif palsu: keluarga terus meminum air beracun dengan rasa aman. Karena itu kit yang baik dirancang dengan batas deteksi jelas di bawah ambang keputusan (lebih banyak sampel, reaksi lebih lengkap, kertas lebih peka), dan hasil di dekat ambang selalu dikonfirmasi dengan metode laboratorium. Kajian lapangan terhadap kit-kit arsen memang menemukan bahwa sebagian kit sering memberi negatif palsu pada kadar dekat ambang. Batas deteksi bukan angka teknis yang netral; ia menentukan siapa yang terlindungi.
+(b) Sekarang kita hitung dari arah sebaliknya. Agar kertas menerima 0,50 µg, sampel harus mengandung 0,50/0,80 = 0,625 µg. Untuk volume 0,050 L, kadar yang diperlukan ialah 0,625/0,050 = **12,5 µg/L**. Cek kembali dengan mengalikan 12,5 µg/L × 0,050 L × 0,80. Hasilnya tepat 0,50 µg.
+
+**Memahami hasil.** Bayangkan dua sumur dengan kadar 8 dan 12 µg/L. Menurut model ini, kertas menerima 0,32 dan 0,48 µg. Keduanya bisa tampak negatif, padahal kadar sumur kedua sudah melampaui 10 µg/L. Inilah alasan hasil negatif kit tersebut belum cukup untuk menyatakan kadar arsen berada di bawah pedoman. Untuk keputusan di dekat batas, diperlukan metode yang telah diuji keandalannya pada kadar itu dan pada jenis air yang diperiksa.
 :::
 
 ### Positif palsu, negatif palsu, dan penegasan
@@ -68,7 +76,7 @@ Setiap uji kualitatif dapat salah dengan dua cara:
 - **Positif palsu**: uji positif padahal ion yang dicari tidak ada (di atas batas). Penyebabnya: pereaksi tercemar, ion lain yang bereaksi serupa, atau "positif" yang muncul dari blanko (natrium dalam uji nyala adalah contoh klasik).
 - **Negatif palsu**: uji negatif padahal ionnya ada. Penyebabnya: kadar di bawah batas deteksi, kondisi salah (pH, suhu), ion lain yang menopengi, pereaksi rusak, atau ion yang "hilang" ke golongan lain (timbal di golongan I, magnesium di golongan IV).
 
-Pertahanan terhadap keduanya sudah kita kenal: blanko, kontrol positif, dan **penegasan dengan uji kedua yang memakai prinsip berbeda**. Endapan kuning PbCrO₄ dan nyala tanpa warna khas, atau endapan merah Ni(DMG)₂ dan warna hijau larutan semula, saling menguatkan karena keduanya tidak mungkin salah dengan cara yang sama. Prinsip ini, satu temuan didukung oleh dua bukti yang mandiri, adalah prinsip umum dalam sains, dari analisis kimia sampai uji klinis.
+Blanko membantu menemukan sinyal latar. Kontrol positif memeriksa kemampuan uji menghasilkan sinyal. Untuk memperkuat identifikasi, pilih pengukuran lain yang memiliki gangguan berbeda. Misalnya, dugaan nikel dari endapan merah dengan dimetilglioksim dapat diperiksa melalui pengukuran serapan atom pada garis nikel dengan blanko dan standar yang sesuai. Jika kedua hasil berbeda, telusuri dahulu apakah keduanya berasal dari bagian sampel yang sebanding.
 
 ### Tempat analisis kualitatif hari ini
 
@@ -84,8 +92,10 @@ Mengapa skema klasik tetap diajarkan? Ada tiga alasan yang kuat. Pertama, ia ada
 
 ## Menuju bab berikutnya
 
-Kita kembali ke botol cairan jernih dari sumur di awal bab. Dengan skema golongan, uji anion, dan uji lapangan, kita sekarang dapat menjawab pertanyaan "apa isinya?": misalnya, air itu ternyata mengandung arsen, sedikit timbal, kalsium dan magnesium dalam jumlah biasa, serta sulfat dan nitrat. Tetapi jawaban itu belum cukup untuk memutuskan apa pun. Petugas kesehatan akan segera bertanya: **berapa banyak?** Arsen 5 µg/L dan 500 µg/L sama-sama "terdeteksi", tetapi yang pertama di bawah pedoman WHO dan yang kedua berbahaya.
+Kembali ke tiga tabung di awal bab. Kontrol positif yang merah menunjukkan bahwa pereaksi dapat memberikan respons terhadap Fe³⁺. Namun warna air sumur tidak dapat dibedakan dari blanko. Laporan yang tepat untuk pengamatan itu ialah “respons sampel setara dengan blanko, sehingga keberadaan Fe³⁺ belum dapat dipastikan”. Setelah sumber warna latar ditelusuri, analis dapat mengulang pengukuran dan menguji perolehan kembali pada sampel.
 
-Bab berikutnya memulai analisis **kuantitatif** dengan cara yang paling langsung: menimbang. Banyak reaksi yang baru saja kita pakai untuk mengenali ion juga dapat dipakai untuk mengukurnya. AgCl yang menegaskan perak dapat ditimbang untuk menentukan klorida; BaSO₄ yang tidak larut dalam HCl dapat ditimbang untuk menentukan sulfat; Ni(DMG)₂ yang merah stroberi dapat ditimbang untuk menentukan nikel; MgNH₄PO₄ dan CaC₂O₄ dapat dipijarkan lalu ditimbang. Tetapi tuntutannya jauh lebih berat. Dalam analisis kualitatif, endapan cukup "kelihatan"; dalam **gravimetri**, endapan harus mengandung **semua** analit, **hanya** analit, dalam bentuk yang komposisinya pasti dan dapat disaring.
+Sekalipun identitas suatu ion sudah terkonfirmasi, kita belum mengetahui kadarnya. Di sinilah catatan tentang pemisahan menjadi berguna lagi. Kali ini kita ingin memakai massa padatan untuk menghitung jumlah zat dalam sampel.
 
-Pertanyaan-pertanyaan yang kita sentuh sekilas di bab ini menjadi pusat perhatian: mengapa endapan yang dibentuk panas dan perlahan lebih kasar (pengendapan homogen dengan tioasetamida memberi petunjuk), mengapa endapan membawa pengotor dari larutan (kopresipitasi), bagaimana mencuci endapan tanpa melarutkannya (Contoh 6.2 dan ion senama), dan bagaimana memanaskan endapan sampai komposisinya tetap. Semuanya kembali ke kesetimbangan dan laju yang sudah kita kenal, kini dengan satu tuntutan tambahan: **ketelitian sampai beberapa bagian per seribu**.
+Bab 7 memperkenalkan **gravimetri**. Ambil contoh BaSO₄ putih yang tadi kita gunakan untuk mengenali sulfat. Jika sedikit sulfat lolos ke filtrat, massa endapan yang ditimbang akan terlalu kecil. Jika padatan masih membawa garam dari cairan yang tertahan, massanya akan terlalu besar. Kedua sampel dapat tampak sama putihnya, tetapi memberikan hasil kadar yang berbeda.
+
+Kita akan menelusuri bagaimana ukuran kristal, pencucian dan pemanasan menentukan apakah padatan yang ditimbang mempunyai komposisi yang diketahui dan mewakili analit secara kuantitatif. Cara menghitung sisa pengotor pada Contoh 6.2 akan membantu menjelaskan mengapa satu bilasan tambahan kadang berguna dan kadang justru mengurangi hasil.

@@ -1,29 +1,31 @@
 ## 18.5 Pelebaran pita: persamaan van Deemter
 
-Mengapa pita melebar? Bayangkan sekelompok molekul yang mula-mula berada di satu irisan tipis di puncak kolom. Tiga proses acak membuat mereka menyebar.
+Kita sudah dapat mengukur seberapa lebar pita ketika keluar dari kolom. Untuk mempersempitnya, mari kita ikuti sekelompok molekul yang masuk bersama dalam satu lapisan tipis. Bahkan jika kita dapat menyuntikkannya tepat bersamaan, waktu kedatangan masing-masing molekul masih dapat berbeda. Kita dapat menelusuri perbedaan itu ke tiga proses berikut.
 
-1. **Lintasan ganda (difusi eddy), suku *A*.** Di kolom terkemas, fase gerak mengalir melalui celah di antara butiran. Sebagian molekul mendapat jalur pendek dan lurus, sebagian lain jalur panjang dan berkelok. Sebaran ini tidak bergantung pada laju alir, dan diperkecil dengan butiran yang kecil dan seragam yang dikemas rapi. Kolom kapiler terbuka (KG) tidak memiliki suku ini.
-2. **Difusi longitudinal, suku *B*/*u*.** Molekul berdifusi ke depan dan ke belakang di fase gerak, dari daerah pekat ke daerah encer, selama berada di kolom. Makin lambat aliran, makin lama waktunya berdifusi, sehingga kontribusinya sebanding dengan 1/*u*. Suku ini besar pada KG (koefisien difusi gas sekitar 10⁴ kali lebih besar daripada cairan) dan kecil pada KCKT.
-3. **Transfer massa yang terbatas, suku *Cu*.** Kesetimbangan antara fase diam dan fase gerak memerlukan waktu: molekul harus berdifusi masuk dan keluar dari pori butiran atau lapisan fase diam. Bila aliran cepat, molekul yang kebetulan berada di fase gerak terbawa jauh ke depan sebelum sempat masuk fase diam, dan molekul yang tertahan tertinggal. Kontribusinya sebanding dengan *u*, dan diperkecil dengan butiran kecil, lapisan fase diam tipis, dan suhu tinggi.
+1. **Lintasan ganda (difusi eddy), suku *A*.** Di antara butiran, aliran bercabang lalu bertemu lagi. Sebagian molekul menempuh jalan yang hampir lurus, sebagian lain harus memutari beberapa butir. Dalam model sederhana, sumbangan perbedaan lintasan pada *H* dianggap tetap saat aliran diubah. Pengemasan yang seragam memperkecil perbedaan itu. Pada kapiler terbuka tidak ada butiran yang harus dikitari.
+2. **Difusi longitudinal, suku *B*/*u*.** Bahkan dalam satu lintasan, molekul bergerak acak. Dari pusat pita yang pekat terjadi penyebaran bersih ke bagian depan maupun belakang yang lebih encer. Makin lambat aliran, makin lama waktu yang tersedia untuk menyebar sepanjang kolom. Itulah asal hubungan terbalik dengan *u*. Gejala ini sangat terasa dalam gas karena difusi molekul dalam gas jauh lebih cepat daripada dalam cairan.
+3. **Keterbatasan perpindahan massa, suku *Cu*.** Untuk mencapai bagian dalam pori atau film fase diam, lalu kembali ke aliran, molekul memerlukan waktu. Selama selang itu, molekul lain yang masih bersama aliran sudah maju. Bila aliran dipercepat, jarak yang telanjur ditempuh makin jauh. Kita dapat memperpendek waktu pertukaran dengan memakai butiran kecil atau film yang lebih tipis.
 
-Ketiganya dijumlahkan dalam **persamaan van Deemter** (J. J. van Deemter, F. J. Zuiderweg, dan A. Klinkenberg, 1956):
+Dua proses terakhir memberi alasan yang sama kuat untuk mempercepat dan memperlambat aliran. Untuk melihat pada kecepatan berapa keduanya berimbang, kita nyatakan ketiga sumbangan sebagai panjang per pelat dan menjumlahkannya. Bentuk sederhana ini dikenal sebagai **persamaan van Deemter**, dari penelitian J. J. van Deemter, F. J. Zuiderweg, dan A. Klinkenberg pada 1956.
 
 $$H = A + \frac{B}{u} + C\,u \qquad \text{(18.8)}$$
 
-dengan *u* kecepatan linear fase gerak. Kurva *H* terhadap *u* berbentuk lengkung dengan minimum. Dengan menurunkan *H* terhadap *u* dan menyamakan dengan nol, laju optimum adalah *u*opt = √(*B*/*C*) dan tinggi pelat minimum *H*min = *A* + 2√(*BC*).
+Jika *H* dalam cm dan *u* dalam cm/s, satuan *A*, *B*, dan *C* berturut-turut cm, cm²/s, dan s. Pada Gambar 18.3, mulailah dari kiri. Mula-mula penurunan *B*/*u* lebih besar daripada kenaikan *Cu*, sehingga kurva total turun. Setelah melewati titik terendah, kenaikan *Cu* lebih besar dan kurva total berbalik naik.
+
+Tepat di minimum, kemiringan kurva total −*B*/*u*² + *C* sama dengan nol. Jadi *B*/*u* = *Cu* dan **kecepatan optimum** *u*opt = √(*B*/*C*). Kedua suku masing-masing bernilai √(*BC*), sehingga *H*min = *A* + 2√(*BC*). Suku *A* mengangkat seluruh kurva tanpa menggeser letak minimum ke kanan atau ke kiri.
 
 ![Gambar 18.3 Kurva total adalah jumlah ketiga suku pada Contoh 18.9. Di titik minimum, B/u sama dengan Cu. Kontribusi A tetap sepanjang kurva.](fig/van-deemter.png)
 
 ::: {.dalam}
 **Lebih dalam: mengapa varians dijumlahkan?**
 
-Pelebaran pita adalah jalan acak. Bila sebuah molekul membuat *n* langkah acak bebas, masing-masing dengan panjang ±*l*, simpangan posisinya setelah *n* langkah mempunyai varians σ² = *nl*². Karena *n* sebanding dengan jarak tempuh *L*, maka σ² ∝ *L*. Inilah definisi tinggi pelat yang lebih mendasar:
+Ambil dua cara mengamati pita yang sama. Detektor yang diam mencatat sebaran waktu lewat dengan simpangan baku σ. Seandainya kita dapat memotret isi kolom sesaat sebelum pita keluar, kita akan melihat sebaran posisi dengan simpangan baku $\sigma_L$. Selama kecepatan pusat pita hampir tetap, selang waktu σ setara dengan jarak (*L*/*t*R)σ. Jadi $\sigma_L$/*L* = σ/*t*R = 1/√*N*.
 
-*H* = σ²*L*/*L*, atau σ*L*² = *HL*,
+$$H=\frac{L}{N}=\frac{\sigma_L^2}{L},\qquad \sigma_L^2=HL$$
 
-dengan σ*L* lebar pita dalam satuan panjang. Proses-proses acak yang saling bebas menambahkan **varians**, bukan simpangan baku, seperti galat acak yang saling bebas pada perambatan galat (Bab 3). Karena itu sumbangan lintasan ganda, difusi, dan transfer massa dijumlahkan sebagai suku-suku *H*.
+Kuadrat simpangan baku posisi merupakan varians dengan satuan panjang kuadrat. Jika penyimpangan posisi akibat beberapa proses saling bebas, variansnya dapat dijumlahkan seperti pada pembahasan perambatan galat di Bab 2. Membagi setiap varians itu dengan panjang kolom memberi sumbangan masing-masing proses terhadap *H*. Di kolom nyata proses tersebut dapat saling memengaruhi, sehingga tiga suku ini merupakan model pendekatan.
 
-Dua akibat langsung. Pertama, lebar pita tumbuh sebanding dengan √*L*, sedangkan jarak antarpita tumbuh sebanding dengan *L*; ini alasan yang sama dengan tabung Craig. Kedua, setiap sumber pelebaran di luar kolom (volume injektor, pipa penghubung, sel detektor) juga menambahkan variansnya sendiri. Pada kolom modern yang sangat efisien, pipa sepanjang beberapa sentimeter dengan diameter terlalu besar dapat merusak puncak yang dihasilkan kolom bernilai mahal. Sebagai gambaran, pada kolom KCKT 150 mm dengan *H* = 11,9 µm, σ*L* = √(150 000 µm × 11,9 µm) = 1,34 mm: seluruh pita yang keluar hanya beberapa milimeter tebalnya.
+Bila *H* tetap dan panjang kolom menjadi empat kali, varians posisi juga menjadi empat kali, tetapi simpangan bakunya hanya dua kali. Selama itu jarak antarpusat pita dapat tumbuh empat kali. Inilah keuntungan memperpanjang kolom. Sebaliknya, jika kita hendak mengoreksi pelebaran oleh injektor, pipa dan detektor, ubah dahulu semua sumbangan ke varians dalam satuan yang sama, misalnya s². Untuk sumbangan yang saling bebas, kurangkan varians luar kolom dari varians terukur sebelum mengambil akar.
 :::
 
 ::: {.contoh}
@@ -31,11 +33,13 @@ Dua akibat langsung. Pertama, lebar pita tumbuh sebanding dengan √*L*, sedangk
 
 Untuk suatu kolom KCKT, *A* = 5 µm, *B* = 4 µm mm s⁻¹, dan *C* = 3 µm s mm⁻¹ (dengan *u* dalam mm/s). Hitung laju optimum dan *H*min, serta *H* pada 0,3; 2 dan 4 mm/s.
 
-**Perkiraan.** √(4/3) ≈ 1,2 mm/s; 2√12 ≈ 7, jadi *H*min ≈ 12 µm.
+**Rencana.** Cari *u* saat dua suku yang berubah dengan kecepatan sama besar. Sesudah itu, hitung ketiga suku pada setiap kecepatan yang diminta. Satuan campuran dalam soal dipilih agar masing-masing suku langsung memberi µm.
+
+**Perkiraan.** Pada laju optimum, kedua suku yang bergantung pada laju alir menyumbang sama besar terhadap tinggi pelat. Dari koefisien yang diberikan, laju itu sekitar √(4/3) atau 1,2 mm/s. Kedua suku bersama-sama menyumbang sekitar 2√12 atau 7 µm, sehingga setelah suku tetap ditambahkan kita memperkirakan tinggi pelat minimum sekitar 12 µm.
 
 **Penyelesaian.** *u*opt = √(4/3) = **1,15 mm/s**; *H*min = 5 + 2√(4 × 3) = 5 + 6,93 = **11,9 µm**. Dengan persamaan (18.8): pada 0,3 mm/s, *H* = 5 + 13,3 + 0,9 = **19,2 µm**; pada 2 mm/s, *H* = 5 + 2 + 6 = **13,0 µm**; pada 4 mm/s, *H* = 5 + 1 + 12 = **18,0 µm**.
 
-**Memahami hasil.** Kurva ini tidak simetris. Bekerja pada laju 2 mm/s, hampir dua kali lebih cepat dari optimum, hanya menaikkan *H* sebesar 9 %, sedangkan analisis selesai hampir dua kali lebih cepat. Karena itu analis biasanya bekerja sedikit di atas *u*opt. Bekerja di bawah optimum justru merugikan dua kali: lebih lambat dan lebih buruk.
+**Memahami hasil.** Jika efisiensi per satuan panjang menjadi satu-satunya pertimbangan, pilih 1,15 mm/s. Namun, pada 2 mm/s, *H* hanya naik sekitar 9 %, sementara waktu lintas menjadi 1,15/2 ≈ 58 % dari semula. Penghematan waktu sekitar 42 % itu menarik jika tekanan masih diizinkan dan puncak yang paling berdekatan tetap terpisah.
 :::
 
 ::: {.otak}
@@ -43,63 +47,77 @@ Untuk suatu kolom KCKT, *A* = 5 µm, *B* = 4 µm mm s⁻¹, dan *C* = 3 µm s mm
 
 Naluri berkata bahwa memberi zat lebih banyak waktu di kolom akan memperbaiki kesetimbangan, sehingga aliran yang lebih lambat seharusnya selalu lebih baik. Contoh 18.9 menunjukkan sebaliknya: pada 0,3 mm/s, *H* hampir 1,6 kali *H*min. Di mana salahnya naluri itu? Pikirkan sebelum membaca.
 
-Naluri itu benar untuk suku *C*: aliran lambat memang membuat transfer massa lebih mendekati setimbang. Yang dilupakan adalah suku *B*: selama zat berada di kolom, ia juga berdifusi ke depan dan ke belakang di fase gerak, **tanpa ada yang memisahkannya**. Difusi itu hanya menyebarkan pita. Memperlambat aliran dua kali menggandakan waktu tinggal, dan menggandakan sebaran oleh difusi.
+Memperlambat aliran menjadi separuh memang memangkas sumbangan *Cu* menjadi separuh. Selama itu waktu untuk berdifusi menjadi dua kali sehingga varians akibat difusi longitudinal menjadi dua kali. Simpangan baku dari difusi saja bertambah dengan faktor √2. Di sebelah kiri titik minimum, kenaikan sumbangan difusi melampaui keuntungan dari perpindahan massa yang lebih baik.
 
-Gejala ini paling jelas pada KG, karena gas berdifusi sangat cepat. Itulah salah satu alasan kromatografer gas memilih hidrogen atau helium sebagai gas pembawa: koefisien difusi zat di dalamnya besar, sehingga suku *C* kecil dan *u*opt bergeser ke laju yang lebih tinggi. Analisis menjadi lebih cepat tanpa kehilangan banyak pelat. Pelajaran umumnya: dalam setiap proses pemisahan, waktu bukan hanya teman kesetimbangan, tetapi juga teman entropi.
+Dalam gas, difusi yang cepat bekerja ke dua arah. Sepanjang kolom ia memperlebar pita, sedangkan melintasi penampang kapiler ia membantu molekul berpindah antara aliran dan film. Karena itu pilihan gas pembawa memengaruhi *B* maupun *C*. Dua kolom dengan kurva berbeda dapat memerlukan kecepatan kerja berbeda meskipun panjangnya sama.
 :::
 
-Bagaimana membandingkan kolom yang butirannya berbeda? Teori laju memberi jawaban yang rapi bila *H* dan *u* dinyatakan tanpa dimensi. **Tinggi pelat tereduksi** *h* = *H*/*d*p (tinggi pelat dalam satuan diameter butiran) dan **kecepatan tereduksi** ν = *u d*p/*D*m (dengan *D*m koefisien difusi zat di fase gerak) menghapus pengaruh ukuran butiran. Kolom yang dikemas dengan baik, apa pun ukuran butirannya, memiliki *h* minimum sekitar 2 pada ν sekitar 3. Dari dua angka ini mengikuti dua aturan yang menjelaskan sejarah KCKT dalam empat puluh tahun terakhir: *H*min sebanding dengan *d*p, dan *u*opt berbanding terbalik dengan *d*p. Butiran yang lebih kecil memberi pelat lebih pendek **dan** laju optimum lebih cepat. Harganya adalah tekanan. Menurut hukum Darcy, beda tekanan yang diperlukan untuk mendorong cairan melalui unggun butiran sebanding dengan panjang kolom, kekentalan, dan kecepatan, dan berbanding terbalik dengan **kuadrat** diameter butiran.
+Kita juga perlu menyesuaikan kecepatan ketika mengganti ukuran butiran. Misalkan diameter butir *d*p dan koefisien difusi analit di fase gerak *D*m. Untuk membandingkan dua kolom, nyatakan tinggi pelat dalam satuan diameter butir, *h* = *H*/*d*p. Bandingkan pula waktu difusi melintasi satu butir, yang besarnya seorde *d*p²/*D*m, dengan waktu yang diperlukan aliran untuk maju sejauh satu butir, *d*p/*u*. Hasil baginya ialah **kecepatan tereduksi** ν = *u* × *d*p/*D*m. Kedua besaran tereduksi ini tidak bersatuan.
+
+Pada ν yang sama, butiran yang lebih kecil memungkinkan aliran lebih cepat. Namun celah yang harus dilalui cairan juga lebih sempit. Menurut pendekatan Darcy untuk kemasan serupa, pada porositas dan viskositas tetap penurunan tekanan Δ*P* sebanding dengan *L* × *u*/*d*p². Sebelum memilih kolom, kita perlu membandingkan keuntungan waktu dengan kenaikan tekanan ini.
 
 ::: {.contoh}
 **Contoh 18.10 · Butiran 5 µm atau 1,7 µm?**
 
 Bandingkan dua kolom yang sama-sama dikemas dengan baik (*h* = 2 pada ν = 3; *D*m = 1,0 × 10⁻⁵ cm²/s): kolom A 150 mm berisi butiran 5 µm, dan kolom B 50 mm berisi butiran 1,7 µm. Hitung *H*, *N*, *u*opt, dan *t*M masing-masing pada *u*opt, serta perbandingan tekanan yang diperlukan.
 
-**Perkiraan.** Butiran tiga kali lebih kecil: *H* tiga kali lebih pendek, sehingga kolom sepertiga panjangnya memberi *N* yang hampir sama. *u*opt tiga kali lebih cepat di kolom yang tiga kali lebih pendek: waktu sekitar sembilan kali lebih singkat.
+**Rencana.** Anggap ν = 3 merupakan titik optimum kedua kemasan. Gunakan *H* = *h* × *d*p dan *u*opt = ν*D*m/*d*p. Agar satuannya langsung cocok, ubah 1,0 × 10⁻⁵ cm²/s menjadi 1000 µm²/s, sebab 1 cm² = 10⁸ µm².
 
-**Penyelesaian.** Kolom A: *H* = 2 × 5 = 10 µm; *N* = 150 000/10 = **15 000**; *u*opt = 3 × 1,0 × 10⁻⁵/5 × 10⁻⁴ = 0,060 cm/s = **0,60 mm/s**; *t*M = 150/0,60 = **250 s**. Kolom B: *H* = 3,4 µm; *N* = 50 000/3,4 = **14 700**; *u*opt = **1,76 mm/s**; *t*M = 50/1,76 = **28 s**. Waktu analisis berbanding **8,8 : 1**. Perbandingan tekanan B terhadap A = (*L*B/*L*A)(*u*B/*u*A)(*d*A/*d*B)² = (1/3)(2,94)(8,65) = **8,5** kali.
+**Perkiraan.** Diameter butir B sekitar sepertiga diameter butir A. Bila tinggi pelat juga tinggal sepertiga, kolom yang panjangnya sepertiga tetap memberi hampir sebanyak pelat semula. Karena alirannya hampir tiga kali lebih cepat, kita mengharapkan waktu lintas sekitar sepersembilan semula.
 
-**Memahami hasil.** Efisiensi yang sama dalam waktu hampir sembilan kali lebih singkat, dibayar dengan tekanan hampir sembilan kali lebih tinggi. Bila kolom A bekerja pada 120 bar, kolom B memerlukan sekitar 1000 bar: itulah sebabnya kromatografi cair dengan butiran di bawah 2 µm memerlukan pompa, injektor, dan sambungan khusus (UHPLC). Ada pula harga tersembunyi. Puncak dari kolom B hanya bervolume beberapa mikroliter, sehingga varians dari luar kolom (subbab 18.5, Lebih dalam) yang dapat diabaikan pada kolom A dapat merusak efisiensi kolom B. Pada KG kapiler terbuka, tidak ada butiran; peran *d*p digantikan diameter kolom, dan persamaan van Deemter diganti persamaan Golay yang tidak mempunyai suku *A*.
+**Penyelesaian.** Pada kolom A, *H* = 2 × 5 = **10 µm** sehingga *N* = 150 000/10 = **15 000**. Kecepatan optimumnya 3 × 1000/5 = 600 µm/s = **0,60 mm/s**. Dengan demikian *t*M = 150/0,60 = **250 s**.
+
+Pada kolom B, *H* = 2 × 1,7 = **3,4 µm** sehingga *N* = 50 000/3,4 ≈ **14 700**. Kecepatannya 3 × 1000/1,7 ≈ 1765 µm/s = **1,76 mm/s**, dan *t*M ≈ **28,3 s**.
+
+Untuk menghitung tekanan, kalikan nisbah panjang, nisbah kecepatan dan kuadrat nisbah terbalik diameter. Kita memperoleh Δ*P*B/Δ*P*A = (50/150) × (5/1,7) × (5/1,7)² ≈ **8,5**.
+
+**Memahami hasil.** Pada retensi yang sama, analit di kolom A memerlukan waktu sekitar 250/28,3 = 8,8 kali waktu di kolom B. Jika kolom A sudah memerlukan 100 bar, taksiran untuk B mendekati 850 bar. Periksa kemampuan pompa dan batas kolom, lalu perhatikan pula pipa penghubung. Sebaran waktu tambahan beberapa detik yang kurang terasa pada kolom A dapat menyamarkan keuntungan kolom B.
 :::
 
 ::: {.kuis}
 **Kuis cepat 18.5**
 
-(a) Untuk kolom KG dengan *A* = 0,10 cm, *B* = 0,25 cm² s⁻¹, *C* = 0,010 s, hitung *u*opt dan *H*min. (b) Mengapa memperkecil ukuran butiran KCKT dari 5 µm menjadi 2 µm memperbaiki *A* dan *C*, tetapi memerlukan pompa bertekanan jauh lebih tinggi?
+(a) Untuk kolom KG terkemas dengan *A* = 0,10 cm, *B* = 0,25 cm²/s dan *C* = 0,010 s, hitung *u*opt dan *H*min. (b) Mengapa memperkecil diameter butir KCKT dari 5 menjadi 2 µm dapat mengurangi pelebaran akibat lintasan ganda dan perpindahan massa, tetapi menaikkan tekanan?
 :::
 
 ## 18.6 Resolusi dan cara memperbaikinya
 
-Dua puncak terpisah dengan baik bila jarak antarpuncaknya besar dibandingkan lebarnya. **Resolusi**:
+Kembali ke dua puncak yang berjarak 0,60 menit. Jika lebar alas keduanya sekitar 0,20 menit, ada cukup ruang di antara keduanya. Jika masing-masing selebar satu menit, puncak kedua sudah mulai naik selagi puncak pertama masih tinggi. Jadi yang menentukan ialah berapa kali lebar rata-rata puncak dapat kita tempatkan di antara kedua pusatnya. Perbandingan tak berdimensi ini dinamakan **resolusi** *R*s. Untuk puncak 2 yang keluar kemudian, pembaginya ialah (*W*₁ + *W*₂)/2.
 
 $$R_\text{s} = \frac{2\,(t_\text{R2} - t_\text{R1})}{W_1 + W_2} \qquad \text{(18.9)}$$
 
-Untuk dua puncak Gauss setinggi sama, *R*s = 1,0 berarti tumpang tindih sekitar 2 % (cukup untuk banyak keperluan), dan *R*s = 1,5 berarti **pemisahan garis dasar** (tumpang tindih sekitar 0,1 %).
+Pada Gambar 18.4 setiap puncak memiliki *W* = 4σ. Untuk *R*s = 1,0 kedua pusat berjarak 4σ, sehingga titik tengahnya berjarak 2σ dari masing-masing pusat. Dari sebaran normal, sekitar 2,28 % luas setiap puncak melewati titik tengah ke sisi tetangganya. Untuk *R*s = 1,5, jarak ke titik tengah menjadi 3σ dan bagian itu tinggal 0,135 % per puncak. Bila yang dihitung adalah luas bersama di bawah kurva yang lebih rendah di setiap posisi, kedua ekor harus dijumlahkan, masing-masing kasus memberi sekitar 4,55 % dan 0,27 % dari luas satu puncak.
+
+Itulah dasar kebiasaan menyebut *R*s sekitar 1,5 sebagai pemisahan sampai garis dasar. Coba bayangkan ekor 0,135 % dari puncak yang luasnya seribu kali luas pengotor. Luas ekor itu saja sudah melebihi seluruh luas pengotor. Untuk pasangan semacam ini, periksa bagaimana pengotor dapat diukur di samping komponen utama.
 
 ![Gambar 18.4 Dua puncak Gauss dengan lebar dan tinggi yang sama. Garis utuh menunjukkan respons gabungan. Jarak pusat meningkat dari dua sampai enam simpangan baku. Skala kedua sumbu tetap agar kamu dapat membandingkan kedalaman lembah.](fig/resolusi.png)
 
-Bila kita menyatakan selisih *t*R dengan *k* dan α, dan lebar dengan *N*, diperoleh **persamaan resolusi** (sering disebut persamaan Purnell):
+Jika kedua lebar sudah diketahui, gunakan langsung persamaan (18.9). Saat merancang percobaan, kita sering baru memiliki taksiran *N*, α dan *k*. Untuk menghubungkannya dengan resolusi, tulis selisih waktu sebagai *t*M(*k*₂ − *k*₁) = *t*M × *k*₂(α − 1)/α. Pada dua puncak Gauss yang berdekatan dengan efisiensi serupa, kita dekati lebar rata-ratanya dengan lebar puncak kedua, 4*t*M(1 + *k*₂)/√*N*. Setelah *t*M dicoret, diperoleh pendekatan yang sering disebut persamaan Purnell.
 
-$$R_\text{s} = \frac{\sqrt{N}}{4}\cdot\frac{\alpha - 1}{\alpha}\cdot\frac{k_2}{1 + k_2} \qquad \text{(18.10)}$$
+$$R_\text{s} \simeq \frac{\sqrt{N}}{4}\cdot\frac{\alpha - 1}{\alpha}\cdot\frac{k_2}{1+k_2}\qquad \text{(18.10)}$$
 
-Persamaan ini adalah peta jalan pengembangan metode, karena memisahkan tiga faktor yang dapat diatur hampir secara terpisah.
+Ketiga faktor di ruas kanan membantu kita memilih percobaan berikutnya. Untuk memahami pengaruh satu faktor, mula-mula kita anggap dua faktor lain tetap.
 
-1. **Efisiensi, √*N*.** Kolom lebih panjang atau butiran lebih kecil. Tetapi *R*s hanya naik dengan **akar** *N*: menggandakan panjang kolom menaikkan *R*s 1,41 kali dan menggandakan waktu analisis.
-2. **Selektivitas, (α − 1)/α.** Mengubah fase diam, pelarut organik, pH, atau suhu. Faktor ini paling peka: ketika α mendekati 1, perubahan kecil pada α memberi perubahan besar pada *R*s.
-3. **Retensi, *k*/(1 + *k*).** Menaikkan *k* dari 0,5 ke 2 menaikkan faktor ini dari 0,33 ke 0,67; di atas *k* ≈ 5–10, faktornya hampir 1 dan menaikkan *k* lebih jauh hanya memperpanjang analisis.
+1. **Efisiensi.** Jika panjang kolom digandakan pada *H* dan *u* tetap, *N* menjadi dua kali. Resolusi hanya naik √2 kali sementara waktu tunggu menjadi dua kali.
+2. **Selektivitas.** Bila α dekat satu, perubahan kecil pada α dapat mengubah pembilang α − 1 secara berarti. Inilah alasan kita mencoba jenis pelarut atau fase diam lain bila dua puncak sangat berdekatan.
+3. **Retensi.** Jika *k*₂ naik dari 0,5 ke 2, faktor terakhir meningkat dari 0,333 ke 0,667. Kenaikan dari 10 ke 20 hanya mengubahnya dari 0,909 ke 0,952, sementara waktu retensi berubah dari 11 menjadi 21 kali waktu mati.
 
-Dari persamaan (18.10), jumlah pelat yang diperlukan untuk resolusi tertentu adalah *N* = 16*R*s²[α/(α − 1)]²[(1 + *k*)/*k*]².
+Bila kita menetapkan resolusi sasaran, kita dapat menghitung kebutuhan pelat dengan mengisolasi √*N* lalu menguadratkan kedua ruas. Untuk *k* = *k*₂, hasilnya *N* ≈ 16*R*s²[α/(α − 1)]²[(1 + *k*)/*k*]².
 
 ::: {.contoh}
 **Contoh 18.11 · Resolusi dua zat dari Contoh 18.5**
 
 Gunakan data Contoh 18.5 dan 18.7 (*t*R 5,40 dan 6,00 menit, *N* = 13 850, *k*₂ = 4,00, α = 1,143). (a) Hitung *R*s dari lebar puncak dan dari persamaan (18.10). (b) Berapa pelat yang cukup untuk *R*s = 1,5?
 
-**Perkiraan.** √*N* ≈ 118; (α − 1)/α = 0,125; *k*/(1 + *k*) = 0,8: *R*s ≈ 118/4 × 0,125 × 0,8 ≈ 3.
+**Rencana.** Pakai α = 4/3,5 tanpa pembulatan. Anggap kedua puncak memiliki *N* yang sama. Bandingkan hasil bila kita memakai kedua lebar dengan hasil bila hanya lebar kedua yang dipakai.
 
-**Penyelesaian.** (a) *W*₁ = 4 × 5,40/√13 850 = 0,184 menit; *W*₂ = 0,204 menit. Dengan persamaan (18.9): *R*s = 2 × 0,60/(0,184 + 0,204) = **3,10**. Dengan persamaan (18.10): *R*s = (117,7/4) × 0,125 × 0,800 = **2,94**. (b) *N* = 16 × 1,5² × (1,143/0,143)² × (5,00/4,00)² = **3600** pelat.
+**Perkiraan.** Selisih kedua waktu retensi 0,60 menit. Kita sudah memperoleh lebar sekitar 0,20 menit pada Contoh 18.7, sehingga resolusinya seharusnya mendekati tiga.
 
-**Memahami hasil.** Kedua cara memberi hasil yang hampir sama; selisihnya karena persamaan (18.10) menganggap kedua puncak selebar puncak kedua. Resolusi 3 jauh lebih dari cukup. Kolom ini dapat dipotong menjadi seperempatnya (sekitar 4 cm) dengan *R*s masih 1,5, dan analisis menjadi empat kali lebih cepat. Pengembangan metode yang baik tidak mencari resolusi sebesar mungkin, tetapi resolusi yang **cukup** dalam waktu sesingkat mungkin.
+**Penyelesaian.** (a) Dari *W* = 4*t*R/√*N*, kita peroleh *W*₁ = 0,1835 menit dan *W*₂ = 0,2039 menit. Dengan angka sebelum pembulatan, persamaan (18.9) memberi 2 × 0,60/(0,1835 + 0,2039) ≈ **3,10**. Dalam persamaan (18.10), faktor selektivitas 1/8 dan faktor retensi 4/5. Jadi *R*s ≈ (√13 850/4) × (1/8) × (4/5) = **2,94**.
+
+(b) Menurut pendekatan kedua, √*N* = 4 × 1,5 × 8 × 5/4 = 60 sehingga diperlukan **3600 pelat**. Jika kedua lebar tetap kita bedakan, substitusi langsung ke (18.9) memberi √*N* = 2 × 1,5 × (5,40 + 6,00)/0,60 = 57, atau **3249 pelat**.
+
+**Memahami hasil.** Puncak kedua sedikit lebih lebar daripada rata-rata keduanya. Menggunakannya sebagai pembagi memberi resolusi sedikit lebih rendah dan kebutuhan pelat lebih tinggi. Perbedaan itu terasa ketika memilih panjang kolom. Seperempat kolom asal menyediakan sekitar 3463 pelat, di antara kedua taksiran. Pada *H* tetap, taksiran 3600 pelat setara dengan 15 × 3600/13 850 = 3,90 cm. Setelah memilih panjang yang tersedia, periksa kembali resolusi dari lebar yang benar-benar terukur.
 :::
 
 ::: {.otak}
@@ -107,12 +125,14 @@ Gunakan data Contoh 18.5 dan 18.7 (*t*R 5,40 dan 6,00 menit, *N* = 13 850, *k*�
 
 Dua zat keluar dengan α = 1,05 dan *R*s = 0,8. Kamu punya dua pilihan: menyambung dua kolom yang sama (*N* dua kali), atau mencoba pelarut organik lain yang mungkin menaikkan α menjadi 1,10. Mana yang lebih menjanjikan? Hitung sebelum membaca.
 
-Menggandakan *N* menaikkan *R*s dengan faktor √2 = 1,41, menjadi 1,13: masih belum pemisahan garis dasar, dan waktu analisis dua kali lipat. Menaikkan α dari 1,05 ke 1,10 mengubah (α − 1)/α dari 0,0476 menjadi 0,0909, faktor **1,91**, sehingga *R*s menjadi 1,53, tanpa memperpanjang waktu. Untuk mendapat faktor 1,91 dengan memperpanjang kolom, *N* harus dinaikkan 1,91² = 3,6 kali.
+Dengan dua kolom yang sama pada kecepatan semula, kita memperoleh 0,8√2 = 1,13. Sebaliknya, jika *N* dan *k*₂ dapat dipertahankan saat mengganti pelarut, faktor selektivitas naik dari 0,05/1,05 ke 0,10/1,10. Kenaikan sebesar 1,91 kali ini memberi *R*s ≈ **1,53**. Untuk memperoleh kenaikan serupa hanya lewat panjang kolom, kita memerlukan sekitar 1,91² = 3,6 kali panjang awal.
 
-Inilah alasan analis berpengalaman pertama-tama "bermain" dengan kimia (pelarut, pH, fase diam) sebelum membeli kolom yang lebih panjang. Efisiensi adalah urusan alat; selektivitas adalah urusan kimia, dan kimia memberi hasil yang jauh lebih besar per usaha. Distilasi memberi pelajaran yang sama di subbab 15.6: memperbesar α (misalnya dengan zat ketiga) sering lebih efektif daripada menambah pelat.
+Pelarut kedua layak dicoba lebih dahulu. Saat membaca hasilnya, ukur kembali *k* kedua zat. Jika keduanya justru keluar bersama penanda, sebagian keuntungan dari kenaikan α dapat hilang. Perubahan viskositas juga dapat mengubah tekanan kerja dan efisiensi.
 :::
 
-Persamaan (18.10) juga menunjukkan berapa **waktu** yang harus dibayar untuk resolusi. Karena *t*R = *t*M(1 + *k*) = (*NH*/*u*)(1 + *k*), dan *N* yang diperlukan sebanding dengan [(1 + *k*)/*k*]², waktu analisis untuk resolusi tertentu sebanding dengan (1 + *k*)³/*k*². Fungsi ini mempunyai minimum pada *k* = 2: terlalu kecil, kolom harus sangat panjang; terlalu besar, zat menunggu terlalu lama. Dalam praktik *k* 2–5 memberi waktu yang hampir sama baiknya.
+Ada pertimbangan waktu yang menarik ketika kita bebas memilih panjang kolom. Untuk mencapai resolusi tertentu pada α, *H*, dan *u* tetap, jumlah pelat yang diperlukan berbanding lurus dengan [(1 + *k*)/*k*]². Karena *L* = *NH*, waktu keluar puncak kedua, (*L*/*u*)(1 + *k*), sebanding dengan (1 + *k*)³/*k*². Saat *k* sangat kecil, kita memerlukan kolom panjang. Saat *k* sangat besar, analit menghabiskan terlalu banyak waktu di fase diam.
+
+Di antara kedua keadaan itu terdapat waktu terpendek. Turunan logaritma alami faktor waktu terhadap *k* ialah 3/(1 + *k*) − 2/*k*. Nilainya nol pada **k = 2**, negatif sebelumnya dan positif sesudahnya. Hasil ini berlaku untuk perbandingan rancangan dengan panjang yang boleh diubah. Pada satu kolom tetap, memperkecil *k* memang mempercepat elusi, tetapi resolusinya ikut berubah.
 
 ::: {.contoh}
 **Contoh 18.12 · Harga sebuah pasangan yang sulit**
@@ -121,29 +141,37 @@ Dua isomer memiliki α = 1,05. Dengan *k*₂ = 3, berapa pelat diperlukan untuk 
 
 **Rencana.** Pakai *N* = 16*R*s²[α/(α − 1)]²[(1 + *k*)/*k*]², lalu *L* = *NH* dan *t*R = (*L*/*u*)(1 + *k*).
 
-**Perkiraan.** [α/(α − 1)]² = 21² = 441; 16 × 2,25 × 441 ≈ 16 000; dikali (4/3)² ≈ 1,8: sekitar 28 000 pelat.
+**Perkiraan.** Faktor α/(α − 1) mencapai 21. Setelah dikuadratkan dan dikalikan 16 × 1,5², hasilnya sudah hampir 16 000. Untuk *k*₂ = 3 kita masih harus mengalikannya dengan (4/3)², sehingga perlu sekitar 28 000 pelat.
 
-**Penyelesaian.** *N* = 16 × 2,25 × 441 × 1,778 = **28 200**; *L* = 28 200 × 10 µm = **28 cm**; *t*R = (282 mm/1,5 mm s⁻¹) × 4 = 752 s = **12,5 menit**. Untuk *k* = 1: *N* = **63 500**, dan *N*(1 + *k*) naik 1,12 kali dibanding *k* = 3; untuk *k* = 10: *N* = **19 200**, tetapi *N*(1 + *k*) naik 1,87 kali.
+**Penyelesaian.** Untuk α = 1,05, faktor yang sama pada ketiga perhitungan ialah 16 × 1,5² × 21² = 15 876. Pada *k*₂ = 3 kita perlu 15 876 × (4/3)² = **28 224 pelat**. Dengan *H* = 0,010 mm, panjangnya 282,24 mm dan waktu lintas penanda 282,24/1,5 = 188,16 s. Puncak kedua keluar pada 4 × 188,16 = 752,64 s atau **12,54 menit**.
 
-**Memahami hasil.** Pasangan dengan α = 1,05 memerlukan hampir dua kolom 15 cm yang disambung, dan itu pun hanya bila *k* dipilih dengan baik. Mengubah *k* dari 3 ke 1 atau 10 tidak menyelamatkan apa pun: yang satu menuntut kolom dua kali lebih panjang, yang lain menuntut waktu hampir dua kali lebih lama. Satu-satunya jalan keluar yang murah tetap α, seperti Otak-atik di atas: α = 1,10 akan menurunkan *N* yang diperlukan menjadi sekitar 7700.
+Untuk *k*₂ = 1, diperlukan 15 876 × 2² = **63 504 pelat** atau 635,04 mm. Waktu keluarnya 2 × 635,04/1,5 = 846,72 s = **14,11 menit**. Untuk *k*₂ = 10, cukup 15 876 × 1,1² ≈ **19 210 pelat** atau 192,10 mm, tetapi waktu keluarnya 11 × 192,10/1,5 ≈ 1409 s = **23,48 menit**.
+
+**Memahami hasil.** Kolom terpendek justru membuat kita menunggu paling lama. Dari tiga pilihan tadi, *k*₂ = 3 paling dekat ke optimum dan memberi waktu tersingkat. Jika pelarut lain memberi α = 1,10 pada *k*₂ = 3, hitung lagi dengan mengganti 21 dengan 11. Kebutuhannya turun menjadi 36 × 11² × (4/3)² = 7744 pelat. Perubahan selektivitas sebesar itu jauh lebih berarti daripada menyetel retensi sedikit lebih dekat ke 2.
 :::
 
-Sampel nyata jarang hanya berisi dua zat. Untuk campuran dengan puluhan komponen, misalnya ekstrak tumbuhan atau minyak atsiri, ukuran yang lebih berguna adalah **kapasitas puncak** *n*c: jumlah puncak terbanyak yang dapat ditampung berdampingan dengan resolusi 1 di antara *t*M dan waktu akhir *t*maks. Untuk elusi isokratik dengan *N* tetap:
+Sejauh ini kita memilih sepasang puncak. Untuk ekstrak jamu, kita bahkan belum tahu berapa komponen yang akan keluar. Kita dapat mulai dengan memperkirakan **kapasitas puncak** *n*c, yaitu banyaknya pusat puncak yang secara ideal dapat ditempatkan dalam satu rentang waktu pada resolusi yang ditentukan.
+
+Ambil *R*s = 1 dan anggap *N* tetap selama elusi isokratik. Di sekitar waktu *t*, lebar alas kira-kira 4*t*/√*N*. Dalam selang kecil d*t*, banyaknya jarak antarpusat yang tersedia kira-kira d*t* dibagi lebar itu. Menjumlahkan semua selang dari *t*M sampai waktu terakhir *t*maks berarti mengintegralkan (√*N*/4) d*t*/*t*. Kita tambahkan satu untuk pusat pertama di awal rentang.
 
 $$n_\text{c} \approx 1 + \frac{\sqrt{N}}{4}\ln\frac{t_\text{maks}}{t_\text{M}} \qquad \text{(18.11)}$$
 
-Angka ini adalah batas atas yang optimistis, karena komponen tidak menunggu antre dengan rapi; waktu retensinya tersebar secara acak. Davis dan Giddings (1983) menunjukkan dengan statistika bahwa bila *m* komponen tersebar acak di ruang berkapasitas *n*c, jumlah puncak tunggal yang diharapkan hanya sekitar *m* e^(−2*m*/*n*c).
+Puncak sebenarnya jarang berjajar serapi itu. Bayangkan pusat dari *m* komponen tersebar acak dan merata pada skala ln *t*, skala yang membuat lebar relatif kira-kira tetap. Dalam pendekatan Poisson dengan pengaruh tepi diabaikan, jumlah rata-rata tetangga dalam satu lebar di satu sisi sekitar *m*/*n*c. Peluang tidak ada tetangga di sisi itu sekitar exp(−*m*/*n*c).
+
+Untuk menjadi puncak tunggal yang terpisah, sebuah pusat memerlukan ruang kosong di kedua sisi. Taksiran banyaknya puncak tunggal karenanya *m* exp(−2*m*/*n*c). Untuk menghitung kelompok, tandai saja komponen pertama tiap kelompok, yakni yang memiliki ruang kosong di kiri. Hasilnya sekitar *m* exp(−*m*/*n*c) kelompok, termasuk kelompok yang hanya berisi satu komponen.
 
 ::: {.contoh}
 **Contoh 18.13 · Dua puluh komponen, berapa yang benar-benar terpisah?**
 
-Kolom dengan *N* = 10 000 dipakai untuk ekstrak berisi 20 komponen yang keluar acak antara *t*M dan 10*t*M. Hitung kapasitas puncak, perkiraan jumlah puncak tunggal, dan perkiraan jumlah puncak yang tampak (setiap kelompok yang menumpuk tampak sebagai satu puncak, sekitar *m* e^(−*m*/*n*c)).
+Kolom dengan *N* = 10 000 dipakai untuk ekstrak berisi 20 komponen yang tersebar acak pada skala ln *t* antara *t*M dan 10*t*M. Perkirakan kapasitas puncak, banyaknya puncak tunggal dan banyaknya puncak yang tampak bila setiap kelompok terlihat sebagai satu puncak.
 
-**Perkiraan.** √*N*/4 = 25; ln 10 ≈ 2,3: *n*c ≈ 59. Ruangnya tampak lega untuk 20 komponen.
+**Rencana.** Hitung dulu kapasitas untuk rentang waktu yang tersedia. Sesudah itu gunakan peluang ruang kosong di dua sisi untuk puncak tunggal dan di satu sisi untuk awal kelompok.
 
-**Penyelesaian.** Dengan persamaan (18.11): *n*c = 1 + 25 × 2,303 = **59**. Puncak tunggal ≈ 20 × e^(−2 × 20/59) = 20 × e⁻⁰·⁶⁸ = **10**. Puncak yang tampak ≈ 20 × e⁻⁰·³⁴ = **14**.
+**Perkiraan.** Dengan √*N*/4 = 25 dan ln 10 sekitar 2,3, kita memperoleh kapasitas sekitar 59 puncak. Angka ini jauh melebihi 20 komponen yang hendak dipisahkan. Namun, jika beberapa komponen keluar hampir bersamaan, sebagian puncak tetap dapat bertumpang tindih meskipun bagian lain kromatogram masih kosong.
 
-**Memahami hasil.** Walaupun kapasitasnya hampir tiga kali jumlah komponen, hanya separuh komponen yang muncul sebagai puncak murni, dan analis yang menghitung puncak akan melihat sekitar 14, bukan 20. Inilah alasan matematis mengapa satu kromatogram tidak pernah dapat membuktikan bahwa suatu puncak murni (subbab 18.12), dan mengapa pemisahan sampel yang sangat rumit memerlukan dua dimensi (KG×KG atau KC×KC), yang kapasitasnya hampir hasil kali kapasitas kedua dimensi.
+**Penyelesaian.** Dari (18.11), *n*c ≈ 1 + 25 ln 10 = **58,56**. Jadi *m*/*n*c ≈ 0,342. Banyaknya puncak tunggal sekitar 20 exp(−0,684) ≈ **10**, sedangkan banyaknya puncak yang tampak sekitar 20 exp(−0,342) ≈ **14**.
+
+**Memahami hasil.** Dari kira-kira 14 puncak yang terlihat, sekitar 10 mewakili satu komponen. Sepuluh komponen yang tersisa berbagi sekitar empat puncak. Angka ini merupakan rata-rata model. Perbedaan kadar, derau dan pola retensi yang berkelompok menurut keluarga kimia dapat mengubah hasil pada satu ekstrak. Kita perlu berhati-hati menghitung banyaknya senyawa hanya dengan menghitung puncak.
 :::
 
 ::: {.kuis}
@@ -154,37 +182,45 @@ Kolom dengan *N* = 10 000 dipakai untuk ekstrak berisi 20 komponen yang keluar a
 
 ## 18.7 Kromatografi kertas dan lapis tipis; nilai Rf
 
-Pada **kromatografi kertas**, fase diam adalah air yang terikat pada selulosa, dan fase gerak (misalnya butanol–asam asetat–air) merambat naik melalui kertas karena gaya kapiler. Pada **kromatografi lapis tipis** (KLT), lapisan silika atau alumina setebal sekitar 0,25 mm dilapiskan pada pelat kaca, aluminium, atau plastik. KLT lebih cepat, bercaknya lebih tajam, dan lapisannya tahan terhadap pereaksi pewarna yang korosif, sehingga kini hampir menggantikan kromatografi kertas.
+Sekarang kembalilah ke pelat jamu. Pada kolom tadi, kita menunggu semua zat mencapai detektor. Di sini kita dapat melihat letak beberapa pita sekaligus dengan menghentikan aliran sebelum pelarut mencapai ujung pelat. Cara yang serupa dapat dicoba pada kertas. Dalam **kromatografi kertas**, air yang tertahan oleh serat selulosa dapat menjadi tempat zat berpartisi dari pelarut yang merambat. Interaksi dengan selulosa sendiri juga dapat memengaruhi posisi bercak.
 
-Langkah KLT: sampel ditotolkan sekitar 1–1,5 cm dari tepi bawah (garis awal), pelat dimasukkan ke bejana tertutup yang dijenuhkan uap pelarut, dan pelarut dibiarkan naik sampai mendekati tepi atas. Garis depan pelarut ditandai, pelat dikeringkan, dan bercak dideteksi dengan lampu UV 254 nm (pada pelat berindikator fluoresen, bercak tampak gelap), uap iodin, atau pereaksi penyemprot (ninhidrin untuk asam amino, Dragendorff untuk alkaloid, vanilin–asam sulfat untuk terpenoid).
+Pada **kromatografi lapis tipis**, pelat kaca, aluminium atau plastik menyangga lapisan tipis bahan seperti silika gel atau alumina. Celah antarbutir menarik pelarut naik secara kapiler. Agar dua jalur dapat dibandingkan, kita usahakan keduanya memulai perjalanan dari tempat yang setara.
 
-![Gambar 18.5 Ukur dari garis awal ke pusat bercak. Bercak pada 3,2 cm bergerak 40 % dari jarak depan pelarut. Posisi yang sama pada jalur baku dan sampel mendukung dugaan identitas, tetapi dua senyawa berbeda dapat bergerak bersama.](fig/klt.png)
+Buat garis pensil tipis sekitar 1–1,5 cm dari tepi bawah dan totolkan larutan dalam bercak kecil. Bila perlu menambah sampel, keringkan dahulu totolan sebelumnya agar daerah awal tetap sempit. Pada Gambar 18.5 jalur ketiga berisi campuran sampel dan baku. Dengan menempatkan keduanya pada satu titik, kita lebih mudah melihat apakah bercak yang semula tampak sejajar sebenarnya sedikit terpisah.
 
-Posisi bercak dinyatakan sebagai **faktor retardasi**:
+Masukkan pelat ke bejana yang telah diseimbangkan dengan uap eluen. Jaga agar permukaan cairan berada di bawah garis awal. Begitu pelat diangkat, tandai **garis depan pelarut** sebelum cairannya menguap. Setelah pelat kering, amati warna atau gunakan cara penampakan yang sesuai. Pada pelat berindikator fluoresensi, zat yang menyerap sinar UV pada panjang gelombang penyinaran dapat tampak gelap di atas latar yang berpendar. Zat lain mungkin baru terlihat setelah diberi pereaksi penampak. Senyawa yang berfluoresensi sendiri dapat pula terlihat sebagai bercak terang di atas latar gelap.
+
+![Gambar 18.5 Ukur dari garis awal ke pusat bercak. Bercak pada 1,6 cm dan 3,2 cm menempuh 20 % dan 40 % dari jarak yang ditempuh pelarut. Warna membedakan posisi pada skema. Posisi yang sama pada jalur baku dan sampel mendukung dugaan identitas, tetapi dua senyawa berbeda dapat bergerak bersama.](fig/klt.png)
+
+Jika kita membiarkan pelarut naik lebih jauh, bercak pun biasanya ikut naik. Agar hasil dari jarak pengembangan yang berbeda lebih mudah dibandingkan, bagi jarak pusat bercak dengan jarak depan pelarut pada jalur yang sama. Keduanya diukur dari garis awal. Hasilnya disebut **faktor retardasi** *R*f.
 
 $$R_\text{f} = \frac{\text{jarak tempuh zat dari garis awal}}{\text{jarak tempuh pelarut dari garis awal}} \qquad \text{(18.12)}$$
 
-*R*f selalu antara 0 dan 1. Karena zat bergerak hanya ketika berada di fase gerak, *R*f adalah fraksi waktu zat di fase gerak, dan hubungannya dengan faktor retensi adalah *k* = (1 − *R*f)/*R*f. *R*f yang baik untuk pemisahan berada di sekitar 0,2–0,6.
+Bercak yang tetap di garis awal memiliki *R*f = 0, sedangkan bercak yang mengikuti depan pelarut memiliki *R*f mendekati 1. Supaya hubungan dengan kolom lebih jelas, bayangkan selama pengembangan perbandingan kecepatan zat terhadap pelarut tetap. Dalam waktu yang sama, perbandingan jarak sama dengan perbandingan kecepatan. Dari (18.1) kita pun memperoleh *R*f ≈ 1/(1 + *k*), sehingga *k* ≈ (1 − *R*f)/*R*f untuk *R*f > 0.
 
-*R*f sangat peka terhadap kondisi: kejenuhan bejana, kadar air lapisan, suhu, ketebalan lapisan, dan jumlah sampel. Karena itu *R*f dari buku hanya petunjuk kasar. Identifikasi dengan KLT selalu dilakukan dengan menotolkan baku **di pelat yang sama**, dan sebaiknya juga **totolan campuran** (sampel dan baku ditotolkan di titik yang sama): bila zatnya sama, totolan campuran memberi satu bercak bulat, bukan dua bercak atau bercak memanjang.
+Di pelat nyata, laju perambatan, komposisi eluen dan kadar air lapisan dapat berubah sepanjang lintasan. Karena itu, gunakan hubungan tersebut sebagai perkiraan. Catat jenis pelat, komposisi pelarut, kejenuhan bejana dan suhu. Baku pada pelat yang sama mengalami riwayat pengembangan yang lebih serupa daripada baku yang hanya kita kenal dari tabel.
 
 ::: {.contoh}
 **Contoh 18.14 · Membaca pelat KLT**
 
 Pada pelat KLT silika dengan fase gerak heksana–etil asetat, garis depan pelarut berada 8,0 cm di atas garis awal. Suatu bercak berada 3,2 cm dari garis awal. Hitung *R*f dan *k*. Bila zat lain pada pelat yang sama memiliki *R*f 0,20, hitung α kedua zat.
 
-**Perkiraan.** 3,2/8,0 = 0,4; *k* = 0,6/0,4 = 1,5.
+**Rencana.** Gunakan kedua jarak pada Gambar 18.5. Setelah mengubah *R*f menjadi taksiran *k*, tempatkan zat yang lebih tertahan di pembilang α.
+
+**Perkiraan.** Bercak menempuh 3,2 cm ketika pelarut bergerak sejauh 8,0 cm, sehingga *R*f sekitar 0,4. Nilai ini masih di bawah setengah, jadi kita mengharapkan faktor retensi lebih besar dari satu, sekitar 0,6/0,4 atau 1,5.
 
 **Penyelesaian.** Dengan persamaan (18.12): *R*f = 3,2/8,0 = **0,40**; *k* = (1 − 0,40)/0,40 = **1,50**. Untuk *R*f 0,20: *k* = 0,80/0,20 = 4,00; α = 4,00/1,50 = **2,67**.
 
-**Memahami hasil.** Selisih *R*f 0,20 tampak kecil di pelat (1,6 cm), tetapi α = 2,67 adalah selektivitas yang sangat besar menurut ukuran KCKT. KLT memiliki jumlah pelat yang kecil (ratusan sampai beberapa ribu), sehingga ia hanya memisahkan dengan baik zat yang α-nya besar. Kekuatannya terletak di tempat lain: murah, cepat, banyak sampel sekaligus di satu pelat, dan seluruh sampel terlihat, termasuk zat yang tertahan di garis awal dan tidak akan pernah keluar dari kolom KCKT.
+**Memahami hasil.** Bercak kedua hanya menempuh 0,20 × 8,0 = 1,6 cm. Jadi kedua pusat terpisah 1,6 cm, meskipun jarak tempuhnya berbeda dua kali dan taksiran retensinya berbeda 2,67 kali. Apakah sela 1,6 cm itu cukup bergantung pada lebar bercak. Perhatikan pula jalur campuran. Bercak yang tetap tunggal pada 3,2 cm masih dapat memuat dua senyawa dengan *R*f sama.
 :::
 
-Bagaimana memilih komposisi fase gerak KLT tanpa mencoba sembarangan? Besaran *R*M = log[(1 − *R*f)/*R*f], yang tidak lain adalah log *k*, berubah hampir linear terhadap logaritma fraksi mol pelarut polar *X* dalam campuran dengan pelarut nonpolar (model adsorpsi Snyder dan Soczewiński):
+Misalkan sekarang bercak yang kita inginkan terlalu dekat dengan garis awal. Pada silika, penambahan pelarut yang lebih kuat seperti etil asetat ke dalam heksana dapat membantu. Molekul etil asetat bersaing dengan analit untuk berinteraksi dengan permukaan. Akibatnya analit lebih sering terbawa aliran dan *R*f naik.
+
+Untuk memperkirakan berapa banyak etil asetat yang perlu ditambahkan, nyatakan retensi sebagai *R*M = log[(1 − *R*f)/*R*f] untuk 0 < *R*f < 1. Pada rentang komposisi terbatas, model Snyder–Soczewiński menghubungkan besaran ini dengan **fraksi mol** *X* pelarut yang lebih kuat. Di sini log berbasis sepuluh dan *a* merupakan intersep.
 
 $$R_\text{M} = a - n\,\log X \qquad \text{(18.13)}$$
 
-Kemiringan *n* mencerminkan berapa "tempat" di permukaan silika yang diduduki zat ketika menggeser molekul pelarut polar, sehingga zat yang lebih besar dan lebih polar memiliki *n* lebih besar dan lebih peka terhadap komposisi. Dua pelat percobaan sudah cukup untuk menentukan *a* dan *n*.
+Kemiringan grafik *R*M terhadap log *X* ialah −*n*. Dalam model persaingan sederhana, *n* berkaitan dengan banyaknya molekul pelarut yang tergeser saat analit terjerap. Kita akan memperlakukannya sebagai parameter empiris yang dapat berupa pecahan. Nilainya perlu dicari untuk analit, pelat dan pasangan pelarut yang digunakan.
 
 ::: {.contoh}
 **Contoh 18.15 · Dua pelat percobaan untuk memilih fase gerak**
@@ -195,12 +231,18 @@ Pada silika, produk sintesis memiliki *R*f 0,15 dengan etil asetat 10 % (fraksi 
 
 **Perkiraan.** *R*f 0,30 sedikit di bawah 0,35; komposisinya sedikit di bawah 20 %, mungkin 17–18 %.
 
-**Penyelesaian.** *R*M(0,15) = log(0,85/0,15) = 0,753; *R*M(0,35) = 0,269. *n* = (0,753 − 0,269)/(log 0,20 − log 0,10) = 0,484/0,301 = **1,61**; *a* = 0,753 + 1,61 × log 0,10 = −0,856. Sasaran *R*M(0,30) = 0,368: log *X* = (−0,856 − 0,368)/1,61 = −0,761, *X* = **0,17**.
+**Penyelesaian.** Pelat pertama memberi *R*M = log(0,85/0,15) = 0,7533 dan pelat kedua memberi log(0,65/0,35) = 0,2688. Selisih kedua nilai log *X* adalah log(0,20/0,10) = 0,3010. Maka *n* = (0,7533 − 0,2688)/0,3010 ≈ **1,61**. Karena log 0,10 = −1, intersepnya *a* ≈ 0,7533 − 1,609 ≈ −0,856.
 
-**Memahami hasil.** Fase gerak dengan sekitar 17 % etil asetat memberi *R*f 0,30. Dengan *n* = 1,61, menggandakan fraksi pelarut polar menurunkan *k* sebesar 2¹·⁶¹ = 3,1 kali; inilah alasan *R*f sangat peka terhadap komposisi pada pelarut encer dan mengapa campuran sebaiknya dibuat dengan pipet, bukan "sekitar segini". Aturan yang sama, dalam bentuk log *k* terhadap φ, telah kita lihat untuk fase terbalik di subbab 18.10.
+Sasaran *R*f = 0,30 setara dengan *R*M = log(0,70/0,30) = 0,3680. Dari log *X* = (*a* − *R*M)/*n* diperoleh log *X* ≈ −0,761 sehingga *X* ≈ **0,174**.
+
+**Memahami hasil.** Untuk setiap satu mol campuran, taksiran kita memerlukan 0,174 mol etil asetat dan 0,826 mol heksana. Jika menyiapkan campuran berdasarkan volume, gunakan massa molar dan massa jenis masing-masing cairan untuk mengubah mol menjadi mL. Mencampur 17,4 mL dengan 82,6 mL begitu saja akan memberi komposisi lain.
+
+Dua titik percobaan selalu dapat dihubungkan dengan garis. Pelat ketiga pada komposisi yang kita hitung menguji kelayakan garis itu sekaligus memperlihatkan apakah bercak pengotor ikut mendekati produk.
 :::
 
-KLT modern juga dapat kuantitatif. Pada **KLT kinerja tinggi** (KLTKT, HPTLC), pelat berbutiran lebih halus dan seragam, sampel ditotolkan dengan alat otomatis sebagai pita sempit, dan intensitas bercak diukur dengan **densitometer** yang memindai pelat dengan berkas UV atau cahaya tampak. Untuk campuran yang sulit, KLT **dua dimensi** mengembangkan pelat sekali dengan satu pelarut, memutarnya 90°, lalu mengembangkannya lagi dengan pelarut yang mekanismenya berbeda; zat yang bertumpuk pada arah pertama tersebar pada arah kedua, sesuai pelajaran kapasitas puncak di atas.
+Bila kedua bercak masih berimpit, kita dapat memakai **KLT dua dimensi**. Totolkan sampel dekat salah satu sudut, kembangkan, keringkan, lalu putar pelat 90° dan kembangkan dengan pelarut yang selektivitasnya berbeda. Dua zat yang sama jauh bergerak pada arah pertama kini dapat bergerak berbeda jauh pada arah kedua.
+
+Untuk menentukan kadar, **KLT kinerja tinggi** (KLTKT atau HPTLC) menggunakan lapisan berbutir halus dan seragam. Alat penotol dapat membentuk pita awal yang sempit. Densitometer kemudian memindai pelat dengan cahaya tampak atau UV. Seperti pada kalibrasi di Bab 3, bandingkan respons terintegrasi sampel dengan respons serangkaian baku yang massanya per pita diketahui. Bercak yang dua kali lebih gelap belum tentu mengandung dua kali lebih banyak zat.
 
 ::: {.kuis}
 **Kuis cepat 18.7**
@@ -210,27 +252,35 @@ KLT modern juga dapat kuantitatif. Pada **KLT kinerja tinggi** (KLTKT, HPTLC), p
 
 ## 18.8 Kromatografi kolom dan kilat
 
-Untuk memisahkan zat dalam jumlah miligram sampai gram, misalnya memurnikan hasil sintesis atau mengisolasi senyawa dari ekstrak tumbuhan, dipakai **kromatografi kolom** preparatif: tabung kaca berisi silika gel (biasanya butiran 40–63 µm), sampel di puncak, dan pelarut dialirkan dengan gravitasi. W. C. Still dan rekan-rekannya pada tahun 1978 mempercepatnya dengan **kromatografi kilat** (*flash*): aliran didorong dengan tekanan udara atau nitrogen yang rendah, sehingga pemisahan yang dulu berjam-jam selesai dalam belasan menit.
+Pada pelat ketiga tadi, mungkin kita sudah mendapatkan jarak yang cukup antara produk dan pengotor. Jika tujuan kita mengumpulkan ratusan miligram produk untuk percobaan berikutnya, akan lebih mudah membawa pita itu keluar dari kolom dan menampungnya sedikit demi sedikit. Inilah tujuan **kromatografi kolom preparatif**.
 
-KLT adalah alat perencana untuk kromatografi kolom, karena keduanya memakai silika dan pelarut yang sama. Aturan praktis: pilih fase gerak yang memberi *R*f zat yang diinginkan sekitar 0,25–0,35 di KLT. Volume pelarut yang diperlukan untuk mengelusi zat itu dari kolom, dinyatakan dalam **volume kolom** (CV, volume fase gerak di dalam kolom terkemas), kira-kira:
+Dalam kolom gravitasi, pelarut mengalir melalui lapisan silika karena perbedaan tinggi cairan. Dengan butiran yang lebih halus, aliran itu dapat menjadi sangat lambat. Pada 1978, W. C. Still dan rekan-rekannya memperkenalkan **kromatografi kilat** (*flash*) dengan bantuan tekanan untuk mengalirkan eluen melewati silika halus, misalnya 40–63 µm. Cairan yang keluar ditampung berurutan dalam sejumlah wadah. Isi setiap wadah disebut fraksi.
 
-CV ≈ 1/*R*f.
+Untuk merencanakan penampungan, gunakan silika dan eluen yang serupa dengan yang dipakai pada KLT. Jika satu volume kolom (CV) kita ambil sebagai volume fase gerak yang dapat diakses, jumlah CV hingga pusat pita keluar adalah *Ft*R/*V*M = *t*R/*t*M = 1 + *k*. Dengan pendekatan dari pelat kita memperoleh
 
-Dua zat terpisah dengan baik bila selisih CV-nya sekitar 1 atau lebih. Bila selisihnya kecil, fase gerak dibuat lebih lemah (*R*f semua zat turun, selisih CV melebar) atau dipakai **elusi bergradien**: komposisi pelarut diubah dari lemah ke kuat selama elusi, sehingga zat yang lemah tertahan keluar lebih dulu dan zat yang kuat tertahan tidak menunggu terlalu lama.
+$$\text{jumlah CV hingga pusat pita keluar}\approx 1/R_\text{f}.$$
+
+Periksa definisi CV pada kartrid yang digunakan karena ada pula yang menyatakan volume geometris kemasan. Jika konvensinya sesuai, selisih sekitar satu CV atau lebih sering dipakai sebagai petunjuk awal. Untuk memutuskan fraksi mana yang dapat digabung, kita masih perlu memeriksa isinya. Sebagai titik awal, kita dapat mencoba eluen yang memberi *R*f produk sekitar 0,25–0,35. Dengan eluen itu pusat pita diperkirakan keluar setelah sekitar tiga hingga empat CV. Jika sebagian bercak sudah mendekati depan pelarut sementara yang lain hampir tidak beranjak, mulailah dengan eluen lemah untuk memisahkan kelompok pertama, lalu tingkatkan kekuatannya secara bertahap agar kelompok terakhir ikut keluar.
 
 ::: {.contoh}
 **Contoh 18.16 · Dari KLT ke kolom kilat**
 
 Pada KLT, produk sintesis memiliki *R*f 0,35 dan pengotornya *R*f 0,20 dengan heksana–etil asetat 3 : 1. Perkirakan volume kolom tempat masing-masing keluar, dan nilai apakah pemisahan di kolom kilat akan mudah.
 
-**Perkiraan.** 1/0,35 ≈ 3; 1/0,20 = 5: selisih sekitar 2 CV.
+**Rencana.** Hitung kebalikan kedua nilai *R*f sebelum mencari selisihnya. Agar bisa merencanakan penampungan, ambil contoh kartrid berisi 40 g silika dengan 1 CV = 60 mL dan setiap fraksi 20 mL.
 
-**Penyelesaian.** Produk keluar pada sekitar 1/0,35 = **2,9 CV**; pengotor pada 1/0,20 = **5,0 CV**. Selisihnya **2,1 CV**, jauh di atas 1, sehingga pemisahannya mudah.
+**Perkiraan.** Bercak produk bergerak lebih jauh pada pelat daripada bercak pengotor, sehingga produk diperkirakan keluar lebih dulu dari kolom. Dengan memakai kebalikan *R*f, kita memperoleh sekitar tiga volume kolom untuk produk dan lima untuk pengotor. Jarak di antara keduanya sekitar dua volume kolom.
 
-**Memahami hasil.** Untuk kolom berisi 40 g silika (volume kolom sekitar 60 mL), produk keluar setelah sekitar 170 mL dan pengotor setelah sekitar 300 mL. Dengan fraksi 20 mL, ada sekitar enam fraksi kosong di antara keduanya. Bila sampel terlalu banyak (aturan praktis: tidak lebih dari 1–5 % massa silika, tergantung selisih CV), pita melebar dan selisih ini habis.
+**Penyelesaian.** Pusat pita produk diperkirakan keluar pada 1/0,35 = **2,86 CV** atau sekitar 171 mL. Pusat pita pengotor menyusul pada 1/0,20 = **5,00 CV** atau 300 mL. Selisihnya 2,14 CV, setara dengan sekitar 129 mL atau 6,4 kali volume satu fraksi.
+
+**Memahami hasil.** Jika penampungan dimulai saat elusi dimulai, pusat pita produk diperkirakan berada di fraksi ke-9 dan pusat pengotor dekat batas fraksi ke-15 dan ke-16. Jarak ini menjanjikan, tetapi ekor produk dan bagian depan pita pengotor dapat mengisi wadah di antaranya. Mulailah menampung sebelum pusat produk diperkirakan tiba. Uji fraksi berurutan dengan KLT dan pisahkan dahulu fraksi campuran dari fraksi yang hanya menunjukkan produk.
 :::
 
-Mengapa sampel yang terlalu banyak merusak pemisahan, bukan sekadar menghasilkan puncak yang lebih besar? Semua persamaan bab ini menganggap *K* tetap, artinya konsentrasi zat di fase diam sebanding dengan konsentrasinya di fase gerak (isoterm **linear**). Pada konsentrasi tinggi, tempat penjerapan mulai penuh, dan isoterm melengkung seperti isoterm Langmuir: *q* = *aC*/(1 + *bC*). Di pusat pita yang pekat, *K* efektif lebih kecil daripada di tepinya yang encer, sehingga pusat pita bergerak lebih cepat daripada tepinya. Bagian depan pita menjadi tajam dan bagian belakang landai: puncak berbentuk segitiga dengan ekor panjang, dan waktu retensinya maju makin banyak sampel. Bila isoterm melengkung ke arah sebaliknya (zat lebih disukai fase diam pada konsentrasi tinggi, misalnya karena molekul zat saling menarik di permukaan), yang terjadi adalah **pengedepanan** (*fronting*). Ini gejala yang sama dengan muka pita tajam dan landai pada isoterm pertukaran ion (Contoh 17.4). Kromatografi preparatif sengaja bekerja di daerah taklinear untuk memaksimalkan hasil per jam, dan menerima resolusi yang lebih rendah sebagai harganya.
+Ketika jumlah sampel dinaikkan, kita sering melihat produk mulai keluar lebih awal dan menyebar ke lebih banyak wadah. Pada kadar rendah, jumlah yang terjerap *q* per satuan massa silika hampir sebanding dengan konsentrasi *C* dalam cairan. Begitu banyak tempat penjerapan terisi, tambahan konsentrasi yang sama hanya menghasilkan sedikit tambahan zat terjerap.
+
+Kita pernah menjumpai perilaku semacam ini pada pertukaran ion di Bab 17. Untuk isoterm Langmuir *q* = *aC*/(1 + *bC*) dengan *a* dan *b* positif, kemiringannya d*q*/d*C* = *a*/(1 + *bC*)². Kemiringan ini menyatakan seberapa banyak tambahan zat yang harus tertahan ketika konsentrasi cairan naik sedikit. Makin kecil kemiringannya, makin cepat perubahan konsentrasi merambat sepanjang kolom.
+
+Akibatnya, bagian pekat mengejar bagian encer di depannya, sedangkan bagian encer di belakang makin tertinggal. Terbentuk muka curam dan ekor landai. Bila kemiringan isoterm justru meningkat dengan konsentrasi, sisi depan dapat melebar dan sisi belakang menajam. Bentuk ini disebut **pengedepanan** (*fronting*). Dalam pekerjaan preparatif, kita dapat menguji beberapa beban dan menimbang produk murni yang terkumpul per jam. Pemuatan lebih besar hanya menguntungkan jika tambahan produk sepadan dengan banyaknya fraksi campuran yang harus diolah ulang.
 
 ::: {.kuis}
 **Kuis cepat 18.8**

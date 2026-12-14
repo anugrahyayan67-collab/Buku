@@ -1,5 +1,9 @@
 # Lampiran A Massa Atom Relatif dan Massa Molar
 
+Jika neraca menunjukkan 0,5844 g NaCl, tabel mana yang kita perlukan? Pada Tabel A.1, angka 22,99 untuk Na dan 35,45 untuk Cl menyatakan massa atom relatif, besaran tanpa satuan. Dalam satu satuan rumus NaCl terdapat satu Na dan satu Cl. Jumlah keduanya 58,44. Untuk mengubah massa garam menjadi mol, gunakan massa molar 58,44 g/mol pada Tabel A.2. Hasil bagi 0,5844 g dengan 58,44 g/mol adalah 0,01000 mol atau 10,00 mmol.
+
+**Cek sebelum menghitung.** Cocokkan rumus pada label dengan baris tabel. Air kristal ikut tertimbang dalam garam hidrat. Jika soal memberikan massa molar dengan angka tambahan, pertahankan angka itu sampai hasil akhir. Misalnya, beberapa contoh memakai 107,868 g/mol untuk Ag, sedangkan tabel ringkas menampilkan 107,87.
+
 Tabel A.1 Massa atom relatif unsur yang sering dijumpai dalam kimia analitik, diurutkan menurut nama. Nilai mengikuti massa atom baku ringkas IUPAC; untuk unsur yang massa atomnya bervariasi di alam (misalnya H, Li, B, C, N, O, Mg, Si, S, Cl, Br, Tl, Pb) dipakai nilai konvensional. Untuk perhitungan dengan empat angka penting, nilai ini lebih dari cukup.
 
 | Unsur | Simbol | *Z* | *A*ᵣ | Unsur | Simbol | *Z* | *A*ᵣ |

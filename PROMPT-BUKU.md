@@ -22,6 +22,10 @@ Buku harus **selengkap buku teks standar internasional** untuk mata kuliah itu, 
 
 ## 3. Gaya penjelasan (inti keinginan penyusun)
 
+**Gaya uraian Kimia Analitik 1.** Baca [kimia-analitik/PROMPT-GAYA-GPT.md](kimia-analitik/PROMPT-GAYA-GPT.md) sebagai acuan utama bahasa jilid ini. Tulislah seperti dosen yang membimbing mahasiswa tahun pertama menalar dari pengamatan menuju konsep. Sebelum memberi perintah atau rumus, jelaskan persoalan yang membuat langkah itu diperlukan. Tunjukkan apa yang berubah pada zat, mengapa perubahan itu terjadi, dan bagaimana kita mengenali hasilnya. Hubungkan paragraf melalui gagasan yang baru saja dipahami pembaca. Beri ruang untuk penalaran yang sulit tanpa memaksakan panjang seragam.
+
+Pada contoh, bedakan alasan memilih cara di *Rencana*, dugaan hasil beserta alasannya di *Perkiraan*, pembuktian di *Penyelesaian*, serta makna kimia dan pemeriksaan hasil di *Memahami hasil*. Pertahankan semua label yang sudah ada. Lihat contoh empat kation dalam panduan untuk membedakan kedalaman uraian utama dan perkiraan.
+
 1. **Kalimat penjelas sebanyak yang diperlukan.** Setiap langkah diberi alasan ("kita kalikan kedua ruas dengan *V* supaya *V* hilang dari penyebut"; "panah ini berpangkal pada pasangan bebas karena basa yang menyerang proton"). Pembaca tidak boleh harus menebak dari mana sebuah baris, rumus, atau aturan datang. Lebih baik satu kalimat terlalu banyak daripada satu loncatan.
 2. **Mengapa sebelum bagaimana.** Setiap subbab dibuka dengan masalah atau pertanyaan nyata, lalu konsep diperkenalkan sebagai jawabannya.
 3. **Paragraf mengalir.** Setiap paragraf menjawab satu pertanyaan dan memancing pertanyaan berikutnya ("Pertanyaan berikutnya muncul dengan sendirinya: …"). Kalimat transisi menyambungkan subbab.

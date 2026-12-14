@@ -4,7 +4,7 @@ Contoh CaCO₃ di subbab sebelumnya memuat gagasan umum yang sangat berguna: bil
 
 ### Kelarutan pada pH yang dikendalikan
 
-Kasus yang paling sering dalam praktik adalah larutan yang **pH-nya dijaga tetap** oleh penyangga atau oleh asam berlebih. Bila pH tetap, fraksi anion yang berada dalam bentuk terdeprotonasi penuh juga tetap. Sebut fraksi itu $\alpha_\text{A}$ (lambang yang dibakukan di subbab 5.10). Untuk asam monoprotik HA,
+Bayangkan ada 100 ion fluorida yang berasal dari CaF₂. Jika 60 di antaranya menerima proton dan menjadi HF, kita masih bisa menghitung 100 atom fluor dalam larutan. Namun hanya 40 yang menyumbang langsung pada [F⁻] di dalam *K*sp. Besaran yang kita perlukan ialah **fraksi bebas**, dalam contoh ini 40/100 = 0,40. Untuk anion A⁻ yang hanya dapat berubah menjadi HA, bentuk umumnya diperoleh dengan membagi konsentrasi A⁻ dengan konsentrasi total kedua bentuk.
 
 $$\alpha_{\text{A}^-} = \frac{[\text{A}^-]}{[\text{HA}] + [\text{A}^-]} = \frac{K_\text{a}}{K_\text{a} + [\text{H}^+]} \qquad \text{(5.3)}$$
 
@@ -14,7 +14,7 @@ $$K_\text{sp} = s \cdot \alpha_\text{A}s \quad\Rightarrow\quad s = \sqrt{\frac{K
 
 Untuk garam MA₂ (misalnya CaF₂), [A total] = 2*s*, sehingga $K_\text{sp} = s(2\alpha_\text{A}s)^2$ dan $s = \left(K_\text{sp}/4\alpha_\text{A}^2\right)^{1/3}$.
 
-Cara berpikir yang lebih umum adalah menggabungkan *K*sp dan α menjadi **hasil kali kelarutan bersyarat**, $K'_\text{sp} = K_\text{sp}/\alpha_\text{A}$ untuk garam MA. *K*′sp adalah tetapan yang "berlaku" pada pH tertentu, ditulis dengan **konsentrasi total** anion (semua bentuk protonasinya), bukan hanya bentuk A⁻. Begitu *K*′sp dihitung, semua rumus Bab 4 dapat dipakai lagi tanpa perubahan. Gagasan tetapan bersyarat ini akan muncul berulang kali, terutama di titrasi kompleksometri (Bab 11).
+Pada pH tetap, kita dapat menggabungkan pengaruh protonasi ke dalam **hasil kali kelarutan bersyarat**. Untuk MA, $K'_\mathrm{sp}=K_\mathrm{sp}/\alpha_{\mathrm A}$. Dengan cara ini kita dapat memakai konsentrasi total anion dalam hitungan. Perhatikan pangkatnya. Pada MA₂, konsentrasi anion muncul dua kali sehingga pembaginya menjadi α². Bila pH berubah, fraksi bebas perlu dihitung kembali. Kita akan memakai gagasan yang sama pada titrasi kompleksometri di Bab 11.
 
 ::: {.contoh}
 **Contoh 5.5 · Kelarutan CaF₂ pada berbagai pH**
@@ -23,7 +23,15 @@ Hitung kelarutan CaF₂ (*K*sp = 3,9 × 10⁻¹¹) dalam larutan yang pH-nya dij
 
 **Perkiraan.** Selama pH jauh di atas p*K*a, hampir semua fluorida berupa F⁻ dan kelarutan sama dengan dalam air. Setiap satuan pH di bawah p*K*a, α turun sekitar sepuluh kali; karena *s* ∝ α^(−2/3), kelarutan naik sekitar $10^{2/3} \approx 4{,}6$ kali per satuan pH.
 
-**Penyelesaian.** $\alpha_{\text{F}^-} = K_\text{a}/(K_\text{a} + [\text{H}^+])$ dengan $K_\text{a} = 10^{-3{,}17} = 6{,}8 \times 10^{-4}$, lalu $s = (K_\text{sp}/4\alpha^2)^{1/3}$:
+**Penyelesaian.** Kita kerjakan satu baris tabel lebih dahulu. Pada pH 3,00, [H⁺] = 1,00 × 10⁻³ M. Dari p*K*a HF = 3,17 diperoleh *K*a = 6,76 × 10⁻⁴, sehingga bagian fluorida yang bebas adalah
+
+$$\alpha_{\mathrm F^-}=\frac{6{,}76\times10^{-4}}{6{,}76\times10^{-4}+1{,}00\times10^{-3}}=0{,}403.$$
+
+Setiap mol CaF₂ memberi dua mol fluorida. Jika *s* mol padatan larut per liter, [Ca²⁺] = *s* dan [F⁻] = 2α*s*. Karena konsentrasi fluorida dikuadratkan dalam *K*sp, kita memperoleh $K_\mathrm{sp}=s(2\alpha s)^2=4\alpha^2s^3$. Akar pangkat tiga muncul ketika kita mencari kembali *s*.
+
+$$s=\left(\frac{3{,}9\times10^{-11}}{4(0{,}403)^2}\right)^{1/3}=3{,}91\times10^{-4}\ \mathrm{mol/L}.$$
+
+Ulangi langkah itu pada pH lainnya. Angka di kolom terakhir membandingkan kelarutan pada setiap pH dengan kelarutan pada pH 7.
 
 | pH | $\alpha_{\text{F}^-}$ | *s* (M) | *s*/*s*(air) |
 |---|---|---|---|
@@ -43,7 +51,9 @@ Kalsium oksalat menunjukkan pola yang sama, tetapi dengan dua tahap protonasi (p
 ::: {.otak}
 **Otak-atik: email gigi dan minuman asam**
 
-Email gigi sebagian besar adalah hidroksiapatit, Ca₅(PO₄)₃OH. Anionnya, PO₄³⁻ dan OH⁻, keduanya basa. Ketika pH di permukaan gigi turun, H⁺ mengubah PO₄³⁻ menjadi HPO₄²⁻ dan H₂PO₄⁻, serta OH⁻ menjadi air, sehingga kesetimbangan pelarutan tertarik ke kanan, sama seperti CaF₂ di contoh tadi. Dokter gigi menyebut pH sekitar 5,5 sebagai "pH kritis" email: di bawah angka itu, ludah tidak lagi jenuh terhadap hidroksiapatit dan email mulai larut. Coba bandingkan dengan pH minuman ringan yang biasanya sekitar 2,5–3,5. Lalu mengapa fluorida melindungi gigi? Ion F⁻ menggantikan OH⁻ dan membentuk fluorapatit, Ca₅(PO₄)₃F. Fluorida jauh kurang basa daripada OH⁻ (p*K*a HF 3,17 lawan p*K*a H₂O 14), sehingga fluorapatit baru "terserang" asam pada pH yang lebih rendah; pH kritisnya sekitar 4,5. Satu penggantian anion menggeser batas aman satu satuan pH, sepuluh kali lipat [H⁺].
+Kita dapat memodelkan mineral email gigi dengan hidroksiapatit, Ca₅(PO₄)₃OH. Ketika cairan di sekitar mineral menjadi lebih asam, sebagian PO₄³⁻ menerima proton dan berubah menjadi HPO₄²⁻ atau H₂PO₄⁻. Konsentrasi OH⁻ juga turun. Kedua perubahan itu menurunkan hasil kali ion $Q=[\mathrm{Ca}^{2+}]^5[\mathrm{PO}_4^{3-}]^3[\mathrm{OH}^-]$ dalam model ideal. Bila *Q* turun di bawah *K*sp, pelarutan mineral menjadi mungkin.
+
+Sekarang bandingkan dua cairan dengan pH sama, tetapi kadar kalsium berbeda. Jika [Ca²⁺] bebas pada cairan kedua dua kali lebih besar dan konsentrasi ion lain tetap, nilai *Q* menjadi 2⁵ = 32 kali lebih besar. Jadi angka pH kritis yang sering dikutip, sekitar 5,5, hanya perkiraan. Kadar kalsium dan fosfat ikut menentukan kapan cairan mencapai batas jenuh. Fluorida juga dapat masuk ke struktur apatit dan mengubah kelarutannya. Untuk mineral dengan komposisi berbeda, kita perlu memakai tetapan yang sesuai.
 :::
 
 ::: {.kuis}
@@ -77,15 +87,21 @@ Hitung kelarutan AgCl (*K*sp = 1,8 × 10⁻¹⁰) dalam larutan amonia 0,010 M; 
 
 **Perkiraan.** Untuk NH₃ 0,10 M: β₂[NH₃]² = 10⁷·²² × 0,01 ≈ 1,7 × 10⁵ jauh lebih besar dari suku lain, sehingga $s \approx \sqrt{1{,}8 \times 10^{-10} \times 1{,}7 \times 10^5} \approx 5 \times 10^{-3}$ M. Kelarutan sebanding dengan [NH₃].
 
-**Penyelesaian.** β₁ = 10³·³¹ = 2,0 × 10³; β₂ = 10⁷·²² = 1,7 × 10⁷. Neraca massa amonia: [NH₃] = *F* − [AgNH₃⁺] − 2[Ag(NH₃)₂⁺] ≈ *F* − 2*s*. Mula-mula anggap [NH₃] = *F*, hitung *s*, perbaiki [NH₃], dan ulangi sampai tetap:
+**Penyelesaian.** Sebut konsentrasi amonia bebas *L*. Satu ion AgNH₃⁺ mengikat satu NH₃, sedangkan Ag(NH₃)₂⁺ mengikat dua. Jika protonasi diabaikan, neraca amonia menjadi
 
-| [NH₃] awal (M) | *s* (M) | *s* (g AgCl/L) | *s*/*s*(air) | $\alpha_{\text{Ag}^+}$ |
+$$F=L+[\mathrm{AgNH}_3^+]+2[\mathrm{Ag(NH}_3)_2^+].$$
+
+Untuk setiap dugaan *L*, hitung $D=1+\beta_1L+\beta_2L^2$ dengan β₁ = 10³·³¹ dan β₂ = 10⁷·²². Karena [Ag⁺] = *s*/*D* dan [Cl⁻] = *s*, kita memperoleh $s=\sqrt{K_\mathrm{sp}D}$. Bagian perak yang mengikat satu dan dua ligan berturut-turut adalah β₁*L*/*D* dan β₂*L*²/*D*.
+
+Misalnya, ambil *F* = 0,10 M. Jika seluruh amonia dianggap bebas, dugaan pertama untuk *s* sekitar 0,00547 M. Hampir setiap ion perak mengikat dua NH₃, sehingga *L* tinggal sekitar 0,10 − 2(0,00547) = 0,0891 M. Hitung lagi *s* dengan nilai *L* ini. Jika kita mengulangi perhitungan memakai kedua fraksi kompleks sampai neraca terpenuhi, hasilnya *L* ≈ 0,0901 M dan *s* = 0,00493 M.
+
+| Amonia total awal (M) | *s* (M) | *s* (g AgCl/L) | *s*/*s*(air) | $\alpha_{\text{Ag}^+}$ |
 |---|---|---|---|---|
 | 0,010 | 4,96 × 10⁻⁴ | 0,071 | 37 | 7,3 × 10⁻⁴ |
 | 0,10 | 4,93 × 10⁻³ | 0,71 | 370 | 7,4 × 10⁻⁶ |
 | 1,0 | 4,93 × 10⁻² | 7,1 | 3700 | 7,4 × 10⁻⁸ |
 
-**Memahami hasil.** Kelarutan naik sebanding dengan konsentrasi amonia, seperti diramalkan perkiraan: setiap kali [NH₃] dikalikan sepuluh, *s* juga dikalikan sepuluh. Perbaikan "*F* − 2*s*" kecil di sini (2*s* paling banyak 10 % dari *F*). Dalam amonia 1 M, hanya 7 dari setiap seratus juta ion perak terlarut yang berupa Ag⁺ bebas; sisanya terselubung sebagai Ag(NH₃)₂⁺.
+**Memahami hasil.** Pada baris terakhir, hampir 10 % amonia awal terikat. Mengabaikan jumlah itu akan membuat kelarutan terhitung terlalu besar. Namun ketika kompleks dengan dua ligan mendominasi, proporsi amonia yang terikat hampir sama pada setiap pengenceran. Kita dapat melihat alasannya dengan menulis $k=\sqrt{K_\mathrm{sp}\beta_2}$. Dari *s* ≈ *kL* dan *L* ≈ *F* − 2*s* kita peroleh $s\approx kF/(1+2k)$. Jadi jika *F* menjadi dua kali lipat, *s* juga hampir dua kali lipat.
 
 Dalam amonia 1,0 M yang sama, AgBr hanya larut 2,9 × 10⁻³ M dan AgI 3,7 × 10⁻⁵ M, karena *K*sp keduanya jauh lebih kecil. Perbedaan inilah yang dipakai di analisis anion (Bab 6) untuk membedakan klorida, bromida, dan iodida: endapan perak halida yang larut dalam amonia encer adalah AgCl.
 :::
@@ -103,17 +119,17 @@ Larutan berisi Zn²⁺ dan Fe³⁺ masing-masing 0,010 M diberi penyangga NH₃/
 
 **Perkiraan.** Pada pH 9,24, OH⁻ sekitar 2 × 10⁻⁵ M. Dengan *K*sp sekecil 10⁻³⁹, besi pasti mengendap habis karena tidak ada ligan yang menahannya. Seng sendirian juga akan mengendap, tetapi amonia 0,50 M dengan log β₄ hampir 9 dapat mengikat seng menjadi kompleks puluhan juta kali lebih banyak daripada ion bebasnya, jadi seng kemungkinan besar tetap larut.
 
-**Penyelesaian.** pOH = 14,00 − 9,24 = 4,76; [OH⁻] = 1,75 × 10⁻⁵ M.
+**Penyelesaian.** Pada pH 9,24, pOH = 4,76 dan [OH⁻] = 10⁻⁴·⁷⁶ = 1,74 × 10⁻⁵ M. Kita pakai angka sebelum pembulatan dalam perhitungan berikut.
 
-*Seng.* [Zn²⁺] bebas paling banyak = 3,0 × 10⁻¹⁶/(1,75 × 10⁻⁵)² = 9,8 × 10⁻⁷ M. Tanpa amonia, hanya sebanyak itu seng yang dapat larut, jadi 0,010 M seng akan mengendap hampir seluruhnya. Dengan amonia 0,50 M:
+*Seng.* Pada batas jenuh, [Zn²⁺] = *K*sp/[OH⁻]² = 9,93 × 10⁻⁷ M. Bandingkan nilai ini dengan seng **bebas** yang akan ada jika seluruh 0,010 M seng tetap larut. Pada [NH₃] bebas 0,50 M, faktor pembentukan kompleksnya adalah
 
 $$\frac{1}{\alpha_{\text{Zn}}} = 1 + \sum_{n=1}^{4}\beta_n(0{,}50)^n = 4{,}9 \times 10^7$$
 
-Total seng yang dapat larut = 9,8 × 10⁻⁷ × 4,9 × 10⁷ = 48 M. Angka itu jauh di atas 0,010 M: **seng tidak mengendap**. Hampir semuanya berupa Zn(NH₃)₄²⁺.
+Jadi [Zn²⁺] ≈ 0,010/(4,9 × 10⁷) = 2,0 × 10⁻¹⁰ M. Nilai ini jauh di bawah batas jenuh. **Zn(OH)₂ tidak mengendap** dalam model ini, meski seng totalnya jauh lebih besar daripada batas untuk ion bebas.
 
-*Besi.* [Fe³⁺] paling banyak = 2 × 10⁻³⁹/(1,75 × 10⁻⁵)³ = 3,7 × 10⁻²⁵ M. Tidak ada ligan yang menolong, jadi praktis **semua besi mengendap** sebagai Fe(OH)₃.
+*Besi.* Pada batas jenuh, [Fe³⁺] = 2 × 10⁻³⁹/(10⁻⁴·⁷⁶)³ = 3,8 × 10⁻²⁵ M. Jika kompleks terlarut besi diabaikan, konsentrasi awal 0,010 M melampaui batas itu. **Fe(OH)₃ mengendap.** Angka yang sangat kecil tadi menyatakan konsentrasi Fe³⁺ bebas. Untuk menghitung besi terlarut total dengan teliti, kita juga perlu mempertimbangkan spesies hasil hidrolisis.
 
-**Memahami hasil.** "48 M" tentu bukan kelarutan nyata (tidak ada larutan seng 48 M); angka itu hanya berarti batas kelarutan jauh di atas konsentrasi yang ada, sehingga endapan tidak mungkin terbentuk. Pemisahan Fe dari Zn di sini sangat bersih karena dua alasan yang saling menguatkan: hidroksida besi(III) jauh lebih sukar larut, dan seng diselamatkan oleh amonia. NH₄Cl dalam penyangga juga penting: tanpa NH₄⁺, pH larutan amonia 0,5 M sekitar 11,5, [OH⁻] sekitar 170 kali lebih besar, dan Mg(OH)₂ ikut mengendap.
+**Memahami hasil.** Penyangga mempunyai dua peran. NH₃ mengikat seng, sementara perbandingan NH₃ terhadap NH₄⁺ menentukan pH dan dengan demikian [OH⁻]. Jika kita hanya mengetahui pH, kita bisa menghitung batas jenuh ion bebas. Untuk memutuskan apakah endapan terbentuk, kita masih perlu mengetahui berapa banyak logam yang terikat oleh ligan.
 :::
 
 ### Ligan yang juga basa
@@ -123,16 +139,20 @@ Amonia pada Contoh 5.7 punya peran ganda yang perlu diperhatikan baik-baik: ia l
 ::: {.contoh}
 **Contoh 5.8 · AgCl dalam amonia pada tiga pH**
 
-Larutan mengandung amonia total (NH₃ + NH₄⁺) 0,50 M dan pH-nya dijaga dengan penyangga pada (a) 8,00; (b) 9,24; (c) 11,00. Hitung kelarutan AgCl pada masing-masing pH dan bandingkan dengan kelarutannya dalam air murni. *K*sp AgCl = 1,8 × 10⁻¹⁰; log β₁ = 3,31, log β₂ = 7,22 untuk Ag–NH₃; p*K*a NH₄⁺ = 9,244.
+Sebelum AgCl ditambahkan, jumlah NH₃ dan NH₄⁺ dalam setiap larutan adalah 0,50 mol per liter. Sesudah pelarutan, hitung juga amonia yang terikat pada perak dalam jumlah total tersebut. Anggap tidak ada klorida awal, volume tetap dan pengatur pH tidak mengikat perak. Hitung kelarutan AgCl pada pH 8,00, 9,24 dan 11,00. Bandingkan dengan kelarutan dalam air murni. Gunakan *K*sp = 1,8 × 10⁻¹⁰, log β₁ = 3,31, log β₂ = 7,22 dan p*K*a NH₄⁺ = 9,244.
 
 **Perkiraan.** Bila Ag(NH₃)₂⁺ dominan, AgCl + 2NH₃ ⇌ Ag(NH₃)₂⁺ + Cl⁻ dengan *K* = *K*sp β₂ = 1,8 × 10⁻¹⁰ × 1,7 × 10⁷ = 3,0 × 10⁻³, sehingga *s*² = *K*[NH₃]² dan *s* ≈ 0,055[NH₃]. Pada pH 8, hanya sekitar 5 % amonia berupa NH₃ (0,027 M), jadi *s* ≈ 1,5 × 10⁻³ M. Pada pH 11 hampir semua berupa NH₃, *s* ≈ 0,025 M.
 
-**Penyelesaian.** Dengan *s* = [Cl⁻] = *c*Ag, [NH₃] = $\alpha_{\text{NH}_3}$(0,50 − 2*s*), dan $K_\text{sp} = s^2\alpha_\text{Ag}$, diselesaikan secara numerik:
+**Penyelesaian.** Pisahkan dulu amonia yang terikat pada perak. Dari sisa yang belum terikat, hanya fraksi $a=1/(1+10^{9{,}244-\mathrm{pH}})$ yang berupa NH₃. Sisanya berupa NH₄⁺. Karena itu, pada neraca Contoh 5.6 kita ganti suku *L* dengan *L*/*a*, yaitu jumlah NH₃ dan NH₄⁺ yang belum terikat.
+
+$$0{,}50=\frac{L}{a}+s\frac{\beta_1 L+2\beta_2 L^2}{1+\beta_1L+\beta_2 L^2}.$$
+
+Pada pH 9,24, misalnya, *a* = 0,498. Dengan *s* = 0,01290 M, sekitar 0,0258 M amonia terikat pada perak. Dari sisa 0,4742 M, bagian NH₃ bebas sekitar 0,498 × 0,4742 = 0,236 M. Itulah konsentrasi yang dipakai untuk menghitung fraksi Ag⁺ bebas.
 
 | pH | $\alpha_{\text{NH}_3}$ | [NH₃] bebas (M) | *s* (M) | mg AgCl/L |
 |---|---|---|---|---|
 | 8,00 | 0,054 | 0,0268 | 1,47 × 10⁻³ | 211 |
-| 9,24 | 0,50 | 0,237 | 1,30 × 10⁻² | 1860 |
+| 9,24 | 0,498 | 0,236 | 1,29 × 10⁻² | 1850 |
 | 11,00 | 0,983 | 0,444 | 2,43 × 10⁻² | 3480 |
 
 Dalam air murni *s* = √(1,8 × 10⁻¹⁰) = 1,34 × 10⁻⁵ M. Jadi amonia 0,50 M menaikkan kelarutan 110 kali pada pH 8 dan 1800 kali pada pH 11.
@@ -147,5 +167,5 @@ Ligan tidak harus zat asing. Banyak ion logam membentuk kompleks dengan **anion 
 ::: {.kuis}
 **Kuis cepat 5.5**
 
-(a) Hitung kelarutan AgBr (*K*sp = 5,0 × 10⁻¹³) dalam amonia 1,0 M. (b) Bila [NH₃] dinaikkan dari 1,0 M menjadi 2,0 M, kelarutan AgCl menjadi berapa kali semula? Mengapa?
+(a) Hitung kelarutan AgBr (*K*sp = 5,0 × 10⁻¹³) dalam amonia 1,0 M. (b) Bila [NH₃] dinaikkan dari 1,0 M menjadi 2,0 M, kelarutan AgCl menjadi berapa kali semula? Mengapa? Anggap konsentrasi amonia yang diberikan adalah konsentrasi total awal dan abaikan protonasi seperti pada Contoh 5.6.
 :::

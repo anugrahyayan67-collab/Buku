@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-# Angka Bab 7 Gravimetri (contoh dalam teks). Massa atom Lampiran A.
+# Eksplorasi lama termasuk variasi data dan nomor lama. Untuk soal gunakan hitung_soal07.py.
 import math
 A=dict(H=1.008,C=12.011,N=14.007,O=15.999,Na=22.990,Mg=24.305,Al=26.982,Si=28.085,P=30.974,S=32.06,Cl=35.45,K=39.098,
-       Ca=40.078,Fe=55.845,Ni=58.693,Cu=63.546,Zn=65.38,Br=79.904,Ag=107.87,I=126.90,Ba=137.33,Pb=207.2,B=10.81,Mn=54.938,Sr=87.62)
+       Ca=40.078,Fe=55.845,Ni=58.693,Cu=63.546,Zn=65.38,Br=79.904,Ag=107.868,I=126.90,Ba=137.327,Pb=207.2,B=10.81,Mn=54.938,Sr=87.62)
 def M(f):  # f dict
     return sum(A[k]*v for k,v in f.items())
 MM={}
@@ -43,7 +43,7 @@ rho=5.56; a0=0.5549e-9; NA=6.02214e23
 for a in (10e-9,100e-9,1e-6,10e-6):
     area=6/(rho*1e6*a)  # m2/g  rho g/cm3 ->g/m3 *1e6
     ions_surf=4/a0**2*area; ions_tot=2*NA/MM['AgCl']  # bidang (100) tipe NaCl: 4 ion per a0^2
-    sites=ions_surf/2/NA  # mol Ag+ surface sites per g
+    n=round(a/0.2775e-9); ions_surf=ions_tot*(1-(1-2/n)**3); sites=ions_surf/2/NA
     print(f'  a={a:g} area {area:.4g} m2/g frac surf {ions_surf/ions_tot:.3g} molAgsites {sites:.3g} NaCl mass frac {sites*MM["NaCl"]:.3g}')
 # Schulze-Hardy
 print('  SH 2^-6',2**-6,'3^-6',3**-6, 'data 49.5/0.69',49.5/0.69,'49.5/0.093',49.5/0.093)

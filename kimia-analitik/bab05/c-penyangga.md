@@ -1,20 +1,26 @@
 ## 5.6 Larutan penyangga: cara kerja dan persamaan Henderson–Hasselbalch
 
-**Larutan penyangga** adalah larutan yang pH-nya hampir tidak berubah bila sedikit asam atau basa ditambahkan, atau bila larutan diencerkan. Penyangga dibuat dari asam lemah dan basa konjugatnya dalam jumlah sebanding: asam asetat dan natrium asetat, NH₄Cl dan NH₃, NaH₂PO₄ dan Na₂HPO₄.
+Kembali ke gelas kedua di awal bab. Sebelum HCl masuk, ada 100 mmol ion asetat yang dapat menerima proton. Sesudah 10 mmol HCl ditambahkan, masih tersisa sekitar 90 mmol asetat. Kalau kita menambahkan NaOH sebagai gantinya, asam asetatlah yang akan bereaksi dengan OH⁻. Adanya kedua bentuk itu membuat larutan mampu menahan perubahan pH akibat penambahan sedikit asam maupun basa. Larutan seperti ini disebut **larutan penyangga**.
 
 ### Mengapa campuran itu menahan pH
 
-Bayangkan dua "tangki" dalam larutan: tangki asam HA yang siap menyerahkan proton dan tangki basa A⁻ yang siap menerimanya. Bila asam kuat masuk, H⁺ ditangkap A⁻ menjadi HA; bila basa kuat masuk, OH⁻ mengambil proton dari HA menjadi A⁻ dan air. Asam atau basa kuat "ditukar" dengan asam atau basa lemah, dan yang berubah hanyalah **perbandingan** isi kedua tangki. Selama kedua tangki masih cukup terisi, perbandingannya hanya bergeser sedikit, dan pH bergantung pada perbandingan itu, bukan pada jumlah asam yang ditambahkan.
+Untuk pasangan asam lemah HA dan basa konjugatnya A⁻, kedua reaksi tersebut dapat ditulis berdampingan.
 
-Untuk melihat ketergantungan itu, tulis ungkapan *K*a dan ambil logaritmanya:
+$$\begin{aligned}\mathrm{A^-+H^+}&\longrightarrow\mathrm{HA}\\\mathrm{HA+OH^-}&\longrightarrow\mathrm{A^-+H_2O}\end{aligned}$$
+
+Jumlah HA dan A⁻ yang tersisa menentukan pH akhir. Bila hampir semua A⁻ sudah habis, sedikit tambahan asam pun bisa menggeser pH cukup jauh. Hal serupa terjadi ketika kita menambahkan basa ke larutan yang hanya menyisakan sedikit HA.
+
+Kita ingin menghitung pH dari komposisi yang tersisa. Susun ulang tetapan asam sehingga $[\mathrm H^+]=K_\mathrm a[\mathrm{HA}]/[\mathrm A^-]$. Ambil logaritma negatif kedua ruas. Tanda minus membalik pecahan di dalam logaritma, sehingga bentuk basa muncul di atas.
 
 $$K_\text{a} = \frac{[\text{H}^+][\text{A}^-]}{[\text{HA}]} \quad\Rightarrow\quad \text{pH} = \text{p}K_\text{a} + \log\frac{[\text{A}^-]}{[\text{HA}]} \qquad \text{(5.5)}$$
 
-Ini adalah **persamaan Henderson–Hasselbalch**. Persamaan ini tidak lebih dari ungkapan *K*a yang ditulis ulang, jadi selalu benar bila [A⁻] dan [HA] adalah konsentrasi kesetimbangan. Pendekatannya terletak pada langkah berikutnya: kita mengganti konsentrasi kesetimbangan dengan **konsentrasi yang dimasukkan**, *F*ₐ (asam) dan *F*ᵦ (garam):
+Inilah **persamaan Henderson–Hasselbalch**. Perbandingan di dalam logaritma tidak bersatuan karena kedua konsentrasi memakai satuan yang sama. Jika keduanya sama besar, log 1 = 0 sehingga pH = p*K*a. Jika bentuk asam lebih banyak, logaritmanya negatif dan pH berada di bawah p*K*a.
+
+Persamaan (5.5) memakai konsentrasi pada kesetimbangan dalam model ideal. Di laboratorium, yang kita ketahui dari penimbangan biasanya konsentrasi formal. Setelah memperhitungkan reaksi dengan asam atau basa kuat, kita dapat memakai konsentrasi formal yang tersisa, *F*ₐ dan *F*ᵦ, sebagai pendekatan.
 
 $$\text{pH} \approx \text{p}K_\text{a} + \log\frac{F_\text{b}}{F_\text{a}}$$
 
-Penggantian itu sah selama penguraian asam dan protonasi basa mengubah *F*ₐ dan *F*ᵦ hanya sedikit, yaitu bila [H⁺] dan [OH⁻] jauh lebih kecil daripada *F*ₐ dan *F*ᵦ. Dua akibat langsung dapat dibaca dari persamaan itu. Bila *F*ᵦ = *F*ₐ, pH = p*K*a. Setiap kali perbandingan dikalikan sepuluh, pH naik satu satuan.
+Penggantian ini cukup teliti bila reaksi lanjutan dengan air hanya mengubah sedikit jumlah masing-masing komponen. Karena kedua komponen menempati volume yang sama, kita boleh langsung membagi jumlah molnya. Pada gelas kedua, pH awal 4,756 + log(100/100) = 4,756. Setelah penambahan HCl, pH menjadi 4,756 + log(90/110) = 4,669. Perubahan kecil yang kita lihat di awal bab kini bisa ditelusuri ke perubahan perbandingan asetat terhadap asam asetat.
 
 ::: {.ilmuwan}
 **Jejak ilmuwan · Henderson, Hasselbalch, dan keasaman darah**
@@ -35,7 +41,7 @@ Setahun kemudian Sørensen memperkenalkan skala pH (Bab 4). Karl Albert Hasselba
 
 **Penyelesaian.** (a) $\text{pH} = 4{,}756 + \log(0{,}080/0{,}100) = 4{,}756 - 0{,}097 = 4{,}66$.
 
-(b) Bekerja dengan **mol**, bukan konsentrasi, karena volume berubah (dan perbandingan mol sama dengan perbandingan konsentrasi). Mula-mula: HOAc 10,0 mmol, OAc⁻ 8,0 mmol. HCl 1,00 mmol bereaksi sempurna dengan OAc⁻ (asam kuat dengan basa yang jauh lebih kuat daripada Cl⁻). Sesudahnya: HOAc 11,0 mmol, OAc⁻ 7,0 mmol.
+(b) Dalam 100,0 mL larutan, jumlah asam asetat mula-mula (0,100 mmol/mL)(100,0 mL) = 10,0 mmol. Dengan cara yang sama kita memperoleh 8,0 mmol asetat. Setiap mmol HCl mengubah satu mmol asetat menjadi satu mmol asam asetat. Setelah 1,00 mmol HCl masuk, jumlah asetat tinggal 8,0 − 1,0 = 7,0 mmol dan jumlah asam asetat menjadi 10,0 + 1,0 = 11,0 mmol. Keduanya menempati 101,0 mL larutan, sehingga faktor volume saling menghapus.
 
 $$\text{pH} = 4{,}756 + \log\frac{7{,}0}{11{,}0} = 4{,}56$$
 
@@ -65,7 +71,11 @@ Hitung pH campuran HF dan NaF yang masing-masing (a) 0,10 M; (b) 0,010 M; (c) 0,
 
 $$K_\text{a} = \frac{[\text{H}^+](F_\text{b} + [\text{H}^+])}{F_\text{a} - [\text{H}^+]}$$
 
-yang diselesaikan sebagai persamaan kuadrat dalam [H⁺]. Hasilnya: (a) pH 3,18; (b) pH 3,22; (c) pH 3,47. Henderson–Hasselbalch memberi 3,17 untuk ketiganya.
+Untuk melihat pengaruh pengenceran, kita kerjakan bagian (c) dahulu. Misalkan $h=[\mathrm H^+]$. Kalikan kedua ruas dengan penyebut, lalu kumpulkan suku yang mengandung *h*.
+
+$$h^2+(F_\mathrm b+K_\mathrm a)h-K_\mathrm a F_\mathrm a=0.$$
+
+Dengan *F*ₐ = *F*ᵦ = 0,0010 M dan *K*a = 6,76 × 10⁻⁴, akar positifnya memberi *h* = 3,36 × 10⁻⁴ M atau pH 3,47. Akar lainnya bernilai negatif sehingga tidak mungkin menjadi konsentrasi. Untuk (a) dan (b) cara yang sama menghasilkan pH 3,18 dan 3,22. Nilai pendekatan dari perbandingan formal tetap 3,17 untuk ketiganya.
 
 **Memahami hasil.** Untuk (a) galat 0,01 satuan pH, dapat diabaikan. Untuk (c) galatnya 0,3 satuan: [H⁺] yang sebenarnya hanya setengah dari ramalan HH. Sebabnya, HF dengan p*K*a 3,17 cukup kuat untuk terurai cukup banyak, sehingga dari 1,0 mM HF, 0,34 mM terurai, mengurangi HF dan menambah F⁻. Aturan praktis: hitung [H⁺] dari HH, lalu bandingkan dengan *F*ₐ dan *F*ᵦ. Bila lebih dari sekitar 5 % dari yang lebih kecil, pakai persamaan (5.6).
 :::
@@ -88,7 +98,9 @@ Penyangga dibuat dengan mencampur 50,0 mL NH₃ 0,20 M dan 50,0 mL NH₄Cl 0,30 
 
 ### Kapasitas penyangga
 
-Penyangga asetat 0,10 M dan 0,0010 M mempunyai pH hampir sama, tetapi jelas tidak sama kuat: 1 mmol HCl akan menghabiskan seluruh basa pada penyangga yang encer. Ukuran kekuatan itu adalah **kapasitas penyangga** β, yang didefinisikan oleh Donald Van Slyke (1922) sebagai jumlah mol basa kuat per liter yang diperlukan untuk menaikkan pH sebesar satu satuan (dalam batas perubahan kecil):
+Ambil satu liter penyangga yang mengandung 1 mmol asam asetat dan 1 mmol asetat. Satu mmol HCl cukup untuk menghabiskan hampir seluruh asetatnya. Pada satu liter larutan yang mengandung 100 mmol masing-masing komponen, tambahan yang sama hanya menghabiskan sekitar 1 % asetat. Kedua larutan berawal pada pH yang hampir sama. Yang membedakannya ialah jumlah asam yang dapat diterima sebelum pH bergeser cukup jauh.
+
+Untuk membandingkan keduanya pada pH tertentu, kita ukur banyaknya basa kuat per liter yang diperlukan untuk menaikkan pH sedikit, lalu kita bagi dengan kenaikan pH itu. Dalam batas perubahan yang sangat kecil, hasil bagi ini disebut **kapasitas penyangga** β. Satuannya mol L⁻¹ per satuan pH. Bila kita memakai asam kuat, pH turun sehingga diperlukan tanda minus agar β tetap positif.
 
 $$\beta = \frac{dc_\text{b}}{d\,\text{pH}} = -\frac{dc_\text{a}}{d\,\text{pH}}$$
 
@@ -105,7 +117,7 @@ Hitung β untuk penyangga asetat dengan konsentrasi total 0,10 M pada pH 3,76; 4
 
 **Perkiraan.** Maksimum 0,576 × 0,10 ≈ 0,058 M per satuan pH. Satu satuan pH dari p*K*a, perbandingan basa/asam 10:1 atau 1:10, kapasitas tinggal sekitar sepertiga.
 
-**Penyelesaian.** Dengan persamaan (5.7):
+**Penyelesaian.** Pada pH 4,756, [H⁺] sama dengan nilai numerik *K*a. Dalam suku ketiga persamaan (5.7), pembilang menjadi *C* kali kuadrat *K*a, sedangkan penyebutnya empat kali kuadrat *K*a. Jadi yang tersisa adalah *C*/4. Setelah dikalikan 2,303, hasilnya 0,0576 mol L⁻¹ per satuan pH. Kedua suku air hanya menambah sekitar 0,000040 mol L⁻¹ per satuan pH. Pada pH lain, masukkan [H⁺] yang sesuai untuk memperoleh tabel berikut.
 
 | pH | 3,76 | 4,26 | 4,756 | 5,26 | 5,76 | 6,76 |
 |---|---|---|---|---|---|---|
@@ -121,7 +133,9 @@ Pada pH 4,756, perubahan 0,10 satuan memerlukan sekitar β × 0,10 = 5,8 mmol HC
 ::: {.otak}
 **Otak-atik: mengencerkan penyangga sampai habis**
 
-Ambil penyangga asetat yang asam dan basanya masing-masing *c*, sehingga *C* = 2*c*. Seperti dilihat di subbab 5.6, pH-nya hampir tidak berubah ketika diencerkan. Tetapi kapasitasnya turun sebanding *C*: β = 0,115 M pada *c* = 0,10 M; 0,0116 M pada 0,010 M; 0,0012 M pada 0,0010 M; dan 1,4 × 10⁻⁴ M pada 10⁻⁴ M. Penyangga 10⁻⁴ M masih "ber-pH 4,87", tetapi 0,1 mmol HCl per liter sudah cukup untuk menghabiskan basanya. Pelajaran praktisnya: label "pH 4,8" pada botol penyangga tidak memberi tahu apa-apa tentang kekuatannya; konsentrasi totallah yang menentukan berapa banyak gangguan yang dapat ditahan. Sel hidup memilih jalan tengah: penyangga cukup pekat untuk menahan beban asam metabolisme, tetapi tidak terlalu pekat sampai kekuatan ionnya mengganggu protein.
+Ambil penyangga asetat dengan kadar awal masing-masing komponen *c*. Pada *c* = 0,10 M, kapasitasnya sekitar 0,115 mol L⁻¹ per satuan pH. Setelah pengenceran sepuluh kali, pH hanya berubah dari 4,756 menjadi 4,758, tetapi kapasitasnya turun menjadi 0,0116 mol L⁻¹ per satuan pH. Jika kita membandingkan dua sampel dengan volume sama, sampel encer memerlukan kira-kira sepersepuluh jumlah asam untuk pergeseran kecil yang sama.
+
+Pada *c* = 0,0010 M dan 0,00010 M, nilai β berturut-turut 0,00119 dan 0,000144 mol L⁻¹ per satuan pH. Pada pengenceran terakhir, satu liter hanya mengandung 0,10 mmol asetat dari garam yang ditambahkan. Saat membaca label penyangga, perhatikan kadar total serta pH. Jika seluruh larutan hasil pengenceran digunakan, ingat pula bahwa volumenya sudah berubah.
 :::
 
 ### Penyangga campuran: lebar, tetapi tidak setinggi
@@ -135,7 +149,9 @@ Penyangga Britton–Robinson dibuat dari asam asetat, asam fosfat, dan asam bora
 
 **Perkiraan.** Setiap pasangan 0,040 M memberi paling banyak 0,576 × 0,040 = 0,023 M di p*K*a-nya. Ada lima p*K*a yang tersebar dari 2,1 sampai 12,4, sehingga β sekitar 0,01–0,02 hampir di seluruh rentang, dengan lembah di antara p*K*a yang berjauhan (antara 4,76 dan 7,20). Asetat 0,12 M memberi puncak 0,069 di pH 4,76, tetapi hampir nol di pH 7–10.
 
-**Penyelesaian.** Menjumlahkan suku-suku persamaan (5.7):
+**Penyelesaian.** Anggap kadar yang disebutkan berlaku pada volume akhir. Hitung sumbangan asetat dan borat dengan suku pasangan asam–basa pada persamaan (5.7). Fosfat dapat melepaskan tiga proton. Untuk tabel ini kita gunakan seluruh bentuk fosfat melalui persamaan (5.11) yang akan diturunkan di subbab 5.10. Suku [H⁺] dan [OH⁻] hanya dihitung sekali karena ketiga pasangan berada dalam larutan yang sama.
+
+Pada pH 7, misalnya, fosfat menyumbang sekitar 0,0219 mol L⁻¹ per satuan pH. Tambahan dari asetat, borat dan air menghasilkan sekitar 0,0229. Semua nilai β dalam tabel dinyatakan dalam mol L⁻¹ per satuan pH.
 
 | pH | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -152,7 +168,7 @@ Merancang penyangga adalah soal empat keputusan berurutan:
 1. **Pilih pasangan** dengan p*K*a dalam ± 1 dari pH sasaran, sebaiknya ± 0,5. Pertimbangkan juga apakah pasangan itu bereaksi dengan analit atau mengganggu pengukuran (fosfat mengendapkan Ca²⁺; sitrat dan tartrat mengompleks logam; Tris bereaksi dengan aldehida).
 2. **Pilih konsentrasi total** dari kapasitas yang diperlukan.
 3. **Hitung perbandingan** dari Henderson–Hasselbalch (dengan aktivitas bila perlu ketelitian tinggi).
-4. **Buat lalu ukur**: timbang dan larutkan, ukur pH, sesuaikan dengan asam atau basa kuat, lalu encerkan sampai tanda.
+4. **Periksa pH akhir.** Larutkan bahan dalam volume yang sedikit lebih kecil daripada volume sasaran. Sesuaikan pH dengan asam atau basa, lalu tambahkan air sampai tanda batas. Homogenkan dan ukur lagi dengan pH meter terkalibrasi pada suhu pemakaian.
 
 Ada dua cara mendapatkan perbandingan. Cara pertama mencampur asam dan garamnya dalam perbandingan yang dihitung. Cara kedua melarutkan satu bentuk saja lalu **menitrasinya** dengan asam atau basa kuat sampai pH sasaran. Cara kedua lebih disukai di laboratorium biokimia karena penyesuaian akhir dapat dilakukan langsung dengan pH meter.
 
@@ -167,7 +183,9 @@ Ada dua cara mendapatkan perbandingan. Cara pertama mencampur asam dan garamnya 
 
 (b) Tris 0,050 mol = 6,057 g. Perbandingan [Tris]/[Tris-H⁺] = 10^(8,00 − 8,07) = 0,851; fraksi terprotonasi 1/1,851 = 0,540. HCl yang diperlukan 0,540 × 0,050 = 0,0270 mol = 27,0 mL HCl 1,00 M. Larutkan Tris dalam sekitar 900 mL air, tambahkan HCl sambil memantau pH sampai 8,00, lalu encerkan sampai 1,000 L.
 
-**Memahami hasil.** Pada (a), Na⁺ dari kedua garam tidak berperan dalam perbandingan, tetapi menaikkan kekuatan ion, dan karena itu pH terukur akan sedikit lebih rendah daripada 7,00 (bandingkan dengan penyangga baku fosfat di subbab 5.6). Pada (b), HCl tidak menambah fosfat atau anion lain yang dapat mengganggu; hanya Cl⁻ yang masuk. Satu catatan penting tentang Tris: p*K*a-nya turun sekitar 0,028 per derajat. Penyangga yang dibuat pH 8,00 pada 25 °C akan ber-pH sekitar 8,00 − 0,028 × 12 = 7,66 pada 37 °C. Penyangga untuk percobaan enzim harus disesuaikan pada suhu pemakaiannya.
+**Memahami hasil.** Massa kedua garam fosfat menentukan jumlah fosfat total dan perbandingan awalnya. Ion Na⁺ ikut menentukan kekuatan ion, sehingga pH terukur bisa berbeda dari 7,00. Pada resep Tris, setiap mol HCl mengubah satu mol Tris menjadi Tris-H⁺ dan sekaligus menambahkan satu mol Cl⁻. Periksa apakah klorida mengganggu analisis yang akan dilakukan.
+
+Suhu juga penting. Di sekitar suhu kamar, p*K*a Tris-H⁺ turun sekitar 0,028 per kenaikan 1 °C. Bila perbandingan kedua bentuk tetap, memindahkan penyangga dari 25 °C ke 37 °C menggeser pH dari 8,00 menjadi sekitar 8,00 − 0,028 × 12 = 7,66. Itu sebabnya kita mengecek pH pada suhu saat larutan akan dipakai.
 :::
 
 ::: {.kuis}

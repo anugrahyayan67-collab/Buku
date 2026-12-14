@@ -1,14 +1,16 @@
 # Bab 14 Dasar-dasar Pemisahan
 
-Pada akhir tahun 1898 Marie dan Pierre Curie mengumumkan bahwa bijih uranium *pitchblende* mengandung unsur baru yang jauh lebih radioaktif dari uranium. Mereka menamainya radium. Masalahnya, tidak seorang pun pernah melihat radium. Unsur itu hanya terdeteksi sebagai keaktifan, dan kadarnya dalam bijih begitu kecil sehingga para kimiawan pada masa itu wajar bertanya apakah ia benar-benar ada. Untuk meyakinkan dunia, radium harus dipisahkan cukup murni untuk ditimbang, dan massa atomnya harus diukur.
+Di akhir Bab 13, kita memperoleh hasil titrasi yang setara dengan 376 mg askorbat per tablet. Ada dua kemungkinan yang sama-sama cocok dengan hasil itu. Seluruh iodin mungkin bereaksi dengan 376 mg askorbat. Namun, jika di dalam tablet hanya ada 352 mg askorbat, zat lain yang ikut bereaksi dapat menghabiskan iodin sebanyak yang diperlukan oleh 24 mg askorbat. Ketika kita menambahkan 40 mg askorbat, hasilnya naik menjadi 416 mg ekuivalen pada kedua kemungkinan tadi. Jadi, penambahan baku pun belum memberi tahu kita berapa banyak askorbat yang semula ada di dalam tablet.
 
-Kesulitannya bukan hanya jumlah yang kecil. Radium sangat mirip barium: keduanya logam alkali tanah, keduanya mengendap sebagai sulfat dan karbonat, dan klorida keduanya larut dalam air. Setiap pemisahan kimia yang memisahkan barium dari unsur lain juga membawa radium bersama barium. Selama hampir empat tahun, di sebuah gudang berangin di Paris, Marie Curie mengolah berton-ton sisa bijih, lalu memisahkan radium dari barium dengan **kristalisasi bertingkat**: radium klorida sedikit kurang larut dari barium klorida dalam asam klorida, sehingga kristal yang terbentuk sedikit lebih kaya radium dari larutannya. Sedikit saja. Ia mengulanginya ribuan kali. Pada tahun 1902 ia memperoleh sekitar sepersepuluh gram radium klorida murni dan mengukur massa atom radium: 225, dekat dengan nilai modern 226.
+Untuk menyelidiki kemungkinan kedua, kita dapat mencoba memisahkan askorbat dari zat pengganggu sebelum titrasi. Jika setelah pemisahan hasil titrasi turun, kita tentu ingin tahu apakah seluruh penurunan tadi berasal dari pengganggu yang tersisih. Untuk memastikannya, kita juga perlu mencari tahu berapa banyak askorbat yang ikut terbuang. Kedua hal inilah yang akan kita ikuti sepanjang bab ini.
 
-Mengapa satu kristalisasi tidak cukup? Berapa kali harus diulang, dan apa yang menentukan angka itu? Pertanyaan ini ternyata berlaku untuk setiap pemisahan, dari penyaringan endapan sampai kromatografi modern. Bab ini membangun bahasa umum untuk menjawabnya.
+Kesulitan mengikuti dua zat sekaligus terasa sekali ketika sifat keduanya hampir sama. Pada akhir 1898, Marie dan Pierre Curie bersama Gustave Bémont melaporkan adanya unsur radioaktif baru dalam bijih uranium *pitchblende*. Mereka menamainya radium. Ketika mereka memisahkan barium dari komponen bijih lainnya, radium ikut terkumpul dalam fraksi yang sama. Keduanya termasuk logam alkali tanah yang membentuk sulfat dan karbonat sukar larut. Untuk mengukur massa atom radium, Marie Curie perlu mendapatkan garam radium yang hampir bebas dari barium.
 
-Kita mulai dengan alasan pemisahan diperlukan (subbab 14.1) dan dua ukuran keberhasilannya: faktor perolehan kembali dan faktor pemisahan (subbab 14.2). Kita menggolongkan pemisahan menurut sifat fisik dan kimia yang dimanfaatkannya (subbab 14.3), lalu membahas pemisahan mekanis (subbab 14.4), pemisahan dengan pengendapan (subbab 14.5 dan 14.6), dan pemisahan dengan penguapan (subbab 14.7). Pemisahan juga dipakai untuk memekatkan analit yang terlalu encer (subbab 14.8). Bab ditutup dengan satu gambaran yang menyatukan semuanya: kesetimbangan antara dua fase yang diulang berkali-kali (subbab 14.9), gagasan yang akan kita pakai di Bab 15–18.
+Peluangnya justru terlihat ketika kedua klorida yang larut itu dikristalkan dari larutan asam klorida. Radium klorida sedikit lebih sukar larut daripada barium klorida. Akibatnya, perbandingan radium terhadap barium dalam kristal lebih tinggi daripada dalam larutan yang tersisa, yang kita sebut **larutan induk**. Bila kristal itu dilarutkan lalu dikristalkan kembali, bagian yang kaya radium dapat diperkaya lagi. Dalam **kristalisasi bertingkat** ini, larutan induk juga perlu diolah kembali karena masih mengandung radium yang berharga.
 
-Satu peringatan sejak awal. Setiap pemisahan adalah **kompromi** antara dua tujuan yang bertentangan: mengambil analit sebanyak-banyaknya, dan meninggalkan pengganggu sebanyak-banyaknya. Cara yang mengambil semua analit biasanya ikut mengambil lebih banyak pengganggu, dan cara yang sangat bersih biasanya kehilangan sebagian analit. Jangan menilai pemisahan dengan satu angka saja.
+Setelah bertahun-tahun mengolah berton-ton residu bijih dan melakukan ribuan kristalisasi, pada 1902 Marie Curie memperoleh sekitar 0,1 g radium klorida yang hampir murni. Dari garam sebanyak itulah ia memperoleh nilai massa atom relatif radium sekitar 225. Sebagai pembanding, satu atom radium-226 bermassa sekitar 226 u.
+
+Kita akan mulai dengan menaksir pengaruh pengganggu pada hasil pengukuran (14.1–14.2). Besar gangguan yang masih dapat diterima membantu kita memilih sifat yang akan dimanfaatkan untuk memisahkan kedua zat (14.3). Kadang kita cukup menyaring padatan yang sudah ada (14.4). Jika kedua zat masih terlarut, kita dapat mengusahakan agar salah satunya mengendap (14.5–14.6) atau menguap (14.7). Dengan mengumpulkan analit dalam volume yang lebih kecil, kita sekaligus dapat menaikkan kadarnya hingga terukur (14.8). Di akhir bab kita akan kembali ke kristal Marie Curie untuk melihat bagaimana perbedaan kecil dapat menghasilkan pengayaan yang besar setelah banyak tahap (14.9).
 
 ::: {.kuis}
 **Pertanyaan pembuka**
@@ -16,9 +18,9 @@ Satu peringatan sejak awal. Setiap pemisahan adalah **kompromi** antara dua tuju
 1. Bila suatu metode dapat menentukan Ca²⁺ dengan teliti dalam air murni, mengapa hasilnya dapat salah dalam air laut?
 2. Apa beda "pemisahan" dengan "penopengan" (Bab 11), dan kapan yang satu lebih baik dari yang lain?
 3. Pemisahan yang memperoleh kembali 99 % analit terdengar baik. Kapan angka itu tetap tidak cukup?
-4. Mengapa endapan yang sangat halus tidak dapat dipisahkan dengan cara didiamkan, tetapi dapat dengan sentrifus?
+4. Mengapa endapan yang sangat halus sering memerlukan waktu lama untuk mengendap, dan bagaimana sentrifus mempercepatnya?
 5. Bagaimana pH dapat dipakai untuk memisahkan Fe³⁺ dari Mg²⁺ dengan pengendapan hidroksida?
-6. Mengapa mengulang ekstraksi atau kristalisasi berkali-kali memperbaiki perolehan kembali, tetapi belum tentu memperbaiki kemurnian?
+6. Mengapa menggabungkan hasil beberapa ekstraksi dapat menaikkan perolehan kembali sekaligus menurunkan kemurnian?
 :::
 
 ::: {.tujuan}
@@ -32,7 +34,7 @@ Setelah mempelajari bab ini, kamu mampu:
 4. memilih cara penyaringan dan menghitung gaya sentrifugal relatif serta laju pengendapan Stokes;
 5. menghitung rentang pH untuk memisahkan ion logam sebagai hidroksida dan sulfida;
 6. menjelaskan pemisahan dengan penguapan, sublimasi, dan pengabuan;
-7. menghitung faktor pemekatan dan batas deteksi metode setelah pemekatan;
+7. menghitung faktor pemekatan dan menaksir batas deteksi setelah pemekatan;
 8. memakai nisbah distribusi untuk menghitung hasil pemisahan satu tahap dan bertahap.
 :::
 
@@ -45,43 +47,53 @@ Kesetimbangan kelarutan dan *K*sp (subbab 4.4–4.5); pengaruh pH pada kelarutan
 ::: {.strategi}
 **Jalur baca · 14.1, 14.2, 14.7**
 
-Hampir tidak ada metode yang cukup selektif untuk mengukur analit di tengah semua pengganggunya, sehingga sering kali kita harus memisahkan dulu. Subbab 14.1 menjelaskan kapan pemisahan diperlukan, subbab 14.2 memberi dua ukuran mutunya, yaitu seberapa banyak analit yang pulih dan seberapa banyak pengganggu yang tersisih, dan subbab 14.7 membahas pemisahan lewat penguapan. Bayangkan pengganggu hilang hampir seluruhnya, tetapi sebagian analit ikut hilang, lalu catat keduanya secara terpisah.
+Setelah pemisahan, sinyal alat yang semula tinggi ternyata turun. Mungkin zat pengganggu yang ikut memberi sinyal sudah tersisih, tetapi mungkin pula sebagian analit ikut hilang. Untuk membedakan kedua kemungkinan itu, kita perlu mengenali sumber gangguan di subbab 14.1 dan menghitung secara terpisah berapa banyak analit serta pengganggu yang terbawa di subbab 14.2. Saat membahas penguapan di subbab 14.7, kita akan mengikuti zat yang berpindah ke fase uap dan zat yang tertinggal.
 
-**Cek setelah contoh.** Bandingkan fraksi analit yang pulih dengan fraksi pengganggu yang terbawa; perolehan kembali analit yang tinggi saja belum menjamin hasilnya bebas bias, karena pengganggu yang ikut terbawa tetap menambah sinyal.
+**Cek setelah contoh.** Kalikan konsentrasi dengan volume masing-masing larutan sebelum membandingkan jumlah analitnya. Jika dari 1,00 L larutan 10 μg/L kita memperoleh 10,0 mL larutan 900 μg/L, jumlah analit turun dari 10 menjadi 9 μg. Walaupun larutan akhir 90 kali lebih pekat, baru 90 % analit yang kita peroleh kembali. Jika hasilmu melebihi 100 %, periksa satuan volume, blangko, dan kemungkinan adanya zat lain yang ikut memberi sinyal.
 :::
 
 ## 14.1 Mengapa analit harus dipisahkan
 
-Hampir tidak ada metode pengukuran yang **spesifik**, yaitu hanya menanggapi analit dan tidak menanggapi zat lain sama sekali. Yang ada adalah metode yang **selektif**: menanggapi analit jauh lebih kuat dari zat lain. EDTA bereaksi dengan hampir semua logam (Bab 11); elektrode kalsium sedikit menanggapi magnesium (subbab 12.9); permanganat mengoksidasi apa pun yang cukup mudah dioksidasi (Bab 13). Semua zat dalam sampel selain analit disebut **matriks**, dan zat matriks yang ikut menanggapi metode disebut **pengganggu**.
+Ketika kita menitrasi kalsium dengan EDTA, setiap mol Ca²⁺ yang bereaksi menghabiskan satu mol EDTA. Dalam air laut ada pula Mg²⁺ yang dapat menghabiskan EDTA dengan perbandingan yang sama. Jika keduanya bereaksi sampai tuntas dan seluruh volume titran kita hitung sebagai kalsium, satu mol magnesium akan terhitung sebagai satu mol kalsium tambahan. Titrasi yang sangat teliti pun dapat memberi kadar kalsium yang terlalu tinggi.
 
-Apakah pengganggu itu penting bergantung pada dua hal: seberapa kuat metode menanggapinya dibandingkan analit, dan berapa banyak pengganggu dibandingkan analit. Bila *k*I adalah tanggapan metode terhadap satu satuan pengganggu dibandingkan tanggapan terhadap satu satuan analit, galat relatif akibat pengganggu adalah
+Dalam penetapan ini kalsium adalah **analit**. Semua komponen sampel selain analit membentuk **matriks**. Di antara komponen itu, magnesium menjadi **pengganggu** karena memengaruhi hasil penetapan kalsium. Jika yang hendak kita ukur adalah kesadahan total, kalsium dan magnesium justru sama-sama kita tentukan. Sebutan pengganggu dengan demikian bergantung pada tujuan pengukuran.
+
+Metode yang **spesifik** hanya menanggapi analit dalam kondisi pengukuran yang ditetapkan. Lebih sering kita memakai metode yang **selektif**, sehingga kita masih perlu menilai seberapa besar tanggapannya terhadap zat lain. Elektrode selektif kalsium, misalnya, juga dapat menanggapi magnesium (12.9). Pada titrasi permanganat, beberapa pereduksi dapat bereaksi selama waktu titrasi (Bab 13).
+
+Untuk menaksir pengaruh satu pengganggu I, kita mulai dari keadaan sederhana ketika sinyal analit A dan sinyal I masing-masing sebanding dengan konsentrasinya dan dapat dijumlahkan. Anggap latar belakang sudah dikoreksi. Bila kepekaan terhadap A sebesar *b* dan kepekaan terhadap I sebesar *b* kali *k*I, sinyal totalnya ialah $bC_\mathrm{A}+bk_\mathrm{I}C_\mathrm{I}$. Kedua konsentrasi dinyatakan dalam satuan yang sama, misalnya mol/L, sehingga kepekaan relatif *k*I tidak bersatuan.
+
+Saat memakai kurva kalibrasi A, kita membagi seluruh sinyal dengan *b*. Hasilnya melebihi konsentrasi A yang sebenarnya sebesar *k*I × *C*I. Dengan membagi kelebihan ini dengan *C*A, kita memperoleh galat relatif sebagai fraksi. Untuk menuliskannya dalam persen, kalikan dengan 100 %.
 
 $$\text{galat relatif} \approx k_\text{I}\,\frac{C_\text{I}}{C_\text{A}}$$
 
-Metode yang 500 kali lebih peka terhadap analit (*k*I = 0,002) terdengar sangat selektif, tetapi bila pengganggu 500 kali lebih banyak dari analit, galatnya 100 %. Inilah sebabnya analisis renik (kadar ppm atau lebih rendah) dalam matriks yang kompleks hampir selalu memerlukan pemisahan: perbandingan *C*I/*C*A dapat mencapai jutaan.
+Bila *k*I = 0,002, pada konsentrasi yang sama sinyal I hanya 1/500 dari sinyal A. Namun, pada kadar analit yang sangat rendah, jumlah I dapat mencapai ratusan bahkan jutaan kali jumlah A. Contoh 14.1 menunjukkan betapa sedikit pengganggu yang boleh ikut dalam keadaan itu.
 
-Ada tiga cara menghadapi pengganggu:
+Kita dapat memperkecil kedua faktor pada ruas kanan dengan cara yang berbeda.
 
-1. **Memilih metode yang lebih selektif**, bila ada.
-2. **Menopeng**: mengubah pengganggu secara kimia di dalam larutan yang sama supaya tidak lagi menanggapi (sianida untuk Cu pada titrasi Ca, fluorida untuk Fe³⁺ pada iodometri). Murah dan cepat, tetapi hanya bekerja bila pengganggunya diketahui dan jumlahnya tidak terlalu besar.
-3. **Memisahkan**: memindahkan analit dan pengganggu ke tempat yang berbeda (fase lain, wadah lain). Lebih lambat dan berisiko kehilangan analit, tetapi dapat mengatasi perbandingan *C*I/*C*A yang sangat besar.
+1. **Memilih metode yang lebih selektif.** Jika tersedia cara ukur yang kurang peka terhadap I, nilai *k*I berkurang walaupun komposisi sampelnya tetap.
+2. **Menopeng pengganggu.** Di subbab 11.9 kita mengikat ion logam dengan ligan sehingga hanya sedikit ion bebas yang dapat bereaksi. Misalnya, fluorida dapat mengikat Fe³⁺ dan mengurangi gangguannya pada iodometri. Besi tetap ada di dalam larutan. Keberhasilannya bergantung pada banyaknya ligan bebas dan kekuatan ikatan ligan dengan pengganggu maupun analit.
+3. **Memisahkan kedua zat.** Jika analit kita pindahkan ke fase lain dan sebagian besar pengganggu tertinggal, nisbah *C*I terhadap *C*A dalam fase yang diukur turun. Kita dapat memilih fase yang sesuai dengan alat sekaligus mengumpulkan analit dalam volume kecil.
 
-Pemisahan juga diperlukan untuk dua alasan lain: **memekatkan** analit yang terlalu encer untuk diukur (subbab 14.8), dan **mengubah matriks** menjadi bentuk yang cocok untuk alat ukur (misalnya mengganti pelarut organik dengan air).
+**Bila matriks mengubah kepekaan.** Ada pula matriks yang tidak memberi sinyal saat analit tidak ada, tetapi menghasilkan sinyal yang lebih kecil daripada larutan baku dengan kadar analit sama. Sebagian analit mungkin terikat pada zat organik sehingga sulit bereaksi. Pada elektrode selektif ion, perubahan kekuatan ion dapat mengubah aktivitas ion yang diukur. Dalam kedua keadaan ini kita perlu memeriksa bagaimana sinyal berubah saat kadar analit berubah.
 
-**Gangguan yang tidak berupa tanggapan.** Persamaan di atas menganggap pengganggu menambah sinyal. Banyak matriks merusak hasil dengan cara lain: ia **mengubah kepekaan** metode terhadap analit itu sendiri. Garam berkadar tinggi menekan ionisasi analit dalam nyala atau plasma, kekuatan ion yang besar mengubah koefisien keaktifan sehingga elektrode selektif ion membaca lain (subbab 12.9), dan zat organik dapat mengompleks analit sehingga sebagian tidak bereaksi dengan pereaksi. Gangguan seperti ini disebut **efek matriks**: ia mengalikan sinyal, tidak menambahkannya. Efek matriks tidak dapat dikoreksi dengan blanko. Ada tiga jalan keluar: kalibrasi dengan baku yang matriksnya disamakan (*matrix matching*), adisi standar (Bab 3 dan subbab 12.9), atau memisahkan analit dari matriksnya. Dua jalan pertama lebih murah, tetapi hanya bekerja bila efek matriksnya sama di semua sampel. Pemisahan adalah satu-satunya jalan bila matriksnya berubah-ubah dari sampel ke sampel.
+Bayangkan dua kurva kalibrasi yang lurus. Jika keduanya sejajar dan hanya berbeda tinggi, pengurangan sinyal blangko yang benar-benar mewakili latar sampel dapat menghilangkan selisih itu. Jika kemiringannya berbeda, pengurangan sebesar apa pun tetap menyisakan perbedaan kemiringan. Untuk **efek matriks** yang mengubah kepekaan seperti ini, kita dapat menyiapkan baku dalam matriks serupa atau melakukan adisi standar pada setiap sampel (Bab 3 dan 12.9). Adisi standar berguna meski matriks antarsampel berbeda, asalkan dalam satu seri penambahan respons tetap linear, matriks praktis tetap, serta analit tambahan dan analit asli memberi tanggapan yang sama. Gangguan aditif yang belum dikoreksi tetap dapat terbawa, seperti pada tablet tadi.
 
-**Kapan tidak perlu memisahkan?** Pemisahan selalu menambah waktu, biaya, dan risiko kehilangan analit atau kontaminasi. Ilmuwan analitik yang baik bertanya dulu: apakah gangguan itu benar-benar ada pada sampel saya, dan sebesar apa? Pertanyaan itu dijawab dengan data, bukan dugaan: bandingkan hasil kalibrasi biasa dengan adisi standar, ukur bahan acuan yang matriksnya mirip, atau ukur sampel setelah diencerkan beberapa kali. Bila pengenceran mengubah hasil yang sudah dikoreksi faktor pengenceran, ada efek matriks.
+**Kapan kita perlu memisahkan?** Setiap pemindahan larutan memberi kesempatan bagi analit untuk tertinggal di wadah atau bagi pengotor untuk masuk. Sebelum menambah langkah itu, kita dapat mengukur bahan acuan dengan matriks serupa atau membandingkan kalibrasi biasa dengan adisi standar. Cara lain ialah mengencerkan sampel beberapa kali dan menghitung kembali kadar dalam sampel awal. Jika hasilnya berubah melampaui variasi pengukuran, periksa rentang linear alat, blangko, dan ketelitian pengenceran. Bila semuanya baik, perubahan itu mendukung dugaan adanya efek matriks. Sebaliknya, pengganggu aditif yang ikut encer dalam perbandingan tetap dapat luput dari uji ini.
 
 ::: {.contoh}
 **Contoh 14.1 · Seberapa banyak pengganggu yang harus dibuang?**
 
-Suatu metode menanggapi pengganggu I dengan *k*I = 0,002. Dalam sampel, *C*I/*C*A = 500. (a) Berapa galat tanpa pemisahan? (b) Berapa bagian pengganggu yang boleh tersisa agar galat akibat pengganggu kurang dari 0,1 %?
+Suatu metode menanggapi pengganggu I dengan *k*I = 0,002. Dalam sampel, *C*I/*C*A = 500. (a) Berapa galat tanpa pemisahan? (b) Jika seluruh analit diperoleh kembali, berapa bagian pengganggu yang boleh tersisa agar galat akibat pengganggu kurang dari 0,1 %?
 
-**Perkiraan.** (a) 0,002 × 500 = 1, yaitu 100 %. (b) Galat harus turun seribu kali, jadi hanya sekitar satu per seribu pengganggu yang boleh tersisa.
+**Rencana.** Bandingkan dahulu sinyal I dengan sinyal A dalam sampel awal. Karena jumlah A tetap, setiap pengurangan jumlah I akan menurunkan perbandingan kedua sinyal dengan faktor yang sama.
 
-**Penyelesaian.** (a) Galat = 0,002 × 500 = **100 %**: hasil analit dua kali nilai sebenarnya. (b) Bila fraksi pengganggu yang tersisa *R*I, galat = 0,002 × 500 × *R*I < 0,001, sehingga ***R*I < 1 × 10⁻³**: pemisahan harus membuang lebih dari 99,9 % pengganggu.
+**Perkiraan.** Pada kadar yang sama, respons alat terhadap pengganggu hanya 0,002 kali responsnya terhadap analit. Namun, kadar pengganggu dalam sampel 500 kali kadar analit, sehingga keduanya menyumbang sinyal sama besar. Tanpa pemisahan, hasil akan terlalu tinggi sekitar 100 %. Agar galat turun seribu kali dengan jumlah analit tetap, kita hanya boleh menyisakan sekitar seperseribu pengganggu semula.
 
-**Memahami hasil.** Pemisahan yang terdengar "hampir sempurna" (99 % pengganggu terbuang) masih menyisakan galat 1 %. Syarat pemisahan tidak ditentukan oleh pemisahan itu sendiri, tetapi oleh **metode pengukuran sesudahnya** dan oleh **sampel**: metode yang lebih selektif atau sampel dengan pengganggu lebih sedikit memerlukan pemisahan yang jauh lebih longgar.
+**Penyelesaian.** (a) Perbandingan sinyalnya 0,002 × 500 = 1. Jadi, I menambah sinyal sebesar seluruh sinyal A. Hasil yang terbaca dua kali nilai sebenarnya, dengan galat **+100 %**.
+
+(b) Misalkan *R*I adalah fraksi I semula yang ikut terukur. Sesudah pemisahan, galat relatif menjadi 0,002 × 500 × *R*I = *R*I. Batas 0,1 % sama dengan 0,001 dalam bentuk fraksi. Agar galat lebih kecil dari batas itu, **$R_\mathrm{I}<10^{-3}$**. Kita perlu menyingkirkan lebih dari 99,9 % I.
+
+**Memahami hasil.** Jika 99 % I sudah terbuang, masih ada 1 % I semula yang ikut terukur. Sumbangannya kini 1 % dari sinyal A, sepuluh kali batas yang kita tetapkan. Perhitungan tadi mengandaikan seluruh A tetap ada. Bila sebagian A ikut terbuang, kita perlu mengikuti perubahan jumlah kedua zat secara terpisah.
 :::
 
 ::: {.kuis}
@@ -92,36 +104,46 @@ Suatu metode menanggapi pengganggu I dengan *k*I = 0,002. Dalam sampel, *C*I/*C*
 
 ## 14.2 Faktor perolehan kembali dan faktor pemisahan
 
-Keberhasilan pemisahan diukur dengan dua bilangan. **Faktor perolehan kembali** (*recovery*) analit A adalah fraksi analit yang benar-benar terbawa ke bagian yang diukur:
+Bayangkan kita menampung dua bagian hasil pemisahan dalam wadah berbeda. Mula-mula tentukan wadah mana yang akan kita ukur. Untuk menghitung **faktor perolehan kembali** (*recovery*), kita membandingkan jumlah analit di wadah itu, *Q*A, dengan jumlah analit dalam sampel semula, *Q*A°. Tanda ° di sini menandai keadaan awal. Kita boleh memakai mg atau mmol asalkan pembilang dan penyebut memakai satuan yang sama. Hasil baginya menyatakan fraksi analit yang sampai ke tahap pengukuran.
 
 $$R_\text{A} = \frac{Q_\text{A}}{Q_\text{A}^\circ} \qquad \text{(14.1)}$$
 
-dengan *Q*A° jumlah analit semula dan *Q*A jumlah sesudah pemisahan. Faktor perolehan kembali pengganggu *R*I didefinisikan sama. **Faktor pemisahan** menyatakan berapa banyak pengganggu yang ikut terbawa dibandingkan analit:
+Dengan cara yang sama kita memperoleh *R*I dari jumlah pengganggu di wadah yang sama dibagi jumlah pengganggu semula. Misalkan 90 % A dan 9 % I masuk ke wadah itu. Perbandingan I terhadap A sekarang tinggal 0,09/0,90 = 0,10 kali perbandingan awal. Perubahan relatif komposisi inilah yang kita nyatakan sebagai **faktor pemisahan** dengan urutan indeks I,A berikut.
 
 $$S_\text{I,A} = \frac{R_\text{I}}{R_\text{A}} \qquad \text{(14.2)}$$
 
-Pemisahan ideal mempunyai *R*A = 1 dan *S*I,A = 0. Dalam praktik, galat relatif total adalah jumlah dua suku, satu dari analit yang hilang dan satu dari pengganggu yang ikut:
+Makin kecil *S*I,A, makin sedikit I yang menyertai setiap satuan A dibandingkan dengan keadaan awal. Pemisahan ideal memberi *R*A = 1 dan *S*I,A = 0. Jika kedua zat sama-sama tersisa separuh, *S*I,A = 1. Kita kehilangan separuh analit tanpa memperbaiki perbandingan kedua zat.
 
-$$E = (R_\text{A} - 1) + S_\text{I,A}\,k_\text{I}\,\frac{C_\text{I}^\circ}{C_\text{A}^\circ} \qquad \text{(14.3)}$$
+**Dari komposisi ke galat hasil.** Untuk menghitung kadar dalam sampel awal, kita memperhitungkan perubahan volume. Andaikan kita belum mengoreksi kehilangan analit dan seluruh sinyal masih kita tafsirkan sebagai sinyal A. Jumlah A yang akan kita laporkan menurut model aditif 14.1 ialah
 
-Suku pertama selalu negatif (analit hilang), suku kedua selalu positif (pengganggu ikut). Kedua suku dapat saling meniadakan sebagian secara kebetulan, sehingga hasil yang "tepat" tidak membuktikan bahwa pemisahannya baik.
+$$Q_\text{lapor}=R_\text{A}Q_\text{A}^\circ+k_\text{I}R_\text{I}Q_\text{I}^\circ.$$
 
-Persyaratan *R*A bergantung pada kadar analit. Untuk analit utama (di atas 1 %), biasanya diperlukan *R*A ≥ 0,999; untuk analit sekitar 0,01–1 %, *R*A ≥ 0,99; untuk analit renik, *R*A 0,90–0,95 sering diterima, karena galat pengukurannya sendiri sudah sebesar itu.
+Kelebihan atau kekurangan hasil diperoleh dengan mengurangkan jumlah A semula dari jumlah yang dilaporkan. Kita lalu membagi selisih itu dengan **jumlah A semula**. Karena A dan I berasal dari volume sampel yang sama, nisbah jumlah awalnya sama dengan nisbah konsentrasi awalnya. Dengan memakai kepekaan relatif yang sesuai dengan satuan kedua besaran itu, diperoleh galat relatif *E* berikut.
 
-Rentang perolehan kembali yang diterima bergantung pada analit, matriks, kadar, dan tujuan pengukuran. Tetapkan kriteria sebelum membaca hasil dengan merujuk persyaratan metode yang sesuai. Pada kadar renik, rentang yang diizinkan sering lebih lebar. Makin sedikit analit, makin besar pengaruh setiap mikrogram yang hilang di dinding wadah, yang tertinggal di endapan, atau yang terbawa dari pereaksi.
+$$E = (R_\text{A} - 1) + R_\text{I}\,k_\text{I}\,\frac{C_\text{I}^\circ}{C_\text{A}^\circ} \qquad \text{(14.3)}$$
 
-**Pemisahan bertahap.** Banyak prosedur menggabungkan beberapa pemisahan berurutan, misalnya pengendapan, lalu ekstraksi, lalu pertukaran ion. Faktor perolehan kembali dan faktor pemisahan setiap tahap **dikalikan**: *R*A,total = *R*A,1 × *R*A,2 × … dan *R*I,total = *R*I,1 × *R*I,2 × … Dua pemisahan sedang dapat menghasilkan pemisahan yang sangat bersih, tetapi dengan harga: analit hilang di setiap tahap. Dua tahap dengan *R*A 0,98 dan 0,97 serta *R*I 0,02 dan 0,05 memberi *R*A,total = 0,951 dan *R*I,total = 0,001, sehingga *S*I,A ≈ 1,05 × 10⁻³. Pengganggu turun seribu kali, tetapi hampir 5 % analit hilang. Itulah sebabnya prosedur analisis renik dirancang dengan tahap sesedikit mungkin, dan perolehan kembali diukur untuk **seluruh** prosedur, bukan per tahap.
+Kehilangan A memberi suku negatif, sedangkan tambahan sinyal I memberi suku positif. Untuk memakai faktor pemisahan dalam persamaan (14.3), gantilah *R*I dengan $R_\text{A}S_{\text{I,A}}$. Faktor *S*I,A saja menyatakan perubahan nisbah pengganggu terhadap analit **yang diperoleh kembali**. Perbedaan penyebut ini penting bila banyak analit hilang.
 
-**Mengukur perolehan kembali.** Karena *Q*A° tidak diketahui untuk sampel nyata, *R*A diperkirakan dengan **uji perolehan kembali** (*spike recovery*): sejumlah analit yang diketahui ditambahkan ke sampel, dan seluruh prosedur dikerjakan pada sampel asli dan sampel yang ditambah. Atau memakai **bahan acuan bersertifikat** dengan matriks yang mirip (Bab 3).
+Sebagai pemeriksaan, kembalilah ke kemungkinan kedua dengan 352 mg askorbat. Jika selama pemisahan kita kehilangan 12 mg askorbat tetapi pengganggu yang tertinggal masih memberi sinyal setara dengan 12 mg askorbat, hasil titrasi akan tepat 352 mg. Ketepatan itu bergantung pada dua sumbangan yang kebetulan sama besar. Pada sampel dengan jumlah pengganggu berbeda, keduanya belum tentu saling meniadakan.
+
+**Menentukan sasaran.** Bila kehilangan analit saja diizinkan menyumbang galat paling besar 0,1 %, kita memerlukan *R*A sekurang-kurangnya 0,999. Jika batasnya 1 %, nilai 0,99 sudah memenuhi syarat itu. Pada analisis renik, beberapa mikrogram yang tertinggal di dinding wadah dapat menjadi bagian cukup besar dari seluruh analit. Sebagian metode mengizinkan rentang hasil uji yang lebih lebar pada kadar rendah. Tetapkan rentangnya menurut analit, matriks dan tujuan pengukuran sebelum menilai hasil.
+
+**Pemisahan bertahap.** Misalkan tahap pertama menyisakan 98 dari setiap 100 mg A. Jika pada tahap kedua kita memperoleh kembali 97 %, persentase itu berlaku terhadap 98 mg yang masuk ke tahap kedua. Jadi, kita memperoleh 0,97 × 98 = 95,06 mg A. Alasan yang sama berlaku untuk I. Jika fraksi I yang terbawa berturut-turut 0,02 dan 0,05, hanya 0,02 × 0,05 = 0,001 bagian I semula yang mencapai wadah akhir.
+
+Dengan demikian *R*A,total = 0,98 × 0,97 = 0,9506 dan *S*I,A,total = 0,001/0,9506 ≈ 1,05 × 10⁻³. Kita berhasil mengurangi jumlah I seribu kali dengan kehilangan hampir 5 % A. Untuk tahap berurutan yang meneruskan satu fraksi ke tahap berikutnya, kita mengalikan nilai *R* masing-masing zat. Karena *S* merupakan hasil bagi kedua nilai *R*, nilai *S* antartahap juga dikalikan. Jika beberapa fraksi justru dikumpulkan kembali, jumlah zat di dalamnya perlu dijumlahkan.
+
+**Mengukur perolehan kembali.** Di laboratorium kita biasanya belum tahu berapa mg analit dalam sampel. Kita dapat mengambil dua bagian sampel yang setara dan menambahkan sejumlah analit yang diketahui ke salah satunya sebelum pemisahan. Setelah kedua bagian menjalani seluruh prosedur, selisih hasilnya menunjukkan berapa banyak dari tambahan tadi yang terukur. Nisbah selisih itu terhadap jumlah yang ditambahkan disebut perolehan kembali tambahan (*spike recovery*). Untuk menilai hasil terhadap analit yang sejak semula ada di dalam sampel, kita dapat menggunakan bahan acuan bersertifikat dengan matriks serupa (Bab 3).
 
 ::: {.contoh}
 **Contoh 14.2 · Menilai tiga pemisahan dan uji perolehan kembali**
 
-(a) Untuk sampel dan metode Contoh 14.1, tiga pemisahan memberi (*R*A, *R*I) = (0,99; 1 × 10⁻³), (0,98; 1 × 10⁻⁴), dan (0,995; 0,05). Hitung *S*I,A dan galat total masing-masing. (b) Sampel tanah mengandung 2,35 mg Pb/kg. Setelah ditambah 5,00 mg Pb/kg dan dikerjakan ulang, hasilnya 7,12 mg/kg. Hitung perolehan kembali.
+(a) Untuk sampel dan metode Contoh 14.1, tiga pemisahan memberi (*R*A, *R*I) = (0,99; 1 × 10⁻³), (0,98; 1 × 10⁻⁴), dan (0,995; 0,05). Hitung *S*I,A dan galat total masing-masing. (b) Hasil awal analisis tanah ialah 2,35 mg Pb/kg. Setelah ditambah 5,00 mg Pb/kg dan dikerjakan ulang, hasilnya 7,12 mg/kg. Hitung perolehan kembali.
 
-**Perkiraan.** (a) Pemisahan pertama: −1 % + 0,001 × 1 ≈ −1 % + 0,1 % ≈ −0,9 %. Kedua: −2 % + kecil ≈ −2 %. Ketiga: −0,5 % + 0,05 × 1 ≈ +4,5 %. (b) Yang kembali 4,77 dari 5,00, sekitar 95 %.
+**Rencana.** Gunakan *S*I,A untuk membandingkan komposisi ketiga hasil pemisahan. Untuk menghitung galat, bandingkan masing-masing sumbangan dengan jumlah A awal. Pada uji Pb, kurangi hasil setelah penambahan dengan hasil awal agar yang terhitung hanya kenaikannya.
 
-**Penyelesaian.** (a) Dengan *k*I*C*I/*C*A = 1:
+**Perkiraan.** Ketiga pemisahan kehilangan masing-masing 1 %, 2 %, dan 0,5 % A. Pada pemisahan ketiga, I masih memberi sinyal setara dengan 5 % A awal, sehingga hasilnya akan terlalu tinggi. Pada uji tanah, kenaikan sedikit kurang dari 5 mg/kg mengisyaratkan perolehan kembali mendekati 100 %.
+
+**Penyelesaian.** (a) Dari Contoh 14.1, hasil kali kepekaan relatif dengan nisbah konsentrasi awal sama dengan satu. Jadi, *E* = *R*A − 1 + *R*I. Untuk baris pertama, *S*I,A = 0,001/0,99 dan *E* = −0,010 + 0,001 = −0,009. Dengan mengalikan *E* dengan 100 %, kita memperoleh kolom terakhir.
 
 | *R*A | *R*I | *S*I,A | *E* |
 |---|---|---|---|
@@ -129,9 +151,9 @@ Rentang perolehan kembali yang diterima bergantung pada analit, matriks, kadar, 
 | 0,98 | 1 × 10⁻⁴ | 1,02 × 10⁻⁴ | **−1,99 %** |
 | 0,995 | 0,05 | 0,0503 | **+4,5 %** |
 
-(b) *R* = (7,12 − 2,35)/5,00 = **95,4 %**.
+(b) Kadar Pb yang terukur bertambah 7,12 − 2,35 = 4,77 mg/kg. Dari tambahan 5,00 mg/kg kita memperoleh kembali 4,77/5,00 = 0,954 atau **95,4 %**.
 
-**Memahami hasil.** Pemisahan kedua paling bersih, tetapi galatnya didominasi analit yang hilang; pemisahan ketiga hampir tidak kehilangan analit, tetapi membawa terlalu banyak pengganggu. Yang terbaik adalah yang pertama, yang seimbang. Uji perolehan kembali memberi perkiraan *R*A yang berguna, dengan satu catatan: analit yang **ditambahkan** sering lebih mudah diperoleh kembali dari analit yang sudah lama terikat di dalam matriks (misalnya Pb di dalam mineral tanah), sehingga 95,4 % adalah batas atas perolehan kembali yang sebenarnya.
+**Memahami hasil.** Pemisahan kedua menghasilkan nisbah I/A terkecil, tetapi kehilangan 2 % A hampir seluruhnya tampak pada hasil. Pemisahan pertama memberi galat mutlak terkecil di antara ketiganya. Pada uji tanah, angka 95,4 % berlaku untuk Pb tambahan. Pb yang sudah lama terikat di dalam mineral mungkin lebih sulit diekstraksi. Satu uji tambahan belum memberi batas pasti bagi perolehan kembali Pb asli.
 :::
 
 ::: {.contoh}
@@ -139,56 +161,67 @@ Rentang perolehan kembali yang diterima bergantung pada analit, matriks, kadar, 
 
 Tanah pada Contoh 14.2 dianalisis rutin dengan prosedur yang perolehan kembalinya 95,4 %. Sampel baru memberi 3,80 mg Pb/kg. (a) Berapa hasilnya bila dikoreksi dengan perolehan kembali? (b) Kapan koreksi itu sebaiknya dikerjakan, dan kapan tidak?
 
+**Rencana.** Jika perolehan kembali itu berlaku untuk sampel baru dan gangguan lain sudah dikoreksi, 3,80 mg/kg mewakili 0,954 bagian dari kadar semula. Kita dapat menghitung kadar semula lalu menilai apakah data mendukung penggunaan faktor tersebut.
+
 **Perkiraan.** Membagi dengan 0,954 menaikkan hasil sekitar 5 %: dari 3,8 menjadi sekitar 4,0 mg/kg.
 
 **Penyelesaian.** (a) Hasil terkoreksi = 3,80/0,954 = **3,98 mg/kg**. (b) Koreksi masuk akal bila perolehan kembali diukur dengan cara yang mewakili sampel (bahan acuan bermatriks sama, atau penambahan analit yang dibiarkan menyatu dengan matriks), bila perolehan kembalinya stabil dari hari ke hari, dan bila aturan yang dipakai memang meminta hasil terkoreksi. Koreksi tidak dikerjakan bila perolehan kembali hanya diukur sekali, bila nilainya berubah-ubah, atau bila hasil dibandingkan dengan batas peraturan yang ditetapkan untuk metode tanpa koreksi.
 
-**Memahami hasil.** Koreksi perolehan kembali memindahkan sebagian galat sistematis, tetapi menambah ketidakpastian, karena *R*A sendiri mempunyai ketidakpastian. Yang paling penting adalah **kejujuran laporan**: tuliskan apakah hasil dikoreksi atau tidak, dan berapa *R*A yang dipakai. Hasil 3,80 dan 3,98 mg/kg sama-sama benar sebagai angka; yang salah adalah membandingkan keduanya tanpa tahu mana yang mana. Ingat juga catatan Contoh 14.2: analit yang ditambahkan sering lebih mudah diperoleh kembali dari analit asli, sehingga koreksi dengan 95,4 % bisa masih terlalu kecil.
+**Memahami hasil.** Kalikan kembali 3,98 mg/kg dengan 0,954. Hasilnya mendekati 3,80 mg/kg sehingga arah koreksi sudah benar. Keandalan hasil tetap bergantung pada seberapa baik nilai 0,954 mewakili Pb asli. Sertakan ketidakpastian perolehan kembali dalam penilaian ketidakpastian hasil terkoreksi. Dalam laporan, bedakan hasil terukur 3,80 mg/kg dari hasil setelah koreksi 3,98 mg/kg dan sebutkan dasar penggunaan faktor itu.
 :::
 
 ::: {.kuis}
 **Kuis cepat 14.2**
 
-(a) Mengapa galat total pemisahan dapat mendekati nol walaupun pemisahannya buruk? (b) Untuk analit utama, mengapa *R*A = 0,99 biasanya tidak dapat diterima?
+(a) Mengapa galat total pemisahan dapat mendekati nol walaupun pemisahannya buruk? (b) Jika kehilangan analit boleh menyumbang galat paling besar 0,1 %, mengapa *R*A = 0,99 belum memadai?
 :::
 
 ## 14.3 Menggolongkan pemisahan menurut sifat yang dimanfaatkan
 
-Setiap pemisahan memanfaatkan **perbedaan sifat** antara analit dan pengganggu. Daftar pemisahan yang tampak panjang menjadi pendek bila disusun menurut sifat itu:
+Pada contoh tanah tadi, Pb perlu berpindah dari butiran mineral ke larutan yang dapat diukur. Jika Pb sudah berada dalam air bersama zat lain, kita mungkin ingin menahannya pada resin. Pilihan yang berbeda itu berawal dari satu pertimbangan yang sama. Kita mencari **perbedaan sifat** yang membuat analit dan pengganggu menempuh jalur berbeda.
 
 | Sifat yang berbeda | Contoh metode | Bab |
 |---|---|---|
 | Ukuran dan bentuk partikel atau molekul | penyaringan, ayakan, dialisis, ultrafiltrasi, kromatografi eksklusi ukuran | 14, 17, 18 |
-| Massa atau kerapatan | sentrifugasi, pengendapan gravitasi | 14 |
+| Ukuran dan selisih kerapatan | sentrifugasi, pengendapan gravitasi | 14 |
 | Kelarutan | pengendapan, kristalisasi, kopresipitasi | 7, 14 |
 | Tekanan uap (keatsirian) | penguapan, distilasi, sublimasi, pengabuan | 14, 15 |
 | Distribusi antara dua pelarut atau fase | ekstraksi cair–cair, ekstraksi fase padat, kromatografi | 16, 18 |
 | Muatan listrik | pertukaran ion, elektroforesis, elektrodialisis | 17 |
-| Sifat redoks | elektrodeposisi, reduktor Jones dan Walden | 12, 13 |
-| Kereaktifan kimia khusus | pengendap organik, penopengan, derivatisasi | 7, 11 |
+| Sifat redoks | elektrodeposisi, pengaturan bilangan oksidasi sebelum pemisahan | 12, 13 |
+| Kereaktifan kimia khusus | pengendap organik, derivatisasi sebelum ekstraksi | 7, 11 |
 
-Penggolongan kedua yang berguna adalah menurut **cara kerjanya**:
+Sesudah mengenali sifat yang berbeda, kita perlu melihat bagaimana perbedaan itu menghasilkan pemisahan. Pada **pemisahan kesetimbangan**, misalnya ekstraksi, kita memberi waktu agar zat terbagi antara dua fase. Sesudah tercapai kesetimbangan, memperpanjang waktu kontak saja tidak mengubah pembagian itu. Untuk mengambil lebih banyak zat, kita dapat mengganti pelarut dengan porsi baru. Pengendapan padat–cair dan distilasi uap–cair juga dapat dipelajari melalui kesetimbangan.
 
-- **Pemisahan kesetimbangan**: zat terbagi antara dua fase sampai setimbang, dan fase-fase itu lalu dipisahkan secara mekanis. Contoh: pengendapan (padat–cair), ekstraksi (cair–cair), distilasi (uap–cair). Hasilnya ditentukan oleh tetapan kesetimbangan (*K*sp, *K*D, tekanan uap).
-- **Pemisahan laju**: zat bergerak dengan kecepatan berbeda di bawah suatu gaya atau aliran. Contoh: sentrifugasi, elektroforesis, dialisis. Hasilnya ditentukan oleh koefisien perpindahan (mobilitas, koefisien sedimentasi, difusivitas).
+Pada **pemisahan berdasarkan laju**, justru selama zat bergerak itulah kita memanfaatkan perbedaannya. Ketika partikel kasar sudah mencapai dasar tabung, partikel halus mungkin masih tersebar dalam cairan. Jika kita menunggu terlalu lama, keduanya dapat terkumpul di dasar. Kita menjumpai perbedaan laju seperti ini pada sentrifugasi, difusi melalui membran dalam dialisis, dan pergerakan ion dalam medan listrik pada elektroforesis.
 
-Kromatografi menggabungkan keduanya: distribusi kesetimbangan antara dua fase, dan aliran yang membawa satu fase melewati yang lain.
+Pada kromatografi kedua gagasan itu bertemu. Zat yang lebih banyak berada dalam fase yang mengalir akan bergerak lebih jauh selama waktu yang sama. Seberapa cepat zat dapat berpindah antarfase ikut menentukan seberapa lebar pita yang kita peroleh.
 
 ::: {.contoh}
 **Contoh 14.4 · Memilih sifat yang dimanfaatkan**
 
 Untuk setiap masalah berikut, sebutkan sifat yang berbeda antara analit dan pengganggu dan usulkan satu metode: (a) amonia dalam sampel pupuk yang mengandung urea dan fosfat; (b) protein dari garam-garam kecil dalam serum; (c) Fe³⁺ dari Ca²⁺ dan Mg²⁺ dalam batu kapur; (d) kafein dari teh; (e) Na⁺ dari K⁺ dalam jumlah renik.
 
-**Perkiraan.** Cari sifat yang paling **berbeda**: bukan yang mudah diukur, tetapi yang perbedaannya paling besar.
+**Rencana.** Tentukan lebih dahulu bagian mana yang akan dikumpulkan. Kemudian periksa apakah perlakuan yang memindahkan analit juga memindahkan pengganggu atau bahkan menghasilkan analit baru.
 
-**Penyelesaian.**
+**Perkiraan.** Amonia mudah menguap, sedangkan garam fosfat tertinggal dalam larutan. Untuk Na⁺ dan K⁺, keduanya bermuatan sama dan tetap terlarut, sehingga kita memerlukan sifat lain yang membedakan keduanya.
 
-(a) Keatsirian: NH₃ dapat diusir sebagai gas dari larutan basa, sedangkan urea dan fosfat tidak; **distilasi** ke dalam asam (Kjeldahl, Bab 15). (b) Ukuran molekul: protein ribuan kali lebih besar dari ion garam; **dialisis** atau ultrafiltrasi. (c) Kelarutan hidroksida: Fe(OH)₃ mengendap tuntas di pH sekitar 3, Ca dan Mg tidak sampai pH di atas 9; **pengendapan dengan bufer amonia** (subbab 14.5). (d) Distribusi: kafein lebih suka pelarut organik seperti diklorometana dari air dalam suasana basa, sedangkan gula dan tanin tetap di air; **ekstraksi** (Bab 16). Kafein juga dapat **disublimasikan** setelah ekstraksi. (e) Na⁺ dan K⁺ mirip dalam hampir semua sifat kimia; yang paling berbeda adalah ukuran ion terhidrasi dan afinitas terhadap resin; **kromatografi pertukaran ion** (Bab 17).
+**Penyelesaian.** (a) Dalam suasana basa, lebih banyak amonium berubah menjadi NH₃ yang dapat didistilasi dan ditangkap dalam asam (Bab 15). Urea dan fosfat sendiri sukar menguap. Jika yang dicari hanya amonia dan amonium awal, pilih kondisi yang sudah diuji agar urea tidak terhidrolisis menghasilkan amonia tambahan. Destruksi Kjeldahl untuk nitrogen total akan mengubah besaran yang kita ukur.
 
-**Memahami hasil.** Masalah (e) mengingatkan kita pada masalah Curie: bila analit dan pengganggu sangat mirip, satu tahap kesetimbangan tidak cukup, dan kita memerlukan pemisahan bertahap banyak seperti kromatografi. Semakin kecil perbedaan sifatnya, semakin banyak tahap yang diperlukan (subbab 14.9).
+(b) Pilih membran yang menahan protein tetapi meloloskan ion kecil. Pada dialisis, garam berdifusi ke cairan di luar membran. Pada ultrafiltrasi, kita dapat mengganti cairan yang lolos dengan pelarut bersih agar garam terus berkurang.
+
+(c) Setelah batu kapur dilarutkan, pilih pH yang membuat Fe(OH)₃ mengendap sementara Ca²⁺ dan Mg²⁺ tetap terlarut. Di subbab 14.5 kita akan memeriksa pilihan ini dengan menghitung dua batas pH.
+
+(d) Kafein netral dapat berpindah dari seduhan teh ke pelarut organik yang tidak bercampur dengan air, misalnya diklorometana. Gula cenderung tinggal dalam air. Pengaturan pH agar senyawa fenolik lebih banyak terionisasi membantu menahannya di fase air (Bab 16). Kafein yang diperoleh dapat dimurnikan lebih lanjut dengan sublimasi.
+
+(e) Perbedaan hidrasi Na⁺ dan K⁺ memengaruhi afinitas keduanya terhadap resin penukar kation. Dengan memilih resin dan eluen yang sesuai, kedua ion dapat keluar dari kolom pada waktu berbeda (Bab 17–18).
+
+**Memahami hasil.** Pada dialisis, kita dapat menunjukkan tempat protein dan garam setelah melewati satu membran. Di kolom penukar ion, Na⁺ dan K⁺ berulang kali berpindah antara larutan dan resin. Setiap perpindahan hanya sedikit membedakan keduanya, tetapi sepanjang kolom selisih waktu tinggal itu dapat menjadi cukup besar untuk diamati.
 :::
 
-**Memilih pemisahan seperti ilmuwan.** Tabel sifat di atas membantu, tetapi pilihan nyata juga ditentukan oleh beberapa pertanyaan praktis. **Berapa banyak sampelnya** (miligram atau kilogram)? **Berapa banyak komponen** yang harus dipisahkan: satu analit dari matriks, atau puluhan zat sekaligus? **Untuk apa hasilnya**: diukur saja (analitis), atau diambil sebagai zat murni (preparatif)? **Seberapa mirip** analit dan pengganggu? Bila perbedaan sifatnya besar, satu tahap kesetimbangan cukup, dan metode sederhana seperti pengendapan atau satu kali ekstraksi adalah pilihan terbaik. Bila perbedaannya kecil, diperlukan metode bertahap banyak, dan di sinilah kromatografi tidak tergantikan. Bila banyak komponen harus dipisahkan sekaligus, hanya kromatografi dan elektroforesis yang praktis. Aturan sederhana yang sering dipakai analis berpengalaman: pilih sifat dengan perbedaan terbesar, lalu pilih metode paling sederhana yang memanfaatkan sifat itu.
+**Memilih metode pemisahan.** Memisahkan satu analit dari beberapa miligram sampel untuk diukur kadarnya merupakan pekerjaan yang berbeda dari memperoleh zat murni dalam jumlah kilogram. Pada pemisahan analitis, kita menilai apakah pengganggu yang tersisa masih memengaruhi hasil pengukuran. Pada pemisahan preparatif, kita juga perlu mempertimbangkan berapa banyak zat murni yang bisa dikumpulkan.
+
+Sekarang perhatikan perbedaan sifat analit dan pengganggu pada tabel di atas. Jika kelarutannya sangat berbeda, satu kali pengendapan mungkin sudah memadai. Bila keduanya hampir sama mudah berpindah ke pelarut lain, satu kali ekstraksi hanya sedikit mengubah komposisi campuran. Dalam keadaan seperti itu, banyak tahap pemisahan dapat memperbesar pengaruh perbedaan yang kecil. Inilah salah satu alasan kromatografi berguna untuk memisahkan campuran rumit. Untuk campuran yang komponennya berbeda mobilitas dalam medan listrik, elektroforesis juga layak dipertimbangkan.
 
 ::: {.kuis}
 **Kuis cepat 14.3**

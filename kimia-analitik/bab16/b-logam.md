@@ -1,31 +1,51 @@
 ## 16.5 Ekstraksi ion logam dengan pengkelat
 
-Ion logam terhidrasi seperti Cu(H₂O)₆²⁺ tidak dapat masuk ke kloroform: muatannya terlalu mahal untuk dilepas dari air. Tetapi bila ion itu dibungkus oleh ligan organik yang menetralkan muatannya dan menyelimuti permukaannya dengan gugus hidrokarbon, kompleks yang terbentuk berperilaku seperti molekul organik netral. Ligan semacam itu adalah **pengkelat** berupa asam lemah HL: 8-hidroksikuinolina (oksin), ditizon, dietilditiokarbamat, asetilaseton, dan dimetilglioksim (Bab 7).
+Pada contoh amina tadi kita dapat menghilangkan muatan positif BH⁺ dengan mengambil satu proton. Ion Cu²⁺ juga bermuatan positif, tetapi menaikkan pH larutannya tidak akan memberi kita atom tembaga netral. Jika terlalu banyak basa ditambahkan, kita malah dapat menemukan endapan hidroksida di dasar wadah. Untuk membawa tembaga ke pelarut organik sambil menjaganya tetap terlarut, kita perlu cara lain.
 
-Reaksi keseluruhannya, dengan pengkelat dilarutkan dalam fase organik, adalah
+Ingat kembali cara ligan mengikat logam di Bab 11. Misalkan suatu pengkelat HL melepaskan H⁺ dan menyediakan satu ligan L⁻. Dua ligan semacam itu dapat mengimbangi muatan satu Cu²⁺. Jika bagian luar kelat CuL₂ berinteraksi cukup baik dengan pelarut organik, kita dapat menemukan tembaga dalam lapisan organik sebagai kompleks netral. Sifat pengkelat ikut menentukan apakah kompleks larut, mengendap seperti beberapa kelat yang kita jumpai dalam gravimetri, atau tetap tinggal di air.
 
-$$\text{M}^{n+}_\text{(aq)} + n\,\text{HL}_\text{(org)} \rightleftharpoons \text{ML}_{n\text{(org)}} + n\,\text{H}^+_\text{(aq)}$$
+Kita akan memakai 8-hidroksikuinolina, yang juga disebut **oksin**, sebagai contoh pengkelat. Untuk menyusun modelnya, nyatakan ion logam sebagai Mⁿ⁺ dan anggap setiap molekul HL menyumbang satu L⁻. Ketika satu ion logam berpindah, *n* molekul HL diperlukan dan *n* proton dilepaskan ke air. Dengan memasukkan keterangan fase, kita dapat menulis reaksi keseluruhan berikut.
 
-dengan tetapan ekstraksi *K*ex = [ML*n*]org[H⁺]ⁿ/([Mⁿ⁺][HL]ⁿorg). Bila logam di fase air sebagian besar berupa Mⁿ⁺ dan di fase organik seluruhnya berupa ML*n*, perbandingan distribusinya
+$$\text{M}^{n+}_\text{(aq)} + n\,\text{HL}_\text{(org)} \rightleftharpoons \text{ML}_{n}\text{(org)} + n\,\text{H}^+_\text{(aq)}$$
+
+Di sebelah kiri ada satu ion bermuatan +*n*. Di sebelah kanan muatan yang sama sekarang dibawa oleh *n* ion H⁺. Pelepasan proton inilah yang menghubungkan ekstraksi logam dengan pH. Jika larutan kurang tersangga, pH dapat turun selama ekstraksi dan perpindahan logam berikutnya menjadi lebih sukar.
+
+Dengan pendekatan konsentrasi, tetapan ekstraksi untuk reaksi tersebut adalah
+
+$$K_\mathrm{ex}=\frac{[\mathrm{ML}_n]_\mathrm{org}[\mathrm{H}^+]_\mathrm{aq}^n}{[\mathrm{M}^{n+}]_\mathrm{aq}[\mathrm{HL}]_\mathrm{org}^n}.$$
+
+Yang masuk ke dalam tetapan ini ialah konsentrasi **HL bebas pada kesetimbangan**. Sebagian pereaksi yang mula-mula ditambahkan mungkin sudah mengikat logam atau berpindah ke air. Dalam contoh awal kita anggap HL berlebih sehingga konsentrasi bebasnya praktis tetap. Jika seluruh logam di fase organik berupa MLₙ dan hampir seluruh logam di air berupa Mⁿ⁺ bebas, nisbah kedua konsentrasi logam itu sama dengan *D*. Kita tinggal memisahkan nisbah itu dari suku lain dalam *K*ex.
 
 $$D = K_\text{ex}\,\frac{[\text{HL}]^n_\text{org}}{[\text{H}^+]^n} \qquad \text{(16.7)}$$
 
-Dalam bentuk logaritma: log *D* = log *K*ex + *n* log [HL]org + *n* pH. Grafik log *D* terhadap pH adalah garis lurus dengan kemiringan *n*, yaitu muatan ion logam. pH ketika *D* = 1 (separuh terekstraksi untuk volume sama) disebut **pH½**:
+Bagi Cu²⁺, penurunan konsentrasi H⁺ menjadi sepersepuluh membuat penyebut persamaan (16.7) menjadi seperseratus. Dengan HL bebas tetap, *D* pun naik seratus kali. Pengaruh ini lebih mudah diikuti pada skala logaritma. Dengan konsentrasi dinyatakan relatif terhadap 1 M dan pH ≈ −log [H⁺], kita memperoleh log *D* = log *K*ex + *n* log [HL]org + *n* pH.
+
+Jadi, kemiringan grafik log *D* terhadap pH menyatakan banyaknya proton yang dilepas per ion logam dalam model ini. Nilainya sama dengan muatan ion karena setiap HL melepas satu proton dan kelatnya netral. Untuk stoikiometri lain, kita perlu menuliskan reaksinya lagi.
+
+Kita akan membandingkan dua logam pada pH ketika separuh jumlah masing-masing berada di fase organik. Pada volume fase sama, pembagian ini terjadi ketika *D* = 1 sehingga log *D* = 0. Dengan menyelesaikan persamaan tadi untuk pH, kita mendapat **pH setengah ekstraksi**, disingkat pH½.
 
 $$\text{pH}_{1/2} = -\frac{1}{n}\log K_\text{ex} - \log\,[\text{HL}]_\text{org} \qquad \text{(16.8)}$$
 
-Karena kemiringannya *n*, ekstraksi berubah dari 1 % ke 99 % dalam rentang 4/*n* satuan pH: hanya 2 satuan untuk ion bermuatan 2+, dan 1,3 satuan untuk 3+. Dua logam dapat dipisahkan bila pH½-nya cukup berjauhan.
+Bila volume berbeda, yang harus sama adalah jumlah mol di kedua fase. Syaratnya menjadi *D* = *V*aq/*V*org. Di sini kita pertahankan volume yang sama agar perbedaan pH½ mencerminkan perbedaan sifat kimia kedua logam.
+
+Untuk melihat seberapa jauh kita harus bergeser dari pH½, kurangkan nilai log *D* pada pH½ dari nilai pada pH yang dituju. Hasilnya log *D* = *n*(pH − pH½). Ketika 1 % logam masuk ke fase organik, nisbah jumlah di fase organik terhadap air adalah 1/99. Ketika 99 % masuk, nisbahnya menjadi 99. Jadi, lebar daerah peralihan adalah 2 log 99 dibagi *n*, kira-kira 4/*n* satuan pH. Untuk ion divalen rentangnya hampir dua satuan, sedangkan untuk ion trivalen hanya sekitar 1,33 satuan.
 
 ::: {.contoh}
 **Contoh 16.9 · Memisahkan Cu dari Ni dengan oksin**
 
-Dengan oksin 0,10 M dalam kloroform (volume sama dengan fase air), anggap log *K*ex = 1,8 untuk Cu²⁺ dan −2,2 untuk Ni²⁺ (nilai ilustratif yang mendekati data oksin–kloroform). (a) Hitung pH½ masing-masing. (b) Pada pH berapa Cu terekstraksi ≥ 99 % sedangkan Ni ≤ 1 %? (c) Apa yang terjadi bila pH dinaikkan ke 1,5?
+Gunakan model dengan [HL]org bebas 0,10 M dalam kloroform dan kedua volume sama. Untuk latihan, tetapkan log *K*ex = 1,8 untuk Cu²⁺ dan −2,2 untuk Ni²⁺ sebagai data ilustrasi. Abaikan dulu protonasi oksin, hidrolisis dan perubahan aktivitas. (a) Hitung pH½ masing-masing. (b) Pada pH berapa Cu terekstraksi ≥ 99 % sedangkan Ni ≤ 1 %? (c) Apa yang terjadi bila pH dinaikkan ke 1,5?
 
-**Perkiraan.** Selisih log *K*ex = 4 untuk *n* = 2 memberi selisih pH½ = 2 satuan. Cu perlu 1 satuan di atas pH½-nya untuk 99 %, Ni perlu 1 satuan di bawah pH½-nya untuk 1 %: pas di tengah.
+**Rencana.** Hitung pH½ untuk kedua logam. Karena Cu ingin kita ambil dan Ni ingin kita tinggalkan di air, Cu menetapkan batas bawah pH dan Ni menetapkan batas atasnya. Gunakan log 99 tanpa membulatkannya sebelum kedua batas dibandingkan.
 
-**Penyelesaian.** (a) Cu: pH½ = −1,8/2 − log 0,10 = −0,9 + 1 = **0,1**. Ni: pH½ = 2,2/2 + 1 = **2,1**. (b) Cu 99 % memerlukan *D* ≥ 99, yaitu pH ≥ 0,1 + 1,0 = 1,1; Ni ≤ 1 % memerlukan *D* ≤ 0,0101, yaitu pH ≤ 2,1 − 1,0 = 1,1. Jadi tepat pada **pH 1,1** kedua syarat terpenuhi. (c) Pada pH 1,5: *D*Cu = 631 (99,8 %), tetapi *D*Ni = 0,063, sehingga **5,9 %** Ni ikut terekstraksi.
+**Perkiraan.** Selisih log *K*ex sebesar 4 untuk *n* = 2 memberi selisih pH½ sebesar dua satuan. Untuk mencapai 99 % Cu kita perlu bergerak hampir satu satuan ke atas, sedangkan untuk membatasi Ni hingga 1 % kita perlu bergerak hampir satu satuan ke bawah. Kedua batas akan sangat berdekatan.
 
-**Memahami hasil.** Selisih pH½ 2 satuan hanya memberi "jendela" selebar satu titik. Dalam praktik, analis memperlebar jendela dengan **penopengan**: EDTA, sianida, atau tartrat ditambahkan untuk mengikat logam pengganggu di fase air, sehingga *D*-nya turun tanpa banyak memengaruhi analit. Dua pemisahan kecil (pH dan penopeng) dikalikan menjadi satu pemisahan besar.
+**Penyelesaian.** (a) Karena log 0,10 = −1, suku −log [HL]org menyumbang +1 untuk setiap logam. Untuk Cu kita memperoleh −1,8/2 + 1 = **0,10** dan untuk Ni kita memperoleh −(−2,2)/2 + 1 = **2,10**.
+
+(b) Cu memenuhi syarat jika 2(pH − 0,10) ≥ log 99, sedangkan Ni memenuhi syarat jika 2(pH − 2,10) ≤ −log 99. Dengan log 99 ≈ 1,995635, batas bawahnya 1,09782 dan batas atasnya 1,10218. Digit tambahan ini sengaja kita simpan untuk menilai lebar rentangnya. Di tengah rentang, pada **pH 1,10**, *D* Cu = 100 dan *D* Ni = 0,0100. Jadi 100/101 ≈ 99,01 % Cu dan 0,0100/1,0100 ≈ 0,990 % Ni masuk ke fase organik.
+
+(c) Pada pH 1,50, log *D* Cu = 2,80 dan log *D* Ni = −1,20. Nilai *D* masing-masing sekitar 631 dan 0,0631. Kini sekitar **99,84 % Cu** dan **5,94 % Ni** ikut terambil.
+
+**Memahami hasil.** Kenaikan pH tadi hanya menambah perolehan Cu kurang dari satu poin persentase, tetapi bagian Ni yang terbawa naik sekitar enam kali. Rentang yang memenuhi kedua syarat hanya selebar 0,00436 satuan pH. Ketelitian data ilustrasi ini tidak mendukung pengaturan pH seteliti itu. Apalagi pada pH sangat rendah sebagian oksin dapat terprotonasi dan berpindah ke air. Hasil ini memberi alasan untuk mencari cara menahan Ni di air sebelum kita mencoba memisahkan kedua logam.
 :::
 
 ::: {.dalam}
@@ -33,144 +53,197 @@ Dengan oksin 0,10 M dalam kloroform (volume sama dengan fase air), anggap log *K
 
 Ekstraksi kelat terdiri atas empat kesetimbangan yang lebih sederhana: (1) distribusi pengkelat, *K*D,HL = [HL]org/[HL]aq; (2) disosiasi pengkelat di air, *K*a = [H⁺][L⁻]/[HL]aq; (3) pembentukan kompleks di air, β*n* = [ML*n*]aq/([Mⁿ⁺][L⁻]ⁿ); (4) distribusi kompleks, *K*D,ML = [ML*n*]org/[ML*n*]aq.
 
-Kalikan dan susun ulang:
+Untuk membentuk satu mol kelat di fase organik, ikuti dahulu *n* mol HL dari fase organik ke air. Karena definisi *K*D,HL memakai arah sebaliknya, kita menggunakan kebalikannya sebanyak *n* kali. Di air, *n* molekul HL terdisosiasi dan ion logam mengikat *n* ligan. Kelat yang terbentuk kemudian berpartisi ke fase organik. Jika semua tetapan dikalikan, konsentrasi zat antara di air saling menghapus. Urutan ini membantu menyusun siklus kesetimbangan tanpa mengharuskan reaksi nyata mengikuti lintasan yang sama.
 
 $$K_\text{ex} = \frac{K_\text{D,ML}\,\beta_n\,K_\text{a}^n}{K_\text{D,HL}^n}$$
 
-Bentuk ini menjelaskan banyak pengamatan. Pengkelat yang terlalu larut dalam pelarut organik (*K*D,HL besar) justru menurunkan *K*ex, karena ia "enggan" turun ke air untuk mengikat logam. Pengkelat yang lebih asam (*K*a besar) memungkinkan ekstraksi pada pH lebih rendah. Dan selektivitas antarlogam dengan pengkelat yang sama datang terutama dari β*n*: deret kestabilan kompleks Irving–Williams (Mn < Fe < Co < Ni < Cu > Zn) muncul langsung sebagai urutan pH½.
+Sekarang kita dapat membaca peran masing-masing tetapan. Bila faktor lain sama, kelat yang lebih stabil di air (βₙ lebih besar) atau lebih mudah larut di fase organik (*K*D,ML lebih besar) memberi *K*ex yang lebih besar. Pengkelat yang lebih asam juga membantu karena lebih mudah menyediakan L⁻. Sebaliknya, jika HL sangat kuat berpartisi ke fase organik, pada [HL]org yang sama hanya sedikit HL tersedia di air.
+
+Deret Irving–Williams yang kita pelajari di Bab 11 memberi gambaran kecenderungan kestabilan kompleks ion divalen dari Mn melalui Fe, Co, Ni hingga Cu, kemudian turun pada Zn. Untuk memperkirakan urutan pH½, kita juga perlu memeriksa partisi setiap kelat dan reaksi samping. Dua kelat yang kestabilannya mirip belum tentu sama mudahnya diekstraksi.
 
 Asumsi tersembunyi di persamaan (16.7) juga patut diingat: logam di fase air dianggap hanya Mⁿ⁺. Bila ada hidroksokompleks atau kompleks dengan ligan lain (termasuk penopeng), *D* harus dikalikan fraksi α logam bebas, persis seperti α*HA* untuk asam lemah.
 :::
 
-Pengkelat lain yang sering dipakai: **ditizon** (difeniltiokarbazon) dalam CCl₄ atau kloroform untuk Pb, Hg, Cd, Zn, Cu, dan Ag dalam jumlah renik, dengan warna kompleks yang dapat langsung diukur secara spektrofotometri; **amonium pirolidinditiokarbamat** (APDC) dengan metil isobutil keton (MIBK) untuk memekatkan logam renik dari air sebelum spektrometri serapan atom, karena MIBK juga memperbaiki efisiensi pengabutan nyala; dan **asetilaseton** untuk Be, Al, dan Fe(III).
+Pemilihan kelat juga dapat membantu tahap pengukuran. Kompleks yang dibentuk **ditizon** (difeniltiokarbazon) dengan sejumlah logam seperti Pb, Hg, Cd, Zn, Cu dan Ag memiliki warna yang dapat dimanfaatkan dalam spektrofotometri. Dalam analisis renik air dengan serapan atom, **amonium pirolidinditiokarbamat** (APDC) dapat membentuk kelat yang diekstraksi ke metil isobutil keton (MIBK). Di sini kita dapat mengambil logam dari volume air yang besar ke volume organik yang kecil sambil meninggalkan banyak garam di air. Bila ekstrak diukur langsung, respons baku dan sampel perlu dibandingkan dalam pelarut yang sesuai karena sifat pelarut memengaruhi pengabutan. Pengkelat lain, seperti asetilaseton, dapat membentuk kelat dengan Be, Al dan Fe(III).
 
-Persamaan (16.7) meramalkan *D* naik terus dengan pH. Dalam kenyataan, kurva log *D* biasanya mendatar lalu turun pada pH tinggi, karena dua alasan. Pertama, pengkelat sendiri adalah asam lemah: pada pH di atas p*K*a-nya, HL terion menjadi L⁻ dan pindah ke air, sehingga [HL]org turun. Oksin bahkan amfoter (p*K*a sekitar 5,0 untuk gugus NH⁺ dan 9,8 untuk gugus OH), sehingga juga tertarik ke air pada pH sangat rendah. Kedua, ion logam membentuk hidroksokompleks atau mengendap sebagai hidroksida. Karena itu setiap ekstraksi kelat punya **jendela pH**, bukan sekadar batas bawah.
+**Batas rentang pH.** Dengan melihat persamaan (16.7) saja, kita mungkin tergoda untuk menaikkan pH terus. Padahal salah satu besaran yang kita anggap tetap, [HL]org, juga dapat berubah. Pada pH tinggi, HL terionisasi menjadi L⁻ yang cenderung tinggal di air. Pada oksin, atom N juga dapat menerima proton di lingkungan asam. Dua nilai p*K*a sekitar 5,0 dan 9,8 berkaitan dengan pelepasan proton berturut-turut dari bentuk kationik dan bentuk netral. Karena itu, pada kedua ujung rentang pH, persediaan oksin netral dalam fase organik dapat berkurang.
 
-Penopengan dapat dihitung dengan cara yang sama seperti reaksi samping lain: bila hanya fraksi αM logam di fase air yang berbentuk Mⁿ⁺ bebas, *D* dikalikan αM, dan pH½ bergeser sebesar −(1/*n*) log αM.
+Logam di air pun dapat membentuk hidroksokompleks. Bila muncul endapan hidroksida, sebagian logam berada di fase ketiga sehingga kita tidak boleh menganggap semua logam yang hilang dari air telah masuk ke pelarut organik. Selama semua logam masih terlarut, kita dapat memperhitungkan pembentukan kompleks di air melalui fraksi logam bebas.
+
+**Penopengan.** Misalkan αM adalah konsentrasi Mⁿ⁺ bebas dibagi konsentrasi seluruh bentuk logam terlarut di air. Penyebut yang diperlukan untuk *D* kini lebih besar daripada [Mⁿ⁺] bebas. Karena itu nilai *D* dari (16.7) harus dikalikan αM. Jika αM praktis tetap di rentang yang dipelajari, tambahan log αM pada log *D* menggeser pH½ sebesar −(log αM)/*n*. Tanda pergeseran ini dapat kita periksa tanpa berhitung. Makin sedikit logam bebas, makin tinggi pH yang diperlukan untuk mengekstraksi separuh jumlahnya.
 
 ::: {.contoh}
 **Contoh 16.10 · Penopeng memperlebar jendela Cu–Ni**
 
 Lanjutkan Contoh 16.9. Suatu penopeng ditambahkan ke fase air sehingga hanya αNi = 1,0 × 10⁻³ dari nikel yang berupa Ni²⁺ bebas, sedangkan untuk tembaga αCu = 0,50. Hitung pH½ baru dan lebar jendela pH tempat Cu ≥ 99 % terekstraksi dan Ni ≤ 1 %.
 
-**Perkiraan.** Untuk *n* = 2, αNi = 10⁻³ menggeser pH½ nikel naik 1,5 satuan; αCu = 0,5 hanya menggeser tembaga 0,15. Jendela yang semula selebar nol menjadi sekitar 1,3 satuan.
+**Rencana.** Pertahankan konsentrasi bebas HL dan gunakan fraksi logam bebas yang diberikan di seluruh rentang pH. Geser titik tengah setiap logam lebih dahulu, kemudian gunakan batas perolehan yang sama seperti pada Contoh 16.9.
 
-**Penyelesaian.** pH½(Cu) = 0,1 − (1/2) log 0,50 = **0,25**; pH½(Ni) = 2,1 − (1/2) log (1,0 × 10⁻³) = **3,6**. Cu ≥ 99 % pada pH ≥ 0,25 + 1,0 = 1,25; Ni ≤ 1 % pada pH ≤ 3,6 − 1,0 = 2,6. Jendela: **pH 1,25–2,6**, selebar 1,35 satuan.
+**Perkiraan.** Hanya seperseribu bagian nikel yang masih bebas sehingga pH½ naik 3/2 satuan. Separuh tembaga masih bebas sehingga pergeserannya hanya sekitar 0,15. Kita mengharapkan rentang yang dapat dipakai melebar sekitar 1,35 satuan.
 
-**Memahami hasil.** Tanpa penopeng, analis harus mengatur pH tepat 1,1; dengan penopeng, bufer biasa sudah cukup. Penopeng yang baik mengikat pengganggu jauh lebih kuat daripada analit, sehingga selisih α yang besar (di sini 500 kali) diterjemahkan menjadi selisih pH½. Inilah gagasan yang sama dengan EDTA bersyarat di Bab 11: tetapan nyata dikalikan fraksi spesies yang benar-benar bereaksi.
+**Penyelesaian.** Untuk Cu, pH½ yang baru adalah 0,10 − (log 0,50)/2 ≈ 0,2505. Untuk Ni, pH½ menjadi 2,10 − (log 10⁻³)/2 = 3,60.
+
+Agar 99 % Cu masuk ke fase organik, batas bawahnya 0,2505 + (log 99)/2 ≈ 1,2483. Agar paling banyak 1 % Ni ikut masuk, batas atasnya 3,60 − (log 99)/2 ≈ 2,6022. Kita memperoleh **pH sekitar 1,25–2,60** dengan lebar sekitar **1,35 satuan pH**.
+
+**Memahami hasil.** Sebagai pemeriksaan, ambil pH 2,00. Sesudah penopengan, *D* Cu = 0,50 × $10^{3{,}8}$ ≈ 3 155 dan *D* Ni = 0,001 × $10^{-0{,}2}$ ≈ 0,000631. Jadi, lebih dari 99,9 % Cu terambil dan kurang dari 0,1 % Ni ikut terbawa. Perbaikan terjadi karena fraksi bebas Cu masih 500 kali fraksi bebas Ni.
+
+Kita belum menentukan nama pereaksi yang dapat memberikan kedua fraksi itu. EDTA, misalnya, juga mengikat Cu dengan kuat. Data Bab 11 memberi log *K*f sekitar 18,78 untuk Cu dan 18,4 untuk Ni. Sebelum memilih EDTA sebagai penopeng Ni, kita perlu menghitung pengikatan kedua logam pada pH kerja dan menguji pemisahannya. Jika α berubah nyata dengan pH, hitung kembali α pada setiap pH.
 :::
 
-Kadang dua pereaksi bersama-sama mengekstraksi jauh lebih baik daripada jumlah masing-masing. Pada **ekstraksi sinergis**, kelat logam yang masih memiliki molekul air terkoordinasi (sehingga agak hidrofilik) menerima pereaksi netral kedua, misalnya tributil fosfat (TBP), yang menggantikan air itu. Kompleks campuran menjadi lebih "berminyak", dan *D* dapat naik ratusan sampai ribuan kali. Contoh klasik adalah ekstraksi uranium dan lantanida dengan tenoiltrifluoroaseton (TTA) ditambah TBP, yang dipakai dalam pengolahan bahan bakar nuklir dan pemisahan unsur tanah jarang.
+Penopeng bekerja dengan mempertahankan logam di air. Pereaksi kedua juga dapat bekerja di fase organik dan justru membantu perpindahan logam ke sana. Pada beberapa kelat lantanida, molekul air masih menempati sebagian tempat koordinasi di sekitar ion logam. Ligan netral seperti tributil fosfat (TBP) dapat menempati tempat tersebut sehingga kelat campuran lebih mudah berada di fase organik. Jika *D* dengan kedua pereaksi bersama melampaui jumlah nilai *D* yang diperoleh dengan masing-masing pereaksi pada kondisi sebanding, gejala itu disebut **ekstraksi sinergis**. Salah satu contoh yang dipelajari ialah tenoiltrifluoroaseton (TTA) bersama TBP untuk lantanida.
 
 ::: {.kuis}
 **Kuis cepat 16.5**
 
-(a) Bila konsentrasi oksin dinaikkan dari 0,10 ke 1,0 M, berapa besar pergeseran pH½ untuk ion bermuatan 2+? (b) Mengapa ekstraksi logam bermuatan 3+ lebih "tajam" terhadap pH daripada logam bermuatan 2+?
+(a) Dalam model (16.8), bila konsentrasi HL bebas di fase organik dinaikkan dari 0,10 ke 1,0 M, berapa besar pergeseran pH½ untuk ion bermuatan 2+? (b) Mengapa ekstraksi logam bermuatan 3+ lebih "tajam" terhadap pH daripada logam bermuatan 2+?
 :::
 
 ## 16.6 Ekstraksi pasangan ion
 
-Cara kedua membawa ion ke fase organik adalah memasangkannya dengan ion lawan yang besar dan berminyak, sehingga keduanya berpindah bersama sebagai **pasangan ion** yang netral. Ion amonium kuaterner (tetrabutilamonium, Bu₄N⁺) atau tetrafenilarsonium (Ph₄As⁺) membawa anion seperti ClO₄⁻, MnO₄⁻, atau ReO₄⁻; sebaliknya, anion besar seperti tetrafenilborat atau surfaktan alkil sulfat membawa kation organik. Untuk pasangan Q⁺X⁻:
+Pada kelat CuL₂, kedua muatan negatif berasal dari ligan yang terikat langsung pada Cu²⁺. Untuk anion seperti ClO₄⁻, kita dapat menyeimbangkan muatannya dengan kation organik besar seperti tetrabutilamonium (Bu₄N⁺). Gugus butil pada kation itu dapat berinteraksi dengan pelarut organik. Jika kedua ion berpindah bersama, fase organik menerima muatan positif dan negatif dalam jumlah setara. Gabungan ini disebut **pasangan ion**.
+
+Kita lambangkan kation sebagai Q⁺ dan anion sebagai X⁻. Dalam model paling sederhana, X⁻ di air praktis seluruhnya bebas dan di fase organik hanya terdapat pasangan QX. Tetapan konsentrasi *K*ex = [QX]org/([Q⁺]aq[X⁻]aq) memiliki satuan M⁻¹. Untuk memperoleh *D* anion, kita memerlukan [QX]org/[X⁻]aq. Nisbah itu tersisa bila *K*ex dikalikan dengan konsentrasi Q⁺ bebas di air.
 
 $$\text{Q}^+_\text{(aq)} + \text{X}^-_\text{(aq)} \rightleftharpoons \text{QX}_\text{(org)} \qquad D_\text{X} = K_\text{ex}[\text{Q}^+]_\text{aq}$$
 
-Perbandingan distribusi anion naik sebanding dengan konsentrasi ion lawan, sehingga analis dapat mengaturnya dengan menambah pereaksi. Ion yang lebih besar dan lebih "lunak" (muatan tersebar, hidrasi lemah) lebih mudah diekstraksi: urutannya kira-kira ClO₄⁻ > I⁻ > NO₃⁻ > Br⁻ > Cl⁻ > SO₄²⁻, kebalikan dari energi hidrasinya.
+Jika Q⁺ bebas dilipatduakan, *D* juga menjadi dua kali semula. Banyaknya Q⁺ yang perlu kita tambahkan untuk mencapai keadaan ini bergantung pada anion lain yang ikut mengikat Q⁺. Ion yang muatannya lebih tersebar dan hidrasinya lebih lemah umumnya lebih mudah dipindahkan. Pada sejumlah sistem amonium kuaterner, ClO₄⁻ lebih mudah diekstraksi daripada Cl⁻. Untuk SO₄²⁻ kita bahkan memerlukan dua Q⁺ per anion bila yang terbentuk pasangan netral Q₂SO₄. Persamaan satu banding satu tadi tidak lagi sesuai.
 
-Dua penerapan klasik:
+Selain tetrabutilamonium, dikenal pula tetrafenilarsonium sebagai ion lawan untuk anion seperti permanganat dan perrenat. Sebaliknya, tetrafenilborat atau alkil sulfat dapat membawa kation organik. Dua penerapan berikut menunjukkan bahwa kita dapat memilih komponen yang dipindahkan sesuai dengan tujuan pengukuran.
 
-1. **Besi dari baja.** Dalam HCl sekitar 6 M, Fe(III) membentuk FeCl₄⁻, yang terekstraksi ke dietil eter sebagai pasangan ion dengan H⁺ yang tersolvasi eter. Langkah ini membuang sebagian besar besi dari larutan baja, sehingga unsur paduan yang sedikit (Ni, Cr, Mn, Co) tertinggal di air dan dapat ditentukan tanpa gangguan besi.
-2. **Surfaktan anionik dalam air.** Deterjen alkilbenzena sulfonat (R–SO₃⁻) dipasangkan dengan kation biru metilena dan diekstraksi ke kloroform; warna biru fase organik diukur secara spektrofotometri. Hasilnya disebut zat aktif biru metilena (MBAS), dipakai dalam pemantauan air limbah.
+1. **Besi dari baja.** Dalam larutan dengan konsentrasi klorida tinggi, misalnya HCl sekitar 6 M, sebagian Fe(III) membentuk FeCl₄⁻. Anion ini dapat berpindah ke dietil eter bersama proton yang tersolvasi. Bila yang ingin kita ukur ialah Ni, kita simpan lapisan air yang kini mengandung jauh lebih sedikit besi. Perilaku Cr, Mn dan Co perlu diperiksa tersendiri pada kondisi yang dipilih.
+2. **Surfaktan anionik dalam air.** Anion alkilbenzena sulfonat dapat berpasangan dengan kation biru metilena. Setelah pasangan itu diekstraksi ke kloroform, absorbansi lapisan organik diukur terhadap blangko. Karena anion lain juga dapat memberi respons, hasil uji ini disebut **zat aktif biru metilena** (*methylene blue active substances*, MBAS). Untuk menyatakan kadarnya kita perlu menyebutkan baku pembanding yang digunakan.
 
 ::: {.contoh}
 **Contoh 16.11 · Membuang besi dari larutan baja**
 
 Larutan 1,00 g baja dalam 50 mL HCl 6 M diekstraksi dengan dietil eter (volume sama). Anggap *D*Fe = 50 dan *D*Ni ≈ 0,001 pada kondisi ini. (a) Berapa persen besi tertinggal setelah satu dan dua kali ekstraksi? (b) Berapa persen nikel hilang ke eter setelah dua kali?
 
-**Perkiraan.** Satu kali dengan *D* = 50: sekitar 2 % besi tertinggal; dua kali: sekitar 0,04 %. Nikel hampir tidak terekstraksi.
+**Rencana.** Pertahankan lapisan air. Gunakan eter segar untuk ekstraksi kedua dan anggap keasaman, volume serta *D* setiap logam tetap. Hitung sisa kedua logam di air sebelum mencari kehilangan Ni.
 
-**Penyelesaian.** (a) *q* = 1/(1 + 50) = 0,0196 per ekstraksi: tertinggal **1,96 %** setelah satu kali dan 0,0196² = **0,038 %** setelah dua kali. (b) Nikel tertinggal (1/1,001)² = 0,998; hilang **0,2 %**.
+**Perkiraan.** Jika sekitar 2 % besi bertahan di air pada tahap pertama, pada tahap kedua kita berharap hanya 2 % dari sisa itu yang bertahan. Berarti tinggal sekitar 0,04 % dari jumlah awal. Nikel yang nilai *D*-nya jauh di bawah satu seharusnya hampir seluruhnya bertahan di air.
 
-**Memahami hasil.** Baja berkadar Ni 0,5 % mengandung besi sekitar 200 kali lebih banyak dari nikel. Setelah dua kali ekstraksi, besi yang tersisa hanya sekitar 0,0004 × 200 = 0,08 kali jumlah nikel: dari pengganggu utama menjadi pengotor kecil. Perhatikan bahwa di sini **matriks** yang diekstraksi, bukan analit. Ekstraksi dapat dipakai dua arah: mengambil analit dari matriks, atau mengambil matriks dari analit.
+**Penyelesaian.** (a) Untuk Fe, dari setiap 51 bagian ada 50 bagian di eter dan satu bagian di air. Jadi, setelah ekstraksi pertama masih ada 100/51 ≈ **1,96 %** Fe semula. Setelah fase air bertemu dengan eter segar, yang tersisa hanya 100/51² ≈ **0,0384 %**.
+
+(b) Pada setiap tahap, fraksi Ni yang bertahan di air ialah 1/1,001. Sesudah dua tahap masih ada (1/1,001)² ≈ 0,998003 bagian. Dengan demikian, Ni yang hilang ke eter sekitar (1 − 0,998003) × 100 % = **0,200 %**.
+
+**Memahami hasil.** Untuk membayangkan pengaruhnya pada pengukuran, andaikan 1,00 g baja hanya terdiri atas 5,00 mg Ni dan 995 mg Fe. Sesudah ekstraksi kedua, di air masih ada sekitar 4,99 mg Ni dan 0,383 mg Fe. Nisbah massa Fe terhadap Ni turun dari 199 menjadi 0,077. Kita sudah sangat mengurangi pengganggu sambil mempertahankan analit. Untuk memutuskan apakah sisa Fe cukup kecil, kita masih perlu mengetahui respons alat terhadap Fe seperti pada subbab 14.2.
 :::
 
-Kation logam alkali juga dapat dibawa ke fase organik dengan cara yang lebih halus: dibungkus oleh **eter mahkota**, cincin polieter yang rongganya pas untuk ion tertentu. 18-mahkota-6 mengikat K⁺ jauh lebih kuat dari Na⁺, karena diameter rongganya hampir sama dengan diameter K⁺. Kompleks bermuatan itu lalu terekstraksi sebagai pasangan ion dengan anion besar seperti pikrat. Charles Pedersen, yang menemukan eter mahkota secara kebetulan pada tahun 1960-an, berbagi Hadiah Nobel Kimia 1987 karena membuka bidang kimia "inang–tamu". Gagasan rongga yang cocok ukuran ini kembali di elektrode selektif K⁺ berbasis valinomisin (Bab 12).
+Ada pula cara untuk mengenali kation tertentu sebelum memasangkannya dengan anion. Perhatikan **eter mahkota**, molekul berbentuk cincin dengan beberapa atom oksigen yang dapat mengikat kation di bagian tengah. Pada 18-mahkota-6, enam atom oksigen dapat mengelilingi K⁺ dengan susunan yang menguntungkan. Untuk Na⁺ yang lebih kecil, kecocokan geometri dan biaya melepaskan air hidrasi berbeda. Selektivitas yang kita amati bergantung pula pada pelarut. Karena kompleks dengan K⁺ masih bermuatan positif, anion seperti pikrat dapat menyertainya ke fase organik.
+
+Charles Pedersen menemukan kelompok eter mahkota pada tahun 1960-an dan berbagi Hadiah Nobel Kimia 1987 atas pengembangan kimia pengenalan molekul. Kecocokan antara lingkungan pengikatan dan ion ini juga kita jumpai pada elektrode selektif K⁺ berbasis valinomisin di Bab 12.
 
 ::: {.contoh}
 **Contoh 16.12 · Mengatur *D* dengan konsentrasi ion lawan**
 
-Anion X⁻ diekstraksi ke kloroform sebagai pasangan ion dengan Bu₄N⁺. Anggap *K*ex = 1 × 10⁴ untuk perklorat dan 1 untuk klorida (nilai ilustratif yang mencerminkan urutan hidrasi). Hitung *D* dan persen terekstraksi (volume sama) masing-masing bila [Bu₄N⁺]aq = 1,0 × 10⁻³ M dan 1,0 × 10⁻² M.
+Anion X⁻ diekstraksi ke kloroform sebagai pasangan ion dengan Bu₄N⁺. Anggap *K*ex = 1 × 10⁴ M⁻¹ untuk perklorat dan 1 M⁻¹ untuk klorida (nilai ilustratif yang mencerminkan urutan hidrasi). Hitung *D* dan persen terekstraksi (volume sama) masing-masing bila [Bu₄N⁺]aq = 1,0 × 10⁻³ M dan 1,0 × 10⁻² M.
 
-**Perkiraan.** *D* = *K*ex[Q⁺]: perklorat *D* = 10 dan 100, klorida 0,001 dan 0,01.
+**Rencana.** Anggap [Bu₄N⁺] yang diberikan adalah konsentrasi bebas setelah setimbang. Hitung *D* masing-masing ion dahulu. Dengan volume sama, setiap *D* dapat kita ubah menjadi persen melalui 100*D*/(1 + *D*).
 
-**Penyelesaian.**
+**Perkiraan.** Pada konsentrasi Q⁺ yang lebih rendah, kita memperkirakan *D* perklorat sekitar 10 dan *D* klorida hanya 0,001. Hubungan *D* = *K*ex[Q⁺] menunjukkan bahwa menaikkan konsentrasi Q⁺ sepuluh kali akan menaikkan kedua nilai *D* dengan faktor yang sama, masing-masing menjadi 100 dan 0,01.
+
+**Penyelesaian.** Pada [Q⁺] = 0,0010 M, untuk perklorat kita peroleh (10⁴ M⁻¹)(0,0010 M) = 10. Dari setiap 11 bagian perklorat, 10 bagian atau 90,9 % berada di fase organik. Untuk klorida pada kondisi yang sama, *D* hanya 0,0010. Maka 100 × 0,0010/1,0010 ≈ 0,10 % klorida ikut terbawa. Baris berikutnya memperlihatkan akibat penambahan pereaksi.
 
 | [Bu₄N⁺] (M) | *D* perklorat | perklorat terekstraksi | *D* klorida | klorida terekstraksi |
 |---|---|---|---|---|
 | 1,0 × 10⁻³ | 10 | 90,9 % | 0,0010 | 0,10 % |
 | 1,0 × 10⁻² | 100 | 99,0 % | 0,010 | 0,99 % |
 
-**Memahami hasil.** Menaikkan pereaksi sepuluh kali menaikkan *D* kedua anion sepuluh kali, sehingga faktor pemisahannya tetap 10⁴; yang berubah hanya posisi kedua zat. Pilihan [Q⁺] adalah kompromi: cukup tinggi agar analit hampir tuntas terekstraksi, cukup rendah agar klorida (yang biasanya jauh lebih banyak di sampel air) tidak ikut terbawa dalam jumlah berarti. Bila klorida 1000 kali lebih banyak dari perklorat, 1 % klorida yang ikut berarti 10 kali lebih banyak dari perkloratnya sendiri.
+**Memahami hasil.** Ketika konsentrasi Q⁺ naik sepuluh kali, nisbah *D* perklorat terhadap *D* klorida tetap 10⁴. Namun, bagian perklorat yang kita ambil hanya meningkat dari 90,9 % menjadi 99,0 %, sedangkan bagian klorida yang ikut naik hampir sepuluh kali. Nisbah *D* kedua zat dan nisbah perolehannya memberi informasi yang berbeda.
+
+Misalkan jumlah awal klorida 1 000 kali jumlah perklorat. Pada konsentrasi Q⁺ yang lebih tinggi, dari setiap 1 mol perklorat awal kita akan memperoleh 0,990 mol perklorat bersama 1 000 × 0,00990 = 9,90 mol klorida. Jadi, klorida di ekstrak masih sepuluh kali sebanyak perklorat. Perhitungan seperti ini membantu kita memutuskan apakah kenaikan perolehan sepadan dengan bertambahnya pengganggu.
 :::
 
 ::: {.kuis}
 **Kuis cepat 16.6**
 
-(a) Bila konsentrasi Bu₄N⁺ di fase air dilipatduakan, bagaimana *D* perklorat berubah? (b) Mengapa sulfat jauh lebih sukar diekstraksi sebagai pasangan ion daripada perklorat?
+(a) Bila konsentrasi Bu₄N⁺ bebas di fase air dilipatduakan, bagaimana *D* perklorat berubah? (b) Mengapa sulfat jauh lebih sukar diekstraksi sebagai pasangan ion daripada perklorat?
 :::
 
 ## 16.7 Distribusi lawan arus (Craig)
 
-Ekstraksi berulang di subbab 16.3 selalu memakai fase air yang sama dan pelarut organik yang segar. Itu baik untuk mengambil satu zat dari matriks, tetapi buruk untuk memisahkan dua zat yang *D*-nya berdekatan, karena kedua zat terus ikut terambil. Pada tahun 1940-an Lyman Craig membuat cara yang lebih cerdas: **distribusi lawan arus**. Bayangkan deretan tabung bernomor 0, 1, 2, ..., masing-masing berisi fase bawah dengan volume sama. Sampel dimasukkan ke tabung 0, ditambah fase atas, dikocok, dan dibiarkan memisah. Lalu **semua fase atas digeser satu tabung ke kanan** sekaligus, fase atas segar masuk ke tabung 0, dan semua tabung dikocok lagi. Langkah ini diulang *n* kali.
+Bayangkan kita mengekstraksi dua zat dengan *D* masing-masing 1 dan 2. Dengan kedua volume sama, separuh zat pertama dan dua pertiga zat kedua masuk ke fase organik. Kita dapat mengambil lebih banyak lagi dengan pelarut segar. Namun, jika semua ekstrak kita tuang ke dalam satu botol, pada akhirnya hampir seluruh kedua zat akan berkumpul di botol yang sama. Kesempatan memisahkannya justru hilang saat kita mencampur semua hasil itu.
 
-Bila *p* adalah fraksi zat yang berada di fase atas setelah setimbang (*p* = *DR*/(1 + *DR*), dengan *R* perbandingan volume fase atas terhadap bawah) dan *q* = 1 − *p*, maka setelah *n* pemindahan fraksi zat di tabung *r* mengikuti **sebaran binomial**:
+Pada tahun 1940-an, Lyman Craig mengembangkan **distribusi lawan arus**. Agar mudah membayangkannya, tempatkan beberapa tabung berjajar dari kiri ke kanan dan beri nomor mulai dari 0. Setiap tabung sudah berisi fase bawah dengan volume yang sama. Masukkan sampel ke tabung 0 dan tambahkan fase atas. Setelah kedua fase dikocok dan memisah kembali, pindahkan seluruh fase atas dari tabung 0 ke tabung 1. Zat yang lebih banyak berada di fase atas kini lebih banyak pula yang sudah maju ke tabung 1.
+
+Pada putaran kedua, tabung 0 menerima fase atas yang segar. Tabung 1 mempertemukan fase atas dari tabung 0 dengan fase bawah yang belum mengandung sampel. Setelah keduanya setimbang, semua lapisan atas bergeser satu tabung ke kanan secara serentak. Lapisan bawah tetap di tabung masing-masing. Dengan demikian, zat yang sudah maju satu tabung masih dapat tertinggal di sana pada putaran berikutnya.
+
+Kita gunakan *D* untuk konsentrasi di fase atas dibagi konsentrasi di fase bawah dan *R* untuk volume atas dibagi volume bawah. Bila fase organik ada di bawah, balik dulu nisbah konsentrasi organik terhadap air. Dari neraca subbab 16.3, fraksi yang maju dalam satu pemindahan ialah *p* = *DR*/(1 + *DR*) dan yang tinggal ialah *q* = 1 − *p*. Kita anggap setiap tabung memberi nilai *p* yang sama, semua cairan yang seharusnya pindah benar-benar berpindah, dan deretan tabung cukup panjang.
+
+**Ikuti dua pemindahan pertama.** Seusai pemindahan pertama, tabung 0 berisi fraksi *q* dan tabung 1 berisi *p*. Seusai pemindahan kedua, tabung 0 menyimpan *q*² dan tabung 2 menerima *p*². Ada dua jalan menuju tabung 1. Zat dapat tinggal dahulu lalu maju (*qp*) atau maju dahulu lalu tinggal (*pq*). Karena itu fraksi di tabung 1 adalah 2*pq*. Jika *p* = *q* = ½, pembagiannya menjadi ¼, ½ dan ¼. Jumlah ketiganya masih satu.
+
+Untuk tiba di tabung *r* sesudah *n* pemindahan, zat harus maju tepat *r* kali dan tinggal *n* − *r* kali. Setiap urutan menyumbang $p^r q^{n-r}$. Banyaknya cara memilih *r* langkah maju dari *n* pemindahan adalah kombinasi *n*!/[*r*!(*n* − *r*)!]. Dengan menghitung semua urutan kita memperoleh fraksi jumlah awal yang ada di tabung *r*, dilambangkan *T*ₙ,ᵣ. Bentuk ini disebut **sebaran binomial**.
 
 $$T_{n,r} = \frac{n!}{r!\,(n-r)!}\,p^r q^{n-r} \qquad \text{(16.9)}$$
 
-Puncak sebaran berada di tabung *r* ≈ *np* dan lebarnya (simpangan baku) √(*npq*). Kedua zat bergerak sepanjang deret tabung dengan "kecepatan" *p* yang berbeda. Jarak antarpuncak naik sebanding *n*, sedangkan lebar puncak hanya naik sebanding √*n*: makin banyak pemindahan, makin terpisah.
+Rata-rata nomor tabung, jika kita memberi bobot menurut jumlah zat, adalah *np*. Simpangan bakunya σ = √(*npq*) dalam satuan tabung. Rata-rata ini boleh pecahan, sedangkan nomor tabung dengan jumlah terbanyak, yaitu modus, harus bulat. Untuk 0 < *p* < 1, ambil bagian bulat dari (*n* + 1)*p*. Bila hasil perkalian itu tepat bilangan bulat, ada dua modus yang bersebelahan, yaitu bilangan itu dan satu angka di bawahnya.
 
-![Gambar 16.2 Distribusi lawan arus dua zat dengan *D* = 1 dan *D* = 2 (*R* = 1). Setelah 20 pemindahan (kiri) kedua sebaran tumpang tindih lebar; setelah 100 pemindahan (kanan) puncaknya di tabung 50 dan 67, sedangkan simpangan bakunya hanya 5,0 dan 4,7 tabung, sehingga keduanya hampir terpisah.](fig/craig.png)
+Pada Gambar 16.2, perhatikan bagaimana kedua sebaran sekaligus melebar dan menjauh. Jarak kedua pusat sama dengan *n* kali selisih *p*, sedangkan lebar masing-masing hanya bertambah sebanding dengan √*n*. Kita akan membandingkan kedua perubahan ini melalui resolusi.
+
+![Gambar 16.2 Fraksi jumlah awal setiap zat di tiap tabung Craig untuk volume fase sama. Setelah 20 pemindahan, zat kedua memiliki dua modus di tabung 13 dan 14. Setelah 100 pemindahan, modus kedua zat berada di tabung 50 dan 67. Garis putus-putus di antara tabung 58 dan 59 menandai batas pengumpulan pada Contoh 16.14. Perhatikan perbedaan skala kedua panel.](fig/craig.png)
 
 ::: {.contoh}
 **Contoh 16.13 · Berapa pemindahan untuk memisahkan D = 1 dan D = 2?**
 
-Dua zat dengan *D* = 1 dan *D* = 2 (*R* = 1) dipisahkan dengan distribusi lawan arus. (a) Hitung posisi puncak dan lebar masing-masing setelah 20 dan 100 pemindahan. (b) Dengan resolusi *R*s = (jarak puncak)/(4 × lebar rata-rata), berapa pemindahan yang diperlukan untuk *R*s = 1,5 (pemisahan baseline)?
+Dua zat dengan *D* = 1 dan *D* = 2 (*R* = 1) dipisahkan dengan distribusi lawan arus. (a) Hitung pusat, nomor tabung puncak dan lebar masing-masing setelah 20 dan 100 pemindahan. (b) Dengan resolusi *R*s = (jarak antarpusat)/(4 × simpangan baku rata-rata), berapa pemindahan yang diperlukan untuk *R*s ≥ 1,5 sebagai sasaran pemisahan mendekati garis dasar?
 
-**Perkiraan.** Faktor pemisahan satu tahap hanya 2. Dengan satu corong pisah, kedua zat terbagi 50 % dan 67 % ke fase atas: tidak ada pemisahan berarti. Diperlukan ratusan tahap.
+**Rencana.** Gunakan *np* untuk menghitung jarak antarpusat. Untuk menentukan tabung mana yang paling banyak isinya, gunakan modus. Dalam perhitungan resolusi, empat kali simpangan baku rata-rata sama dengan 2(σ₁ + σ₂).
 
-**Penyelesaian.** (a) *p*₁ = 1/2 = 0,500; *p*₂ = 2/3 = 0,667.
+**Perkiraan.** Setelah 100 pemindahan, selisih rata-rata 100(2/3 − 1/2) hampir 17 tabung. Bila masing-masing simpangan baku sekitar 5 tabung, resolusi baru sekitar 17/20. Untuk mencapai 1,5 kita akan memerlukan lebih dari dua kali jumlah pemindahan.
 
-| *n* | puncak zat 1 | lebar zat 1 | puncak zat 2 | lebar zat 2 | *R*s |
-|---|---|---|---|---|---|
-| 20 | 10,0 | 2,24 | 13,3 | 2,11 | 0,38 |
-| 100 | 50,0 | 5,00 | 66,7 | 4,71 | 0,86 |
+**Penyelesaian.** (a) Dengan *R* = 1, nilai *p*₁ = 1/2 dan *p*₂ = 2/3. Setelah 20 pemindahan, pusat zat kedua ada di 20 × 2/3 = 13,33 dengan σ₂ = √(20 × 2/3 × 1/3) ≈ 2,11. Karena 21 × 2/3 = 14 tepat, tabung 13 dan 14 berisi sama banyak. Dengan cara yang sama kita peroleh hasil berikut.
 
-(b) *R*s sebanding √*n*: *n* = 100 × (1,5/0,86)² ≈ **306 pemindahan**.
+| Pemindahan | Pusat 1 | σ₁ | Pusat 2 | σ₂ | Modus 1 dan 2 | *R*s |
+|---|---|---|---|---|---|---|
+| 20 | 10,0 | 2,24 | 13,3 | 2,11 | 10 dan 13–14 | 0,384 |
+| 100 | 50,0 | 5,00 | 66,7 | 4,71 | 50 dan 67 | 0,858 |
 
-**Memahami hasil.** Tiga ratus pemindahan dengan corong pisah adalah pekerjaan berhari-hari; alat Craig yang bergerak otomatis mengerjakannya dalam beberapa jam. Rumus "resolusi naik sebanding akar jumlah tahap" akan muncul lagi tanpa perubahan di kromatografi (Bab 18), dengan pelat teoretis menggantikan tabung Craig. Kromatografi adalah distribusi lawan arus yang tabungnya dibuat sangat kecil dan sangat banyak.
+(b) Dengan 100 pemindahan, selisih pusatnya 16,667 dan penyebutnya 2(5,000 + 4,714) ≈ 19,428. Jadi, *R*s ≈ 0,857864. Karena pembilang sebanding dengan *n* dan penyebut dengan √*n*, hasil baginya sebanding dengan √*n*. Untuk menaikkan resolusi dari 0,857864 menjadi 1,5, kita perlukan
+
+$$n=100\left(\frac{1{,}5}{0{,}857864}\right)^2\approx305{,}74.$$
+
+Kita harus melakukan sedikitnya **306 pemindahan** dalam model ini.
+
+**Memahami hasil.** Dengan 300 pemindahan, resolusi sudah sekitar 1,486. Jika angka itu dibulatkan menjadi 1,5 sebelum dibandingkan dengan sasaran, kita bisa berhenti terlalu awal. Namun, untuk memutuskan tabung mana yang perlu digabung, nilai resolusi saja belum cukup. Kita perlu mengetahui jumlah setiap zat di kedua sisi batas pengumpulan. Hubungan antara resolusi dan akar jumlah tahap ini akan kita jumpai lagi pada pembahasan pelat teoretis di Bab 18.
 :::
 
-Pemisahan yang sebenarnya diambil analis dari alat Craig adalah **potongan**: tabung 0 sampai *r*c digabung sebagai satu fraksi, sisanya sebagai fraksi lain. Kemurnian dan perolehan kembali setiap fraksi dihitung dengan menjumlahkan persamaan (16.9) untuk tabung-tabung itu.
+Misalkan kita ingin mengumpulkan zat pertama. Tabung di ujung kiri biasanya mengandung sangat sedikit zat kedua, tetapi jumlah zat pertama di sana juga sedikit. Setiap tabung tambahan yang kita gabungkan meningkatkan perolehan zat pertama. Ketika mendekati pusat sebaran kedua, kita juga memasukkan makin banyak pengotor. Untuk menilai akibat satu pilihan batas, kita jumlahkan fraksi *T*ₙ,ᵣ dari tabung 0 sampai tabung terakhir yang kita pilih.
 
 ::: {.contoh}
 **Contoh 16.14 · Memotong deret tabung**
 
-Lanjutkan Contoh 16.13 dengan *n* = 100. Tabung 0–58 digabung sebagai fraksi A dan tabung 59–100 sebagai fraksi B. Dengan menjumlahkan sebaran binomial, fraksi zat 1 (*p* = 0,500) yang berada di tabung 0–58 adalah 0,956, dan fraksi zat 2 (*p* = 0,667) di sana 0,043. Hitung kemurnian dan perolehan kembali kedua fraksi untuk campuran awal 1 : 1. Bagaimana hasilnya bila *n* = 300 dan potongan di tabung 174 (zat 1: 0,998; zat 2: 0,001)?
+Lanjutkan Contoh 16.13 dengan jumlah mol awal kedua zat sama. Setelah 100 pemindahan, gabungkan tabung 0–58 sebagai fraksi A dan 59–100 sebagai fraksi B. Dari penjumlahan (16.9), bagian zat 1 dan zat 2 yang masuk ke A berturut-turut 0,955687 dan 0,043371. Hitung kemurnian mol dan perolehan kembali zat 1 di A serta zat 2 di B. Ulangi untuk 300 pemindahan dengan batas sesudah tabung 174. Bagian kedua zat di A kini 0,997706 dan 0,001058.
 
-**Perkiraan.** Dengan *R*s = 0,86 kedua puncak masih bertumpang tindih: kemurnian sekitar 95 %. Dengan *n* = 300, *R*s ≈ 1,5: kemurnian di atas 99 %.
+**Rencana.** Mulai dengan 1 mmol setiap zat. Dengan demikian angka fraksi di A langsung memberi jumlah dalam mmol. Kurangkan masing-masing dari 1 mmol untuk mengisi B. Saat menghitung kemurnian, gunakan jumlah kedua zat di wadah yang sama sebagai penyebut.
 
-**Penyelesaian.** *n* = 100: fraksi A berisi 0,956 zat 1 dan 0,043 zat 2; kemurnian A = 0,956/0,999 = **95,7 %**, perolehan kembali zat 1 **95,6 %**. Fraksi B berisi 0,044 zat 1 dan 0,957 zat 2; kemurnian B = **95,6 %**. *n* = 300: kemurnian A = 0,998/0,999 = **99,9 %**, perolehan kembali zat 1 **99,8 %**.
+**Perkiraan.** Pada 100 pemindahan, sekitar 0,04 bagian setiap zat masuk ke wadah yang lain. Kita dapat mengharapkan kemurnian sekitar 96 %. Pada 300 pemindahan, bagian yang salah masuk tinggal beberapa perseribu sehingga kemurnian seharusnya melampaui 99 %.
 
-**Memahami hasil.** Potongan di tabung 58 dipilih di tempat kedua kurva sama tingginya, sehingga kedua fraksi sama murni. Menggeser potongan ke kiri menaikkan kemurnian A tetapi menurunkan perolehannya: kompromi yang sama dengan distilasi sederhana (subbab 15.4), kini dalam bentuk dua lonceng yang bertumpang tindih. Menaikkan *n* tiga kali (resolusi naik √3 kali) mengubah kemurnian dari 95,7 % menjadi 99,9 %, karena ekor sebaran binomial menipis sangat cepat.
+**Penyelesaian.** Setelah 100 pemindahan, jumlah kedua zat di A ialah 0,955687 + 0,043371 = 0,999058 mmol. Dari jumlah ini, 0,955687 mmol merupakan zat 1. Kemurniannya 100 × 0,955687/0,999058 ≈ **95,66 %**. Untuk menghitung perolehan, bandingkan 0,955687 mmol tadi dengan 1 mmol zat 1 yang kita masukkan. Hasilnya **95,57 %**.
+
+Di B ada 1 − 0,955687 = 0,044313 mmol zat 1 dan 1 − 0,043371 = 0,956629 mmol zat 2. Kedua wadah bersama-sama memuat 2,000000 mmol, sesuai dengan jumlah awal. Berikut hasilnya jika langkah yang sama kita terapkan juga pada 300 pemindahan.
+
+| Pemindahan dan wadah | Zat 1 (mmol) | Zat 2 (mmol) | Zat tujuan | Kemurnian | Perolehan |
+|---|---|---|---|---|---|
+| 100, A | 0,955687 | 0,043371 | 1 | 95,66 % | 95,57 % |
+| 100, B | 0,044313 | 0,956629 | 2 | 95,57 % | 95,66 % |
+| 300, A | 0,997706 | 0,001058 | 1 | 99,89 % | 99,77 % |
+| 300, B | 0,002294 | 0,998942 | 2 | 99,77 % | 99,89 % |
+
+**Memahami hasil.** Di sini kedua zat mula-mula sama banyak sehingga angka kemurnian dan perolehan tampak berdekatan. Bayangkan jika jumlah awal zat 2 sepuluh kali lebih besar. Pada 100 pemindahan, A akan memuat 0,43371 mmol zat 2 bersama 0,955687 mmol zat 1. Kemurnian zat 1 turun menjadi sekitar 68,8 % meskipun perolehannya masih 95,57 %. Batas yang cocok untuk satu campuran belum tentu cocok untuk campuran lain.
+
+Seperti ketika kita memutuskan kapan berhenti menampung distilat pada subbab 15.4, kita dapat meningkatkan kemurnian A dengan menghentikan pengumpulan lebih awal. Harga yang kita bayar ialah sebagian zat 1 ikut masuk ke B. Menambah jumlah pemindahan memberi kita kesempatan memperbaiki keduanya.
 :::
 
 ::: {.ilmuwan}
 **Jejak ilmuwan · Lyman Craig dan kereta tabung kaca**
 
-Lyman C. Craig (1906–1974) bekerja di Institut Rockefeller di New York sejak 1933. Masalahnya adalah masalah analis yang paling klasik: ia harus memurnikan dan mencirikan zat yang tersedia hanya dalam jumlah sangat sedikit, di antaranya obat antimalaria atabrin (mepakrin) yang dipelajarinya dengan mengukur sebarannya di antara dua lapisan pelarut. Ekstraksi biasa terlalu kasar, dan kristalisasi sering gagal untuk zat sesedikit itu.
+Ketika Lyman C. Craig (1906–1974) bergabung dengan Institut Rockefeller di New York pada 1933, salah satu tantangan dalam penelitian senyawa alam ialah jumlah bahan yang sangat terbatas. Setiap kali seorang peneliti mencoba memurnikan senyawa, ada kemungkinan sebagian bahan yang berharga itu hilang. Dalam penelitian obat antimalaria pada masa Perang Dunia II, pembagian senyawa seperti atabrin (mepakrin) di antara dua pelarut juga memberi petunjuk untuk membedakan senyawa yang sifatnya berdekatan.
 
-Pada tahun 1944, dalam *Journal of Biological Chemistry*, Craig memaparkan cara mengulang ekstraksi secara teratur dan menganalisis sebaran hasilnya dengan rumus binomial. Alat pertamanya berupa sel-sel yang dibor dalam satu balok baja tahan karat. Bersama peniup kaca Otto Post, ia kemudian merancang "kereta" ratusan tabung kaca yang saling terhubung, diterbitkan dalam *Analytical Chemistry* tahun 1949, yang dapat digoyang dan digeser secara otomatis. Alat ini dipakai untuk memurnikan antibiotik, hormon peptida, dan protein kecil pada masa sebelum kromatografi cair kinerja tinggi.
+Pada 1944 Craig menerbitkan kajiannya tentang pemisahan dengan distribusi lawan arus dalam *Journal of Biological Chemistry*. Coba bayangkan betapa banyak pekerjaan yang diperlukan untuk mengulang percobaan di Contoh 16.13. Pada setiap putaran, semua lapisan atas harus berpindah tanpa membawa serta lapisan bawah. Sedikit cairan yang tertinggal akan mengubah bagian yang maju ke tabung berikutnya.
 
-*Pelajaran untuk kita:* Craig tidak mencari pelarut ajaib dengan faktor pemisahan raksasa. Ia menerima faktor pemisahan yang kecil dan mengubah masalahnya menjadi masalah **pengulangan yang teratur dan dapat dihitung**. Sebaran binomial memberi tahu sebelumnya berapa tahap yang diperlukan, sehingga eksperimen dirancang, bukan ditebak.
+Di Institut Rockefeller, Craig bekerja bersama Otto Post, ahli mekanik dan peniup kaca. Alat yang mereka laporkan dalam *Analytical Chemistry* pada 1949 menggunakan rangkaian bejana kaca yang memungkinkan pencampuran, pengendapan lapisan dan pemindahan cairan dilakukan berulang secara teratur. Rangkaian bejana itu membantu pemurnian senyawa alam, termasuk antibiotik dan peptida.
+
+*Pelajaran untuk kita.* Sebaran yang kita hitung memberi cara untuk menilai kerja alat. Jika satu zat murni menghasilkan sebaran yang jauh lebih lebar daripada perkiraan, kita dapat memeriksa apakah waktu pengocokan cukup, lapisan sudah memisah dengan baik dan volume yang dipindahkan sama dari tabung ke tabung.
 :::
 
 ::: {.kuis}

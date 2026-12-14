@@ -44,7 +44,7 @@ ax.set_xlabel('massa sampel (g)'); ax.set_ylabel('simpangan baku relatif samplin
 ax.xaxis.set_major_formatter(koma); ax.yaxis.set_major_formatter(koma); ax.legend(frameon=False); simpan(f, 'ukuran-sampel')
 
 # 3. Rancangan sampling
-f, axs = plt.subplots(1, 4, figsize=(9.0, 2.6)); rng = np.random.default_rng(7)
+f, axs = plt.subplots(2, 2, figsize=(7.1, 5.0),layout='constrained'); axs=axs.ravel(); rng = np.random.default_rng(7)
 judul = ['acak', 'sistematik', 'berlapis', 'pertimbangan']
 for a, j in zip(axs, judul):
     a.add_patch(Rectangle((0, 0), 10, 6, fc='#eef6fb', ec=TUA, lw=1.2)); a.set_xlim(-0.5, 10.5); a.set_ylim(-1.6, 6.5); a.axis('off'); a.set_aspect('equal')
@@ -54,7 +54,7 @@ X, Y = np.meshgrid(np.linspace(1.25, 8.75, 4), np.linspace(1, 5, 3)); axs[1].plo
 for i, c in enumerate(['#cfe6f6', '#a9d3f1', '#7fc0f0']): axs[2].add_patch(Rectangle((0, i*2), 10, 2, fc=c, ec=TUA, lw=0.6))
 for i in range(3): axs[2].plot(rng.uniform(0.4, 9.6, 4), rng.uniform(i*2+0.3, i*2+1.7, 4), 'o', color=JGT, ms=5)
 axs[2].text(5, -0.9, 'jalan', ha='center', fontsize=8, color=TUA); axs[2].plot([0, 10], [-0.35, -0.35], color=TUA, lw=2.5)
-axs[3].add_patch(Rectangle((9.6, 2.6), 0.9, 0.8, fc=TUA)); axs[3].text(10.2, 3.75, 'pipa', ha='center', fontsize=8, color=TUA)
+axs[3].add_patch(Rectangle((9.6, 2.6), 0.9, 0.8, fc=TUA)); axs[3].text(9.6, 4.08, 'pipa', ha='center', fontsize=8, color=TUA)
 axs[3].plot([8.6, 8.9, 9.1, 8.3, 7.9], [3.0, 2.4, 3.6, 3.3, 2.7], 'o', color=JGT, ms=5)
 simpan(f, 'rancangan')
 
@@ -71,14 +71,14 @@ r.yaxis.set_major_formatter(koma); simpan(f, 'kalibrasi')
 
 # 5. Pita kepercayaan dan s_x
 n = 6; xb = x.mean(); yb = y.mean(); Sxx = ((x-xb)**2).sum(); t4 = stats.t.ppf(0.975, 4)
-f, (a, c) = plt.subplots(1, 2, figsize=(8.8, 3.4)); xx = np.linspace(-1, 6.5, 200)
+f, (a, c) = plt.subplots(1, 2, figsize=(8.8, 3.4),layout='constrained'); xx = np.linspace(-1, 6.5, 200)
 band = t4*sy*np.sqrt(1/n+(xx-xb)**2/Sxx)*20
 a.plot(xx, mm*xx+b, color=BIRU, lw=1.4); a.fill_between(xx, mm*xx+b-band, mm*xx+b+band, color=MUDA, alpha=0.45, lw=0)
 a.plot(x, y, 'o', color=TUA, ms=5); a.axvspan(0, 5, color='#f4f4f4', zorder=-1); a.plot(xb, yb, '+', color=JGT, ms=12, mew=2)
 a.set_xlabel('Fe (mg/L)'); a.set_ylabel('absorbansi A'); a.set_title('pita 95 % (diperbesar 20×)', fontsize=9.5, color=TUA); sumbu(a)
 ys = np.linspace(-0.2, 1.3, 200); sx = sy/mm*np.sqrt(1/3+1/n+(ys-yb)**2/(mm**2*Sxx))
-c.plot(ys, sx, color=JGT, lw=2); c.axvspan(y[0], y[-1], color='#f4f4f4', zorder=-1)
-c.plot(0.4513, sy/mm*np.sqrt(1/3+1/n+(0.4513-yb)**2/(mm**2*Sxx)), 'o', color=TUA); c.annotate('sampel\nContoh 3.8', (0.4513, 0.01405), xytext=(0.55, 0.0175), fontsize=8.5, color=TUA, arrowprops=dict(arrowstyle='-', color=TUA, lw=0.7))
+c.set_title('Ketidakpastian konsentrasi (k = 3)',fontsize=9.5,color=TUA); c.plot(ys, sx, color=JGT, lw=2); c.axvspan(y[0], y[-1], color='#f4f4f4', zorder=-1)
+c.plot(0.4513, sy/mm*np.sqrt(1/3+1/n+(0.4513-yb)**2/(mm**2*Sxx)), 'o', color=TUA); c.annotate('sampel\nContoh 3.9', (0.4513, 0.01405), xytext=(0.55, 0.0175), fontsize=8.5, color=TUA, arrowprops=dict(arrowstyle='-', color=TUA, lw=0.7))
 c.text(0.5, 0.0128, 'rentang standar', ha='center', fontsize=8.5, color='#777777')
 c.set_xlabel('sinyal sampel $\\bar{y}_s$'); c.set_ylabel('$s_x$ (mg/L)'); c.set_ylim(0.0125, 0.024); sumbu(c); simpan(f, 'pita')
 
@@ -91,8 +91,8 @@ ax.axhline(0, color=TUA, lw=0.8); ax.axvline(0, color=TUA, lw=0.8)
 ax.plot(-b2/m2, 0, 'o', color=TUA, ms=7); ax.annotate('−0,891 mg/L', (-b2/m2, 0), xytext=(-0.95, 0.12), fontsize=9, color=TUA, arrowprops=dict(arrowstyle='-', color=TUA, lw=0.7))
 ax.plot([0, 0.218/0.2950], [0.218, 0.218], color=JGT, lw=0.8, ls=':'); ax.plot(0.218/0.2950, 0.218, 's', color=JGT, ms=5)
 ax.annotate('dibaca 0,739 mg/L\n(terlalu rendah)', (0.739, 0.218), xytext=(0.95, 0.08), fontsize=8.5, color=JGT, arrowprops=dict(arrowstyle='-', color=JGT, lw=0.7))
-ax.set_xlabel('konsentrasi Cu tambahan dalam labu (mg/L)'); ax.set_ylabel('absorbansi'); ax.set_xlim(-1.05, 1.8); ax.set_ylim(-0.03, 0.66)
-ax.legend(frameon=False, loc='upper left', fontsize=8.5); sumbu(ax); simpan(f, 'adisi')
+ax.set_xlabel('Cu tambahan (biru) atau Cu dalam standar eksternal (jingga), mg/L',fontsize=9); ax.set_ylabel('absorbansi'); ax.set_xlim(-1.05, 1.8); ax.set_ylim(-0.03, 0.66)
+ax.legend(frameon=True, facecolor='white', edgecolor='none', framealpha=1, loc='upper left', fontsize=8.5); sumbu(ax); simpan(f, 'adisi')
 
 # 7. Standar internal
 f, axs = plt.subplots(1, 2, figsize=(8.6, 2.9), sharey=True); tt = np.linspace(0, 6, 600)
@@ -160,5 +160,7 @@ ax.axhspan(-2, 2, color='#dff2ea', zorder=-2); ax.axhspan(2, 3, color='#fbf0c9',
 cols = [JGT if abs(v) >= 3 else (JG if abs(v) > 2 else BIRU) for v in zz[order]]
 ax.bar(np.arange(20), zz[order], color=cols, width=0.7)
 for i, o in enumerate(order):
-    if lab[o] <= 3: ax.text(i, zz[o] + (0.25 if zz[o] > 0 else -0.45), f'Lab {lab[o]}', ha='center', fontsize=8, color=TUA)
-ax.axhline(0, color=TUA, lw=0.8); ax.set_xticks([]); ax.set_ylabel('skor z'); ax.set_ylim(-4.6, 3.6); ax.set_xlabel('laboratorium (diurutkan menurut skor z)'); sumbu(ax, x=False); simpan(f, 'skor-z')
+    if lab[o] == 2:
+        ax.annotate('Lab 2  (−1,29)',(i,zz[o]),xytext=(5,-2.6),ha='center',fontsize=8,color=TUA,arrowprops=dict(arrowstyle='-',color=TUA,lw=.8))
+    elif lab[o] <= 3: ax.text(i, zz[o] + (0.25 if zz[o] > 0 else -0.45), f'Lab {lab[o]}  ({k(zz[o])})', ha='center', fontsize=8, color=TUA)
+ax.axhline(0, color=TUA, lw=0.8); ax.set_xticks([]); ax.set_ylabel('skor z'); ax.set_xlim(-2.7,21.7); ax.set_ylim(-4.6, 3.6); ax.set_xlabel('laboratorium (diurutkan menurut skor z)'); sumbu(ax, x=False); simpan(f, 'skor-z')

@@ -2,33 +2,57 @@
 
 | Gagasan | Isi pokok | Subbab |
 |---|---|---|
-| Asal kromatografi | Tswett memisahkan pigmen daun pada kolom kalsium karbonat (1903, terbit 1906); dihidupkan Kuhn dan Lederer sekitar 1931; zat bergerak hanya ketika di fase gerak; kecepatan pita *u*/(1 + *k*) (18.1); *V*M = volume tabung × porositas: kolom 150 × 4,6 mm, 1 mL/menit → *t*M 1,62 menit, *u* 1,54 mm/s | 18.1 |
-| Penggolongan | menurut fase gerak (KG, KC, fluida superkritis), bentuk (kolom, planar), mekanisme (adsorpsi, partisi, pertukaran ion, eksklusi ukuran, afinitas); fase normal dan fase terbalik; HILIC, pasangan ion, kiral; memilih teknik dari sifat zat (atsiri? bermuatan? apa yang membedakan?) | 18.2 |
-| Retensi | *k* = (*t*R − *t*M)/*t*M = *K**V*S/*V*M (18.2); α = *k*₂/*k*₁ (18.3); *k* ideal 2–10; contoh *k* 3,50 dan 4,00, α = 1,143; van 't Hoff untuk retensi (18.4): Δ*H*° −18,6 kJ/mol, suhu ±5 °C menggeser *k* ≈ 10 % | 18.3 |
-| Teori pelat | *N* = 16(*t*R/*W*)² (18.5) = 5,54(*t*R/*W*½)² (18.6); *H* = *L*/*N* (18.7); kolom 15 cm: *N* = 13 850, *H* = 10,8 µm; puncak berekor (silanol), faktor asimetri, *N* Foley–Dorsey; uji kesesuaian sistem (*N* 11 400 dari *W*½, 9200 dengan ekor) | 18.4 |
-| van Deemter | *H* = *A* + *B*/*u* + *Cu* (18.8); *u*opt = √(*B*/*C*), *H*min = *A* + 2√(*BC*); varians dijumlahkan; aliran terlalu lambat merugikan; tinggi pelat dan kecepatan tereduksi (*h* ≈ 2 pada ν ≈ 3); butiran 1,7 µm: *N* sama, waktu 8,8 kali lebih singkat, tekanan 8,5 kali | 18.5 |
-| Resolusi | *R*s = 2Δ*t*R/(*W*₁ + *W*₂) (18.9); persamaan resolusi (18.10) dengan √*N*, (α − 1)/α, *k*/(1 + *k*); *R*s 1,5 = garis dasar; menaikkan α paling efektif; waktu untuk resolusi minimum pada *k* ≈ 2; α = 1,05 perlu 28 200 pelat; kapasitas puncak (18.11) dan tumpang tindih statistik (20 komponen, *n*c 59: hanya ±10 tunggal) | 18.6 |
-| KLT | *R*f (18.12), *k* = (1 − *R*f)/*R*f; baku dan totolan campuran di pelat yang sama; *R*M = log *k* linear terhadap log fraksi pelarut polar (18.13); KLTKT dengan densitometer; KLT dua dimensi | 18.7 |
-| Kolom kilat | pilih *R*f 0,25–0,35; CV ≈ 1/*R*f; selisih ≥ 1 CV; elusi bergradien; isoterm taklinear: kelebihan beban memberi ekor (Langmuir) atau pengedepanan | 18.8 |
-| KG | injektor, kolom kapiler, pemrograman suhu, FID/TCD/ECD/SM; zat harus atsiri dan tahan panas; indeks retensi Kovats (18.14); *split* 50 : 1 memasukkan 20 ng dari 1 µg; *splitless* untuk renik; derivatisasi silil | 18.9 |
-| KCKT | butiran kecil, tekanan tinggi; fase terbalik C18; +10 % pelarut organik menurunkan *k* sekitar 2–3 kali; isokratik dan gradien; pH mengatur *k* analit terion (18.15): asam benzoat *k* 7,85 (pH 2,5) sampai 0,34 (pH 6,5); bekerja ≥ 1,5–2 satuan dari p*K*a; volume tunda | 18.10 |
-| Elektroforesis | *v* = μ*E*; gel (SDS-PAGE, DNA); kapiler dengan aliran elektroosmotik; *t* = *L*d*L*t/(μ*V*) (18.16); *N* ratusan ribu; penanda netral memisahkan μeo dan μep; MEKC untuk zat netral; sumbat datar aliran elektroosmotik | 18.11 |
-| Membaca kromatogram | identifikasi bertingkat (waktu retensi, penambahan baku, dua sistem, spektrum); baku eksternal, baku internal *F* (18.17), normalisasi luas; normalisasi luas menyesatkan tanpa faktor respons (90 % luas = 78 % massa); batas deteksi S/N 3, kuantisasi S/N 10; garis dasar integrasi | 18.12 |
+| Perjalanan pita | Pada kolom Tswett, perbedaan waktu penjerapan terlihat sebagai jarak antarpita. Penanda memberi *t*M = *V*M/*F*. Pusat pita bergerak dengan *u*/(1 + *k*) menurut (18.1). | 18.1 |
+| Memilih sistem | Bedakan fase pembawa, bentuk tempat pemisahan dan mekanisme retensi. Pilih di antara adsorpsi, partisi, pertukaran ion, eksklusi ukuran dan afinitas menurut sifat pembeda. Pertimbangkan HILIC untuk gula dan penyeleksi kiral untuk enansiomer. | 18.2 |
+| Retensi | Kurangi waktu penanda sebelum membandingkan retensi. Dari (18.2) dan (18.3), *k* 3,50 dan 4,00 memberi α = 1,143. Pada kondisi (18.4), kemiringan ln *k* terhadap 1/*T* ialah −Δ*H*°/*R*. | 18.3 |
+| Efisiensi | Gunakan *N* = 16(*t*R/*W*)² atau 5,54(*t*R/*W*½)² untuk puncak Gauss dan *H* = *L*/*N* menurut (18.5)–(18.7). Ekor dapat luput pada separuh tinggi. Periksa definisi asimetri dalam metode. | 18.4 |
+| Pelebaran | Dalam (18.8), *H* minimum saat *B*/*u* = *Cu*. Jumlahkan varians dalam satuan sama. Pada Contoh 18.10, kolom berbutir 1,7 µm memberi *N* hampir sama dalam 1/8,8 waktu semula dengan tekanan 8,5 kali. | 18.5 |
+| Resolusi | Persamaan (18.9) memakai dua lebar. Pendekatan (18.10) memakai lebar kedua dan membantu membandingkan pengaruh *N*, α dan *k*₂. Kapasitas pada (18.11) mengandaikan penempatan ideal. Kapasitas 59 belum menjamin 20 komponen terpisah. | 18.6 |
+| KLT | Bagi jarak pusat bercak dengan jarak depan pelarut menurut (18.12). Untuk memperkirakan komposisi, hubungkan *R*M dengan log fraksi mol melalui (18.13), lalu uji pada pelat lain. | 18.7 |
+| Kolom kilat | Perkirakan pusat elusi dari 1/*R*f dalam CV jika kedua sistem sebanding. Periksa fraksi sebelum digabung. Pada beban tinggi, kemiringan isoterm yang berubah dapat menimbulkan ekor atau pengedepanan. | 18.8 |
+| KG | Pilih injeksi sesuai massa yang diperlukan di kolom. Program suhu membantu elusi komponen yang tertahan kuat. Indeks Kováts (18.14) memakai log waktu terkoreksi pada suhu tetap. Sesuaikan detektor dengan analit. | 18.9 |
+| KCKT | Dalam model lokal, log *k* turun sebesar *S*Δφ ketika fraksi volume organik naik. Untuk asam yang cepat bertukar proton, timbang retensi tiap bentuk dengan fraksinya di fase gerak (18.15). Jeda gradien sama dengan volume tunda dibagi laju alir. | 18.10 |
+| Elektroforesis | Penanda netral mengikuti cairan. Kurangkan mobilitasnya dari mobilitas tampak menurut (18.16) untuk memperoleh mobilitas elektroforetik. Gel menyaring menurut ukuran, sedangkan misel bergerak dapat membedakan zat netral. | 18.11 |
+| Identitas dan kadar | Uji kecocokan retensi dengan selektivitas lain dan spektrum. Periksa garis dasar dan kalibrasi. Gunakan faktor respons relatif (18.17) sesuai definisinya. Pada Contoh 18.24, 90 % luas mewakili 78,3 % massa kedua komponen. Uji taksiran batas bawah dengan sampel berkadar rendah. | 18.12 |
 
-**Jawaban kuis cepat.** **18.1** (a) Karoten (hidrokarbon nonpolar) paling lemah terjerap pada kalsium karbonat, sehingga paling banyak waktunya di fase gerak. (b) Penjerap yang terlalu aktif atau asam dapat mengubah pigmen yang peka (misalnya klorofil kehilangan Mg²⁺), sehingga yang dipisahkan bukan lagi zat aslinya. **18.2** (a) Eksklusi ukuran. (b) Fase gerak menjadi lebih kuat, *k* turun, dan waktu retensi berkurang. **18.3** (a) *t*M dan *t*R sama-sama menjadi separuhnya; *k* tidak berubah. (b) Turunkan persen pelarut organik (tambah air). **18.4** (a) *W* = 4 × 10,0/√13 850 = 0,340 menit. (b) *W* = 4*t*R/√*N*, sehingga lebar sebanding dengan *t*R pada *N* yang sama. **18.5** (a) *u*opt = √(0,25/0,010) = 5,0 cm/s; *H*min = 0,10 + 2√(0,0025) = 0,20 cm. (b) Butiran kecil memperpendek jarak difusi (suku *C*) dan membuat aliran lebih seragam (suku *A*), tetapi tekanan yang diperlukan berbanding terbalik dengan kuadrat diameter butiran. **18.6** (a) *R*s ∝ √*L*: *L* = 10 × (1,5/1,0)² = 22,5 cm. (b) Faktor *k*/(1 + *k*) hanya 0,32; naikkan *k* dengan fase gerak yang lebih lemah. **18.7** (a) Bila garis awal tercelup, sampel larut ke dalam kolam pelarut dan tidak naik bersama fase gerak. (b) Naikkan kepolaran fase gerak, misalnya perbanyak etil asetat terhadap heksana. **18.8** (a) 1/0,50 = 2,0 dan 1/0,40 = 2,5 CV; selisih hanya 0,5 CV, jadi fase gerak sebaiknya dibuat lebih lemah. (b) Pelarut kuat membawa sampel turun sebagai pita lebar sebelum tertahan; sampel kering pada silika masuk sebagai pita tipis. **18.9** (a) Pada suhu awal yang rendah, zat bertitik didih tinggi hampir tidak bergerak dan terkumpul sempit di awal kolom; baru ketika suhu naik ia bergerak cepat, sehingga waktu untuk melebar singkat. (b) FID hampir tidak memberi sinyal untuk air karena air tidak terbakar; dipakai TCD. **18.10** (a) Pada C18, air yang polar tidak dapat mengeluarkan zat organik dari fase diam nonpolar; pada silika, air terjerap sangat kuat dan mengusir zat lain, sehingga ia pelarut paling kuat. (b) Glukosa hampir tidak menyerap UV di atas 200 nm; dipakai detektor indeks bias atau detektor lain. **18.11** (a) SDS memberi muatan negatif yang hampir sebanding dengan massa, sehingga perbandingan muatan/massa hampir sama dan gel memisahkan menurut ukuran. (b) Waktu migrasi menjadi 25/30 = 0,83 kali (250 s); *N* naik 1,2 kali. **18.12** (a) Respons UV bergantung pada daya serap setiap zat; pengotor yang menyerap lemah atau tidak menyerap tampak kecil atau tidak tampak. (b) Puncak itu tidak murni: ada zat lain yang keluar bersamaan.
+**Jawaban kuis cepat**
+
+**18.1** (a) Karoten menghabiskan bagian waktu lebih kecil pada penjerap sehingga lebih jauh terbawa pelarut. (b) Pigmen yang sukar dilepaskan dapat tertinggal di awal kolom. Bila pigmen berubah secara kimia, warna yang kita lihat bisa berasal dari hasil perubahan itu.
+
+**18.2** (a) Pada eksklusi ukuran, protein yang lebih besar menjangkau lebih sedikit pori sehingga keluar lebih dahulu dalam rentang pemisahan gel. (b) Pada C18, tambahan metanol biasanya memperkecil *k* zat netral. Jika *t*M tetap, *t*R berkurang.
+
+**18.3** (a) Pada kesetimbangan dan kondisi kolom tetap, kedua waktu menjadi separuh sehingga *k* tetap. (b) Coba kurangi fraksi organik agar analit lebih tertahan. Jika analit dapat terionisasi, perhatikan pula pH.
+
+**18.4** (a) *W* = 4 × 10,0/√13 850 = 0,340 menit. (b) Pada *N* sama, *W*/*t*R tetap. Waktu retensi dua kali berarti lebar waktu dua kali.
+
+**18.5** (a) *u*opt = √(0,25/0,010) = 5,0 cm/s dan *H*min = 0,10 + 2√(0,25 × 0,010) = 0,20 cm. (b) Pada pengemasan serupa, lintasan lebih seragam dan jarak difusi lebih pendek. Pada panjang, viskositas dan kecepatan tetap, tekanan naik sekitar (5/2)² = 6,25 kali.
+
+**18.6** (a) Jika hanya panjang yang berubah, *L* = 10 × (1,5/1,0)² = 22,5 cm. (b) Mulailah dengan memperbesar retensi. Faktor 0,48/1,48 baru 0,324 dan dapat menjadi 0,667 pada *k*₂ = 2. Periksa apakah α tetap menguntungkan.
+
+**18.7** (a) Bila garis awal terendam, sampel dapat larut ke cairan di dasar bejana dan hilang dari jalurnya. (b) Coba naikkan kekuatan eluen, misalnya dengan menambah etil asetat dalam heksana, lalu amati juga bercak tetangga.
+
+**18.8** (a) Taksiran 2,0 dan 2,5 CV hanya berselisih 0,5 CV. Eluen lebih lemah layak diuji jika selisihnya membesar tanpa menahan kedua zat terlalu lama. (b) Pemuatan kering membantu menjaga pita awal sempit. Pelarut kuat dalam volume besar dapat membawa sebagian sampel maju sebelum tertahan.
+
+**18.9** (a) Kenaikan suhu mengurangi retensi komponen akhir dan dapat mempersempit rentang waktu kedatangannya dibandingkan dengan elusi pada suhu rendah tetap. (b) Air hampir tidak menghasilkan respons ionisasi pada FID. TCD dapat digunakan jika air terpisah dan kontras konduktivitas termalnya memadai.
+
+**18.10** (a) Dalam fase terbalik, banyak zat hidrofobik sukar dibawa oleh air. Pada silika polar, air justru bersaing kuat menempati permukaan dan dapat mengubah aktivitas lapisan. (b) Glukosa tidak memiliki gugus penyerap yang kuat pada panjang gelombang UV yang lazim digunakan. Salah satu pilihan untuk kondisi isokratik ialah detektor indeks bias.
+
+**18.11** (a) SDS membuat muatan per massa hampir sama. Rantai yang lebih besar lebih terhambat oleh gel. (b) Jika mobilitas, suhu dan difusi tetap, waktu menjadi 25/30 kali atau 250 s untuk Contoh 18.21. Batas *N* naik 30/25 kali menjadi 500 000. Pemanasan dapat mengurangi keuntungan ini.
+
+**18.12** (a) Komponen yang menyerap lemah dapat menyumbang massa besar dengan luas kecil. Arah bias bergantung pada respons relatif. (b) Setelah memeriksa derau dan latar, curigai komponen yang keluar bersama. Uji dengan selektivitas lain sebelum memutuskan apakah puncak itu dapat dipakai untuk penetapan kadar.
 
 # Pertanyaan
 
 ## Subbab 18.1: Dari pita warna Tswett ke kromatografi modern
 
 1. Apa yang dimaksud dengan fase diam dan fase gerak? Berikan contoh dari kolom Tswett.
-2. Mengapa kromatografi dapat dianggap sebagai distribusi lawan arus Craig yang kontinu?
-3. Mengapa kecepatan linear, bukan laju alir volume, yang menentukan efisiensi kolom?
+2. Pada kolom, proses apa yang sepadan dengan pemindahan fase dari satu tabung Craig ke tabung berikutnya?
+3. Dua kolom mendapat aliran 1 mL/menit. Mengapa kita masih memerlukan diameter dan porositas untuk membandingkan kecepatan linear keduanya?
 
 ## Subbab 18.2: Menggolongkan kromatografi
 
 4. Jelaskan perbedaan kromatografi adsorpsi dan partisi.
-5. Mengapa sebagian besar KCKT memakai fase terbalik?
+5. Mengapa campuran air dan metanol memberi keleluasaan untuk mengatur retensi senyawa organik netral pada C18?
 6. Mekanisme apa yang terlibat ketika asam lemah dipisahkan pada C18 dengan fase gerak yang pH-nya diatur?
 7. Bagaimana kamu memilih antara KG, KCKT fase terbalik, HILIC, dan kromatografi ion untuk suatu analit baru? Susun pertanyaan berurutan.
 
@@ -41,10 +65,10 @@
 
 ## Subbab 18.4: Teori pelat
 
-12. Mengapa "pelat teoretis" adalah konsep perhitungan, bukan bagian fisik kolom?
+12. Bagaimana kita memperoleh jumlah pelat teoretis dari kromatogram meskipun di dalam kolom tidak ada sekat?
 13. Apa kelemahan teori pelat dalam menjelaskan pelebaran pita?
-14. Mengapa *N* yang dihitung dari lebar setengah tinggi melebih-lebihkan efisiensi untuk puncak berekor?
-15. Apa tujuan uji kesesuaian sistem yang dijalankan setiap hari?
+14. Mengapa pengukuran pada separuh tinggi dapat melewatkan pengaruh ekor terhadap efisiensi yang dilaporkan?
+15. Jika jumlah pelat memenuhi syarat tetapi asimetri melampaui batas metode, apa keputusanmu tentang kesesuaian sistem?
 
 ## Subbab 18.5: Pelebaran pita: persamaan van Deemter
 
@@ -55,28 +79,28 @@
 
 ## Subbab 18.6: Resolusi dan cara memperbaikinya
 
-20. Jelaskan arti *R*s = 1,0 dan *R*s = 1,5.
-21. Urutkan cara memperbaiki resolusi dari yang paling efektif ke yang paling mahal, dan beri alasannya.
+20. Untuk dua puncak Gauss sama lebar dan sama tinggi, kaitkan resolusi 1,0 dan 1,5 dengan jarak dari pusat ke titik tengah dalam satuan σ.
+21. Jika α = 1,02 dan *k*₂ = 4, apa yang akan kamu coba lebih dahulu untuk meningkatkan resolusi? Jelaskan keuntungan dan keterbatasan pilihanmu.
 22. Mengapa menaikkan *k* di atas sekitar 10 tidak lagi memperbaiki resolusi secara berarti?
-23. Mengapa jumlah puncak yang tampak pada kromatogram sampel rumit hampir selalu lebih kecil daripada jumlah komponen?
-24. Mengapa memperbesar *k* melewati sekitar 5–10 hampir tidak memperbaiki resolusi tetapi memperpanjang analisis?
+23. Mengapa 20 komponen acak dapat memberi jauh kurang dari 20 puncak pada kolom dengan kapasitas 59?
+24. Bagaimana taksiran resolusi berubah jika kita mengganti lebar rata-rata dengan lebar puncak kedua yang lebih besar? Jelaskan arah perubahannya.
 
 ## Subbab 18.7: Kromatografi kertas dan lapis tipis; nilai Rf
 
 25. Mengapa *R*f yang dikutip dari buku tidak dapat dipakai langsung untuk identifikasi?
-26. Sebutkan tiga cara mendeteksi bercak tidak berwarna pada KLT.
+26. Bedakan cara menampakkan bercak dengan pemadaman fluoresensi latar, fluoresensi zat itu sendiri dan pereaksi pembentuk warna.
 27. Apa kelebihan KLT dibandingkan KCKT untuk penyaringan banyak sampel?
-28. Bagaimana dua pelat KLT percobaan dapat menentukan komposisi fase gerak yang tepat?
+28. Mengapa kita masih memerlukan pelat ketiga setelah memperoleh persamaan garis dari dua percobaan?
 
 ## Subbab 18.8: Kromatografi kolom dan kilat
 
-29. Mengapa *R*f 0,25–0,35 di KLT dipilih untuk merencanakan kolom kilat?
-30. Apa akibat kelebihan muatan sampel pada kolom kilat?
+29. Jika produk memiliki *R*f 0,30, mengapa kita tetap perlu mengetahui *R*f pengotornya sebelum memilih eluen kolom kilat?
+30. Bagaimana kamu menguji apakah pelebaran pita berasal dari beban sampel yang terlalu besar?
 31. Jelaskan dengan isoterm Langmuir mengapa puncak kelebihan beban berbentuk segitiga dan maju.
 
 ## Subbab 18.9: Perkenalan kromatografi gas
 
-32. Mengapa indeks retensi Kovats lebih berguna daripada waktu retensi untuk pustaka?
+32. Mengapa kita perlu mencocokkan fase diam dan membedakan indeks Kováts isotermal dari indeks linear pada program suhu saat memakai pustaka?
 33. Bandingkan FID, TCD, dan ECD dalam kepekaan dan selektivitas.
 34. Apa tujuan derivatisasi pada KG?
 35. Kapan mode *split* lebih tepat daripada *splitless*, dan sebaliknya?
@@ -84,18 +108,18 @@
 ## Subbab 18.10: Perkenalan kromatografi cair kinerja tinggi
 
 36. Apa yang dimaksud elusi isokratik dan bergradien? Kapan masing-masing dipilih?
-37. Mengapa butiran yang lebih kecil memberi efisiensi lebih tinggi?
-38. Mengapa metode KCKT untuk asam lemah sebaiknya tidak bekerja pada pH dekat p*K*a?
+37. Pada tinggi pelat tereduksi yang sama, apa akibat memperkecil butiran terhadap efisiensi per satuan panjang dan tekanan pada kecepatan sama?
+38. Mengapa bekerja dekat p*K*a membantu menggeser puncak asam lemah tetapi menuntut pengendalian pH yang teliti?
 
 ## Subbab 18.11: Elektroforesis
 
 39. Apa yang menentukan mobilitas elektroforetik suatu ion?
-40. Mengapa elektroforesis kapiler dapat mencapai jumlah pelat jauh lebih besar daripada KCKT?
+40. Asumsi apa yang membuat taksiran jumlah pelat pada elektroforesis kapiler begitu tinggi? Sebutkan dua penyebab hasil nyata lebih rendah.
 41. Mengapa aliran elektroosmotik berbentuk sumbat datar, dan apa akibatnya bagi efisiensi?
 
 ## Subbab 18.12: Analisis kualitatif dan kuantitatif dari kromatogram
 
-42. Susun bukti identitas dari yang paling lemah ke yang paling kuat.
+42. Pada pelat jamu, apa tambahan informasi dari jalur campuran? Rancang uji lain yang lebih mampu membedakan dua senyawa yang kebetulan bergerak bersama.
 43. Mengapa baku internal memperbaiki ketelitian, dan kapan ia tidak dapat menolong?
 44. Mengapa normalisasi luas dengan detektor UV dapat memberi kemurnian terlalu tinggi maupun terlalu rendah?
 
@@ -109,89 +133,129 @@
 
 # Pembahasan soal terpilih
 
-**Soal {{retensi}}.** Dengan persamaan (18.2): *k*₁ = (7,20 − 1,50)/1,50 = 3,80; *k*₂ = (8,10 − 1,50)/1,50 = 4,40. Dengan persamaan (18.3): α = 4,40/3,80 = 1,158. *K* = *k* *V*M/*V*S: 3,80 × 6,0 = 22,8 dan 4,40 × 6,0 = 26,4.
+**Soal {{tm}}.** Dari diameter dalam 3,0 mm kita memperoleh jari-jari 0,150 cm. Panjang 100 mm setara dengan 10,0 cm. Tabung kosong memuat π × 0,150² × 10,0 = 0,707 cm³. Hanya 60 % volume ini yang tersedia bagi fase gerak, sehingga *V*M ≈ 0,424 mL.
 
-*Cara berpikir:* *t*M dikurangkan dulu, karena semua zat menghabiskan waktu *t*M di fase gerak; yang membedakan zat hanyalah waktu di fase diam. Menghitung α dari *t*R mentah (8,10/7,20 = 1,125) meremehkan selektivitas.
+Dengan laju 0,50 mL/menit, *t*M = 0,4241/0,50 ≈ 0,848 menit atau 50,89 s. Penanda menempuh 100 mm selama itu. Jadi *u* ≈ 1,96 mm/s. Pita dengan *k* = 4 memerlukan lima kali waktu penanda, sehingga kecepatannya 1,9649/5 ≈ **0,393 mm/s**.
 
-**Soal {{pelat}}.** Dengan persamaan (18.5): *N* = 16 × (9,80/0,42)² = 16 × 544,4 = 8711. Dengan persamaan (18.7): *H* = 25 000 mm/8711 = 2,87 mm.
+*Cara berpikir.* Cek dengan membagi 100 mm dengan 0,393 mm/s. Hasilnya sekitar 254 s, tepat lima kali waktu penanda. Jika justru mendapat kecepatan lebih besar daripada penanda, periksa kembali letak faktor 1 + *k*.
 
-*Cara berpikir:* *H* KG kapiler (milimeter) jauh lebih besar daripada KCKT (mikrometer), tetapi kolom KG ratusan kali lebih panjang. Membandingkan kolom berbeda jenis dengan *H* saja menyesatkan; yang menentukan pemisahan adalah *N*. Periksa juga satuan panjang: kesalahan meter–milimeter memberi *H* yang meleset seribu kali.
+**Soal {{retensi}}.** Dari 7,20 dan 8,10 menit, masing-masing 1,50 menit diperlukan untuk perjalanan bersama aliran. Waktu tambahannya 5,70 dan 6,60 menit. Membagi keduanya dengan 1,50 menit memberi *k*₁ = **3,80** dan *k*₂ = **4,40**. Maka α = 4,40/3,80 ≈ **1,158**.
 
-**Soal {{vandeemter}}.** *u*opt = √(0,25/0,010) = 5,0 cm/s; *H*min = 0,10 + 2√(0,25 × 0,010) = 0,20 cm. Dengan persamaan (18.8): *H*(10) = 0,10 + 0,025 + 0,10 = 0,225 cm; *H*(2,5) = 0,10 + 0,10 + 0,025 = 0,225 cm.
+Untuk kembali dari nisbah jumlah zat ke nisbah konsentrasi, kalikan *k* dengan *V*M/*V*S. Jadi *K*₁ = 3,80 × 6,0 = **22,8** dan *K*₂ = 4,40 × 6,0 = **26,4**.
 
-*Cara berpikir:* kebetulan yang menarik: pada dua kali dan setengah *u*opt, *H* sama. Itu karena *B*/*u* dan *Cu* bertukar besar ketika *u* dikalikan atau dibagi dengan faktor yang sama dari *u*opt. Tetapi pada 10 cm/s analisis selesai empat kali lebih cepat daripada pada 2,5 cm/s dengan *H* yang sama: alasan lain untuk bekerja di sisi kanan optimum.
+*Cara berpikir.* Fase diam volumenya hanya seperenam volume fase gerak. Jika jumlah zat di fase diam sudah 3,8 kali lebih besar, konsentrasinya tentu jauh lebih besar lagi. Ini membantu kita memilih antara mengalikan dan membagi dengan enam.
 
-**Soal {{resolusi}}.** Dengan persamaan (18.10): *R*s = (√8000/4) × (0,08/1,08) × (3,0/4,0) = 22,36 × 0,0741 × 0,750 = 1,24. *N* untuk 1,5: 16 × 1,5² × (1,08/0,08)² × (4,0/3,0)² = 11 664. Karena *N* ∝ *L*: *L* = 15 × 11 664/8000 = 21,9 ≈ 22 cm.
+**Soal {{suhu}}.** Ubah kedua suhu ke 298,15 dan 318,15 K. Ketika suhu naik, ln *k* berubah sebesar ln(5,2/9,5) ≈ −0,603, sedangkan 1/*T* berubah sebesar −2,108 × 10⁻⁴ K⁻¹. Kemiringannya sekitar 2858 K. Karena kemiringan sama dengan −Δ*H*°/*R*, kita memperoleh −2858 × 8,314 J/mol ≈ **−23,8 kJ/mol**.
 
-*Cara berpikir:* *R*s harus naik 1,5/1,24 = 1,21 kali, sehingga *N* harus naik 1,21² = 1,46 kali. Jalan pintas ini sering lebih cepat daripada menghitung ulang semuanya. Bandingkan dengan Otak-atik subbab 18.6: menaikkan α sedikit saja mungkin memberi hasil yang sama tanpa kolom baru.
+Untuk 35 °C, mulailah dari titik pertama. Perubahan ln *k* = 2858 × (1/308,15 − 1/298,15) ≈ −0,311. Dengan demikian *k* = 9,5 exp(−0,311) ≈ **6,96** atau **7,0**.
 
-**Soal {{rf}}.** Dengan persamaan (18.12): *R*f(A) = 2,1/7,5 = 0,28; *R*f(B) = 3,6/7,5 = 0,48. *k*(A) = 0,72/0,28 = 2,57; *k*(B) = 0,52/0,48 = 1,08. α = 2,57/1,08 = 2,37.
+*Cara berpikir.* Pada grafik terhadap kebalikan suhu, titik bersuhu lebih tinggi terletak di kiri. Ia juga lebih rendah. Garis yang naik ke kanan memberi entalpi negatif, sesuai dengan retensi yang melemah saat suhu dinaikkan.
 
-*Cara berpikir:* zat yang bergerak lebih sedikit (A) adalah yang lebih tertahan, sehingga *k*-nya lebih besar. α dihitung dengan zat yang lebih tertahan di pembilang agar α > 1.
+**Soal {{pelat}}.** Lebar 0,42 menit merupakan lebar alas, sehingga σ = 0,42/4 = 0,105 menit. Perbandingan 9,80/0,105 ≈ 93,33 menyatakan berapa simpangan baku yang termuat dalam waktu retensi. Kuadratnya memberi *N* ≈ **8711**.
 
-**Soal {{kovats}}.** *t*′R: dekana 8,20; X 10,50; undekana 13,60 menit. Dengan persamaan (18.14): *I* = 100 × [10 + (log 10,50 − log 8,20)/(log 13,60 − log 8,20)] = 100 × [10 + 0,1074/0,2197] = 1049.
+Untuk menyatakan tinggi pelat dalam mm, ubah 25 m menjadi 25 000 mm. Dengan membaginya dengan 8711, kita peroleh *H* ≈ **2,87 mm**.
 
-*Cara berpikir:* periksa dulu bahwa X keluar di antara kedua alkana, sehingga *I* harus di antara 1000 dan 1100. Memakai *t*R mentah, bukan *t*′R, memberi indeks yang salah karena *t*M ikut terhitung dalam skala logaritma.
+*Cara berpikir.* Perhatikan satuan di setiap langkah. Menit saling menghapus ketika *N* dihitung. Satuan panjang baru muncul kembali ketika panjang kolom dibagi dengan jumlah pelat.
 
-**Soal {{gradien}}.** Δφ = log (15/4)/4,5 = 0,574/4,5 = 0,128. Metanol = 50 % + 12,8 % ≈ 63 %.
+**Soal {{ekor}}.** Di separuh tinggi, nisbah waktu retensi terhadap lebar adalah 12,0/0,200 = 60. Jadi *N* = 5,54 × 60² = **19 944**. Di bagian bawah, sisi belakang mencapai 0,25 menit sementara sisi depan hanya 0,10 menit. Maka *A*s = 0,25/0,10 = **2,50**, melewati batas 2,0.
 
-*Cara berpikir:* aturan "10 % menurunkan *k* 2–3 kali" memberi perkiraan cepat: *k* harus turun 3,75 kali, sekitar 13 % lebih banyak pelarut. Hubungan log-linear hanya pendekatan; dalam praktik, dua atau tiga percobaan di sekitar nilai itu cukup.
+Lebar penuh pada 10 % tinggi adalah 0,10 + 0,25 = 0,35 menit. Dengan Foley–Dorsey, *N* ≈ 41,7 × (12,0/0,35)²/(2,50 + 1,25) ≈ **13 072**.
 
-**Soal {{ce}}.** Dengan persamaan (18.16): *t* = (40 × 50)/(3,0 × 10⁻⁴ × 20 000) = 2000/6,0 = 333 s. *N* = (3,0 × 10⁻⁴ × 20 000 × 40)/(2 × 8,0 × 10⁻⁶ × 50) = 240/(8,0 × 10⁻⁴) = 3,0 × 10⁵.
+*Cara berpikir.* Keputusan sudah dapat diambil segera setelah menghitung asimetri. Sistem gagal memenuhi syarat itu, berapa pun jumlah pelatnya. Selisih dua taksiran *N* membantu menunjukkan seberapa banyak bentuk bagian bawah puncak memengaruhi penilaian.
 
-*Cara berpikir:* dengan *E* = 20 000/50 = 400 V/cm dan *v* = μ*E* = 0,12 cm/s, 40 cm ditempuh dalam 333 s: cara kedua yang memeriksa yang pertama. *N* hanya bergantung pada μ*V* dan *D*, tidak pada lamanya; tegangan tinggi dan molekul yang berdifusi lambat (protein, DNA) memberi efisiensi terbesar.
+**Soal {{vandeemter}}.** Pada minimum, 0,25/*u* = 0,010*u*. Jadi *u*² = 25 cm²/s². Akar positifnya **5,0 cm/s**. Kedua suku yang bergantung pada kecepatan masing-masing bernilai 0,050 cm sehingga *H*min = 0,10 + 2 × 0,050 = **0,20 cm**.
 
-**Soal {{bakuinternal}}.** Dengan persamaan (18.17): *F* = (3150/5,0)/(4020/10,0) = 630/402 = 1,567. [kafein] = (2210/4100) × 10,0/1,567 = 3,44 µg/mL.
+Pada 10 cm/s kita memperoleh 0,10 + 0,025 + 0,10 = **0,225 cm**. Pada 2,5 cm/s hasilnya 0,10 + 0,10 + 0,025 = **0,225 cm**.
 
-*Cara berpikir:* perkirakan dulu: di baku, perbandingan luas 0,784 untuk perbandingan konsentrasi 0,50; di sampel, perbandingan luas 0,539, sedikit di atas dua pertiganya, jadi kafein sekitar 0,69 × 5,0 ≈ 3,4 µg/mL. Faktor respons yang jauh dari 1 tidak salah: kafein dan baku internalnya tidak wajib memberi respons yang sama, hanya respons yang tetap.
+*Cara berpikir.* Kecepatan pertama dua kali optimum, yang kedua separuh optimum. Karena saat optimum kedua suku sama, menggandakan dan membagi dua kecepatan saling menukar kedua sumbangan itu. Jarak kedua titik dari minimum pada sumbu kecepatan biasa tetap berbeda.
 
-**Soal {{tm}}.** *V*M = π × (0,15 cm)² × 10,0 cm × 0,60 = 0,424 mL; *t*M = 0,424/0,50 = 0,85 menit; *u* = 100 mm/(0,85 × 60 s) = 1,96 mm/s. Pita dengan *k* = 4 bergerak dengan 1,96/5 = 0,39 mm/s.
+**Soal {{butir}}.** Gunakan *D*m = 1000 µm²/s. Untuk butir 3,0 µm, *H* = 6,0 µm sehingga *N* = 100 000/6 ≈ **16 667**. Pada ν = 3, *u* = 3 × 1000/3 = 1000 µm/s atau 1,0 mm/s. Penanda memerlukan 100 s untuk melewati 100 mm.
 
-*Cara berpikir:* volume fase gerak di kolom bukan volume tabung, tetapi ruang kosongnya. Dari *V*M dan laju alir, *t*M dapat diperiksa tanpa suntikan; dari *u* dan *k*, kecepatan setiap pita dapat dihitung. Kolom 3,0 mm dengan 0,5 mL/menit memberi *u* yang mirip kolom 4,6 mm dengan sekitar 1,2 mL/menit.
+Untuk butir 5,0 µm, *H* = 10 µm sehingga *N* = 150 000/10 = **15 000**. Kecepatan 3 × 1000/5 = 600 µm/s atau 0,60 mm/s memberi waktu 150/0,60 = 250 s. Nisbah waktu kolom pertama terhadap kedua ialah **0,40**. Nisbah tekanannya (100/150) × (1,0/0,60) × (5/3)² ≈ **3,09**.
 
-**Soal {{suhu}}.** ln(5,2/9,5) = −0,603; 1/318,15 − 1/298,15 = −2,11 × 10⁻⁴ K⁻¹. Δ*H*° = 8,314 × (−0,603)/(2,11 × 10⁻⁴) = −23,8 kJ/mol. Pada 35 °C: (Δ*H*°/*R*)(1/298,15 − 1/308,15) = −0,311, sehingga *k* = 9,5 × e⁻⁰·³¹¹ = 7,0.
+*Cara berpikir.* Kolom pertama lebih pendek sehingga satu faktor menurunkan tekanan. Dua faktor lain menaikkannya karena aliran lebih cepat dan celah lebih sempit. Menggunakan kuadrat perbandingan diameter saja akan melewatkan dua perubahan kondisi kerja.
 
-*Cara berpikir:* periksa tanda dulu: *k* turun ketika suhu naik, jadi perpindahan ke fase diam eksotermik dan Δ*H*° harus negatif. Nilai di 35 °C juga harus di antara 5,2 dan 9,5, dekat rata-rata geometriknya (7,0).
+**Soal {{resolusi}}.** Untuk *k*₂ = 3, faktor retensi 3/4. Untuk α = 1,08, faktor selektivitas 0,08/1,08. Hasil kali keduanya tepat 1/18. Maka (18.10) menjadi *R*s ≈ √*N*/72. Pada 8000 pelat, *R*s ≈ **1,24**.
 
-**Soal {{ekor}}.** *N* = 5,54 × (12,0/0,200)² = 19 900. *A*s = 0,25/0,10 = 2,50. *W*₀,₁ = 0,35 menit; *N*FD = 41,7 × (12,0/0,35)²/(2,50 + 1,25) = 13 100. *A*s melewati 2,0, jadi sistem tidak memenuhi syarat walaupun *N* tampak besar.
+Untuk mencapai 1,5 diperlukan √*N* ≈ 72 × 1,5 = 108, atau **11 664 pelat**. Pada *H* tetap, panjangnya 15 × 11 664/8000 = **21,87 cm**, sekitar 22 cm.
 
-*Cara berpikir:* angka *N* yang besar dari *W*½ menipu karena tidak melihat ekor; rumus yang memakai lebar pada 10 % tinggi menurunkannya sepertiga. Kegagalan uji kesesuaian di sini adalah sinyal untuk memeriksa kolom (silanol, rongga di ujung kolom) atau pH fase gerak, bukan untuk mengubah batasnya.
+*Cara berpikir.* Kenaikan resolusi sekitar 21 % memerlukan tambahan panjang sekitar 46 %. Periksa kemampuan pompa sebelum memilih kolom lebih panjang, karena pada kecepatan tetap tekanan dan waktu juga naik kira-kira 46 %.
 
-**Soal {{butir}}.** Butiran 3 µm: *H* = 6 µm, *N* = 100 000/6 = 16 700; *u*opt = 3 × 1,0 × 10⁻⁵/3,0 × 10⁻⁴ = 0,10 cm/s, *t*M = 100 s. Butiran 5 µm: *H* = 10 µm, *N* = 15 000; *u*opt = 0,060 cm/s, *t*M = 250 s. *t*M berbanding 0,40. Tekanan berbanding (100/150)(5/3)(5/3)² = 3,1.
+**Soal {{mahal}}.** Karena *k*₂ = 4, faktor retensi sudah 4/5. Kesulitannya ada pada faktor selektivitas yang hanya 0,03/1,03. Dari (18.10), √*N* ≈ 4 × 1,5 × (1,03/0,03) × (5/4) = 257,5. Kuadratnya **66 306,25**. Jika diminta banyaknya pelat bulat yang sekurang-kurangnya memenuhi taksiran, gunakan **66 307**. Dengan *H* = 8 µm, panjangnya sekitar 530 450 µm atau **53,0 cm**.
 
-*Cara berpikir:* tiga faktor tekanan (panjang, kecepatan, kuadrat butiran) dikalikan; dua di antaranya berlawanan arah dengan panjang yang lebih pendek. Kolom butiran 3 µm memberi pelat sedikit lebih banyak dalam 40 % waktu dengan tiga kali tekanan, kompromi yang membuat butiran 3 µm populer di alat KCKT biasa.
+Pada α = 1,10, hanya faktor selektivitas yang kita ubah. Kini √*N* ≈ 6 × 11 × 5/4 = 82,5 dan *N* ≈ **6806,25**. Pada *H* yang sama, panjangnya sekitar **5,45 cm**.
 
-**Soal {{mahal}}.** [α/(α − 1)]² = (1,03/0,03)² = 1179; *N* = 16 × 2,25 × 1179 × (5/4)² = 66 300; *L* = 66 300 × 8 µm = 53 cm.
+*Cara berpikir.* Peningkatan α yang tampak kecil menurunkan kebutuhan panjang hampir sepuluh kali. Sebelum menyambung beberapa kolom, coba pelarut atau fase diam lain dan ukur lagi retensi kedua zat. Ketelitian sampai pecahan pelat hanya kita pertahankan untuk memeriksa hitungan.
 
-*Cara berpikir:* α = 1,03 hampir tidak dapat dipisahkan dengan kekuatan kolom saja; kolom 53 cm dengan butiran kecil memerlukan tekanan yang mustahil pada KCKT biasa. Jalan yang benar adalah mengubah fase diam, pelarut organik, pH, atau suhu agar α naik; dengan α = 1,10, cukup sekitar 7700 pelat.
+**Soal {{kapasitas}}.** Batas atas waktu dibagi batas bawah memberi 15 sehingga *n*c ≈ 1 + (√25 000/4) ln 15 = **108,05**. Dengan 30 komponen, *m*/*n*c ≈ 0,278. Peluang ruang kosong pada satu sisi sekitar exp(−0,278) = 0,758. Kita mengharapkan 30 × 0,758 ≈ **23 kelompok** yang tampak.
 
-**Soal {{kapasitas}}.** *n*c = 1 + (√25 000/4) × ln 15 = 1 + 39,5 × 2,71 = 108. Puncak tunggal ≈ 30 e^(−60/108) = 17; puncak tampak ≈ 30 e^(−30/108) = 23.
+Untuk puncak tunggal kita memerlukan ruang di kedua sisi. Peluangnya sekitar 0,758² = 0,575. Maka ada sekitar 30 × 0,575 ≈ **17 puncak tunggal**.
 
-*Cara berpikir:* kapasitas 108 untuk 30 komponen tampak berlimpah, tetapi komponen tidak mengatur diri dengan rapi. Hampir separuh komponen tetap berbagi puncak dengan tetangganya. Satu-satunya cara untuk sungguh yakin adalah dimensi kedua atau detektor yang membedakan zat di dalam satu puncak (spektrum).
+*Cara berpikir.* Ketujuh belas puncak tunggal sudah termasuk dalam 23 kelompok. Jadi sekitar 13 komponen lain berbagi enam kelompok. Angka ini hanya gambaran rata-rata model acak dengan pengaruh kedua ujung rentang diabaikan.
 
-**Soal {{soczewinski}}.** *R*M(0,12) = 0,865; *R*M(0,40) = 0,176. *n* = (0,865 − 0,176)/(log 0,30 − log 0,15) = 0,689/0,301 = 2,29; *a* = 0,865 + 2,29 × log 0,15 = −1,02. *R*M(0,25) = 0,477; log *X* = (−1,02 − 0,477)/2,29 = −0,654; *X* = 0,22.
+**Soal {{rf}}.** Dari garis awal yang sama, A menempuh 2,1/7,5 = **0,28** bagian perjalanan pelarut dan B menempuh 3,6/7,5 = **0,48**. Dengan *k* ≈ 1/*R*f − 1 kita memperoleh *k*(A) ≈ **2,57** dan *k*(B) ≈ **1,08**.
 
-*Cara berpikir:* *n* = 2,29 lebih besar daripada contoh di teks, artinya zat ini menempati lebih banyak tempat di permukaan silika dan lebih peka terhadap komposisi; menambah metanol sedikit saja menggeser *R*f banyak. Perkiraan kasar: *R*f 0,25 di antara 0,12 dan 0,40, sehingga *X* di antara 0,15 dan 0,30.
+A bergerak lebih pendek sehingga lebih tertahan. Dengan menempatkan *k*(A) di pembilang dan memakai nilai sebelum pembulatan, kita memperoleh α ≈ **2,37**.
 
-**Soal {{split}}.** Yang disuntikkan 2,0 × 10⁻³ mL × 250 µg/mL = 0,50 µg = 500 ng; masuk kolom 500/101 = 4,95 ng. Konsentrasi terendah: 0,5 ng × 101/(2,0 × 10⁻³ mL) = 25 µg/mL (dengan ng/µg = 10⁻³).
+*Cara berpikir.* Jika kita langsung membagi 0,48 dengan 0,28, yang diperoleh ialah nisbah jarak. Untuk mengukur selektivitas, ubah dahulu kedua jarak relatif menjadi taksiran retensi. Di sinilah pengurangan satu pada rumus *k* berperan.
 
-*Cara berpikir:* perbandingan *split* adalah faktor pengenceran yang harus dimasukkan ke batas deteksi. Untuk analit di bawah 25 µg/mL, mode *splitless* atau pemekatan ekstrak diperlukan.
+**Soal {{soczewinski}}.** Untuk *R*f = 0,12 kita peroleh *R*M = log(0,88/0,12) = 0,8653. Untuk 0,40 hasilnya log(0,60/0,40) = 0,1761. Ketika fraksi mol naik dua kali, log *X* bertambah log 2. Jadi *n* = (0,8653 − 0,1761)/log 2 ≈ **2,29**.
 
-**Soal {{ph}}.** α_HA = 1/(1 + 10^(pH − 4,8)): 0,984; 0,500; 0,0594. *k* = 12α + 0,5(1 − α): 11,8; 6,25; 1,18.
+Pada sasaran 0,25, *R*M = log 3 = 0,4771. Gunakan titik pertama sebagai acuan sehingga log(*X*/0,15) = (0,8653 − 0,4771)/2,29 ≈ 0,1695. Dengan mengambil antilogaritma kita memperoleh *X* ≈ **0,222**.
 
-*Cara berpikir:* di p*K*a, kurva *k* terhadap pH paling curam, sehingga kesalahan pH kecil menggeser waktu retensi banyak. Pada pH 3,0, analit hampir seluruhnya HA dan *k* hampir tidak berubah walaupun pH bergeser 0,1–0,2.
+*Cara berpikir.* Hasilnya terletak antara 0,15 dan 0,30. Menggunakan selisih terhadap titik pertama menghindarkan kita dari pembulatan intersep. Untuk menyiapkan eluen, ingat bahwa 0,222 menyatakan fraksi mol metanol.
 
-**Soal {{eof}}.** μ = *L*d*L*t/(*tV*) = 2000/(*t* × 20 000) dengan *t* dalam s. Penanda netral (216 s): μeo = 4,63 × 10⁻⁴. A (144 s): μapp = 6,94 × 10⁻⁴, μep = +2,31 × 10⁻⁴ (kation). B (450 s): μapp = 2,22 × 10⁻⁴, μep = −2,41 × 10⁻⁴ (anion); satuan cm² V⁻¹ s⁻¹.
+**Soal {{kovats}}.** Dekana dan undekana menandai indeks 1000 dan 1100. Setelah waktu penanda 1,00 menit dikurangkan, urutan waktu terkoreksinya adalah 8,20 menit untuk dekana, 10,50 menit untuk X dan 13,60 menit untuk undekana.
 
-*Cara berpikir:* ion yang datang sebelum penanda netral bergerak searah aliran (kation); ion yang datang sesudahnya bergerak melawan aliran (anion) tetapi tetap terbawa. Tanda muatan dapat dibaca dari urutan keluar saja, sebelum menghitung apa pun.
+Bagian selang logaritmik yang ditempuh X ialah log(10,50/8,20)/log(13,60/8,20) ≈ 0,4887. Tambahkan 48,87 ke 1000 untuk memperoleh **1049** setelah pembulatan.
 
-**Soal {{normal}}.** Massa relatif = luas/faktor respons: 60,0/1,0 = 60,0; 30,0/1,8 = 16,7; 10,0/0,5 = 20,0; jumlah 96,7. Persen massa: 62,1 %, 17,2 %, 20,7 %.
+*Cara berpikir.* Rata-rata geometrik kedua waktu pembatas sekitar 10,56 menit. Karena 10,50 sedikit di bawahnya, indeks X harus sedikit di bawah 1050. Cek ini berlaku untuk interpolasi logaritmik pada suhu tetap.
 
-*Cara berpikir:* komponen kedua tampak 30 % karena detektor sangat peka terhadapnya, dan komponen ketiga tampak hanya 10 % karena detektor kurang peka. Normalisasi luas hanya sah bila faktor respons semua komponen sama; bila tidak, setiap luas harus dibagi faktornya sebelum dijumlahkan.
+**Soal {{split}}.** Satu µg/mL setara dengan satu ng/µL. Karena itu 2,0 µL larutan berkadar 250 µg/mL membawa 500 ng ke injektor. Untuk setiap satu bagian ke kolom ada 100 bagian ke pembuangan, sehingga massa di kolom 500/101 ≈ **4,95 ng**.
+
+Sekarang balik arah hitungannya. Agar 0,50 ng mencapai kolom, injektor harus menerima 101 × 0,50 = 50,5 ng. Dalam 2,0 µL, konsentrasi yang bersesuaian adalah **25,25 ng/µL** atau **25,25 µg/mL** sebelum pembulatan.
+
+*Cara berpikir.* Kadar ambang sekitar sepersepuluh kadar awal, sesuai dengan perbandingan 0,50 terhadap 4,95 ng. Kita baru menghitung ambang deteksi ideal. Untuk menetapkan batas kuantitasi diperlukan data kinerja pada kadar rendah.
+
+**Soal {{gradien}}.** Dalam dua percobaan isokratik, selisih log *k* menghilangkan intersep. Jadi 4,5Δφ = log 15 − log 4 = log 3,75 = 0,5740. Maka Δφ = 0,5740/4,5 = 0,1276.
+
+Fraksi metanol awal 0,5000 perlu dinaikkan menjadi 0,6276 atau sekitar **62,8 % berdasarkan volume**. Untuk uji berikutnya kita dapat mencoba 63 %.
+
+*Cara berpikir.* Perubahan 0,1276 berarti menambah 12,76 poin persentase pada angka 50. Sebagai cek, masukkan kembali selisih itu ke persamaan. Nilai *k* akhir mendekati 15/3,75 = 4 seperti yang diinginkan.
+
+**Soal {{ph}}.** Dari kedua batas retensi, *k* = 0,5 + 11,5$\alpha_{\mathrm{HA}}$. Pada pH 3,0, nisbah [A⁻]/[HA] = $10^{-1{,}8}$ ≈ 0,01585. Maka $\alpha_{\mathrm{HA}}$ ≈ 0,9844 dan *k* ≈ **11,82**. Pada pH 4,8 bobotnya sama sehingga *k* = **6,25**. Pada pH 6,0, $\alpha_{\mathrm{HA}}$ = 1/(1 + $10^{1{,}2}$) ≈ 0,05935 sehingga *k* ≈ **1,18**.
+
+Jika setiap pH dinaikkan 0,01, penurunan *k* masing-masing sekitar 0,0041, 0,0662 dan 0,0146. Perubahan terkecil terjadi pada **pH 3,0**.
+
+*Cara berpikir.* Pilihan pH 3,0 menjaga posisi puncak lebih stabil terhadap perubahan kecil pH. Namun *k* hampir 12 berarti waktu tunggu cukup panjang. Bila perlu mempercepat elusi, coba ubah kadar organik sambil memeriksa kembali pemisahan dan pH.
+
+**Soal {{ce}}.** Beda potensial 20 000 V bekerja sepanjang 50 cm, sehingga medan 400 V/cm. Kecepatan pusat pita = 3,0 × 10⁻⁴ × 400 = 0,120 cm/s. Detektor berjarak 40 cm, jadi *t* = 40/0,120 ≈ **333 s** atau 5,56 menit.
+
+Selama itu varians posisi = 2 × 8,0 × 10⁻⁶ × 333,33 ≈ 0,00533 cm². Membagi kuadrat jarak tempuh dengan varians memberi *N* = 40²/0,005333… = **3,0 × 10⁵**.
+
+*Cara berpikir.* Bayangkan detektor dipindahkan lebih dekat ke titik suntik tanpa memotong kapiler. Medan tetap karena jarak antarelektrode tetap. Yang berkurang ialah jarak yang harus ditempuh pita untuk diamati.
+
+**Soal {{eof}}.** Untuk kapiler ini *L*d × *L*t/*V* = 40 × 50/20 000 = 0,100 cm²/V. Bagi angka tersebut dengan waktu dalam sekon untuk memperoleh mobilitas dalam cm² V⁻¹ s⁻¹. Penanda memerlukan 216 s, jadi μeo = 0,100/216 = **4,63 × 10⁻⁴**.
+
+A memerlukan 144 s. Setelah gerak cairan dikurangkan, μep(A) = 0,100/144 − 0,100/216 = **+2,31 × 10⁻⁴**. Untuk B yang memerlukan 450 s, μep(B) = 0,100/450 − 0,100/216 = **−2,41 × 10⁻⁴**. Jadi A kation dan B anion.
+
+*Cara berpikir.* B tetap mencapai katode karena besar mobilitasnya melawan aliran lebih kecil daripada mobilitas aliran. Cek dengan menjumlahkan kembali 4,63 dan −2,41. Hasil positif 2,22 dalam satuan 10⁻⁴ cm² V⁻¹ s⁻¹ sesuai dengan arah kedatangannya.
+
+**Soal {{bakuinternal}}.** Dalam larutan baku, setiap µg/mL kafein menyumbang 3150/5,0 = 630 satuan luas. Untuk baku internal, nilainya 4020/10,0 = 402. Jadi *F* = 630/402 ≈ **1,567**.
+
+Dalam sampel, nisbah luas 2210/4100 ≈ 0,5390. Nisbah konsentrasi hanya 0,5390/1,567 ≈ 0,344 karena respons kafein lebih besar. Mengalikan dengan kadar baku internal 10,0 µg/mL memberi **3,44 µg/mL** kafein dalam larutan akhir.
+
+*Cara berpikir.* Bila kita mengabaikan perbedaan respons, hasilnya 5,39 µg/mL. Karena setiap satuan konsentrasi kafein menghasilkan luas lebih besar, koreksi harus menurunkan hasil itu. Ini cara cepat memeriksa apakah *F* digunakan pada sisi yang benar.
+
+**Soal {{normal}}.** Gunakan 100 satuan luas. Setelah dibagi respons relatifnya, massa relatif ketiga komponen berturut-turut 60/1,0 = 60, 30/1,8 ≈ 16,67 dan 10/0,5 = 20. Jumlah massa relatif kini 96,67.
+
+Dengan membagi masing-masing massa relatif dengan jumlah itu lalu mengalikannya dengan 100 %, kita memperoleh **62,1 %, 17,2 % dan 20,7 %**. Jumlahnya 100,0 %.
+
+*Cara berpikir.* Komponen ketiga memberi puncak terkecil tetapi massanya melebihi komponen kedua. Coba kalikan kembali setiap massa relatif dengan faktor responsnya. Kita memperoleh luas 60, 30 dan 10 seperti pada kromatogram awal.
 
 # Bacaan lanjut
 
-- D. C. Harris dan C. A. Lucy, *Quantitative Chemical Analysis*, edisi ke-9 atau ke-10, W. H. Freeman. Dasar kromatografi, KG, KCKT, dan elektroforesis kapiler.
+- D. C. Harris dan C. A. Lucy, *Quantitative Chemical Analysis*, edisi ke-10, W. H. Freeman. Dasar kromatografi, KG, KCKT dan elektroforesis kapiler.
 - D. A. Skoog, F. J. Holler, dan S. R. Crouch, *Principles of Instrumental Analysis*, edisi ke-7, Cengage. Teori kromatografi dan instrumen.
 - J. M. Miller, *Chromatography: Concepts and Contrasts*, edisi ke-2, Wiley, 2005. Teori pelat dan teori laju yang dijelaskan dari dasar.
 - L. R. Snyder, J. J. Kirkland, dan J. W. Dolan, *Introduction to Modern Liquid Chromatography*, edisi ke-3, Wiley, 2010. Pengembangan metode KCKT dan persamaan resolusi.

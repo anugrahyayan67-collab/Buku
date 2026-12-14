@@ -1,8 +1,8 @@
 ## 7.3 Endapan koloid: koagulasi, peptisasi, pencernaan
 
-Contoh 7.3 memberi kabar yang kurang menyenangkan: untuk AgCl dan terlebih lagi untuk oksida logam terhidrat, kita tidak dapat menghindari partikel koloid. Partikel koloid berukuran sekitar 1 nm sampai 1 µm, terlalu kecil untuk tertahan kertas saring dan terlalu ringan untuk mengendap karena gravitasi; gerak Brown menjaganya tetap melayang. Jika demikian, bagaimana AgCl dapat menjadi salah satu endapan gravimetri yang paling akurat?
+Ketika AgNO₃ ditambahkan ke larutan klorida, cairan yang semula jernih tampak putih keruh. AgCl sudah terbentuk, tetapi sebagian partikelnya begitu kecil sehingga tetap melayang dan dapat lolos melalui pori kertas saring. Partikel berukuran sekitar 1 nm sampai 1 µm ini membentuk dispersi **koloid**.
 
-Jawabannya: partikel koloid itu tidak perlu dibuat besar satu per satu. Cukup dibuat **saling melekat** menjadi gumpalan yang besar. Untuk memahami kapan partikel mau melekat, kita perlu tahu mengapa mereka biasanya saling menolak.
+Coba ikuti dua partikel AgCl yang bertumbukan. Jika keduanya saling menjauh lagi, cairan tetap keruh. Jika keduanya melekat, tumbukan berikutnya dapat menambah anggota gumpalan sampai ukurannya cukup besar untuk disaring. Proses penggumpalan ini disebut **koagulasi**. Untuk memahami apa yang menghalanginya, kita perlu melihat ion di permukaan AgCl.
 
 ### Lapisan listrik ganda
 
@@ -14,7 +14,7 @@ Pemikiran ini langsung meramalkan beberapa hal:
 
 - Muatan partikel bergantung pada ion kisi mana yang berlebih. Bila Cl⁻ berlebih, AgCl menyerap Cl⁻ dan bermuatan negatif dengan ion lawan Na⁺ (atau H⁺). **Tepat di titik ekuivalen**, ketika tidak ada ion kisi yang berlebih, partikel hampir tidak bermuatan dan menggumpal paling mudah. Gejala ini akan kita manfaatkan lagi dalam indikator adsorpsi (metode Fajans, Bab 10).
 - Penambahan elektrolit memampatkan lapisan ion lawan: ion lawan yang diperlukan untuk menetralkan muatan partikel kini tersedia dalam volume larutan yang lebih kecil di dekat permukaan. Partikel dapat saling mendekat sampai jarak yang cukup untuk melekat. Inilah **koagulasi** (penggumpalan) oleh elektrolit.
-- Pemanasan mengurangi jumlah ion yang teradsorpsi (adsorpsi bersifat eksotermik) dan memberi partikel energi kinetik untuk menembus penghalang tolakan. Pengadukan memperbanyak tumbukan.
+- Pengadukan memperbanyak pertemuan antarpartikel. Pemanasan dapat membantu partikel mengatasi tolakan listrik dan, pada sistem tertentu, mengurangi adsorpsi ion di permukaan.
 
 Karena itu, AgCl gravimetri diendapkan dari larutan yang **diasamkan dengan HNO₃** (elektrolit untuk koagulasi, sekaligus mencegah pengendapan perak karbonat atau oksida), dengan perak sedikit berlebih, lalu dipanaskan dan diaduk. Partikel koloid menggumpal menjadi massa seperti dadih yang mudah disaring. Gumpalan itu tetap tersusun atas partikel kecil dan menyimpan banyak air, tetapi ukurannya cukup besar untuk tertahan krus kaca masir.
 
@@ -23,20 +23,28 @@ Karena itu, AgCl gravimetri diendapkan dari larutan yang **diasamkan dengan HNO�
 
 Andaikan AgCl (massa jenis 5,56 g/cm³, jarak antarion dalam kisi 0,2775 nm, sisi sel satuan 0,5549 nm) mengendap sebagai kubus kecil berukuran sama. Hitung luas permukaan per gram untuk kubus dengan sisi 10 nm, 100 nm, 1 µm, dan 10 µm. Untuk kubus 10 nm, berapa bagian ion yang berada di permukaan? Jika setiap ion Ag⁺ di permukaan menyerap satu Cl⁻ dan satu Na⁺ ikut sebagai ion lawan, berapa massa NaCl yang terbawa per gram AgCl?
 
-**Perkiraan.** Luas per gram kubus dengan sisi *a* adalah 6*a*²/(ρ*a*³) = 6/(ρ*a*). Untuk *a* = 10 nm = 10⁻⁶ cm: 6/(5,56 × 10⁻⁶) ≈ 10⁶ cm²/g, sekitar 100 m²/g, seluas setengah lapangan voli dalam satu gram.
+**Perkiraan.** Bayangkan satu kubus dipotong menjadi delapan kubus kecil. Massa totalnya tetap. Setiap kubus baru memiliki seperempat luas permukaan semula, sehingga luas gabungannya menjadi dua kali lipat. Setiap kali panjang sisi diperkecil sepuluh kali, luas permukaan per gram bertambah sepuluh kali.
 
-**Penyelesaian.**
+**Penyelesaian.** Enam sisi kubus memberi luas $6a^2$. Massanya sama dengan massa jenis dikalikan volume, yaitu $\rho a^3$. Untuk mendapat luas per gram, kita bagi kedua besaran itu.
+
+$$\frac{A}{m}=\frac{6a^2}{\rho a^3}=\frac{6}{\rho a}.$$
+
+Karena massa jenis dinyatakan dalam g/cm³, kita ubah 10 nm menjadi 10⁻⁶ cm. Hasil bagi 6 dengan (5,56 × 10⁻⁶) adalah 1,08 × 10⁶ cm²/g. Setiap meter persegi memuat 10⁴ cm², jadi luasnya 108 m²/g.
 
 | Sisi kubus | Luas (m²/g) | Bagian ion di permukaan | NaCl terbawa (g per g AgCl) |
 |---|---|---|---|
-| 10 nm | 108 | 16,7 % | 0,068 (6,8 %) |
-| 100 nm | 10,8 | 1,67 % | 0,0068 (0,68 %) |
-| 1 µm | 1,08 | 0,17 % | 0,00068 (0,068 %) |
-| 10 µm | 0,108 | 0,017 % | 0,000068 (0,0068 %) |
+| 10 nm | 108 | 15,76 % | 0,0643 |
+| 100 nm | 10,8 | 1,66 % | 0,00676 |
+| 1 µm | 1,08 | 0,167 % | 0,000679 |
+| 10 µm | 0,108 | 0,0167 % | 0,0000680 |
 
-Untuk kubus 10 nm: sepanjang satu sisi ada 10/0,2775 ≈ 36 ion, sehingga kubus berisi sekitar 36³ ≈ 46 700 ion, dan lapisan terluarnya sekitar 6 × 36² ≈ 7 800 ion, yaitu 16,7 %. (Cara yang setara: setiap muka kubus berisi 4 ion per luas *a*₀², dibandingkan 8 ion per volume *a*₀³ di dalamnya.) Satu gram AgCl berisi 1/143,32 = 6,98 × 10⁻³ mol AgCl atau 1,40 × 10⁻² mol ion; 16,7 % di permukaan, separuhnya Ag⁺: 1,16 × 10⁻³ mol tempat adsorpsi, atau 1,16 × 10⁻³ × 58,44 = 0,068 g NaCl.
+Untuk menghitung ion di permukaan, bayangkan satu lapis ion terluar dikupas dari keenam sisi. Sepanjang satu rusuk semula ada sekitar 10/0,2775 ≈ 36 posisi ion. Sesudah kedua ujungnya dikupas, tinggal 34. Dari 36³ posisi semula, sebanyak 34³ berada di bagian dalam. Dengan menghitung dari dalam, kita terhindar dari menghitung ion di rusuk dan sudut beberapa kali.
 
-**Memahami hasil.** Untuk partikel koloid 10 nm, bila setiap ion permukaan bekerja, pengotor yang terbawa mencapai beberapa persen, jauh melampaui batas gravimetri. Dua hal menyelamatkan kita. Pertama, gumpalan hasil koagulasi menutupi sebagian besar permukaan partikel dari larutan. Kedua, ion lawan dapat **ditukar** dengan pencucian: Na⁺ diganti H⁺ dari asam nitrat encer, yang kemudian menguap sebagai HNO₃ ketika endapan dikeringkan. Hasil terpenting tabel ini adalah kolom pertama: luas berbanding terbalik dengan ukuran partikel. Partikel seratus kali lebih besar membawa pengotor permukaan seratus kali lebih sedikit. Inilah alasan kuantitatif di balik semua usaha membuat partikel besar.
+$$f_\text{permukaan}=1-\left(\frac{n-2}{n}\right)^3=1-\left(\frac{34}{36}\right)^3=0{,}1576.$$
+
+Dalam model ini, fraksi Ag⁺ yang berada di permukaan juga 0,1576. Setiap mol AgCl membawa 0,1576 mol NaCl jika semua tempat yang disebutkan dalam soal terisi. Per gram AgCl, massanya menjadi 0,1576 × 58,44/143,318 = **0,0643 g NaCl**.
+
+**Memahami hasil.** Angka 64 mg per gram menggambarkan keadaan ketika semua tempat terisi. Banyaknya ion yang benar-benar melekat bergantung pada komposisi larutan. Pendekatan enam bidang datar, $6/n$, memberi 16,7 % untuk kubus terkecil. Selisihnya dengan 15,76 % menunjukkan pengaruh rusuk dan sudut yang makin kecil pada kristal besar.
 :::
 
 ### Peptisasi: ketika mencuci justru merusak
@@ -58,7 +66,7 @@ $$c_\text{kritis} \propto \frac{1}{z^6}$$
 
 Perbandingan untuk ion bermuatan 1, 2, dan 3 menjadi 1 : 1/2⁶ : 1/3⁶ = 1 : 1/64 : 1/729. Coba bandingkan dengan data klasik untuk sol arsen(III) sulfida yang bermuatan negatif (sehingga ion lawannya kation): konsentrasi koagulasi KCl 49,5 mM, BaCl₂ 0,691 mM, dan AlCl₃ 0,093 mM. Perbandingannya 49,5/0,691 = 72 (teori 64) dan 49,5/0,093 = 532 (teori 729). Urutan besarnya cocok; angka tepatnya tidak, karena teori memakai pendekatan dan ion bermuatan tinggi juga teradsorpsi secara khusus.
 
-Apa artinya bagi analis? Sedikit garam aluminium atau besi(III) dalam air pencuci dapat menggumpalkan koloid bermuatan negatif dengan sangat kuat, dan prinsip ini dipakai di pengolahan air minum (tawas, Al₂(SO₄)₃, menjernihkan air keruh). Tetapi ion seperti itu juga **ikut terbawa** endapan dan tidak menguap ketika dipanaskan. Untuk gravimetri kita memilih elektrolit bermuatan satu yang mudah menguap, walaupun daya gumpalnya ratusan kali lebih lemah: kemurnian lebih penting daripada kecepatan.
+Dalam gravimetri, kemampuan menggumpalkan hanya satu pertimbangan. Ion Al³⁺ yang tertinggal pada endapan dapat menambah massa setelah pemijaran. Untuk AgCl, misalnya, larutan HNO₃ encer menjaga agar partikel tetap menggumpal dan asamnya dapat disingkirkan saat pengeringan.
 :::
 
 ::: {.kuis}
@@ -81,15 +89,15 @@ Pematangan bekerja lebih baik pada suhu tinggi (kelarutan dan laju pelarutan leb
 
 Bahkan dengan penetesan yang paling perlahan, setiap tetes pengendap menciptakan titik kecil dengan konsentrasi lokal yang tinggi sebelum teraduk rata. Di titik itu RSS sesaat besar, dan pengintian terjadi. Bagaimana jika pengendap tidak diteteskan sama sekali, tetapi **dibangkitkan secara kimia di seluruh larutan secara serentak dan perlahan**? Maka konsentrasi pengendap naik merata di mana-mana, larutan hanya sedikit melewati kejenuhan, inti yang terbentuk sedikit, dan inti itu tumbuh menjadi kristal yang besar dan murni. Teknik ini disebut **pengendapan dari larutan homogen** (*precipitation from homogeneous solution*, PFHS).
 
-Contoh terpenting memakai **urea**, yang terhidrolisis perlahan dalam air panas (sekitar 90–100 °C):
+Dalam larutan asam yang dipanaskan, **urea** terhidrolisis perlahan. Amonia yang terbentuk mengikat H⁺ menjadi NH₄⁺. Bila CO₂ menjadi bentuk utama karbon anorganik, reaksi keseluruhannya dapat ditulis
 
-$$(\text{NH}_2)_2\text{CO} + 3\text{H}_2\text{O} \rightarrow \text{CO}_2 + 2\text{NH}_4^+ + 2\text{OH}^- \qquad \text{(7.3)}$$
+$$(\text{NH}_2)_2\text{CO}+\text{H}_2\text{O}+2\text{H}^+\rightarrow \text{CO}_2+2\text{NH}_4^+ \qquad \text{(7.3)}$$
 
-Setiap molekul urea menghasilkan dua ion hidroksida (atau, dalam larutan asam, menetralkan dua ion H⁺). pH larutan naik perlahan dan merata, sehingga endapan yang kelarutannya bergantung pada pH (oksida terhidrat, oksalat, fosfat) terbentuk sedikit demi sedikit. Aluminium yang diendapkan dengan amonia biasa membentuk gel yang menggumpal dan sulit disaring; dengan urea, endapannya jauh lebih padat dan mudah disaring.
+Selama asam masih berlebih, satu mol urea yang terhidrolisis dapat mengikat dua mol H⁺. Karena urea sudah tersebar di dalam larutan, pH naik perlahan di seluruh bagian yang tercampur baik. Pada contoh berikut, kenaikan pH membebaskan ion oksalat dari bentuk terprotonasinya. Ion itulah yang mengendapkan kalsium.
 
 | Pengendap yang dibangkitkan | Pereaksi asal dan reaksinya | Dipakai untuk |
 |---|---|---|
-| OH⁻ | urea, hidrolisis panas, persamaan (7.3) | Al, Fe(III), Ga, Th (oksida terhidrat atau garam basa); kalsium oksalat |
+| Basa (kenaikan pH) | hidrolisis urea, persamaan (7.3) | Al, Fe sebagai oksida terhidrat |
 | SO₄²⁻ | asam sulfamat, NH₂SO₃H + H₂O → NH₄⁺ + H⁺ + SO₄²⁻ | Ba |
 | SO₄²⁻ | dimetil sulfat, (CH₃)₂SO₄ + 2H₂O → 2CH₃OH + 2H⁺ + SO₄²⁻ | Ba, Ca, Sr, Pb |
 | C₂O₄²⁻ | dietil oksalat, hidrolisis | Mg, Zn, Ca |
@@ -103,13 +111,21 @@ Endapan yang dihasilkan PFHS dapat dicuci dan disaring jauh lebih mudah, dan kop
 ::: {.contoh}
 **Contoh 7.5 · Kalsium oksalat yang diendapkan dengan urea**
 
-Larutan 100 mL berisi Ca²⁺ 0,0025 M dan oksalat total 0,010 M, diasamkan dengan HCl sampai [H⁺] sekitar 0,3 M, lalu diberi urea dan dipanaskan. Gunakan *K*sp CaC₂O₄·H₂O = 1,7 × 10⁻⁹ dan p*K*a asam oksalat 1,250 dan 4,266; abaikan aktivitas dan anggap oksalat bebas tetap sekitar 0,010 M pada awal pengendapan. (a) Pada pH berapa CaC₂O₄ mulai mengendap? (b) Hitung kelarutan bersyarat dan RSS sesaat yang akan terjadi **seandainya** pH dinaikkan tiba-tiba ke 1, 2, 3, 4, dan 5. (c) Berapa sisa kalsium di larutan pada pH 3, 4, dan 4,5? (d) Berapa urea paling sedikit yang diperlukan untuk menetralkan 30 mmol H⁺?
+Larutan 100 mL mengandung Ca²⁺ 0,0025 M dan oksalat total 0,010 M. Setelah diasamkan dengan HCl sampai [H⁺] sekitar 0,30 M, larutan diberi urea dan dipanaskan. Gunakan *K*sp CaC₂O₄·H₂O = 1,7 × 10⁻⁹ serta p*K*a asam oksalat 1,250 dan 4,266. Untuk latihan ini, abaikan perubahan volume, kompleksasi, pengaruh suhu pada tetapan dan koreksi aktivitas.
+
+(a) Tentukan pH saat larutan tepat jenuh. (b) Hitung kelarutan bersyarat dan RSS sesaat jika pH tiba-tiba mencapai 1, 2, 3, 4, 4,5 dan 5. (c) Hitung sisa kalsium setelah tercapai kesetimbangan pada pH 3, 4 dan 4,5. (d) Perkirakan kebutuhan urea untuk menetralkan 30 mmol H⁺ bebas saja.
 
 **Perkiraan.** Pengendapan memerlukan [C₂O₄²⁻] > *K*sp/[Ca²⁺] = 1,7 × 10⁻⁹/0,0025 ≈ 7 × 10⁻⁷ M, yaitu fraksi α₂ sekitar 7 × 10⁻⁵ dari oksalat total. Dengan p*K*a 1,25 dan 4,27, fraksi sekecil itu tercapai pada pH di bawah 1.
 
-**Penyelesaian.** (a) α₂ yang diperlukan = 1,7 × 10⁻⁹/(0,0025 × 0,010) = 6,8 × 10⁻⁵. Dengan α₂ = *K*₁*K*₂/([H⁺]² + *K*₁[H⁺] + *K*₁*K*₂), penyelesaian untuk [H⁺] memberi [H⁺] = 0,185 M, pH 0,73. Dalam HCl 0,3 M larutan masih jernih.
+**Penyelesaian.** (a) Dalam 0,010 M oksalat total terdapat H₂C₂O₄, HC₂O₄⁻ dan C₂O₄²⁻. Hanya bentuk terakhir yang masuk ke hasil kali kelarutan. Fraksinya saat tepat jenuh harus sebesar α₂ = 1,7 × 10⁻⁹/(0,0025 × 0,010) = 6,8 × 10⁻⁵.
 
-(b) Kelarutan bersyarat kalsium (konsentrasi Ca²⁺ yang setimbang dengan oksalat total 0,010 M) adalah *S* = *K*sp/(α₂ × 0,010). RSS sesaat = (0,0025 − *S*)/*S*:
+Tuliskan $h=[\mathrm{H}^+]$ dan gunakan $K_i=10^{-\mathrm{p}K_{a,i}}$. Dari persamaan fraksi asam diprotik kita peroleh
+
+$$\alpha_2=\frac{K_1K_2}{h^2+K_1h+K_1K_2},\qquad h^2+K_1h-K_1K_2(1/\alpha_2-1)=0.$$
+
+Akar positif memberi [H⁺] ≈ 0,185 M atau **pH 0,73**. Larutan awal lebih asam dari ini. Ketika urea mengikat H⁺, fraksi C₂O₄²⁻ bertambah sampai larutan jenuh. Pembentukan inti kristal yang terlihat dapat terjadi kemudian.
+
+(b) Bayangkan kita dapat membaca konsentrasi sesaat setelah pH berubah, sebelum kalsium sempat mengendap. Pada pH 2, α₂ = 0,00458 sehingga [C₂O₄²⁻] = 4,58 × 10⁻⁵ M. Konsentrasi Ca²⁺ yang dapat bertahan pada kesetimbangan dengan oksalat sebanyak itu adalah *S* = *K*sp/[C₂O₄²⁻] = 3,71 × 10⁻⁵ M. Konsentrasi aktual sesaat masih 0,0025 M. Dengan demikian RSS = (0,0025 − 0,0000371)/0,0000371 ≈ 66. Kedua konsentrasi memiliki satuan sama sehingga RSS tidak bersatuan.
 
 | pH | *S* (M) | RSS sesaat |
 |---|---|---|
@@ -120,14 +136,18 @@ Larutan 100 mL berisi Ca²⁺ 0,0025 M dan oksalat total 0,010 M, diasamkan deng
 | 4,5 | 2,69 × 10⁻⁷ | 9 280 |
 | 5 | 2,01 × 10⁻⁷ | 12 400 |
 
-(c) Setelah 0,25 mmol kalsium mengendap, oksalat bebas tinggal 0,0075 M. Sisa kalsium = *K*sp/(α₂ × 0,0075): pada pH 3, 4,48 × 10⁻⁶ M (0,18 % dari kalsium awal); pada pH 4, 6,46 × 10⁻⁷ M (0,026 %); pada pH 4,5, 3,59 × 10⁻⁷ M (0,014 %, atau 0,0014 mg Ca dalam 100 mL).
+(c) Sekarang beri waktu sampai pengendapan mencapai kesetimbangan. Setiap mol Ca²⁺ yang mengendap membawa satu mol oksalat. Jika konsentrasi Ca²⁺ tersisa *s*, oksalat total terlarut menjadi 0,010 − (0,0025 − *s*) = 0,0075 + *s*, dalam mol/L. Hanya fraksi α₂ dari jumlah ini yang berupa C₂O₄²⁻.
 
-(d) Setiap urea menetralkan dua H⁺, jadi 30 mmol H⁺ memerlukan 15 mmol urea, yaitu 15 × 60,06 mg = 0,90 g.
+$$s\,\alpha_2(0{,}0075+s)=K_\mathrm{sp}.$$
 
-**Memahami hasil.** Tabel (b) menunjukkan apa yang akan terjadi pada analis yang langsung menuangkan amonia ke larutan asam itu: pH melompat ke 4–5, RSS sesaat mencapai ribuan, dan kalsium oksalat mengendap sebagai butiran halus yang mudah menembus kertas saring dan membawa banyak pengotor. Dengan urea, pH merangkak naik dari 0,73. Setiap kali pH naik sedikit, kalsium yang "kelebihan" segera mengendap pada kristal yang sudah ada, sehingga larutan tidak pernah jauh dari jenuh. Pengendapan baru lengkap (sisa di bawah 0,03 %) pada pH sekitar 4 ke atas; karena itu prosedur baru menghentikan pemanasan setelah pH melewati sekitar 4, yang dipantau dengan indikator asam–basa yang berubah warna di daerah itu (misalnya merah metil, yang menjadi kuning). Urea minimum 0,9 g hanya hitungan stoikiometri; dalam praktik urea diberikan berlebih beberapa kali supaya hidrolisis tidak terlalu lambat. Angka-angka ini mengabaikan aktivitas, sehingga pH tepatnya akan sedikit bergeser; gambaran kualitatifnya tidak berubah.
+Akar positif memberi 4,48 × 10⁻⁶ M pada pH 3, 6,46 × 10⁻⁷ M pada pH 4 dan 3,59 × 10⁻⁷ M pada pH 4,5. Pada pH terakhir, 100 mL larutan masih mengandung 3,59 × 10⁻⁷ mol/L × 0,100 L × 40 078 mg/mol ≈ 0,0014 mg Ca. Itu sekitar 0,014 % dari kalsium awal.
+
+(d) Berdasarkan persamaan (7.3), 30 mmol H⁺ memerlukan 15 mmol urea. Dengan massa molar 60,06 mg/mmol, massanya 901 mg atau sekitar **0,90 g**. Ini perkiraan stoikiometri untuk H⁺ bebas. Selama pH naik, asam oksalat juga melepaskan proton dan sebagian urea mungkin belum terhidrolisis.
+
+**Memahami hasil.** Pada pH 3, tabel memberi RSS sekitar 743, sedangkan bagian (c) menunjukkan hampir semua kalsium sudah mengendap. Kedua angka itu mewakili waktu yang berbeda. Selama pemanasan perlahan, kristal yang sudah terbentuk mengambil ion dari larutan. Konsentrasi Ca²⁺ pun turun sambil pH naik. Besarnya RSS yang benar-benar dialami kristal bergantung pada kecepatan kedua proses tersebut.
 :::
 
-![Gambar 7.1 Kelarutan bersyarat kalsium oksalat dalam oksalat total 0,010 M sebagai fungsi pH (garis biru) dibandingkan dengan kalsium total 0,0025 M (garis putus). Endapan mulai terbentuk pada pH 0,73; makin jauh garis biru di bawah garis putus, makin besar RSS sesaat (sumbu kanan). Amonia yang dituang langsung melompatkan pH ke 4–5 dan RSS ke ribuan; urea menaikkan pH sedikit demi sedikit sehingga endapan tumbuh saat RSS masih kecil.](fig/urea.png)
+![Gambar 7.1 Ikuti garis kelarutan sampai memotong konsentrasi awal Ca²⁺ pada pH 0,73. Sumbu kanan menunjukkan RSS hipotetis bila konsentrasi awal tetap dan oksalat total terlarut masih 0,010 M.](fig/urea.png)
 
 ::: {.ilmuwan}
 **Jejak ilmuwan · Willard dan endapan yang tumbuh dari dalam**
@@ -147,9 +167,9 @@ Pada 1937, Willard dan muridnya N. K. Tang melaporkan pengendapan aluminium seba
 
 ## 7.5 Kopresipitasi: adsorpsi permukaan, kristal campuran, oklusi, inklusi
 
-Kita kembali ke tiga analis di awal bab. Analis pertama mendapat hasil terlalu rendah, analis kedua terlalu tinggi. Keduanya menimbang endapan yang **tidak murni**: endapan itu membawa zat lain dari larutan, zat yang dalam keadaan sendirian sebenarnya mudah larut. Gejala ini disebut **kopresipitasi**: terbawanya zat yang larut oleh endapan yang sedang terbentuk. Kopresipitasi adalah sumber galat terbesar dalam gravimetri, dan memahaminya menuntut kita bertanya: **di mana** pengotor itu duduk di dalam endapan?
+Dalam kasus pembuka, massa endapan analis pertama kurang 2,7 mg dan massa endapan analis kedua berlebih 2,0 mg. Salah satu kemungkinan yang perlu ditelusuri ialah **kopresipitasi**. Ketika kristal terbentuk, zat yang biasanya larut dapat ikut terbawa bersama padatan. Cara memisahkannya bergantung pada letak pengotor.
 
-Ada empat tempat, dan masing-masing menuntut obat yang berbeda.
+Kita dapat membedakan empat cara pengotor ikut terbawa.
 
 **1. Adsorpsi permukaan.** Pengotor menempel pada permukaan partikel sebagai lapisan adsorpsi primer dan ion lawan (subbab 7.3). Jenis ini penting untuk endapan dengan luas permukaan besar, yaitu koloid yang digumpalkan. Pada AgCl yang diendapkan dengan Ag⁺ berlebih, AgNO₃ teradsorpsi; pada oksida besi terhidrat, ion logam lain seperti Zn²⁺, Ni²⁺, atau Co²⁺ teradsorpsi kuat. Obatnya: pencernaan, pencucian dengan elektrolit yang menguap (untuk menukar ion lawan), dan **pengendapan ulang**.
 
@@ -175,19 +195,19 @@ Pengotor tidak selalu menambah massa. Tandanya bergantung pada **apa yang terbaw
 ::: {.contoh}
 **Contoh 7.6 · Tanda galat kopresipitasi pada barium sulfat**
 
-Endapan BaSO₄ yang semestinya bermassa 0,5000 g ternyata membawa 2,0 mg pengotor. Untuk setiap kasus berikut, hitung massa yang ditimbang setelah pemijaran dan galat relatifnya: (a) Fe₂(SO₄)₃, yang ketika dipijarkan menjadi Fe₂O₃ dengan melepas SO₃; (b) BaCl₂ (tetap sebagai BaCl₂); (c) Ba(NO₃)₂, yang ketika dipijarkan menjadi BaO; (d) Na₂SO₄ (tetap sebagai Na₂SO₄), dengan sulfat di dalamnya berasal dari sampel.
+Pada penetapan sulfat, seluruh sulfat sampel seharusnya menghasilkan 0,5000 g BaSO₄. Tinjau empat kemungkinan terpisah. Masing-masing endapan membawa 2,0 mg pengotor sebelum pemijaran. Anggap sulfat dalam Fe₂(SO₄)₃ dan Na₂SO₄ berasal dari sampel. Gunakan model perubahan berikut selama pemijaran. (a) Fe₂(SO₄)₃ menghasilkan Fe₂O₃ dan melepaskan SO₃. (b) BaCl₂ tetap. (c) Ba(NO₃)₂ menghasilkan BaO. (d) Na₂SO₄ tetap. Hitung massa akhir dan galat relatif tiap kasus.
 
 **Perkiraan.** BaCl₂ dan Ba(NO₃)₂ adalah barium yang "menumpang" tanpa membawa sulfat: hasil tinggi. Fe₂(SO₄)₃ dan Na₂SO₄ membawa **sulfat sampel** dalam bentuk lain; sulfat itu seharusnya menjadi BaSO₄ yang lebih berat: hasil rendah.
 
-**Penyelesaian.** (a) Fe₂(SO₄)₃ 2,0 mg mengandung 3 × 2,0/399,86 = 0,01501 mmol sulfat. Seandainya sulfat itu mengendap sebagai BaSO₄, massanya 0,01501 × 233,39 = 3,502 mg. Yang tertimbang justru Fe₂O₃: 2,0 × 159,69/399,86 = 0,799 mg. Selisih: 0,799 − 3,502 = −2,70 mg, galat relatif −2,70/500,0 = −0,54 %.
+**Penyelesaian.** (a) Fe₂(SO₄)₃ 2,0 mg mengandung 3 × 2,0/399,86 = 0,01501 mmol sulfat. Seandainya sulfat itu mengendap sebagai BaSO₄, massanya 0,01501 × 233,39 = 3,502 mg. Yang tertimbang justru Fe₂O₃: 2,0 × 159,69/399,86 = 0,799 mg. Selisih: 0,799 − 3,502 = −2,70 mg, galat relatif −2,70/500,0 = −0,54 %. Massa akhir = 500,0 − 3,502 + 0,799 ≈ **497,30 mg**.
 
-(b) BaCl₂ 2,0 mg tidak mengandung sulfat dan tidak berubah: +2,0 mg, galat +0,40 %.
+(b) BaCl₂ 2,0 mg tidak mengandung sulfat dan tidak berubah: +2,0 mg, galat +0,40 %. Massa akhir = **502,00 mg**.
 
-(c) Ba(NO₃)₂ 2,0 mg menjadi BaO 2,0 × 153,33/261,34 = 1,173 mg: galat +0,23 %.
+(c) Ba(NO₃)₂ 2,0 mg menjadi BaO 2,0 × 153,33/261,34 = 1,173 mg: galat +0,23 %. Massa akhir ≈ **501,17 mg**.
 
-(d) Na₂SO₄ 2,0 mg mengandung sulfat yang seharusnya menjadi 2,0 × 233,39/142,04 = 3,286 mg BaSO₄. Yang tertimbang 2,0 mg: selisih −1,29 mg, galat −0,26 %.
+(d) Na₂SO₄ 2,0 mg mengandung sulfat yang seharusnya menjadi 2,0 × 233,39/142,04 = 3,286 mg BaSO₄. Yang tertimbang 2,0 mg: selisih −1,29 mg, galat −0,26 %. Massa akhir ≈ **498,71 mg**.
 
-**Memahami hasil.** Analis pertama di awal bab kemungkinan besar mengendapkan sulfat tanpa menyingkirkan besi lebih dulu (kasus a), dan analis kedua menuangkan BaCl₂ terlalu cepat ke larutan yang terlalu pekat sehingga BaCl₂ teroklusi (kasus b). Perhatikan dua hal. Pertama, galat −0,54 % dari besi lebih besar daripada massa pengotornya (0,40 %), karena besi tidak hanya menumpang tetapi **mencuri** sulfat yang seharusnya ditimbang sebagai BaSO₄ yang jauh lebih berat. Kedua, dalam sampel nyata beberapa jenis pengotor dapat terbawa sekaligus dan galatnya sebagian saling meniadakan. Hasil yang "kebetulan benar" dengan cara ini bukan hasil yang dapat dipercaya; ia benar untuk alasan yang salah, dan tidak akan benar lagi untuk sampel berikutnya.
+**Memahami hasil.** Dua angka pertama cocok dengan hasil analis pertama dan kedua. Kecocokan itu memberi dugaan yang bisa diuji. Kehilangan padatan saat pemindahan juga dapat menjelaskan massa yang terlalu rendah. Untuk membedakannya, kita perlu memeriksa filtrat serta komposisi endapan. Dua desimal pada massa akhir di atas sengaja dipertahankan untuk membandingkan perhitungan.
 :::
 
 ### Pengendapan ulang
@@ -203,7 +223,7 @@ Larutan sampel berisi besi yang akan diendapkan sebagai Fe₂O₃·*x*H₂O deng
 
 **Penyelesaian.** Pengendapan pertama membawa 0,02 × 200 = 4,0 mg nikel. Endapan dilarutkan dalam asam; larutan baru hanya berisi besi dan 4,0 mg nikel itu. Pengendapan kedua membawa 0,02 × 4,0 = 0,08 mg nikel.
 
-**Memahami hasil.** Satu kali pengendapan ulang menurunkan pengotor lima puluh kali, dari jumlah yang jelas terlihat di neraca menjadi jumlah di bawah ketelitian penimbangan. Perhitungan ini sama bentuknya dengan pencucian berulang di subbab 6.2: setiap pengulangan mengalikan pengotor dengan fraksi yang sama. Pengendapan ulang tidak menolong untuk **kristal campuran**, karena pembagian pengotor antara kristal dan larutan ditentukan oleh kesetimbangan kisi yang sama pada setiap pengendapan, dan pengotor yang tersisa di larutan pertama sudah dibuang. Ia juga mahal: waktu bertambah, dan setiap pengendapan menambah sedikit kehilangan karena kelarutan.
+**Memahami hasil.** Sesudah filtrat pertama dibuang, hanya 4 mg Ni yang ikut ke larutan kedua. Jika 2 % dari jumlah kecil itu kembali terbawa, tersisa 0,08 mg Ni. Pengotor berkurang 50 kali karena sebagian besar sudah keluar bersama filtrat pertama. Hasil ini bergantung pada fraksi yang terbawa di tiap tahap. Untuk ion yang mudah menggantikan ion lain dalam kisi kristal, fraksinya bisa jauh lebih besar. Setiap pengulangan juga membuka peluang kehilangan analit.
 :::
 
 ::: {.inti}

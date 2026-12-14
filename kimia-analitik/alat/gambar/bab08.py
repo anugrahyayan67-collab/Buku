@@ -19,20 +19,32 @@ import math
 from scipy.optimize import brentq
 Kw = 1e-14
 def pH_sa(Ca, Va, Cb, Vb):
-    d = (Cb*Vb - Ca*Va)/(Va + Vb); oh = (d + math.sqrt(d*d + 4*Kw))/2; return 14 + math.log10(oh)
+    d=(Ca*Va-Cb*Vb)/(Va+Vb)
+    l=-math.log10((abs(d)+math.hypot(d,2e-7))/2)
+    return l if d>=0 else 14-l
 
-# 1. Kurva titrasi asam kuat pada dua konsentrasi
-V = np.linspace(0, 70, 1401)
-f, ax = plt.subplots(figsize=(6.4, 3.6))
-ax.axhspan(8.0, 9.8, color='#f3c6d8', alpha=0.6, lw=0); ax.text(1, 8.9, 'fenolftalein', fontsize=8, color='#a0305e', va='center')
-ax.axhspan(4.4, 6.2, color='#f7dca8', alpha=0.7, lw=0); ax.text(1, 5.3, 'merah metil', fontsize=8, color=JGT, va='center')
-for C, c, lab in ((0.1, TUA, 'HCl 0,1 M'), (0.001, BIRU, 'HCl 0,001 M')):
-    ax.plot(V, [pH_sa(C, 50, C, v) for v in V], color=c, lw=2, label=lab+' (NaOH sama pekat)')
-ax.axvline(50, color=TUA, lw=0.6, ls=':'); ax.text(50.8, 1.2, 'titik ekuivalen\n50,0 mL', fontsize=8, color=TUA)
-ax.set_xlim(0, 70); ax.set_ylim(0, 14); ax.set_xlabel('volume NaOH (mL)'); ax.set_ylabel('pH')
-ax.legend(frameon=False, fontsize=8, loc='upper left', bbox_to_anchor=(0.0, 0.93)); sumbu(ax); simpan(f, 'kurva-asam-kuat')
-
-# 2. Konduktometri: HCl tunggal (Contoh 8.17) dan campuran HCl + HOAc (Contoh 8.18)
+f,axes=plt.subplots(1,2,figsize=(8.1,3.8),sharey=True,gridspec_kw={'wspace':.11})
+for i,ax in enumerate(axes):
+    V=np.unique(np.r_[np.linspace(0,70,701),np.linspace(49.6,50.4,1601),50.])
+    ax.axhspan(8,9.8,color='#f3c6d8',alpha=.56,lw=0)
+    ax.axhspan(4.4,6.2,color='#f7dca8',alpha=.62,lw=0)
+    for C,c in ((.1,TUA),(.001,BIRU)):
+        ax.plot(V,[pH_sa(C,50,C,v) for v in V],color=c,lw=1.8,label='0,1000 M' if C==.1 else '0,001000 M')
+        if i:
+            for v in (49.9,50.1):ax.scatter(v,pH_sa(C,50,C,v),s=26,c=c,edgecolor='white',lw=.6,zorder=6)
+    ax.set_ylim(0,14);ax.set_xlabel('Volume NaOH (mL)');sumbu(ax)
+    ax.set_title(['Seluruh titrasi','Sekitar titik ekuivalen'][i],fontsize=11,color=TUA)
+    if not i:
+        ax.set_xlim(0,70);ax.set_ylabel('pH')
+        ax.text(2,8.65,'Fenolftalein',color='#973155',fontsize=9)
+        ax.text(2,5.02,'Merah metil',color=JGT,fontsize=9)
+        ax.legend(fontsize=8,frameon=False,loc='upper left')
+    else:
+        ax.set_xticks([49.8,49.9,50,50.1,50.2]);ax.set_xlim(49.785,50.215);ax.tick_params(labelsize=8)
+        for x in (49.9,50.1):ax.axvline(x,color=JGT,ls='--',lw=.9)
+        ax.scatter(50,7,c=JGT,s=30,zorder=7)
+        ax.annotate('pH 7,00',(50,7),(50.06,6.8),color=JGT,fontsize=8,arrowprops=dict(arrowstyle='-',color=JGT))
+simpan(f,'kurva-asam-kuat')
 lam = dict(H=349.65, Na=50.08, Cl=76.31, OH=198.0, OAc=40.9)
 def kap1(v):
     Vt = 100 + v; nCl = 1.0; nNa = 0.1*v; nH = max(nCl - nNa, 0); nOH = max(nNa - nCl, 0)

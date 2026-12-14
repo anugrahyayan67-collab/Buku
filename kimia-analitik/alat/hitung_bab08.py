@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
+# Eksplorasi dengan nomor contoh draf awal. Audit soal tersedia di audit/putaran2/bab08.py.
 # Angka Bab 8 Dasar Titrimetri (contoh dalam teks).
 import math
 from scipy.optimize import brentq
-A=dict(H=1.008,C=12.011,N=14.007,O=15.999,Na=22.990,K=39.098,Ca=40.078,Fe=55.845,Ag=107.87,B=10.81,Cl=35.45)
+A=dict(H=1.008,C=12.011,N=14.007,O=15.999,Na=22.990,K=39.098,Ca=40.078,Fe=55.845,Ag=107.868,B=10.81,Cl=35.45)
 M=lambda **f: sum(A[k]*v for k,v in f.items())
 MHOAc=M(C=2,H=4,O=2); MKHP=M(K=1,H=5,C=8,O=4); MOx=M(H=6,C=2,O=6); MBz=M(C=7,H=6,O=2); MNa2CO3=M(Na=2,C=1,O=3)
 MTris=M(C=4,H=11,N=1,O=3); MBor=M(Na=2,B=4,O=17,H=20); MCaCO3=M(Ca=1,C=1,O=3); MAsp=M(C=9,H=8,O=4); MFe2O3=M(Fe=2,O=3)
@@ -115,7 +116,7 @@ print('   slope',b,' intercept',a,' Ve',-a/b,' Ka est',-b)
 G2=[(v,v*10**-pH_wa(v)) for v in gv]; x2=np.array([g[0] for g in G2]); y2=np.array([g[1] for g in G2]); b2,a2=np.polyfit(x2,y2,1); print('   unrounded Ve',-a2/b2,'Ka',-b2)
 
 # 8.18 titrasi gravimetri
-cAg=0.05023; mt=18.4612; n=cAg*mt; print('8.18 mmol',n,' mg Cl',n*35.453)
+cAg=0.05023; mt=18.4612; n=cAg*mt; print('8.18 mmol',n,' mg Cl',n*35.45)
 print('  rel massa',0.0002/mt*100,' rel volume',0.028/mt*100)
 
 # ===== Pendalaman (remake Des 2026) =====

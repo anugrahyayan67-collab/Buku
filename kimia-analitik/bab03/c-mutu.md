@@ -1,10 +1,12 @@
 ## 3.10 Ciri kinerja metode: kepekaan, batas deteksi, batas kuantitasi, rentang linear, selektivitas
 
-Di subbab 1.6 kita mengenal ciri kinerja metode secara kualitatif. Dengan statistika Bab 2 dan kalibrasi subbab 3.6–3.7, ciri-ciri itu kini dapat dihitung.
+Di laboratorium, dua metode memberi garis kalibrasi yang sama-sama lurus. Pada metode pertama, sedikit tambahan besi menghasilkan perubahan absorbansi yang besar. Namun, setiap kali blangko diukur, angkanya juga berubah cukup banyak. Untuk memilih metode yang dapat mengenali kadar besi yang rendah, kita perlu membandingkan perubahan sinyal akibat besi dengan variasi yang muncul bahkan saat besi tidak ditambahkan.
 
 ### Kepekaan
 
-**Kepekaan kalibrasi** adalah kemiringan kurva kalibrasi, *m*: seberapa besar sinyal berubah untuk perubahan konsentrasi satu satuan. Pada Contoh 3.8, kepekaannya 0,1985 satuan absorbansi per mg/L. Kepekaan saja belum cukup untuk membandingkan metode. Alat yang kemiringannya dua kali lebih besar tetapi sinyalnya juga dua kali lebih bergoyang tidak lebih baik dalam membedakan dua konsentrasi yang berdekatan. Karena itu didefinisikan pula **kepekaan analitik** γ = *m*/*s*, perbandingan kemiringan terhadap simpangan baku sinyal; besaran ini tidak bergantung pada penguatan elektronik alat.
+Pada Contoh 3.8, kenaikan kadar Fe sebesar 1 mg/L meningkatkan absorbansi rata-rata sekitar 0,1985. Kemiringan ini disebut **kepekaan kalibrasi**. Jika kita ingin menilai besarnya perubahan itu dibandingkan dengan derau pengukuran, kita bagi kemiringan *m* dengan simpangan baku sinyal *s* pada kadar yang sedang ditinjau. Hasilnya disebut **kepekaan analitik**, $\gamma=m/s$, dengan satuan L/mg untuk contoh besi.
+
+Bayangkan penguatan elektronik membuat seluruh sinyal dan fluktuasinya menjadi dua kali semula. Garis kalibrasi kini dua kali lebih curam, tetapi nilai γ tetap. Kemampuan membedakan dua kadar yang berdekatan pun tidak membaik hanya karena skala tampilan berubah.
 
 ### Batas deteksi
 
@@ -21,7 +23,9 @@ Dalam latihan, kita juga memakai taksiran praktis **3*s*** dengan *s* dari pengu
 
 $$y_\text{BD} = \bar{y}_\text{bl} + 3s_\text{bl} \qquad c_\text{BD} = \frac{3s_\text{bl}}{m} \qquad \text{(3.15)}$$
 
-**Batas deteksi** (BD, *limit of detection*, LOD) adalah konsentrasi terendah yang dapat dibedakan dari blangko dengan keyakinan yang wajar. Ia **bukan** konsentrasi yang dapat diukur dengan teliti. Pada konsentrasi sebesar batas deteksi, simpangan baku relatif hasilnya sekitar 1/3, yaitu 33 %.
+Dalam persamaan (3.15), $y_\mathrm{BD}$ adalah taksiran **rerata sinyal** pada batas deteksi praktis. Untuk mendapatkan konsentrasi, kita mengurangi latar blangko lalu membagi selisih sinyal dengan kemiringan. Hubungan ini mengandaikan respons linear di dekat blangko dan intersep yang sesuai dengan rerata blangko.
+
+**Batas deteksi** (BD, *limit of detection*, LOD) menggambarkan kemampuan metode mengenali analit pada kadar rendah dengan risiko kesalahan tertentu. Keputusan untuk satu pembacaan memakai ambang keputusan. Pada pendekatan 3*s*, bila simpangan baku sinyal tetap sebesar simpangan baku blangko, variasi relatif terhadap sinyal bersih masih sekitar 1/3 atau 33 %.
 
 ![Gambar 3.8 Ambang keputusan tetap di 1,645σ di atas rerata blangko. Luas jingga adalah peluang positif palsu. Luas biru adalah peluang negatif palsu. Ketika rerata sinyal sampel bergeser dari 3,29σ ke 3σ, luas biru bertambah meskipun ambang tetap.](fig/batas-deteksi.png)
 
@@ -31,7 +35,9 @@ Untuk **mengukur** konsentrasi dengan ketelitian yang memadai, sinyal harus jauh
 
 $$c_\text{BK} = \frac{10\,s_\text{bl}}{m} \qquad \text{(3.16)}$$
 
-yaitu konsentrasi yang memberi simpangan baku relatif sekitar 10 %. Pisahkan keputusan deteksi dan kuantitasi. Jika sinyal melewati ambang keputusan namun taksiran kadar di bawah BK, laporkan terdeteksi di bawah BK menurut aturan metode ini. Jika sinyal tidak melewati ambang, laporkan tidak terdeteksi disertai BD metode. Selalu ikuti aturan pelaporan metode tervalidasi.
+Pada kadar ini, satu simpangan baku setara dengan sekitar sepersepuluh sinyal bersih jika derau tetap. Jadi, simpangan baku relatif yang diharapkan sekitar 10 %. Rumus ini memberi taksiran awal. Kita masih perlu memeriksa presisi dan bias menggunakan sampel berkadar rendah.
+
+Saat membaca hasil, putuskan lebih dahulu apakah sinyal melampaui ambang keputusan. Jika belum, laporkan “tidak terdeteksi” beserta BD metode. Jika sudah, periksa apakah taksiran kadarnya mencapai BK. Dalam latihan ini, hasil positif di bawah BK dilaporkan sebagai “terdeteksi di bawah batas kuantitasi”. Untuk pekerjaan laboratorium, ikuti ketentuan pelaporan metode yang digunakan.
 
 ::: {.contoh}
 **Contoh 3.12 · Batas deteksi dan batas kuantitasi metode fenantrolin**
@@ -40,10 +46,10 @@ Sepuluh pengukuran blangko metode fenantrolin (Contoh 3.8) memberi simpangan bak
 
 **Perkiraan.** Satu simpangan baku blangko setara dengan sekitar 0,006 mg/L. Batas deteksi harus beberapa kali nilai itu dan batas kuantitasi lebih tinggi lagi.
 
-**Penyelesaian.**
+**Penyelesaian.** Mula-mula ubah satu simpangan baku absorbansi menjadi konsentrasi. Pembagian 0,0012 dengan 0,1985 L/mg menghasilkan 0,00605 mg/L. Tiga kali nilai ini memberi taksiran BD, sedangkan sepuluh kalinya memberi taksiran BK.
 $$c_\text{BD} = \frac{3 \times 0{,}0012}{0{,}1985} = 0{,}018\ \text{mg/L} \qquad c_\text{BK} = \frac{10 \times 0{,}0012}{0{,}1985} = 0{,}060\ \text{mg/L}$$
 
-**Memahami hasil.** Sasaran latihan 0,3 mg/L berada lima kali di atas batas kuantitasi, sehingga hasil di sekitar batas itu dapat diukur dengan simpangan baku relatif sekitar 2 % (0,0012/(0,1985 × 0,3) ≈ 2 %). Dari segi BK, metode ini menjanjikan. Sebelum mengambil keputusan, periksa pula bias, gangguan matriks dan ketidakpastian di sekitar sasaran. Pedoman praktis: batas kuantitasi sebaiknya tidak lebih dari sepertiga atau seperlima nilai yang harus diputuskan. Perhatikan juga bahwa batas deteksi bergantung pada $s_\text{bl}$, bukan pada besar sinyal blangko; blangko 0,050 yang stabil lebih baik daripada blangko 0,005 yang bergoyang ±0,005.
+**Memahami hasil.** Sasaran 0,3 mg/L sekitar lima kali BK. Jika derau tetap, kontribusinya terhadap simpangan baku relatif pada kadar itu diperkirakan 0,00605/0,3 × 100 % ≈ 2 %. Namun, standar pertama yang mengandung besi pada Contoh 3.8 berkadar 1,00 mg/L. Sebelum memakai metode untuk mengambil keputusan di sekitar 0,3 mg/L, sertakan standar dan sampel kontrol di sekitar sasaran. Dengan demikian kita dapat memeriksa respons, bias, dan presisi di daerah yang paling penting bagi keputusan itu.
 :::
 
 ::: {.otak}
@@ -56,9 +62,11 @@ Tentu tidak. Simpangan baku nol berarti fluktuasi blangko lebih kecil daripada r
 
 ### Rentang linear dan rentang dinamis
 
-Pada konsentrasi tinggi, hampir semua metode menyimpang dari garis lurus: hukum Beer berlaku untuk larutan encer, detektor jenuh, elektrode berperilaku tidak ideal. **Rentang linear** membentang dari batas kuantitasi sampai **batas linearitas**, konsentrasi ketika respons menyimpang dari garis lurus lebih dari batas yang ditetapkan (misalnya 5 %). Di atas batas linearitas, respons masih dapat bertambah dengan konsentrasi; rentang tempat ada respons yang dapat dipakai disebut **rentang dinamis** (Gambar 3.9). Kalibrasi di luar rentang linear masih mungkin dengan kurva lengkung, tetapi memerlukan lebih banyak standar. Cara yang lebih sederhana adalah mengencerkan sampel sampai masuk rentang linear.
+Ketika detektor mendekati kejenuhan, tambahan analit yang sama menghasilkan kenaikan sinyal yang makin kecil. Garis lurus yang cocok pada konsentrasi rendah akhirnya memprediksi sinyal terlalu tinggi. Pada Gambar 3.9, **batas linearitas** (BL) ditetapkan saat penyimpangan relatif terhadap garis mencapai sekitar 5 %. Nilai 5 % di sini merupakan pilihan untuk ilustrasi.
 
-![Gambar 3.9 Rentang kerja suatu metode. Respons lurus dari batas kuantitasi (BK) sampai batas linearitas (BL), lalu melengkung menuju kejenuhan. Di bawah batas deteksi (BD), analit tidak dapat dibedakan dari blangko.](fig/rentang.png)
+Dalam gambar ini, **rentang kerja linear** untuk penetapan kadar membentang dari BK sampai BL. **Rentang dinamis** mencakup pula daerah melengkung selama perubahan kadar masih menghasilkan perubahan respons yang dapat dimanfaatkan. Di daerah itu kita memerlukan model kalibrasi yang sesuai dan sudah diuji. Pilihan lain ialah mengencerkan sampel, mengukur kembali di daerah linear, lalu mengembalikan hasil ke kadar asal memakai faktor pengenceran.
+
+![Gambar 3.9 Garis putus-putus memperlihatkan respons yang diharapkan bila kemiringan tetap. Sesudah BL, kurva biru makin jauh di bawah garis tersebut. Di bawah BD, peluang analit luput dari deteksi meningkat. BK menandai awal rentang kuantitatif dalam ilustrasi ini.](fig/rentang.png)
 
 ### Selektivitas
 
@@ -72,7 +80,9 @@ Metode A mempunyai kemiringan 0,50 dan $s_\text{bl}$ = 0,010; metode B kemiringa
 
 ## 3.11 Validasi metode dan uji perolehan kembali
 
-Sebelum metode dipakai untuk sampel nyata, laboratorium harus membuktikan bahwa metode itu **layak untuk tujuannya**. Proses pembuktian itu disebut **validasi metode**. Validasi bukan formalitas: ia adalah percobaan yang dirancang untuk mencari kelemahan metode sebelum kelemahan itu menghasilkan laporan yang salah. Ciri yang diperiksa (menurut pedoman yang umum dipakai, misalnya EURACHEM dan ICH) adalah:
+Metode yang cocok untuk menentukan besi dalam air sumur belum tentu memberikan hasil yang sama baiknya untuk besi dalam minuman berwarna. Warna bahan lain dapat menyumbang absorbansi pada panjang gelombang yang digunakan. Konsentrasi besi yang perlu diukur pun mungkin berbeda.
+
+Laboratorium menetapkan lebih dahulu jenis sampel, rentang kadar, dan ketelitian yang diperlukan untuk keputusan yang akan diambil. Kegiatan mengumpulkan bukti bahwa metode memenuhi kebutuhan tersebut disebut **validasi metode**. Jika metode baku sudah divalidasi dan digunakan sesuai lingkupnya, laboratorium perlu memeriksa bahwa kinerja yang disyaratkan dapat dicapai dalam kondisi setempat. Pemeriksaan ini disebut **verifikasi**. Ciri yang diperiksa disesuaikan dengan tujuan pengukuran.
 
 1. **Selektivitas/spesifisitas**: apakah pengganggu yang mungkin ada mempengaruhi hasil (subbab 3.10).
 2. **Linearitas dan rentang kerja**: kurva kalibrasi dan residunya pada rentang yang akan dipakai (subbab 3.6).
@@ -83,7 +93,9 @@ Sebelum metode dipakai untuk sampel nyata, laboratorium harus membuktikan bahwa 
 
 ### Uji perolehan kembali
 
-Bila bahan acuan dengan matriks yang sesuai tidak tersedia, akurasi sering diperiksa dengan **uji perolehan kembali** (*spike recovery*). Sejumlah analit yang diketahui ditambahkan ("di-*spike*") ke sampel, lalu sampel asli dan sampel yang sudah ditambah dianalisis. **Perolehan kembali** adalah bagian dari tambahan yang ditemukan kembali:
+Ambil dua porsi yang setara dari sampel yang homogen. Biarkan porsi pertama seperti semula. Pada porsi kedua, tambahkan analit dalam jumlah yang diketahui sebelum tahap yang hendak diperiksa. Bila hasil porsi kedua lebih tinggi, sebagian dari hasil itu tetap berasal dari analit yang sudah ada dalam sampel. Karena itu, kita kurangi dahulu hasil porsi pertama.
+
+Kenaikan yang terukur dibandingkan dengan kenaikan yang seharusnya kita peroleh. Perbandingan ini disebut **perolehan kembali** (*spike recovery*). Nyatakan ketiga kadar pada basis yang sama dan perhitungkan perubahan volume akibat penambahan standar. Dengan demikian, satuan pembilang dan penyebut saling menghapus.
 
 $$\%\,\text{perolehan kembali} = \frac{c_\text{tambah+sampel} - c_\text{sampel}}{c_\text{ditambahkan}} \times 100 \qquad \text{(3.17)}$$
 
@@ -92,12 +104,14 @@ $$\%\,\text{perolehan kembali} = \frac{c_\text{tambah+sampel} - c_\text{sampel}}
 
 Beras dianalisis untuk timbal dengan destruksi gelombang mikro dan AAS tungku grafit. Sampel asli memberi 4,25 µg/kg (rerata ulangan). Porsi lain dari sampel yang sama ditambahi larutan standar sehingga kadarnya naik 5,00 µg/kg, lalu dianalisis dengan prosedur lengkap dan memberi 9,02 µg/kg. Hitung perolehan kembali.
 
-**Perkiraan.** Sampel asli sudah mengandung timbal. Jika seluruh tambahan tertangkap, kenaikan hasil terhadap sampel asli seharusnya sama dengan kadar tambahan setelah penyamaan basis.
+**Perkiraan.** Jika seluruh tambahan terukur, kadar porsi kedua seharusnya 4,25 + 5,00 = 9,25 µg/kg. Hasil 9,02 µg/kg hanya kurang 0,23 µg/kg. Karena 0,23 sekitar seperduapuluh dari 5,00, kita memperkirakan perolehan kembali mendekati 95 %.
 
-**Penyelesaian.**
+**Penyelesaian.** Kenaikan yang terukur sebesar 9,02 − 4,25 = 4,77 µg/kg. Kita bandingkan kenaikan ini dengan 5,00 µg/kg yang sengaja ditambahkan.
 $$\%\,\text{perolehan kembali} = \frac{9{,}02 - 4{,}25}{5{,}00} \times 100 = 95{,}4\,\%$$
 
-**Memahami hasil.** Sekitar 4,6 % timbal yang ditambahkan tidak ditemukan kembali: mungkin hilang selama destruksi, atau sinyalnya sedikit ditekan oleh matriks. Apakah 95 % dapat diterima bergantung pada kadar dan tujuan. Pedoman yang umum memberi rentang yang makin lebar untuk kadar yang makin rendah; pada tingkat µg/kg, perolehan kembali sekitar 80–110 % biasanya dianggap memadai. Simpulan statistiknya juga perlu dicek: bila ketidakpastian kedua pengukuran masing-masing ±0,3 µg/kg, ketidakpastian selisihnya sekitar ±0,4 µg/kg atau ±8 % dari tambahan, sehingga 95,4 % tidak berbeda nyata dari 100 %.
+**Memahami hasil.** Selisih dari 100 % sebesar 4,6 poin persentase. Kehilangan saat destruksi atau penekanan sinyal oleh matriks dapat menurunkan perolehan kembali. Namun, sebelum memilih salah satu penjelasan itu, periksa seberapa besar variasi pengukuran.
+
+Misalkan kedua hasil independen dan masing-masing memiliki ketidakpastian baku 0,30 µg/kg. Ketidakpastian baku selisihnya menjadi $\sqrt{0{,}30^2+0{,}30^2}\approx0{,}42$ µg/kg. Jika ketidakpastian tambahan diabaikan, nilai ini setara dengan sekitar 8,5 poin persentase pada perolehan kembali. Kekurangan 0,23 µg/kg tadi bahkan lebih kecil daripada satu ketidakpastian baku selisih. Untuk memutuskan kelayakan metode, gunakan hasil ulangan dan kriteria penerimaan yang ditetapkan sebelumnya untuk kadar dan matriks tersebut.
 :::
 
 Uji perolehan kembali mempunyai kelemahan yang harus disadari. Analit yang ditambahkan sebagai larutan berada di permukaan partikel sampel dan dalam bentuk kimia yang mudah larut, sedangkan analit asli mungkin terkunci di dalam kisi mineral atau terikat kuat pada protein. Perolehan kembali 100 % dari tambahan tidak menjamin bahwa analit asli terekstraksi sempurna. Karena itu bahan acuan bersertifikat dengan matriks alami tetap merupakan bukti akurasi yang lebih kuat.
@@ -108,21 +122,25 @@ Pada 1980-an, William Horwitz mengumpulkan hasil ribuan uji banding antarlaborat
 
 $$\text{RSD}_R \approx 2^{\,1 - 0{,}5\log C}$$
 
-dengan *C* kadar sebagai fraksi massa (1 % = 10⁻², 1 mg/kg = 10⁻⁶). Pada kadar 1 % (*C* = 10⁻²), $\text{RSD}_R$ ≈ 4 %; pada 1 mg/kg, sekitar 16 %; pada 1 µg/kg, sekitar 45 %. Setiap kali kadar turun seratus kali, ketertiruan memburuk dua kali. Bila digambar, kurvanya melebar seperti terompet ke arah kadar rendah. Persamaan Horwitz dipakai sebagai patokan: metode yang presisinya jauh lebih buruk daripada ramalan Horwitz perlu diperbaiki, dan klaim presisi yang jauh lebih baik perlu dicurigai.
+Nilai *C* adalah fraksi massa dengan satuan massa yang sama pada pembilang dan penyebut. Hasil persamaan dibaca dalam persen. Sebagai contoh, 1 mg/kg berarti 1 mg dalam 1.000.000 mg bahan. Jadi *C* = 10⁻⁶ dan logaritma basis sepuluhnya −6. Pangkat pada angka dua menjadi 1 − 0,5(−6) = 4. Perkiraan simpangan baku relatif antarlaboratorium ialah 2⁴ % = 16 %.
+
+Pada kadar 1 %, persamaan yang sama memberi 4 %. Setiap penurunan kadar seratus kali menaikkan perkiraan simpangan baku relatif dua kali. Karena itulah kurvanya melebar seperti terompet ke arah kadar rendah. Pada 1 µg/kg, persamaan asli memberi sekitar 45 %. Angka terakhir ini merupakan ekstrapolasi model klasik. Khususnya pada kadar sangat rendah, gunakan data kinerja dan ketentuan yang sesuai dengan metode untuk menetapkan batas penerimaan.
 
 ::: {.kuis}
 **Kuis cepat 3.11**
 
-Sampel tanpa tambahan memberi 12,4 mg/L; setelah ditambah 10,0 mg/L, hasilnya 21,1 mg/L. Hitung perolehan kembali. Dengan persamaan Horwitz, berapa $\text{RSD}_R$ yang wajar untuk kadar 12 mg/kg?
+(a) Hasil sampel sebelum penambahan standar 12,4 mg/L. Setelah penambahan setara dengan 10,0 mg/L, hasilnya 21,1 mg/L. Semua kadar sudah disetarakan ke volume yang sama. Hitung perolehan kembali. (b) Sebagai latihan terpisah, gunakan persamaan Horwitz asli untuk menaksir simpangan baku relatif antarlaboratorium pada fraksi massa 12 mg/kg.
 :::
 
 ## 3.12 Jaminan mutu: kartu kendali dan uji banding antarlaboratorium
 
-Validasi membuktikan metode bekerja pada waktu ia divalidasi. Namun alat menua, lampu melemah, pereaksi berganti lot, analis berganti. Laboratorium memerlukan cara untuk membuktikan bahwa metode **tetap** bekerja setiap hari. Inilah tugas **pengendalian mutu** (*quality control*, QC): kegiatan rutin untuk memantau kinerja. **Jaminan mutu** (*quality assurance*, QA) adalah sistem yang lebih luas: prosedur tertulis, pelatihan, kalibrasi alat, catatan, audit, dan semua hal yang membuat laboratorium dapat menunjukkan kepada orang lain bahwa hasilnya dapat dipercaya.
+Sebulan setelah validasi, laboratorium mulai memakai pereaksi dari lot baru. Kebetulan pada minggu yang sama, hasil beberapa sampel juga sedikit meningkat. Untuk menilai apakah perubahan itu berasal dari sampel atau dari proses analisis, kita memerlukan bahan yang kadarnya diharapkan tetap dari hari ke hari.
+
+Mengukur bahan seperti ini secara rutin merupakan bagian dari **pengendalian mutu** (*quality control*, QC). **Jaminan mutu** (*quality assurance*, QA) mencakup pula pelatihan analis, prosedur tertulis, kalibrasi, catatan dan audit yang memungkinkan laboratorium menelusuri kembali bagaimana hasil diperoleh.
 
 ### Kartu kendali
 
-Alat QC yang paling sederhana dan paling kuat adalah **kartu kendali** (*control chart*). Sebuah **sampel kontrol**, yaitu bahan yang stabil dan homogen dengan kadar yang mirip sampel rutin, dianalisis bersama setiap kelompok sampel. Hasilnya dialurkan terhadap waktu pada grafik yang memuat garis tengah (rerata jangka panjang μ, dari setidaknya sekitar 20 pengukuran ketika metode terkendali) dan dua pasang batas:
+Bahan yang homogen, stabil, dan sedapat mungkin menyerupai sampel rutin disebut **sampel kontrol** bila digunakan untuk memantau proses ini. Laboratorium menganalisisnya bersama setiap kelompok sampel, lalu memetakan hasil menurut waktu pada **kartu kendali** (*control chart*). Dalam contoh berikut, garis tengah μ dan simpangan baku σ ditetapkan dari data terdahulu ketika proses stabil. Kita memakai dua pasang batas.
 
 - **Batas peringatan** pada μ ± 2σ. Bila metode terkendali, sekitar 1 dari 22 hasil (4,6 %) wajar berada di luar batas ini.
 - **Batas tindakan** pada μ ± 3σ. Hanya sekitar 3 dari 1000 hasil (0,27 %) berada di luar batas ini bila metode terkendali. Hasil di luar batas tindakan berarti analisis kelompok itu dihentikan, penyebabnya dicari, dan sampel-sampelnya dianalisis ulang.
@@ -140,15 +158,19 @@ Tentukan batas-batasnya, dan kapan metode dinyatakan tidak terkendali.
 
 **Perkiraan.** Batas peringatan dan batas tindakan terletak dua dan tiga simpangan baku dari 10,00, yaitu ±0,30 dan ±0,45 mg/L. Sekilas, hanya dua hasil terakhir (10,33 dan 10,48) yang mendekati batas itu. Namun dua belas hasil terakhir semuanya di atas 10,00, dan deretan panjang di satu sisi garis tengah biasanya sudah menandakan masalah sebelum satu titik pun melewati batas tindakan.
 
-**Penyelesaian.** Batas peringatan: 10,00 ± 0,30 = 9,70 dan 10,30. Batas tindakan: 10,00 ± 0,45 = 9,55 dan 10,45.
+**Penyelesaian.** Dua simpangan baku setara dengan 2 × 0,15 = 0,30 mg/L. Batas peringatan terletak di 10,00 − 0,30 = 9,70 mg/L dan 10,00 + 0,30 = 10,30 mg/L. Untuk batas tindakan, jaraknya 3 × 0,15 = 0,45 mg/L. Kita memperoleh 9,55 dan 10,45 mg/L.
 
-- Hari ke-18 (10,33) di atas batas peringatan, tetapi hari ke-17 dan ke-19 tidak; satu titik di luar batas peringatan masih wajar.
-- Hari ke-20 (10,48) di atas batas tindakan: metode jelas tidak terkendali.
-- Namun aturan pola sudah berbunyi lebih awal. Mulai hari ke-9, semua hasil di atas 10,00. Hari ke-17 adalah titik kesembilan berturut-turut di atas garis tengah.
+Baca grafik dari kiri ke kanan seperti yang dilakukan analis ketika menerima satu hasil baru setiap hari.
 
-Metode seharusnya dinyatakan tidak terkendali pada **hari ke-17**, tiga hari sebelum batas tindakan terlampaui (Gambar 3.10).
+- Sampai hari ke-8, hasil bergantian di atas dan di bawah 10,00 mg/L. Pada hari ke-9, hasil 10,14 mg/L memulai deret baru di atas garis tengah.
+- Hari ke-17 memberi 10,13 mg/L. Nilai ini masih di dalam batas peringatan. Namun, hitung semua titik sejak hari ke-9, termasuk kedua hari ujungnya. Ada 17 − 9 + 1 = **sembilan hasil berturut-turut** di atas garis tengah.
+- Pada hari ke-18, nilai 10,33 mg/L melampaui batas peringatan atas. Hari ke-19 kembali di bawah batas itu. Pada hari ke-20, hasil 10,48 mg/L melampaui batas tindakan atas.
 
-**Memahami hasil.** Delapan hari pertama berpusat di 10,01; dua belas hari terakhir di 10,17. Ada pergeseran sistematik sekitar +0,16 mg/L, kira-kira satu σ, sejak hari ke-9. Pergeseran sebesar itu tidak membuat satu titik pun keluar batas tindakan untuk waktu yang lama, dan setara dengan 1,6 % dari nilai kontrol. Periksa sampel lain sebelum menganggap semuanya mengalami bias relatif yang sama. Penyebab yang patut diperiksa: larutan standar yang dibuat ulang pada hari ke-9, pelarut standar yang menguap sehingga standar makin pekat, atau perubahan lot pereaksi. Inilah jawaban pertanyaan pembuka keenam: sepuluh hari berturut-turut "sedikit di atas" memang patut dikhawatirkan.
+Dengan aturan yang sudah dipilih, sinyal pertama untuk menyelidiki proses muncul pada **hari ke-17**. Data tiga hari berikutnya ditampilkan untuk memperlihatkan apa yang akan terlewat jika kita hanya memperhatikan batas tindakan (Gambar 3.10).
+
+**Memahami hasil.** Rerata delapan hari pertama sekitar 10,01 mg/L dan rerata dua belas hari terakhir sekitar 10,17 mg/L. Selisih 0,16 mg/L hampir sama dengan satu simpangan baku kontrol. Pergeseran sekecil ini mudah terlewat jika setiap hasil dibaca sendiri.
+
+Telusuri catatan sejak hari ke-9, termasuk waktu pembuatan larutan standar, pergantian lot pereaksi dan pemeriksaan alat. Periksa hasil sampel yang mungkin terdampak sesuai prosedur laboratorium. Kartu kendali memberi petunjuk kapan perubahan mulai tampak. Untuk mengetahui penyebab dan pengaruhnya terhadap sampel lain, kita masih memerlukan pemeriksaan lanjutan.
 :::
 
 ![Gambar 3.10 Kartu kendali dari Contoh 3.14. Garis tengah μ, batas peringatan (±2σ), dan batas tindakan (±3σ). Mulai hari ke-9 semua titik berada di atas garis tengah; aturan sembilan titik berturut-turut terpenuhi pada hari ke-17 (lingkaran), sebelum titik hari ke-20 melampaui batas tindakan.](fig/kartu-kendali.png)
@@ -165,7 +187,9 @@ Pada 16 Mei 1924, Shewhart menulis memo sepanjang kira-kira satu halaman kepada 
 
 ### Uji banding antarlaboratorium dan skor *z*
 
-Kartu kendali menangkap perubahan di dalam laboratorium, tetapi tidak dapat menangkap galat sistematik yang sudah ada sejak awal: bila nilai μ sampel kontrol itu sendiri bias, kartu kendali akan dengan setia mengendalikan hasil yang bias. Pemeriksaan dari luar diperlukan. Dalam **uji profisiensi**, penyelenggara mengirim bahan yang sama ke banyak laboratorium. Setiap laboratorium menganalisis dan melaporkan hasilnya, lalu kinerjanya dinilai dengan **skor *z***:
+Sebuah laboratorium mungkin memperoleh hasil yang stabil selama berbulan-bulan walaupun semua hasilnya terlalu tinggi. Hal ini bisa terjadi jika garis tengah kartu kendali ditetapkan dari hasil laboratorium sendiri yang sudah mengandung bias. Dalam **uji profisiensi**, penyelenggara membagikan bahan yang sebanding kepada para peserta dan menetapkan nilai pembanding.
+
+Untuk menilai besar penyimpangan, kurangi hasil laboratorium dengan nilai yang ditetapkan. Kemudian bagi selisih itu dengan simpangan baku yang dipilih penyelenggara untuk penilaian. Keduanya mempunyai satuan yang sama, sehingga **skor *z*** yang diperoleh tak berdimensi.
 
 $$z = \frac{x - X}{\sigma_\text{p}} \qquad \text{(3.18)}$$
 
@@ -178,12 +202,14 @@ Dalam uji profisiensi seng dalam pakan ternak, nilai yang ditetapkan *X* = 52,3 
 
 **Perkiraan.** Setiap selisih sekitar 2,1 mg/kg menyumbang satu satuan skor. Hasil di atas nilai acuan harus memberi skor positif, hasil di bawahnya negatif.
 
-**Penyelesaian.**
+**Penyelesaian.** Laboratorium pertama melaporkan kadar 57,8 − 52,3 = 5,5 mg/kg di atas nilai yang ditetapkan. Setiap 2,1 mg/kg setara dengan satu satuan skor. Gunakan pembagi yang sama untuk semua peserta dan pertahankan tanda selisih.
 $$z_1 = \frac{57{,}8 - 52{,}3}{2{,}1} = 2{,}62 \qquad z_2 = \frac{49{,}6 - 52{,}3}{2{,}1} = -1{,}29 \qquad z_3 = \frac{44{,}1 - 52{,}3}{2{,}1} = -3{,}90$$
 
-Laboratorium 1: meragukan. Laboratorium 2: memuaskan. Laboratorium 3: tidak memuaskan.
+Hasil laboratorium 1 masuk kategori meragukan, laboratorium 2 memuaskan, dan laboratorium 3 tidak memuaskan. Pada Gambar 3.11, posisi terhadap garis nol menunjukkan arah penyimpangan dan warna batang menunjukkan kategorinya.
 
-**Memahami hasil.** Laboratorium 3 harus menyelidiki penyebabnya dan mendokumentasikan tindakan perbaikan; hasil −16 % ini mungkin karena destruksi yang tidak lengkap atau kehilangan selama pengabuan kering (subbab 3.4). Laboratorium 1 belum tentu bermasalah, karena 1 dari 22 laboratorium yang baik pun wajar mendapat |*z*| > 2. Namun bila skor *z* yang meragukan berulang di beberapa putaran dengan tanda yang sama, itu tanda galat sistematik. Yang dilihat, sekali lagi, adalah polanya.
+**Memahami hasil.** Laboratorium 3 memperoleh hasil 8,2 mg/kg di bawah nilai yang ditetapkan, atau sekitar 16 % terlalu rendah. Mulailah dengan memeriksa identitas sampel, satuan dan faktor pengenceran. Selanjutnya, periksa apakah destruksi sudah lengkap atau ada seng yang hilang selama pemindahan. Dokumentasikan temuan dan tindakan perbaikannya.
+
+Skor +2,62 dari laboratorium 1 juga perlu diperhatikan. Pada model normal baku, sekitar 4,6 % pengamatan berada di luar ±2. Satu peringatan dapat muncul karena variasi acak. Bila penyimpangan positif berulang pada beberapa putaran, periksa kemungkinan bias yang menetap.
 :::
 
 ![Gambar 3.11 Skor *z* dua puluh laboratorium peserta uji profisiensi seng dalam pakan (Contoh 3.15). Pita hijau: memuaskan; pita kuning: meragukan; di luar: tidak memuaskan. Laboratorium 1, 2, dan 3 dari contoh ditandai.](fig/skor-z.png)
@@ -197,7 +223,9 @@ Laboratorium penguji dan kalibrasi di Indonesia diakreditasi oleh Komite Akredit
 ::: {.inti}
 **Inti**
 
-Kalibrasi menerjemahkan sinyal menjadi konsentrasi. Garis kuadrat terkecil melalui pusat data; ketidakpastian konsentrasi yang dibaca dari kurva paling kecil di pusat dan membesar ke ujung, dan residu (bukan *r*) adalah alat untuk menilai kurva. Adisi standar mengatasi efek matriks dengan mengkalibrasi di dalam sampel; standar internal mengatasi sinyal yang tidak stabil dengan memakai perbandingan. Gunakan ambang keputusan untuk menilai sinyal teramati. BD memperkirakan kemampuan deteksi metode, sedangkan BK berkaitan dengan ketelitian pengukuran kadar. Validasi membuktikan metode layak; kartu kendali membuktikannya setiap hari; uji profisiensi membuktikannya di hadapan laboratorium lain.
+Saat membaca hasil analisis, telusuri dasar angkanya. Residu membantu kita menilai kecocokan garis kalibrasi. Adisi standar membantu mengukur respons di dalam matriks sampel, sedangkan standar internal mengurangi pengaruh perubahan yang mengenai kedua sinyal dengan faktor sama.
+
+Gunakan ambang keputusan untuk satu sinyal teramati, BD untuk menggambarkan kemampuan deteksi metode, dan BK untuk menilai kelayakan pelaporan kadar. Validasi, kartu kendali dan uji profisiensi memberi bukti yang saling melengkapi tentang kesesuaian metode, kestabilan proses dan kinerja terhadap acuan luar.
 :::
 
 ::: {.kuis}
@@ -208,8 +236,12 @@ Sampel kontrol dengan μ = 25,0 dan σ = 0,4. Tiga hasil berturut-turut: 25,9; 2
 
 ## Menuju bab berikutnya
 
-Kita kembali ke tongkang berisi 5000 ton bijih tembaga. Angka kadar tembaga yang akhirnya disepakati penjual dan pembeli tidak lahir dari satu alat yang hebat, tetapi dari satu rantai: rencana sampling yang menentukan berapa banyak dan dari mana contoh diambil, pengecilan sampel yang tidak membuang bagian penting, pelarutan yang tidak menghilangkan analit, kalibrasi dengan standar yang dapat ditelusuri, blangko dan sampel kontrol yang membuktikan metode bekerja hari itu, dan uji banding yang membuktikan dua laboratorium sepakat. Setiap mata rantai mempunyai ketidakpastiannya sendiri, dan Bab 2 memberi kita cara menjumlahkannya.
+Kembali ke dua laboratorium yang berselisih 0,05 poin persentase pada kadar tembaga. Kita bisa mulai dengan membagi satu larutan yang homogen dan mengirimkannya ke kedua laboratorium. Jika hasilnya sesuai, ulangi perbandingan dengan membagikan bijih homogen yang perlu mereka larutkan sendiri. Bila perbedaan baru muncul pada tahap kedua, kita punya alasan untuk memeriksa penyiapan sampel. Bila kedua perbandingan memberi hasil yang sesuai, telusuri cara masing-masing petugas mengambil bijih dari tongkang.
 
-Sampai di sini kita memperlakukan metode analisis hampir sebagai kotak hitam: sampel masuk, sinyal keluar, kalibrasi menerjemahkan. Padahal di dalam kotak itu bekerja kimia. Bijih dilarutkan dalam asam; tembaga diendapkan, dititrasi, atau dikomplekskan; pH diatur dengan penyangga; ion pengganggu ditopengi dengan ligan. Apakah endapan benar-benar lengkap? Apakah titik akhir titrasi tajam? Mengapa pengotor tertentu mengganggu dan yang lain tidak?
+Pada setiap perbandingan, nilai selisih bersama ketidakpastiannya. Cara bertahap ini membantu kita menentukan bagian mana dari prosedur yang perlu diperiksa lebih lanjut.
 
-Pertanyaan-pertanyaan itu adalah pertanyaan **kesetimbangan kimia**, pokok Bab 4. Bab itu dimulai dengan teka-teki dari tubuh kita sendiri: urine yang menurut hitungan sederhana sudah ratusan kali lewat jenuh terhadap kalsium oksalat, tetapi pada kebanyakan orang tidak membentuk batu ginjal.
+Kurva kalibrasi membantu kita mengubah sinyal alat menjadi kadar tembaga dalam larutan. Agar angka itu juga menggambarkan kadar tembaga dalam bijih, kita perlu mengetahui apa yang terjadi pada tembaga sejak bijih dilarutkan dalam asam. Sebagian tembaga mungkin masih tertinggal dalam padatan, atau ion lain ikut bereaksi dengan pereaksi yang kita tambahkan.
+
+Di sinilah kesetimbangan kimia mulai menentukan mutu analisis. Dengan memahami pengaruh pH dan pembentukan kompleks, kita dapat menilai seberapa lengkap suatu pengendapan berlangsung, seberapa tajam titik akhir titrasi, dan zat mana yang mungkin mengganggu pengukuran.
+
+Di Bab 4 kita akan memakai prinsip **kesetimbangan kimia** untuk memahami keadaan yang sekilas membingungkan. Urine dapat berada dalam keadaan lewat jenuh terhadap kalsium oksalat, tetapi kristal tidak selalu langsung terbentuk. Kita akan mulai dengan membedakan kecenderungan suatu zat untuk mengendap dari laju terbentuknya endapan.

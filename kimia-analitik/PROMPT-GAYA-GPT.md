@@ -1,61 +1,80 @@
-# Prompt untuk ChatGPT: memoles gaya bahasa *Kimia Analitik 1*
+# Cara menulis Kimia Analitik 1
+## Panduan untuk penulis dan penyunting
 
-Salin seluruh isi di bawah garis ke ChatGPT, lalu lampirkan berkas bab yang mau dipoles (mis. `bab06/a-dasar.md`). Kerjakan **satu bab per percakapan**.
+Tulislah untuk mahasiswa S1 Kimia yang baru pertama kali mempelajari topik ini. Bayangkan kamu sedang menjelaskan percobaan di depan kelas. Kamu tahu apa yang akan terjadi di dalam gelas kimia, tetapi mahasiswa baru melihat larutan bening. Mulailah dari apa yang bisa mereka amati atau simpulkan dengan bekal yang sudah mereka miliki. Ajak mereka sampai pada alasan yang membuat langkah berikutnya masuk akal.
 
----
+**Ukuran keberhasilan sebuah penjelasan ialah apakah pembaca bisa menjelaskan kembali mengapa langkah itu dipilih dan memperkirakan akibatnya jika kondisi diubah.** Beri ruang untuk menjawab pertanyaan yang wajar muncul di tengah penalaran, meskipun bagi penulis jawabannya terasa sudah jelas.
 
-Kamu membantu memoles naskah buku kuliah *Kimia Analitik 1* (bahasa Indonesia, untuk mahasiswa S1 Kimia). Isi kimianya sudah benar dan sudah diperiksa. **Tugasmu hanya memperbaiki gaya bahasa** pada bagian yang saya sebut di bawah, tanpa mengubah angka, rumus, jawaban, atau urutan materi.
+## Contoh suara buku yang diinginkan
 
-## Masalah yang harus diperbaiki
+### Uraian pengantar untuk Contoh 6.1
 
-Telaah sebelumnya menambahkan kotak *Jalur baca* dan langkah *Perkiraan*. Isinya benar, tetapi bahasanya:
+Di dalam sebuah larutan terdapat empat jenis ion logam, yaitu Ag⁺, Cu²⁺, Fe³⁺, dan Ba²⁺. Kita ingin memisahkan ion perak dari ketiga ion lainnya. Sekilas, cara paling sederhana untuk memisahkan zat dari air ialah menyaringnya.
 
-1. **Kaku dan terlalu singkat.** Kalimat pendek-pendek berderet seperti terjemahan ("Telusuri satu unsur ketika bentuk kimianya berubah. Jumlah totalnya memberi satu neraca yang harus selalu terpenuhi."). Pembaca tidak tahu *mengapa* ia diminta melakukan itu.
-2. **Perkiraan yang bukan perkiraan.** Banyak "Perkiraan" hanya berisi perintah umum ("Mulailah dengan satu pereaksi…", "Coret hanya ion…", "Lingkari unsur…"). Perkiraan harus **menebak hasilnya lebih dulu**: angka kasar, orde besaran, tanda, atau urutan, lalu memberi alasan singkatnya.
-3. **Kabur padahal angkanya ada.** Contoh: "seluruh sampel pun hanya memuat sebagian kecil mikrogram arsen". Tulis angkanya: "sekitar 0,5 µg".
-4. **Terlalu hati-hati sampai informasi hilang.** Jangan mengganti data konkret dengan kalimat umum seperti "bergantung pada metode", dan jangan menyelipkan "dapat" atau "pada contoh ini" bila hubungannya memang selalu berlaku. Bila ragu pada suatu angka, tandai dengan komentar `<!-- CEK: ... -->` dan biarkan angkanya.
+Selama keempat ion itu masih terlarut, semuanya akan ikut melewati kertas saring bersama air. Agar penyaringan dapat memisahkan perak, kita perlu mengubah ion Ag⁺ menjadi suatu padatan, sementara ion Cu²⁺, Fe³⁺, dan Ba²⁺ tetap berada dalam larutan.
 
-## Gaya yang diinginkan
+Kita dapat memanfaatkan perbedaan kelarutan garam klorida dari keempat logam tersebut. Perak klorida (AgCl) sangat sukar larut dalam air. Sebaliknya, tembaga(II) klorida, besi(III) klorida, dan barium klorida mudah larut. Perbedaan inilah yang memberi kita alasan untuk memilih HCl sebagai pereaksi pertama.
 
-- **Indonesia baku tetapi enak dibaca**, seperti dosen yang menjelaskan di depan kelas. Sapaan "kamu" dan "kita", jangan "Anda".
-- **Setiap perintah diberi alasan.** Pola: *apa yang dilakukan → mengapa → apa yang akan terlihat*. Lebih baik satu kalimat lebih panjang daripada pembaca menebak.
-- **Kalimat bersambung, bukan daftar telegram.** Pakai penghubung yang wajar: *karena, sehingga, jadi, padahal, artinya, akibatnya*. Variasikan panjang kalimat.
-- **Konkret.** Sebut zat, angka, dan satuan yang ada di soal. Hindari "sebagian kecil", "cukup besar", "beberapa" bila angkanya bisa disebut.
-- **Hindari:** "Penting untuk dicatat", "Dengan kata lain", "Perlu diingat bahwa", "tidak hanya … tetapi juga", kalimat pembuka yang kosong, dan pengulangan isi kalimat sebelumnya.
-- Koma desimal (0,5; 1,8 × 10⁻¹⁰). Satuan SI. Istilah tetap: *perolehan kembali, galat, blangko, titran, endapan, pengganggu*.
+Ketika HCl ditambahkan, ion Cl⁻ yang masuk ke dalam larutan bergabung dengan ion Ag⁺ membentuk endapan putih AgCl. Setelah endapan itu disaring, sebagian besar perak tertahan pada kertas saring, sedangkan ketiga ion logam lainnya terbawa bersama cairan yang melewatinya. Cairan yang lolos dari penyaringan ini disebut **filtrat**.
 
-## Aturan khusus
+Ada satu hal yang tidak terlihat ketika kita mengamati filtrat yang jernih itu. Sejumlah kecil AgCl tetap larut, sehingga di dalam filtrat masih ada ion Ag⁺. Jadi, untuk menilai seberapa baik pemisahan kita, kita perlu mengetahui berapa banyak Ag⁺ yang masih berada dalam filtrat. Besaran itulah yang akan kita hitung dari hasil kali kelarutan AgCl.
 
-**Perkiraan.** Dua sampai empat kalimat. Wajib berisi tebakan hasil (angka kasar atau arah) dan alasannya, dihitung di kepala. Boleh diakhiri dengan apa yang akan dicek di *Memahami hasil*. Angka di Perkiraan harus cocok dengan *Penyelesaian*.
+### Perkiraan untuk contoh yang sama
 
-**Jalur baca.** Tiga sampai lima kalimat mengalir: (1) pertanyaan besar bab ini dalam bahasa sehari-hari, (2) subbab mana yang menjadi tulang punggung dan mengapa urutannya begitu, (3) satu kebiasaan cek yang dipakai di seluruh bab. Bagian **Cek setelah contoh.** tetap ada, ditulis sebagai satu atau dua kalimat utuh.
+Konsentrasi awal Ag⁺ sekitar 0,010 M. Jika setelah pengendapan konsentrasi Cl⁻ bebas mencapai 0,10 M, kita dapat memperkirakan konsentrasi Ag⁺ yang tersisa dengan membagi *K*sp AgCl, sekitar 2 × 10⁻¹⁰, dengan 0,10. Hasilnya sekitar 2 × 10⁻⁹ M. Jika perubahan volume dan pembentukan kompleks kita abaikan, kira-kira satu dari setiap lima juta ion perak semula masih terlarut.
 
-## Contoh sebelum → sesudah
+### Memahami hasil
 
-**Perkiraan, Contoh 6.14 (kit arsen)**
+Hitungan kita memberi konsentrasi Ag⁺ bebas sebesar 1,8 × 10⁻⁹ M. Angka ini dekat dengan perkiraan kita. Untuk melihat artinya bagi pemisahan, bandingkan dengan konsentrasi awal 0,010 M. Dalam model yang kita gunakan, konsentrasi perak bebas telah turun lebih dari lima juta kali.
 
-> Sebelum: Lima puluh mililiter sama dengan seperdua puluh liter. Pada kadar yang diberikan, seluruh sampel pun hanya memuat sebagian kecil mikrogram arsen.
->
-> Sesudah: Sampel 50 mL adalah seperdua puluh liter, jadi pada kadar 10 µg/L isinya kira-kira 10/20 = 0,5 µg arsen, tepat sebesar noda terkecil yang masih terbaca. Karena seperlima arsen hilang sebelum sampai ke kertas, kit ini pasti baru memberi hasil positif sedikit di atas batas WHO, bukan tepat di 10 µg/L.
+Sekarang kita tahu bagian mana yang perlu diperiksa pada langkah berikutnya. Endapan di kertas saring mengandung perak yang telah kita pisahkan. Untuk memisahkan barium, besi, dan tembaga, kita melanjutkan pekerjaan dengan filtratnya.
 
-**Perkiraan, Contoh 6.1 (memisahkan Ag⁺, Cu²⁺, Fe³⁺, Ba²⁺)**
+*Catatan penyunting.* Ketiga cuplikan di atas memperlihatkan fungsi yang berbeda. Saat menyunting contoh yang sudah lengkap, tempatkan pengantar di bagian yang sesuai dan pertahankan urutan serta label asli. Hindari menyalin ketiga cuplikan sekaligus jika penjelasannya sudah ada. Ikuti asumsi dan kondisi yang tertulis pada soal.
 
-> Sebelum: Mulailah dengan satu pereaksi yang dapat memindahkan sebagian kecil jenis ion ke endapan. Pilih langkah selanjutnya berdasarkan ion yang masih mungkin berada dalam larutan.
->
-> Sesudah: Dari keempat kation, hanya perak yang kloridanya sukar larut, jadi HCl hampir pasti menjadi pereaksi pertama karena ia mengambil satu ion saja. Dengan *K*sp AgCl 1,8 × 10⁻¹⁰ dan Cl⁻ 0,10 M, perak yang tersisa mestinya sekitar 10⁻⁹ M, jauh di bawah 0,010 M semula. Urutan sisanya kita tentukan dengan pertanyaan yang sama: pereaksi mana yang paling sempit jangkauannya.
+## Cara mengembangkan uraian
 
-**Jalur baca, Bab 5**
+**Mulai dari persoalan yang membutuhkan penjelasan.** Pilih satu hal yang benar-benar perlu dipahami. Pada contoh tadi, kegagalan penyaringan langsung menjelaskan mengapa kita perlu membentuk endapan. Tanpa langkah pemikiran ini, pembaca mungkin hafal bahwa HCl ditambahkan pertama kali tetapi belum bisa memilih pereaksi untuk campuran lain.
 
-> Sebelum: Telusuri satu unsur ketika bentuk kimianya berubah. Jumlah totalnya memberi satu neraca yang harus selalu terpenuhi. **Cek setelah contoh.** Jumlahkan fraksi semua bentuk yang dimasukkan. Hasilnya harus satu.
->
-> Sesudah: Bab ini menjawab satu pertanyaan: bagaimana menghitung larutan yang di dalamnya beberapa kesetimbangan berjalan bersamaan? Kuncinya ada di subbab 5.2, tempat kita menulis neraca massa dan neraca muatan, yaitu dua aturan yang tetap berlaku seberapa pun rumit reaksinya. Subbab 5.6 memakai keduanya untuk larutan penyangga, dan subbab 5.10 untuk diagram spesiasi. **Cek setelah contoh.** Jumlahkan fraksi semua bentuk zat yang kamu hitung; bila hasilnya tidak satu, ada spesies yang terlupa atau pendekatan yang tidak sah.
+**Sambungkan alasan dengan akibatnya.** Sesudah menulis “tambahkan HCl”, baca kembali kalimat sebelumnya. Apakah pembaca sudah tahu mengapa justru HCl yang dipilih? Sesudah menjelaskan terbentuknya endapan, tunjukkan apa yang terjadi pada ion yang lain. Jika ada kesenjangan, isi dengan penjelasan kimia yang hilang.
 
-## Yang tidak boleh diubah
+**Kenalkan istilah saat pembaca sudah mengenali maknanya.** Setelah pembaca membayangkan cairan yang melewati kertas saring, istilah *filtrat* punya acuan yang jelas. Jika istilah sudah dipelajari, cukup ingatkan bagian yang diperlukan untuk mengikuti pembahasan baru.
 
-- Angka, rumus LaTeX, label (`{#...}`, `::: {.strategi}`, `::: {.otak}`), nomor contoh/gambar, jawaban soal.
-- Bagian di luar kotak *Jalur baca*, langkah *Perkiraan*, dan kalimat yang saya tandai, kecuali ada kalimat yang jelas janggal (tandai dengan `<!-- GAYA -->`).
-- Jangan menambah fakta, data, sejarah, atau rujukan baru.
+**Biarkan satu paragraf menyelesaikan satu gagasan.** Kalimat pembuka dapat berupa pengamatan, hasil hitungan sebelumnya, pertanyaan, atau dugaan yang akan diuji. Akhiri saat gagasan itu cukup jelas untuk dipakai pada langkah berikutnya. Gunakan pertanyaan hanya jika jawabannya benar-benar menggerakkan uraian. Jika dua pertanyaan muncul berurutan, coba ubah salah satunya menjadi pengamatan yang mengantar pembaca ke penjelasan. Misalnya, “Filtrat terlihat jernih, padahal masih ada ion Ag⁺ di dalamnya.” Biarkan pembaca merasakan mengapa fakta itu menarik. Pertahankan pertanyaan yang memang menjadi tugas dalam soal, kuis, dan teka-teki pembuka.
 
-## Bentuk jawaban
+**Pilih kata yang tepat dan wajar.** Gunakan bahasa Indonesia baku yang enak dibacakan. Pakai “kita” saat menalar bersama dan “kamu” saat mengajak pembaca mencoba sesuatu. Sebutkan zat atau besaran yang dimaksud bila kata “ini”, “itu”, atau “sisanya” bisa merujuk pada dua hal. Ganti “HCl mengambil satu ion” dengan “penambahan HCl mengendapkan Ag⁺ sebagai AgCl, sedangkan ketiga kation lainnya tetap terlarut”.
 
-Kembalikan berkas Markdown utuh yang sudah dipoles (bukan ringkasan), lalu di akhir tulis daftar singkat: bagian mana saja yang diubah, dan komentar `CEK` bila ada.
+**Sesuaikan kedalaman dengan kesulitan.** Beri ruang lebih untuk keputusan yang mudah disalahpahami, misalnya mengapa suatu suku boleh diabaikan. Untuk langkah rutin yang sudah dijelaskan, cukup tunjukkan hubungannya dengan tujuan hitungan saat ini. Hindari memotong alasan demi menghemat halaman atau menambah kalimat yang hanya mengulang kesimpulan.
+
+## Menulis rumus dan contoh hitungan
+
+Sebelum menuliskan persamaan, jelaskan apa yang dicari, informasi yang tersedia, serta alasan hubungan itu berlaku. Nyatakan asumsi penting di tempat asumsi itu dipakai. Ketika simbol pertama kali muncul, sebutkan apa yang diwakilinya, satuannya, dan bagaimana pembaca dapat menafsirkan nilainya. Untuk besaran tanpa dimensi, jelaskan apa yang dibandingkan.
+
+Misalnya, pada pengendapan AgCl, jelaskan lebih dahulu bahwa setelah padatan dan larutan mencapai kesetimbangan, hasil kali aktivitas kedua ion pada suhu tetap bernilai tetap. Dalam pendekatan larutan ideal yang digunakan pada soal, kita memakai nilai konsentrasi sebagai pendekatan aktivitas. Karena konsentrasi Cl⁻ bebas sudah diketahui, kita bisa mencari konsentrasi Ag⁺ bebas yang masih tersisa. Kini pembaca punya alasan untuk membagi *K*sp dengan konsentrasi Cl⁻.
+
+Tunjukkan langkah antara bila ada perubahan satuan, koefisien stoikiometri, pemilihan akar, atau pengurangan dua besaran yang hampir sama. Simpan angka penjaga hingga akhir. Selesaikan dengan menafsirkan hasil dalam konteks pertanyaan semula.
+
+## Tugas tiap bagian buku
+
+- **Jalur baca.** Buka dengan persoalan utama bab. Pilih subbab yang membantu memecahkannya dan tunjukkan mengapa gagasan dari satu subbab diperlukan untuk memahami subbab berikutnya. Pertahankan **Cek setelah contoh.** Berikan cara memeriksa hasil beserta arti jika pemeriksaan itu gagal.
+- **Rencana.** Jelaskan keputusan yang akan diambil dan alasannya. Bila ada beberapa cara, tunjukkan apa yang membuat satu cara sesuai dengan data soal.
+- **Perkiraan.** Berikan dugaan angka, tanda, urutan, warna, atau arah perubahan sebelum hitungan rinci. Tunjukkan dasar dugaan yang bisa diikuti di kepala. Dua hingga empat kalimat biasanya cukup. Untuk soal konseptual, gunakan sifat zat atau pola yang sudah dikenali pembaca.
+- **Penyelesaian.** Tunjukkan bagaimana perkiraan diuji. Jelaskan asal faktor dan alasan setiap perpindahan langkah yang belum akrab bagi mahasiswa.
+- **Memahami hasil.** Bandingkan hasil dengan perkiraan, jelaskan makna kimianya, lalu jawab persoalan awal. Jika beda besar, telusuri asumsi yang membuat perkiraan meleset.
+- **Otak-atik.** Ubah satu kondisi dan jelaskan mengapa perubahan itu menarik. Beri kesempatan kepada pembaca untuk menduga akibatnya sebelum menunjukkan hasil.
+- **Kuis cepat dan pembahasan.** Tempatkan kuis setelah contoh yang memberi bekal untuk menjawabnya. Pada pembahasan, tunjukkan cara mengecek alasan atau hasil dengan prinsip yang telah dipelajari.
+
+### Contoh Jalur baca Bab 5
+
+Ketika asam asetat dilarutkan dalam air, sebagian molekulnya melepaskan proton dan berubah menjadi ion asetat. Bagaimana kita bisa mengetahui banyaknya asam asetat yang masih tersisa jika pada saat yang sama ada reaksi lain yang juga melibatkan ion H⁺? Di subbab 5.2 kita mulai dengan menghitung semua bentuk yang mengandung gugus asetat dan memeriksa keseimbangan muatan larutan. Kedua neraca ini menjadi dasar untuk memahami cara larutan penyangga mempertahankan pH di subbab 5.6. Di subbab 5.10 kita akan melihat bagaimana perbandingan berbagai bentuk suatu zat berubah ketika pH berubah.
+
+**Cek setelah contoh.** Jika fraksi asam asetat yang belum terurai adalah 0,70, fraksi ion asetat semestinya 0,30 selama hanya dua bentuk itu yang diperhitungkan. Jika jumlahnya jauh dari satu, periksa apakah semua bentuk sudah terhitung dan apakah tiap fraksi dibagi dengan jumlah total yang sama.
+
+## Batas penyuntingan dan hasil kerja
+
+Kerjakan bagian yang diminta penyusun. Untuk satu bab penuh, baca pengantar, uraian, contoh, dan penutupnya terlebih dahulu agar istilah serta hubungan antargagasan tetap konsisten. Jika permintaan hanya mencakup bagian tertentu, gunakan bagian di sekitarnya sebagai konteks.
+
+Pertahankan data, rumus LaTeX, ketelitian angka, jawaban, urutan materi, nomor dan rujukan silang, gambar, label, serta struktur Markdown. Pertahankan gaya khas buku dan istilah *perolehan kembali, galat, blangko, titran, endapan,* dan *pengganggu*. Gunakan koma desimal dan satuan yang konsisten. Jangan menambahkan klaim sejarah, angka eksperimen, atau sumber yang belum diperiksa. Jika suatu pernyataan ilmiah diragukan saat penyuntingan bahasa, pertahankan teks asli dan tambahkan komentar `<!-- CEK: jelaskan bagian yang perlu diperiksa -->`.
+
+Sebelum menyerahkan naskah, baca kembali setiap contoh seolah-olah kamu belum melihat jawabannya. Apakah alasan memilih langkah pertama sudah jelas? Bisakah pembaca mengikuti perpindahan dari pengamatan ke persamaan, lalu dari angka ke kesimpulan? Perbaiki bagian yang masih mengharuskan pembaca menebak.
+
+Kembalikan berkas Markdown utuh untuk bagian yang diminta. Sertakan daftar perubahan dan catatan yang masih memerlukan pemeriksaan secara terpisah dari isi buku.

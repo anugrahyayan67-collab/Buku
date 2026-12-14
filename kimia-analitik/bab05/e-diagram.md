@@ -1,6 +1,6 @@
 ## 5.11 Diagram logaritma konsentrasi
 
-Diagram spesiasi memakai skala linear, sehingga spesies yang fraksinya 10⁻³ atau 10⁻⁶ tampak sama: nol. Padahal spesies kecil itu sering penting. [H⁺] dalam larutan netral adalah 10⁻⁷ M, dan [S²⁻] yang menentukan pengendapan sulfida bisa 10⁻²⁰ M. Untuk melihat semuanya sekaligus, kimiawan Swedia Lars Gunnar Sillén dan rekan-rekannya mempopulerkan pada 1950-an cara yang sangat cerdik: menggambar **logaritma konsentrasi** setiap spesies terhadap pH.
+Pada diagram fraksi, spesies dengan fraksi 10⁻³ dan 10⁻⁶ sama-sama tampak menempel pada sumbu mendatar. Padahal konsentrasinya berbeda seribu kali. Perbedaan sebesar itu dapat menentukan apakah endapan terbentuk. Kita bisa memperlihatkannya dengan menggambar **logaritma konsentrasi** terhadap pH. Pada skala ini setiap kenaikan satu satuan berarti konsentrasi menjadi sepuluh kali lipat. Contohnya, titik dengan ordinat −4 menyatakan 10⁻⁴ mol/L jika konsentrasi dinyatakan dalam mol/L.
 
 ### Bentuk garis-garisnya
 
@@ -16,7 +16,7 @@ Untuk asam diprotik, kemiringan dapat menjadi ±2: di sebelah kanan p*K*₂, [H�
 
 ### Membaca pH dari diagram
 
-Kegunaan terbesar diagram ini adalah menemukan pH larutan tanpa aljabar. Tuliskan kondisi proton (subbab 5.9), lalu cari titik pada diagram tempat kedua ruasnya sama. Karena sumbu tegaknya logaritma, suku yang lebih kecil sepuluh kali atau lebih praktis tidak terlihat, dan pendekatan mana yang sah terbaca sekilas.
+Untuk membaca pH larutan, tulis dahulu kondisi proton dari bahan awal. Pilih satu suku terbesar pada setiap ruas, lalu cari titik potong kedua kurvanya. Periksa kembali suku yang ditinggalkan tepat pada pH tersebut. Selisih vertikal satu satuan berarti konsentrasi yang lebih kecil masih sebesar 10 % dari yang lebih besar. Kalau kita memerlukan ketelitian 1 %, jarak itu belum cukup. Saat memeriksa neraca, jumlahkan konsentrasi setelah memperhitungkan koefisien masing-masing.
 
 ::: {.contoh}
 **Contoh 5.19 · Asam asetat dan natrium asetat 0,010 M dari diagram**
@@ -34,7 +34,7 @@ Dengan diagram log konsentrasi untuk sistem asetat *F* = 0,010 M (p*K*a = 4,756)
 
 **Perkiraan.** Asam asetat 0,010 M hanya terurai sedikit, jadi pH-nya mestinya sekitar 3 sampai 3,5, jauh di bawah p*K*a 4,76. Natrium asetat dengan konsentrasi yang sama berada di sisi seberang, sedikit basa, kira-kira pH 8 sampai 8,5. Di diagram, kita mencari perpotongan dua garis yang memenuhi kondisi proton masing-masing larutan.
 
-**Penyelesaian.** (a) Bahan awal HOAc dan H₂O. Kondisi proton: [H⁺] = [OAc⁻] + [OH⁻]. Di daerah asam, garis OH⁻ jauh di bawah garis OAc⁻, jadi cari perpotongan garis H⁺ (turun, kemiringan −1) dengan garis OAc⁻ (naik, kemiringan +1). Keduanya bertemu di tengah antara pH 3 (−3 lawan −3,76) dan pH 4 (−4 lawan −2,83), tepatnya di pH 3,39. Di titik itu log [OH⁻] = −10,6, jauh lebih kecil: pendekatan sah. Penyelesaian aljabar lengkap memberi pH 3,387.
+**Penyelesaian.** (a) Setiap molekul HOAc yang melepas satu proton menghasilkan satu OAc⁻. Jika proton dari air juga dihitung, kita mendapat [H⁺] = [OAc⁻] + [OH⁻]. Pada pH 3, log [H⁺] = −3 berada di atas log [OAc⁻] = −3,76. Pada pH 4 urutannya berbalik. Perpotongan kedua kurva berada di antara keduanya, dekat pH 3,39. Di sana log [OH⁻] sekitar −10,61, lebih dari tujuh satuan di bawah log [H⁺]. Mengabaikan OH⁻ dalam pembacaan ini aman. Penyelesaian lengkap memberi pH 3,387.
 
 (b) Bahan awal OAc⁻ dan H₂O. Kondisi proton: [H⁺] + [HOAc] = [OH⁻]. Di daerah basa, garis H⁺ jauh di bawah garis HOAc, sehingga cari perpotongan garis HOAc (turun) dengan garis OH⁻ (naik). Dari tabel, pada pH 8, log [HOAc] = −5,24 dan log [OH⁻] = −6; titik temu sedikit di atas 8, yaitu pH 8,38. Penyelesaian lengkap: 8,378.
 
@@ -60,12 +60,14 @@ Buat diagram log konsentrasi sistem karbonat dengan *F* = 0,010 M (p*K*₁ = 6,3
 
 (b) Bahan awal HCO₃⁻: [H⁺] + [H₂CO₃] = [CO₃²⁻] + [OH⁻]. Garis H₂CO₃ (turun, −2 + 6,351 − pH) memotong garis CO₃²⁻ (naik, −2 − 10,329 + pH) di **pH 8,34**, pada log *C* = −4,0. Pada pH itu log [H⁺] = −8,34 dan log [OH⁻] = −5,66, keduanya di bawah −4,0, sehingga sah diabaikan (lengkap: 8,335).
 
-(c) Bahan awal CO₃²⁻: [H⁺] + [HCO₃⁻] + 2[H₂CO₃] = [OH⁻]. Garis HCO₃⁻ di kanan p*K*₂ (−2 + 10,329 − pH) memotong garis OH⁻ (pH − 14) di **pH 11,16** (lengkap: 11,12).
+(c) Jika kita mulai dari CO₃²⁻, pembentukan satu HCO₃⁻ memerlukan satu proton, sedangkan pembentukan satu H₂CO₃ memerlukan dua. Karena itu kondisi proton menjadi [H⁺] + [HCO₃⁻] + 2[H₂CO₃] = [OH⁻]. Di daerah basa, dua suku utama adalah [HCO₃⁻] dan [OH⁻]. Jika kita perpanjang bagian lurus kedua kurva, kita peroleh −2 + 10,329 − pH = pH − 14, sehingga pH ≈ 11,16.
+
+Kurva HCO₃⁻ yang sebenarnya sedikit melengkung karena sebagian karbonat sudah berubah menjadi bikarbonat. Perpotongannya dengan OH⁻ memberi pH sekitar **11,13**, sesuai dengan hasil neraca lengkap 11,133. Selisih 0,03 itu menunjukkan batas ketelitian penggunaan garis lurus.
 
 **Memahami hasil.** Satu sketsa menjawab tiga soal yang dengan aljabar memerlukan tiga cara berbeda (asam lemah, amfoter, basa lemah), dan sekaligus menunjukkan suku mana yang boleh diabaikan. Pada (b) terlihat mengapa pH NaHCO₃ tidak bergantung pada *F*: kedua garis yang berpotongan sama-sama ikut turun bila *F* turun, sehingga titik potongnya hanya bergeser ke bawah, bukan ke samping, sampai garis H⁺ dan OH⁻ ikut berperan. Selisih 0,04 pada (c) juga terbaca: titik potongnya hanya 0,8 satuan dari p*K*₂, tempat kurva HCO₃⁻ yang sebenarnya mulai membulat dan [CO₃²⁻] tidak lagi tepat sama dengan *F*.
 :::
 
-![Gambar 5.5 Diagram log konsentrasi. Kiri: asetat *F* = 0,010 M dengan titik sistem (kotak), garis H⁺ (putus-putus) dan OH⁻ (titik-garis); titik (a) dan (b) adalah pH HOAc dan NaOAc 0,010 M. Kanan: karbonat *F* = 0,010 M dengan dua titik sistem; titik-titik menandai pH H₂CO₃, NaHCO₃, dan Na₂CO₃ 0,010 M (Contoh 5.20).](fig/diagram-log.png)
+![Gambar 5.5 Cara membaca pH dari diagram log konsentrasi, dengan kadar total 0,010 M. Di kiri, titik (a) dan (b) menunjukkan larutan HOAc dan NaOAc. Di kanan, baca dari kiri ke kanan untuk H₂CO₃, NaHCO₃ dan Na₂CO₃. Lingkaran menandai perpotongan kurva yang dipakai dalam pendekatan. Kotak menandai titik sistem pada perpotongan perpanjangan garis lurus.](fig/diagram-log.png)
 
 Diagram log konsentrasi akan sangat berguna di Bab 6, untuk sistem H₂S. Pada diagram itu, garis log [S²⁻] naik dengan kemiringan +2 di daerah asam: setiap satuan pH yang dinaikkan menaikkan [S²⁻] seratus kali. Satu garis lurus itu menjelaskan seluruh dasar pemisahan kation dengan sulfida.
 
@@ -91,16 +93,18 @@ Spesies tengah, zwiter ion, adalah bentuk amfoter (HA), dan semua alat subbab 5.
 
 $$\text{pI} = \tfrac{1}{2}(\text{p}K_1 + \text{p}K_2)$$
 
-Ini adalah pH yang sama dengan pH larutan zwiter ion murni (subbab 5.9). Pada pI, molekul tidak bergerak dalam medan listrik. Sifat inilah yang dipakai dalam **elektroforesis** dan **pemfokusan isoelektrik**, yang memisahkan protein menurut pI-nya. Protein juga paling sukar larut di dekat pI-nya, karena tidak ada tolakan muatan yang menjauhkan satu molekul dari yang lain; susu yang diasamkan sampai pH sekitar 4,6 menggumpalkan kasein, protein utama susu, menjadi keju.
+Pada pI, gerak terarah rata-rata akibat medan listrik menghilang, sedangkan gerak termal tetap berlangsung. Dalam **pemfokusan isoelektrik**, molekul bergerak melewati daerah dengan pH berbeda hingga mencapai daerah tempat muatan rata-ratanya nol. Banyak protein juga lebih mudah menggumpal di sekitar pI karena tolakan listrik antarmolekulnya berkurang.
+
+Kita perlu membedakan pI dari pH larutan yang dibuat dengan melarutkan asam amino dalam air. pI ditentukan oleh kesamaan jumlah kation dan anion asam amino sederhana. Untuk mencari pH larutan, kita harus menyeimbangkan seluruh muatan, termasuk H⁺ dan OH⁻ dari air.
 
 ::: {.contoh}
-**Contoh 5.21 · Glisin dalam air dan dalam darah**
+**Contoh 5.21 · Glisin dalam air dan pada pH 7,40**
 
 (a) Hitung pH larutan glisin 0,10 M dan titik isoelektriknya. (b) Hitung fraksi ketiga bentuk glisin pada pH 7,40.
 
 **Perkiraan.** (a) Zwiter ion adalah bentuk HA; pH ≈ (2,35 + 9,78)/2 ≈ 6,1. (b) pH 7,40 jauh dari kedua p*K*: zwiter ion hampir 100 %, bentuk anion sekitar $10^{7{,}40 - 9{,}78} \approx 0{,}4$ %.
 
-**Penyelesaian.** (a) pI = (2,35 + 9,78)/2 = 6,06. Dengan persamaan (5.8) dan *F* = 0,10 M, pH = 6,07; penyelesaian lengkap memberi angka yang sama.
+**Penyelesaian.** (a) Untuk pI, kedua bentuk bermuatan harus sama banyak. Kita memperoleh (2,35 + 9,78)/2 = 6,065. Kita simpan angka itu sebelum pembulatan agar selisihnya terlihat. Untuk pH larutan, kita pakai persamaan (5.8) dengan *F* = 0,10 M. Hasilnya sekitar 6,074, sesuai dengan neraca lengkap. Keduanya hanya berbeda sekitar 0,009 satuan pH.
 
 (b) Dengan persamaan (5.9): kation ⁺H₃NCH₂COOH 8,9 × 10⁻⁶; zwiter ion 0,9958; anion H₂NCH₂COO⁻ 0,0042.
 
@@ -149,7 +153,9 @@ dengan α₁, α₂, α₃ fraksi H₂PO₄⁻, HPO₄²⁻, dan PO₄³⁻. Rua
 
 ### Lembar kerja dan program
 
-Di lembar kerja (Excel, LibreOffice Calc, Google Sheets), satu sel berisi pH, sel-sel lain menghitung [H⁺], semua α, dan selisih kedua ruas neraca muatan; fitur *Goal Seek* (Cari Sasaran) atau *Solver* lalu mengubah sel pH sampai selisihnya nol. Dalam Python, penyelesaiannya hanya beberapa baris:
+Di lembar kerja, sediakan satu sel untuk pH percobaan. Sel berikutnya menghitung [H⁺], fraksi setiap bentuk fosfat dan selisih muatan negatif terhadap muatan positif. Bila selisihnya positif, muatan negatif yang kita hitung terlalu besar. Menurunkan pH akan mengubah sebagian HPO₄²⁻ menjadi H₂PO₄⁻ dan sekaligus menaikkan [H⁺]. Kita dapat memakai fitur *Goal Seek* untuk mengubah sel pH hingga selisihnya nol.
+
+Program berikut mengerjakan hal yang sama untuk data Contoh 5.22. Huruf *P* menyatakan fosfat total dan *N* menyatakan konsentrasi Na⁺ setelah pencampuran. Semua konsentrasi dalam mol/L.
 
 ```python
 from scipy.optimize import brentq
@@ -163,7 +169,9 @@ def selisih(pH):
 print(brentq(selisih, 0, 14))     # pH = 7,023
 ```
 
-Fungsi `brentq` adalah versi bisection yang lebih cepat. Program yang sama dapat diperluas: tambahkan suku untuk asam atau basa lain, untuk kompleks (dengan α logam), atau untuk endapan.
+Fungsi *brentq* mencari akar fungsi kontinu di dalam selang yang mengapit perubahan tanda. Metode Brent memadukan pembagian dua selang dengan interpolasi. Jika kedua ujung memberi tanda yang sama, periksa dahulu rumus, satuan dan rentang pH. Angka 0 dan 14 adalah pilihan awal untuk contoh ini. Keduanya tidak membatasi semua kemungkinan pH.
+
+Setelah mendapat akar, cek apakah jumlah fraksi sama dengan satu dan apakah selisih muatannya mendekati nol. Jika ada kemungkinan terbentuk endapan, bandingkan pula hasil kali ion dengan *K*sp. Larutan yang lewat jenuh dalam hitungan awal perlu diperiksa kembali dengan memasukkan kemungkinan terbentuknya fase padat.
 
 ::: {.contoh}
 **Contoh 5.22 · Campuran asam fosfat dan NaOH**
@@ -172,11 +180,11 @@ Sebanyak 25,0 mL H₃PO₄ 0,100 M dicampur dengan 35,0 mL NaOH 0,100 M lalu die
 
 **Perkiraan.** 2,50 mmol H₃PO₄ dan 3,50 mmol NaOH: 2,50 mmol menetralkan proton pertama, 1,00 mmol sisanya mengubah H₂PO₄⁻ menjadi HPO₄²⁻. Hasilnya 1,50 mmol H₂PO₄⁻ dan 1,00 mmol HPO₄²⁻, penyangga dengan pH sedikit di bawah p*K*a₂, sekitar 7,0.
 
-**Penyelesaian.** (a) *P* = 0,0250 M, *N* = 0,0350 M. Persamaan induk (5.12), diselesaikan seperti program di atas: pH 7,023, dengan α(H₂PO₄⁻) = 0,600 dan α(HPO₄²⁻) = 0,400. Henderson–Hasselbalch: pH = 7,199 + log(1,00/1,50) = 7,023. Keduanya sama sampai tiga desimal.
+**Penyelesaian.** (a) Setelah pengenceran, *P* = 2,50 mmol/100,0 mL = 0,0250 M dan *N* = 3,50 mmol/100,0 mL = 0,0350 M. Seluruh Na⁺ tetap berada di dalam larutan meski OH⁻ sudah bereaksi. Program memberi pH 7,02292. Fraksi H₂PO₄⁻ dan HPO₄²⁻ berturut-turut 0,600 dan 0,400. Dari perbandingan mol setelah netralisasi kita memperoleh 7,199 + log(1,00/1,50) = 7,023. Kedua cara cocok sampai tiga tempat desimal.
 
-(b) Tambahkan dua suku: Cl⁻ (0,020 M) di ruas anion dan NH₄⁺ = 0,020 × [H⁺]/([H⁺] + *K*a) di ruas kation. Hasilnya pH 7,014.
+(b) Anggap volume tetap. Setiap mol NH₄Cl memberi satu mol Cl⁻, tetapi sebagian NH₄⁺ melepaskan proton menjadi NH₃. Tambahkan 0,020 M ke ruas anion dan $0{,}020h/(h+K_\mathrm a)$ ke ruas kation. Dengan p*K*a NH₄⁺ = 9,244, tambahkan selisih kedua suku itu pada akhir ekspresi yang dikembalikan oleh fungsi selisih, yaitu $+0{,}020K_\mathrm a/(h+K_\mathrm a)$. Hasilnya pH 7,01442.
 
-**Memahami hasil.** Pada (a) komputer tidak memberi apa-apa yang baru, dan itulah informasinya: ia membuktikan bahwa Henderson–Hasselbalch sah untuk larutan ini, karena [H⁺] dan [OH⁻] sangat kecil dibanding 0,01 M, dan p*K*a lain sangat jauh. Pada (b), NH₄⁺ adalah asam yang sangat lemah pada pH 7 (p*K*a 9,24); hanya sekitar 0,6 % yang melepas proton, tetapi itu cukup untuk menurunkan pH 0,01 satuan. Dengan tangan, kita mungkin ragu apakah pengaruh itu perlu dihitung; dengan komputer, keraguan itu dijawab dalam sekejap.
+**Memahami hasil.** Pada pH sekitar 7, hanya sekitar 0,6 % amonium yang melepas proton. Jumlah itu cukup untuk mengubah sedikit perbandingan kedua bentuk fosfat. Pergeseran pH sekitar 0,009 menjadi masuk akal ketika kita melihat besarnya perubahan komposisi ini.
 :::
 
 ### Melangkah lebih jauh: aktivitas dan program siap pakai
@@ -197,8 +205,14 @@ Tuliskan persamaan induk untuk larutan yang dibuat dengan melarutkan Na₂CO₃ 
 
 ## Menuju bab berikutnya
 
-Kita kembali ke darah. Hitungan di awal bab yang meramalkan pH 6,2 setelah penambahan 10 mmol asam memperlakukan darah sebagai **sistem tertutup**: asam mengubah HCO₃⁻ menjadi CO₂, dan CO₂ itu tetap tinggal, sehingga perbandingan [HCO₃⁻]/[CO₂] jatuh dari 24/1,2 menjadi 14/11,2. Tubuh tidak tertutup. CO₂ yang terbentuk dibawa ke paru-paru dan dihembuskan, sementara pernapasan mengatur tekanan parsial CO₂ dalam darah tetap sekitar 40 mmHg, sehingga [CO₂] terlarut dipertahankan sekitar 1,2 mM. Ini sama persis dengan Otak-atik CaCO₃ terbuka di subbab 5.3: satu spesies berubah dari "tak diketahui" menjadi "tetap". Dengan [CO₂] tetap, beban asam yang sama hanya menurunkan pH ke 6,1 + log(14/1,2) = 7,17. Paru-paru dapat menurunkan [CO₂] lebih jauh dengan bernapas lebih cepat, dan dalam beberapa jam sampai hari ginjal membuang asam dan membentuk HCO₃⁻ baru. Penyangga yang "salah pilih" menurut aturan p*K*a ± 1 ternyata sangat efektif, karena satu komponennya dikendalikan dari luar larutan. (Nilai p*K*a 6,1 sendiri adalah nilai semu pada 37 °C dan kekuatan ion plasma, yang memperhitungkan bahwa hampir semua "asam karbonat" berupa CO₂ terlarut; nilai ini lebih rendah dari 6,35 di Lampiran C.)
+Di gelas kedua pada awal bab, setiap mmol asetat yang menerima proton menambah jumlah asam asetat sebanyak satu mmol. Sekarang bandingkan dengan larutan yang mengandung 24 mmol/L HCO₃⁻ dan 1,20 mmol/L CO₂ terlarut. Untuk ilustrasi ini kita gunakan p*K*a semu 6,10 pada 37 °C dan kondisi ionik yang menyerupai plasma. pH awalnya 6,10 + log(24/1,20) = 7,40.
 
-Alat yang kita bangun di bab ini lebih umum daripada contoh darah. Kita belajar menulis neraca massa dan muatan, menghitung jumlah persamaan, menyelesaikan dengan pendekatan yang diuji atau dengan komputer, dan membaca seluruh sistem dari fraksi α, diagram spesiasi, dan diagram log konsentrasi. Kita melihat bagaimana pH dan ligan mengubah kelarutan, dan bagaimana penyangga menjaga pH tetap.
+Misalkan 10 mmol asam kuat ditambahkan per liter tanpa perubahan volume yang berarti. Bikarbonat berkurang menjadi 14 mmol/L. Jika seluruh CO₂ yang terbentuk tertahan di dalam larutan, kadarnya naik menjadi 11,20 mmol/L. Dalam model tertutup ini, pH akhir menjadi 6,10 + log(14/11,20) = **6,20**.
 
-Bab berikutnya memakai semua alat itu untuk tujuan yang sangat praktis: **mengenali** ion apa yang ada dalam sebuah sampel. Mengapa HCl mengendapkan Ag⁺ tetapi tidak Cu²⁺? Mengapa H₂S dalam larutan asam mengendapkan CuS tetapi tidak ZnS, padahal dalam larutan basa keduanya mengendap? Mengapa NH₄Cl harus ditambahkan sebelum amonia agar magnesium tidak ikut mengendap? Skema analisis kualitatif klasik, yang tampak seperti resep panjang untuk dihafal, ternyata adalah rangkaian keputusan kesetimbangan: kendalikan pH, kendalikan ligan, dan biarkan *K*sp yang memisahkan.
+Jika larutan bertukar gas dengan lingkungan yang mempertahankan CO₂ terlarut pada 1,20 mmol/L, hasilnya berubah menjadi 6,10 + log(14/1,20) = **7,17**. Kedua hitungan memakai jumlah asam yang sama. Selisih hampir satu satuan pH muncul karena jumlah CO₂ yang tertinggal berbeda. Ini model dua komponen untuk mempelajari pertukaran gas. Darah juga mengandung penyangga lain dan dipengaruhi oleh pengaturan fisiologis.
+
+Kita pernah menjumpai perubahan serupa pada CaCO₃. Begitu CO₂ dapat keluar atau masuk, persamaan yang menyatakan kekekalan karbon di dalam larutan perlu diubah. Saat menghadapi sampel baru, mulailah dengan menentukan zat yang dapat bertukar dengan lingkungan. Sesudah itu, tentukan bentuk mana yang terukur, tulis neraca yang sesuai, dan masukkan hasil hitungan kembali ke dalam neraca untuk mengujinya.
+
+Pada bab berikutnya, kita akan memanfaatkan kesetimbangan untuk **mengenali** ion dalam sampel. HCl dapat memisahkan Ag⁺ dari Cu²⁺ karena kelarutan klorida kedua logam itu sangat berbeda. Untuk memisahkan Cu²⁺ dari Zn²⁺ sebagai sulfida, kita juga perlu memilih pH yang sesuai. Dalam suasana cukup asam, CuS dapat mengendap sementara Zn²⁺ masih terlarut. Jika pH terlalu tinggi, keduanya bisa ikut mengendap.
+
+Urutan penambahan pereaksi pun menjadi masuk akal ketika kita mengetahui ion mana yang harus tetap terlarut. Salah satu contoh yang akan kita pelajari ialah peran NH₄Cl yang ditambahkan sebelum amonia untuk mencegah magnesium ikut mengendap.

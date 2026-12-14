@@ -1,6 +1,6 @@
 ## 6.7 Golongan III: sulfida dan hidroksida dalam basa (Al, Cr, Fe, Mn, Co, Ni, Zn)
 
-Larutan sisa golongan II dididihkan untuk mengusir H₂S (yang selama pendidihan juga dapat dioksidasi udara), lalu ditambah NH₄Cl, kemudian NH₃ sampai basa, dan akhirnya (NH₄)₂S atau tioasetamida. Pada pH sekitar 9 dan [S²⁻] yang besar, tujuh kation mengendap, tetapi tidak semuanya sebagai sulfida. Al³⁺ dan Cr³⁺ mengendap sebagai **hidroksida**, karena hidroksidanya jauh lebih sukar larut daripada sulfidanya dan karena kedua ion ini terhidrolisis kuat. Fe²⁺, Mn²⁺, Co²⁺, Ni²⁺, dan Zn²⁺ mengendap sebagai sulfida. Fe³⁺, bila masih ada, direduksi oleh sulfida menjadi Fe²⁺ dan mengendap sebagai FeS hitam bersama sedikit belerang.
+Pada golongan III, kita beralih dari medium asam ke penyangga NH₃/NH₄⁺. Ketika pH naik, kadar OH⁻ dan fraksi sulfida berupa S²⁻ sama-sama meningkat. Al³⁺ dan Cr³⁺ mudah mengalami hidrolisis sehingga endapan yang diharapkan dalam air adalah hidroksida. Fe²⁺, Mn²⁺, Co²⁺, Ni²⁺ dan Zn²⁺ dapat membentuk sulfida. Bila masih ada Fe³⁺, sulfida juga dapat mereduksinya menjadi Fe²⁺ sambil menghasilkan belerang.
 
 Warnanya membantu: Al(OH)₃ putih seperti agar-agar, Cr(OH)₃ hijau keabu-abuan, ZnS putih, MnS merah muda seperti warna kulit, FeS, CoS, dan NiS hitam. Jika endapan tampak putih, catat bahwa sulfida gelap belum terlihat. Sebelum menyimpulkan suatu ion tidak terdeteksi, pastikan kondisi pengendapan sesuai dan periksa dengan uji penegasan.
 
@@ -9,21 +9,29 @@ Warnanya membantu: Al(OH)₃ putih seperti agar-agar, Cr(OH)₃ hijau keabu-abua
 ::: {.contoh}
 **Contoh 6.7 · Amonium klorida menyelamatkan magnesium**
 
-Larutan mengandung Mg²⁺ 0,010 M dan akan dibuat basa untuk mengendapkan golongan III. Bandingkan dua cara: (a) NH₃ 0,50 M saja; (b) NH₃ 0,50 M dengan NH₄Cl 0,50 M. Apakah Mg(OH)₂ (*K*sp 7,1 × 10⁻¹²) mengendap? Berapa [Mn²⁺] paling tinggi yang dapat tetap larut sebagai Mn(OH)₂ (*K*sp 1,6 × 10⁻¹³) pada cara (b)? p*K*a NH₄⁺ = 9,24.
+Larutan mengandung Mg²⁺ 0,010 M. Bandingkan keadaan setelah penambahan amonia dengan kadar formal akhir 0,50 M, mula-mula tanpa NH₄Cl, lalu dengan NH₄Cl 0,50 M. Apakah Mg(OH)₂ mengendap? Untuk keadaan kedua, hitung juga batas [Mn²⁺] bebas bila hanya kesetimbangan Mn(OH)₂ yang diperhitungkan. Gunakan *K*sp Mg(OH)₂ = 7,1 × 10⁻¹², *K*sp Mn(OH)₂ = 1,6 × 10⁻¹³ dan p*K*a NH₄⁺ = 9,244. Abaikan kompleks logam.
 
 **Perkiraan.** Amonia 0,5 M saja memberi pH sekitar 11,5, sehingga [OH⁻] sekitar 3 × 10⁻³ M dan [OH⁻]² sekitar 10⁻⁵; Mg(OH)₂ akan mengendap bila [Mg²⁺] di atas 10⁻⁶ M. Dengan penyangga, pH turun ke 9,24 dan [OH⁻]² turun sekitar 30 000 kali.
 
-**Penyelesaian.** (a) Basa lemah 0,50 M dengan *K*b = 1,75 × 10⁻⁵: [OH⁻] = 2,96 × 10⁻³ M, pH 11,47. Batas magnesium:
+**Penyelesaian.** (a) Kita periksa dulu keadaan sebelum ada endapan. Setiap molekul NH₃ yang menerima proton dari air menghasilkan satu NH₄⁺ dan satu OH⁻. Dengan *K*b = 10⁻⁴·⁷⁵⁶, taksiran [OH⁻] untuk amonia saja ialah √(*K*b × 0,50) ≈ 2,96 × 10⁻³ M. Pada kadar OH⁻ ini, batas [Mg²⁺] bebas adalah
 
 $$[\text{Mg}^{2+}]_\text{maks} = \frac{7{,}1 \times 10^{-12}}{(2{,}96 \times 10^{-3})^2} = 8{,}1 \times 10^{-7}\ \text{M}$$
 
-Magnesium 0,010 M mengendap hampir seluruhnya (sisa 0,008 %). (b) Penyangga 1:1 memberi pH = p*K*a = 9,24 dan [OH⁻] = 1,75 × 10⁻⁵ M:
+Konsentrasi awal Mg²⁺ jauh lebih tinggi, sehingga **pengendapan dimulai**. Namun 8,1 × 10⁻⁷ M tadi hanya berlaku jika [OH⁻] tetap. Setiap mol Mg(OH)₂ yang terbentuk mengambil dua mol OH⁻. Amonia bereaksi lagi dengan air, menghasilkan tambahan NH₄⁺. Perbandingan NH₃ terhadap NH₄⁺ pun berubah.
+
+Untuk menaksir keadaan akhir, misalkan *x* mol Mg(OH)₂ terbentuk per liter dan *y* = [OH⁻]. Jika H⁺ diabaikan pada pH basa ini, [NH₄⁺] = 2*x* + *y*. Sebanyak 2*x* mol OH⁻ per liter sudah masuk ke padatan dan *y* masih terlarut. Kedua persamaan yang perlu dipenuhi adalah
+
+$$K_\mathrm b=\frac{(2x+y)y}{0{,}50-2x-y},\qquad K_\mathrm{sp}=(0{,}010-x)y^2.$$
+
+Dari persamaan kedua, $x=0{,}010-K_\mathrm{sp}/y^2$. Substitusikan ke persamaan pertama dan cari akar positif seperti di Bab 5. Hasilnya *y* = 4,14 × 10⁻⁴ M, pH 10,62 dan [Mg²⁺] ≈ 4,15 × 10⁻⁵ M. Jadi sekitar **99,6 %** magnesium mengendap. Kita dapat mengecek hasil itu dengan mengalikan 4,15 × 10⁻⁵ dengan (4,14 × 10⁻⁴)². Nilainya kembali mendekati *K*sp.
+
+(b) Dengan NH₄Cl, kedua komponen penyangga sudah tersedia dalam jumlah hampir sama. pH ≈ 9,244 dan [OH⁻] ≈ 1,75 × 10⁻⁵ M. Batas magnesium sekarang menjadi
 
 $$[\text{Mg}^{2+}]_\text{maks} = \frac{7{,}1 \times 10^{-12}}{(1{,}75 \times 10^{-5})^2} = 0{,}023\ \text{M}$$
 
-Magnesium 0,010 M tetap larut. Untuk mangan pada cara (b), batasnya 1,6 × 10⁻¹³/(1,75 × 10⁻⁵)² = 5,2 × 10⁻⁴ M: Mn(OH)₂ sebagian besar mengendap, yang tidak masalah karena mangan memang anggota golongan III.
+Karena kadar awal Mg²⁺ hanya 0,010 M, larutan belum jenuh terhadap Mg(OH)₂. Untuk mangan pada pH yang sama, batasnya 1,6 × 10⁻¹³/(1,75 × 10⁻⁵)² = 5,2 × 10⁻⁴ M. Kita baru bisa menyimpulkan apakah Mn(OH)₂ mengendap setelah membandingkan batas itu dengan [Mn²⁺] bebas pada sampel.
 
-**Memahami hasil.** Tanpa NH₄Cl, magnesium "dicuri" golongan III dan tidak akan ditemukan di golongan V. NH₄Cl bekerja persis seperti yang dibahas di subbab 5.6: penyangga NH₃/NH₄⁺ menahan [OH⁻] cukup tinggi untuk Al(OH)₃, Cr(OH)₃, dan Fe(OH)₃, tetapi terlalu rendah untuk Mg(OH)₂. Perhatikan juga bahwa jaraknya tidak lebar: batas 0,023 M hanya dua kali lebih besar dari 0,010 M. Sampel yang sangat kaya magnesium dapat tetap mengendapkan sebagian Mg(OH)₂; karena itu buku petunjuk menyuruh NH₄Cl ditambahkan dengan **berlebih**, yang menurunkan pH sedikit lagi. Keuntungan kedua penyangga: pH tidak naik terlalu tinggi sehingga Al(OH)₃ yang amfoter tidak melarut kembali sebagai Al(OH)₄⁻.
+**Memahami hasil.** Tanpa tambahan NH₄Cl, sebagian besar magnesium dapat masuk ke endapan golongan III dan hanya sedikit yang sampai ke uji golongan V. Dengan penyangga, magnesium 0,010 M masih berada dalam cairan. Tetapi pada kadar 0,050 M, batas 0,023 M sudah terlampaui. Soal 38 mengajak kita menghitung perbandingan penyangga yang sesuai untuk sampel kedua ini.
 :::
 
 Sulfida dalam penyangga amonia juga cukup untuk mengendapkan golongan III dengan lengkap. Jika sulfida total 0,10 M, fraksi S²⁻ pada pH 9,24 adalah 2,3 × 10⁻⁵ (dengan konvensi *K*a₂ yang sama), sehingga [S²⁻] ≈ 2,3 × 10⁻⁶ M, sekitar 10¹⁵ kali lebih besar daripada di golongan II. Sisa ZnS, CoS, dan NiS di larutan menjadi 10⁻¹⁶ sampai 10⁻¹³ M. Yang paling "longgar" adalah MnS: bentuk merah muda menyisakan sekitar 1 × 10⁻⁴ M mangan, kira-kira 1 % dari 0,010 M. Itulah sebabnya buku petunjuk yang baik menyuruh campuran dibiarkan hangat beberapa menit: MnS merah muda perlahan berubah ke bentuk yang lebih sukar larut, dan mangan terendapkan lebih lengkap.
@@ -35,7 +43,7 @@ Sulfida dalam penyangga amonia juga cukup untuk mengendapkan golongan III dengan
 Larutan Co dan Ni dibagi dua. **Nikel** ditegaskan dengan dimetilglioksim (DMG) dalam larutan amonia lemah: endapan **merah stroberi** Ni(DMG)₂, salah satu uji paling khas dalam analisis anorganik (Bab 7 memakai reaksi yang sama untuk gravimetri nikel). **Kobalt** ditegaskan dengan NH₄SCN pekat dalam aseton atau dengan amil alkohol: kompleks Co(SCN)₄²⁻ berwarna **biru** dan terekstraksi ke lapisan organik. Fe³⁺ mengganggu karena memberi Fe(SCN)²⁺ merah darah; gangguan ini ditopengi dengan ion fluorida, yang mengikat Fe³⁺ sebagai FeF₆³⁻ yang tidak berwarna.
 
 ::: {.terapan}
-**Terapan: uji nikel pada perhiasan.** Alergi kontak terhadap nikel termasuk alergi kulit yang paling umum, dan pemicunya sering perhiasan murah, kancing celana jin, atau gesper ikat pinggang yang melepaskan ion nikel ketika bersentuhan dengan keringat. Dokter kulit dan lembaga pengawas memakai uji DMG yang sama dengan uji golongan III: kapas yang dibasahi larutan dimetilglioksim dan amonia digosokkan ke permukaan logam; warna merah muda sampai merah pada kapas menunjukkan bahwa logam itu melepaskan nikel. Uji ini tidak mengukur kadar nikel dalam paduan, tetapi menjawab pertanyaan yang lebih relevan bagi kulit: *apakah nikel keluar dari permukaan?* Contoh yang baik bahwa pertanyaan analitik yang tepat menentukan uji yang tepat.
+**Terapan pada permukaan logam.** Dua benda dapat memiliki kadar nikel total yang sama, tetapi melepaskan jumlah nikel yang berbeda karena lapisan permukaannya berbeda. Noda merah muda pada uji dimetilglioksim memberi petunjuk bahwa nikel dapat berpindah dari permukaan ke pereaksi dalam kondisi uji. Untuk mengetahui persentase nikel dalam seluruh paduan, kita memerlukan cara pengambilan sampel dan pengukuran yang berbeda.
 :::
 
 **NaOH dan H₂O₂ memisahkan amfoter dari bukan-amfoter.** Larutan yang berisi Al³⁺, Cr³⁺, Fe²⁺, Mn²⁺, dan Zn²⁺ ditambah NaOH berlebih dan H₂O₂, lalu dipanaskan. Hidrogen peroksida dalam basa mengoksidasi Fe(II) menjadi Fe(III), Mn(II) menjadi MnO₂ (atau MnO(OH)₂), dan Cr(III) menjadi kromat. Hasilnya:
@@ -67,30 +75,38 @@ Pada pH 9,24, ion karbonat hanya sebagian kecil dari karbonat total: dengan p*K*
 
 $$\alpha_{\text{CO}_3^{2-}} \approx \frac{K_\text{a2}}{K_\text{a2} + [\text{H}^+]} = 0{,}076$$
 
-Jika karbonat total 0,10 M, [CO₃²⁻] ≈ 7,6 × 10⁻³ M. Sisa kalsium di larutan adalah 4,5 × 10⁻⁹/7,6 × 10⁻³ = 5,9 × 10⁻⁷ M dan sisa barium 6,6 × 10⁻⁷ M: keduanya mengendap lebih dari 99,99 %. Strontium, yang *K*sp karbonatnya di antara keduanya, juga lengkap.
+Misalkan karbonat yang masih terlarut setelah pengendapan berjumlah 0,10 M. Pada pH 9,24, hanya sekitar 7,6 × 10⁻³ M yang berupa CO₃²⁻. Batas Ca²⁺ bebas ialah (4,5 × 10⁻⁹)/(7,6 × 10⁻³) = 5,9 × 10⁻⁷ M, sedangkan batas Ba²⁺ sekitar 6,6 × 10⁻⁷ M. Jika kadar awal masing-masing 0,010 M, kurang dari satu bagian dalam sepuluh ribu yang tersisa sebagai ion bebas. Persentase ini bergantung pada kadar awal.
 
 Magnesium lebih rumit. Perhitungan sederhana dengan *K*sp MgCO₃ (3,5 × 10⁻⁸) memberi batas sekitar 5 × 10⁻⁶ M, yang berarti magnesium 0,010 M seharusnya ikut mengendap. Dalam praktik sebagian besar magnesium tetap di larutan dengan adanya garam amonium berlebih. MgCO₃ cenderung membentuk larutan lewat jenuh yang bertahan lama, dan magnesium membentuk pasangan ion serta garam rangkap dengan amonium dan karbonat; kesetimbangan sebenarnya tidak terangkum dalam satu *K*sp. Akibat praktisnya penting: sebagian kecil magnesium **dapat** ikut mengendap di golongan IV, sehingga uji magnesium di golongan V yang negatif harus dibaca hati-hati, dan endapan golongan IV yang kecil perlu ditegaskan, tidak langsung disimpulkan sebagai Ba, Sr, atau Ca.
 
 ### Kromat memisahkan barium
 
-Endapan karbonat dilarutkan dalam asam asetat (karbonat larut dalam asam, CO₂ lepas). Larutan asetat yang didapat sekaligus menjadi penyangga asetat. Ke dalamnya ditambahkan K₂CrO₄: BaCrO₄ kuning mengendap, sedangkan SrCrO₄ dan CaCrO₄ tidak. Kuncinya, sekali lagi, adalah pH.
+Dalam suasana asam, karbonat menerima proton sehingga endapan karbonat dapat larut. Bila asam asetat dan asetat masih tersedia dalam jumlah memadai, kita dapat mengatur pH dengan pasangan ini. Pada pH yang dipilih, BaCrO₄ kuning dapat mengendap sementara Sr²⁺ tetap larut. Kita perlu tahu berapa banyak kromat yang masih tersedia setelah barium mengendap.
 
 ::: {.contoh}
 **Contoh 6.8 · Mengapa kromat diberikan dalam penyangga asetat**
 
-Larutan mengandung Ba²⁺ dan Sr²⁺, masing-masing 0,010 M, dalam penyangga asetat pH 4,7. Ditambahkan kromat sampai Cr(VI) total 0,010 M. Berapa sisa barium, dan apakah SrCrO₄ mengendap? Ulangi untuk pH 7,0. *K*sp BaCrO₄ 2,1 × 10⁻¹⁰, SrCrO₄ 2,2 × 10⁻⁵; p*K*a HCrO₄⁻ = 6,51. Abaikan dulu pembentukan dikromat.
+Larutan mengandung Ba²⁺ dan Sr²⁺ masing-masing 0,010 M. Bandingkan dua keadaan pada pH 4,70 dan 7,00. Pada keadaan A, jumlah kromat yang ditambahkan cukup untuk mempertahankan Cr(VI) **terlarut** sebesar 0,010 M. Pada keadaan B, Cr(VI) **total yang ditambahkan** hanya 0,010 mol per liter campuran. Tentukan sisa barium dan kemungkinan terbentuknya SrCrO₄. Anggap pH serta volume tetap, *K*sp BaCrO₄ = 2,1 × 10⁻¹⁰, *K*sp SrCrO₄ = 2,2 × 10⁻⁵ dan p*K*a HCrO₄⁻ = 6,51. Abaikan dikromat, kompleks dan pengaruh aktivitas.
 
-**Perkiraan.** pH 4,7 hampir dua satuan di bawah p*K*a, jadi hanya sekitar 1/65 kromium yang berupa CrO₄²⁻, sekitar 1,5 × 10⁻⁴ M. Untuk SrCrO₄, *Q* ≈ 0,01 × 1,5 × 10⁻⁴ = 1,5 × 10⁻⁶, di bawah *K*sp.
+**Perkiraan.** Pada pH 4,70 sebagian besar kromat terlarut berupa HCrO₄⁻. Pada pH 7,00 fraksi CrO₄²⁻ jauh lebih besar. Namun pada keadaan B, setiap milimol barium yang mengendap membawa satu milimol kromat. Karena jumlah awal keduanya sama, sisa kromat dalam cairan bisa sangat kecil.
 
-**Penyelesaian.** Pada pH 4,7:
+**Penyelesaian.** *Keadaan A.* Untuk mengetahui kadar kromat bebas, kita kalikan fraksi CrO₄²⁻ dengan kadar Cr(VI) yang masih terlarut. Pada pH 4,70 diperoleh
 
 $$\alpha_{\text{CrO}_4^{2-}} = \frac{10^{-6{,}51}}{10^{-6{,}51} + 10^{-4{,}70}} = 0{,}0153 \qquad [\text{CrO}_4^{2-}] = 1{,}5 \times 10^{-4}\ \text{M}$$
 
-Sisa barium: 2,1 × 10⁻¹⁰/1,5 × 10⁻⁴ = 1,4 × 10⁻⁶ M, yaitu 0,014 % dari jumlah awal. Untuk strontium, *Q* = 0,010 × 1,5 × 10⁻⁴ = 1,5 × 10⁻⁶ < 2,2 × 10⁻⁵: tidak mengendap.
+Dengan angka sebelum pembulatan, [CrO₄²⁻] = 1,525 × 10⁻⁴ M. Pada keadaan jenuh, [Ba²⁺] = (2,1 × 10⁻¹⁰)/(1,525 × 10⁻⁴) ≈ 1,38 × 10⁻⁶ M. Untuk strontium, *Q* = 0,010 × 1,525 × 10⁻⁴ = 1,525 × 10⁻⁶. Nilai ini masih di bawah *K*sp SrCrO₄.
 
-Pada pH 7,0, α = 0,76 dan [CrO₄²⁻] = 7,6 × 10⁻³ M. *Q* strontium menjadi 7,6 × 10⁻⁵, sekitar 3,4 kali *K*sp: SrCrO₄ ikut mengendap, dan "endapan barium" tercemar strontium.
+Pada pH 7,00, α ≈ 0,756 sehingga [CrO₄²⁻] ≈ 0,00756 M. Sebelum strontium mengendap, *Q*/*K*sp ≈ 3,44. Jadi SrCrO₄ dapat ikut mengendap. Dengan kadar kromat terlarut dipertahankan, [Sr²⁺] akhirnya sekitar 0,00291 M dan [Ba²⁺] sekitar 2,78 × 10⁻⁸ M.
 
-**Memahami hasil.** Pada pH 4,7, [CrO₄²⁻] sengaja dibuat **rendah**: cukup untuk BaCrO₄, yang *K*sp-nya sangat kecil, tetapi tidak cukup untuk SrCrO₄. Ini strategi yang sama dengan sulfida di golongan II: konsentrasi anion pengendap diatur dengan pH sehingga jatuh di antara dua *K*sp. Pembentukan dikromat (2HCrO₄⁻ ⇌ Cr₂O₇²⁻ + H₂O) menurunkan [CrO₄²⁻] pada pH 4,7 sekitar sepertiga lagi, menjadi sekitar 1,1 × 10⁻⁴ M; sisa barium naik menjadi sekitar 0,02 %, dan kesimpulannya tidak berubah.
+**Keadaan B.** Ambil *b* sebagai konsentrasi Ba²⁺ yang tersisa. Jika hanya BaCrO₄ yang mengendap, barium dan kromat berkurang sama banyak dari jumlah awal yang sama. Jadi kadar Cr(VI) terlarut juga *b*. Bagian yang berupa CrO₄²⁻ hanya α*b*.
+
+$$K_\mathrm{sp}(\mathrm{BaCrO_4})=b(\alpha b),\qquad b=\sqrt{K_\mathrm{sp}/\alpha}.$$
+
+Pada pH 4,70 kita memperoleh *b* = 1,17 × 10⁻⁴ M. Kromat bebas tinggal 1,79 × 10⁻⁶ M. Pada pH 7,00 kita memperoleh *b* = 1,67 × 10⁻⁵ M dan kromat bebas 1,26 × 10⁻⁵ M. Bahkan pada pH yang lebih tinggi ini, *Q* untuk SrCrO₄ hanya 0,010 × 1,26 × 10⁻⁵ = 1,26 × 10⁻⁷. Asumsi bahwa strontium tetap terlarut sesuai dengan hasil pemeriksaan.
+
+**Memahami hasil.** Pada pH 7,00, strontium ikut mengendap dalam keadaan A dan tetap larut dalam keadaan B. Perbedaan itu muncul karena barium sudah mengambil sebagian besar kromat dalam keadaan B. Sebelum mengalikan kadar total dengan α, periksa apakah jumlah yang tertera masih mencakup zat yang sudah masuk ke padatan.
+
+![Gambar 6.6 Pengaruh jumlah kromat pada pemisahan Ba²⁺ dan Sr²⁺. Di kiri, baca konsentrasi Ba²⁺ setelah pengendapan. Di kanan, bandingkan hasil kali ion strontium sebelum pengendapannya dengan batas jenuh. Kurva A dan B mengikuti dua keadaan dalam Contoh 6.8.](fig/kromat.png)
 :::
 
 Penegasan barium dapat dilakukan dengan melarutkan BaCrO₄ dalam HCl dan menambahkan H₂SO₄ (BaSO₄ putih, tidak larut dalam asam), atau dengan uji nyala (hijau kekuningan).
@@ -100,13 +116,17 @@ Penegasan barium dapat dilakukan dengan melarutkan BaCrO₄ dalam HCl dan menamb
 ::: {.otak}
 **Otak-atik: memilih pH untuk sebuah jendela**
 
-Contoh 6.8 menunjukkan bahwa pH 7 terlalu tinggi dan pH 4,7 bekerja. Berapa pH **terendah** yang masih memisahkan barium dengan baik, misalnya menyisakan tidak lebih dari 0,1 % barium? Dan berapa pH tertinggi sebelum strontium mulai mengendap?
+Gunakan keadaan A dahulu. Kita ingin menyisakan paling banyak 0,1 % dari 0,010 M barium sambil mempertahankan strontium dalam cairan. Kedua syarat ini memberi batas pH yang berbeda.
 
-Untuk batas atas: SrCrO₄ mulai mengendap bila [CrO₄²⁻] > 2,2 × 10⁻⁵/0,010 = 2,2 × 10⁻³ M, artinya α > 0,22, kira-kira pH > p*K*a + log(0,22/0,78) = 5,96. Untuk batas bawah: sisa barium ≤ 1 × 10⁻⁵ M menuntut [CrO₄²⁻] ≥ 2,1 × 10⁻⁵ M, artinya α ≥ 0,0021, kira-kira pH ≥ 3,8. Jendelanya sekitar pH 3,8 sampai 6,0, dua satuan lebih sedikit. Penyangga asetat (p*K*a 4,76) menaruh pH tepat di tengah jendela itu.
+Agar [Ba²⁺] ≤ 10⁻⁵ M, kita memerlukan [CrO₄²⁻] ≥ 2,1 × 10⁻⁵ M. Dengan kadar Cr(VI) terlarut 0,010 M, fraksi minimumnya 0,0021. Dari pH = 6,51 + log[α/(1 − α)] diperoleh batas bawah sekitar 3,83.
 
-Coba sekarang ubah angkanya. Jika strontium 0,10 M (sepuluh kali lebih pekat), batas atas turun satu satuan menjadi sekitar 4,9; jendela menyempit menjadi sekitar satu satuan. Jika barium hanya 10⁻⁴ M dan kamu tetap ingin sisanya ≤ 0,1 % (10⁻⁷ M), [CrO₄²⁻] harus ≥ 2,1 × 10⁻³ M, dan batas bawah naik ke sekitar pH 5,9, hampir sama dengan batas atas: jendelanya tertutup.
+Agar SrCrO₄ belum jenuh, [CrO₄²⁻] harus kurang dari (2,2 × 10⁻⁵)/0,010 = 2,2 × 10⁻³ M. Fraksi maksimumnya 0,22, sehingga batas atas sekitar pH 5,96. Pada pH 4,70 kedua syarat terpenuhi.
 
-*Yang bisa kamu pelajari:* "kondisi baku" di buku petunjuk adalah titik di tengah sebuah jendela yang lebarnya bergantung pada konsentrasi sampel. Untuk sampel yang tidak biasa (satu ion sangat pekat, ion lain sangat encer), jendela itu dapat menyempit atau tertutup. Analis yang tahu dari mana jendela itu berasal dapat menggesernya; analis yang hanya menghafal kondisi akan bingung mengapa "prosedur yang benar" memberi hasil salah.
+Jika kadar Sr²⁺ dinaikkan menjadi 0,10 M, batas atas turun ke pH 4,86. Sekarang kembalikan kadar Sr²⁺ ke 0,010 M dan turunkan kadar awal barium menjadi 10⁻⁴ M. Sisa yang diizinkan hanya 10⁻⁷ M sehingga batas bawah naik ke pH 5,93. Selang yang tersisa sangat sempit.
+
+Untuk keadaan B pada konsentrasi awal Contoh 6.8, bahkan pada α = 1, nilai *b* terkecil adalah √(2,1 × 10⁻¹⁰) = 1,45 × 10⁻⁵ M. Sasaran 10⁻⁵ M tidak tercapai hanya dengan mengubah pH.
+
+**Cara memeriksa rancangan.** Hitung dahulu apakah pereaksi tersedia dalam jumlah cukup untuk membentuk padatan. Sesudah itu barulah periksa apakah ion yang tersisa cukup untuk memenuhi syarat kelarutan.
 :::
 
 ::: {.kuis}
@@ -136,7 +156,7 @@ Satu mililiter sampel mengandung NH₄⁺ 0,010 M. Selama skema golongan, prakti
 
 **Penyelesaian.** Amonium dari sampel: 1 mL × 0,010 M = 0,010 mmol. Amonium dari NH₄Cl: 0,5 mL × 6 M = 3,0 mmol. Pereaksi menyumbang **300 kali** lebih banyak amonium daripada sampel, belum termasuk NH₃, (NH₄)₂S, dan (NH₄)₂CO₃ yang juga ditambahkan.
 
-**Memahami hasil.** Pada golongan V, setiap larutan **pasti** mengandung amonium, berapa pun kadarnya dalam sampel. Uji amonium di sana akan selalu positif dan tidak berarti apa-apa. Karena itu amonium diuji pada **sampel asli**, sebelum pereaksi apa pun ditambahkan: sampel diberi NaOH dan dihangatkan; amonium berubah menjadi NH₃ yang menguap,
+**Memahami hasil.** Bahkan jika sampel awal sama sekali tidak mengandung amonium, pereaksi tadi tetap memasok 3,0 mmol. Setelah keduanya bercampur, uji biasa tidak dapat membedakan asal ion itu. Karena itulah kita menyisihkan bagian sampel asli untuk uji amonium. Prinsip ujinya ialah perubahan NH₄⁺ menjadi NH₃ dalam suasana basa,
 
 $$\text{NH}_4^+ + \text{OH}^- \rightarrow \text{NH}_3\text{(g)} + \text{H}_2\text{O}$$
 

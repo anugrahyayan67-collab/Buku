@@ -1,46 +1,85 @@
 ## 13.4 Pra-perlakuan analit: reduktor Jones dan Walden, oksidator bantu
 
-Bijih besi yang dilarutkan dalam asam mengandung campuran Fe²⁺ dan Fe³⁺. Titrasi dengan oksidator hanya melihat Fe²⁺. Sebelum titrasi, semua besi harus dibawa ke **satu** bilangan oksidasi, dan zat yang dipakai untuk itu (**reduktor bantu** atau **oksidator bantu**) harus memenuhi dua syarat: mengubah analit secara kuantitatif, dan kelebihannya dapat dihilangkan sepenuhnya sebelum titrasi, karena kalau tidak, ia ikut bereaksi dengan titran.
+Andaikan kita melarutkan bijih besi, lalu menitrasi larutannya dengan Ce⁴⁺ sampai warna feroin berubah. Dari volume titran kita dapat menghitung jumlah Fe²⁺ yang semula ada dalam labu. Jika sebagian besi sudah berupa Fe³⁺ sewaktu bijih dilarutkan, bagian itu tidak memerlukan Ce⁴⁺ lagi. Akibatnya, meskipun kita membaca buret dengan teliti dan menghentikan titrasi tepat pada waktunya, hasil yang kita laporkan sebagai kadar besi total akan terlalu rendah.
 
-**Reduktor bantu.**
+Untuk mengikutsertakan besi yang semula berupa Fe³⁺, kita perlu mereduksinya dahulu menjadi Fe²⁺. Zat yang kita pakai untuk melakukan reduksi ini disebut **reduktor bantu**. Kita biasanya menyediakan sedikit lebih banyak reduktor daripada yang diperlukan agar seluruh Fe³⁺ sempat bereaksi.
 
-- **Reduktor Jones**: kolom butiran seng yang dilapisi raksa (amalgam seng). *E* sekitar −0,76 V, sangat kuat: Fe³⁺ → Fe²⁺, Cu²⁺ → Cu, Ti⁴⁺ → Ti³⁺, Cr³⁺ → Cr²⁺, VO²⁺ → V²⁺, MoO₄²⁻ → Mo³⁺. Amalgam menekan reduksi H⁺ (lewat-tegangan H₂ yang besar pada raksa) sehingga seng tidak habis melarut dalam asam. Larutan dialirkan melalui kolom, sehingga reduktor padat tertinggal di kolom dan tidak perlu dihilangkan.
-- **Reduktor Walden**: kolom serbuk perak dalam HCl 1 M. Karena AgCl terbentuk, potensialnya hanya sekitar 0,22 V (pasangan AgCl/Ag), jauh lebih lemah dari Jones: Fe³⁺ → Fe²⁺, Cu²⁺ → Cu⁺, tetapi Ti⁴⁺ dan Cr³⁺ **tidak** tereduksi.
-- **Timah(II) klorida**: untuk besi dalam HCl panas, SnCl₂ ditambahkan tetes demi tetes sampai warna kuning Fe³⁺ hilang, lalu kelebihannya dioksidasi dengan HgCl₂: Sn²⁺ + 2HgCl₂ → Sn⁴⁺ + Hg₂Cl₂(s) + 2Cl⁻. Endapan kalomel putih halus menandakan keberhasilan; endapan abu-abu atau hitam (Hg) berarti SnCl₂ terlalu banyak dan analisis harus diulang. Karena raksa beracun, banyak laboratorium kini memakai cara pengganti (misalnya TiCl₃ dengan indikator).
-- **SO₂ atau H₂S**: kelebihannya dihilangkan dengan pendidihan.
+Kelebihan yang membantu kita menyelesaikan reduksi tadi justru dapat menimbulkan masalah ketika titrasi dimulai. Jika reduktor masih ada di dalam labu, sebagian Ce⁴⁺ akan dipakai untuk mengoksidasinya. Volume yang kita baca pun terlalu besar. Jadi, ketika memilih reduktor bantu, kita juga perlu memikirkan cara memisahkan atau menghilangkan sisanya.
 
-**Oksidator bantu.**
+**Reduktor yang tertinggal di dalam kolom.** Salah satu cara memisahkan reduktor dari larutan ialah mengalirkan larutan melalui kolom berisi butiran logam. Selama larutan bersentuhan dengan butiran itu, logam menyerahkan elektron kepada ion yang dapat direduksinya. Sisa logam padat tertahan di kolom, sedangkan ion hasil reduksi terbawa bersama larutan yang keluar.
 
-- **Natrium bismutat** (NaBiO₃, padatan): mengoksidasi Mn²⁺ menjadi MnO₄⁻ dan Cr³⁺ menjadi Cr₂O₇²⁻; kelebihannya disaring.
-- **Amonium peroksodisulfat** ((NH₄)₂S₂O₈) dengan Ag⁺ sebagai katalis: Mn²⁺ → MnO₄⁻, Cr³⁺ → Cr₂O₇²⁻, Ce³⁺ → Ce⁴⁺; kelebihannya terurai bila dididihkan.
-- **Hidrogen peroksida** dalam suasana basa: Cr³⁺ → CrO₄²⁻, Co²⁺ → Co³⁺; kelebihannya terurai bila dididihkan (dipercepat oleh Ni²⁺ atau I⁻).
+Dua kolom yang sering dibandingkan dalam analisis klasik ialah **reduktor Jones** dan **reduktor Walden**. Kolom Jones berisi seng beramalgam, yaitu seng yang permukaannya mengandung raksa. Potensial baku Zn²⁺/Zn sekitar −0,76 V. Pada permukaan amalgam, pembentukan H₂ memerlukan lewat-tegangan yang besar sehingga persaingan dari reduksi H⁺ berkurang. Seng pun dapat mereduksi berbagai ion logam di dalam larutan asam.
 
-Selisih kekuatan reduktor membuka peluang analisis: dua reduktor yang berbeda kekuatannya pada dua alikuot memberi dua hasil yang berbeda, dan selisihnya adalah komponen yang hanya direduksi oleh reduktor yang lebih kuat.
+Pada kolom Walden, serbuk perak bersentuhan dengan larutan HCl. Ketika atom Ag melepaskan elektron, ion Ag⁺ yang terbentuk dapat mengendap sebagai AgCl. Karena itu kita perlu memakai pasangan AgCl/Ag yang kita pelajari di subbab 12.5. Pada aktivitas Cl⁻ mendekati satu, potensialnya sekitar +0,22 V. Perak dalam keadaan ini merupakan reduktor yang lebih lemah daripada seng dalam kolom Jones. Perbedaan kekuatan itu terlihat pada hasil yang keluar dari kedua kolom.
+
+| Bentuk yang masuk | Hasil pada kolom Jones | Hasil pada kolom Walden |
+|---|---|---|
+| Fe(III) | Fe(II) | Fe(II) |
+| Ti(IV) | Ti(III) | Ti(IV) |
+| Cr(III) | Cr(II) | Cr(III) |
+| Cu(II) | Cu logam, dapat tertahan di kolom | Cu(I) dalam medium klorida |
+| V(V) sebagai VO₂⁺ | V(II) | V(IV) sebagai VO²⁺ |
+
+Tabel ini menunjukkan tingkat oksidasi yang lazim diperoleh dalam kondisi kerja masing-masing kolom. Bentuk ion atau kompleks yang benar-benar ada dalam larutan bergantung pada mediumnya. Perhatikan khususnya dua lambang vanadium pada baris terakhir. Angka dua pada VO₂⁺ menyatakan jumlah atom O, sedangkan angka dua pada VO²⁺ menyatakan besar muatan ion. Kolom Jones juga dapat mereduksi V(IV) lebih lanjut menjadi V(II) dan molibdenum dalam molibdat menjadi Mo(III).
+
+**Reduktor yang ditambahkan ke dalam labu.** Untuk besi dalam HCl, cara klasik lain memakai SnCl₂. Warna kuning kompleks Fe(III) dengan klorida berangsur memudar ketika Fe³⁺ direduksi menjadi Fe²⁺. Setelah warna itu hilang, sedikit kelebihan Sn²⁺ dihilangkan dengan HgCl₂ menurut reaksi
+
+$$\text{Sn}^{2+}+2\text{HgCl}_2\longrightarrow\text{Sn}^{4+}+\text{Hg}_2\text{Cl}_2(s)+2\text{Cl}^-.$$
+
+Endapan putih halus yang tampak ialah kalomel, Hg₂Cl₂. Bila Sn²⁺ terlalu banyak, reduksi dapat berlanjut sampai terbentuk raksa logam yang tampak kelabu atau hitam. Karena raksa itu dapat ikut bereaksi dengan titran, hasil dari labu tersebut tidak layak dipakai. Untuk reduktor yang mudah menguap seperti SO₂ atau H₂S, metode klasik memanfaatkan pengeluaran gas untuk memisahkan kelebihan pereaksi.
+
+Contoh-contoh klasik ini memperlihatkan alasan kimia di balik pemilihan pereaksi. Senyawa raksa, gas beracun dan pereaksi berbahaya lain memerlukan pengendalian paparan dan pengelolaan limbah khusus. Untuk praktikum, gunakan metode yang disetujui laboratorium. Beberapa metode penetapan besi memakai TiCl₃ agar tahap dengan raksa dapat dihindari.
+
+**Bila analit perlu dioksidasi.** Pada penetapan mangan dalam baja, kita dapat menempuh arah sebaliknya. Kita ubah Mn²⁺ menjadi MnO₄⁻ terlebih dahulu, lalu kita ukur berapa banyak Fe²⁺ yang dapat dioksidasi oleh MnO₄⁻ itu. Sekarang yang perlu disingkirkan sebelum Fe²⁺ masuk ialah sisa **oksidator bantu**.
+
+Natrium bismutat (NaBiO₃) memudahkan pemisahan ini karena kelebihannya berupa padatan yang dapat disaring. Selain mengoksidasi Mn²⁺, bismutat dapat mengoksidasi Cr(III) menjadi Cr(VI) dalam kondisi yang sesuai. Jika keduanya ada dalam sampel, kita perlu memeriksa apakah kromium juga akan ikut terukur.
+
+Pilihan lain ialah amonium peroksodisulfat, (NH₄)₂S₂O₈, dengan Ag⁺ sebagai katalis. Dalam medium yang sesuai, pereaksi ini dapat mengoksidasi Mn(II), Cr(III) atau Ce(III) masing-masing menjadi Mn(VII), Cr(VI) atau Ce(IV). Karena peroksodisulfat larut, penyaringan tidak akan menghilangkan sisanya. Metode yang memakai pereaksi ini biasanya menyertakan tahap pemanasan untuk menguraikan kelebihannya. Prinsip serupa berlaku untuk H₂O₂ yang dipakai dalam suasana basa, misalnya untuk mengubah Cr(III) menjadi kromat atau Co(II) menjadi senyawa Co(III).
+
+Kita kembali ke bijih besi tadi. Jika bijih mengandung titanium, tabel kedua kolom menunjukkan bahwa kita dapat memilih Walden untuk menentukan besi saja. Namun, bila kita juga ingin mengetahui kadar titanium, hasil dari kolom Jones yang semula tampak mengganggu justru memberi informasi tambahan. Kita hanya perlu membandingkan dua bagian larutan yang mewakili massa bijih yang sama.
 
 ::: {.contoh}
 **Contoh 13.6 · Besi dan titanium dari dua reduktor**
 
-Sebanyak 0,5000 g bijih yang mengandung besi dan titanium dilarutkan dan diencerkan menjadi dua alikuot yang sama, masing-masing setara 0,5000 g sampel. Alikuot pertama dialirkan melalui reduktor Jones lalu dititrasi dengan KMnO₄ 0,02000 M sampai 31,25 mL. Alikuot kedua dialirkan melalui reduktor Walden dan memerlukan 21,40 mL. Hitung % Fe dan % Ti. (Titrasi dikerjakan dengan menampung larutan di bawah Fe³⁺ berlebih, sehingga Ti³⁺ yang mudah teroksidasi udara langsung diubah menjadi Fe²⁺ yang setara.)
+Sebanyak 1,0000 g bijih yang mengandung besi dan titanium dilarutkan. Larutan dihomogenkan lalu dibagi menjadi dua bagian sama besar, masing-masing setara dengan 0,5000 g bijih. Bagian pertama dilewatkan melalui reduktor Jones dan bagian kedua melalui reduktor Walden. Kedua larutan ditampung dalam Fe³⁺ berlebih. Setelah kondisi asam disesuaikan dan gangguan klorida dikendalikan, titrasi dengan KMnO₄ 0,02000 M memerlukan 31,25 mL untuk bagian pertama dan 21,40 mL untuk bagian kedua. Hitung persen massa Fe dan Ti. Anggap hanya kedua unsur itu yang menyumbang pada hasil setelah koreksi blangko.
 
-**Perkiraan.** Elektron dari MnO₄⁻: 31,25 × 0,02 × 5 ≈ 3,1 mmol (Fe + Ti) dan 21,4 × 0,1 ≈ 2,1 mmol (Fe saja). Ti sekitar 1 mmol × 48 ≈ 48 mg, sekitar 9–10 %; Fe sekitar 2,1 × 56 ≈ 120 mg, sekitar 24 %.
+**Rencana.** Fe³⁺ dalam wadah penampung menerima elektron dari Ti³⁺ sebelum Ti³⁺ sempat teroksidasi oleh udara. Reaksinya dapat ditulis sebagai Ti(III) + Fe(III) → Ti(IV) + Fe(II). Jadi setiap mol Ti(III) yang keluar dari kolom Jones menambahkan satu mol Fe(II) ke dalam wadah penampung. Di wadah kedua tidak ada tambahan ini karena titanium tetap berupa Ti(IV).
 
-**Penyelesaian.** Mol elektron = *V* × *C* × 5. Jones: 31,25 × 0,02000 × 5 = 3,125 mmol (Fe²⁺ + Ti³⁺, masing-masing satu elektron). Walden: 21,40 × 0,02000 × 5 = 2,140 mmol (Fe²⁺ saja). Fe = 2,140 × 55,845 = 119,5 mg → **23,90 %**. Ti = 0,985 mmol × 47,867 = 47,1 mg → **9,43 %**.
+**Perkiraan.** Setiap mililiter permanganat menerima sekitar 0,10 mmol elektron. Dari kolom Walden kita perkirakan ada 2,1 mmol besi, atau hampir 120 mg. Selisih volume kedua titrasi hampir 10 mL, setara dengan sekitar 1 mmol titanium atau 48 mg. Dibandingkan dengan 500 mg bijih per bagian, kadar besi dan titanium seharusnya sekitar 24 % dan 10 %.
 
-**Memahami hasil.** Satu pasang reduktor memberi informasi yang tidak dapat diberikan oleh satu titrasi. Pada bijih yang sama, reduktor Jones saja akan memberi "besi" 34,9 %, galat yang besar dan tidak terlihat dari titrasi itu sendiri. Pertanyaan yang harus selalu diajukan sebelum titrasi redoks: apa lagi dalam sampel yang ikut direduksi oleh reduktor yang saya pakai?
+**Penyelesaian.** Mulailah dari wadah kedua karena seluruh Fe²⁺ di sana berasal dari besi dalam bijih. Setiap mol permanganat yang berubah menjadi Mn²⁺ menerima elektron dari lima mol Fe²⁺. Jadi jumlah besi dalam bagian ini ialah 5 × 21,40 mL × 0,02000 mmol/mL = 2,140 mmol.
+
+Dengan massa molar Fe sebesar 55,845 mg/mmol, massa besi itu 2,140 × 55,845 = 119,51 mg. Karena wadah kedua mewakili 500,0 mg bijih, kadar besinya (119,51/500,0) × 100 % = **23,90 % Fe**.
+
+Wadah pertama mewakili massa bijih yang sama. Dari 31,25 mL titran yang masuk ke dalamnya, sebanyak 21,40 mL sudah dapat kita jelaskan dari kandungan besi tadi. Selisih 31,25 − 21,40 = 9,85 mL mengukur Fe²⁺ tambahan yang terbentuk ketika Ti³⁺ bertemu Fe³⁺.
+
+Jumlah Fe²⁺ tambahan ini 5 × 9,85 × 0,02000 = 0,985 mmol. Karena satu Ti³⁺ menghasilkan satu Fe²⁺, jumlah titanium juga 0,985 mmol. Massanya 0,985 mmol × 47,867 mg/mmol = 47,15 mg, sehingga kadarnya (47,15/500,0) × 100 % = **9,43 % Ti**.
+
+**Memahami hasil.** Seandainya kita hanya memakai kolom Jones lalu menghitung seluruh 31,25 mL sebagai besi, kita akan memperoleh 3,125 mmol Fe atau 34,9 % Fe. Dari warna pada titik akhir saja, kita tidak akan tahu bahwa sebagian Fe²⁺ dalam wadah itu berasal dari pereaksi penampung. Perbandingan dengan wadah kedua membantu kita mengenali asal tambahan Fe²⁺ tersebut.
 :::
 
-**Bagaimana tahu pra-perlakuan sudah tuntas dan bersih?** Dua galat mengintai di sini, dan keduanya tidak terlihat dari titrasi. Bila reduksi belum tuntas, hasilnya terlalu rendah. Bila kelebihan reduktor atau oksidator bantu masih tersisa, ia ikut bereaksi dengan titran dan hasilnya terlalu tinggi. Cara memeriksanya adalah cara ilmuwan: jalankan seluruh prosedur, termasuk reduktor, pada **blanko** (pereaksi tanpa sampel) dan pada **baku** yang komposisinya diketahui (misalnya besi murni atau bahan acuan bijih). Blanko mengukur sumbangan pereaksi, dan baku membuktikan bahwa reduksinya tuntas. Satu kebiasaan kecil juga penting: pada kolom reduktor Jones, larutan yang keluar segera bertemu udara, padahal Ti³⁺, Cr²⁺, dan V²⁺ dioksidasi udara dengan cepat. Karena itu larutan ditampung di bawah permukaan Fe³⁺ berlebih, yang langsung mengubah reduktor yang rapuh itu menjadi Fe²⁺ yang setara dan stabil.
+**Memeriksa hasil perlakuan awal.** Perbandingan tadi mengandaikan kedua kolom mereduksi seluruh Fe³⁺. Seandainya sebagian Fe³⁺ lolos dari kolom Walden, volume titrasi kedua akan terlalu kecil. Akibatnya, selisih kedua volume justru terlalu besar. Dengan satu kesalahan yang sama kita dapat melaporkan kadar Fe terlalu rendah dan kadar Ti terlalu tinggi.
+
+Untuk menguji kerja kolom, kita dapat mengolah bahan acuan yang kadar Fe dan Ti-nya diketahui melalui kedua jalur. Kita juga melewatkan semua pereaksi tanpa sampel melalui tiap jalur sebagai blangko. Bahan acuan membantu kita menilai apakah jumlah yang diperoleh sesuai dengan yang seharusnya, sedangkan blangko memperlihatkan apakah ada pereaksi yang ikut mengonsumsi titran. Jika hasil bahan acuan rendah meskipun blangko kecil, periksa pula apa yang terjadi sejak larutan keluar dari kolom. Ti³⁺, Cr²⁺ dan V²⁺ mudah melepaskan elektron kepada oksigen udara. Pada Contoh 13.6, Fe³⁺ dalam wadah penampung memberi Ti³⁺ penerima elektron yang jumlah hasil reaksinya dapat kita ukur.
 
 ::: {.contoh}
 **Contoh 13.7 · Mangan dalam baja dengan bismutat**
 
 Sebanyak 1,000 g baja dilarutkan dalam HNO₃. Mn²⁺ dioksidasi menjadi MnO₄⁻ dengan NaBiO₃ padat, dan kelebihan bismutat disaring dengan corong gelas sinter. Ke filtrat ditambahkan 25,00 mL besi(II) amonium sulfat (FAS) 0,1000 M, yang berlebih. Sisa Fe²⁺ dititrasi dengan KMnO₄ 0,02000 M sampai 12,30 mL. Hitung % Mn.
 
-**Perkiraan.** Fe²⁺ yang ditambahkan 2,5 mmol; yang tersisa 12,3 × 0,02 × 5 ≈ 1,23 mmol. Sekitar 1,27 mmol Fe²⁺ dipakai oleh permanganat dari sampel, yaitu 1,27/5 ≈ 0,25 mmol Mn ≈ 14 mg: sekitar 1,4 %.
+**Rencana.** Permanganat muncul dua kali dalam soal ini. Yang pertama terbentuk dari mangan dalam baja dan menghabiskan sebagian Fe²⁺. Yang kedua datang dari buret dan mengukur Fe²⁺ yang tersisa. Selisih jumlah Fe²⁺ sebelum dan sesudah bereaksi dengan filtrat akan membawa kita kembali ke mangan dalam baja.
 
-**Penyelesaian.** FAS = 25,00 × 0,1000 = 2,500 mmol. Fe²⁺ sisa = 12,30 × 0,02000 × 5 = 1,230 mmol. Fe²⁺ untuk MnO₄⁻ sampel = 1,270 mmol, sehingga Mn = 1,270/5 = 0,2540 mmol = 13,95 mg → **1,395 % Mn**.
+**Perkiraan.** Kita menambahkan 2,5 mmol Fe²⁺. Dari volume permanganat pada titrasi terakhir, kira-kira 1,2 mmol Fe²⁺ masih tersisa. Jadi permanganat dari baja telah menerima sekitar 1,3 mmol elektron. Jumlah mangannya sekitar seperlima angka itu, atau 0,26 mmol. Dengan massa molar hampir 55 mg/mmol, kita mengharapkan sekitar 14 mg Mn dalam satu gram baja.
 
-**Memahami hasil.** Tiga pilihan dalam prosedur ini punya alasannya masing-masing. Bismutat dipilih karena ia padat: kelebihannya dapat disaring, sedangkan oksidator terlarut seperti peroksodisulfat harus dihancurkan dengan pendidihan. Kertas saring tidak dipakai karena selulosa mereduksi permanganat. Lalu, mengapa tidak menitrasi MnO₄⁻ langsung dengan Fe²⁺? Bisa, tetapi titik akhirnya berupa hilangnya warna merah muda yang samar, dan Fe²⁺ encer perlahan teroksidasi udara. Dengan FAS berlebih dan titrasi kembali memakai KMnO₄, titik akhirnya berupa munculnya warna yang jauh lebih tajam. Kadar 1,4 % khas untuk baja karbon-mangan.
+**Penyelesaian.** Setiap mol FAS mengandung satu mol Fe²⁺. Jadi, sebelum bereaksi dengan filtrat, larutan FAS membawa 25,00 × 0,1000 = 2,500 mmol Fe²⁺.
+
+Untuk mengetahui berapa yang tersisa, kita gunakan pembacaan buret. Permanganat dari buret berjumlah 12,30 × 0,02000 = 0,2460 mmol. Jumlah ini bereaksi dengan 5 × 0,2460 = 1,230 mmol Fe²⁺. Dengan demikian, bagian Fe²⁺ yang sudah terpakai oleh filtrat ialah 2,500 − 1,230 = 1,270 mmol.
+
+Permanganat dalam filtrat juga menerima lima elektron per ion. Jadi 1,270 mmol Fe²⁺ tadi menunjukkan adanya 1,270/5 = 0,2540 mmol MnO₄⁻. Setiap ion itu membawa satu atom Mn dari baja. Massa Mn yang kita cari ialah 0,2540 × 54,938 = 13,95 mg, atau **1,395 % Mn** dari 1 000 mg baja.
+
+**Memahami hasil.** Bismutat yang lolos dari penyaringan akan ikut mengonsumsi Fe²⁺. Jika itu terjadi, makin sedikit permanganat yang diperlukan dari buret dan makin besar kadar Mn yang kita hitung. Sebaliknya, bila permanganat dari sampel bereaksi dengan selulosa pada kertas saring, kadar Mn akan tampak terlalu rendah. Kedua kemungkinan ini menjelaskan mengapa kita perlu menyaring dengan gelas sinter.
+
+Kita sebenarnya dapat menitrasi permanganat dari sampel langsung dengan Fe²⁺. Namun, pada cara itu kita harus mengenali saat warna merah muda terakhir menghilang. Dengan menambahkan Fe²⁺ berlebih lalu menitrasi sisanya, kita dapat menunggu munculnya warna merah muda pada larutan yang semula hampir tidak berwarna. Perubahan inilah yang akan kita amati lebih dekat pada subbab berikut.
 :::
 
 ::: {.kuis}
@@ -51,56 +90,94 @@ Sebanyak 1,000 g baja dilarutkan dalam HNO₃. Mn²⁺ dioksidasi menjadi MnO₄
 
 ## 13.5 Permanganometri
 
-Kalium permanganat adalah oksidator kuat (*E*° 1,507 V dalam asam), murah, dan menjadi **indikator bagi dirinya sendiri**: ion MnO₄⁻ ungu pekat, sedangkan Mn²⁺ hampir tak berwarna, sehingga satu tetes kelebihan titran 0,02 M sudah memberi warna merah muda yang jelas pada 100 mL larutan (sekitar 1 × 10⁻⁵ M). Untuk larutan yang sangat encer, warna ini dikoreksi dengan **titrasi blanko**.
+Ketika setetes larutan KMnO₄ jatuh ke dalam larutan Fe²⁺ yang telah diasamkan, tampak seberkas warna ungu di tempat tetes itu masuk. Begitu larutan diaduk, warna ungu menghilang. Ion MnO₄⁻ yang memberi warna tadi telah menerima lima elektron dari Fe²⁺ dan berubah menjadi Mn²⁺ yang nyaris tak berwarna pada kadar ini.
 
-Dalam asam kuat, MnO₄⁻ menerima lima elektron menjadi Mn²⁺. Dalam larutan netral atau basa lemah ia menerima tiga elektron menjadi MnO₂ (endapan coklat), dan dalam basa kuat satu elektron menjadi MnO₄²⁻ (hijau). Karena itu titrasi permanganometri hampir selalu dikerjakan dalam H₂SO₄ sekitar 1 M; HCl dihindari karena MnO₄⁻ dapat mengoksidasi Cl⁻ menjadi Cl₂, terutama bila Fe ada (reaksi terinduksi).
+Menjelang titik ekuivalen, Fe²⁺ yang tersisa makin sedikit. Pada suatu saat, satu tetes yang kita tambahkan membawa lebih banyak MnO₄⁻ daripada yang dapat direduksi oleh sisa Fe²⁺. Bagian yang berlebih itu menyebar ke seluruh larutan saat kita mengaduknya. Karena sudah sangat encer, warna yang kita lihat sekarang merah muda pucat. Bila warna itu bertahan selama waktu pengamatan yang ditetapkan dalam metode, kita mencatat volume pada buret. Dengan cara ini permanganat menjadi **indikator bagi dirinya sendiri**.
 
-**Mengapa KMnO₄ harus dibakukan.** KMnO₄ padat tidak cukup murni, dan larutannya mengoksidasi zat organik dan debu dalam air, menghasilkan MnO₂ yang mempercepat penguraian lebih lanjut (autokatalisis). Larutan dibuat, didihkan atau didiamkan beberapa hari, MnO₂ disaring dengan corong gelas sinter (bukan kertas saring), disimpan dalam botol gelap, lalu dibakukan.
+**Memilih suasana reaksi.** Warna merah muda mudah kita kenali karena hasil reduksi permanganat hampir tak berwarna. Jika larutan kurang asam, kita mungkin justru melihat endapan cokelat MnO₂. Perubahan yang tampak ini juga mengubah perhitungan kita. Mn dari bilangan oksidasi +7 hanya turun ke +4, sehingga setiap permanganat menerima tiga elektron. Dalam basa kuat, reduksi satu elektron dapat menghasilkan manganat, MnO₄²⁻, yang berwarna hijau. Untuk memperoleh Mn²⁺ secara kuantitatif, banyak prosedur memakai asam sulfat. Besarnya keasaman disesuaikan dengan analit dan metode.
 
-**Baku primer: natrium oksalat.** Na₂C₂O₄ murni, kering, dan tidak higroskopis:
+**Menyiapkan larutan baku.** Kemampuan permanganat mengoksidasi berbagai zat juga menyulitkan kita saat membuat larutan titran. Sejumlah kecil bahan organik dalam air dapat menghabiskan sebagian permanganat yang baru kita larutkan. MnO₂ yang terbentuk kemudian dapat mempercepat penguraian permanganat lebih lanjut. Karena itu massa KMnO₄ yang ditimbang belum cukup untuk menetapkan konsentrasi larutan yang akhirnya kita pakai.
 
-$$2\,\text{MnO}_4^- + 5\,\text{H}_2\text{C}_2\text{O}_4 + 6\,\text{H}^+ \rightarrow 2\,\text{Mn}^{2+} + 10\,\text{CO}_2 + 8\,\text{H}_2\text{O}$$
+Untuk memberi kesempatan pengotor bereaksi, larutan biasanya didiamkan atau dipanaskan sesuai prosedur. Sesudah itu MnO₂ disingkirkan dengan penyaring gelas sinter. Alasan kita menghindari kertas saring sama dengan alasan pada Contoh 13.7. Larutan jernih disimpan terlindung dari cahaya dan dibakukan sebelum dipakai. Jika selama penyimpanan muncul kembali endapan cokelat, konsentrasinya perlu diperiksa lagi.
 
-Reaksi ini lambat pada suhu kamar dan **dikatalisis oleh Mn²⁺**, produknya sendiri. Tetes pertama permanganat memudar lambat; setelah sedikit Mn²⁺ terbentuk, warna hilang seketika. Karena itu larutan dipanaskan sekitar 60–90 °C.
+**Pembakuan dengan natrium oksalat.** Berbeda dengan larutan permanganat yang kadarnya masih perlu kita tentukan, natrium oksalat murni dan kering dapat kita timbang sebagai baku primer. Ketika garam ini dilarutkan dalam asam, ion oksalat menerima proton. Jika kita tulis bentuk yang terprotonasi penuh sebagai H₂C₂O₄, reaksi oksidasinya ialah
 
-**Mengapa produk mempercepat reaksinya sendiri?** Permanganat tidak menerima lima elektron sekaligus. Reaksinya berjalan bertahap melalui mangan bilangan oksidasi antara, terutama Mn(III). Mn²⁺ bereaksi cepat dengan MnO₄⁻ menghasilkan Mn(III), yang distabilkan oksalat sebagai kompleks, dan kompleks Mn(III)–oksalat inilah yang dengan cepat mengoksidasi oksalat sambil kembali menjadi Mn²⁺. Selama Mn²⁺ belum ada, jalur cepat ini belum terbuka. Setelah sedikit Mn²⁺ terbentuk, jalur itu memperbanyak dirinya sendiri: makin banyak produk, makin cepat reaksi, sampai seluruh oksalat habis. Bentuk kinetika seperti ini disebut **autokatalisis**, dan tanda khasnya adalah awal yang lambat lalu percepatan mendadak.
+$$\text{H}_2\text{C}_2\text{O}_4\longrightarrow2\text{CO}_2+2\text{H}^++2e^-.$$
 
-Gagasan ini menjelaskan cara pembakuan yang teliti: sebagian besar titran (sekitar 90–95 % dari volume yang diperkirakan) ditambahkan cepat pada suhu kamar dan dibiarkan sampai warnanya hilang, lalu larutan dipanaskan sekitar 55–60 °C dan titrasi diselesaikan tetes demi tetes. Mengapa tidak dipanaskan dari awal? Larutan oksalat yang panas dan asam, dengan sedikit permanganat dan Mn(III), dapat menguraikan sebagian oksalat lewat jalur samping (dengan oksigen udara ikut terlibat), sehingga stoikiometri 2 : 5 sedikit bergeser. Dengan menambahkan sebagian besar titran pada suhu kamar, sebagian besar oksalat sudah bereaksi di jalur yang benar sebelum larutan dipanaskan.
+Dua atom karbon dalam satu oksalat masing-masing melepaskan satu elektron. Agar elektron yang dilepas tepat memenuhi kebutuhan permanganat, kita pasangkan lima oksalat dengan dua permanganat. Setelah kedua setengah reaksi dijumlahkan, kita peroleh
 
-**Reaksi terinduksi.** Secara termodinamika, MnO₄⁻ (1,51 V) mampu mengoksidasi Cl⁻ (1,36 V), tetapi tanpa zat lain reaksi itu sangat lambat; larutan permanganat dalam HCl encer bertahan cukup lama. Begitu Fe²⁺ dititrasi dalam HCl, spesies antara mangan yang sangat reaktif, yang terbentuk sesaat selama MnO₄⁻ bereaksi dengan Fe²⁺, ikut menyerang Cl⁻. Sebagian titran terpakai untuk membuat Cl₂, sehingga hasil besi terlalu tinggi. Reaksi Fe²⁺–MnO₄⁻ **menginduksi** reaksi Cl⁻–MnO₄⁻ yang sendirinya lambat. Pereaksi Zimmermann–Reinhardt (di bawah) mengatasinya dengan menurunkan potensial pasangan Mn(III)/Mn(II), sehingga spesies antara itu tidak lagi cukup kuat untuk mengoksidasi Cl⁻.
+$$2\,\text{MnO}_4^- + 5\,\text{H}_2\text{C}_2\text{O}_4 + 6\,\text{H}^+ \rightarrow 2\,\text{Mn}^{2+} + 10\,\text{CO}_2 + 8\,\text{H}_2\text{O}.$$
+
+**Mengapa warna tetes pertama bertahan lebih lama?** Jika kita terbiasa menitrasi Fe²⁺, kita mungkin tergoda menghentikan pembakuan begitu melihat warna merah muda yang bertahan beberapa saat. Padahal pada awal reaksi dengan oksalat, warna itu dapat bertahan meskipun masih banyak oksalat di dalam labu. Jika kita menunggu, warna berangsur memudar. Tetes berikutnya biasanya memudar lebih cepat.
+
+Selama warna tetes pertama memudar, terbentuk sedikit Mn²⁺. Ion yang baru terbentuk ini ikut mempercepat reaksi berikutnya. Ketika produk suatu reaksi mempercepat reaksi yang menghasilkannya, kita menyebut gejala ini **autokatalisis**.
+
+Salah satu jalur yang membantu menjelaskan percepatan tersebut melibatkan Mn(III). Dalam suasana asam, pertemuan permanganat dengan Mn²⁺ dapat menghasilkan mangan pada tingkat oksidasi antara. Oksalat mengikat Mn(III) yang terbentuk. Ketika oksalat dalam kompleks itu teroksidasi, Mn(III) kembali menjadi Mn²⁺. Dengan demikian, makin banyak Mn²⁺ terbentuk, makin besar peran jalur yang melibatkannya. Gambaran ini menyederhanakan mekanisme yang juga dapat melibatkan spesies antara lainnya.
+
+Pada cara pembakuan Fowler–Bright, sekitar 90–95 % dari perkiraan volume permanganat ditambahkan dengan cepat pada 25–30 °C. Sesudah warna memudar, larutan dihangatkan sampai 55–60 °C dan titrasi diselesaikan tetes demi tetes. Penambahan awal memberi waktu bagi terbentuknya Mn²⁺. Ketika oksalat yang tersisa tinggal sedikit, pemanasan membantu mempercepat tahap akhir. Urutan ini dipilih berdasarkan perbandingan hasil pembakuan pada berbagai kondisi. Mengubah suhu atau urutan penambahan dapat mengubah besarnya reaksi samping.
+
+**Bila sampel mengandung klorida.** Sampai di sini kita memilih asam sulfat untuk menyediakan H⁺. Dalam analisis bijih, larutan yang kita terima sering sudah mengandung HCl dari tahap pelarutan. Jika kita langsung menitrasi Fe²⁺ dalam larutan itu, sebagian permanganat dapat ikut mengoksidasi Cl⁻ menjadi Cl₂. Permanganat tambahan ini ikut terbaca pada buret, sehingga kadar besi tampak terlalu tinggi.
+
+Gangguan ini bisa lebih besar selama titrasi Fe²⁺ daripada dalam blangko HCl saja. Selama Fe²⁺ bereaksi dengan permanganat, terbentuk spesies mangan antara yang dapat ikut mengoksidasi klorida. Reaksi pertama dengan demikian mempercepat reaksi kedua yang semula lambat. Gejala ini disebut **reaksi terinduksi**. Kita perlu membedakannya dari autokatalisis tadi. Pada pembakuan oksalat, yang dipercepat ialah reaksi yang kita kehendaki. Di sini yang ikut dipercepat justru reaksi pengganggu.
+
+Salah satu cara klasik untuk menekan gangguan tersebut menggunakan **pereaksi Zimmermann–Reinhardt** yang mengandung MnSO₄, H₃PO₄ dan H₂SO₄. Pada kadar Mn(III) tertentu, tambahan Mn²⁺ menurunkan potensial pasangan Mn(III)/Mn(II). Fosfat turut mengikat Mn(III) dan mengurangi warna kuning Fe(III), sedangkan asam sulfat menjaga keasaman. Dengan demikian, kita lebih mudah mengenali sedikit kelebihan permanganat pada titik akhir.
 
 ::: {.otak}
 **Otak-atik: seberapa mahal sebuah warna?**
 
-Mata baru melihat merah muda permanganat bila [MnO₄⁻] sekitar 1 × 10⁻⁵ M. Dalam 100 mL larutan, itu berarti 1 × 10⁻³ mmol MnO₄⁻ harus ditambahkan **sesudah** titik ekuivalen hanya untuk membuat warna. Dengan KMnO₄ 0,02 M, jumlah itu 0,05 mL, satu tetes; untuk titrasi 40 mL, galatnya 0,1 %. Sekarang encerkan titranmu sepuluh kali menjadi 0,002 M untuk menitrasi sampel yang sedikit: kelebihan yang sama memerlukan 0,5 mL, dan untuk titrasi 20 mL galatnya menjadi 2,5 %. Itulah sebabnya titrasi blanko wajib bila titran encer: ukur berapa mL yang diperlukan larutan tanpa analit untuk mencapai warna yang sama, lalu kurangkan. Pertanyaan untukmu: apakah galat ini bergantung pada volume larutan di labu atau pada volume titran? Apa yang terjadi bila titrasi dikerjakan dalam 50 mL alih-alih 100 mL?
+Bayangkan kita memerlukan konsentrasi permanganat sekitar 1 × 10⁻⁵ M agar warna merah muda terlihat dalam labu. Nilai ini kita pakai sebagai ilustrasi karena warna latar dan cara pengamatan ikut menentukan batas yang terlihat. Dalam volume akhir 100 mL, jumlah permanganat yang harus masih ada ialah 100 mL × 10⁻⁵ mmol/mL = 0,001 mmol.
+
+Jika titrannya 0,020 M, jumlah itu terkandung dalam 0,001/0,020 = 0,050 mL. Untuk volume ekuivalen 40,00 mL, kelebihan ini memberi galat +0,125 %. Sekarang bayangkan kita memakai titran 0,0020 M untuk sampel lain dengan volume ekuivalen 20,00 mL. Agar warna yang sama tampak dalam 100 mL larutan, kita perlu menambahkan 0,50 mL sesudah titik ekuivalen. Galatnya kini +2,5 %.
+
+Coba pertahankan jumlah analit pada contoh kedua, tetapi atur agar volume akhir di labu hanya 50 mL. Jika kepekaan mata dianggap tetap, jumlah permanganat yang diperlukan untuk memberi warna tinggal separuh. Kelebihan titran menjadi 0,25 mL atau 1,25 %. Karena volume akhir ikut menentukan koreksi, kita usahakan agar blangko mempunyai volume, keasaman dan warna latar yang menyerupai larutan sampel di dekat titik akhir.
 :::
 
-**Penerapan.** Fe²⁺ (setelah pra-perlakuan), H₂O₂ (2MnO₄⁻ + 5H₂O₂ + 6H⁺ → 2Mn²⁺ + 5O₂ + 8H₂O), oksalat, nitrit, dan secara tidak langsung Ca²⁺ (diendapkan sebagai CaC₂O₄, dilarutkan dalam asam, oksalatnya dititrasi). Besi dalam larutan HCl dititrasi dengan menambahkan **pereaksi Zimmermann–Reinhardt** (MnSO₄, H₃PO₄, H₂SO₄): Mn²⁺ menurunkan potensial pasangan Mn(III)/Mn(II) sehingga oksidasi Cl⁻ tertekan, dan H₃PO₄ menghilangkan warna kuning Fe³⁺ serta mempertajam titik akhir.
+**Menentukan analit melalui oksalat.** Permanganat dapat langsung mengoksidasi Fe²⁺ atau H₂O₂ dalam asam. Untuk peroksida, dua permanganat menerima sepuluh elektron dari lima molekul H₂O₂ menurut reaksi 2MnO₄⁻ + 5H₂O₂ + 6H⁺ → 2Mn²⁺ + 5O₂ + 8H₂O.
+
+Kalsium tidak menyerahkan elektron kepada permanganat dalam kondisi ini. Akan tetapi, kita dapat mengendapkan Ca²⁺ bersama ion yang dapat kita oksidasi, yaitu oksalat. Setiap mol CaC₂O₄ yang kita pisahkan membawa satu mol oksalat. Setelah endapan dicuci dan dilarutkan kembali dalam asam, oksalat itu dapat kita titrasi dengan cara yang baru saja kita pelajari.
 
 ::: {.contoh}
 **Contoh 13.8 · Pembakuan KMnO₄ dan kalsium dalam batu kapur**
 
-(a) Sebanyak 0,2678 g Na₂C₂O₄ (133,998 g/mol) dilarutkan dalam H₂SO₄ dan dititrasi panas sampai merah muda bertahan pada 39,90 mL KMnO₄. Titrasi blanko memerlukan 0,03 mL. Hitung *C*KMnO₄. (b) Kalsium dari 0,2500 g batu kapur diendapkan sebagai CaC₂O₄, dicuci, dilarutkan dalam H₂SO₄, lalu dititrasi dengan KMnO₄ itu sampai 35,62 mL. Hitung % CaO.
+(a) Sebanyak 0,2678 g Na₂C₂O₄ (133,998 g/mol) dilarutkan dalam H₂SO₄ dan dititrasi panas sampai merah muda bertahan pada 39,90 mL KMnO₄. Titrasi blangko memerlukan 0,03 mL. Hitung *C*KMnO₄. (b) Kalsium dari 0,2500 g batu kapur diendapkan sebagai CaC₂O₄, dicuci, dilarutkan dalam H₂SO₄, lalu dititrasi dengan larutan KMnO₄ yang baru dibakukan. Sesudah koreksi blangko, volume titran untuk sampel ialah 35,62 mL. Hitung % CaO.
 
-**Perkiraan.** (a) 0,27/134 ≈ 2,0 mmol oksalat → 0,8 mmol MnO₄⁻ dalam 40 mL → 0,020 M. (b) 35,6 × 0,020 × 5/2 ≈ 1,8 mmol Ca × 56 ≈ 100 mg CaO dari 250 mg: sekitar 40 %.
+**Rencana.** Pada pembakuan, massa natrium oksalat memberi kita jumlah oksalat yang sudah diketahui. Kita gunakan jumlah itu untuk mencari konsentrasi permanganat. Sesudah konsentrasinya diketahui, kita dapat menempuh arah sebaliknya untuk mencari jumlah oksalat dalam endapan kalsium.
 
-**Penyelesaian.** (a) Oksalat = 267,8/133,998 = 1,9985 mmol; MnO₄⁻ = 2/5 × 1,9985 = 0,7994 mmol; volume terkoreksi 39,87 mL; *C* = **0,02005 M**. (b) MnO₄⁻ = 35,62 × 0,02005 = 0,7142 mmol; Ca = 5/2 × 0,7142 = 1,7855 mmol; CaO = 1,7855 × 56,077 = 100,1 mg → **40,05 %**.
+**Perkiraan.** Massa 268 mg natrium oksalat setara dengan sekitar 2 mmol oksalat. Untuk mengoksidasinya diperlukan sekitar 0,8 mmol permanganat dalam 40 mL, sehingga konsentrasi titran mendekati 0,020 M. Dengan titran itu, 36 mL akan mengukur sekitar 1,8 mmol oksalat. Sebanyak itu pula kalsium dalam sampel, setara dengan sekitar 100 mg CaO atau 40 % massa batu kapur.
 
-**Memahami hasil.** Batu kapur murni (CaCO₃) mengandung 56,0 % CaO, jadi sampel ini sekitar 71 % CaCO₃. Perhatikan bahwa titran tidak pernah bertemu kalsium: ia hanya menghitung oksalat, yang jumlahnya diikat oleh stoikiometri CaC₂O₄. Galat terbesar cara ini justru di tahap gravimetri, misalnya oksalat berlebih yang tidak tercuci atau Mg yang ikut mengendap (Bab 7).
+**Penyelesaian.** (a) Setiap 133,998 mg Na₂C₂O₄ mengandung 1 mmol oksalat. Dari 267,8 mg garam kita peroleh 1,99854 mmol oksalat. Berdasarkan perbandingan dua permanganat untuk lima oksalat, jumlah permanganat yang bereaksi ialah (2/5) × 1,99854 = 0,799415 mmol.
+
+Dari 39,90 mL yang terbaca di buret, 0,03 mL diperlukan untuk menghasilkan warna pada blangko. Volume yang kita hubungkan dengan oksalat ialah 39,90 − 0,03 = 39,87 mL. Karena itu konsentrasi permanganatnya 0,799415 mmol/39,87 mL = **0,02005 M**.
+
+(b) Volume 35,62 mL pada bagian ini sudah dikoreksi. Dengan memakai nilai konsentrasi sebelum pembulatan, kita peroleh 35,62 × 0,02005054 = 0,71420 mmol permanganat. Sekarang kita mencari oksalat dari permanganat, sehingga faktor yang kita gunakan menjadi 5/2. Hasilnya 1,78550 mmol oksalat, setara dengan 1,78550 mmol Ca²⁺.
+
+Untuk melaporkan kalsium sebagai CaO, kita gunakan massa molar CaO 56,077 mg/mmol. Massa setara CaO ialah 1,78550 × 56,077 = 100,13 mg. Dibandingkan dengan 250,0 mg batu kapur, kadarnya **40,05 % sebagai CaO**.
+
+**Memahami hasil.** Pelaporan sebagai CaO menyatakan cara kita menghitung massa kalsium. Jika seluruh kalsium dalam batu kapur ini berasal dari CaCO₃, jumlah 1,78550 mmol tadi setara dengan sekitar 179 mg CaCO₃ atau 71,5 % massa sampel. Kedua angka itu menggambarkan jumlah kalsium yang sama.
+
+Perhitungan ini bergantung pada kemurnian endapan yang kita pisahkan di awal. Oksalat berlebih yang tertinggal karena pencucian kurang sempurna ikut mengonsumsi permanganat. Begitu pula oksalat dari magnesium yang ikut mengendap. Keduanya membuat hasil kalsium terlalu tinggi, seperti pada pembahasan pengotor endapan di Bab 7.
 :::
 
-Beberapa analit tidak dapat dititrasi langsung karena tidak stabil dalam asam. Nitrit adalah contohnya: dalam asam ia menjadi HNO₂, yang terurai dan melepaskan nitrogen oksida sebelum sempat bereaksi dengan titran. Jalan keluarnya adalah membalik urutan. Larutan nitrit dialirkan dari pipet, dengan ujung pipet di bawah permukaan, ke dalam permanganat berlebih yang sudah diasamkan, sehingga setiap HNO₂ yang terbentuk langsung bertemu oksidator.
+Pada analisis kalsium, oksalat dapat menunggu di dalam labu sampai kita selesai menambahkan permanganat dari buret. Nitrit memerlukan urutan yang berbeda. Begitu larutannya diasamkan, terbentuk HNO₂ yang dapat terurai dan melepaskan oksida nitrogen. Jika sebagian nitrit sudah hilang sebelum permanganat mencapainya, hasil kita akan terlalu rendah.
+
+Untuk memperpendek waktu antara pembentukan HNO₂ dan oksidasinya, larutan nitrit dimasukkan ke dalam permanganat asam yang sudah tersedia berlebih. Dengan cara ini seluruh nitrit segera bertemu oksidator. Sebagai gantinya, kita sekarang perlu mengetahui berapa banyak permanganat yang masih tersisa.
 
 ::: {.contoh}
 **Contoh 13.9 · Pembakuan larutan natrium nitrit dengan titrasi kembali**
 
 Sebanyak 20,00 mL larutan NaNO₂ dialirkan ke dalam 25,00 mL KMnO₄ 0,02000 M yang telah diasamkan (2MnO₄⁻ + 5NO₂⁻ + 6H⁺ → 2Mn²⁺ + 5NO₃⁻ + 3H₂O). Setelah lima menit ditambahkan 15,00 mL Na₂C₂O₄ 0,05000 M, yang berlebih terhadap permanganat sisa. Larutan dihangatkan, dan sisa oksalat dititrasi dengan KMnO₄ yang sama sampai 4,10 mL. Hitung molaritas NaNO₂.
 
-**Perkiraan.** MnO₄⁻ total sekitar 29 × 0,02 ≈ 0,58 mmol. Oksalat memakai 0,75 × 2/5 = 0,30 mmol, sehingga sekitar 0,28 mmol MnO₄⁻ dipakai nitrit, yaitu 0,7 mmol nitrit dalam 20 mL: sekitar 0,035 M.
+**Rencana.** Sisa permanganat mula-mula menghabiskan sebagian oksalat. Untuk mengetahui bagian oksalat yang terpakai itu, kita mulai dari pembacaan terakhir pada buret. Dari sana kita bisa menelusuri kembali jumlah permanganat yang masih ada ketika oksalat ditambahkan.
 
-**Penyelesaian.** MnO₄⁻ total = (25,00 + 4,10) × 0,02000 = 0,5820 mmol. Untuk oksalat: 0,7500 × 2/5 = 0,3000 mmol. Untuk nitrit: 0,2820 mmol, sehingga NO₂⁻ = 5/2 × 0,2820 = 0,7050 mmol dan *C* = 0,7050/20,00 = **0,03525 M**.
+**Perkiraan.** Seluruh permanganat yang dipakai, baik pada awal maupun akhir percobaan, sekitar 29 mL × 0,02 mmol/mL atau 0,58 mmol. Sebanyak 0,75 mmol oksalat memerlukan 0,30 mmol permanganat. Jadi, kira-kira 0,28 mmol permanganat bereaksi dengan nitrit. Jumlah itu setara dengan 0,70 mmol nitrit dalam 20 mL, atau sekitar 0,035 M.
 
-**Memahami hasil.** Dua titrasi kembali yang berlapis tampak rumit, tetapi semuanya diikat oleh satu **neraca elektron**: elektron yang diterima seluruh permanganat (5 per ion) sama dengan elektron yang diberikan nitrit (2 per ion) dan oksalat (2 per ion). Tuliskan 5 × 0,5820 = 2*n*(NO₂⁻) + 2 × 0,7500, maka *n*(NO₂⁻) = 0,705 mmol. Neraca elektron seperti ini adalah cara paling aman untuk titrasi kembali apa pun, karena kita tidak perlu mengikuti urutan reaksinya. Larutan nitrit sekitar 0,1 M dipakai dalam farmakope untuk titrasi diazotasi obat-obat amina aromatis, dan pembakuannya dikerjakan dengan cara yang sama.
+**Penyelesaian.** Pada titrasi terakhir kita memakai 4,10 × 0,02000 = 0,0820 mmol permanganat. Jadi, tepat sebelum titrasi terakhir masih ada (5/2) × 0,0820 = 0,2050 mmol oksalat.
+
+Semula kita menambahkan 15,00 × 0,05000 = 0,7500 mmol oksalat. Selisih 0,7500 − 0,2050 = 0,5450 mmol adalah oksalat yang sudah bereaksi dengan permanganat sisa. Permanganat sisa itu berjumlah (2/5) × 0,5450 = 0,2180 mmol.
+
+Dari 25,00 × 0,02000 = 0,5000 mmol permanganat yang tersedia sejak awal, sebanyak 0,5000 − 0,2180 = 0,2820 mmol telah bereaksi dengan nitrit. Berdasarkan persamaan reaksi pada soal, jumlah nitritnya (5/2) × 0,2820 = 0,7050 mmol. Seluruh nitrit itu berasal dari 20,00 mL sampel, sehingga konsentrasi NaNO₂ ialah 0,7050/20,00 = **0,03525 M**.
+
+**Memahami hasil.** Kita dapat memeriksa ketiga pengurangan tadi tanpa mengulanginya. Seluruh permanganat menerima 5 × (25,00 + 4,10) × 0,02000 = 2,910 mmol elektron. Dari sisi lain, oksalat melepaskan 2 × 0,7500 = 1,500 mmol elektron dan nitrit melepaskan 2 × 0,7050 = 1,410 mmol elektron. Jumlahnya kembali ke 2,910 mmol. Pemeriksaan melalui neraca elektron ini juga menunjukkan mengapa permanganat yang ditambahkan pada akhir percobaan ikut dijumlahkan dengan permanganat awal.
 :::
 
 ::: {.kuis}
@@ -111,30 +188,48 @@ Sebanyak 20,00 mL larutan NaNO₂ dialirkan ke dalam 25,00 mL KMnO₄ 0,02000 M 
 
 ## 13.6 Dikromatometri dan serimetri
 
-**Kalium dikromat** sedikit lebih lemah dari permanganat (*E*° 1,33 V; *E*°′ 1,00 V dalam HCl 1 M dan 1,11 V dalam H₂SO₄ 2 M), tetapi mempunyai keunggulan yang menentukan di laboratorium:
+Untuk menetapkan besi dalam bijih yang dilarutkan dengan HCl, kita tadi harus memperhitungkan kemungkinan klorida ikut mengonsumsi permanganat. Bila gangguan ini sulit dikendalikan, kita dapat memilih oksidator yang masih cukup kuat untuk mengoksidasi Fe²⁺ tetapi kurang mudah bereaksi dengan klorida pada kondisi titrasi besi. Salah satu pilihannya ialah **kalium dikromat**.
 
-- K₂Cr₂O₇ dapat diperoleh **murni sebagai baku primer**; larutannya dibuat dengan menimbang langsung.
-- Larutannya **stabil** bertahun-tahun dan dapat didihkan tanpa terurai.
-- Tidak mengoksidasi Cl⁻ pada konsentrasi biasa, sehingga besi dapat dititrasi dalam HCl.
+Di dalam asam, satu ion Cr₂O₇²⁻ menerima enam elektron dan menghasilkan dua ion Cr³⁺. Potensial bakunya 1,33 V, sedangkan potensial formalnya sekitar 1,00 V dalam HCl 1 M dan 1,11 V dalam H₂SO₄ 2 M. Dalam HCl 1 M, misalnya, nilai 1,00 V masih lebih tinggi daripada 0,70 V untuk pasangan besi. Kita dapat memanfaatkan selisih ini untuk menitrasi Fe²⁺. Toleransi terhadap klorida pada titrasi tersebut tidak dapat langsung kita terapkan pada suasana asam pekat dan panas dalam penetapan COD di subbab 13.9.
 
-Kelemahannya: warna Cr³⁺ hijau mengganggu pengamatan, sehingga diperlukan indikator (asam difenilaminasulfonat dengan H₃PO₄, Contoh 13.4); reaksi dengan beberapa reduktor organik lambat; dan senyawa krom(VI) bersifat karsinogen, sehingga limbahnya harus direduksi menjadi Cr(III) sebelum dibuang.
+Keuntungan lain dikromat sudah terasa sejak kita menyiapkan titran. K₂Cr₂O₇ dengan mutu baku primer dapat ditimbang langsung dan larutannya relatif stabil. Kita pun dapat menghitung konsentrasi titran dari massa, kemurnian dan volume larutan. Namun, ketika titrasi berlangsung, Cr³⁺ yang terbentuk memberi warna hijau. Untuk mengenali titik akhirnya di antara warna itu, kita dapat memakai asam difenilaminasulfonat dengan penambahan asam fosfat seperti pada Contoh 13.4.
 
-**Serium(IV)** adalah oksidator yang paling bersih: hanya satu elektron (Ce⁴⁺ → Ce³⁺), tidak ada spesies antara, dan larutannya dalam H₂SO₄ stabil. Potensialnya bergantung kuat pada asam (1,70 V dalam HClO₄, 1,61 dalam HNO₃, 1,44 dalam H₂SO₄), sehingga kekuatannya dapat dipilih. Amonium heksanitratoserat (NH₄)₂Ce(NO₃)₆ dapat menjadi baku primer. Ce⁴⁺ kuning dan Ce³⁺ tak berwarna, tetapi warnanya terlalu lemah untuk indikator sendiri; feroin cocok sekali. Serium lebih mahal dari permanganat dan dikromat, sehingga dipakai bila kestabilan dan kebersihan reaksinya diperlukan, misalnya dalam farmakope.
+Pemilihan titran juga perlu mempertimbangkan keselamatan. Senyawa Cr(VI) bersifat karsinogenik. Sisa pereaksi dan hasil analisis yang mengandung kromium harus dikelola melalui prosedur limbah berbahaya laboratorium.
 
-**Mengapa potensial serium bergantung pada asamnya?** Ce⁴⁺ adalah kation kecil dengan muatan besar, sehingga ia hampir tidak pernah hadir sebagai ion akua bebas. Dalam asam sulfat ia terikat sebagai kompleks sulfato, dalam asam nitrat sebagai kompleks nitrato, dan dalam asam perklorat (yang hampir tidak membentuk kompleks) sebagai ion terhidrat yang mudah terhidrolisis. Ce(IV) jauh lebih kuat terikat oleh ligan ini daripada Ce(III), sehingga kompleks yang lebih stabil menurunkan *E*°′, persis seperti fosfat menurunkan *E*°′ besi (Contoh 13.4). Karena itu urutan potensialnya mengikuti urutan kemampuan anion membentuk kompleks: perklorat paling tinggi, sulfat paling rendah. Bila keasaman terlalu rendah (di bawah sekitar 0,5 M), Ce(IV) terhidrolisis dan mengendap sebagai oksida terhidrat, sehingga larutan serium selalu disimpan dalam asam yang cukup pekat.
+**Serimetri.** Pada penetapan besi dengan dikromat, kita mengalikan jumlah mol titran dengan enam untuk memperoleh jumlah mol Fe²⁺. Jika kita kembali ke Ce⁴⁺ seperti pada awal bab, satu mol titran tepat mengoksidasi satu mol Fe²⁺. Titrasi dengan serium(IV) ini disebut serimetri. Dalam banyak penetapan, warna kuning Ce⁴⁺ yang sedikit berlebih sukar dibedakan dari warna latar larutan. Karena itu kita sering memakai feroin untuk mengenali titik akhir.
 
-Larutan Ce(IV) juga dapat dibakukan dengan As₂O₃ (dengan sedikit OsO₄ sebagai katalis) atau dengan natrium oksalat (dalam HCl, hangat, dengan ICl), atau dengan garam Mohr. Keunggulan praktisnya muncul pada sampel yang mengandung zat organik: Ce(IV) dalam H₂SO₄ pada suhu kamar tidak menyerang ikatan rangkap C=C atau gugus alkohol secepat permanganat panas, sehingga logam dapat dititrasi tanpa ikut mengoksidasi bagian organik garamnya.
+**Pengaruh jenis asam.** Bayangkan kita menyiapkan tiga larutan yang masing-masing mengandung Ce(IV) dan Ce(III) sama banyak. Kita pertahankan konsentrasi analitik asam sebesar 1 M, tetapi memakai asam yang berbeda. Karena rasio kedua bentuk serium sama dengan satu, potensial yang kita harapkan pada tiap larutan sama dengan potensial formal dalam medium itu.
+
+| Asam 1 M | *E*°′ Ce⁴⁺/Ce³⁺ terhadap SHE (V) |
+|---|---|
+| HClO₄ | 1,70 |
+| HNO₃ | 1,61 |
+| H₂SO₄ | 1,44 |
+
+Dari perklorat ke sulfat, potensial turun 0,26 V walaupun rasio konsentrasi analitik tidak berubah. Untuk memahami penurunan ini, ingat kembali pengaruh fosfat terhadap pasangan besi. Sulfat mengikat Ce(IV) lebih kuat daripada Ce(III). Akibatnya, pada rasio konsentrasi total yang sama, rasio aktivitas ion bebas Ce⁴⁺ terhadap Ce³⁺ menjadi lebih kecil. Perklorat jauh lebih lemah dalam membentuk kompleks, sedangkan nitrat memberi nilai di antara kedua medium tersebut. Keasaman juga perlu dijaga karena Ce(IV) mudah terhidrolisis dan dapat membentuk oksida terhidrasi.
+
+Larutan Ce(IV) dalam asam sulfat relatif stabil. Salah satu sumber Ce(IV) ialah amonium heksanitratoserat(IV), (NH₄)₂Ce(NO₃)₆. Bila kemurnian garam dan metode memenuhi syarat baku primer, larutan dapat dibuat dengan penimbangan langsung. Pada cara lain, kita membakukan titran dengan larutan Fe²⁺ yang kadarnya diketahui, misalnya larutan garam Mohr yang baru disiapkan dari bahan dengan kemurnian terjamin.
+
+**Kecepatan reaksi sebagai dasar pemilihan titran.** Bahan yang dapat dioksidasi oleh Ce(IV) belum tentu cocok untuk membakukannya. Pada beberapa metode klasik dengan As(III), reaksi pada suhu kamar terlalu lambat untuk diikuti dengan titrasi biasa sehingga digunakan katalis, misalnya OsO₄. Oksalat juga memerlukan kondisi reaksi yang diatur khusus. Jika kita menambahkan titran lebih cepat daripada laju reaksinya dengan baku, warna kelebihan titran dapat muncul sementara lalu memudar lagi.
+
+Kelambatan reaksi yang menyulitkan pembakuan ini justru dapat membantu ketika kita menganalisis campuran. Selama Fe²⁺ bereaksi cepat dan komponen lain hanya sedikit teroksidasi dalam waktu titrasi, kita masih dapat menentukan Fe²⁺ di tengah komponen lain itu. Kita akan membandingkan dua sampel besi untuk melihat kapan sifat tersebut berguna.
 
 ::: {.contoh}
 **Contoh 13.10 · Besi dalam bijih dengan dikromat**
 
 Larutan dikromat dibuat dengan melarutkan 4,9030 g K₂Cr₂O₇ (294,18 g/mol) menjadi 1,000 L. Sebanyak 0,4000 g bijih besi dilarutkan dalam HCl, direduksi dengan SnCl₂ (kelebihannya dihilangkan dengan HgCl₂), diberi H₂SO₄–H₃PO₄ dan asam difenilaminasulfonat, lalu dititrasi sampai ungu pada 30,12 mL. Hitung % Fe dan % Fe₂O₃.
 
-**Perkiraan.** *C* ≈ 4,9/294 ≈ 0,0167 M; setiap Cr₂O₇²⁻ menerima enam elektron, jadi 30 × 0,0167 × 6 ≈ 3,0 mmol Fe × 56 ≈ 168 mg dari 400 mg: sekitar 42 %.
+**Rencana.** Setelah semua besi direduksi menjadi Fe²⁺ dan kelebihan reduktor disingkirkan, kita anggap hanya Fe²⁺ yang mengonsumsi dikromat. Dari jumlah atom Fe yang diperoleh kita dapat menghitung dua cara pelaporan, sebagai Fe atau sebagai Fe₂O₃.
 
-**Penyelesaian.** *C* = 4,9030/294,18 = 0,016667 M. Fe = 30,12 × 0,016667 × 6 = 3,0120 mmol; massa 3,0120 × 55,845 = 168,2 mg → **42,05 % Fe**, setara **60,12 % Fe₂O₃** (1,5060 mmol × 159,69 = 240,5 mg).
+**Perkiraan.** Hampir 5 g dikromat dengan massa molar sekitar 300 g/mol dalam satu liter memberi larutan sekitar 0,017 M. Setiap mililiter larutan itu menerima sekitar 0,10 mmol elektron. Untuk 30 mL kita mengharapkan sekitar 3 mmol Fe atau 168 mg, kira-kira 42 % dari 400 mg bijih.
 
-**Memahami hasil.** Konsentrasi 0,016667 M dipilih bukan kebetulan: satu mL larutan ini setara tepat 0,1000 mmol elektron (0,1 N dalam istilah lama), sehingga perhitungan rutin menjadi sederhana. Karena dikromat adalah baku primer, ketidakpastian hasilnya hanya berasal dari penimbangan, labu takar, dan buret, tanpa rantai pembakuan.
+**Penyelesaian.** Massa 4,9030 g K₂Cr₂O₇ setara dengan 4,9030/294,18 = 0,0166667 mol. Setelah volumenya dibuat 1,000 L, setiap mililiter larutan mengandung 0,0166667 mmol dikromat. Karena tiap dikromat menerima enam elektron, satu mililiter itu mengoksidasi 0,1000 mmol Fe²⁺.
+
+Dengan demikian, dalam 0,4000 g bijih terdapat 30,12 × 0,1000 = 3,012 mmol Fe. Jika kita melaporkannya sebagai besi, massanya 3,012 × 55,845 = 168,21 mg, sehingga kadarnya (168,21/400,0) × 100 % = **42,05 % Fe**.
+
+Untuk melaporkannya sebagai Fe₂O₃, kita perlu memasangkan setiap dua atom Fe dalam satu satuan rumus oksida. Jumlah Fe₂O₃ yang setara ialah 3,012/2 = 1,506 mmol. Massanya 1,506 × 159,69 = 240,49 mg, sehingga hasilnya **60,12 % sebagai Fe₂O₃**.
+
+**Memahami hasil.** Angka kedua lebih besar karena massa oksigen ikut diperhitungkan. Kita dapat memeriksanya dengan mengalikan 60,12 % dengan fraksi massa besi dalam Fe₂O₃, yaitu (2 × 55,845)/159,69. Hasilnya kembali ke sekitar 42,05 %. Kedua angka berasal dari satu pengukuran sehingga kita belum mengetahui mineral apa saja yang menyusun bijih itu.
 
 :::
 
@@ -143,11 +238,17 @@ Larutan dikromat dibuat dengan melarutkan 4,9030 g K₂Cr₂O₇ (294,18 g/mol) 
 
 Satu tablet suplemen besi berlabel 200 mg besi(II) fumarat (FeC₄H₂O₄, 169,90 g/mol) dilarutkan dalam H₂SO₄ encer dengan pemanasan singkat, didinginkan, diberi feroin, lalu dititrasi dengan Ce(SO₄)₂ 0,1000 M sampai warna merah berubah menjadi biru pucat pada 11,85 mL. Hitung massa besi(II) fumarat dan persennya terhadap label.
 
-**Perkiraan.** 11,85 × 0,1 ≈ 1,19 mmol Fe²⁺ × 170 ≈ 201 mg: sekitar 100 % dari label.
+**Rencana.** Label menyebut massa garam besi(II) fumarat. Setiap satuan rumus garam itu mengandung satu Fe²⁺. Setelah menghitung jumlah Fe²⁺ dari titrasi, kita dapat memilih massa molar garam atau massa molar Fe sesuai dengan besaran yang hendak dilaporkan.
 
-**Penyelesaian.** Fe²⁺ = Ce⁴⁺ = 11,85 × 0,1000 = 1,185 mmol. Besi(II) fumarat = 1,185 × 169,90 = **201,3 mg**, yaitu **100,7 %** dari label. Besi elemental = 1,185 × 55,845 = 66,2 mg.
+**Perkiraan.** Sebanyak 11,85 mL titran 0,1 M setara dengan sekitar 1,19 mmol Fe²⁺. Setiap milimol besi(II) fumarat mengandung satu milimol Fe²⁺, sehingga massa garam dalam tablet diperkirakan sekitar 1,19 × 170 mg, hampir sama dengan 200 mg yang tertera pada label.
 
-**Memahami hasil.** Mengapa farmakope memilih serium, bukan permanganat yang lebih murah? Anion fumarat mempunyai ikatan rangkap C=C, dan permanganat, terutama bila hangat, ikut mengoksidasinya; itu bahkan uji klasik ikatan rangkap. Hasilnya akan terlalu tinggi. Ce(IV) dalam asam sulfat pada suhu kamar bereaksi cepat dengan Fe²⁺ tetapi sangat lambat dengan fumarat. Selektivitas di sini bersumber dari **kinetika**, bukan dari termodinamika. Angka 66 mg besi elemental adalah yang relevan untuk dosis gizi; 200 mg adalah massa garamnya.
+**Penyelesaian.** Tepat pada titik akhir, jumlah Ce⁴⁺ yang ditambahkan ialah 11,85 mL × 0,1000 mmol/mL = 1,185 mmol. Jika selama titrasi hanya Fe²⁺ yang bereaksi, tablet itu mengandung 1,185 mmol besi(II) fumarat.
+
+Setiap milimol garam bermassa 169,90 mg. Massa garam dalam satu tablet menjadi 1,185 × 169,90 = **201,3 mg**. Dibandingkan dengan 200 mg yang tertera pada label, hasilnya (201,3315/200) × 100 % = **100,7 %**. Dari massa garam tersebut, yang berasal dari unsur Fe ialah 1,185 × 55,845 = **66,18 mg**.
+
+**Memahami hasil.** Pada bijih kita sengaja mengubah seluruh besi menjadi Fe²⁺ sebelum titrasi. Jika perlakuan yang sama kita terapkan pada tablet, Fe³⁺ yang mungkin sudah terbentuk selama penyimpanan akan ikut terhitung sebagai Fe²⁺. Karena yang ingin kita ukur ialah besi dalam bentuk Fe(II), kita perlu menjaga tingkat oksidasinya sejak pelarutan.
+
+Ada pula bagian lain dari garam yang perlu kita perhatikan. Ion fumarat mempunyai ikatan rangkap C=C yang dapat ikut dioksidasi oleh permanganat hangat. Dalam kondisi serimetri yang dipilih, Fe²⁺ bereaksi cukup cepat sehingga pengaruh oksidasi fumarat selama titrasi dapat ditekan. Inilah contoh selektivitas yang bergantung pada laju reaksi. Nilai 100,7 % menyatakan perbandingan dengan label. Penilaian kesesuaian produk masih memerlukan metode dan kriteria yang berlaku untuk sediaan tersebut.
 :::
 
 ::: {.kuis}

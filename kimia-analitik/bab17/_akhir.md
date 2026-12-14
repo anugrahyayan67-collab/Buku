@@ -2,18 +2,38 @@
 
 | Gagasan | Isi pokok | Subbab |
 |---|---|---|
-| Resin penukar ion | kopolimer stirena–DVB dengan gugus sulfonat, karboksilat, amonium kuaterner, atau amina; kapasitas dalam meq/g atau meq/mL; X8 teoretis 5,17 meq/g, terukur 4,86 meq/g; resin makropori dan resin kelat (iminodiasetat); resin karboksilat p*K*a semu 6: 0,04 meq/mL pada pH 4, 3,96 pada pH 8 | 17.1 |
-| Selektivitas | koefisien selektivitas (17.1); muatan lebih besar lalu jari-jari terhidrasi lebih kecil ditahan lebih kuat; ion renik *D*v = *K*(*Q*/[E])^(*z*A/*z*E) (17.2); ion 2+ seratus kali lebih peka terhadap [eluen]; isoterm heterovalen (17.3): faktor pemisahan Ca/Na 90 dalam air encer, 2,7 dalam air garam | 17.2 |
-| Pemisahan di kolom | *V*R ≈ *D*v*V*b (17.4); Na⁺ dan K⁺ dengan HCl 0,10 M: 141 dan 205 mL; kompleks klorida pada resin anion; pemekatan; garam total dengan resin bentuk H⁺; lebar pita dan elusi gradien; Ca²⁺ menghabiskan kapasitas kolom sulfonat (1,9 L) sehingga resin kelat diperlukan; KTK tanah 9,3 cmol(+)/kg | 17.3 |
-| Pengolahan air | pelunak bentuk Na⁺ (20 L resin, 250 mg/L CaCO₃: 7600 L); regenerasi dengan NaCl pekat karena elektroselektivitas; deionisasi unggun campuran sampai 18,2 MΩ cm; kurva tembus dan kapasitas operasional; silika bocor pertama; air 18,2 MΩ cm turun menjadi 1,0 MΩ cm di udara terbuka | 17.4 |
+| Resin penukar ion | Jumlah muatan yang dapat ditukar dinyatakan dalam meq/g kering atau meq/mL unggun basah. Model X8 memberi 5,17 meq/g dan titrasi memberi 4,860 meq/g. Pada resin karboksilat, pH menentukan fraksi gugus yang bermuatan. | 17.1 |
+| Selektivitas | Pada kadar renik, pengaruh konsentrasi eluen mengikuti pangkat perbandingan muatan (17.2). Jika Ca²⁺ sudah banyak menempati resin, gunakan fraksi ekuivalen pada kedua fase (17.3). Pada *x* = 0,05, faktor pemisahan turun dari 90,4 ke 2,68 saat larutan dipekatkan. | 17.2 |
+| Pemisahan di kolom | Pada distribusi linear, *V*R = *V*m + *D*v*V*b. Bila *V*m diabaikan, puncak Na⁺ dan K⁺ diperkirakan muncul pada 141 dan 205 mL. Pemekatan logam renik juga bergantung pada ion pesaing. KTK tanah contoh pada pH 7 sebesar 9,30 cmol(+)/kg. | 17.3 |
+| Pengolahan air | Pelunak mengganti Ca²⁺ dan Mg²⁺ dengan Na⁺. Batas hitung 7.600 L dapat melampaui volume tembus. Deionisasi menyingkirkan kation dan anion. Resistivitas air murni mendekati 18,2 MΩ cm pada 25 °C dan dapat turun menjadi 1,0 MΩ cm karena CO₂. | 17.4 |
 | Pemisahan menurut ukuran | dialisis berulang (tiga kali 500 mL: 4,9 × 10⁻⁷ M dari 0,50 M); eksklusi ukuran *V*e = *V*₀ + *K*SEC*V*i (17.5); efek Donnan dan laju dialisis; kalibrasi SEC log *M* = *a* − *bK* (17.6): protein 13,4 mL ≈ 45 kDa; kalibrasi universal | 17.5 |
 | Membran dan gaya dorong | tekanan, konsentrasi, potensial listrik; *J* = *L*p(Δ*P* − Δπ) (17.7); rejeksi *R* = 1 − *c*p/*c*f; nanofiltrasi 48 LMH, rejeksi sulfat 94 %; model film (17.8): faktor polarisasi 1,95, rejeksi sejati 0,968 di balik rejeksi semu 0,94 | 17.6 |
 | MF, UF, NF | MF 0,1–10 µm, UF 2–100 nm, NF ≈ 1 nm; pemekatan dengan kehilangan (17.9): *R* 0,98 → 94 %, *R* 0,90 → 74 %; polarisasi konsentrasi dan pengotoran; diafiltrasi (17.10): garam 5,0 / 0,67 / 0,091 % setelah 3 / 5 / 7 diavolume | 17.7 |
-| Osmosis balik | π = *icRT* (17.11); air laut 29,7 bar, konsentrat 50 % 59,4 bar, energi minimum 1,14 kWh/m³; difusi–larutan; CO₂ lolos, pH air RO ≈ 5,6; difusi–larutan: tekanan lebih tinggi memperbaiki rejeksi (8 → 16 bar: 48 → 21 mg/L); faktor pemekatan 1/(1 − *r*) dan pengerakan; Loeb–Sourirajan | 17.8 |
+| Osmosis balik | Fluks air ke permeat memerlukan Δ*P* > Δπ. Pada perolehan 50 % dan penahanan sempurna, kadar garam menjadi dua kali semula. Model NaCl ideal memberi 29,7 bar pada umpan dan 59,4 bar pada konsentrat, dengan kerja minimum 1,14 kWh/m³. | 17.8 |
 | Elektrodialisis | membran kation dan anion berselang-seling; eksklusi Donnan; *I* = *zFQ*Δ*c*/(*n*η) (17.12); 1 m³/jam, 100 pasangan sel: 13,4 A; klor-alkali; tegangan dan rapat arus batas; EDR dan elektrodeionisasi; energi 1,34 kWh/m³ | 17.9 |
-| Membran dalam analisis | elektrode selektif ion, difusi gas, supresor kromatografi ion (latar 930 → 17,6 µS/cm, sinyal Cl⁻ 3,4 kali), hemodialisis, penyaringan sampel; fraksi obat bebas dengan ultrafiltrasi (fenitoin 8 %); alat TDS hanya pengukur daya hantar | 17.10 |
+| Membran dalam analisis | Supresor menurunkan latar model dari 930,4 menjadi 17,6 µS/cm. Perbandingan NaCl dengan HCl murni tidak langsung menentukan tinggi puncak. Ultrafiltrasi memberi taksiran fenitoin bebas 8,0 %. Alat TDS menaksir padatan terlarut dari konduktivitas. | 17.10 |
 
-**Jawaban kuis cepat.** **17.1** (a) Pada pH 3, gugus –COOH (p*K*a semu sekitar 5–6) hampir tidak terion, sehingga tidak ada ion lawan yang dapat ditukar. (b) Kapasitas 25 × 1,9 = 47,5 meq = 23,8 mmol Ca²⁺. **17.2** (a) Li⁺ memiliki selubung air paling tebal sehingga jari-jari terhidrasinya terbesar; Cs⁺ terhidrasi paling lemah. (b) *D*v ∝ 1/[H⁺]³, sehingga *D*v turun 3³ = 27 kali. **17.3** (a) HCO₃⁻ + H⁺ (dari resin, setelah kation ditukar) menjadi H₂CO₃ yang sebagian lepas sebagai CO₂; asam lemah ini mengganggu titrasi, sehingga larutan dididihkan dulu untuk membuang CO₂, dan hasilnya tidak lagi menghitung kation yang berpasangan dengan bikarbonat. (b) Glukosa tidak bermuatan dan tidak tertahan sama sekali, sedangkan Na⁺ dan K⁺ hanya berbeda selektivitas 1,45 kali, sehingga memerlukan banyak tahap. **17.4** (a) Setiap Ca²⁺ diganti dua Na⁺: jumlah muatan sama, sehingga garam total (dalam ekuivalen) tidak berubah; massanya pun hampir sama. (b) Air murni menyerap CO₂ dari udara dan membentuk H⁺ dan HCO₃⁻, sehingga konduktivitas naik dan resistivitas turun. **17.5** (a) *K*SEC = (14,0 − 8,0)/12,0 = 0,50. (b) Banyak protein memerlukan kekuatan ion tertentu agar tetap larut (pelarutan dengan garam); tanpa garam, interaksi antarmolekul protein membuatnya menggumpal. **17.6** (a) Fluks dua kali lipat; dalam praktik lebih kecil karena polarisasi konsentrasi dan lapisan gel pada permukaan membran menambah hambatan. (b) Fluks berbanding terbalik dengan tebal lapisan selektif; lapisan tipis memberi fluks besar, sedangkan kekuatan didapat dari lapisan penyangga. **17.7** (a) Bakteri berukuran sekitar 0,5–5 µm, sedangkan virus hanya 20–300 nm dan dapat lolos. (b) (1/100)⁰·⁰² = 0,912: perolehan 91,2 %. **17.8** (a) π = 2 × (3,0/58,44) × 0,08314 × 298,15 = 2,5 bar; tekanan kerja yang diperlukan jauh lebih kecil sehingga energi dan biaya pompa lebih rendah. (b) NaCl 0,10 M menghasilkan 0,20 M partikel, sama dengan glukosa 0,20 M; tekanan osmotik bergantung pada jumlah partikel, bukan jenisnya. **17.9** (a) Eksklusi Donnan melemah ketika konsentrasi larutan mendekati muatan tetap membran: [Cl⁻]m ≈ *c*²/*X* hanya berlaku untuk *c* ≪ *X*. (b) Arus berbanding terbalik dengan *n*: 13,4/2 = 6,7 A. **17.10** (a) Hanya NH₃ netral yang dapat menembus membran hidrofobik; pada pH di atas sekitar 11, hampir semua NH₄⁺ berubah menjadi NH₃. (b) Supresor penukar anion bentuk OH⁻ mengubah HCl menjadi air (H⁺ + OH⁻ → H₂O), sedangkan kation analit diubah menjadi basa hidroksidanya.
+**Jawaban kuis cepat.**
+
+**17.1** (a) Pada pH 3, sebagian besar gugus masih berupa –COOH sehingga hanya sedikit –COO⁻ tersedia untuk mengikat Na⁺. (b) Kapasitasnya 25 × 1,9 = 47,5 meq. Karena tiap mmol Ca²⁺ memerlukan 2 meq, batasnya 23,75 mmol atau sekitar 24 mmol.
+
+**17.2** (a) Li⁺ yang kecil mengikat air dengan kuat. Dalam keadaan terhidrasi, masuknya Li⁺ ke jaringan resin lebih terhambat daripada masuknya Cs⁺. (b) Dengan H⁺ sebagai ion eluen dan La³⁺ sebagai analit renik, kenaikan konsentrasi tiga kali membuat *D*v tinggal 1/3³ atau 1/27 dari semula.
+
+**17.3** (a) HCO₃⁻ menerima H⁺ sehingga terbentuk CO₂ terlarut dan air. Jika CO₂ lepas sebelum titrasi, volume basa yang dibutuhkan berkurang dan jumlah kation dapat terhitung terlalu rendah. Jika CO₂ masih ada, hasil juga bergantung pada titik akhir. (b) Glukosa netral tidak ikut bertukar pada kondisi ini. Na⁺ dan K⁺ sama-sama tertahan sehingga perlu banyak tahap agar selisih jarak tempuh melebihi lebar pita.
+
+**17.4** (a) Dua Na⁺ menggantikan setiap Ca²⁺ atau Mg²⁺. Jumlah ekuivalen kation tetap, sementara massanya dapat berubah karena massa per ekuivalen berbeda. (b) CO₂ dari udara menambah H⁺ dan HCO₃⁻. Konduktivitas naik dan resistivitas turun.
+
+**17.5** (a) *K*SEC = (14,0 − 8,0)/12,0 = 0,50. (b) Ketika penyangga dan garam keluar, pH serta kekuatan ion dapat berubah. Jika pH mendekati titik isoelektrik, tolakan antarmolekul protein dapat melemah sehingga protein lebih mudah menggumpal.
+
+**17.6** (a) Pada Δπ yang dapat diabaikan dan *L*p tetap, fluks menjadi dua kali semula. Penumpukan zat di permukaan atau terbentuknya lapisan gel dapat memperkecil kenaikannya. (b) Lapisan selektif yang tipis memperpendek lintasan difusi, sementara lapisan berpori menopangnya.
+
+**17.7** (a) Kompleks besi terlarut dan koloid kecil yang mengandung besi juga dapat lolos. (b) Perolehan = (1/100)⁰·⁰² = 0,912 atau 91,2 %.
+
+**17.8** (a) Tekanan osmotik idealnya 2 × (3,0/58,44) × 0,08314 × 298,15 ≈ 2,54 bar. Pada perolehan sebanding, tekanan yang harus diatasi lebih rendah daripada untuk air laut sehingga energi pemompaan dapat lebih kecil. (b) Jika disosiasi NaCl lengkap, keduanya memberikan sekitar 0,20 mol partikel per liter. Dalam pendekatan ideal tekanan osmotiknya sama.
+
+**17.9** (a) Dengan *X* = 2,0 M, faktor eksklusi Cl⁻ turun dari sekitar 200 menjadi 4,2. Pada konsentrasi luar yang tinggi, muatan tetap makin kecil dibandingkan dengan konsentrasi garam. (b) Jika efisiensi tetap, arus menjadi 13,4/2 = 6,7 A.
+
+**17.10** (a) Pembasaan menggeser NH₄⁺ menjadi NH₃ netral yang dapat berdifusi melalui membran. (b) Penukar anion bentuk OH⁻ mengganti Cl⁻ dengan OH⁻. Ion OH⁻ menetralkan H⁺ dari eluen sehingga terbentuk air berdaya hantar rendah.
 
 # Pertanyaan
 
@@ -22,12 +42,12 @@
 1. Apa peran divinilbenzena dalam resin, dan bagaimana persennya memengaruhi pengembangan, laju pertukaran, dan selektivitas?
 2. Mengapa kapasitas resin dinyatakan dalam ekuivalen? Berikan contoh ketika menghitung dalam milimol menyesatkan.
 3. Bandingkan penukar anion basa kuat dan basa lemah. Mana yang lebih mudah diregenerasi, dan mengapa?
-4. Mengapa resin dengan tautan silang tinggi lebih selektif tetapi lebih lambat? Hubungkan dengan pengembangan butiran.
+4. Mengapa kenaikan derajat tautan silang dapat memperbesar perbedaan retensi Na⁺ dan K⁺, tetapi sekaligus memperlambat pertukaran?
 5. Apa keuntungan resin kelat iminodiasetat dibandingkan resin sulfonat untuk memekatkan logam renik dari air laut?
 
 ## Subbab 17.2: Kesetimbangan pertukaran ion dan selektivitas
 
-6. Turunkan persamaan (17.2) dari persamaan (17.1) untuk ion renik bermuatan satu.
+6. Turunkan persamaan (17.2) dari persamaan (17.1) untuk analit dan ion eluen yang masing-masing bermuatan satu. Pada langkah mana kita memakai asumsi analit renik?
 7. Mengapa ion bermuatan dua jauh lebih peka terhadap konsentrasi eluen daripada ion bermuatan satu?
 8. Mengapa Ag⁺ ditahan sangat kuat oleh resin sulfonat, padahal muatannya hanya satu?
 9. Jelaskan dengan persamaan (17.3) mengapa faktor pemisahan Ca/Na bergantung pada pengenceran, padahal koefisien selektivitasnya tetap.
@@ -36,18 +56,18 @@
 ## Subbab 17.3: Pemisahan dan pemekatan dengan pertukaran ion
 
 11. Jelaskan mengapa kolom penukar ion dapat memisahkan dua ion yang koefisien selektivitasnya hanya berbeda 1,45 kali.
-12. Bagaimana resin anion dapat memisahkan logam yang semuanya bermuatan positif dalam larutan?
+12. Bagaimana perubahan spesiasi dalam HCl pekat memungkinkan penukar anion memisahkan logam yang semula berupa kation?
 13. Rancang prosedur untuk memekatkan Cu, Zn, dan Pb renik dari 1 L air sungai sebelum analisis.
 14. Mengapa kapasitas kolom yang besar tidak menjamin perolehan analit renik yang baik? Beri contoh dengan angka.
-15. Mengapa penentuan KTK tanah harus menyebut pH larutan penjenuh, dan mengapa pembilasnya etanol, bukan air?
+15. Dalam penentuan KTK tanah, mengapa pH penjenuhan perlu dicantumkan? Apa pengaruhnya jika masih ada amonium asetat bebas setelah pembilasan?
 
 ## Subbab 17.4: Pelunakan dan deionisasi air
 
-16. Mengapa air yang dilunakkan dengan resin Na⁺ tidak dianjurkan bagi orang yang membatasi asupan natrium?
-17. Jelaskan dengan persamaan (17.2) mengapa regenerasi dengan NaCl pekat berhasil.
-18. Mengapa resistivitas 18,2 MΩ cm tidak dapat dilampaui, sekeras apa pun pemurniannya?
+16. Bila kesadahan air hanya berasal dari Ca²⁺, bagaimana kita dapat menaksir kenaikan kadar Na⁺ dari penurunan kadar Ca²⁺ sesudah pelunakan?
+17. Mengapa persamaan (17.3) lebih sesuai untuk awal regenerasi resin yang sarat Ca²⁺? Kapan persamaan (17.2) mulai berguna?
+18. Mengapa air yang bebas garam tetap mempunyai konduktivitas terukur pada 25 °C? Bagaimana hubungannya dengan nilai 18,2 MΩ cm?
 19. Apa beda kapasitas total dan kapasitas operasional, dan mengapa pelunak dihentikan pada titik tembus?
-20. Mengapa resin anion basa lemah tidak dapat membuang silika dan CO₂?
+20. Mengapa resin anion basa lemah kurang efektif menyingkirkan silika terlarut dan CO₂?
 
 ## Subbab 17.5: Pemisahan berdasarkan ukuran: dialisis dan eksklusi ukuran
 
@@ -60,7 +80,7 @@
 ## Subbab 17.6: Membran: jenis dan gaya dorong
 
 26. Susun MF, UF, NF, dan RO menurut ukuran zat yang ditahan dan tekanan kerja.
-27. Mengapa Δπ dapat diabaikan pada mikrofiltrasi tetapi tidak pada osmosis balik?
+27. Mengapa NaCl terlarut hanya sedikit menghambat aliran air pada mikrofiltrasi, tetapi berpengaruh besar pada RO?
 28. Apa beda rejeksi semu dan rejeksi sejati?
 29. Turunkan secara lisan model film: apa yang dibawa aliran dan apa yang dibawa difusi, dan mengapa hasilnya eksponensial?
 30. Mengapa garam sukar larut dapat mengendap di permukaan membran padahal umpannya belum jenuh?
@@ -75,8 +95,8 @@
 ## Subbab 17.8: Osmosis balik
 
 35. Jelaskan perbedaan mekanisme pemisahan membran RO dan membran UF.
-36. Mengapa perolehan air instalasi desalinasi air laut jarang lebih dari sekitar 50 %?
-37. Mengapa air RO yang disimpan terbuka menjadi sedikit asam, dan mengapa hal ini tidak berbahaya?
+36. Pada RO air laut, bagaimana kenaikan perolehan air dari 50 % menjadi 75 % memengaruhi tekanan osmotik konsentrat dan risiko kerak?
+37. Mengapa pH air RO yang disimpan terbuka dapat turun? Informasi apa yang masih diperlukan sebelum menilai mutu air itu?
 38. Mengapa model difusi–larutan meramalkan permeat RO makin murni bila tekanan dinaikkan?
 39. Mengapa umpan RO sering diasamkan sedikit, dan apa akibatnya bagi pH permeat?
 40. Apa gagasan kunci Loeb dan Sourirajan, dan mengapa gagasan itu menaikkan fluks berlipat-lipat?
@@ -84,8 +104,8 @@
 ## Subbab 17.9: Elektrodialisis dan membran penukar ion
 
 41. Gambarkan susunan bilik elektrodialisis dan tunjukkan arah gerak Na⁺ dan Cl⁻.
-42. Mengapa elektrodialisis kurang cocok untuk air laut, tetapi cocok untuk air payau?
-43. Mengapa elektrodialisis tidak membuang zat organik netral dan bakteri?
+42. Jika debit dan fraksi garam yang dibuang sama, bagaimana kebutuhan arus elektrodialisis berubah ketika air payau diganti air laut?
+43. Mengapa penurunan kadar garam melalui elektrodialisis tidak menjamin tersisihnya zat organik netral atau cemaran mikrobiologis?
 44. Apa yang terjadi di permukaan membran bila elektrodialisis dijalankan di atas rapat arus batas?
 45. Bagaimana elektrodeionisasi meregenerasi resinnya tanpa asam dan basa?
 
@@ -94,7 +114,7 @@
 46. Bagaimana supresor menaikkan kepekaan detektor konduktivitas pada kromatografi ion?
 47. Apa yang ditiru membran hemodialisis dari ginjal, dan apa yang tidak dapat ditirunya?
 48. Mengapa alat TDS bukan ukuran keamanan air minum?
-49. Mengapa fraksi bebas obat, bukan kadar total, yang bermakna secara biologis? Mengapa uji penyerapan membran diperlukan?
+49. Bagaimana dua sampel plasma dengan kadar obat total yang sama dapat memberi kadar ultrafiltrat berbeda? Apa yang dapat diperiksa dengan baku bebas protein?
 
 # Soal
 
@@ -106,69 +126,79 @@
 
 # Pembahasan soal terpilih
 
-**Soal {{kapasitas}}.** H⁺ yang dilepaskan = 75,40 × 0,1200 = 9,048 mmol dari 2,000 g: kapasitas 4,524 meq/g. Setiap Cu²⁺ memakai 2 meq, sehingga 1,000 g resin menahan 4,524/2 = 2,262 mmol Cu²⁺ = 2,262 × 63,55 = 144 mg.
+**Soal {{kapasitas}}.** Mula-mula kita hitung H⁺ yang keluar dari seluruh sampel resin. Karena satu OH⁻ menetralkan satu H⁺, volume titran memberi 75,40 mL × 0,1200 mmol/mL = 9,048 mmol H⁺. Jumlah ini setara dengan 9,048 meq. Dibagi dengan massa 2,000 g, kapasitasnya **4,524 meq/g**.
 
-*Cara berpikir:* titrasi mengukur ekuivalen H⁺, dan resin menukar ekuivalen. Konversi ke massa logam baru dilakukan di akhir, dengan membagi dengan muatan. Kesalahan paling umum di sini adalah lupa membagi dua, yang membuat resin tampak mampu menahan 288 mg Cu.
+Pada bagian kedua, massa resin tinggal 1,000 g sehingga tersedia 4,524 meq. Satu mmol Cu²⁺ mengimbangi dua meq, maka batasnya 4,524/2 = 2,262 mmol. Dengan massa 63,55 mg per mmol, kita peroleh 2,262 × 63,55 = 143,75 mg atau sekitar **144 mg Cu²⁺**.
 
-**Soal {{selektivitas}}.** Dari persamaan (17.1): [K]r/[Na]r = *K*ᴷ_Na × [K⁺]/[Na⁺] = 1,45 × 0,050/0,050 = 1,45. Fraksi K⁺ = 1,45/(1 + 1,45) = 0,592.
+*Cara berpikir.* Periksa kembali dengan berjalan dari massa ke muatan. Sebanyak 144 mg Cu²⁺ membawa sekitar 4,53 meq, sesuai dengan kapasitas satu gram resin. Jawaban dua kali lebih besar akan memerlukan seluruh sampel 2,000 g.
 
-*Cara berpikir:* walaupun kedua ion sama banyak di larutan, resin berisi 59 % K⁺ dan 41 % Na⁺. Pengayaan sekecil ini dalam satu tahap mirip volatilitas relatif yang kecil pada distilasi: tidak berguna sendirian, sangat berguna bila diulang ratusan kali di kolom.
+**Soal {{selektivitas}}.** Di dalam larutan, perbandingan kadar K⁺ terhadap Na⁺ ialah 0,050/0,050 = 1. Menurut persamaan (17.1), perbandingan di resin menjadi 1,45 × 1 = 1,45. Artinya, untuk setiap satu bagian Na⁺ ada 1,45 bagian K⁺. Kedua ion bersama-sama mengisi 2,45 bagian, sehingga fraksi K⁺ ialah 1,45/2,45 = **0,592**.
 
-**Soal {{retensi}}.** *K*ᴸⁱ_H = 0,85/1,27 = 0,669; *K*ᴺᵃ_H = 2,0/1,27 = 1,57. Dengan persamaan (17.2): *D*v(Li) = 0,669 × 1,8/0,15 = 8,0; *D*v(Na) = 1,57 × 1,8/0,15 = 18,9. Dengan persamaan (17.4): *V*R(Li) = 8,0 × 8,0 = 64 mL; *V*R(Na) = 18,9 × 8,0 = 151 mL.
+*Cara berpikir.* Nilai 1,45 boleh melebihi satu karena penyebutnya hanya jumlah Na⁺. Ketika kita mencari fraksi, penyebutnya berubah menjadi jumlah kedua ion. Sebagai pemeriksaan, bagian Na⁺ adalah 1/2,45 = 0,408. Kedua fraksi tepat berjumlah satu.
 
-*Cara berpikir:* perbandingan *V*R kedua ion (2,35) sama dengan perbandingan selektivitasnya dan tidak bergantung pada [HCl] atau ukuran kolom. Konsentrasi eluen hanya mengatur seberapa lama kita menunggu; selektivitas resin yang menentukan apakah keduanya dapat dipisahkan.
+**Soal {{retensi}}.** Karena H⁺ mengisi hampir seluruh penukar, faktor konsentrasi pada persamaan (17.2) sama bagi Li⁺ dan Na⁺, yaitu 1,8/0,15 = 12. Yang membedakan keduanya hanya indeks relatif terhadap H⁺. Untuk Li⁺ kita peroleh *D*v = 12 × 0,85/1,27 = 8,0315. Untuk Na⁺ hasilnya 12 × 2,0/1,27 = 18,8976.
 
-**Soal {{garam}}.** meq H⁺ = 18,65 × 0,1000 = 1,865 meq dalam 25,00 mL: 74,6 meq/L. Sebagai NaCl: 74,6 × 58,44 = 4360 mg/L.
+Kalikan masing-masing nilai sebelum pembulatan dengan volume unggun 8,0 mL. Setelah *V*m diabaikan seperti diminta, *V*R untuk Li⁺ sekitar **64 mL** dan untuk Na⁺ sekitar **151 mL**.
 
-*Cara berpikir:* cara ini mengukur muatan kation, bukan jenisnya. Bila air berisi Ca²⁺, angka "sebagai NaCl" berbeda dari massa garam sebenarnya, karena CaCl₂ memberi 55,5 g per ekuivalen, bukan 58,4. Pelaporan "sebagai" selalu harus menyebut zat acuannya.
+*Cara berpikir.* Jika volume fase bergerak diketahui, tambahkan volume itu pada kedua hasil. Selisih letak puncak tetap sekitar 87 mL. Nisbah 2,0/0,85 = 2,35 berlaku untuk volume retensi yang sudah dikurangi *V*m. Nisbah kedua volume yang dibaca langsung dapat berbeda.
 
-**Soal {{pelunak}}.** Kesadahan = 180/100,09 × 2 = 3,597 meq/L. Kapasitas = 15 × 2,0 = 30 eq = 30 000 meq. Volume = 30 000/3,597 = 8340 L; pada 600 L/hari: 13,9 hari.
+**Soal {{garam}}.** Setiap kation yang tertahan membebaskan H⁺ sejumlah ekuivalen muatannya. Eluat dan bilasan bersama-sama menghabiskan 18,65 × 0,1000 = 1,865 mmol OH⁻, sehingga muatan kation dalam sampel setara 1,865 meq. Untuk kembali ke kadar sampel, kita bagi dengan volume awal 0,02500 L. Hasilnya **74,60 meq/L** atau 74,60 × 58,44 = **4,360 × 10³ mg/L sebagai NaCl**.
 
-*Cara berpikir:* periksa satuan: mg/L CaCO₃ dibagi 50,04 (massa ekuivalen CaCO₃) langsung memberi meq/L. Dalam praktik, regenerasi dijadwalkan lebih awal (misalnya setiap 10–12 hari), karena kesadahan mulai lolos sebelum seluruh kapasitas terpakai, seperti volume tembus pada SPE.
+*Cara berpikir.* Air bilasan membantu memindahkan sisa asam ke labu titrasi, tetapi tidak menambah muatan kation asal. Itulah sebabnya volumenya tidak masuk ke penyebut. Bila sebagian kation itu Ca²⁺, massa garam yang sebenarnya berbeda karena satu meq CaCl₂ hanya bermassa sekitar 55,5 mg.
 
-**Soal {{dialisis}}.** Faktor per tahap = 2,0/202 = 0,00990. Dua tahap: 1,0 × 0,00990² = 9,8 × 10⁻⁵ M. Tiga tahap: 9,7 × 10⁻⁷ M, di bawah 1 µM.
+**Soal {{pelunak}}.** Dari setiap 100,09 mg CaCO₃ kita memperoleh 2 meq kesadahan. Jadi, setiap liter air membawa 180 × 2/100,09 = 3,597 meq. Seluruh resin menyediakan 15 × 2,0 = 30 eq, sama dengan 30.000 meq. Jika semua kapasitas terpakai, unggun dapat melunakkan 30.000/3,597 ≈ **8.340 L**. Pada pemakaian 600 L sehari jumlah ini cukup untuk **13,9 hari**.
 
-*Cara berpikir:* logaritma memberi jawabannya langsung: log (10⁻⁶) / log (0,00990) = −6/−2,004 = 2,99, jadi tiga tahap. Bentuk soal ini identik dengan jumlah ekstraksi yang diperlukan di subbab 16.3.
+*Cara berpikir.* Dengan menghitung dari arah sebaliknya, pemakaian harian membawa 600 × 3,597 ≈ 2.158 meq. Selama 14 hari bebannya sudah sedikit melampaui 30.000 meq. Bila batas kesadahan keluaran tercapai lebih awal, jadwal regenerasi mengikuti batas itu. Kita memerlukan kurva tembus untuk menetapkan harinya.
 
-**Soal {{uf}}.** Pemekatan volume 25 kali. Dengan persamaan (17.9): *c*r = 0,20 × 25⁰·⁹⁹⁵ = 4,92 mg/mL; perolehan = (1/25)⁰·⁰⁰⁵ = 0,984 (98,4 %).
+**Soal {{dialisis}}.** Ketika dua ruang sudah setimbang, garam tersebar dalam 2,0 + 200 = 202 mL. Bagian yang tertinggal di dalam kantong ialah 2,0/202 = 1/101. Dua tahap menyisakan 1,0/101² = **9,8 × 10⁻⁵ M** atau sekitar 98 µM. Satu tahap lagi menurunkannya menjadi 98/101 ≈ **0,97 µM**, tepat di bawah sasaran.
 
-*Cara berpikir:* tanpa kehilangan, konsentrasi akan menjadi 5,00 mg/mL. Rejeksi 99,5 % tampak hampir sempurna, tetapi 1,6 % protein hilang karena setiap tetes dari 240 mL permeat membawa sedikit protein. Periksa: 4,92 × 10 = 49,2 mg dari 50 mg.
+*Cara berpikir.* Bila *n* menyatakan jumlah tahap, syaratnya (1/101)ⁿ < 10⁻⁶. Karena log(1/101) negatif, tanda pertidaksamaan berbalik saat kita membagi kedua ruas dengan logaritma itu. Hasilnya *n* > 2,994 sehingga diperlukan tiga tahap. Porsi pertama sudah ada saat kantong direndam. Kita hanya mengganti penyangga dua kali, masing-masing sebelum tahap kedua dan ketiga.
 
-**Soal {{ro}}.** *c* = 4,0/58,44 = 0,0684 M; π umpan = 2 × 0,0684 × 0,08314 × 298,15 = 3,39 bar. Pada perolehan 75 %, garam yang sama berada dalam seperempat volume: konsentrat empat kali lebih pekat, π = 13,6 bar. Tekanan harus melebihi 13,6 bar di ujung keluar modul.
+**Soal {{uf}}.** Perbandingan volume awal dan akhir ialah 250/10 = 25. Jika semua protein tertahan, konsentrasinya akan naik sampai 0,20 × 25 = 5,00 mg/mL. Dengan rejeksi 0,995, pangkat pada persamaan (17.9) sedikit lebih kecil daripada satu. Kita peroleh *c*r = 0,20 × 25⁰·⁹⁹⁵ = **4,92 mg/mL** dan perolehan = (1/25)⁰·⁰⁰⁵ = **98,4 %**.
 
-*Cara berpikir:* tekanan osmotik umpan bukan ukuran yang tepat; yang menentukan adalah konsentrat. Pada air payau, perolehan tinggi masih mungkin dengan tekanan sedang, tetapi batasnya biasanya bukan tekanan, melainkan **pengerakan**: CaCO₃ dan CaSO₄ di konsentrat yang empat kali lebih pekat dapat melampaui *K*sp-nya.
+*Cara berpikir.* Mula-mula ada 250 × 0,20 = 50 mg protein. Dalam 10 mL terakhir tersisa 10 × 4,92 = 49,2 mg. Selisih 0,8 mg terbawa oleh 240 mL permeat. Tetesan terakhir lebih kaya protein daripada tetesan pertama karena konsentrasi di sisi retentat sudah meningkat. Itu sebabnya kehilangan keseluruhan mencapai 1,6 % walaupun pada setiap saat kadar permeat hanya 0,5 % dari kadar retentat.
 
-**Soal {{ed}}.** *Q* = 500/3600 = 0,1389 L/s; Δ*c* = 0,036 M; laju garam = 5,00 × 10⁻³ mol/s. Dengan persamaan (17.12): *I* = 96 485 × 5,00 × 10⁻³/(50 × 0,85) = 11,4 A.
+**Soal {{ro}}.** Ambil dasar 1 L umpan. Sebanyak 4.000 mg NaCl sama dengan 4,0 g sehingga konsentrasi awalnya 4,0/58,44 = 0,06845 M. Dengan dua partikel per satuan rumus, π awal = 2 × 0,06845 × 0,08314 × 298,15 ≈ **3,39 bar**. Setelah 0,75 L menjadi permeat, keempat gram NaCl masih berada dalam 0,25 L. Konsentrasinya kini 16 g/L, empat kali semula. Tekanan osmotik idealnya juga naik empat kali menjadi **13,6 bar**.
 
-*Cara berpikir:* tanpa pasangan sel, arusnya 96 485 × 0,005/0,85 = 568 A. Lima puluh pasangan sel membagi arus itu 50 kali, dengan harga tegangan yang 50 kali lebih besar. Energi (arus × tegangan) tidak berkurang dengan cara ini; yang berkurang adalah kesulitan teknis mengalirkan arus besar.
+*Cara berpikir.* Dengan permeat murni, pada beda tekanan tepat sebesar tekanan osmotik konsentrat, aliran bersih di ujung keluar berhenti. Agar di sana masih dihasilkan permeat, beda tekanan setempat harus melebihi nilai tersebut. Tekanan di sisi masuk perlu pula mengimbangi kehilangan tekanan di sepanjang saluran.
 
-**Soal {{isoterm}}.** Dengan *Q*/*C* = 1,9/0,0050 = 380, ruas kanan persamaan (17.3) = 2,6 × 380 × 0,20/0,80² = 309, dan *y*/(1 − *y*)² = 309 memberi *y* = 0,945. Dengan *Q*/*C* = 1,9/0,50 = 3,8, ruas kanan = 3,09 dan *y* = 0,570.
+**Soal {{ed}}.** Dari 0,50 m³ tiap jam diperoleh 500/3.600 = 0,1389 L diluat per detik. Setiap liter kehilangan 0,040 − 0,004 = 0,036 mol NaCl. Jadi, seluruh bilik bersama-sama perlu memindahkan 0,1389 × 0,036 = 0,00500 mol tiap detik. Untuk NaCl, satu mol garam memerlukan satu faraday per pasangan pada efisiensi penuh. Menurut persamaan (17.12), arusnya 96 485 × 0,00500/(50 × 0,85) ≈ **11,4 A**.
 
-*Cara berpikir:* larutan yang komposisinya sama persis (20 % muatan dibawa Ca²⁺) menghasilkan resin yang berbeda jauh hanya karena pengenceran. Koefisien selektivitas tidak berubah; yang berubah adalah faktor *Q*/*C* yang muncul karena ion bermuatan dua menggantikan dua ion bermuatan satu. Setiap kali ion bermuatan berbeda bersaing, tanyakan dulu: seberapa encer larutannya?
+*Cara berpikir.* Dengan satu pasangan sel dan efisiensi yang sama, kita memerlukan sekitar 568 A. Dalam 50 pasangan yang tersusun seri secara listrik, arus melewati setiap pasangan dan melakukan pemindahan garam di masing-masing pasangan. Karena itu arusnya cukup 568/50 A. Untuk menghitung energi, kita masih memerlukan tegangan seluruh tumpukan.
 
-**Soal {{ktk}}.** NH₄⁺ = 12,85 × 0,1000 = 1,285 mmol dari 5,00 g, atau 25,7 mmol(+) per 100 g = 25,7 cmol(+)/kg.
+**Soal {{isoterm}}.** Karena *x* tetap 0,20, faktor *x*/(1 − *x*)² tetap 0,20/0,80² = 0,3125. Yang berubah hanyalah *Q*/*C*, dari 1,9/0,0050 = 380 menjadi 1,9/0,50 = 3,8. Setelah dikalikan dengan 2,6 × 0,3125, ruas kanan persamaan (17.3) berturut-turut menjadi 308,75 dan 3,0875.
 
-*Cara berpikir:* yang diukur bukan amonia yang ada di tanah, melainkan "kursi" bermuatan negatif yang sengaja diisi NH₄⁺ lalu dikosongkan kembali. Karena sebagian kursi itu muncul atau hilang bergantung pada pH, angka KTK tanpa pH sama tidak lengkapnya dengan kapasitas resin karboksilat tanpa pH.
+Gunakan akar fisik pada Contoh 17.4. Untuk nilai pertama, *y* = 617,5/(618,5 + √1236) = **0,945**. Untuk nilai kedua, *y* = 6,175/(7,175 + √13,35) = **0,570**.
 
-**Soal {{sec}}.** *K*SEC = (15,2 − 7,5)/14,0 = 0,550. Kemiringan *b* = (log 66 500 − log 17 000)/(0,62 − 0,34) = 2,12; *a* = log 66 500 + 2,12 × 0,34 = 5,54. log *M* = 5,54 − 2,12 × 0,550 = 4,38, *M* ≈ 24 kDa.
+*Cara berpikir.* Periksalah hasil kedua dengan memasukkan kembali 0,570 ke ruas kiri. Nilai 0,570/0,430² ≈ 3,08 mendekati 3,0875. Pada larutan encer, Ca²⁺ hanya membawa seperlima muatan dalam larutan tetapi mengimbangi hampir seluruh muatan resin. Pengayaan itu melemah saat konsentrasi kedua ion dinaikkan bersama-sama meskipun nisbahnya tetap.
 
-*Cara berpikir:* *K*SEC sampel terletak di antara kedua baku, sehingga jawabannya harus di antara 17 dan 66,5 kDa, lebih dekat ke mioglobin karena 0,55 lebih dekat ke 0,62. Pemeriksaan arah seperti ini menangkap kesalahan tanda yang sering terjadi saat menyusun persamaan garis.
+**Soal {{ktk}}.** Titrasi memerlukan 12,85 mL × 0,1000 mmol/mL = 1,285 mmol HCl. Setiap mol HCl mewakili satu mol NH₃ yang ditampung, sehingga semula ada 1,285 mmol NH₄⁺ yang dapat dipertukarkan. Karena muatannya satu, jumlah ini sama dengan 0,1285 cmol(+). Untuk 5,00 g atau 0,00500 kg tanah kering, KTK = 0,1285/0,00500 = **25,7 cmol(+)/kg pada pH 7**.
 
-**Soal {{polar}}.** *J* = 0,030/3600 = 8,33 × 10⁻⁶ m/s; *J*/*k* = 0,556; faktor = e⁰·⁵⁵⁶ = 1,74. *c*m = 5 + (150 − 5) × 1,74 = 258 mg/L. Rejeksi semu = 1 − 5/150 = 0,967; rejeksi sejati = 1 − 5/258 = 0,981. Pada 60 LMH, *J*/*k* dua kali lipat sehingga faktornya 1,74² = 3,04.
+*Cara berpikir.* Sebagian gugus pada permukaan tanah baru bermuatan negatif setelah melepaskan H⁺. Jika pH penjenuhan diubah, jumlah gugus yang dapat mengikat NH₄⁺ ikut berubah. Karena itu dua angka KTK baru dapat dibandingkan dengan baik jika dasar massa, cara penjenuhan, dan pH-nya diketahui.
 
-*Cara berpikir:* menggandakan fluks dengan menaikkan tekanan tampak seperti menggandakan produksi, tetapi permukaan membran kini melihat larutan tiga kali lebih pekat daripada umpan. Kenaikan fluks harus selalu dibandingkan dengan risiko pengerakan dan turunnya rejeksi semu.
+**Soal {{sec}}.** Pusat pita sampel muncul 15,2 − 7,5 = 7,7 mL sesudah batas eksklusi. Jadi, *K*SEC = 7,7/14,0 = 0,550. Jarak relatifnya dari albumin menuju mioglobin adalah (0,550 − 0,34)/(0,62 − 0,34) = 0,75. Kita menempuh tiga perempat jarak itu pada skala logaritmik. Dengan *M* dalam g/mol, log *M* = 0,25 log 66 500 + 0,75 log 17 000 ≈ 4,379. Jadi massa molekulnya sekitar **24 kDa**.
 
-**Soal {{diaf}}.** Untuk NaCl, *c*/*c*₀ = exp[−*N*(1 − 0,05)] < 1/150 memerlukan *N* > ln 150/0,95 = 5,27; dibulatkan ke atas 6 diavolume (120 mL penyangga). NaCl = 150 × e⁻⁵·⁷ = 0,50 mM. Protein: exp(−6 × 0,005) = 0,970, perolehan 97,0 %.
+*Cara berpikir.* Untuk memeriksa hasilnya, susun garis dari kedua baku. Kemiringannya (log 17 000 − log 66 500)/0,28 = −2,116 dan intersepnya sekitar 5,542. Memasukkan 0,550 memberi hasil yang sama. Nilainya lebih dekat ke 17 kDa, sesuai dengan letak puncak yang lebih dekat ke mioglobin. Taksiran ini mengandaikan bentuk hidrodinamik sampel sebanding dengan kedua baku.
 
-*Cara berpikir:* rejeksi garam yang kecil (0,05) sedikit memperlambat pembuangan garam; rejeksi protein yang tidak sempurna (0,995) menentukan ongkosnya. Selalu hitung kedua sisi neraca: apa yang ingin dibuang dan apa yang ingin dipertahankan.
+**Soal {{polar}}.** Agar dapat dibandingkan dengan *k*, fluks 30 LMH kita ubah menjadi 0,030 m/jam atau 8,33 × 10⁻⁶ m/s. Nilai *J*/*k* = 0,5556 sehingga faktor polarisasi exp(0,5556) ≈ **1,743**. Persamaan (17.8) mengalikan selisih kadar terhadap permeat dengan faktor ini. Jadi, *c*m = 5 + (150 − 5) × 1,743 ≈ **258 mg/L**.
 
-**Soal {{rotekanan}}.** π = 2 × (5,0/58,44) × 0,08314 × 298,15 = 4,24 bar. Pada 15 bar: *J*w = 1,2 × (15 − 4,24) = 12,9 LMH, *c*p = 0,10 × 5000/12,9 = 39 mg/L. Pada 25 bar: *J*w = 24,9 LMH, *c*p = 20 mg/L.
+Dengan pembanding 150 mg/L, rejeksi semu 1 − 5/150 ≈ **0,967**. Dengan pembanding 258 mg/L, rejeksi sejati 1 − 5/258 ≈ **0,981**.
 
-*Cara berpikir:* fluks garam *B c*f tidak berubah dengan tekanan, sedangkan fluks air naik; permeat adalah perbandingan keduanya. Perhatikan juga bahwa fluks hampir dua kali lipat padahal tekanan tidak sampai dua kali, karena tekanan osmotik dikurangkan dulu.
+*Cara berpikir.* Pada 60 LMH yang menjadi dua kali lipat ialah eksponen *J*/*k*. Maka faktor barunya exp(1,1111) ≈ **3,04**. Untuk menghitung kadar di permukaan, kita masih harus mengetahui kadar permeat pada fluks baru. Tetapnya *k* tidak menjamin kadar permeat juga tetap.
 
-**Soal {{bebas}}.** Tanpa koreksi *f*u = 7,2/80 = 0,090 (9,0 %). Membran meloloskan hanya 90 % obat dari penyangga, jadi kadar bebas sebenarnya 7,2/0,90 = 8,0 µg/mL dan *f*u = 0,100 (10,0 %).
+**Soal {{diaf}}.** Kita perlu menurunkan kadar NaCl dari 150 mM sampai di bawah 1 mM. Dari persamaan (17.10), 150 exp(−0,95*N*) < 1. Jadi *N* harus melebihi ln(150)/0,95 = 5,27435… . Sesudah lima diavolume masih ada 1,30 mM NaCl. Jika penambahan dilakukan dalam diavolume utuh, kita perlu **enam diavolume**, yaitu 6 × 20 = **120 mL** penyangga.
 
-*Cara berpikir:* uji penyangga memisahkan dua alasan berbeda mengapa obat tidak muncul di filtrat: terikat protein (yang ingin diukur) atau menempel pada alat (yang harus dikoreksi). Rancangan kontrol seperti ini adalah inti metode analisis yang dapat dipercaya.
+*Cara berpikir.* Penyangga yang sama mengeluarkan garam dan sebagian protein. Untuk garam, kadar akhir 150 exp(−6 × 0,95) = **0,50 mM**. Untuk protein, bagian yang tertinggal exp(−6 × 0,005) = **0,970**. Karena volume tetap, itu juga berarti 97,0 % massa protein semula masih ada. Bila penambahan dapat dihentikan pada sembarang volume, 5,3 diavolume sudah cukup untuk memenuhi syarat garam.
+
+**Soal {{rotekanan}}.** Untuk NaCl 5,0 g/L, tekanan osmotik idealnya 2 × (5,0/58,44) × 0,08314 × 298,15 = **4,24 bar**. Pada 15 bar, fluks air 1,2 × (15 − 4,24) = **12,9 LMH**. Pada 25 bar, fluksnya 1,2 × (25 − 4,24) = **24,9 LMH**.
+
+Jika kadar garam permeat kecil dibandingkan dengan 5.000 mg/L, fluks garam mendekati 0,10 × 5.000 = 500 mg m⁻² h⁻¹ pada kedua tekanan. Dalam luas dan waktu yang sama, 500 mg itu terbagi dalam 12,9 L atau 24,9 L air. Konsentrasinya berturut-turut sekitar **39 dan 20 mg/L**.
+
+*Cara berpikir.* Hasil terbesar, 39 mg/L, kurang dari 1 % kadar umpan. Hal ini mendukung pendekatan yang kita gunakan. Jika kita masukkan kembali pengaruh kadar permeat dalam fluks garam, nilai pertama menjadi 500/(12,91 + 0,10) ≈ 38,4 mg/L pada fluks air yang sama.
+
+**Soal {{bebas}}.** Tanpa koreksi, kadar ultrafiltrat kita pakai langsung sebagai taksiran kadar bebas sehingga fraksinya 7,2/80 = **0,090** atau **9,0 %**. Pada uji penyangga, alat hanya menunjukkan 0,90 kali kadar baku awal. Jika hal yang sama berlaku dalam plasma, 7,2 µg/mL mewakili 90 % kadar bebas. Jadi, kadar bebas yang ditaksir ialah 7,2/0,90 = 8,0 µg/mL dan fraksinya 8,0/80 = **10,0 %**.
+
+*Cara berpikir.* Untuk memeriksa arah koreksi, kalikan kembali 8,0 µg/mL dengan 0,90. Hasilnya tepat 7,2 µg/mL. Namun, protein plasma dapat menutupi sebagian permukaan tempat obat menempel. Jika hal itu terjadi, kehilangan dari plasma bisa lebih kecil daripada dari penyangga dan koreksi tadi justru terlalu besar. Karena itu nilai 10,0 % perlu dilaporkan bersama asumsi yang mendasarinya.
 
 # Bacaan lanjut
 

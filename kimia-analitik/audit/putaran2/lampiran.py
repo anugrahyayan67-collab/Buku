@@ -14,7 +14,7 @@ def check(tab,row,col,key,v):
  ok=abs(num(key)-v)<tol
  out.append([tab,row,col,key,str(round(v,9)).replace('.',','),'sesuai' if ok else 'periksa'])
  if not ok:print(out[-1])
-A,B=(L/'a-massa.md').read_text().split('Tabel A.2')
+A,B=(L/'a-massa.md').read_text().split('\nTabel A.2')
 M={row[j]:num(row[j+2]) for row in rows(A)[1:] for j in (1,5)}
 def mass(s):
  parts=s.translate(str.maketrans('₀₁₂₃₄₅₆₇₈₉','0123456789')).split(' (')[0].replace('Na2H2EDTA','Na2C10H14N2O8').split('·')
@@ -39,7 +39,7 @@ for line in rows((L/'b-ksp.md').read_text())[1:]:
  for j in (0,3):
   a,k,pk=line[j:j+3]
   if a: check('B.1',a,'pKsp',pk,-log10(exp(k)))
-for a,m,pk,k in rows((L/'c-ka.md').read_text().split('Tabel C.2')[0])[1:]:
+for a,m,pk,k in rows((L/'c-ka.md').read_text().split('\nTabel C.2')[0])[1:]:
  if k=='—':continue
  x=pk.split(' (')[0].replace(' dan ','; ').split('; ')
  y=k.split(' (')[0].replace(' dan ','; ').split('; ')
@@ -50,7 +50,7 @@ for a,m,pk,k in rows((L/'c-ka.md').read_text().split('Tabel C.2')[0])[1:]:
    coeff,expon=bb.split(' × 10')
    value=10**(-num(aa))
    check('C.1',a,'koefisien Ka'+str(j)+' × 10'+expon,coeff,value*num(coeff)/exp(bb))
-for a,l,ks,b in rows((L/'d-kompleks.md').read_text().split('Tabel D.2')[0])[1:]:
+for a,l,ks,b in rows((L/'d-kompleks.md').read_text().split('\nTabel D.2')[0])[1:]:
  check('D.1',a+' / '+l,'log β',b,sum(map(num,ks.split('; '))))
 for row in rows((L/'e-potensial.md').read_text()):assert len(row)==2
 Q=[[941,970,994],[765,829,926],[642,710,821],[560,625,740],[507,568,680],[468,526,634],[437,493,598],[412,466,568]]

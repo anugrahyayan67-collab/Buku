@@ -1,12 +1,16 @@
 # Bab 6 Analisis Kualitatif Anorganik
 
-Seorang petugas laboratorium menerima sebotol cairan jernih tanpa warna dari sebuah sumur yang membuat warga sakit perut. Pertanyaannya sederhana: *apa isinya?* Tidak ada label, tidak ada petunjuk, hanya cairan bening yang tampak sama seperti air. Jika laboratorium itu modern, ia akan memasukkan beberapa mililiter cairan ke spektrometer plasma dan dalam beberapa menit memperoleh daftar puluhan unsur beserta kadarnya. Jika laboratorium itu berada di tahun 1850, atau di desa tanpa listrik hari ini, ia harus bekerja dengan tabung reaksi, beberapa botol pereaksi, nyala api, dan kepalanya sendiri.
+Di meja analis ada tiga tabung. Tabung pertama berisi air yang dipakai untuk menyiapkan pereaksi. Tabung kedua berisi larutan yang diketahui mengandung sedikit besi(III). Tabung ketiga berisi sampel air sumur. Setelah ketiganya diberi pereaksi tiosianat dalam suasana asam, tabung kedua tampak merah. Tabung ketiga hanya merah muda samar. Kalau kita berhenti di situ, mudah sekali menulis “besi terdeteksi” di buku kerja.
 
-Cara kedua itu tidak sekadar versi miskin dari cara pertama. Analis yang bekerja dengan tabung reaksi harus **merancang** urutan percobaan sehingga setiap pengamatan, ada endapan atau tidak, berwarna atau tidak, larut atau tidak, mencoret sebagian kemungkinan dan menyisakan sebagian lain. Ia bekerja seperti detektif: mula-mula semua tersangka mungkin, lalu satu per satu dikeluarkan dari daftar oleh bukti, sampai tinggal yang tidak dapat dikeluarkan. Dan setiap langkahnya, ternyata, adalah keputusan kesetimbangan yang sudah kita pelajari di Bab 4 dan Bab 5: kapan *Q* melampaui *K*sp, bagaimana pH mengatur konsentrasi anion, bagaimana ligan menarik ion logam kembali ke larutan.
+Sekarang dekatkan tabung pertama ke tabung ketiga. Ternyata warna keduanya sama. Warna samar tadi sudah muncul tanpa sampel. Kita perlu menelusuri asalnya sebelum menyimpulkan apa pun tentang besi dalam air sumur. Satu tabung pembanding mengubah cara kita membaca seluruh percobaan.
 
-Bab ini membahas **analisis kualitatif anorganik**: cara mengenali kation dan anion dalam sampel. Kita mulai dari cara berpikirnya (subbab 6.1), teknik kerja skala semimikro (subbab 6.2), dan pengatur utama skema klasik, yaitu ion sulfida yang konsentrasinya dikendalikan pH (subbab 6.3). Lalu kita menelusuri skema golongan kation dari golongan I sampai V (subbab 6.4–6.9), skema yang tidak memakai gas H₂S (subbab 6.10), analisis anion (subbab 6.11), dan cara menyusun kesimpulan untuk sampel yang tidak dikenal (subbab 6.12). Bab ditutup dengan uji bintik, batas deteksi, dan tempat analisis kualitatif di laboratorium modern (subbab 6.13).
+Dalam **analisis kualitatif anorganik**, kita mencari bukti tentang ion apa saja yang terdapat dalam sampel. Ada dua pekerjaan yang sering harus kita lakukan bergantian. Pertama, memisahkan zat yang dapat mengganggu pengamatan. Kedua, menguji bagian yang sudah dipisahkan untuk melihat apakah sifatnya sesuai dengan ion yang kita duga.
 
-Satu peringatan sejak awal. Bab ini **tidak** dimaksudkan untuk dihafal sebagai daftar warna endapan. Daftar seperti itu ada di setiap buku petunjuk praktikum. Yang ingin kita pahami adalah *mengapa* urutannya begitu, sehingga kamu dapat merancang pemisahan sendiri untuk campuran yang tidak ada di buku petunjuk mana pun.
+Kita mulai dari cara menilai bukti dan menangani endapan kecil (6.1–6.2). Berikutnya kita gunakan kesetimbangan dari Bab 4 dan 5 untuk memahami pengaruh pH serta urutan pemisahan kation (6.3–6.10). Setelah menelaah anion, kita akan membaca satu catatan analisis lengkap, lalu menilai seberapa kecil jumlah zat yang masih bisa dikenali (6.11–6.13).
+
+Saat membaca setiap skema, catat dua hal berdampingan, yaitu apa yang tertahan dalam endapan dan apa yang masih terbawa cairan. Kita akan menjumpai satu ion yang muncul dalam dua endapan berbeda. Keduanya dapat berasal dari sampel yang sama, bahkan ketika pemisahan berjalan sesuai rencana.
+
+**Ruang lingkup.** Contoh di bab ini merupakan latihan menafsirkan data kimia. Skema klasik melibatkan zat beracun, korosif dan mudah terbakar. Pekerjaan laboratorium memerlukan prosedur yang disetujui, penilaian bahaya dan pengawasan laboratorium. Gunakan data yang disediakan untuk belajar mandiri.
 
 ::: {.kuis}
 **Pertanyaan pembuka**
@@ -45,9 +49,9 @@ Setelah mempelajari bab ini, kamu mampu:
 ::: {.strategi}
 **Jalur baca · 6.3, 6.4, 6.5**
 
-Analisis kualitatif adalah pekerjaan detektif: dari campuran yang tidak dikenal, kita menyisihkan ion satu kelompok demi satu kelompok sampai yang tersisa dapat dikenali dengan uji khusus. Subbab 6.3 menunjukkan bagaimana pH mengatur jumlah sulfida sehingga sulfida yang berbeda dapat diendapkan bergiliran, subbab 6.4 menyusun skema golongannya, dan subbab 6.5 menjalankan golongan pertama sebagai contoh lengkap. Untuk setiap tahap, simpan dua catatan sejajar: apa yang ada di endapan dan apa yang masih tinggal di larutan.
+Setelah suatu endapan disaring, kita masih memiliki dua bahan untuk diperiksa, yaitu padatan pada kertas saring dan filtrat yang melewatinya. Keberhasilan mengenali ion dalam campuran bergantung pada ketepatan kita memilih bagian yang akan diuji berikutnya. Di subbab 6.3 kita melihat bagaimana pengaturan pH memungkinkan sebagian sulfida logam mengendap sementara ion logam lain tetap terlarut. Prinsip pemisahan bertahap ini mendasari pengelompokan kation di subbab 6.4. Kita kemudian mengikuti pemisahan kation golongan I secara lengkap di subbab 6.5.
 
-**Cek setelah contoh.** Telusuri satu ion dari sampel asli sampai uji pengenalnya; bila jejaknya hilang di tengah jalan, biasanya ada anggapan tentang kelarutan atau pembentukan kompleks yang dipakai terlalu dini.
+**Cek setelah contoh.** Pilih satu ion dalam sampel awal dan ikuti perpindahannya sampai uji pengenal. Jika suatu endapan dilarutkan kembali, catat bentuk kimia yang baru agar kamu tahu di bagian mana unsur itu sekarang berada.
 :::
 
 ## 6.1 Dari reaksi ke identifikasi: cara berpikir analisis kualitatif
@@ -68,27 +72,35 @@ Kunci rancangan skema adalah urutan pereaksi golongan: setiap pereaksi harus men
 
 ### Blanko, kontrol, dan arti "negatif"
 
-Hasil negatif ("tidak ada endapan") selalu lebih sulit dipercaya daripada hasil positif. Endapan yang tidak muncul dapat berarti ionnya tidak ada, tetapi dapat pula berarti pereaksinya rusak, pH-nya salah, konsentrasinya di bawah batas deteksi, atau endapan terbentuk sangat lambat. Karena itu analis yang baik membiasakan dua percobaan pembanding:
+Kembali ke tiga tabung di awal bab. Tabung berisi sampel baru dapat kita tafsirkan setelah melihat apa yang terjadi pada dua tabung lainnya.
 
-- **Blanko**: seluruh langkah dikerjakan dengan air suling sebagai pengganti sampel. Jika blanko memberi hasil positif, pereaksinya tercemar atau "positif" itu berasal dari pereaksi sendiri.
-- **Kontrol positif**: langkah yang sama dikerjakan pada larutan yang **pasti** mengandung ion yang dicari, dengan konsentrasi rendah. Jika kontrol tidak memberi hasil positif, kesimpulan negatif pada sampel tidak berarti apa-apa.
+- **Blanko pereaksi** menjalani tahapan yang sama dengan sampel, dengan air yang sesuai sebagai penggantinya. Warnanya menunjukkan latar yang dapat berasal dari air, pereaksi, wadah atau proses analisis.
+- **Kontrol positif** mengandung Fe³⁺ dalam kadar yang diketahui dan cukup rendah untuk menguji kepekaan yang kita perlukan. Jika warna merah tidak muncul, periksa kondisi uji sebelum menafsirkan sampel.
 
-Pada akhirnya kesimpulan analisis kualitatif berbentuk "ion X **terdeteksi**" atau "ion X **tidak terdeteksi** di atas sekitar sekian mg/L". Kalimat "ion X tidak ada" adalah klaim yang tidak pernah dapat dibuktikan; yang dapat dibuktikan hanyalah bahwa kadarnya di bawah batas kemampuan uji. Kita kembali ke batas ini di subbab 6.13.
+Jika blanko bersih dan kontrol positif berhasil, kita masih perlu mempertimbangkan pengaruh komponen lain dalam sampel. Ambil contoh sampel yang mengandung ligan pengikat Fe³⁺. Kontrol dalam air murni dapat berwarna merah sementara sampel tetap bening. Untuk menyelidikinya, bandingkan sampel dengan satu bagian sampel yang diberi tambahan Fe³⁺ dalam jumlah diketahui. Bila tambahan itu pun gagal memberi respons yang diharapkan, ada alasan untuk mencurigai gangguan dari matriks.
+
+Kalimat laporan mengikuti kekuatan buktinya. Jika semua pemeriksaan sesuai dan warna khas tidak tampak, tulis “Fe³⁺ tidak terdeteksi dengan uji ini”. Jika blanko sama kuat dengan sampel dan latarnya belum dapat dijelaskan, tulis “hasil belum dapat disimpulkan”. Cantumkan batas kadar hanya jika kemampuan uji pada matriks tersebut sudah diketahui.
 
 ::: {.contoh}
 **Contoh 6.1 · Merancang pemisahan empat kation**
 
-Sebuah larutan mungkin mengandung Ag⁺, Cu²⁺, Fe³⁺, dan Ba²⁺, masing-masing sekitar 0,010 M. Rancang urutan tiga pereaksi (HCl, H₂SO₄, NH₃) untuk memisahkan keempatnya, dan periksa urutannya dengan *K*sp. *K*sp: AgCl 1,8 × 10⁻¹⁰; BaSO₄ 1,1 × 10⁻¹⁰; Ag₂SO₄ 1,5 × 10⁻⁵; Fe(OH)₃ 2 × 10⁻³⁹.
+Sebuah larutan mungkin mengandung Ag⁺, Cu²⁺, Fe³⁺, dan Ba²⁺, masing-masing sekitar 0,010 M. Rancang urutan tiga pereaksi (HCl, H₂SO₄, NH₃) untuk memisahkan keempatnya, dan periksa urutannya dengan *K*sp. *K*sp: AgCl 1,8 × 10⁻¹⁰; BaSO₄ 1,1 × 10⁻¹⁰; Ag₂SO₄ 1,5 × 10⁻⁵; Fe(OH)₃ 2 × 10⁻³⁹. Anggap volume tetap. Konsentrasi anion yang diberikan adalah kadar bebas setelah reaksi. Untuk menghitung sisa ion bebas, abaikan aktivitas dan kompleks selain kompleks amonia yang dibahas.
 
-**Rencana.** Untuk setiap pereaksi, tanyakan dua hal: ion mana yang **harus** mengendap, dan ion mana yang **tidak boleh** mengendap. Pilih urutan sehingga pereaksi yang paling sempit jangkauannya dipakai lebih dulu.
+**Rencana.** Selama Ag⁺, Cu²⁺, Fe³⁺, dan Ba²⁺ masih terlarut, keempatnya akan melewati kertas saring bersama air. Agar penyaringan berguna, kita perlu mengubah salah satu ion itu menjadi padatan sambil menjaga ketiga ion lainnya tetap terlarut.
 
-**Perkiraan.** Dari keempat kation, hanya perak yang kloridanya sukar larut, jadi HCl hampir pasti menjadi pereaksi pertama karena ia hanya mengambil satu ion. Dengan *K*sp AgCl 1,8 × 10⁻¹⁰ dan Cl⁻ 0,10 M, perak yang tersisa mestinya sekitar 10⁻⁹ M, jauh di bawah 0,010 M semula. Urutan sisanya kita tentukan dengan pertanyaan yang sama: pereaksi mana yang paling sempit jangkauannya.
+Kita mulai dengan membandingkan kelarutan garam yang terbentuk jika masing-masing pereaksi ditambahkan. Bila dua ion mengendap bersama, keduanya masih harus dipisahkan lagi. Karena itu, kita dahulukan pereaksi yang memungkinkan kita memisahkan satu jenis ion dalam satu tahap. Setelah endapan disaring, kita ulangi pertimbangan yang sama untuk ion yang masih berada dalam filtrat.
+
+**Perkiraan.** Di antara keempat kation, hanya Ag⁺ yang membentuk klorida sukar larut. Jika kita menambahkan HCl terlebih dahulu, sebagian besar perak akan tertahan sebagai AgCl saat campuran disaring, sedangkan Cu²⁺, Fe³⁺, dan Ba²⁺ tetap berada dalam filtrat. Dengan *K*sp AgCl sebesar 1,8 × 10⁻¹⁰ dan konsentrasi Cl⁻ bebas 0,10 M, konsentrasi Ag⁺ yang tersisa diperkirakan hanya sekitar 2 × 10⁻⁹ M, jauh di bawah 0,010 M semula.
 
 **Penyelesaian.** *Langkah 1, HCl sampai [Cl⁻] = 0,10 M.* Hanya AgCl yang sukar larut; klorida Cu, Fe, dan Ba mudah larut. Sisa perak:
 
 $$[\text{Ag}^+] = \frac{1{,}8 \times 10^{-10}}{0{,}10} = 1{,}8 \times 10^{-9}\ \text{M}$$
 
-kurang dari sepersejuta konsentrasi awal. *Langkah 2, H₂SO₄ sampai [SO₄²⁻] = 0,10 M* pada larutan sisa. BaSO₄ mengendap; sisa barium 1,1 × 10⁻¹⁰/0,10 = 1,1 × 10⁻⁹ M. Sulfat Cu dan Fe mudah larut. *Langkah 3, NH₃ berlebih.* Fe³⁺ mengendap sebagai Fe(OH)₃ (sisa sekitar 4 × 10⁻²⁵ M pada pH 9,24, subbab 5.5), sedangkan Cu²⁺ tetap larut sebagai Cu(NH₃)₄²⁺ yang biru tua; batas tembaga yang masih larut dalam NH₃ 0,50 M sekitar 6 M, jauh di atas 0,010 M (Soal 23 Bab 5).
+Hasilnya kurang dari sepersejuta kadar awal. Setelah AgCl dipisahkan, filtrat membawa hampir seluruh Ba²⁺, Fe³⁺, dan Cu²⁺.
+
+*Langkah 2.* Pada [SO₄²⁻] bebas 0,10 M, kita memperoleh [Ba²⁺] = (1,1 × 10⁻¹⁰)/0,10 = 1,1 × 10⁻⁹ M. BaSO₄ tertahan di penyaring kedua. Tembaga dan besi masih berada dalam filtrat.
+
+*Langkah 3.* Di dalam penyangga amonia pH 9,24, [OH⁻] = 10⁻⁴·⁷⁶ M. Batas [Fe³⁺] menjadi (2 × 10⁻³⁹)/(10⁻⁴·⁷⁶)³ = 3,8 × 10⁻²⁵ M. Jadi Fe(OH)₃ mengendap. Dengan NH₃ bebas 0,50 M, sebagian besar tembaga membentuk kompleks biru tua. Seperti hasil Soal 23 Bab 5, kadar Cu²⁺ bebas sekitar 2,7 × 10⁻¹³ M, jauh di bawah batas jenuh Cu(OH)₂. Kita menemukan tembaga pada cairan terakhir.
 
 Bagaimana jika langkah 1 dan 2 ditukar? Dengan [SO₄²⁻] = 0,10 M, perak baru mengendap sebagai Ag₂SO₄ bila
 
@@ -96,7 +108,7 @@ $$[\text{Ag}^+] > \sqrt{\frac{1{,}5 \times 10^{-5}}{0{,}10}} = 0{,}012\ \text{M}
 
 Perak 0,010 M berada sedikit di bawah batas itu: ia tidak mengendap, tetapi nyaris. Jika konsentrasinya sedikit lebih tinggi, sebagian perak ikut mengendap bersama BaSO₄ dan "golongan barium" menjadi tercemar. Bagaimana jika NH₃ dipakai lebih dulu? Perak akan larut sebagai Ag(NH₃)₂⁺ bersama tembaga, dan harus dipisahkan lagi kemudian.
 
-**Memahami hasil.** Urutan HCl → H₂SO₄ → NH₃ bekerja karena setiap pereaksi "sempit": masing-masing hanya mengenai satu ion dari yang tersisa. Perhatikan juga bahwa keputusan urutan diambil dari *batas* konsentrasi (Ag₂SO₄ mulai mengendap pada 0,012 M), bukan dari pengetahuan "Ag₂SO₄ larut". Kata "larut" dan "tidak larut" dalam tabel kelarutan selalu berarti "pada konsentrasi yang biasa dipakai"; analis yang berpikir dengan *K*sp tahu di mana batas kata-kata itu.
+**Memahami hasil.** Pada kadar yang diberikan, kedua urutan pertama sama-sama mungkin. Kelebihan mendahulukan klorida terlihat jika kadar perak ternyata 0,020 M. Sulfat akan menyisakan sekitar 0,0122 M Ag⁺ sehingga 0,0078 M perak, hampir 39 % dari jumlah awal, ikut masuk ke endapan barium. Kita memilih urutan yang tetap memisahkan kedua ion meskipun taksiran kadar awal sedikit meleset.
 :::
 
 ::: {.kuis}
@@ -113,11 +125,13 @@ Beberapa angka praktis perlu dikenal. Satu tetes dari pipet tetes biasa sekitar 
 
 ### Sentrifus
 
-Endapan dipisahkan dari larutan dengan memutar tabung. Yang menentukan seberapa cepat endapan turun adalah percepatan sentrifugal relatif (RCF), dinyatakan dalam kelipatan *g*:
+Dua sentrifus yang berputar sama cepat dapat memberi percepatan berbeda. Tabung yang lebih jauh dari sumbu menempuh lintasan lebih panjang dalam waktu yang sama. Untuk membandingkan alat, kita bagi percepatan radial pada posisi sampel dengan percepatan gravitasi *g*. Hasil bagi tanpa satuan ini disebut **RCF** (*relative centrifugal force*).
+
+Dari gerak melingkar, percepatan radial sama dengan ω²*r*. Bila alat menunjukkan *N* putaran per menit, kecepatan sudutnya 2π*N*/60 radian per detik. Jika *r* dicatat dalam sentimeter, bagi dengan 100 untuk memperoleh meter. Menggabungkan faktor konversi dengan *g* ≈ 9,81 m/s² memberi
 
 $$\text{RCF} = 1{,}118 \times 10^{-5}\, r\, N^2 \qquad \text{(6.1)}$$
 
-dengan *r* jari-jari putaran dalam cm dan *N* kecepatan dalam putaran per menit. Sentrifus meja dengan *r* = 10 cm pada 3000 putaran per menit memberi RCF sekitar 1000*g*: endapan yang dalam medan gravitasi biasa memerlukan berjam-jam untuk turun dapat terkumpul di dasar tabung dalam satu sampai dua menit. Karena RCF sebanding dengan *N*², menggandakan kecepatan putaran menaikkan percepatan empat kali.
+Untuk *r* = 10 cm dan *N* = 3000 putaran per menit, RCF = 1,118 × 10⁻⁵ × 10 × 3000² ≈ 1006. Ini biasa ditulis sekitar 1000 × *g*. Menggandakan laju putaran melipatgandakan percepatan empat kali. Waktu yang diperlukan agar cairan jernih juga bergantung pada ukuran partikel, perbedaan massa jenis dan kekentalan cairan.
 
 Setelah sentrifus, cairan jernih di atas endapan (**sentrifugat** atau supernatan) dipindahkan dengan pipet tetes ke tabung lain. Endapan tidak pernah dapat dipisahkan sempurna: selalu ada sedikit larutan yang tertinggal di antara butir endapan dan di dinding tabung.
 
@@ -125,7 +139,9 @@ Setelah sentrifus, cairan jernih di atas endapan (**sentrifugat** atau supernata
 
 Larutan yang tertinggal itu membawa ion dari golongan berikutnya. Jika endapan golongan I tidak dicuci, misalnya, tembaga dari larutan yang tertinggal akan ikut ke tahap uji golongan I dan dapat mengganggu. Endapan karena itu dicuci: ditambah sedikit cairan pencuci, diaduk, disentrifus, dan cairannya dibuang (atau digabung ke sentrifugat bila perlu).
 
-Berapa efektif satu kali pencucian? Misalkan endapan menahan *v* mL larutan, dan dicuci dengan *V* mL cairan pencuci yang diaduk sampai rata. Setelah cairan dibuang, bagian pengotor yang tersisa adalah *v*/(*v* + *V*). Setelah *n* kali pencucian dengan volume sama:
+Misalkan endapan menahan *v* mL larutan. Ketika kita menambahkan *V* mL cairan bersih dan mencampurnya merata, pengotor terlarut tersebar dalam *v* + *V* mL. Setelah pemisahan, hanya *v* mL yang tertinggal. Bagian pengotor yang ikut tertahan sama dengan bagian volume yang tersisa, yaitu *v*/(*v* + *V*).
+
+Pada pencucian kedua, yang kita encerkan hanyalah sisa dari pencucian pertama. Itulah sebabnya kita mengalikan faktor yang sama pada setiap putaran. Dengan volume tertahan yang tetap dan pengotor yang tidak teradsorpsi pada padatan, setelah *n* kali pencucian diperoleh
 
 $$\text{sisa} = \left(\frac{v}{v + V}\right)^n \qquad \text{(6.2)}$$
 
@@ -136,7 +152,7 @@ Endapan menahan 0,05 mL larutan. Kamu mempunyai 2 mL air untuk mencucinya. Bandi
 
 **Perkiraan.** Pencucian pertama menyisakan sekitar *v*/*V*. Setiap pencucian berikutnya mengalikan sisa itu lagi, jadi beberapa pencucian kecil seharusnya jauh lebih baik.
 
-**Penyelesaian.** Dengan persamaan (6.2):
+**Penyelesaian.** Untuk dua kali pencucian dengan 1,00 mL, setiap putaran menyisakan 0,05/(0,05 + 1,00) = 1/21 dari pengotor yang masuk ke putaran itu. Jika semula ada 441 bagian pengotor, setelah pencucian pertama tersisa 21 bagian dan setelah pencucian kedua tinggal satu. Kita hitung dua pilihan lain dengan cara serupa.
 
 | Cara | Sisa pengotor |
 |---|---|
@@ -144,7 +160,7 @@ Endapan menahan 0,05 mL larutan. Kamu mempunyai 2 mL air untuk mencucinya. Bandi
 | 2 × 1 mL | (0,05/1,05)² = 0,0023 (0,23 %) |
 | 4 × 0,5 mL | (0,05/0,55)⁴ = 6,8 × 10⁻⁵ (0,007 %) |
 
-**Memahami hasil.** Dengan jumlah air yang sama, empat pencucian kecil menyisakan pengotor sekitar 360 kali lebih sedikit daripada satu pencucian besar. Alasannya: pencucian bekerja dengan **pengenceran berulang**, dan pengenceran bertingkat berlipat ganda, bukan bertambah. Pelajaran yang sama berlaku untuk ekstraksi pelarut (Bab 16) dan untuk membilas buret: beberapa bilasan kecil selalu lebih baik daripada satu bilasan besar. Ada batasnya: setiap pencucian juga melarutkan sedikit endapan, terutama endapan yang cukup larut seperti PbCl₂, dan menambah waktu kerja. Dua atau tiga pencucian biasanya cukup.
+**Memahami hasil.** Satu bilasan besar menyisakan sekitar 2,44 % pengotor. Empat bilasan kecil menyisakan sekitar 0,0068 %, hampir 360 kali lebih sedikit. Keuntungan ini paling terasa bila pengotor mudah bercampur dengan cairan pencuci. Bila pengotor melekat kuat pada kristal, model pengenceran dapat memberi kesan terlalu optimistis. Ada pula harga yang harus dibayar jika padatan ikut larut. Soal 12 mengajak kita menaksir berapa banyak PbCl₂ yang mungkin hilang.
 :::
 
 Cairan pencuci tidak selalu air murni. Endapan yang mudah menjadi koloid (sulfida, hidroksida) dicuci dengan larutan elektrolit encer, misalnya NH₄NO₃ atau NH₄Cl, agar butirnya tetap menggumpal. Endapan yang agak larut dicuci dengan larutan yang mengandung **ion senamanya**, misalnya AgCl dengan HCl sangat encer, sehingga kelarutannya ditekan (subbab 4.5). Untuk endapan sulfida golongan II, cairan pencuci yang baik mengandung sedikit NH₄Cl dan H₂S, agar sulfida tidak teroksidasi atau melarut kembali.
@@ -157,7 +173,7 @@ Pemanasan juga mengubah kesetimbangan dan laju, kadang dengan cara yang menentuk
 
 ### Keselamatan pada skala kecil
 
-Skala kecil tidak berarti bebas bahaya. Beberapa pereaksi dalam bab ini sangat beracun (garam merkurium, sianida, arsenik), korosif (asam pekat, air raja), atau mudah terbakar (eter, aseton). Kerjakan langkah yang melepaskan gas (H₂S, NH₃, HCN, NO₂, Cl₂) di lemari asam, jangan pernah mengasamkan larutan yang mungkin mengandung sianida, kumpulkan limbah logam berat di wadah khusus, dan jangan pernah mencium tabung reaksi langsung. Aturan ini bukan basa-basi: H₂S dan HCN membunuh pada konsentrasi yang jauh di bawah yang dapat kamu bayangkan dari baunya (subbab 6.10).
+Sebelum menafsirkan contoh berikut, bedakan pengamatan yang tercatat dari tindakan yang boleh dilakukan. Jangan mengidentifikasi gas dengan mencium sampel. Jangan mengasamkan bahan tak dikenal yang mungkin mengandung sianida atau sulfida. Reaksi tersebut dapat melepaskan gas sangat beracun. Pekerjaan yang berpotensi menghasilkan uap berbahaya memerlukan pengendalian paparan sesuai prosedur laboratorium. Limbah perak, raksa, timbal, arsen dan kromium(VI) harus dikelola menurut prosedur limbah berbahaya setempat.
 
 ::: {.kuis}
 **Kuis cepat 6.2**
@@ -167,7 +183,7 @@ Skala kecil tidak berarti bebas bahaya. Beberapa pereaksi dalam bab ini sangat b
 
 ## 6.3 Mengatur [S²⁻] dengan pH: dasar pemisahan sulfida
 
-Jantung skema kation klasik adalah satu pereaksi: **hidrogen sulfida**. Kekuatannya terletak pada kenyataan bahwa sulfida logam mempunyai *K*sp yang terbentang lebih dari 40 orde besaran, dari MnS (sekitar 10⁻¹³ sampai 10⁻¹⁰) sampai HgS (sekitar 10⁻⁵²), dan perubahan pH mengubah fraksi sulfida yang tersedia untuk mengendap.
+Ambil dua larutan yang mengandung Cu²⁺ dan Zn²⁺ dengan kadar sama. Di dalam suasana cukup asam, tembaga dapat membentuk endapan hitam CuS sementara seng masih berada dalam cairan. Ketika keasaman berkurang, ZnS pun dapat mengendap. Untuk menerangkan urutan ini, kita perlu mengetahui berapa bagian sulfida terlarut yang tersedia sebagai S²⁻.
 
 ### [S²⁻] sebagai fungsi pH
 
@@ -193,11 +209,13 @@ Keberadaan S²⁻ bebas pada kadar yang bermakna dalam air diperdebatkan dalam l
 
 ### Pada pH berapa sebuah sulfida mulai mengendap?
 
-Untuk sulfida MS dengan konsentrasi ion logam bebas *C*, pengendapan mulai bila [S²⁻] > *K*sp/*C*. Gabungkan dengan persamaan (6.3):
+Ambil sulfida dengan rumus MS. Satu ion logam M²⁺ berpasangan dengan satu S²⁻ sehingga hasil kali ionnya *Q* = [M²⁺][S²⁻]. Kita ingin mencari keadaan tepat saat larutan mencapai kejenuhan. Jika kadar ion logam bebas sebelum pengendapan adalah *C*, syarat *Q* = *K*sp memberi [S²⁻] = *K*sp/*C*.
+
+Sekarang masukkan persamaan (6.3). Kita memperoleh $C(1{,}24\times10^{-22})/[\mathrm H^+]^2=K_\mathrm{sp}$. Kalikan kedua ruas dengan kuadrat konsentrasi H⁺, lalu bagi dengan *K*sp. Karena konsentrasi harus positif, kita ambil akar positifnya.
 
 $$[\text{H}^+]_\text{batas} = \sqrt{\frac{1{,}24 \times 10^{-22}\, C}{K_\text{sp}}} \qquad \text{(6.4)}$$
 
-Pada keasaman lebih tinggi dari batas itu, logam tetap larut; pada keasaman lebih rendah, ia mengendap.
+Di sisi yang lebih asam, [H⁺] lebih besar sehingga [S²⁻] lebih kecil dan *Q* berada di bawah *K*sp. Di sisi yang kurang asam, *Q* melampaui *K*sp. Endapan dapat terbentuk, tetapi waktu munculnya bergantung pada laju pembentukan inti kristal.
 
 ::: {.contoh}
 **Contoh 6.3 · Peta pengendapan sulfida**
@@ -206,7 +224,7 @@ Untuk ion logam 0,010 M dalam larutan H₂S jenuh, hitung pH pada saat pengendap
 
 **Perkiraan.** Setiap kali *K*sp turun 100 kali, [H⁺] batas naik 10 kali dan pH batas turun satu satuan. CuS (10⁻³⁵) dan MnS (10⁻¹⁰) terpisah 25 orde besaran, jadi pH batasnya terpisah sekitar 12 satuan.
 
-**Penyelesaian.** Dengan persamaan (6.4) dan *C* = 0,010 M:
+**Penyelesaian.** Kita ikuti seng lebih dahulu. Untuk ZnS segar, 0,010 M Zn²⁺ memerlukan [S²⁻] sebesar (2,5 × 10⁻²²)/0,010 = 2,5 × 10⁻²⁰ M untuk mencapai kejenuhan. Persamaan (6.4) memberi [H⁺] = √[(1,24 × 10⁻²²)/(2,5 × 10⁻²⁰)] = 0,0704 M, setara dengan pH 1,15 dalam model ideal. Kita ulangi perhitungan dengan *C* yang sama untuk logam lainnya.
 
 | Sulfida | *K*sp | [S²⁻] perlu (M) | pH mulai mengendap |
 |---|---|---|---|
@@ -225,11 +243,13 @@ Nilai negatif di tabel merupakan hasil ekstrapolasi model. Angka itu menunjukkan
 
 ![Gambar 6.1 Setiap perpotongan menandai kejenuhan menurut Contoh 6.3. Pada pH 0,5 ambang CdS telah terlampaui, sedangkan ambang ZnS belum tercapai. Bagian berarsir mengingatkan bahwa batas ekstrem memerlukan peninjauan asumsi aktivitas serta konsentrasi H₂S.](fig/ambang-sulfida.png)
 
-Contoh itu menyimpan satu kejanggalan yang jujur harus kita akui. Jika dipakai *K*sp ZnS bentuk **sfalerit** (1,6 × 10⁻²⁴, bentuk kristal yang stabil), pH batasnya 0,06, artinya pada [H⁺] = 0,3 M seharusnya sebagian seng ikut mengendap: *Q*/*K*sp sekitar 9. Dalam praktik seng tidak mengendap pada keasaman itu. Penjelasannya kinetik. Endapan yang pertama terbentuk dari larutan bukan kristal sfalerit yang sempurna, tetapi padatan halus yang kurang teratur dan lebih mudah larut (bentuk "segar", *K*sp sekitar 10⁻²² dalam konvensi yang sama). Untuk membentuk inti endapan diperlukan lewat jenuh, dan pada *Q*/*K*sp yang hanya beberapa kali, pengintian berjalan sangat lambat. Pemisahan golongan II dan III dengan demikian bergantung pada **termodinamika dan kinetika sekaligus**, dan inilah salah satu alasan mengapa keasaman harus diatur cukup cermat: terlalu sedikit asam, dan lewat jenuh ZnS menjadi cukup besar untuk mengendap.
+**Mengapa bentuk padatan perlu disebutkan.** Pada [H⁺] = 0,30 M kita memperoleh [S²⁻] ≈ 1,38 × 10⁻²¹ M. Dengan Zn²⁺ 0,010 M, hasil kali ionnya 1,38 × 10⁻²³. Untuk ZnS segar, *Q*/*K*sp ≈ 0,055. Untuk kristal sfalerit dengan *K*sp = 1,6 × 10⁻²⁴, perbandingannya justru 8,6.
 
-### Batas bawah keasaman: logam golongan II yang paling "larut"
+Cairan yang sama dapat belum jenuh terhadap satu bentuk padatan, tetapi sudah lewat jenuh terhadap bentuk lain. Jika inti sfalerit lambat terbentuk selama pengamatan, seng masih dapat berada dalam cairan. Kita perlu mencatat bentuk padatan yang dijadikan acuan dan lama pengamatan. Rasio *Q*/*K*sp sendiri tidak memberitahukan berapa detik yang dibutuhkan sampai endapan terlihat.
 
-Keasaman juga tidak boleh terlalu tinggi. Logam golongan II dengan *K*sp terbesar (CdS, SnS, PbS) harus tetap mengendap **lengkap**. Pada [H⁺] = 0,30 M, persamaan (6.3) memberi [S²⁻] = 1,4 × 10⁻²¹ M, dan sisa logam yang masih larut adalah *K*sp/[S²⁻]:
+### Batas atas keasaman: logam golongan II yang paling "larut"
+
+Setelah mengetahui pH awal pengendapan, kita masih perlu menghitung berapa banyak logam yang tersisa. Pada [H⁺] = 0,30 M, persamaan (6.3) memberi [S²⁻] ≈ 1,38 × 10⁻²¹ M. Jika padatan MS masih ada pada kesetimbangan, kadar M²⁺ bebas adalah *K*sp/[S²⁻]. Untuk membandingkan persentasenya, ambil kadar awal masing-masing logam 0,010 M.
 
 | Logam | Sisa larut (M) | Persen dari 0,010 M |
 |---|---|---|

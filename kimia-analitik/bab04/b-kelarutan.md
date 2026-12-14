@@ -1,31 +1,41 @@
 ## 4.4 Kesetimbangan kelarutan: *K*sp, kelarutan molar, efek ion senama
 
-Bila garam yang sukar larut dikocok dengan air, sebagian kecil melarut sampai larutan **jenuh**. Pada saat itu kristal terus melarut dan ion terus mengendap kembali dengan laju yang sama. Untuk garam M$_m$A$_n$:
+Bayangkan kita menambahkan sedikit demi sedikit AgCl ke dalam air murni. Selama jumlahnya cukup kecil, seluruh padatan dapat larut. Setelah larutan **jenuh**, tambahan AgCl akan menyisakan padatan. Pada kesetimbangan, ion tetap berpindah antara kristal dan larutan dengan laju yang sama dalam kedua arah. Untuk garam umum M$_m$A$_n$, dengan konsentrasi sebagai pendekatan aktivitas, hubungan itu dapat ditulis sebagai berikut.
 
 $$\text{M}_m\text{A}_n\text{(s)} \rightleftharpoons m\,\text{M}^{n+} + n\,\text{A}^{m-} \qquad K_\text{sp} = [\text{M}^{n+}]^m[\text{A}^{m-}]^n \qquad \text{(4.6)}$$
 
-Tetapan ini disebut **hasil kali kelarutan**. Padatan tidak muncul dalam ungkapannya (subbab 4.2), tetapi harus **ada**: persamaan (4.6) hanya berlaku bila larutan berhubungan dengan endapannya. Larutan yang belum jenuh tidak memenuhi persamaan itu; hasil kali ionnya lebih kecil daripada *K*sp.
+Tetapan pelarutan ini disebut **hasil kali kelarutan**, $K_\mathrm{sp}$. Selama larutan berada dalam kesetimbangan dengan padatan murninya, hasil kali ion bebas pada suhu itu sama dengan $K_\mathrm{sp}$. Jika seluruh padatan telanjur habis sebelum larutan jenuh, jumlah zat yang tadi kita tambahkanlah yang membatasi konsentrasi ion. Kita tidak boleh langsung menyamakan hasil kali ionnya dengan $K_\mathrm{sp}$.
 
 ### Kelarutan molar
 
-**Kelarutan molar** *s* adalah banyaknya mol garam yang melarut per liter larutan jenuh. Bila tidak ada kesetimbangan lain, setiap mol garam yang melarut menghasilkan *m* mol kation dan *n* mol anion, sehingga [M] = *ms* dan [A] = *ns*, dan
+Untuk memperkirakan kehilangan saat mencuci endapan, kita ingin mengetahui jumlah mol garam yang dapat larut dalam setiap liter larutan jenuh. Besaran ini disebut **kelarutan molar**, *s*, dengan satuan mol/L. Misalkan air mula-mula tidak mengandung ion penyusun garam dan tidak ada reaksi samping. Setiap mol garam yang larut menghasilkan *m* mol kation dan *n* mol anion. Jadi konsentrasi kation adalah *ms* dan konsentrasi anion *ns*. Substitusi ke persamaan (4.6) memberi
 
 $$K_\text{sp} = (ms)^m(ns)^n = m^m n^n s^{m+n} \qquad \text{(4.7)}$$
 
-Untuk garam 1:1 seperti AgCl, $K_\text{sp} = s^2$; untuk garam 2:1 atau 1:2 seperti Ag₂CrO₄ dan CaF₂, $K_\text{sp} = 4s^3$; untuk garam 1:3 seperti Fe(OH)₃, $K_\text{sp} = 27s^4$.
+Pada AgCl, satu mol padatan menghasilkan masing-masing satu mol Ag⁺ dan Cl⁻. Karena itu $K_\mathrm{sp}=s^2$. Untuk Ag₂CrO₄, ada dua hal yang perlu dibedakan. Angka 2 di depan *s* menyatakan bahwa setiap mol garam melepaskan dua mol Ag⁺. Pangkat dua muncul karena koefisien Ag⁺ dalam reaksi pelarutan juga dua. Jadi $K_\mathrm{sp}=(2s)^2s=4s^3$.
+
+CaF₂ memberi bentuk yang sama karena setiap molnya melepaskan dua mol F⁻. Pada Fe(OH)₃, jika OH⁻ dari air dan semua kesetimbangan lain diabaikan, bentuk aljabarnya $s(3s)^3=27s^4$. Untuk hidroksida yang sangat sukar larut, sumbangan OH⁻ dari air justru perlu diperiksa sebelum bentuk ini dipakai.
 
 ::: {.contoh}
 **Contoh 4.5 · Mana yang lebih larut: AgCl atau Ag₂CrO₄?**
 
 *K*sp AgCl = $1{,}8 \times 10^{-10}$; *K*sp Ag₂CrO₄ = $1{,}2 \times 10^{-12}$. Hitung kelarutan molar keduanya dalam air murni dan nyatakan juga dalam mg/L.
 
-**Perkiraan.** *K*sp Ag₂CrO₄ seratus kali lebih kecil, jadi godaan pertama adalah menyimpulkan bahwa Ag₂CrO₄ kurang larut. Namun kedua ungkapan *K*sp mempunyai bentuk berbeda.
+**Perkiraan.** Akar kuadrat dari 10⁻¹⁰ ialah 10⁻⁵. Untuk kromat, yang kita cari ialah akar pangkat tiga dari bilangan sekitar 10⁻¹³, sehingga hasilnya beberapa kali 10⁻⁵. Kedua kelarutan mungkin jauh lebih dekat daripada kesan yang kita peroleh dari angka tetapan saja.
 
-**Penyelesaian.** AgCl: $s = \sqrt{1{,}8 \times 10^{-10}} = 1{,}34 \times 10^{-5}$ M, atau $1{,}34 \times 10^{-5} \times 143{,}32 \times 10^3 = 1{,}9$ mg/L.
+**Penyelesaian.** Pada AgCl, $s=\sqrt{1{,}8\times10^{-10}}=1{,}34\times10^{-5}$ mol/L. Setiap mol AgCl bermassa 143,32 g. Kalikan mol/L dengan g/mol untuk memperoleh g/L, lalu kalikan dengan 1.000 mg/g.
 
-Ag₂CrO₄: $4s^3 = 1{,}2 \times 10^{-12}$, sehingga $s = (3{,}0 \times 10^{-13})^{1/3} = 6{,}7 \times 10^{-5}$ M, atau $6{,}7 \times 10^{-5} \times 331{,}73 \times 10^3 = 22$ mg/L.
+$$1{,}34\times10^{-5}\ \mathrm{mol/L}\times143{,}32\ \mathrm{g/mol}\times1000\ \mathrm{mg/g}\approx1{,}9\ \mathrm{mg/L}$$
 
-**Memahami hasil.** Ag₂CrO₄ ternyata **lima kali lebih larut** daripada AgCl dalam mol per liter, padahal *K*sp-nya seratus kali lebih kecil. *K*sp hanya dapat dibandingkan langsung untuk garam dengan stoikiometri yang sama. Untuk garam berbeda tipe, bandingkan kelarutan molarnya. Fakta ini adalah inti metode Mohr (Bab 10): AgCl mengendap lebih dulu ketika Ag⁺ ditambahkan ke campuran Cl⁻ dan CrO₄²⁻, dan endapan merah Ag₂CrO₄ baru muncul setelah hampir semua Cl⁻ habis.
+Pada Ag₂CrO₄ kita perlu membagi $K_\mathrm{sp}$ dengan empat sebelum mengambil akar pangkat tiga.
+
+$$s=\sqrt[3]{\frac{1{,}2\times10^{-12}}{4}}=6{,}69\times10^{-5}\ \mathrm{mol/L}$$
+
+Dengan massa molar 331,73 g/mol, kita memperoleh 6,69 × 10⁻⁵ × 331,73 × 1.000 ≈ 22 mg/L.
+
+**Memahami hasil.** Dalam model ini, satu liter air dapat melarutkan sekitar lima kali lebih banyak mol Ag₂CrO₄ daripada AgCl. Dalam satuan massa, perbandingannya menjadi sekitar 22/1,9 atau hampir dua belas kali karena satu mol Ag₂CrO₄ juga lebih berat. Sebutkan besaran yang dibandingkan ketika menyatakan suatu garam lebih larut.
+
+Dalam titrasi Mohr, kita menghadapi persoalan sedikit berbeda. Larutan sudah mengandung klorida dan kromat pada konsentrasi tertentu. Untuk menentukan endapan mana yang muncul lebih dahulu, kita perlu menghitung kadar Ag⁺ yang membuat masing-masing garam tepat jenuh (subbab 4.5 dan Bab 10).
 :::
 
 Arah sebaliknya juga berguna: *K*sp sering ditentukan dari kelarutan yang diukur.
@@ -37,9 +47,11 @@ Larutan jenuh PbI₂ pada 25 °C mengandung 0,58 g PbI₂ per liter. Hitung *K*s
 
 **Perkiraan.** Massa satu mol PbI₂ beberapa ratus gram. Kadar di bawah satu gram per liter berarti kelarutan sekitar milimolar. Tiga faktor konsentrasi membuat hasil kali kelarutannya sangat kecil.
 
-**Penyelesaian.** $s = 0{,}58/461{,}0 = 1{,}26 \times 10^{-3}$ M. Dengan [Pb²⁺] = *s* dan [I⁻] = 2*s*:
+**Penyelesaian.** Kita mengetahui massa PbI₂ per liter. Untuk mencari jumlah mol per liter, bagi 0,58 g/L dengan massa molar 461,0 g/mol. Diperoleh $s=1{,}258\times10^{-3}$ mol/L.
 
-$$K_\text{sp} = s(2s)^2 = 4s^3 = 4 \times (1{,}26 \times 10^{-3})^3 = 8{,}0 \times 10^{-9}$$
+Ion Pb²⁺ dan I⁻ dilepaskan dalam perbandingan 1 banding 2. Jadi [Pb²⁺] = *s* dan [I⁻] = 2*s*. Karena iodida muncul dua kali dalam persamaan reaksi, seluruh konsentrasinya, termasuk faktor dua, harus dikuadratkan.
+
+$$K_\mathrm{sp}=s(2s)^2=4s^3=4(0{,}58/461{,}0)^3\approx8{,}0\times10^{-9}$$
 
 **Memahami hasil.** Nilai tabel $7{,}9 \times 10^{-9}$. Kesalahan yang sering terjadi adalah lupa mengkuadratkan 2*s*, atau memakai *s* untuk [I⁻]. Tuliskan selalu konsentrasi setiap ion sebelum memasukkannya ke ungkapan *K*sp. Perhatikan pula bahwa perhitungan ini menganggap semua timbal berupa Pb²⁺ bebas. Dalam larutan iodida, sebagian timbal membentuk PbI⁺ dan PbI₂(aq), sehingga *K*sp yang dihitung dengan cara ini sedikit menyimpang dari nilai termodinamika yang sebenarnya. Pengaruh semacam itu dibahas di subbab 4.10 dan 4.13.
 :::
@@ -55,17 +67,21 @@ Bila larutan sudah mengandung salah satu ion garam, misalnya Cl⁻ dari NaCl, ke
 
 **Perkiraan.** Klorida sudah tersedia sebelum AgCl larut. Setiap tambahan kecil Ag⁺ segera menaikkan hasil kali ion. Dalam model tanpa kompleks, kelarutannya turun.
 
-**Penyelesaian.** (a) Misalkan *s* mol AgCl melarut per liter. Maka [Ag⁺] = *s* dan [Cl⁻] = 0,010 + *s*. Karena *s* pasti jauh lebih kecil dari 0,010 (dalam air murni pun hanya $1{,}3 \times 10^{-5}$), [Cl⁻] ≈ 0,010:
+**Penyelesaian.** (a) Sebelum AgCl ditambahkan, setiap liter larutan sudah mengandung 0,010 mol Cl⁻ dari NaCl. Jika *s* mol AgCl larut per liter, ada tambahan *s* mol Ag⁺ dan *s* mol Cl⁻. Jadi $K_\mathrm{sp}=s(0{,}010+s)$.
+
+Dalam air murni pun hanya sekitar 1,3 × 10⁻⁵ mol AgCl larut per liter. Sebagai langkah awal, kita abaikan tambahan *s* terhadap 0,010 M. Kita akan memeriksanya sesudah memperoleh nilai *s*.
 
 $$s = \frac{1{,}8 \times 10^{-10}}{0{,}010} = 1{,}8 \times 10^{-8}\ \text{M}$$
 
-Pendekatan diuji: *s*/0,010 = 2 × 10⁻⁶, sangat kecil. Kelarutan turun 750 kali dibandingkan dalam air murni.
+Perbandingan tambahan Cl⁻ terhadap kadar awalnya hanya 1,8 × 10⁻⁸/0,010 = 1,8 × 10⁻⁶. Jadi pengabaian tadi layak. Dalam model ini, kelarutan AgCl turun sekitar 750 kali.
 
 (b) Dalam K₂CrO₄ 0,010 M: [CrO₄²⁻] ≈ 0,010, [Ag⁺] = 2*s*. Maka $(2s)^2 \times 0{,}010 = 1{,}2 \times 10^{-12}$, sehingga $s = \tfrac{1}{2}\sqrt{1{,}2 \times 10^{-10}} = 5{,}5 \times 10^{-6}$ M (12 kali lebih kecil daripada dalam air).
 
 Dalam AgNO₃ 0,010 M: [Ag⁺] ≈ 0,010, [CrO₄²⁻] = *s*. Maka $s = 1{,}2 \times 10^{-12}/0{,}010^2 = 1{,}2 \times 10^{-8}$ M (5600 kali lebih kecil).
 
-**Memahami hasil.** Untuk Ag₂CrO₄, ion senama Ag⁺ jauh lebih ampuh daripada ion senama CrO₄²⁻, karena [Ag⁺] masuk ke *K*sp dalam bentuk kuadrat. Aturan praktisnya: untuk menekan kelarutan, tambahkan berlebih ion yang **pangkatnya besar** dalam ungkapan *K*sp. Dalam gravimetri, pereaksi pengendap selalu ditambahkan sedikit berlebih karena alasan ini. Pencucian endapan sering memakai larutan yang mengandung ion senama atau elektrolit yang mudah menguap, bukan air murni. Satu liter air murni yang jenuh dapat melarutkan 1,9 mg AgCl; untuk endapan 200 mg itu hampir 1 %.
+**Memahami hasil.** Untuk dua larutan pembanding yang sama-sama 0,010 M, Ag⁺ menekan kelarutan Ag₂CrO₄ lebih kuat karena konsentrasinya masuk sebagai kuadrat. Periksa pula asumsi kita. Dalam larutan kromat, tambahan *s* sekitar 0,055 % dari kromat semula. Dalam larutan perak, tambahan 2*s* hanya 0,00024 % dari perak semula.
+
+Dalam gravimetri, kita dapat memakai sedikit kelebihan pereaksi pengendap atau memilih cairan pencuci yang sesuai untuk membatasi kehilangan. Jika satu liter air murni mencapai kejenuhan, sekitar 1,9 mg AgCl dapat larut. Untuk endapan 200 mg, kehilangan itu mendekati 1 %. Sebelum menambah ion senama lebih banyak, periksa pula kemungkinan terbentuknya kompleks terlarut.
 :::
 
 ![Gambar 4.2 Efek ion senama. Kelarutan molar (skala log) AgCl terhadap konsentrasi Cl⁻ tambahan, dan Ag₂CrO₄ terhadap konsentrasi Ag⁺ atau CrO₄²⁻ tambahan. Garis putus-putus: kelarutan dalam air murni. Ion senama yang berpangkat dua dalam *K*sp (Ag⁺ untuk Ag₂CrO₄) menekan kelarutan paling kuat.](fig/ion-senama.png)
@@ -101,11 +117,11 @@ Sebanyak 10,0 mL BaCl₂ 0,0010 M dicampur dengan 10,0 mL Na₂SO₄ 0,0010 M. A
 
 **Perkiraan.** Volume yang sama membuat konsentrasi masing-masing zat tinggal separuh saat dicampur. Mengalikan kedua konsentrasi awal tanpa koreksi akan memberi hasil empat kali terlalu besar.
 
-**Penyelesaian.** Setelah dicampur, volume menjadi dua kali lipat, sehingga [Ba²⁺] = [SO₄²⁻] = 5,0 × 10⁻⁴ M (sebelum reaksi apa pun).
+**Penyelesaian.** Bayangkan sesaat semua ion sudah tersebar dalam campuran, tetapi belum ada yang masuk ke padatan. Setiap larutan membawa 0,0010 mol/L × 0,0100 L = 1,0 × 10⁻⁵ mol ion yang kita perhatikan. Volume gabungan 0,0200 L. Karena itu [Ba²⁺] dan [SO₄²⁻] masing-masing menjadi 1,0 × 10⁻⁵ mol / 0,0200 L = 5,0 × 10⁻⁴ M. Kita gunakan kedua kadar ini untuk memeriksa kejenuhan.
 
 $$Q_\text{sp} = (5{,}0 \times 10^{-4})^2 = 2{,}5 \times 10^{-7} > 1{,}1 \times 10^{-10}$$
 
-BaSO₄ mengendap.
+Campuran lewat jenuh terhadap BaSO₄. Pengendapan mengurangi kadar kedua ion sehingga hasil kali ion bergerak mendekati $K_\mathrm{sp}$.
 
 **Memahami hasil.** Kesalahan paling sering di sini adalah memakai konsentrasi sebelum pencampuran. Selalu hitung konsentrasi setelah pengenceran, lalu bandingkan. Meskipun *Q* lebih dari 2000 kali *K*sp, endapan BaSO₄ dari larutan encer dingin sering terbentuk lambat dan sangat halus. Dalam analisis gravimetri sulfat, larutan dipanaskan dan BaCl₂ ditambahkan perlahan sambil diaduk agar kristal tumbuh besar.
 :::
@@ -121,21 +137,23 @@ Larutan mengandung I⁻ dan Cl⁻, masing-masing 0,010 M. Ag⁺ ditambahkan sedi
 
 **Perkiraan.** Dengan konsentrasi awal yang sama, garam yang *K*sp-nya terkecil mengendap lebih dulu, jadi AgI jelas duluan: *K*sp-nya sekitar dua juta kali lebih kecil daripada AgCl. Karena selisihnya sebesar itu, ketika AgCl baru mulai muncul, iodida yang tersisa pasti kurang dari sepersejuta bagian semula. Untuk bromida selisih *K*sp hanya sekitar 360 kali, jadi pemisahannya jauh kurang bersih.
 
-**Penyelesaian.** (a) [Ag⁺] yang diperlukan agar setiap garam mulai mengendap:
+**Penyelesaian.** (a) Sebelum pengendapan dimulai, konsentrasi kedua anion masih 0,010 M. Untuk masing-masing garam AgX, syarat tepat jenuh adalah $[\mathrm{Ag^+}][\mathrm{X^-}]=K_\mathrm{sp}$. Bagi tetapan dengan kadar anion untuk mencari konsentrasi Ag⁺ bebas yang diperlukan.
 
 $$\text{AgI: } \frac{8{,}3 \times 10^{-17}}{0{,}010} = 8{,}3 \times 10^{-15}\ \text{M} \qquad \text{AgCl: } \frac{1{,}8 \times 10^{-10}}{0{,}010} = 1{,}8 \times 10^{-8}\ \text{M}$$
 
 AgI mengendap lebih dulu, pada [Ag⁺] yang dua juta kali lebih kecil.
 
-(b) AgCl mulai mengendap ketika [Ag⁺] = $1{,}8 \times 10^{-8}$ M. Pada saat itu
+(b) Saat AgCl baru mencapai kejenuhan, [Ag⁺] = 1,8 × 10⁻⁸ M. Kristal AgI sudah ada sehingga hasil kali [Ag⁺][I⁻] tetap sama dengan $K_\mathrm{sp}$ AgI. Gunakan kadar Ag⁺ yang sama dalam kedua hubungan karena kedua garam bersentuhan dengan larutan yang sama.
 
 $$[\text{I}^-] = \frac{8{,}3 \times 10^{-17}}{1{,}8 \times 10^{-8}} = 4{,}6 \times 10^{-9}\ \text{M}$$
 
-yaitu $4{,}6 \times 10^{-7}$ atau 0,000 05 % dari iodida semula. Praktis semua iodida sudah mengendap.
+Untuk mencari bagian yang tertinggal, bagi 4,6 × 10⁻⁹ M dengan 0,010 M. Hasilnya 4,6 × 10⁻⁷ dari jumlah semula, atau 0,000046 %. Hampir seluruh iodida sudah berada dalam endapan.
 
-(c) Untuk Br⁻: ketika AgCl mulai mengendap, $[\text{Br}^-] = 5{,}0 \times 10^{-13}/1{,}8 \times 10^{-8} = 2{,}8 \times 10^{-5}$ M, atau 0,28 % dari bromida semula masih di larutan.
+(c) Untuk AgBr, ambang [Ag⁺] = (5,0 × 10⁻¹³)/0,010 = 5,0 × 10⁻¹¹ M. AgBr juga mengendap sebelum AgCl. Ketika AgCl tepat jenuh, $[\mathrm{Br^-}]=(5{,}0\times10^{-13})/(1{,}8\times10^{-8})=2{,}8\times10^{-5}$ M. Dibagi kadar awal 0,010 M lalu dikalikan 100 %, sisanya sekitar 0,28 %.
 
-**Memahami hasil.** Pemisahan dianggap "kuantitatif" bila ion pertama tinggal kurang dari sekitar 0,1 % (bergantung pada tujuan). I⁻/Cl⁻ memenuhinya dengan sangat lega; Br⁻/Cl⁻ sudah di ambang. Kriteria yang bermanfaat: perbandingan kedua *K*sp (untuk garam setipe) harus melampaui sekitar 10³ agar pemisahan 99,9 % tercapai pada konsentrasi awal yang sama, karena bagian ion pertama yang tertinggal sama dengan $K_\text{sp,1}/K_\text{sp,2}$. Untuk I⁻/Cl⁻ perbandingannya $2 \times 10^6$, untuk Br⁻/Cl⁻ hanya 360, sehingga yang tertinggal 1/360 = 0,28 %. Kenyataan di laboratorium sedikit lebih buruk daripada hitungan ini, karena endapan pertama cenderung menyerap atau membawa ion kedua (kopresipitasi, Bab 7). Hitungan yang sama menjelaskan mengapa titrasi Ag⁺ campuran halida memberi dua lonjakan terpisah pada kurva potensiometri (Bab 10).
+**Memahami hasil.** Misalkan kita ingin mengendapkan sedikitnya 99,9 % anion pertama sebelum AgCl ikut mengendap. Sisa yang diizinkan paling banyak 0,1 %. Iodida memenuhi sasaran ini. Bromida masih tersisa 0,28 %, sehingga pemisahannya belum memenuhi sasaran.
+
+Untuk dua garam 1 banding 1 dengan konsentrasi awal anion yang sama, fraksi anion pertama yang tertinggal pada ambang garam kedua sama dengan $K_{\mathrm{sp},1}/K_{\mathrm{sp},2}$. Agar fraksi itu paling besar 0,001, tetapan garam kedua perlu sekurang-kurangnya seribu kali tetapan garam pertama. Di laboratorium, sebagian ion kedua dapat ikut terbawa oleh endapan pertama. Kita akan meninjau kopresipitasi ini di Bab 7 dan pengaruhnya pada pemisahan halida di Bab 10.
 :::
 
 ![Gambar 4.3 Pengendapan bertingkat dengan Ag⁺. Persentase I⁻, Br⁻, dan Cl⁻ (masing-masing semula 0,010 M) yang tertinggal di larutan terhadap pAg = −log [Ag⁺]. Pengendapan berjalan dari kiri ke kanan (pAg turun). Ketika AgCl mulai mengendap (garis tegak), iodida sudah hampir habis, tetapi 0,28 % bromida masih tertinggal.](fig/bertingkat.png)
@@ -151,13 +169,23 @@ Larutan mengandung Fe³⁺ dan Mg²⁺, masing-masing 0,010 M. *K*sp Fe(OH)₃ =
 
 **Perkiraan.** *K*sp Fe(OH)₃ luar biasa kecil, jadi besi sudah mengendap ketika larutan masih asam, kira-kira di bawah pH 2. Mg(OH)₂ jauh lebih larut dan baru mengendap di daerah basa, sekitar pH 9 sampai 10. Celah beberapa satuan pH di antara keduanya mestinya cukup lebar untuk mengendapkan besi tanpa menyentuh magnesium.
 
-**Penyelesaian.** (a) Fe(OH)₃: $[\text{OH}^-] = (2 \times 10^{-39}/0{,}010)^{1/3} = 5{,}8 \times 10^{-13}$ M, pOH 12,23, pH 1,77. Mg(OH)₂: $[\text{OH}^-] = \sqrt{7{,}1 \times 10^{-12}/0{,}010} = 2{,}7 \times 10^{-5}$ M, pH 9,43.
+**Penyelesaian.** (a) Ketika Fe(OH)₃ mulai mengendap, tiga ion OH⁻ diperlukan untuk setiap ion Fe³⁺. Dari $K_\mathrm{sp}=[\mathrm{Fe^{3+}}][\mathrm{OH^-}]^3$ kita bagi terlebih dahulu dengan [Fe³⁺], lalu ambil akar pangkat tiga.
 
-(b) $[\text{OH}^-] = (2 \times 10^{-39}/1{,}0 \times 10^{-6})^{1/3} = 1{,}3 \times 10^{-11}$ M, pH 3,10.
+$$[\mathrm{OH^-}]=\sqrt[3]{\frac{2\times10^{-39}}{0{,}010}}=5{,}85\times10^{-13}\ \mathrm{M}$$
 
-(c) Di atas pH 3,1 besi praktis sudah habis mengendap, dan magnesium belum mulai mengendap sampai pH 9,4. Larutan yang dijaga pada pH sekitar 4–5 (misalnya dengan penyangga asetat) memisahkan keduanya dengan lega.
+Nilai pOH = −log [OH⁻] ≈ 12,23. Pada 25 °C kita peroleh pH = 14,00 − 12,23 = **1,77**. Hubungan pH dan pOH ini akan diturunkan di subbab 4.6.
 
-**Memahami hasil.** Enam satuan pH memisahkan dua hidroksida ini. Itulah sebabnya dalam analisis kualitatif dan dalam pengolahan air, besi dan aluminium diendapkan pada pH sedang, sedangkan magnesium dan kalsium tetap di larutan. *K*sp hidroksida besi sangat tidak pasti (nilai di berbagai sumber berbeda beberapa kali lipat, karena endapan segar dan endapan tua berbeda strukturnya), tetapi karena pangkatnya sepertiga, ketidakpastian itu hanya menggeser pH beberapa persepuluh.
+Untuk Mg(OH)₂, pangkat OH⁻ adalah dua. Dengan cara yang sama, $[\mathrm{OH^-}]=\sqrt{(7{,}1\times10^{-12})/0{,}010}=2{,}66\times10^{-5}$ M, sehingga pH ≈ **9,43**.
+
+(b) Sekarang yang dicari ialah pH ketika hanya 0,01 % besi tersisa. Konsentrasi sisa itu 0,0001 × 0,010 = 1,0 × 10⁻⁶ M. Kita pakai nilai ini sebagai pengganti kadar awal besi.
+
+$$[\mathrm{OH^-}]=\sqrt[3]{\frac{2\times10^{-39}}{1{,}0\times10^{-6}}}=1{,}26\times10^{-11}\ \mathrm{M}$$
+
+Nilai pOH sekitar 10,90, sehingga batas bawah pH untuk mencapai sasaran sekitar **3,10**.
+
+(c) Pilih pH di atas batas sekitar 3,10 dan di bawah 9,43. Sebagai pemeriksaan, pada pH 4,00 konsentrasi OH⁻ adalah 10⁻¹⁰ M. Model ini memberi [Fe³⁺] = 2 × 10⁻³⁹/(10⁻¹⁰)³ = 2 × 10⁻⁹ M, jauh di bawah sasaran. Untuk magnesium, hasil kali ion hanya 0,010 × (10⁻¹⁰)² = 10⁻²², jauh di bawah tetapan kelarutannya.
+
+**Memahami hasil.** Selisih antara pH 1,77 dan 3,10 memperlihatkan mengapa munculnya endapan pertama belum menjamin pemisahan yang memadai. Dalam model sederhana ini, kita menyamakan konsentrasi besi terlarut dengan konsentrasi Fe³⁺ bebas. Hidrolisis, pembentukan kompleks dan sifat padatan dapat mengubah hasil nyata. Jika ligan hadir, periksa semua bentuk besi terlarut sebelum menyatakan berapa persen besi sudah terpisah.
 :::
 
 ::: {.kuis}

@@ -38,11 +38,13 @@ Tiga rincian prosedur langsung dapat diturunkan dari kimianya:
 
 Sebanyak 1,0045 g baja dilarutkan dalam asam, besinya ditopengi dengan tartrat, lalu nikel diendapkan dengan DMG dalam larutan amonia encer. Endapan kering bermassa 0,2153 g. (a) Hitung kadar nikel. (b) Berapa mililiter larutan DMG 1 % (b/v) yang setara secara stoikiometri, dan berapa yang ditambahkan bila analis memakai kelebihan 50 %?
 
-**Perkiraan.** Seperlima endapan adalah nikel: sekitar 0,043 g dari 1 g baja, sekitar 4 %.
+**Perkiraan.** Nikel menyumbang kira-kira seperlima massa endapan kering. Dari 0,2153 g endapan kita memperkirakan ada sekitar 0,043 g nikel. Karena sampel baja bermassa hampir tepat 1 g, kadar nikelnya sekitar 4 %.
 
-**Penyelesaian.** (a) *m*(Ni) = 0,2153 × 0,2031 = 0,04374 g; kadar = 0,04374/1,0045 × 100 = 4,354 %.
+**Penyelesaian.** (a) Setiap mol endapan memuat satu mol Ni. Jadi 288,92 g endapan mewakili 58,693 g Ni. Faktor 58,693/288,92 ≈ 0,20315 menyatakan berapa gram Ni terdapat dalam satu gram endapan. Massa Ni = 0,2153 g × 0,20315 ≈ 0,04374 g. Bandingkan massa ini dengan massa baja semula, sehingga kadar Ni = 0,04374/1,0045 × 100 % ≈ **4,354 %**.
 
-(b) Mol Ni = 0,2153/288,92 = 7,452 × 10⁻⁴ mol (0,745 mmol). DMG yang diperlukan dua kali: 1,490 mmol × 116,12 mg/mmol = 173,1 mg. Larutan 1 % berisi 10 mg/mL, jadi 17,3 mL secara stoikiometri, dan 26 mL dengan kelebihan 50 %.
+(b) Untuk menentukan volume pereaksi, kita perlu menghitung jumlah molekul DMG yang mengikat nikel. Sebanyak 215,3 mg endapan setara dengan 215,3 mg ÷ 288,92 mg/mmol ≈ 0,7452 mmol Ni. Setiap ion Ni²⁺ mengikat dua ligan, sehingga dibutuhkan 1,4904 mmol DMG. Dengan massa molar pereaksi bebas 116,12 mg/mmol, massa yang diperlukan sekitar 173,1 mg.
+
+Larutan 1 % (b/v) mengandung 1 g DMG dalam 100 mL larutan, setara dengan 10 mg/mL. Volume stoikiometri = 173,1 mg ÷ 10 mg/mL ≈ **17,3 mL**. Kelebihan 50 % berarti memakai satu setengah kali jumlah itu, sekitar **26,0 mL**.
 
 **Memahami hasil.** Kadar 4,35 % cocok dengan baja nikel paduan rendah. Hitungan (b) menunjukkan mengapa nikel yang terlalu banyak menyulitkan: untuk 0,2 g nikel, larutan DMG yang diperlukan mendekati 150 mL dan etanol yang ikut masuk mulai melarutkan endapan; endapannya pun begitu ruah sehingga sulit dipindahkan dan dicuci. Analis karena itu memilih massa sampel sehingga nikel yang diendapkan hanya beberapa puluh miligram. Dengan FG 0,2031, puluhan miligram nikel sudah memberi lebih dari 0,1 g endapan, sehingga ketelitian penimbangan tetap baik.
 :::
@@ -68,7 +70,9 @@ Sampel mengandung 10,0 mg aluminium. Bandingkan massa endapan bila aluminium dit
 
 **Perkiraan.** FG oksinat sekitar 0,06, FG oksida sekitar 0,5. Massa endapan sekitar 170 mg lawan 19 mg.
 
-**Penyelesaian.** Al-oksinat: 10,0/0,05873 = 170,3 mg; galat relatif 0,2/170,3 = 0,12 %. Al₂O₃: 10,0/0,5293 = 18,89 mg; galat relatif 0,2/18,89 = 1,06 %.
+**Penyelesaian.** Kita sudah mengetahui massa Al dan ingin memperkirakan berapa banyak endapan yang akan ditimbang. Karena setiap miligram Al-oksinat mewakili 0,05873 mg Al, untuk menampung 10,0 mg Al diperlukan 10,0/0,05873 ≈ 170,3 mg endapan. Bila Al ditimbang sebagai Al₂O₃, massanya hanya 10,0/0,5293 ≈ 18,89 mg.
+
+Bandingkan galat neraca yang sama dengan masing-masing massa. Pada oksinat, 0,2/170,3 × 100 % ≈ **0,12 %**. Pada oksida, 0,2/18,89 × 100 % ≈ **1,06 %**.
 
 **Memahami hasil.** Dengan analit yang sama dan neraca yang sama, bentuk oksinat memberi ketelitian penimbangan sembilan kali lebih baik. Ada keuntungan kedua yang tidak tampak di angka: Al₂O₃ hasil pemijaran **higroskopis** dan harus ditimbang sangat cepat, sedangkan oksinat kering stabil di udara. Kelemahannya: oksinat tidak tahan dipijarkan dan dapat membawa sedikit pereaksi yang tidak bereaksi; karena itu suhu pengeringan dan pencucian harus diikuti dengan cermat.
 :::
@@ -95,11 +99,13 @@ Penentuan kadar air dengan **susut pengeringan** adalah analisis gravimetri yang
 
 Cawan aluminium kosong (sudah dikeringkan) bermassa 15,8326 g. Cawan dan beras giling bermassa 20,8412 g. Setelah dikeringkan pada 105 °C sampai massa tetap, massanya 20,1715 g. Hitung kadar air.
 
-**Perkiraan.** Sampel sekitar 5 g, susut sekitar 0,67 g: sekitar 13 %.
+**Perkiraan.** Dari sekitar 5 g beras, massa yang hilang selama pengeringan mendekati 0,67 g. Jika seluruh massa yang hilang berasal dari air, kadar air beras sebelum dikeringkan kira-kira 13 %.
 
-**Penyelesaian.** Massa sampel = 20,8412 − 15,8326 = 5,0086 g. Massa air = 20,8412 − 20,1715 = 0,6697 g. Kadar air = 0,6697/5,0086 × 100 = 13,37 %.
+**Penyelesaian.** Kita ingin mengetahui berapa bagian massa beras semula yang hilang saat dikeringkan. Keluarkan massa cawan dari penimbangan awal. Massa beras semula = 20,8412 − 15,8326 = 5,0086 g. Untuk menghitung susut, kita boleh langsung mengurangkan dua hasil penimbangan karena cawan yang sama ikut ditimbang keduanya. Susut = 20,8412 − 20,1715 = 0,6697 g.
 
-**Memahami hasil.** Kadar air sekitar 13–14 % adalah kisaran normal beras yang aman disimpan; standar mutu beras di banyak negara membatasi kadar air sekitar 14 %, karena di atas itu kapang mudah tumbuh. Perhatikan bahwa ketelitian di sini dibatasi bukan oleh neraca (galat 0,2 mg pada 670 mg hanya 0,03 %), tetapi oleh **pengambilan sampel** dan **kondisi pengeringan**: beras menyerap dan melepas air dari udara dengan cepat, sehingga sampel harus ditimbang segera setelah dibuka dan cawan didinginkan dalam desikator.
+Jika seluruh susut berasal dari air dan air yang ingin diukur telah terlepas, kadar air **basis basah** = 0,6697/5,0086 × 100 % = **13,37 %**.
+
+**Memahami hasil.** Beras kering yang tersisa bermassa 5,0086 − 0,6697 = 4,3389 g. Jika laporan meminta air per 100 g bahan kering, gunakan massa itu sebagai penyebut. Kadar air **basis kering** = 0,6697/4,3389 × 100 % = **15,43 %**. Jumlah airnya sama. Persentase kedua lebih besar karena pembandingnya lebih kecil. Sebelum membandingkan dua laporan kadar air, periksa basis dan kondisi pengeringannya.
 :::
 
 ### Karbon dioksida
@@ -117,14 +123,14 @@ Sebanyak 0,8000 g batu kapur diolah dengan asam klorida, dan CO₂ yang lepas di
 
 **Perkiraan.** CaCO₃ murni mengandung 44/100 = 44 % CO₂. Sampel memberi 0,34/0,80 ≈ 43 %: hampir murni.
 
-**Penyelesaian.** %CO₂ = 0,3416/0,8000 × 100 = 42,70 %. Massa CaCO₃ = 0,3416 × 100,09/44,01 = 0,7769 g, sehingga %CaCO₃ = 97,11 %.
+**Penyelesaian.** Penyerap bertambah berat sebesar 0,3416 g. Bila seluruh kenaikan berasal dari CO₂ sampel, bagian CO₂ = 0,3416/0,8000 × 100 % = 42,70 %. Satu mol CaCO₃ menghasilkan satu mol CO₂. Setiap 44,01 g CO₂ dengan demikian mewakili 100,09 g CaCO₃. Dari sampel ini diperoleh 0,3416 × 100,09/44,01 ≈ 0,7769 g setara CaCO₃, atau **97,11 % sebagai CaCO₃**.
 
-**Memahami hasil.** Anggapan "semua karbonat adalah CaCO₃" perlu dicek. Batu kapur dolomitik mengandung MgCO₃ (*M* 84,31), yang memberi lebih banyak CO₂ per gram. Batu yang setengahnya dolomit akan memberi lebih dari 44 % CO₂ dan dilaporkan sebagai "lebih dari 100 % CaCO₃", tanda bahwa anggapan itu keliru. Untuk batu seperti itu, kalsium dan magnesium ditentukan tersendiri (misalnya dengan titrasi EDTA, Bab 11), lalu dibandingkan dengan CO₂.
+**Memahami hasil.** Jika CaCO₃ satu-satunya sumber CO₂, angka itu adalah kadar CaCO₃ dalam batu kapur. MgCO₃ juga menghasilkan satu mol CO₂ per mol garam. Penyerap akan mencatat gas dari keduanya. Dalam keadaan itu, hasil menyatakan jumlah karbonat yang dilaporkan sebagai ekuivalen CaCO₃. Soal 63 menunjukkan mengapa perbedaan ini penting.
 :::
 
 ### Analisis pembakaran: menimbang unsur yang tidak pernah dipisahkan
 
-Pertanyaan pembuka keenam bertanya bagaimana menimbang karbon dalam vitamin C. Jawabannya: bakar senyawa itu dalam oksigen berlebih sehingga **semua karbon menjadi CO₂** dan **semua hidrogen menjadi H₂O**, lalu serap kedua gas itu pada penyerap terpisah dan timbang. Gas lebih dulu melewati magnesium perklorat (menahan air), kemudian askarit (menahan CO₂). Urutannya penting: jika askarit diletakkan lebih dulu, ia juga menyerap sebagian air, dan air dari reaksi askarit sendiri akan terhitung sebagai hidrogen.
+Dalam 4,982 mg vitamin C, massa karbon hanya sekitar 2 mg. Kita dapat menimbangnya secara tidak langsung dengan mengubah seluruh karbon menjadi CO₂ dan seluruh hidrogen menjadi H₂O. Gas hasil pembakaran mula-mula melewati penyerap air, lalu penyerap CO₂. Urutannya penting karena penyerap CO₂ juga dapat menahan air. Jika air belum disingkirkan, kenaikan massa penyerap kedua akan membuat kadar karbon terhitung terlalu tinggi.
 
 Justus von Liebig menyempurnakan cara ini sekitar 1831 dengan alat penyerap kaca berbentuk lima bola berisi larutan kalium hidroksida, sehingga analisis karbon dan hidrogen menjadi pekerjaan rutin yang cukup teliti untuk menentukan rumus empiris. Seratus tahun pertama kimia organik dibangun di atas analisis semacam ini. Oksigen biasanya tidak diukur langsung, tetapi dihitung dari **selisih** massa sampel dengan jumlah unsur lain.
 
@@ -135,11 +141,19 @@ Sebanyak 4,982 mg vitamin C murni dibakar. Penyerap air bertambah 2,038 mg dan p
 
 **Perkiraan.** Karbon sekitar 12/44 ≈ 0,27 dari CO₂: sekitar 2,0 mg (40 %). Hidrogen sekitar 2/18 ≈ 0,11 dari air: sekitar 0,23 mg (4,6 %). Sisanya oksigen sekitar 55 %.
 
-**Penyelesaian.** *m*(C) = 7,469 × 12,011/44,009 = 2,0385 mg (40,92 %). *m*(H) = 2,038 × 2(1,008)/18,015 = 0,2281 mg (4,58 %). *m*(O) = 4,982 − 2,0385 − 0,2281 = 2,7155 mg (54,51 %).
+**Penyelesaian.** Setiap atom C dalam sampel berakhir di satu molekul CO₂, sedangkan setiap dua atom H membentuk satu molekul H₂O. Dengan asumsi pembakaran dan penyerapan sempurna, kita dapat menghitung massa kedua unsur dari pertambahan massa penyerap masing-masing.
 
-Mol relatif: C 2,0385/12,011 = 0,16972; H 0,2281/1,008 = 0,2263; O 2,7155/15,999 = 0,16973. Dibagi bilangan terkecil: C 1,000 : H 1,333 : O 1,000. Dikali 3: C₃H₄O₃ (*M* 88,06). Rumus molekul: 176/88,06 = 2, jadi C₆H₈O₆.
+$$m_\mathrm{C}=7{,}469\ \mathrm{mg}\times\frac{12{,}011}{44{,}009}=2{,}03845\ \mathrm{mg}.$$
 
-**Memahami hasil.** Perbandingan H 1,333 bukan bilangan bulat, dan godaan untuk membulatkannya menjadi 1 (memberi CHO, yang salah) harus ditahan. Nilai 1,333 = 4/3 menandakan kita perlu mengalikan dengan 3. Ketelitian yang diperlukan untuk membedakan 1,333 dari 1,25 atau 1,40 adalah sekitar 2–3 % pada hidrogen, yaitu sekitar 5 µg pada massa air 2 mg. Itulah sebabnya analisis pembakaran skala miligram baru menjadi mungkin setelah neraca mikro dengan ketelitian 1 µg tersedia; ceritanya ada di kotak berikut. Teori untuk C₆H₈O₆: 40,92 % C dan 4,58 % H, sama dengan hasil kita.
+$$m_\mathrm{H}=2{,}038\ \mathrm{mg}\times\frac{2(1{,}008)}{18{,}015}=0{,}22807\ \mathrm{mg}.$$
+
+Sebagian oksigen dalam gas hasil pembakaran berasal dari O₂ yang dialirkan. Karena sampel hanya berisi C, H dan O, massa O dalam sampel dapat dicari dari selisih 4,982 − 2,03845 − 0,22807 ≈ 2,71548 mg. Setelah tiap massa dibagi 4,982 mg dan dikalikan 100 %, diperoleh **40,92 % C, 4,58 % H dan 54,51 % O**. Selisih 0,01 poin persentase dari jumlah 100 % timbul saat pembulatan.
+
+Rumus kimia menyatakan perbandingan jumlah atom. Bagi massa setiap unsur dalam mg dengan massa molarnya dalam mg/mmol. Kita memperoleh 0,16972 mmol C, 0,22626 mmol H dan 0,16973 mmol O. Bagi ketiganya dengan jumlah terkecil. Perbandingan C, H dan O mendekati 1 ∶ 1,333 ∶ 1.
+
+Angka 1,333 dekat dengan 4/3. Kalikan **semua** suku dengan tiga agar perbandingannya tetap sama. Hasilnya 3 ∶ 4 ∶ 3, sehingga rumus empirisnya **C₃H₄O₃**. Massa satu mol satuan empiris sekitar 88,06 g. Pengukuran terpisah memberi 176 g/mol, hampir tepat dua kali lipat. Rumus molekulnya **C₆H₈O₆**.
+
+**Memahami hasil.** Jika 1,333 langsung dibulatkan menjadi 1, rumus yang diperoleh akan memuat terlalu sedikit hidrogen. Kita bisa memeriksanya dengan menghitung kembali persen H dari rumus usulan. Untuk C₆H₈O₆, hasilnya sekitar 4,58 %, sesuai dengan penimbangan. Pada skala ini, selisih 2–3 % dari 2 mg air saja berarti 40–60 µg. Itulah sebabnya koreksi terhadap kelembapan yang masuk ke penyerap sangat penting.
 :::
 
 ::: {.ilmuwan}
@@ -156,11 +170,11 @@ Penganalisis unsur modern bekerja dengan prinsip yang sama tetapi tidak menimban
 
 ### Silika dengan penguapan sebagai SiF₄
 
-Contoh penguapan yang cerdik datang dari analisis batuan dan semen. Silika dalam sampel dipisahkan sebagai SiO₂ yang tidak larut asam, tetapi endapan ini selalu membawa sedikit oksida logam lain. Alih-alih memurnikannya, analis **menguapkan silika itu sendiri**: endapan yang sudah dipijarkan diolah dengan asam fluorida dan sedikit asam sulfat dalam krus platina,
+Endapan silika dari batuan atau semen dapat membawa sedikit oksida logam. Dalam analisis klasik, massa silika ditentukan dari perubahan massa residu ketika silikon disingkirkan sebagai senyawa volatil. Salah satu reaksi yang mendasarinya dapat dinyatakan secara sederhana sebagai
 
 $$\text{SiO}_2(s) + 4\text{HF} \rightarrow \text{SiF}_4(g) + 2\text{H}_2\text{O}$$
 
-lalu dipijarkan lagi. Silikon lepas sebagai gas SiF₄; pengotor tertinggal sebagai oksida atau sulfat. **Susut massa** adalah SiO₂ murni.
+Kita membandingkan massa residu sebelum dan sesudah perlakuan. Selisihnya mewakili massa SiO₂ jika seluruh silika telah tersingkir dan massa komponen lain tetap. **Keselamatan.** Asam fluorida (HF) dapat menyebabkan cedera berat dan keracunan sistemik. Contoh berikut hanya membahas data penimbangan. Penanganan HF memerlukan fasilitas khusus, personel terlatih dan prosedur institusi.
 
 ::: {.contoh}
 **Contoh 7.18 · Silika dalam semen**
@@ -171,7 +185,7 @@ Sebanyak 1,2500 g semen diolah dan silikanya dipisahkan. Krus platina kosong ber
 
 **Penyelesaian.** Endapan kotor = 25,3176 − 24,8806 = 0,4370 g. SiO₂ murni (susut) = 25,3176 − 24,8915 = 0,4261 g. Sisa pengotor = 24,8915 − 24,8806 = 0,0109 g. Kadar SiO₂ = 0,4261/1,2500 × 100 = 34,09 %. Kemurnian endapan pertama = 0,4261/0,4370 × 100 = 97,51 %.
 
-**Memahami hasil.** Tanpa langkah HF, analis akan melaporkan 0,4370/1,2500 = 34,96 % SiO₂, galat +0,87 % mutlak. Cara penguapan ini elegan karena **tidak perlu tahu** apa pengotornya: apa pun yang tidak menguap sebagai SiF₄ tertinggal dan tidak ikut terhitung. Pengotor yang tertinggal (biasanya oksida besi dan aluminium) dapat ditambahkan kembali ke fraksi R₂O₃ dalam analisis semen lengkap. Krus platina diperlukan karena HF melarutkan krus kaca dan porselen.
+**Memahami hasil.** Jika seluruh endapan awal dianggap silika, hasilnya 0,4370/1,2500 × 100 % = 34,96 %. Selisih 0,87 poin persentase itu dapat ditelusuri ke 0,0109 g residu. Periksa neraca massanya dengan menjumlahkan 0,4261 g dan 0,0109 g. Jumlahnya kembali ke 0,4370 g. Jika ada pengotor lain yang ikut menguap atau berubah massa, kita memerlukan koreksi tambahan.
 :::
 
 ::: {.kuis}
@@ -186,8 +200,8 @@ Setelah sembilan subbab, kita dapat menilai gravimetri dengan adil: kapan ia tak
 
 ### Kekuatan
 
-1. **Absolut dan dapat ditelusuri.** Hasil gravimetri hanya bergantung pada massa yang ditimbang dan massa molar. Tidak ada kurva kalibrasi yang dapat bergeser, tidak ada larutan baku yang dapat berubah. Karena itu gravimetri, bersama titrimetri dan koulometri, termasuk kelompok metode yang oleh lembaga metrologi internasional dipandang dapat berperan sebagai **metode primer**: metode yang hasilnya dapat dikaitkan ke satuan SI tanpa membandingkannya dengan zat acuan analit yang sama.
-2. **Sangat akurat bila dikerjakan dengan baik.** Ketelitian 0,1 % atau lebih baik dapat dicapai untuk analit utama. Massa atom banyak unsur ditentukan dengan gravimetri oleh Richards dan rekan-rekannya (Bab 1), dan nilai sertifikat bahan acuan sering dikonfirmasi dengan gravimetri.
+1. **Hubungan langsung dengan massa.** Untuk endapan murni dengan stoikiometri pasti, kita dapat menghitung kadar tanpa kurva kalibrasi analit. Ketertelusuran hasil tetap memerlukan neraca terkalibrasi, dokumentasi pengukuran dan evaluasi ketidakpastian.
+2. **Peluang memperoleh galat kecil.** Pada sampel yang sesuai, galat relatif sekitar 0,1 % dapat dicapai jika kehilangan, kontaminasi dan perubahan bentuk timbang terkendali. Nilainya perlu dibuktikan untuk metode dan matriks yang digunakan.
 3. **Murah dalam alat.** Neraca analitik, oven, tanur, dan alat gelas tersedia di hampir setiap laboratorium.
 4. **Menjadi rujukan.** Banyak metode baku (sulfat dalam air pada kadar sedang, abu dan lemak dalam pangan, kadar air, silika dalam semen, kalium dalam pupuk dengan tetrafenilborat) masih memakai gravimetri sebagai metode acuan, terhadap mana metode cepat divalidasi.
 
@@ -205,13 +219,17 @@ Analis ingin memperoleh paling sedikit 100 mg BaSO₄. Berapa volume sampel air 
 
 **Perkiraan.** BaSO₄ sekitar 2,4 kali massa sulfat. Untuk 250 mg/L, satu liter memberi sekitar 600 mg BaSO₄; 100 mg memerlukan sekitar 1/6 liter.
 
-**Penyelesaian.** Faktor sulfat ke BaSO₄ = 233,39/96,06 = 2,430. (a) Satu liter memberi 250 × 2,430 = 607 mg BaSO₄; volume untuk 100 mg = 100/607 = 0,165 L (165 mL). (b) Satu liter memberi 60,7 mg; volume = 1,65 L.
+**Penyelesaian.** Kita mulai dari 100 mg BaSO₄ yang ingin dikumpulkan. Setiap 233,383 mg BaSO₄ mengandung 96,056 mg sulfat, sehingga diperlukan 100 × 96,056/233,383 ≈ 41,16 mg sulfat. Untuk mencari volume, bagi massa yang dibutuhkan dengan konsentrasi. Satuan mg dibagi mg/L menghasilkan liter.
 
-**Memahami hasil.** Untuk air dengan sulfat 250 mg/L (batas sulfat yang umum dipakai untuk air minum, termasuk di Indonesia), 165 mL sampel adalah jumlah yang wajar. Untuk 25 mg/L, analis harus menguapkan hampir dua liter air sampai volume kecil sebelum mengendapkan, pekerjaan yang lama dan membuka peluang kontaminasi. Pada kadar seperti ini, metode baku air beralih ke turbidimetri (kekeruhan BaSO₄ diukur dengan cahaya) atau kromatografi ion. Gravimetri tidak "kalah"; ia dipakai untuk kadar yang lebih tinggi dan untuk memeriksa metode lain.
+(a) Pada 250 mg/L, volume minimum = 41,16/250 ≈ 0,16464 L. Jika diukur sampai mililiter penuh, ambil sedikitnya **165 mL**.
+
+(b) Pada 25 mg/L, volume minimum sekitar 1,646 L. Jika diukur sampai 0,01 L, ambil sedikitnya **1,65 L**.
+
+**Memahami hasil.** Konsentrasi pada sampel kedua sepuluh kali lebih rendah. Untuk mengumpulkan massa endapan yang sama, kita perlu sepuluh kali volume air. Kedua batas itu mengandaikan seluruh sulfat berhasil dikumpulkan. Jika perolehan kembali hanya 95 %, misalnya, bagi volume teoretis dengan 0,95 sebelum membulatkan ke atas.
 :::
 
 ::: {.terapan}
-**Terapan: gravimetri dalam laboratorium pangan.** Tabel informasi nilai gizi pada kemasan makanan memuat lemak, abu, kadar air, dan serat pangan. Hampir semuanya ditentukan secara gravimetri. Kadar air dengan susut pengeringan; **abu** dengan memijarkan sampel pada sekitar 550 °C dan menimbang sisa mineralnya; **lemak** dengan mengekstraksi sampel kering memakai pelarut organik (alat Soxhlet), menguapkan pelarut, dan menimbang lemak yang tertinggal; **serat pangan** dengan mencerna pati dan protein memakai enzim, mengendapkan serat dengan etanol, lalu menimbang residunya setelah dikoreksi untuk protein dan abu. Karbohidrat sering dilaporkan "secara selisih": 100 dikurangi air, abu, lemak, dan protein. Seperti oksigen dalam analisis pembakaran, nilai yang dihitung dari selisih menanggung semua galat komponen lainnya.
+**Terapan · Membaca laporan analisis pangan.** Dua laboratorium dapat melaporkan kadar air berbeda dari beras yang sama. Periksa dulu apakah keduanya menggunakan massa awal sebagai penyebut. Lalu bandingkan suhu, lama pengeringan dan kriteria massa tetap. Jika sampel juga melepaskan senyawa volatil lain, susut pengeringan perlu dibedakan dari kadar air yang diukur dengan metode khusus air.
 :::
 
 ::: {.kuis}
@@ -222,8 +240,10 @@ Analis ingin memperoleh paling sedikit 100 mg BaSO₄. Berapa volume sampel air 
 
 ## Menuju bab berikutnya
 
-Kita kembali ke tiga analis di awal bab. Sekarang kita dapat menebak apa yang terjadi. Analis pertama mengendapkan sulfat tanpa menyingkirkan besi; besi(III) sulfat ikut terbawa, kehilangan sulfatnya ketika dipijarkan, dan ditimbang sebagai Fe₂O₃ yang jauh lebih ringan dari BaSO₄ yang seharusnya (Contoh 7.6): hasil sekitar setengah persen terlalu rendah. Analis kedua menuangkan barium klorida terlalu cepat ke larutan yang terlalu pekat dan dingin; RSS besar, kristal halus tumbuh cepat dan mengubur BaCl₂ di dalamnya: hasil terlalu tinggi. Analis ketiga mengencerkan sampel, mengasamkannya sedikit, memanaskan, meneteskan BaCl₂ encer sambil diaduk, mencerna endapan, mencuci sampai filtrat bebas klorida, dan memijarkan sampai massa tetap. Tidak ada satu pun langkah itu yang tertulis di rumus faktor gravimetri, dan semuanya diturunkan dari kesetimbangan dan laju.
+Ketiga analis di awal bab membawa catatan penimbangan yang berbeda. Pada hasil 497,3 mg, kita perlu mencari sulfat yang tertinggal dalam filtrat atau terikat pada pengotor seperti dalam Contoh 7.6. Pada hasil 502,0 mg, kita dapat memeriksa apakah pencucian sudah menyingkirkan garam yang larut. Hasil 500,0 mg pun masih perlu diuji. Kehilangan 2 mg endapan dapat luput dari perhatian jika kebetulan ada 2 mg pengotor yang tertinggal.
 
-Gravimetri mengajarkan pelajaran yang akan kita bawa ke seluruh analisis kuantitatif: **reaksi yang sama dapat memberi hasil baik atau buruk tergantung bagaimana ia dikerjakan**, dan analis yang memahami mengapa sebuah prosedur ditulis begitu dapat memperbaikinya ketika sampel berubah. Tetapi gravimetri juga lambat. Menunggu endapan matang dan menimbang sampai massa tetap memakan waktu berjam-jam.
+Untuk menilai ketiga hasil itu, kita perlu membaca catatan perlakuan sampel, memeriksa filtrat, dan membandingkan penimbangan setelah pemanasan berulang. Seluruh pekerjaan ini memerlukan waktu. Pada contoh klorida, kita dapat memanfaatkan perbandingan mol dalam reaksi untuk mempersingkat pengukuran.
 
-Bab berikutnya membahas cara yang jauh lebih cepat untuk memanfaatkan reaksi yang sama: **titrimetri**. Daripada mengumpulkan dan menimbang hasil reaksi, kita **mengukur berapa banyak pereaksi** yang diperlukan untuk bereaksi tepat habis dengan analit. Sebuah penentuan klorida dengan titrasi perak memakan beberapa menit, bukan sehari. Tetapi pertanyaan baru muncul. Bagaimana kita tahu kapan reaksi tepat habis, padahal tidak ada endapan yang dapat ditimbang? Bagaimana kita mengetahui konsentrasi pereaksi dengan teliti? Dan syarat apa yang harus dipenuhi sebuah reaksi supaya dapat dipakai untuk titrasi? Menariknya, jawaban pertanyaan kedua membawa kita kembali ke neraca: larutan baku titrimetri berpangkal pada zat padat murni yang **ditimbang**. Gravimetri tetap menjadi dasar, bahkan ketika kita tidak lagi menimbang endapan.
+Pada penentuan klorida secara gravimetri, kita menunggu hingga endapan AgCl siap ditimbang. Padahal, sejak reaksi berlangsung kita sudah memiliki cara lain untuk mengetahui jumlah klorida. Setiap mol ion Ag⁺ yang bereaksi mengendapkan satu mol ion Cl⁻. Jadi, jika kita mengetahui konsentrasi larutan perak nitrat dan volume yang tepat diperlukan, kita dapat menghitung jumlah klorida dalam beberapa menit tanpa menunggu endapan kering.
+
+Gagasan ini menjadi dasar **titrimetri** di bab berikutnya. Tantangannya kini ialah mengenali saat jumlah pereaksi tepat setara dengan jumlah analit dan memastikan konsentrasi pereaksi diketahui dengan teliti. Untuk keperluan kedua itu, kita akan kembali menggunakan neraca ketika menyiapkan larutan baku dari zat padat murni yang **ditimbang**.

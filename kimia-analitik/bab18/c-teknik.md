@@ -1,51 +1,61 @@
 ## 18.9 Perkenalan kromatografi gas
 
-Pada **kromatografi gas** (KG), fase gerak adalah gas pembawa inert (helium, nitrogen, atau hidrogen), dan fase diam adalah cairan kental atau polimer yang dilapiskan pada dinding dalam kolom kapiler. A. T. James dan A. J. P. Martin memperkenalkannya pada tahun 1952, dan dalam satu dasawarsa KG menjadi teknik pemisahan yang paling banyak dipakai untuk zat atsiri.
+Saat kita membuka botol minyak atsiri, sebagian komponennya sudah berpindah ke udara di atas cairan. Kemampuan memasuki fase gas itu dapat kita manfaatkan untuk memisahkan komponen minyak. Pada **kromatografi gas** (KG), aliran gas membawa uap sampel sepanjang kolom. Tiap komponen dapat meninggalkan aliran untuk sementara dan larut dalam film yang melapisi dinding kolom. Makin besar bagian waktu yang dihabiskannya dalam film, makin lambat ia mencapai detektor.
 
-Susunan dasar KG:
+Pada 1952, A. T. James dan A. J. P. Martin melaporkan pemisahan asam lemak atsiri dengan kromatografi gas–cair. Prinsip distribusi yang mereka manfaatkan juga bekerja pada kolom kapiler modern. Gas pembawa dapat berupa helium, nitrogen atau hidrogen, sesuai dengan sifat analit, detektor dan rancangan alat.
 
-1. **Injektor** bersuhu tinggi (sekitar 250 °C) menguapkan 1 µL sampel cair dengan cepat. Pada mode *split*, hanya sebagian kecil uap (misalnya 1/50) masuk kolom agar kolom tidak kelebihan beban; pada mode *splitless*, hampir semuanya masuk, untuk analisis renik.
+Ikuti aliran dari kiri ke kanan pada Gambar 18.6. Sepanjang jalur ini, kita perlu mengendalikan berapa banyak sampel yang masuk, berapa lama zat tertahan, dan bagaimana kehadirannya dicatat.
+
+1. **Injektor.** Pada penyuntikan cairan dengan penguapan, sedikit larutan, misalnya 1 µL, masuk ke ruang yang dipanaskan. Suhunya dipilih agar komponen sasaran menguap dengan cepat dan tetap utuh. Untuk sampel pekat, aliran uap dibagi sehingga hanya sebagian kecil mencapai kolom (*split*). Untuk kadar renik, saluran pembuangan itu dapat ditutup dahulu selama pemindahan sampel (*splitless*).
 2. **Kolom kapiler** silika lebur, biasanya 15–60 m panjang dan diameter dalam 0,25–0,53 mm, dilapisi fase diam setebal 0,1–5 µm, misalnya polidimetilsiloksan (nonpolar) atau polietilena glikol (polar). Kolom ditempatkan dalam oven.
-3. **Pemrograman suhu.** Karena tekanan uap naik tajam dengan suhu (subbab 15.1), *k* zat sangat bergantung pada suhu kolom. Oven dinaikkan suhunya selama analisis (misalnya 50 °C sampai 280 °C dengan kenaikan 10 °C/menit), sehingga zat yang sangat atsiri terpisah di awal, dan zat bertitik didih tinggi tetap keluar dalam waktu wajar dengan puncak yang tajam.
-4. **Detektor.** Detektor ionisasi nyala (FID) membakar zat organik dalam nyala hidrogen dan mengukur ion yang terbentuk; peka (sekitar nanogram), linear dalam rentang sangat lebar, tetapi tidak melihat air, CO₂, atau gas tetap. Detektor konduktivitas termal (TCD) melihat semua zat, tetapi kurang peka. Detektor penangkap elektron (ECD) sangat peka terhadap zat berhalogen seperti pestisida organoklorin. Spektrometer massa (KG-SM) memberi spektrum setiap puncak, sehingga sekaligus mengidentifikasi.
+3. **Oven.** Pada suhu tetap atau kondisi isotermal, zat yang sangat mudah menguap mungkin sudah keluar berdekatan sementara yang lain masih lama tertahan. Dalam **pemrograman suhu**, suhu awal dipilih cukup rendah untuk memisahkan kelompok pertama. Suhu lalu dinaikkan bertahap, misalnya dari 50 ke 280 °C dengan laju 10 °C/menit bila kolom dan analit mengizinkan. Komponen yang semula tertahan kuat pun lebih banyak berada dalam gas dan lebih cepat mencapai detektor.
+4. **Detektor.** Detektor ionisasi nyala (FID) mengukur arus ion yang timbul ketika banyak senyawa organik masuk ke nyala hidrogen–udara. Responsnya mencakup rentang massa yang lebar, tetapi sangat kecil untuk air dan CO₂. Detektor konduktivitas termal (TCD) memanfaatkan perbedaan daya hantar panas antara aliran yang mengandung analit dan gas pembawa murni. Cakupannya luas selama perbedaan itu terukur. Detektor tangkap elektron (ECD) sangat peka terhadap sejumlah senyawa berhalogen. Bila diperlukan petunjuk struktur, spektrometer massa pada KG-SM merekam ion menurut perbandingan massa terhadap muatan. Pola ion dapat dibandingkan dengan baku dan pustaka spektrum.
 
-Batas utama KG: zat harus dapat **menguap tanpa terurai** pada suhu kolom. Gula, asam amino, protein, garam, dan banyak obat tidak memenuhinya. Sebagian dapat diubah menjadi turunan yang atsiri (**derivatisasi**, misalnya gugus –OH diubah menjadi eter trimetilsilil), tetapi untuk zat seperti itu KCKT biasanya lebih tepat.
+Untuk semua pilihan itu berlaku satu syarat. Analit harus dapat **menguap dan melewati kolom tanpa terurai**. Banyak gula, asam amino, protein dan garam sulit dianalisis langsung dengan KG. Untuk beberapa molekul kecil kita dapat membuat turunan yang lebih atsiri, proses yang disebut **derivatisasi**. Sebagai contoh, pereaksi silil seperti BSTFA dapat mengganti hidrogen aktif pada gugus –OH dengan gugus trimetilsilil. Berkurangnya kemampuan membentuk ikatan hidrogen sering memudahkan penguapan. Sebelum menentukan kadar, kita perlu memastikan reaksi berlangsung cukup lengkap dan turunannya stabil.
 
 ![Gambar 18.6 Aliran dalam kromatografi gas dengan detektor ionisasi nyala. Sampel masuk melalui injektor. Komponen dipisahkan di kolom dan menghasilkan sinyal saat keluar menuju detektor. Garis putus-putus membawa informasi.](fig/kg.png)
 
-Waktu retensi bergantung pada kolom, aliran, dan program suhu, sehingga sulit dibandingkan antarlaboratorium. Kovats mengusulkan **indeks retensi** yang membandingkan zat dengan deret alkana normal: alkana C*n* diberi indeks 100*n* (oktana 800, nonana 900), dan zat X yang keluar di antara alkana C*n* dan C*n*+1 pada pemisahan isotermal diberi indeks:
+Misalkan sebuah komponen minyak atsiri keluar pada 6,40 menit. Laboratorium lain mungkin memperoleh waktu berbeda hanya karena laju alirnya sedikit berbeda. Sebagai pembanding, kita dapat mengikutkan sederet alkana rantai lurus. Pada skala **indeks retensi Kováts**, alkana dengan *n* atom karbon diberi indeks 100*n*. Jadi oktana dan nonana menandai 800 dan 900.
+
+Pada suhu tetap, logaritma waktu retensi terkoreksi alkana yang berurutan sering hampir linear terhadap jumlah atom karbon. Untuk menempatkan X di antara dua alkana yang mengapitnya, ukur berapa bagian selang logaritmik yang telah ditempuh X dari alkana pertama. Gunakan *t*′R = *t*R − *t*M dalam satuan yang sama untuk ketiganya.
 
 $$I = 100\left[n + \frac{\log t'_\text{R,X} - \log t'_{\text{R},n}}{\log t'_{\text{R},n+1} - \log t'_{\text{R},n}}\right] \qquad \text{(18.14)}$$
 
-dengan *t*′R waktu retensi terkoreksi. Indeks ini jauh lebih tetap antarlaboratorium daripada waktu retensi, dan pustaka indeks retensi minyak atsiri, misalnya, dipakai bersama spektrum massa untuk mengidentifikasi komponen.
+Bila semua waktu terkoreksi dikalikan faktor yang sama, penambahan logaritma faktor itu saling menghapus dalam setiap selisih. Itulah keuntungan memakai pembanding internal pada skala waktu. Untuk KG dengan program suhu, lazim dipakai **indeks retensi linear** van den Dool–Kratz. Dalam bentuknya yang umum, gunakan selisih waktu retensi langsung tanpa logaritma. Pengurangan *t*M yang sama akan saling menghapus dalam selisih ini. Saat membandingkan dengan pustaka, cocokkan jenis indeks, fase diam dan kondisi suhu.
 
 ::: {.contoh}
 **Contoh 18.17 · Indeks retensi sebuah komponen minyak atsiri**
 
 Pada KG isotermal dengan kolom polidimetilsiloksan, *t*M = 0,80 menit. Oktana keluar pada 5,00 menit, nonana pada 8,60 menit, dan komponen X pada 6,40 menit. Hitung indeks retensi X.
 
+**Rencana.** Tempatkan X pada selang 800–900. Kurangi dahulu ketiga waktu dengan 0,80 menit, baru ambil logaritma.
+
 **Perkiraan.** X keluar di antara oktana dan nonana, agak lebih dekat ke oktana dalam skala logaritma: sekitar 840–850.
 
-**Penyelesaian.** *t*′R: oktana 4,20; X 5,60; nonana 7,80 menit. Dengan persamaan (18.14): *I* = 100 × [8 + (log 5,60 − log 4,20)/(log 7,80 − log 4,20)] = 100 × [8 + 0,1249/0,2688] = **846**.
+**Penyelesaian.** Waktu terkoreksi oktana, X dan nonana berturut-turut 4,20, 5,60 dan 7,80 menit. Dengan menulis selisih logaritma sebagai logaritma hasil bagi, bagian selang yang ditempuh X ialah log(5,60/4,20)/log(7,80/4,20) = 0,46472. Maka *I* = 800 + 100 × 0,46472 ≈ **846** jika dibulatkan dari nilai sebelum pembulatan.
 
-**Memahami hasil.** Skala logaritma dipakai karena pada KG isotermal log *t*′R alkana naik hampir linear dengan jumlah atom karbon: setiap gugus CH₂ tambahan mengalikan *t*′R dengan faktor yang hampir tetap (di sini 7,80/4,20 = 1,86). Bila pustaka menyebut suatu zat memiliki *I* ≈ 846 pada fase diam yang sama, X adalah kandidat kuat, tetapi tetap perlu dikonfirmasi dengan spektrum massa: banyak zat memiliki indeks yang hampir sama.
+**Memahami hasil.** Pada skala ini X sedikit lebih dekat ke oktana. Nilai 846 menyatakan posisi elusi, sehingga tidak memberi tahu berapa atom karbon yang sebenarnya ada dalam X. Jika dua calon senyawa dalam pustaka memiliki indeks yang berdekatan, spektrum massa atau kolom dengan selektivitas lain dapat membantu membedakannya.
 :::
 
-Dua angka menjelaskan mengapa KG sangat peka dan sekaligus mudah kelebihan beban. Kolom kapiler 0,25 mm dengan lapisan fase diam 0,25 µm hanya memuat beberapa miligram fase diam, sehingga kapasitas sampelnya puluhan nanogram per komponen; lebih dari itu, isoterm menjadi taklinear dan puncak berbentuk segitiga (subbab 18.8). Di sisi lain, FID dapat melihat sekitar satu nanogram karbon atau kurang. Mode *split* dan *splitless* adalah cara menempatkan jumlah zat di antara kedua batas itu.
+Posisi puncak baru berguna bila puncaknya cukup jelas untuk diukur. Pada minyak atsiri, puncak komponen utama dapat terlalu besar sementara komponen renik hampir tak terlihat. Kedua keadaan itu dapat terjadi dari satu suntikan. Untuk memahaminya, ikuti neraca massa di injektor. Jika perbandingan aliran ke pembuangan terhadap aliran ke kolom ialah *r* : 1 dan uap terbagi merata tanpa kehilangan lain, fraksi yang masuk kolom ialah 1/(*r* + 1).
 
 ::: {.contoh}
 **Contoh 18.18 · Berapa yang sebenarnya masuk kolom?**
 
 Sebanyak 1,0 µL larutan minyak atsiri yang mengandung komponen utama 1000 µg/mL disuntikkan dengan perbandingan *split* 50 : 1 (50 bagian dibuang, 1 bagian masuk kolom). (a) Berapa nanogram komponen itu masuk kolom? (b) Bila analisis yang sama dipakai untuk pestisida 0,05 µg/mL, berapa yang masuk kolom, dan apa yang sebaiknya diubah?
 
-**Perkiraan.** 1 µL × 1000 µg/mL = 1 µg = 1000 ng; dibagi sekitar 50: sekitar 20 ng.
+**Rencana.** Kalikan konsentrasi dengan volume yang disuntikkan dalam mL. Baru sesudah mendapatkan massa total, bagi dengan jumlah bagian aliran.
 
-**Penyelesaian.** (a) Zat yang disuntikkan = 1,0 × 10⁻³ mL × 1000 µg/mL = 1,0 µg. Bagian yang masuk = 1/(50 + 1), sehingga **20 ng** masuk kolom. (b) Dengan cara yang sama: 1,0 × 10⁻³ × 0,05/51 µg = 1,0 × 10⁻⁶ µg = **0,001 ng** (1 pg), di bawah batas deteksi FID. Gunakan mode *splitless* (hampir semuanya masuk, sekitar 50 pg), pekatkan ekstrak lebih dulu (Bab 16), dan pakai detektor yang selektif dan peka untuk pestisida, misalnya ECD atau SM.
+**Perkiraan.** Satu mikroliter larutan mengandung 1 µg komponen utama, setara dengan 1000 ng. Pada perbandingan *split* 50 banding 1, hanya satu dari 51 bagian yang masuk ke kolom. Jadi, massa yang benar-benar mencapai kolom sekitar 20 ng.
 
-**Memahami hasil.** Perbandingan *split* bukan sekadar pengaturan alat, melainkan faktor pengenceran yang harus masuk ke perhitungan batas deteksi. Mode *split* melindungi kolom dari sampel pekat dan memberi puncak yang sangat tajam karena uap masuk kolom dalam waktu singkat; mode *splitless* memasukkan hampir semuanya, tetapi uap masuk pelan-pelan selama puluhan detik, sehingga zat harus "dikumpulkan" lagi di ujung kolom yang dingin sebelum pemrograman suhu dimulai.
+**Penyelesaian.** (a) Volume 1,0 µL setara dengan 0,0010 mL. Massa yang masuk ke injektor 1000 × 0,0010 = 1,0 µg = 1000 ng. Bagian kolom menerima 1000/51 = **19,6 ng**.
+
+(b) Pada kadar 0,05 µg/mL, seluruh suntikan mengandung 0,05 × 0,0010 = 0,000050 µg = 50 pg. Yang masuk kolom hanya 50/51 ≈ **0,98 pg**.
+
+**Memahami hasil.** Untuk memutuskan apakah 0,98 pg cukup, bandingkan sinyal baku pada massa itu dengan derau dan gangguan matriks. Bila sinyal terlalu kecil, coba perbandingan *split* lebih rendah atau injeksi *splitless*, lalu periksa perolehan kembali. Uap yang sukar berpindah, adsorpsi dan perbedaan volatilitas dapat membuat bagian yang mencapai kolom berbeda dari hitungan ideal.
 :::
 
-Ketergantungan retensi pada suhu di KG mengikuti persamaan (18.4) dari subbab 18.3, dengan Δ*H*° yang besar. Karena itu, dalam pemisahan isotermal, zat yang titik didihnya berbeda 50 °C dapat memiliki *k* yang berbeda puluhan kali: yang satu keluar terlalu cepat tanpa terpisah, yang lain keluar terlalu lambat sebagai puncak lebar dan rendah. Pemrograman suhu memecahkan masalah ini dengan "melepas" setiap zat ketika suhunya cukup tinggi. Pada saat dilepas, setiap zat bergerak dengan *k* yang efektif hampir sama, sehingga lebar puncaknya pun hampir sama di sepanjang kromatogram. Untuk derivatisasi, pereaksi silil seperti BSTFA mengganti H aktif pada –OH, –COOH, dan –NH dengan gugus trimetilsilil; ikatan hidrogen hilang, titik didih efektif turun, dan zat yang tadinya terurai di injektor menjadi atsiri dan stabil.
+Kita dapat memperbaiki tinggi puncak pula dengan mempersempit sebaran waktu kedatangan. Pada suhu rendah, komponen yang sangat tertahan hanya maju sedikit dari awal kolom. Sewaktu oven makin panas, *k* biasanya turun tajam seperti yang dapat kita perkirakan dari hubungan van ’t Hoff. Bagian belakang pita yang melintasi suatu tempat sedikit lebih lambat kini menjumpai suhu yang lebih tinggi. Selisih waktu lewat dapat mengecil sehingga puncak akhir lebih sempit daripada pada suhu rendah yang dipertahankan terus. Besarnya efek itu berbeda antarzat.
 
 ::: {.kuis}
 **Kuis cepat 18.9**
@@ -55,54 +65,66 @@ Ketergantungan retensi pada suhu di KG mengikuti persamaan (18.4) dari subbab 18
 
 ## 18.10 Perkenalan kromatografi cair kinerja tinggi
 
-**Kromatografi cair kinerja tinggi** (KCKT, *high-performance liquid chromatography*, HPLC) memakai butiran fase diam yang sangat kecil (1,7–5 µm). Butiran kecil memperkecil suku *A* dan *C* dalam persamaan van Deemter, tetapi menuntut tekanan tinggi untuk mendorong fase gerak: 100–400 bar untuk butiran 3–5 µm, dan lebih dari 1000 bar untuk butiran di bawah 2 µm (sering disebut UHPLC).
+Untuk menganalisis zat yang sulit diuapkan, kita dapat mempertahankan sampel dalam larutan selama pemisahan. Pada **kromatografi cair kinerja tinggi** (KCKT, HPLC), cairan mengalir melalui kolom berisi butiran halus. Dari Contoh 18.10 kita tahu manfaat butiran kecil bagi efisiensi dan akibatnya bagi tekanan. Kolom berbutir 3–5 µm dapat memerlukan tekanan ratusan bar. Pada sistem berkinerja ultratinggi (UHPLC) dengan butiran di bawah 2 µm, tekanan dapat mencapai lebih dari 1000 bar, bergantung pada panjang kolom, aliran, viskositas dan kemasan.
 
 ![Gambar 18.7 Kromatografi cair dengan detektor ultraviolet. Pompa menggerakkan pelarut. Sampel masuk sesudah pompa. Eluat melewati sel detektor dan menuju limbah. Pencatat menerima sinyal listrik.](fig/kckt.png)
 
-Susunan dasar KCKT: **pompa** yang memberi aliran tetap (biasanya 0,2–2 mL/menit), **injektor** dengan lingkar sampel (5–20 µL), **kolom** baja tahan karat (misalnya 150 mm × 4,6 mm berisi C18 5 µm), dan **detektor**: UV–tampak (paling umum, untuk zat yang menyerap cahaya), fluoresensi (sangat peka dan selektif), indeks bias (untuk gula, tidak peka), atau spektrometer massa.
+Ikuti pelarut dari reservoir pada Gambar 18.7. Pompa mempertahankan aliran, misalnya 1,0 mL/menit. Ketika katup injektor diputar, aliran menyapu isi lingkar sampel (*loop*), misalnya 10 µL, ke kolom. Di dalam kolom C18 sepanjang 150 mm, komponen sampel mulai saling mendahului. Sesampainya di sel detektor UV, zat yang menyerap pada panjang gelombang yang dipilih memberi puncak serapan.
 
-Sebagian besar pemisahan memakai **fase terbalik**: fase diam C18 atau C8, fase gerak air dicampur metanol atau asetonitril. Air adalah pelarut "lemah" (zat organik ingin keluar darinya dan menempel pada C18), dan pelarut organik adalah pelarut "kuat". Untuk banyak molekul kecil, log *k* turun hampir linear dengan fraksi volume pelarut organik φ:
+Jika analit berfluoresensi, detektor fluoresensi dapat membantu membedakannya dari banyak pengganggu. Untuk gula yang sukar diamati dengan UV, perubahan indeks bias dapat diukur asalkan komposisi pelarut dan suhu dijaga tetap. Bila komposisi pelarut berubah selama analisis, perubahan indeks bias pelarut sendiri dapat jauh melampaui sinyal gula. Untuk memperoleh informasi tentang ion analit, KCKT juga dapat dihubungkan dengan spektrometer massa menggunakan fase gerak yang sesuai.
 
-log *k* ≈ log *k*w − *S*φ,
+Pada kolom C18 dengan fase gerak air–asetonitril, penambahan asetonitril umumnya membuat zat organik netral lebih mudah terbawa fase gerak. Untuk merencanakan perubahannya, nyatakan komposisi sebagai **fraksi volume** pelarut organik φ. Campuran yang dibuat dari 40 bagian volume asetonitril dan 60 bagian air memiliki φ nominal 0,40. Dalam rentang terbatas, grafik log *k* terhadap φ sering mendekati garis lurus dengan kemiringan −*S*.
 
-dengan *S* sekitar 3–5. Aturan praktis yang dihasilkannya: **menaikkan pelarut organik 10 % menurunkan *k* sekitar 2–3 kali**. Pada elusi **isokratik**, komposisi fase gerak tetap; pada elusi **bergradien**, persen pelarut organik dinaikkan selama analisis, sehingga campuran dengan rentang polaritas lebar dapat dipisahkan dalam satu kali suntik, seperti pemrograman suhu pada KG.
+$$\log k \approx \log k_\mathrm{w}-S\varphi$$
+
+Intersep log *k*w adalah nilai model pada φ = 0. Nilai itu sering berasal dari ekstrapolasi. Jika *S* = 4, perubahan dari 40 % ke 50 % berarti tambahan **10 poin persentase**, atau Δφ = 0,10. Akibatnya log *k* turun 0,40 dan *k* mengecil dengan faktor $10^{0{,}4}$ ≈ 2,51. Untuk *S* antara 3 dan 5, faktornya sekitar 2 sampai 3,2. Berbeda dari model KLT pada (18.13), di sini kita memakai fraksi volume secara langsung.
 
 ::: {.contoh}
 **Contoh 18.19 · Mengatur kekuatan fase gerak**
 
 Suatu obat memiliki *k* = 12 dengan asetonitril–air 40 : 60. Analis menginginkan *k* sekitar 3 agar analisis lebih cepat. Dengan *S* = 4, berapa persen asetonitril yang diperlukan? Berapa *k* pada 50 % asetonitril?
 
-**Perkiraan.** *k* harus turun 4 kali, sedangkan setiap 10 % menurunkan *k* sekitar 2,5 kali: diperlukan sekitar 15 % tambahan.
+**Rencana.** Kurangkan hubungan log *k* untuk komposisi awal dan akhir agar intersep yang belum diketahui hilang. Kita memperoleh log(*k*awal/*k*akhir) = *S*Δφ.
 
-**Penyelesaian.** Δφ = log (12/3)/*S* = 0,602/4 = 0,15, sehingga asetonitril **55 %**. Pada 50 %: *k* = 12 × 10⁻⁴ˣ⁰·¹⁰ = **4,8**.
+**Perkiraan.** Kita memerlukan penurunan empat kali. Tambahan 10 poin persentase hanya memberi penurunan 2,51 kali, sedangkan 20 poin memberi 6,31 kali. Sasaran kita berada di antara 50 % dan 60 % asetonitril.
 
-**Memahami hasil.** Mengubah persen pelarut organik adalah cara cepat mengatur *k* ke daerah 2–10. Tetapi perhatikan: obat dan pengotornya biasanya memiliki *S* yang sedikit berbeda, sehingga mengubah φ juga mengubah α, kadang memperbaiki dan kadang merusak pemisahan. Setelah *k* diatur, resolusi selalu harus diperiksa lagi.
+**Penyelesaian.** Δφ = log(12/3)/4 = 0,1505. Maka φ akhir = 0,4000 + 0,1505 = 0,5505, atau sekitar **55 % asetonitril**. Pada 50 %, log *k* = log 12 − 4(0,50 − 0,40) = 0,6792 dan *k* ≈ **4,78**.
+
+**Memahami hasil.** Bila *t*M = 1,0 menit, perubahan dari *k* = 12 ke 3 memajukan puncak dari menit ke-13 ke menit ke-4. Waktu retensi tidak menjadi seperempat karena masih ada satu menit yang diperlukan untuk melintasi kolom. Periksa juga puncak di depannya. Bila puncak itu ikut mendekati penanda, kita mungkin perlu mempertahankan pelarut awal yang lemah sampai puncak awal terpisah, lalu menaikkan kadar organik. Perubahan komposisi selama analisis ini disebut **elusi bergradien**.
 :::
 
-Pengatur kedua yang hampir sekuat komposisi pelarut adalah **pH**, untuk analit yang dapat terion. Bentuk netral HA tertahan C18 jauh lebih kuat daripada A⁻, dan kedua bentuk saling bertukar sangat cepat dibandingkan waktu kromatografi, sehingga zat keluar sebagai satu puncak dengan faktor retensi rata-rata berbobot:
+Kadang yang hendak kita geser hanya satu puncak, misalnya puncak asam benzoat yang berdekatan dengan fenol. Dalam selang pH tempat fenol masih netral, asam benzoat dapat berubah dari HA menjadi A⁻. Pada C18 bentuk ion biasanya lebih mudah terbawa fase gerak. Jika pertukaran proton jauh lebih cepat daripada pemisahan, molekul berganti bentuk berkali-kali selama perjalanan. Kita melihat satu pita yang posisinya bergantung pada pH.
+
+Misalkan dari seluruh analit di fase gerak, bagian yang berupa HA adalah $\alpha_{\mathrm{HA}}$ dan sisanya 1 − $\alpha_{\mathrm{HA}}$. Faktor retensi masing-masing bentuk, *k*HA dan *k*A, menyatakan jumlah di fase diam per satuan jumlah bentuk itu di fase gerak. Kalikan tiap faktor dengan bagiannya di fase gerak dan jumlahkan. Hasilnya ialah jumlah total di fase diam dibagi jumlah total di fase gerak.
 
 $$k = k_\text{HA}\,\alpha_\text{HA} + k_\text{A}\,(1 - \alpha_\text{HA}) \qquad \text{(18.15)}$$
 
-dengan α_HA fraksi bentuk asam (subbab 5.6), ungkapan yang sama dengan perbandingan distribusi ekstraksi asam lemah di subbab 16.4.
+Dari kesetimbangan asam dalam fase gerak, $\alpha_{\mathrm{HA}}$ = [HA]/([HA] + [A⁻]) = 1/(1 + $10^{\mathrm{pH}-\mathrm{p}K_\mathrm{a}}$). Di sini pH dan p*K*a bersyarat harus merujuk pada campuran pelarut dan skala yang sama. Menambahkan metanol dapat mengubah keduanya. Dalam contoh berikut, komposisi pelarut, suhu dan kekuatan ion kita anggap tetap.
 
 ::: {.contoh}
 **Contoh 18.20 · Asam benzoat dan pH fase gerak**
 
-Pada kolom C18 dengan metanol–air tertentu, asam benzoat (p*K*a 4,20) memiliki *k*HA = 8,0 dan *k*A = 0,30. Hitung *k* pada pH 2,5; 3,2; 4,2; 5,2; dan 6,5. Pada pH berapa metode paling tahan (robust) terhadap kesalahan kecil pembuatan penyangga?
+Pada suatu campuran metanol–air dan kolom C18, gunakan data ilustratif asam benzoat dengan p*K*a bersyarat 4,20, *k*HA = 8,0 dan *k*A = 0,30. Hitung *k* pada pH 2,5, 3,2, 4,2, 5,2 dan 6,5. Di titik mana perubahan kecil pH paling sedikit mengubah nilai *k* secara mutlak? Bagaimana jika yang dibandingkan adalah perubahan relatif dan kita masih memerlukan retensi yang cukup?
 
-**Perkiraan.** Dua satuan pH di bawah p*K*a, hampir semua HA: *k* ≈ 8. Pada p*K*a, rata-rata: sekitar 4. Dua satuan di atas, hampir semua A⁻: *k* ≈ 0,3.
+**Rencana.** Tulis (18.15) sebagai *k* = 0,30 + 7,70$\alpha_{\mathrm{HA}}$. Dengan begitu, satu perhitungan fraksi pada setiap pH langsung memberi nilai retensinya.
 
-**Penyelesaian.** Dengan persamaan (18.15):
+**Perkiraan.** Di bawah p*K*a, HA lebih banyak sehingga *k* mendekati 8 saat pH makin rendah. Pada pH yang sama dengan p*K*a, kedua bentuk memberi bobot sama. Jauh di atasnya, retensi mendekati 0,30.
+
+**Penyelesaian.** Pada pH 3,2, nisbah [A⁻]/[HA] = $10^{3{,}2-4{,}2}$ = 0,10. Jadi $\alpha_{\mathrm{HA}}$ = 1/1,10 = 0,909 dan *k* = 0,30 + 7,70 × 0,909 ≈ 7,30. Dengan cara yang sama kita memperoleh hasil berikut.
 
 | pH | 2,5 | 3,2 | 4,2 | 5,2 | 6,5 |
 |---|---|---|---|---|---|
-| α_HA | 0,980 | 0,909 | 0,500 | 0,091 | 0,005 |
+| $\alpha_{\mathrm{HA}}$ | 0,980 | 0,909 | 0,500 | 0,091 | 0,005 |
 | *k* | 7,85 | 7,30 | 4,15 | 1,00 | 0,34 |
 
-**Memahami hasil.** Retensi berubah dua puluh kali lipat dalam empat satuan pH. Di sekitar p*K*a, pergeseran pH 0,1 saja (kesalahan biasa saat membuat penyangga atau karena suhu) mengubah *k* sekitar 10 %, cukup untuk membuat puncak bergeser dan bertumpuk dengan tetangganya. Metode yang tahan bekerja sekurang-kurangnya 1,5–2 satuan pH dari p*K*a semua analit, misalnya pH 2,5 untuk asam karboksilat. Sebaliknya, ketika dua asam dengan p*K*a berbeda sulit dipisahkan, pH di antara kedua p*K*a dapat dipakai secara sengaja untuk mengubah α, dengan penyangga yang kapasitasnya cukup. Perhatikan juga batas kolom: silika biasa larut di atas pH sekitar 8, dan fase terikatnya terhidrolisis di bawah pH sekitar 2.
+**Memahami hasil.** Pada pH 4,2 kedua bentuk sama banyak di fase gerak. Nilai *k* tepat di tengah, (8,0 + 0,30)/2 = 4,15. Di sekitar titik inilah perubahan pH paling mudah menggeser puncak. Makin jauh kita bergerak ke salah satu ujung tabel, makin kecil pengaruhnya terhadap fraksi HA.
+
+Untuk membandingkan kedua ujung secara adil, naikkan masing-masing pH sebesar 0,01 dalam rumus. Di dekat 2,5 nilai *k* turun sekitar 0,0034, sedangkan di dekat 6,5 penurunannya hanya sekitar 0,00087. Jadi **pH 6,5** memberi perubahan mutlak terkecil. Dibandingkan dengan nilai *k* semula, penurunan itu sekitar 0,044 % dan 0,26 %. Dengan ukuran relatif, **pH 2,5** lebih menguntungkan dan puncaknya masih cukup jauh dari penanda. Pilihan akhir tetap bergantung pada pemisahan dari tetangga, kemampuan penyangga dan batas pH kolom.
 :::
 
-Pada elusi bergradien, satu hal praktis sering terlupa: campuran pelarut dibuat di pencampur pompa, lalu harus menempuh pipa sampai ke kolom. Volume ini, **volume tunda** (*dwell volume*), berbeda antaralat, sehingga metode bergradien yang dipindahkan ke alat lain dapat memberi waktu retensi dan bahkan urutan yang berbeda. Metode yang baik menyebut volume tunda alat asalnya.
+Komposisi dan pH yang dipilih juga harus benar-benar sampai ke kolom pada waktu yang kita maksud. Pada elusi bergradien, cairan dari titik pencampuran masih harus melewati sejumlah ruang sebelum sampai ke kepala kolom. Volume ruang ini disebut **volume tunda** (*dwell volume*). Bila volumenya 0,80 mL pada aliran 0,40 mL/menit, perubahan komposisi baru mencapai kolom kira-kira 0,80/0,40 = 2,0 menit kemudian.
+
+Pada alat kedua dengan volume tunda 0,20 mL, jedanya hanya 0,50 menit. Dengan program yang sama, sampel di alat kedua mengalami pelarut yang lebih kuat 1,50 menit lebih awal. Saat memindahkan metode, catat volume tunda dan waktu penyuntikan relatif terhadap awal gradien. Bedakan penundaan ini dari *t*M yang tadi kita ukur untuk perjalanan di dalam kolom.
 
 ::: {.kuis}
 **Kuis cepat 18.10**
@@ -112,50 +134,62 @@ Pada elusi bergradien, satu hal praktis sering terlupa: campuran pelarut dibuat 
 
 ## 18.11 Elektroforesis
 
-**Elektroforesis** memisahkan ion menurut kecepatan geraknya dalam medan listrik. Ion dengan muatan *q* dalam medan *E* mencapai kecepatan tetap ketika gaya listrik diimbangi gaya gesek fluida: *v* = μ*E*, dengan **mobilitas elektroforetik** μ yang kira-kira sebanding dengan *q*/*r* (muatan dibagi jari-jari terhidrasi). Elektroforesis bukan kromatografi dalam arti ketat (tidak ada fase diam yang menahan), tetapi bahasa dan alat ukurnya sama: waktu migrasi, lebar puncak, jumlah pelat, dan resolusi.
+Pada Contoh 18.20, muatan mengubah lama zat berada di fase diam. Ada cara lain untuk memanfaatkan muatan itu secara langsung. Letakkan dua elektrode di ujung larutan penyangga dan berikan beda potensial. Terhadap cairan di sekitarnya, kation bergerak ke katode dan anion ke anode. Pemisahan akibat perbedaan gerak dalam medan listrik ini disebut **elektroforesis**. Pada elektroforesis zona dalam larutan bebas, kita dapat memisahkan ion tanpa fase diam kromatografi.
 
-**Elektroforesis gel** memakai lempeng gel poliakrilamida atau agarosa. Pada SDS-PAGE, protein dibungkus deterjen bermuatan negatif sehingga muatan per massanya hampir sama, dan gel menghambat molekul besar lebih kuat: protein terpisah menurut massa molar. DNA terpisah menurut panjangnya dengan cara yang sama.
+Kecepatan ion relatif terhadap cairan adalah *v* = μep*E*. Di sini *E* adalah kuat medan dalam V/cm dan μep adalah mobilitas elektroforetik dalam cm² V⁻¹ s⁻¹. Muatan yang lebih besar memperbesar gaya listrik, sedangkan ukuran, bentuk dan selubung pelarut memengaruhi hambatan geraknya. Dua ion dengan muatan sama karena itu dapat memiliki mobilitas berbeda.
 
-**Elektroforesis kapiler** (EK) memakai kapiler silika lebur berdiameter 25–75 µm dan panjang 30–100 cm, diisi penyangga, dengan beda potensial 10–30 kV. Dinding silika bermuatan negatif menarik kation dari penyangga, dan lapisan kation ini terseret ke katode membawa seluruh cairan: **aliran elektroosmotik**. Aliran ini berbentuk sumbat datar, bukan parabola, sehingga hampir tidak melebarkan pita. Kation, zat netral, dan anion semuanya terbawa ke detektor di dekat katode, dengan kecepatan berbeda. Waktu migrasi ke detektor:
+Dalam **elektroforesis gel**, jaringan pori agarosa atau poliakrilamida menambah hambatan, terutama bagi molekul besar. Pada SDS-PAGE, detergen natrium dodesil sulfat membantu membuka lipatan protein dan memberi muatan negatif yang kira-kira sebanding dengan massa rantai. Karena nisbah muatan terhadap massa menjadi serupa, perbedaan kemampuan melewati pori gel lebih menonjol. Kita dapat menaksir massa molar dengan membandingkan letak pita dengan protein baku. Untuk fragmen DNA linear dengan bentuk serupa, gel agarosa dapat memisahkannya menurut panjang fragmen.
+
+Dalam **elektroforesis kapiler** (EK), larutan penyangga mengisi kapiler silika lebur, misalnya berdiameter dalam 50 µm dan panjang 60 cm. Pada pH yang membuat gugus silanol di dinding banyak terdeprotonasi, permukaannya bermuatan negatif. Larutan di dekatnya mengandung kelebihan kation. Dalam medan listrik, kation yang dapat bergerak di lapisan ini menuju katode sambil menyeret pelarut. Gerak cairan ini disebut **aliran elektroosmotik**.
+
+Ambil arah ke detektor dekat katode sebagai arah positif. Molekul netral yang tidak berinteraksi dengan dinding mengikuti aliran dengan mobilitas μeo. Kation bergerak lebih cepat karena μep positif. Untuk anion, μep negatif sehingga geraknya melawan aliran. Anion masih mencapai detektor bila μapp = μeo + μep positif. Bila kedua gerak tepat berimbang, pusat pita tetap di tempat.
+
+Jika panjang total kapiler *L*t dan beda potensial *V*, medan seragamnya *E* = *V*/*L*t. Untuk mencapai detektor, pita hanya perlu menempuh jarak *L*d dari titik suntik. Membagi jarak ini dengan kecepatan μapp*E* memberi waktu migrasi dalam sekon bila panjang dalam cm dan tegangan dalam volt.
 
 $$t = \frac{L_\text{d}\,L_\text{t}}{\mu_\text{app}\,V} \qquad \text{(18.16)}$$
 
-dengan *L*d panjang sampai detektor, *L*t panjang total kapiler, *V* beda potensial, dan μapp mobilitas tampak (elektroforetik ditambah elektroosmotik). Karena tidak ada butiran (tanpa suku *A*) dan tidak ada fase diam (tanpa suku *C*), satu-satunya sumber pelebaran adalah difusi longitudinal, dan jumlah pelatnya *N* = μapp*V**L*d/(2*D**L*t) bisa mencapai ratusan ribu.
+Kedua panjang itu muncul karena satu menentukan medan dan satu lagi menentukan jarak tempuh. Untuk menaksir batas efisiensi, bayangkan pita mula-mula sangat tipis dan hanya melebar oleh difusi longitudinal dengan koefisien *D*. Selama waktu *t*, varians posisinya 2*Dt*. Dari hubungan antara varians posisi dan jumlah pelat di subbab 18.5, kita peroleh *N* = *L*d²/(2*Dt*). Mengganti *t* dengan (18.16) menghasilkan *N* = μapp × *V* × *L*d/(2*D* × *L*t).
 
 ::: {.contoh}
 **Contoh 18.21 · Waktu migrasi dan jumlah pelat pada elektroforesis kapiler**
 
 Kapiler panjang total 60 cm, panjang ke detektor 50 cm, beda potensial 25 kV. Suatu ion kecil memiliki μapp = 4,0 × 10⁻⁴ cm² V⁻¹ s⁻¹ dan koefisien difusi 1,0 × 10⁻⁵ cm²/s. Hitung waktu migrasi dan jumlah pelat.
 
+**Rencana.** Ubah kilovolt ke volt. Hitung waktu tempuh memakai kedua panjang kapiler, lalu gunakan panjang sampai detektor untuk membandingkan jarak tempuh dengan sebaran posisi.
+
 **Perkiraan.** Medan 25 000/60 ≈ 420 V/cm; kecepatan 4 × 10⁻⁴ × 420 ≈ 0,17 cm/s; 50 cm memerlukan sekitar 300 s.
 
-**Penyelesaian.** Dengan persamaan (18.16): *t* = (50 × 60)/(4,0 × 10⁻⁴ × 25 000) = **300 s** (5,0 menit). *N* = (4,0 × 10⁻⁴ × 25 000 × 50)/(2 × 1,0 × 10⁻⁵ × 60) = **4,2 × 10⁵**.
+**Penyelesaian.** Dengan (18.16), *t* = (50 × 60)/(4,0 × 10⁻⁴ × 25 000) = **300 s** atau **5,0 menit**. Varians posisi yang timbul selama itu ialah 2 × 1,0 × 10⁻⁵ × 300 = 0,0060 cm². Maka *N* = (50 cm)²/0,0060 cm² ≈ **4,2 × 10⁵**.
 
-**Memahami hasil.** Empat ratus ribu pelat dalam lima menit, sekitar tiga puluh kali kolom KCKT di Contoh 18.7. Rumus *N* menunjukkan resep yang mengejutkan: naikkan tegangan. Tegangan lebih tinggi mempersingkat waktu, sehingga difusi punya lebih sedikit waktu untuk menyebarkan pita. Batasnya adalah panas Joule dari arus listrik, yang menimbulkan gradien suhu di kapiler; itulah sebabnya kapiler dibuat sangat sempit.
+**Memahami hasil.** Akar dari 0,0060 cm² hanya 0,077 cm, kurang dari satu milimeter setelah perjalanan setengah meter. Itulah asal angka pelat yang besar. Sumbat sampel yang sejak awal panjang, pemanasan oleh arus, interaksi dengan dinding dan lebar jendela detektor dapat membuat nilai terukur jauh lebih rendah.
 :::
 
-Pada elektroforesis kapiler, waktu migrasi yang terukur adalah gabungan dua gerak. Untuk memisahkan keduanya, ditambahkan **penanda netral** (misalnya metanol atau mesitil oksida): zat netral tidak bergerak secara elektroforetik, sehingga waktunya mengukur aliran elektroosmotik saja. Mobilitas elektroforetik setiap ion lalu diperoleh dengan mengurangkan mobilitas elektroosmotik dari mobilitas tampaknya.
+Waktu lima menit tadi belum memberi tahu kita seberapa cepat ion bergerak terhadap pelarut. Bahkan tanda muatannya belum dapat kita pastikan dari waktu itu saja. Untuk memisahkan kedua gerak, tambahkan penanda netral yang tidak terjerap. Waktunya memberi mobilitas cairan yang dapat kita kurangkan dari mobilitas tampak setiap ion.
 
 ::: {.contoh}
 **Contoh 18.22 · Memisahkan elektroforesis dari aliran elektroosmotik**
 
 Dengan kapiler dan tegangan Contoh 18.21 (*L*t 60 cm, *L*d 50 cm, 25 kV), penanda netral keluar pada 4,0 menit, suatu kation pada 3,0 menit, dan suatu anion pada 6,0 menit. Hitung mobilitas elektroosmotik dan mobilitas elektroforetik kedua ion.
 
+**Rencana.** Hitung ketiga mobilitas tampak dengan membalik (18.16). Gunakan waktu dalam sekon dan pertahankan tanda ketika mengurangkan mobilitas penanda.
+
 **Perkiraan.** Kation datang lebih dulu karena gerak elektroforetiknya searah aliran; anion bergerak melawan aliran, tetapi tetap terbawa karena aliran lebih kuat.
 
 **Penyelesaian.** Dari persamaan (18.16), μ = *L*d*L*t/(*tV*). Penanda netral: μeo = (50 × 60)/(240 × 25 000) = **5,0 × 10⁻⁴ cm² V⁻¹ s⁻¹**. Kation: μapp = 3000/(180 × 25 000) = 6,67 × 10⁻⁴, sehingga μep = **+1,67 × 10⁻⁴**. Anion: μapp = 3000/(360 × 25 000) = 3,33 × 10⁻⁴, sehingga μep = **−1,67 × 10⁻⁴** cm² V⁻¹ s⁻¹.
 
-**Memahami hasil.** Kedua ion memiliki mobilitas elektroforetik yang sama besar tetapi berlawanan tanda; keduanya terpisah dari penanda netral hanya karena tanda muatannya. Aliran elektroosmotik bergantung pada muatan dinding, sehingga sangat peka terhadap pH (silanol makin terion pada pH tinggi), kekuatan ion, dan sejarah kapiler; penanda netral di setiap suntikan memungkinkan koreksi. Zat netral satu sama lain tidak terpisah sama sekali dengan cara ini. Untuk itu ditambahkan surfaktan di atas konsentrasi misel kritisnya: zat netral berpartisi ke dalam misel bermuatan yang bergerak dengan kecepatan sendiri, sehingga muncul kembali fase "diam" semu. Teknik ini, **kromatografi elektrokinetik misel** (MEKC), menggabungkan partisi kromatografi dengan efisiensi elektroforesis.
+**Memahami hasil.** Kation tiba satu menit sebelum penanda, sedangkan anion tertinggal dua menit. Meskipun selisih waktunya berbeda, besar mobilitas elektroforetik keduanya sama. Penyebabnya terlihat pada (18.16). Mobilitas sebanding dengan kebalikan waktu, sehingga yang harus dikurangkan ialah mobilitas hasil perhitungan.
+
+Dua zat netral yang ikut aliran tanpa interaksi akan tiba bersama. Pada **kromatografi elektrokinetik misel** (MEKC), kita tambahkan surfaktan pada kadar yang cukup untuk membentuk misel. Misel bermuatan bergerak dengan kecepatan berbeda dari cairan dan berperan sebagai fase semu yang juga bergerak. Dua zat netral yang menghabiskan bagian waktu berbeda di dalam misel kini dapat dipisahkan.
 :::
 
 ::: {.otak}
-**Otak-atik · Mengapa sumbat datar tidak melebarkan pita?**
+**Otak-atik · Mengapa aliran elektroosmotik hampir rata?**
 
-Pada KCKT, fase gerak di dalam pipa mengalir dengan profil parabola: di tengah paling cepat, di dinding diam. Bila pita zat dialirkan melalui pipa kosong, bagian tengahnya maju lebih jauh daripada tepinya, dan pita melebar. Pada elektroforesis kapiler, aliran elektroosmotik hampir rata dari dinding ke dinding. Mengapa berbeda? Pikirkan di mana gaya pendorongnya bekerja.
+Bayangkan dua kapiler kosong yang sama-sama berisi cairan. Pada kapiler pertama kita memberi beda tekanan, seperti pada pipa penghubung KCKT. Pada kapiler kedua kita menimbulkan aliran elektroosmotik. Jika mula-mula ada garis tipis zat warna netral melintang di setiap kapiler, garis manakah yang lebih dahulu melengkung?
 
-Pada aliran tekanan, gaya bekerja pada seluruh cairan, sedangkan dinding menahan cairan di dekatnya; gesekan antarlapisan menghasilkan parabola. Pada aliran elektroosmotik, gaya hanya bekerja pada lapisan tipis kation di dekat dinding (tebal lapisan ganda listrik hanya beberapa nanometer); lapisan itu menyeret cairan di sebelahnya, dan karena tidak ada gaya lain di tengah kapiler, seluruh cairan bergerak dengan kecepatan yang sama seperti sumbat. Pendorongnya berada di dinding, bukan di ujung pipa.
+Pada aliran laminar yang digerakkan oleh tekanan, cairan di dinding praktis diam sementara bagian tengah bergerak paling cepat. Profil kecepatannya menyerupai parabola sehingga bagian tengah garis warna mendahului tepinya. Pada aliran elektroosmotik, gaya listrik bersih pada cairan terutama bekerja di lapisan sangat tipis dekat dinding yang mengandung kelebihan muatan. Lapisan ini menyeret cairan di sebelahnya sehingga sebagian besar penampang bergerak dengan kecepatan hampir sama.
 
-Inilah sebabnya suku *C* untuk transfer massa di fase gerak hampir hilang pada EK, dan efisiensinya hanya dibatasi difusi longitudinal. Pelajarannya lebih umum: cara mendorong fluida menentukan bentuk alirannya, dan bentuk aliran menentukan pelebaran pita. Gagasan yang sama dipakai dalam kromatografi elektrokapiler, yang mendorong fase gerak melewati kolom terkemas dengan aliran elektroosmotik, bukan pompa.
+Karena itu garis kedua lebih lama tampak lurus. Pita tetap melebar akibat difusi. Bila kedua ujung cairan berbeda tinggi sehingga timbul aliran tekanan tambahan, atau bila suhu dan muatan dinding tidak seragam, keuntungan profil yang hampir datar itu juga dapat berkurang.
 :::
 
 ::: {.kuis}
@@ -166,61 +200,71 @@ Inilah sebabnya suku *C* untuk transfer massa di fase gerak hampir hilang pada E
 
 ## 18.12 Analisis kualitatif dan kuantitatif dari kromatogram
 
-**Identifikasi.** Bukti kromatografi untuk identitas suatu zat, dari yang paling lemah ke yang paling kuat:
+**Menilai identitas.** Pada pelat, dua zat netral dapat menempuh jarak yang sama. Di dalam kapiler, dua ion dapat tiba pada waktu yang sama. Di kedua percobaan itu kita mengamati satu sifat pada kondisi tertentu. Untuk menilai apakah bercak atau puncak sampel berasal dari senyawa yang kita duga, pilih percobaan lanjutan yang memberi kesempatan bagi senyawa lain untuk memperlihatkan perbedaannya.
 
-1. waktu retensi (atau *R*f) sama dengan baku yang dijalankan pada kondisi yang sama;
-2. sampel yang ditambah baku (*spiking*) memberi satu puncak yang membesar, bukan puncak ganda atau bahu;
-3. waktu retensi sama pada **dua sistem yang mekanismenya berbeda** (misalnya fase terbalik dan fase normal, atau dua kolom KG yang polaritasnya berbeda);
-4. detektor yang memberi informasi struktur: spektrum UV dari detektor larik dioda, dan terutama spektrum massa.
+1. Jalankan **baku pembanding** pada kondisi yang sama. Gunakan pengulangan baku untuk mengetahui seberapa besar variasi posisi atau waktu yang lazim. Periksa blanko agar puncak dari pereaksi tidak disangka berasal dari sampel.
+2. **Tambahkan baku** ke sebagian sampel. Bila muncul dua puncak yang jelas, dugaan bahwa puncak semula hanya berasal dari zat baku perlu ditinjau kembali. Jika yang tampak hanya satu puncak yang membesar, pengganggu yang keluar bersama analit masih mungkin ada.
+3. Ubah **selektivitas**. Mengganti fase diam atau mengubah pH untuk membedakan asam dari senyawa netral lebih informatif daripada sekadar mengulang suntikan. Kecocokan yang bertahan pada dua sistem dengan dasar interaksi berbeda memberi dukungan lebih kuat.
+4. Periksa sifat lain sepanjang puncak. Detektor larik dioda dapat merekam spektrum UV di sisi depan, puncak dan sisi belakang. Bandingkan bentuk spektrum sesudah koreksi latar dan normalisasi intensitas. Perbedaan yang melampaui derau dapat menandakan komponen lain. Spektrum yang serupa pun dapat dimiliki beberapa senyawa. Untuk pemeriksaan lebih lanjut, cocokkan pola ion dan waktu retensi dengan baku menggunakan spektrometri massa yang sesuai.
 
-**Kuantisasi.** Luas puncak (atau tingginya, untuk puncak yang sempit dan simetris) sebanding dengan jumlah zat yang masuk detektor. Tiga cara memakainya:
+**Menentukan kadar.** Setelah yakin sinyal mana yang akan diukur, kita perlu menentukan berapa besar respons yang berasal dari analit. Tarik garis dasar yang mewakili sinyal latar selama puncak lewat, lalu jumlahkan respons di atasnya sepanjang waktu. Inilah **luas puncak**. Bila pita melebar tanpa kehilangan zat dan detektor bekerja linear pada aliran tetap, puncak dapat menjadi lebih rendah dengan luas yang hampir sama. Tinggi puncak juga dapat dipakai jika bentuk dan lebarnya cukup tetap.
 
-- **Baku eksternal**: kurva kalibrasi luas terhadap konsentrasi dari larutan baku yang disuntikkan terpisah. Sederhana, tetapi peka terhadap ketidaktelitian volume suntikan dan kehilangan selama penyiapan sampel.
-- **Baku internal** (Bab 4): sejumlah tertentu zat S yang mirip analit tetapi terpisah darinya ditambahkan ke setiap sampel dan baku. Yang dipakai adalah perbandingan luas *A*X/*A*S. Galat volume suntikan dan sebagian kehilangan penyiapan terbagi habis. Faktor respons relatif:
+Coba geser batas integrasi sedikit pada puncak kecil di sisi puncak besar. Luas yang diberikan kepada pengotor dapat berubah banyak. Karena itu, periksa garis dasar, blanko dan pemisahan sebelum memilih cara menghitung konsentrasi.
+
+- **Baku eksternal.** Ukur sederet larutan baku dan cocokkan luas *A* terhadap konsentrasi *c*, misalnya *A* = *mc* + *b*. Jika *A* = 2020, intersep 20 dan kemiringan 500 satuan luas per µg/mL, larutan yang disuntikkan mengandung (2020 − 20)/500 = 4,00 µg/mL. Bila 2,00 mL ekstrak telah diencerkan sampai 10,00 mL, kadar ekstrak asal 4,00 × 10,00/2,00 = 20,0 µg/mL. Pastikan respons sampel diapit oleh respons baku.
+- **Baku internal.** Tambahkan zat S dalam jumlah diketahui ke baku dan sampel (Bab 3). Pilih S yang tidak mengganggu analit X, mengalami perubahan serupa selama tahap yang ingin dikoreksi dan memberi puncak terpisah. Jika volume suntik sedikit lebih besar, kedua luas bertambah bersama sehingga nisbah luas lebih stabil. Untuk respons linear dengan intersep yang dapat diabaikan sesudah koreksi blanko, kita bandingkan luas per satuan konsentrasi X dengan luas per satuan konsentrasi S. Nisbahnya adalah faktor respons relatif *F*.
 
 $$F = \frac{A_\text{X}/[\text{X}]}{A_\text{S}/[\text{S}]} \qquad \text{(18.17)}$$
 
-  ditentukan dari campuran baku, lalu dipakai untuk sampel: [X] = (*A*X/*A*S)[S]/*F*.
-- **Normalisasi luas**: persen setiap komponen = luasnya dibagi jumlah semua luas. Hanya sah bila semua komponen keluar dan terdeteksi dengan respons yang sama, sesuatu yang jarang benar kecuali untuk deret homolog pada FID.
+Dengan definisi (18.17), *A*X/*A*S = *F* × [X]/[S]. Jadi untuk sampel, [X] = (*A*X/*A*S)[S]/*F*. Bila kalibrasi nisbah luas terhadap nisbah konsentrasi mempunyai intersep yang berarti, gunakan garis kalibrasi lengkap.
+- **Normalisasi luas.** Bagilah luas setiap puncak dengan jumlah seluruh luas terintegrasi. Hasilnya menyatakan fraksi respons. Untuk mengubahnya menjadi fraksi massa, perhitungkan respons per satuan massa dan periksa apakah semua komponen yang hendak dihitung sudah terwakili.
 
 ::: {.contoh}
 **Contoh 18.23 · Baku internal pada KG**
 
-Campuran baku berisi analit X 10,0 µg/mL dan baku internal S 8,0 µg/mL memberi luas puncak 4520 dan 3810. Ke dalam ekstrak sampel ditambahkan S sampai 8,0 µg/mL; luas puncak X dan S adalah 2980 dan 3950. Hitung [X] dalam ekstrak.
+Campuran baku berisi analit X 10,0 µg/mL dan baku internal S 8,0 µg/mL memberi luas puncak 4520 dan 3810. Ke dalam ekstrak sampel ditambahkan S sampai 8,0 µg/mL. Luas puncak X dan S kini 2980 dan 3950. Hitung [X] dalam larutan akhir dengan menganggap nisbah luas sebanding dengan nisbah konsentrasi.
+
+**Rencana.** Tentukan *F* dari campuran yang kedua konsentrasinya diketahui. Gunakan *F* yang sama untuk mengubah nisbah luas dalam sampel menjadi nisbah konsentrasi.
 
 **Perkiraan.** Dalam baku, perbandingan luas X/S ≈ 1,19 untuk perbandingan konsentrasi 1,25. Dalam sampel, perbandingan luas ≈ 0,75, jadi [X]/[S] ≈ 0,75 × 1,25/1,19 ≈ 0,79, [X] ≈ 6,3 µg/mL.
 
 **Penyelesaian.** Dengan persamaan (18.17): *F* = (4520/10,0)/(3810/8,0) = 452,0/476,3 = **0,949**. [X] = (2980/3950) × 8,0/0,949 = **6,36 µg/mL**.
 
-**Memahami hasil.** Luas S di sampel (3950) sedikit lebih besar daripada di baku (3810), mungkin karena volume suntikan sedikit berbeda. Baku internal menghapus galat itu: yang dipakai adalah perbandingan, bukan luas mutlak. Agar ini sah, S harus ditambahkan sedini mungkin dalam penyiapan sampel, harus terpisah sempurna dari X dan dari komponen matriks, dan respons detektornya harus sebanding dengan konsentrasi pada rentang yang sama.
+**Memahami hasil.** Nilai *F* sedikit di bawah satu. Karena itu, pada luas relatif yang sama, X memerlukan konsentrasi sedikit lebih besar daripada yang kita duga bila respons keduanya dianggap setara. Hasil 6,36 µg/mL berlaku bagi larutan setelah penambahan S. Untuk kembali ke ekstrak semula kita perlu data pengenceran. S yang baru ditambahkan setelah ekstraksi juga tidak dapat mengoreksi X yang telah hilang selama ekstraksi.
 :::
 
-Normalisasi luas tampak paling sederhana dan paling sering disalahgunakan, karena setiap detektor menanggapi zat yang berbeda dengan kepekaan yang berbeda. Contoh berikut menunjukkan seberapa besar kesalahannya.
+Baku internal memaksa kita mengukur perbedaan respons antara dua senyawa. Pada normalisasi luas, perbedaan yang sama mudah terlewat karena jumlah persen luas selalu tepat 100 %, seberapa pun lemahnya detektor merespons salah satu komponen.
 
 ::: {.contoh}
-**Contoh 18.24 · Kemurnian 90 % yang sebenarnya 78 %**
+**Contoh 18.24 · Dari 90 % luas ke persentase massa**
 
-Kromatogram KCKT-UV sebuah bahan obat menunjukkan dua puncak dengan luas 90,0 % (obat) dan 10,0 % (pengotor). Dari larutan baku masing-masing diketahui bahwa, untuk massa yang sama, pengotor hanya memberi 0,40 kali luas obat pada panjang gelombang yang dipakai. Hitung persen massa sebenarnya.
+Kromatogram KCKT-UV memperlihatkan 90,0 % luas untuk obat dan 10,0 % untuk pengotor. Untuk massa sama, pengotor hanya memberi 0,40 kali luas obat pada panjang gelombang itu. Anggap sampel hanya berisi kedua komponen, keduanya diperoleh kembali seluruhnya dan respons linear. Hitung persen massa masing-masing.
 
-**Perkiraan.** Pengotor "tersamar" 2,5 kali. Massa relatifnya kira-kira 90 : 25, jadi obat sekitar 78 %.
+**Rencana.** Gunakan 100 satuan luas sebagai dasar. Bagi luas setiap zat dengan respons relatif per satuan massanya, kemudian jumlahkan massa relatif untuk memperoleh penyebut yang baru.
 
-**Penyelesaian.** Massa relatif = luas/faktor respons: obat 90,0/1,00 = 90,0; pengotor 10,0/0,40 = 25,0. Persen obat = 90,0/115,0 = **78,3 %**; pengotor **21,7 %**.
+**Perkiraan.** Pengotor memerlukan 1/0,40 = 2,5 kali massa obat untuk menghasilkan luas yang sama. Karena itu, sumbangannya pada massa akan melebihi 10 % dan bagian obat akan kurang dari 90 %.
 
-**Memahami hasil.** Kesalahan dua belas poin persen muncul hanya karena pengotor menyerap UV lebih lemah daripada obatnya. Kebalikannya juga terjadi: pengotor yang tidak menyerap sama sekali pada panjang gelombang itu tidak terlihat, dan bahan tampak 100 % murni. Farmakope mengatasi masalah ini dengan **faktor respons relatif** yang ditetapkan untuk setiap pengotor yang dikenal, atau dengan detektor yang responsnya lebih seragam. Pada KG-FID, respons sebanding kasar dengan jumlah atom karbon yang dapat teroksidasi, sehingga normalisasi luas untuk deret senyawa yang mirip jauh lebih dapat dipercaya.
+**Penyelesaian.** Dengan respons obat sebagai acuan satu, massa relatif obat ialah 90/1 = 90 dan massa relatif pengotor 10/0,40 = 25. Jumlahnya 115. Persen massa obat = 100 × 90/115 = **78,3 %**, sedangkan persen massa pengotor = 100 × 25/115 = **21,7 %**.
+
+**Memahami hasil.** Sebagai cek, 25 bagian massa pengotor hanya menghasilkan 25 × 0,40 = 10 satuan luas. Jika sampel juga mengandung air yang tidak terukur pada panjang gelombang ini, angka 78,3 % hanya berlaku di antara dua komponen yang terukur. Kita belum dapat menyebutnya kemurnian seluruh sampel.
 :::
 
-Batas deteksi dalam kromatografi biasanya dinyatakan dengan **perbandingan sinyal terhadap derau** (S/N): tinggi puncak dibagi tinggi derau garis dasar di dekatnya. Konvensi yang lazim adalah batas deteksi pada S/N = 3 dan batas kuantisasi pada S/N = 10, gagasan yang sama dengan 3σ dan 10σ di Bab 3. Untuk puncak yang tumpang tindih, cara integrasi juga memengaruhi hasil: memotong tegak lurus di lembah antara dua puncak setinggi sama memberi luas yang hampir benar, tetapi untuk puncak kecil yang menempel pada ekor puncak besar, perangkat lunak biasanya "menyusur" ekor dengan garis singgung, dan kedua cara dapat memberi hasil yang berbeda beberapa persen. Analis harus memeriksa garis dasar yang ditarik perangkat lunak, bukan hanya membaca angkanya.
+Pengotor yang memberi respons lemah akhirnya sulit dibedakan dari fluktuasi garis dasar. Untuk menaksir batas pengukuran, kita bandingkan tinggi sinyal dengan derau pada bagian kromatogram yang mewakili latar di sekitar waktu retensi analit, misalnya dari blanko matriks.
+
+Dalam contoh ini kita definisikan **S/N** sebagai tinggi puncak di atas garis dasar dibagi rentang derau puncak ke puncak dalam jendela yang ditetapkan. Sebagian prosedur memakai dua kali tinggi dibagi rentang itu atau memakai ukuran derau lain. Karena angka dapat berubah meskipun kromatogramnya sama, selalu sebutkan definisinya. Untuk latihan ini kita pakai S/N sekitar 3 untuk menaksir batas deteksi dan 10 untuk menaksir batas kuantitasi.
 
 ::: {.contoh}
 **Contoh 18.25 · Batas deteksi dari derau garis dasar**
 
-Larutan baku 0,50 µg/mL memberi puncak setinggi 6,0 mAU; derau garis dasar (puncak ke puncak) di sekitarnya 0,12 mAU. Hitung S/N, batas deteksi, dan batas kuantisasi, dengan anggapan tinggi puncak sebanding dengan konsentrasi.
+Larutan baku 0,50 µg/mL memberi puncak setinggi 6,0 mAU; derau garis dasar (puncak ke puncak) di sekitarnya 0,12 mAU. Hitung S/N, batas deteksi, dan batas kuantitasi, dengan anggapan tinggi puncak sebanding dengan konsentrasi.
 
-**Perkiraan.** S/N = 6/0,12 = 50. Batas deteksi pada S/N 3 adalah 3/50 dari 0,5 µg/mL.
+**Rencana.** Gunakan satuan mAU untuk kedua tinggi. Jika derau tetap dan tinggi puncak sebanding dengan kadar, penurunan S/N dengan suatu faktor memerlukan penurunan kadar dengan faktor yang sama.
 
-**Penyelesaian.** S/N = 6,0/0,12 = **50**. Batas deteksi = 0,50 × 3/50 = **0,030 µg/mL**; batas kuantisasi = 0,50 × 10/50 = **0,10 µg/mL**.
+**Perkiraan.** Tinggi puncak baku 6,0 mAU, sedangkan derau di sekitarnya 0,12 mAU. Sinyal baku berarti 50 kali derau. Jika tinggi puncak sebanding dengan konsentrasi dan derau tetap, untuk mencapai rasio 3 kita hanya memerlukan 3/50 dari 0,50 µg/mL, atau sekitar 0,03 µg/mL.
 
-**Memahami hasil.** Perhitungan ini mengekstrapolasi dari konsentrasi yang jauh lebih tinggi, dengan anggapan derau dan bentuk puncak tidak berubah. Laporan validasi yang baik memeriksanya dengan menyuntikkan larutan pada konsentrasi batas kuantisasi itu sendiri, beberapa kali, dan menunjukkan presisinya memadai (misalnya simpangan baku relatif di bawah 10 %). Menurunkan derau (detektor yang stabil, pelarut bermutu, suhu tetap) sama berharganya dengan menaikkan sinyal.
+**Penyelesaian.** S/N = 6,0/0,12 = **50**. Batas deteksi = 0,50 × 3/50 = **0,030 µg/mL**; batas kuantitasi = 0,50 × 10/50 = **0,10 µg/mL**.
+
+**Memahami hasil.** Pada 0,030 µg/mL, tinggi yang diharapkan hanya 0,36 mAU, tepat tiga kali derau menurut konvensi tadi. Ini masih ekstrapolasi dari satu larutan yang jauh lebih pekat. Uji blanko dan ulangi pengukuran pada kadar rendah dalam matriks yang sesuai. Khusus di sekitar batas kuantitasi, periksa apakah presisi dan ketepatan memenuhi tujuan analisis. Menemukan puncak kecil belum menjamin kita dapat melaporkan kadarnya dengan baik.
 :::
 
 ::: {.kuis}
@@ -234,7 +278,7 @@ Larutan baku 0,50 µg/mL memberi puncak setinggi 6,0 mAU; derau garis dasar (pun
 
 1. **Mengukur *R*f dari tepi pelat.** Jarak zat dan jarak pelarut keduanya diukur dari **garis awal**, bukan dari tepi bawah pelat. Mengukur dari tepi membuat semua *R*f terlalu besar.
 2. **Kelebihan beban.** Sampel terlalu pekat membuat puncak berbentuk segitiga miring atau bercak berekor, waktu retensi bergeser, dan resolusi hilang. Bila bentuk puncak berubah dengan jumlah suntikan, encerkan sampel.
-3. **Membaca *k* tanpa *t*M.** Faktor retensi memerlukan waktu mati yang benar. Pada KCKT, *t*M dapat ditaksir dari gangguan garis dasar pertama setelah suntikan atau dengan zat yang tidak tertahan (misalnya urasil pada C18); memakai nol sebagai *t*M membuat *k* terlalu besar.
+3. **Mengabaikan waktu mati.** Jika *t*M belum diketahui, ukur dengan penanda yang sesuai. Memasukkan nol membuat pembagian pada (18.2) tidak terdefinisi. Membagi dua waktu retensi tanpa koreksi pun tidak menghasilkan α.
 4. **Menyimpulkan identitas dari satu waktu retensi.** Lihat subbab 18.12: satu sistem kromatografi tidak cukup untuk membuktikan identitas.
 5. **Pelarut sampel lebih kuat dari fase gerak.** Menyuntikkan sampel dalam asetonitril murni ke KCKT fase terbalik dengan fase gerak 20 % asetonitril membuat puncak awal pecah atau melebar, karena zat bergerak cepat di "sumbat" pelarut kuat sebelum tertahan. Larutkan sampel dalam fase gerak bila memungkinkan.
 :::
@@ -242,30 +286,36 @@ Larutan baku 0,50 µg/mL memberi puncak setinggi 6,0 mAU; derau garis dasar (pun
 ::: {.inti}
 **Inti bab**
 
-1. Kromatografi adalah distribusi berulang antara fase diam dan fase gerak; zat bergerak hanya ketika berada di fase gerak, sehingga zat yang lebih tertahan tertinggal.
-2. Faktor retensi *k* = (*t*R − *t*M)/*t*M = *K**V*S/*V*M (18.2); selektivitas α = *k*₂/*k*₁ (18.3) ditentukan kimia sistem.
-3. Jumlah pelat *N* = 16(*t*R/*W*)² = 5,54(*t*R/*W*½)² (18.5, 18.6); tinggi pelat *H* = *L*/*N* (18.7).
-4. Pelebaran pita adalah penjumlahan varians dari lintasan ganda, difusi longitudinal, dan transfer massa: *H* = *A* + *B*/*u* + *Cu* (18.8); ada laju alir optimum.
-5. Resolusi (18.9) bergantung pada √*N*, (α − 1)/α, dan *k*/(1 + *k*) (18.10); memperbaiki α paling efektif, memperpanjang kolom paling mahal.
-6. KLT: *R*f (18.12) dan *k* = (1 − *R*f)/*R*f; identifikasi dengan baku di pelat yang sama; kolom kilat: CV ≈ 1/*R*f.
-7. KG untuk zat atsiri dan tahan panas (indeks retensi Kovats, 18.14); KCKT fase terbalik untuk zat tidak atsiri, dengan kekuatan pelarut organik sebagai pengatur *k*; elektroforesis memisahkan menurut *q*/*r* dengan efisiensi sangat tinggi (18.16).
-8. Identifikasi memerlukan bukti dari dua sistem atau detektor berinformasi struktur; kuantisasi dengan baku eksternal, baku internal (18.17), atau normalisasi dengan hati-hati.
-9. Kecepatan pita *u*/(1 + *k*) (18.1); suhu mengatur *k* menurut van 't Hoff (18.4), sangat kuat pada KG; pH mengatur *k* analit terion (18.15); puncak berekor diukur dengan faktor asimetri dan diperiksa dalam uji kesesuaian sistem.
-10. Butiran kecil memperpendek *H* dan mempercepat *u*opt tetapi menuntut tekanan sebanding 1/*d*p²; waktu analisis untuk resolusi tertentu minimum pada *k* ≈ 2; kapasitas puncak (18.11) dan tumpang tindih statistik menunjukkan mengapa satu kromatogram tidak membuktikan kemurnian.
+1. Selama analit ikut aliran, ia bergerak maju bersama pelarut. Pada kesetimbangan linear, pusat pita bergerak dengan kecepatan *u*/(1 + *k*).
+2. Bandingkan waktu tambahan dengan waktu penanda untuk memperoleh *k*. Untuk dua zat yang tertahan, α = *k*₂/*k*₁ menyatakan perbedaan retensi relatif.
+3. Lebar relatif puncak Gauss memberi *N*. Gunakan 16 untuk lebar alas dan 5,54 untuk lebar penuh pada setengah tinggi. Tinggi pelat *H* = *L*/*N* memungkinkan perbandingan antarpanjang kolom.
+4. Dalam persamaan van Deemter, difusi memanjang lebih terasa pada aliran lambat dan keterbatasan perpindahan massa lebih terasa pada aliran cepat. Minimum *H* terjadi ketika kedua sumbangan itu sama.
+5. Bandingkan jarak antarpusat dengan lebar rata-rata untuk menentukan resolusi. Jika α dekat satu, sedikit perubahan selektivitas dapat lebih berguna daripada memperpanjang kolom.
+6. Pada KLT, ukur kedua jarak dari garis awal. Kebalikan *R*f membantu memperkirakan saat menampung fraksi pada kolom dengan kondisi serupa.
+7. Pada KG, volatilitas dan interaksi dengan fase diam bersama-sama menentukan urutan elusi. Pada KCKT fase terbalik, kita dapat mengatur retensi dengan komposisi pelarut dan, untuk zat yang dapat terionisasi, pH.
+8. Pada elektroforesis kapiler, bandingkan mobilitas tampak dengan mobilitas penanda netral untuk mengetahui arah gerak ion terhadap cairan.
+9. Kecocokan waktu retensi mendukung dugaan identitas. Uji dugaan itu dengan mengubah selektivitas dan membandingkan sifat lain dengan baku.
+10. Kadar bergantung pada hubungan respons dengan jumlah zat. Periksa kalibrasi, pengenceran, batas integrasi dan respons relatif sebelum menafsirkan persen luas sebagai persen massa.
 :::
 
 ::: {.terapan}
 **Terapan · Kadar alkohol darah dengan kromatografi gas ruang uap**
 
-Ketika pengemudi dicurigai mengemudi di bawah pengaruh alkohol, uji napas di tepi jalan hanya penyaringan. Bukti hukum biasanya berasal dari analisis darah dengan **KG ruang uap** (*headspace*). Sedikit darah dimasukkan ke vial tertutup bersama larutan baku internal, biasanya *n*-propanol atau *t*-butanol, lalu vial dipanaskan pada suhu tetap sampai etanol setimbang antara cairan dan ruang uap di atasnya. Sebagian uap disuntikkan ke KG dengan FID.
+Bayangkan kita hendak mengukur etanol dalam darah. Jika cairan sampel langsung diuapkan di injektor, protein dan berbagai komponen yang sukar menguap akan tertinggal. Pada KG **ruang uap** (*headspace*), sampel ditempatkan dalam vial tertutup. Setelah suhu dan pembagian etanol antara cairan dan gas mencapai keadaan yang ditetapkan, sebagian gas di atas cairan diambil untuk dianalisis dengan KG-FID. Sebagian besar komponen tak atsiri tertinggal di vial.
 
-Hampir setiap bab bagian kedua buku ini hadir di sana. Kesetimbangan cair–uap (Bab 15) dan prinsip "ambil sebagian, asal terulang" yang sama dengan SPME (subbab 16.10) membuat matriks darah yang kotor tidak pernah masuk kolom. Baku internal (subbab 18.12) menghapus galat volume dan perbedaan matriks. Banyak laboratorium memakai **dua kolom dengan polaritas berbeda**, sesuai pelajaran subbab 18.12: etanol harus muncul pada waktu retensi yang benar di keduanya sebelum hasilnya dilaporkan, karena zat lain seperti aseton atau isopropanol dapat muncul di dekatnya. Hasil yang menentukan nasib seseorang di pengadilan bersandar pada konsep-konsep yang sama dengan yang kamu pelajari di bab ini.
+Yang diukur detektor ialah etanol yang mencapai kolom dari fase gas. Untuk menghubungkannya dengan kadar dalam darah, laboratorium mengendalikan suhu, waktu kesetimbangan, volume cairan dan ruang uap, serta komposisi matriks. Baku internal yang sesuai, misalnya 1-propanol bila tidak ada dalam sampel dan terpisah dari komponen lain, membantu mengendalikan variasi pengambilan gas.
+
+Di sinilah kesetimbangan uap–cair di Bab 15 bertemu dengan kalibrasi di Bab 3. Jika pembagian etanol antara gas dan cairan berbeda dalam baku dan sampel, volume suntik yang sangat teliti pun belum menjamin hasil yang tepat. Karena itu, periksa metode dengan bahan kontrol yang sesuai dengan matriks, blanko, pengulangan dan pemeriksaan terhadap senyawa atsiri lain. Dua kolom dengan selektivitas berbeda dapat membantu menguji apakah puncak yang diukur benar-benar berasal dari etanol.
 :::
 
 ## Menuju buku berikutnya
 
-Sekarang kita dapat menjawab teka-teki jamu. Satu lembar pelat KLT dapat memisahkan satu senyawa dari ratusan senyawa lain karena setiap milimeter lapisan silika menjadi tahap kesetimbangan baru: selisih kecil dalam kesukaan senyawa terhadap silika dan pelarut diulang ratusan kali selama pelarut naik. Corong pisah memberi satu tahap; pelat KLT memberi ratusan, dan kolom KCKT belasan ribu. Itulah seluruh perbedaan antara Bab 16 dan Bab 18.
+Mari kita letakkan lagi pelat jamu di meja. Jarak 3,2 cm dari perjalanan pelarut sejauh 8,0 cm memberi *R*f = 0,40 untuk baku maupun salah satu bercak ekstrak. Kita kini tahu bagaimana satu lapisan silika dapat memisahkan beberapa komponen dari setetes ekstrak. Di sepanjang pelat, setiap zat berulang kali berpindah antara permukaan silika dan pelarut. Perbedaan kecil dalam setiap perpindahan itu akhirnya terlihat sebagai jarak antarbercak.
 
-Apakah bercak yang sejajar cukup sebagai bukti? Belum. Bercak sejajar hanya berarti bahwa senyawa dalam jamu dan obat baku tidak dapat dibedakan **oleh sistem ini**. Analis yang baik kemudian menotolkan campuran sampel dan baku di satu titik, mengulang dengan fase gerak lain, memeriksa warna bercak dengan pereaksi penyemprot, lalu mengirim ekstraknya ke KCKT dengan detektor larik dioda atau spektrometer massa untuk bukti yang tidak bergantung pada bukti pertama. Kebiasaan meminta bukti kedua yang bebas dari yang pertama adalah kebiasaan yang sama dengan yang kita bangun sejak Bab 1: memeriksa hasil dengan cara lain, memperkirakan sebelum menghitung, dan bertanya "bagaimana kalau aku salah?".
+Untuk dua bercak yang sejajar itu, bayangkan kita mengulang percobaan dengan eluen yang selektivitasnya berbeda. Kali ini, misalnya, baku bergerak 4,8 cm dan bercak sampel 4,0 cm saat pelarut menempuh 8,0 cm. Pada jalur campuran tampak dua bercak terpisah. Nilai 0,60 dan 0,50 pada pelat kedua memperlihatkan perbedaan yang tersembunyi di balik angka 0,40 pada pelat pertama.
 
-Buku ini berhenti di gerbang instrumen. Kita sudah memiliki dasarnya: kesetimbangan, stoikiometri, statistik, titrasi, gravimetri, elektrokimia sederhana, dan seluruh gagasan pemisahan. *Kimia Analitik 2* akan membuka gerbang itu: bagaimana cahaya diserap dan dipancarkan (spektrofotometri UV–tampak, inframerah, serapan dan emisi atom), dan bagaimana kromatografi gas dan cair dirancang, dioptimumkan, dan digabungkan dengan spektrometri massa. Di sana, setiap angka yang keluar dari layar instrumen tetap harus melewati pertanyaan yang sama dengan yang diajukan Tswett pada pita-pita pigmennya: benarkah ini satu zat, dan seberapa yakin aku tentang jumlahnya?
+Kita kini punya alasan untuk menolak anggapan bahwa bercak sampel itu semata-mata obat pembanding. Kita pun belum dapat menyatakan jamu bebas dari obat tersebut. Mungkin jumlahnya terlalu kecil untuk terlihat atau sebagian hilang selama ekstraksi. Untuk menilai kemungkinan itu, sertakan sampel yang diberi tambahan baku sebelum ekstraksi, periksa blanko dan gunakan metode konfirmasi yang cukup selektif dan peka. Bila kedua bercak tetap sejajar pada pelat kedua sekalipun, kita masih perlu membandingkan bukti lain, misalnya waktu retensi dan pola ion dengan baku melalui KCKT–SM.
+
+Di awal buku, kita belajar menyatakan dengan cermat apa yang sebenarnya kita ukur. Di ujung buku ini, kebiasaan itu membantu kita memilih kalimat yang tepat untuk laporan. “Salah satu bercak ekstrak memiliki *R*f yang sama dengan baku pada pelat pertama” adalah pernyataan yang dapat kita tunjukkan langsung pada pelat. Untuk menuliskan nama senyawa dan kadarnya, kita perlu menempuh beberapa langkah lagi.
+
+Dalam *Kimia Analitik 2*, kita akan mengikuti apa yang terjadi ketika cahaya diserap atau dipancarkan, bagaimana spektrum UV–tampak, inframerah dan spektrum atom diperoleh, serta bagaimana kromatografi dipadukan dengan spektrometri massa. Kelak ketika layar instrumen memperlihatkan sebuah puncak yang sangat rapi, ingatlah dua bercak di pelat jamu tadi. Dari sanalah kita belajar memilih percobaan yang dapat membedakan dua penjelasan yang semula sama-sama masuk akal.

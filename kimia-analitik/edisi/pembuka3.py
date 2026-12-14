@@ -201,10 +201,10 @@ simpan(13, f, 'Permanganat yang ungu tua menjadi Mn²⁺ yang hampir tak berwarn
 # Bab 14: memisahkan analit dari pengganggu
 f, ax = kanvas('memisahkan sebelum mengukur')
 gelas(ax, 1.3, w=1.4, h=1.7, isi=.75, warna='#e8f3f5')
-rng = np.random.default_rng(3)
+xoffset = [0,.04,-.03,.01,.025,-.02]
 for i in range(18):
-    x, y = 0.75 + rng.random() * 1.1, 0.8 + rng.random() * 1.05
-    ax.add_patch(Circle((x, y), .07, fc=EM if i % 3 == 0 else '#b9c4c7', ec=TUA, lw=.5, zorder=5))
+    x, y = 0.8 + .2*(i%6) + xoffset[i//6], .91 + .36*(i//6) + xoffset[i%6]
+    ax.add_patch(Circle((x, y), .07, fc=EM if i in (0,4,8,9,13,17) else '#b9c4c7', ec=TUA, lw=.5, zorder=5))
 label(ax, 1.3, 2.6, 'sampel campuran', 10)
 panah(ax, (2.15, 1.5), (2.9, 1.5))
 ax.add_patch(Polygon([[3.2, 2.9], [4.2, 2.9], [3.78, 2.0], [3.62, 2.0]], fc=KACA, ec=TUA, lw=1.2, zorder=3))
@@ -217,10 +217,10 @@ kotak(ax, 5.3, 2.5, 2.6, 1.0, KREM, ec=EM, lw=1.6)
 for i in range(6): ax.add_patch(Circle((5.6 + i * .2, 3.0), .07, fc=EM, ec=TUA, lw=.5, zorder=5))
 ax.text(7.05, 2.93, 'analit', fontsize=10, **F)
 kotak(ax, 5.3, .75, 2.6, 1.0, '#eef1f1', ec=AB, lw=1.2)
-for i in range(6): ax.add_patch(Circle((5.6 + i * .2, 1.25), .07, fc='#b9c4c7', ec=TUA, lw=.5, zorder=5))
+for i in range(12): ax.add_patch(Circle((5.6 + (i%6) * .2, 1.12 + .26*(i//6)), .07, fc='#b9c4c7', ec=TUA, lw=.5, zorder=5))
 ax.text(6.95, 1.18, 'pengganggu', fontsize=10, **F)
-label(ax, 6.6, 3.75, 'perolehan kembali R = n(terambil)/n(awal)', 9, color=UT)
-simpan(14, f, 'Pemisahan memindahkan analit dan pengganggu ke tempat yang berbeda, misalnya dua fase atau dua wadah. Mutunya dinilai dari perolehan kembali analit dan dari seberapa banyak pengganggu ikut terbawa.')
+label(ax, 6.4, 3.75, 'R = jumlah terambil / jumlah awal', 9, color=UT)
+simpan(14, f, 'Pada pemisahan ideal ini, keenam partikel analit dan kedua belas partikel pengganggu masing-masing terkumpul di tempat berbeda. Perolehan kembali analit 100 % dan tidak ada pengganggu yang ikut dalam fraksi analit.')
 
 # Bab 15: alat distilasi
 f, ax = kanvas('menguapkan, lalu mengembunkan')

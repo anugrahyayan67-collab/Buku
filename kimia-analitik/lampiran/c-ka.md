@@ -1,5 +1,9 @@
 # Lampiran C Tetapan Penguraian Asam
 
+Jika soal menyebut amonia, carilah juga pasangan asamnya, NH₄⁺. Tabel C.1 memberi p*K*a untuk NH₄⁺ ⇌ NH₃ + H⁺. Untuk reaksi NH₃ dengan air, gunakan p*K*b = p*K*w − p*K*a pada suhu yang sama. Pada 25 °C, hasilnya 14,00 − 9,244 ≈ 4,76. Nilai 9,25 dalam beberapa latihan merupakan nilai pendekatan yang ditetapkan di soal.
+
+**Cek suhu.** Pada 50 °C, Tabel C.2 memberi p*K*w = 13,28. Dalam air netral, aktivitas H⁺ dan OH⁻ sama. Keduanya menyumbang bagian yang sama pada p*K*w sehingga pH netralnya 13,28/2 = 6,64. Untuk menghitung kesetimbangan asam tertentu pada suhu tersebut, kita juga memerlukan tetapan asam pada suhu yang sesuai.
+
 Tabel C.1 Tetapan penguraian asam pada 25 °C dan kekuatan ion nol, dinyatakan sebagai p*K*a = −log *K*a. Untuk basa, tabel memuat p*K*a asam konjugatnya; *K*b dihitung dengan $K_\text{b} = K_\text{w}/K_\text{a}$ (subbab 4.9), dengan $K_\text{w} = 1{,}0 \times 10^{-14}$ (lebih tepat 1,01 × 10⁻¹⁴, p*K*w = 13,995). Untuk asam poliprotik, p*K*a ditulis berurutan dari proton pertama. Nilai p*K*a₂ H₂S dan interpretasi S²⁻ bebas di air diperdebatkan. Gunakan pasangan tetapan yang ditetapkan di subbab 6.3 hanya untuk model latihan di sana.
 
 | Asam | Rumus | p*K*a | *K*a |

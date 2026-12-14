@@ -1,56 +1,68 @@
 ## 9.3 Titrasi asam lemah dengan basa kuat
 
-Sekarang analitnya asam lemah, misalnya asam asetat, dan titrannya NaOH. Reaksinya HA + OH⁻ → A⁻ + H₂O dengan *K* = *K*a/*K*w; untuk asam asetat *K* = 1,75 × 10⁹. Reaksi ini masih sangat lengkap, tetapi seratus ribu kali kurang lengkap daripada reaksi asam kuat. Kita akan melihat akibatnya pada bentuk kurva.
+Sediakan dua labu yang masing-masing berisi 50,00 mL asam 0,1000 M. Labu pertama berisi HCl, sedangkan labu kedua berisi asam asetat. Masing-masing mengandung 5,000 mmol asam yang dapat menyerahkan satu proton per molekul. Dengan NaOH 0,1000 M, keduanya memerlukan 50,00 mL untuk mencapai ekuivalen. Meskipun demikian, jika elektrode pH kita celupkan sebelum titrasi, labu pertama menunjukkan pH sekitar 1 dan labu kedua hampir 3.
 
-Ada empat daerah, masing-masing dengan soal kesetimbangan yang sudah kita kenal:
+Perbedaan itu berasal dari cara kedua asam menyediakan proton. Di dalam larutan asam asetat, sebagian besar asam masih berupa CH₃COOH. Saat OH⁻ menetralkan H⁺, kesetimbangan bergeser dan lebih banyak CH₃COOH melepaskan proton. Akhirnya satu mol asam asetat tetap dapat menetralkan satu mol OH⁻. Untuk menyingkat penulisan, kita gunakan HA dan A⁻ bagi asam dan basa konjugatnya.
 
-1. **Awal (*V* = 0)**: larutan asam lemah saja. [H⁺] ≈ √(*K*a*C*a) (subbab 4.7).
-2. **Sebelum titik ekuivalen**: sebagian HA sudah diubah menjadi A⁻. Larutan berisi HA dan A⁻ bersama-sama, yaitu **penyangga** (subbab 5.6). pH = p*K*a + log([A⁻]/[HA]), dan karena volume sama untuk keduanya, perbandingan konsentrasi sama dengan perbandingan mmol: pH = p*K*a + log(*n*basa/(*n*asam − *n*basa)).
-3. **Di titik ekuivalen**: semua HA sudah menjadi A⁻. Larutan berisi **basa lemah** A⁻ (subbab 4.9), sehingga [OH⁻] ≈ √(*K*b*C*A⁻) dengan *K*b = *K*w/*K*a. pH di titik ekuivalen **lebih dari 7**.
-4. **Sesudah titik ekuivalen**: NaOH berlebih. OH⁻ dari basa kuat jauh lebih banyak daripada OH⁻ dari hidrolisis A⁻, sehingga [OH⁻] ≈ (mmol NaOH berlebih)/volume total, sama seperti titrasi asam kuat.
+$$\mathrm{HA+OH^-\rightleftharpoons A^-+H_2O}\qquad K=K_\mathrm a/K_\mathrm w$$
 
-Ada satu titik istimewa: **titik setengah ekuivalen**, ketika separuh HA sudah dititrasi. Di sini [A⁻] = [HA], sehingga pH = p*K*a. Inilah cara paling sederhana untuk mengukur p*K*a sebuah asam: titrasi, baca pH pada setengah volume ekuivalen.
+Untuk asam asetat pada 25 °C, *K* ≈ 1,75 × 10⁹. Nilai sebesar ini memungkinkan kita menghitung jumlah yang bereaksi lebih dahulu dengan stoikiometri. Sesudah itu barulah kita mencari pH dari kesetimbangan spesies yang tersisa.
+
+Ikuti apa yang terjadi pada isi labu kedua. Setiap kali kita beralih daerah, perhatikan spesies mana yang kini paling banyak menyumbang H⁺ atau OH⁻.
+
+1. **Sebelum tetes pertama**, hanya asam lemah dan air yang perlu kita perhitungkan. Jika air menyumbang sangat sedikit H⁺, setiap H⁺ dari asam disertai satu A⁻. Dengan *x* = [H⁺], kita peroleh *K*a = *x*²/(*C*a − *x*). Bila *x* kecil terhadap *C*a, barulah kita boleh memakai *x* ≈ √(*K*a × *C*a).
+2. **Selama sebagian asam sudah dinetralkan**, di dalam labu ada HA dan A⁻. Jika keduanya cukup banyak, campuran ini menyangga pH. Jumlah stoikiometri A⁻ ialah *C*b × *V*, sedangkan sisa HA ialah *C*a × *V*a − *C*b × *V*. Untuk menghitung nisbah konsentrasi, kedua jumlah itu dibagi volume total yang sama sehingga faktor volume saling menghapus.
+3. **Pada titik ekuivalen**, setiap mol HA semula telah menerima satu ekuivalen basa. Konsentrasi formal garamnya *c*e = *C*a × *V*a/(*V*a + *V*e). Ion A⁻ bereaksi dengan air menurut A⁻ + H₂O ⇌ HA + OH⁻. Karena itu larutan bersifat basa. Jika hidrolisisnya kecil tetapi menghasilkan OH⁻ jauh lebih banyak daripada air murni, [OH⁻] ≈ √(*K*b × *c*e) dengan *K*b = *K*w/*K*a.
+4. **Setelah ekuivalen**, setiap tambahan NaOH meninggalkan kelebihan basa kuat. Begitu kelebihan ini jauh melampaui sumbangan hidrolisis, kita dapat memakai [OH⁻] ≈ (*C*b × *V* − *C*a × *V*a)/(*V*a + *V*). Tepat di dekat ekuivalen, kedua sumber OH⁻ masih perlu dipertimbangkan bersama.
+
+Di tengah daerah kedua terdapat **titik setengah ekuivalen**. Pada *V* = *V*e/2, jumlah HA yang tersisa menurut stoikiometri sama dengan jumlah A⁻ yang terbentuk. Jika jumlah itu cukup mewakili keadaan setimbang, logaritma nisbahnya hampir nol sehingga pH ≈ p*K*a. Ketelitian kata “hampir” ini dapat kita uji dengan mengganti asamnya nanti.
 
 ::: {.contoh}
 **Contoh 9.4 · Kurva titrasi asam asetat**
 
 Sebanyak 50,00 mL asam asetat 0,1000 M (p*K*a 4,756) dititrasi dengan NaOH 0,1000 M. Hitung pH pada 0; 10; 25; 40; 49; 49,9; 50; 50,1; 51; dan 60 mL, mula-mula dengan pendekatan per daerah, lalu bandingkan dengan hitungan lengkap.
 
-**Perkiraan.** Awal sekitar pH 3 (asam lemah 0,1 M). Daerah penyangga di sekitar pH 4,8 ± 1. Titik ekuivalen sedikit basa, sekitar pH 8–9. Sesudahnya mengikuti NaOH berlebih, seperti kurva HCl.
+**Rencana.** Mula-mula tandai 0, 25,00 dan 50,00 mL pada sumbu volume. Pada tiap titik tuliskan isi labu sebelum memilih persamaan. Untuk menilai pendekatan itu, bandingkan dengan neraca muatan yang berlaku di sepanjang kurva, yang akan kita turunkan di subbab 9.6.
 
-**Penyelesaian.** *Awal:* [H⁺] = √(1,75 × 10⁻⁵ × 0,1000) = 1,32 × 10⁻³ M, pH 2,88.
+**Perkiraan.** Karena asam asetat hanya terion sebagian, kita mengharapkan pH awal dekat 3. Di tengah perjalanan pH seharusnya dekat 4,76. Ketika asetat menjadi spesies utama, pH akan melampaui 7. Makin banyak NaOH berlebih, makin dekat pH kedua labu tadi.
 
-*Pada 10 mL:* asetat terbentuk 1,000 mmol, asam tersisa 4,000 mmol; pH = 4,756 + log(1,000/4,000) = 4,15.
+**Penyelesaian.** *Sebelum titrasi*, [H⁺] ≈ √(1,75 × 10⁻⁵ × 0,1000) = 1,32 × 10⁻³ M. Jumlah ini hanya sekitar 1,3 % konsentrasi awal asam. Pendekatan akar memberi pH **2,88**, sama sampai dua desimal dengan hasil neraca lengkap.
 
-*Pada 25 mL (setengah ekuivalen):* pH = p*K*a = 4,76.
+*Sesudah 10,00 mL*, NaOH yang masuk sebanyak 0,1000 × 10,00 = 1,000 mmol. Dari 5,000 mmol HA semula, tersisa 4,000 mmol HA dan terbentuk 1,000 mmol A⁻. Jadi pH ≈ 4,756 + log(1,000/4,000) = 4,154. Dalam daerah ini, karena kedua larutan sama pekat, kita dapat pula menulis pH ≈ 4,756 + log[*V*/(50,00 − *V*)] dengan *V* dalam mL.
 
-*Pada 50 mL:* asetat 5,000 mmol dalam 100 mL, [A⁻] = 0,0500 M. *K*b = 1,0 × 10⁻¹⁴/1,75 × 10⁻⁵ = 5,71 × 10⁻¹⁰; [OH⁻] = √(5,71 × 10⁻¹⁰ × 0,0500) = 5,35 × 10⁻⁶ M; pOH 5,27; pH 8,73.
+*Pada 25,00 mL*, jumlah kedua bentuk masing-masing 2,500 mmol sehingga kita memperoleh pH ≈ **4,756**. Pada 40,00 mL nisbahnya sudah terbalik dibandingkan dengan 10,00 mL. Kini pH ≈ 4,756 + log 4 = 5,358. Mendekati akhir, nisbah itu menjadi 49/1 pada 49,00 mL dan 49,9/0,1 pada 49,90 mL. Hasilnya berturut-turut 6,446 dan 7,454.
 
-*Pada 60 mL:* NaOH berlebih 1,000 mmol dalam 110 mL, [OH⁻] = 9,09 × 10⁻³ M, pH 11,96.
+*Pada 50,00 mL*, jumlah HA menurut stoikiometri sudah nol. Jika kita tetap memakai rumus sebelumnya, penyebut di dalam logaritma menjadi nol. Kini mulailah dari 5,000 mmol asetat dalam 100,00 mL. Konsentrasi formalnya 0,05000 M. Dengan *K*b = 10⁻¹⁴/(1,75 × 10⁻⁵) ≈ 5,71 × 10⁻¹⁰, kita peroleh [OH⁻] ≈ √(5,71 × 10⁻¹⁰ × 0,05000) = 5,34 × 10⁻⁶ M. Jadi pOH ≈ 5,27 dan pH ≈ **8,73**.
 
-Hitungan lengkap dengan persamaan induk (subbab 9.6) memberi:
+*Sesudah 50,10 mL*, kelebihan OH⁻ sudah mencapai 0,010 mmol dalam 100,10 mL. Konsentrasinya hampir 10⁻⁴ M, sekitar 19 kali konsentrasi OH⁻ hasil hidrolisis pada ekuivalen. Tambahan OH⁻ ini juga menekan hidrolisis asetat. Perkiraan pH dari kelebihan basa saja ialah 10,00. Pada 51,00 dan 60,00 mL, bagilah 0,100 dan 1,000 mmol berlebih dengan 101,00 dan 110,00 mL. Kita memperoleh pH 11,00 dan 11,96.
+
+Untuk membandingkan hasilnya, berikut pH dari neraca lengkap. Angka pada baris atas adalah volume total NaOH yang sudah ditambahkan.
 
 | *V* NaOH (mL) | 0 | 10 | 25 | 40 | 49 | 49,9 | 50 | 50,1 | 51 | 60 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | pH | 2,88 | 4,16 | 4,76 | 5,36 | 6,45 | 7,45 | 8,73 | 10,00 | 11,00 | 11,96 |
 
-**Memahami hasil.** Pendekatan per daerah dan hitungan lengkap sesuai sampai 0,01 satuan pH di semua titik yang kita hitung. Bandingkan dengan Contoh 8.16 (HCl 0,1 M): bagian awal kurva asam asetat jauh lebih tinggi (2,88 lawan 1,00) dan miring di daerah penyangga, sedangkan bagian sesudah titik ekuivalen **sama persis**, karena keduanya hanya bergantung pada NaOH berlebih. Akibatnya lompatan di titik ekuivalen lebih pendek: dari 49,9 ke 50,1 mL, pH naik 2,55 satuan, bukan 6. Dan titik ekuivalennya berada di pH 8,73. Indikator yang berubah di pH 4–6, yang sempurna untuk HCl, sama sekali tidak cocok di sini.
+**Memahami hasil.** Coba ikuti 0,20 mL terakhir di antara pembacaan 49,90 dan 50,10 mL. Dalam selang sekecil itu pH naik dari 7,45 menjadi 10,00. Sebaliknya, dari 10 ke 40 mL diperlukan tambahan 30 mL untuk menaikkan pH hanya sekitar 1,20 satuan. Jika satu tetes mengandung 0,05 mL, empat tetes di sekitar ekuivalen mengubah pH lebih banyak daripada enam ratus tetes di daerah penyangga.
 :::
 
-![Gambar 9.1 Titrasi 50,00 mL asam asetat 0,1000 M (garis tebal) dan HCl 0,1000 M (garis putus) dengan NaOH 0,1000 M. Di daerah penyangga kurva asam lemah landai; pada setengah titik ekuivalen pH = p*K*a = 4,76; titik ekuivalen jatuh di pH 8,73, di dalam pita fenolftalein, sedangkan merah metil sudah berubah jauh sebelum titik ekuivalen.](fig/asam-lemah.png)
+![Gambar 9.1 Dua sampel 50,00 mL yang sama-sama mengandung 5,000 mmol asam dititrasi dengan NaOH 0,1000 M. Perhatikan perbedaan pH saat volume ekuivalen sama. Panel bawah memperbesar daerah di dekat 50,00 mL. Pita warna mengikuti tabel di subbab 9.1.](fig/asam-lemah.png)
 
-Mengapa daerah penyangga begitu landai? Di sekitar titik setengah ekuivalen, penambahan basa mengubah perbandingan [A⁻]/[HA] tetapi tidak mengubah logaritmanya banyak: dari 10 ke 40 mL, perbandingan berubah enam belas kali (1/4 menjadi 4/1), tetapi pH hanya naik 1,2 satuan. Ini kapasitas penyangga yang bekerja (subbab 5.7), dan kapasitas itu terbesar tepat di pH = p*K*a.
+Di tengah daerah penyangga, satu tetes NaOH 0,1000 M hanya mengubah 0,005 mmol dari 2,500 mmol HA menjadi A⁻. Nisbah kedua bentuk bergerak dari 2,500/2,500 ke 2,505/2,495. Logaritma nisbah baru itu hanya 0,0017. Ketika HA tinggal 0,010 mmol, tetes yang sama menghabiskan separuh sisanya. Sekarang kita dapat melihat mengapa jarak antartetes pada sumbu volume tetap, sedangkan jarak yang ditempuh pada sumbu pH sangat berbeda.
 
-Apakah persamaan Henderson–Hasselbalch selalu sebaik itu? Tidak. Ia menganggap [A⁻] dan [HA] sama dengan jumlah yang **dimasukkan**, padahal asam juga terurai sendiri. Untuk asam asetat penguraian itu kecil; untuk asam yang lebih kuat tidak.
+Ada selisih lain yang lebih halus. Pada 10,00 mL kita menghitung 4,154, sedangkan hasil lengkap sebelum pembulatan adalah 4,156. Untuk memahami asal selisih ini, ingat bahwa persamaan Henderson–Hasselbalch memakai konsentrasi **setimbang**. Dalam hitungan cepat tadi kita mengisinya dengan jumlah yang diperoleh dari reaksi stoikiometri. Mari kita uji penggantian itu dengan asam yang lebih mudah terion.
 
 ::: {.contoh}
-**Contoh 9.5 · Kapan Henderson–Hasselbalch meleset dalam titrasi?**
+**Contoh 9.5 · Kapan nisbah stoikiometri mulai meleset?**
 
 Ulangi perhitungan pH pada 10, 25, dan 40 mL untuk 50,00 mL asam kloroasetat 0,1000 M (p*K*a 2,865) yang dititrasi dengan NaOH 0,1000 M. Bandingkan Henderson–Hasselbalch dengan hitungan lengkap, lalu lakukan hal yang sama untuk asam asetat.
 
-**Perkiraan.** Pada pH sekitar 2,5, [H⁺] sekitar 3 × 10⁻³ M, sebanding dengan [A⁻] yang dimasukkan (sekitar 0,017–0,03 M). Penguraian asam akan menambah A⁻ dan mengurangi HA secara berarti; Henderson–Hasselbalch akan memberi pH terlalu rendah.
+**Rencana.** Bandingkan jumlah A⁻ yang tercatat dari masuknya NaOH dengan jumlah A⁻ yang diperlukan untuk mengimbangi semua kation di dalam labu. Gunakan singkatan HH dalam tabel untuk hasil yang memakai nisbah stoikiometri.
 
-**Penyelesaian.**
+**Perkiraan.** Karena p*K*a asam kloroasetat lebih rendah, pada volume yang sama kita mengharapkan lebih banyak H⁺ bebas. Untuk mengimbangi H⁺ itu dibutuhkan tambahan A⁻. Akibatnya pH yang dihitung dari nisbah stoikiometri diperkirakan terlalu rendah.
+
+**Penyelesaian.** Pada 10,00 mL, [Na⁺] = 1,000/60,00 = 0,01667 M dan jumlah konsentrasi HA serta A⁻ ialah 5,000/60,00 = 0,08333 M. Bila [H⁺] kita tulis *h*, neraca muatan memberi [A⁻] = 0,01667 + *h* − *K*w/*h*. Kurangkan hasil ini dari 0,08333 M untuk memperoleh [HA].
+
+Sebagai contoh, pada pH 2,386 nilai *h* sekitar 0,00411 M. Maka [A⁻] ≈ 0,02078 M dan [HA] ≈ 0,06255 M. Periksa dengan memasukkan keduanya ke persamaan pH. Kita memperoleh 2,865 + log(0,02078/0,06255) ≈ 2,386. Dengan demikian pH yang dicoba memenuhi kesetimbangan dan neraca muatan sekaligus. Subbab 9.6 menunjukkan cara mencari nilai itu tanpa harus menebak dengan tepat sejak awal.
 
 | *V* (mL) | Kloroasetat: HH | Kloroasetat: lengkap | Selisih | Asetat: HH | Asetat: lengkap | Selisih |
 |---|---|---|---|---|---|---|
@@ -58,93 +70,119 @@ Ulangi perhitungan pH pada 10, 25, dan 40 mL untuk 50,00 mL asam kloroasetat 0,1
 | 25 | 2,865 | 2,898 | 0,033 | 4,756 | 4,756 | 0,000 |
 | 40 | 3,467 | 3,483 | 0,016 | 5,358 | 5,358 | 0,000 |
 
-**Memahami hasil.** Untuk asam kloroasetat, [H⁺] pada 25 mL adalah 1,26 × 10⁻³ M, hampir 4 % dari [A⁻] nominal 0,0333 M. Persamaan yang tepat untuk daerah penyangga adalah pH = p*K*a + log{([A⁻]₀ + [H⁺])/([HA]₀ − [H⁺])}, yang memasukkan sumbangan penguraian (subbab 5.6). Akibatnya, mengukur p*K*a dengan membaca pH di titik setengah ekuivalen memberi galat 0,03 satuan untuk asam ini, dan galat itu makin besar untuk asam yang lebih kuat atau lebih encer. Aturan praktisnya: Henderson–Hasselbalch aman bila [H⁺] dan [OH⁻] kurang dari sekitar 1 % konsentrasi HA dan A⁻; di luar itu, pakai persamaan induk.
+**Memahami hasil.** Pada 10 mL, H⁺ bebas dari asam kloroasetat hampir seperempat konsentrasi Na⁺. Mengabaikannya mengubah nisbah cukup banyak. Pada setengah ekuivalen pun pH 2,898 masih lebih tinggi 0,033 satuan daripada p*K*a. Untuk asetat, kedua nilai 4,756 dalam tabel hanya tampak sama karena pembulatan. Hasil lengkapnya sekitar 4,75646.
+
+Kesimpulan praktisnya, periksa apakah tambahan akibat ionisasi atau hidrolisis kecil terhadap **kedua** jumlah yang dipakai dalam nisbah. Pemeriksaan terhadap komponen yang jumlahnya lebih sedikit menjadi penting di kedua ujung daerah penyangga.
 :::
 
 ::: {.otak}
 **Otak-atik: seberapa lemah dan seberapa encer masih dapat dititrasi?**
 
-Tabel berikut memakai titrasi 50,00 mL asam dengan NaOH yang konsentrasinya sama, dihitung dengan persamaan induk. Kolom "lompatan" adalah kenaikan pH dari 49 ke 51 mL (±2 %) dan dari 49,9 ke 50,1 mL (±0,2 %).
+Bayangkan kita ingin berhenti dalam batas 0,2 % dari 50,00 mL. Batas volumenya hanya 49,90 dan 50,10 mL. Berapa banyak perubahan warna yang dapat terjadi di dalamnya? Untuk melihat pengaruh kekuatan dan konsentrasi secara terpisah, gunakan 50,00 mL asam monoprotik dengan NaOH yang selalu sama pekat dengan asam. Lompatan dihitung dari selisih pH sebelum pembulatan pada 49 dan 51 mL untuk ±2 %, lalu pada 49,9 dan 50,1 mL untuk ±0,2 %.
 
 | Asam | *C* (M) | pH 49 mL | pH 51 mL | Lompatan ±2 % | Lompatan ±0,2 % | pH ekuivalen |
 |---|---|---|---|---|---|---|
-| p*K*a 4,76 | 0,1 | 6,45 | 11,00 | 4,55 | 2,55 | 8,73 |
+| p*K*a 4,756 | 0,1 | 6,45 | 11,00 | 4,55 | 2,55 | 8,73 |
 | p*K*a 7,00 | 0,1 | 8,69 | 11,00 | 2,31 | 0,57 | 9,85 |
 | p*K*a 9,00 | 0,1 | 10,55 | 11,13 | 0,58 | 0,06 | 10,85 |
-| p*K*a 4,76 | 0,01 | 6,45 | 10,00 | 3,55 | — | 8,23 |
-| p*K*a 4,76 | 0,001 | 6,46 | 9,00 | 2,54 | — | 7,73 |
+| p*K*a 4,756 | 0,01 | 6,45 | 10,00 | 3,55 | 1,57 | 8,23 |
+| p*K*a 4,756 | 0,001 | 6,46 | 9,00 | 2,54 | 0,72 | 7,73 |
 
-Dua hal menarik terbaca. Pertama, setiap kenaikan p*K*a mengangkat bagian **sebelum** titik ekuivalen (penyangga di pH yang lebih tinggi), sedangkan bagian **sesudahnya** tetap. Lompatan dimakan dari bawah. Pada p*K*a 9, lompatan ±0,2 % tinggal 0,06 satuan pH: titrasi dengan indikator mustahil, sesuai ramalan syarat kelengkapan di subbab 8.3.
+Baca tiga baris pertama dari atas ke bawah. Saat asam makin lemah, basa konjugatnya makin kuat. Puncak perubahan pH bergeser ke daerah lebih basa, tetapi sebelum ekuivalen pun pH sudah tinggi. Untuk p*K*a 9,00, perbedaan pH pada batas volume yang kita izinkan tinggal 0,06. Sukar membedakan dua warna yang begitu dekat secara konsisten.
 
-Kedua, pengenceran bekerja sebaliknya. pH pada 49 mL **tidak berubah** ketika larutan diencerkan seratus kali, karena perbandingan [A⁻]/[HA] dalam penyangga tidak bergantung pada pengenceran. Yang turun adalah bagian sesudah titik ekuivalen (NaOH berlebih makin encer). Jadi untuk asam lemah, pengenceran memakan lompatan **dari atas**, dan p*K*a memakannya **dari bawah**. Aturan praktis yang sering dikutip, *C*·*K*a ≥ sekitar 10⁻⁸ supaya titrasi dengan indikator memberi ketelitian sekitar 0,1–0,2 %, adalah ringkasan dari kedua efek ini sekaligus.
+Sekarang bandingkan baris pertama dengan dua baris terakhir. Pada 49 mL, nisbah stoikiometri asetat terhadap asam asetat tetap 49 banding 1 sehingga pH hampir sama. Pada 51 mL, pengenceran sepuluh kali mengurangi konsentrasi basa kuat berlebih sekitar sepuluh kali. Puncak atas kurva pun turun hampir satu satuan pH. Pengenceran mempersempit pilihan warna akhir meskipun volume ekuivalen tidak berubah.
 :::
 
 ::: {.kuis}
 **Kuis cepat 9.3**
 
-(a) Asam benzoat 0,0500 M (p*K*a 4,202) dititrasi dengan NaOH 0,0500 M. Berapa pH di titik setengah ekuivalen dan di titik ekuivalen? (b) Mengapa bagian kurva sesudah titik ekuivalen sama untuk asam kuat dan asam lemah dengan konsentrasi sama?
+(a) Asam benzoat 0,0500 M (p*K*a 4,202) dititrasi dengan NaOH 0,0500 M. Berapa pH pada setengah ekuivalen dan pada ekuivalen? (b) Mengapa kurva asam kuat dan asam lemah dengan jumlah serta volume awal sama cenderung berimpit setelah cukup banyak NaOH berlebih?
 :::
 
 ## 9.4 Titrasi basa lemah dengan asam kuat
 
-Titrasi basa lemah B (amonia, amina, piridin, ion asetat, ion karbonat) dengan asam kuat adalah cermin dari subbab 9.3. Reaksinya B + H⁺ → BH⁺, dengan *K* = 1/*K*a(BH⁺). Empat daerahnya:
+Jika kita menukar isi buret dengan HCl dan mengisi labu dengan amonia, pH akan turun sepanjang titrasi. Untuk mengikuti penurunannya, perhatikan apa yang terjadi pada setiap mol NH₃ yang menerima proton. Molekul itu menjadi NH₄⁺. Jadi setiap kali jumlah NH₃ berkurang, jumlah asam konjugatnya bertambah sebanyak itu pula.
 
-1. **Awal**: basa lemah saja, [OH⁻] ≈ √(*K*b*C*B).
-2. **Sebelum titik ekuivalen**: penyangga B/BH⁺, pH = p*K*a(BH⁺) + log([B]/[BH⁺]).
-3. **Di titik ekuivalen**: asam lemah BH⁺ saja, [H⁺] ≈ √(*K*a*C*BH⁺); pH **kurang dari 7**.
-4. **Sesudah titik ekuivalen**: asam kuat berlebih.
+Untuk basa umum B, reaksinya B + H⁺ ⇌ BH⁺. Tetapan reaksi ini merupakan kebalikan *K*a dari BH⁺. Kita dapat memakai satu nilai p*K*a BH⁺ untuk mengikuti pasangan itu dari awal hingga ekuivalen.
 
-Perhatikan bahwa untuk basa kita memakai p*K*a asam konjugatnya (Lampiran C mencatat basa dengan cara ini). Di titik setengah ekuivalen, pH = p*K*a(BH⁺).
+1. **Pada awal titrasi**, B menerima proton dari air dan menghasilkan OH⁻. Gunakan *K*b = *K*w/*K*a dan periksa apakah pendekatan [OH⁻] ≈ √(*K*b × *C*B) memenuhi syarat.
+2. **Di daerah penyangga**, gunakan pH = p*K*a + log([B]/[BH⁺]). Basa yang tersisa menempati pembilang, sedangkan asam konjugat yang terbentuk menempati penyebut.
+3. **Pada ekuivalen**, larutan mengandung garam BH⁺ dengan konsentrasi formal yang sudah memperhitungkan pengenceran. Ion BH⁺ melepaskan sebagian proton ke air. Jika penguraiannya kecil dan pengaruh autoionisasi air dapat diabaikan, [H⁺] ≈ √(*K*a × *c*e).
+4. **Setelah ekuivalen**, hitung kelebihan HCl per volume total. Ketika kelebihan H⁺ cukup besar, penguraian BH⁺ tertekan dan pH terutama ditentukan oleh HCl.
+
+Untuk memeriksa letak pembilang tadi, bayangkan titrasi baru berjalan seperempatnya. Masih ada kira-kira tiga bagian B untuk setiap satu bagian BH⁺. Kita mengharapkan pH lebih tinggi daripada p*K*a. Nisbah yang terbalik akan langsung memberi arah yang keliru.
 
 ::: {.contoh}
 **Contoh 9.6 · Kurva titrasi amonia**
 
 Sebanyak 50,00 mL NH₃ 0,1000 M (p*K*a NH₄⁺ = 9,244) dititrasi dengan HCl 0,1000 M. Hitung pH pada 0, 10, 25, 40, 49, 50, 51, dan 60 mL.
 
-**Perkiraan.** Awal sekitar pH 11. Penyangga di sekitar pH 9,2. Titik ekuivalen asam, sekitar pH 5. Sesudahnya HCl berlebih, sekitar pH 2–3.
+**Rencana.** Bandingkan tiap volume dengan *V*e = 50,00 mL. Di kedua sisi titik itu, perhatikan perubahan dari basa sisa menjadi asam berlebih. Gunakan p*K*a amonium 9,244 untuk menghitung kedua tetapan yang diperlukan.
 
-**Penyelesaian.** *Awal:* *K*b = 10⁻¹⁴/5,70 × 10⁻¹⁰ = 1,75 × 10⁻⁵; [OH⁻] = √(1,75 × 10⁻⁵ × 0,1000) = 1,32 × 10⁻³ M, pH 11,12. *Pada 10 mL:* pH = 9,244 + log(4,000/1,000) = 9,85. *Di titik ekuivalen:* [NH₄⁺] = 0,0500 M, [H⁺] = √(5,70 × 10⁻¹⁰ × 0,0500) = 5,34 × 10⁻⁶ M, pH 5,27. *Pada 51 mL:* HCl berlebih 0,100 mmol dalam 101 mL, pH 3,00. Hitungan lengkap:
+**Perkiraan.** Larutan mula-mula bersifat basa. Ketika kedua bentuk hampir sama banyak, pH akan mendekati 9,24. Pada ekuivalen amonium mendominasi sehingga pH turun ke bawah 7.
+
+**Penyelesaian.** Mula-mula p*K*b = 14,000 − 9,244 = 4,756. Dengan demikian [OH⁻] ≈ √(1,75 × 10⁻⁵ × 0,1000) dan pH ≈ **11,12**. Pada 10,00 mL tersisa 4,000 mmol NH₃ dan terbentuk 1,000 mmol NH₄⁺. Maka pH ≈ 9,244 + log 4 = 9,846. Pada 25,00 mL kedua jumlah sama dan pada 40,00 mL nisbahnya menjadi 1/4. Kita memperkirakan pH 9,244 dan 8,642.
+
+Pada 49,00 mL, nisbah NH₃ terhadap NH₄⁺ tinggal 1/49. Pada 50,00 mL, konsentrasi formal NH₄Cl mencapai 5,000/100,00 = 0,05000 M. Dari [H⁺] ≈ √(5,70 × 10⁻¹⁰ × 0,05000) kita memperoleh pH **5,27**. Pada 51,00 mL kelebihan HCl ialah 0,100 mmol dalam 101,00 mL dan pada 60,00 mL menjadi 1,000 mmol dalam 110,00 mL. Hasil lengkapnya sebagai berikut.
 
 | *V* HCl (mL) | 0 | 10 | 25 | 40 | 49 | 50 | 51 | 60 |
 |---|---|---|---|---|---|---|---|---|
 | pH | 11,12 | 9,84 | 9,24 | 8,64 | 7,55 | 5,27 | 3,00 | 2,04 |
 
-**Memahami hasil.** Karena *K*b amonia kebetulan hampir sama dengan *K*a asam asetat, kurva ini adalah bayangan cermin Contoh 9.4 terhadap pH 7: titik ekuivalen di 5,27 berpasangan dengan 8,73, dan 9,24 dengan 4,76. Indikator yang cocok sekarang adalah yang berubah di daerah asam, seperti merah metil, sedangkan fenolftalein (pH 8–10) akan berubah di tengah daerah penyangga, jauh sebelum titik ekuivalen.
+**Memahami hasil.** Pada 10,00 mL, hasil lengkap 9,844 sedikit lebih rendah daripada taksiran 9,846. Bandingkan dengan asetat pada Contoh 9.5 yang justru sedikit lebih tinggi daripada taksiran. Jika kita jumlahkan kedua pH pada volume sama, hasilnya 14,00. Hal ini terjadi karena p*K*b NH₃ sama dengan p*K*a asam asetat untuk data yang kita pakai, dan semua volume serta konsentrasinya berpasangan. Kurva basa lemah lain tidak harus menjadi bayangan kurva asam asetat.
 :::
 
-Ini menjelaskan pertanyaan pembuka nomor 2. pH di titik ekuivalen selalu ditentukan oleh **apa yang ada di dalam labu pada saat itu**. Pada titrasi asam lemah, isinya basa konjugat A⁻ (pH > 7); pada titrasi basa lemah, isinya asam konjugat BH⁺ (pH < 7); pada titrasi kuat–kuat, isinya garam netral (pH 7). Tidak ada aturan yang perlu dihafal; cukup tanyakan "apa yang ada di labu?".
+Sekarang perhatikan apa yang tertinggal tepat di ekuivalen. Asetat menerima proton dari air, sedangkan amonium menyumbangkan proton kepada air. Itulah sebabnya letak daerah curam pada kedua kurva berbeda. Perbedaan ini akan menentukan warna akhir mana yang layak kita pilih.
+
+![Gambar 9.2 Titrasi 50,00 mL NH₃ 0,1000 M dengan HCl 0,1000 M. Ikuti kurva dari kiri ke kanan. Ketika pH turun melewati 8,70, volume HCl baru 38,88 mL. Untuk mencapai ekuivalen masih diperlukan 11,12 mL lagi.](fig/amonia.png)
 
 ::: {.kuis}
 **Kuis cepat 9.4**
 
-(a) Berapa pH di titik ekuivalen titrasi 25,00 mL metilamina 0,1000 M (p*K*a CH₃NH₃⁺ = 10,64) dengan HCl 0,1000 M? (b) Mengapa titrasi asam lemah dengan basa lemah (misalnya asam asetat dengan amonia) tidak pernah dipakai dalam analisis?
+(a) Berapa pH pada ekuivalen titrasi 25,00 mL metilamina 0,1000 M (p*K*a CH₃NH₃⁺ = 10,64) dengan HCl 0,1000 M? (b) Mengapa titik akhir visual titrasi asam asetat dengan amonia biasanya sulit diamati?
 :::
 
 ## 9.5 Memilih indikator dan galat indikator
 
-Aturan memilih indikator sudah kita kenal dari subbab 8.8: **rentang perubahan warna harus jatuh di dalam lompatan pH kurva titrasi**, sedekat mungkin dengan pH titik ekuivalen. Sekarang kita dapat membuat aturan ini kuantitatif. Bila titik akhir terjadi pada pH tertentu, berapa galatnya?
+Bayangkan dua analis menitrasi asam asetat pada Contoh 9.4. Keduanya setuju memakai fenolftalein. Yang pertama berhenti ketika warna merah muda pucat bertahan setelah pengadukan. Yang kedua menunggu sampai warnanya pekat. Kita dapat menilai akibat pilihan itu dengan membaca kurva dari arah sebaliknya. Mulailah dengan pH warna akhir, lalu cari volume yang menghasilkan pH tersebut.
 
-Untuk titrasi asam lemah HA dengan basa kuat, neraca muatan pada titik akhir dapat disusun ulang menjadi galat relatif (bukti di subbab 9.6):
+Menurut definisi Bab 8, galat relatif bertanda *e* = (*V*akhir − *V*e)/*V*e. Nilai negatif berarti kita berhenti terlalu dini. Untuk larutan yang konsentrasi analitnya dihitung langsung dari volume titran baku, galat relatif volume diteruskan ke hasil kadar dengan tanda yang sama. Di sini kita memisahkan pengaruh pemilihan warna dari konsumsi titran oleh indikator, galat buret dan blanko.
 
-$$\frac{V_\text{akhir} - V_\text{e}}{V_\text{e}} = \frac{[\text{OH}^-] - [\text{H}^+]}{c_\text{e}} - \alpha_\text{HA} \qquad \text{(9.3)}$$
+Untuk melihat asal galat, misalkan *n*₀ mmol HA ada sejak awal. Pada saat kita berhenti, fraksi yang masih berbentuk HA ialah $\alpha_{\mathrm{HA}}$ = [HA]/([HA] + [A⁻]). Dengan demikian jumlah A⁻ ialah *n*₀(1 − $\alpha_{\mathrm{HA}}$). Karena larutan juga mengandung H⁺ dan OH⁻, jumlah Na⁺ yang masuk bersama titran harus sama dengan jumlah A⁻ ditambah kelebihan bersih OH⁻ terhadap H⁺.
 
-dengan *c*e konsentrasi garam A⁻ di titik akhir dan α_HA = [H⁺]/([H⁺] + *K*a) fraksi asam yang belum dititrasi. Dua suku itu mempunyai arti yang jelas. Suku pertama adalah **basa berlebih** yang diperlukan untuk menaikkan pH larutan dari pH titik ekuivalen ke pH titik akhir; ia positif bila titik akhir terlambat. Suku kedua adalah **asam yang belum bereaksi** ketika titrasi dihentikan; ia membuat galat negatif bila titik akhir terlalu dini. Untuk asam kuat α_HA = 0 dan hanya suku pertama yang tersisa, seperti di Contoh 8.4.
+Tuliskan *c*T = *n*₀/(*V*a + *V*akhir), yaitu konsentrasi analitik seluruh bentuk asam **pada titik akhir**. Jika jumlah Na⁺ tadi kita bagi dengan *n*₀ dan kita kurangi satu, kita peroleh
+
+$$e=\frac{V_\mathrm{akhir}-V_\mathrm e}{V_\mathrm e}=\frac{[\mathrm{OH^-}]-[\mathrm{H^+}]}{c_\mathrm T}-\alpha_\mathrm{HA}\qquad\text{(9.3)}$$
+
+Kedua suku tak bersatuan. Kalikan jumlah bertandanya dengan 100 % untuk memperoleh persen galat. Suku pertama mencatat kelebihan bersih ion air dan suku kedua memperhitungkan bagian asam yang masih terprotonasi. Tepat di ekuivalen, hidrolisis menghasilkan HA dan OH⁻ bersama-sama. Kedua suku dapat bernilai cukup besar tetapi saling meniadakan.
+
+Ada satu kesulitan praktis. Jika kita baru mengetahui pH akhir, volume akhir dalam *c*T belum diketahui. Untuk taksiran dekat ekuivalen, *c*T dapat diganti dengan *c*e. Untuk hitungan tanpa penggantian itu, tulis *V*akhir = *V*e(1 + *e*). Maka 1/*c*T = 1/*c*e + *e*/*C*b. Dengan *q* = [OH⁻] − [H⁺], kumpulkan semua suku yang memuat *e* di kiri.
+
+$$e=\frac{q/c_\mathrm e-\alpha_\mathrm{HA}}{1-q/C_\mathrm b}$$
+
+Untuk basa B yang dititrasi dengan HCl, gunakan bentuk yang sama dengan *q* = [H⁺] − [OH⁻], fraksi B bebas menggantikan $\alpha_{\mathrm{HA}}$ dan konsentrasi HCl menggantikan *C*b. Tanda *q* berbalik karena ion pendamping yang kini kita hitung ialah Cl⁻. Kedua bentuk berlaku untuk analit netral monoprotik dan titran kuat satu ekuivalen per mol tanpa sumber muatan lain yang tidak berimbang.
 
 ::: {.contoh}
 **Contoh 9.7 · Galat indikator pada titrasi asam asetat**
 
 Untuk titrasi Contoh 9.4 (asam asetat 0,1000 M, NaOH 0,1000 M, titik ekuivalen 50,00 mL, pH 8,73), hitung galat bila titik akhir terjadi pada pH 5,5 (merah metil); 7,0 (biru bromtimol); 8,0; 9,0 (fenolftalein); dan 10,0.
 
-**Perkiraan.** pH 9 dan 8 dekat titik ekuivalen: galat sangat kecil. pH 5,5 berada di daerah penyangga: sebagian besar asam belum dititrasi, galat sangat besar dan negatif.
+**Rencana.** Pada setiap pH, hitung $\alpha_{\mathrm{HA}}$ = 1/(1 + [A⁻]/[HA]) dengan [A⁻]/[HA] = $10^{\mathrm{pH} - 4{,}756}$. Hitung *q* dari pH dan pOH. Gunakan bentuk yang telah disusun ulang agar pengenceran mengikuti volume akhir.
 
-**Penyelesaian.** Dengan *c*e ≈ 0,0500 M. Pada pH 9,0: [OH⁻]/*c*e = 1,0 × 10⁻⁵/0,0500 = 2,0 × 10⁻⁴; α_HA = 10⁻⁹/(10⁻⁹ + 1,75 × 10⁻⁵) = 5,7 × 10⁻⁵; galat = +2,0 × 10⁻⁴ − 5,7 × 10⁻⁵ = +1,4 × 10⁻⁴ = +0,014 %. Pada pH 7,0: [OH⁻]/*c*e = 2 × 10⁻⁶; α_HA = 10⁻⁷/(10⁻⁷ + 1,75 × 10⁻⁵) = 5,7 × 10⁻³; galat = −0,57 %. Semua hasil (diperiksa dengan persamaan induk):
+**Perkiraan.** Pada pH 5,5 perbandingan asetat terhadap asam baru sekitar 5,5 banding 1. Sekitar satu dari setiap enam bagian masih berupa HA. Kita tentu akan berhenti terlalu dini. Pada pH 9,0, hampir semua asam sudah menjadi asetat dan kelebihan basa masih kecil.
+
+**Penyelesaian.** Konsentrasi formal pada ekuivalen ialah 0,05000 M. Pada pH 9,00, *q* = 10⁻⁵ − 10⁻⁹ ≈ 9,999 × 10⁻⁶ M dan $\alpha_{\mathrm{HA}}$ ≈ 5,70 × 10⁻⁵. Jadi *q*/*c*e ≈ 2,00 × 10⁻⁴. Sesudah mengurangkan fraksi HA dan membagi dengan 1 − *q*/0,1000, kita peroleh *e* ≈ 0,000143 atau **+0,0143 %**. Volumenya 50,00 × (1 + 0,000143) ≈ 50,007 mL.
+
+Pada pH 5,50, $\alpha_{\mathrm{HA}}$ ≈ 0,1528. Suku ion air jauh lebih kecil, sehingga hasilnya mendekati −15,3 %. Tabel berikut memakai angka sebelum pembulatan untuk menghitung galat. Digit tambahan pada volume membantu kita membandingkan model dengan ketelitian buret.
 
 | pH titik akhir | 5,5 | 7,0 | 8,0 | 9,0 | 10,0 |
 |---|---|---|---|---|---|
-| *V* akhir (mL) | 42,36 | 49,72 | 49,97 | 50,01 | 50,10 |
-| galat | −15,3 % | −0,57 % | −0,055 % | +0,014 % | +0,20 % |
+| *V* akhir (mL) | 42,359 | 49,717 | 49,972 | 50,007 | 50,100 |
+| galat | −15,282 % | −0,567 % | −0,0550 % | +0,0143 % | +0,1996 % |
 
-**Memahami hasil.** Fenolftalein (titik akhir sekitar pH 8,5–9) memberi galat yang lebih kecil dari galat baca buret. Biru bromtimol, yang sempurna untuk asam kuat, sudah memberi galat −0,6 %, dan merah metil memberi hasil 15 % terlalu rendah: ia berubah warna ketika baru 85 % asam asetat dititrasi. Perhatikan bahwa galat **tidak simetris**: satu satuan pH di bawah titik ekuivalen jauh lebih merusak daripada satu satuan di atasnya, karena di bawahnya kita berada di lereng penyangga yang landai.
+**Memahami hasil.** Jika batas yang disepakati ±0,10 %, kita hanya boleh menyimpang 0,050 mL dari 50,00 mL. Pada pH 9,00 kita masih di dalam batas itu. Pada pH 10,00 kita sudah menambahkan sekitar 0,100 mL terlalu banyak. Keduanya masih berada dalam rentang fenolftalein. Itulah sebabnya prosedur perlu menyebut corak warna dan lama bertahannya setelah pengadukan.
+
+Kita juga dapat memulai dari dua batas volume, 49,950 dan 50,050 mL. Dalam model ini pH yang bersesuaian sekitar 7,751 dan 9,704. Rentang kedua biru timol, 8,0–9,6, seluruhnya berada di dalam batas tersebut. Fenolftalein tetap dapat dipakai dengan kriteria merah muda pucat yang teruji. Jika kita menunggu sampai ujung atas rentangnya, syarat galat tadi terlampaui.
 :::
 
 ::: {.contoh}
@@ -152,20 +190,22 @@ Untuk titrasi Contoh 9.4 (asam asetat 0,1000 M, NaOH 0,1000 M, titik ekuivalen 5
 
 Untuk titrasi Contoh 9.6 (NH₃ 0,1000 M dengan HCl 0,1000 M, titik ekuivalen pH 5,27), hitung galat bila titik akhir terjadi pada pH 4,0 (jingga metil); 4,7 (hijau bromkresol); 5,3 (merah metil); 6,0; dan 8,7 (fenolftalein).
 
+**Rencana.** Ikuti arah penambahan HCl. Semakin rendah pH akhir yang dituju, semakin banyak HCl yang perlu masuk. Hitung fraksi NH₃ bebas dari nisbah [NH₄⁺]/[NH₃] dan gunakan *q* untuk titran asam.
+
 **Perkiraan.** Merah metil hampir tepat di titik ekuivalen. Fenolftalein berada di daerah penyangga amonia; galatnya akan puluhan persen.
 
-**Penyelesaian.** Dengan persamaan induk untuk basa lemah (subbab 9.6):
+**Penyelesaian.** Pada pH 4,70, [H⁺] ≈ 1,995 × 10⁻⁵ M dan [OH⁻] ≈ 5,01 × 10⁻¹⁰ M. Fraksi NH₃ ialah 1/(1 + $10^{9{,}244 - 4{,}70}$) ≈ 2,86 × 10⁻⁵. Karena *c*e = 0,05000 M, bagian *q*/*c*e sekitar 3,99 × 10⁻⁴. Setelah dikoreksi dengan fraksi basa bebas dan pengenceran, *e* ≈ 0,000371 atau **+0,0371 %**.
 
 | pH titik akhir | 4,0 | 4,7 | 5,3 | 6,0 | 8,7 |
 |---|---|---|---|---|---|
-| *V* akhir (mL) | 50,10 | 50,02 | 50,00 | 49,97 | 38,88 |
-| galat | +0,20 % | +0,037 % | −0,001 % | −0,055 % | −22 % |
+| *V* akhir (mL) | 50,100 | 50,019 | 49,999 | 49,972 | 38,883 |
+| galat | +0,1996 % | +0,0371 % | −0,00136 % | −0,0550 % | −22,23 % |
 
-**Memahami hasil.** Merah metil, hijau bromkresol, dan bahkan jingga metil memberi galat dalam batas 0,2 %; fenolftalein memberi hasil 22 % terlalu rendah. Hasil ini akan kita pakai di subbab 9.10: amonia dari distilasi Kjeldahl dititrasi dengan asam memakai indikator yang berubah di daerah asam, biasanya campuran merah metil dan hijau bromkresol.
+**Memahami hasil.** pH 4,70 lebih rendah daripada pH ekuivalen 5,27. Untuk mencapainya kita harus menambah HCl melewati ekuivalen, sehingga tandanya positif. Sebaliknya pada pH 8,70 kita sudah kehilangan sebagian besar warna merah muda fenolftalein ketika masih ada banyak NH₃. Volume yang kurang sekitar 11,12 mL. Warna akhir di dekat 5,3 dengan merah metil atau di dekat 4,7 dengan hijau bromkresol jauh lebih sesuai untuk contoh ini.
 :::
 
 ::: {.awas}
-**Indikator campuran dan indikator yang dicocokkan dengan warna pembanding.** Indikator campuran, misalnya merah metil dengan hijau bromkresol atau merah metil dengan biru metilena, memberi perubahan warna yang lebih tajam dalam rentang pH yang lebih sempit, karena kedua warna saling meniadakan pada satu pH tertentu (abu-abu atau tak berwarna). Untuk titik akhir yang landai, bandingkan warna larutan dengan **larutan pembanding** yang berisi indikator yang sama dalam penyangga dengan pH titik ekuivalen. Jangan pernah memilih indikator hanya karena "biasa dipakai": selalu periksa pH titik ekuivalen titrasi yang sedang dikerjakan.
+**Memperjelas warna akhir.** Jika perbedaan dua corak sulit dikenali, siapkan larutan pembanding dengan penyangga pada pH sasaran, jumlah indikator dan volume akhir yang sebanding, lalu amati pada pencahayaan yang sama. Pada sampel berwarna, periksa pula latar dari sampel. Cara lain ialah menggunakan campuran indikator, misalnya merah metil dengan hijau bromkresol. Pada perbandingan yang sesuai, satu corak peralihan yang hampir kelabu memisahkan dua warna yang mudah dibedakan. Kontras itu membantu mata kita mengenali titik akhir. Kemiringan kurva pH sampel sendiri tetap sama.
 :::
 
 ::: {.kuis}
@@ -176,46 +216,62 @@ Untuk titrasi Contoh 9.6 (NH₃ 0,1000 M dengan HCl 0,1000 M, titik ekuivalen pH
 
 ## 9.6 Kurva titrasi dari neraca muatan: persamaan induk
 
-Sejauh ini kita membagi kurva menjadi daerah dan memakai rumus pendekatan di setiap daerah. Cara ini bagus untuk berpikir, tetapi punya dua kelemahan: pendekatan gagal di dekat batas antardaerah (Contoh 9.5), dan untuk asam poliprotik atau campuran, daerahnya menjadi banyak dan saling tumpang tindih. Ada cara yang lebih rapi, yang dipopulerkan oleh Robert de Levie: tulis **satu persamaan dari neraca muatan** yang berlaku di seluruh kurva, lalu biarkan pH yang menentukan segalanya.
+Kita sudah menempuh kurva dalam dua arah. Pada Contoh 9.4 kita mengetahui volume dan mencari pH. Pada Contoh 9.7 justru pH yang kita tentukan lebih dahulu. Cara kedua memberi keuntungan yang mungkin belum terasa. Begitu pH ditetapkan, kita langsung mengetahui [H⁺], [OH⁻] dan pembagian asam di antara HA dan A⁻. Satu-satunya besaran yang masih harus dicari ialah volume basa yang membawa larutan ke keadaan itu.
 
-Ambil titrasi *V*a mL asam lemah HA (konsentrasi *C*a) dengan *V* mL NaOH (konsentrasi *C*b). Neraca muatan di setiap saat:
+Ambil *V*a mL HA berkonsentrasi *C*a dan tambahkan *V* mL NaOH berkonsentrasi *C*b. Kita andaikan hanya ada air, pasangan HA/A⁻ dan ion yang berasal dari NaOH. Setiap muatan positif di dalam larutan harus diimbangi muatan negatif. Dengan semua ion di sini bermuatan tunggal, neraca muatannya ialah
 
 $$[\text{Na}^+] + [\text{H}^+] = [\text{OH}^-] + [\text{A}^-]$$
 
-Ganti [Na⁺] = *C*b*V*/(*V* + *V*a) dan [A⁻] = α_A⁻ *C*a*V*a/(*V* + *V*a), dengan α_A⁻ = *K*a/([H⁺] + *K*a) fraksi asam yang sudah dalam bentuk basa (subbab 5.10). Kalikan dengan (*V* + *V*a), kumpulkan suku *V*, dan definisikan **fraksi titrasi** φ = *C*b*V*/(*C*a*V*a), yaitu perbandingan mol basa yang ditambahkan dengan mol asam semula (φ = 1 di titik ekuivalen):
+Sebut fraksi asam yang berupa A⁻ sebagai $\alpha_{\mathrm{A^-}}$ = *K*a/(*K*a + [H⁺]). Dari neraca massa, jumlah A⁻ adalah $\alpha_{\mathrm{A^-}}$ × *C*a × *V*a mmol. Jumlah Na⁺ yang ditambahkan ialah *C*b × *V*. Agar kedua jumlah itu dapat langsung dipakai, kalikan seluruh neraca muatan dengan volume total. Tuliskan Δ = [H⁺] − [OH⁻] dalam mol/L. Kita memperoleh
+
+$$C_\mathrm b V+\Delta(V_\mathrm a+V)=\alpha_{\mathrm{A^-}}C_\mathrm a V_\mathrm a.$$
+
+Pindahkan suku yang mengandung volume awal ke kanan. Dengan demikian (*C*b + Δ)*V* = ($\alpha_{\mathrm{A^-}}$ × *C*a − Δ)*V*a. Bagi volume yang diperoleh dengan *V*e = *C*a × *V*a/*C*b. Nisbah *V*/*V*e kita sebut φ. Untuk asam monoprotik, φ = 0,50 berarti separuh volume ekuivalen sudah masuk.
 
 $$\varphi = \frac{\alpha_{\text{A}^-} - \dfrac{[\text{H}^+] - [\text{OH}^-]}{C_\text{a}}}{1 + \dfrac{[\text{H}^+] - [\text{OH}^-]}{C_\text{b}}} \qquad \text{(9.4)}$$
 
-Persamaan ini **tepat**: tidak ada pendekatan selain mengabaikan aktivitas. Keindahannya ada pada arahnya. Kita tidak mencari pH dari volume (yang memerlukan penyelesaian persamaan pangkat tiga atau lebih); kita memilih pH, menghitung [H⁺], [OH⁻], dan α, lalu langsung mendapat φ dan *V*. Dengan lembar kerja (*spreadsheet*), satu kolom pH dari 1 sampai 13 dengan langkah 0,05 menghasilkan seluruh kurva dalam satu menit.
+Persamaan ini kita sebut **persamaan induk** karena satu neraca mencakup seluruh kurva selama model spesiesnya sesuai. Untuk memeriksa tanda, bayangkan pH masih rendah. Nilai Δ positif berarti sebagian muatan positif sudah disediakan H⁺ sehingga kita memerlukan lebih sedikit Na⁺. Pada pH tinggi, Δ negatif dan jumlah basa yang diperlukan bertambah.
 
-Untuk asam poliprotik H*n*A, α_A⁻ diganti dengan **jumlah rata-rata proton yang sudah dilepas** per molekul:
+Hasil aljabar juga perlu diperiksa terhadap percobaan. Bila pH yang diminta lebih rendah daripada pH awal asam, persamaan dapat memberikan volume NaOH negatif. Itu petunjuk bahwa sasaran tidak terjangkau dengan menambahkan basa. Di ujung lain, pH larutan hanya dapat mendekati pH titran saat pengenceran oleh titran makin besar.
+
+Untuk H₂A, satu HA⁻ membawa satu muatan negatif dan satu A²⁻ membawa dua. Jika fraksi keduanya 0,40 dan 0,30, satu mol seluruh bentuk asam membawa rata-rata 0,40 + 2 × 0,30 = 1,00 mol muatan negatif. Sisa 0,30 bagian berupa H₂A yang netral. Jadi untuk asam poliprotik netral kita ganti $\alpha_{\mathrm{A^-}}$ dengan **jumlah rata-rata proton yang telah dilepaskan per molekul**, yaitu
 
 $$\bar{n} = \alpha_1 + 2\alpha_2 + 3\alpha_3 + \cdots \qquad \text{(9.5)}$$
 
-dengan α*i* fraksi spesies yang telah kehilangan *i* proton. Untuk campuran asam, pembilang (9.4) menjadi jumlah sumbangan setiap asam, masing-masing dikalikan perbandingan konsentrasinya; asam kuat menyumbang 1 per molekul pada pH berapa pun. Untuk titrasi basa lemah B dengan asam kuat, penurunan yang sama memberi
+Di sini α₁, α₂ dan seterusnya adalah fraksi terhadap jumlah **semua** bentuk asam. Gunakan *C*a × *V*a/*C*b sebagai volume untuk satu ekuivalen per molekul, sehingga φ dapat mencapai 2 atau 3. Untuk campuran, jumlahkan kontribusi muatan setiap keluarga asam. Sebagai contoh, HCl menambahkan Cl⁻ sebanyak jumlah HCl mula-mula. Jika ada garam seperti NaH₂PO₄ sejak awal, Na⁺ bawaannya harus ikut masuk ke ruas positif.
+
+Pada titrasi basa netral B dengan HCl, ion yang datang bersama titran ialah Cl⁻. Neraca muatan menjadi [H⁺] + [BH⁺] = [OH⁻] + [Cl⁻]. Karena BH⁺ berada di ruas positif, kedua tanda di depan Δ berbalik jika dibandingkan dengan (9.4). Misalkan *C*B dan *V*B menyatakan konsentrasi dan volume awal basa, sedangkan *C*HCl konsentrasi titran. Dengan φ = *C*HCl × *V*/(*C*B × *V*B), kita memperoleh
 
 $$\varphi = \frac{\alpha_{\text{BH}^+} + \dfrac{[\text{H}^+] - [\text{OH}^-]}{C_\text{B}}}{1 - \dfrac{[\text{H}^+] - [\text{OH}^-]}{C_\text{HCl}}} \qquad \text{(9.6)}$$
 
-dengan α_BH⁺ = [H⁺]/([H⁺] + *K*a) fraksi basa yang sudah terprotonasi.
+Fraksi $\alpha_{\mathrm{BH^+}}$ = [H⁺]/([H⁺] + *K*a) memakai *K*a asam konjugat BH⁺. Pada pH rendah fraksi ini mendekati satu. Jika kita terus menambahkan HCl, φ masih dapat melebihi satu karena larutan juga harus menampung H⁺ berlebih.
 
 ::: {.contoh}
 **Contoh 9.9 · Menghitung kurva dari pH**
 
 Gunakan (9.4) untuk titrasi Contoh 9.4 (asam asetat 0,1000 M, 50,00 mL; NaOH 0,1000 M). Hitung volume NaOH yang memberi pH 3,00; 4,756; 7,00; 8,72; 10,00; dan 11,00.
 
+**Rencana.** Hitung $\alpha_{\mathrm{A^-}}$ dan Δ untuk setiap pH. Karena kedua konsentrasi sama, gunakan φ = ($\alpha_{\mathrm{A^-}}$ − Δ/0,1000)/(1 + Δ/0,1000), lalu kalikan φ dengan 50,00 mL.
+
 **Perkiraan.** pH 4,756 = p*K*a harus memberi sekitar 25 mL; pH 8,72 dekat titik ekuivalen, sekitar 50 mL; pH 3 hampir di awal kurva.
 
-**Penyelesaian.** Contoh pada pH 7,00: [H⁺] = 1,0 × 10⁻⁷, [OH⁻] = 1,0 × 10⁻⁷, sehingga ([H⁺] − [OH⁻]) = 0. α_A⁻ = 1,75 × 10⁻⁵/(1,0 × 10⁻⁷ + 1,75 × 10⁻⁵) = 0,99433. φ = 0,99433, *V* = φ*C*a*V*a/*C*b = 49,72 mL. Pada pH 3,00: α_A⁻ = 0,01724; ([H⁺] − [OH⁻])/*C*a = 0,0100; pembilang 0,00724; penyebut 1 + 0,0100 = 1,0100; φ = 0,00717; *V* = 0,358 mL.
+**Penyelesaian.** Pada pH 7,00, Δ = 0. Fraksi asetat = 1/(1 + $10^{4{,}756 - 7{,}00}$) = 0,99433. Jadi *V* = 50,00 × 0,99433 = **49,717 mL**. Dengan kata lain, larutan sudah netral ketika sebagian asam asetat masih tersisa.
+
+Pada pH 4,756, fraksi asetat tepat 0,5. Namun, Δ ≈ 1,754 × 10⁻⁵ M sehingga φ = (0,5 − 0,0001754)/(1 + 0,0001754) ≈ 0,499737. Volume yang diperlukan hanya **24,987 mL**. Hasil perhitungan lengkap untuk semua sasaran diberikan di bawah ini.
 
 | pH | 3,00 | 4,756 | 7,00 | 8,72 | 10,00 | 11,00 |
 |---|---|---|---|---|---|---|
-| *V* (mL) | 0,358 | 24,99 | 49,72 | 50,00 | 50,10 | 51,01 |
+| *V* (mL) | 0,3582 | 24,9868 | 49,7165 | 49,9998 | 50,0998 | 51,0101 |
 
-**Memahami hasil.** pH = p*K*a memberi 24,99 mL, bukan tepat 25,00 mL: koreksi kecil dari [H⁺] dalam pembilang, sama dengan yang membuat Henderson–Hasselbalch meleset di Contoh 9.5 (di sini hanya 0,01 mL karena asam asetat lemah). Pada pH 3, suku [H⁺]/*C*a lebih besar dari α_A⁻ sendiri: di awal titrasi, H⁺ dari penguraian asam menentukan pH, bukan basa yang ditambahkan. Satu persamaan mencakup semua daerah tanpa memilih rumus.
+**Memahami hasil.** Pada pH sama dengan p*K*a, jumlah kedua bentuk asam memang sama. Sebagian kecil asetat itu sudah diimbangi H⁺, sehingga Na⁺ yang dibutuhkan sedikit kurang dari 2,500 mmol. Sekarang kita tahu mengapa pH pada 25,00 mL sedikit melebihi p*K*a.
+
+Kita dapat membalik cara ini untuk membuat tabel terhadap volume. Misalnya pH pada 50,00 mL berada antara 8,72 dan 10,00. Coba nilai tengah 9,36 dan hitung volumenya. Jika hasilnya melebihi 50,00 mL, pertahankan batas bawah dan ganti batas atas dengan 9,36. Ulangi pembagian dua selang ini hingga kedua batas memberi pH yang sama pada banyaknya desimal yang diperlukan. Hasilnya 8,72754. Untuk titrasi basa yang pH-nya turun, arah perbandingan ikut berbalik.
 :::
 
 ::: {.dalam}
-**Dari persamaan induk ke galat indikator.** Bila (9.4) ditulis dalam bentuk yang belum dibagi, φ = α_A⁻ + ([OH⁻] − [H⁺])(*V* + *V*a)/(*C*a*V*a). Di titik akhir, *C*a*V*a/(*V* + *V*a) adalah konsentrasi garam *c*e. Karena α_A⁻ = 1 − α_HA, kita langsung mendapat φ − 1 = ([OH⁻] − [H⁺])/*c*e − α_HA, yaitu persamaan (9.3). Dengan kata lain, galat indikator hanyalah **jarak φ dari 1** pada pH titik akhir. Penurunan yang sama untuk basa lemah memberi φ − 1 = ([H⁺] − [OH⁻])/*c*e − α_B, dan untuk asam kuat (α_HA = 0) memberi rumus galat di Contoh 8.4. Persamaan induk juga dapat diturunkan sekali lagi terhadap pH untuk memperoleh **kemiringan** kurva di setiap titik, yaitu kebalikan dari kapasitas penyangga larutan yang sedang dititrasi: lompatan tajam berarti kapasitas penyangga minimum.
+**Memeriksa kembali galat indikator.** Sebelum dibagi, neraca muatan tadi berbentuk *C*b × *V* = $\alpha_{\mathrm{A^-}}$ × *C*a × *V*a − Δ(*V*a + *V*). Jika kita bagi dengan jumlah awal asam, ruas kiri menjadi φ dan ruas kanan menjadi $\alpha_{\mathrm{A^-}}$ − Δ/*c*T. Mengurangi kedua ruas dengan satu dan memakai $\alpha_{\mathrm{A^-}}$ = 1 − $\alpha_{\mathrm{HA}}$ mengembalikan persamaan (9.3). Dengan cara serupa, (9.6) menghasilkan rumus galat untuk basa lemah.
+
+Perhatikan juga selisih volume yang amat kecil antara pH 8,72 dan pH ekuivalen. Di sekitar titik itu, tambahan basa yang sangat sedikit mengubah pH secara nyata. Hubungan dengan kapasitas penyangga di Bab 5 dapat kita pahami dari arah pembagiannya. Kapasitas penyangga mengukur kebutuhan pereaksi per satuan perubahan pH dan per satuan volume larutan. Kemiringan kurva titrasi mengukur perubahan pH per mL titran. Untuk menghubungkan nilainya secara kuantitatif, kita masih harus memperhitungkan konsentrasi titran, volume larutan dan perubahan volume selama titrasi.
 :::
 
 ::: {.kuis}

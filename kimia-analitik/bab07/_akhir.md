@@ -5,15 +5,35 @@
 | Prinsip | analit → endapan murni berumus pasti → timbang; *m*analit = *m*endapan × FG; metode absolut (tanpa kalibrasi); syarat: sukar larut (hilang < 0,1 mg), mudah disaring, murni, bentuk timbang pasti, stabil di udara; ion senama berlebih menekan kelarutan, asam menaikkannya (α) | 7.1 |
 | Ukuran partikel | pengintian (sangat peka terhadap lewat jenuh) lawan pertumbuhan; RSS = (*Q* − *S*)/*S*; RSS besar → koloid, kecil → kristal; tuas: encer, perlahan, aduk, panas, pH yang menaikkan *S*; oksida terhidrat (*S* sangat kecil) selalu koloid | 7.2 |
 | Koloid | lapisan adsorpsi primer (ion kisi yang berlebih) + ion lawan = lapisan listrik ganda; koagulasi dengan elektrolit, panas, aduk; Schulze–Hardy *c* ∝ 1/*z*⁶; peptisasi bila dicuci air → cuci dengan elektrolit menguap (HNO₃, NH₄NO₃); pencernaan; luas ∝ 1/ukuran | 7.3 |
-| Kristal dan PFHS | pematangan Ostwald (partikel kecil lebih larut); pengendapan dari larutan homogen: urea (2 OH⁻ per molekul), asam sulfamat, dimetil sulfat, tioasetamida, dll.; RSS tetap kecil; CaC₂O₄ dengan urea lengkap di atas pH ≈ 4 | 7.4 |
+| Kristal dan PFHS | pematangan Ostwald (partikel kecil lebih larut); pengendapan dari larutan homogen: urea (mengikat dua H⁺ per molekul dalam suasana asam), asam sulfamat, dimetil sulfat, tioasetamida, dll.; RSS tetap kecil; CaC₂O₄ dengan urea lengkap di atas pH ≈ 4 | 7.4 |
 | Kopresipitasi | adsorpsi permukaan (cuci, cerna, endapkan ulang); kristal campuran (cegah: singkirkan pengganggu); oklusi dan inklusi mekanis (RSS kecil, cerna); pascapengendapan; istilah berbeda antarbuku; tanda galat ± (Fe₂(SO₄)₃ pada BaSO₄ −, BaCl₂ +); pengendapan ulang: pengotor × fraksi berulang | 7.5 |
 | Prosedur | kertas tak berabu (dipijarkan) lawan krus kaca masir (dikeringkan); dekantasi; uji filtrat; beberapa pencucian kecil; massa tetap ± 0,2 mg; desikator; TGA: anak tangga dan dataran (CaC₂O₄·H₂O: 87,67 / 68,50 / 38,38 %); CaCO₃ sisa 1 % → +0,78 % pada CaO | 7.6 |
 | Faktor gravimetri | FG = *a M*analit/(*b M*timbang), atom kunci sama; massa sampel direncanakan untuk 0,2–0,5 g endapan; analisis tidak langsung dua komponen: penguat 1/(*f*₁ − *f*₂) | 7.7 |
 | Pengendap | anorganik murah, tidak selektif; organik: kelat netral (DMG untuk Ni, oksin untuk Al/Mg dengan pH) dan pembentuk garam (tetrafenilborat untuk K); selektif, FG kecil, dikeringkan; DMG 1 % etanol, tidak terlalu berlebih; tartrat menopengi Fe | 7.8 |
 | Penguapan | susut pengeringan (air; zat menguap lain ikut); CO₂ ke askarit (air ditahan dulu); pembakaran CHN: Mg(ClO₄)₂ lalu askarit, O dari selisih; Liebig 1831, Pregl (Nobel 1923) 2–4 mg; penganalisis unsur modern; SiO₂ + 4HF → SiF₄(g) + 2H₂O | 7.9 |
-| Penerapan dan batas | absolut, akurat (≤ 0,1 %), murah, acuan metode lain; lambat, perlu analit banyak (bukan kelumit), selektivitas terbatas, bergantung keterampilan; analisis pangan (air, abu, lemak, serat) | 7.10 |
+| Penerapan dan batas | kadar dari massa dan stoikiometri, perlu bentuk timbang murni dan massa cukup besar dibanding galat neraca | 7.10 |
 
-**Jawaban kuis cepat.** **7.1** (a) 0,4000 × 32,06/233,39 = 0,05495 g S, yaitu 9,16 % S. (b) Air yang terikat jumlahnya tidak tentu sehingga komposisinya tidak pasti, dan endapan itu koloid gelatin yang sulit dicuci; setelah dipijarkan menjadi Fe₂O₃ yang rumusnya pasti. **7.2** (a) (0,050 − 1,0 × 10⁻⁵)/1,0 × 10⁻⁵ ≈ 5000. (b) Misalnya mengencerkan larutan (*Q*), meneteskan pengendap encer perlahan sambil diaduk (*Q* lokal), dan memanaskan atau mengasamkan sedikit (*S*). **7.3** (a) Air murni memeptisasi koloid; HNO₃ menjaga gumpalan tetap utuh, menggantikan ion lawan, dan menguap saat dikeringkan, sedangkan KNO₃ tidak menguap dan menambah massa. (b) 3⁶ = 729 kali. **7.4** (a) (NH₂)₂CO + 3H₂O → CO₂ + 2NH₄⁺ + 2OH⁻; hidrolisis terjadi di setiap bagian larutan secara serentak dan perlahan, sehingga tidak ada titik dengan konsentrasi basa tinggi. (b) 10 mmol urea = 0,60 g. **7.5** (a) Terlalu tinggi: AgNO₃ yang teradsorpsi atau teroklusi menambah massa tanpa membawa klorida. (b) Sr²⁺ menempati posisi kisi Ba²⁺ di seluruh kristal (kristal campuran); pada setiap pengendapan pembagiannya antara kristal dan larutan sama, dan pematangan hanya menumbuhkan kristal campuran baru. **7.6** (a) 50,00 × 100,09/146,11 = 34,25 mg. (b) Karbon dari kertas yang terbakar mereduksi sebagian AgCl menjadi logam perak sehingga massanya turun; AgCl cukup dikeringkan pada 110–130 °C. **7.7** (a) 2*M*(Fe₃O₄)/3*M*(Fe₂O₃) = 0,9666. (b) 0,2000 × 0,6378 = 0,1276 g P₂O₅. **7.8** (a) 10,0/0,2031 = 49,2 mg. (b) DMG sukar larut dalam air dan dapat mengkristal bersama endapan, dan etanol yang terlalu banyak melarutkan sebagian Ni(DMG)₂. **7.9** (a) 6,00 %. (b) 0,2200 × 12,011/44,009 = 0,06004 g, yaitu 60,04 % C. **7.10** (a) Hasil dihitung langsung dari massa terukur dan massa molar; tidak ada sinyal yang harus dihubungkan dengan konsentrasi melalui zat baku. (b) 100/(5,0 × 2,430) = 8,2 L; gravimetri tidak praktis untuk sulfat serendah itu, pakai turbidimetri atau kromatografi ion.
+**Jawaban kuis cepat.**
+
+**7.1** (a) 0,4000 × 32,06/233,39 = 0,05495 g S, yaitu 9,16 % S. (b) Air yang terikat jumlahnya tidak tentu sehingga komposisinya tidak pasti, dan endapan itu koloid gelatin yang sulit dicuci; setelah dipijarkan menjadi Fe₂O₃ yang rumusnya pasti.
+
+**7.2** (a) (0,050 − 1,0 × 10⁻⁵)/1,0 × 10⁻⁵ ≈ 5000. (b) Misalnya mengencerkan larutan (*Q*), meneteskan pengendap encer perlahan sambil diaduk (*Q* lokal), dan memanaskan atau mengasamkan sedikit (*S*).
+
+**7.3** (a) Air murni dapat memicu peptisasi koloid; HNO₃ menjaga gumpalan tetap utuh, menggantikan ion lawan, dan menguap saat dikeringkan, sedangkan KNO₃ tidak menguap dan menambah massa. (b) Dalam model ideal, 3⁶ = 729 kali.
+
+**7.4** (a) (NH₂)₂CO + H₂O + 2H⁺ → CO₂ + 2NH₄⁺. Dalam larutan asam, hidrolisis urea mengurangi H⁺ perlahan di seluruh larutan yang tercampur baik. (b) 10 mmol urea = 0,60 g.
+
+**7.5** (a) Terlalu tinggi: AgNO₃ yang teradsorpsi atau teroklusi menambah massa tanpa membawa klorida. (b) Sr²⁺ menempati posisi kisi Ba²⁺ di seluruh kristal (kristal campuran); pada setiap pengendapan pembagiannya antara kristal dan larutan sama, dan pematangan hanya menumbuhkan kristal campuran baru.
+
+**7.6** (a) 50,00 × 100,09/146,11 = 34,25 mg. (b) Karbon dari kertas yang terbakar mereduksi sebagian AgCl menjadi logam perak sehingga massanya turun; AgCl cukup dikeringkan pada 110–130 °C.
+
+**7.7** (a) 2*M*(Fe₃O₄)/3*M*(Fe₂O₃) = 0,9666. (b) 0,2000 × 0,6378 = 0,1276 g P₂O₅.
+
+**7.8** (a) 10,0/0,2031 = 49,2 mg. (b) DMG sukar larut dalam air dan dapat mengkristal bersama endapan, dan etanol yang terlalu banyak melarutkan sebagian Ni(DMG)₂.
+
+**7.9** (a) 6,00 %. (b) 0,2200 × 12,011/44,009 = 0,06004 g, yaitu 60,04 % C.
+
+**7.10** (a) Hasil dihitung langsung dari massa terukur dan massa molar; tidak ada sinyal yang harus dihubungkan dengan konsentrasi melalui zat baku. (b) 100/(5,0 × 2,430) = 8,2 L; gravimetri tidak praktis untuk sulfat serendah itu, pakai turbidimetri atau kromatografi ion.
 
 # Pertanyaan
 
@@ -85,31 +105,41 @@
 
 # Pembahasan soal terpilih
 
-**Soal {{larut}}.** (a) Dengan *K*a = 10⁻¹·⁹⁹ = 1,02 × 10⁻², fraksi sulfat bebas α = 1,02 × 10⁻²/(1,02 × 10⁻² + 0,050) = 0,170. Tanpa barium berlebih, [Ba²⁺] = *s* dan [SO₄²⁻] = α*s*, sehingga *s* = √(1,1 × 10⁻¹⁰/0,170) = 2,54 × 10⁻⁵ M. Massa larut = 2,54 × 10⁻⁵ × 0,400 × 233,39 g = 2,38 mg. (b) Kehilangan 0,05 mg berarti *s* = 0,05 × 10⁻³/(0,400 × 233,39) = 5,36 × 10⁻⁷ M. Dengan Ba²⁺ berlebih, *s* = *K*sp/(α[Ba²⁺]), sehingga [Ba²⁺] = 1,1 × 10⁻¹⁰/(0,170 × 5,36 × 10⁻⁷) = 1,2 × 10⁻³ M. (c) Asam menurunkan RSS dengan menaikkan *S*, sehingga BaSO₄ tumbuh sebagai kristal yang mudah disaring dan lebih sedikit menyerap pengotor; asam juga mencegah BaCO₃, Ba₃(PO₄)₂, dan oksida terhidrat ikut mengendap.
+**Soal {{larut}}.** (a) Di dalam asam, sebagian sulfat terlarut berbentuk HSO₄⁻. Dengan *K*a = 10⁻¹·⁹⁹, fraksi SO₄²⁻ adalah α = *K*a/(*K*a + 0,050) ≈ 0,16989. Tanpa kelebihan barium, [Ba²⁺] = *s* dan [SO₄²⁻] = α*s*. Dari α*s*² = 1,1 × 10⁻¹⁰ diperoleh *s* ≈ 2,54 × 10⁻⁵ M. Kalikan dengan 0,400 L dan 233 383 mg/mol untuk memperoleh **2,38 mg** BaSO₄ terlarut.
 
-*Cara berpikir:* asam dan ion senama bekerja pada dua tahap yang berbeda. Saat kristal **lahir**, kita ingin *S* agak besar (RSS kecil); saat kristal **disaring**, kita ingin *S* kecil (kehilangan kecil). Kelebihan barium sekitar 0,001 M sudah cukup untuk tahap kedua tanpa merusak tahap pertama. Prosedur yang baik sering berisi dua tuntutan yang tampak bertentangan, yang didamaikan dengan mengatur kondisi pada waktu yang berbeda.
+(b) Batas 0,05 mg setara dengan *s* maksimum 0,05/(0,400 × 233 383) ≈ 5,36 × 10⁻⁷ M. Karena [Ba²⁺] × α*s* = *K*sp, makin kecil *s* yang diizinkan, makin tinggi konsentrasi Ba²⁺ bebas yang diperlukan. Batas bawahnya sekitar **1,21 × 10⁻³ M**.
 
-**Soal {{rss}}.** (a) Pada pH 2, α₂ = *K*₁*K*₂/([H⁺]² + *K*₁[H⁺] + *K*₁*K*₂) = 4,58 × 10⁻³. *S* = 1,7 × 10⁻⁹/(4,58 × 10⁻³ × 0,010) = 3,71 × 10⁻⁵ M, dan RSS = (0,0050 − 3,71 × 10⁻⁵)/3,71 × 10⁻⁵ = 134. (b) Pada pH 7, α₂ = 0,998, *S* = 1,7 × 10⁻⁷ M, RSS ≈ 3 × 10⁴. (c) Dalam asam, kalsium dan oksalat dapat dicampur tanpa pengendapan besar-besaran; ketika pH dinaikkan perlahan, *S* turun sedikit demi sedikit sehingga larutan selalu hanya sedikit lewat jenuh terhadap kristal yang sudah ada.
+(c) Pengasaman mengurangi konsentrasi sulfat bebas sehingga menurunkan lewat jenuh saat pencampuran. Pengasaman juga membantu menekan pengendapan karbonat dan fosfat.
 
-*Cara berpikir:* perbedaan 134 dan 30 000 adalah perbedaan antara kristal yang tersaring baik dan endapan halus yang menembus kertas. Yang dikendalikan analis bukan *Q* (konsentrasi kalsium tetap), tetapi *S* melalui pH. Ini tuas kedua dari tiga tuas di subbab 7.2, dan ia hanya tersedia untuk endapan dari anion asam lemah.
+*Cara berpikir.* Uji batas itu dengan memasukkan [Ba²⁺] = 0,0010 M. Hasilnya sekitar 0,060 mg BaSO₄ terlarut, masih di atas batas 0,05 mg. Membulatkan batas bawah terlalu jauh ke bawah dapat membuat pilihan konsentrasi gagal memenuhi syarat.
 
-**Soal {{koagulasi}}.** (a) 49,5/0,691 = 72 dan 49,5/0,093 = 532, dibandingkan 2⁶ = 64 dan 3⁶ = 729. (b) Ketiga garam berbagi anion Cl⁻, sehingga perbedaan daya koagulasi hanya dapat berasal dari kation; karena sol As₂S₃ bermuatan negatif, kation adalah ion lawan. (c) Al³⁺ ikut teradsorpsi sebagai ion lawan dan tidak hilang saat dikeringkan atau dipijarkan, sehingga menambah massa endapan.
+**Soal {{rss}}.** (a) Pada pH 2, α₂ = *K*₁*K*₂/([H⁺]² + *K*₁[H⁺] + *K*₁*K*₂) = 4,58 × 10⁻³. *S* = 1,7 × 10⁻⁹/(4,58 × 10⁻³ × 0,010) = 3,71 × 10⁻⁵ M, dan RSS = (0,0050 − 3,71 × 10⁻⁵)/3,71 × 10⁻⁵ = 134. (b) Pada pH 7, α₂ = 0,998, *S* = 1,7 × 10⁻⁷ M, RSS ≈ 3 × 10⁴. (c) Pada pH 2 sekalipun, RSS positif. Jika ingin mencampur kedua pereaksi sebelum terbentuk endapan, mulailah pada pH yang cukup rendah agar larutan belum jenuh. Kenaikan pH bertahap memberi waktu bagi kristal untuk mengambil ion dari larutan.
 
-*Cara berpikir:* rancangan percobaan Schulze dan Hardy mengandung pelajaran tersendiri: untuk menunjukkan pengaruh satu faktor (muatan kation), semua faktor lain dibuat sama (anion sama, sol sama). Kesesuaian dengan 1/*z*⁶ hanya dalam orde besaran, dan itu cukup untuk menarik kesimpulan yang berguna; ketepatan teori tidak selalu diperlukan untuk keputusan praktis.
+*Cara berpikir.* Pada pH 2 maupun pH 7, kita membandingkan keadaan sesaat sebelum terjadi pengendapan. Besarnya RSS menunjukkan kecenderungan pembentukan inti. Ukuran partikel akhir juga dipengaruhi pencampuran, suhu dan waktu pertumbuhan.
 
-**Soal {{urea}}.** (a) Setelah kalsium mengendap, oksalat bebas = 0,015 − 0,003 = 0,012 M (kurang sedikit). Sisa [Ca²⁺] = *K*sp/(α₂ × [oksalat]) diselesaikan bersama neraca massa: pH 3, 2,80 × 10⁻⁶ M (0,093 %); pH 4, 4,03 × 10⁻⁷ M (0,013 %); pH 5, 1,68 × 10⁻⁷ M (0,0056 %). (b) Sisa 0,1 % (3,0 × 10⁻⁶ M) tercapai pada sekitar pH 3,0. (c) Di atas pH sekitar 5, α₂ sudah mendekati 1, sehingga sisa kalsium hampir tidak turun lagi (batasnya *K*sp/0,012 = 1,4 × 10⁻⁷ M); pH lebih tinggi hanya menambah risiko ikut mengendapnya ion lain.
+**Soal {{koagulasi}}.** (a) Kita membandingkan konsentrasi KCl yang dibutuhkan dengan konsentrasi masing-masing garam lain. Untuk BaCl₂, rasionya 49,5/0,691 ≈ 72. Untuk AlCl₃, rasionya 49,5/0,093 ≈ 532. Karena kita membagi konsentrasi KCl dengan konsentrasi garam lain, pembanding teoretisnya adalah 2⁶ = 64 dan 3⁶ = 729. (b) Kation merupakan ion lawan bagi sol negatif. Peningkatan muatan kation diikuti turunnya konsentrasi kritis. (c) Al³⁺ yang tertahan pada endapan dapat meninggalkan residu setelah pemijaran.
 
-*Cara berpikir:* kurva sisa terhadap pH turun tajam sampai sekitar p*K*a₂ dan kemudian mendatar. Analis cukup menaikkan pH sampai bagian datar, tidak lebih. Pola "turun lalu datar" muncul setiap kali kelarutan diatur oleh protonasi anion: lewat p*K*a terakhir, asam tidak lagi berperan.
+*Cara berpikir.* Ketiga garam memiliki anion yang sama. Hal itu memudahkan perbandingan meskipun jenis kation, hidrolisis dan adsorpsi spesifik juga dapat memengaruhi hasil. Aturan ini paling berguna untuk memperkirakan urutan daya koagulasi.
+
+**Soal {{urea}}.** (a) Setiap mol Ca²⁺ yang masih terlarut menyisakan satu mol oksalat yang belum terpakai. Jika *s* adalah konsentrasi Ca²⁺ yang tersisa, oksalat total terlarut = 0,015 − (0,003 − *s*) = 0,012 + *s*. Gunakan α₂ dari Contoh 7.5, lalu cari akar positif $s\alpha_2(0{,}012+s)=1{,}7\times10^{-9}$. Untuk pH 3, 4 dan 5, hasilnya berturut-turut 2,80 × 10⁻⁶ M, 4,03 × 10⁻⁷ M dan 1,68 × 10⁻⁷ M.
+
+(b) Sekarang tetapkan sisa yang diinginkan. Sebanyak 0,1 % dari 0,0030 M adalah 3,0 × 10⁻⁶ M. Masukkan angka itu sebagai *s* untuk memperoleh α₂ ≈ 0,0472. Persamaan fraksi oksalat memberi **pH 2,97**.
+
+(c) Ketika α₂ mendekati satu, sisa kalsium mendekati 1,7 × 10⁻⁹/0,012 ≈ 1,42 × 10⁻⁷ M. Pada pH 5 hasilnya sudah dekat dengan batas ini. Kenaikan pH lebih lanjut dapat mengendapkan ion pengganggu.
+
+*Cara berpikir.* Pada pH 5, fraksi oksalat sebagai C₂O₄²⁻ sekitar 0,84. Ketika pH dinaikkan lagi, fraksi itu paling tinggi dapat mencapai satu. Bandingkan sisa kalsium pada pH 5 dengan batasnya sebelum memutuskan apakah perlu melanjutkan pemanasan.
 
 **Soal {{tanda}}.** (a) Fe₂(SO₄)₃ 2,0 mg menghasilkan Fe₂O₃ 0,799 mg, menggantikan BaSO₄ 3,502 mg: −2,70 mg, −0,54 %. BaCl₂ 1,5 mg tetap: +1,5 mg, +0,30 %. Total −1,20 mg, −0,24 %. (b) Galat −0,24 % masih tampak "kecil" dibandingkan dua sumbernya, tetapi kedua galat itu bergantung pada hal yang berbeda: galat besi pada kadar besi sampel, galat BaCl₂ pada kecepatan penambahan. Untuk sampel berikutnya keseimbangan itu bergeser dan hasilnya tidak dapat diramalkan.
 
 *Cara berpikir:* hasil yang dekat dengan nilai benar belum membuktikan prosedur benar. Pemeriksaan yang lebih kuat adalah menganalisis bahan acuan yang **berbeda komposisi pengotornya**, atau memeriksa endapan langsung (misalnya besi dalam endapan BaSO₄). Ilmuwan bertanya *mengapa* hasilnya benar, bukan hanya *apakah* hasilnya benar.
 
-**Soal {{tga}}.** (a) Antara 600 °C dan 1000 °C hanya CaCO₃ → CaO + CO₂ yang terjadi. Selisih 13,110 − 9,496 = 3,614 mg adalah CO₂. Setiap mol CaC₂O₄·H₂O menghasilkan satu mol CO₂ pada tahap ini, jadi massa CaC₂O₄·H₂O = 3,614 × 146,11/44,01 = 12,00 mg, atau 40,0 % campuran. (b) Magnesium oksalat terurai langsung menjadi MgO di bawah sekitar 500 °C, karena MgCO₃ tidak stabil pada suhu itu; hanya kalsium yang melewati tahap karbonat yang stabil sampai sekitar 650 °C.
+**Soal {{tga}}.** (a) Selisih 13,110 − 9,496 = 3,614 mg berasal dari CO₂. Satu mol gas itu menandai satu mol CaCO₃ pada dataran pertama dan satu mol CaC₂O₄·H₂O dalam sampel awal. Massa hidrat awal = 3,614 × 146,111/44,009 ≈ **12,00 mg**, atau 40,0 % dari 30,00 mg. (b) Pada kedua dataran yang diberikan, magnesium sudah berbentuk MgO. Sumbangannya sama sehingga hilang saat kedua massa dikurangkan. Gunakan identitas fase yang diberikan untuk percobaan ini karena rentang suhu dapat berubah pada kondisi lain.
 
 *Cara berpikir:* termogravimetri memisahkan komponen **menurut suhu**, seperti kromatografi memisahkan menurut waktu. Kunci soal ini adalah mencari satu anak tangga yang hanya dimiliki satu komponen, lalu memakai tinggi anak tangga itu sebagai ukuran komponen tersebut. Tidak perlu menyelesaikan dua persamaan dengan dua bilangan tak diketahui bila ada sinyal yang khas.
 
-**Soal {{taklangsung}}.** (a) *f*(Ca) = *M*(CaO)/*M*(CaCO₃) = 0,5603 dan *f*(Mg) = *M*(MgO)/*M*(MgCO₃) = 0,4780. Dari *x* + *y* = 0,4000 dan 0,5603*x* + 0,4780*y* = 0,2140: *x* = (0,2140 − 0,4780 × 0,4000)/(0,5603 − 0,4780) = 0,2770 g, yaitu 69,26 % CaCO₃. (b) Penguat 1/0,0823 = 12,2: galat 0,2 mg pada oksida menjadi 2,4 mg pada CaCO₃, atau 0,61 % mutlak. (c) Kedua karbonat kehilangan fraksi massa yang mirip (44 % dan 52 %), sehingga penyebut kecil.
+**Soal {{taklangsung}}.** (a) Untuk setiap gram karbonat, massa oksida yang tertinggal adalah *r* = 56,077/100,086 untuk CaCO₃ dan *s* = 40,304/84,313 untuk MgCO₃. Jika seluruh 0,4000 g berupa MgCO₃, residunya 0,4000*s*. Setiap gram MgCO₃ yang diganti CaCO₃ menambah residu sebesar *r* − *s* gram. Maka massa CaCO₃ = (0,2140 − 0,4000*s*)/(*r* − *s*) ≈ 0,27703 g, atau **69,26 %**.
+
+(b) Perubahan 0,2 mg diperbesar dengan faktor 1/(*r* − *s*) ≈ 12,16. Hasil CaCO₃ naik 2,43 mg, yaitu 2,43/400 × 100 ≈ **0,61 poin persentase**. (c) Kedua karbonat menyisakan fraksi oksida yang mirip sehingga selisih yang menjadi pembagi kecil.
 
 *Cara berpikir:* bandingkan dengan Contoh 7.12, yang penguatnya hanya 1,9. Sebelum memakai analisis tidak langsung, hitung dulu penguatnya: ia memberi tahu berapa ketelitian penimbangan yang diperlukan untuk ketelitian hasil yang diinginkan. Penguat 12 berarti neraca dengan galat 0,02 mg pun hanya memberi hasil ±0,06 %, sedangkan galat sampel lain (misalnya pemijaran tidak sempurna) ikut dikalikan 12.
 
@@ -117,13 +147,21 @@
 
 *Cara berpikir:* pengganggu yang **membentuk endapan sejenis** (di sini kristal yang hampir sama dengan K⁺ karena jari-jari NH₄⁺ mirip K⁺) tidak dapat diatasi dengan pencucian; ia harus dihilangkan atau ditopengi **sebelum** pengendapan. Pupuk sering mengandung amonium dan kalium sekaligus, sehingga langkah ini wajib dalam metode baku kalium pupuk.
 
-**Soal {{dolomit}}.** (a) 0,2363 × 100,09/44,01/0,5000 × 100 = 107,48 %. (b) Dengan *x* massa CaCO₃ dan *y* massa MgCO₃: *x* + *y* = 0,5000 dan 0,4397*x* + 0,5220*y* = 0,2363, sehingga *x* = (0,5220 × 0,5000 − 0,2363)/(0,5220 − 0,4397) = 0,3000 g dan *y* = 0,2000 g. (c) Angka di atas 100 % adalah tanda yang jelas bahwa anggapan keliru. Anggapan yang keliru dengan galat lebih kecil (misalnya batu dengan sedikit dolomit) tidak memberi tanda seperti itu dan hanya menghasilkan angka yang sedikit terlalu tinggi.
+**Soal {{dolomit}}.** (a) Jika seluruh CO₂ berasal dari CaCO₃, massanya harus 0,2363 × 100,086/44,009 ≈ 0,5374 g. Massa ini melebihi 0,5000 g sampel. Angka **107,48 % sebagai ekuivalen CaCO₃** sah sebagai cara melaporkan jumlah karbonat, tetapi mustahil menjadi persen massa CaCO₃ yang benar-benar ada.
 
-*Cara berpikir:* periksa kewajaran hasil terhadap batas fisik (0–100 %, jumlah komponen 100 %). Tetapi ingat bahwa lolos pemeriksaan kewajaran tidak membuktikan anggapan benar. Bila komposisi sampel tidak pasti, ukur dua besaran yang bebas (CO₂ dan Ca, atau Ca dan Mg) daripada menyimpulkan satu dari yang lain.
+(b) Satu mol masing-masing karbonat melepaskan satu mol CO₂. Satu gram MgCO₃ mengandung lebih banyak mol karena massa molarnya lebih kecil. Dengan *x* gram CaCO₃, sisa sampel sebanyak 0,5000 − *x* gram adalah MgCO₃.
 
-**Soal {{acuan}}.** (a) Sulfat dalam 200 mL = 60 mg; BaSO₄ = 60 × 2,430 = 145,8 mg. (b) Galat terbesar sekitar (0,2 + 0,05)/145,8 = 0,17 %. (c) Turbidimetri biasanya mempunyai ketidakpastian beberapa persen, sehingga acuan dengan galat 0,2 % cukup baik untuk menilainya. Pada 10 mg/L, 200 mL sampel hanya memberi 4,9 mg BaSO₄; galat penimbangan saja sudah sekitar 4 %, tidak lebih baik daripada metode yang hendak divalidasi.
+$$\frac{44{,}009}{100{,}086}x+\frac{44{,}009}{84{,}313}(0{,}5000-x)=0{,}2363.$$
 
-*Cara berpikir:* metode acuan harus **jauh lebih baik** daripada metode yang diuji, kira-kira sepuluh kali lebih kecil ketidakpastiannya, supaya perbedaan yang teramati dapat dibebankan pada metode yang diuji. Gravimetri memenuhi syarat itu hanya pada kadar yang cukup tinggi; di bawahnya, acuan yang lebih baik adalah kromatografi ion atau bahan acuan bersertifikat.
+Penyelesaian memberi 0,300096 g CaCO₃ dan 0,199904 g MgCO₃. Kadarnya masing-masing **60,02 %** dan **39,98 %**. Angka ini bergantung pada asumsi dua komponen dan massa molar yang dipakai.
+
+*Cara berpikir.* (c) Periksa dua batas. Jika sampel seluruhnya CaCO₃, gasnya sekitar 0,220 g. Jika seluruhnya MgCO₃, gasnya sekitar 0,261 g. Pengukuran 0,2363 g berada di antaranya. Jika masih ada bahan lain, misalnya pasir, dua penimbangan itu saja belum cukup untuk menentukan ketiga massa.
+
+**Soal {{acuan}}.** (a) Dalam 0,200 L air terdapat 0,200 × 300 = 60 mg sulfat. Massa BaSO₄ yang diharapkan = 60 × 233,383/96,056 ≈ **145,78 mg**. (b) Untuk batas konservatif, bayangkan kedua galat menurunkan hasil sekaligus. Jumlah magnitudonya kurang dari 0,20 + 0,05 = 0,25 mg. Dibandingkan dengan 145,78 mg, batasnya sekitar **0,172 %**.
+
+(c) Pada 10 mg/L, 0,200 L hanya menyediakan 2 mg sulfat, setara dengan 4,859 mg BaSO₄. Batas 0,25 mg yang sama kini mendekati **5,15 %**. Penurunan konsentrasi tiga puluh kali lipat membuat batas galat relatif membesar tiga puluh kali lipat.
+
+*Cara berpikir.* Bandingkan batas itu dengan selisih terkecil yang ingin dideteksi antarmetode. Dua sumber galat ini saja sudah dapat menutupi perbedaan 1 % pada sampel encer. Pada sampel pekat, periksa pula blanko, kemurnian, perolehan kembali dan keterulangan sebelum memakai hasil sebagai acuan. Lima sampel di sekitar satu konsentrasi hanya menguji sebagian rentang metode.
 
 # Bacaan lanjut
 
@@ -134,3 +172,6 @@
 - H. A. Laitinen dan W. E. Harris, *Chemical Analysis*, ed. 2 (McGraw-Hill, 1975): teori pengendapan, kopresipitasi, dan pematangan secara mendalam.
 - L. Gordon, M. L. Salutsky, dan H. H. Willard, *Precipitation from Homogeneous Solution* (Wiley, 1959): sumber klasik pengendapan dari larutan homogen.
 - F. Pregl, "Quantitative micro-analysis of organic substances", kuliah Nobel 1923 (tersedia di nobelprize.org).
+
+- David Harvey, [Precipitation Gravimetry, 8.2](https://chem.libretexts.org/%40api/deki/pages/163749/pdf/8.2%253A%2BPrecipitation%2BGravimetry.pdf).
+- CDC/NIOSH, [Hydrogen Fluoride](https://www.cdc.gov/niosh/ershdb/EmergencyResponseCard_29750030.html).

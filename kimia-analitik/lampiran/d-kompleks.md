@@ -1,5 +1,9 @@
 # Lampiran D Tetapan Pembentukan Kompleks
 
+Untuk mengikuti pengikatan dua molekul NH₃ oleh Ag⁺, baca baris Ag⁺ dan NH₃ dari kiri ke kanan. Angka 3,31 adalah log *K*₁ untuk pengikatan ligan pertama. Angka 3,91 adalah log *K*₂ untuk pengikatan ligan kedua oleh Ag(NH₃)⁺. Untuk pembentukan Ag(NH₃)₂⁺ dari Ag⁺ dan dua NH₃, kedua tetapan dikalikan. Pada skala logaritma kita menjumlahkannya, sehingga log β₂ = 3,31 + 3,91 = 7,22.
+
+**Cek bentuk ligan.** Dalam persamaan pembentukan kompleks ini gunakan konsentrasi NH₃ bebas. Sebagian amonia dapat terprotonasi menjadi NH₄⁺ atau terikat pada logam. Pada kompleks EDTA di Tabel D.2, perhatikan pula fraksi EDTA bebas dalam bentuk Y⁴⁻ seperti pada Bab 11.
+
 Tabel D.1 Logaritma tetapan pembentukan bertahap (log *K*₁, log *K*₂, …) dan keseluruhan (log β*ₙ* untuk *n* terbesar) pada 25 °C, kekuatan ion nol atau rendah. Nilai dari kompilasi yang berbeda sering berbeda 0,1–0,3 satuan log. Cara memakainya: subbab 4.10–4.11.
 
 | Ion logam | Ligan | log *K*₁; log *K*₂; … | log β*ₙ* |

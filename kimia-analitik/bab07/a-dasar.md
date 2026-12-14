@@ -1,18 +1,18 @@
 # Bab 7 Gravimetri
 
-Sebuah laboratorium penguji menerima bahan acuan bersertifikat: serbuk garam yang kadar sulfatnya sudah ditetapkan dengan sangat teliti oleh lembaga metrologi. Tiga analis diminta menentukan sulfat itu dengan cara yang sama, yaitu mengendapkannya sebagai barium sulfat, menyaring, memijarkan, lalu menimbang. Mereka memakai neraca yang sama, krus yang sama jenisnya, dan rumus yang sama. Hasilnya berbeda. Analis pertama memperoleh kadar sekitar setengah persen **terlalu rendah**. Analis kedua memperoleh kadar sekitar 0,4 % **terlalu tinggi**. Hanya analis ketiga yang hasilnya cocok dengan sertifikat.
+Tiga analis menerima bagian yang sama besar dari satu bahan acuan. Berdasarkan kadar sulfat pada sertifikat, setiap bagian seharusnya menghasilkan 500,0 mg barium sulfat. Setelah endapan dipisahkan, dikeringkan dan dipijarkan, analis pertama mencatat 497,3 mg. Analis kedua memperoleh 502,0 mg. Analis ketiga memperoleh 500,0 mg.
 
-Ketiganya tidak salah menimbang dan tidak salah menghitung. Perbedaan mereka ada pada hal yang tidak tercatat di rumus: seberapa pekat larutan ketika barium klorida dituangkan, seberapa cepat, apakah larutan dipanaskan, apakah endapan dibiarkan "matang" sebelum disaring, dan apakah besi yang ikut dalam sampel sudah disingkirkan. Bab ini menjelaskan mengapa hal-hal kecil itu menentukan, dan mengapa galatnya bisa bertanda positif atau negatif.
+Ketiga endapan itu sama-sama putih. Selisih beberapa miligram nyaris tak terlihat, tetapi cukup untuk mengubah hasil analisis. Pada penimbangan pertama, 2,7 mg seolah-olah hilang. Pada penimbangan kedua, ada tambahan 2,0 mg. Kita bisa menduga bahwa sebagian sulfat lolos ke cairan atau bahwa ada pengotor yang ikut tertimbang. Di subbab 7.5 kita akan menelusuri satu kemungkinan lain yang agak mengejutkan. Endapan yang membawa pengotor justru bisa terlalu ringan.
 
-**Gravimetri** adalah cara analisis kuantitatif yang paling langsung: analit diubah menjadi zat yang komposisinya diketahui, zat itu dipisahkan dan ditimbang, lalu massa analit dihitung dari stoikiometri. Tidak ada kurva kalibrasi dan tidak ada larutan baku. Yang diperlukan hanyalah neraca, massa molar, dan **endapan yang baik**. Kalimat terakhir itulah inti bab ini. Kita mulai dari syarat endapan yang baik (subbab 7.1), lalu bertanya bagaimana partikel endapan lahir dan tumbuh (subbab 7.2), mengapa sebagian endapan menjadi koloid yang sulit disaring (subbab 7.3), dan bagaimana membuat endapan kristal yang besar, termasuk dengan membangkitkan pengendap di dalam larutan (subbab 7.4). Subbab 7.5 membahas musuh utama gravimetri, yaitu **kopresipitasi**. Setelah itu kita mengikuti endapan dari corong sampai krus (subbab 7.6), menghitung hasil dengan faktor gravimetri (subbab 7.7), mengenal pengendap anorganik dan organik (subbab 7.8), dan memperluas gagasan menimbang ke zat yang menguap: air, karbon dioksida, dan unsur-unsur senyawa organik (subbab 7.9). Bab ditutup dengan penerapan dan batas gravimetri (subbab 7.10).
+Menentukan jumlah zat melalui pengukuran massa disebut **gravimetri**. Dalam contoh tadi, yang ingin diketahui adalah massa sulfat dalam sampel. Yang bisa kita letakkan di neraca adalah barium sulfat. Untuk menghubungkan kedua massa itu, kita perlu mengetahui berapa banyak sulfat yang terkandung dalam setiap gram padatan dan seberapa lengkap sulfat dari sampel berhasil kita kumpulkan.
 
-Satu peringatan sejak awal. Gravimetri sering dianggap metode "kuno" karena lambat. Anggapan itu menyembunyikan dua hal. Pertama, gravimetri yang dikerjakan dengan baik termasuk metode **paling akurat** yang dimiliki kimia; selama lebih dari satu abad massa atom unsur ditentukan dengan cara ini. Kedua, cara berpikir gravimetri (bagaimana endapan terbentuk, mengapa ia membawa pengotor, bagaimana pengotor itu dibersihkan) dipakai lagi di mana-mana: dalam pemurnian obat dengan kristalisasi, dalam sintesis nanopartikel, dalam pengolahan air, dan dalam titrasi pengendapan di Bab 10.
+Kita akan mengikuti perjalanan satu endapan sejak ion-ionnya masih berada dalam larutan. Mula-mula kita periksa berapa banyak analit yang dapat lolos bersama cairan. Sesudah itu kita lihat bagaimana ukuran kristal memengaruhi penyaringan dan kemungkinan pengotor ikut terbawa (7.1–7.5). Kita lalu mengikuti padatan sampai siap ditimbang, menghitung kadar analit, dan membandingkan beberapa pilihan pereaksi (7.6–7.8). Di bagian akhir kita akan memakai perubahan massa akibat penguapan dan menilai kapan gravimetri cukup peka untuk menjawab pertanyaan analisis (7.9–7.10).
 
 ::: {.kuis}
 **Pertanyaan pembuka**
 
 1. Mengapa endapan AgCl dicuci dengan asam nitrat encer, tidak dengan air murni?
-2. Jika barium sulfat dituangkan cepat ke larutan sulfat yang pekat dan dingin, endapannya halus seperti tepung dan menembus kertas saring. Mengapa endapan yang terbentuk lambat dari larutan encer dan panas lebih kasar?
+2. Jika larutan barium klorida dituangkan cepat ke larutan sulfat yang pekat dan dingin, endapannya halus seperti tepung dan menembus kertas saring. Mengapa endapan yang terbentuk lambat dari larutan encer dan panas lebih kasar?
 3. Endapan barium sulfat menyeret sedikit besi(III) sulfat. Apakah hasil analisis sulfat menjadi terlalu tinggi atau terlalu rendah?
 4. Kalsium oksalat monohidrat dipanaskan perlahan sampai 1000 °C sambil ditimbang terus-menerus. Berapa kali massanya turun, dan zat apa yang lepas setiap kali?
 5. Nikel dapat ditimbang sebagai Ni(DMG)₂ atau, setelah pemijaran, sebagai NiO. Mana yang lebih menguntungkan bagi ketelitian, dan mengapa?
@@ -45,24 +45,30 @@ Stoikiometri dan faktor gravimetri sederhana (subbab 1.10, Contoh 1.17); galat s
 ::: {.strategi}
 **Jalur baca · 7.1, 7.5, 7.7**
 
-Gravimetri adalah cara tertua dan paling langsung untuk mengukur jumlah zat: ubah analit menjadi endapan murni, lalu timbang. Subbab 7.1 menjelaskan sifat endapan yang kita inginkan, subbab 7.5 membahas pengotor yang ikut terbawa ke dalam endapan dan menjadi sumber galat utama, dan subbab 7.7 mengubah massa endapan menjadi massa analit. Setiap kali menghitung, tuliskan rumus zat yang ditimbang dan tandai unsur yang ingin dilaporkan.
+Untuk menentukan kadar klorida, kita dapat menimbang endapan perak klorida. Sebagian massa yang terbaca pada neraca tentu berasal dari perak yang kita tambahkan sendiri. Agar massa klorida dapat dihitung dengan tepat, kita harus mengetahui komposisi padatan yang ditimbang. Subbab 7.1 menjelaskan sifat endapan yang sesuai untuk tujuan itu, sedangkan subbab 7.5 menunjukkan bagaimana pengotor bisa ikut tertimbang. Setelah komposisi padatan diketahui, perbandingan mol di subbab 7.7 menghubungkan massa endapan dengan massa analit.
 
-**Cek setelah contoh.** Pakai perbandingan mol untuk mengubah massa endapan menjadi massa analit, lalu tanyakan ke arah mana hasilnya bergeser bila endapan masih menyimpan air atau pengotor: keduanya menambah massa, sehingga kadar terbaca terlalu tinggi.
+**Cek setelah contoh.** Setiap mol AgCl mengandung satu mol klorida. Jika endapan masih basah dan seluruh massanya dianggap sebagai AgCl, air yang ikut tertimbang membuat kadar klorida terhitung terlalu tinggi.
 :::
 
 ## 7.1 Prinsip gravimetri dan sifat endapan yang diinginkan
 
-Gagasan gravimetri dapat ditulis dalam satu kalimat: **ubah analit menjadi padatan murni yang rumusnya diketahui, lalu timbang padatan itu**. Contoh yang sudah kita temui di Bab 1 adalah sulfat dalam pupuk yang diendapkan sebagai BaSO₄. Contoh tertua dan paling terkenal adalah klorida yang diendapkan sebagai perak klorida:
+Di Bab 6, endapan putih AgCl membantu kita mengenali ion klorida. Kali ini kita ingin mengetahui berapa gram klorida yang semula ada dalam sampel. Perhatikan reaksi yang sama dengan menelusuri jumlah mol masing-masing zat.
 
 $$\text{Ag}^+(aq) + \text{Cl}^-(aq) \rightarrow \text{AgCl}(s)$$
 
-Endapan disaring, dicuci, dikeringkan, dan ditimbang. Karena setiap mol AgCl mengandung tepat satu mol Cl, massa klorida dalam sampel adalah
+Satu mol AgCl mengandung satu mol klorida. Setelah padatan dipisahkan, dicuci dan dikeringkan, kita bagi massanya dengan massa molar AgCl untuk mengetahui jumlah mol AgCl. Angka itu sekaligus menyatakan jumlah mol klorida dalam padatan. Untuk mengubahnya menjadi gram klorida, kalikan dengan massa molar Cl.
+
+$$\underbrace{\frac{m_\mathrm{AgCl}}{M_\mathrm{AgCl}}}_{\text{mol AgCl}}=\underbrace{\frac{m_\mathrm{Cl}}{M_\mathrm{Cl}}}_{\text{mol klorida}}.$$
+
+Jika seluruh klorida sampel berhasil dikumpulkan sebagai AgCl murni, massa klorida sampel dapat dihitung dengan
 
 $$m_\text{Cl} = m_\text{AgCl} \times \frac{M_\text{Cl}}{M_\text{AgCl}} \qquad \text{(7.1)}$$
 
-Perbandingan massa molar di persamaan (7.1) disebut **faktor gravimetri** dan akan kita bahas lengkap di subbab 7.7. Untuk sekarang, perhatikan apa yang **tidak** ada dalam persamaan itu: tidak ada konsentrasi pereaksi, tidak ada volume, tidak ada tetapan kesetimbangan, tidak ada kalibrasi. Massa endapan dan massa molar sudah cukup. Itulah sebabnya gravimetri disebut metode **absolut**: hasilnya dihubungkan langsung ke satuan massa (kilogram) dan ke massa atom, tanpa perantara bahan acuan.
+Perbandingan massa molar ini disebut **faktor gravimetri**. Satuan g/mol di pembilang dan penyebut saling menghapus. Untuk pasangan ini, nilainya sekitar 0,24735. Artinya, dalam setiap 1,000 g AgCl murni terdapat sekitar 0,24735 g klorida. Kita juga bisa memakai miligram untuk kedua massa.
 
-Tetapi kesederhanaan rumus itu dibayar dengan tuntutan berat pada endapan. Persamaan (7.1) hanya benar bila tiga hal terpenuhi sekaligus: **semua** klorida berada dalam endapan, endapan berisi **hanya** AgCl, dan yang ditimbang benar-benar AgCl, bukan AgCl yang masih basah atau yang sebagian sudah berubah. Mari kita uraikan tuntutan itu menjadi daftar sifat.
+Hubungan tersebut berasal dari komposisi kimia, sehingga kita tidak memerlukan kurva yang menghubungkan respons alat dengan kadar klorida. Neraca tetap perlu dikalibrasi. Kita juga perlu memastikan bahwa pengolahan sampel tidak menghilangkan klorida atau memasukkan zat lain ke dalam padatan.
+
+Misalnya, jika 1 mg air masih melekat pada padatan, persamaan (7.1) akan menghitungnya seolah-olah ada tambahan 0,247 mg klorida. Sebaliknya, kalau 1 mg AgCl lolos dari penyaring, hasil klorida berkurang sekitar 0,247 mg. Kedua contoh ini menjelaskan mengapa kita perlu memeriksa sifat endapan sebelum mempercayai angka pada neraca.
 
 ### Lima sifat endapan yang baik
 
@@ -81,15 +87,21 @@ Sebanyak 0,2500 g garam dapur dilarutkan dalam air, diasamkan dengan HNO₃, lal
 
 **Perkiraan.** Klorida kira-kira seperempat massa AgCl (35/143 ≈ 0,25). Jadi klorida ≈ 0,60 × 0,25 = 0,15 g dari 0,25 g sampel, sekitar 60 %. NaCl murni mengandung 35,45/58,44 ≈ 61 % klorida, jadi garam ini hampir murni.
 
-**Penyelesaian.** Dengan massa molar dari Lampiran A, *M*(AgCl) = 143,32 g/mol dan *M*(Cl) = 35,45 g/mol:
+**Penyelesaian.** Kita ingin mengubah massa AgCl menjadi massa klorida, sehingga massa molar AgCl menjadi pembagi. Dari Lampiran A diperoleh *M*(AgCl) = 107,868 + 35,45 = 143,318 g/mol. Kita simpan angka sebelum pembulatan hingga akhir hitungan.
 
-$$m_\text{Cl} = 0{,}6012 \times \frac{35{,}45}{143{,}32} = 0{,}6012 \times 0{,}24735 = 0{,}14871\ \text{g}$$
+$$m_\mathrm{Cl}=0{,}6012\ \mathrm{g}\times\frac{35{,}45}{143{,}318}=0{,}148708\ \mathrm{g}.$$
 
-$$\%\text{Cl} = \frac{0{,}14871}{0{,}2500} \times 100 = 59{,}48\ \%$$
+$$\%\mathrm{Cl}=\frac{0{,}148708}{0{,}2500}\times100\%=59{,}48\%.$$
 
-NaCl murni mengandung 35,45/58,44 × 100 = 60,66 % Cl, sehingga kemurnian garam = 59,48/60,66 × 100 = 98,06 % NaCl.
+Untuk melaporkan hasil sebagai NaCl, perhatikan bahwa setiap mol NaCl juga memberi satu mol klorida. Kita bisa memakai kembali jumlah mol AgCl dan mengalikannya dengan massa molar NaCl.
 
-**Memahami hasil.** Sisa sekitar 2 % adalah air, kalsium dan magnesium sulfat, serta zat antigumpal yang lazim dalam garam meja. Perhatikan bahwa kemurnian 98,06 % hanya benar bila **semua** klorida berasal dari NaCl. Jika garam itu mengandung MgCl₂, klorida dari magnesium ikut dihitung sebagai NaCl, dan kemurnian NaCl tampak lebih tinggi dari kenyataan. Gravimetri mengukur klorida dengan sangat baik; menafsirkan klorida itu sebagai NaCl adalah langkah terpisah yang memerlukan asumsi.
+$$m_\mathrm{NaCl}=\frac{0{,}6012}{143{,}318}\times58{,}44=0{,}24515\ \mathrm g.$$
+
+Dibandingkan dengan 0,2500 g sampel, hasilnya **98,06 % sebagai NaCl**.
+
+**Memahami hasil.** Massa AgCl melebihi massa sampel karena perak yang ditambahkan ikut tertimbang. Sebagai pemeriksaan, 0,14871 g klorida dan sekitar 0,45249 g perak bersama-sama membentuk 0,60120 g AgCl.
+
+Angka 98,06 % dapat disebut kadar NaCl jika seluruh klorida berasal dari NaCl. Bila ada MgCl₂, setiap mol MgCl₂ juga menghasilkan dua mol AgCl. Menganggap semuanya berasal dari NaCl akan membuat hasil NaCl terlalu tinggi. Dari penimbangan ini saja kita belum dapat menentukan zat apa yang menyusun sisa massa sampel.
 :::
 
 ### Kelarutan: berapa analit yang hilang?
@@ -103,9 +115,15 @@ Sulfat diendapkan sebagai BaSO₄ (*K*sp = 1,1 × 10⁻¹⁰) dalam volume akhir
 
 **Perkiraan.** Akar dari 10⁻¹⁰ adalah 10⁻⁵ M. Dalam 0,3 L itu 3 × 10⁻⁶ mol, kira-kira 0,7 mg BaSO₄: cukup besar untuk terdeteksi neraca. Ion senama akan menekannya ratusan kali.
 
-**Penyelesaian.** (a) Tanpa ion senama, *s* = √*K*sp = √(1,1 × 10⁻¹⁰) = 1,05 × 10⁻⁵ M. Massa yang larut = 1,05 × 10⁻⁵ × 0,300 × 233,39 g = 0,73 mg, yaitu 0,15 % dari 0,5 g.
+**Penyelesaian.** (a) Setiap mol BaSO₄ yang larut menghasilkan satu mol Ba²⁺ dan satu mol SO₄²⁻. Pada keadaan netral dan tanpa kelebihan pereaksi, keduanya berkonsentrasi hampir sama, *s*. Jadi *K*sp = *s*² dan *s* = √(1,1 × 10⁻¹⁰) = 1,05 × 10⁻⁵ mol/L.
 
-(b) Dengan [Ba²⁺] ≈ 0,001 M, *s* = [SO₄²⁻] = 1,1 × 10⁻¹⁰/0,001 = 1,1 × 10⁻⁷ M, atau 0,0077 mg dalam 300 mL. Dengan 0,01 M, *s* = 1,1 × 10⁻⁸ M, atau 0,00077 mg.
+Yang kita cari ialah massa yang masih berada dalam **seluruh** cairan. Kalikan konsentrasi dengan 0,300 L untuk memperoleh mol, lalu kalikan dengan massa molar 233,38 g/mol.
+
+$$m_\mathrm{larut}=(1{,}05\times10^{-5}\ \mathrm{mol/L})(0{,}300\ \mathrm L)(233{,}38\ \mathrm{g/mol})\approx0{,}000734\ \mathrm g.$$
+
+Ini setara dengan 0,734 mg. Dibandingkan dengan 500 mg endapan, bagian yang hilang sekitar (0,734/500) × 100 % = 0,147 %.
+
+(b) Jika ada kelebihan barium 0,001 M, konsentrasi Ba²⁺ total menjadi 0,001 + *s*. Untuk dugaan awal, ambil [Ba²⁺] ≈ 0,001 M. Maka [SO₄²⁻] ≈ (1,1 × 10⁻¹⁰)/0,001 = 1,1 × 10⁻⁷ M. Nilai ini hanya 0,011 % dari kelebihan barium, sehingga pendekatannya memadai. Dalam 300 mL, kehilangan tinggal 0,0077 mg. Jika kelebihan barium dinaikkan sepuluh kali, massa yang hilang turun menjadi sekitar 0,00077 mg.
 
 (c) Dalam asam, sebagian sulfat terprotonasi menjadi HSO₄⁻. Fraksi yang tetap sebagai SO₄²⁻ (subbab 5.10) adalah
 
@@ -113,7 +131,9 @@ $$\alpha_{\text{SO}_4^{2-}} = \frac{K_\text{a}}{K_\text{a} + [\text{H}^+]} = \fr
 
 Tanpa barium berlebih, *K*sp = *s* · α*s*, sehingga *s* = √(*K*sp/α) = √(1,1 × 10⁻¹⁰/0,0928) = 3,44 × 10⁻⁵ M, yaitu 3,3 kali kelarutan dalam air, atau 2,41 mg dalam 300 mL (hampir 0,5 % dari 0,5 g). Dengan Ba²⁺ berlebih 0,01 M, *s* = *K*sp/(0,01 α) = 1,19 × 10⁻⁷ M, atau 0,0083 mg.
 
-**Memahami hasil.** Kehilangan karena kelarutan BaSO₄ dalam larutan netral tanpa ion senama (0,15 %) sudah melewati ketelitian yang diharapkan dari gravimetri (sekitar 0,1 %). Kelebihan barium yang kecil saja (0,001 M) menurunkan kehilangan hampir seratus kali. Pengendapan BaSO₄ biasanya dilakukan dalam asam encer (alasannya di subbab 7.2 dan 7.5); asam menaikkan kelarutan, tetapi kelebihan barium memulihkannya. Ini pola umum: **ion senama berlebih** adalah obat paling murah untuk kehilangan karena kelarutan, asalkan tidak berlebihan sampai membentuk kompleks yang melarutkan kembali (seperti AgCl₂⁻ pada klorida sangat berlebih, subbab 5.5) atau menambah kopresipitasi.
+**Memahami hasil.** Pada target galat relatif 0,1 %, kehilangan yang masih bisa diterima untuk 500 mg endapan hanya 0,50 mg jika seluruh batas itu dialokasikan untuk kelarutan. Tanpa kelebihan barium, bahkan 0,734 mg pada keadaan netral sudah melampaui batas. Sebaliknya, pada larutan asam dengan barium berlebih 0,01 M, kehilangan 0,0083 mg jauh lebih kecil.
+
+Kita masih perlu memperhatikan sisi lain dari penambahan pereaksi. Jika terlalu banyak garam terperangkap dalam padatan, hasilnya dapat bergeser ke arah sebaliknya. Kita akan menghitung pengaruhnya pada Contoh 7.6.
 :::
 
 ::: {.awas}
@@ -139,17 +159,19 @@ Ketika hasil kali ion melampaui *K*sp, larutan berada dalam keadaan **lewat jenu
 
 Kedua proses bersaing untuk ion yang sama. Bila pengintian menang, terbentuk sangat banyak inti dan masing-masing tidak sempat tumbuh: hasilnya banyak partikel kecil. Bila pertumbuhan menang, sedikit inti terbentuk dan masing-masing tumbuh besar. Ukuran akhir partikel ditentukan oleh **berapa banyak inti** yang lahir, karena massa endapan total sudah tetap (ditentukan oleh jumlah analit).
 
-Kunci pengaturnya adalah seberapa jauh larutan melampaui kejenuhan. Laju pengintian meningkat **sangat tajam** (kira-kira eksponensial) dengan tingkat lewat jenuh, sedangkan laju pertumbuhan meningkat jauh lebih landai (kira-kira sebanding). Pada tingkat lewat jenuh yang kecil, pertumbuhan dominan; pada tingkat lewat jenuh yang besar, pengintian meledak.
+Bayangkan jumlah zat yang akhirnya masuk ke padatan sama pada dua percobaan. Jika percobaan pertama membentuk jauh lebih banyak inti kristal, zat yang tersedia harus terbagi di antara lebih banyak partikel. Ukuran rata-ratanya pun cenderung lebih kecil. Untuk memahami kapan banyak inti terbentuk, kita perlu membandingkan konsentrasi sesaat dengan konsentrasi pada keadaan jenuh.
 
 ### Supersaturasi relatif
 
-Pada awal abad ke-20, kimiawan Rusia P. P. von Weimarn mengamati bahwa ukuran partikel berbanding terbalik dengan besaran yang sekarang disebut **supersaturasi relatif** (*relative supersaturation*, RSS):
+Misalkan pada suatu saat konsentrasi lokalnya 0,010 M, sedangkan pada keadaan jenuh hanya 0,002 M. Selisih 0,008 M itu setara dengan empat kali konsentrasi jenuh. Perbandingan inilah yang disebut **supersaturasi relatif** (*relative supersaturation*, RSS) dalam pembahasan von Weimarn.
 
 $$\text{RSS} = \frac{Q - S}{S} \qquad \text{(7.2)}$$
 
-dengan *Q* konsentrasi zat terlarut sesaat (di titik tempat pengendap baru masuk) dan *S* kelarutan kesetimbangannya. Persamaan (7.2) tidak dimaksudkan untuk menghitung diameter partikel dengan tepat; ia adalah **pedoman**: makin besar RSS, makin kecil partikel. Bila RSS besar, endapan cenderung koloid (partikel sekitar 1 nm sampai 1 µm, tidak tertahan kertas saring biasa). Bila RSS kecil, endapan cenderung kristal (partikel sepersepuluh milimeter atau lebih).
+Di sini *Q* adalah konsentrasi sesaat dan *S* adalah konsentrasi jenuh yang dinyatakan untuk besaran yang sama. Keduanya harus memakai satuan yang sama, sehingga RSS tidak bersatuan. Nilai nol berarti jenuh. Dalam contoh di atas, *Q*/*S* = 5 dan RSS = 5 − 1 = 4.
 
-Rumus itu langsung memberi tahu kita **tiga tuas** untuk memperkecil RSS:
+**Perhatikan lambang Q.** Di Bab 6 kita memakai *Q* untuk hasil kali ion. Dalam persamaan (7.2), *Q* menyatakan konsentrasi. Untuk menguji apakah AgCl dapat mengendap, bandingkan [Ag⁺][Cl⁻] dengan *K*sp. Untuk menaksir RSS menurut persamaan ini, bandingkan dua konsentrasi yang sejenis. Hasil kali ion tidak dapat langsung dimasukkan ke pembilang (7.2).
+
+Jika kondisi lain serupa, RSS besar cenderung mendukung pembentukan banyak inti kecil. Hubungan ini membantu memilih cara pengendapan, tetapi tidak memberikan diameter partikel secara langsung. Ada tiga cara umum untuk menurunkan RSS.
 
 1. **Perkecil *Q***: larutan encer, pengendap encer, ditambahkan perlahan sambil diaduk kuat sehingga tidak ada titik dengan konsentrasi lokal tinggi.
 2. **Perbesar *S***: endapkan pada suhu tinggi (kelarutan kebanyakan garam naik dengan suhu), atau dalam pH yang sedikit menaikkan kelarutan, lalu kembalikan pH secara perlahan setelah inti terbentuk.
@@ -164,18 +186,20 @@ Hitung RSS sesaat untuk keadaan berikut, dengan anggapan konsentrasi lokal di ti
 
 **Perkiraan.** RSS ≈ *Q*/*S* bila *Q* ≫ *S*. Untuk BaSO₄, 0,01/10⁻⁵ ≈ 10³. Untuk Fe(OH)₃, *S* sangat kecil sehingga RSS akan luar biasa besar.
 
-**Penyelesaian.**
+**Penyelesaian.** Untuk baris (a), hitung dahulu *S* = √(1,1 × 10⁻¹⁰) = 1,0488 × 10⁻⁵ M. Setiap 0,010 mol/L konsentrasi sesaat itu setara dengan sekitar 953,46 kali konsentrasi jenuh. Kurangi satu untuk memperoleh RSS ≈ 952. Baris lain dihitung dengan cara yang sama menggunakan angka sebelum pembulatan.
 
 | Keadaan | *Q* (M) | *S* (M) | RSS |
 |---|---|---|---|
-| (a) BaSO₄, netral, dingin | 0,010 | 1,05 × 10⁻⁵ | 951 |
+| (a) BaSO₄, netral, dingin | 0,010 | 1,05 × 10⁻⁵ | 952 |
 | (b) BaSO₄, encer, dalam HCl 0,1 M | 0,0020 | 3,44 × 10⁻⁵ | 57 |
 | (c) AgCl | 0,010 | 1,34 × 10⁻⁵ | 744 |
 | (d) Fe(OH)₃, pH 7 | 0,010 | 2 × 10⁻¹⁸ | 5 × 10¹⁵ |
 
 Untuk (d): [OH⁻] = 10⁻⁷ M, *S* = 2 × 10⁻³⁹/(10⁻⁷)³ = 2 × 10⁻¹⁸ M.
 
-**Memahami hasil.** Pengenceran lima kali dan asam saja sudah menurunkan RSS BaSO₄ dari sekitar 950 menjadi sekitar 57, dan pemanasan menurunkannya lagi. Untuk AgCl, RSS tidak dapat diturunkan banyak dengan cara yang sama, dan memang AgCl hampir selalu mengendap sebagai koloid yang kemudian **digumpalkan** (subbab 7.3). Untuk oksida terhidrat seperti Fe(OH)₃, tidak ada pengaturan praktis yang dapat menurunkan RSS 10¹⁵ ke angka puluhan: kelarutannya terlalu kecil. Endapan semacam ini **pasti** koloid. Pelajarannya: kita tidak dapat memilih ukuran partikel untuk setiap zat; untuk sebagian zat kita mengatur RSS, untuk sebagian yang lain kita harus pandai menangani koloid.
+**Memahami hasil.** Pengenceran dan protonasi sulfat menurunkan RSS dari sekitar 952 ke 57 dalam perbandingan ini. Untuk Fe(OH)₃, konsentrasi jenuh Fe³⁺ bebas sangat kecil pada pH 7. Angka yang besar di baris terakhir membantu menjelaskan mengapa oksida besi terhidrat sering diperoleh sebagai partikel halus.
+
+Kita memakai model sederhana yang mengabaikan spesies hidroksi terlarut dan membandingkan setiap zat dengan acuan kejenuhannya sendiri. Angka ini membantu memperkirakan kecenderungan dalam satu sistem. Dua zat dengan RSS sama belum tentu menghasilkan partikel berukuran sama.
 :::
 
 ::: {.dalam}

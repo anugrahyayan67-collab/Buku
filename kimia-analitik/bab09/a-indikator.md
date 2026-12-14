@@ -1,20 +1,26 @@
 # Bab 9 Titrasi Asam–Basa
 
-Pada September 2008, rumah sakit di Tiongkok menerima bayi yang menderita batu ginjal dalam jumlah yang belum pernah terlihat sebelumnya. Dalam beberapa minggu, Organisasi Kesehatan Dunia (WHO) mencatat lebih dari 54 000 anak berobat dan hampir 12 900 dirawat inap; beberapa bayi meninggal. Penyebabnya ditemukan pada susu formula: susu yang diencerkan dengan air, lalu ditambah **melamin**, senyawa industri bahan plastik. Mengapa melamin? Karena susu yang diencerkan akan ketahuan "kurang protein" saat diperiksa, dan pemeriksaan protein yang dipakai di seluruh dunia, metode Kjeldahl, sebenarnya **tidak mengukur protein**. Ia mengukur nitrogen, lalu mengalikannya dengan sebuah faktor. Melamin mengandung 67 % nitrogen menurut massa. Sedikit melamin membuat susu encer tampak kaya protein di mata titrasi.
+Ketika setetes HCl jatuh dari ujung buret ke dalam labu, di tempat jatuhnya tetes itu muncul warna merah muda. Begitu labu digoyangkan, warna itu hilang. Beberapa tetes kemudian, warna merah muda yang sama menyebar ke seluruh larutan dan bertahan. Analis menutup keran buret dan mencatat 14,85 mL.
 
-Kisah pahit ini memuat pelajaran utama bab ini. Titrasi asam–basa adalah salah satu metode analisis paling tua, paling murah, dan paling teliti. Tetapi ia hanya menjawab satu pertanyaan: **berapa banyak proton yang diterima atau dilepaskan sampai titik akhir**. Apa arti angka itu bagi sampel bergantung pada kimia yang kita pahami, atau kita anggap, di belakangnya. Bab ini membangun pemahaman itu dari dasar: cara kerja indikator (subbab 9.1), kurva titrasi asam kuat, asam lemah, dan basa lemah (subbab 9.2–9.4), cara memilih indikator dan menghitung galatnya (subbab 9.5), satu persamaan induk yang menghasilkan semua kurva itu (subbab 9.6), asam poliprotik dan campuran (subbab 9.7), campuran karbonat (subbab 9.8), larutan baku dan gangguan CO₂ (subbab 9.9), penerapan pada nitrogen, asam makanan, dan alkalinitas air (subbab 9.10), dan titrasi dalam pelarut bukan air (subbab 9.11).
+Di sebelah buret ada satu kaleng susu bubuk. Dari kaleng itulah analis tadi mengambil 0,5000 g sampel. Namun, kalau kita melihat isi labunya, tak ada lagi cairan putih seperti susu. Yang dititrasi ialah larutan penangkap amonia yang diperoleh setelah sampel diolah. Dari volume HCl, analis akan menghitung banyaknya amonia, kemudian massa nitrogen, dan akhirnya kadar protein yang akan dilaporkan.
 
-Satu peringatan sejak awal. Kurva titrasi bukan gambar yang harus dihafal bentuknya. Setiap titik pada kurva adalah jawaban satu soal kesetimbangan yang sudah kita pelajari di Bab 4 dan 5: asam lemah, penyangga, garam yang terhidrolisis, atau basa kuat berlebih. Bila kamu dapat mengenali **soal kesetimbangan apa** yang berlaku di setiap daerah kurva, kamu dapat menggambar kurva apa pun, memilih indikatornya, dan menghitung galatnya, tanpa menghafal satu pun.
+Di antara langkah-langkah itu ada satu langkah yang memerlukan pengetahuan tentang asal nitrogen. Dalam protein susu, nitrogen menyusun rata-rata sekitar 15,7 % massa protein. Karena itu, setiap gram nitrogen yang berasal dari protein susu mewakili sekitar 6,38 g protein. Kalau ada senyawa lain yang ikut menyumbang nitrogen, perkalian yang sama akan memberi kadar protein terlalu tinggi.
+
+Akibatnya pernah terlihat dalam peristiwa pencemaran susu di Tiongkok pada 2008. Dalam laporannya pada 29 September, Organisasi Kesehatan Dunia (WHO) mencatat lebih dari 54 000 bayi dan anak kecil telah mencari pertolongan medis. Susu yang tercemar mengandung **melamin**, senyawa yang sekitar dua pertiga massanya berupa nitrogen. Dalam pengukuran protein berdasarkan nitrogen, nitrogen dari melamin dapat ikut terhitung seolah-olah berasal dari protein.
+
+Kita akan kembali ke angka 14,85 mL di subbab 9.10. Untuk sementara, mari kita perhatikan keputusan pertama yang diambil analis di meja titrasi. Ia menutup keran ketika warna larutan bertahan. Dari Bab 8 kita tahu bahwa saat itu ia mencapai **titik akhir**. Yang diperlukan dalam perhitungan kadar ialah volume pada **titik ekuivalen**, saat jumlah titran tepat memenuhi perbandingan reaksi dengan analit.
+
+Untuk mengetahui seberapa dekat kedua volume itu, kita perlu mengikuti dua perubahan yang berlangsung bersama. Setiap penambahan titran mengubah susunan larutan dan dengan demikian pH-nya. Perubahan pH itu menggeser kesetimbangan indikator sehingga warna yang kita lihat pun berubah. Begitu kita dapat menghubungkan warna dengan pH dan pH dengan volume, kita dapat menaksir galat akibat keputusan menutup keran tadi.
 
 ::: {.kuis}
 **Pertanyaan pembuka**
 
-1. Indikator adalah asam atau basa lemah. Mengapa ia tidak ikut "mengacaukan" titrasi yang sedang diukurnya?
+1. Indikator ikut menerima atau melepaskan proton. Seberapa besar pengaruh beberapa tetes indikator pada volume yang terbaca?
 2. Mengapa pH di titik ekuivalen titrasi asam asetat dengan NaOH lebih dari 7, sedangkan pada titrasi amonia dengan HCl kurang dari 7?
 3. Asam fosfat mempunyai tiga proton. Mengapa titrasinya dengan NaOH hanya memperlihatkan dua titik ekuivalen yang jelas?
 4. Larutan berisi Na₂CO₃ dan NaOH, atau Na₂CO₃ dan NaHCO₃. Bagaimana satu titrasi dengan dua indikator dapat membedakan keduanya dan mengukur masing-masing?
 5. Mengapa larutan NaOH yang sudah lama dibuka dapat memberi hasil yang berbeda bila dipakai dengan fenolftalein dan dengan jingga metil?
-6. Basa yang terlalu lemah untuk dititrasi dalam air dapat dititrasi dengan tajam dalam asam asetat glasial. Mengapa pelarut mengubah hasil titrasi?
+6. Mengapa perubahan pelarut dapat membuat titik akhir titrasi basa lemah lebih mudah diamati?
 :::
 
 ::: {.tujuan}
@@ -36,34 +42,40 @@ Setelah mempelajari bab ini, kamu mampu:
 ::: {.mat}
 **Prasyarat**
 
-Dasar titrimetri: titik ekuivalen, titik akhir, galat titrasi, larutan baku, kurva titrasi, dan deteksi titik akhir (Bab 8). pH asam dan basa kuat dan lemah, garam (subbab 4.6–4.9); neraca massa dan muatan (subbab 5.2); penyangga dan persamaan Henderson–Hasselbalch (subbab 5.6–5.7); asam poliprotik, spesies amfoter, dan fraksi α (subbab 5.8–5.10). Tetapan dari Lampiran C, *K*w = 1,0 × 10⁻¹⁴, suhu 25 °C, aktivitas diabaikan kecuali disebut.
+Dari Bab 8 kita akan memakai perbedaan titik ekuivalen dan titik akhir, cara menghitung galat titrasi serta pembakuan larutan. Untuk mengikuti bentuk kurva, ingat kembali autoionisasi air, keasaman garam dan kesetimbangan asam–basa lemah (4.6–4.9). Neraca massa dan muatan (5.2), penyangga (5.6–5.7) serta fraksi spesies asam poliprotik di Bab 5 akan membantu ketika pendekatan sederhana mulai meleset.
+
+Kecuali dinyatakan lain, gunakan tetapan Lampiran C pada 25 °C dan *K*w = 1,0 × 10⁻¹⁴. Kita anggap volume dapat dijumlahkan dan koefisien aktivitas mendekati satu. Jadi, untuk hitungan dalam air, pH kita dekati dengan −log nilai numerik [H⁺] dalam mol/L. Pengukuran nyata, terutama dalam larutan berkekuatan ion tinggi, dapat memberi angka berbeda.
 :::
 
 ::: {.strategi}
 **Jalur baca · 9.1, 9.3, 9.5**
 
-Bab ini menjawab dua pertanyaan: bagaimana pH berubah selama titrasi asam–basa, dan indikator mana yang berubah warna tepat pada saatnya? Subbab 9.1 menjelaskan mengapa indikator berubah warna dalam rentang sekitar dua satuan pH, subbab 9.3 menghitung kurva titrasi asam lemah, tempat penyangga dan hidrolisis bergantian menguasai pH, dan subbab 9.5 mencocokkan keduanya. Bayangkan setiap tetes basa yang masuk, lalu catat apa yang sudah habis bereaksi dan apa yang masih tersisa.
+Perhatikan dulu warna apa yang akan kamu pakai sebagai tanda berhenti. Di subbab 9.1 kita mencari pH yang bersesuaian dengan warna itu. Kemudian ikuti bagaimana campuran asam asetat dan asetat menanggapi setiap tambahan basa di subbab 9.3. Kurva yang kita peroleh akan dipakai kembali di subbab 9.5 untuk membaca volume pada saat warna tersebut muncul.
 
-**Cek setelah contoh.** Periksa tiga titik pada setiap kurva, yaitu pH awal, setengah ekuivalen, dan ekuivalen, karena masing-masing dikendalikan oleh spesies yang berbeda; indikator yang baik berubah warna di bagian kurva yang paling curam.
+**Cek setelah contoh.** Tandai kedua ujung rentang perubahan warna pada kurva, lalu baca volume titran yang bersesuaian. Semakin kecil selisih kedua volume di sekitar titik ekuivalen, semakin sempit rentang volume tempat perubahan warna terlihat.
 :::
 
 ## 9.1 Indikator asam–basa: teori dan rentang perubahan warna
 
-Indikator asam–basa adalah asam atau basa organik lemah yang bentuk asamnya (HIn) dan bentuk basanya (In⁻) berbeda warna. Perbedaan warna itu berasal dari perubahan struktur: ketika proton lepas, susunan ikatan rangkap terkonjugasi dalam molekul berubah, sehingga panjang gelombang cahaya yang diserapnya bergeser. Fenolftalein, misalnya, tidak berwarna dalam bentuk asamnya karena sistem konjugasinya terputus oleh satu atom karbon sp³, dan menjadi merah keunguan ketika pelepasan proton membuat sistem konjugasi meliputi seluruh molekul.
+Warna merah muda yang sempat menghilang pada percobaan tadi memberi petunjuk tentang cara kerja indikator. Tepat di bawah ujung buret, tetes HCl membuat larutan setempat lebih asam. Setelah pengadukan, asam itu tersebar dan bereaksi dengan basa yang masih ada. Selama basa masih cukup banyak, warna larutan kembali seperti semula. Menjelang akhir titrasi, sisa basa makin sedikit sehingga tambahan asam yang sama dapat mengubah warna seluruh isi labu.
 
-Kesetimbangan indikator ditulis seperti asam lemah lain:
+Pengamatan ini mungkin karena molekul indikator dapat menerima atau melepaskan proton. Perubahan susunan elektron yang menyertainya membuat kedua bentuk menyerap cahaya tampak secara berbeda. Pada hijau bromkresol, misalnya, bentuk yang lebih terprotonasi tampak kuning dan bentuk yang kurang terprotonasi tampak biru. Ketika keduanya menyumbang cukup banyak warna, mata kita melihat campuran keduanya sebagai hijau.
+
+Untuk mempelajari satu tahap perubahan warna, kita lambangkan pasangan itu dengan HIn dan In⁻. Lambang ini menunjukkan selisih satu proton. Muatan sesungguhnya pada suatu zat warna dapat berbeda dari lambang sederhana ini. Dalam model dua bentuk, kesetimbangannya ialah
 
 $$\text{HIn} \rightleftharpoons \text{H}^+ + \text{In}^- \qquad K_\text{In} = \frac{[\text{H}^+][\text{In}^-]}{[\text{HIn}]}$$
 
-Susun ulang menjadi bentuk Henderson–Hasselbalch:
+Jika kita mengetahui pH, besaran yang ingin kita cari ialah perbandingan kedua bentuk. Dengan memindahkan [H⁺] ke satu ruas lalu mengambil logaritma, kita memperoleh kembali persamaan Henderson–Hasselbalch dari Bab 5, kali ini untuk indikator.
 
 $$\text{pH} = \text{p}K_\text{In} + \log\frac{[\text{In}^-]}{[\text{HIn}]} \qquad \text{(9.1)}$$
 
-Pertanyaan pentingnya: kapan mata kita **melihat** perubahan warna? Mata manusia tidak membaca perbandingan konsentrasi; ia hanya melihat warna mana yang dominan. Sebagai aturan kasar, warna bentuk asam saja yang terlihat bila [HIn]/[In⁻] ≥ 10, dan warna bentuk basa saja yang terlihat bila [In⁻]/[HIn] ≥ 10. Di antaranya kita melihat warna campuran. Persamaan (9.1) mengubah aturan ini menjadi **rentang perubahan warna**:
+Ketika kedua konsentrasi sama, logaritma perbandingannya nol dan pH sama dengan p*K*In. Jika pH naik satu satuan, [In⁻]/[HIn] menjadi 10. Sebaliknya, jika pH turun satu satuan dari p*K*In, nisbahnya tinggal 1/10. Pada kedua batas itu, bentuk yang jumlahnya lebih sedikit masih menyusun 1 dari 11 bagian indikator.
 
-$$\text{pH} = \text{p}K_\text{In} \pm 1 \qquad \text{(9.2)}$$
+Untuk dua warna yang kurang lebih sama kuat, kita sering mulai mengenali warna kedua ketika nisbah itu mendekati 1/10 dan sulit lagi mengenali warna pertama ketika nisbahnya mendekati 10. Dari sinilah kita memperoleh perkiraan kedua batas **rentang perubahan warna**.
 
-Rentang yang sebenarnya tidak selalu dua satuan, dan tidak selalu simetris. Mata lebih peka terhadap sebagian warna daripada warna lain, dan satu bentuk mungkin menyerap cahaya jauh lebih kuat. Fenolftalein adalah contoh ekstrem: bentuk asamnya tidak berwarna, sehingga warna merah muda pertama sudah terlihat ketika baru sebagian kecil indikator berada dalam bentuk basa. Karena itu rentang dalam tabel adalah hasil pengamatan, bukan hasil hitungan dari (9.2).
+$$\mathrm{pH}_{\mathrm{batas}}\approx \mathrm{p}K_\mathrm{In}\pm 1 \qquad\text{(9.2)}$$
+
+Tanda ± di sini menunjukkan dua ujung rentang. Di antaranya, warna berubah berangsur-angsur. Karena daya serap kedua bentuk dapat berbeda, campuran dengan jumlah mol sama belum tentu tampak tepat di tengah dua warna. Bandingkan hasil perkiraan tadi dengan beberapa rentang pengamatan yang lazim dipakai berikut ini.
 
 | Indikator | Rentang pH | Warna asam → basa | p*K*In |
 |---|---|---|---|
@@ -76,86 +88,104 @@ Rentang yang sebenarnya tidak selalu dua satuan, dan tidak selalu simetris. Mata
 | merah fenol | 6,8–8,4 | kuning → merah | 7,81 |
 | ungu kresol | 7,6–9,2 | kuning → ungu | 8,32 |
 | biru timol (perubahan kedua) | 8,0–9,6 | kuning → biru | 8,90 |
-| fenolftalein | 8,3–10,0 | tak berwarna → merah | — |
+| fenolftalein | 8,3–10,0 | tak berwarna → merah muda | — |
 | timolftalein | 9,3–10,5 | tak berwarna → biru | — |
 
-Rentang dalam tabel ini mengikuti buku acuan umum; buku lain dapat berbeda beberapa persepuluh satuan pH (merah metil sering ditulis 4,4–6,2), karena batas "terlihat" bergantung pada pengamat dan konsentrasi indikator. Untuk pekerjaan teliti yang penting adalah **warna akhir yang konsisten** (Bab 8, kotak Awas di subbab 8.2), bukan angka di tabel.
+Pada tabel, arah panah mengikuti kenaikan pH. Jika HCl ditambahkan ke dalam basa, bacalah panah dari kanan ke kiri. Angka rentang dapat berbeda beberapa persepuluh satuan menurut kondisi dan acuan. Untuk merah metil, misalnya, kamu mungkin juga menjumpai 4,4–6,2. Dalam bab ini kita gunakan rentang pada tabel agar semua perbandingan memakai dasar yang sama.
+
+Pada fenolftalein, bentuk yang mula-mula kita amati dalam larutan asam tidak berwarna. Kita baru melihat warna ketika konsentrasi bentuk merah muda cukup tinggi. Akibatnya, jumlah indikator, panjang lintasan cahaya, warna sampel dan cara pengamatan ikut menentukan kapan warna itu mulai tampak. Tanda pisah pada kolom terakhir berarti kita tidak memakai satu nilai p*K*In untuk memperkirakan kedua batas visual tersebut.
 
 ::: {.contoh}
 **Contoh 9.1 · Seberapa banyak indikator sudah berubah?**
 
 Hijau bromkresol mempunyai p*K*In 4,66. Hitung fraksi indikator dalam bentuk basa (biru) pada pH 3,66; 4,16; 4,66; 5,16; dan 5,66.
 
-**Perkiraan.** Pada pH = p*K*In, separuh-separuh. Satu satuan di bawahnya, sekitar sepersepuluh; satu satuan di atasnya, sekitar sembilan per sepuluh.
+**Rencana.** Cari nisbah *r* = [In⁻]/[HIn] dari (9.1). Untuk mengubahnya menjadi fraksi, bayangkan satu bagian HIn bercampur dengan *r* bagian In⁻. Penyebutnya harus mencakup semua bagian indikator yang ada.
 
-**Penyelesaian.** Dari (9.1), [In⁻]/[HIn] = 10^(pH − p*K*In), sehingga fraksi bentuk basa = 10^(pH − p*K*In)/(1 + 10^(pH − p*K*In)).
+**Perkiraan.** Pada pH 4,66, kedua bentuk hijau bromkresol sama banyak sehingga separuh indikator berada dalam bentuk biru. Satu satuan pH lebih rendah, perbandingan bentuk biru terhadap bentuk asam turun menjadi 1 banding 10. Jadi, fraksi biru di ujung bawah rentang sekitar sepersepuluh, sedangkan di ujung atas sekitar sembilan persepuluh.
+
+**Penyelesaian.** Pada pH 4,16, log *r* = 4,16 − 4,66 = −0,50 sehingga *r* = 0,316. Berarti untuk setiap satu bagian bentuk kuning terdapat 0,316 bagian bentuk biru. Fraksi birunya 0,316/(1 + 0,316) = **0,240**. Dengan memakai *r*/(1 + *r*) untuk setiap pH, kita memperoleh hasil berikut.
 
 | pH | 3,66 | 4,16 | 4,66 | 5,16 | 5,66 |
 |---|---|---|---|---|---|
 | fraksi In⁻ (biru) | 0,091 | 0,240 | 0,500 | 0,760 | 0,909 |
 
-**Memahami hasil.** Dalam dua satuan pH, indikator berubah dari 9 % menjadi 91 % bentuk basa. Perubahan warna yang terlihat tidak terjadi pada satu pH tertentu, tetapi menyebar di seluruh rentang itu. Itulah sebabnya titik akhir dengan indikator memerlukan **lompatan pH** pada kurva titrasi: bila pH melompat dua satuan atau lebih dalam satu tetes, seluruh perubahan warna terjadi dalam satu tetes itu juga, dan titik akhir menjadi tajam. Bila kurva landai, warna berubah perlahan sepanjang beberapa mililiter, dan analis harus menebak di mana berhenti.
+**Memahami hasil.** Ketika kita berpindah dari pH 4,16 ke 5,16, fraksi biru naik dari 0,240 ke 0,760. Jarak kedua pH itu sama terhadap 4,66, sehingga jumlah kedua fraksi biru tepat satu dalam model ini. Perhatikan pula bahwa pada pH 5,66 masih ada sekitar 9 % bentuk kuning. Hilangnya kesan kuning dari penglihatan kita tidak berarti semua molekul sudah berubah bentuk.
 :::
 
-Pertanyaan pembuka nomor 1 wajar muncul di sini: indikator adalah asam lemah, jadi bukankah ia ikut dititrasi dan menggeser titik akhir? Ya, tetapi jumlahnya sangat kecil.
+Setiap molekul HIn yang berubah menjadi In⁻ melepaskan satu proton. Jika titrannya NaOH, sebagian OH⁻ yang kita tambahkan akan menetralkan proton itu. Untuk menilai pentingnya pengaruh ini kita perlu membandingkan jumlah mol indikator dengan jumlah mol analit yang dititrasi.
 
 ::: {.contoh}
-**Contoh 9.2 · Berapa banyak titran yang dimakan indikator?**
+**Contoh 9.2 · Bagian titran yang bereaksi dengan indikator**
 
-Tiga tetes (0,15 mL) larutan hijau bromkresol 0,04 % b/v (*M* 698,0 g/mol) ditambahkan pada titrasi yang memerlukan 2,5 mmol titran. Berapa persen titran yang dipakai untuk mengubah seluruh indikator?
+Tiga tetes (0,15 mL) larutan hijau bromkresol 0,04 % b/v (*M* 698,0 g/mol) ditambahkan pada titrasi yang memerlukan 2,5 mmol titran. Berapa persen titran yang dipakai untuk mengubah seluruh indikator? Ambil satu mol OH⁻ per mol indikator untuk perubahan yang diamati.
+
+**Rencana.** Ubah persen massa per volume menjadi mg/mL. Dengan massa molar dalam mg/mmol, kita dapat langsung membandingkan kebutuhan indikator dengan 2,5 mmol titran untuk analit.
 
 **Perkiraan.** Tiga tetes larutan 0,04 % berisi sekitar 0,06 mg indikator, atau sekitar 10⁻⁴ mmol. Dibanding 2,5 mmol, sekitar 0,004 %.
 
-**Penyelesaian.** Massa indikator = 0,15 mL × 0,40 mg/mL = 0,060 mg. Jumlahnya = 0,060/698,0 = 8,6 × 10⁻⁵ mmol. Bagian dari titran = 8,6 × 10⁻⁵/2,5 × 100 = 0,0034 %.
+**Penyelesaian.** Larutan 0,04 % b/v mengandung 0,04 g dalam 100 mL, setara dengan 0,40 mg/mL. Tiga tetes mengandung 0,15 × 0,40 = 0,060 mg indikator. Dengan massa molar 698,0 mg/mmol, jumlahnya 0,060/698,0 = 8,60 × 10⁻⁵ mmol. Jika seluruhnya berubah, persentase tambahan titran terhadap kebutuhan analit ialah (8,60 × 10⁻⁵/2,5) × 100 % ≈ **0,0034 %**.
 
-**Memahami hasil.** Indikator memakan titran sekitar tiga puluh kali lebih sedikit dari galat baca buret (0,1 %). Karena itu indikator selalu ditambahkan dalam jumlah kecil: cukup untuk memberi warna yang terlihat, tidak lebih. Menambahkan indikator "biar lebih jelas" justru membuat perubahan warna kurang tajam, karena indikator yang banyak menjadi penyangga kecil di sekitar p*K*In-nya dan memakan titran dalam jumlah yang mulai berarti. Pada titrasi larutan sangat encer, misalnya 0,001 M, jumlah analit seratus kali lebih kecil, dan indikator yang sama sudah memakan sekitar 0,3 %; di situlah titrasi blanko (subbab 8.2) menjadi penting.
+**Memahami hasil.** Pada konsentrasi NaOH 0,1000 M, tambahan itu setara dengan 0,00086 mL. Bandingkan dengan satu tetes dalam soal, sekitar 0,05 mL. Untuk sampel ini pengaruhnya kecil. Namun, jika jumlah analit tinggal seperseratus dan kita tetap menambahkan tiga tetes, persentasenya naik menjadi sekitar 0,34 %. Itulah alasan kita ikut menyesuaikan jumlah indikator ketika memperkecil skala titrasi. Blanko yang diberi indikator dalam jumlah sama dapat membantu menaksir tambahan volume tersebut.
 :::
 
 ::: {.ilmuwan}
 **Jejak ilmuwan · Kolthoff dan indikator yang dimengerti**
 
-Pada awal abad ke-20, indikator dipilih menurut kebiasaan dan resep: fenolftalein untuk asam ini, jingga metil untuk basa itu. Izaak Maurits Kolthoff (1894–1993), yang meraih doktor kimia di Universitas Utrecht dan mengajar di sana sampai 1927, adalah salah satu kimiawan yang mengubah resep itu menjadi ilmu. Ia menelaah indikator sebagai asam dan basa lemah yang mengikuti hukum kesetimbangan, mengukur tetapan dan rentang perubahan warnanya, mempelajari pengaruh garam, suhu, dan pelarut, lalu menunjukkan bagaimana galat titrasi dapat **dihitung sebelumnya** dari p*K*a analit, p*K*In indikator, dan konsentrasi. Buku-bukunya tentang indikator asam–basa dan penentuan pH dipakai luas dan diterjemahkan ke beberapa bahasa.
+Dalam percobaan tadi kita membedakan dua pertanyaan. Pada pH berapa warna tampak, dan berapa banyak titran yang ikut bereaksi dengan indikator? Pembedaan seperti ini menjadi bagian penting dalam pekerjaan Izaak Maurits Kolthoff (1894–1993). Ketika menekuni analisis volumetri di Utrecht, ia mempelajari bagaimana kesetimbangan, konsentrasi garam dan kondisi larutan memengaruhi penentuan titik akhir.
 
-Pada 1927 Kolthoff pindah ke Universitas Minnesota untuk membangun program kimia analitik. Ia tinggal di sana sampai pensiun resmi pada 1962, membimbing puluhan mahasiswa doktor, dan menulis ratusan makalah tentang titrasi, potensiometri, polarografi, dan kesetimbangan dalam larutan. Banyak kimiawan menyebutnya bapak kimia analitik modern, karena ia mengubah analisis dari kumpulan prosedur menjadi penerapan sistematis kimia fisika.
+Kolthoff meraih gelar doktor di Utrecht dan pada 1927 pindah ke Universitas Minnesota. Di sana ia mengembangkan pendidikan dan penelitian kimia analitik hingga pensiun resmi pada 1962 dan terus bekerja sesudahnya. Kajiannya tentang indikator, pengukuran pH, potensiometri serta polarografi memperlihatkan bagaimana kimia fisika dapat membantu analis menjelaskan sumber galat dan memperkirakan besarnya.
 
-*Pelajaran untuk kita:* setiap "resep" laboratorium menyimpan sebuah alasan kimia. Bila alasan itu diketahui, resep dapat diubah dengan percaya diri ketika sampel, konsentrasi, atau pelarut berubah. Bila tidak, analis hanya dapat berharap.
+*Pelajaran untuk kita.* Jika suatu prosedur menyebut dua tetes indikator, cobalah menilai apa yang berubah ketika volume sampel diperkecil. Dengan cara itu kita dapat memutuskan bagian prosedur mana yang perlu disesuaikan ketika kondisi percobaan berubah.
 :::
 
 ::: {.kuis}
 **Kuis cepat 9.1**
 
-(a) Merah fenol mempunyai p*K*In 7,81. Berapa perbandingan [In⁻]/[HIn] pada pH 7,0? (b) Mengapa rentang perubahan warna fenolftalein tidak simetris di sekitar p*K*In-nya?
+(a) Merah fenol mempunyai p*K*In 7,81. Berapa perbandingan [In⁻]/[HIn] pada pH 7,0? (b) Mengapa batas warna fenolftalein kurang tepat diperkirakan dengan aturan sederhana p*K*In ± 1?
 :::
 
 ## 9.2 Titrasi asam kuat dengan basa kuat
 
-Kurva titrasi HCl dengan NaOH sudah kita hitung di Contoh 8.16. Di sini kita melihatnya sebagai contoh paling sederhana dari cara berpikir yang akan dipakai sepanjang bab: **bagi kurva menjadi daerah, kenali soal kesetimbangan di setiap daerah, lalu selesaikan**.
+Kini kita sudah dapat bergerak dari warna menuju pH. Untuk menghubungkan pH itu dengan angka pada buret, kita mulai dengan HCl dan NaOH. Saat keduanya bertemu, H⁺ + OH⁻ → H₂O. Ion Na⁺ dan Cl⁻ tetap berada dalam larutan. Keduanya membantu kita mencatat berapa banyak asam dan basa kuat yang sudah masuk ke dalam labu.
 
-Untuk titrasi asam kuat dengan basa kuat (atau sebaliknya), hanya ada satu reaksi, H⁺ + OH⁻ → H₂O, dengan *K* = 1/*K*w = 10¹⁴. Ada tiga daerah:
+Misalkan *V*a mL HCl berkonsentrasi *C*a dititrasi dengan *V* mL NaOH berkonsentrasi *C*b. Karena 1 M sama dengan 1 mmol/mL, *C*a × *V*a dan *C*b × *V* langsung menyatakan mmol. Kedua jumlah itu sama pada volume ekuivalen *V*e = *C*a × *V*a/*C*b. Sebelum membagi jumlah sisa dengan volume, ingat bahwa semua ion kini tersebar dalam *V*a + *V* mL.
 
-1. **Sebelum titik ekuivalen**: asam kuat berlebih. [H⁺] = (mmol asam − mmol basa)/volume total.
-2. **Di titik ekuivalen**: hanya garam netral (NaCl) dan air. [H⁺] = [OH⁻] = √*K*w, pH 7,00 pada 25 °C.
-3. **Sesudah titik ekuivalen**: basa kuat berlebih. [OH⁻] = (mmol basa − mmol asam)/volume total.
+1. **Sebelum penambahan titran**, [H⁺] mendekati *C*a jika asam cukup pekat dibandingkan dengan sumbangan air. Begitu titrasi dimulai dan *V* masih di bawah *V*e, sisa asam ialah *C*a × *V*a − *C*b × *V*. Bagi dengan volume total untuk memperkirakan [H⁺].
+2. **Pada titik ekuivalen**, kedua pereaksi habis menurut stoikiometri. Larutan NaCl masih mengandung H⁺ dan OH⁻ dari air. Karena konsentrasi Na⁺ sama dengan Cl⁻, keseimbangan muatan menuntut [H⁺] = [OH⁻]. Dengan demikian [H⁺] = √*K*w.
+3. **Sesudah titik ekuivalen**, selisih jumlah kini memihak basa. Bagi *C*b × *V* − *C*a × *V*a dengan volume total untuk memperkirakan [OH⁻]. Hitung pOH lalu gunakan pH = p*K*w − pOH.
 
-Kapan cara sederhana ini gagal? Hanya bila asam atau basa berlebih begitu sedikit sehingga [H⁺] dari air tidak dapat diabaikan, yaitu bila kelebihan kurang dari sekitar 10⁻⁶ M. Pada titrasi 0,1 M, ini terjadi hanya dalam beberapa ratus mikroliter di sekitar titik ekuivalen. Di daerah itu kita memakai neraca muatan lengkap (subbab 5.2): [H⁺] + [Na⁺] = [OH⁻] + [Cl⁻], yang memberi persamaan kuadrat dalam [H⁺].
+Di dekat sekali dengan titik ekuivalen, membagi sisa asam dengan volume dapat memberi angka sekecil 10⁻⁸ M. Jika kita langsung menganggapnya [H⁺], kita memperoleh pH 8, padahal asam masih berlebih. Kesulitan ini muncul karena selisih stoikiometri menyatakan **selisih** konsentrasi kedua ion air.
+
+Tuliskan *D* = (*C*a × *V*a − *C*b × *V*)/(*V*a + *V*). Dari neraca muatan, *D* = [H⁺] − [OH⁻]. Ganti [OH⁻] dengan *K*w/[H⁺], lalu pilih akar positif persamaan kuadratnya.
+
+$$[\mathrm H^+]=\frac{D+\sqrt{D^2+4K_\mathrm w}}{2}$$
+
+Pada *D* = 10⁻⁸ M, hasilnya 1,05 × 10⁻⁷ M atau pH 6,98. Tepat saat *D* = 0, rumus yang sama kembali memberi pH 7,00 pada 25 °C. Jika basa berlebih banyak, lebih mudah menghitung [OH⁻] dengan mengganti *D* oleh −*D* di ruas kanan. Dengan begitu kita menghindari pengurangan dua angka yang hampir sama.
 
 ::: {.contoh}
 **Contoh 9.3 · Basa kuat dititrasi dengan asam kuat**
 
 Sebanyak 25,00 mL NaOH 0,0500 M dititrasi dengan HCl 0,1000 M. Hitung pH setelah penambahan 0; 6,25; 12,00; 12,40; 12,50; 12,60; 13,00; dan 15,00 mL HCl.
 
+**Rencana.** Kali ini basa berada dalam labu. Cari volume HCl yang tepat menetralkan seluruh NaOH, kemudian bandingkan setiap pembacaan buret dengan volume itu untuk menentukan ion yang berlebih.
+
 **Perkiraan.** Titik ekuivalen pada 25,00 × 0,0500/0,1000 = 12,50 mL. Awalnya pH sekitar 12,7, turun perlahan, lalu jatuh tajam di sekitar 12,5 mL menuju daerah asam sekitar pH 2–3.
 
-**Penyelesaian.** Awal: [OH⁻] = 0,0500 M, pOH 1,30, pH 12,70. Pada 6,25 mL: OH⁻ tersisa = 1,250 − 0,625 = 0,625 mmol dalam 31,25 mL, [OH⁻] = 0,0200 M, pH 12,30. Pada 12,60 mL: H⁺ berlebih = 1,260 − 1,250 = 0,010 mmol dalam 37,60 mL, [H⁺] = 2,66 × 10⁻⁴ M, pH 3,58. Seluruh hasil:
+**Penyelesaian.** Pada awalnya terdapat 25,00 × 0,0500 = 1,250 mmol OH⁻. Untuk menetralkannya diperlukan 1,250/0,1000 = **12,50 mL** HCl. Sebelum penambahan HCl, pOH = −log 0,0500 = 1,301 sehingga pH = **12,70**.
+
+Pada 12,40 mL, HCl baru memasok 1,240 mmol. Sisa OH⁻ sebanyak 0,010 mmol tersebar dalam 37,40 mL. Jadi [OH⁻] ≈ 2,67 × 10⁻⁴ M dan pH = **10,43**. Pada 12,50 mL kedua ion kuat tepat saling menetralkan, sehingga pH = **7,00**.
+
+Setelah 12,60 mL, kelebihannya juga 0,010 mmol, tetapi sekarang berupa H⁺. Dalam 37,60 mL larutan, [H⁺] ≈ 2,66 × 10⁻⁴ M sehingga pH = **3,58**. Inilah hasil untuk seluruh pembacaan buret.
 
 | *V* HCl (mL) | 0 | 6,25 | 12,00 | 12,40 | 12,50 | 12,60 | 13,00 | 15,00 |
 |---|---|---|---|---|---|---|---|---|
 | pH | 12,70 | 12,30 | 11,13 | 10,43 | 7,00 | 3,58 | 2,88 | 2,20 |
 
-**Memahami hasil.** Kurvanya adalah cermin dari kurva asam kuat dengan basa kuat: pH turun, bukan naik. Antara 12,40 dan 12,60 mL (0,2 mL, empat tetes) pH jatuh hampir 7 satuan. Semua indikator dari jingga metil sampai fenolftalein berubah warna di dalam lompatan ini; perbedaan di antara mereka kurang dari satu tetes. Yang membuat lompatan begitu besar adalah *K* = 10¹⁴: reaksi asam kuat dengan basa kuat adalah reaksi titrasi yang paling lengkap yang mungkin terjadi dalam air.
+**Memahami hasil.** Jarak 0,10 mL pada kedua sisi ekuivalen memberi pH yang hampir sama jauhnya dari 7. Selisih kecil dari kesimetrian timbul karena volume total pada kedua pembacaan berbeda. Bandingkan juga dua penambahan HCl yang masing-masing 0,10 mL menjelang dan sesudah 12,50 mL. Keduanya mengubah pH lebih dari tiga satuan. Di bagian curam ini, beberapa indikator dengan rentang pH berbeda dapat memberi volume akhir yang berdekatan.
 :::
 
-Satu hal perlu dicatat: pH 7,00 di titik ekuivalen hanya berlaku pada 25 °C. Pada 37 °C, p*K*w = 13,62 (Lampiran C, Tabel C.2), sehingga larutan netral mempunyai pH 6,81. Untuk titrasi asam kuat yang lompatannya lebar, ini tidak berarti apa-apa bagi pemilihan indikator; tetapi ini mengingatkan bahwa "netral" berarti [H⁺] = [OH⁻], bukan pH 7.
+Letak pH netral sendiri mengikuti suhu. Pada 37 °C, misalnya, p*K*w = 13,62 menurut Tabel C.2, sehingga larutan netral memiliki pH 6,81. Yang tetap ialah kesamaan [H⁺] dan [OH⁻] dalam model konsentrasi kita. Pada contoh berikutnya suhu kita kembalikan ke 25 °C, tetapi kita ganti HCl dengan asam asetat. Perubahan isi labu ini akan menggeser pH ekuivalen sekalipun jumlah mol asam tetap sama.
 
 ::: {.kuis}
 **Kuis cepat 9.2**

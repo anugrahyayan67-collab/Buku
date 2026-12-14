@@ -1,194 +1,278 @@
 ## 16.8 Ekstraksi padat–cair dan Soxhlet
 
-Banyak sampel berupa padatan: biji, daun, tanah, sedimen, pakan, plastik. Analit harus berpindah dari dalam partikel padat ke pelarut, dan langkah yang membatasi biasanya bukan kesetimbangan, melainkan **difusi** keluar dari pori dan sel. Karena itu sampel dihaluskan (memperpendek jarak difusi), dikeringkan bila pelarutnya tidak bercampur dengan air (air di pori menghalangi pelarut nonpolar), dan diekstraksi dengan pelarut panas (difusi dan kelarutan naik dengan suhu).
+Pada alat Craig kita menganggap kedua cairan sudah mencapai kesetimbangan sebelum lapisan atas dipindahkan. Sekarang coba bandingkan warna air seduhan dari biji kopi utuh dan dari biji yang sudah digiling. Meskipun massa kopi, suhu dan volume air sama, dalam beberapa menit pertama air yang bersentuhan dengan bubuk kopi biasanya lebih cepat berwarna. Penggilingan memberi pelarut lebih banyak permukaan yang dapat dibasahi. Zat yang semula berada jauh di dalam biji juga menempuh jarak yang lebih pendek untuk mencapai cairan di luarnya.
 
-**Ekstraktor Soxhlet**, yang diperkenalkan Franz von Soxhlet pada tahun 1879 untuk menentukan lemak dalam susu, menyelesaikan masalah "berapa kali harus diulang" dengan cara yang elegan. Sampel ditempatkan dalam selongsong (*thimble*) kertas saring tebal di atas labu berisi pelarut. Pelarut dididihkan, uapnya naik melalui pipa samping, diembunkan di pendingin, dan menetes ke sampel. Ketika cairan di ruang sampel mencapai puncak pipa sifon, seluruh ekstrak tersedot kembali ke labu. Siklus ini berulang sendiri puluhan kali. Karena analit yang tidak atsiri tertinggal di labu sedangkan pelarut menguap kembali dalam keadaan murni, sampel **selalu dicuci dengan pelarut segar**: ini ekstraksi berulang tanpa batas, dengan jumlah pelarut yang kecil.
+Hal yang sama perlu kita pikirkan ketika mengambil lemak dari pakan, senyawa pewangi dari daun, atau pencemar dari tanah, sedimen dan plastik. Pelarut harus mencapai tempat analit berada. Di sana analit perlu terlepas dari matriks, larut, lalu berdifusi melewati pori menuju cairan di luar partikel. Jika tahap terakhir yang paling lambat, memperpendek jarak difusi dapat banyak menghemat waktu. Dalam gambaran difusi sederhana, waktu yang diperlukan sebanding dengan kuadrat jarak. Memperpendek jarak menjadi separuh dapat mengurangi waktu difusi menjadi sekitar seperempat pada kondisi lain yang sama.
 
-Kekurangannya: lambat (beberapa jam sampai belasan jam), memakai pelarut panas yang lama berada pada titik didihnya (analit yang peka panas dapat rusak di labu), dan memerlukan banyak pelarut dibandingkan teknik modern. Metode baku lemak kasar dalam pangan dan pakan, dan ekstraksi pencemar organik dari tanah, masih memakai Soxhlet sebagai metode acuan.
+Penghalusan yang berlebihan justru dapat membuat serbuk memadat dan menyulitkan aliran pelarut. Begitu pula dengan pengeringan. Air di dalam pori dapat menghalangi masuknya petroleum eter ketika kita mengekstraksi lemak. Pada matriks lain, sedikit air membantu jaringan mengembang. Karena itu, persiapan sampel perlu kita sesuaikan dengan sifat analit, padatan dan pelarutnya.
+
+**Bagaimana memperbarui pelarut tanpa terus menambahkannya?** Selama zat larut, konsentrasinya di luar partikel naik. Akibatnya, perbedaan konsentrasi yang mendorong difusi keluar makin kecil. Kita dapat memulihkannya dengan membuang larutan di sekitar padatan dan menggantinya dengan pelarut segar. Bila analit sukar menguap, ada cara untuk memperoleh kembali pelarut itu. Kita dapat mendistilasinya seperti yang kita pelajari di Bab 15.
+
+Prinsip ini dipakai dalam **ekstraktor Soxhlet**. Franz von Soxhlet memperkenalkan alatnya pada tahun 1879 ketika membahas penentuan lemak susu. Sampel ditempatkan dalam selongsong berpori (*thimble*) di ruang ekstraksi di atas labu. Ketika pelarut di labu mendidih, uapnya naik melalui pipa samping dan mengembun di pendingin. Tetesan kondensat jatuh ke selongsong, membasahi sampel dan melarutkan sebagian analit.
+
+Larutan di ruang ekstraksi naik perlahan sampai mencapai puncak pipa sifon. Begitu sifon bekerja, larutan yang membawa analit mengalir kembali ke labu. Di sinilah perjalanan analit dan pelarut berpisah. Lemak yang praktis tidak atsiri tinggal di labu, sedangkan pelarut dapat menguap lagi. Karena itu, meskipun isi labu makin pekat, tetesan yang kembali membasahi sampel hampir tidak mengandung lemak. Satu kali pengisian dan pengosongan ruang ekstraksi merupakan satu siklus.
+
+Soxhlet memungkinkan banyak siklus dengan persediaan pelarut yang sama. Namun, analit yang terkumpul paling awal dapat berada dalam pelarut panas selama berjam-jam. Bila analit mudah terurai atau ikut menguap, hasilnya dapat terlalu rendah. Untuk penetapan lemak kasar dan ekstraksi beberapa pencemar organik dari padatan, hasil metode lain sering dibandingkan dengan hasil Soxhlet pada kondisi yang ditetapkan.
 
 ::: {.contoh}
 **Contoh 16.15 · Lemak kasar dalam bungkil**
 
 Sebanyak 5,0000 g bungkil kering diekstraksi dengan petroleum eter dalam Soxhlet selama 6 jam. Labu kosong yang sudah dikeringkan bermassa 102,3456 g; setelah pelarut diuapkan dan labu dikeringkan pada 105 °C sampai massa tetap, massanya 102,8123 g. Hitung kadar lemak kasar.
 
-**Perkiraan.** Kenaikan sekitar 0,47 g dari 5 g: sekitar 9 %.
+**Rencana.** Kurangkan massa labu kosong dari massa labu bersama residu setelah keduanya ditimbang dalam keadaan kering dan dingin. Karena bungkil yang ditimbang sudah kering, persentase yang kita hitung berlaku atas dasar kering. Anggap residu blangko dapat diabaikan.
 
-**Penyelesaian.** Lemak = 102,8123 − 102,3456 = 0,4667 g; kadar = 0,4667/5,0000 × 100 = **9,33 %**.
+**Perkiraan.** Setelah pelarut menguap, labu bertambah berat sekitar 0,47 g karena ekstrak tertinggal di dalamnya. Sampel bungkil semula bermassa 5 g, sehingga massa ekstrak sedikit di bawah sepersepuluh massa sampel, kira-kira 9 %.
+
+**Penyelesaian.** Labu dan ekstrak bermassa 102,8123 g. Dari jumlah itu, 102,3456 g merupakan massa labu. Selisihnya 0,4667 g merupakan massa ekstrak yang tertinggal. Dibandingkan dengan 5,0000 g bungkil kering, kadarnya (0,4667/5,0000) × 100 % = 9,334 % atau sekitar **9,33 %**.
 
 **Memahami hasil.** Hasilnya disebut lemak **kasar** karena yang ditimbang adalah semua zat yang larut dalam petroleum eter dan tidak menguap pada 105 °C: trigliserida, tetapi juga lilin, pigmen, sterol, dan vitamin larut lemak. Seperti protein Kjeldahl (Bab 15), hasil Soxhlet didefinisikan oleh prosedurnya, sehingga pelarut, lama ekstraksi, dan suhu pengeringan harus mengikuti metode baku agar hasil antarlaboratorium dapat dibandingkan.
 :::
 
-Seberapa banyak "ekstraksi berulang" yang sebenarnya dikerjakan Soxhlet? Itu dapat diperkirakan dari volume ruang sampel dan laju tetesan pelarut.
+Massa tetap memberi tahu kita bahwa penimbangan residu sudah stabil. Sampel di dalam selongsong masih mungkin menyimpan lemak. Untuk menilai apakah waktu enam jam cukup, kita perlu mengetahui berapa kali sampel bertemu dengan pelarut yang diperbarui dan berapa bagian yang terambil setiap kali.
 
 ::: {.contoh}
 **Contoh 16.16 · Menghitung siklus Soxhlet**
 
 Ruang sampel Soxhlet berisi 60 mL sampai sifon bekerja, dan pendingin meneteskan pelarut 4,0 mL/menit. (a) Berapa siklus dalam 6 jam? (b) Bila setiap siklus hanya melepaskan 20 % lemak yang tersisa di sampel (difusi lambat, *q* = 0,80 per siklus), berapa fraksi lemak yang masih tertinggal setelah 6 jam? (c) Berapa siklus diperlukan untuk 99,9 % bila *q* = 0,80, dan bila *q* = 0,90?
 
-**Perkiraan.** 60 mL pada 4 mL/menit = 15 menit per siklus, 4 siklus per jam, 24 siklus. 0,8²⁴: setiap 10 siklus mengalikan dengan sekitar 0,1, jadi sisa sekitar 0,5 %.
+**Rencana.** Anggap laju kondensat tetap, waktu pengosongan dapat diabaikan dan setiap pengisian memerlukan 60 mL. Setelah menghitung jumlah siklus lengkap, kalikan fraksi sisa seperti pada ekstraksi berulang. Di sini *q* menggambarkan pelepasan selama satu siklus dan dapat ditentukan dari percobaan.
 
-**Penyelesaian.** (a) Waktu satu siklus = 60/4,0 = 15 menit; dalam 360 menit: **24 siklus**. (b) Sisa = 0,80²⁴ = **0,0047**, yaitu 0,47 %. (c) *n* = log 0,001/log *q*: untuk *q* = 0,80, *n* = **31 siklus** (7,8 jam); untuk *q* = 0,90, *n* = **66 siklus** (16 jam).
+**Perkiraan.** Dengan laju sekitar 4 mL per menit, ruang 60 mL akan terisi dalam seperempat jam. Selama enam jam kita memperoleh sekitar 24 siklus. Setiap sepuluh siklus menyisakan kira-kira sepersepuluh dari jumlah yang ada, sehingga setelah sedikit lebih dari dua puluh siklus sisanya mungkin sudah di bawah 1 %.
 
-**Memahami hasil.** Lama ekstraksi dalam metode baku bukan angka sembarang: ia dipilih agar jumlah siklus cukup untuk sampel yang difusinya paling lambat. Menggiling sampel lebih halus memperbesar fraksi yang lepas per siklus (menurunkan *q*), dan pengaruhnya lebih besar daripada memperpanjang waktu. Kesimpulan yang sama dengan subbab 16.3: perbaiki "*D*" (di sini, laju difusi), jangan hanya menambah pengulangan.
+**Penyelesaian.** (a) Satu pengisian memerlukan (60 mL)/(4,0 mL/menit) = 15 menit. Waktu operasi 6 × 60 = 360 menit memberi **24 siklus**.
+
+(b) Setelah siklus pertama, 80 % masih berada di sampel. Setelah siklus kedua, sisanya 0,80 × 80 % = 64 %. Jika pola ini bertahan, sisa setelah 24 siklus ialah 0,80²⁴ ≈ **0,00472** dari jumlah awal atau **0,472 %**. Berarti sekitar 99,53 % sudah terambil.
+
+(c) Agar 99,9 % terambil, sisanya harus paling banyak 0,001. Dari *q*ⁿ ≤ 0,001 kita peroleh *n* ≥ log 0,001/log *q*. Arah pertidaksamaan berbalik karena log *q* negatif. Untuk *q* = 0,80 hasilnya 30,96 sehingga perlu **31 siklus** atau 7 jam 45 menit. Untuk *q* = 0,90 hasilnya 65,56 sehingga perlu **66 siklus** atau 16 jam 30 menit.
+
+**Memahami hasil.** Dengan *q* = 0,80, enam jam sudah cukup jika sasaran kita 99 %, tetapi belum cukup untuk 99,9 %. Selisih dua sasaran itu kecil jika dilihat dari bagian yang sudah terambil. Dilihat dari sisa dalam selongsong, kita meminta sisa sepuluh kali lebih kecil.
+
+Di dalam padatan nyata, bagian yang mudah dijangkau mungkin keluar lebih dahulu. Jika bagian berikutnya lebih sulit dilepaskan, *q* akan bertambah dari satu siklus ke siklus berikutnya. Pemeriksaan yang berguna ialah mengekstraksi kembali residu padat dan mengukur berapa banyak analit yang masih dapat diperoleh.
 :::
 
 ::: {.kuis}
 **Kuis cepat 16.8**
 
-(a) Mengapa sampel harus dikeringkan sebelum diekstraksi dengan petroleum eter? (b) Mengapa ekstrak di labu Soxhlet makin pekat, tetapi sampel selalu dicuci dengan pelarut murni?
+(a) Mengapa bungkil yang basah biasanya dikeringkan sesuai metode sebelum diekstraksi dengan petroleum eter? (b) Mengapa ekstrak di labu Soxhlet makin pekat, tetapi kondensat yang membasahi sampel hampir bebas lemak?
 :::
 
 ## 16.9 Ekstraksi fase padat
 
-Corong pisah untuk 1 L sampel air memerlukan ratusan mililiter pelarut, mudah membentuk emulsi, dan sulit diotomasi. **Ekstraksi fase padat** (*solid-phase extraction*, SPE) mengganti fase organik cair dengan padatan berpori yang dikemas dalam kartrid kecil (biasanya 100–1000 mg). Analit ditahan pada padatan ketika sampel dialirkan, lalu dilepaskan dengan sedikit pelarut. Gagasan dasarnya sama dengan distribusi di antara dua fase; bedanya, fase penahan diam di tempat dan sampel mengalir melewatinya, sehingga setiap butir sorben menjadi tahap kesetimbangan baru, seperti pelat di kolom distilasi.
+Dalam Soxhlet, lemak mula-mula berada di padatan dan kita mengambilnya dengan pelarut. Sekarang kita balik urutannya. Misalkan kita menerima satu liter air sungai yang hanya mengandung sedikit pestisida. Jika kita dapat menahan pestisida itu pada sedikit padatan sambil membiarkan air lewat, kita tinggal mencuci padatan dengan beberapa mililiter pelarut yang mampu melepaskan kembali pestisida. Dengan begitu analit dari satu botol besar akhirnya terkumpul di dalam satu vial kecil.
 
-Prosedur SPE selalu terdiri atas empat langkah:
+Cara ini disebut **ekstraksi fase padat** (*solid-phase extraction*, SPE). Padatan yang menahan zat, atau **sorben**, biasanya dikemas dalam kartrid. Setiap kali larutan bertemu dengan bagian sorben yang masih tersedia, sebagian analit berpindah dari larutan ke sorben. Analit yang sempat lepas dapat tertahan lagi lebih jauh di dalam kartrid. Inilah salah satu alasan mengapa analit bergerak lebih lambat daripada air yang membawanya.
 
-1. **Pengkondisian**: sorben dibasahi dengan metanol lalu air, supaya rantai hidrokarbon di permukaannya "terbuka" dan siap berinteraksi.
-2. **Pemuatan**: sampel dialirkan; analit tertahan.
-3. **Pencucian**: pelarut lemah (misalnya air dengan sedikit metanol) membuang matriks yang tertahan lemah.
-4. **Elusi**: pelarut kuat dalam volume kecil (misalnya 1–5 mL metanol atau asetonitril) melepaskan analit.
+Untuk mengikuti perjalanan analit, bayangkan kita menyimpan cairan yang keluar pada setiap tahap. Pada kartrid silika berikatan C18 untuk analit hidrofobik dari air, urutan yang lazim ialah sebagai berikut.
 
-Jenis sorben menentukan sifat yang dimanfaatkan: silika berlapis **C18** (oktadesil) atau polimer untuk menahan zat nonpolar dari air (fase terbalik); silika atau alumina untuk menahan zat polar dari pelarut nonpolar (fase normal); dan resin **penukar ion** untuk ion (Bab 17). Sorben campuran (fase terbalik + penukar ion) dapat menahan basa lemah dengan dua mekanisme sekaligus, sehingga pencucian dapat sangat keras tanpa kehilangan analit.
+1. **Pengondisian.** Metanol membantu membasahi permukaan dan pori sorben. Air atau penyangga kemudian menyesuaikan lingkungan di dalam kartrid dengan larutan sampel. Pada C18 konvensional, jaga agar sorben tetap terbasahi sampai pemuatan dimulai.
+2. **Pemuatan.** Ketika air sungai mengalir melewati sorben, kita berharap pestisida tertahan sementara sebagian besar air dan garam keluar. Jika analit sudah ditemukan dalam cairan ini, periksa kekuatan retensi, laju alir dan volume sampel.
+3. **Pencucian.** Air dengan sedikit metanol, misalnya, dapat melepaskan pengotor yang tertahan lemah. Bila kadar metanol terlalu tinggi, sebagian analit dapat ikut terlepas. Analisis cairan pencuci dapat menunjukkan kehilangan pada tahap ini.
+4. **Elusi.** Dengan pelarut yang lebih kuat, misalnya metanol atau asetonitril, kita lepaskan analit dan tampung cairan yang keluar, yaitu **eluat**. Fraksi elusi kedua membantu memeriksa apakah volume pertama sudah memadai.
 
-Batas penting SPE adalah **volume tembus** (*breakthrough volume*): volume sampel yang dapat dialirkan sebelum analit mulai keluar dari ujung kartrid. Analit yang tertahan lemah atau sorben yang terlalu sedikit membuat volume tembus kecil, dan perolehan kembali turun bila sampel terlalu banyak.
+Sifat sorben yang kita perlukan mengikuti sifat analit dan cairan pembawanya. Untuk hidrokarbon dari air, kita dapat mencoba silika dengan rantai oktadesil (C18) atau polimer hidrofobik. Cara ini disebut fase terbalik. Jika kita ingin mengambil zat polar dari heksana, kita dapat memakai silika atau alumina yang lebih polar dalam sistem fase normal. Untuk ion, pilih sorben **penukar ion** seperti yang akan kita bahas di Bab 17. Pada sorben campuran, amina yang terprotonasi dapat tertahan oleh interaksi hidrofobik sekaligus pertukaran kation. Salah satu interaksi masih dapat menahan analit saat interaksi lain dilemahkan untuk mencuci pengotor.
+
+Selama pemuatan, daerah yang mengandung analit bergerak mendekati ujung kartrid. Lambat laun konsentrasi analit dalam cairan yang keluar mulai terukur. Volume sampel ketika konsentrasi keluar mencapai batas yang kita tetapkan disebut **volume tembus** (*breakthrough volume*). Batas ini perlu dinyatakan, misalnya sebagai persentase konsentrasi masuk. Jika kita terus menambah sampel, sebagian tambahan analit langsung lolos. Karena itu, sebelum memperbesar volume sampel, kita perlu menilai dua hal, yaitu pemekatan yang mungkin dicapai dan kemampuan kartrid mempertahankan analit sebanyak itu.
 
 ::: {.contoh}
 **Contoh 16.17 · Pestisida dalam air sungai**
 
-Sebanyak 500 mL air sungai dilewatkan melalui kartrid C18; pestisida dielusi dengan metanol dan ekstraknya dijadikan 1,00 mL. Perolehan kembali 95 %. Batas deteksi kromatografi untuk ekstrak 0,50 µg/L. Hitung faktor pemekatan dan batas deteksi metode untuk air sungai.
+Sebanyak 500 mL air sungai dilewatkan melalui kartrid C18; pestisida dielusi dengan metanol dan ekstraknya dijadikan 1,00 mL. Perolehan kembali 95 %. Batas deteksi kromatografi untuk ekstrak 0,50 µg/L. Hitung faktor pemekatan dan taksir kadar dalam air sungai yang akan memberi konsentrasi setara dengan batas deteksi alat. Apakah angka ini sudah cukup untuk menyatakan batas deteksi metode?
 
-**Perkiraan.** Faktor sekitar 500 × 0,95 ≈ 475; batas deteksi turun ratusan kali, ke sekitar 1 ng/L.
+**Rencana.** Mulai dengan konsentrasi awal *c* dan volume sampel. Dari jumlah yang masuk, hanya 95 % yang kita dapatkan dalam vial. Bagi jumlah itu dengan volume akhir untuk memperoleh konsentrasi yang dibaca alat.
 
-**Penyelesaian.** *F* = 0,95 × 500/1,00 = **475**; batas deteksi metode = 0,50/475 = 1,05 × 10⁻³ µg/L = **1,05 ng/L**.
+**Perkiraan.** Jika semua analit berpindah, volume yang 500 kali lebih kecil memberi konsentrasi 500 kali lebih tinggi. Karena sebagian kecil hilang, kadar dalam air yang setara dengan 0,50 µg/L di alat akan sedikit di atas 0,50/500 µg/L atau 1 ng/L.
 
-**Memahami hasil.** Batas baku pestisida tunggal dalam air minum di banyak negara berada pada orde 0,1 µg/L, jadi metode ini cukup peka dengan cadangan besar. Pelarut yang dipakai hanya beberapa mililiter, dibandingkan ratusan mililiter pada corong pisah. Tetapi semua catatan subbab 14.8 tetap berlaku: blanko kartrid dan pelarut ikut dipekatkan 475 kali, dan perolehan kembali harus diuji dengan penambahan analit ke air sungai yang sebenarnya, bukan ke air murni, karena bahan organik terlarut dapat mengikat pestisida.
+**Penyelesaian.** Jika konsentrasi awal *c* µg/L, jumlah awal dalam 0,500 L air adalah 0,500*c* µg. Setelah ekstraksi kita memperoleh 0,95 × 0,500*c* µg dalam 0,00100 L. Konsentrasi akhirnya menjadi 475*c* µg/L sehingga faktor pemekatannya **475**.
+
+Untuk mencapai 0,50 µg/L di dalam vial, air sungai semula harus mengandung 0,50/475 ≈ 0,00105 µg/L atau **sekitar 1,05 ng/L**. Sebagai pemeriksaan, setengah liter air pada kadar itu membawa sekitar 0,525 ng. Sebanyak 95 % darinya memberi kira-kira 0,50 ng dalam 1 mL, sesuai dengan 0,50 µg/L.
+
+**Memahami hasil.** Angka 1,05 ng/L adalah kadar ekuivalen dari perhitungan pemekatan. Untuk menentukan **batas deteksi metode**, kita masih memerlukan data dari seluruh prosedur, termasuk variasi blangko dan hasil pengulangan pada kadar rendah. Pengotor dari kartrid dapat masuk saat elusi dan pengotor dari air sungai dapat ikut dipekatkan. Keduanya belum tentu mengalami faktor pemekatan yang sama dengan analit.
+
+Di subbab 14.8 kita sudah melihat bahwa penurunan volume tidak selalu memperbaiki kemampuan deteksi sebesar yang diharapkan. Di sini kita bahkan belum menguji satu anggapan penting, yaitu apakah kartrid dapat menahan analit selama 500 mL air melewatinya.
 :::
 
-Volume tembus dapat diperkirakan dengan bahasa kromatografi (Bab 18). Kartrid berisi sorben dengan volume ruang kosong *V*₀ (cairan di antara butir), dan analit dalam air ditahan dengan **faktor retensi** *k*: perbandingan jumlah analit di sorben terhadap di cairan pada kesetimbangan. Pita analit bergerak 1 + *k* kali lebih lambat dari air, sehingga puncaknya keluar setelah *V*R = *V*₀(1 + *k*). Karena kartrid pendek hanya setara belasan sampai puluhan pelat teoretis (*N*), pitanya lebar, dan bagian depannya sudah keluar jauh sebelum puncak. Perkiraan kasar yang banyak dipakai: *V*B ≈ *V*R(1 − 2/√*N*).
+Untuk memperkirakan kapan analit mulai lolos, bayangkan kita lebih dahulu memasukkan satu pita sempit analit lalu mengalirkan air bersih. Volume fase gerak yang dapat diakses zat yang tidak tertahan kita sebut *V*₀. Pada kesetimbangan, nisbah jumlah analit pada sorben terhadap jumlahnya dalam fase gerak disebut **faktor retensi** *k*. Jika *k* = 9, rata-rata hanya satu dari sepuluh bagian analit yang sedang terbawa cairan. Pusat pita memerlukan kira-kira sepuluh kali volume yang diperlukan zat yang tidak tertahan.
+
+Dalam daerah retensi linear, volume retensi pusat pita adalah *V*R = *V*₀(1 + *k*). Namun, bagian depan pita mencapai ujung kartrid lebih awal. Untuk pita mendekati bentuk Gauss dengan *N* pelat teoretis, simpangan baku dalam satuan volume ialah σ = *V*R/√*N* (Bab 18). Ambil titik dua simpangan baku sebelum pusat sebagai taksiran awal.
+
+$$V_\mathrm{B}\approx V_\mathrm{R}-2\sigma=V_0(1+k)\left(1-\frac{2}{\sqrt N}\right).$$
+
+Hubungannya dengan pemuatan terus-menerus dapat kita bayangkan sebagai penumpukan banyak pita yang masuk berurutan. Jika semua pita merambat dengan cara yang sama, bagian kumulatif yang sudah keluar pada dua simpangan baku sebelum pusat sekitar 2,3 % untuk sebaran normal. Inilah asal pemilihan angka dua pada **model latihan** ini. Kriteria tembus lain akan memberi angka lain. Pendekatan ini tidak layak jika sorben kelebihan muatan, pita sangat tidak simetris atau *N* begitu kecil sehingga taksiran volumenya nol atau negatif.
 
 ::: {.contoh}
 **Contoh 16.18 · Berapa liter sampel boleh dialirkan?**
 
 Kartrid C18 500 mg memiliki *V*₀ ≈ 0,60 mL dan setara sekitar 16 pelat teoretis. Perkirakan volume tembus untuk tiga analit dengan *k* dalam air 2000, 200, dan 50.
 
-**Perkiraan.** Untuk *k* = 2000, *V*R ≈ 0,6 × 2000 ≈ 1,2 L; dengan 16 pelat, *V*B kira-kira separuhnya.
+**Rencana.** Gunakan batas dua simpangan baku yang baru kita tentukan. Ketiga analit melewati kartrid yang sama, jadi faktor pelebaran pita dalam model ini sama. Yang membedakan ketiganya adalah waktu yang dihabiskan pada sorben.
 
-**Penyelesaian.** 1 − 2/√16 = 0,50.
+**Perkiraan.** Pada retensi terkuat, pusat pita diperkirakan keluar setelah sekitar 0,60 × 2 000 mL atau 1,2 L. Untuk 16 pelat, dua simpangan baku memotong separuh volume itu sehingga kita mengharapkan tanda tembus sekitar 0,6 L.
+
+**Penyelesaian.** Karena √16 = 4, faktor pengalinya 1 − 2/4 = 0,50. Untuk *k* = 200, misalnya, *V*R = 0,60 × 201 = 120,6 mL, sehingga *V*B ≈ 60,3 mL. Kita bulatkan volume berikut sesuai dengan sifatnya sebagai taksiran.
 
 | *k* | 2000 | 200 | 50 |
 |---|---|---|---|
 | *V*R = *V*₀(1 + *k*) | 1,20 L | 121 mL | 31 mL |
 | *V*B ≈ 0,50 *V*R | **600 mL** | **60 mL** | **15 mL** |
 
-**Memahami hasil.** Pestisida nonpolar (*k* besar) dapat dipekatkan dari 500 mL air, tetapi analit yang agak polar (*k* = 50) mulai lolos setelah 15 mL. Analis yang mengalirkan 500 mL untuk analit polar akan kehilangan sebagian besar analitnya tanpa tanda apa pun di kartrid. Jalan keluarnya: sorben lebih banyak, sorben polimer yang menahan analit polar lebih kuat (*k* lebih besar), atau volume sampel lebih kecil. Cara memeriksa di laboratorium adalah memasang dua kartrid berurutan: bila kartrid kedua mengandung analit, kartrid pertama sudah tembus.
+**Memahami hasil.** Untuk *k* = 2 000, volume 500 mL masih di bawah taksiran 600 mL. Untuk *k* = 50, tanda awal keluarnya analit diperkirakan sudah tampak pada sekitar 15 mL. Dengan satu kartrid yang sama, kita dapat menerima hampir seluruh sampel untuk satu analit sambil kehilangan banyak analit lain. Untuk analisis beberapa zat sekaligus, periksa terutama yang paling lemah tertahan.
+
+Kita dapat menampung cairan pemuatan dalam beberapa fraksi dan mengukur konsentrasi analit terhadap volume kumulatif. Cara lain ialah memasang kartrid kedua di belakang kartrid pertama lalu mengelusi keduanya secara terpisah. Analit pada kartrid kedua di atas blangko menunjukkan adanya kebocoran dari kartrid pertama. Bila kartrid kedua juga lemah menahan analit, hasil negatif belum menjamin bahwa semuanya tertahan. Sorben lain, jumlah sorben lebih besar atau volume sampel lebih kecil dapat diuji.
 :::
 
-**Efek matriks setelah ekstraksi.** Ekstraksi yang bersih tidak berarti ekstraknya bersih. Bahan matriks yang ikut terelusi bersama analit dapat mengubah sinyal alat, misalnya menekan atau memperkuat ionisasi pada spektrometri massa. Karena itu laboratorium membandingkan sinyal baku dalam pelarut murni dengan baku yang ditambahkan ke ekstrak blanko matriks; bila berbeda, kalibrasi dibuat dalam ekstrak matriks (*matrix-matched*) atau memakai standar internal berlabel isotop.
+**Efek matriks setelah ekstraksi.** Misalkan cairan pemuatan dan pencuci tidak menunjukkan kehilangan yang berarti, tetapi respons dari eluat tetap lebih rendah daripada dugaan. Senyawa yang tidak berwarna dapat ikut keluar pada saat elusi. Pada spektrometri massa, misalnya, senyawa itu dapat menekan atau memperkuat pembentukan ion analit. Untuk mengujinya, kita tambahkan jumlah baku yang sama ke dalam pelarut murni dan ke dalam ekstrak blangko matriks yang volumenya sama. Karena baku ditambahkan sesudah ekstraksi, selisih respons tidak berasal dari hilangnya baku selama pemuatan. Pada Contoh 16.22 kita akan melengkapi percobaan ini dengan satu penambahan lagi sebelum ekstraksi.
 
 ::: {.kuis}
 **Kuis cepat 16.9**
 
-(a) Mengapa kartrid C18 tidak boleh dibiarkan kering di antara pengkondisian dan pemuatan? (b) Apa yang terjadi pada perolehan kembali bila volume sampel melebihi volume tembus?
+(a) Mengapa kartrid C18 konvensional sebaiknya tidak dibiarkan kering di antara pengkondisian dan pemuatan? (b) Apa yang terjadi pada perolehan kembali bila volume sampel melebihi volume tembus?
 :::
 
 ## 16.10 Ekstraksi fluida superkritis dan teknik modern
 
-**Fluida superkritis.** Di atas suhu kritis dan tekanan kritisnya (untuk CO₂: 31,0 °C dan 73,8 bar), zat tidak lagi dapat dibedakan sebagai gas atau cair. Fluida superkritis menyebar dan berdifusi hampir seperti gas, sehingga cepat menembus pori padatan, tetapi kerapatannya dapat mendekati cairan, sehingga dapat melarutkan zat. Sifat paling berharga: **daya larutnya dapat disetel** dengan tekanan dan suhu. Menaikkan tekanan menaikkan kerapatan dan daya larut; menurunkan tekanan setelah ekstraksi membuat CO₂ kembali menjadi gas dan meninggalkan ekstrak tanpa sisa pelarut. CO₂ murah, tidak beracun, dan tidak mudah terbakar. Kelemahannya: CO₂ nonpolar, sehingga zat polar memerlukan **pengubah** (*modifier*) seperti sedikit metanol atau air.
+**Fluida superkritis.** Di awal bab kita ingin mengambil kafein dari biji kopi tanpa membawa terlalu banyak bahan lain. Pada ekstraksi biasa kita dapat mencoba beberapa pelarut untuk mencari daya larut yang sesuai. Dengan CO₂ kita mempunyai pilihan tambahan. Kita dapat mengubah kerapatan pelarut yang sama dengan mengatur tekanannya.
 
-**Mikroekstraksi fase padat** (SPME). Serat silika kecil berlapis polimer (misalnya polidimetilsiloksana setebal 100 µm, volume lapisan sekitar 0,6 µL) dicelupkan ke sampel atau ke ruang uap di atasnya, lalu langsung dimasukkan ke injektor kromatografi gas, tempat analit dilepaskan oleh panas. Tanpa pelarut sama sekali. Pada kesetimbangan, jumlah analit yang terserap serat adalah
+Bayangkan CO₂ cair di dalam bejana tertutup dengan uap di atasnya. Pada suhu yang masih cukup rendah, kita dapat melihat batas antara cairan dan uap. Ketika kita mendekati titik kritis sepanjang kurva kesetimbangan cair–uap, perbedaan kerapatan kedua fase makin kecil. Di titik kritis batas keduanya lenyap. Untuk CO₂, suhu kritis sekitar 31,0 °C dan tekanan kritis sekitar 73,8 bar. Pada suhu **dan** tekanan di atas kedua nilai itu, CO₂ berada dalam keadaan superkritis.
+
+Dalam keadaan ini kerapatan CO₂ dapat mendekati kerapatan cairan, sementara viskositasnya relatif rendah dan banyak zat dapat berdifusi lebih cepat daripada dalam pelarut cair biasa. Pada suhu tetap, kenaikan tekanan merapatkan molekul CO₂. Untuk banyak zat, interaksi dengan pelarut yang lebih rapat membuat lebih banyak zat dapat larut dalam setiap satuan volume.
+
+Kita dapat menaksir besarnya perubahan dari persamaan empiris **Chrastil**. Misalkan *S* adalah kelarutan zat sebagai massa per volume fluida, ρ kerapatan fluida dan *T* suhu mutlak. Dengan satuan yang tetap sesuai data pencocokan, persamaannya berbentuk ln *S* = *k* ln ρ + *a*/*T* + *b*. Ketiga parameter diperoleh dari data kelarutan untuk sistem tertentu. Simbol *k* di sini mempunyai arti berbeda dari faktor retensi pada SPE.
+
+Pada suhu yang sama, suku *a*/*T* dan *b* hilang ketika kedua persamaan dikurangkan. Jadi, *S*₂/*S*₁ = (ρ₂/ρ₁)ᵏ. Sebagai ilustrasi, gunakan kerapatan CO₂ pada 40 °C sekitar 0,63 g/mL pada 100 bar dan 0,84 g/mL pada 200 bar. Kerapatan hanya naik sepertiga. Namun, bila *k* = 5, kelarutan menjadi (0,84/0,63)⁵ ≈ 4,21 kali semula. Bila *k* = 8, kenaikannya hampir sepuluh kali. Angka itu memberi gambaran mengapa pengaturan tekanan dapat membantu memisahkan dua komponen dengan tanggapan berbeda. Untuk perubahan suhu, kita juga harus memperhitungkan suku *a*/*T*.
+
+Sesudah ekstraksi, tekanan dapat diturunkan secara terkendali di unit pemisah sehingga daya larut CO₂ berkurang dan ekstrak dapat dikumpulkan. CO₂ tidak mudah terbakar dan mudah dipisahkan dari produk, tetapi peralatan harus sesuai untuk tekanan tinggi. Kebocoran CO₂ di ruang yang kurang berventilasi juga berbahaya. Karena CO₂ relatif nonpolar, untuk zat yang lebih polar kadang digunakan sedikit pelarut pendamping atau **pengubah** (*modifier*), misalnya etanol atau metanol. Pemilihannya bergantung pada penggunaan ekstrak. Air pada proses kopi juga berinteraksi langsung dengan jaringan biji.
+
+**Mikroekstraksi fase padat (SPME).** Pada SPE kita berusaha menahan sebanyak mungkin analit ketika seluruh sampel melewati kartrid. Bayangkan sekarang kita hanya mencelupkan seutas serat berlapis polimer ke dalam vial. Sebagian analit masuk ke lapisan itu dan sebagian besar mungkin masih ada di dalam vial ketika serat diangkat. Selama kita memahami cara analit terbagi, jumlah yang sedikit tadi tetap dapat memberi informasi tentang konsentrasi semula.
+
+Pada tahun 1990, C. L. Arthur dan Janusz Pawliszyn melaporkan penggunaan serat silika untuk mikroekstraksi dengan desorpsi termal. Salah satu bahan pelapis yang digunakan dalam SPME ialah polidimetilsiloksana (PDMS). Setelah pengambilan sampel, serat dapat dimasukkan ke injektor kromatografi gas. Pemanasan melepaskan analit ke aliran gas pembawa sehingga kita tidak memerlukan pelarut untuk mengelusinya.
+
+Untuk menurunkan rumusnya, kita bahas **pencelupan langsung** dengan dua fase. Anggap tidak ada kehilangan ke dinding atau ruang uap, volume tetap, dan penyerapan ke lapisan masih linear. Mula-mula sampel bervolume *V*s mengandung analit berkonsentrasi *C*₀. Setelah setimbang, konsentrasi dalam sampel turun menjadi *C*s. Jika *K*fs adalah konsentrasi di lapisan serat dibagi konsentrasi di sampel, konsentrasi dalam lapisan bervolume *V*f menjadi $K_\mathrm{fs}C_\mathrm{s}$.
+
+Jumlah yang masuk ke lapisan ialah $n=K_\mathrm{fs}C_\mathrm{s}V_\mathrm{f}$. Di dalam sampel masih ada $C_\mathrm{s}V_\mathrm{s}$. Karena tidak ada analit yang hilang, jumlah keduanya harus sama dengan jumlah awal, yaitu $C_0 V_\mathrm{s}$. Dari neraca itu kita dapat menghitung konsentrasi yang tersisa di sampel.
+
+$$C_\mathrm{s}=\frac{C_0 V_\mathrm{s}}{V_\mathrm{s}+K_\mathrm{fs}V_\mathrm{f}}.$$
+
+Sekarang masukkan konsentrasi ini ke dalam persamaan untuk *n*. Gunakan satuan volume yang sama untuk lapisan serat dan sampel. Bila konsentrasi dalam mol/L dan volume dalam liter, jumlah yang terserap diperoleh dalam mol.
 
 $$n = \frac{K_\text{fs}\,V_\text{f}\,V_\text{s}\,C_0}{K_\text{fs}V_\text{f} + V_\text{s}} \qquad \text{(16.10)}$$
 
-dengan *K*fs koefisien distribusi serat–sampel, *V*f volume lapisan serat, *V*s volume sampel, dan *C*₀ konsentrasi awal. Bila *K*fs*V*f ≪ *V*s, *n* ≈ *K*fs*V*f*C*₀: jumlah yang terserap sebanding konsentrasi dan tidak bergantung volume sampel. Serat dapat dicelupkan langsung ke sungai atau ke udara.
+Bila $K_\mathrm{fs}V_\mathrm{f}$ jauh lebih kecil daripada *V*s, penyebutnya hampir sama dengan *V*s. Faktor volume sampel di pembilang dan penyebut lalu saling menghapus dan kita memperoleh *n* ≈ $K_\mathrm{fs}V_\mathrm{f}C_0$. Pada daerah ini, menggandakan volume sampel sambil mempertahankan konsentrasinya hanya sedikit mengubah jumlah yang terserap. Fraksi yang terambil justru mengecil karena jumlah awalnya bertambah.
 
-**QuEChERS** (*quick, easy, cheap, effective, rugged, safe*), diperkenalkan pada tahun 2003 untuk residu pestisida dalam buah dan sayur: sampel yang dihaluskan dikocok dengan asetonitril, lalu MgSO₄ dan NaCl ditambahkan. Garam menarik air dan memaksa asetonitril (yang sebenarnya larut dalam air) memisah sebagai lapisan atas yang membawa pestisida: penggaraman pada skala ekstrem. Sebagian ekstrak dibersihkan dengan sedikit sorben (amina primer–sekunder untuk asam lemak dan gula, C18 untuk lemak) yang dikocok langsung dalam tabung (SPE dispersif), lalu dianalisis dengan kromatografi–spektrometri massa. Satu analis dapat mengerjakan puluhan sampel per hari.
-
-**Ekstraksi bertekanan dan berbantuan gelombang mikro.** Pelarut dipanaskan di atas titik didih normalnya dalam wadah tertutup (subbab 15.1), sehingga difusi dan kelarutan naik; ekstraksi yang memerlukan berjam-jam di Soxhlet selesai dalam belasan menit dengan pelarut jauh lebih sedikit.
-
-Bagaimana tekanan menyetel daya larut fluida superkritis? Daya larut zat padat dalam fluida superkritis kira-kira sebanding dengan pangkat kerapatan fluida: ln *S* = *k* ln ρ + *a*/*T* + *b* (persamaan **Chrastil**), dengan *k* sekitar 3–10 bergantung zat. Dekat titik kritis, kerapatan CO₂ berubah sangat tajam dengan tekanan: pada 40 °C kerapatannya sekitar 0,63 g/mL pada 100 bar dan 0,84 g/mL pada 200 bar. Kenaikan kerapatan 34 % itu, dipangkatkan *k* = 5, menaikkan daya larut sekitar 4 kali; dengan *k* = 8, sekitar 10 kali. Inilah arti "dapat disetel": dengan memprogram tekanan, analis mengekstraksi dulu komponen yang paling mudah larut pada tekanan rendah, lalu komponen lain pada tekanan tinggi, dari sampel yang sama.
-
-**Mikroekstraksi cair–cair dispersif** (DLLME) membawa gagasan "volume organik kecil" ke batasnya. Beberapa puluh mikroliter pelarut ekstraksi yang lebih rapat dari air dicampur dengan pelarut pendispersi (misalnya aseton) lalu disuntikkan cepat ke 5 mL sampel air. Pelarut ekstraksi pecah menjadi tetesan halus yang luas permukaannya sangat besar, sehingga kesetimbangan tercapai dalam hitungan detik; setelah disentrifus, tetesan berkumpul di dasar tabung dan diambil dengan semprit mikro. Faktor pemekatan dapat mencapai ratusan dari satu tabung kecil.
+Untuk zat atsiri, serat dapat pula ditempatkan di ruang uap di atas sampel (*headspace*). Analit kini terbagi antara cairan, uap dan lapisan serat. Jumlah yang berada di ruang uap perlu ikut dalam neraca, sehingga persamaan (16.10) untuk dua fase tidak langsung berlaku.
 
 ::: {.contoh}
 **Contoh 16.19 · Berapa banyak yang diambil serat SPME?**
 
 Serat PDMS (*V*f = 0,612 µL) dicelupkan ke 10,0 mL sampel air. Hitung fraksi analit yang terserap pada kesetimbangan bila *K*fs = 1000 dan bila *K*fs = 100 000.
 
-**Perkiraan.** Untuk *K*fs = 1000, *K*fs*V*f ≈ 0,6 mL, jauh lebih kecil dari 10 mL: hanya beberapa persen. Untuk *K*fs = 10⁵, *K*fs*V*f ≈ 61 mL, lebih besar dari 10 mL: sebagian besar.
+**Rencana.** Yang ditanyakan ialah bagian dari jumlah semula. Bagi persamaan (16.10) dengan *C*₀*V*s. Konsentrasi awal hilang dari nisbah sehingga kita dapat menghitung fraksi tanpa mengetahui kadar awal.
 
-**Penyelesaian.** Fraksi = *K*fs*V*f/(*K*fs*V*f + *V*s). Untuk *K*fs = 1000: 0,612/(0,612 + 10,0) = **5,8 %**. Untuk *K*fs = 10⁵: 61,2/(61,2 + 10,0) = **86 %**.
+**Perkiraan.** Pada *K*fs = 1 000, hasil kali $K_\mathrm{fs}V_\mathrm{f}$ hanya sekitar 0,6 mL. Dibandingkan dengan 10 mL sampel, kita mengharapkan beberapa persen analit masuk ke serat. Saat *K*fs menjadi 10⁵, hasil kalinya sekitar 61 mL sehingga sebagian besar analit akan berada di serat.
 
-**Memahami hasil.** Dengan *K*fs sedang, serat hanya mengambil sebagian kecil analit, tetapi justru karena itu sampel praktis tidak terganggu dan hasilnya tidak bergantung pada volume sampel. Dengan *K*fs besar, SPME menjadi hampir "ekstraksi tuntas", dan volume sampel menjadi penting lagi.
+**Penyelesaian.** Samakan dahulu satuan volumenya. Volume lapisan 0,612 µL sama dengan 0,000612 mL. Ketika *K*fs = 1 000, hasil kali $K_\mathrm{fs}V_\mathrm{f}$ adalah 0,612 mL. Fraksi di serat menjadi 0,612/(0,612 + 10,0) = 0,05767 atau **5,77 %**.
+
+Ketika *K*fs = 100 000, lapisannya tetap setipis semula. Yang berubah adalah hasil kali $K_\mathrm{fs}V_\mathrm{f}$, kini sebesar 61,2 mL. Fraksi di serat menjadi 61,2/(61,2 + 10,0) ≈ 0,860 atau **86,0 %**.
+
+**Memahami hasil.** Pada percobaan pertama, konsentrasi di air masih sekitar 94,23 % dari konsentrasi awal. Jika kita langsung memakai pendekatan untuk sampel sangat besar, kita menaksir fraksi 0,612/10,0 = 6,12 %. Selisihnya dari 5,77 % mungkin penting untuk pengukuran teliti. Pada percobaan kedua, pendekatan yang sama bahkan memberi 61,2/10,0 = 6,12 atau 612 %. Hasil yang melebihi jumlah awal segera menunjukkan bahwa kita harus memakai persamaan lengkap.
 :::
 
 ::: {.otak}
 **Otak-atik · Hanya 6 % terambil, tetapi tetap kuantitatif?**
 
-Bab 14 mengajarkan bahwa perolehan kembali harus mendekati 100 %. SPME dengan *K*fs = 1000 hanya mengambil 5,8 %. Mengapa metode ini tetap dapat dipakai untuk analisis kuantitatif? Pikirkan sebelum membaca.
+Bayangkan dua vial berukuran sama. Vial baku mengandung 100 ng analit, sedangkan jumlah dalam vial sampel belum kita ketahui. Sesudah keduanya diperlakukan seperti pada percobaan pertama Contoh 16.19, serat dari vial baku membawa 5,77 ng. Serat dari vial sampel memberi respons bersih dua kali lebih besar.
 
-Kuncinya adalah **keterulangan**, bukan kelengkapan. Persamaan (16.10) menunjukkan bahwa jumlah terserap sebanding dengan *C*₀ dengan tetapan yang sama, selama *K*fs, *V*f, *V*s, suhu, dan waktu sama untuk sampel dan baku. Bila kalibrasi dibuat dengan baku yang diperlakukan persis sama, faktor 5,8 % ikut terbagi habis. Hal yang sama berlaku untuk ruang uap (*headspace*) pada kromatografi gas.
+Jika respons linear dan pelepasan analit dari kedua serat sama efisien, serat kedua membawa 11,54 ng. Bila fraksi yang terambil juga sama, jumlah awal di vial kedua ialah 11,54/0,0577 = 200 ng. Kita sampai pada hasil yang sama dengan langsung mengalikan 100 ng dengan nisbah respons kedua vial.
 
-Lalu di mana bahayanya? Pada **efek matriks**. Bila sampel mengandung garam, lemak, atau bahan organik terlarut, *K*fs dapat berbeda dari baku dalam air murni, dan "faktor 5,8 %" tidak lagi sama. Itulah sebabnya SPME sering memakai standar internal berlabel isotop atau metode adisi standar (Bab 3), yang mengalami matriks yang sama dengan analit. Prinsip umumnya: perolehan kembali yang tidak lengkap dapat diterima bila **tetap dan sama untuk sampel dan baku**; yang tidak dapat diterima adalah perolehan kembali yang berubah-ubah.
+Coba ubah satu keadaan saja. Andaikan bahan organik dalam sampel mengikat sebagian analit sehingga hanya 4 % jumlah awal masuk ke serat. Untuk membawa 11,54 ng ke alat kini diperlukan 11,54/0,04 = 288,5 ng di vial. Kalibrasi dengan air murni akan memberi hasil terlalu rendah meskipun pengulangan pengukurannya sangat baik.
+
+Untuk memeriksa kesesuaian kalibrasi, kita dapat memakai baku dalam matriks serupa, adisi standar seperti pada Bab 3, atau baku internal berlabel isotop yang perilakunya telah diperiksa. Perhatikan pula waktu kontak, suhu dan pengadukan. Bila kesetimbangan belum tercapai, waktu yang sama hanya membantu bila laju perpindahan dalam baku dan sampel juga sebanding.
 :::
+
+**QuEChERS.** Serat pada SPME membawa analit dalam jumlah kecil ke alat. Untuk memeriksa banyak residu pestisida dalam satu sampel buah atau sayuran, kita sering menginginkan ekstrak cair yang dapat dibagi untuk beberapa pengukuran. Pada 2003, Anastassiades dan rekan-rekannya memperkenalkan metode yang dikenal sebagai QuEChERS, singkatan dari *quick, easy, cheap, effective, rugged, safe*.
+
+Ketika asetonitril bercampur dengan air dari sampel yang sudah dihaluskan, mula-mula terbentuk satu fase cair. Dalam metode asal, penambahan MgSO₄ anhidrat dan NaCl mengubah keadaan ini. MgSO₄ mengalami hidrasi dan tingginya kadar garam mengurangi kemampuan air dan asetonitril untuk tetap bercampur. Terbentuk dua lapisan, salah satunya kaya asetonitril dan membawa banyak jenis pestisida. Di sini penggaraman yang kita jumpai di subbab 16.3 bahkan mengubah jumlah fase cair.
+
+Sebagian ekstrak kemudian dicampur langsung dengan sorben dan dipisahkan kembali. Langkah ini disebut **SPE dispersif**. Pada contoh kartrid sebelumnya, kita menyimpan sorben yang menahan analit dan kemudian melakukan elusi. Pada pembersihan ekstrak ini, kita justru menyimpan cairannya. Sorben amina primer–sekunder (PSA) dapat menahan asam organik dan sebagian komponen polar lain. Pada matriks berlemak, C18 dapat membantu mengurangi pengotor hidrofobik. Jika analit juga ikut tertahan, cairan yang tampak lebih bersih dapat memberikan hasil terlalu rendah.
+
+**Ekstraksi cair bertekanan dan ekstraksi berbantuan gelombang mikro.** Keduanya dapat membantu ketika perpindahan dari dalam padatan berlangsung lambat. Dalam ekstraksi cair bertekanan (PLE), tekanan mempertahankan pelarut dalam bentuk cair pada suhu yang dapat melampaui titik didih normalnya. Pemanasan dapat mempercepat difusi dan pelepasan analit. Dalam ekstraksi berbantuan gelombang mikro (MAE), pemanasan bergantung pada penyerapan energi gelombang mikro oleh pelarut dan sampel. Air di dalam jaringan dapat ikut menyerap energi ini. Waktu ekstraksi dapat lebih singkat daripada pada Soxhlet, tetapi kestabilan analit pada suhu yang dicapai tetap perlu diperiksa.
+
+**Mikroekstraksi cair–cair dispersif (DLLME).** Ada cara lain untuk mempercepat perpindahan tanpa menaikkan suhu. Bayangkan satu tetes pelarut dibagi menjadi ribuan tetesan kecil. Volume totalnya sama, tetapi luas permukaan gabungan bertambah dan lintasan difusi memendek. Itulah sebabnya pada beberapa sistem perpindahan dapat berlangsung dalam hitungan detik.
+
+Dalam salah satu bentuk DLLME, beberapa puluh mikroliter pelarut ekstraksi yang lebih rapat daripada air dicampur dengan pelarut pendispersi seperti aseton. Ketika campuran itu masuk ke beberapa mililiter sampel air, terbentuk awan tetes halus. Sesudah sentrifugasi, fase yang lebih rapat berkumpul di dasar tabung. Karena volumenya sangat kecil, konsentrasi akhir dapat tinggi meskipun perolehannya belum tentu mendekati 100 %. Pada SPE dispersif yang kita sebarkan ialah sorben padat untuk membersihkan ekstrak. Pada DLLME yang kita sebarkan ialah cairan untuk mengambil analit.
 
 ::: {.kuis}
 **Kuis cepat 16.10**
 
-(a) Untuk *K*fs = 5000 dengan serat dan sampel yang sama, berapa fraksi terserap? (b) Mengapa daya larut CO₂ superkritis naik ketika tekanan dinaikkan pada suhu tetap?
+(a) Untuk *K*fs = 5 000 dengan serat dan sampel yang sama seperti pada Contoh 16.19, berapa fraksi terserap? (b) Berdasarkan persamaan Chrastil, mengapa kelarutan zat dengan *k* positif dapat naik ketika tekanan CO₂ superkritis dinaikkan pada suhu tetap?
 :::
 
 ## 16.11 Memilih pelarut dan merancang ekstraksi
 
-Merancang ekstraksi berarti menjawab beberapa pertanyaan berurutan, persis seperti merancang pemisahan di Bab 14.
+Di laboratorium, pilihan pelarut sering baru dapat kita buat setelah kita memikirkan apa yang akan dilakukan dengan ekstraknya. Jika ekstrak akan diuapkan, kita perlu mengetahui apakah analit dapat ikut menguap. Jika warnanya akan langsung diukur, kita perlu mengetahui apakah pelarut menyerap cahaya pada panjang gelombang yang sama. Kita dapat menyusun rencana awal dengan mengikuti analit dari sampel hingga ke alat ukur.
 
-1. **Bentuk analit apa yang dapat berpindah?** Netral atau bermuatan? Bila bermuatan, dapatkah dinetralkan dengan pH, pengkelat, atau ion lawan?
-2. **Pelarut apa?** Pelarut harus tidak bercampur dengan air (atau dipaksa memisah, seperti asetonitril dalam QuEChERS), memberi *D* yang besar untuk analit dan kecil untuk pengganggu, cocok dengan alat ukur sesudahnya (atsiri untuk pemekatan dan kromatografi gas, transparan untuk spektrofotometri), dan seaman mungkin.
-3. **Berapa kali dan berapa banyak?** Dari *D* yang diharapkan dan perolehan kembali yang diminta, hitung jumlah ekstraksi dengan persamaan (16.5).
-4. **Bagaimana menguji?** Perolehan kembali dengan penambahan analit ke matriks sebenarnya, blanko pelarut, dan bila mungkin bahan acuan bersertifikat.
+1. **Kenali bentuk analit di dalam sampel.** Taksir dahulu bagian yang netral pada pH sampel. Jika bagian ini kecil, periksa apakah perubahan pH, pembentukan kelat atau pasangan ion dapat membantu tanpa merusak analit. Lakukan penalaran yang sama untuk pengganggu utama.
+2. **Pilih fase yang akan dikumpulkan.** Bila kita ingin menyimpan lapisan organik, cari pelarut yang memberi *D* besar untuk analit dan kecil untuk pengganggu. Bila yang hendak dibuang justru matriksnya, seperti pada contoh baja, kita memerlukan urutan sebaliknya. Pertimbangkan pula pembentukan dua lapisan, kemudahan memisahkannya, bahaya bagi pengguna dan pengelolaan limbahnya.
+3. **Tentukan volume dan jumlah tahap.** Dari nilai *D* pada pH kerja, hitung sisa dengan persamaan (16.5). Periksa juga konsentrasi akhir sesudah semua ekstrak digabung. Setiap porsi baru menambah jumlah analit yang terkumpul sekaligus menambah volume yang menampungnya.
+4. **Uji rancangan pada sampel sebenarnya.** Sertakan blangko prosedur, sampel tanpa penambahan dan sampel yang telah ditambahi analit dalam jumlah diketahui. Bila tersedia, gunakan bahan acuan bersertifikat yang sesuai. Dengan cara ini kita dapat membandingkan hasil pada analit yang baru ditambahkan dengan analit yang sudah lama berada di dalam matriks.
 
-| Pelarut | Kerapatan (g/mL) | Titik didih (°C) | Kelarutan dalam air | Catatan |
+Tabel berikut memberi gambaran awal sifat pelarut murni. Kerapatan dan kelarutan merupakan taksiran di sekitar suhu kamar, sedangkan titik didih berlaku pada 1 atm. Kolom kelarutan menunjukkan berapa gram pelarut organik yang dapat larut dalam 100 mL air. Untuk menghitung neraca zat dalam percobaan teliti, ukur volume lapisan setelah setimbang.
+
+| Pelarut | Kerapatan (g/mL) | Titik didih (°C) | Kelarutan (g/100 mL) | Hal yang perlu diperhatikan |
 |---|---|---|---|---|
-| heksana | 0,66 | 69 | sangat kecil | nonpolar; untuk lemak, hidrokarbon |
-| dietil eter | 0,71 | 35 | ± 6 % | membentuk peroksida; sangat mudah terbakar |
-| etil asetat | 0,90 | 77 | ± 8 % | lebih aman; terhidrolisis dalam basa kuat |
-| diklorometana | 1,33 | 40 | ± 1,3 % | lapisan bawah; diduga karsinogen |
-| kloroform | 1,49 | 61 | ± 0,8 % | lapisan bawah; beracun, makin dibatasi |
-| MIBK | 0,80 | 117 | ± 2 % | untuk kelat logam sebelum AAS |
+| n-Heksana | 0,66 | 69 | < 0,1 | Nonpolar, mudah terbakar, digunakan untuk lemak dan hidrokarbon. |
+| Dietil eter | 0,71 | 35 | 7,5 | Sangat mudah menguap dan terbakar serta dapat membentuk peroksida. |
+| Etil asetat | 0,90 | 77 | 8,7 | Mudah terbakar dan dapat terhidrolisis dalam basa kuat. |
+| Diklorometana | 1,33 | 40 | 1,3 | Biasanya di bawah air, uapnya berbahaya. |
+| Kloroform | 1,50 | 62 | 0,8 | Biasanya di bawah air, beracun. |
+| MIBK | 0,80 | 118 | sekitar 2 | Dapat digunakan untuk kelat logam sebelum pengukuran serapan atom. |
 
 ::: {.contoh}
 **Contoh 16.20 · Merancang ekstraksi kafein dari teh**
 
-Kafein adalah basa sangat lemah (p*K*a asam konjugatnya sekitar 0,6), sehingga pada pH teh praktis seluruhnya netral. Anggap *D* kafein diklorometana–air = 8 setelah teh dibasakan sedikit dengan Na₂CO₃ (untuk menahan tanin dan asam sebagai anion di air). Berapa kali ekstraksi dengan 20 mL diklorometana dari 100 mL teh untuk memperoleh ≥ 99 % kafein?
+Kafein adalah basa sangat lemah (p*K*a asam konjugatnya sekitar 0,7), sehingga pada pH teh praktis seluruhnya netral. Anggap *D* kafein diklorometana–air = 8 setelah teh dibasakan sedikit dengan Na₂CO₃ untuk membantu mempertahankan senyawa asam di air. Berapa kali ekstraksi dengan 20 mL diklorometana dari 100 mL teh untuk memperoleh ≥ 99 % kafein?
 
-**Perkiraan.** *DV*org/*V*aq = 1,6, jadi setiap ekstraksi meninggalkan sekitar 1/2,6 ≈ 0,38. Untuk sisa < 0,01 diperlukan 0,38ⁿ < 0,01, sekitar lima kali.
+**Rencana.** Anggap setiap porsi pelarut segar memberi volume fase organik 20 mL dan volume air tetap 100 mL. Cari jumlah tahap terkecil yang menyisakan paling banyak 1 % kafein. Periksa hasil untuk satu tahap lebih sedikit.
 
-**Penyelesaian.** *q* = 100/(100 + 8 × 20) = 0,385. Setelah 4 kali: 1 − 0,385⁴ = 97,8 %; setelah **5 kali**: 1 − 0,385⁵ = **99,2 %**.
+**Perkiraan.** $DV_\mathrm{org}/V_\mathrm{aq}$ = 1,6, jadi setiap ekstraksi meninggalkan sekitar 1/2,6 ≈ 0,38. Untuk sisa < 0,01 diperlukan 0,38ⁿ < 0,01, sekitar lima kali.
 
-**Memahami hasil.** Pembasaan bekerja untuk dua tujuan: kafein tetap netral (p*K*a-nya jauh di bawah), sedangkan asam fenolat dan tanin berubah menjadi anion yang tertinggal di air. Satu langkah pH menaikkan faktor pemisahan tanpa mengubah *D* analit. Diklorometana dipilih karena *D* kafein di dalamnya besar dan lapisannya di bawah sehingga mudah dikeluarkan dari corong pisah; di laboratorium pengajaran sering diganti etil asetat yang lebih aman, dengan konsekuensi *D* lebih kecil dan ekstraksi lebih banyak.
+**Penyelesaian.** Pada setiap tahap, fraksi kafein yang masih di air adalah *q* = 100/(100 + 8 × 20) = 5/13. Syarat (5/13)ⁿ ≤ 0,01 memberi *n* ≥ log 0,01/log(5/13) ≈ 4,82. Setelah empat tahap baru 100[1 − (5/13)⁴] ≈ 97,81 % yang terambil. Sesudah **lima tahap**, perolehannya menjadi **99,16 %** atau sekitar 99,2 %.
+
+**Memahami hasil.** Kelima porsi itu berjumlah 100 mL. Jika seluruh ekstrak digabung tanpa perubahan volume, hampir semua kafein telah berpindah dari 100 mL teh ke 100 mL ekstrak. Jadi, kita berhasil memisahkan kafein dari banyak komponen teh, tetapi konsentrasi kafein belum meningkat. Jika alat memerlukan kadar lebih tinggi, kita perlu menilai apakah ekstrak dapat dipekatkan dengan aman tanpa kehilangan analit.
+
+Pada pH seduhan, kafein sudah banyak berada dalam bentuk netral. Karbonat membantu terutama dengan mengubah sebagian senyawa fenolik yang bersifat asam menjadi anion yang cenderung tinggal di air. Jika kita mempertimbangkan etil asetat sebagai pengganti diklorometana, kita perlu mengukur kembali *D* dalam sistem yang baru sebelum menetapkan jumlah tahap.
 :::
 
 ::: {.awas}
-**Awas · Tiga kecelakaan kecil di corong pisah**
+**Awas · Tiga hal yang perlu diperiksa saat memakai corong pisah**
 
-1. **Salah lapisan.** Lapisan mana yang organik bergantung pada kerapatan, bukan pada "organik selalu di atas". Diklorometana dan kloroform berada di **bawah**; eter, heksana, dan etil asetat di atas. Larutan air yang sangat pekat garam dapat lebih rapat dari pelarut organik ringan. Bila ragu, teteskan sedikit air dan lihat lapisan mana yang bertambah. Jangan membuang lapisan apa pun sebelum analit ditemukan.
-2. **Emulsi.** Pengocokan terlalu kuat dengan sampel yang mengandung protein, lemak, atau surfaktan menghasilkan emulsi yang tidak memisah. Goyangkan perlahan, tambahkan NaCl (penggaraman), saring melalui wol kaca, atau sentrifus (Bab 14).
-3. **Tekanan.** Pelarut atsiri (eter, diklorometana) dan CO₂ dari reaksi bikarbonat membangun tekanan. Balik corong dan buka keran ke arah aman setelah beberapa kali goyangan. Eter yang lama disimpan dapat mengandung **peroksida** eksplosif; uji sebelum memekatkannya.
+1. **Identitas lapisan.** Untuk air encer, diklorometana dan kloroform biasanya berada di bawah, sedangkan heksana, eter dan etil asetat di atas. Garam terlarut dapat menaikkan kerapatan fase air. Jika kedua lapisan sukar dikenali dan bahannya sesuai dengan air, amati lapisan mana yang menyatu dengan setetes air pada uji skala kecil. Beri label pada kedua wadah dan simpan keduanya sampai letak analit dipastikan.
+2. **Emulsi.** Jika muncul pita keruh yang menetap di antara dua lapisan, beri waktu agar tetesan kecil bergabung. Protein, lemak dan surfaktan dapat menstabilkan tetesan itu. Bila sesuai dengan metode, uji penggaraman atau sentrifugasi dalam tabung yang cocok untuk pelarut dan alatnya. Periksa kembali apakah analit tertahan di daerah antarmuka.
+3. **Tekanan dan bahaya pelarut.** Uap pelarut dan CO₂ dari reaksi asam dengan bikarbonat dapat menaikkan tekanan. Kerjakan di lemari asam dengan pelindung mata dan ikuti prosedur laboratorium. Biarkan pembentukan gas awal mereda sebelum memasang penutup. Saat mencampur, pegang penutup dan keran dengan mantap, arahkan ujung corong menjauhi semua orang, dan lepaskan tekanan secara berkala sesuai prosedur. Jauhkan sumber nyala. Bila botol eter lama memiliki kristal atau dicurigai mengandung peroksida, jangan membuka, memindahkan atau memekatkannya. Hubungi penanggung jawab keselamatan laboratorium.
 :::
 
-Langkah terakhir merancang ekstraksi adalah **validasi**: menunjukkan dengan data bahwa prosedurnya bekerja pada matriks sebenarnya. Untuk residu pestisida, pedoman yang banyak dipakai menerima perolehan kembali rata-rata 70–120 % dengan simpangan baku relatif ≤ 20 %. Perolehan kembali diuji dengan menambahkan analit (*spike*) ke sampel blanko matriks yang sama sebelum ekstraksi.
+**Menguji perolehan kembali.** Bayangkan kita menambahkan 50 ng pestisida ke dalam cabai yang sudah mengandung pestisida itu. Untuk mengetahui berapa bagian dari tambahan tersebut yang terukur kembali, kita perlu membandingkan dua bagian sampel homogen dengan massa yang sama. Bagian pertama dianalisis tanpa tambahan. Bagian kedua menerima tambahan sebelum ekstraksi. Setelah kedua hasil dinyatakan sebagai massa analit, selisihnya kita bagi dengan massa yang ditambahkan. Bila kita mempunyai blangko matriks yang benar-benar bebas analit, suku pertama yang harus dikurangkan itu mendekati nol.
+
+Penambahan baku seperti ini sering disebut *spike*. Untuk validasi awal analisis residu pestisida dalam pangan dan pakan, pedoman SANTE/11312/2021 versi 2026 memberikan kriteria umum perolehan kembali **rata-rata** 70–120 % dengan simpangan baku relatif pada kondisi keterulangan (RSDᵣ) ≤ 20 %. Pedoman itu meminta sekurang-kurangnya lima ulangan pada kadar sasaran untuk batas kuantitasi atau pelaporan dan pada setidaknya satu kadar yang lebih tinggi. Ada ketentuan khusus untuk pengecualian. Kita gunakan rentang umum itu untuk berlatih membedakan hasil satu penambahan dari kesimpulan tentang kinerja metode.
 
 ::: {.contoh}
 **Contoh 16.21 · Perolehan kembali dan koreksi hasil**
 
-Misalkan 10,0 g cabai blanko ditambah 50,0 ng pestisida lalu diekstraksi dengan QuEChERS; yang terukur 41,5 ng. Sampel cabai dari pasar memberi hasil 12,3 µg/kg dengan prosedur yang sama. (a) Hitung perolehan kembali. (b) Apakah hasil tunggal ini berada dalam rentang latihan 70–120 %? (c) Berapa kadar terkoreksi, dan kapan koreksi itu boleh dilakukan?
+Misalkan 10,0 g cabai blangko ditambah 50,0 ng pestisida lalu diekstraksi dengan QuEChERS; yang terukur 41,5 ng. Sampel cabai dari pasar memberi hasil 12,3 µg/kg dengan prosedur yang sama. (a) Hitung perolehan kembali. (b) Apakah hasil tunggal ini berada dalam rentang latihan 70–120 %? (c) Berapa kadar terkoreksi, dan kapan koreksi itu boleh dilakukan?
 
-**Perkiraan.** 41,5 dari 50 sekitar 83 %; koreksi menaikkan hasil sekitar seperlima.
+**Rencana.** Anggap 41,5 ng sudah dikoreksi terhadap blangko dan faktor perolehan belum diperhitungkan dalam kalibrasi. Bandingkan jumlah yang ditemukan dengan jumlah yang ditambahkan. Sesudah itu, periksa apakah kita mempunyai cukup bukti untuk menerapkan faktor yang sama pada sampel pasar.
 
-**Penyelesaian.** (a) Perolehan kembali = 41,5/50,0 × 100 = **83,0 %**. (b) Ya, di dalam 70–120 %. (c) Kadar terkoreksi = 12,3/0,830 = **14,8 µg/kg**.
+**Perkiraan.** Dari 50 ng pestisida yang ditambahkan, kita mengukur kembali 41,5 ng atau 83 %. Jika sampel pasar memberikan perolehan kembali yang sama, kita perlu membagi hasil ukur dengan 0,83 untuk memperkirakan kadar semula. Dengan demikian, hasil koreksi akan sekitar seperlima lebih tinggi daripada hasil ukur.
+
+**Penyelesaian.** (a) Perolehan pada penambahan ini adalah (41,5/50,0) × 100 % = **83,0 %**.
+
+(b) Hasil tunggal 83,0 % berada dalam rentang latihan. Dari satu pengukuran kita belum dapat menilai keterulangan atau menyimpulkan bahwa metode memenuhi kriteria validasi.
+
+(c) Seandainya 12,3 µg/kg mewakili 0,830 bagian dari kadar semula, kadar itu akan menjadi 12,3/0,830 ≈ **14,8 µg/kg**. Ini hasil perhitungan bersyarat. Jika kalibrasi sudah mencakup kehilangan selama ekstraksi, membagi lagi dengan 0,830 akan mengoreksi hasil dua kali.
 
 **Memahami hasil.** Angka 83,0 % berasal dari satu penambahan. Besarnya penambahan 50,0 ng dalam 10,0 g setara dengan 5,00 µg/kg. Sampel pasar berada pada kadar berbeda. Sebelum memakai 14,8 µg/kg sebagai hasil laporan, periksa ulangan pada matriks dan rentang kadar yang sesuai, ketidakpastian koreksi, serta aturan metode. Pertimbangkan juga apakah baku tambahan berperilaku seperti residu yang sudah lama berada dalam sampel.
 :::
+
+Pada contoh cabai tadi, 8,5 ng dari tambahan 50,0 ng tidak tampak dalam hasil pengukuran. Sebagian mungkin tertinggal di padatan atau terikut sorben pembersih. Namun, kita juga sudah melihat di subbab 16.9 bahwa senyawa lain dalam ekstrak dapat mengurangi respons alat. Kita dapat memisahkan kedua pengaruh itu dengan mengubah saat penambahan baku.
 
 ::: {.contoh}
 **Contoh 16.22 · Hilang ketika diekstraksi atau kurang terbaca di alat?**
@@ -203,14 +287,18 @@ Misalkan laboratorium mengukur satu pestisida dengan kromatografi cair dan spekt
 
 Berapa bagian analit yang pulih saat ekstraksi? Berapa pengaruh matriks terhadap respons?
 
-**Perkiraan.** Respons C hanya 64 % dari A, tetapi B, yang bakunya tidak pernah melewati ekstraksi, juga sudah turun menjadi 80 %. Jadi kehilangan 36 % itu bukan seluruhnya kesalahan ekstraksi; sebagian adalah matriks yang menekan sinyal di alat. Bila kedua pengaruh saling mengalikan, masing-masing kira-kira 0,8, karena 0,8 × 0,8 = 0,64.
+**Rencana.** Ikuti baku dalam larutan B. Baku ini bertemu dengan matriks cabai tetapi tidak melewati ekstraksi. Karena itu kita dapat menggunakan B dua kali, sebagai pembanding untuk A ketika menguji efek matriks dan sebagai pembanding untuk C ketika menguji perolehan.
+
+**Perkiraan.** Dari A ke B, respons berkurang 200 dari 1 000. Dari B ke C, penurunannya hanya 160 satuan. Sebelum menyimpulkan bahwa pengaruh kedua lebih kecil, perhatikan bahwa respons awal pada perbandingan kedua juga lebih kecil.
 
 **Penyelesaian.** Bandingkan dahulu dua larutan yang hanya berbeda matriksnya. Faktor matriks *B/A* = 800/1 000 = **0,80**. Pada jumlah analit yang sama, respons dalam ekstrak turun 20 %. Sekarang bandingkan dua larutan dengan matriks serupa. Fraksi yang pulih dalam ekstraksi *C/B* = 640/800 = **0,80**. Pemeriksaan silang memberi (*C/B*)(*B/A*) = *C/A* = 0,80 × 0,80 = **0,64**.
 
-**Memahami hasil.** Jika analis mengira seluruh kehilangan 36 % terjadi pada ekstraksi, ia mungkin terus mengganti pelarut sambil mengabaikan pengaruh matriks di alat. Sekarang ia punya dua pertanyaan terpisah. Dapatkah lebih banyak analit dipindahkan ke ekstrak? Dapatkah respons di dalam ekstrak dibandingkan dengan baku bermatriks serupa? Periksa keduanya pada beberapa sampel dan kadar sebelum menarik kesimpulan umum.
+**Memahami hasil.** Dari 1 000 satuan respons dalam pelarut, pengaruh matriks menyisakan 800. Kehilangan pada tahap ekstraksi mengurangi 20 % dari 800 itu, yaitu 160 satuan lagi. Itulah sebabnya dua penurunan sebesar 20 % menghasilkan penurunan keseluruhan 36 %. Membagi respons C langsung dengan A mencampurkan kedua pengaruh.
+
+Jika kita memperbaiki ekstraksi sampai seluruh analit pulih tetapi matriks tetap sama, respons C diperkirakan naik ke 800. Untuk menafsirkan sinyal itu dengan benar, kita masih perlu mempertimbangkan kalibrasi dalam ekstrak matriks atau baku internal yang sesuai. Ulangi perbandingan pada beberapa sampel dan kadar untuk memeriksa apakah kedua faktor cukup tetap.
 :::
 
-![Gambar 16.3 Baca batang A ke B untuk menilai pengaruh matriks. Baca B ke C untuk menilai ekstraksi. Kedua penurunan relatif sama walaupun selisih tinggi batang berbeda. Data ilustrasi Contoh 16.22.](fig/matriks.png)
+![Gambar 16.3 Baca batang A ke B untuk menilai pengaruh matriks. Baca B ke C untuk menilai ekstraksi. Kedua penurunan relatif sama walaupun selisih panjang batang berbeda. Data ilustrasi Contoh 16.22.](fig/matriks.png)
 
 ::: {.kuis}
 **Kuis cepat 16.11**
@@ -221,28 +309,34 @@ Berapa bagian analit yang pulih saat ekstraksi? Berapa pengaruh matriks terhadap
 ::: {.inti}
 **Inti bab**
 
-1. *K*D adalah tetapan distribusi satu spesies; *D* adalah perbandingan konsentrasi total analit, dan dapat diatur dengan kimia fase air.
-2. Fraksi tertinggal setelah *n* ekstraksi (*V*aq/(*V*aq + *DV*org))ⁿ; membagi pelarut membantu, tetapi menaikkan *D* lebih ampuh.
-3. Asam lemah: *D* = *K*D[H⁺]/([H⁺] + *K*a); basa lemah: *D* = *K*D*K*a/([H⁺] + *K*a). Ekstrak asam dua satuan pH di bawah p*K*a, basa dua satuan di atas.
-4. Ion logam terekstraksi sebagai kelat netral: log *D* = log *K*ex + *n* log [HL] + *n* pH; pH½ memisahkan logam; penopeng memperlebar jendela.
-5. Pasangan ion membawa ion besar berhidrasi lemah ke fase organik; *D* sebanding konsentrasi ion lawan.
-6. Distribusi lawan arus Craig: sebaran binomial, puncak di *np*, lebar √(*npq*), resolusi naik sebanding √*n*.
-7. Soxhlet, SPE, SPME, QuEChERS, dan fluida superkritis adalah cara memperbanyak tahap, mengurangi pelarut, dan menyetel selektivitas.
-8. Perolehan kembali tidak harus 100 %, tetapi harus tetap dan sama untuk sampel dan baku.
-9. Dua pengukuran *D* pada pH berbeda memberi *K*D dan p*K*a; ekstraksi balik dan penopengan mengalikan dua faktor pemisahan menjadi satu.
-10. Soxhlet dan SPE dibatasi laju (difusi, volume tembus *V*B ≈ *V*₀(1 + *k*)(1 − 2/√*N*)); validasi dengan *spike* pada matriks sebenarnya menentukan apakah hasil boleh dipercaya.
+1. Untuk membandingkan konsentrasi satu spesies di kedua fase, gunakan *K*D. Untuk menelusuri seluruh analit, gunakan *D*. Nyatakan fase mana yang menjadi pembilang.
+2. Kalikan konsentrasi dengan volume agar kita dapat membandingkan jumlah analit. Pada ekstraksi berulang, kalikan fraksi sisa setiap tahap. Saat lapisan digabung, jumlahkan pula volumenya.
+3. Jika hanya bentuk netral yang berpindah, *D* sama dengan *K*D kali fraksi netral di air. Penurunan pH membantu ekstraksi asam lemah, sedangkan kenaikan pH membantu ekstraksi basa lemah.
+4. Dua pengukuran *D* pada pH yang berbeda dapat memberi *K*D dan p*K*a untuk model satu kesetimbangan asam. Titik tambahan membantu menguji model tersebut.
+5. Pada ekstraksi kelat, periksa konsentrasi pengkelat bebas dan fraksi logam bebas. Penopeng berguna jika menekan perpindahan pengganggu lebih kuat daripada perpindahan analit.
+6. Ion lawan dapat ikut berpindah sehingga muatan kedua fase tetap seimbang. Bertambahnya perolehan analit dapat disertai kenaikan jumlah pengotor.
+7. Dalam distribusi Craig, pusat sebaran bergerak sebanding dengan jumlah pemindahan dan lebarnya bertambah sebanding dengan akar jumlah itu. Pemilihan tabung menentukan kemurnian dan perolehan fraksi.
+8. Pada Soxhlet, distilasi memperbarui pelarut yang mencapai padatan. Pada SPE, periksa apakah analit lolos selama pemuatan atau pencucian dan apakah elusi sudah cukup.
+9. Tekanan mengubah kerapatan CO₂ superkritis. Pada SPME, sebagian analit yang terambil dapat mewakili konsentrasi awal jika kalibrasi sesuai. Dalam QuEChERS, garam membantu pemisahan fase dan sorben membantu membersihkan ekstrak.
+10. Penambahan baku sebelum dan sesudah ekstraksi membantu membedakan kehilangan analit dari perubahan respons oleh matriks. Periksa keduanya sebelum memutuskan cara mengoreksi hasil.
 :::
 
 ::: {.terapan}
 **Terapan · Residu pestisida pada cabai dan sayur**
 
-Cabai, bawang merah, dan sayuran daun di Indonesia sering disemprot pestisida berulang kali menjelang panen, dan pengawas pangan perlu memeriksa apakah residunya di bawah batas maksimum residu. Satu sampel cabai dapat mengandung puluhan pestisida berbeda pada kadar mikrogram per kilogram, di dalam matriks yang kaya pigmen, capsaicin, gula, dan minyak.
+Seorang analis menerima dua ekstrak cabai dari sampel yang sama. Ekstrak pertama masih merah pekat, sedangkan yang kedua hampir tidak berwarna sesudah dibersihkan dengan karbon grafit. Jika hasil pengukuran pestisida pada ekstrak kedua lebih rendah, warna saja belum memberi tahu kita hasil mana yang lebih dapat dipercaya.
 
-QuEChERS dirancang tepat untuk masalah seperti ini. Asetonitril melarutkan pestisida dengan polaritas yang sangat beragam; garam memaksanya memisah dari air sayur; sorben dispersif membuang asam lemak, gula, dan pigmen; dan spektrometer massa yang mengikuti dapat mengenali ratusan pestisida dalam satu kali analisis. Untuk matriks berpigmen kuat seperti cabai, karbon grafit ditambahkan untuk membuang klorofil dan karotenoid, dengan risiko ikut menahan pestisida berbentuk datar. Setiap pilihan sorben adalah keputusan faktor pemisahan yang dipelajari di Bab 14, dan setiap metode diuji dengan perolehan kembali pada matriks cabai yang sebenarnya.
+Matriks cabai mengandung pigmen, kapsaisin, gula dan minyak. Sebagian dapat ikut masuk ke lapisan kaya asetonitril dalam QuEChERS. Karbon grafit dapat mengurangi pigmen, tetapi permukaannya juga dapat menahan pestisida dengan struktur molekul yang relatif datar. Karena itu, pembersihan yang menguntungkan satu analit dapat merugikan analit lain dalam ekstrak yang sama.
+
+Bandingkan dua perlakuan itu dengan rancangan A, B dan C pada Contoh 16.22. Jika *B/A* mendekati satu setelah penambahan sorben tetapi *C/B* turun, pengaruh matriks sudah berkurang dengan mengorbankan perolehan analit. Untuk setiap pestisida yang hendak dilaporkan, kita perlu menunjukkan bahwa kita dapat mengenali dan mengukurnya pada kadar yang relevan dalam matriks tersebut. Barulah hasilnya dapat dipakai untuk menilai sampel terhadap batas maksimum residu yang berlaku bagi pasangan pestisida dan komoditas itu.
 :::
 
 ## Menuju bab berikutnya
 
-Sekarang kita dapat menjawab teka-teki kopi tanpa kafein. Di dalam biji hijau yang kering, kafein tidak bebas: ia terkunci di dalam sel yang kaku dan kering, sebagian terikat sebagai kompleks dengan asam klorogenat. CO₂ superkritis yang kering hampir tidak dapat menjangkaunya, karena seperti pada ekstraksi padat–cair (subbab 16.8), langkah yang membatasi adalah **difusi keluar dari sel**. Air membengkakkan sel dan melarutkan kafein, sehingga kafein dapat berdifusi ke permukaan; CO₂ yang dijenuhkan air juga menjadi pelarut yang sedikit lebih polar. Sementara itu, CO₂ tetap terlalu nonpolar untuk membawa gula, asam amino, dan asam klorogenat yang nanti menjadi aroma saat penyangraian. Faktor pemisahannya datang dari polaritas; laju datang dari air. Kafein kemudian dilepaskan dari CO₂ ke arang aktif atau air, dan CO₂ dipakai berulang kali.
+Kita kembali ke biji kopi hijau di awal bab. Kafein yang berada jauh di dalam biji harus mencapai permukaan sebelum aliran CO₂ dapat membawanya pergi. Pada biji kering, perjalanan melalui jaringan itu dapat berlangsung lambat. Ketika biji menyerap air, jaringan mengembang dan sebagian kafein larut dalam air di dalam pori. Kafein kini lebih mudah bergerak menuju daerah yang bersentuhan dengan CO₂.
 
-Semua ekstraksi di bab ini memindahkan analit dari air ke fase yang **tidak suka air**. Bagaimana bila analitnya adalah ion yang sangat suka air, seperti Ca²⁺ dalam air sadah atau nitrat dalam air minum, dan kita tidak ingin membungkusnya dengan pengkelat? Jawabannya adalah fase padat yang membawa muatannya sendiri dan menukar ion dengan larutan, serta membran yang memilah menurut ukuran dan muatan. Itulah Bab 17, **Pertukaran Ion dan Membran**.
+Kelembapan CO₂ membantu mempertahankan air di dalam biji selama proses berlangsung. Di daerah kontak, sebagian kafein berpindah ke CO₂ yang mengalir. Selama aliran berikutnya membawa sedikit kafein, perpindahan dari biji dapat berlanjut. Dalam salah satu rancangan Zosel, karbon aktif mengambil kafein dari aliran CO₂ sehingga CO₂ dapat digunakan kembali. Kita sudah menjumpai gagasan serupa pada Soxhlet, ketika pelarut yang kembali ke sampel hampir bebas dari zat yang sedang kita ambil.
+
+Air membantu kafein keluar dari jaringan, sementara perbedaan kelarutan dalam CO₂ membantu mempertahankan banyak komponen yang kelak menyumbang cita rasa kopi. Kedua pengaruh itu dapat kita periksa secara terpisah. Dengan membandingkan biji pada kadar air berbeda kita dapat mengikuti laju pelepasan kafein. Dengan menganalisis bahan lain yang turut terambil, kita dapat menilai selektivitasnya. Seperti yang kita lihat pada ekstrak cabai, mengukur analit saja belum menceritakan seluruh hasil pemisahan.
+
+Di dalam air sadah kita menghadapi masalah lain. Ion Ca²⁺ sudah terlarut dan terhidrasi. Untuk mengambilnya, kita dapat menyediakan tempat bermuatan negatif pada suatu padatan. Ketika satu Ca²⁺ menempati dua tempat yang semula masing-masing mengikat satu Na⁺, dua Na⁺ dilepaskan ke air. Jumlah muatan yang dipertukarkan sama meskipun jumlah ion yang berpindah berbeda. Dari pertukaran inilah kita akan mulai membahas Bab 17, **Pertukaran Ion dan Membran**.

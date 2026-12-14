@@ -1,18 +1,20 @@
 # Bab 5 Kesetimbangan Ganda dan Larutan Penyangga
 
-Tuangkan 10 mL HCl 1 M ke dalam satu liter air murni, dan pH turun dari 7 ke 2: konsentrasi H⁺ naik seratus ribu kali. Tuangkan asam yang sama ke dalam satu liter darah, dan pH hampir tidak bergeser. Darah menjaga pH-nya di antara 7,35 dan 7,45; di luar rentang sempit itu enzim mulai kehilangan bentuknya, dan pH di bawah 6,8 atau di atas 7,8 sudah mengancam nyawa. Penjaga utamanya adalah pasangan asam karbonat–bikarbonat.
+Di meja ada dua gelas. Gelas pertama berisi satu liter air murni. Gelas kedua berisi satu liter larutan dengan 100 mmol asam asetat dan 100 mmol natrium asetat. Bayangkan kita menambahkan 10 mmol HCl ke setiap gelas. Kalau perubahan volume diabaikan, pH air turun dari 7 menjadi 2. Di gelas kedua, pH hanya bergeser dari 4,76 menjadi sekitar 4,67.
 
-Di sinilah teka-tekinya. Bab ini akan menunjukkan bahwa sebuah penyangga bekerja paling baik ketika pH sama dengan p*K*a pasangannya. Pasangan CO₂–HCO₃⁻ dalam darah mempunyai p*K*a sekitar 6,1, satu setengah satuan di bawah pH darah. Pada pH 7,4 hampir semua karbon berupa HCO₃⁻: perbandingannya sekitar 20 banding 1. Menurut hitungan yang akan kita pelajari, penyangga semacam itu seharusnya lemah sekali terhadap asam. Seandainya darah adalah tabung reaksi tertutup, 10 mmol asam per liter akan menurunkan pH-nya dari 7,40 ke sekitar 6,2, angka yang mematikan. Kenyataannya, tubuh dapat menahan beban asam seperti itu dengan perubahan pH hanya beberapa persepuluh satuan. Di mana letak kekeliruan hitungan itu?
+Kita bisa memahami selisih itu dengan menghitung ke mana perginya proton. Di gelas kedua, hampir seluruh 10 mmol proton tambahan diterima oleh ion asetat. Akibatnya, jumlah asetat berkurang dari 100 menjadi sekitar 90 mmol, sedangkan asam asetat bertambah menjadi sekitar 110 mmol. Perubahan komposisi ini cukup besar untuk kita ukur, meskipun perubahan pH terlihat kecil.
 
-Untuk menjawabnya kita perlu melihat lebih dari satu kesetimbangan sekaligus. Di Bab 4 setiap soal hampir selalu berisi satu reaksi utama: satu asam lemah, satu garam sukar larut, atau satu kompleks. Larutan nyata jarang sesederhana itu. Garam karbonat yang melarut segera bereaksi dengan air; ion logam yang mengendap juga diikat ligan; asam fosfat melepas proton dalam tiga tahap yang saling memengaruhi. Begitu dua atau lebih kesetimbangan berbagi satu spesies, jawaban dari "satu persamaan" bisa meleset jauh, kadang lebih dari dua kali lipat.
+Ada satu hal yang membuat hitungan tadi mudah. Asetat dan asam asetat tetap berada di dalam gelas. Jika salah satu bentuk dapat meninggalkan larutan sebagai gas, seperti CO₂ pada sistem bikarbonat, kita perlu meninjau kembali apa yang jumlahnya tetap. Di akhir bab kita akan membandingkan kedua keadaan itu.
 
-Bab ini membangun cara yang tidak pernah gagal: tulis semua reaksi, tulis neraca massa dan neraca muatan, hitung jumlah persamaan, lalu selesaikan, dengan pendekatan yang diuji atau dengan komputer (subbab 5.1–5.3). Dengan cara itu kita membahas kelarutan yang dipengaruhi pH dan ligan (subbab 5.4–5.5), larutan penyangga dan kapasitasnya (subbab 5.6–5.7), asam poliprotik dan spesies amfoter (subbab 5.8–5.9), lalu alat untuk "melihat" seluruh sistem sekaligus: fraksi α, diagram spesiasi, dan diagram logaritma konsentrasi (subbab 5.10–5.11). Bab ditutup dengan asam amino dan penyangga biologis (subbab 5.12) serta penyelesaian kesetimbangan dengan komputer (subbab 5.13). Hampir semua bab sesudahnya, dari analisis kualitatif sampai kromatografi, berdiri di atas alat-alat ini.
+Kita mulai dari sebutir padatan yang larut dalam air. Contoh ini memperlihatkan mengapa jumlah zat yang larut bisa berbeda dari jumlah ion bebas yang terukur. Setelah belajar mencatat jumlah zat dan muatan (5.1–5.3), kita akan melihat bagaimana pH dan pembentukan kompleks mengubah kelarutan (5.4–5.5). Kita lalu kembali ke kedua gelas tadi untuk menghitung pH dan daya tahan penyangga (5.6–5.7). Bagian berikutnya memperluas cara berpikir yang sama ke zat yang dapat bertukar beberapa proton (5.8–5.10). Di bagian akhir, kita membaca diagram konsentrasi, menelaah asam amino dan penyangga biologis, lalu memeriksa hasil hitungan dengan komputer (5.11–5.13).
+
+Kecuali disebutkan lain, kita memakai model larutan ideal pada 25 °C. Tanda kurung siku menyatakan konsentrasi dalam mol/L. Pada larutan pekat, hasil hitungan ini membantu menjelaskan arah perubahan. Untuk menaksir nilai eksperimen, kita perlu memeriksa pengaruh aktivitas seperti di Bab 4.
 
 ::: {.kuis}
 **Pertanyaan pembuka**
 
 1. Kalsium karbonat mempunyai *K*sp = 4,5 × 10⁻⁹. Apakah kelarutannya dalam air murni sama dengan $\sqrt{K_\text{sp}}$? Jika tidak, lebih besar atau lebih kecil?
-2. Mengapa gigi lebih cepat rusak oleh minuman asam, padahal email gigi "tidak larut dalam air"?
+2. Bagaimana penurunan pH memengaruhi kejenuhan cairan di sekitar mineral email gigi?
 3. Larutan penyangga asetat 0,1 M diencerkan sepuluh kali. Apakah pH-nya berubah? Apakah kemampuannya menahan asam berubah?
 4. Larutan NaHCO₃ 0,1 M dan 0,001 M mempunyai pH hampir sama, sekitar 8,3. Mengapa pH garam ini hampir tidak bergantung pada konsentrasinya?
 5. Penyangga Tris dibuat pH 8,00 pada suhu kamar lalu dipakai pada 37 °C. Apakah pH-nya tetap 8,00?
@@ -45,9 +47,9 @@ Seluruh Bab 4, terutama tetapan kesetimbangan dan aljabarnya (subbab 4.2–4.3),
 ::: {.strategi}
 **Jalur baca · 5.2, 5.6, 5.10**
 
-Bab ini menjawab satu pertanyaan: bagaimana menghitung larutan yang di dalamnya beberapa kesetimbangan berjalan bersamaan? Kuncinya ada di subbab 5.2, tempat kita menulis neraca massa dan neraca muatan, yaitu dua aturan yang tetap berlaku seberapa pun rumit reaksinya. Subbab 5.6 memakai keduanya untuk larutan penyangga, dan subbab 5.10 untuk fraksi dan diagram spesiasi yang merangkum seluruh sistem dalam satu gambar.
+Ketika sebagian asam asetat melepaskan proton, jumlah molekul CH₃COOH berkurang sebanyak jumlah ion CH₃COO⁻ yang terbentuk. Kita belum mengetahui berapa banyak yang terurai, tetapi kita sudah tahu apa yang tetap. Di subbab 5.2 kita menggunakan kekekalan jumlah setiap komponen dan keseimbangan muatan untuk menyusun persamaan ketika beberapa reaksi berlangsung bersamaan. Kedua neraca ini membantu kita memahami larutan penyangga di subbab 5.6 dan membaca perubahan komposisi larutan terhadap pH pada diagram spesiasi di subbab 5.10.
 
-**Cek setelah contoh.** Jumlahkan fraksi semua bentuk zat yang kamu hitung; bila hasilnya tidak satu, ada spesies yang terlupa atau pendekatan yang tidak sah, dan neraca muatan adalah tempat pertama untuk memeriksanya.
+**Cek setelah contoh.** Jumlahkan fraksi semua bentuk dari satu komponen. Jika hasilnya jauh dari satu, periksa apakah ada bentuk yang terlewat atau ada fraksi yang dihitung dengan penyebut berbeda.
 :::
 
 ## 5.1 Mengapa satu persamaan tidak cukup
@@ -60,22 +62,24 @@ $$\text{CO}_3^{2-} + \text{H}_2\text{O} \rightleftharpoons \text{HCO}_3^- + \tex
 
 Sekarang ada dua kesetimbangan yang berbagi satu spesies, CO₃²⁻. Setiap ion karbonat yang diubah menjadi HCO₃⁻ menurunkan [CO₃²⁻], sehingga hasil kali [Ca²⁺][CO₃²⁻] turun di bawah *K*sp, dan padatan melarut lagi untuk mengembalikannya (asas Le Châtelier). Reaksi kedua "menarik" reaksi pertama. Hasil akhirnya hanya dapat ditemukan dengan menyelesaikan keduanya **bersama-sama**.
 
-Pertanyaan yang wajar: bukankah pengaruh semacam itu biasanya kecil? Kadang ya, kadang tidak, dan kita tidak dapat mengetahuinya sebelum memeriksa. Itulah pokok subbab ini: belajar mengenali kapan satu persamaan cukup dan kapan tidak.
+Kita bisa memperkirakan seberapa jauh reaksi kedua berlangsung sebelum menyelesaikan seluruh sistem. Caranya, gunakan dulu hasil hitungan paling sederhana sebagai dugaan awal, lalu periksa apakah dugaan itu sesuai dengan sifat ion karbonat.
 
 ::: {.contoh}
 **Contoh 5.1 · Memeriksa jawaban "satu persamaan" untuk CaCO₃**
 
 Hitung kelarutan CaCO₃ dalam air murni dengan mengabaikan reaksi karbonat dengan air, lalu periksa apakah anggapan itu masuk akal. *K*sp = 4,5 × 10⁻⁹; p*K*a₂ H₂CO₃ = 10,329.
 
-**Perkiraan.** $\sqrt{4{,}5 \times 10^{-9}}$ sekitar $\sqrt{45} \times 10^{-5} \approx 7 \times 10^{-5}$ M.
+**Perkiraan.** Jika karbonat tidak bereaksi lebih lanjut, setiap satuan CaCO₃ yang larut menghasilkan satu ion Ca²⁺ dan satu ion CO₃²⁻. Konsentrasi keduanya sama, sehingga kelarutan yang kita cari adalah akar dari hasil kali kelarutan. Nilainya $\sqrt{4{,}5 \times 10^{-9}}$ sekitar $\sqrt{45} \times 10^{-5} \approx 7 \times 10^{-5}$ M.
 
-**Penyelesaian.** Dengan satu persamaan, $s = \sqrt{4{,}5 \times 10^{-9}} = 6{,}7 \times 10^{-5}$ M. Sekarang uji: anggap larutan berisi CO₃²⁻ sebanyak itu, lalu tanyakan berapa bagian yang bereaksi dengan air. Untuk basa lemah dengan konsentrasi *F*, bagian yang terprotonasi kecil hanya bila $K_\text{b}/F \ll 1$ (subbab 4.8). Di sini
+**Penyelesaian.** Setiap mol CaCO₃ melepaskan satu mol Ca²⁺ dan satu mol karbonat. Andaikan semuanya tetap sebagai ion bebas, hasil kali konsentrasinya menjadi *s*². Pada keadaan jenuh, $s=\sqrt{4{,}5\times10^{-9}}=6{,}7\times10^{-5}$ M. Kita pakai nilai ini sebagai konsentrasi awal karbonat dalam uji hidrolisis, *F*.
+
+Ketika CO₃²⁻ menerima satu proton, terbentuk HCO₃⁻. Karena itu tetapan asam pasangannya adalah *K*a₂, yaitu tetapan pelepasan proton dari HCO₃⁻. Dari $K_\mathrm{b1}=K_\mathrm{w}/K_\mathrm{a2}$ kita memperoleh $10^{-14}/10^{-10{,}329}=2{,}13\times10^{-4}$. Jika hanya sedikit karbonat yang bereaksi, perbandingan berikut harus jauh lebih kecil dari satu.
 
 $$\frac{K_\text{b1}}{F} = \frac{2{,}1 \times 10^{-4}}{6{,}7 \times 10^{-5}} = 3{,}2$$
 
-Angka ini lebih besar dari 1. Basa yang *K*b-nya lebih besar daripada konsentrasinya sendiri terprotonasi **sebagian besar**, bukan sedikit. Anggapan "karbonat tetap karbonat" gagal total.
+Nilai 3,2 ini menguji asumsi kita. Untuk melihat artinya, misalkan bagian karbonat yang menerima proton adalah *f*. Dalam uji sederhana ini [HCO₃⁻] dan [OH⁻] masing-masing menjadi *fF*, sedangkan [CO₃²⁻] tinggal (1 − *f*)*F*. Maka $K_\mathrm{b1}/F=f^2/(1-f)$. Nilai 3,2 memberi *f* sekitar 0,80. Jadi, jika jumlah karbonat kita tahan pada nilai dugaan awal, sekitar empat perlima akan bereaksi.
 
-**Memahami hasil.** Kita belum tahu jawaban yang benar, tetapi kita sudah tahu jawaban pertama salah, dan tahu arahnya: karena sebagian besar karbonat berubah menjadi HCO₃⁻, lebih banyak CaCO₃ harus melarut. Di subbab 5.3 akan kita peroleh *s* = 1,24 × 10⁻⁴ M, hampir dua kali jawaban satu persamaan. Uji sederhana ini (bandingkan tetapan reaksi samping dengan konsentrasi spesies) layak dijadikan kebiasaan setiap kali kita memakai *K*sp untuk garam dari asam lemah.
+**Memahami hasil.** Begitu [CO₃²⁻] turun, hasil kali [Ca²⁺][CO₃²⁻] menjadi lebih kecil daripada *K*sp. Padatan yang masih tersedia pun larut lagi. Akibatnya, jumlah karbonat total ikut berubah. Itulah sebabnya angka 80 % tadi hanya berlaku untuk uji awal. Ketika pelarutan dan hidrolisis dihitung bersama dalam Contoh 5.3, kita akan mendapatkan kelarutan yang lebih besar dan persentase yang berbeda.
 :::
 
 ### Tanda-tanda bahwa satu persamaan tidak cukup
@@ -125,7 +129,7 @@ $$2[\text{Ca}^{2+}] + [\text{H}^+] = 2[\text{CO}_3^{2-}] + [\text{HCO}_3^-] + [\
 Dua kesalahan umum perlu dihindari. Pertama, **H⁺ dan OH⁻ dari air selalu ada** dan selalu masuk neraca muatan, sekecil apa pun. Kedua, ion yang **netral** (H₂CO₃, NH₃, HOAc) tidak masuk neraca muatan sama sekali.
 
 ::: {.awas}
-**Awas: neraca muatan tidak berlaku untuk aktivitas, dan tidak berlaku sebagian.** Neraca muatan berlaku untuk konsentrasi, bukan aktivitas: kenetralan adalah soal jumlah muatan, bukan "keefektifan" ion. Neraca ini juga harus memuat **semua** ion, termasuk ion yang "tidak ikut bereaksi" seperti Na⁺ dari NaOH atau Cl⁻ dari HCl. Ion-ion penonton itu justru sering menjadi kunci, karena konsentrasinya diketahui pasti.
+**Awas saat memakai data aktivitas.** Neraca muatan menghitung banyaknya muatan dalam satu liter larutan. Satu milimol Ca²⁺ tetap membawa dua milimol muatan positif berapa pun koefisien aktivitasnya. Karena itu kita menggunakan konsentrasi setiap ion, termasuk Na⁺ dari NaOH atau Cl⁻ dari HCl yang tidak tampak dalam persamaan ion neto.
 :::
 
 ### Neraca sebagai alat pemeriksa data
@@ -137,7 +141,7 @@ Neraca muatan tidak hanya dipakai untuk menghitung. Laboratorium air memakainya 
 
 Hasil analisis air sumur (mg/L): Ca²⁺ 48,1; Mg²⁺ 14,6; Na⁺ 18,4; K⁺ 3,9; HCO₃⁻ 195; Cl⁻ 28,4; SO₄²⁻ 43,2; NO₃⁻ 6,2. Hitung galat neraca ion, $(\Sigma_\text{kat} - \Sigma_\text{an})/(\Sigma_\text{kat} + \Sigma_\text{an}) \times 100\%$, dan nilailah apakah data dapat diterima. Untuk jumlah anion antara 3 dan 10 meq/L, kriteria penerimaan yang lazim adalah ± 2 %.
 
-**Rencana.** Ubah mg/L menjadi meq/L: bagi dengan massa molar (mmol/L), lalu kalikan dengan besar muatan.
+**Rencana.** Kita perlu menyatakan semua kadar dalam satuan muatan yang sama. Massa molar Ca sebesar 40,078 g/mol juga dapat ditulis 40,078 mg/mmol. Jadi, 48,1 mg Ca²⁺ per liter setara dengan 48,1/40,078 = 1,200 mmol/L. Setiap ion Ca²⁺ membawa dua muatan positif, sehingga sumbangannya 2 × 1,200 = 2,400 meq/L. Untuk ion bermuatan tunggal, angka dalam mmol/L langsung sama dengan angka dalam meq/L.
 
 **Perkiraan.** Kation terbesar adalah Ca²⁺, sekitar 2,4 meq/L, dan anion terbesar HCO₃⁻, sekitar 195/61 ≈ 3,2 meq/L. Karena ion lain kecil, jumlah kation mestinya sekitar 4,5 meq/L dan anion sekitar 5 meq/L. Kita sudah bisa menduga neraca ini meleset beberapa persen, bukan mendekati nol.
 
@@ -151,9 +155,9 @@ Hasil analisis air sumur (mg/L): Ca²⁺ 48,1; Mg²⁺ 14,6; Na⁺ 18,4; K⁺ 3,
 | K⁺ | 3,9 | 39,098 | 0,100 | NO₃⁻ | 6,2 | 62,004 | 0,100 |
 | **Jumlah** | | | **4,502** | **Jumlah** | | | **4,996** |
 
-Galat = (4,502 − 4,996)/(4,502 + 4,996) × 100 % = −5,2 %.
+Jumlah dihitung sebelum pembulatan tiap baris. Galat = (4,502 − 4,996)/(4,502 + 4,996) × 100 % = −5,2 %.
 
-**Memahami hasil.** Galat −5,2 % jauh di luar ± 2 %: anion "kelebihan" sekitar 0,5 meq/L. Neraca tidak memberi tahu ion mana yang salah, tetapi memberi petunjuk. Ion besar yang kadarnya paling menentukan adalah HCO₃⁻ dan Ca²⁺. Bikarbonat dihitung dari titrasi alkalinitas, yang dapat terlalu tinggi bila ada basa lain (borat, silikat, atau ion organik); kalsium dapat terlalu rendah bila sampel tidak diasamkan dan CaCO₃ mengendap di botol sebelum diukur. Analis akan mengulang dua pengukuran itu lebih dulu. Inilah cara berpikir neraca: hukum kekekalan dipakai sebagai "polisi" bagi data.
+**Memahami hasil.** Tanda negatif menunjukkan bahwa jumlah muatan negatif yang tercatat lebih besar sekitar 0,5 meq/L. Menurut batas ±2 % dalam soal ini, hasilnya perlu diperiksa. Mulailah dengan satuan, faktor muatan dan kemungkinan ada ion yang belum dicatat. Jika semuanya sesuai, lihat kembali dua penyumbang terbesar. Basa lain yang ikut tertitrasi dapat membuat taksiran bikarbonat terlalu tinggi. Sebaliknya, bila CaCO₃ mengendap di botol sebelum pengukuran kalsium terlarut, hasil untuk Ca²⁺ bisa terlalu rendah. Kedua kejadian itu memberi tanda galat yang sama, sehingga kita memerlukan pemeriksaan tambahan untuk membedakannya.
 :::
 
 ::: {.kuis}
@@ -201,13 +205,21 @@ $$\begin{aligned}
 
 *Langkah 5.* Tak diketahui: [Ca²⁺], [CO₃²⁻], [HCO₃⁻], [H₂CO₃], [H⁺], [OH⁻], enam buah. Persamaan: empat tetapan, satu neraca massa, satu neraca muatan, enam buah. Masalah dapat diselesaikan.
 
-*Langkah 6.* Cara paling ringkas adalah memilih [H⁺] sebagai satu-satunya peubah. Untuk setiap nilai [H⁺], fraksi karbonat yang berupa CO₃²⁻, yaitu $\alpha_{\text{CO}_3}$, dapat dihitung dari *K*a₁ dan *K*a₂ (cara ini dirumuskan di subbab 5.10). Karena total karbon terlarut sama dengan *s*, maka $[\text{CO}_3^{2-}] = \alpha_{\text{CO}_3}s$ dan $K_\text{sp} = s \cdot \alpha_{\text{CO}_3}s$, sehingga $s = \sqrt{K_\text{sp}/\alpha_{\text{CO}_3}}$. Nilai ini dimasukkan ke neraca muatan; [H⁺] dicari sampai kedua ruas sama. Hasilnya (dengan lembar kerja atau program, subbab 5.13):
+*Langkah 6.* Kita ingin mengetahui berapa mol CaCO₃ yang larut per liter. Sebut jumlah ini *s*. Seluruh kalsium terlarut kita anggap berupa Ca²⁺. Karbonnya terbagi di antara tiga bentuk. Untuk menaksir bagian yang masih berupa CO₃²⁻, pilih satu pH percobaan dan tulis $h=[\mathrm{H}^+]$. Dari kedua tetapan asam, untuk setiap satu bagian CO₃²⁻ terdapat $h/K_{\mathrm{a2}}$ bagian HCO₃⁻ dan $h^2/(K_{\mathrm{a1}}K_{\mathrm{a2}})$ bagian H₂CO₃. Di sini H₂CO₃ mencakup CO₂ terlarut dan asam karbonat, sesuai dengan p*K*a₁ = 6,351.
+
+Bagilah satu bagian CO₃²⁻ itu dengan jumlah seluruh bagian untuk memperoleh fraksinya.
+
+$$\alpha_2=\frac{1}{1+h/K_{\mathrm{a2}}+h^2/(K_{\mathrm{a1}}K_{\mathrm{a2}})}.$$
+
+Dengan demikian [CO₃²⁻] = α₂*s*. Pada keadaan jenuh, $K_\mathrm{sp}=s(\alpha_2s)$, sehingga $s=\sqrt{K_\mathrm{sp}/\alpha_2}$. Kita masih perlu memeriksa apakah pH yang kita pilih memenuhi neraca muatan.
+
+Misalnya, pada pH 9,90 diperoleh α₂ = 0,2713 dan *s* = 1,288 × 10⁻⁴ M. Ketika semua konsentrasi dimasukkan ke neraca, muatan positif melebihi muatan negatif sebesar 1,44 × 10⁻⁵ mol muatan/L. Pada pH 10,00 selisihnya berbalik menjadi −1,91 × 10⁻⁵ mol muatan/L. Jadi ada pH di antara kedua nilai itu yang membuat selisihnya nol. Dengan mempersempit selang tersebut seperti di subbab 5.13, kita memperoleh pH 9,9442 sebelum pembulatan.
 
 $$\text{pH} = 9{,}94 \qquad s = 1{,}24 \times 10^{-4}\ \text{M} \qquad (12{,}4\ \text{mg CaCO}_3\text{/L})$$
 
-dengan sebaran karbon: 70,8 % HCO₃⁻, 29,2 % CO₃²⁻, dan hanya 0,02 % H₂CO₃.
+Pada pH itu, sekitar 70,8 % karbon terlarut berada sebagai HCO₃⁻, 29,2 % sebagai CO₃²⁻ dan 0,02 % sebagai H₂CO₃. Persentase ini dibulatkan secara terpisah.
 
-**Memahami hasil.** Kelarutan sebenarnya 1,85 kali jawaban satu persamaan, sesuai ramalan Contoh 5.1. Sebagian besar karbonat yang melarut berubah menjadi bikarbonat, dan larutan menjadi basa (pH 9,9). Sebaran spesies juga menunjukkan pendekatan yang aman bila dikerjakan dengan tangan: [H₂CO₃] dan [H⁺] dapat diabaikan, karena keduanya ribuan kali lebih kecil daripada spesies lain.
+**Memahami hasil.** Kita dapat mengecek jawabannya langsung. Konsentrasi CO₃²⁻ bebas hanya 0,292 × 1,24 × 10⁻⁴ = 3,62 × 10⁻⁵ M. Kalikan dengan [Ca²⁺] sebesar 1,24 × 10⁻⁴ M dan kita memperoleh kembali 4,49 × 10⁻⁹, sesuai dengan *K*sp dalam batas pembulatan. Kelarutan totalnya 1,85 kali dugaan awal.
 
 Hasil ini hanya berlaku untuk larutan tertutup. Air yang bersentuhan dengan udara melarutkan CO₂, yang mengasamkan larutan dan menaikkan kelarutan CaCO₃ beberapa kali lipat lagi. Itulah sebabnya air hujan yang mengandung CO₂ dapat melarutkan batu kapur dan membentuk gua, dan itulah pula asal kesadahan air sumur di daerah kapur.
 :::
@@ -217,7 +229,9 @@ Hasil ini hanya berlaku untuk larutan tertutup. Air yang bersentuhan dengan udar
 ::: {.otak}
 **Otak-atik: bila CO₂ udara ikut bermain**
 
-Bagaimana kalau larutan jenuh CaCO₃ dibiarkan terbuka ke udara? Sekarang [H₂CO₃] (lebih tepat CO₂ terlarut) tidak lagi ditentukan oleh padatan, melainkan oleh tekanan parsial CO₂ di udara, sekitar 4,2 × 10⁻⁴ atm. Dengan tetapan Henry 0,034 M/atm, $[\text{CO}_2(aq)] = 0{,}034 \times 4{,}2 \times 10^{-4} = 1{,}4 \times 10^{-5}$ M, tetap, apa pun yang terjadi di larutan. Satu tak diketahui (H₂CO₃) kini menjadi tetapan, dan neraca massa (5.1) tidak lagi berlaku, karena karbon dapat keluar-masuk lewat permukaan. Jumlah persamaan tetap sama dengan jumlah tak diketahui, tetapi jawabannya lain: pH turun ke 8,2 dan kelarutan naik menjadi 5,4 × 10⁻⁴ M (54 mg CaCO₃/L), empat kali lebih besar daripada larutan tertutup. Pelajaran umumnya: "sistem tertutup atau terbuka?" adalah pertanyaan kimia yang harus dijawab di langkah 1, sebelum aljabar mana pun. Pertanyaan yang sama adalah kunci teka-teki darah di awal bab.
+Misalkan air bersentuhan dengan udara yang tekanan parsial CO₂-nya tetap 4,2 × 10⁻⁴ atm. Pada kesetimbangan, hukum Henry memberi konsentrasi CO₂ terlarut sebesar (0,034 mol L⁻¹ atm⁻¹)(4,2 × 10⁻⁴ atm) = 1,43 × 10⁻⁵ M. Jika sebagian CO₂ berubah menjadi HCO₃⁻, CO₂ tambahan dapat masuk dari udara. Karbon terlarut kini berasal dari dua sumber, sehingga kita tak bisa lagi menyamakan kadar karbon total dengan [Ca²⁺].
+
+Untuk setiap dugaan *h*, hitung [HCO₃⁻] = *K*a₁[CO₂(aq)]/*h*, kemudian [CO₃²⁻] = *K*a₂[HCO₃⁻]/*h*. Gunakan *K*sp untuk mencari [Ca²⁺], lalu periksa neraca muatan seperti sebelumnya. Hasilnya pH 8,22 dan [Ca²⁺] = 5,41 × 10⁻⁴ M, setara dengan 54 mg CaCO₃/L. Hanya dengan membuka wadah dan menunggu sampai setimbang, kelarutan dalam model ini naik lebih dari empat kali lipat.
 :::
 
 ### Pendekatan yang mempercepat dan cara mengujinya

@@ -2,12 +2,16 @@
 
 Masuk ke direktori kimia-analitik. Semua jalur di bawah relatif terhadap direktori itu. Lingkungan pengujian isi memakai Python 3.12, NumPy, SciPy, Pillow dan Matplotlib. Untuk tahap cetak diperlukan Pandoc, pypdf, reportlab, Node.js dengan Playwright dan Chromium, serta font yang digunakan CSS, terutama Inter, Caladea, Liberation Sans dan font matematika yang mendukung MathML.
 
+## Naskah gabungan
+
+Gunakan versi ini sebagai sumber induk. Revisi Bab 9–18 dan gambar pembuka Bab 14 sudah diterapkan. Baca audit/putaran2/STATUS.md untuk hasil penggabungan dan audit/akun-B/Bab-XX.md untuk riwayat tiap bab. Petunjuk lama mengenai pembagian akun dan penyalinan folder sudah selesai dijalankan.
+
 ## Status
 
-- 18 bab, 198 subbab, 378 contoh, 1.202 soal dengan jawaban, 227 pembahasan soal bertanda [P], 46 Otak-atik, 37 Jejak ilmuwan, lampiran A–F. Semua contoh memiliki Perkiraan, Penyelesaian dan Memahami hasil.
-- 88 gambar isi bernomor dan 18 gambar pembuka. Gambar sudah ada. Teks, data, dan diagram dapat diubah lewat berkas sumber. Tidak ada penanda gambar tertunda di isi. Setiap subbab memiliki contoh sebelum kuis cepat.
-- Penelaahan angka dilakukan dengan menjalankan 38 skrip dan menguji sampel terpisah lintas bab. Keberhasilan skrip menunjukkan keterulangan, bukan jaminan kebenaran. Lihat audit/TELAAH.md dan SUMBER.md.
-- PDF belum dibuat. Di lingkungan pemeriksaan isi, program Chromium lokal tidak tersedia secara utuh. Uji cetak di lingkungan penerima dengan Chromium milik Playwright. Gunakan label draf sampai pemeriksaan isi serta hasil cetak selesai.
+- 18 bab, 198 subbab, 378 contoh, 1.202 soal dengan jawaban, 228 pembahasan soal bertanda [P], 46 Otak-atik, 37 Jejak ilmuwan, lampiran A–F. Semua contoh memiliki Perkiraan, Penyelesaian dan Memahami hasil.
+- 96 gambar isi bernomor dan 18 gambar pembuka. Periksa Gambar 8.1, 9.1–9.4 dan 10.1–10.6. Pastikan gambar pembuka Bab 14 menampilkan enam partikel analit dan dua belas pengganggu sebelum dan sesudah pemisahan.
+- 1.202 pasangan soal dan kunci telah dicocokkan dengan catatan per nomor. Sebanyak 38 skrip hitung telah dijalankan. Uji terpisah lampiran mencakup 626 angka. Tinjau batas pemeriksaan dalam audit/putaran2/STATUS.md.
+- Claude menangani tata letak dan PDF. Gunakan label draf sampai pemeriksaan akhir isi dan cetak coba selesai.
 
 ## Pemeriksaan dan pencetakan
 
@@ -16,6 +20,8 @@ Jalankan dari folder kimia-analitik.
 ```bash
 python3 alat/periksa.py
 python3 audit/uji.py
+python3 audit/cocokkan_soal.py
+python3 audit/putaran2/lampiran.py
 python3 audit/periksa_proyek.py --ulang
 python3 edisi/cetak.py
 # Jika versi cetak bolak-balik juga diminta
@@ -26,14 +32,14 @@ Uji --ulang berjalan pada salinan sementara. Opsi --lewati-bab hanya sesudah pem
 
 ## Jika gambar perlu dibuat ulang
 
-- Gambar pembuka 1–18 dihasilkan oleh **python3 edisi/pembuka2.py**. Simpan PNG dan TXT di edisi/_kerja/pembuka. Folder itu berisi aset yang diperlukan.
-- Gambar bawaan Bab 1–5, 7–11, 13, 15 dan 16 memakai **python3 alat/gambar/babNN.py** sesuai nomor. Skrip Bab 11 sudah diperbaiki.
-- Jalankan **python3 alat/gambar/telaah.py** sesudah skrip gambar per bab. Ini menghasilkan semua gambar tambahan selain empat di Bab 11 dan pembuka. Jangan mengganti folder fig dengan keluaran satu skrip saja.
+- Untuk membuat ulang pembuka Bab 1–4 jalankan **python3 edisi/pembuka2.py**, lalu gunakan **python3 edisi/pembuka3.py** untuk Bab 5–18. Simpan PNG dan TXT di edisi/_kerja/pembuka. Folder itu berisi aset yang diperlukan.
+- Pakai gambar yang sudah terpasang. Jika perlu membuat ulang, gunakan alat/gambar/babNN.py untuk Bab 1–10 bila tersedia. Untuk revisi Bab 11–18 gunakan audit/akun-B/gambarNN.py dan catatan Bab-XX.md. Beberapa skrip hanya membuat gambar yang disunting. Pembuka 14 sudah terpasang pada edisi/pembuka3.py.
+- Skrip lama alat/gambar/telaah.py dan pembuat grafik lama Bab 11–18 dapat menimpa visual revisi. Jalankan hanya pada salinan terpisah dan bandingkan hasil sebelum mengadopsinya.
 - Setelah mengubah angka, cocokkan teks, nilai pada skrip dan keterangan gambar. Gambar pengantar tidak bernomor dan tidak ikut hitungan gambar isi.
 
 ## Jika naskah diubah
 
-Sumber isi ialah babNN/a-*.md sampai subbab terakhir, diikuti z-akhir.md. Sunting _akhir.md dan _soal.txt sebagai sumber bagian akhir. Beberapa pembuat soal menulis ulang _soal.txt, terutama Bab 7–18. Periksa perbedaan pada salinan sebelum menimpa perubahan manual. Pertahankan soal Bab 5 yang disunting tangan. Misalnya untuk Bab 11, jalankan perintah berikut setelah memperbarui sumber perubahan.
+Sunting babNN/_soal.txt dan babNN/_akhir.md sebagai sumber akhir bab. Bab 9–10 mempertahankan bank soal yang ada. Skrip hitung_soal11.py hingga hitung_soal18.py memeriksa kesesuaian kunci dan menjalankan hitungan pembanding tanpa menulis ulang bank soal. Bila soal berubah, perbarui juga audit bersangkutan dan jalankan audit/cocokkan_soal.py untuk menyegarkan indeks. Contoh untuk Bab 11 berikut dapat dijalankan dari akar proyek.
 
 ```bash
 python3 alat/hitung_bab11.py

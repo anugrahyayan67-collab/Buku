@@ -1,25 +1,39 @@
 ## 17.8 Osmosis balik
 
-Bila larutan garam dan air murni dipisahkan oleh membran yang hanya meloloskan air, air mengalir ke larutan garam. Itulah **osmosis**: air bergerak ke tempat potensial kimianya lebih rendah, dan larutan mempunyai potensial kimia air yang lebih rendah daripada air murni. Aliran berhenti bila tekanan pada sisi larutan dinaikkan sebesar **tekanan osmotik** π. Untuk larutan encer, van 't Hoff memberikan:
+Pada akhir diafiltrasi tadi, air dan garam sama-sama melewati membran, sedangkan protein tinggal di dalam tabung. Sekarang kita ingin menampung air dengan kadar garam serendah mungkin. Andaikan kita sudah memiliki membran yang hanya dapat dilalui air. Jika satu sisinya kita isi dengan air murni dan sisi lainnya dengan larutan garam pada tekanan yang sama, volume larutan garam justru bertambah. Air bergerak ke arah yang berlawanan dengan yang kita inginkan.
+
+Aliran bersih air ini disebut **osmosis**. Pada suhu dan tekanan yang sama, potensial kimia air di dalam larutan garam lebih rendah daripada di dalam air murni. Dengan menaikkan tekanan di sisi larutan, kita menaikkan potensial kimia air di sisi itu. Tambahan tekanan yang tepat menghentikan aliran bersih disebut **tekanan osmotik**, π. Air masih melintasi membran ke dua arah, tetapi kedua lajunya kini sama.
+
+Untuk larutan encer, besarnya tekanan ini dapat ditaksir dari jumlah partikel terlarut. Jika konsentrasi zat ialah *c* mol/L dan setiap satuan rumus menghasilkan rata-rata *i* partikel dalam model ideal, konsentrasi partikelnya *ic*. Dengan suhu mutlak *T* dalam kelvin dan tetapan gas *R* = 0,08314 L bar mol⁻¹ K⁻¹, persamaan van ’t Hoff memberi π dalam bar.
 
 $$\pi = i\,c\,R\,T \qquad \text{(17.11)}$$
 
-dengan *c* konsentrasi molar zat terlarut dan *i* jumlah partikel per satuan rumus (2 untuk NaCl yang terurai sempurna). Bila tekanan pada sisi larutan dibuat **lebih besar** dari π, arah aliran berbalik: air dipaksa keluar dari larutan melewati membran, meninggalkan garam. Itulah **osmosis balik** (*reverse osmosis*, RO), dan persamaan (17.7) menunjukkan bahwa fluks hanya positif bila Δ*P* > Δπ.
+Glukosa yang tetap utuh mempunyai *i* = 1. Dalam model NaCl yang terdisosiasi sempurna, satu satuan rumus menghasilkan satu Na⁺ dan satu Cl⁻ sehingga *i* = 2. Bila kedua sisi membran berisi larutan, kita perlu mengimbangi selisih tekanan osmotiknya, Δπ. Pada Gambar 17.4, sisi kiri berisi air murni sehingga Δπ sama dengan π larutan di kanan.
+
+Setelah aliran berhenti, naikkan lagi tekanan di sisi larutan. Kini air mengalir dari larutan garam ke sisi air murni. Peristiwa ini disebut **osmosis balik** (*reverse osmosis*, RO). Jika kita tetapkan arah menuju permeat sebagai arah positif, persamaan (17.7) memberi fluks positif saat Δ*P* > Δπ.
 
 ![Gambar 17.4 Panah biru menunjukkan aliran bersih air. Selisih tekanan didefinisikan dari sisi larutan dikurangi sisi air murni. Pada ΔP = Δπ aliran bersih nol.](fig/osmosis.png)
 
-Membran RO tidak memiliki pori dalam arti biasa. Air larut dalam lapisan poliamida yang sangat tipis, berdifusi menembusnya, dan keluar di sisi lain; ion terhidrasi hampir tidak larut dalam lapisan itu. Mekanisme ini disebut **difusi–larutan**, dan rejeksi garam membran RO modern mencapai 99,5–99,8 %. Molekul netral kecil seperti CO₂, NH₃, dan beberapa pelarut organik kecil larut dalam membran sama mudahnya dengan air dan ikut lolos.
+Pada membran RO komposit, air harus menembus lapisan poliamida yang rapat. Dalam model **difusi–larutan**, air terlebih dahulu larut dalam lapisan ini, berdifusi melintasinya, lalu keluar di sisi permeat. Bagi ion yang dikelilingi molekul air, perpindahan ke dalam poliamida jauh kurang menguntungkan. Karena itu banyak membran RO dapat menahan lebih dari 99 % NaCl pada kondisi uji tertentu. Molekul kecil netral seperti CO₂ dan NH₃ dapat lebih mudah lolos. Nanti kita akan melihat pengaruh CO₂ ini pada pH air yang kita tampung.
 
 ::: {.contoh}
 **Contoh 17.16 · Tekanan untuk mengubah air laut menjadi air tawar**
 
 Anggap air laut setara dengan larutan NaCl 35 g/L. (a) Hitung tekanan osmotiknya pada 25 °C. (b) Bila separuh air diambil sebagai permeat, berapa tekanan osmotik konsentrat yang tertinggal? (c) Energi minimum termodinamika untuk mengambil separuh air adalah π₀ ln [1/(1 − *r*)]/*r* per satuan volume permeat, dengan *r* = 0,5. Hitung dalam kWh/m³.
 
-**Perkiraan.** 35/58 ≈ 0,6 M NaCl, 1,2 M partikel; *RT* ≈ 25 L bar/mol: π ≈ 30 bar. Konsentrat dua kali lebih pekat: sekitar 60 bar.
+**Rencana.** Kita gunakan NaCl ideal sebagai pembanding dan anggap semua garam tertahan. Dari setiap liter umpan, bagian yang menjadi permeat kita sebut perolehan air *r*. Saat sebagian air keluar, jumlah garam yang sama berada dalam volume yang tinggal 1 − *r* kali semula. Karena itu tekanan osmotik pada saat tersebut menjadi π₀/(1 − *r*), dengan π₀ tekanan osmotik awal.
+
+Untuk memahami rumus energi, bayangkan air diambil sedikit demi sedikit dengan tekanan yang setiap saat hanya sedikit melebihi tekanan osmotik. Kerja untuk mengambil volume kecil sama dengan tekanan dikalikan volume itu. Jika *u* menyatakan bagian air yang sudah diambil, tekanan rata-rata dari awal sampai perolehan *r* ialah $\frac{1}{r}\int_0^r \pi_0\,du/(1-u)=\pi_0\ln[1/(1-r)]/r$. Inilah kerja minimum per volume permeat.
+
+**Perkiraan.** Dalam satu liter terdapat sekitar 35/58 ≈ 0,6 mol NaCl. Setelah disosiasi kita memperoleh sekitar 1,2 mol partikel. Karena *RT* mendekati 25 L bar/mol, tekanan osmotik awalnya sekitar 30 bar. Ketika volume tinggal separuh, tekanan itu mendekati 60 bar.
 
 **Penyelesaian.** (a) *c* = 35/58,44 = 0,599 M; π = 2 × 0,599 × 0,08314 × 298,15 = **29,7 bar**. (b) Garam yang sama dalam separuh volume: π ≈ **59,4 bar**. (c) *W* = 29,7 bar × ln 2/0,5 = 41,2 bar. Karena 1 bar = 10⁵ J/m³, *W* = 4,12 × 10⁶ J/m³ = **1,14 kWh/m³**.
 
-**Memahami hasil.** Pompa RO harus menekan lebih tinggi daripada tekanan osmotik di **ujung keluar** modul, bukan di ujung masuk, karena air laut makin pekat sepanjang jalannya. Itulah sebabnya instalasi desalinasi bekerja pada 55–70 bar. Nilai 29,7 bar memakai van 't Hoff yang ideal; tekanan osmotik air laut sesungguhnya sedikit lebih rendah, sekitar 27 bar, karena ion tidak sepenuhnya bebas (koefisien osmotik sekitar 0,9). Energi nyata instalasi modern sekitar dua sampai tiga kali batas termodinamika ini, jauh lebih hemat daripada menyuling air laut, yang harus menguapkan air dengan kalor penguapan 2,4 MJ/kg (sekitar 670 kWh/m³ tanpa pemulihan kalor).
+**Memahami hasil.** Pada awal pemisahan, selisih tekanan 40 bar masih mampu mendorong air menembus membran. Pada perolehan 50 %, tekanan yang sama tidak lagi cukup karena tekanan osmotik setempat sudah mendekati 59,4 bar. Agar air terus mengalir ke arah permeat di sepanjang modul, kita perlu memeriksa selisih tekanan setempat sampai ke ujung konsentrat. Penurunan tekanan sepanjang saluran dan polarisasi di permukaan membuat syarat di ujung itu makin berat.
+
+Mengapa tekanan rata-rata untuk kerja minimum hanya 41,2 bar? Sebagian air diambil saat larutannya masih encer sehingga tekanan yang diperlukan saat itu lebih rendah. Nilai rata-rata memang seharusnya berada di antara 29,7 dan 59,4 bar. Untuk mengubahnya ke satuan listrik, kita gunakan 1 kWh = 3,6 × 10⁶ J. Energi 1,14 kWh/m³ adalah batas model reversibel. Pompa nyata, hambatan membran, dan aliran dalam saluran menambah kebutuhan energi.
+
+Air laut sendiri mengandung campuran ion yang saling berinteraksi. Sebagai gambaran, faktor koreksi osmotik 0,90 menurunkan taksiran awal menjadi 0,90 × 29,7 ≈ 26,7 bar. Faktor yang sama belum tentu berlaku untuk konsentrat. Jika kita hendak membandingkan RO dengan distilasi, kita juga perlu membedakan energi listrik dari kalor dan memperhitungkan pemulihan energi pada kedua proses.
 :::
 
 ::: {.otak}
@@ -27,14 +41,18 @@ Anggap air laut setara dengan larutan NaCl 35 g/L. (a) Hitung tekanan osmotiknya
 
 Air dari depot isi ulang yang memakai RO sering memiliki daya hantar hanya beberapa µS/cm, tetapi bila pH-nya diukur, hasilnya sekitar 5,5–6. Bagaimana air yang hampir tanpa ion dapat bersifat asam? Coba jelaskan sebelum membaca.
 
-Membran RO menahan ion, tetapi CO₂ terlarut adalah molekul netral kecil yang menembus membran bersama air. Lagi pula, begitu air disimpan terbuka, ia menyerap CO₂ dari udara sampai setimbang. Dengan tekanan parsial CO₂ sekitar 4,2 × 10⁻⁴ atm, tetapan Henry 0,034 M/atm, dan *K*a1 asam karbonat 4,45 × 10⁻⁷:
+Pada Contoh 17.9 kita mengikuti perubahan resistivitas air yang menyerap CO₂. Untuk menjawab pertanyaan kali ini, kita dapat berhenti satu langkah lebih awal dalam hitungan yang sama. CO₂ yang mencapai permeat dapat berasal dari umpan maupun dari udara setelah air ditampung. Andaikan air sudah setimbang dengan udara pada 25 °C, hampir tidak mengandung penyangga, dan *p*CO₂ = 4,2 × 10⁻⁴ atm. Dengan *K*H = 0,034 M/atm dan *K*a1 = 4,45 × 10⁻⁷, kita peroleh
 
 [H⁺] = √(*K*a1 × *K*H × *p*CO₂) = √(4,45 × 10⁻⁷ × 0,034 × 4,2 × 10⁻⁴) = 2,5 × 10⁻⁶ M, pH = **5,6**.
 
-Air laut atau air tanah yang kaya bikarbonat tidak menunjukkan keasaman ini karena HCO₃⁻ menyangganya; RO justru membuang penyangga itu (HCO₃⁻ ditahan) dan meloloskan asamnya (CO₂). Dua pelajaran analitik muncul. Pertama, pH air murni sulit diukur: elektrode pH memerlukan ion, dan pembacaan pada air berdaya hantar rendah lambat dan tidak stabil. Kedua, "pH 5,6" adalah pH alami air hujan yang tidak tercemar; hujan disebut **asam** hanya bila pH-nya di bawah sekitar 5,6, bukan di bawah 7.
+Konsentrasi H⁺ sebesar 2,5 µmol/L sudah cukup untuk menurunkan pH sampai 5,6, padahal jumlah ion yang menyumbang daya hantar masih sangat kecil. Di dalam air tanah yang kaya bikarbonat, penambahan CO₂ yang sama tidak harus menimbulkan perubahan pH sebesar itu. Sesudah sebagian besar bikarbonat tertahan oleh RO, kemampuan air menyangga perubahan pH ikut berkurang.
+
+Angka 5,6 juga sering dipakai sebagai pembanding sederhana untuk air hujan yang setimbang dengan CO₂. Komposisi udara dan zat lain yang ikut larut dapat menggeser nilai tersebut. Pada air berdaya hantar rendah, pembacaan elektrode pH sendiri dapat lambat dan peka terhadap potensial sambungan cairan. Karena itu, catat keadaan sampel saat diukur sebelum menafsirkan selisih beberapa persepuluh satuan pH.
 :::
 
-Model difusi–larutan membuat ramalan yang terdengar janggal: menaikkan tekanan **memperbaiki** rejeksi. Alasannya, air dan garam menembus membran dengan gaya dorong yang berbeda. Fluks air mengikuti persamaan (17.7), *J*w = *A*(Δ*P* − Δπ), dan naik bila tekanan dinaikkan. Fluks garam, sebaliknya, hanya didorong oleh perbedaan konsentrasi melintasi membran, *J*s = *B*(*c*f − *c*p), dan hampir tidak dipengaruhi tekanan. Konsentrasi permeat adalah perbandingan keduanya, *c*p = *J*s/*J*w, sehingga makin banyak air yang didorong untuk garam yang sama, makin encer permeatnya. Akibat sebaliknya juga benar dan penting dalam praktik: ketika instalasi RO dimatikan atau tekanannya turun, air pertama yang keluar saat dinyalakan kembali lebih asin, dan permeat itu dibuang dulu.
+Tadi kita menaikkan tekanan untuk memperoleh lebih banyak air. Perubahan itu juga dapat menurunkan kadar garam permeat. Untuk melihat kaitannya, ikuti air dan garam secara terpisah. Dalam model difusi–larutan, fluks air *J*w = *A*(Δ*P* − Δπ), dengan *A* menyatakan permeansi air. Jika polarisasi diabaikan, fluks massa garam *J*s = *B*(*c*f − *c*p), dengan *B* menyatakan koefisien perpindahan garam melintasi membran. Bila *B* dalam LMH dan kadar garam dalam mg/L, satuan *J*s ialah mg m⁻² h⁻¹.
+
+Semua garam yang menembus membran ikut keluar bersama permeat. Jadi, *J*s = *J*w*c*p. Menyamakan kedua bentuk *J*s memberi $c_\mathrm p=Bc_\mathrm f/(J_\mathrm w+B)$. Pada *J*w yang jauh lebih besar daripada *B*, penyebutnya dapat kita dekati dengan *J*w saja. Jika tekanan dinaikkan pada kadar umpan tetap, makin banyak air membawa garam yang jumlahnya hampir sama. Itulah sebabnya permeat menjadi lebih encer.
 
 ::: {.contoh}
 **Contoh 17.17 · Tekanan yang lebih tinggi, permeat yang lebih murni**
@@ -45,7 +63,7 @@ Air payau setara NaCl 2,0 g/L diolah dengan membran RO yang memiliki *A* = 1,0 L
 
 **Perkiraan.** π ≈ 2 × 0,034 M × 25 L bar/mol ≈ 1,7 bar. Pada 8 bar fluks sekitar 6 LMH; *B c*f = 300 mg m⁻² h⁻¹ dibagi 6 L: sekitar 50 mg/L.
 
-**Penyelesaian.** π = 2 × (2,0/58,44) × 0,08314 × 298,15 = 1,70 bar.
+**Penyelesaian.** π = 2 × (2,0/58,44) × 0,08314 × 298,15 = 1,70 bar. Pada 8 bar tersisa tekanan efektif 8,00 − 1,70 = 6,30 bar. Fluks airnya 1,0 × 6,30 = 6,30 LMH. Fluks garam mendekati 0,15 × 2.000 = 300 mg m⁻² h⁻¹. Maka setiap liter permeat membawa sekitar 300/6,30 = 47,6 mg garam dan rejeksinya 1 − 47,6/2.000 ≈ 0,976. Kita ulangi langkah yang sama untuk kedua tekanan lainnya.
 
 | Δ*P* (bar) | 8 | 12 | 16 |
 |---|---|---|---|
@@ -53,82 +71,102 @@ Air payau setara NaCl 2,0 g/L diolah dengan membran RO yang memiliki *A* = 1,0 L
 | *c*p (mg/L) | 48 | 29 | 21 |
 | *R* | 0,976 | 0,985 | 0,990 |
 
-**Memahami hasil.** Menggandakan tekanan dari 8 ke 16 bar lebih dari menggandakan fluks (karena π dikurangkan dulu) dan menurunkan garam di permeat lebih dari separuh. Rejeksi garam membran tidak dapat ditulis sebagai satu angka tanpa menyebut kondisinya; lembar data pabrik mencantumkan tekanan, konsentrasi umpan, perolehan, dan suhu uji. Suhu pun berpengaruh: *A* dan *B* sama-sama naik dengan suhu, tetapi *B* naik lebih cepat, sehingga air hangat memberi fluks lebih besar dengan permeat yang sedikit lebih asin.
+**Memahami hasil.** Tekanan yang diberikan naik dua kali, tetapi tekanan efektif naik dari 6,3 menjadi 14,3 bar. Karena itu fluks air naik lebih dari dua kali lipat. Sebagai pemeriksaan pendekatan, pada 8 bar persamaan lengkap untuk kadar permeat dengan fluks air yang sama memberi 300/(6,30 + 0,15) = 46,5 mg/L. Selisihnya dari 47,6 mg/L sekitar 2 %. Pada tekanan lebih tinggi, pengaruh *B* dalam penyebut makin kecil.
+
+Pendekatan ini justru gagal ketika aliran air hampir berhenti. Selama alat berhenti, garam masih dapat berdifusi ke sisi permeat tanpa banyak air baru yang mengencerkannya. Ketika alat dinyalakan lagi, fraksi pertama dapat lebih asin daripada permeat pada operasi tunak. Karena itu, periksa kapan konduktivitas keluaran kembali stabil sebelum mengambil sampel yang mewakili operasi tunak.
 :::
 
-Perolehan air (*r*, bagian umpan yang menjadi permeat) dibatasi bukan hanya oleh tekanan osmotik konsentrat, tetapi juga oleh **pengerakan**. Dengan rejeksi hampir sempurna, konsentrat dipekatkan dengan faktor 1/(1 − *r*): 2 kali pada perolehan 50 %, 4 kali pada 75 %, dan 10 kali pada 90 %. Ca²⁺, SO₄²⁻, HCO₃⁻, dan silika di air tanah yang aman pada konsentrasi umpan dapat melewati hasil kali kelarutan CaCO₃, CaSO₄, atau batas kelarutan silika setelah dipekatkan empat kali, apalagi di permukaan membran yang lebih pekat lagi karena polarisasi (Contoh 17.13). Karena itu umpan RO sering diasamkan sedikit (mengubah HCO₃⁻ menjadi CO₂, yang lalu ikut lolos ke permeat seperti diterangkan di Otak-atik di atas) dan diberi zat antikerak, atau dilunakkan dulu. Perhitungan kelarutan dari Bab 4 dan Bab 5 menentukan berapa perolehan yang aman.
+Kini perhatikan sisi yang lain. Setiap liter air yang kita tampung meninggalkan sebagian besar garamnya di saluran konsentrat. Dengan rejeksi sempurna dan tanpa pengendapan, faktor pemekatannya 1/(1 − *r*), yaitu 2 pada perolehan 50 %, 4 pada 75 %, dan 10 pada 90 %. Jika Ca²⁺ dan SO₄²⁻ masing-masing menjadi empat kali lebih pekat, hasil kali konsentrasinya menjadi enam belas kali semula. Karena itu, risiko **pengerakan** dapat meningkat jauh lebih cepat daripada kadar satu ion saja.
+
+Untuk CaSO₄ kita bandingkan hasil kali keaktifan ion dengan *K*sp. Untuk CaCO₃ kita perlu pula menghitung berapa bagian karbon anorganik yang berupa CO₃²⁻ pada pH kerja. Pengasaman menggeser karbonat ke arah HCO₃⁻ dan CO₂ sehingga dapat menurunkan risiko kerak karbonat. CO₂ yang terbentuk dapat ikut mencapai permeat, seperti pada Otak-atik tadi. Kerak sulfat atau silika memerlukan penilaian tersendiri. Bergantung pada komposisi air, pengolahan awal dapat mencakup pelunakan atau penggunaan zat penghambat kerak. Perhitungan kesetimbangan di Bab 4 dan Bab 5 membantu menentukan batas perolehan yang masuk akal.
 
 ::: {.ilmuwan}
 **Jejak ilmuwan · Loeb, Sourirajan, dan membran yang tipis di satu sisi**
 
 Pada akhir 1950-an, para peneliti sudah tahu bahwa lapisan selulosa asetat dapat menahan garam sambil meloloskan air; Reid dan Breton di Universitas Florida menunjukkannya pada 1959. Masalahnya adalah fluks: lapisan yang cukup kuat untuk menahan tekanan puluhan bar terlalu tebal, sehingga air yang menembus terlalu sedikit untuk berguna.
 
-Sidney Loeb dan Srinivasa Sourirajan di University of California, Los Angeles, memecahkan masalah itu sekitar tahun 1960 bukan dengan bahan baru, melainkan dengan **struktur** baru. Mereka mencetak larutan selulosa asetat dengan zat tambahan pembentuk pori, membiarkan permukaannya menguap sebentar, lalu mencelupkannya ke air dingin dan memanaskannya. Hasilnya membran asimetris: kulit padat yang sangat tipis di satu sisi, ditopang lapisan berpori yang tebal di bawahnya. Kulit tipis itu menahan garam, lapisan berpori menahan tekanan, dan fluks naik berlipat-lipat. Pada pertengahan 1960-an, instalasi RO pertama untuk air minum kota mulai beroperasi di California, dan membran komposit film tipis poliamida yang dipakai sekarang adalah keturunan langsung gagasan "tipis di tempat yang memisahkan, tebal di tempat yang menopang".
+Sekitar tahun 1960, Sidney Loeb dan Srinivasa Sourirajan di University of California, Los Angeles, menemukan cara membagi kedua tugas itu di antara dua bagian membran. Mereka mencetak larutan selulosa asetat dengan bahan pembentuk pori. Setelah sebagian pelarut di permukaan menguap, lapisan itu dicelupkan ke dalam air dingin dan kemudian diberi perlakuan panas. Pada satu sisi terbentuk kulit rapat yang sangat tipis, sementara bagian di bawahnya tetap tebal dan berpori.
 
-*Pelajaran untuk kita:* persamaan (17.7) mengatakan fluks berbanding terbalik dengan tebal lapisan yang memisahkan. Loeb dan Sourirajan tidak mencari bahan yang lebih selektif; mereka bertanya bagian mana dari membran yang benar-benar perlu selektif. Memecah suatu benda menjadi fungsi-fungsinya, lalu merancang setiap bagian untuk satu fungsi saja, adalah cara berpikir insinyur yang sangat berguna bagi analis yang merancang alat dan prosedur.
+Kulit tipis pada **membran asimetris** itulah yang menahan garam. Karena air hanya perlu menempuh jarak yang pendek di dalam kulit tersebut, fluksnya meningkat. Bagian berpori di bawahnya memberi kekuatan mekanis. Pada 1965 instalasi RO di Coalinga, California, mulai beroperasi. Pembagian fungsi antara lapisan selektif dan penyangga ini juga dapat kita kenali pada membran komposit poliamida modern.
+
+*Pelajaran untuk kita.* Perhatikan di mana ketebalan lapisan masuk dalam hitungan. Pada persamaan (17.7), pengaruh itu sudah tercakup dalam *L*p. Untuk bahan homogen yang sama, jarak difusi yang lebih pendek memperbesar permeansi jika hambatan penyangga dapat diabaikan. Dengan memberi tugas menahan tekanan kepada lapisan penyangga, Loeb dan Sourirajan dapat memperpendek jarak yang harus ditempuh air di bagian yang paling sukar dilaluinya.
 :::
 
 ::: {.kuis}
 **Kuis cepat 17.8**
 
-(a) Hitung tekanan osmotik air payau dengan NaCl 3000 mg/L pada 25 °C. Mengapa desalinasi air payau jauh lebih murah daripada air laut? (b) Larutan glukosa 0,20 M dan NaCl 0,10 M memiliki tekanan osmotik yang hampir sama. Mengapa?
+(a) Hitung tekanan osmotik air payau dengan NaCl 3000 mg/L pada 25 °C. Mengapa pada perolehan air yang sama kebutuhan energi pemompaan RO dapat lebih kecil untuk air payau daripada untuk air laut? (b) Larutan glukosa 0,20 M dan NaCl 0,10 M memiliki tekanan osmotik yang hampir sama. Mengapa?
 :::
 
 ## 17.9 Elektrodialisis dan membran penukar ion
 
-Resin penukar ion dapat dibuat berbentuk lembaran: **membran penukar kation** (bergugus sulfonat, bermuatan negatif tetap) meloloskan kation dan menolak anion; **membran penukar anion** (bergugus amonium kuaterner) meloloskan anion dan menolak kation. Penolakan ion bermuatan sama dengan gugus tetap disebut **eksklusi Donnan**.
+Pada RO kita memindahkan air dan meninggalkan sebagian besar ion di sisi umpan. Cara lain untuk memperoleh air yang lebih tawar ialah memindahkan ion-ionnya ke saluran sebelah. Jika kita pasang dua elektrode, Na⁺ dan Cl⁻ akan bergerak berlawanan arah. Agar ion yang sudah berpindah tidak langsung bercampur kembali, kita perlu membatasi geraknya dengan membran yang sesuai.
+
+Bayangkan gugus sulfonat pada resin di awal bab kini ditambatkan pada lembaran polimer. Muatan negatif tetap pada lembaran itu diimbangi oleh kation yang dapat bergerak. Karena itu **membran penukar kation** terutama menghantarkan kation. Pada **membran penukar anion**, gugus amonium kuaterner yang positif justru diimbangi oleh anion. Ion yang tandanya sama dengan muatan tetap disebut **koion**. Berkurangnya kadar koion di dalam membran akibat pembagian ion pada kesetimbangan disebut **eksklusi Donnan**.
 
 ::: {.dalam}
 **Lebih dalam: dari mana eksklusi Donnan berasal?**
 
-Bayangkan membran penukar kation dengan muatan tetap negatif *X* (mol/L volume membran), direndam dalam NaCl dengan konsentrasi *c*. Di dalam membran, kenetralan listrik menuntut [Na⁺]m = [Cl⁻]m + *X*. Di batas membran–larutan, kesetimbangan untuk NaCl yang dapat bergerak bebas menuntut hasil kali konsentrasi (tepatnya keaktifan) yang sama di kedua sisi:
+Untuk menghitung besarnya eksklusi ini, kita mulai dari membran penukar kation yang direndam dalam NaCl berkonsentrasi *c* tanpa arus. Nyatakan besar muatan negatif tetap *X* dan kedua konsentrasi ion dalam membran per liter fase cair yang sama di dalam membran. Karena muatan tiap ion satu, kenetralan listrik memberi [Na⁺]m = [Cl⁻]m + *X*.
+
+Kelebihan kation di dalam membran berkaitan dengan beda potensial listrik antara kedua fase. Pada kesetimbangan, pengaruh beda potensial itu pada Na⁺ dan Cl⁻ sama besar dan berlawanan tanda. Bila kedua hubungan kesetimbangan elektrokimia dijumlahkan, suku listrik saling meniadakan. Karena logaritma keaktifan kedua ion dijumlahkan, yang kita peroleh ialah hubungan hasil kali keaktifan. Dalam model ideal yang mengabaikan perbedaan afinitas nonlistrik antara kedua fase, hubungan itu menjadi
 
 [Na⁺]m[Cl⁻]m = *c*².
 
 Kedua persamaan memberi [Cl⁻]m = (−*X* + √(*X*² + 4*c*²))/2. Bila *X* ≫ *c*, hasilnya [Cl⁻]m ≈ *c*²/*X*. Untuk *X* = 2,0 M (khas membran) dan *c* = 0,010 M, [Cl⁻]m = 5,0 × 10⁻⁵ M: klorida di dalam membran **200 kali** lebih encer daripada di larutan. Pada *c* = 0,10 M perbandingannya 20, dan pada *c* = 0,50 M hanya 4,2.
 
-Dua kesimpulan penting. Pertama, eksklusi Donnan bekerja baik pada larutan encer dan melemah pada larutan pekat; membran penukar ion tidak dapat menahan ion bermuatan sama dengan sempurna dalam air laut pekat. Kedua, gejala yang sama berlaku pada butiran resin: elektrolit dari larutan pekat dapat masuk ke dalam resin, sedangkan dari larutan encer hampir tidak. Ini juga dasar pemisahan **eksklusi ion**, yang memisahkan asam lemah netral dari asam kuat yang terion.
+Perubahan dari 200 menjadi 4,2 memperlihatkan mengapa membran yang sangat selektif di air encer masih dapat meloloskan cukup banyak koion di air garam. Perhatikan pula bahwa *X* tetap sama dalam ketiga percobaan. Yang berubah ialah besarnya *X* dibandingkan dengan konsentrasi di luar. Pada butiran resin pun berlaku pertimbangan serupa. Dalam pemisahan melalui **eksklusi ion**, asam lemah yang sebagian besar netral dapat memasuki air dalam resin sulfonat lebih leluasa daripada anion asam kuat. Karena menempuh volume cairan tambahan, asam lemah itu dapat keluar belakangan.
 :::
 
 **Elektrodialisis** (ED) menyusun membran kation dan anion berselang-seling di antara dua elektrode, membentuk ratusan bilik sempit. Ketika arus dialirkan, kation bergerak ke katode dan anion ke anode. Di satu bilik, kation keluar melalui membran kation di satu sisi dan anion keluar melalui membran anion di sisi lain: bilik itu menjadi encer (**diluat**). Di bilik sebelahnya, ion masuk tetapi tidak dapat keluar karena terhalang membran bermuatan sama: bilik itu menjadi pekat (**konsentrat**). Satu pasangan bilik disebut **pasangan sel**.
 
-![Gambar 17.5 Telusuri satu ion dari bilik tengah. Na⁺ keluar ke kanan melalui membran kation. Cl⁻ keluar ke kiri melalui membran anion. Kedua bilik tetangga mendapat tambahan garam dari pasangan bilik di kedua sisinya.](fig/elektrodialisis.png)
+![Gambar 17.5 Tanda pada setiap membran menyatakan muatan tetapnya. Ikuti kedua ion dari bilik tengah yang diarsir. Na⁺ keluar ke kanan melalui membran kation. Cl⁻ keluar ke kiri melalui membran anion. Kedua bilik tetangga mendapat tambahan garam dari pasangan bilik di kedua sisinya.](fig/elektrodialisis.png)
 
-Setiap ekuivalen garam yang dipindahkan dari diluat memerlukan satu faraday muatan **per pasangan sel**. Karena arus yang sama mengalir melewati semua *n* pasangan sel secara seri, arus yang diperlukan untuk memindahkan garam dari aliran diluat dengan laju *Q* (L/s), menurunkan konsentrasinya sebesar Δ*c* (mol/L), adalah:
+Sekarang kita hitung arus yang harus disediakan. Misalkan *Q* adalah debit total semua aliran diluat dalam L/s. Simbol *Q* di sini menyatakan debit, sedangkan dalam pembahasan resin tadi *Q* menyatakan kapasitas. Jika perubahan volume akibat perpindahan air dapat diabaikan, penurunan konsentrasi Δ*c* mol/L berarti setiap detik kita memindahkan *Q*Δ*c* mol garam.
+
+Untuk setiap mol NaCl, satu mol Na⁺ melewati membran kation dan satu mol Cl⁻ melewati membran anion di sisi lain. Kedua perpindahan itu meneruskan arus yang sama pada dua bagian rangkaian. Kita cukup menghitung ekuivalen salah satu tanda muatan. Jadi, banyaknya ekuivalen per mol garam *z* ialah 1 untuk NaCl dan 2 untuk CaCl₂. Dengan tetapan Faraday *F* = 96 485 C/mol muatan elementer, satu pasangan sel ideal memerlukan *zFQ*Δ*c* coulomb per detik.
+
+Dalam tumpukan dengan *n* pasangan sel yang tersusun seri secara listrik, arus yang sama melakukan pemindahan di setiap pasangan. Jika fraksi arus yang efektif memindahkan garam ialah η, seluruh pasangan bersama-sama memindahkan *n*η*I*/*F* ekuivalen per detik. Menyamakan laju itu dengan kebutuhan pemindahan garam memberi
 
 $$I = \frac{z\,F\,Q\,\Delta c}{n\,\eta} \qquad \text{(17.12)}$$
 
-dengan η efisiensi arus (biasanya 0,85–0,95; sisanya hilang karena kebocoran ion bermuatan sama dan aliran air).
+Dengan satuan di atas, hasilnya dalam C/s atau ampere. Kebocoran koion dan perpindahan balik garam dapat menurunkan efisiensi arus. Karena η berada di penyebut, arus yang harus disediakan bertambah ketika efisiensi turun.
 
 ::: {.contoh}
-**Contoh 17.18 · Arus untuk menawarkan air payau**
+**Contoh 17.18 · Arus untuk mengurangi kadar garam air payau**
 
 Air payau NaCl 0,050 M harus diturunkan menjadi 0,005 M dengan laju 1,0 m³/jam, memakai tumpukan elektrodialisis dengan 100 pasangan sel dan efisiensi arus 90 %. Hitung arus yang diperlukan.
 
-**Perkiraan.** 1 m³/jam ≈ 0,28 L/s; garam yang dipindahkan 0,045 M × 0,28 ≈ 0,0125 mol/s; dikali 96 500 ≈ 1200 A; dibagi 100 pasangan sel dan 0,9: sekitar 13 A.
+**Rencana.** Ubah debit seluruh diluat menjadi liter per detik. Kalikan dengan selisih konsentrasi NaCl untuk memperoleh mol garam yang harus dipindahkan setiap detik. Karena *z* = 1, nilai itu juga menyatakan ekuivalen per detik.
+
+**Perkiraan.** Setiap detik kita mengolah sekitar 0,28 L air. Dengan penurunan kadar 0,045 mol/L, ada sekitar 0,0125 mol NaCl yang harus dipindahkan setiap detik. Satu pasangan ideal perlu sekitar 1.200 A. Seratus pasangan pada efisiensi 90 % memerlukan sekitar 1.200/90 atau 13 A.
 
 **Penyelesaian.** *Q* = 1000/3600 = 0,2778 L/s; laju garam = 0,2778 × 0,045 = 0,0125 mol/s. Dengan persamaan (17.12): *I* = 1 × 96 485 × 0,0125/(100 × 0,90) = **13,4 A**.
 
-**Memahami hasil.** Menyusun banyak pasangan sel dalam satu tumpukan mengubah arus ribuan ampere menjadi belasan ampere dengan tegangan yang lebih tinggi; ini jauh lebih mudah dan murah dicatu. Elektrodialisis unggul untuk air payau karena energi yang diperlukan sebanding dengan jumlah garam yang dipindahkan; untuk air laut, garamnya terlalu banyak, dan RO lebih hemat. Ini kebalikan dari RO, yang memindahkan **air** dari garam, sehingga energinya lebih bergantung pada volume air.
+**Memahami hasil.** Kita dapat memeriksa 13,4 A dengan menghitung kembali garam yang dipindahkan. Dalam satu detik, setiap pasangan memindahkan 0,90 × 13,4/96 485 ≈ 0,000125 mol NaCl. Seratus pasangan bersama-sama memindahkan 0,0125 mol, tepat sebanyak yang harus kita keluarkan dari aliran diluat. Menambah pasangan sel memang memperkecil arus yang diperlukan untuk debit total yang sama. Untuk menilai kebutuhan listriknya, kita juga perlu mengetahui tegangan seluruh tumpukan.
 :::
 
-Arus bukan satu-satunya ongkos; tegangan juga. Daya listrik adalah arus kali tegangan, dan tegangan setiap pasangan sel (biasanya sekitar 0,5–1,5 V) harus melawan hambatan larutan dan membran serta potensial konsentrasi yang timbul ketika diluat dan konsentrat berbeda kepekatan. Diluat yang makin encer makin buruk menghantar listrik, sehingga elektrodialisis menjadi mahal tepat di bagian akhir penawaran. Ada pula batas arus: ion di lapisan tipis dekat permukaan membran di sisi diluat habis lebih cepat daripada yang dapat diganti oleh difusi. Pada **rapat arus batas** itu, konsentrasi ion di permukaan mendekati nol, arus tambahan tidak lagi dibawa oleh garam, tetapi oleh H⁺ dan OH⁻ dari penguraian air; pH di kedua sisi membran bergeser, dan endapan Mg(OH)₂ atau CaCO₃ dapat terbentuk di sisi konsentrat. Rapat arus batas sebanding dengan konsentrasi diluat dan koefisien perpindahan massa, gagasan yang sama dengan model film di subbab 17.6.
+Tegangan yang diperlukan untuk mempertahankan arus bergantung pada hambatan larutan dan membran serta perbedaan konsentrasi antara kedua bilik. Ketika diluat makin encer, daya hantarnya turun. Pada saat yang sama, persediaan ion di dekat permukaan membran makin sulit mengikuti laju perpindahannya. Kita bertemu lagi dengan lapisan batas pada subbab 17.6. Kali ini, di sisi diluat, ion justru berkurang di dekat permukaan.
 
-Dua pengembangan lahir dari pemahaman itu. **Elektrodialisis balik** (EDR) menukar kutub elektrode beberapa kali per jam, sehingga bilik diluat dan konsentrat bertukar peran dan kerak yang mulai terbentuk larut kembali. **Elektrodeionisasi** (EDI) mengisi bilik diluat dengan butiran resin penukar ion. Resin menjaga bilik tetap menghantar meskipun airnya sudah sangat murni, dan penguraian air di permukaan resin, yang tadi merupakan gangguan, kini dimanfaatkan: H⁺ dan OH⁻ yang terbentuk terus-menerus meregenerasi resin tanpa asam dan basa. Banyak alat pemurni air laboratorium memakai RO yang diikuti EDI, lalu unggun campuran kecil untuk mencapai 18,2 MΩ cm.
+Ketika konsentrasi garam di permukaan mendekati nol, kita mendekati **rapat arus batas**. Besarnya bergantung pada konsentrasi diluat dan perpindahan massa dari aliran utama. Di atas batas ini, disosiasi air dapat menghasilkan H⁺ dan OH⁻ yang ikut membawa arus. Perubahan pH setempat dapat memicu pengendapan Mg(OH)₂ atau CaCO₃. Gerakan cairan yang ditimbulkan medan listrik juga dapat membawa tambahan ion ke permukaan. Jadi, kenaikan arus tidak selalu diikuti kenaikan pemindahan garam dalam perbandingan yang sama.
+
+Pada **elektrodialisis dengan pembalikan polaritas** (EDR), arah medan listrik dibalik secara berkala dan jalur pengumpulan air dialihkan mengikuti pertukaran fungsi bilik. Perubahan ini membantu membatasi penumpukan kerak. Pada **elektrodeionisasi** (EDI), bilik diluat diisi resin penukar ion agar ion masih mempunyai lintasan penghantar ketika air sudah sangat encer. Di daerah kontak antarbahan penukar, disosiasi air menyediakan H⁺ dan OH⁻ untuk mengembalikan resin ke bentuk semula. Inilah sebabnya EDI dapat terus meregenerasi resin selama operasi. Dalam rangkaian pemurnian air, EDI sering ditempatkan sesudah RO.
 
 ::: {.contoh}
-**Contoh 17.19 · Energi untuk menawarkan air payau dengan elektrodialisis**
+**Contoh 17.19 · Energi listrik untuk mengurangi kadar garam air payau**
 
 Untuk tumpukan pada Contoh 17.18 (13,4 A, 100 pasangan sel, 1,0 m³/jam), anggap tegangan rata-rata 1,0 V per pasangan sel. Hitung daya listrik dan energi per meter kubik air tawar. Bagaimana energinya bila air payau hanya perlu diturunkan dari 0,050 M menjadi 0,025 M?
 
-**Perkiraan.** 13 A × 100 V ≈ 1,3 kW untuk 1 m³ per jam: sekitar 1,3 kWh/m³.
+**Rencana.** Tegangan tiap pasangan dijumlahkan karena susunannya seri. Kalikan tegangan total dengan arus untuk memperoleh daya dalam watt, kemudian bagi daya dalam kW dengan debit dalam m³/jam. Kita hitung energi tumpukan saja dengan mengabaikan rugi pada elektrode, catu daya, dan pompa.
+
+**Perkiraan.** Dengan arus sekitar 13 A dan tegangan 100 V, daya listrik yang diperlukan sekitar 1300 W atau 1,3 kW. Dalam satu jam, alat mengolah 1 m³ air dan menggunakan energi sekitar 1,3 kWh. Kebutuhan energinya berarti sekitar 1,3 kWh/m³.
 
 **Penyelesaian.** Tegangan tumpukan = 100 × 1,0 = 100 V; daya = 13,4 × 100 = **1,34 kW**; energi = 1,34 kWh untuk 1,0 m³, yaitu **1,34 kWh/m³**. Bila Δ*c* hanya 0,025 M, bukan 0,045 M, arus dan energi turun sebanding, menjadi sekitar 0,025/0,045 = 0,56 kali, sekitar **0,74 kWh/m³**, dengan anggapan tegangan per pasangan sel sama.
 
-**Memahami hasil.** Energi elektrodialisis sebanding dengan garam yang dipindahkan; energi RO lebih ditentukan oleh volume air dan tekanan osmotik. Untuk air payau yang hanya perlu "dikurangi asinnya" sedikit, ED unggul; untuk air laut yang harus dibuang 99 % garamnya, RO unggul. Anggapan tegangan tetap sebenarnya terlalu optimistis untuk penurunan yang dalam: makin encer diluat, makin tinggi tegangan yang diperlukan untuk arus yang sama.
+**Memahami hasil.** Jika jumlah pasangan digandakan pada tegangan per pasangan yang sama, arus menjadi separuh dan tegangan total menjadi dua kali lipat. Hasil kali keduanya tetap. Sebaliknya, bila sasaran penurunan kadar garam dikurangi, jumlah muatan yang harus lewat memang berkurang. Itulah alasan elektrodialisis menarik untuk air payau yang hanya perlu dikurangi sebagian garamnya. Untuk membandingkannya dengan RO pada air laut, kita perlu menghitung kembali tegangan, efisiensi arus, perolehan air, dan energi pemompaan pada mutu produk yang sama.
 :::
 
-Membran penukar ion juga menjadi jantung industri **klor-alkali**: membran perfluorosulfonat (Nafion) memisahkan ruang anode (NaCl → Cl₂) dan ruang katode (H₂O → H₂ + OH⁻), meloloskan Na⁺ tetapi menahan OH⁻ dan Cl⁻, sehingga NaOH yang dihasilkan hampir bebas klorida. Membran sejenis dipakai dalam sel bahan bakar hidrogen dan elektroliser air.
+Kegunaan membran penukar kation dapat pula kita lihat pada industri **klor-alkali**. Di ruang anode, Cl⁻ dioksidasi menjadi Cl₂. Di ruang katode, air direduksi menjadi H₂ dan OH⁻. Ion Na⁺ yang melintasi membran menuju ruang katode mengimbangi OH⁻ yang terbentuk di sana. Karena membran membatasi perpindahan Cl⁻ ke katode dan perpindahan OH⁻ ke anode, larutan NaOH dapat diperoleh dengan kadar klorida rendah. Seberapa rendah kadar itu bergantung antara lain pada selektivitas dan keutuhan membran.
 
 ::: {.kuis}
 **Kuis cepat 17.9**
@@ -138,41 +176,53 @@ Membran penukar ion juga menjadi jantung industri **klor-alkali**: membran perfl
 
 ## 17.10 Membran dalam analisis dan industri
 
-Membran bukan hanya alat pengolahan; di dalam alat analisis, membran sering menjadi bagian yang menentukan selektivitas.
+Di dalam sel klor-alkali, perpindahan Na⁺ mengubah komposisi larutan yang kita kumpulkan. Di dalam alat analisis, perubahan sekecil itu pun dapat menentukan besarnya sinyal. Ada alat yang langsung membaca potensial pada membran, ada pula yang memanfaatkan membran untuk mengubah sampel sebelum pengukuran.
 
-- **Elektrode selektif ion**: membran kaca (pH), kristal LaF₃ (fluorida), atau membran polimer berionofor (K⁺ dengan valinomisin) menghasilkan potensial yang bergantung pada satu ion. Prinsipnya dibahas di *Kimia Analitik 2*.
-- **Difusi gas**: elektrode amonia dan CO₂, serta penganalisis aliran, memakai membran hidrofobik yang hanya meloloskan gas. Larutan sampel dibasakan sehingga NH₄⁺ menjadi NH₃ yang menembus membran; ion-ion lain tertinggal.
-- **Supresor kromatografi ion**: membran atau resin penukar ion di antara kolom pemisah dan detektor konduktivitas, dibahas di contoh berikut.
-- **Hemodialisis**: membran serat berongga dengan luas sekitar 1–2 m² membuang urea, kreatinin, dan kalium dari darah pasien gagal ginjal, dengan larutan dialisat yang komposisi elektrolitnya diatur agar ion yang diperlukan tidak ikut hilang.
+- **Elektrode selektif ion** menghasilkan potensial yang terutama bergantung pada keaktifan ion sasaran. Contohnya ialah membran kaca untuk pH, kristal LaF₃ untuk fluorida, serta membran polimer dengan valinomisin untuk K⁺. Ion lain dapat ikut memengaruhi respons, sebagaimana akan dibahas dalam *Kimia Analitik 2*.
+- **Elektrode difusi gas** memanfaatkan perpindahan molekul netral seperti NH₃ dan CO₂ melalui membran hidrofobik. Pada pengukuran amonia, pembasaan memperbesar bagian amonia yang berupa NH₃. Setelah mencapai larutan di balik membran, NH₃ mengubah pH larutan itu sehingga timbul respons elektrode.
+- **Supresor kromatografi ion** ditempatkan sesudah kolom pemisah dan sebelum detektor konduktivitas. Anion yang sudah terpisah masih berada dalam eluen yang juga menghantarkan listrik. Supresor mengganti ion lawan agar daya hantar eluen turun dan perubahan akibat lewatnya analit lebih mudah terbaca.
+- **Hemodialisis** mempertemukan darah dan dialisat pada sisi berbeda dari membran serat berongga. Urea dan zat terlarut kecil lain dapat berpindah mengikuti perbedaan potensial kimianya. Komposisi dialisat memengaruhi arah dan besarnya perpindahan elektrolit, sedangkan beda tekanan membantu mengeluarkan kelebihan air. Membran ini menggantikan sebagian fungsi penyaringan ginjal, termasuk pembuangan zat sisa, tetapi tidak mengambil alih fungsi hormonalnya.
 - **Pengolahan sampel**: penyaringan membran 0,45 µm untuk analisis air, ultrafiltrasi untuk membuang protein sebelum analisis obat dalam plasma, dan dialisis mikro untuk mengambil sampel cairan antarsel dari jaringan hidup.
 
 ::: {.contoh}
 **Contoh 17.20 · Mengapa kromatografi ion perlu supresor?**
 
-Eluen kromatografi anion berisi Na₂CO₃ 3,5 mM dan NaHCO₃ 1,0 mM. Konduktivitas molar ion (S cm² mol⁻¹): Na⁺ 50,1; ½CO₃²⁻ 69,3 (jadi 138,6 per mol CO₃²⁻); HCO₃⁻ 44,5; H⁺ 349,8; Cl⁻ 76,3. (a) Hitung konduktivitas latar eluen. (b) Supresor menukar semua Na⁺ dengan H⁺, sehingga eluen menjadi H₂CO₃ 4,5 mM (*K*a1 = 4,45 × 10⁻⁷). Hitung konduktivitas latar sesudahnya. (c) Bandingkan sinyal klorida 0,10 mM sebelum supresor (sebagai NaCl) dan sesudahnya (sebagai HCl).
+Eluen kromatografi anion berisi Na₂CO₃ 3,5 mM dan NaHCO₃ 1,0 mM. Gunakan konduktivitas molar ion dalam S cm² mol⁻¹ berikut ini. Untuk Na⁺ nilainya 50,1, untuk CO₃²⁻ 138,6 per mol ion, untuk HCO₃⁻ 44,5, untuk H⁺ 349,8, dan untuk Cl⁻ 76,3. (a) Taksir konduktivitas latar awal dengan komposisi stoikiometrik, abaikan hidrolisis dan interaksi antarion. (b) Sesudah seluruh Na⁺ ditukar dengan H⁺, anggap semua karbon anorganik tetap terlarut sebagai sistem asam karbonat dengan *K*a1 = 4,45 × 10⁻⁷. Taksir latar baru. (c) Sebagai pembanding terpisah, hitung konduktivitas larutan NaCl dan HCl yang masing-masing 0,10 mM dalam air.
 
-**Perkiraan.** Sebelum supresor, latar ratusan µS/cm. H₂CO₃ adalah asam yang sangat lemah: [H⁺] sekitar 4 × 10⁻⁵ M, latar hanya belasan µS/cm.
+**Rencana.** Dalam satu liter, 3,5 mmol Na₂CO₃ menyumbang 7,0 mmol Na⁺. NaHCO₃ menyumbang 1,0 mmol Na⁺ lagi. Jadi, supresor menukar 8,0 mmol Na⁺ per liter, sementara jumlah karbon tetap 3,5 + 1,0 = 4,5 mmol/L. Sesudah pertukaran, sebagian besar karbon berada sebagai CO₂ terlarut dan H₂CO₃ yang kita hitung bersama. Yang terutama menyumbang daya hantar kini H⁺ dan HCO₃⁻ hasil ionisasi pertama.
 
-**Penyelesaian.** Untuk *c* dalam mM, κ (µS/cm) = Σ *c*ᵢλᵢ. (a) κ = 8,0 × 50,1 + 3,5 × 138,6 + 1,0 × 44,5 = **930 µS/cm**. (b) [H⁺] = √(4,45 × 10⁻⁷ × 4,5 × 10⁻³) = 4,47 × 10⁻⁵ M = 0,0447 mM; κ = 0,0447 × (349,8 + 44,5) = **17,6 µS/cm**, sekitar 53 kali lebih rendah. (c) Sebelum: 0,10 × (50,1 + 76,3) = 12,6 µS/cm; sesudah: 0,10 × (349,8 + 76,3) = **42,6 µS/cm**, 3,4 kali lebih besar.
+**Perkiraan.** Sebelum supresi, sumbangan Na⁺ saja sudah sekitar 8 × 50 = 400 µS/cm. Sesudah supresi hanya sebagian kecil asam karbonat yang terion. Dengan [H⁺] sekitar 4 × 10⁻⁵ M, latar yang kita harapkan tinggal belasan µS/cm.
 
-**Memahami hasil.** Supresor melakukan dua hal sekaligus: latar turun 53 kali, dan sinyal analit naik 3,4 kali karena ion lawannya diganti H⁺ yang sangat lincah. Perbandingan sinyal terhadap latar membaik sekitar 180 kali. Inilah pertukaran ion dan membran yang bekerja bersama dalam satu instrumen: kolom penukar ion memisahkan anion, dan membran penukar kation mengubah eluen menjadi air yang hampir tidak menghantar.
+**Penyelesaian.** (a) Konsentrasi 1 mM sama dengan 10⁻⁶ mol/cm³. Ketika kita mengalikannya dengan konduktivitas molar dan mengubah S/cm menjadi µS/cm, kedua faktor konversi saling meniadakan. Jadi, untuk konsentrasi dalam mM, kita dapat langsung menjumlahkan hasil kali kadar dan konduktivitas molar tiap ion. Hasilnya 8,0 × 50,1 + 3,5 × 138,6 + 1,0 × 44,5 = **930,4 µS/cm**.
+
+(b) Misalkan konsentrasi H⁺ yang terbentuk ialah *x* mol/L. Dengan mengabaikan ionisasi kedua dan autoionisasi air, [HCO₃⁻] = *x* dan konsentrasi bentuk netral 0,0045 − *x*. Jadi, $x^2/(0{,}0045-x)=4{,}45\times10^{-7}$. Akar positifnya 4,45 × 10⁻⁵ M atau 0,0445 mM. Latar yang kita peroleh mendekati 0,0445 × (349,8 + 44,5) = **17,6 µS/cm**.
+
+(c) Untuk NaCl 0,10 mM kita peroleh 0,10 × (50,1 + 76,3) = **12,64 µS/cm**. Untuk HCl 0,10 mM hasilnya 0,10 × (349,8 + 76,3) = **42,61 µS/cm**.
+
+**Memahami hasil.** Latar eluen dalam model ini turun sekitar 53 kali. Untuk memahami peran ion lawan, bandingkan kedua larutan pada bagian (c). Kontribusi Cl⁻ pada keduanya sama, yaitu 7,63 µS/cm. Seluruh selisih berasal dari H⁺ yang mobilitasnya lebih tinggi daripada Na⁺. Akibatnya, konduktivitas larutan HCl tersendiri sekitar 3,4 kali konduktivitas larutan NaCl pada kadar yang sama.
+
+Di dalam detektor, pita klorida lewat bersama eluen. Tambahan H⁺ menggeser kesetimbangan asam karbonat dan dapat mengurangi ionisasi asam itu. Karena itu, tinggi puncak di atas garis dasar belum tentu naik 3,4 kali. Untuk menilai kepekaan dan nisbah sinyal terhadap derau, kita masih perlu mengukur sederet baku serta fluktuasi garis dasar pada kondisi pemisahan yang sebenarnya.
 :::
 
-Ultrafiltrasi juga menjawab pertanyaan yang sangat penting dalam farmakologi dan toksikologi: berapa bagian obat dalam plasma yang **bebas**, tidak terikat protein? Hanya obat bebas yang dapat menembus dinding pembuluh dan mencapai tempat kerjanya, dan hanya obat bebas yang lolos membran ultrafiltrasi. Plasma disentrifus dalam tabung ultrafiltrasi berMWCO sekitar 10–30 kDa; albumin dan kompleks obat–albumin tertahan, sedangkan obat bebas lolos bersama air dengan konsentrasi yang sama dengan di plasma.
+Dalam contoh supresor kita sengaja mengubah bentuk kimia zat sebelum membaca sinyal. Ketika mengukur **fraksi bebas obat** dalam plasma, kita justru ingin mempertahankan pembagian zat yang sudah ada. Sebagian obat berikatan dengan protein seperti albumin dan sebagian lagi berada bebas dalam cairan. Bila albumin beserta obat yang terikat tertahan oleh membran UF, kadar obat dalam ultrafiltrat dapat kita gunakan untuk menaksir kadar bebas.
+
+Taksiran itu baik bila obat bebas mudah menembus membran, tidak banyak menempel pada alat, dan kesetimbangan pengikatan tidak bergeser berarti selama pemisahan. Perubahan suhu atau pH, kebocoran protein, dan pengambilan filtrat dalam jumlah besar dapat mengubah hasil. Karena itu kita perlu menilai proses penyaringan bersama pengukuran kadarnya.
 
 ::: {.contoh}
 **Contoh 17.21 · Obat bebas dalam plasma**
 
-Plasma pasien mengandung fenitoin total 10,0 µg/mL. Ultrafiltrat yang diperoleh dengan tabung ultrafiltrasi (diambil tidak lebih dari sekitar 20 % volume plasma) mengandung 0,80 µg/mL. Dalam uji terpisah, larutan baku fenitoin dalam penyangga tanpa protein memberi filtrat dengan perolehan 100 %. Hitung fraksi bebas dan jelaskan mengapa uji penyangga itu perlu.
+Pada contoh ini kadar fenitoin total dalam plasma 10,0 µg/mL dan kadar dalam sebagian kecil ultrafiltrat 0,80 µg/mL. Larutan baku fenitoin dalam penyangga tanpa protein memberi konsentrasi filtrat yang sama dengan konsentrasi awal. Taksir fraksi bebas dan jelaskan informasi apa yang diberikan oleh uji penyangga.
 
-**Perkiraan.** 0,8/10 = 8 %; 92 % terikat protein.
+**Rencana.** Kita bandingkan dua konsentrasi pada basis volume yang dianggap setara. Pembilangnya kadar obat bebas yang ditaksir dari filtrat, sedangkan penyebutnya mencakup obat bebas dan obat yang terikat. Membagi massa dalam sedikit filtrat dengan massa seluruh obat dalam tabung akan menjawab pertanyaan lain.
+
+**Perkiraan.** Jika fenitoin bebas melewati membran tanpa kehilangan, kadar dalam ultrafiltrat mewakili kadar obat bebas di plasma. Dari 10 µg/mL fenitoin total, hanya 0,8 µg/mL yang terukur dalam ultrafiltrat. Kita memperkirakan sekitar 8 % fenitoin bebas dan 92 % terikat protein sebelum memperhitungkan hasil uji membran.
 
 **Penyelesaian.** Fraksi bebas *f*u = 0,80/10,0 = **0,080** (8,0 %), sehingga 92 % terikat protein.
 
-**Memahami hasil.** Uji penyangga membuktikan bahwa membran dan tabung itu sendiri tidak menyerap obat; tanpa uji itu, penyerapan pada membran akan terbaca sebagai "terikat protein" dan *f*u terlalu rendah. Volume filtrat dibatasi agar protein di atas membran tidak terlalu dipekatkan, yang akan menggeser kesetimbangan pengikatan selama pengukuran. Mengapa angka 8 % penting? Fenitoin dipantau kadarnya karena rentang terapinya sempit, dan pada pasien dengan albumin rendah atau gagal ginjal fraksi bebasnya dapat naik dua kali; kadar total yang tampak "normal" lalu menyembunyikan kadar bebas yang beracun. Sekali lagi, analit yang bermakna secara biologis adalah satu bentuk tertentu (spesiasi), bukan jumlah totalnya.
+**Memahami hasil.** Dalam penyangga, obat tidak mempunyai protein untuk diikat. Jika kadarnya turun sesudah penyaringan, kita perlu menyelidiki kehilangan pada membran atau bagian alat lain. Hasil 100 % pada contoh ini mendukung penggunaan kadar filtrat sebagai taksiran awal. Namun, permukaan membran yang telah bersentuhan dengan plasma dapat berperilaku lain. Untuk memastikan taksiran 8,0 % itu, kita perlu memeriksa pengaruh matriks dan memastikan protein tidak ikut lolos.
 :::
 
-Penutup yang sederhana tetapi sering disalahpahami adalah alat **TDS** (*total dissolved solids*) saku yang dijual bersama pemurni air. Alat ini sebenarnya pengukur daya hantar yang mengalikan konduktivitas dengan faktor tetap, biasanya sekitar 0,5–0,7, untuk "menebak" padatan terlarut dalam mg/L; air dengan 450 µS/cm dibaca sekitar 290 mg/L pada faktor 0,65. Faktor itu hanya benar untuk campuran garam tertentu, dan yang lebih penting, alat ini sama sekali buta terhadap zat yang tidak menghantar listrik: bakteri, virus, pestisida, dan logam renik dalam jumlah yang berbahaya tetapi terlalu sedikit untuk mengubah daya hantar. Angka TDS rendah adalah tanda bahwa membran RO menahan garam, bukan bukti bahwa air aman diminum.
+Perbedaan antara besaran yang dibaca alat dan besaran yang ingin kita laporkan juga kita jumpai pada alat **TDS** (*total dissolved solids*) saku. Alat ini mengukur konduktivitas, lalu memperkirakan kadar padatan terlarut dengan faktor yang bergantung pada komposisi garam. Misalnya, jika angka konduktivitas dalam µS/cm dikalikan 0,65, pembacaan 450 µS/cm akan ditampilkan sebagai 292,5 mg/L atau sekitar 290 mg/L. Pada faktor 0,50, air yang sama akan terbaca 225 mg/L. Kedua angka itu berasal dari satu pengukuran listrik yang sama.
 
 ::: {.kuis}
 **Kuis cepat 17.10**
@@ -185,37 +235,39 @@ Penutup yang sederhana tetapi sering disalahpahami adalah alat **TDS** (*total d
 
 1. **Lupa satuan ekuivalen.** Satu milimol Ca²⁺ memakai 2 meq kapasitas resin. Menghitung kapasitas dalam milimol membuat kolom tampak dua kali lebih besar daripada sesungguhnya untuk ion bermuatan dua, dan tiga kali untuk Fe³⁺ atau Al³⁺.
 2. **Resin kering dimasukkan langsung ke kolom.** Resin mengembang ketika basah; kolom kaca yang diisi resin kering lalu dibasahi dapat pecah. Rendam dulu resin dalam air atau eluen, baru dikemas.
-3. **Bentuk ion salah.** Resin dibeli dalam bentuk Na⁺ atau Cl⁻. Untuk menentukan garam total (Contoh 17.5), resin harus diubah dulu ke bentuk H⁺ dengan HCl berlebih lalu dibilas sampai eluat netral; kalau tidak, titrasi memberi hasil terlalu rendah.
-4. **Membran mengering.** Membran RO, UF, dan penukar ion yang pernah basah tidak boleh dibiarkan kering: pori runtuh dan membran retak. Simpan dalam larutan pengawet sesuai petunjuk pabrik.
-5. **Menganggap filtrat bebas analit hilang.** Analit dapat terserap pada membran penyaring, terutama analit hidrofobik pada nilon dan protein pada membran yang tidak diblok. Buang beberapa mililiter filtrat pertama, atau uji perolehan kembali penyaringan.
+3. **Mengabaikan bentuk awal resin dan blangko.** Pada Contoh 17.5, sebagian resin yang masih berbentuk Na⁺ mengurangi H⁺ yang dapat dilepaskan sehingga hasil bisa terlalu rendah. Jika sisa asam regenerasi belum terbilas, titran justru ikut menetralkan asam itu sehingga hasil terlalu tinggi. Periksa bilasan dan blangko sebelum menafsirkan volume titran.
+4. **Menyamakan cara menyimpan semua membran.** Pengeringan dapat mengubah struktur beberapa jenis membran yang sudah dibasahi. Ikuti ketentuan penyimpanan untuk bahan dan jenis membran yang digunakan.
+5. **Mengabaikan adsorpsi.** Bila kadar analit dalam filtrat rendah, periksa apakah sebagian menempel pada membran. Bandingkan kadar baku sebelum dan sesudah penyaringan, lalu periksa apakah matriks sampel mengubah perolehannya.
 :::
 
 ::: {.inti}
 **Inti bab**
 
 1. Resin penukar ion membawa gugus bermuatan tetap dan ion lawan yang dapat ditukar; kapasitas dihitung dalam ekuivalen, dan pertukaran selalu stoikiometrik.
-2. Koefisien selektivitas (17.1) mengikuti muatan, lalu jari-jari terhidrasi. Untuk ion renik, *D*v berbanding terbalik dengan [eluen] pangkat *z*A/*z*E (17.2); volume retensi *V*R ≈ *D*v*V*b (17.4).
-3. Larutan encer memihak ion bermuatan tinggi, larutan pekat memihak ion bermuatan rendah: dasar pelunakan dan regenerasi.
+2. Koefisien selektivitas membandingkan pembagian dua ion. Pada kadar renik, pengaruh konsentrasi ion eluen terhadap *D*v bergantung pada perbandingan muatan (17.2). Volume retensi mencakup volume fase bergerak (17.4).
+3. Pada komposisi relatif Ca²⁺ dan Na⁺ yang sama, pengenceran memperbesar bagian muatan resin yang diimbangi Ca²⁺. Untuk regenerasi kita memakai larutan kaya Na⁺ dengan sedikit Ca²⁺.
 4. Eksklusi ukuran memisahkan tanpa interaksi kimia, *V*e = *V*₀ + *K*SEC*V*i (17.5); dialisis berulang bekerja seperti ekstraksi berulang.
 5. Proses membran dibedakan menurut gaya dorong (tekanan, konsentrasi, potensial listrik) dan apa yang ditahan; fluks *J* = *L*p(Δ*P* − Δπ) (17.7), rejeksi *R* = 1 − *c*p/*c*f, pemekatan dengan kehilangan (17.9).
-6. Osmosis balik harus mengalahkan tekanan osmotik (17.11) konsentrat, sekitar 60 bar untuk air laut; elektrodialisis memerlukan arus sebanding dengan garam yang dipindahkan (17.12).
+6. Pada osmosis balik, beda tekanan harus melampaui beda tekanan osmotik setempat. Pada elektrodialisis, arus yang dibutuhkan mengikuti laju pemindahan ekuivalen garam (17.12).
 7. Eksklusi Donnan membuat membran penukar ion selektif, terutama dalam larutan encer.
 8. Selektivitas bergantung pada keadaan: isoterm heterovalen (17.3) menunjukkan larutan encer menaikkan faktor pemisahan Ca/Na dari sekitar 3 menjadi 90; resin asam lemah dan resin kelat bergantung pada pH; kapasitas kolom diperebutkan ion matriks.
-9. Rejeksi dan fluks bukan sifat membran saja: polarisasi konsentrasi (17.8) menaikkan konsentrasi di permukaan secara eksponensial, tekanan lebih tinggi memperbaiki rejeksi RO, dan diafiltrasi (17.10) menurunkan garam dengan faktor e per diavolume.
+9. Polarisasi meningkatkan kadar di permukaan membran yang menahan zat. Pada diafiltrasi volume tetap, kadar zat yang lolos bebas tinggal 1/e kali kadar sebelumnya setiap kali ditambahkan satu diavolume penyangga.
 :::
 
 ::: {.terapan}
 **Terapan · Depot air minum isi ulang**
 
-Di banyak kota di Indonesia, sebagian besar rumah tangga membeli air minum dari depot isi ulang, bukan dari air kemasan bermerek. Rangkaian alat di depot biasanya terdiri atas penyaring pasir, karbon aktif (menyerap klorin dan zat organik), pelunak penukar ion (pada sumber air yang sadah), penyaring mikro 1–5 µm dan 0,5 µm, kadang membran osmosis balik, lalu lampu ultraviolet atau ozon untuk disinfeksi. Hampir setiap bab dari Bab 14 sampai 17 muncul di rangkaian itu: penyerapan, pertukaran ion, penyaringan menurut ukuran, dan osmosis balik.
+Coba ikuti air dari tangki bahan baku sampai ke galon di sebuah depot isi ulang. Pada salah satu susunan alat, penyaring pasir menahan partikel yang tersuspensi. Karbon aktif kemudian mengadsorpsi sebagian senyawa organik. Jika airnya sadah, pelunak dapat ditempatkan sebelum membran RO agar risiko kerak berkurang. Sesudah penyaringan, pengolahan dapat mencakup disinfeksi dengan ultraviolet atau ozon. Setiap tahap mengatasi gangguan yang berbeda sehingga hasilnya perlu dinilai dengan pengukuran yang sesuai.
 
-Alat pengukur TDS (*total dissolved solids*) yang sering diperlihatkan penjual sebenarnya adalah konduktometer kecil: ia mengukur konduktivitas lalu mengalikannya dengan faktor sekitar 0,5–0,7 untuk memperkirakan mg/L garam. Angka TDS rendah menunjukkan bahwa RO bekerja, tetapi tidak menunjukkan bahwa air **aman**: bakteri, virus, dan banyak zat organik tidak menghantar listrik. Keamanan mikrobiologis bergantung pada disinfeksi, kebersihan galon, dan penggantian penyaring secara teratur, dan karena itu pengawasan depot mensyaratkan uji mikrobiologi berkala, bukan hanya uji TDS.
+Misalkan angka TDS sebelum dan sesudah RO masing-masing 350 dan 35 mg/L dengan pengaturan alat yang sama. Konduktivitas turun sekitar 90 %. Jika kita hanya diberi angka kedua, kita bahkan belum tahu seberapa besar penurunannya. Air bakunya mungkin memang sudah rendah garam. Untuk memeriksa ada tidaknya cemaran mikrobiologis atau zat kimia tertentu, kita memerlukan pengujian yang sesuai bagi masing-masing cemaran. Angka TDS saja tidak cukup untuk menyimpulkan bahwa air aman diminum.
 :::
 
 ## Menuju bab berikutnya
 
-Sekarang kita dapat menjawab teka-teki lantanida. Pada kolom penukar kation, semua ion Ln³⁺ ditahan hampir sama kuat; selisih koefisien selektivitas di antara dua lantanida bersebelahan sangat kecil. Spedding tidak mengandalkan resin saja. Eluennya, amonium sitrat, membentuk **kompleks** dengan lantanida di fase air, dan kestabilan kompleks itu naik sedikit demi sedikit dari lantanum ke lutesium karena ionnya makin kecil. Lantanida yang lebih kecil lebih banyak terikat sebagai kompleks di fase air, sehingga *D*v-nya lebih kecil, dan ia keluar lebih dulu. Persamaan (17.2) dikalikan fraksi ion bebas, persis seperti fraksi α pada ekstraksi kelat di subbab 16.5.
+Kita kini dapat kembali ke kolom lantanida di awal bab. Bila kita hanya melihat muatan Nd³⁺ dan Pr³⁺, keduanya menempati jumlah gugus sulfonat yang sama. Ketika larutan sitrat mengalir, sebagian ion logam yang terlepas dari resin membentuk kompleks di dalam larutan. Selama berada sebagai kompleks yang lemah tertahan, logam itu dapat ikut bergerak lebih jauh sebelum kembali terikat pada resin.
 
-Selisih *D*v dua lantanida bersebelahan mungkin hanya beberapa puluh persen. Yang membuat pemisahannya bersih adalah **jumlah tahap kesetimbangan**: kolom panjang berisi ribuan lapisan resin, dan setiap lapisan mengulang pemisahan kecil itu. Inilah gagasan yang sama dengan pelat teoretis di kolom distilasi (subbab 15.5) dan tabung Craig (subbab 16.7), dan ini pula gagasan dasar semua **kromatografi**.
+Misalkan hanya ion bebas yang tertahan berarti dan fraksi logam terlarut yang bebas ialah α. Dari seluruh logam terlarut berkonsentrasi *c*, hanya α*c* yang tersedia untuk pertukaran sebagai Ln³⁺. Jumlah yang tertahan per volume unggun lalu sebanding dengan *D*v,bebas × α*c*. Setelah dibagi dengan *c*, perbandingan distribusi untuk seluruh logam menjadi α*D*v,bebas. Ini sama dengan cara kita memasukkan fraksi bentuk yang dapat diekstraksi pada pembahasan kelat di Bab 16.
 
-Sepanjang Bab 14–17, kita telah melihat bahwa satu tahap pemisahan jarang cukup, dan bahwa banyak tahap kecil yang diulang dapat memisahkan zat yang hampir kembar. Bab 18 merumuskan gagasan ini secara umum: mengapa zat bergerak dengan kecepatan berbeda di kolom, mengapa pitanya melebar, dan bagaimana mengukur serta memperbaiki pemisahannya. Kita akan memulainya dari seorang ahli botani Rusia yang, pada awal abad ke-20, menuangkan ekstrak daun ke kolom kapur dan melihat pita-pita berwarna terpisah.
+Pada pH dan kadar sitrat tertentu, dua lantanida dapat mempunyai fraksi bebas yang sedikit berbeda. Ion yang lebih lama berada dalam bentuk yang mudah terbawa eluen akan bergerak lebih jauh. Perbedaan jarak yang hampir tak terlihat setelah satu pertukaran dapat menjadi cukup besar setelah pertukaran berulang di sepanjang kolom. Agar kita dapat menampung keduanya dalam fraksi yang berbeda, jarak yang terkumpul itu masih harus cukup besar dibandingkan dengan lebar masing-masing pita.
+
+Pada kolom distilasi di Bab 15, tabung Craig di Bab 16, dan unggun resin di bab ini, kita telah mengikuti cara pemisahan kecil berulang dari satu tahap ke tahap berikutnya. Di Bab 18 kita akan melihat bagaimana gagasan yang sama bekerja di atas pelat tipis. Setetes ekstrak jamu dan setetes larutan baku dibiarkan merambat bersama pelarut. Kalau salah satu bercak jamu berhenti sejajar dengan bercak baku, seberapa jauh kita dapat mempercayai kesamaan itu sebagai petunjuk identitas zatnya?

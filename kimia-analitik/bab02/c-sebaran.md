@@ -2,61 +2,69 @@
 
 ### Dari histogram ke kurva lonceng
 
-Bayangkan sebuah laboratorium mengukur vitamin C dalam satu botol besar jus jeruk berulang-ulang, setiap hari selama berbulan-bulan, sampai terkumpul seribu hasil. Bila hasil-hasil itu dikelompokkan ke dalam selang-selang sempit dan banyaknya hasil di setiap selang digambar sebagai batang, terbentuk **histogram**. Dengan sepuluh data, histogramnya kasar dan tidak beraturan. Dengan seratus data, mulai tampak bentuk: tinggi di tengah, menurun ke kedua sisi. Dengan seribu data, bentuknya mendekati kurva lonceng yang mulus dan simetris (Gambar 2.5). Kurva batas itu, bila datanya tak terhingga, adalah **sebaran normal** atau **sebaran Gauss**.
+Bayangkan kita memeriksa kadar vitamin C dalam beberapa bagian jus yang homogen. Pada setiap titrasi, warna indikator diamati kembali dan volume dibaca dari awal. Untuk melihat pola hasilnya, kita kelompokkan kadar yang berdekatan ke dalam selang dengan lebar yang sama. Tinggi setiap batang menunjukkan banyaknya hasil dalam selang itu. Gambar seperti ini disebut **histogram**.
+
+Gambar 2.5 memakai data simulasi agar kadar vitamin C dan kondisi pengukuran dapat kita pertahankan tetap. Pada sepuluh ulangan, satu hasil tambahan saja dapat mengubah bentuk histogram cukup banyak. Pada seratus dan seribu ulangan, pola yang mendasari simulasi makin mudah dikenali. Nilai di bagian tengah lebih sering muncul daripada nilai di kedua ujung. Dalam simulasi ini kita memakai pola simetris berbentuk lonceng yang disebut **sebaran normal** atau **sebaran Gauss**. Memperbanyak ulangan membantu memperlihatkan bentuk sebaran yang ada. Data yang sejak awal menceng, misalnya, dapat tetap menceng meskipun jumlahnya sangat banyak.
 
 ![Gambar 2.5 Histogram hasil ulangan yang makin banyak (simulasi dengan μ = 48,15 dan σ = 0,40 mg/100 mL). Dengan 10 data bentuknya belum jelas; dengan 1000 data histogram mendekati kurva normal (garis).](fig/histogram.png)
 
-Kurva normal ditentukan sepenuhnya oleh dua bilangan:
+Untuk menggambarkan kurva normal, kita perlu menentukan letak pusatnya dan seberapa lebar hasil tersebar di sekeliling pusat itu. Lambang $\mu$ menyatakan rerata seluruh hasil yang mungkin diperoleh pada kondisi tersebut, sedangkan $\sigma$ menyatakan simpangan bakunya. Kumpulan semua hasil yang mungkin itu disebut **populasi**. Jika *x* menyatakan salah satu nilai kadar, tinggi kurva pada posisi itu diberikan oleh fungsi kerapatan peluang berikut.
 
 $$y = \frac{1}{\sigma\sqrt{2\pi}}\,\exp\!\left[-\frac{(x - \mu)^2}{2\sigma^2}\right] \qquad \text{(2.9)}$$
 
-**Rerata populasi** μ adalah letak puncaknya, yaitu rerata dari tak terhingga banyak pengukuran. Bila tidak ada galat sistematik, μ adalah nilai sebenarnya. **Simpangan baku populasi** σ menyatakan lebar kurva: jarak dari μ ke titik belok kurva. Kata "populasi" di sini berarti kumpulan semua hasil yang *mungkin* diperoleh dengan metode itu pada sampel itu, bukan sekumpulan orang.
+Agar bentuk persamaan ini lebih mudah dibaca, perhatikan selisih $x-\mu$. Di pusat kurva selisihnya nol dan kurva mencapai puncaknya. Dua nilai yang berjarak sama di kiri dan kanan pusat menghasilkan kuadrat selisih yang sama. Itulah sebabnya kurva simetris. Jika $\sigma$ membesar, hasil tersebar lebih lebar dan puncak kurva menjadi lebih rendah.
 
-Sifat paling berguna kurva normal adalah bahwa luas di bawahnya menyatakan peluang. Seluruh luasnya 1 (100 %). Untuk setiap sebaran normal, berapa pun μ dan σ-nya:
+Rerata populasi dan simpangan baku memiliki satuan yang sama dengan hasil pengukuran, misalnya mg/100 mL. Rerata populasi menggambarkan pusat hasil yang diberikan oleh metode. Jika ada bias, pusat itu dapat bergeser dari kadar sebenarnya.
+
+Untuk memperkirakan peluang hasil berada di antara dua kadar, kita gunakan **luas di bawah kurva** di antara kedua batas itu. Luas totalnya satu. Tinggi kurva sendiri mempunyai satuan kebalikan dari satuan *x*, sehingga luas yang kita peroleh setelah memperhitungkan lebar interval tidak bersatuan. Gambar 2.6 memperlihatkan tiga daerah yang sering kita gunakan.
 
 - 68,3 % hasil berada dalam μ ± 1σ;
 - 95,4 % hasil berada dalam μ ± 2σ (tepatnya, 95,0 % dalam μ ± 1,96σ);
 - 99,7 % hasil berada dalam μ ± 3σ.
 
-Jadi hasil yang menyimpang lebih dari 3σ dari rerata sangat jarang terjadi karena galat acak saja: hanya 3 dari 1000. Bila hasil seperti itu muncul, wajar untuk mencurigai galat kasar.
+Dalam model normal, sekitar tiga dari seribu hasil berada lebih dari tiga simpangan baku dari rerata. Hasil seperti ini patut diperiksa bersama catatan percobaannya. Dalam rangkaian yang sangat panjang, beberapa hasil sejauh itu dapat muncul walaupun prosedur dijalankan dengan benar.
 
 ![Gambar 2.6 Luas di bawah kurva normal. Simpangan dinyatakan dalam satuan σ (skor *z*). Sebanyak 68,3 % hasil berada dalam ±1σ, 95,4 % dalam ±2σ, dan 99,7 % dalam ±3σ.](fig/luas-normal.png)
 
-Untuk memakai sifat ini, simpangan dari rerata dinyatakan dalam satuan σ, yang disebut **skor z**:
+Agar satu tabel peluang dapat dipakai untuk kadar dengan berbagai satuan, kita nyatakan jarak dari pusat sebagai kelipatan simpangan baku. Kurangi nilai *x* dengan rerata populasi, lalu bagi dengan simpangan baku populasi. Hasilnya disebut **skor z**.
 
 $$z = \frac{x - \mu}{\sigma} \qquad \text{(2.10)}$$
 
-Peluang untuk setiap nilai *z* dapat dibaca dari tabel sebaran normal atau dihitung dengan fungsi lembar kerja (misalnya `NORM.S.DIST`).
+Jika *z* = −2, hasil berada dua simpangan baku di bawah rerata. Jika *z* = +2, jaraknya sama tetapi letaknya di atas rerata. Pada tabel normal kumulatif, nilai yang dibaca untuk *z* ialah luas di sebelah kiri *z*. Untuk mencari peluang di sebelah kanan, kurangkan luas tersebut dari satu. Fungsi kumulatif ini lazim ditulis $\Phi(z)$.
 
 ::: {.contoh}
 **Contoh 2.12 · Seberapa jarang sebuah hasil?**
 
-Dari pengalaman panjang, metode titrasi vitamin C di sebuah laboratorium mempunyai σ = 0,40 mg/100 mL. Untuk jus dengan μ = 48,15 mg/100 mL, berapa peluang satu hasil lebih besar daripada 49,0? Berapa persen hasil yang menyimpang lebih dari 2σ ke arah mana pun?
+Dalam kondisi pengukuran yang stabil, hasil titrasi vitamin C dimodelkan dengan sebaran normal yang memiliki rerata 48,15 mg/100 mL dan simpangan baku 0,40 mg/100 mL. Hitung peluang satu hasil melebihi 49,0 mg/100 mL. Hitung pula peluang hasil menyimpang lebih dari dua simpangan baku ke arah mana pun.
 
 **Perkiraan.** Batas 49,0 berada sedikit lebih dari dua simpangan baku di atas rerata. Luas ekor kanan seharusnya hanya beberapa persen dan lebih kecil daripada luas dua ekor di luar dua simpangan baku.
 
-**Penyelesaian.**
-$$z = \frac{49{,}0 - 48{,}15}{0{,}40} = 2{,}12$$
-Luas kurva normal di kanan *z* = 2,12 adalah 0,017, jadi hanya sekitar **1,7 %** hasil melebihi 49,0. Luas di luar ±2σ (kedua ekor) adalah 0,046, atau **4,6 %**.
+**Penyelesaian.** Batas yang kita tinjau berada 49,0 − 48,15 = 0,85 mg/100 mL di atas rerata. Untuk mengetahui berapa kali simpangan baku jarak ini, gunakan persamaan (2.10). Satuan kadar saling meniadakan.
+$$z=\frac{49{,}0-48{,}15}{0{,}40}=2{,}125.$$
+Luas di kiri batas ini sekitar 0,9832. Jadi, peluang di kanannya adalah $1-\Phi(2{,}125)\approx0{,}0168$, atau sekitar **1,7 %**. Pada bagian kedua, kita perlu menghitung dua ekor kurva. Sebanyak 95,45 % luas kurva berada di antara −2 dan +2. Sisanya sekitar **4,55 %**, terbagi sama besar pada kedua ekor.
 
-**Memahami hasil.** Satu dari sekitar 60 hasil akan melebihi 49,0 walaupun tidak ada yang salah. Bila laboratorium memeriksa ribuan sampel setahun, hasil "aneh" seperti itu pasti muncul berkali-kali. Ini peringatan pertama tentang pencilan (subbab 2.12): hasil yang tidak biasa belum tentu salah.
+**Memahami hasil.** Jika kondisi ini dipertahankan dalam banyak pengulangan, kita memperkirakan sekitar 17 dari setiap 1 000 hasil melebihi 49,0 mg/100 mL. Hasil di bawah 47,30 mg/100 mL mempunyai peluang yang sama karena batas itu juga berjarak 0,85 mg/100 mL dari rerata. Gunakan kedua ekor ketika arah penyimpangan tidak ditentukan.
 :::
 
 ### Dari populasi ke sampel: rerata dan simpangan baku sampel
 
-Di laboratorium kita tidak pernah memiliki tak terhingga data. Kita punya *N* hasil, sering hanya 3 sampai 6. Dari hasil-hasil itu kita memperkirakan μ dan σ. Perkiraan terbaik untuk μ adalah **rerata sampel**:
+Dalam percobaan sehari-hari kita biasanya hanya memiliki beberapa hasil. Keenam titrasi jus, misalnya, merupakan **sampel statistik** dari semua hasil yang mungkin kita peroleh. Di sini kata *sampel* merujuk pada kumpulan angka. Dalam pembahasan pengambilan sampel di Bab 3, kata itu juga dipakai untuk bagian bahan yang kita bawa ke laboratorium.
+
+Untuk memperkirakan pusat sebaran, jumlahkan seluruh hasil $x_i$, lalu bagi dengan banyaknya pengamatan *N*. Huruf *i* menandai urutan pengamatan dan tanda $\sum$ menyatakan penjumlahan. Kita sebut hasilnya **rerata sampel**.
 
 $$\bar{x} = \frac{\sum_{i=1}^{N} x_i}{N} \qquad \text{(2.11)}$$
 
-dan perkiraan untuk σ adalah **simpangan baku sampel**:
+Untuk mengukur sebaran, kita dapat mulai dengan mengurangkan rerata dari setiap pengamatan. Jika simpangan ini langsung dijumlahkan, hasil positif dan negatif selalu saling meniadakan. Karena itu, kita kuadratkan tiap simpangan sebelum menjumlahkannya. Sesudah membagi jumlah kuadrat dengan banyaknya simpangan yang bebas, kita ambil akar agar hasilnya kembali dalam satuan kadar. Inilah **simpangan baku sampel**, *s*, yang kita gunakan untuk menaksir $\sigma$.
 
 $$s = \sqrt{\frac{\sum_{i=1}^{N} (x_i - \bar{x})^2}{N - 1}} \qquad \text{(2.12)}$$
 
-Kuadrat simpangan baku, *s*², disebut **variansi**. Presisi relatif dinyatakan dengan **simpangan baku relatif** (RSD), yang bila dikalikan 100 % juga disebut koefisien variasi (CV):
+Besaran di bawah akar, $s^2$, disebut **variansi sampel**. Untuk data dalam mg/100 mL, satuan variansinya (mg/100 mL)². Bila kita hendak melihat besar sebaran dibandingkan dengan kadar yang diukur, kita dapat membagi *s* dengan rerata positif yang cukup jauh dari nol. Perbandingan dalam persen ini disebut **simpangan baku relatif** atau RSD.
 
 $$\text{RSD} = \frac{s}{\bar{x}} \times 100\,\% \qquad \text{(2.13)}$$
 
-Pertanyaan yang hampir selalu muncul: **mengapa dibagi *N* − 1, bukan *N*?** Jawaban intuitifnya: simpangan dihitung dari $\bar{x}$, bukan dari μ yang tidak kita ketahui. Padahal $\bar{x}$ dihitung dari data yang sama, sehingga ia selalu berada "di tengah-tengah" data itu, lebih dekat ke data daripada μ yang sebenarnya. Akibatnya jumlah kuadrat simpangan dari $\bar{x}$ selalu sedikit lebih kecil daripada jumlah kuadrat simpangan dari μ. Membagi dengan *N* − 1 yang lebih kecil mengoreksi kecenderungan ini. Cara lain melihatnya: setelah $\bar{x}$ dihitung, hanya *N* − 1 simpangan yang bebas, karena jumlah semua simpangan $(x_i - \bar{x})$ pasti nol; simpangan terakhir dapat dihitung dari yang lain. Banyaknya nilai yang bebas ini disebut **derajat kebebasan**, ν = *N* − 1. Dengan satu data saja, ν = 0 dan simpangan baku tidak dapat dihitung, sesuai akal sehat: satu pengukuran tidak memberi tahu apa pun tentang sebaran.
+Untuk memahami pembagi *N* − 1, ambil tiga hasil dengan rerata 10. Jika dua hasil pertama 9 dan 11, jumlah keduanya 20. Jumlah ketiga hasil harus 30, sehingga hasil terakhir harus 10. Begitu rerata dan dua hasil pertama diketahui, tidak ada lagi pilihan bebas untuk hasil terakhir.
+
+Hal yang sama berlaku pada simpangan dari rerata. Karena jumlah semua simpangan harus nol, hanya *N* − 1 simpangan yang bebas. Banyaknya ini disebut **derajat kebebasan**, dilambangkan dengan $\nu$. Untuk pengamatan independen dari populasi yang sama dengan variansi berhingga, pembagian dengan *N* − 1 membuat $s^2$ menjadi penaksir tak bias bagi variansi populasi. Dengan satu pengamatan saja, kita belum dapat memperkirakan sebaran dari pengulangan.
 
 ::: {.contoh}
 **Contoh 2.13 · Rerata, simpangan baku, dan RSD**
@@ -65,23 +73,29 @@ Kadar vitamin C sebuah jus jeruk dititrasi enam kali dengan 2,6-diklorofenolindo
 
 **Perkiraan.** Data berkisar 47,6–48,9; reratanya sekitar 48,2. Rentangnya 1,3; untuk 6 data simpangan baku kira-kira rentang dibagi 2,5, yaitu sekitar 0,5.
 
-**Penyelesaian.**
+**Penyelesaian.** Mula-mula tentukan kadar yang menjadi pusat keenam hasil. Semua kadar dalam hitungan berikut dinyatakan dalam mg/100 mL.
 $$\bar{x} = \frac{48{,}2 + 47{,}6 + 48{,}9 + 48{,}0 + 47{,}8 + 48{,}4}{6} = \frac{288{,}9}{6} = 48{,}15$$
+
+
+Pada kolom pertama tabel, hasil 48,2 berada 0,05 di atas rerata. Pada kolom berikutnya, hasil 47,6 berada 0,55 di bawah rerata. Setelah dikuadratkan, keduanya memberi sumbangan positif. Lakukan langkah yang sama untuk keempat hasil lain.
+
 
 | $x_i$ | 48,2 | 47,6 | 48,9 | 48,0 | 47,8 | 48,4 |
 |---|---|---|---|---|---|---|
 | $x_i - \bar{x}$ | 0,05 | −0,55 | 0,75 | −0,15 | −0,35 | 0,25 |
 | $(x_i - \bar{x})^2$ | 0,0025 | 0,3025 | 0,5625 | 0,0225 | 0,1225 | 0,0625 |
 
-Jumlah kuadrat simpangan 1,0750; dibagi ν = 5 memberi variansi *s*² = 0,2150, dan
-$$s = \sqrt{0{,}2150} = 0{,}46\ \text{mg/100 mL} \qquad \text{RSD} = \frac{0{,}46}{48{,}15} \times 100 = 0{,}96\,\%$$
+Jumlah enam simpangan pada baris kedua adalah nol. Ini cara cepat memeriksa pengurangan sebelum memakai baris ketiga. Jumlah kuadrat simpangan adalah 1,0750 (mg/100 mL)². Karena satu rerata diperkirakan dari enam data, kita membagi dengan 6 − 1 = 5. Variansinya 0,2150 (mg/100 mL)². Akar variansi memberi *s*, lalu kita hitung RSD dengan menyimpan angka tambahan.
+$$s=\sqrt{0{,}2150}\approx0{,}464\ \text{mg/100 mL},\qquad \text{RSD}\approx\frac{0{,}46368}{48{,}15}\times100\,\%=0{,}96\,\%.$$
 
-**Memahami hasil.** Perkiraan dari rentang (0,5) dekat dengan hasil hitungan (0,46): cara cepat ini berguna untuk memeriksa hasil kalkulator. Perhatikan pula bahwa kolom $x_i - \bar{x}$ berjumlah nol, sesuai alasan derajat kebebasan di atas. Fungsi lembar kerja `STDEV.S` menghitung *s* dengan pembagi *N* − 1; `STDEV.P` membagi dengan *N*, dan tidak tepat untuk data ulangan.
+**Memahami hasil.** Simpangan baku sekitar 0,46 mg/100 mL menyatakan ukuran sebaran hasil titrasi individual. Dibandingkan dengan rerata 48,15 mg/100 mL, sebaran ini sedikit di bawah 1 %. Kita belum mengetahui apakah rerata itu dekat dengan kadar sebenarnya. Untuk menilai kemungkinan bias, kita perlu pembanding, misalnya bahan acuan.
 :::
 
 ### Menggabungkan data: simpangan baku gabungan
 
-Sering kita punya beberapa set ulangan kecil dari sampel yang *berbeda* tetapi dianalisis dengan metode yang sama. Masing-masing set terlalu kecil untuk memberi *s* yang andal. Bila presisi metode sama untuk semua sampel, data itu dapat digabungkan menjadi **simpangan baku gabungan** (*pooled*):
+Misalkan tiga pupuk memiliki kadar kalium yang berbeda. Kita ingin menilai seberapa konsisten pengukuran berulang pada masing-masing pupuk. Jika semua data dibandingkan dengan satu rerata besar, perbedaan komposisi pupuk akan ikut terhitung sebagai variasi pengukuran. Karena itu, kita hitung simpangan setiap pengamatan dari rerata kelompoknya sendiri.
+
+Apabila kelompok-kelompok tersebut independen dan mempunyai variansi pengukuran yang dapat dianggap sama, kita dapat menggabungkan jumlah kuadrat simpangannya. Penyebutnya adalah jumlah derajat kebebasan seluruh kelompok. Jika ada $N_\text{set}$ kelompok, kita telah menghitung sebanyak itu pula rerata.
 
 $$s_\text{gab} = \sqrt{\frac{\sum_{i} (x_i - \bar{x}_1)^2 + \sum_{j} (x_j - \bar{x}_2)^2 + \cdots}{N_1 + N_2 + \cdots - N_\text{set}}} \qquad \text{(2.14)}$$
 
@@ -94,21 +108,31 @@ Kadar kalium (% K) tiga sampel pupuk ditentukan dengan metode yang sama: sampel 
 
 **Perkiraan.** Tiga sampel mungkin mempunyai kadar rata-rata berbeda. Ukur penyebaran di sekitar rerata masing-masing. Hasil gabungan harus berada di antara simpangan baku terkecil dan terbesar.
 
-**Penyelesaian.** Rerata masing-masing 2,310; 4,860; 1,120. Jumlah kuadrat simpangan dari reratanya sendiri: sampel 1: 0,0032; sampel 2: 0,0034; sampel 3: 0,0018. Totalnya 0,0084, dengan derajat kebebasan $10 - 3 = 7$.
+**Penyelesaian.** Untuk pupuk pertama, rerata kadar K adalah 2,310 %. Ketiga simpangan dari rerata itu, dalam poin persentase, ialah 0, −0,04, dan +0,04. Jumlah kuadratnya 0² + (−0,04)² + 0,04² = 0,0032. Dengan cara yang sama, kita memperoleh hasil untuk ketiga pupuk.
+
+| Pupuk | Banyak hasil | Rerata K (%) | Jumlah kuadrat simpangan (poin persentase)² | Derajat kebebasan |
+|---|---|---|---|---|
+| 1 | 3 | 2,310 | 0,0032 | 2 |
+| 2 | 4 | 4,860 | 0,0034 | 3 |
+| 3 | 3 | 1,120 | 0,0018 | 2 |
+
+Jumlah kuadrat simpangan seluruh kelompok 0,0084. Dari sepuluh pengamatan kita telah menghitung tiga rerata, sehingga tersedia tujuh derajat kebebasan. Gunakan kedua jumlah ini pada persamaan (2.14).
 $$s_\text{gab} = \sqrt{\frac{0{,}0084}{7}} = 0{,}035\ \%\,\text{K}$$
 
-**Memahami hasil.** Masing-masing set hanya mempunyai 2 atau 3 derajat kebebasan; gabungannya 7. Simpangan baku dengan 7 derajat kebebasan jauh lebih dapat dipercaya. Penggabungan sah karena simpangan baku masing-masing set mirip (0,040; 0,034; 0,030). Bila satu set jauh lebih tersebar, uji *F* (subbab 2.11) dipakai untuk memeriksa apakah penggabungan layak.
+**Memahami hasil.** Simpangan baku gabungan sekitar 0,035 poin persentase menggambarkan variasi pengulangan pada pupuk yang sama. Angka ini jauh lebih kecil daripada perbedaan kadar antarpupuk. Jika sebaran pengukuran ternyata meningkat tajam pada kadar yang lebih tinggi, periksa kembali asumsi kesamaan variansi sebelum memakai satu simpangan baku untuk seluruh rentang.
 :::
 
 ### Rerata lebih pasti daripada satu hasil
 
-Mengapa kita mengulang pengukuran? Karena rerata dari *N* hasil lebih dekat ke μ daripada satu hasil. Seberapa dekat? Rambatan galat menjawabnya. Rerata adalah jumlah *N* hasil dibagi *N*. Ketidakpastian jumlahnya $\sqrt{N}\,\sigma$ (persamaan 2.3 dengan *N* suku yang sama), dan dibagi *N*:
+Bayangkan kita mengambil empat hasil titrasi, menghitung reratanya, lalu mengulang seluruh rangkaian dengan empat titrasi baru. Dari banyak rangkaian seperti ini kita akan memperoleh sebaran *rerata*. Gambar 2.7 memperlihatkan bahwa sebaran tersebut lebih sempit daripada sebaran hasil individual.
+
+Untuk *N* pengamatan independen dengan variansi sama, variansi jumlahnya adalah $N\sigma^2$. Rerata diperoleh dengan membagi jumlah tersebut dengan *N*. Karena variansi memuat kuadrat simpangan, pembaginya menjadi $N^2$. Jadi, variansi rerata adalah $\sigma^2/N$. Setelah diambil akarnya, kita memperoleh
 
 $$\sigma_{\bar{x}} = \frac{\sigma}{\sqrt{N}} \qquad s_{\bar{x}} = \frac{s}{\sqrt{N}} \qquad \text{(2.15)}$$
 
-Besaran ini disebut **simpangan baku rerata** atau **galat baku**. Untuk data Contoh 2.13, $s_{\bar{x}} = 0{,}46/\sqrt{6} = 0{,}19$ mg/100 mL.
+Simpangan baku rerata disebut **galat baku rerata**. Pada Contoh 2.13, simpangan baku satu titrasi sekitar 0,464 mg/100 mL. Galat baku rerata enam titrasi diperkirakan sebesar 0,464/√6 ≈ 0,189 mg/100 mL. Keduanya mempunyai satuan yang sama, tetapi menjelaskan variasi pada dua jenis hasil yang berbeda.
 
-Faktor $\sqrt{N}$ membawa kabar baik sekaligus kabar buruk. Kabar baik: empat ulangan membuat rerata dua kali lebih pasti daripada satu hasil. Kabar buruk: untuk dua kali lebih pasti lagi, perlu enam belas ulangan; untuk sepuluh kali lebih pasti, seratus ulangan. Mengulang pengukuran cepat sekali kehilangan manfaatnya. Di atas 5–10 ulangan, lebih baik memperbaiki metodenya (subbab 2.6).
+Empat ulangan memberi galat baku separuh simpangan baku satu hasil. Agar galat baku turun menjadi separuhnya lagi, kita memerlukan enam belas ulangan independen. Jika semua titrasi memakai larutan baku yang konsentrasinya keliru, kesalahan bersama itu tetap memengaruhi setiap rerata.
 
 ![Gambar 2.7 Sebaran hasil tunggal dibandingkan dengan sebaran rerata 4 hasil dan rerata 16 hasil (σ = 0,40). Rerata *N* hasil tersebar dengan lebar σ/√*N*: empat kali lebih banyak ulangan membuat sebaran dua kali lebih sempit.](fig/rerata.png)
 
@@ -120,21 +144,21 @@ Hasil penentuan klorida (%): 20,15; 20,18; 20,22; 20,19. Hitung rerata, *s*, RSD
 
 ## 2.8 Selang kepercayaan dan t Student
 
-Rerata enam titrasi vitamin C adalah 48,15 mg/100 mL. Kita tahu μ tidak tepat 48,15, tetapi seberapa jauh ia mungkin berada? Jawabannya adalah **selang kepercayaan**: rentang di sekitar $\bar{x}$ yang, dengan peluang tertentu (misalnya 95 %), memuat μ.
+Dari enam titrasi jus kita memperoleh rerata 48,15 mg/100 mL dan galat baku sekitar 0,189 mg/100 mL. Sekarang kita ingin melaporkan rentang taksiran untuk rerata populasi $\mu$. Lebarnya bergantung pada besar galat baku dan tingkat kepercayaan yang kita pilih. Untuk memahami hubungan itu, kita akan membedakan dua keadaan berdasarkan asal informasi tentang presisi metode.
 
 ### Bila σ diketahui
 
-Bila simpangan baku populasi σ diketahui dari pengalaman panjang, rerata *N* hasil tersebar normal di sekitar μ dengan lebar $\sigma/\sqrt{N}$. Sebanyak 95 % rerata berada dalam $\mu \pm 1{,}96\,\sigma/\sqrt{N}$. Membalik pernyataan ini: dengan peluang 95 %, μ berada dalam
+Misalkan pengamatan independen berasal dari populasi normal dan simpangan baku populasi $\sigma$ sudah diketahui. Rerata pengulangan mempunyai simpangan baku $\sigma/\sqrt{N}$. Dalam jangka panjang, sekitar 95 % rerata seperti ini berada dalam jarak 1,96 galat baku dari $\mu$. Kita dapat menggunakan jarak yang sama di kedua sisi rerata teramati untuk membentuk **selang kepercayaan dua sisi**. Tanda ± di bawah menyatakan dua batas, yaitu rerata dikurangi dan ditambah jarak tersebut.
 
-$$\mu = \bar{x} \pm \frac{z\,\sigma}{\sqrt{N}} \qquad \text{(2.16)}$$
+$$\bar{x}\ \pm\ z\,\frac{\sigma}{\sqrt{N}}\qquad\text{(2.16)}$$
 
-dengan *z* = 1,96 untuk 95 %, 1,64 untuk 90 %, dan 2,58 untuk 99 %.
+Untuk selang dua sisi 90 %, 95 %, dan 99 %, nilai kritis *z* berturut-turut sekitar 1,645, 1,960, dan 2,576. Angka ini tidak bersatuan, sehingga setengah lebar selang mempunyai satuan yang sama dengan rerata.
 
 ### Bila σ tidak diketahui: t Student
 
-Biasanya kita tidak tahu σ; kita hanya punya *s* dari beberapa ulangan. Masalahnya, *s* dari sedikit data sendiri tidak pasti. Dengan tiga data, *s* bisa kebetulan jauh lebih kecil atau lebih besar daripada σ. Bila kita memakai *s* seolah-olah ia σ, selang kita terlalu sempit, dan kita terlalu percaya diri. Untuk mengimbangi ketidakpastian tambahan ini, *z* diganti dengan bilangan yang lebih besar, **t Student**:
+Jika hanya enam titrasi tadi yang tersedia, kita harus menaksir $\sigma$ dengan *s*. Enam hasil dari rangkaian lain dapat memberi nilai *s* yang cukup berbeda. Untuk memperhitungkan ketidakpastian tambahan ini, kita gunakan nilai kritis dari **sebaran t Student**. Pada pengamatan independen dari populasi normal, cara ini memberi selang kepercayaan untuk rerata dengan derajat kebebasan *N* − 1.
 
-$$\mu = \bar{x} \pm \frac{t\,s}{\sqrt{N}} \qquad \text{(2.17)}$$
+$$\bar{x}\ \pm\ t\,\frac{s}{\sqrt{N}}\qquad\text{(2.17)}$$
 
 Nilai *t* bergantung pada tingkat kepercayaan dan pada derajat kebebasan ν = *N* − 1 (Tabel 2.1 dan Lampiran F). Untuk sedikit data, *t* jauh lebih besar daripada *z*: dengan dua data (ν = 1), *t*₉₅ % = 12,7! Bila ν bertambah, *s* makin mendekati σ, dan *t* mendekati *z*; pada ν = ∞, *t* = *z* = 1,96.
 
@@ -164,7 +188,7 @@ Dari data Contoh 2.13 ($\bar{x}$ = 48,15; *s* = 0,464; *N* = 6), hitung selang k
 
 **Perkiraan.** Ketiga selang berpusat pada 48,15. Selang 99 % harus paling lebar karena prosedurnya perlu lebih sering mencakup rerata populasi.
 
-**Penyelesaian.** ν = 5; dari Tabel 2.1, *t* = 2,015; 2,571; 4,032. Galat baku $s/\sqrt{6} = 0{,}189$.
+**Penyelesaian.** Enam pengamatan memberi $\nu=6-1=5$. Pada baris 5 Tabel 2.1, pilih kolom 90 %, 95 %, dan 99 %. Nilai kritis *t* yang sesuai ialah 2,015, 2,571, dan 4,032. Galat bakunya sama untuk ketiga perhitungan, yaitu 0,464/√6 ≈ 0,189 mg/100 mL. Kalikan nilai ini dengan tiap nilai kritis untuk memperoleh setengah lebar selang. Semua kadar dalam tabel berikut dinyatakan dalam mg/100 mL.
 
 | Tingkat kepercayaan | $t\,s/\sqrt{N}$ | Selang kepercayaan |
 |---|---|---|
@@ -172,12 +196,16 @@ Dari data Contoh 2.13 ($\bar{x}$ = 48,15; *s* = 0,464; *N* = 6), hitung selang k
 | 95 % | 2,571 × 0,189 = 0,49 | 48,15 ± 0,49 |
 | 99 % | 4,032 × 0,189 = 0,76 | 48,15 ± 0,76 |
 
-**Memahami hasil.** Makin tinggi tingkat kepercayaan yang diminta, makin lebar selangnya. Tidak ada yang gratis: selang ±0,76 hampir pasti memuat μ, tetapi kurang berguna; selang ±0,38 lebih tajam tetapi salah satu kali dari sepuluh. Tingkat 95 % adalah kompromi yang paling banyak dipakai dalam kimia analitik.
+**Memahami hasil.** Untuk tingkat kepercayaan 95 %, batas bawahnya 48,15 − 0,49 = 47,66 mg/100 mL dan batas atasnya 48,64 mg/100 mL. Pada tingkat 99 %, kita perlu menjangkau lebih jauh di kedua sisi rerata agar prosedur ini mencakup rerata populasi lebih sering. Data dan rerata sampel tetap sama.
+
+Kita sekarang juga dapat memeriksa angka pembuka di subbab 2.1. Enam titrasi asam memberi rerata 24,8717 mL dan *s* ≈ 0,0462 mL. Dengan *t* = 2,571, setengah lebar selang 95 % ialah 2,571 × 0,0462/√6 ≈ 0,0485 mL. Setelah pembulatan, kita memperoleh kembali (24,87 ± 0,05) mL.
 :::
 
 ### Apa arti "95 %" sebenarnya?
 
-Kalimat "dengan peluang 95 % μ berada dalam 48,15 ± 0,49" sering disalahpahami. μ bukan bilangan acak; ia tetap, hanya tidak kita ketahui. Yang acak adalah selangnya: setiap kali percobaan diulang, kita mendapat $\bar{x}$ dan *s* yang berbeda, sehingga selang yang berbeda pula. Arti yang tepat adalah: **bila prosedur ini diulang berkali-kali, 95 % dari selang yang dihasilkan akan memuat μ**. Gambar 2.9 memperlihatkannya dengan simulasi: dari 50 percobaan, masing-masing dengan enam ulangan, sekitar 47 atau 48 selang memotong garis μ, dan dua atau tiga tidak. Kita tidak pernah tahu apakah selang *kita* termasuk yang meleset; kita hanya tahu bahwa cara kita membuat selang jarang meleset.
+Bayangkan lima puluh kelompok mahasiswa mengambil sampel statistik secara independen dari populasi yang sama. Setiap kelompok menghitung satu selang kepercayaan 95 %. Pusat dan lebar selang dapat berubah dari kelompok ke kelompok, sedangkan rerata populasi $\mu$ tetap sama. Pada Gambar 2.9, ikuti garis yang menunjukkan $\mu$ dan perhatikan selang mana saja yang memotongnya.
+
+Jika percobaan ini diulang sangat banyak kali dengan asumsi model terpenuhi, sekitar 95 % selang yang dihasilkan akan memuat $\mu$. Angka 95 % menyatakan frekuensi keberhasilan **cara membentuk selang** dalam pengulangan itu. Untuk satu selang yang sudah dihitung, kita belum tahu apakah selang itu termasuk yang memuat $\mu$. Selain itu, jika metode memiliki bias, selang untuk rerata metode belum tentu mencakup kadar sebenarnya.
 
 ![Gambar 2.9 Lima puluh selang kepercayaan 95 % dari simulasi (setiap selang dari 6 hasil, μ = 48,15, σ = 0,40). Selang yang tidak memuat μ (garis tegak) ditandai jingga. Lebar selang berbeda-beda karena *s* setiap percobaan berbeda.](fig/selang.png)
 
@@ -193,9 +221,9 @@ Ia lalu menghitung sebaran yang tepat untuk perbandingan $(\bar{x} - \mu)/(s/\sq
 
 ### Merencanakan jumlah ulangan
 
-Persamaan (2.16) dapat dibalik untuk menjawab pertanyaan perencanaan: berapa ulangan diperlukan supaya selang kepercayaannya tidak lebih lebar daripada ±*E*?
+Misalkan pelanggan menetapkan jarak maksimum *E* antara rerata dan masing-masing batas selang. Jika $\sigma$ diketahui, kita memerlukan $z\sigma/\sqrt{N}\leq E$. Kalikan kedua ruas dengan $\sqrt{N}$ lalu bagi dengan *E*. Kita memperoleh $\sqrt{N}\geq z\sigma/E$. Kuadratkan kedua ruas untuk mendapatkan syarat jumlah ulangan.
 
-$$N = \left(\frac{z\,\sigma}{E}\right)^2 \qquad \text{(2.18)}$$
+$$N\geq\left(\frac{z\,\sigma}{E}\right)^2\qquad\text{(2.18)}$$
 
 Bila hanya *s* yang diketahui, *t* bergantung pada *N* yang belum diketahui, sehingga perhitungannya dicoba-ulang: tebak *N*, cari *t*, hitung *N* lagi, sampai stabil.
 
@@ -206,11 +234,11 @@ Metode vitamin C laboratorium mempunyai σ = 0,40 mg/100 mL (dari ratusan data k
 
 **Perkiraan.** Lebar selang menyusut menurut kebalikan akar jumlah ulangan. Untuk membagi dua lebarnya kita perlu kira-kira empat kali jumlah pengukuran.
 
-**Penyelesaian.**
-$$N = \left(\frac{1{,}96 \times 0{,}40}{0{,}30}\right)^2 = 6{,}8$$
-Bulatkan ke atas: **7 ulangan**. Cek: $1{,}96 \times 0{,}40/\sqrt{7} = 0{,}30$.
+**Penyelesaian.** Pelanggan mengizinkan setengah lebar selang 0,30 mg/100 mL. Karena $\sigma$ juga dinyatakan dalam mg/100 mL, perbandingannya dengan *E* tidak bersatuan. Gunakan *z* = 1,96 untuk selang dua sisi 95 %.
+$$N\geq\left(\frac{1{,}96\times0{,}40}{0{,}30}\right)^2\approx6{,}83.$$
+Ambil bilangan bulat terkecil yang memenuhi syarat, yaitu **7 ulangan**. Dengan tujuh ulangan, setengah lebar selang sekitar 0,296 mg/100 mL. Dengan enam ulangan, nilainya sekitar 0,320 mg/100 mL dan melampaui batas yang diminta.
 
-**Memahami hasil.** Bila pelanggan meminta ±0,15 (dua kali lebih sempit), *N* menjadi empat kali lebih banyak, yaitu 28 ulangan. Biaya naik empat kali untuk ketelitian dua kali. Analis yang baik memberi tahu pelanggan pertukaran ini sebelum bekerja, dan mungkin menawarkan metode yang lebih presisi.
+**Memahami hasil.** Jika sasaran dipersempit menjadi ±0,15 mg/100 mL, nilai sebelum pembulatan menjadi empat kali semula, sekitar 27,32. Kita perlu sedikitnya 28 ulangan. Untuk menilai apakah rencana ini layak, bandingkan waktu dan biaya tambahan dengan kemungkinan menggunakan metode yang memiliki simpangan baku lebih kecil.
 :::
 
 ::: {.otak}
@@ -222,7 +250,7 @@ Kembali ke data Contoh 2.13, tetapi kali ini anggap hanya tiga hasil pertama yan
 ::: {.inti}
 **Inti**
 
-Rerata memperkirakan μ; simpangan baku memperkirakan σ. Rerata lebih pasti daripada satu hasil dengan faktor $\sqrt{N}$. Selang kepercayaan $\bar{x} \pm ts/\sqrt{N}$ memakai *t* yang lebih besar daripada *z* untuk menebus ketidakpastian *s* dari sedikit data. "95 %" adalah sifat prosedurnya: 95 dari 100 selang yang dibuat dengan cara ini memuat nilai sebenarnya.
+Gunakan *s* untuk menggambarkan sebaran satu hasil dan $s/\sqrt{N}$ untuk memperkirakan galat baku rerata pengamatan independen. Jika simpangan baku populasi ditaksir dari rangkaian itu sendiri, kalikan galat baku dengan nilai kritis *t* yang sesuai untuk memperoleh setengah lebar selang kepercayaan. Sebutkan tingkat kepercayaan dan jumlah ulangan setiap kali melaporkannya.
 :::
 
 ::: {.kuis}

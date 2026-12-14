@@ -99,3 +99,10 @@ print('Ag2CrO4 CrO4 maks',1.2e-12/0.01**2)
 # kuis 6.8 b
 Ka2=10**-10.33
 for pH in (10.0,9.24): H=10**-pH; print(pH,'CO3',0.10*Ka2/(Ka2+H))
+
+# Pelengkap Contoh 6.7 dan 6.8
+from pathlib import Path
+from runpy import run_path
+model=run_path(str(Path(__file__).resolve().parents[1]/'audit/putaran2/bab06.py'))
+print('Mg setelah pengendapan: OH, pH, Mg bebas',model['mg']())
+for t in (4.7,7.0):print('Kromat, keadaan B, pH',t,'Cr bebas, Ba sisa, Q/K Sr',model['chrom'](t))

@@ -1,26 +1,50 @@
 ## 15.4 Distilasi sederhana
 
-Pada **distilasi sederhana**, cairan di labu dididihkan, uapnya langsung diembunkan di pendingin, dan distilat ditampung. Uap tidak dikembalikan ke labu, sehingga hanya ada satu tahap kesetimbangan antara cairan yang mendidih dan uap yang meninggalkannya. Tetapi tahap itu terus bergeser: komponen atsiri pergi lebih cepat, cairan di labu makin miskin komponen atsiri, dan uap yang keluar kemudian juga makin miskin.
+Pada Contoh 15.3 kita mengembunkan uap pertama dan memperoleh cairan dengan fraksi mol benzena 0,714. Misalkan kita membiarkan tetes demi tetes masuk ke dalam botol yang sama sampai separuh isi labu berpindah. Untuk menentukan komposisi isi botol, kita perlu tahu bagaimana komposisi tetesan berubah selama penampungan.
 
-Untuk mengikuti pergeseran itu, tulis neraca massa komponen atsiri ketika jumlah cairan dalam labu berubah sebesar d*L* < 0. Uap yang keluar berjumlah −d*L* mol dengan komposisi *y*. Perubahan jumlah mol komponen atsiri dalam labu adalah d(*Lx*) = *y* d*L*. Dengan aturan turunan hasil kali: *x* d*L* + *L* d*x* = *y* d*L*. Dengan memisahkan variabel dan mengintegralkan dari jumlah awal *L*₀ (komposisi *x*₀) sampai sisa *L* (komposisi *x*), diperoleh **persamaan Rayleigh**:
+Pada **distilasi sederhana**, uap yang meninggalkan labu langsung diembunkan di pendingin. Cairan hasil pengembunan disebut **distilat**, sedangkan cairan yang masih ada di labu disebut **residu**. Karena distilat tidak dikembalikan ke labu, setiap tetes yang kaya benzena mengurangi bagian benzena dalam residu. Uap berikutnya berasal dari cairan yang sudah berubah komposisinya. Akibatnya, tetesan berikutnya pun mengandung lebih sedikit benzena.
+
+**Mengikuti perubahan di labu.** Kita anggap cairan tercampur rata dan uap yang keluar setiap saat setimbang dengan cairan itu. Kita juga mengabaikan pengembunan kembali di leher labu, kehilangan uap, dan cairan yang tertahan di alat. Misalkan pada suatu saat terdapat *L* mol cairan dengan fraksi mol komponen yang lebih atsiri sebesar *x*. Jumlah komponen itu di labu ialah *Lx* mol. Ketika sedikit uap keluar, jumlah cairan berubah sebesar d*L*. Karena isinya berkurang, d*L* bernilai negatif.
+
+Uap yang keluar berjumlah −d*L* mol. Jika fraksi mol komponen atsiri di dalam uap sebesar *y*, penampung menerima −*y* d*L* mol komponen itu. Jumlahnya di labu berkurang sebanyak yang diterima penampung. Jadi, perubahan di labu ialah $\mathrm{d}(Lx)=y\,\mathrm{d}L$. Baik *L* maupun *x* berubah. Dengan aturan turunan hasil kali, kita peroleh
+
+$$x\,\mathrm{d}L+L\,\mathrm{d}x=y\,\mathrm{d}L,\qquad \frac{\mathrm{d}L}{L}=\frac{\mathrm{d}x}{y-x}.$$
+
+Untuk *y* > *x*, kedua ruas negatif. Ini sesuai dengan pengamatan bahwa jumlah cairan dan fraksi mol benzena di labu sama-sama turun. Kita sekarang menjumlahkan semua perubahan kecil tadi dari keadaan awal (*L*₀, *x*₀) sampai keadaan akhir (*L*, *x*). Hasilnya disebut **persamaan Rayleigh**. Bentuk integralnya dapat memakai data kesetimbangan terukur. Untuk bentuk terakhir, kita masukkan persamaan (15.6) dan menganggap α tetap serta lebih besar dari satu.
 
 $$\ln\frac{L}{L_0} = \int_{x_0}^{x}\frac{\mathrm{d}x}{y - x} = \frac{1}{\alpha - 1}\left[\ln\frac{x}{x_0} + \alpha\ln\frac{1 - x_0}{1 - x}\right] \qquad \text{(15.7)}$$
 
-Bentuk kanan berlaku bila α tetap. Komposisi rata-rata distilat yang terkumpul diperoleh dari neraca massa keseluruhan: *x*D = (*L*₀*x*₀ − *L x*)/(*L*₀ − *L*).
+Jika kamu ingin menelusuri asal dua logaritma di ruas kanan, perhatikan bahwa $1/(y-x)=[1/x+\alpha/(1-x)]/(\alpha-1)$. Integral suku pertama memberi ln *x*. Suku kedua memberi −α ln(1 − *x*) karena turunan 1 − *x* adalah −1.
+
+Sesudah memperoleh *x*, kita dapat kembali ke botol penampung. Dari *L*₀*x*₀ mol komponen atsiri yang tersedia semula, sebanyak *Lx* mol masih di labu. Selisihnya masuk ke botol bersama komponen lain. Karena jumlah distilat *L*₀ − *L* mol, fraksi mol rata-rata komponen atsiri dalam distilat gabungan ialah
+
+$$x_\text{D}=\frac{L_0x_0-Lx}{L_0-L}.$$
+
+Nilai *x*D mencakup semua tetes sejak awal pengumpulan. Untuk menyatakan komposisi uap yang sedang keluar, kita tetap menggunakan *y*.
 
 ::: {.contoh}
 **Contoh 15.6 · Separuh campuran didistilasi**
 
 Campuran benzena–toluena *x*₀ = 0,50 (α = 2,5) didistilasi sederhana sampai separuh jumlah molnya tertampung. Hitung komposisi residu dan komposisi rata-rata distilat. Bandingkan dengan uap pertama (*y* = 0,714).
 
+**Rencana.** Pilih 100 mol sebagai jumlah awal agar kita dapat mengikuti mol benzena secara langsung. Setelah 50 mol tertampung, 50 mol masih di labu. Gunakan nisbah 50/100 untuk mencari komposisi residu, lalu hitung mol benzena yang berpindah ke botol.
+
 **Perkiraan.** Distilat pasti lebih kaya benzena dari 0,50 tetapi kurang dari 0,714, karena uap yang keluar belakangan makin miskin. Residu pasti di bawah 0,50.
 
-**Penyelesaian.** Dengan *L*/*L*₀ = 0,50, persamaan (15.7) diselesaikan secara numerik untuk *x*: hasilnya *x* = **0,346**. Neraca massa: *x*D = (0,50 − 0,50 × 0,346)/0,50 = **0,654**. Bila distilasi diteruskan sampai 80 % tertampung (*L*/*L*₀ = 0,20), residu *x* = 0,162 dan distilat rata-rata 0,584.
+**Penyelesaian.** Ruas kiri persamaan (15.7) sama dengan ln 0,50 = −0,69315. Dengan *x*₀ = 0,50 dan α = 2,5, kita mencari nilai *x* yang memenuhi
 
-**Memahami hasil.** Distilasi sederhana dengan α = 2,5 hanya menaikkan benzena dari 50 % menjadi 65 % di distilat. Makin banyak yang didistilasi, makin tinggi perolehan kembali benzena tetapi makin rendah kemurniannya: kompromi yang sama dengan pengulangan ekstraksi di Bab 14. Distilasi sederhana cukup hanya bila α sangat besar (misalnya pelarut dari zat padat yang tidak atsiri, atau komponen dengan selisih titik didih lebih dari sekitar 70 °C).
+$$\frac{\ln(x/0{,}50)+2{,}5\ln[0{,}50/(1-x)]}{1{,}5}=-0{,}69315.$$
+
+Kita dapat mempersempit rentang jawaban dengan mencoba beberapa nilai. Pada *x* = 0,30 ruas kiri bernilai sekitar −0,901, sedangkan pada *x* = 0,40 nilainya sekitar −0,453. Karena ruas kiri naik ketika *x* naik, jawaban berada di antara keduanya. Pada *x* = 0,35 hasilnya sekitar −0,675. Kita perlu menurunkan *x* sedikit lagi. Pengulangan langkah ini memberi *x* = 0,345955 atau **0,346**.
+
+Dari 50,00 mol benzena semula, kini tersisa 50 × 0,345955 ≈ 17,30 mol di labu. Jadi, dalam 50 mol distilat terdapat sekitar 32,70 mol benzena. Fraksi mol rata-ratanya ialah 32,70/50 = **0,654**.
+
+Jika kita teruskan hingga 80 mol tertampung, nisbah *L*/*L*₀ tinggal 0,20. Dengan cara yang sama diperoleh *x* ≈ 0,1624. Di labu masih ada 20 × 0,1624 ≈ 3,25 mol benzena, sehingga fraksi mol rata-rata dalam 80 mol distilat ialah (50 − 3,25)/80 ≈ **0,584**.
+
+**Memahami hasil.** Pada saat separuh campuran sudah tertampung, fraksi mol benzena rata-rata 0,654 memang berada di antara 0,500 dan 0,714. Jika penampungan diteruskan, jumlah benzena dalam botol naik dari 32,70 menjadi 46,75 mol. Namun, selama itu kita juga menambah cukup banyak toluena sehingga kadar benzena turun. Keputusan kapan harus mengganti botol bergantung pada apakah kita lebih memerlukan benzena sebanyak mungkin atau distilat dengan kemurnian tertentu.
 :::
 
-Persamaan Rayleigh membuat kompromi itu dapat dihitung. Untuk *x*₀ = 0,50 dan α = 2,5:
+Untuk membandingkan kedua tujuan itu, bagi mol benzena di botol dengan dua penyebut berbeda. Jika penyebutnya jumlah mol seluruh distilat, hasilnya fraksi mol benzena dalam distilat. Jika penyebutnya 50 mol benzena yang tersedia pada awal percobaan, hasilnya perolehan kembali benzena. Tabel berikut memakai *x*₀ = 0,50 dan α = 2,5 seperti pada Contoh 15.6. Di tabel ini, indeks B pada *x*B menyatakan benzena.
 
 | Bagian yang tertampung | 10 % | 20 % | 30 % | 50 % | 70 % | 80 % | 90 % |
 |---|---|---|---|---|---|---|---|
@@ -30,18 +54,28 @@ Persamaan Rayleigh membuat kompromi itu dapat dihitung. Untuk *x*₀ = 0,50 dan 
 
 ![Gambar 15.2 Fraksi benzena dalam distilat gabungan dan fraksi benzena awal yang diperoleh kembali memakai penyebut berbeda. Keduanya kebetulan sama saat separuh campuran awal tertampung karena campuran awal mengandung 50 % mol benzena.](fig/fraksi.png)
 
-Setiap kolom tabel menunjukkan satu pilihan kapan penampungan dihentikan. Makin lama menampung, makin banyak benzena terkumpul, tetapi kemurnian rata-ratanya makin rendah. Karena itu distilat sering ditampung dalam beberapa **fraksi** dalam penampung terpisah: **prafraksi** (*forerun*) yang membawa pengotor paling atsiri dan sisa air, **fraksi jantung** (*heart cut*) yang suhunya stabil, dan **ekor** yang dibuang atau didistilasi ulang. Termometer di kepala distilasi adalah penunjuk kapan mengganti penampung.
+Ikuti kedua kurva di Gambar 15.2 dari kiri ke kanan. Pada awal penampungan, tetesannya kaya benzena, tetapi baru sedikit benzena yang terkumpul. Setelah 80 % campuran tertampung, kita telah memperoleh kembali sekitar 94 % benzena awal. Namun, kadar benzena dalam botol tinggal sekitar 58 % mol. Kita dapat mempertahankan kemurnian bagian awal dengan mengganti botol sebelum bagian yang lebih encer masuk.
+
+Setiap bagian yang ditampung terpisah disebut **fraksi**. Bila sampel juga mengandung pengotor yang sangat mudah menguap, sebagian pengotor itu dapat terkumpul dalam **prafraksi** (*forerun*). Bagian yang memenuhi sasaran disebut **fraksi jantung** (*heart cut*). Fraksi terakhir atau **ekor** masih dapat mengandung zat yang berharga dan dapat dipertimbangkan untuk distilasi ulang. Suhu uap di kepala distilasi membantu kita memilih waktu pergantian penampung jika hubungan suhu dengan komposisi pada tekanan kerja sudah diketahui.
 
 ::: {.contoh}
 **Contoh 15.7 · Kapan berhenti menampung?**
 
 Dari campuran benzena–toluena *x*₀ = 0,50 (α = 2,5), seorang analis memerlukan distilat yang rata-rata mengandung paling sedikit 68 % mol benzena. (a) Berapa bagian campuran boleh ditampung, dan berapa persen benzena yang terkumpul? (b) Bila ia menampung 20 % pertama di penampung A, lalu 30 % berikutnya di penampung B, berapa komposisi isi B?
 
-**Perkiraan.** Dari tabel, *x*D turun di bawah 0,68 sedikit setelah 30 % tertampung. Isi B pasti lebih miskin dari A, karena uap yang keluar belakangan makin miskin.
+**Rencana.** Cari dahulu dua kolom tabel yang mengapit kemurnian sasaran. Untuk memperhalus batasnya, ubah sedikit demi sedikit fraksi yang tertampung. Pada bagian (b), hitung selisih mol benzena antara dua waktu penggantian botol.
 
-**Penyelesaian.** (a) Pada 30 % tertampung, *x*D = 0,683: analis boleh menampung sekitar **30 %** campuran, dan hanya **41 %** benzena yang terkumpul. (b) Mol benzena di A = 0,20 × 0,695 = 0,139; mol benzena di A dan B bersama (50 % tertampung) = 0,50 × 0,654 = 0,327. Isi B = (0,327 − 0,139)/0,30 = **0,627**.
+**Perkiraan.** Ketika 30 % tertampung, fraksi mol benzena masih 0,683. Ketika 50 % tertampung, nilainya tinggal 0,654. Karena 0,680 lebih dekat ke 0,683, batasnya mestinya sedikit di atas 30 %. Botol B mulai diisi belakangan, sehingga kadar benzena di B mestinya lebih rendah daripada di A.
 
-**Memahami hasil.** Syarat kemurnian 68 % memaksa analis membuang 59 % benzenanya di residu. Fraksi B (62,7 %) bahkan lebih buruk dari campuran yang ditampung sampai 50 %, karena ia tidak lagi "dibantu" oleh uap pertama yang kaya. Distilasi sederhana dengan α = 2,5 tidak dapat memberi kemurnian dan perolehan kembali yang tinggi sekaligus. Untuk itu diperlukan banyak tahap, yaitu kolom.
+**Penyelesaian.** (a) Berdasarkan tabel saja, pilihan yang memenuhi syarat ialah menampung 30 % campuran. Saat itu sekitar 41 % benzena awal sudah diperoleh. Untuk mencari **batas maksimum**, misalkan *f* adalah fraksi jumlah mol awal yang tertampung. Dari setiap satu mol campuran awal, botol berisi *f* mol distilat dan labu masih berisi 1 − *f* mol cairan. Tepat pada batas kemurnian, benzena dalam botol berjumlah 0,680*f* mol. Jadi, fraksi mol benzena yang tertinggal di labu harus memenuhi
+
+$$x=\frac{0{,}500-0{,}680f}{1-f}.$$
+
+Masukkan nilai ini dan *L*/*L*₀ = 1 − *f* ke persamaan (15.7). Kita mencari penyelesaian dalam rentang 0,30–0,50. Sebagai pemeriksaan, pada *f* = 0,324 kita mendapat *x* ≈ 0,414. Kedua ruas persamaan Rayleigh mendekati ln 0,676 ≈ −0,392. Jadi, kita boleh menampung sekitar **32,4 %** campuran. Dari 50 mol benzena semula, 32,4 × 0,680 ≈ 22,03 mol masuk botol, setara dengan perolehan kembali **44,1 %**.
+
+(b) Gunakan lagi dasar 100 mol campuran awal. Saat 20 mol pertama tertampung, botol A berisi 20 × 0,69473 ≈ 13,895 mol benzena. Setelah 50 mol tertampung, kedua botol bersama-sama memuat sekitar 32,702 mol benzena. Jadi, fraksi mol benzena di botol B ialah (32,702 − 13,895)/30 ≈ **0,627**.
+
+**Memahami hasil.** Menampung 30 % memberi sedikit kelonggaran terhadap syarat kemurnian. Menampung 32,4 % memberi perolehan kembali terbesar menurut model, tetapi hampir tidak menyisakan kelonggaran. Jika semua isi A dan B dicampur, kadar rata-ratanya kembali ke 65,4 % mol, di bawah sasaran. Memisahkan botol memungkinkan kita mempertahankan bagian yang sudah memenuhi syarat sambil mengolah bagian berikutnya secara terpisah.
 :::
 
 ::: {.otak}
@@ -59,58 +93,76 @@ Cek balik dengan mencampur kedua botol. Hasilnya (32,70 + 14,05)/80 ≈ 0,584. F
 ::: {.kuis}
 **Kuis cepat 15.4**
 
-(a) Pada Contoh 15.6, berapa persen benzena awal yang berada di distilat ketika separuh campuran tertampung? (b) Mengapa uap terakhir pada distilasi sederhana selalu lebih miskin komponen atsiri daripada uap pertama?
+(a) Pada Contoh 15.6, berapa persen benzena awal yang berada di distilat ketika separuh campuran tertampung? (b) Pada kondisi contoh ini, mengapa uap yang keluar belakangan lebih miskin benzena daripada uap pertama?
 :::
 
 ## 15.5 Distilasi fraksional dan pelat teoretis
 
-Diagram suhu–komposisi di subbab 15.2 menunjukkan cara menuju kemurnian: uapkan, embunkan, uapkan lagi, berulang-ulang. **Kolom fraksionasi** melakukannya secara otomatis. Uap naik melalui kolom yang berisi pelat-pelat atau isian (manik kaca, cincin, kawat spiral), sementara sebagian uap yang diembunkan di puncak dikembalikan sebagai cairan yang turun. Di setiap ketinggian kolom, uap yang naik bersentuhan dengan cairan yang turun: komponen kurang atsiri dalam uap mengembun, melepaskan panas yang menguapkan komponen atsiri dari cairan. Uap makin kaya komponen atsiri ke atas; cairan makin kaya komponen kurang atsiri ke bawah.
+Untuk mendapatkan distilat yang lebih kaya benzena, kita dapat mendidihkan kembali isi botol A dari Contoh 15.7. Uap pertamanya akan lebih kaya benzena lagi. Namun, setiap kali kita mengulangi cara itu, sebagian benzena tetap tinggal di labu sebelumnya. Dalam **kolom fraksionasi**, cairan yang tertinggal masih berkesempatan bertukar zat dengan uap yang datang dari bawah.
 
-**Pelat teoretis** adalah bagian kolom yang menghasilkan satu tahap kesetimbangan penuh: uap yang meninggalkannya setimbang dengan cairan yang meninggalkannya. Pelat nyata atau isian tidak pernah mencapai kesetimbangan sempurna, sehingga panjang kolom dinyatakan dengan **tinggi setara satu pelat teoretis**, HETP (*height equivalent to a theoretical plate*):
+Ikuti setetes cairan yang terbentuk di pendingin puncak. Sebagian kondensat diambil sebagai distilat. Sisanya dikembalikan ke kolom dan disebut **refluks**. Ketika turun melalui pelat atau membasahi bahan isian seperti cincin kaca dan spiral logam, refluks bersentuhan dengan uap yang sedang naik. Molekul kedua komponen dapat berpindah ke kedua arah. Pada kondisi pemisahan benzena–toluena, hasil bersihnya ialah sebagian toluena berpindah dari uap ke cairan dan sebagian benzena berpindah dari cairan ke uap. Kalor pengembunan membantu menyediakan energi bagi penguapan. Akibatnya, uap makin kaya benzena ke arah puncak dan cairan makin kaya toluena ke arah dasar.
 
-$$\text{HETP} = \frac{\text{panjang kolom}}{\text{jumlah pelat teoretis}}$$
+**Apa yang dihitung sebagai satu pelat?** Bayangkan kita dapat mengambil sampel cairan dan uap yang meninggalkan satu bagian kolom. Bila komposisi keduanya sesuai dengan pasangan yang setimbang pada tekanan dan suhu bagian itu, kontak tadi setara dengan satu **pelat teoretis**. Pada kolom isian, kita tidak melihat pelat secara fisik. Kita mengukur panjang isian aktif dan menentukan berapa tahap setimbang yang akan memberi pemisahan yang sama. Panjang isian yang mewakili satu tahap disebut **tinggi setara satu pelat teoretis** atau HETP (*height equivalent to a theoretical plate*).
 
-Kolom Vigreux laboratorium (tabung kaca bertonjolan) sepanjang 30 cm biasanya hanya setara beberapa pelat; kolom berisi cincin kaca atau spiral logam dapat mencapai HETP 1–3 cm; kolom pita berputar (*spinning band*) mencapai HETP di bawah 1 cm. Istilah pelat dan HETP akan muncul lagi di kromatografi (Bab 18) dengan makna yang sama: ukuran berapa banyak tahap kesetimbangan yang dikemas dalam satu kolom.
+$$\text{HETP} = \frac{\text{panjang isian aktif}}{\text{jumlah pelat teoretis}}$$
+
+Jika panjang dinyatakan dalam cm, HETP juga dinyatakan dalam cm. Untuk panjang yang sama, makin kecil HETP, makin banyak tahap yang tersedia. Kolom Vigreux memiliki tonjolan kaca di dinding dalamnya, sedangkan kolom isian menyediakan permukaan kontak melalui butiran, cincin atau spiral. Pada kolom pita berputar (*spinning band*), pita yang bergerak membantu memperbarui kontak uap dan cairan. Dalam kondisi yang sesuai, HETP isian yang efisien dapat berorde beberapa sentimeter dan pada kolom pita berputar dapat kurang dari 1 cm. Nilai untuk perhitungan sebaiknya berasal dari uji kolom pada kondisi yang mewakili pemakaian. Dalam kromatografi (Bab 18) kita juga memakai tinggi pelat untuk membandingkan efisiensi kolom, dengan cara penentuan yang berbeda.
 
 ::: {.contoh}
 **Contoh 15.8 · Berapa panjang kolom yang diperlukan?**
 
 Uji kolom dengan campuran baku menunjukkan bahwa kolom isian 60 cm setara 6 pelat teoretis. (a) Hitung HETP. (b) Bila suatu pemisahan memerlukan 20 pelat teoretis, berapa panjang kolom isian yang sama?
 
-**Perkiraan.** 60 cm untuk 6 pelat berarti 10 cm per pelat; 20 pelat memerlukan sekitar 2 m.
+**Rencana.** Gunakan hasil uji untuk mencari panjang isian yang setara dengan satu tahap. Kemudian kalikan panjang ini dengan jumlah tahap yang harus disediakan oleh isian. Kita anggap susunan isian dan kondisi aliran tetap sebanding.
 
-**Penyelesaian.** (a) HETP = 60/6 = **10 cm**. (b) Panjang = 20 × 10 = **200 cm**.
+**Perkiraan.** Jika kolom sepanjang 60 cm menghasilkan enam pelat teoretis, setiap pelat mewakili panjang kolom sekitar 10 cm. Dengan efisiensi yang sama, dua puluh pelat memerlukan kolom sepanjang kira-kira 200 cm atau 2 m.
 
-**Memahami hasil.** Kolom 2 m tidak praktis di meja laboratorium, jadi analis memilih isian dengan HETP lebih kecil (misalnya spiral logam dengan HETP 1,5 cm: hanya 30 cm untuk 20 pelat). Perhatikan bahwa HETP bukan sifat tetap kolom: ia memburuk bila laju pendidihan terlalu tinggi (uap dan cairan tidak sempat setimbang) dan bila kolom tidak diselubungi sehingga kehilangan panas tidak merata.
+**Penyelesaian.** (a) HETP = 60 cm/6 = **10 cm**. (b) Untuk 20 tahap pada isian, kita memerlukan 20 × 10 cm = **200 cm** atau **2,0 m**.
+
+**Memahami hasil.** Jika ruang di meja terbatas, kita dapat mempertimbangkan isian lain. Misalnya, isian dengan HETP 1,5 cm hanya memerlukan panjang 30 cm untuk 20 tahap yang sama. Sebelum memilihnya, periksa apakah HETP itu dicapai pada laju aliran yang sesuai untuk sampel kita. Uap yang bergerak terlalu cepat atau pembasahan yang tidak merata dapat memperbesar HETP.
 :::
 
-Bagaimana pelat-pelat itu bekerja ketika sebagian distilat diambil? Lihat bagian atas kolom, dari pelat ke-*n* sampai pendingin. Uap sebanyak *V* mol naik dari pelat di bawahnya, cairan *L* mol turun, dan *D* mol diambil sebagai distilat: *V* = *L* + *D*. Neraca komponen atsiri memberi *V y*ₙ₊₁ = *L x*ₙ + *D x*D. Dengan *R* = *L*/*D*:
+**Mengikuti aliran di bagian atas kolom.** HETP membantu kita mengubah jumlah tahap menjadi panjang kolom. Untuk menentukan jumlah tahap tersebut, kita perlu menghubungkan komposisi pada satu pelat dengan pelat berikutnya. Nomori pelat dari puncak ke bawah. Bayangkan sebuah batas yang mengelilingi pendingin total dan semua pelat sampai pelat ke-*n*, di atas tempat masuknya umpan.
+
+Uap dari pelat *n* + 1 masuk melintasi batas itu. Ada dua aliran yang keluar, yaitu cairan yang turun dari pelat *n* dan distilat yang diambil di puncak. Di bagian ini *V*, *L*, dan *D* menyatakan **laju alir molar** uap, cairan dan distilat, misalnya dalam mol/menit. Pada keadaan tunak tidak ada penumpukan bahan, sehingga *V* = *L* + *D*. Jika kita hanya menghitung komponen yang lebih atsiri, setiap laju alir dikalikan dengan fraksi molnya.
+
+$$Vy_{n+1}=Lx_n+Dx_\text{D}.$$
+
+Kita nyatakan banyaknya cairan yang dikembalikan untuk setiap mol distilat sebagai **perbandingan refluks** *R* = *L*/*D*. Di sini *R* tidak bersatuan dan berbeda dari tetapan gas pada persamaan (15.1). Membagi neraca komponen dengan *V* = (*R* + 1)*D* menghasilkan hubungan berikut.
 
 $$y_{n+1} = \frac{R}{R + 1}\,x_n + \frac{x_\text{D}}{R + 1} \qquad \text{(15.8)}$$
 
-Persamaan ini disebut **garis operasi** bagian atas kolom. Ia menghubungkan cairan yang turun dari satu pelat dengan uap yang naik dari pelat di bawahnya, sedangkan persamaan (15.6) menghubungkan cairan dan uap yang **meninggalkan pelat yang sama**. Perhitungan pelat demi pelat berganti-ganti antara keduanya: dari *x*D, cari cairan yang setimbang dengan uap puncak (kurva kesetimbangan), lalu cari uap dari pelat di bawahnya (garis operasi), dan seterusnya. Di grafik *y*–*x*, langkah-langkah ini berbentuk anak tangga di antara kurva kesetimbangan dan garis operasi, dan cara grafis ini dikenal sebagai **metode McCabe–Thiele** (1925). Pada refluks total, *R* → ∞ dan garis operasi menjadi *y* = *x*: anak tangga paling besar, jumlah tahap paling sedikit.
+Jika laju alir molar cairan dan uap masing-masing praktis tetap di sepanjang bagian atas kolom, kita dapat memakai satu **garis operasi** untuk seluruh bagian itu. Perhatikan indeks dalam persamaan (15.8). Cairan *xₙ* dan uap $y_{n+1}$ melintas di antara **dua pelat yang bersebelahan**. Sebaliknya, persamaan kesetimbangan (15.6) menghubungkan cairan *xₙ* dan uap *yₙ* yang **meninggalkan pelat yang sama**.
+
+Perbedaan ini memberi urutan perhitungan. Dari uap puncak, kita gunakan kesetimbangan untuk mencari cairan di pelat pertama. Setelah komposisi cairan itu diketahui, neraca aliran memberi komposisi uap dari pelat kedua. Kita kembali memakai kesetimbangan untuk mencari cairan di pelat kedua, dan seterusnya. Pada grafik *y* terhadap *x*, langkah ini membentuk tangga di antara kurva kesetimbangan dan garis operasi. Inilah dasar **metode McCabe–Thiele** (1925). Jika kita melewati pelat umpan, neraca berubah dan bagian bawah kolom memerlukan garis operasi tersendiri.
+
+Ketika semua kondensat dikembalikan, *D* mendekati nol untuk laju kondensasi yang tetap. Dalam batas **refluks total** ini, *R* menuju tak hingga, koefisien *xₙ* mendekati satu dan suku terakhir mendekati nol. Garis operasi menjadi $y_{n+1}=x_n$. Kondisi inilah yang digambarkan oleh pengayaan berturut-turut pada Gambar 15.1.
 
 ::: {.contoh}
 **Contoh 15.9 · Menghitung pelat dari puncak ke bawah**
 
 Distilat benzena–toluena *x*D = 0,95 diambil dengan perbandingan refluks *R* = 3 (α = 2,5). Hitung komposisi cairan di setiap pelat, mulai dari pelat puncak, sampai fraksi benzena di cairan turun di bawah 0,50. Bandingkan dengan refluks total dan dengan *R* = 1,5.
 
-**Perkiraan.** Refluks total memerlukan ln 19/ln 2,5 ≈ 3,2 tahap untuk turun dari 0,95 ke 0,50. Dengan *R* = 3, setiap tahap memperkaya lebih sedikit, jadi perlu satu tahap lebih.
+**Rencana.** Mulai dari komposisi uap yang masuk ke pendingin total. Balik persamaan (15.6) untuk mencari *x* dari *y*. Setelah itu, gunakan persamaan (15.8) untuk berpindah satu pelat ke bawah. Anggap semua pelat yang kita periksa masih berada di bagian pengayaan.
 
-**Penyelesaian.** Pendingin mengembunkan semua uap puncak, jadi uap puncak *y*₁ = *x*D = 0,95. Cairan pelat 1: *x*₁ = *y*/(α − (α − 1)*y*) = 0,95/(2,5 − 1,5 × 0,95) = 0,884. Uap dari pelat 2: *y*₂ = 0,75 × 0,884 + 0,2375 = 0,900, sehingga *x*₂ = 0,783. Meneruskan cara yang sama:
+**Perkiraan.** Pada refluks total, nisbah benzena terhadap toluena harus turun dari 19 ke bawah 1 jika kita menelusuri kolom dari atas. Karena 2,5³ = 15,625 dan 2,5⁴ ≈ 39, kita akan melewati sasaran pada pelat keempat. Bila sebagian distilat diambil, kita menduga perlu lebih banyak pelat.
+
+**Penyelesaian.** Karena seluruh uap yang meninggalkan pelat teratas mengembun di pendingin, komposisinya sama dengan komposisi distilat, yakni *y*₁ = *x*D = 0,95. Dari komposisi uap ini kita dapat menghitung komposisi cairan yang meninggalkan pelat yang sama, yaitu *x*₁ = *y*/(α − (α − 1)*y*) = 0,95/(2,5 − 1,5 × 0,95) = 0,884. Cairan itu turun dan berpapasan dengan uap dari pelat 2. Untuk mencari komposisi uap tersebut, kita masukkan *x*₁ ke garis operasi. Hasilnya *y*₂ = 0,75 × 0,88372 + 0,2375 ≈ 0,90029, sehingga *x*₂ = 0,783. Untuk *R* = 1,5, persamaan yang sama memberi *y*₂ = 0,60 × 0,88372 + 0,38 ≈ 0,91023. Pada refluks total kita langsung memakai *y*₂ = *x*₁. Tabel berikut mempertahankan angka penjaga selama perhitungan dan membulatkan hasil tiap pelat saat ditampilkan.
 
 | Pelat | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---|---|---|---|---|---|
-| *x* (refluks total) | 0,884 | 0,753 | 0,549 | 0,328 | | |
+| *x* (refluks total) | 0,884 | 0,752 | 0,549 | 0,327 | | |
 | *x* (*R* = 3) | 0,884 | 0,783 | 0,653 | 0,516 | 0,400 | |
 | *x* (*R* = 1,5) | 0,884 | 0,802 | 0,713 | 0,627 | 0,554 | 0,498 |
 
 Untuk mencapai cairan di bawah 0,50 diperlukan **4** tahap pada refluks total, **5** pada *R* = 3, dan **6** pada *R* = 1,5.
 
-**Memahami hasil.** Mengurangi refluks mempercepat pengambilan distilat, tetapi setiap pelat memperkaya lebih sedikit, sehingga kolom yang sama memberi distilat yang kurang murni. Perhitungan pelat demi pelat ini adalah inti perancangan kolom; komputer modern melakukannya dengan data *x*–*y* terukur, tetapi logikanya tetap dua persamaan yang dipakai berganti-ganti.
+**Memahami hasil.** Dengan *R* = 3, dari setiap empat mol kondensat kita mengambil satu mol dan mengembalikan tiga mol. Jika laju kondensasi tetap dan *R* diturunkan menjadi 1,5, bagian yang kita ambil naik dari 25 % ke 40 %. Tabel memperlihatkan akibatnya. Komposisi cairan pelat pertama tetap sama karena kita menetapkan kemurnian puncak yang sama. Perbedaan baru tampak di pelat kedua, setelah kita memperhitungkan berapa banyak kondensat yang kembali. Jumlah tahap di sini berlaku sampai batas komposisi yang ditanyakan, belum mencakup seluruh kolom.
 :::
 
-Dua hal praktis menentukan apakah kolom laboratorium benar-benar memberi pelat sebanyak yang diharapkan. Pertama, **cairan tertahan** (*holdup*): isian kolom menahan sejumlah cairan yang membasahi permukaannya. Pada kolom isian, cairan tertahan bisa beberapa mililiter, sehingga untuk sampel 10 mL sebagian besar campuran justru berada di kolom, bukan di labu. Mikrodistilasi analitik karena itu memakai kolom pendek berisian halus atau kolom pita berputar yang cairan tertahannya kecil. Kedua, **laju pendidihan**: terlalu lambat, kolom tidak terbasahi merata; terlalu cepat, uap mendorong cairan ke atas dan kolom **banjir** (*flooding*), sehingga kontak uap–cairan rusak. Analis menyesuaikan pemanasan sampai cincin kondensat naik perlahan dan tetesan di kepala distilasi teratur.
+**Bila sampelnya hanya beberapa mililiter.** Untuk mempertahankan kontak dengan uap, permukaan isian harus terbasahi. Cairan yang membasahi isian dan mengisi ruang di dalam kolom disebut **cairan tertahan** (*holdup*). Jika 3 mL tertahan dari sampel 10 mL, hampir sepertiga sampel belum berada di labu ataupun penampung. Pada mikrodistilasi, kita perlu memperhitungkan bagian ini dalam neraca dan dapat memilih kolom pendek atau pita berputar dengan volume tertahan kecil.
+
+Laju pendidihan memengaruhi jumlah cairan yang tertahan. Bila laju terlalu rendah, sebagian isian dapat tetap kering. Bila laju terlalu tinggi, aliran uap menghambat turunnya cairan. Cairan menumpuk dan kolom mengalami **banjir** (*flooding*). Dalam kedua keadaan itu, kontak uap dengan cairan tidak lagi merata. Suhu sepanjang kolom, keteraturan tetesan kondensat dan hasil uji pemisahan membantu kita menilai apakah kondisi kerja masih sesuai dengan kondisi saat HETP ditentukan.
 
 ::: {.kuis}
 **Kuis cepat 15.5**
@@ -120,116 +172,147 @@ Dua hal praktis menentukan apakah kolom laboratorium benar-benar memberi pelat s
 
 ## 15.6 Jumlah pelat minimum dan perbandingan refluks
 
-Berapa pelat yang diperlukan untuk suatu pemisahan? Bayangkan kolom yang bekerja dengan **refluks total**: semua uap yang diembunkan di puncak dikembalikan, dan tidak ada distilat yang diambil. Dalam keadaan ini, cairan yang turun dari suatu pelat sama komposisinya dengan uap yang naik ke pelat itu, sehingga setiap pelat mengalikan perbandingan A/B tepat dengan α. Dari dasar kolom (komposisi *x*W) ke puncak (komposisi *x*D) melalui *N*min tahap:
+Pada Contoh 15.9 kita bisa menghitung tahap satu demi satu. Jika kita baru hendak menilai apakah kolom yang ada cukup panjang, ada cara yang lebih singkat. Kita mulai dari keadaan yang paling menguntungkan bagi pengayaan, yaitu refluks total.
+
+Misalkan *x*W adalah fraksi mol komponen yang lebih atsiri di cairan dasar dan *x*D adalah fraksi molnya dalam kondensat di puncak. Meskipun tidak ada produk yang diambil pada refluks total, komposisi di kedua ujung kolom tetap dapat dibandingkan. Di dasar, nisbah mol A/B ialah *x*W/(1 − *x*W). Setiap tahap setimbang ke arah puncak mengalikan nisbah itu dengan α. Untuk memperoleh nisbah sasaran *x*D/(1 − *x*D), kita perlu mengetahui berapa kali perkalian tersebut harus dilakukan.
+
+Dengan menganggap α tetap, kita bagi nisbah di puncak dengan nisbah di dasar, lalu mengambil logaritma hasil baginya. Jumlah tahap minimum, *N*min, dinyatakan oleh **persamaan Fenske**.
 
 $$N_\text{min} = \frac{\ln\left[\dfrac{x_\text{D}}{1 - x_\text{D}}\cdot\dfrac{1 - x_\text{W}}{x_\text{W}}\right]}{\ln\alpha} \qquad \text{(15.9)}$$
 
-Ini **persamaan Fenske**. Hasilnya memasukkan labu pendidih sebagai satu tahap, karena labu juga tempat cairan dan uap mencapai kesetimbangan.
+Dalam hitungan kita, labu pendidih atau pendidih ulang parsial menyumbang satu tahap jika uapnya setimbang dengan cairan yang tertinggal. Pendingin total hanya mengembunkan seluruh uap menjadi cairan dengan komposisi keseluruhan yang sama, sehingga tidak menambah tahap pemisahan. Untuk menentukan jumlah tahap utuh yang memenuhi sasaran, bulatkan hasil ke atas. Untuk perhitungan lanjutan dengan korelasi empiris, pertahankan nilai sebelum pembulatan.
 
-Refluks total memberi jumlah pelat paling sedikit, tetapi tidak menghasilkan distilat sama sekali. Dalam praktik, sebagian distilat diambil. **Perbandingan refluks** *R* adalah mol yang dikembalikan dibagi mol yang diambil sebagai distilat. Makin kecil *R*, makin cepat distilat diperoleh, tetapi pengayaan per pelat makin kecil, sehingga diperlukan lebih banyak pelat. Ada batas bawah, **perbandingan refluks minimum** *R*min: di bawahnya, pemisahan yang diinginkan tidak dapat dicapai berapa pun banyaknya pelat. Untuk campuran biner dengan α tetap dan umpan berupa cairan jenuh berkomposisi *x*F, persamaan Underwood memberi
+**Batas lain ketika distilat diambil.** Jika laju uap tetap, kita dapat mengambil lebih banyak distilat dengan mengurangi refluks. Pada grafik *y* terhadap *x*, garis operasi bagian atas lalu mendekati kurva kesetimbangan. Di daerah tempat kedua garis hampir bertemu, setiap langkah hanya sedikit mengubah komposisi. Bila keduanya tepat bertemu di jalur pemisahan, langkah berikutnya akan mengembalikan kita ke titik yang sama. Kita mencapai **perbandingan refluks minimum**, *R*min. Untuk pemisahan yang dibatasi oleh titik ini, jumlah tahap yang dibutuhkan mendekati tak hingga saat *R* turun mendekati *R*min dari atas.
+
+Untuk melihat asal batas itu, pilih campuran biner dengan α tetap dan umpan berupa **cairan jenuh**, yaitu cairan pada titik gelembungnya. Misalkan fraksi mol A dalam umpan *x*F. Untuk kurva kesetimbangan biasa dengan α > 1 dan sasaran distilat lebih kaya daripada uap setimbang umpan, titik pertemuan pembatas berada pada *x*F. Sebut fraksi mol uap setimbang di titik itu *y*F. Masukkan pasangan ini ke garis operasi (15.8) dan susun ulang. Kita memperoleh $R_\text{min}=(x_\text{D}-y_\text{F})/(y_\text{F}-x_\text{F})$. Dengan mengganti *y*F melalui (15.6), kita sampai pada bentuk khusus persamaan Underwood berikut.
 
 $$R_\text{min} = \frac{1}{\alpha - 1}\left[\frac{x_\text{D}}{x_\text{F}} - \frac{\alpha(1 - x_\text{D})}{1 - x_\text{F}}\right] \qquad \text{(15.10)}$$
 
-Para insinyur biasanya bekerja pada *R* = 1,2–1,5 kali *R*min: cukup dekat untuk menghemat energi, cukup jauh untuk menghemat pelat. Di laboratorium, kepala distilasi dengan katup pemisah memungkinkan analis mengatur *R*, misalnya mengembalikan 10 tetes untuk setiap 1 tetes yang diambil (*R* = 10).
+Sebagai langkah awal membandingkan rancangan, kita dapat mencoba *R* sebesar 1,2–1,5 kali *R*min. Pilihan akhirnya bergantung pada biaya pemanasan, pendinginan, dan jumlah pelat yang tersedia. Di laboratorium, kepala distilasi dapat membagi kondensat antara jalur balik dan penampung. Jika ukuran tetes sama, mengembalikan sepuluh tetes untuk setiap satu tetes yang diambil memberi *R* sekitar 10.
 
 ::: {.contoh}
 **Contoh 15.10 · Merancang pemisahan benzena–toluena**
 
-Campuran *x*F = 0,50 akan dipisahkan menjadi distilat *x*D = 0,95 dan residu *x*W = 0,05, dengan α = 2,5. Hitung (a) jumlah pelat minimum, (b) perbandingan refluks minimum, dan (c) jumlah pelat minimum bila kemurnian dinaikkan menjadi 0,99/0,01.
+Umpan cair jenuh dengan *x*F = 0,50 akan dipisahkan menjadi distilat *x*D = 0,95 dan residu *x*W = 0,05, dengan α = 2,5. Hitung (a) jumlah pelat minimum, (b) perbandingan refluks minimum, dan (c) jumlah pelat minimum bila kemurnian dinaikkan menjadi 0,99/0,01.
+
+**Rencana.** Gunakan komposisi di kedua ujung kolom untuk menghitung *N*min. Untuk *R*min, kita perlu mengetahui pula komposisi dan keadaan termal umpan. Sesudah itu kita dapat mengubah sasaran kemurnian tanpa mengubah α.
 
 **Perkiraan.** Perbandingan A/B harus naik dari 0,05/0,95 ≈ 1/19 ke 19, yaitu faktor 361. Dengan 2,5 per tahap: 2,5⁶ ≈ 244, 2,5⁷ ≈ 610. Jadi sekitar 6–7 tahap.
 
-**Penyelesaian.** (a) *N*min = ln (19 × 19)/ln 2,5 = 5,889/0,916 = **6,4 tahap**, termasuk labu pendidih, jadi sekitar 5,4 pelat teoretis di kolom. (b) *R*min = (1/1,5)[0,95/0,50 − 2,5 × 0,05/0,50] = (1/1,5)(1,90 − 0,25) = **1,10**; dalam praktik *R* ≈ 1,3 × 1,10 ≈ 1,4. (c) *N*min = ln (99 × 99)/ln 2,5 = **10,0 tahap**.
+**Penyelesaian.** (a) Nisbah benzena terhadap toluena di dasar ialah 0,05/0,95 = 1/19. Di puncak nisbahnya 0,95/0,05 = 19. Jadi, pengayaan yang diperlukan sebesar 19² = 361. Dari persamaan Fenske kita memperoleh *N*min = ln 361/ln 2,5 ≈ **6,43 tahap**. Jika tahap harus utuh, diperlukan tujuh tahap, terdiri atas satu pendidih setimbang dan enam pelat teoretis dalam kolom.
 
-**Memahami hasil.** Menaikkan kemurnian dari 95 % ke 99 % di kedua ujung "hanya" menambah 3,6 tahap, karena kemurnian bekerja melalui logaritma. Yang jauh lebih menentukan adalah α: dengan α = 1,2, pemisahan 99/1 yang sama memerlukan 50 tahap, dan dengan α = 1,05 hampir 190 tahap. Inilah sebabnya isomer dengan titik didih berselisih 1–2 °C jarang dipisahkan dengan distilasi di laboratorium analitik; kromatografi memberi ribuan pelat dengan biaya yang jauh lebih kecil.
+(b) Dari persamaan (15.10), *R*min = [0,95/0,50 − 2,5 × 0,05/0,50]/1,5 = (1,90 − 0,25)/1,5 = **1,10**. Sebagai pemeriksaan, uap setimbang umpan mengandung 0,71429 bagian mol benzena. Nisbah (0,95 − 0,71429)/(0,71429 − 0,50) memberi nilai yang sama. Jika dipilih 1,3 kali batas itu, *R* kerja = 1,43.
+
+(c) Untuk sasaran baru, nisbah di dasar 1/99 dan di puncak 99. Jadi, *N*min = ln(99²)/ln 2,5 ≈ **10,03 tahap**. Sepuluh tahap hanya memberi pengayaan 2,5¹⁰ ≈ 9537, masih di bawah 9801. Diperlukan **11 tahap utuh**.
+
+**Memahami hasil.** Perubahan sasaran dari 95 % menjadi 99 % pada kedua ujung menambah sekitar 3,60 tahap teoretis pada refluks total. Sekarang pertahankan sasaran 99/1 dan kecilkan α. Pada α = 1,2 diperlukan 50,41 tahap teoretis dan pada α = 1,05 diperlukan sekitar 188,36 tahap. Hitungan ini menjelaskan mengapa untuk dua isomer dengan keatsirian sangat mirip kita dapat mempertimbangkan sifat lain, seperti perbedaan afinitas terhadap fase diam dalam kromatografi.
 :::
 
 ::: {.dalam}
 **Lebih dalam: dari mana persamaan Fenske berasal?**
 
-Ambil pelat ke-*n* dari bawah. Pada kesetimbangan, perbandingan di uap yang meninggalkan pelat itu adalah (*y*/(1 − *y*))ₙ = α(*x*/(1 − *x*))ₙ. Pada refluks total, uap yang naik dari pelat *n* diembunkan sepenuhnya dan turun sebagai cairan pelat *n* + 1 (tidak ada yang diambil), sehingga (*x*/(1 − *x*))ₙ₊₁ = (*y*/(1 − *y*))ₙ = α(*x*/(1 − *x*))ₙ.
+Kita pertahankan penomoran dari atas seperti pada Contoh 15.9. Pada pelat *n*, nisbah A/B dalam uap yang meninggalkan pelat sama dengan α kali nisbah dalam cairan yang meninggalkan pelat itu. Pada refluks total, neraca untuk bagian kolom di atas pelat tersebut memberi $x_{n-1}=y_n$. Jadi, jika kita bergerak satu tahap ke atas,
 
-Jadi setiap pelat mengalikan perbandingan dengan α, dan setelah *N* tahap: *x*D/(1 − *x*D) = α^*N* · *x*W/(1 − *x*W). Ambil logaritma, dan persamaan (15.9) muncul. Ini struktur yang sama dengan ekstraksi berulang di subbab 14.9: faktor pemisahan satu tahap, dipangkatkan jumlah tahap. Bedanya, kolom distilasi melakukan semua tahap itu sekaligus dan terus-menerus, tanpa corong pisah yang harus dikocok satu per satu.
+$$\frac{x_{n-1}}{1-x_{n-1}}=\frac{y_n}{1-y_n}=\alpha\frac{x_n}{1-x_n}.$$
 
-Dua asumsi tersembunyi patut diingat: α dianggap tetap sepanjang kolom (padahal berubah sedikit dengan suhu; pakai rata-rata geometris α puncak dan α dasar), dan aliran mol uap dan cairan dianggap tetap di setiap pelat (berlaku bila kedua komponen memiliki Δ*H*uap per mol yang hampir sama, seperti benzena dan toluena).
+Kesamaan komposisi dua aliran yang berpapasan berasal dari neraca komponen. Di dalam kolom, hanya sebagian uap yang perlu mengembun selama kontak dengan cairan. Pengembunan seluruh uap berlangsung di pendingin total di puncak.
+
+Setelah *N* tahap dari dasar ke puncak, diperoleh $x_\mathrm{D}/(1-x_\mathrm{D})=\alpha^N x_\mathrm{W}/(1-x_\mathrm{W})$. Ambil logaritma untuk memperoleh persamaan (15.9). Pola ini serupa dengan pengayaan bertingkat dalam Contoh 14.17. Jika α berbeda antartahap, gantikan αⁿ dengan hasil kali seluruh nilai α. Rata-rata geometris semua nilai itu memberi faktor efektif per tahap. Memakai rata-rata geometris nilai puncak dan dasar saja merupakan pendekatan.
+
+Untuk garis operasi lurus pada refluks terbatas, kita menganggap aliran molar dalam masing-masing bagian kolom praktis tetap. Asumsi ini lebih masuk akal bila entalpi penguapan molar kedua komponen mirip dan kehilangan panas kecil. Pada refluks total, kesamaan komposisi aliran yang berpapasan sudah mengikuti neraca pada keadaan tunak tanpa aliran produk atau umpan.
 :::
 
-Di antara dua batas itu, refluks total (*N*min) dan *R*min (pelat tak hingga), terletak semua kolom nyata. Hubungan keduanya dirangkum oleh korelasi empiris **Gilliland** (1940), yang dibentuk dari ratusan hasil perhitungan pelat demi pelat. Salah satu bentuk persamaannya:
+**Menaksir jumlah tahap pada refluks kerja.** Sekarang kita mengetahui dua batas. Pada refluks total jumlah tahap paling sedikit, tetapi tidak ada distilat yang diambil. Di dekat refluks minimum, jumlah tahap menjadi sangat besar. Untuk menaksir kebutuhan di antara keduanya, kita dapat memakai korelasi empiris **Gilliland** (1940). Tulis $X=(R-R_\text{min})/(R+1)$ untuk menyatakan seberapa jauh refluks kerja dari batas minimumnya dan $Y=(N-N_\text{min})/(N+1)$ untuk menyatakan tambahan tahap relatif. Keduanya tidak bersatuan. Salah satu pendekatan aljabar untuk korelasi ini diberikan oleh Eduljee.
 
 $$\frac{N - N_\text{min}}{N + 1} = 0{,}75\left[1 - \left(\frac{R - R_\text{min}}{R + 1}\right)^{0{,}5668}\right] \qquad \text{(15.11)}$$
 
-Korelasi ini hanya perkiraan (±10–20 %), tetapi cukup untuk melihat bentuk kompromi antara energi (refluks) dan peralatan (pelat).
+Sesudah menghitung *X* dan *Y*, kita peroleh $N=(N_\text{min}+Y)/(1-Y)$. Periksa dahulu batas penggunaannya. Jika *R* sangat besar, *X* mendekati satu dan *Y* mendekati nol. Hasilnya sesuai dengan Fenske. Namun, jika kita memasukkan *R* = *R*min, persamaan pendekatan ini memberi *Y* = 0,75, padahal secara fisik *Y* harus mendekati satu ketika jumlah tahap menuju tak hingga. Karena itu gunakan persamaan (15.11) untuk membandingkan pilihan refluks kerja dan hindari ekstrapolasi tepat ke batas minimum.
 
 ::: {.contoh}
 **Contoh 15.11 · Membayar dengan refluks atau dengan pelat**
 
 Untuk pemisahan Contoh 15.10 (*N*min = 6,4, *R*min = 1,10), perkirakan jumlah tahap yang diperlukan pada *R*/*R*min = 1,1; 1,3; 1,5; 2; dan 3.
 
-**Perkiraan.** Dekat *R*min, jumlah tahap melonjak; jauh di atas *R*min, jumlah tahap mendekati *N*min = 6,4.
+**Rencana.** Pertahankan *N*min = 6,42687 dari hitungan sebelum pembulatan. Ubah setiap kelipatan menjadi *R* aktual, kemudian hitung *X*, *Y*, dan akhirnya *N*.
 
-**Penyelesaian.** Untuk *R*/*R*min = 1,3: *R* = 1,43; *X* = (1,43 − 1,10)/2,43 = 0,136; *X*⁰·⁵⁶⁶⁸ = 0,323; *Y* = 0,75 × 0,677 = 0,508; *N* = (*N*min + *Y*)/(1 − *Y*) = (6,43 + 0,508)/0,492 = **14,1 tahap**. Dengan cara yang sama:
+**Perkiraan.** Pada kelipatan 1,1, garis operasi masih dekat dengan kurva kesetimbangan di sekitar umpan. Karena itu, kita memperkirakan kebutuhan tahap terbesar pada pilihan pertama. Ketika refluks diperbesar, pengurangan tahap akan makin kecil.
+
+**Penyelesaian.** Untuk *R*/*R*min = 1,3: *R* = 1,43; *X* = (1,43 − 1,10)/2,43 = 0,136; $X^{0{,}5668}$ = 0,323; *Y* = 0,75 × 0,677 = 0,508; *N* = (*N*min + *Y*)/(1 − *Y*) = (6,43 + 0,508)/0,492 = **14,1 tahap**. Perhitungan yang sama untuk empat pilihan lain memberi hasil berikut.
 
 | *R*/*R*min | 1,1 | 1,3 | 1,5 | 2 | 3 |
 |---|---|---|---|---|---|
 | *R* | 1,21 | 1,43 | 1,65 | 2,20 | 3,30 |
 | *N* (tahap, termasuk labu) | 18,2 | 14,1 | 12,3 | 10,3 | 8,7 |
 
-**Memahami hasil.** Dari *R*/*R*min = 1,1 ke 1,3, kenaikan refluks 18 % menghemat 4 tahap; dari 2 ke 3, kenaikan refluks 50 % hanya menghemat 1,5 tahap. Itulah sebabnya rentang 1,2–1,5 *R*min menjadi kebiasaan industri. Di laboratorium, energi murah tetapi waktu dan panjang kolom terbatas, sehingga analis biasanya memilih refluks tinggi (*R* = 5–20) pada kolom pendek.
+**Memahami hasil.** Dari kelipatan 1,1 ke 1,3, kenaikan refluks sekitar 18 % menghemat sekitar empat tahap. Dari kelipatan 2 ke 3, kenaikan 50 % hanya menghemat sekitar satu setengah tahap. Jika laju produksi distilat dipertahankan, lebih banyak kondensat harus diuapkan dan diembunkan kembali pada refluks tinggi. Untuk memilih titik kerja, bandingkan penghematan panjang kolom dengan tambahan kebutuhan energi ini. Untuk kolom yang sudah tersedia, periksa pula apakah laju uap yang diperlukan masih dapat ditangani tanpa banjir.
 :::
 
 ::: {.kuis}
 **Kuis cepat 15.6**
 
-(a) Berapa *N*min untuk *x*D = 0,999 dan *x*W = 0,001 dengan α = 2,5? (b) Mengapa *R* = *R*min tidak pernah dipakai dalam praktik?
+(a) Berapa *N*min untuk *x*D = 0,999 dan *x*W = 0,001 dengan α = 2,5? (b) Mengapa hasil persamaan (15.11) tepat pada *R*min tidak dapat dipakai untuk memilih jumlah pelat?
 :::
 
 ## 15.7 Azeotrop dan cara melampauinya
 
-Pada larutan tidak ideal, kurva *y* terhadap *x* dapat memotong garis *y* = *x*. Di titik potong itu, uap tepat sama komposisinya dengan cairan: α = 1. Campuran ini disebut **azeotrop** (Yunani: "mendidih tanpa berubah"). Distilasi tidak dapat melewati azeotrop, berapa pun banyaknya pelat, karena di titik itu tidak ada lagi pengayaan yang dapat dikalikan.
+Di subbab sebelumnya kita menganggap setiap tahap masih mampu memperbesar nisbah A terhadap B. Anggapan ini perlu diperiksa ketika kita menyuling campuran etanol dan air. Dari larutan encer, kita memang memperoleh uap yang lebih kaya etanol. Akan tetapi, makin dekat komposisi cairan ke sekitar 95,6 % massa etanol pada 1 atm, makin kecil perbedaan komposisi uap dan cairan. Akhirnya, cairan yang kita peroleh dengan mengembunkan seluruh uap memiliki komposisi yang sama dengan cairan yang kita didihkan.
 
-Ada dua jenis. **Azeotrop titik didih minimum** muncul bila kedua komponen "tidak suka" satu sama lain (penyimpangan positif dari Raoult, γ > 1): campurannya lebih mudah menguap dari masing-masing komponen murni. Contoh paling terkenal adalah etanol–air: 95,6 % massa etanol, mendidih pada 78,2 °C, sedikit di bawah etanol murni (78,3 °C). Distilasi fraksional larutan etanol encer hanya dapat sampai ke komposisi ini di puncak kolom. **Azeotrop titik didih maksimum** muncul bila kedua komponen saling menarik (penyimpangan negatif, γ < 1): campurannya lebih sukar menguap. Contohnya HCl–air: sekitar 20,2 % massa HCl, mendidih pada 108,6 °C pada 1 atm. Apa pun komposisi awal asam klorida, mendidihkannya cukup lama akan meninggalkan residu dengan komposisi ini.
+Campuran yang mendidih tanpa mengalami perubahan komposisi pada tekanan tertentu disebut **azeotrop**. Pada grafik *y* terhadap *x*, carilah titik di antara kedua zat murni tempat kurva kesetimbangan bertemu garis *y* = *x*. Di sana nisbah A/B sama di kedua fase sehingga α = 1. Jika cairan itu diuapkan dan diembunkan lagi pada tekanan yang sama, kita kembali ke komposisi semula.
+
+**Azeotrop titik didih minimum.** Penyimpangan positif yang cukup besar dari hukum Raoult dapat membuat tekanan uap total mencapai maksimum pada suatu komposisi. Pada tekanan luar tetap, campuran di sekitar komposisi itu lebih mudah mendidih daripada kedua cairan murninya. Pada 1 atm, azeotrop etanol–air mengandung sekitar 95,6 % etanol menurut massa dan mendidih sekitar 78,2 °C, sedikit di bawah titik didih etanol murni. Ketika larutan etanol encer didistilasi dalam kolom, distilat di puncak mendekati komposisi azeotrop.
+
+**Azeotrop titik didih maksimum.** Jika penyimpangan negatif cukup kuat, campuran tertentu justru paling sukar menguap. Pada 1 atm, larutan sekitar 20,2 % massa HCl mendidih sekitar 108,6 °C. Bila kita mulai dengan larutan lebih encer, uap yang keluar relatif kaya air sehingga kadar HCl di labu naik. Jika kita mulai dari sisi yang lebih pekat, uap relatif kaya HCl sehingga kadarnya di labu turun. Dari kedua arah itu, **residu** mendekati komposisi azeotrop selama masih ada cairan di labu.
 
 ::: {.contoh}
 **Contoh 15.12 · Membaca azeotrop dengan satuan yang tepat**
 
 (a) Nyatakan azeotrop etanol–air 95,6 % massa dalam fraksi mol etanol. (b) HCl bertitik didih tetap mengandung 20,22 % massa HCl dan bermassa jenis 1,098 g/mL. Hitung molaritasnya.
 
+**Rencana.** Pilih 100 g untuk campuran etanol–air karena datanya dalam persen massa. Untuk HCl kita ingin mengetahui mol per liter larutan. Mulailah dari satu liter dan gunakan massa jenis untuk mengubah volume itu menjadi massa.
+
 **Perkiraan.** (a) Karena air (18 g/mol) jauh lebih ringan dari etanol (46 g/mol), 4,4 % massa air adalah bagian mol yang lebih besar: fraksi mol etanol mungkin sekitar 0,9. (b) 1 L ≈ 1100 g, seperlimanya ≈ 220 g HCl ≈ 6 mol.
 
-**Penyelesaian.** (a) Per 100 g: etanol 95,6/46,07 = 2,075 mol, air 4,4/18,015 = 0,244 mol; *x*etanol = 2,075/2,319 = **0,895**. (b) *c* = 1098 × 0,2022/36,46 = **6,09 M**.
+**Penyelesaian.** (a) Dari 100 g larutan, terdapat 95,6 g etanol dan 4,4 g air. Dengan massa molar masing-masing 46,07 dan 18,015 g/mol, kita memperoleh 95,6/46,07 ≈ 2,075 mol etanol dan 4,4/18,015 ≈ 0,244 mol air. Jadi, fraksi mol etanol ialah 2,075/(2,075 + 0,244) ≈ **0,895**.
 
-**Memahami hasil.** Komposisi azeotrop HCl bergantung pada tekanan, tetapi pada tekanan tertentu ia sangat dapat diulang. Itulah sebabnya HCl bertitik didih tetap pernah dipakai sebagai **baku primer** asam: konsentrasinya ditentukan dari tabel komposisi terhadap tekanan barometer saat distilasi, bukan dari titrasi. Sifat yang membatasi distilasi diubah menjadi alat ukur.
+(b) Satu liter larutan bermassa 1000 mL × 1,098 g/mL = 1098 g. Sebanyak 0,2022 × 1098 ≈ 222,0 g di antaranya berupa HCl. Dengan massa molar 36,46 g/mol, kita memperoleh 222,0/36,46 ≈ 6,09 mol HCl dalam satu liter, sehingga molaritasnya **6,09 M**.
+
+**Memahami hasil.** Air yang hanya menyumbang 4,4 % massa ternyata menyumbang sekitar 10,5 % jumlah mol. Jika hendak menempatkan azeotrop pada diagram dengan sumbu fraksi mol etanol, kita gunakan 0,895. Pada larutan HCl kita memerlukan satu data tambahan, yaitu massa jenis pada suhu pengukuran. Komposisi HCl bertitik didih tetap pernah dimanfaatkan untuk membuat larutan baku dengan merujuk pada tabel komposisi terhadap tekanan barometer. Angka 20,22 % dari latihan ini tidak dapat langsung dipakai untuk semua tekanan.
 :::
 
 ::: {.awas}
 **Awas · Azeotrop bukan kekurangan alat**
 
-Mahasiswa yang gagal mendapatkan etanol di atas 96 % sering menyalahkan kolom yang terlalu pendek. Itu keliru. Azeotrop adalah batas termodinamika: pada titik itu uap dan cairan sama, sehingga kolom sepanjang apa pun tidak memberi pengayaan. Dua akibat lain yang sering terlewat:
+Jika distilat berhenti bertambah pekat, periksa dahulu satuan kadar yang dilaporkan. Angka 96 % menurut volume mempunyai arti berbeda dari 96 % menurut massa. Setelah satuannya sesuai, bandingkan hasil dengan komposisi azeotrop pada tekanan kerja.
 
-1. **Komposisi azeotrop bergeser dengan tekanan.** Pada tekanan rendah azeotrop etanol–air bergeser ke arah etanol yang lebih tinggi dan akhirnya hilang di bawah sekitar 70 mmHg. Inilah dasar distilasi tekanan berubah (*pressure-swing*).
-2. **Pada azeotrop titik didih maksimum, yang tertinggal di labu adalah azeotrop**, bukan komponen murni. Mendidihkan HCl encer tidak memekatkannya melewati ± 20 %, dan mendidihkan HCl pekat justru mengeluarkan gas HCl sampai komposisi azeotrop tercapai.
+1. **Menambah tinggi kolom** dapat membantu bila kita masih jauh dari komposisi azeotrop. Tepat pada azeotrop, setiap tahap memberi *y* = *x* sehingga penambahan tahap tidak memperkaya distilat.
+2. **Mengubah tekanan** dapat memindahkan komposisi azeotrop. Bila kita memakai data pada 1 atm untuk menafsirkan hasil pada tekanan rendah, kita bisa keliru menyimpulkan bahwa kolom tidak bekerja dengan baik.
+3. **Periksa bagian yang dianalisis.** Pada etanol–air dari sisi encer, distilat mendekati azeotrop minimum. Pada HCl–air, cairan yang tertinggal di labu mendekati azeotrop maksimum.
 :::
 
-Untuk melampaui azeotrop, analis dan insinyur mengubah sistemnya. **Distilasi azeotrop**: zat ketiga ditambahkan (dahulu benzena, kini sikloheksana atau heptana) yang membentuk azeotrop terner bertitik didih lebih rendah dengan air, sehingga air terbawa keluar dan etanol mutlak tertinggal. **Distilasi ekstraktif**: pelarut bertitik didih tinggi (misalnya etilena glikol) ditambahkan untuk mengubah koefisien keaktifan dan menjauhkan α dari 1. **Pengeringan dengan penyaring molekul** 3 Å: pori zeolit cukup besar untuk molekul air tetapi terlalu kecil untuk etanol, sehingga pemisahan dilakukan menurut ukuran, bukan keatsirian. Ketiganya menunjukkan pelajaran Bab 14: bila satu sifat tidak memberi faktor pemisahan, pilih sifat lain.
+**Mengapa titik azeotrop berimpit dengan ekstrem kurva?** Bayangkan bergerak sepanjang kurva titik gelembung pada tekanan tetap. Menurut **aturan Konovalov** untuk campuran biner homogen, uap lebih kaya akan komponen yang penambahannya menurunkan suhu didih. Di sisi kiri suatu minimum, penambahan A menurunkan suhu didih sehingga *y*A > *x*A. Di sisi kanan, penambahan A menaikkan suhu didih sehingga *y*A < *x*A. Di antara kedua sisi itu selisihnya melewati nol. Tepat di minimum, kemiringan kurva nol dan komposisi kedua fase sama. Pada maksimum, arah perubahan di kedua sisi terbalik dan kesimpulannya tetap sama.
 
-Mengapa azeotrop harus terletak tepat di titik ekstrem kurva titik didih? Ada aturan umum, **aturan Konovalov**: uap selalu lebih kaya komponen yang penambahannya menurunkan titik didih campuran (atau menaikkan tekanan uap totalnya). Bila kurva titik didih memiliki minimum atau maksimum, di titik itu penambahan sedikit komponen mana pun tidak mengubah titik didih, sehingga uap tidak lebih kaya komponen mana pun: *y* = *x*. Azeotrop bukan kebetulan, melainkan akibat langsung dari bentuk kurva.
+**Mengubah kesetimbangan.** Jika posisi azeotrop cukup peka terhadap tekanan, kita dapat memakai dua kolom yang bekerja pada tekanan berbeda. Distilat yang mendekati azeotrop pada tekanan pertama dapat berada di sisi lain dari azeotrop pada tekanan kedua. Di sana pengayaan dapat berlangsung lagi. Kelayakan **distilasi tekanan berubah** (*pressure-swing distillation*) bergantung pada besarnya pergeseran, kebutuhan energi, dan aliran yang harus dikembalikan ke kolom pertama. Campuran tetrahidrofuran–air merupakan salah satu contoh yang telah diteliti dengan cara ini.
 
-Pergeseran azeotrop dengan tekanan juga dimanfaatkan secara sistematis. Pada **distilasi tekanan berubah**, dua kolom bekerja pada tekanan berbeda. Distilat kolom pertama, yang berkomposisi azeotrop pada tekanan pertama, dimasukkan ke kolom kedua; pada tekanan kedua komposisi itu tidak lagi azeotrop, sehingga kolom kedua dapat memisahkannya lebih jauh. Cara ini hanya ekonomis bila komposisi azeotrop berubah cukup besar dengan tekanan, misalnya pada campuran tetrahidrofuran–air.
+Pilihan lain ialah menambahkan komponen ketiga. Pada **distilasi azeotrop**, zat tambahan seperti sikloheksana dapat membentuk campuran bertitik didih rendah yang membawa air ke distilat. Pada **distilasi ekstraktif**, pelarut bertitik didih tinggi seperti etilena glikol mengubah koefisien aktivitas dan volatilitas relatif kedua komponen. Dalam kedua cara itu, pemilihan zat tambahan juga perlu memperhitungkan bagaimana kita akan memisahkannya kembali.
+
+**Memanfaatkan ukuran molekul.** Untuk memisahkan air yang tersisa dalam etanol, kita juga dapat memakai zeolit dengan bukaan pori sekitar 3 Å atau 0,3 nm. Molekul air dapat memasuki pori dan terjerap di dalamnya, sedangkan molekul etanol terlalu besar untuk masuk dengan mudah. Karena pemisahan ini bergantung pada ukuran dan penjerapan, kita dapat melanjutkan pengeringan sekalipun komposisi uap dan cairan sudah sama. Banyaknya air yang perlu dijerap kini menentukan berapa banyak penyaring molekul yang kita butuhkan.
 
 ::: {.contoh}
 **Contoh 15.13 · Mengeringkan satu liter etanol azeotrop**
 
-Etanol 95,6 % massa bermassa jenis sekitar 0,804 g/mL. Penyaring molekul 3 Å menyerap air sampai sekitar 20 % massanya sendiri. Berapa gram penyaring molekul minimum untuk mengeringkan 1,00 L etanol itu?
+Etanol 95,6 % massa bermassa jenis sekitar 0,804 g/mL. Untuk latihan ini anggap setiap gram penyaring molekul 3 Å yang kering dapat menjerap 0,20 g air. Berapa gram penyaring molekul minimum untuk mengeringkan 1,00 L etanol itu?
 
-**Perkiraan.** 1 L ≈ 800 g, 4,4 % air ≈ 35 g; seperlimanya berarti sekitar 175 g penyaring.
+**Rencana.** Ubah volume larutan menjadi massa, kemudian kurangi bagian etanol untuk mendapatkan massa air. Karena kapasitas dinyatakan per gram penyaring kering, bagi massa air dengan kapasitas tersebut.
 
-**Penyelesaian.** Massa larutan = 1000 × 0,804 = 804 g; air = 0,044 × 804 = 35,4 g; penyaring = 35,4/0,20 = **177 g**.
+**Perkiraan.** Satu liter larutan etanol ini bermassa sekitar 800 g. Air menyumbang 4,4 % dari massa itu, atau sekitar 35 g. Karena penyaring molekul hanya mampu menjerap air hingga seperlima massanya sendiri, diperlukan paling sedikit sekitar lima kali massa air, yaitu 175 g penyaring.
 
-**Memahami hasil.** Dalam praktik dipakai lebih banyak (sering dua kali lipat), karena kapasitas penyaring turun ketika air yang tersisa sudah sedikit, sama seperti ekstraksi yang makin tidak efisien ketika analit tinggal sedikit. Penyaring yang jenuh dapat diaktifkan ulang dengan memanaskannya di atas 200 °C di bawah vakum, yang membalik kesetimbangan adsorpsi.
+**Penyelesaian.** Satu liter larutan bermassa 1000 mL × 0,804 g/mL = 804 g. Fraksi massa air ialah 1 − 0,956 = 0,044 sehingga ada 0,044 × 804 = 35,376 g air. Dengan kapasitas 0,20 g air per gram penyaring, kita memerlukan 35,376/0,20 = 176,88 g atau sekitar **177 g penyaring kering**.
+
+**Memahami hasil.** Sebagai pemeriksaan, 177 g penyaring dengan kapasitas tersebut dapat menahan sekitar 35,4 g air. Ini batas bawah dari neraca massa. Saat kadar air makin kecil, kapasitas yang dapat dipakai pada kesetimbangan bisa lebih rendah. Kandungan air awal pada penyaring, waktu kontak, suhu dan sasaran kadar air akhir juga memengaruhi kebutuhan sebenarnya. Regenerasi dengan pemanasan atau penurunan tekanan mengikuti ketentuan bahan dan alat yang digunakan.
 :::
 
 ::: {.kuis}
 **Kuis cepat 15.7**
 
-(a) Azeotrop titik didih minimum atau maksimum: manakah yang muncul di distilat, dan manakah yang tertinggal di labu? (b) Mengapa penyaring molekul dapat mengeringkan etanol azeotrop, padahal distilasi tidak dapat?
+(a) Untuk kedua contoh di subbab ini, campuran mana yang mendekati komposisi azeotrop di puncak dan mana yang mendekatinya di labu? (b) Mengapa penyaring molekul dapat mengeringkan etanol azeotrop, padahal distilasi tidak dapat?
 :::

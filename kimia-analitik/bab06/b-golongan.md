@@ -12,11 +12,11 @@ Dengan alat dari subbab 6.3 kita dapat memahami skema kation klasik sebagai satu
 
 Penomoran golongan berbeda-beda di antara buku (sebagian buku menukar nomor golongan III dan IV, atau memecah golongan III menjadi IIIA dan IIIB), tetapi urutan pereaksinya hampir selalu sama. Mengapa urutan ini, dan tidak yang lain?
 
-### Pereaksi yang makin "rakus" dipakai makin akhir
+### Urutan pemisahan menentukan arti sebuah endapan
 
-Perhatikan anion setiap pereaksi golongan. Ion klorida membentuk endapan hanya dengan tiga kation umum. Ion sulfida dalam larutan asam (konsentrasinya sangat kecil, subbab 6.3) mengendapkan sekitar sepuluh kation yang sulfidanya paling sukar larut. Ion sulfida dalam larutan basa (pada pH sekitar 9 konsentrasinya sekitar 10¹⁵ kali lebih besar daripada pada [H⁺] = 0,3 M, ditambah OH⁻ dari amonia) mengendapkan hampir semua logam transisi yang tersisa. Ion karbonat mengendapkan hampir **semua** kation kecuali logam alkali dan amonium.
+Bayangkan dua tabung yang sama-sama menghasilkan endapan hitam. Tabung pertama masih mengandung seluruh kation sampel. Pada tabung kedua, sejumlah kation sudah dipisahkan sebagai klorida. Meskipun warnanya sama, daftar ion yang mungkin membentuk endapan hitam di tabung kedua lebih pendek. Riwayat pemisahan merupakan bagian dari hasil pengamatan.
 
-Jadi setiap pereaksi golongan juga akan mengendapkan semua ion dari golongan **sebelumnya**. Sulfida dalam basa akan mengendapkan Cu²⁺ dan Pb²⁺ sama baiknya dengan Zn²⁺; karbonat akan mengendapkan Fe³⁺ dan Cu²⁺ sama baiknya dengan Ba²⁺. Satu-satunya urutan yang bekerja adalah dari pereaksi yang paling sempit jangkauannya ke yang paling luas. Pada setiap tahap, ion-ion yang dapat "dicuri" oleh pereaksi berikutnya sudah diambil lebih dulu. Ini prinsip yang sama dengan Contoh 6.1, diterapkan pada 25 kation.
+Misalnya, sulfida dalam suasana basa dapat mengendapkan Cu²⁺ bersama Zn²⁺. Jika tembaga sudah dipisahkan sebagai CuS dalam suasana asam, seng lebih mudah dikenali pada tahap berikutnya. Sebaliknya, bila karbonat diberikan terlalu awal, beberapa kation dapat membentuk karbonat, garam basa atau hidroksida sekaligus. Kita kehilangan kesempatan membedakan ion-ion itu dari perilakunya pada tahap sebelumnya.
 
 ### Mengapa amonium klorida, mengapa dingin, mengapa sekian molar
 
@@ -30,7 +30,7 @@ Hampir setiap detail kondisi dalam tabel itu ada untuk mencegah ion golongan ber
 Skema dengan demikian dapat dibaca sebagai deretan masalah "pengendapan selektif" yang dipecahkan dengan dua tuas: **pH** (yang mengatur [S²⁻], [OH⁻], dan [CO₃²⁻]) dan **ligan** (amonia, klorida, sulfida berlebih, yang menahan sebagian ion di larutan sebagai kompleks).
 
 ::: {.inti}
-**Inti skema golongan.** Setiap pereaksi golongan harus memenuhi dua syarat: mengendapkan golongannya dengan lengkap **dan** tidak mengendapkan golongan berikutnya. Urutannya dari pereaksi yang paling sempit jangkauannya (Cl⁻) ke yang paling luas (CO₃²⁻). Kondisi setiap langkah (keasaman, penyangga, suhu, ligan) ditentukan oleh jendela antara dua *K*sp, dan dapat dihitung. Hasil negatif hanya berarti "di bawah batas deteksi" dan hanya bermakna bila langkahnya terbukti bekerja (kontrol positif).
+**Inti skema golongan.** Setiap tahap menargetkan sekelompok ion sambil mempertahankan ion lain dalam cairan. Uji penegasan dilakukan pada fraksi yang sesuai. Jika sebagian ion masih cukup larut, ikuti pula jalurnya dalam sentrifugat. Timbal pada golongan I dan II adalah contoh yang akan kita hitung.
 :::
 
 ::: {.ilmuwan}
@@ -46,13 +46,15 @@ Kekuatan buku Fresenius bukan pada penemuan reaksi baru; sebagian besar reaksiny
 ::: {.contoh}
 **Contoh 6.4 · Membaca skema sebagai pohon keputusan**
 
-Sebuah sampel larutan mungkin mengandung salah satu atau beberapa dari Ag⁺, Cu²⁺, Zn²⁺, Ca²⁺, dan Na⁺. Penambahan HCl encer tidak memberi endapan. H₂S dalam HCl 0,3 M memberi endapan hitam. Setelah endapan dipisahkan, penambahan NH₄Cl, NH₃, dan (NH₄)₂S pada sentrifugat tidak memberi endapan. Penambahan (NH₄)₂CO₃ memberi endapan putih. Ion apa yang pasti ada, pasti tidak ada (di atas batas deteksi), dan belum diketahui?
+Sebuah sampel mungkin mengandung Ag⁺, Cu²⁺, Zn²⁺, Ca²⁺ dan Na⁺. Pada tahap klorida tidak terlihat endapan. Di tahap sulfida asam terbentuk endapan hitam. Setelah padatan dipisahkan, tahap golongan III tidak menghasilkan endapan. Pada tahap karbonat muncul endapan putih. Anggap blanko bersih dan kontrol berhasil. Kelompokkan setiap ion menurut bukti yang sudah tersedia dan tentukan uji apa yang masih diperlukan.
 
 **Rencana.** Ikuti pohon golongan. Pada setiap cabang, tanyakan ion mana dari daftar yang akan mengendap.
 
 **Perkiraan.** Daftarnya pendek, dan setiap golongan hanya berisi satu calon: Ag⁺ di golongan I, Cu²⁺ di II, Zn²⁺ di III, dan Ca²⁺ di IV. Jadi setiap hasil positif atau negatif langsung menunjuk satu ion. Yang tidak dapat diputuskan oleh skema ini hanya Na⁺, karena golongan V tidak mempunyai pereaksi pengendap.
 
-**Penyelesaian.** HCl negatif: Ag⁺ tidak terdeteksi (satu-satunya ion golongan I dalam daftar). H₂S dalam asam memberi endapan hitam: dari daftar, hanya Cu²⁺ yang masuk golongan II, dan CuS hitam. Jadi Cu²⁺ ada (penegasan dengan uji amonia di subbab 6.6 tetap perlu). Golongan III negatif: Zn²⁺ tidak terdeteksi. Karbonat memberi endapan putih: dari daftar, hanya Ca²⁺ yang masuk golongan IV. Jadi Ca²⁺ ada. Na⁺ belum diketahui: golongan V tidak mempunyai pereaksi golongan, sehingga natrium harus diuji tersendiri (uji nyala, subbab 6.9).
+**Penyelesaian.** Bacalah satu fraksi setiap kali. Pada tahap pertama Ag⁺ tidak terdeteksi. Cairan diteruskan ke tahap kedua dan menghasilkan padatan hitam. Di antara lima calon, Cu²⁺ paling sesuai dengan pembentukan CuS. Kita dapat memeriksa dugaan itu melalui warna biru tua kompleks tembaga dengan amonia pada fraksi yang telah dipisahkan.
+
+Di cairan sisa, tidak munculnya endapan golongan III berarti Zn²⁺ tidak terdeteksi. Endapan putih tahap karbonat mendukung adanya Ca²⁺ karena dari daftar semula hanya kalsium yang termasuk golongan IV. Gunakan uji oksalat sebagai penegasan. Natrium belum diuji. Hasil empat tahap sebelumnya akan tetap sama sekalipun sampel mengandung Na⁺.
 
 **Memahami hasil.** Kesimpulan "Cu²⁺ ada" di sini hanya sah karena daftar kemungkinan sudah dibatasi. Dalam sampel yang benar-benar tidak dikenal, endapan hitam di golongan II dapat berasal dari Hg, Pb, Bi, atau Cu, dan harus dipisahkan lagi. Hasil negatif juga hanya berarti "di bawah batas deteksi", dan hanya bermakna bila langkahnya dikerjakan dengan benar (keasaman benar, pereaksi baik, kontrol positif memberi hasil). Pohon keputusan sama kuatnya dengan setiap cabangnya.
 :::
@@ -71,7 +73,7 @@ Golongan I adalah golongan klorida yang sukar larut. Hanya tiga kation umum yang
 
 ### Pengendapan dan keterbatasannya
 
-HCl 6 M diteteskan ke dalam larutan dingin sampai pengendapan lengkap, dengan sedikit kelebihan. Dua hal perlu diperhatikan. Pertama, klorida berlebih yang terlalu banyak melarutkan kembali AgCl dan PbCl₂ sebagai kompleks kloro. Kedua, dan lebih penting, PbCl₂ **tidak pernah** mengendap lengkap.
+Di antara tiga klorida golongan I, PbCl₂ paling mudah larut. Kadar klorida yang cukup untuk menurunkan [Ag⁺] sampai sangat kecil masih dapat menyisakan banyak Pb²⁺. Jika konsentrasi klorida dinaikkan terlalu jauh, pembentukan kompleks kloro dapat meningkatkan jumlah logam yang tetap terlarut. Karena itu kita perlu membedakan konsentrasi ion bebas dari jumlah logam terlarut dalam semua bentuknya.
 
 ::: {.contoh}
 **Contoh 6.5 · Mengapa timbal muncul di dua golongan**
@@ -80,7 +82,7 @@ Larutan mengandung Ag⁺, Hg₂²⁺, dan Pb²⁺, masing-masing 0,010 M. HCl di
 
 **Perkiraan.** *K*sp PbCl₂ besar sekali dibanding dua lainnya, dan rumusnya MX₂ sehingga sisa logam = *K*sp/[Cl⁻]² = 1,7 × 10⁻⁵/10⁻² ≈ 10⁻³ M. Itu sepersepuluh dari konsentrasi awal: tidak lengkap.
 
-**Penyelesaian.**
+**Penyelesaian.** Dalam hitungan ini kita mengabaikan perubahan volume, aktivitas dan pembentukan kompleks kloro. Ambil [Cl⁻] sebagai kadar bebas setelah pengendapan. Satu mol AgCl menghasilkan satu mol klorida. Satu mol Hg₂Cl₂ atau PbCl₂ masing-masing menghasilkan dua mol klorida. Maka kita membagi *K*sp AgCl dengan [Cl⁻], sedangkan untuk kedua garam lainnya pembaginya [Cl⁻]². Perhatikan bahwa Hg₂²⁺ dihitung sebagai satu ion dimer.
 
 $$[\text{Ag}^+] = \frac{1{,}8 \times 10^{-10}}{0{,}10} = 1{,}8 \times 10^{-9}\ \text{M} \qquad [\text{Hg}_2^{2+}] = \frac{1{,}2 \times 10^{-18}}{(0{,}10)^2} = 1{,}2 \times 10^{-16}\ \text{M}$$
 
@@ -88,7 +90,9 @@ $$[\text{Pb}^{2+}] = \frac{1{,}7 \times 10^{-5}}{(0{,}10)^2} = 1{,}7 \times 10^{
 
 Perak dan merkurium(I) praktis habis. Timbal yang tersisa 1,7 × 10⁻³ M, yaitu **17 %** dari jumlah awal. Timbal bahkan baru mulai mengendap bila [Cl⁻] melampaui $\sqrt{1{,}7 \times 10^{-5}/0{,}010} = 0{,}041$ M.
 
-**Memahami hasil.** Timbal dalam jumlah kecil sama sekali tidak mengendap di golongan I, dan dalam jumlah besar hanya sebagian. Sisanya terbawa ke golongan II, dan di sana ia mengendap lengkap sebagai PbS (sisa 0,006 % pada [H⁺] = 0,3 M, subbab 6.3). Itulah sebabnya Pb²⁺ tercantum di dua golongan, dan sebabnya hasil negatif di golongan I **tidak** boleh dibaca sebagai "timbal tidak ada". Menaikkan [Cl⁻] untuk memaksa PbCl₂ mengendap tidak menolong: pada klorida pekat, kompleks kloro mulai melarutkan endapan kembali. Lebih baik menerima bahwa timbal "bocor" dan mencarinya lagi di golongan II.
+**Memahami hasil.** Bayangkan semula ada 100 bagian timbal. Sekitar 83 bagian masuk ke endapan pertama dan 17 bagian masih terbawa cairan. Jika kita teruskan cairan itu ke tahap sulfida asam, konsentrasi Pb²⁺ turun lagi dari 1,7 × 10⁻³ menjadi sekitar 5,8 × 10⁻⁷ M. Ini setara dengan 0,034 % dari timbal yang masuk ke tahap kedua, atau 0,0058 % dari jumlah semula. Kedua persentase menjelaskan hasil yang sama dengan pembanding berbeda.
+
+Sekarang bayangkan kadar awalnya hanya 0,0010 M. Pada [Cl⁻] = 0,10 M, hasil kali ionnya 1,0 × 10⁻⁵, masih di bawah *K*sp PbCl₂. Sampel itu dapat memberi hasil negatif di tahap pertama sekaligus hasil positif pada tahap kedua.
 :::
 
 ### Pemisahan di dalam golongan I
@@ -109,7 +113,7 @@ AgCl melarut sebagai kompleks diamina (subbab 5.5: kelarutan AgCl dalam NH₃ 1 
 
 $$\text{Ag(NH}_3)_2^+ + \text{Cl}^- + 2\text{H}^+ \rightarrow \text{AgCl(s)} + 2\text{NH}_4^+$$
 
-Uji ini sangat meyakinkan karena memakai dua sifat perak sekaligus: larut dalam amonia **dan** mengendap kembali sebagai klorida ketika amonia dihilangkan.
+Munculnya kembali AgCl putih mendukung identifikasi perak dalam fraksi tersebut. Ion Cl⁻ sudah ikut masuk ketika AgCl larut. HNO₃ memudahkan kita melacak asal klorida karena tidak memasok Cl⁻ baru. Jika HCl digunakan, endapan masih dapat menunjukkan adanya perak, tetapi kita kehilangan informasi tentang asal kloridanya.
 
 ::: {.awas}
 **Kesalahan yang sering terjadi di golongan I.** (1) PbCl₂ tidak sempurna dicuci dengan air panas, sehingga sebagian masih tertinggal ketika amonia ditambahkan; timbal lalu membentuk Pb(OH)Cl putih yang tidak larut dan "menutupi" warna hitam merkurium. Cuci dengan air panas dua kali. (2) Larutan amonia tidak diasamkan cukup: AgCl tidak muncul karena masih ada NH₃ bebas. Periksa dengan kertas lakmus bahwa larutan sudah asam. (3) Hg₂²⁺ sering teroksidasi menjadi Hg²⁺ oleh udara atau asam nitrat dalam sampel; Hg²⁺ tidak mengendap dengan klorida dan baru muncul di golongan II sebagai HgS.
@@ -127,7 +131,7 @@ Uji ini sangat meyakinkan karena memakai dua sifat perak sekaligus: larut dalam 
 
 Larutan sisa golongan I diatur keasamannya sampai sekitar 0,3 M HCl, lalu dijenuhkan dengan H₂S (atau dipanaskan dengan tioasetamida, subbab 6.10). Sulfida yang mengendap mempunyai warna yang berbeda-beda: HgS, PbS, CuS hitam; Bi₂S₃ coklat tua; SnS coklat; CdS, As₂S₃, dan SnS₂ kuning; Sb₂S₃ jingga. Warna campuran endapan sendiri sudah memberi petunjuk: endapan yang kuning murni, misalnya, tidak mungkin mengandung banyak HgS atau CuS.
 
-Mengatur keasaman memerlukan perhatian. Larutan dari golongan I mengandung HCl dengan konsentrasi yang tidak diketahui pasti. Biasanya larutan dinetralkan dulu dengan NH₃ sampai tepat basa, lalu ditambahkan HCl dengan jumlah yang dihitung, dan keasamannya diperiksa dengan kertas indikator rentang rendah.
+Yang dipakai dalam persamaan (6.3) ialah kadar H⁺ bebas pada tahap sulfida. Asam yang terbawa dari tahap klorida ikut menentukan kadar itu. Jika keasaman awal berbeda antarsampel, penambahan volume asam yang sama belum tentu menghasilkan pemisahan yang sama.
 
 ::: {.contoh}
 **Contoh 6.6 · Akibat keasaman yang terlalu tinggi**
@@ -136,7 +140,9 @@ Seorang praktikan lupa menetralkan larutan dan mengendapkan golongan II dalam HC
 
 **Perkiraan.** [H⁺] naik dari 0,3 ke 2 M, hampir tujuh kali. Karena [S²⁻] ∝ 1/[H⁺]², [S²⁻] turun sekitar 45 kali, dan sisa setiap logam naik 45 kali.
 
-**Penyelesaian.** Dengan persamaan (6.3), [S²⁻] = 1,24 × 10⁻²²/(2,0)² = 3,1 × 10⁻²³ M. Sisa logam = *K*sp/[S²⁻]:
+**Penyelesaian.** Terlebih dahulu kita bandingkan dua keadaan dalam model ideal dengan kadar H₂S molekuler tetap. Naiknya [H⁺] dari 0,30 menjadi 2,0 M menurunkan [S²⁻] dengan faktor (2,0/0,30)² ≈ 44,4. Selama padatannya masih ada, kadar logam bebas yang tersisa justru naik sebesar faktor yang sama.
+
+Pada [H⁺] = 2,0 M diperoleh [S²⁻] = (1,24 × 10⁻²²)/2,0² = 3,1 × 10⁻²³ M. Untuk SnS, [Sn²⁺] = (1,0 × 10⁻²⁵)/(3,1 × 10⁻²³) = 0,0032 M. Dibandingkan dengan 0,010 M semula, sekitar 32 % masih terlarut. Dengan cara yang sama kita peroleh tabel berikut.
 
 | Logam | Sisa pada 0,30 M H⁺ | Sisa pada 2,0 M H⁺ |
 |---|---|---|
@@ -144,10 +150,10 @@ Seorang praktikan lupa menetralkan larutan dan mengendapkan golongan II dalam HC
 | Cd²⁺ | 0,06 % | 2,6 % |
 | Sn²⁺ | 0,7 % | 32 % |
 
-**Memahami hasil.** Sepertiga timah dan beberapa persen kadmium tetap di larutan. Keduanya akan muncul lagi di golongan III, ketika amonia dan sulfida ditambahkan: kadmium sebagai CdS kuning (atau sebagian sebagai kompleks amina), timah sebagai sulfida atau hidroksida. Praktikan yang tidak tahu hal ini akan melaporkan endapan kuning yang "aneh" di golongan III atau, lebih buruk, mengira timah hanya sedikit. Ini contoh umum dalam analisis kualitatif: kesalahan di satu golongan jarang hanya merusak golongan itu; ia **menular** ke golongan berikutnya. Karena itu pemeriksaan keasaman, yang tampak seperti detail kecil, adalah salah satu langkah paling menentukan dalam seluruh skema.
+**Memahami hasil.** Timah yang tertinggal dapat membentuk endapan di tahap berikutnya. Jika komposisi endapan golongan III terlihat ganjil, periksa kembali catatan keasaman tahap sebelumnya. Persentase di atas menunjukkan arah dan besarnya pengaruh dalam model. Pada HCl 2,0 M, aktivitas dan pembentukan kompleks kloro dapat menggeser nilai sebenarnya.
 :::
 
-Ada satu jebakan lagi. Beberapa ion bersifat **oksidator** dan bereaksi dengan H₂S tanpa membentuk sulfida logam: Fe³⁺ direduksi menjadi Fe²⁺, dikromat menjadi Cr³⁺, permanganat menjadi Mn²⁺. Pada setiap reaksi itu H₂S dioksidasi menjadi belerang, yang tampak sebagai kekeruhan putih kekuningan dan mudah disangka CdS atau As₂S₃. Belerang koloid ini berbeda dari endapan sulfida sejati: halus seperti susu, sukar disentrifus, dan tidak larut dalam asam nitrat panas. Fe³⁺ yang direduksi tidak hilang; ia muncul di golongan III sebagai FeS.
+**Kekeruhan juga dapat berasal dari reaksi redoks.** Misalnya, dua ion Fe³⁺ dapat menerima elektron dari H₂S menurut reaksi 2Fe³⁺ + H₂S → 2Fe²⁺ + S + 2H⁺. Belerang halus membuat larutan tampak keruh kekuningan. Besi yang semula kita cari masih berada dalam cairan sebagai Fe²⁺ dan dapat muncul sebagai FeS hitam di tahap berikutnya. Jadi kekeruhan kekuningan saja belum cukup untuk menyimpulkan adanya CdS atau As₂S₃.
 
 ### Subgolongan tembaga dan subgolongan arsen
 
@@ -161,7 +167,9 @@ Sulfida Cu, Bi, Cd, Hg, dan Pb bersifat basa dan tidak larut. Endapan dihangatka
 
 Larutan nitrat ditambah H₂SO₄ dan diuapkan sampai keluar asap putih (asam nitrat terusir): endapan putih **PbSO₄** menegaskan timbal. Cairannya diberi NH₃ berlebih. Bi³⁺ mengendap sebagai Bi(OH)₃ putih, sedangkan Cu²⁺ dan Cd²⁺ tetap larut sebagai kompleks amina. Bismut ditegaskan dengan natrium stanit (Sn(OH)₃⁻, dibuat dari SnCl₂ dan NaOH berlebih): endapan putih berubah **hitam** karena Bi³⁺ direduksi menjadi bismut logam.
 
-Warna **biru tua** Cu(NH₃)₄²⁺ dalam larutan amonia sudah merupakan petunjuk kuat tembaga; penegasannya dengan K₄[Fe(CN)₆] dalam larutan yang diasamkan asam asetat, yang memberi endapan coklat kemerahan. Kadmium lebih sulit, karena kompleks aminanya tidak berwarna dan CuS hitam akan menutupi CdS kuning bila H₂S ditambahkan langsung. Ada dua cara klasik. Cara pertama menambahkan KCN sampai warna biru hilang: tembaga membentuk Cu(CN)₄³⁻ yang sangat stabil (tembaga direduksi menjadi Cu(I)) dan tidak diendapkan H₂S, sedangkan Cd(CN)₄²⁻ cukup lemah sehingga H₂S tetap mengendapkan CdS kuning. Cara ini sangat berbahaya karena sianida; laboratorium pendidikan modern memakai cara kedua, yaitu mereduksi Cu²⁺ menjadi tembaga logam dengan natrium ditionit, menyentrifus, lalu mengalirkan H₂S ke larutan sisa: endapan kuning menegaskan kadmium.
+**Tembaga dan kadmium.** Warna biru tua kompleks Cu(NH₃)₄²⁺ merupakan petunjuk kuat untuk tembaga. Kompleks amonia kadmium tidak berwarna. Akibatnya, larutan biru yang sama dapat mengandung tembaga saja atau tembaga bersama kadmium. Pengamatan kedua pun berpotensi rancu karena CuS hitam dapat menutupi CdS kuning.
+
+Pada skema yang memakai ditionit, reduksi tembaga memungkinkan pemisahan tembaga sebelum fraksi sisa diuji untuk kadmium. Syarat penafsirannya jelas. Kita perlu memastikan tembaga telah tersingkir dan kontrol kadmium masih memberi respons. Skema historis lain memanfaatkan perbedaan kestabilan kompleks sianida. Bahaya sianida membatasi penerapan cara tersebut.
 
 **Subgolongan arsen.** Larutan tioanion diasamkan dengan HCl: sulfida mengendap kembali. Endapan dipanaskan dengan HCl pekat. Sb₂S₃ dan SnS₂ melarut sebagai kompleks kloro, sedangkan As₂S₃ kuning tidak melarut. Arsen ditegaskan setelah endapannya dilarutkan dengan NH₃ dan H₂O₂ (yang mengoksidasinya menjadi arsenat): penambahan "campuran magnesia" (MgCl₂, NH₄Cl, NH₃) memberi kristal putih MgNH₄AsO₄·6H₂O, atau amonium molibdat dalam HNO₃ panas memberi endapan kuning. Larutan kloro antimon dan timah dibagi dua. Pada bagian pertama, Sn(IV) direduksi menjadi Sn(II) dengan logam besi atau aluminium, lalu ditambah HgCl₂: endapan putih Hg₂Cl₂ yang menjadi abu-abu menegaskan timah (ini kebalikan dari uji merkurium di atas: kini timah yang mereduksi merkurium). Pada bagian kedua, larutan diencerkan dan diberi H₂S: endapan **jingga** Sb₂S₃, warna yang tidak dimiliki sulfida lain, menegaskan antimon.
 

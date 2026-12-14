@@ -1,5 +1,9 @@
 # Lampiran E Potensial Elektrode
 
+Dua baris di Tabel E.1 dapat dipakai untuk menghitung potensial sel seng–tembaga pada keadaan baku. Pilih reduksi Cu²⁺ menjadi Cu pada katode dan oksidasi Zn menjadi Zn²⁺ pada anode. Karena kedua angka di tabel ditulis untuk arah reduksi, kurangkan nilai anode dari nilai katode. Hasilnya 0,3419 V − (−0,762 V) ≈ 1,104 V. Membalik arah reaksi sel membalik tanda hasilnya.
+
+**Cek acuan.** Mengalikan koefisien reaksi untuk menyamakan elektron tidak mengubah potensial. Jika medium sudah ditentukan, lihat apakah Tabel E.2 menyediakan potensial formal yang sesuai. Jika alat mengukur beda potensial terhadap elektrode pembanding, catat susunan sel dan gunakan acuan pada Tabel E.3 sebelum membandingkan angka.
+
 Tabel E.1 Potensial reduksi baku *E*° pada 25 °C terhadap elektrode hidrogen baku, diurutkan dari oksidator terkuat. Nilai dari kompilasi yang berbeda dapat berbeda beberapa milivolt; untuk dikromat, nilai yang dilaporkan berkisar 1,23–1,36 V karena kinetika elektrodenya lambat. Cara memakainya: subbab 12.3–12.6.
 
 | Setengah reaksi | *E*° (V) |

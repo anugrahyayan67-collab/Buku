@@ -198,7 +198,7 @@ open(f'{K}/judul.html', 'w').write(f'''<!doctype html><html><head><meta charset=
 <div class="bawah"></div></div>
 <div class="ket halaman"><p><b>Kimia Analitik 1: Dasar Analisis dan Pemisahan</b><br>Edisi pertama, 2026<br>Penyusun: Septian Anugrah Dwi Putra</p>
 <p>Isi: {nbab} bab, lampiran, serta indeks. Buku ini berjalan beriringan dengan <i>Termodinamika Kimia</i> (kesetimbangan dan elektrokimia) dan <i>Kimia Anorganik 1</i> karya penyusun yang sama.</p>
-<p>Naskah disusun oleh penyusun dengan bantuan Claude (Anthropic). Telaah dan pengembangan naskah dengan bantuan ChatGPT. Semua soal Bab 1–4 sudah diperiksa satu per satu; pemeriksaan per soal Bab 5–18 masih berjalan, sehingga koreksi akan dimuat pada cetakan berikutnya. Gambar dibuat dengan Matplotlib.</p>
+<p>Naskah disusun oleh penyusun dengan bantuan Claude (Anthropic). Telaah dan pengembangan naskah dengan bantuan ChatGPT. Seluruh 1.202 soal beserta kuncinya sudah ditelaah per nomor, sebagian besar dengan hitungan pembanding, dan 626 angka lampiran sudah diuji ulang. Asal eksperimental setiap tetapan dan rujukan sejarah belum diverifikasi secara independen ke sumber primer; koreksi akan dimuat pada cetakan berikutnya. Gambar dibuat dengan Matplotlib.</p>
 <p>Tanda desimal mengikuti kaidah bahasa Indonesia (koma). Satuan mengikuti Sistem Internasional.</p></div>
 </body></html>''')
 open(f'{K}/isi.html', 'w').write(f'''<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../buku.css"><link rel="stylesheet" href="../../buku2.css"><link rel="stylesheet" href="../../buku3.css"><link rel="stylesheet" href="../kn.css"></head><body>

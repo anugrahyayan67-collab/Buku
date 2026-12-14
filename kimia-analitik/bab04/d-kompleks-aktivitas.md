@@ -1,10 +1,12 @@
 ## 4.10 Kesetimbangan kompleks: tetapan bertahap dan keseluruhan
 
-Ion logam dalam air selalu dikelilingi molekul air. Bila ada molekul atau ion lain yang dapat memberikan pasangan elektron (NH₃, CN⁻, Cl⁻, OH⁻, EDTA), molekul air dapat digantikan satu per satu. Zat pemberi pasangan elektron itu disebut **ligan**, dan hasilnya **kompleks**. Kompleks penting bagi analis karena tiga hal: ia dapat **melarutkan** endapan (AgCl dalam amonia), **menyembunyikan** ion pengganggu (penopengan), dan menjadi dasar **titrasi** (EDTA, Bab 11) serta banyak reaksi warna (spektrofotometri).
+Ketika ion Cu²⁺ dalam air berikatan dengan amonia, warna larutan dapat berubah menjadi biru tua. Jumlah tembaga tidak bertambah. Yang berubah ialah lingkungan di sekitar ion tembaga. Sebagian molekul air yang semula terikat pada logam digantikan oleh NH₃ melalui pasangan elektron bebas pada nitrogen.
+
+Molekul atau ion yang menyumbangkan pasangan elektron untuk membentuk ikatan dengan logam disebut **ligan**. Logam bersama ligan yang terikat padanya membentuk **kompleks**. Selain NH₃, kita akan menjumpai ligan seperti Cl⁻, OH⁻, CN⁻ dan EDTA. Pembentukan kompleks dapat dimanfaatkan untuk melarutkan endapan, mengurangi gangguan ion lain melalui penopengan, menghasilkan warna yang dapat diukur, atau menentukan kadar logam lewat titrasi (Bab 11).
 
 ### Tetapan bertahap dan tetapan keseluruhan
 
-Tembaga(II) dan amonia membentuk empat kompleks berturut-turut. Setiap tahap mempunyai **tetapan pembentukan bertahap** *K*ₙ:
+Dalam model berikut kita memperhitungkan hingga empat molekul amonia yang terikat pada satu ion Cu²⁺. Molekul air yang masih terikat tidak ditulis. Setiap baris menunjukkan penambahan satu NH₃ pada bentuk sebelumnya. Tetapan untuk langkah ke-*n* disebut **tetapan pembentukan bertahap** $K_n$.
 
 $$\begin{aligned}
 \text{Cu}^{2+} + \text{NH}_3 &\rightleftharpoons \text{Cu(NH}_3)^{2+} & K_1 &= 10^{4{,}04}\\
@@ -19,11 +21,15 @@ $$\text{M} + n\text{L} \rightleftharpoons \text{ML}_n \qquad \beta_n = \frac{[\t
 
 Persamaan (4.15) adalah aturan penjumlahan reaksi lagi (subbab 4.3). Untuk Cu–NH₃: log β₁ = 4,04; log β₂ = 7,47; log β₃ = 10,27; log β₄ = 11,75.
 
-Perhatikan bahwa *K*ₙ menurun dari tahap ke tahap. Ada dua alasan. Alasan statistik: makin banyak ligan yang sudah terikat, makin sedikit tempat kosong untuk ligan baru dan makin banyak ligan yang dapat lepas. Alasan muatan dan ruang: ligan yang sudah terikat mengurangi daya tarik ion logam dan berdesakan.
+Pada deret tembaga–amonia ini, nilai $K_n$ menurun. Ketika lebih banyak tempat sudah ditempati, pilihan tempat untuk ligan berikutnya berkurang, sedangkan jumlah ligan yang dapat lepas bertambah. Hambatan ruang juga dapat berperan. Untuk ligan anionik, perubahan muatan kompleks dapat memengaruhi tarikan elektrostatik. NH₃ sendiri netral, sehingga semua kompleks pada deret ini tetap bermuatan 2+. Urutan tetapan dapat berbeda pada logam lain, seperti yang akan kita lihat pada Kuis cepat 4.10.
 
 ### Fraksi spesies
 
-Neraca massa logam dengan konsentrasi analitis $c_\text{M}$ adalah $c_\text{M} = [\text{M}] + [\text{ML}] + [\text{ML}_2] + \cdots$. Dengan (4.15), setiap suku dapat ditulis sebagai $\beta_i[\text{M}][\text{L}]^i$, sehingga fraksi logam dalam bentuk ML$_n$ adalah
+Untuk mengetahui berapa bagian logam yang mengikat tepat dua ligan, kita perlu membandingkan konsentrasi ML₂ dengan konsentrasi **seluruh logam terlarut**. Dalam model ini setiap spesies mengandung satu atom logam. Jadi kita dapat menjumlahkan konsentrasi semua bentuknya.
+
+$$c_\mathrm{M}=[\mathrm{M}]+[\mathrm{ML}]+[\mathrm{ML_2}]+\cdots$$
+
+Gunakan persamaan (4.15) untuk mengganti setiap $[\mathrm{ML}_i]$ dengan $\beta_i[\mathrm{M}][\mathrm{L}]^i$. Faktor [M] muncul di setiap suku dan dapat dicoret saat kita membagi satu konsentrasi spesies dengan totalnya. Hasil bagi ini disebut **fraksi spesies**.
 
 $$\alpha_n = \frac{[\text{ML}_n]}{c_\text{M}} = \frac{\beta_n[\text{L}]^n}{1 + \beta_1[\text{L}] + \beta_2[\text{L}]^2 + \cdots + \beta_N[\text{L}]^N} \qquad \text{(4.16)}$$
 
@@ -32,21 +38,39 @@ dengan $\beta_0 = 1$ untuk ion logam bebas. Hal yang penting: semua fraksi hanya
 ::: {.contoh}
 **Contoh 4.17 · Tembaga dalam amonia**
 
-Larutan mengandung Cu²⁺ $1{,}0 \times 10^{-3}$ M dalam amonia yang konsentrasi bebasnya 0,10 M. Hitung fraksi setiap spesies dan konsentrasi Cu²⁺ bebas.
+Konsentrasi total tembaga(II) terlarut 1,0 × 10⁻³ M. Konsentrasi NH₃ bebas dipertahankan 0,10 M. (a) Gunakan model yang hanya mencakup Cu²⁺ dan keempat kompleks amonia untuk menghitung fraksi setiap bentuk serta konsentrasi Cu²⁺ bebas. (b) Dengan $K_\mathrm{sp}$ Cu(OH)₂ = 4,8 × 10⁻²⁰, periksa pada pH berapa larutan mulai jenuh terhadap hidroksida itu. Gunakan pendekatan ideal pada 25 °C.
 
-**Perkiraan.** Jika amonia bebas cukup banyak, sebagian besar tembaga terikat. Konsentrasi ion Cu²⁺ bebas harus lebih kecil daripada konsentrasi analitis tembaga.
+**Perkiraan.** Pada [NH₃] = 0,10 M, perbandingan konsentrasi kompleks keempat terhadap kompleks ketiga adalah $K_4[\mathrm{NH_3}]=10^{1{,}48}\times0{,}10\approx3$. Kita mengharapkan kompleks keempat sekitar tiga kali lebih banyak daripada kompleks ketiga. Untuk menilai kemungkinan pengendapan, kita masih perlu memperhitungkan kadar OH⁻.
 
-**Penyelesaian.** Suku-suku penyebut dengan [NH₃] = 0,10:
+**Penyelesaian.** (a) Gunakan Cu²⁺ bebas sebagai pembanding. Untuk setiap bentuk, hitung berapa kali konsentrasinya dibandingkan konsentrasi Cu²⁺ bebas. Sebagai contoh, bentuk dengan dua NH₃ memiliki log β₂ = 4,04 + 3,43 = 7,47. Karena diperlukan dua molekul ligan, bobot relatifnya $10^{7{,}47}(0{,}10)^2$. Lakukan hal yang sama untuk semua bentuk. Jumlah bobot ini menjadi penyebut persamaan (4.16).
 
-$$1 \;+\; 10^{4{,}04}(0{,}1) \;+\; 10^{7{,}47}(0{,}1)^2 \;+\; 10^{10{,}27}(0{,}1)^3 \;+\; 10^{11{,}75}(0{,}1)^4$$
-$$= 1 + 1{,}10 \times 10^{3} + 2{,}95 \times 10^{5} + 1{,}86 \times 10^{7} + 5{,}62 \times 10^{7} = 7{,}52 \times 10^{7}$$
+| Bentuk terlarut | Bobot relatif | Fraksi tembaga |
+|---|---:|---:|
+| Cu²⁺ | 1 | 1,33 × 10⁻⁸ |
+| Cu(NH₃)²⁺ | 1,10 × 10³ | 1,46 × 10⁻⁵ |
+| Cu(NH₃)₂²⁺ | 2,95 × 10⁵ | 0,00393 |
+| Cu(NH₃)₃²⁺ | 1,86 × 10⁷ | 0,2478 |
+| Cu(NH₃)₄²⁺ | 5,62 × 10⁷ | 0,7483 |
+| Jumlah (dibulatkan) | 7,515 × 10⁷ | 1 |
 
-Fraksi: α₄ = 0,748; α₃ = 0,248; α₂ = 0,0039; α₁ = $1{,}5 \times 10^{-5}$; α₀ = $1{,}3 \times 10^{-8}$. Jadi [Cu²⁺] bebas = $1{,}3 \times 10^{-11}$ M.
+Kolom terakhir diperoleh dengan membagi setiap bobot dengan jumlah semua bobot. Fraksi Cu²⁺ bebas adalah $1/(7{,}515\times10^7)=1{,}33\times10^{-8}$. Untuk memperoleh konsentrasinya, kalikan fraksi dengan kadar total tembaga terlarut.
 
-**Memahami hasil.** Dari satu milimolar tembaga, hanya seperseratus miliar yang berupa ion Cu²⁺ bebas; tiga perempat berupa Cu(NH₃)₄²⁺ yang biru tua. Karena [Cu²⁺] bebas begitu kecil, hasil kali ion Cu(OH)₂ (*K*sp $4{,}8 \times 10^{-20}$) tetap di bawah *K*sp meskipun larutan amonia basa: tembaga tidak mengendap. Itulah cara amonia memisahkan Cu²⁺ (dan Ni²⁺, Zn²⁺, Cd²⁺) dari Fe³⁺ dan Al³⁺ yang mengendap sebagai hidroksida dalam analisis kualitatif. Perhatikan juga bahwa kita menganggap [NH₃] bebas diketahui. Karena amonia jauh berlebih (0,10 M dibandingkan dengan paling banyak 0,004 M yang terikat), anggapan itu wajar.
+$$[\mathrm{Cu^{2+}}]=(1{,}33\times10^{-8})(1{,}0\times10^{-3}\ \mathrm M)=1{,}33\times10^{-11}\ \mathrm M$$
+
+(b) Pada saat larutan tepat jenuh, $[\mathrm{Cu^{2+}}][\mathrm{OH^-}]^2=K_\mathrm{sp}$. Masukkan konsentrasi Cu²⁺ bebas dari bagian (a).
+
+$$[\mathrm{OH^-}]_\mathrm{jenuh}=\sqrt{\frac{4{,}8\times10^{-20}}{1{,}33\times10^{-11}}}\approx6{,}0\times10^{-5}\ \mathrm{M}$$
+
+Pada 25 °C, pOH ≈ 4,22 sehingga pH ambang sekitar **9,78**.
+
+**Memahami hasil.** Rasio 0,7483/0,2478 ≈ 3,02 sesuai dengan perkiraan kita. Sekitar tiga perempat tembaga terlarut mengikat empat NH₃. Meskipun fraksi Cu²⁺ bebas sangat kecil, pengendapan tetap mungkin terjadi.
+
+Sebagai pemeriksaan, pertahankan [NH₃] bebas pada 0,10 M. Pada pH 9,00, [OH⁻] = 10⁻⁵ M dan *Q*sp ≈ 1,33 × 10⁻²¹, masih di bawah *K*sp. Pada pH 10,00, [OH⁻] naik sepuluh kali dan hasil kali ion awal naik seratus kali menjadi 1,33 × 10⁻¹⁹. Larutan kini lewat jenuh. Jika endapan terbentuk, kita perlu menghitung kembali jumlah tembaga yang masih terlarut.
+
+Batas pH tadi berlaku untuk model yang ditetapkan di soal. Dalam larutan nyata, pH juga memengaruhi perbandingan NH₃ dan NH₄⁺. Bila yang diketahui hanya jumlah amonia yang ditambahkan, kita harus menghitung NH₃ bebas bersama kesetimbangan lainnya.
 :::
 
-![Gambar 4.7 Fraksi spesies Cu(II)–amonia terhadap p[NH₃] = −log [NH₃] bebas. Setiap kompleks mendominasi di sekitar p[NH₃] antara dua nilai log *K* berturut-turut. Cu(NH₃)²⁺ dan Cu(NH₃)₂²⁺ hanya mencapai puncak sekitar 0,49 karena log *K* yang berurutan berdekatan (4,04; 3,43; 2,80), sehingga daerah dominannya sempit; Cu(NH₃)₃²⁺ mencapai 0,69 karena log *K*₄ jauh lebih kecil.](fig/kompleks-cu.png)
+![Gambar 4.7 Fraksi tembaga terlarut dalam model Cu(II)–amonia. Pada p[NH₃] = 1, garis putus-putus melalui dua titik yang ditandai. Kompleks dengan empat ligan mencakup 74,8 % dan kompleks dengan tiga ligan 24,8 %. Sisanya tersebar di antara tiga bentuk lain.](fig/kompleks-cu.png)
 
 ::: {.contoh}
 **Contoh 4.18 · AgCl, AgBr, dan AgI dalam amonia 1,0 M**
@@ -55,13 +79,19 @@ Dengan *K* = *K*sp β₂ dari Contoh 4.3, hitung kelarutan AgCl, AgBr, dan AgI d
 
 **Perkiraan.** Kompleks perak yang sama terbentuk pada ketiga garam. Perbedaan hasil kali kelarutan membuat AgCl paling mudah dilarutkan dan AgI paling sukar.
 
-**Penyelesaian.** Untuk AgCl, *K* = $3{,}0 \times 10^{-3}$. Bila *s* mol AgCl melarut, [Ag(NH₃)₂⁺] = [Cl⁻] = *s* dan [NH₃] = 1,0 − 2*s* (bagian kecil berupa Ag⁺ bebas atau Ag(NH₃)⁺ diabaikan):
+**Penyelesaian.** AgCl melepaskan satu Ag⁺ dan satu Cl⁻ per satuan rumus. Anggap hampir seluruh perak terlarut berada sebagai Ag(NH₃)₂⁺. Setiap mol perak dalam bentuk itu memakai dua mol NH₃. Bila kelarutannya *s* mol/L, konsentrasi kompleks dan Cl⁻ masing-masing *s*, sedangkan NH₃ bebas tersisa 1,0 − 2*s* mol/L. Kita abaikan protonasi amonia dan kompleks minor dalam taksiran ini.
+
+Untuk AgCl, $K=K_\mathrm{sp}\beta_2\approx3{,}0\times10^{-3}$. Masukkan konsentrasi tersebut dan ambil akar positif karena kadar ligan bebas dan garam terlarut keduanya positif.
 
 $$\frac{s^2}{(1{,}0 - 2s)^2} = K \quad\Rightarrow\quad \frac{s}{1{,}0 - 2s} = \sqrt{K} = 0{,}0547 \quad\Rightarrow\quad s = \frac{0{,}0547}{1 + 2(0{,}0547)} = 0{,}049\ \text{M}$$
 
-Untuk AgBr, $\sqrt{K} = \sqrt{5{,}0 \times 10^{-13} \times 10^{7{,}22}} = 2{,}9 \times 10^{-3}$, jadi *s* ≈ $2{,}9 \times 10^{-3}$ M. Untuk AgI, $\sqrt{K} = 3{,}7 \times 10^{-5}$, jadi *s* ≈ $3{,}7 \times 10^{-5}$ M (8,7 mg/L).
+Untuk menggunakan cara yang sama pada dua garam lain, tulis $u=\sqrt{K_\mathrm{sp}\beta_2}$. Dari $s=u(1{,}0-2s)$ diperoleh $s(1+2u)=1{,}0u$. Jadi untuk konsentrasi awal amonia 1,0 M, nilai numerik *s* dalam mol/L ialah $u/(1+2u)$.
 
-**Memahami hasil.** Dalam air, kelarutan AgCl hanya $1{,}3 \times 10^{-5}$ M; dalam amonia 1 M, 0,049 M, hampir 3700 kali lebih besar. AgCl larut sempurna dalam amonia; AgBr hanya sedikit; AgI praktis tidak. Perbedaan ini tidak berasal dari amonia (β₂ sama untuk ketiganya) melainkan dari *K*sp. Dengan hitungan seperti ini, kita tidak perlu menghafal "AgCl larut dalam amonia, AgI tidak": kita dapat menurunkannya.
+Untuk AgBr, *u* ≈ 2,88 × 10⁻³ dan *s* ≈ 2,9 × 10⁻³ M. Untuk AgI, *u* ≈ 3,71 × 10⁻⁵ dan *s* ≈ 3,7 × 10⁻⁵ M. Dengan massa molar AgI sekitar 234,77 g/mol, kelarutan terakhir ini setara dengan 8,7 mg/L.
+
+**Memahami hasil.** Kelarutan AgCl meningkat dari sekitar 1,34 × 10⁻⁵ M dalam air menjadi 0,049 M dalam amonia 1,0 M, atau sekitar 3.700 kali. Untuk memahami apa yang akan terlihat di tabung, bayangkan kita memakai 10 mL larutan amonia. Volume ini dapat melarutkan sekitar 0,049 × 0,010 × 143,32 g ≈ 70 mg AgCl, tetapi hanya sekitar 0,087 mg AgI.
+
+Dengan 10 mg masing-masing endapan di tabung terpisah, AgCl dapat larut seluruhnya dan hampir semua AgI tetap tampak. Jadi jumlah padatan awal serta volume larutan ikut menentukan apakah endapan akhirnya habis.
 :::
 
 ::: {.kuis}
@@ -72,7 +102,7 @@ Untuk Ag⁺–NH₃: log *K*₁ = 3,31, log *K*₂ = 3,91. (a) Hitung log β₂.
 
 ## 4.11 Diagram tangga: membaca spesies dominan sekilas
 
-Persamaan fraksi spesies memberi jawaban tepat, tetapi sering kita hanya perlu tahu: spesies mana yang **dominan** pada kondisi tertentu, dan apakah dua zat akan bereaksi bila dicampur? Untuk itu **diagram tangga** sangat ampuh.
+Saat memilih pH untuk suatu analisis, sering kali kita perlu memperkirakan bentuk utama suatu zat sebelum menghitung kadarnya secara rinci. **Diagram tangga** menandai batas saat dua bentuk yang bersebelahan mempunyai konsentrasi sama. Coba ikuti satu pasangan asam dan basa konjugatnya terlebih dahulu.
 
 ### Tangga asam–basa
 
@@ -86,7 +116,7 @@ Untuk asam fosfat dengan p*K*a 2,15; 7,20; 12,35, tangga mempunyai tiga anak tan
 
 ### Meramalkan reaksi dengan tangga
 
-Letakkan dua sistem pada satu tangga. Dua zat yang **daerah dominannya tidak bertumpang tindih** tidak dapat hidup berdampingan: mereka bereaksi sampai salah satunya habis. Zat yang daerahnya bertumpang tindih dapat berada bersama dalam kesetimbangan.
+Tempatkan dua pasangan asam–basa pada sumbu pH yang sama. Jika daerah dominan asam pemberi proton berada di bawah daerah dominan basa penerima proton tanpa tumpang tindih, perpindahan proton ke basa itu diunggulkan. Seberapa jauh reaksi berlangsung bergantung pada jarak antarbatas dan jumlah awal pereaksi. Kedua pereaksi masih dapat tersisa bersama pada kesetimbangan.
 
 ::: {.contoh}
 **Contoh 4.19 · Asam asetat dan hidrogen fosfat**
@@ -95,13 +125,15 @@ Apakah asam asetat bereaksi dengan Na₂HPO₄ bila keduanya dicampur dalam juml
 
 **Perkiraan.** Asam asetat (p*K*a 4,76) jauh lebih kuat daripada H₂PO₄⁻ (p*K*a 7,20) yang terbentuk bila HPO₄²⁻ menerima proton. Proton berpindah ke arah asam yang lebih lemah, jadi reaksi berjalan ke kanan, dan *K*-nya kira-kira 10 pangkat selisih p*K*a, sekitar 10²·⁴ atau beberapa ratus.
 
-**Penyelesaian.** Pada tangga pH, CH₃COOH dominan di bawah 4,76; HPO₄²⁻ dominan antara 7,20 dan 12,35. Daerah keduanya tidak bertumpang tindih: tidak ada pH tempat keduanya sama-sama dominan. Mereka bereaksi:
+**Penyelesaian.** Cari dahulu bentuk yang akan menerima proton. HPO₄²⁻ berubah menjadi H₂PO₄⁻. Karena itu batas yang kita pakai adalah p*K*a kedua asam fosfat, 7,20. Batas 12,35 berkaitan dengan pelepasan proton dari HPO₄²⁻ menjadi PO₄³⁻ dan tidak menggambarkan langkah yang sedang kita tinjau.
+
+Asam asetat menyumbangkan proton. Seperti pada Contoh 4.4, kurangi p*K*a asam pemberi proton dari p*K*a asam yang terbentuk.
 
 $$\text{CH}_3\text{COOH} + \text{HPO}_4^{2-} \rightleftharpoons \text{CH}_3\text{COO}^- + \text{H}_2\text{PO}_4^- \qquad K = 10^{7{,}20 - 4{,}76} = 10^{2{,}44} = 2{,}8 \times 10^{2}$$
 
-Hasilnya, CH₃COO⁻ (dominan di atas 4,76) dan H₂PO₄⁻ (dominan antara 2,15 dan 7,20), mempunyai daerah yang bertumpang tindih antara pH 4,76 dan 7,20: keduanya dapat hidup berdampingan, dan pH campuran akan berada di daerah itu.
+Daerah dominan kedua produk bertumpang tindih antara pH 4,76 dan 7,20. Dalam model perpindahan satu proton dengan jumlah awal pereaksi sama, fraksi yang bereaksi ialah $\sqrt{K}/(1+\sqrt{K})$. Di sini √*K* ≈ 16,6 sehingga fraksinya sekitar 0,943.
 
-**Memahami hasil.** Tangga mengubah pertanyaan kimia menjadi pertanyaan geometri. Jarak antara dua anak tangga, dalam satuan pH, sama dengan log *K* reaksinya. Bila jaraknya lebih dari sekitar 3, reaksi praktis sempurna (lebih dari 97 % bila mol sama); bila kurang dari 1, reaksi jauh dari sempurna. Kriteria ini akan dipakai lagi untuk menilai apakah suatu titrasi mungkin (Bab 9).
+**Memahami hasil.** Sekitar 94 % masing-masing pereaksi berubah menjadi produk dan sekitar 6 % masih tersisa. Untuk memeriksa perkiraan ini, bandingkan konsentrasi produk dengan pereaksi yang tersisa. Rasionya mendekati 16,6 untuk kedua pasangan, sehingga hasil kali kedua rasio mendekati 276, sesuai dengan *K*. Diagram tangga membantu menentukan arah perpindahan proton. Besarnya fraksi yang berubah baru terlihat setelah kita memperhitungkan jumlah awal.
 :::
 
 ### Tangga kompleks
@@ -122,13 +154,13 @@ Dengan tangga pH, ramalkan apakah pasangan berikut bereaksi bila dicampur dalam 
 
 ## 4.12 Aktivitas dan kekuatan ion
 
-Kembali ke teka-teki pembuka: mengapa garam KNO₃, yang tidak bereaksi dengan BaSO₄, menaikkan kelarutannya? Dan mengapa urine yang menurut hitungan konsentrasi lewat jenuh 440 kali, menurut hitungan yang lebih teliti hanya lewat jenuh sekitar 40 kali?
+Air murni dan larutan KNO₃ tidak menyumbangkan Ba²⁺ ataupun SO₄²⁻. Jika kita hanya melihat rumus $K_\mathrm{sp}=[\mathrm{Ba^{2+}}][\mathrm{SO_4^{2-}}]$, kita mungkin memperkirakan kelarutan BaSO₄ sama dalam kedua pelarut. Namun, ketika KNO₃ ditambahkan, lingkungan di sekitar setiap ion berubah. Untuk menjelaskan akibatnya, kita perlu membedakan konsentrasi dari aktivitas.
 
 Jawabannya: ion dalam larutan tidak sendirian. Setiap kation dikelilingi "awan" ion yang rata-rata sedikit lebih banyak bermuatan negatif, dan setiap anion oleh awan yang sedikit lebih positif. Awan ini **menyelubungi** muatan ion, sehingga daya tarik Ba²⁺ terhadap SO₄²⁻ melemah. Dengan selubung itu, Ba²⁺ dan SO₄²⁻ kurang "bersemangat" untuk bertemu dan mengendap; endapan menjadi lebih larut. Makin banyak ion di larutan, makin rapat selubungnya, dan makin besar pengaruhnya, berapa pun jenis ion itu.
 
 ### Kekuatan ion
 
-Ukuran banyaknya muatan di larutan adalah **kekuatan ion** μ (sering juga ditulis *I*):
+Bayangkan kita menghitung jumlah muatan positif dan negatif dalam larutan NaCl. Jika keduanya dijumlahkan dengan tandanya, hasilnya selalu nol pada larutan yang netral secara listrik. Padahal larutan NaCl 0,10 M mengandung lebih banyak ion per liter daripada larutan 0,001 M. Untuk menggambarkan pengaruh lingkungan ionik, kita gunakan **kekuatan ion** μ, yang juga sering ditulis *I*. Pada skala molar, besaran ini dinyatakan dalam mol/L.
 
 $$\mu = \tfrac{1}{2}\sum_i c_i z_i^2 \qquad \text{(4.19)}$$
 
@@ -137,17 +169,23 @@ dengan $c_i$ konsentrasi molar ion *i* dan $z_i$ muatannya. Muatan dikuadratkan:
 ::: {.contoh}
 **Contoh 4.20 · Menghitung kekuatan ion**
 
-Hitung μ untuk (a) NaCl 0,10 M; (b) Na₂SO₄ 0,010 M; (c) MgCl₂ 0,10 M; (d) campuran KNO₃ 0,010 M dan Na₂SO₄ 0,020 M.
+Hitung μ untuk (a) NaCl 0,10 M, (b) Na₂SO₄ 0,010 M, (c) MgCl₂ 0,10 M dan (d) larutan yang mengandung KNO₃ 0,010 M bersama Na₂SO₄ 0,020 M. Semua angka menyatakan kadar dalam larutan akhir. Abaikan pasangan ion dan hidrolisis.
 
 **Perkiraan.** Pada konsentrasi ion yang sama, satu ion bermuatan dua menyumbang empat kali pengaruh ion bermuatan satu karena muatannya dikuadratkan.
 
-**Penyelesaian.** (a) $\tfrac{1}{2}(0{,}10 \times 1 + 0{,}10 \times 1) = 0{,}10$ M.
+**Penyelesaian.** (a) Setiap mol NaCl menghasilkan satu mol Na⁺ dan satu mol Cl⁻. Kedua muatan memberikan kuadrat yang sama, yaitu satu. Jadi $\mu=\tfrac12(0{,}10+0{,}10)=0{,}10$ M.
 
-(b) [Na⁺] = 0,020, [SO₄²⁻] = 0,010: $\tfrac{1}{2}(0{,}020 \times 1 + 0{,}010 \times 4) = 0{,}030$ M.
+(b) Pada Na₂SO₄ ada dua Na⁺ per satu SO₄²⁻. Konsentrasinya 0,020 M dan 0,010 M. Angka dua pada jumlah Na⁺ sudah diperhitungkan ketika menentukan konsentrasi. Yang dikuadratkan berikutnya adalah muatan tiap ion.
 
-(c) [Mg²⁺] = 0,10, [Cl⁻] = 0,20: $\tfrac{1}{2}(0{,}10 \times 4 + 0{,}20 \times 1) = 0{,}30$ M.
+$$\mu=\tfrac12[0{,}020(1)^2+0{,}010(-2)^2]=0{,}030\ \mathrm{M}$$
 
-(d) [K⁺] = [NO₃⁻] = 0,010; [Na⁺] = 0,040; [SO₄²⁻] = 0,020: $\tfrac{1}{2}(0{,}010 + 0{,}010 + 0{,}040 + 0{,}020 \times 4) = 0{,}070$ M.
+(c) Untuk MgCl₂ ada 0,10 M Mg²⁺ dan 0,20 M Cl⁻. Perhitungannya memberi $\mu=\tfrac12[0{,}10(2)^2+0{,}20(-1)^2]=0{,}30$ M. Nilai ini sepuluh kali hasil bagian (b), sesuai dengan perbandingan kadar kedua garam yang sama-sama menghasilkan satu ion bermuatan ganda dan dua ion bermuatan tunggal.
+
+(d) KNO₃ menyumbang 0,010 M K⁺ dan 0,010 M NO₃⁻. Na₂SO₄ menyumbang 0,040 M Na⁺ dan 0,020 M SO₄²⁻. Jumlahkan kontribusi keempat ion.
+
+$$\mu=\tfrac12(0{,}010+0{,}010+0{,}040+4\times0{,}020)=0{,}070\ \mathrm{M}$$
+
+Sebagai pemeriksaan, garam pertama menyumbang 0,010 M dan garam kedua menyumbang 3 × 0,020 M = 0,060 M.
 
 **Memahami hasil.** Untuk elektrolit 1:1, μ sama dengan konsentrasinya; untuk elektrolit 2:1 atau 1:2, μ tiga kali konsentrasinya; untuk 2:2 (MgSO₄), empat kali. Kekuatan ion campuran adalah jumlah sumbangan semua ion. Garam sukar larut yang konsentrasinya sangat kecil (BaSO₄ 10⁻⁵ M) hampir tidak menyumbang apa pun.
 :::
@@ -164,14 +202,14 @@ Di sini *c*ᵢ merupakan konsentrasi spesies bebas, $c^\circ$ konsentrasi standa
 
 Tetapan kesetimbangan yang sejati, yang dihitung dari ΔG°, ditulis dengan aktivitas. Untuk BaSO₄:
 
-$$K_\text{sp} = a_{\text{Ba}^{2+}}a_{\text{SO}_4^{2-}} = \gamma_{\text{Ba}^{2+}}[\text{Ba}^{2+}]\,\gamma_{\text{SO}_4^{2-}}[\text{SO}_4^{2-}] \qquad \text{(4.21)}$$
+$$K_\mathrm{sp}=a_{\mathrm{Ba^{2+}}}a_{\mathrm{SO_4^{2-}}}=\gamma_{\mathrm{Ba^{2+}}}\gamma_{\mathrm{SO_4^{2-}}}\frac{[\mathrm{Ba^{2+}}][\mathrm{SO_4^{2-}}]}{(c^\circ)^2}\qquad\text{(4.21)}$$
 
 *K*sp tetap; bila γ mengecil, hasil kali **konsentrasi** harus membesar agar persamaan tetap berlaku. Itulah efek garam: garam lembam menaikkan kelarutan endapan dan menaikkan derajat penguraian asam lemah. Semua tetapan di Lampiran B–D adalah tetapan termodinamika (kekuatan ion nol), kecuali disebut lain.
 
 ::: {.kuis}
 **Kuis cepat 4.12**
 
-Hitung kekuatan ion (a) K₃PO₄ 0,010 M (anggap terurai sempurna menjadi K⁺ dan PO₄³⁻); (b) campuran HCl 0,050 M dan CaCl₂ 0,010 M.
+Hitung kekuatan ion (a) K₃PO₄ 0,010 M (anggap terurai sempurna menjadi K⁺ dan PO₄³⁻); (b) larutan dengan kadar akhir HCl 0,050 M dan CaCl₂ 0,010 M.
 :::
 
 ## 4.13 Persamaan Debye–Hückel dan efek garam pada kesetimbangan
@@ -194,11 +232,11 @@ Untuk larutan berair pada 25 °C, **hukum pembatas Debye–Hückel** adalah
 
 $$\log\gamma = -0{,}51\,z^2\sqrt{\mu} \qquad \text{(4.22)}$$
 
-Ia akurat sampai μ sekitar 0,001 M. Untuk kekuatan ion yang lebih tinggi, ukuran ion terhidrasi harus diperhitungkan, karena awan ion tidak dapat mendekat lebih dekat daripada jari-jari ion. Hasilnya **persamaan Debye–Hückel yang diperluas**:
+Hukum pembatas menggambarkan perilaku ketika μ mendekati nol. Sekitar 0,001 M sering dipakai sebagai pedoman awal untuk larutan sangat encer. Ketelitian yang diperlukan dan muatan ion ikut menentukan apakah pendekatan itu cukup. Pada konsentrasi yang lebih besar, kita dapat memasukkan ukuran efektif ion melalui **persamaan Debye–Hückel yang diperluas**.
 
 $$\log\gamma = \frac{-0{,}51\,z^2\sqrt{\mu}}{1 + \alpha\sqrt{\mu}/305} \qquad \text{(4.23)}$$
 
-dengan α **ukuran ion terhidrasi efektif** dalam pikometer (Tabel 4.1). Persamaan (4.23) cukup baik sampai μ sekitar 0,1 M. Bila ukuran ion tidak diketahui, analis sering memakai **persamaan Davies**, yang tidak memerlukan parameter ukuran dan cukup baik sampai μ sekitar 0,5 M:
+Masukkan μ sebagai angka dalam mol/L dan ukuran efektif ion terhidrasi α dalam pikometer (Tabel 4.1). Konstanta 305 disesuaikan dengan pilihan satuan itu. Dalam buku ini kita menggunakan model diperluas terutama hingga sekitar 0,1 M. Jika ukuran efektif tidak tersedia, **persamaan Davies** memberikan taksiran tanpa parameter ukuran. Batas sekitar 0,5 M yang sering dipakai untuk Davies merupakan pedoman kasar. Ketelitian kedua model bergantung pada ion dan medium.
 
 $$\log\gamma = -0{,}51\,z^2\left(\frac{\sqrt{\mu}}{1 + \sqrt{\mu}} - 0{,}3\mu\right) \qquad \text{(4.24)}$$
 
@@ -227,20 +265,22 @@ Hitung kelarutan BaSO₄ (*K*sp = $1{,}1 \times 10^{-10}$) dalam (a) air murni; 
 
 **Perkiraan.** Dalam larutan garam latar yang cukup encer, koefisien aktivitas ion bervalensi dua turun. Konsentrasi jenuh yang diperlukan untuk mencapai hasil kali aktivitas tetap pun meningkat.
 
-**Penyelesaian.** (a) Dalam air murni, μ dari BaSO₄ sendiri hanya sekitar $4 \times 10^{-5}$ M, sehingga γ ≈ 1 dan $s = \sqrt{1{,}1 \times 10^{-10}} = 1{,}05 \times 10^{-5}$ M.
+**Penyelesaian.** (a) Dalam air murni, satu mol BaSO₄ yang larut menghasilkan satu mol masing-masing ion. Bila γ ≈ 1, kita dapat memakai $s^2=1{,}1\times10^{-10}$ dengan *s* dalam mol/L. Jadi $s\approx1{,}05\times10^{-5}$ M. Kekuatan ion yang disumbangkan kedua ion itu hanya $\tfrac12(4s+4s)=4s\approx4{,}2\times10^{-5}$ M. Nilai ini kecil sehingga hasil ideal dapat dipakai sebagai pembanding awal.
 
-(b) μ = 0,050 M (dari KNO₃). Untuk Ba²⁺:
+(b) KNO₃ 0,050 M sendiri menyumbang μ = 0,050 M. Kita abaikan dahulu tambahan dari BaSO₄. Untuk Ba²⁺, masukkan muatan +2 dan ukuran efektif 500 pm ke persamaan (4.23). Yang diperoleh mula-mula adalah log γ. Untuk kembali ke γ, pangkatkan sepuluh dengan hasil tersebut.
 
 $$\log\gamma = \frac{-0{,}51 \times 4 \times \sqrt{0{,}050}}{1 + 500\sqrt{0{,}050}/305} = \frac{-0{,}456}{1{,}367} = -0{,}334 \quad\Rightarrow\quad \gamma_{\text{Ba}^{2+}} = 0{,}46$$
 
-Dengan cara sama, $\gamma_{\text{SO}_4^{2-}}$ = 0,44. Dari persamaan (4.21):
+Untuk sulfat, kuadrat muatan tetap empat, tetapi ukuran efektifnya 400 pm. Penyebut menjadi 1 + 400√0,050/305 ≈ 1,293, sehingga log γ ≈ −0,353 dan γ ≈ 0,44. Kedua konsentrasi ion bebas sama dengan *s* dalam model ini. Dari persamaan (4.21), bagi *K*sp dengan hasil kali kedua koefisien aktivitas lalu ambil akar positif. Faktor $c^\circ=1$ mol/L mengembalikan satuan konsentrasi.
 
-$$s = \sqrt{\frac{K_\text{sp}}{\gamma_{\text{Ba}^{2+}}\gamma_{\text{SO}_4^{2-}}}} = \sqrt{\frac{1{,}1 \times 10^{-10}}{0{,}46 \times 0{,}44}} = 2{,}3 \times 10^{-5}\ \text{M}$$
+$$s=c^\circ\sqrt{\frac{K_\mathrm{sp}}{\gamma_{\mathrm{Ba^{2+}}}\gamma_{\mathrm{SO_4^{2-}}}}}\approx(1\ \mathrm{mol/L})\sqrt{\frac{1{,}1\times10^{-10}}{0{,}46\times0{,}44}}\approx2{,}3\times10^{-5}\ \mathrm{M}$$
 
-**Memahami hasil.** Garam yang sama sekali tidak bereaksi dengan BaSO₄ menaikkan kelarutannya **2,2 kali**. Efeknya besar karena kedua ion bermuatan dua. Untuk AgCl dalam KNO₃ 0,10 M, kenaikannya hanya sekitar 1,3 kali. Dalam gravimetri sulfat dengan larutan yang kaya garam, efek ini menambah kehilangan endapan. Karena itu sedikit kelebihan ion senama tetap diperlukan; efek ion senama jauh lebih besar daripada efek garam.
+**Memahami hasil.** Pada suhu yang sama, *K*sp tetap. Karena γ kedua ion kurang dari satu, diperlukan konsentrasi lebih besar untuk mencapai hasil kali aktivitas yang sama. Dalam model ini kelarutan naik sekitar 2,2 kali dibandingkan dengan taksiran ideal dalam air. Tambahan kekuatan ion dari BaSO₄ sekitar 4 × 2,3 × 10⁻⁵ = 9,2 × 10⁻⁵ M, kurang dari 0,2 % dari 0,050 M. Jadi pendekatan awal untuk μ memadai.
+
+Untuk AgCl, pengaruhnya lebih kecil karena kedua ion hanya bermuatan satu. Ketika merancang pencucian endapan, periksa sekaligus pengaruh ion senama dan pengaruh garam latar. Kedua pengaruh itu dapat bekerja dalam arah berlawanan.
 :::
 
-![Gambar 4.10 Efek garam. Kelarutan BaSO₄ relatif terhadap kelarutannya dalam air murni, sebagai fungsi kekuatan ion dari garam lembam (persamaan Debye–Hückel diperluas). Untuk perbandingan: AgCl, yang ionnya bermuatan satu.](fig/efek-garam.png)
+![Gambar 4.10 Efek garam. Kelarutan BaSO₄ relatif terhadap kelarutan ideal dalam air, sebagai fungsi kekuatan ion dari garam lembam (persamaan Debye–Hückel diperluas). Untuk perbandingan: AgCl, yang ionnya bermuatan satu.](fig/efek-garam.png)
 
 ### Aktivitas dan pH
 
@@ -255,13 +295,17 @@ Hal yang sama berlaku untuk tetapan asam. Dalam NaCl 0,10 M, tetapan "konsentras
 ::: {.awas}
 **Awas: kapan aktivitas boleh diabaikan?**
 
-Dalam sebagian besar perhitungan di buku ini kita memakai konsentrasi, karena (1) larutannya cukup encer, (2) tetapan kesetimbangan sendiri jarang diketahui lebih baik dari 10–20 %, dan (3) yang dicari sering pola, bukan angka ketiga di belakang koma. Namun aktivitas **harus** diperhitungkan bila kekuatan ion di atas sekitar 0,01 M dan ion bermuatan dua atau lebih terlibat, bila hasil dibandingkan dengan pengukuran elektrode (pH, ion selektif), dan bila kelarutan endapan dalam larutan yang kaya garam menentukan galat. Cara praktis di laboratorium: tambahkan elektrolit lembam dalam jumlah besar ke sampel dan standar sekaligus, sehingga kekuatan ionnya sama dan koefisien aktivitas saling meniadakan. Cara ini disebut penyangga kekuatan ion dan dipakai, misalnya, pada pengukuran dengan elektrode ion selektif.
+Mulailah dengan ketelitian yang diperlukan. Untuk hitungan pendahuluan, model ideal sering cukup. Bila ion bermuatan ganda terlibat, hasil akan dibandingkan dengan pembacaan elektrode, atau sedikit kenaikan kelarutan dapat memengaruhi hasil gravimetri, hitung kembali dengan koefisien aktivitas. Bandingkan perubahan hasil dengan toleransi analisis.
+
+Dalam pengukuran dengan elektrode selektif ion, sampel dan standar kadang diberi larutan pengatur kekuatan ion yang sama. Tujuannya menjaga koefisien aktivitas cukup serupa agar hubungan kalibrasi tetap berlaku. Pastikan bahan tambahan tidak mengikat analit atau membentuk endapan dalam kondisi pengukuran.
 :::
 
 ::: {.inti}
 **Inti bab**
 
-Satu gagasan menyatukan seluruh bab: pada kesetimbangan, perbandingan aktivitas hasil dan pereaksi tetap, dan tetapan itu dapat dihitung dari energi bebas. Kelarutan, asam–basa, dan kompleks hanyalah tiga jenis reaksi dengan tiga nama tetapan (*K*sp, *K*a, β), dan semua dapat digabungkan dengan aturan yang sama. Kekuatan seorang analis terletak pada dua kebiasaan: **menuliskan semua yang terjadi** di larutan (termasuk air dan ion lain), lalu **menguji setiap pendekatan**. Konsentrasi adalah perkiraan pertama; aktivitas adalah kenyataannya.
+Sebagai pemeriksaan terakhir, ambil satu spesies dalam persamaan kesetimbangan dan telusuri dari mana angkanya berasal. Pada AgCl, yang menentukan kejenuhan ialah aktivitas Ag⁺ bebas. Perak yang sudah terikat pada NH₃ tetap masuk dalam neraca massa, tetapi tidak ikut dihitung sebagai Ag⁺ bebas. Pada perhitungan pH, perubahan konsentrasi dan perubahan koefisien aktivitas juga perlu dibedakan.
+
+Kelarutan, ionisasi asam dan pembentukan kompleks mengikuti kaidah penggabungan reaksi yang sama. Tuliskan reaksi, tetapkan spesies yang masuk dalam neraca, lalu periksa apakah hasil hitungan sesuai dengan asumsi awal.
 :::
 
 ::: {.kuis}
@@ -272,8 +316,12 @@ Hitung koefisien aktivitas Ca²⁺ dalam larutan dengan μ = 0,010 M menggunakan
 
 ## Menuju bab berikutnya
 
-Kita kembali ke urine. Hitungan sederhana di awal bab menyebut urine sekitar 440 kali lewat jenuh terhadap kalsium oksalat. Sekarang kita tahu di mana hitungan itu terlalu sederhana. Urine kaya garam, sehingga koefisien aktivitas ion bermuatan dua jauh di bawah satu, dan hasil kali **aktivitas** kalsium dan oksalat jauh lebih kecil dari hasil kali konsentrasinya. Sebagian kalsium terikat sitrat dan sebagian oksalat terikat magnesium sebagai kompleks yang larut. Setelah semua itu diperhitungkan, lewat jenuhnya turun menjadi beberapa puluh kali, dan sisanya ditahan oleh kinetika: kristal sulit terbentuk dan inhibitor menahan pertumbuhannya.
+Kembali ke angka 440 di awal bab. Misalkan $f_\mathrm{Ca}$ dan $f_\mathrm{Ox}$ menyatakan bagian kalsium dan oksalat total yang hadir sebagai Ca²⁺ dan C₂O₄²⁻ bebas. Kalikan setiap kadar total dengan fraksi bebasnya, lalu dengan koefisien aktivitasnya. Dengan keadaan standar 1 mol/L dan angka ilustrasi pada pembuka, kita memperoleh
+
+$$\frac{Q_\mathrm{sp}}{K_\mathrm{sp}}\approx440\,f_\mathrm{Ca}f_\mathrm{Ox}\,\gamma_{\mathrm{Ca^{2+}}}\gamma_{\mathrm{C_2O_4^{2-}}}.$$
+
+Sekarang kita dapat menunjukkan informasi yang masih kurang. Dari dua kadar total saja, kita belum mengetahui keempat faktor di sebelah kanan. Untuk memperoleh fraksi bebas kita memerlukan, antara lain, pH serta kadar ligan seperti sitrat. Untuk menaksir koefisien aktivitas diperlukan informasi tentang ion lain di dalam sampel. Jika hasil perbandingan akhirnya lebih besar dari satu, larutan lewat jenuh. Pembentukan dan pertumbuhan kristal tetap dipengaruhi oleh kinetika.
 
 Bab ini membangun alat-alat yang diperlukan untuk penalaran semacam itu: tetapan kesetimbangan dan hubungannya dengan energi bebas, cara menggabungkan tetapan, kelarutan dan ion senama, asam–basa lemah dan kuat, kompleks dan tetapan pembentukan bertahap, diagram tangga, serta aktivitas dan koefisien aktivitas.
 
-Namun hampir setiap soal di bab ini dapat diselesaikan dengan **satu** kesetimbangan utama. Urine menunjukkan bahwa kenyataan tidak begitu: kalsium sekaligus mengendap, membentuk kompleks dengan sitrat, dan dipengaruhi pH lewat oksalat dan sitrat yang dapat terprotonasi. Ketika beberapa kesetimbangan berbagi satu spesies, hitungan "satu persamaan" dapat meleset jauh. Bab 5 membangun cara yang tidak pernah gagal untuk keadaan seperti itu, metode sistematis dengan neraca massa dan neraca muatan, dan memakainya untuk kelarutan yang bergantung pada pH, asam poliprotik, dan larutan penyangga, dimulai dari penyangga paling penting bagi hidup kita: darah.
+Di Bab 5 kita akan mempelajari cara menangani beberapa reaksi yang memakai spesies yang sama. Saat Ca²⁺ mengikat sitrat, kadar Ca²⁺ bebas berubah. Ketika pH berubah, bagian sitrat yang tersedia untuk mengikat kalsium pun ikut berubah. Kita perlu mencari satu komposisi yang sekaligus memenuhi semua tetapan, neraca massa, dan neraca muatan. Untuk itulah kita akan mulai dengan menyusun neraca tersebut secara sistematis.

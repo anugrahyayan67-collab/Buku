@@ -1,5 +1,11 @@
 # Lampiran F Tabel Statistika
 
+Lima pengukuran independen memberi rata-rata 10,20 mg/L dan simpangan baku sampel 0,10 mg/L. Untuk menaksir selang kepercayaan 95 % bagi rata-rata populasi yang dianggap normal, gunakan Tabel F.1. Derajat kebebasan adalah 5 − 1 = 4. Di perpotongan baris 4 dengan kolom 95 % terdapat angka 2,776.
+
+Simpangan baku rata-rata ditaksir sebesar 0,10/√5 ≈ 0,0447 mg/L. Pengali *t* tidak bersatuan, sehingga setengah lebar selang adalah 2,776 × 0,0447 ≈ 0,124 mg/L. Batas bawah dan atas setelah pembulatan menjadi **10,08 hingga 10,32 mg/L**. Selang ini menaksir rata-rata populasi. Satu pengukuran baru dapat berada di luarnya.
+
+**Cek tujuan uji.** Untuk membandingkan dua varians, pilih F.2 atau F.3 sesuai arah hipotesis yang dirumuskan sebelum melihat hasil. Pada F.4 dan F.5, cocokkan jumlah data dengan baris tabel. Jika hasil uji menandai suatu data, telusuri catatan pengukuran dan dokumentasikan keputusan sebelum mengeluarkannya.
+
 Nilai pada F.1–F.3 dan F.5 diperiksa dengan distribusi acuan menggunakan SciPy. Nilai *Q* dicocokkan dengan Tabel I Rorabacher (1991), kolom uji dua sisi. Cara memakai tabel-tabel ini dijelaskan di subbab 2.8–2.12.
 
 Tabel F.1 Nilai *t* Student. Kolom adalah tingkat kepercayaan untuk selang dua sisi (atau uji dua sisi dengan α = 1 − tingkat kepercayaan); ν = derajat kebebasan.

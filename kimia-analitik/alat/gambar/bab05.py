@@ -24,10 +24,10 @@ def alfa(pH, pks):
 
 # 1. CaCO3: tiga model kelarutan dan sebaran karbon
 f, (a1, a2) = plt.subplots(1, 2, figsize=(7.0, 3.0), gridspec_kw={'width_ratios': [1.25, 1]})
-mod = ['satu\npersamaan', 'sistematis\n(tertutup)', 'terbuka\nke udara']; val = [np.sqrt(4.5e-9)*100.09e3, 1.2417e-4*100.09e3, 5.4e-4*100.09e3]
+mod = ['satu\npersamaan', 'sistematis\n(tertutup)', 'terbuka\nke udara']; val = [np.sqrt(4.5e-9)*100.09e3, 1.2417e-4*100.09e3, 5.4064e-4*100.09e3]
 b = a1.bar(mod, val, color=[MUDA, BIRU, TUA], width=0.6)
 for r, v in zip(b, val): a1.text(r.get_x()+r.get_width()/2, v+1.2, k(v, 1), ha='center', fontsize=9, color=TUA)
-a1.set_ylabel('kelarutan CaCO₃ (mg/L)'); sumbu(a1, x=False)
+a1.set_ylim(0,62); a1.set_ylabel('kelarutan CaCO₃ (mg/L)'); sumbu(a1, x=False)
 sp = ['H₂CO₃', 'HCO₃$^{-}$', 'CO₃$^{2-}$']; fr = [0.02, 70.8, 29.2]
 b = a2.bar(sp, fr, color=[MUDA, BIRU, JG], width=0.6)
 for r, v in zip(b, fr): a2.text(r.get_x()+r.get_width()/2, v+1.5, k(v, 1 if v > 1 else 2)+' %', ha='center', fontsize=9, color=TUA)
@@ -79,14 +79,15 @@ for ax in (a1, a2):
     ax.plot(pH, -pH, color=TUA, lw=1, ls='--'); ax.plot(pH, pH-14, color=TUA, lw=1, ls='-.')
     ax.set_ylim(-12, -1); ax.set_xlim(0, 14); ax.set_xlabel('pH'); sumbu(ax)
 al = alfa(pH, [4.756]); a1.plot(pH, L(0.01*al[0]), color=BIRU, lw=2); a1.plot(pH, L(0.01*al[1]), color=JG, lw=2)
-a1.text(1, -1.75, 'HOAc', color=BIRU, fontsize=8.5); a1.text(9.5, -1.75, 'OAc$^{-}$', color=JG, fontsize=8.5)
-a1.text(4.6, -10.4, 'OH$^{-}$', fontsize=8, color=TUA); a1.text(10.6, -10.8, 'H$^{+}$', fontsize=8, color=TUA)
-a1.plot(4.756, -2, 's', color=TUA, ms=5); a1.plot(3.38, -3.38, 'o', color=JGT, ms=6); a1.plot(8.38, -5.62, 'o', color=JGT, ms=6)
-a1.text(1.0, -3.3, '(a) 3,38', fontsize=8, color=JGT); a1.text(8.7, -5.4, '(b) 8,38', fontsize=8, color=JGT)
+a1.text(1.65, -1.75, 'HOAc', color=BIRU, fontsize=8.5); a1.text(9.5, -1.75, 'OAc$^{-}$', color=JG, fontsize=8.5)
+a1.text(4.6, -10.4, 'OH$^{-}$', fontsize=8, color=TUA); a1.text(9.6, -10.8, 'H$^{+}$', fontsize=8, color=TUA)
+a1.plot(4.756, -2, 's', color=TUA, ms=5); a1.plot(3.387, -3.387, 'o', color=JGT, ms=6); a1.plot(8.38, -5.62, 'o', color=JGT, ms=6)
+a1.text(1.0, -3.3, '(a) 3,39', fontsize=8, color=JGT); a1.text(8.7, -5.4, '(b) 8,38', fontsize=8, color=JGT)
 a1.set_ylabel('log konsentrasi (M)'); a1.set_title('asetat, F = 0,010 M', fontsize=9.5, color=TUA)
 al = alfa(pH, [6.351, 10.329])
 for i, (nm, cl) in enumerate((('H₂CO₃', BIRU), ('HCO₃$^{-}$', HIJ), ('CO₃$^{2-}$', JG))): a2.plot(pH, L(0.01*al[i]), color=cl, lw=2)
-a2.text(0.5, -1.75, 'H₂CO₃', color=BIRU, fontsize=8.5); a2.text(7.3, -1.75, 'HCO₃$^{-}$', color=HIJ, fontsize=8.5); a2.text(11.6, -1.75, 'CO₃$^{2-}$', color=JG, fontsize=8.5)
-for x, y, t in ((4.18, -4.18, '4,18'), (8.34, -4.0, '8,34'), (11.12, -2.88, '11,12')): a2.plot(x, y, 'o', color=JGT, ms=6); a2.text(x+0.35, y+0.25, t, fontsize=8, color=JGT)
+a2.text(1.7, -1.75, 'H₂CO₃', color=BIRU, fontsize=8.5); a2.text(7.3, -1.75, 'HCO₃$^{-}$', color=HIJ, fontsize=8.5); a2.text(10.85, -1.75, 'CO₃$^{2-}$', color=JG, fontsize=8.5)
+for x, y, t in ((4.18, -4.18, '4,18'), (8.34, -4.0, '8,34'), (11.133, -2.867, '11,13')): a2.plot(x, y, 'o', color=JGT, ms=6); a2.text(x+0.35, y+0.02, t, fontsize=8, color=JGT)
+for v in (6.351,10.329): a2.plot(v,-2,'s',color=TUA,ms=5)
 a2.set_title('karbonat, F = 0,010 M', fontsize=9.5, color=TUA)
 f.tight_layout(); simpan(f, 'diagram-log')

@@ -2,6 +2,10 @@
 
 ## Prinsip untuk jilid ini
 
+**Gaya uraian Kimia Analitik 1.** Baca [PROMPT-GAYA-GPT.md](PROMPT-GAYA-GPT.md) sebagai acuan utama bahasa jilid ini. Tulislah seperti dosen yang membimbing mahasiswa tahun pertama menalar dari pengamatan menuju konsep. Sebelum memberi perintah atau rumus, jelaskan persoalan yang membuat langkah itu diperlukan. Tunjukkan apa yang berubah pada zat, mengapa perubahan itu terjadi, dan bagaimana kita mengenali hasilnya. Hubungkan paragraf melalui gagasan yang baru saja dipahami pembaca. Beri ruang untuk penalaran yang sulit tanpa memaksakan panjang seragam.
+
+Pada contoh, bedakan alasan memilih cara di *Rencana*, dugaan hasil beserta alasannya di *Perkiraan*, pembuktian di *Penyelesaian*, serta makna kimia dan pemeriksaan hasil di *Memahami hasil*. Pertahankan semua label yang sudah ada. Lihat contoh empat kation dalam panduan untuk membedakan kedalaman uraian utama dan perkiraan.
+
 Satu unit belajar berakhir ketika pembaca dapat menjelaskan suatu keputusan, memperkirakan arah hasil dan memeriksa jawabannya dengan alasan lain. Bagian ini memperbarui pedoman seri di bawah. Jika sasaran jumlah halaman, soal, atau gambar berbenturan dengan penjelasan yang baik, utamakan kebutuhan konsep. Jadikan RPS alat untuk memeriksa cakupan. Susunan buku mengikuti prasyarat ilmiah dan tetap dapat dibaca oleh mahasiswa di kampus lain.
 
 ### Alur satu subbab

@@ -46,7 +46,7 @@ f, ax = plt.subplots(figsize=(6.4, 3.4)); pAg = np.linspace(16, 4, 500); ag = 10
 for ksp, nm, cl in ((8.3e-17, 'I$^{-}$', TUA), (5.0e-13, 'Br$^{-}$', BIRU), (1.8e-10, 'Cl$^{-}$', JGT)):
     ax.plot(pAg, 100*np.minimum(1, ksp/ag/0.010), color=cl, lw=2, label=nm)
 ax.axvline(-L(1.8e-8), color=JGT, lw=0.9, ls=':'); ax.text(-L(1.8e-8)+0.1, 60, 'AgCl\nmulai\nmengendap', fontsize=8.5, color=JGT, ha='right')
-ax.invert_xaxis(); ax.set_xlabel('pAg'); ax.set_ylabel('% anion tertinggal di larutan'); ax.legend(frameon=False, loc='center left'); sumbu(ax); simpan(f, 'bertingkat')
+ax.invert_xaxis(); ax.set_xlabel('pAg menurun ke kanan   •   konsentrasi Ag$^{+}$ bebas meningkat'); ax.set_ylabel('% anion tertinggal di larutan'); ax.legend(frameon=False, loc='center',bbox_to_anchor=(.38,.57)); sumbu(ax); simpan(f, 'bertingkat')
 
 # 4. pH netral vs suhu
 T = np.array([0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 100]); pk = np.array([14.938, 14.727, 14.528, 14.340, 14.163, 13.995, 13.836, 13.685, 13.542, 13.405, 13.275, 12.265])
@@ -62,22 +62,40 @@ ax.plot(-8, -L((1e-8 + np.sqrt(1e-16 + 4e-14))/2), 'o', color=JGT); ax.annotate(
 ax.set_xlabel('log c (HCl, M)'); ax.set_ylabel('pH'); ax.legend(frameon=False, fontsize=8.5, loc='upper right'); sumbu(ax); simpan(f, 'asam-encer')
 
 # 6. Asam lemah
-Ka = 1.75e-5; lF = np.linspace(-6, 0, 300); F = 10**lF; x = (-Ka + np.sqrt(Ka*Ka + 4*Ka*F))/2
-f, (a, b) = plt.subplots(1, 2, figsize=(8.6, 3.2))
-a.plot(lF, x/F, color=BIRU, lw=2); a.set_xlabel('log F'); a.set_ylabel('derajat penguraian α'); sumbu(a)
-b.plot(lF, 100*(np.sqrt(Ka*F)/x - 1), color=JGT, lw=2); b.axhline(5, color=TUA, lw=0.8, ls='--'); b.set_ylim(0, 40)
-b.set_xlabel('log F'); b.set_ylabel('galat pendekatan √(K$_a$F) (%)'); sumbu(b)
-a.text(0.02, 0.95, '(a)', transform=a.transAxes, fontsize=10, color=TUA, va='top'); b.text(0.9, 0.95, '(b)', transform=b.transAxes, fontsize=10, color=TUA, va='top')
-f.tight_layout(); simpan(f, 'asam-lemah')
+Ka=1.75e-5
+lF=np.linspace(-4,0,500)
+F=10**lF
+x=2*Ka*F/(Ka+np.sqrt(Ka**2+4*Ka*F))
+f,(a,b)=plt.subplots(1,2,figsize=(8.4,3.65),layout='constrained')
+for ax,vs,color,title in [(a,100*x/F,BIRU,'(a) Asam yang terurai'),(b,100*(np.sqrt(Ka*F)/x-1),JGT,'(b) Galat pendekatan akar')]:
+    ax.plot(lF,vs,color=color,lw=2)
+    ax.set_title(title,color=TUA,fontsize=11)
+    ax.axhline(5,color=TUA,ls='--',lw=1)
+    ax.text(-.12,5.45,'5 %',color=TUA,ha='right',fontsize=9)
+    ax.set(xlim=(-4.05,.07),ylim=(0,max(vs)*1.1),xlabel='Konsentrasi awal F (mol/L)',ylabel='Persen')
+    ax.set_xticks([-4,-3,-2,-1,0],['0,0001','0,001','0,01','0,1','1'])
+    ax.tick_params(labelsize=9)
+    ax.yaxis.set_major_formatter(koma)
+    for xx in [-3,-1]:
+        yy=np.interp(xx,lF,vs)
+        ax.vlines(xx,0,yy,color=color,ls=':',lw=1)
+        ax.scatter(xx,yy,c=color,s=34,zorder=4)
+        ax.annotate(k(yy,1)+' %',(xx,yy),xytext=(5,7),textcoords='offset points',color=color,fontsize=9)
+simpan(f,'asam-lemah')
 
 # 7. Cu-NH3
 lb = np.array([4.04, 7.47, 10.27, 11.75]); pL = np.linspace(6, 0, 400); N = 10**-pL
 Tt = np.vstack([np.ones_like(N)] + [10**lb[i]*N**(i+1) for i in range(4)]); A = Tt/Tt.sum(0)
 f, ax = plt.subplots(figsize=(6.6, 3.4)); nm = ['Cu$^{2+}$', 'Cu(NH₃)$^{2+}$', 'Cu(NH₃)₂$^{2+}$', 'Cu(NH₃)₃$^{2+}$', 'Cu(NH₃)₄$^{2+}$']; cl = [TUA, MUDA, BIRU, JG, JGT]
 for i in range(5):
-    ax.plot(pL, A[i], color=cl[i], lw=2); j = A[i].argmax(); xx = pL[j] if 0.3 < pL[j] < 5.7 else (5.4 if i == 0 else 0.5); xx = {1: 4.55, 2: 2.75}.get(i, xx)
-    ax.text(xx, min(A[i].max(), 1.0) + 0.03, nm[i], ha='center', fontsize=8.5, color=cl[i])
+    ax.plot(pL, A[i], color=cl[i], lw=2); j = A[i].argmax(); xx = pL[j] if 0.3 < pL[j] < 5.7 else (5.4 if i == 0 else 0.5); xx = {1: 4.95, 2: 3.2}.get(i, xx)
+    ax.text(xx, {1: 0.5, 2: 0.6}.get(i, min(A[i].max(), 1.0) + 0.03), nm[i], ha='center', fontsize=8.5, color=cl[i])
 for v in (4.04, 3.43, 2.80, 1.48): ax.axvline(v, color=TUA, lw=0.5, ls=':')
+ax.axvline(1,color='#506677',ls='--',lw=.85)
+for i in [3,4]:
+    val=np.interp(1,pL[::-1],A[i,::-1])
+    ax.scatter(1,val,s=30,color=cl[i],zorder=5)
+    ax.annotate(k(val*100,1)+' %',(1,val),xytext=(9,3),textcoords='offset points',fontsize=9,color=TUA)
 ax.invert_xaxis(); ax.set_ylim(0, 1.12); ax.set_xlabel('p[NH₃] (amonia bebas makin banyak →)'); ax.set_ylabel('fraksi α'); sumbu(ax); simpan(f, 'kompleks-cu')
 
 # 8. Tangga
@@ -107,8 +125,8 @@ sumbu(ax); simpan(f, 'aktivitas')
 
 # 10. Efek garam
 def g(z, a_, mu): return 10**(-0.51*z*z*np.sqrt(mu)/(1 + a_*np.sqrt(mu)/305))
-mu = np.linspace(0, 0.2, 300)
+mu = np.linspace(0, 0.1, 300)
 f, ax = plt.subplots(figsize=(6.0, 3.4)); ax.plot(mu, 1/np.sqrt(g(2, 500, mu)*g(2, 400, mu)), color=JGT, lw=2.2, label='BaSO₄')
 ax.plot(mu, 1/np.sqrt(g(1, 250, mu)*g(1, 300, mu)), color=BIRU, lw=2, label='AgCl')
-ax.plot(0.05, 1/np.sqrt(g(2, 500, 0.05)*g(2, 400, 0.05)), 'o', color=JGT); ax.annotate('KNO₃ 0,050 M: 2,2×', (0.05, 2.20), xytext=(0.08, 1.7), fontsize=9, color=JGT, arrowprops=dict(arrowstyle='-', color=JGT, lw=0.7))
-ax.set_xlabel('kekuatan ion μ (M)'); ax.set_ylabel('s / s(air murni)'); ax.legend(frameon=False, loc='upper left'); sumbu(ax); simpan(f, 'efek-garam')
+ax.plot(0.05, 1/np.sqrt(g(2, 500, 0.05)*g(2, 400, 0.05)), 'o', color=JGT); ax.annotate('KNO₃ 0,050 M: 2,2×', (0.05, 2.20), xytext=(0.053, 1.72), fontsize=9, color=JGT, arrowprops=dict(arrowstyle='-', color=JGT, lw=0.7))
+ax.set_xlabel('kekuatan ion μ (M)'); ax.set_ylabel('s / s ideal dalam air'); ax.legend(frameon=False, loc='upper left'); sumbu(ax); simpan(f, 'efek-garam')

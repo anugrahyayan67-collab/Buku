@@ -1,6 +1,8 @@
 ## 8.7 Kurva titrasi: sigmoid dan segmen garis
 
-Sejauh ini titrasi kita anggap sebagai satu bilangan: volume di titik akhir. Untuk memahami **mengapa** titik akhir dapat dideteksi, dan seberapa teliti, kita perlu melihat seluruh perjalanan titrasi. **Kurva titrasi** adalah grafik suatu besaran yang berubah selama titrasi terhadap volume titran. Besaran itu dipilih sesuai cara deteksi: pH untuk titrasi asam–basa, pAg (= −log[Ag⁺]) untuk titrasi perak, pM untuk titrasi kompleks, potensial elektrode untuk titrasi redoks, daya hantar listrik untuk konduktometri, atau absorbans untuk fotometri.
+Dari awal titrasi sampai 40 mL, pH pada Contoh 8.16 berubah kurang dari satu satuan. Di sekitar 50 mL, penambahan hanya 0,2 mL dapat mengubahnya sampai enam satuan. Jika kita hanya mencatat volume terakhir, perubahan yang membantu kita mengenali akhir reaksi ini tidak terlihat.
+
+Dengan mencatat respons larutan setiap kali titran ditambahkan, kita dapat menggambar **kurva titrasi**. Sumbu mendatar menunjukkan volume titran yang sudah masuk. Pada sumbu tegak kita letakkan besaran yang kita ikuti, misalnya pH, potensial elektrode, konduktivitas, absorbans, pAg untuk ion perak atau pM untuk ion logam bebas.
 
 Ada dua bentuk dasar.
 
@@ -16,17 +18,29 @@ Sebanyak 50,00 mL HCl dititrasi dengan NaOH yang konsentrasinya sama. Hitung pH 
 
 **Perkiraan.** Sebelum titik ekuivalen, pH ditentukan oleh H⁺ sisa; sesudahnya, oleh OH⁻ berlebih; tepat di titik ekuivalen, pH 7. Kedua larutan diencerkan **100 kali** (0,1000/0,001000). Selama ion berlebih masih mendominasi autoionisasi air, pH di setiap sisi bergeser sekitar log 100 = 2 satuan ke arah 7.
 
-**Penyelesaian.** Sebelum titik ekuivalen, [H⁺] = (mmol HCl − mmol NaOH)/volume total. Sesudah titik ekuivalen, [OH⁻] = (mmol NaOH − mmol HCl)/volume total. Misalnya untuk 0,1000 M pada 49,0 mL: [H⁺] = (5,000 − 4,900)/99,0 = 1,01 × 10⁻³ M, pH 3,00. Pada 51,0 mL: [OH⁻] = 0,100/101,0 = 9,9 × 10⁻⁴ M, pOH 3,00, pH 11,00. Hasil lengkap (dihitung dengan memperhitungkan autoionisasi air, yang penting hanya sangat dekat titik ekuivalen):
+**Penyelesaian.** Kita akan mengisi tiga kolom yang mengapit titik ekuivalen. Mula-mula tersedia 50,00 mL × 0,1000 mmol/mL = 5,000 mmol HCl. Karena HCl dan NaOH sama pekat dan bereaksi satu banding satu, volume ekuivalennya 50,00 mL.
+
+**Pada 49,9 mL**, basa yang masuk 4,990 mmol. Selisihnya 0,010 mmol asam dalam 99,9 mL campuran. Membagi dengan volume total memberi [H⁺] ≈ 1,001 × 10⁻⁴ M, sehingga pH ≈ 4,00.
+
+**Pada 50,0 mL**, kedua pereaksi tepat setara. Ion Na⁺ dan Cl⁻ praktis tidak mengubah pH. Dalam model larutan ideal pada 25 °C, [H⁺] = [OH⁻] = 10⁻⁷ M sehingga pH = 7,00.
+
+**Pada 50,1 mL**, sekarang basanya yang berlebih 0,010 mmol. Dalam 100,1 mL campuran, [OH⁻] ≈ 9,99 × 10⁻⁵ M. Angka yang kita peroleh dari −log[OH⁻] adalah pOH ≈ 4,00. Maka pH = 14,00 − 4,00 ≈ 10,00.
+
+Untuk larutan sangat encer, selisih konsentrasi asam dan basa dapat mendekati 10⁻⁷ M. Saat itu sertakan sumbangan air. Gunakan *d* dari Contoh 8.4, dengan tanda positif untuk kelebihan asam. Gabungkan [H⁺] − [OH⁻] = *d* dengan [H⁺][OH⁻] = *K*w. Akar positifnya memberi
+
+$$[\mathrm H^+]=\frac{d+\sqrt{d^2+4K_\mathrm w}}{2}.$$
+
+Rumus ini juga bekerja tepat saat *d* = 0. Tabel berikut memakai pendekatan konsentrasi pada 25 °C.
 
 | *V* NaOH (mL) | 0 | 10 | 25 | 40 | 49 | 49,9 | 50 | 50,1 | 51 | 60 | 70 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | pH (0,1000 M) | 1,00 | 1,18 | 1,48 | 1,95 | 3,00 | 4,00 | 7,00 | 10,00 | 11,00 | 11,96 | 12,22 |
 | pH (0,001000 M) | 3,00 | 3,18 | 3,48 | 3,95 | 5,00 | 6,00 | 7,00 | 8,00 | 9,00 | 9,96 | 10,22 |
 
-**Memahami hasil.** Untuk larutan 0,1 M, 40 mL pertama hanya menaikkan pH 0,95 satuan, sedangkan 0,2 mL di sekitar titik ekuivalen (49,9 → 50,1 mL) menaikkannya 6 satuan. Indikator apa pun yang berubah warna antara pH 4 dan 10 memberi titik akhir dalam rentang ±0,1 mL, yaitu ±0,2 %. Itulah sebabnya fenolftalein (berubah sekitar pH 8–10) dan merah metil (sekitar pH 4,4–6,2) sama-sama baik untuk titrasi ini, seperti yang sudah kita lihat di Contoh 8.4. Untuk larutan 0,001 M, lompatan dalam 0,2 mL tinggal 2 satuan pH; fenolftalein, yang baru berubah di atas pH 8, memberi titik akhir yang terlambat.
+**Memahami hasil.** Baca kolom 49,9 dan 50,1 mL secara berpasangan. Untuk HCl 0,1000 M, pH bergerak dari sekitar 4 ke 10. Ketika kedua larutan diencerkan seratus kali, volume ekuivalen tetap 50,00 mL, tetapi pH dalam selang yang sama hanya bergerak dari sekitar 6 ke 8. Indikator yang baru tampak jelas pada pH 9 akan membuat kita terlambat berhenti pada larutan encer. Grafik berikut memperbesar bagian kurva yang menentukan pilihan indikator.
 :::
 
-![Gambar 8.1 Kurva titrasi 50,0 mL HCl oleh NaOH yang sama pekat, pada 0,1 M dan 0,001 M (Contoh 8.16). Pita warna menandai rentang perubahan warna fenolftalein dan merah metil. Pada 0,1 M lompatan pH melewati kedua pita; pada 0,001 M lompatan menyempit sehingga merah metil sudah mulai berubah sebelum titik ekuivalen.](fig/kurva-asam-kuat.png)
+![Gambar 8.1 Di kiri, kedua titrasi mencapai ekuivalensi pada volume yang sama. Di kanan, perhatikan perpotongan setiap kurva dengan batas 49,9 dan 50,1 mL. Pita warna menunjukkan daerah transisi dua indikator.](fig/kurva-asam-kuat.png)
 
 ::: {.otak}
 **Otak-atik: berapa besar lompatan bila diencerkan?**
@@ -47,14 +61,26 @@ Sebanyak 100,0 mL HCl 0,0100 M dititrasi dengan NaOH 0,100 M (titran sepuluh kal
 
 **Perkiraan.** Titik ekuivalen pada 10,0 mL. Sebelum itu, setiap H⁺ (λ 350) digantikan Na⁺ (λ 50): daya hantar turun tajam. Sesudahnya, Na⁺ dan OH⁻ ditambahkan tanpa ada yang dihilangkan: daya hantar naik, tetapi lebih landai karena OH⁻ kurang lincah dari H⁺.
 
-**Penyelesaian.** κ (mS/cm) = Σ λᵢ *c*ᵢ dengan *c*ᵢ dalam mol/L. Pada awal: κ = (349,65 + 76,31) × 0,0100 = 4,260 mS/cm. Pada 4,0 mL: H⁺ = (1,000 − 0,400)/104,0, Na⁺ = 0,400/104,0, Cl⁻ = 1,000/104,0 mol/L; κ = 2,944 mS/cm. Hasil lengkap:
+**Penyelesaian.** Ion H⁺ dan Na⁺ sama-sama bermuatan satu, tetapi kemampuan keduanya menghantarkan arus berbeda. Untuk menghitung konduktivitas κ, kalikan konsentrasi tiap jenis ion dengan konduktivitas molar ionnya, lalu jumlahkan semua sumbangan.
+
+$$\kappa=\sum_i\lambda_i c_i.$$
+
+Dengan λ dalam S cm² mol⁻¹ dan konsentrasi dalam mol/L, pembagian dengan 1 000 untuk mengubah liter menjadi cm³ tepat diimbangi perkalian dengan 1 000 untuk mengubah S menjadi mS. Jadi hasil numeriknya langsung dalam mS/cm.
+
+Mula-mula hanya H⁺ dan Cl⁻ yang menyumbang secara berarti. Konduktivitasnya (349,65 + 76,31) × 0,0100 ≈ 4,260 mS/cm. Setelah 4,0 mL basa masuk, dari 1,000 mmol H⁺ tinggal 0,600 mmol. Larutan juga mengandung 0,400 mmol Na⁺ serta 1,000 mmol Cl⁻. Muatan positif dan negatif masih setara.
+
+$$\kappa=\frac{349{,}65(0{,}600)+50{,}08(0{,}400)+76{,}31(1{,}000)}{104{,}0}\approx2{,}944\ \mathrm{mS/cm}.$$
+
+Penambahan titran juga memperbesar volume. Untuk membandingkan semua jumlah ion seolah-olah berada dalam 100,0 mL, kalikan hasil tadi dengan 104,0/100,0. Dengan angka sebelum pembulatan, hasil terkoreksi sekitar 3,061 mS/cm.
 
 | *V* NaOH (mL) | 0 | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 |
 |---|---|---|---|---|---|---|---|---|---|
 | κ (mS/cm) | 4,260 | 3,589 | 2,944 | 2,323 | 1,725 | 1,149 | 1,572 | 1,979 | 2,373 |
 | κ terkoreksi | 4,260 | 3,661 | 3,061 | 2,462 | 1,863 | 1,264 | 1,760 | 2,256 | 2,752 |
 
-**Memahami hasil.** Setelah dikoreksi untuk pengenceran, kedua cabang benar-benar lurus. Kemiringannya juga dapat dimengerti: cabang turun berkurang 0,300 mS/cm per mL, sebanding dengan λ(H⁺) − λ(Na⁺) = 299,6; cabang naik bertambah 0,248 mS/cm per mL, sebanding dengan λ(Na⁺) + λ(OH⁻) = 248,1. Perpotongan dua garis tepat di 10,0 mL. Karena titik ekuivalen didapat dari perpotongan garis yang ditarik melalui titik-titik **jauh** dari titik ekuivalen, konduktometri dapat dipakai untuk asam sangat lemah atau larutan sangat encer yang lompatan pH-nya terlalu kecil untuk indikator. Kelemahannya: ion lain yang tidak ikut bereaksi menambah daya hantar latar dan menurunkan kepekaan relatif, sehingga konduktometri buruk untuk sampel yang kaya garam.
+**Memahami hasil.** Sebelum 10,0 mL, setiap ion H⁺ yang cepat bergerak digantikan oleh Na⁺ yang lebih lambat. Karena itu konduktivitas terkoreksi turun sekitar 0,300 mS/cm per mL. Setelah H⁺ dinetralkan, Na⁺ dan OH⁻ sama-sama bertambah. Konduktivitas kini naik sekitar 0,248 mS/cm per mL. Kedua garis bertemu di 10,0 mL.
+
+Dalam model ini λ dianggap tetap. Pada sampel nyata, interaksi antarion dan perubahan suhu dapat membuat cabang grafik sedikit melengkung. Periksa bagian yang cukup lurus sebelum menentukan perpotongan. Latar konduktivitas yang besar dari garam lain juga dapat menyamarkan perubahan kecil.
 :::
 
 **Campuran asam kuat dan asam lemah.** Konduktometri sangat berguna justru ketika kurva pH sulit dibaca. Bila larutan berisi HCl dan asam asetat bersama-sama, kurva pH hanya menunjukkan lompatan kecil di titik ekuivalen pertama, karena asam asetat mulai menyangga sebelum HCl habis. Daya hantar, sebaliknya, berubah kemiringan dengan jelas: selama HCl dinetralkan, H⁺ yang sangat lincah diganti Na⁺; selama asam asetat dinetralkan, molekul HOAc yang hampir tidak menghantar diganti Na⁺ dan OAc⁻; sesudah semuanya habis, Na⁺ dan OH⁻ bertambah.
@@ -66,16 +92,22 @@ Sebanyak 100,0 mL larutan berisi HCl 0,00500 M dan asam asetat 0,00500 M (p*K*a 
 
 **Perkiraan.** Titik ekuivalen di 5,0 mL (HCl) dan 10,0 mL (HOAc). Kemiringan cabang pertama sekitar −0,1 × (349,65 − 50,08)/100 ≈ −0,30 mS/cm per mL; cabang kedua +0,1 × (50,08 + 40,9)/100 ≈ +0,091; cabang ketiga +0,1 × (50,08 + 198,0)/100 ≈ +0,248.
 
-**Penyelesaian.** Pada setiap titik, [H⁺] dihitung dari neraca muatan dengan disosiasi asam asetat diperhitungkan, lalu κ = Σλ*c* dikali (100 + *V*)/100:
+**Penyelesaian.** Setiap asam mula-mula berjumlah 0,500 mmol. HCl menyediakan Cl⁻ yang tetap berada di dalam labu. Asam asetat terbagi antara HOAc dan OAc⁻ sesuai pH. Jadi untuk mengetahui jumlah ion yang menghantarkan listrik, kita perlu menentukan pH campuran lebih dahulu.
+
+Sesudah *V* mL titran ditambahkan, konsentrasi Na⁺ adalah 0,100*V*/(100 + *V*), sedangkan konsentrasi Cl⁻ dan konsentrasi total asetat masing-masing 0,500/(100 + *V*) dalam mol/L. Sebut konsentrasi total asetat itu *C* dan tulis *h* = [H⁺]. Dari kesetimbangan asam asetat kita memperoleh [OAc⁻] = *CK*a/(*K*a + *h*). Dalam larutan, jumlah muatan positif harus mengimbangi seluruh muatan negatif.
+
+$$h+[\mathrm{Na}^+]=[\mathrm{Cl}^-]+C\frac{K_a}{K_a+h}+\frac{K_w}{h}.$$
+
+Pada 5,00 mL, jumlah Na⁺ tepat menyamai Cl⁻ sehingga kedua suku saling menghapus. Tersisa larutan dengan *C* ≈ 0,004762 M. Akar positif persamaan memberi pH ≈ 3,55. Dengan [H⁺] dan [OAc⁻] masing-masing sekitar 0,000280 M, kita dapat menjumlahkan kontribusi semua ion seperti pada Contoh 8.17. Setelah dikalikan 105/100, diperoleh sekitar 0,747 mS/cm. Untuk volume lain, cari *h* positif dengan persamaan yang sama.
 
 | *V* (mL) | 0 | 2 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 13 | 15 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | κ terkoreksi (mS/cm) | 2,137 | 1,542 | 0,964 | 0,747 | 0,750 | 0,825 | 0,910 | 0,998 | 1,087 | 1,335 | 1,831 | 2,327 |
 | pH | 2,30 | 2,53 | 2,98 | 3,55 | 4,19 | 4,59 | 4,94 | 5,36 | 8,21 | 10,95 | 11,42 | 11,64 |
 
-Garis lurus dari titik 0–4 mL (kemiringan −0,294), 7–9 mL (+0,087), dan 11–15 mL (+0,248) berpotongan di **5,04 mL** dan **9,98 mL**.
+Pada grafik, pilih bagian yang mendekati garis lurus. Regresi memakai setiap kenaikan 1 mL, termasuk titik yang tidak ditampilkan dalam tabel. Untuk 0–4, 7–9 dan 11–15 mL, kemiringannya berturut-turut sekitar −0,294, +0,087 dan +0,248 mS/cm per mL. Samakan persamaan garis pertama dan kedua, lalu garis kedua dan ketiga. Perpotongannya memberi **5,04 mL** dan **9,98 mL**.
 
-**Memahami hasil.** Kurva pH pada tabel naik hanya 0,6 satuan antara 4 dan 5 mL dan 0,6 lagi antara 5 dan 6 mL: tidak ada lompatan yang dapat dikenali indikator di titik ekuivalen pertama, karena asam asetat 0,005 M sudah mulai bereaksi. Daya hantar memisahkan kedua asam dengan galat sekitar 1 % untuk HCl dan 0,2 % untuk total, hanya dari titik-titik yang **jauh** dari titik ekuivalen. Titik 5 dan 6 mL sendiri membulat (asam asetat sedikit terionisasi di awal cabang kedua), dan itulah sebabnya titik-titik itu tidak dipakai untuk menarik garis. Kemiringan cabang-cabangnya juga "menandatangani" ion yang terlibat, sehingga bentuk kurva sekaligus memeriksa apakah kimianya seperti yang kita kira.
+**Memahami hasil.** Pada titik pertama, HCl sudah dinetralkan, tetapi asam asetat masih memasok H⁺. Itulah sebabnya pH tetap asam. Untuk menaksir asam asetat saja, kurangi volume kedua dengan volume pertama. Hasilnya 9,98 − 5,04 = 4,94 mL, setara dengan 0,494 mmol asam asetat. Dibandingkan dengan 0,500 mmol semula, galat relatif sekitar −1,2 %. Kedua perpotongan tampak dekat dengan nilai teoretis, tetapi galatnya saling memperbesar saat kita mengambil selisih.
 :::
 
 ![Gambar 8.2 Titrasi konduktometri. Kiri: HCl 0,0100 M (Contoh 8.17), data apa adanya (lingkaran terbuka) dan terkoreksi pengenceran (titik penuh); dua garis lurus berpotongan di 10,0 mL. Kanan: campuran HCl dan asam asetat (Contoh 8.18); tiga cabang lurus memberi titik ekuivalen 5,04 mL (HCl) dan 9,98 mL (total asam).](fig/konduktometri.png)
@@ -113,15 +145,17 @@ Tentukan titik ekuivalen dari turunan pertama dan turunan kedua.
 
 **Perkiraan.** Lompatan terbesar terjadi antara 24,90 dan 25,10 mL; titik ekuivalen sekitar 25,0 mL.
 
-**Penyelesaian.** **Turunan pertama** ΔpH/Δ*V* dihitung untuk setiap pasangan titik berurutan dan diletakkan di titik tengah volumenya. Misalnya antara 24,90 dan 25,00 mL: (8,73 − 7,15)/0,10 = 15,8 per mL di 24,95 mL.
+**Penyelesaian.** Dari 24,80 sampai 24,90 mL, pH naik dari 6,85 ke 7,15. Untuk membandingkan kenaikan itu dengan pengukuran yang jaraknya berbeda, bagi perubahan pH dengan perubahan volume. Hasilnya (7,15 − 6,85)/(24,90 − 24,80) = 3,0 satuan pH per mL.
+
+Nilai ini mewakili satu selang. Kita letakkan di tengahnya, yakni 24,85 mL. Dalam selang berikutnya, kenaikan pH mencapai 1,58 untuk 0,10 mL, sehingga kemiringan naik menjadi 15,8 per mL. Deretan kemiringan ini merupakan taksiran **turunan pertama**.
 
 | *V* tengah (mL) | 24,25 | 24,65 | 24,85 | 24,95 | 25,05 | 25,15 | 25,35 | 25,75 |
 |---|---|---|---|---|---|---|---|---|
 | ΔpH/Δ*V* | 0,62 | 1,33 | 3,0 | 15,8 | 15,7 | 3,0 | 1,33 | 0,58 |
 
-Puncak turunan pertama berada antara 24,95 dan 25,05 mL, sekitar 25,00 mL.
+Nilai terbesar yang terukur ialah 15,8 pada 24,95 mL. Nilai di sebelahnya, 15,7 pada 25,05 mL, hampir sama besar. Keduanya menempatkan daerah paling curam di sekitar 25,00 mL.
 
-**Turunan kedua** Δ(ΔpH/Δ*V*)/Δ*V* dihitung dengan cara sama dari tabel turunan pertama:
+Untuk menaksir **turunan kedua**, hitung seberapa cepat kemiringan tadi berubah. Dari 24,85 ke 24,95 mL, nilainya (15,8 − 3,0)/0,10 = 128 per mL². Letakkan hasil itu di 24,90 mL. Untuk selang lain, perhatikan jarak antartitik tengah karena jaraknya tidak selalu 0,10 mL.
 
 | *V* tengah (mL) | 24,45 | 24,75 | 24,90 | 25,00 | 25,10 | 25,25 | 25,55 |
 |---|---|---|---|---|---|---|---|
@@ -129,7 +163,9 @@ Puncak turunan pertama berada antara 24,95 dan 25,05 mL, sekitar 25,00 mL.
 
 Turunan kedua berganti tanda dari +128 (di 24,90 mL) ke −1,0 (di 25,00 mL). Interpolasi linear titik nolnya: 24,90 + 0,10 × 128/(128 + 1,0) = 24,999 mL.
 
-**Memahami hasil.** Titik nol turunan kedua menunjuk titik belok, tempat kemiringan maksimum, dengan ketelitian jauh lebih baik dari jarak antartitik data (0,1 mL). Perhatikan bahwa data diambil rapat (0,1 mL) di dekat titik ekuivalen dan renggang (0,5 mL) di luar; titrasi potensiometri yang baik dikerjakan begitu. pH di titik ekuivalen ini sekitar 8,73, bukan 7, karena larutan berisi ion asetat yang bersifat basa lemah; itulah sebabnya fenolftalein cocok dan merah metil tidak cocok untuk asam lemah (Bab 9). Kelemahan cara turunan: derau pengukuran diperbesar setiap kali diturunkan, sehingga turunan kedua dari data yang berderau dapat memberi beberapa titik nol palsu.
+**Memahami hasil.** Kita boleh melaporkan perkiraan titik akhir sekitar **25,00 mL**. Angka 24,999 mL adalah hasil interpolasi. Banyaknya angka di belakang koma belum memberi tahu kita ketidakpastian pengukuran. Sebagian kecil perubahan pH yang dicatat dapat menggeser letak titik nol, terutama setelah dua kali menghitung selisih. Periksa apakah perubahan tanda itu berimpit dengan bagian paling curam pada kurva asli.
+
+Pada titrasi ini pH sekitar 8,73 ketika jumlah basa yang ditambahkan setara dengan jumlah asam semula. Ion asetat yang tertinggal bereaksi dengan air membentuk sedikit OH⁻. Hal ini menjelaskan mengapa kita dapat mencapai ekuivalensi dalam suasana basa.
 :::
 
 ::: {.dalam}
@@ -150,7 +186,7 @@ Substitusi ke tetapan kesetimbangan *K*a = [H⁺][A⁻]/[HA] memberi
 
 $$V_b \cdot 10^{-\text{pH}} = K_a (V_e - V_b) \qquad \text{(8.6)}$$
 
-Bila **fungsi Gran** *G* = *V*b · 10⁻ᵖᴴ dialurkan terhadap *V*b, hasilnya garis lurus dengan kemiringan −*K*a yang memotong sumbu *V* tepat di *V*e. (Ketelitian yang lebih tinggi menuntut koefisien aktivitas, yang di sini kita anggap tetap selama titrasi.)
+Bagian kanan persamaan (8.6) dapat ditulis sebagai *K*a*V*e − *K*a*V*b. Artinya, jika kita menggambar **fungsi Gran** *G* = *V*b × 10⁻ᵖᴴ terhadap *V*b, bagian data yang memenuhi pendekatan ini akan membentuk garis dengan kemiringan mendekati −*K*a. Ketika garis itu diperpanjang sampai *G* = 0, kita memperoleh *V*b = *V*e. Kita mencari perpotongan garis hasil ekstrapolasi. Nilai 10⁻ᵖᴴ sendiri tetap positif pada setiap pH terukur.
 
 ::: {.contoh}
 **Contoh 8.20 · Plot Gran untuk asam asetat**
@@ -165,7 +201,7 @@ Tentukan titik ekuivalen dan *K*a dengan plot Gran.
 
 **Perkiraan.** Pada 12,5 mL (setengah titik ekuivalen) pH ≈ p*K*a ≈ 4,76, sehingga *K*a ≈ 1,7 × 10⁻⁵. Titik ekuivalen dekat 25 mL.
 
-**Penyelesaian.** Hitung *G* = *V*b × 10⁻ᵖᴴ (dalam satuan 10⁻⁵ mL):
+**Penyelesaian.** Pada 10 mL, pH 4,58 memberi *G* = 10 × 10⁻⁴·⁵⁸ ≈ 0,00026303 mL. Agar mudah dibaca, kita tulis angka itu sebagai 26,303 dalam satuan 10⁻⁵ mL. Gunakan skala yang sama untuk semua titik dan kembalikan faktor 10⁻⁵ saat mencari *K*a dari kemiringan.
 
 | *V*b (mL) | 10 | 12 | 14 | 16 | 18 | 20 | 22 |
 |---|---|---|---|---|---|---|---|
@@ -173,10 +209,10 @@ Tentukan titik ekuivalen dan *K*a dengan plot Gran.
 
 Regresi linear (subbab 3.6) memberi kemiringan −1,759 × 10⁻⁵ dan perpotongan 4,390 × 10⁻⁴ mL. Titik ekuivalen = perpotongan/(−kemiringan) = 4,390 × 10⁻⁴/1,759 × 10⁻⁵ = 24,96 mL; *K*a = 1,76 × 10⁻⁵.
 
-**Memahami hasil.** Tidak ada satu pun titik data yang lebih dekat dari 3 mL ke titik ekuivalen, tetapi titik ekuivalen ditemukan dengan selisih 0,04 mL dari nilai sebenarnya (25,00 mL). Selisih kecil itu berasal dari pembulatan pH ke dua desimal: dengan pH yang tidak dibulatkan, regresi memberi 25,006 mL dan *K*a 1,75 × 10⁻⁵. Pelajaran praktisnya: pembacaan pH meter ke 0,01 satuan menentukan ketelitian plot Gran, karena setiap galat 0,01 pada pH mengubah *G* sekitar 2,3 %. Dan bonusnya, satu titrasi memberi dua hasil sekaligus: kadar dan tetapan keasaman.
+**Memahami hasil.** Pengukuran terakhir dilakukan pada 22 mL. Garis yang ditarik dari tujuh titik itu memperkirakan volume ekuivalen sekitar 24,96 mL, dekat dengan 25,00 mL dari cara turunan. Selisih sekitar 0,04 mL perlu dinilai bersama resolusi pH dan pendekatan kesetimbangan yang dipakai. Misalnya, menaikkan satu bacaan pH sebesar 0,01 mengalikan *G* dengan 10⁻⁰·⁰¹ ≈ 0,977. Perubahannya sekitar 2,3 %. Periksa juga apakah penyimpangan titik terhadap garis tersebar acak atau justru membentuk lengkungan.
 :::
 
-![Gambar 8.4 Plot Gran dari Contoh 8.20. Ketujuh titik, semuanya sedikitnya 3 mL sebelum titik ekuivalen, jatuh pada satu garis; ekstrapolasi garis memotong sumbu volume di 24,96 mL.](fig/gran.png)
+![Gambar 8.4 Plot Gran untuk data penyangga pada Contoh 8.20. Perpanjang garis dari rentang pengukuran 10–22 mL hingga memotong sumbu volume pada 24,96 mL.](fig/gran.png)
 
 ::: {.ilmuwan}
 **Jejak ilmuwan · Gunnar Gran dan garis lurus dari kurva S**
@@ -196,22 +232,26 @@ Gagasan Gran adalah membalik pertanyaan. Daripada mencari titik yang paling cura
 
 ## 8.9 Titrasi gravimetri dan titrator otomatis
 
-### Menimbang titran, bukan mengukur volumenya
+### Menentukan jumlah titran dari massanya
 
-Contoh 8.9 memperlihatkan bahwa buret, bukan neraca, adalah sumber galat terbesar dalam titrasi. Buret 50 mL dibaca sampai ±0,02 mL, dan volume yang diantarkan juga bergantung pada suhu, kebersihan dinding, dan lapisan cairan yang tertinggal. Pada **titrasi gravimetri** (titrasi berbobot), titran dimasukkan ke botol semprot atau alat suntik, botol ditimbang sebelum dan sesudah titrasi, dan **massa** titran yang terpakai dicatat. Konsentrasi titran dinyatakan dalam mol per kilogram larutan (molalitas larutan, mol/kg).
+Bayangkan botol titran ditimbang sebelum dan sesudah titrasi. Selisih kedua penimbangan menunjukkan massa larutan yang keluar. Jika semuanya masuk ke labu tanpa kehilangan karena percikan atau penguapan, kita dapat memakai massa itu untuk menghitung jumlah mol titran. Cara ini disebut **titrasi gravimetri**. Pada gravimetri pengendapan di Bab 7, yang ditimbang ialah padatan hasil reaksi. Di sini kita menimbang larutan yang ditambahkan.
 
-Keuntungannya banyak: neraca analitik membaca 0,1 mg dari belasan gram (ketelitian sekitar 0,001 %), massa tidak bergantung pada suhu, tidak ada koreksi kalibrasi alat gelas, dan tidak ada galat paralaks. Titrasi gravimetri adalah salah satu cara paling teliti untuk membakukan larutan dan dipakai lembaga metrologi untuk menetapkan kemurnian bahan acuan.
+Perhatikan penyebutnya. Untuk titrasi ini kita perlu jumlah mol zat terlarut per kilogram **larutan**, sebab itulah yang ditimbang bersama botol. Molalitas memakai kilogram **pelarut**. Sebagai contoh, jika suatu larutan dibuat dari 10 g zat dan 990 g air, massa larutannya 1,000 kg sedangkan massa pelarutnya 0,990 kg. Kedua besaran memakai satuan mol/kg sehingga keterangan setelah satuan sangat penting.
 
 ::: {.contoh}
 **Contoh 8.21 · Klorida dengan titrasi gravimetri**
 
 Larutan AgNO₃ yang dibakukan secara gravimetri mempunyai konsentrasi 0,05023 mol/kg larutan. Untuk menitrasi klorida dalam sampel diperlukan 18,4612 g larutan itu. Hitung mmol dan mg klorida. Bandingkan galat relatif pembacaan dengan titrasi volumetri biasa yang memerlukan volume sama (sekitar 18,5 mL), bila ketidakpastian penimbangan 0,2 mg dan ketidakpastian volume buret 0,028 mL.
 
-**Perkiraan.** 0,05 mmol/g × 18,5 g ≈ 0,93 mmol Cl⁻, sekitar 33 mg.
+**Perkiraan.** Setiap gram larutan titran memasok sekitar 0,05 mmol Ag⁺. Dengan 18,5 g titran, kita menambahkan sekitar 0,93 mmol Ag⁺. Karena satu ion Ag⁺ mengendapkan satu ion Cl⁻, sampel mengandung sekitar 0,93 mmol klorida atau 33 mg.
 
-**Penyelesaian.** mmol Cl⁻ = 0,05023 mmol/g × 18,4612 g = 0,92731 mmol; massa = 0,92731 × 35,453 = 32,88 mg. Galat relatif penimbangan = 0,0002/18,4612 = 0,0011 %. Galat relatif buret = 0,028/18,46 = 0,15 %.
+**Penyelesaian.** Setiap mol Ag⁺ bereaksi dengan satu mol Cl⁻. Karena 1 mol = 1 000 mmol dan 1 kg = 1 000 g, nilai 0,05023 mol/kg larutan sama dengan 0,05023 mmol/g larutan. Kalikan dengan massa yang keluar dari botol.
 
-**Memahami hasil.** Galat pembacaan titrasi gravimetri sekitar seratus kali lebih kecil dari titrasi volumetri. Batas ketelitian sekarang pindah ke tempat lain: kemurnian baku primer, kelengkapan reaksi, dan terutama penentuan titik akhir. Bila titik akhir hanya dapat dikenali sampai satu tetes (sekitar 0,03 g), galat titik akhir 0,16 % menjadi dominan. Karena itu titrasi gravimetri biasanya diakhiri dengan tetesan yang sangat kecil, atau dipadukan dengan deteksi potensiometri dan plot Gran. Ini contoh baik dari prinsip umum di Bab 2: memperbaiki komponen yang sudah kecil galatnya tidak berguna; perbaiki komponen dengan galat terbesar.
+$$n(\mathrm{Cl}^-)=18{,}4612\ \mathrm{g}\times0{,}05023\ \mathrm{mmol/g}=0{,}927306\ldots\ \mathrm{mmol}.$$
+
+Dengan massa molar Cl dari Lampiran A, massa klorida = 0,927306 × 35,45 ≈ **32,87 mg**. Untuk menilai pengaruh neraca, samakan satuan dahulu. Ketidakpastian 0,2 mg sama dengan 0,0002 g. Kontribusi relatifnya 0,0002/18,4612 × 100 % ≈ 0,0011 %. Untuk buret, 0,028/18,5 × 100 % ≈ 0,15 %.
+
+**Memahami hasil.** Sekarang bandingkan ketidakpastian neraca sebesar 0,2 mg dengan satu tetes tambahan bermassa 0,030 g atau 30 mg. Satu tetes itu 150 kali lebih berat. Jika kita baru mengenali perubahan warna setelah kelebihan satu tetes, hasilnya bergeser sekitar 0,16 %. Untuk memperbaiki hasil pada kondisi ini, kita akan lebih terbantu oleh pengendalian ukuran tetes dan pengenalan titik akhir yang lebih baik.
 :::
 
 ### Titrator otomatis
@@ -234,15 +274,28 @@ Kekurangannya pun perlu diketahui. Titrator hanya sebaik elektrodenya dan algori
 - Konsentrasi titran berpangkal pada baku primer yang ditimbang; setiap langkah tambahan dalam rantai baku menambah ketidakpastian.
 - Semua perhitungan dapat dikerjakan dengan mol dan stoikiometri; titer dan berat faktor adalah jalan pintas untuk analisis rutin.
 - Bila titrasi langsung gagal, gunakan titrasi balik (dengan blanko), tidak langsung, atau penggantian.
-- Kurva sigmoid memberi lompatan di titik ekuivalen yang mengecil 2 satuan pH setiap pengenceran sepuluh kali; kurva segmen garis memberi titik ekuivalen dari perpotongan.
+- Pada titrasi asam kuat dengan basa kuat yang sama pekat, pengenceran sepuluh kali memperkecil lompatan sekitar dua satuan pH untuk selang relatif yang sama selama kontribusi air masih kecil.
 - Titik ekuivalen dapat dicari dari indikator, turunan kurva potensiometri, atau ekstrapolasi plot Gran dari data jauh sebelum titik ekuivalen.
-
+- Pada reaksi orde dua dengan konsentrasi awal kedua pereaksi sama, waktu paruh berbanding terbalik dengan konsentrasi awal. Dalam titrasi balik, kelebihan pereaksi yang besar dapat meningkatkan ketidakpastian relatif hasil.
 - Syarat "cepat" kuantitatif: *t*½ = 1/(*kc*) membesar seribu kali di dekat titik ekuivalen; reaksi dengan *k* ≲ 10⁴ M⁻¹ s⁻¹ memerlukan panas, katalis, atau titrasi balik. Titrasi balik menghitung selisih dua besaran; kelebihan pereaksi yang terlalu besar melipatgandakan ketidakpastian.
 - Konduktometri memisahkan asam kuat dan asam lemah dalam satu kurva: tiga cabang lurus dengan kemiringan yang ditentukan daya hantar ion yang diganti; titik dekat titik ekuivalen tidak dipakai.
 :::
 
 ## Menuju bab berikutnya
 
-Sekarang kita dapat kembali ke dua analis di awal bab. Keduanya menimbang 0,5106 g KHP, yaitu 2,5002 mmol. Analis pertama membaca 24,60 mL saat warna merah muda pertama bertahan, dan, karena ia pernah mengukur **blanko indikator** sebesar 0,04 mL (subbab 8.2), ia mengurangkannya: 24,56 mL, sehingga konsentrasi NaOH 2,5002/24,56 = 0,1018 M. Analis kedua menitrasi agak terlalu cepat menjelang akhir, melewati titik akhir sekitar 0,10 mL sebelum warna merah muda yang pekat menghentikannya, lalu tidak mengurangkan blanko. Ia membaca 24,70 mL dan melaporkan 2,5002/24,70 = 0,1012 M. Selisih 0,14 mL, kurang dari tiga tetes, sudah cukup menghasilkan selisih 0,57 %. Analis pertama yang benar, bukan karena tangannya lebih terampil, tetapi karena ia tahu **apa yang sedang diukurnya**: ia membedakan titik akhir dari titik ekuivalen dan mengukur galat sistematiknya sendiri.
+Buka kembali catatan kedua analis. Dari 510,6 mg KHP dengan massa molar 204,22 mg/mmol, masing-masing memerlukan sekitar 2,5002 mmol NaOH. Di sinilah kedua catatan mulai berbeda.
 
-Bab ini memberi kita kerangka umum: titik ekuivalen, titik akhir, larutan baku, kurva titrasi, dan cara mendeteksi titik akhir. Tetapi ada pertanyaan yang sengaja kita tunda. Mengapa titrasi asam asetat mempunyai titik ekuivalen di pH 8,73, bukan 7? Mengapa ion amonium tidak dapat dititrasi dengan baik oleh NaOH, padahal asam asetat dapat? Bagaimana menitrasi asam fosfat yang mempunyai tiga proton, atau campuran karbonat dan hidroksida? Dan bagaimana sebenarnya indikator bekerja, dan bagaimana memilihnya dengan perhitungan, bukan hafalan? Semua pertanyaan itu adalah pertanyaan tentang **kesetimbangan asam–basa** selama titrasi. Bab 9 akan menghitung kurva titrasi asam–basa dari awal sampai akhir, untuk asam kuat, asam lemah, basa lemah, dan asam poliprotik, dengan alat kesetimbangan yang sudah kita bangun di Bab 4 dan 5.
+| Catatan pembakuan | Analis pertama | Analis kedua |
+|---|---|---|
+| Volume terbaca | 24,60 mL | 24,70 mL |
+| Blanko yang dikurangkan | 0,04 mL | 0,00 mL |
+| Volume untuk menghitung konsentrasi | 24,56 mL | 24,70 mL |
+| Konsentrasi yang dilaporkan | 0,1018 M | 0,1012 M |
+
+Analis kedua mencatat warna akhir lebih pekat. Selisih pembacaan 0,10 mL searah dengan dugaan bahwa ia menambahkan basa lebih banyak. Perbedaan perlakuan blanko menyumbang 0,04 mL lagi. Selisih total 0,14 mL pada penyebut cukup untuk menjelaskan perbedaan sekitar 0,57 % ketika kita menghitung dari volume sebelum membulatkan konsentrasi.
+
+Catatan pertama lebih sesuai dengan prosedur jika blankonya mewakili kondisi sampel. Untuk memastikan hasil, kedua analis dapat memakai kriteria warna dan koreksi blanko yang sama, lalu mengulangi pembakuan. Jika selisihnya masih besar, periksa kalibrasi buret, kemurnian KHP dan kemungkinan perubahan larutan NaOH.
+
+Pada contoh titrasi asam asetat dengan NaOH, titik ekuivalen tercapai pada pH 8,73. Mengapa larutan masih bersifat basa ketika jumlah NaOH yang ditambahkan sudah tepat setara dengan jumlah asam asetat semula? Jawabannya terletak pada sifat ion asetat yang tertinggal sesudah reaksi netralisasi.
+
+Di Bab 9 kita akan menggunakan **kesetimbangan asam–basa** dari Bab 4 dan 5 untuk menghitung pH sejak tetes pertama hingga titran berlebih. Dengan membandingkan kurva asam asetat dan ion amonium, kita dapat melihat mengapa ketajaman titik akhir keduanya berbeda. Penalaran yang sama membantu kita memilih indikator serta menafsirkan tahapan titrasi asam fosfat dan campuran karbonat dengan hidroksida.

@@ -2,17 +2,35 @@
 
 | Gagasan | Isi pokok | Subbab |
 |---|---|---|
-| Gagasan titrasi | analit bereaksi dengan titran yang konsentrasinya diketahui; mmol = *V* (mL) × *c* (M); perbandingan stoikiometri dari persamaan setara; cepat (menit) dan cukup teliti (0,1–0,3 %); Mohr: buret berjepit dan bahasa titrasi modern | 8.1 |
-| Titik ekuivalen dan titik akhir | titik ekuivalen = konsep stoikiometri, titik akhir = pengamatan; galat titrasi = selisih keduanya; galat baca buret ±0,028 mL (dua pembacaan); blanko indikator; galat pH titik akhir membesar pada larutan encer (0,1 M: ±0,02 %; 0,001 M: ±2 %) | 8.2 |
-| Syarat reaksi | stoikiometri tunggal, cepat, lengkap, titik akhir dapat dideteksi; kelengkapan *K* = (1 − *f*)/(*f*²*C*); *f* ≤ 0,1 % pada 0,05 M menuntut *K* ≥ 2 × 10⁷; HOAc layak, NH₄⁺ dan borat tidak; pengendapan: *f* = √*K*sp/*C*; "cepat" kuantitatif: *t*½ = 1/(*kc*) naik seribu kali di dekat titik ekuivalen; reaksi lambat memerlukan panas, katalis, atau titrasi balik | 8.3 |
-| Larutan baku | baku primer: murni, stabil, tanpa hidrat tak pasti, massa molar besar; KHP, Na₂CO₃, Tris, boraks; NaOH higroskopis dan menyerap CO₂ → dibakukan; rantai baku menambah ketidakpastian (NaOH 0,12 %, HCl lewat NaOH 0,20 %) | 8.4 |
+| Gagasan | Pada ekuivalensi, mol analit sama dengan mol titran dikalikan rasio koefisien analit terhadap titran. | 8.1 |
+| Titik akhir | Galat volume = volume titik akhir dikurangi volume ekuivalen. Bedakan bias dari ketidakpastian pembacaan. Periksa juga apakah blanko mewakili keadaan sampel. | 8.2 |
+| Syarat reaksi | Stoikiometri diketahui, reaksi cukup cepat dan lengkap, serta titik akhir dapat dikenali. Untuk reaksi 1 ∶ 1 dengan produk terlarut, *K* = (1 − *f*)/(*f*²*C*) dalam model konsentrasi. | 8.3 |
+| Larutan baku | baku primer: murni, stabil, tanpa hidrat tak pasti, massa molar besar; KHP, Na₂CO₃, Tris, boraks; NaOH higroskopis dan menyerap CO₂ → dibakukan; rantai baku menambah ketidakpastian (NaOH 0,115 %, HCl lewat NaOH 0,20 %) | 8.4 |
 | Perhitungan | selalu lewat mol; titer = mg analit per mL titran; berat faktor membuat mL = %; normalitas bergantung reaksi (KMnO₄ 0,02 M = 0,10 *N* dalam asam, 0,06 *N* netral) | 8.5 |
-| Cara titrasi | langsung; balik (pereaksi berlebih + blanko; hasil dari selisih); tidak langsung (Ca → oksalat → MnO₄⁻); penggantian (Ag⁺ membebaskan Ni²⁺ dari Ni(CN)₄²⁻, 2 : 1); titrasi balik = selisih dua besaran; kelebihan pereaksi 20–100 %, kelebihan besar melipatgandakan ketidakpastian | 8.6 |
+| Cara titrasi | Ikuti zat yang diukur. Titrasi langsung mengukur kebutuhan analit, titrasi balik mengukur sisa pereaksi, sedangkan cara tidak langsung dan penggantian mengukur zat yang setara dengan analit. | 8.6 |
 | Kurva titrasi | sigmoid (besaran logaritmik: pH, pAg, *E*) lawan segmen garis (besaran linear: κ, *A*); lompatan pH ±0,2 % ≈ 14 + 2 log(0,001*C*): turun 2 satuan setiap pengenceran sepuluh kali; konduktometri: koreksi pengenceran, kemiringan sebanding selisih λ; konduktometri campuran asam kuat + asam lemah: tiga cabang lurus, dua titik ekuivalen dari titik yang jauh | 8.7 |
 | Deteksi titik akhir | indikator berubah dalam ±1 satuan pH di sekitar p*K*a-nya, harus jatuh dalam lompatan; potensiometri; turunan pertama (puncak) dan kedua (titik nol); Gran: *V*b·10⁻ᵖᴴ = *K*a(*V*e − *V*b) dari data jauh sebelum titik ekuivalen, memberi *V*e dan *K*a | 8.8 |
-| Gravimetri dan otomatis | titran ditimbang (mol/kg), galat baca ≈ 0,001 % lawan 0,15 % buret, bebas suhu; ketelitian lalu dibatasi titik akhir; titrator otomatis: buret bermotor, penambahan adaptif, kurva terekam | 8.9 |
+| Titrasi gravimetri dan otomatis | Gunakan mol per kg larutan untuk titran yang ditimbang. Pada titrator otomatis, periksa respons elektrode dan letak titik akhir pada kurva rekaman. | 8.9 |
 
-**Jawaban kuis cepat.** **8.1** (a) 20,00 × 0,1000/24,10 = 0,08299 M. (b) Misalnya jauh lebih cepat (tidak perlu mengendapkan, menyaring, dan memijarkan), alatnya sederhana dan murah, dan mudah diotomatiskan. **8.2** (a) 0,028/15,00 = 0,19 %. (b) Titik akhir adalah perubahan yang dapat diamati (warna, potensial); titik ekuivalen adalah keadaan stoikiometri yang tidak memberi tanda apa pun dengan sendirinya, sehingga hanya dapat diperkirakan lewat titik akhir. **8.3** (a) *K* = 0,999/(10⁻⁶ × 0,010) = 1,0 × 10⁸. (b) Titran yang ditambahkan belum sempat bereaksi ketika titran berikutnya masuk, sehingga titik akhir muncul sebelum reaksi selesai atau terus bergeser; analis tidak tahu kapan berhenti. **8.4** (a) 0,030 × 0,1 × 204,22 = 0,61 g (tepatnya 0,6127 g). (b) NaOH padat higroskopis dan menyerap CO₂ dari udara, sehingga massa yang ditimbang bukan NaOH murni. **8.5** (a) 0,1000 × 35,45 = 3,545 mg Cl⁻/mL. (b) 0,1000 *N*. **8.6** (a) Titrasi balik: HCl berlebih melarutkan dan menetralkan CaCO₃, lalu sisanya dititrasi dengan NaOH. (b) HCl terpakai 5,000 − 1,240 = 3,760 mmol, CaCO₃ 1,880 mmol = 188,2 mg. **8.7** (a) [H⁺] = 0,500/95,00 = 5,26 × 10⁻³ M, pH 2,28. (b) Segmen garis, karena absorbans sebanding langsung dengan konsentrasi spesies yang menyerap (hukum Beer), bukan dengan logaritmanya. **8.8** (a) *G* = 10 × 10⁻⁴·⁵⁸ = 2,630 × 10⁻⁴ dan 20 × 10⁻⁵·³⁶ = 8,730 × 10⁻⁵; garis lurus melalui keduanya memotong sumbu *V* di 24,97 mL. (b) Di titik belok, turunan pertama mencapai maksimum; turunan dari sebuah fungsi di titik maksimumnya adalah nol, jadi turunan kedua berganti tanda tepat di situ. **8.9** (a) 0,05023 × 12,3185 = 0,6188 mmol. (b) Keuntungan, misalnya penambahan titran yang adaptif dan seluruh kurva terekam; yang tetap diperiksa, misalnya kalibrasi dan kecepatan tanggap elektrode, serta apakah titik ekuivalen yang dipilih mesin masuk akal pada kurvanya.
+**Jawaban kuis cepat.**
+
+**8.1** (a) 20,00 × 0,1000/24,10 = 0,08299 M. (b) Misalnya jauh lebih cepat (tidak perlu mengendapkan, menyaring, dan memijarkan), alatnya sederhana dan murah, dan mudah diotomatiskan.
+
+**8.2** (a) 0,028/15,00 = 0,19 %. (b) Titik akhir adalah perubahan yang dapat diamati (warna, potensial); titik ekuivalen adalah keadaan stoikiometri yang tidak memberi tanda apa pun dengan sendirinya, sehingga hanya dapat diperkirakan lewat titik akhir.
+
+**8.3** (a) *K* = 0,999/(10⁻⁶ × 0,010) = 1,0 × 10⁸. (b) Titran yang ditambahkan belum sempat bereaksi ketika titran berikutnya masuk, sehingga titik akhir muncul sebelum reaksi selesai atau terus bergeser; analis tidak tahu kapan berhenti.
+
+**8.4** (a) 0,030 × 0,1 × 204,22 = 0,61 g (sekitar 0,6127 g). (b) NaOH padat higroskopis dan menyerap CO₂ dari udara, sehingga massa yang ditimbang bukan NaOH murni.
+
+**8.5** (a) 0,1000 × 35,45 = 3,545 mg Cl⁻/mL. (b) 0,1000 *N*.
+
+**8.6** (a) Titrasi balik: HCl berlebih melarutkan dan menetralkan CaCO₃, lalu sisanya dititrasi dengan NaOH. (b) HCl terpakai 5,000 − 1,240 = 3,760 mmol, CaCO₃ 1,880 mmol = 188,2 mg.
+
+**8.7** (a) [H⁺] = 0,500/95,00 = 5,26 × 10⁻³ M, pH 2,28. (b) Segmen garis, karena absorbans sebanding langsung dengan konsentrasi spesies yang menyerap (hukum Beer), bukan dengan logaritmanya.
+
+**8.8** (a) *G* = 10 × 10⁻⁴·⁵⁸ = 2,630 × 10⁻⁴ dan 20 × 10⁻⁵·³⁶ = 8,730 × 10⁻⁵; garis lurus melalui keduanya memotong sumbu *V* di 24,97 mL. (b) Di titik belok, turunan pertama mencapai maksimum; turunan dari sebuah fungsi di titik maksimumnya adalah nol, jadi turunan kedua berganti tanda tepat di situ.
+
+**8.9** (a) 0,05023 × 12,3185 = 0,6188 mmol. (b) Keuntungan, misalnya penambahan titran yang adaptif dan seluruh kurva terekam; yang tetap diperiksa, misalnya kalibrasi dan kecepatan tanggap elektrode, serta apakah titik ekuivalen yang dipilih mesin masuk akal pada kurvanya.
 
 # Pertanyaan
 
@@ -86,7 +104,11 @@
 
 *Cara berpikir:* rancang titrasi **dari belakang**: tentukan dulu volume titran yang baik (sekitar 60–90 % volume buret), lalu hitung massa sampel. Kadar sampel yang belum diketahui dapat diperkirakan dari keterangan pemasok atau titrasi percobaan yang kasar.
 
-**Soal {{galat}}.** (a) Setelah titik ekuivalen, [OH⁻] = (kelebihan NaOH)/(volume total). Pada pH 9,0, [OH⁻] = 1,0 × 10⁻⁵ M, sehingga kelebihan volume δ ≈ 1,0 × 10⁻⁵ × 50,05/0,0100 = 0,050 mL: titik akhir 25,050 mL, galat +0,20 %. (b) Blanko 0,03 mL yang tidak dikurangkan menambah +0,12 %, total +0,32 %. (c) Galat acak pembacaan ±0,028/25 = ±0,11 %. (d) Galat sistematik hampir tiga kali galat acak, dan keduanya berarah sama (terlalu tinggi). Mengulang titrasi lebih banyak tidak menolong, karena mengulang hanya mengurangi galat acak. Yang harus diperbaiki: kurangkan blanko, dan pilih indikator yang berubah dekat pH 7 (biru bromtimol, sekitar pH 6,0–7,6), atau bakukan titran dengan indikator yang sama pada konsentrasi yang sama sehingga galat titik akhir saling meniadakan.
+**Soal {{galat}}.** (a) Pada pH 9, kelebihan bersih OH⁻ adalah 10⁻⁵ − 10⁻⁹ M. Gunakan cara Contoh 8.4 dengan volume awal 25,00 mL. Titik akhir dicapai pada 25,050 mL. Selisih 0,050 mL terhadap 25,00 mL memberi bias +0,20 %.
+
+(b) Soal menyatakan ada konsumsi tambahan yang terpisah dari kebutuhan pH. Tambahkan 0,030 mL sehingga selisih total 0,080 mL atau **+0,32 %**. Dalam eksperimen, pastikan blanko tidak sudah mencakup kelebihan basa untuk mencapai pH akhir. Menghitung kontribusi yang sama dua kali akan memperbesar taksiran bias.
+
+(c) Ketidakpastian baku relatif pembacaan adalah 0,028/25,00 × 100 % = 0,112 %. (d) Koreksi konsumsi blanko dan pilih indikator dengan perubahan warna lebih dekat ke pH 7. Ketidakpastian pembacaan tidak memiliki arah tertentu. Kedua bias di atas kebetulan sama-sama positif.
 
 *Cara berpikir:* pisahkan galat sistematik dan acak, lalu perbaiki yang terbesar lebih dulu. Galat sistematik tidak terlihat dari keterulangan; titrasi rangkap tiga yang sangat bersesuaian dapat tetap salah 0,3 %.
 
@@ -96,23 +118,27 @@
 
 **Soal {{rambat}}.** Cara langsung: galat penimbangan 0,14/212 = 0,066 %, galat buret 0,028/40 = 0,070 %, gabungan √(0,066² + 0,070²) = 0,096 %. Lewat NaOH: 0,20 % (Contoh 8.9). Cara langsung kira-kira dua kali lebih teliti.
 
-*Cara berpikir:* setiap mata rantai pembakuan menambahkan galatnya secara kuadrat. Karena itu laboratorium acuan membakukan setiap titran langsung terhadap baku primer bersertifikat, dan memakai buret yang lebih besar atau titrasi gravimetri untuk menekan galat volume.
+*Cara berpikir.* Dalam contoh ini massa baku dan volume titran berbeda antara kedua cara. Untuk menilai apakah suatu pembakuan langsung lebih teliti, bandingkan seluruh kontribusi yang relevan, termasuk kemurnian baku, ketepatan titik akhir dan kemungkinan korelasi antarpengukuran.
 
 **Soal {{titer}}.** (a) Dalam asam, satu MnO₄⁻ menerima 5 elektron, jadi 0,1 *N* = 0,1/5 = 0,02 M. (b) Fe = 200,0/55,845 = 3,5813 mmol; MnO₄⁻ = 3,5813/5 = 0,71626 mmol; volume = 0,71626/0,02 = 35,81 mL. (c) Dalam larutan netral MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻: 3 elektron, jadi 0,02 × 3 = 0,06 *N*. (d) Label "0,1 *N*" pada botol tidak bermakna tanpa reaksinya.
 
 *Cara berpikir:* normalitas menyembunyikan stoikiometri di dalam label botol. Selama reaksinya tetap, itu praktis; bila reaksi berubah, label itu menyesatkan. Molaritas ditambah persamaan reaksi selalu tidak ambigu.
 
-**Soal {{balik}}.** Mol analit = mol HCl ditambahkan − mol NaOH titrasi balik. Ketidakpastian mutlaknya √[(0,05 × 0,1000)² + (0,028 × 0,1000)²] = 0,0057 mmol, tidak bergantung pada berapa banyak analit. (a) Analit 5,000 − 4,500 = 0,500 mmol, galat relatif 0,0057/0,500 = 1,15 %. (b) Analit 2,000 mmol, galat 0,29 %.
+**Soal {{balik}}.** Pada perbandingan satu banding satu, kurangkan jumlah NaOH yang diperlukan untuk sisa asam dari jumlah HCl awal. Kontribusi pipet dan buret berturut-turut 0,050 × 0,1000 = 0,0050 mmol dan 0,028 × 0,1000 = 0,0028 mmol. Gabungannya √(0,0050² + 0,0028²) ≈ 0,00573 mmol.
 
-*Cara berpikir:* ini Otak-atik subbab 7.7 dalam bentuk lain: besaran yang dihitung sebagai **selisih** dua bilangan besar membawa galat mutlak keduanya. Pada titrasi balik, pereaksi berlebih harus cukup untuk menyelesaikan reaksi, tetapi tidak berlipat-lipat; aturan praktis yang baik adalah kelebihan 20–50 % dari kebutuhan analit.
+(a) Jumlah analit = 5,000 − 4,500 = 0,500 mmol. Ketidakpastian relatifnya 0,00573/0,500 × 100 % ≈ **1,15 %**. (b) Jika yang tersisa 3,000 mmol, jumlah analit menjadi 2,000 mmol. Ketidakpastian relatif turun menjadi **0,29 %**.
 
-**Soal {{encer}}.** Pada 49,95 mL (0,1 % sebelum titik ekuivalen), sisa asam 0,001*C* × 50 mL tersebar dalam sekitar 100 mL, sehingga [H⁺] ≈ 0,0005*C*. Pada 50,05 mL, [OH⁻] ≈ 0,0005*C* dengan cara yang sama. Lompatan pH = pH₂ − pH₁ = (14 + log 0,0005*C*) − (−log 0,0005*C*) = 14 + 2 log(0,0005*C*). Syarat lompatan ≥ 2 memberi log(0,0005*C*) ≥ −6, yaitu *C* ≥ 2 × 10⁻³ M. Hitungan lengkap, yang memperhitungkan autoionisasi air dan volume yang tepat, memberi 1,98 × 10⁻³ M.
+*Cara berpikir.* Selisih kedua empat kali lebih besar dengan ketidakpastian mutlak sama. Itu menjelaskan penurunan ketidakpastian relatif menjadi seperempat. Tentukan kelebihan pereaksi dengan mempertimbangkan juga waktu dan kelengkapan reaksi.
 
-*Cara berpikir:* rumus kasar yang diturunkan dari gambaran fisis (sisa asam dan kelebihan basa di kedua sisi titik ekuivalen) sering cukup untuk keputusan praktis, dan hitungan lengkap hanya memastikannya. Bila hasilnya jauh berbeda, salah satunya keliru; di situlah nilai mengerjakan keduanya.
+**Soal {{encer}}.** Pada kedua batas volume, kelebihan asam atau basa sebesar 0,05*C* mmol tersebar dalam hampir 100 mL. Konsentrasinya sekitar 0,0005*C*. Untuk mencapai pH 6 di sisi asam dan pH 8 di sisi basa, perkiraan pertama untuk masing-masing kelebihan adalah 10⁻⁶ M. Jadi *C* ≈ 10⁻⁶/0,0005 = **0,0020 M**.
+
+Sekarang sertakan air. Pada pH 6, kelebihan bersih H⁺ = 10⁻⁶ − 10⁻⁸ = 9,90 × 10⁻⁷ M. Pada pH 8, kelebihan bersih OH⁻ sama besar. Syarat pertama memberikan *C* ≥ 9,90 × 10⁻⁷ × 99,95/0,05 = 0,00197901 M. Syarat kedua memberikan *C* ≥ 9,90 × 10⁻⁷ × 100,05/0,05 = 0,00198099 M. Agar keduanya terpenuhi, ambil batas lebih tinggi, sekitar **1,981 × 10⁻³ M**.
+
+*Cara berpikir.* Larutan setelah ekuivalensi sedikit lebih encer karena volume total lebih besar. Akibatnya, batas di sisi basa sedikit lebih ketat. Sekadar mengetahui lebar rentang dua satuan pH belum memberi tahu kita apakah letak rentang itu sesuai.
 
 **Soal {{gran}}.** (a) Sebelum titik ekuivalen, [H⁺] = (*C*a*V*a − *C*b*V*b)/(*V*a + *V*b). Karena *C*a*V*a = *C*b*V*e, (*V*a + *V*b)[H⁺] = *C*b(*V*e − *V*b). (b) *G* = (50 + 10) × 10⁻¹·³⁰¹ = 3,000 mmol; (50 + 20) × 10⁻¹·⁵⁴⁴ = 2,000 mmol; (50 + 30) × 10⁻¹·⁹⁰³ = 1,000 mmol. Garis lurus dengan kemiringan −0,1000 M memotong *G* = 0 di *V*e = 40,00 mL. (c) *C*a = 0,1000 × 40,00/50,00 = 0,0800 M.
 
-*Cara berpikir:* kemiringan plot Gran untuk asam kuat harus sama dengan −*C*b. Ini **pemeriksaan bawaan**: bila kemiringannya berbeda, pH meter atau titran bermasalah (misalnya elektrode belum dikalibrasi, atau titran mengandung karbonat). Satu grafik memberi hasil sekaligus memeriksa dirinya sendiri.
+*Cara berpikir.* Di sini fungsi Gran memakai volume total karena H⁺ yang tersisa tersebar ke seluruh campuran. Pada Contoh 8.20 untuk asam lemah, faktor volume total saling menghapus dalam perbandingan asetat dan asam asetat. Jika kemiringan hasil ukur untuk asam kuat jauh dari −*C*b, periksa rentang data, kalibrasi elektrode, aktivitas ion dan pembakuan titran.
 
 **Soal {{gravtitr}}.** (a) 0,030/18,46 = 0,16 %. (b) 0,003/18,46 = 0,016 %. (c) Penimbangan 0,0002/18,46 = 0,0011 %. Bahkan dengan tetes kecil, galat titik akhir masih lebih dari sepuluh kali galat penimbangan.
 
@@ -124,11 +150,11 @@
 
 **Soal {{kelebihan}}.** HCl yang diperlukan CaCO₃ = 2,000 mmol. (a) 25,00 mL: HCl 2,500 mmol, sisa 0,500 mmol, NaOH 5,00 mL. Ketidakpastian suku HCl: √((0,0025)² + (0,1000 × 0,03)²) = 0,0039 mmol; suku NaOH: √((0,0005)² + (0,1000 × 0,028)²) = 0,0028 mmol; gabungan 0,0048 mmol, 0,24 % dari 2,000 mmol. (b) 50,00 mL: sisa 3,000 mmol, NaOH 30,00 mL; suku 0,0058 dan 0,0041 mmol, gabungan 0,0071 mmol, 0,36 %.
 
-*Cara berpikir:* tulis hasil sebagai selisih, lalu tanyakan seberapa besar masing-masing suku. Dengan 25,00 mL, ketidakpastian dari pembacaan volume dominan; dengan 50,00 mL, ketidakpastian konsentrasi yang sebanding dengan jumlah pereaksi mulai menguasai.
+*Cara berpikir.* Kelebihan HCl memberi kesempatan seluruh karbonat bereaksi. CO₂ yang tertinggal dapat ikut mengonsumsi basa pada titrasi balik sehingga perlakuan terhadap CO₂ perlu dikendalikan. Ketika volume HCl dinaikkan ke 50,00 mL, ketidakpastian dari konsentrasi makin dominan meskipun jumlah karbonat yang dicari tetap sama.
 
-**Soal {{konduktocampur}}.** Cabang 1: H⁺ diganti NH₄⁺, perubahan λ = 73,5 − 349,65 = −276,2; kemiringan 0,1 × (−276,2)/100 = −0,276 mS/cm per mL. Cabang 2: HOAc diganti NH₄⁺ + OAc⁻, +0,1 × 114,4/100 = +0,114. Cabang 3: NH₃ berlebih bukan elektrolit (hampir tidak terionisasi di hadapan NH₄⁺), kemiringan mendekati nol.
+**Soal {{konduktocampur}}.** Satu mililiter NH₃ menyumbang 0,100 mmol basa. Setelah koreksi ke 100,0 mL, faktor pengalinya 0,00100 mol/L per mL. Pada cabang pertama, NH₄⁺ menggantikan H⁺. Kemiringan = 0,00100 × (73,5 − 349,65) ≈ −0,276 mS/cm per mL. Pada cabang kedua terbentuk NH₄⁺ dan asetat. Kemiringan menjadi 0,00100 × (73,5 + 40,9) ≈ +0,114 mS/cm per mL. Sesudah ekuivalensi kedua, NH₃ adalah basa lemah dan ionisasi tambahannya ditekan oleh NH₄⁺. Cabang terakhir mendekati datar.
 
-*Cara berpikir:* untuk setiap cabang, tanyakan ion apa yang hilang dan ion apa yang datang per mililiter titran. Dengan NaOH, cabang ketiga tetap naik tajam karena OH⁻ sangat lincah; dengan NH₃, cabang itu datar, sehingga patahan di titik ekuivalen kedua lebih mudah dibaca.
+*Cara berpikir.* Bandingkan kedua titran memakai model stoikiometri yang sama. Untuk NaOH, cabang kedua memiliki kemiringan (50,08 + 40,9)/1 000 ≈ 0,091 dan cabang ketiga (50,08 + 198,0)/1 000 ≈ 0,248. Perubahannya sekitar 0,157 mS/cm per mL, lebih besar daripada 0,114 untuk NH₃. Nilai 0,087 pada Contoh 8.18 berasal dari regresi yang memasukkan kesetimbangan asam asetat. Ketajaman yang benar-benar terlihat juga bergantung pada pembulatan kurva di sekitar ekuivalensi dan derau alat.
 
 # Bacaan lanjut
 
@@ -138,3 +164,6 @@
 - J. Mendham, R. C. Denney, J. D. Barnes, dan M. J. K. Thomas, *Vogel's Textbook of Quantitative Chemical Analysis*, ed. 6 (Prentice Hall, 2000): baku primer, pembuatan dan pembakuan larutan, titrasi konduktometri dan potensiometri.
 - D. Harvey, *Analytical Chemistry 2.1* (buku terbuka, LibreTexts), Bab 9: metode titrimetri dengan banyak kurva yang dapat dihitung sendiri.
 - G. Gran, "Determination of the equivalence point in potentiometric titrations. Part II", *The Analyst* 77 (1952) 661–671: makalah asli plot Gran.
+
+- IUPAC, *Gold Book*, [Titration error](https://goldbook.iupac.org/terms/view/T06389). Definisi galat titrasi untuk subbab 8.2.
+- IUPAC, *Gold Book*, [Molality](https://goldbook.iupac.org/terms/view/M03970). Periksa massa penyebut pada subbab 8.9.
