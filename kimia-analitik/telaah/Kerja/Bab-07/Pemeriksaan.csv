@@ -1,14 +1,14 @@
 ﻿Komponen;No urut;Status;Pemeriksa;Bukti dan keputusan;Uji ulang
-Subbab;1;BELUM;;;
-Subbab;2;BELUM;;;
-Subbab;3;BELUM;;;
-Subbab;4;BELUM;;;
-Subbab;5;BELUM;;;
-Subbab;6;BELUM;;;
-Subbab;7;BELUM;;;
-Subbab;8;BELUM;;;
-Subbab;9;BELUM;;;
-Subbab;10;BELUM;;;
+Subbab;1;DIPOLES;Claude;kalimat dipoles | FG 0,24735, Contoh 7.1 (59,48 % | 98,06 %) dan 7.2 (0,734 mg | 0,0077 mg | alfa 0,0928 | 2,41 mg | 0,0083 mg) dicek Python | catatan MgCl2 dirapikan;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;2;DIPOLES;Claude;kalimat dipoles | RSS 952 / 57 / 744 dicek Python | Memahami hasil 7.3 menyebut koloid;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;3;DIPOLES;Claude;kalimat dipoles | Contoh 7.4 (108 m2/g, 15,76 %, 0,0643 g) dicek | Schulze-Hardy 72 dan 532 dicek | alasan AlCl3 tidak dipakai ditambahkan;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;4;DIPOLES;Claude;kalimat dipoles | Contoh 7.5 (pH 0,73, tabel S dan RSS, sisa Ca, urea 0,90 g) dicek Python | urea 0,90 g dinyatakan batas bawah;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;5;DIPOLES;Claude;kalimat dipoles | Contoh 7.6 (497,30 / 502,00 / 501,17 / 498,71 mg) dan 7.7 dicek;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;6;DIPOLES;Claude;kalimat dipoles | Contoh 7.8: rasio 560 dikoreksi menjadi sekitar 570 (Python 565-570) | termogram 87,67 / 68,50 / 38,38 % dicek | otak-atik CaO 0,785 f;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;7;DIPOLES;Claude;kalimat dipoles | tabel FG Contoh 7.10 dicek Python semua baris | Contoh 7.11 dan 7.12 (x 0,162961 g) dicek | otak-atik galat relatif 0,05 % -> 0,58 % ditambahkan;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;8;DIPOLES;Claude;kalimat dipoles | koreksi: DMG untuk 0,2 g Ni sekitar 120 mL (kelebihan 50 %), bukan mendekati 150 mL | 25 mg Ni -> lebih dari 0,1 g endapan | Contoh 7.14 dicek;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;9;DIPOLES;Claude;kalimat dipoles | Contoh 7.15-7.18 dicek Python (13,37 / 15,43 %, 97,11 %, C6H8O6, 34,09 / 97,51 %) | alasan O dihitung dari selisih dijelaskan;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;10;DIPOLES;Claude;kalimat dipoles | Contoh 7.19 (165 mL, 1,65 L) dicek | catatan metode alternatif untuk sulfat rendah;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
 Contoh;1;BELUM;;;
 Contoh;2;BELUM;;;
 Contoh;3;BELUM;;;

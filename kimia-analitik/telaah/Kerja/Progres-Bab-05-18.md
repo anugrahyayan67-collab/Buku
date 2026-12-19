@@ -17,5 +17,11 @@
 - Semua angka Contoh 6.1–6.14 yang disentuh dihitung ulang dengan Python (lihat kartu Bab-06).
 - Uji: periksa.py, cocokkan_soal.py (1202 cocok), periksa_proyek.py --ulang lolos.
 
+## Bab 7 — selesai dipoles
+- Berkas berubah: bab07/a-dasar.md, b-endapan.md, c-prosedur.md, d-pengendap.md.
+- Koreksi isi: volume DMG untuk 0,2 g Ni (≈ 120 mL dengan kelebihan 50 %, bukan "mendekati 150 mL"); rasio pencucian 3 × 20 mL vs 1 × 60 mL ≈ 570 kali (bukan 560); urea 0,90 g dinyatakan batas bawah; tambahan alasan AlCl₃ tidak dipakai sebagai penggumpal, alasan O dihitung dari selisih, dan catatan metode alternatif untuk sulfat kadar rendah.
+- Semua angka Contoh 7.1–7.19 yang disentuh dihitung ulang dengan Python.
+- Uji: periksa.py, cocokkan_soal.py (1202 cocok), periksa_proyek.py --ulang lolos.
+
 ## Tindakan berikutnya
-- Bab 7 dan seterusnya dengan cara yang sama.
+- Bab 8 dan seterusnya dengan cara yang sama.
