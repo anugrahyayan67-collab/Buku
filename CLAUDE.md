@@ -39,3 +39,17 @@ apt-get install -y fonts-stix   # STIX Math: kurung matriks MathML merentang (Ki
 - Satu sesi = satu bab (paling banyak dua). Materi dulu, desain belakangan.
 - Commit setiap bab selesai, dorong ke cabang kerja, lalu perbarui RENCANA.md.
 - Cetak buku utuh Edisi 1 (sampul, pembuka bab bergambar, daftar isi bertaut, indeks): `python3 kimia-kuantum/edisi/cetak.py` (`--lewati-bab` bila isi bab tidak berubah). Gambar pembuka (gaya terang, sesuai isi bab): `kimia-kuantum/edisi/pembuka2.py`; sampul: `edisi/sampul.py`; palet: `edisi/kk.css`.
+
+## Kimia Analitik 1
+- Rencana bab dan subbab beserta status: `kimia-analitik/RENCANA.md`; pedoman khusus (cara mengajar seperti ilmuwan, kotak Jejak ilmuwan dan Otak-atik, langkah Perkiraan, pelajaran Bab 1–4): `kimia-analitik/PEDOMAN.md`; sumber fakta sejarah: `kimia-analitik/SUMBER.md`.
+- Satu sesi = satu atau dua bab. Setiap subbab minimal satu kotak contoh. Angka di `alat/hitung_babNN.py` dan `alat/hitung_soal0N.py`; tetapan di Lampiran B–D (`alat/lampiran_bcd.py`).
+- Sistem telaah lanjutan (Induk 03, dikerjakan ChatGPT per rentang bab): mulai dari `kimia-analitik/telaah/LANJUT.md`; kartu periksa per bab di `telaah/Kerja/Bab-NN/Pemeriksaan.csv`, usul lintas bab di `telaah/Kerja/Lintas.md`, bukti di `telaah/Bukti/`. Status narasi: `kimia-analitik/TAHAP-NARASI.md`; telaah Bab 1–3: `Telaah-Bab-01-03.md`. Label buku tetap "Edisi Pertama (cetak coba)" sampai telaah mendalam Bab 4–18 dan cek sumber primer selesai.
+- Cetak: `python3 kimia-analitik/edisi/cetak.py` (± 10 menit) lalu `--cetak --lewati-bab`; salin ke `pdf/` (`git add -f`), perbarui `pdf/README.md`.
+
+## Bila penyusun mengirim hasil telaah AI lain (mis. ChatGPT)
+1. Ekstrak zip ke folder scratchpad tersendiri; baca diff skrip (`cetak.py`, `render.cjs`, dll.) sebelum menjalankan apa pun.
+2. Bandingkan dengan repo: `diff -rq`, lalu diff kata per bab. Jalankan `alat/periksa.py` di semua bab.
+3. Lihat **setiap** gambar baru dan cek fisikanya. Gambar yang bagus dipakai apa adanya; yang lemah (mis. pembuka berupa grafik polos) dibuat ulang dalam gaya buku.
+4. Salin isi ke repo, tetapi jangan menimpa `CLAUDE.md`/`PANDUAN-BUKU.md`/`PROMPT-BUKU.md` di root tanpa alasan.
+5. Bila diminta "jadikan buku": label sampul "Edisi Pertama", halaman keterangan jujur (siapa menelaah, bab mana yang sudah diaudit per soal), cetak digital + `--cetak --lewati-bab`, salin ke `pdf/`, commit, push, kirim PDF.
+6. Laporan ke penyusun: apa yang berubah, koreksi yang disetujui (akui bila itu kesalahan sendiri), apa yang tidak disetujui beserta alasannya, dan catatan yang masih terbuka.
