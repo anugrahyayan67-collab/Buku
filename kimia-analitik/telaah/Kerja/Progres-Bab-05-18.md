@@ -23,5 +23,11 @@
 - Semua angka Contoh 7.1–7.19 yang disentuh dihitung ulang dengan Python.
 - Uji: periksa.py, cocokkan_soal.py (1202 cocok), periksa_proyek.py --ulang lolos.
 
+## Bab 8 — selesai dipoles
+- Berkas berubah: bab08/a-gagasan.md, b-baku.md, c-kurva.md.
+- Koreksi isi: κ pada 12 mL (Contoh 8.17) 1,572 → 1,571 (1,57148); butir Inti Bab 8 tentang waktu paruh yang tercantum dua kali digabung; Contoh 8.12 menyatakan 100,10 % mustahil; Contoh 8.16 menyebut pH 9 baru tercapai 2 % lewat ekuivalen pada larutan encer; Contoh 8.18 menyebut titik lengkungan yang tidak dipakai regresi dan arah galat kedua perpotongan.
+- Semua angka Contoh 8.1–8.21 yang disentuh dihitung ulang dengan Python (termasuk penyelesaian numerik neraca muatan Contoh 8.18).
+- Uji: periksa.py, cocokkan_soal.py (1202 cocok), periksa_proyek.py --ulang lolos.
+
 ## Tindakan berikutnya
-- Bab 8 dan seterusnya dengan cara yang sama.
+- Bab 9 dan seterusnya dengan cara yang sama.

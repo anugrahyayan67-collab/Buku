@@ -1,13 +1,13 @@
 ﻿Komponen;No urut;Status;Pemeriksa;Bukti dan keputusan;Uji ulang
-Subbab;1;BELUM;;;
-Subbab;2;BELUM;;;
-Subbab;3;BELUM;;;
-Subbab;4;BELUM;;;
-Subbab;5;BELUM;;;
-Subbab;6;BELUM;;;
-Subbab;7;BELUM;;;
-Subbab;8;BELUM;;;
-Subbab;9;BELUM;;;
+Subbab;1;DIPOLES;Claude;8.1 dipoles (a-gagasan) | angka KHP 2,5002 mmol → 24,56/24,71 mL dan selisih 0,59 % dihitung ulang;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;2;DIPOLES;Claude;8.2 dipoles | ditambah kalimat pengantar empat sumber galat | arah galat pembakuan diperjelas;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;3;DIPOLES;Claude;8.3 dipoles | Contoh 8.2 alasan volume titran > 20 mL | Contoh 8.5 PbSO4 tidak memenuhi syarat + jalan keluar;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;4;DIPOLES;Claude;8.4 dipoles (b-baku) | tabel Contoh 8.7 dan 8.8–8.9 dihitung ulang (0,1057 M | 0,115 % | 0,20 %);periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;5;DIPOLES;Claude;8.5 dipoles | titer 5,5845 dan 7,984 mg/mL | 179,5 mg Fe dihitung ulang;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;6;DIPOLES;Claude;8.6 dipoles | Contoh 8.12 99,65 % vs 100,10 % (ditandai mustahil) | tabel Contoh 8.13 | 8.14 36,28 % Ca | 8.15 92,42 % Ag dihitung ulang;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;7;DIPOLES;Claude;8.7 dipoles (c-kurva) | tabel pH Contoh 8.16 dan κ Contoh 8.17–8.18 dihitung ulang | κ 12 mL dikoreksi 1,572 → 1,571 | catatan titik yang tidak dipakai regresi;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;8;DIPOLES;Claude;8.8 dipoles | turunan Contoh 8.19 (24,999 mL) dan Gran 8.20 (24,96 mL | Ka 1,76e-5) dihitung ulang;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;9;DIPOLES;Claude;8.9 dipoles | Contoh 8.21 32,87 mg | 0,0011 % vs 0,15 % | 0,16 % per tetes dihitung ulang | butir Inti ganda (t½) digabung;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
 Contoh;1;BELUM;;;
 Contoh;2;BELUM;;;
 Contoh;3;BELUM;;;
