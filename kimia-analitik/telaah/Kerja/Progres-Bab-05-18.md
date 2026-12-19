@@ -41,5 +41,11 @@
 - Semua angka Contoh 10.1–10.23, tabel Otak-atik, dan regresi Gran dihitung ulang dengan Python; tidak ditemukan galat angka di teks utama.
 - Uji: periksa.py, cocokkan_soal.py (1202 cocok), periksa_proyek.py --ulang lolos.
 
+## Bab 11 — selesai dipoles
+- Berkas berubah: bab11/a-kelat.md, b-kurva.md, c-terapan.md.
+- Koreksi isi: tidak ada angka yang salah. Ditambahkan penjelasan bahwa β₄ dan β₂ mempunyai pangkat konsentrasi berbeda (perbandingan efek kelat perlu konsentrasi ligan bebas), alasan AgI tetap mengendap pada perbaikan Denigès, alasan mengencerkan alikuot sebelum pH 12,5 (Ca(OH)₂), arah galat sulfat tidak langsung, peran laju pada titrasi balik Al dengan Zn, dan penjelasan mengapa Mg mengambil 23 % EDTA (bukan ±6 % seperti perkiraan kasar). "lebih … dari" diganti "lebih … daripada", "ialah" → "adalah".
+- Semua angka Contoh 11.1–11.22, tabel Otak-atik, tabel log αY⁴⁻ dan pH minimum, serta kuis yang diacu dihitung ulang dengan Python (neraca lengkap, persamaan kuadrat, brentq).
+- Uji: periksa.py, cocokkan_soal.py (1202 cocok), periksa_proyek.py --ulang lolos.
+
 ## Tindakan berikutnya
-- Bab 11 dan seterusnya dengan cara yang sama.
+- Bab 12 dan seterusnya dengan cara yang sama.

@@ -1,24 +1,24 @@
 # Bab 11 Titrasi Kompleksometri
 
-Bayangkan dua botol. Botol pertama berisi air sumur dan botol kedua berisi air suling dengan volume yang sama. Setelah kita menambahkan larutan sabun dalam jumlah yang sama dan mengocok kedua botol, busa pada air suling bertahan lebih lama. Di dalam air sumur, sebagian sabun bereaksi dengan ion kalsium dan magnesium membentuk endapan. Kita perlu menambahkan lebih banyak sabun sebelum busa dapat bertahan.
+Bayangkan dua botol. Botol pertama berisi air sumur, botol kedua berisi air suling dengan volume yang sama. Setelah kedua botol diberi larutan sabun dalam jumlah yang sama lalu dikocok, busa pada air suling bertahan lebih lama. Di dalam air sumur, sebagian sabun lebih dahulu bereaksi dengan ion kalsium dan magnesium membentuk endapan ("daki sabun"), sehingga kita harus menambahkan lebih banyak sabun sebelum busa dapat bertahan. Banyaknya sabun tambahan itu sudah merupakan ukuran kasar kandungan kalsium dan magnesium.
 
-Pada 1841 Thomas Clark, profesor kimia di Aberdeen, memperkenalkan uji kesadahan air dengan larutan sabun baku bersamaan dengan patennya untuk melunakkan air dengan kapur. Dalam salah satu tata cara uji ini, pengamat menunggu sampai busa bertahan lima menit. Volume sabun kemudian dikaitkan dengan **derajat Clark**. Satu derajat menyatakan kesadahan yang setara dengan satu *grain* CaCO₃ per galon Inggris.
+Pada 1841 Thomas Clark, profesor kimia di Aberdeen, memperkenalkan uji kesadahan air dengan larutan sabun baku bersamaan dengan patennya untuk melunakkan air dengan kapur. Dalam salah satu tata cara uji ini, pengamat menambahkan sabun sedikit demi sedikit sampai busa bertahan lima menit, lalu volume sabun yang terpakai dikaitkan dengan **derajat Clark**. Satu derajat menyatakan kesadahan yang setara dengan satu *grain* CaCO₃ per galon Inggris.
 
-Dua pengamat dapat berbeda pendapat tentang kapan busa sudah menutupi permukaan. Cara mengocok, perubahan larutan sabun selama penyimpanan, dan perbedaan respons kalsium dan magnesium juga memengaruhi pembacaan. Pada 1948 W. Biedermann dan Gerold Schwarzenbach di Universitas Zürich melaporkan cara mengikuti titrasi lewat warna. Mereka menggunakan garam natrium asam etilendiamintetraasetat (EDTA) dan indikator Eriochrome Black T (EBT). Menjelang akhir titrasi, warna merah anggur berangsur berubah menjadi biru. Mereka melaporkan ketelitian sekitar 0,2 derajat Prancis untuk kesadahan total.
+Cara ini mudah, tetapi titik akhirnya subjektif. Dua pengamat dapat berbeda pendapat tentang kapan busa sudah menutupi permukaan. Cara mengocok, perubahan larutan sabun selama penyimpanan, dan perbedaan respons kalsium dan magnesium juga memengaruhi pembacaan. Pada 1948 W. Biedermann dan Gerold Schwarzenbach di Universitas Zürich melaporkan cara mengikuti titrasi lewat warna. Mereka menggunakan garam natrium asam etilendiamintetraasetat (EDTA) sebagai titran dan Eriochrome Black T (EBT) sebagai indikator. Menjelang akhir titrasi, warna merah anggur berangsur berubah menjadi biru, dan perubahan warna ini jauh lebih mudah disepakati daripada "busa yang bertahan". Mereka melaporkan ketelitian sekitar 0,2 derajat Prancis untuk kesadahan total.
 
 Pada pH 10, titrasi dengan EDTA memberi informasi tentang kalsium dan magnesium dalam air. Ketika pH dinaikkan menjadi 12, titrasi yang serupa dapat dipakai untuk menentukan kalsium saja. Apa yang berubah di dalam larutan sehingga kedua logam itu kini dapat dibedakan?
 
-Untuk memahaminya, kita akan mengikuti cara EDTA mengikat ion logam dan melihat bagaimana pH memengaruhi ikatan itu. Kita juga akan menelusuri peran magnesium dalam perubahan warna indikator. Dari situ kita dapat memahami alasan Schwarzenbach sengaja menambahkan sedikit magnesium ke dalam larutan EDTA.
+Untuk menjawabnya, kita akan mengikuti cara EDTA mengikat ion logam dan melihat bagaimana pH memengaruhi ikatan itu. Kita juga akan menelusuri peran magnesium dalam perubahan warna indikator, dan dari situ memahami mengapa Schwarzenbach justru sengaja menambahkan sedikit magnesium ke dalam larutan EDTA.
 
-Bab ini membahas **titrasi kompleksometri**, yaitu titrasi yang reaksinya membentuk kompleks larut. Kita mulai dari kompleks dan kelat, dan mengapa ligan bergigi banyak membuat titrasi menjadi mungkin (subbab 11.1). Kita melihat satu titrasi kompleksometri klasik dengan ligan anorganik, sianida dengan perak (subbab 11.2). Lalu kita mengenal EDTA (subbab 11.3), membangun alat terpenting bab ini, tetapan pembentukan bersyarat (subbab 11.4), dan memakainya untuk kurva titrasi (subbab 11.5), pengaruh pH dan ligan bantu (subbab 11.6), dan indikator logam (subbab 11.7). Bagian akhir membahas cara titrasi (subbab 11.8), cara membuat EDTA yang "rakus" menjadi selektif (subbab 11.9), dan penerapannya, terutama kesadahan air (subbab 11.10).
+Bab ini membahas **titrasi kompleksometri**, yaitu titrasi yang reaksinya membentuk kompleks larut. Kita mulai dari kompleks dan kelat, serta alasan ligan bergigi banyak membuat titrasi menjadi mungkin (subbab 11.1). Setelah itu kita melihat satu titrasi kompleksometri klasik dengan ligan anorganik, yaitu sianida dengan perak (subbab 11.2). Lalu kita mengenal EDTA (subbab 11.3), membangun alat terpenting bab ini, tetapan pembentukan bersyarat (subbab 11.4), dan memakainya untuk kurva titrasi (subbab 11.5), pengaruh pH dan ligan bantu (subbab 11.6), dan indikator logam (subbab 11.7). Bagian akhir membahas cara titrasi (subbab 11.8), cara membuat EDTA yang "rakus" menjadi selektif (subbab 11.9), dan penerapannya, terutama kesadahan air (subbab 11.10).
 
-Dalam kompleks yang kita hitung, satu ion logam berikatan dengan satu molekul atau ion EDTA. Perbandingan **1 : 1** itu memberi tahu kita berapa mol titran yang diperlukan secara stoikiometri. Untuk membaca buret, kita juga perlu tahu seberapa dekat perubahan warna dengan volume tersebut. Proton dapat mengikat EDTA, ligan lain dapat mengikat logam, dan sebagian logam terikat indikator. Kita akan menilai pengaruh setiap persaingan itu dengan mengubah satu kondisi pada satu waktu. Kecuali jika disebutkan sumber pengukuran, data sampel dan titrasi dalam contoh serta latihan bab ini merupakan ilustrasi.
+Dalam kompleks yang kita hitung, satu ion logam berikatan dengan satu molekul atau ion EDTA. Perbandingan **1 : 1** itu memberi tahu kita berapa mol titran yang diperlukan secara stoikiometri. Untuk membaca buret dengan benar, kita juga perlu tahu seberapa dekat perubahan warna dengan volume tersebut. Di sinilah persaingan muncul: proton dapat mengikat EDTA, ligan lain dapat mengikat logam, dan sebagian logam terikat pada indikator. Kita akan menilai pengaruh setiap persaingan itu dengan mengubah satu kondisi pada satu waktu. Kecuali jika disebutkan sumber pengukuran, data sampel dan titrasi dalam contoh serta latihan bab ini merupakan ilustrasi.
 
 ::: {.kuis}
 **Pertanyaan pembuka**
 
 1. Amonia membentuk kompleks yang stabil dengan Cu²⁺, tetapi titrasi Cu²⁺ dengan amonia tidak dipakai. Mengapa?
-2. Mengapa ligan yang "menggigit" logam di beberapa tempat sekaligus membentuk kompleks yang jauh lebih stabil dari beberapa ligan bergigi satu dengan atom donor yang sama?
+2. Mengapa ligan yang "menggigit" logam di beberapa tempat sekaligus membentuk kompleks yang jauh lebih stabil daripada kompleks dengan beberapa ligan bergigi satu dengan atom donor yang sama?
 3. Kompleks Ca–EDTA memiliki *K*f sekitar 10¹⁰·⁶⁵. Mengapa kalsium tidak dapat dititrasi dengan EDTA pada pH 5?
 4. Seng dititrasi dengan EDTA dalam bufer amonia. Amonia membentuk kompleks dengan Zn²⁺ dan melemahkan reaksi titrasi. Mengapa amonia tetap ditambahkan, dan apa yang terjadi bila terlalu banyak?
 5. Indikator logam adalah zat warna yang membentuk kompleks dengan logam. Seberapa kuat kompleks itu harus terbentuk dibandingkan kompleks logam–EDTA?
@@ -51,18 +51,18 @@ Tetapan pembentukan bertahap dan keseluruhan, fraksi spesies kompleks (subbab 4.
 ::: {.strategi}
 **Jalur baca · 11.3, 11.4, 11.5**
 
-Dua larutan yang mengandung jumlah logam sama dapat memberi perubahan warna yang berbeda ketajamannya ketika dititrasi dengan EDTA pada pH berbeda. Sebagian EDTA bebas mengikat proton, dan banyaknya proton yang terikat bergantung pada pH. Kita mengenali bentuk-bentuk EDTA ini di subbab 11.3. Subbab 11.4 kemudian memperhitungkan fraksi EDTA bebas yang berupa Y⁴⁻ dalam tetapan pembentukan bersyarat. Dengan tetapan itu kita dapat mengikuti penurunan konsentrasi ion logam bebas sepanjang titrasi di subbab 11.5.
+Dua larutan yang mengandung jumlah logam sama dapat memberi perubahan warna yang berbeda ketajamannya bila dititrasi dengan EDTA pada pH berbeda. Penyebabnya, sebagian EDTA bebas mengikat proton, dan banyaknya proton yang terikat bergantung pada pH. Kita mengenali bentuk-bentuk EDTA ini di subbab 11.3. Subbab 11.4 kemudian memperhitungkan fraksi EDTA bebas yang berupa Y⁴⁻ dalam tetapan pembentukan bersyarat. Dengan tetapan itu kita dapat mengikuti penurunan konsentrasi ion logam bebas sepanjang titrasi di subbab 11.5.
 
 **Cek setelah contoh.** Dalam model yang hanya memperhitungkan protonasi EDTA sebagai reaksi samping, penurunan pH memperkecil fraksi Y⁴⁻. Periksa apakah tetapan pembentukan bersyarat yang kamu hitung juga mengecil.
 :::
 
 ## 11.1 Kompleks, kelat, dan efek kelat
 
-Ketika kita menulis Ca²⁺ dalam larutan, ada bagian dari lingkungan ion itu yang tidak tampak dalam rumusnya. Di sekeliling Ca²⁺ terdapat enam sampai delapan molekul air. Pada Cu²⁺, empat molekul air berada lebih dekat ke ion tembaga dan dua lainnya agak lebih jauh. Molekul air ini terikat pada ion logam melalui pasangan elektron bebas pada atom oksigen.
+Ketika kita menulis Ca²⁺ dalam larutan, ada bagian dari lingkungan ion itu yang tidak tampak dalam rumusnya: di sekeliling Ca²⁺ terdapat enam sampai delapan molekul air. Pada Cu²⁺, empat molekul air berada lebih dekat ke ion tembaga dan dua lainnya agak lebih jauh. Molekul air ini terikat pada ion logam melalui pasangan elektron bebas pada atom oksigen.
 
-Dalam ikatan itu, ion logam menerima pasangan elektron sehingga berperan sebagai asam Lewis. Molekul air yang menyumbangkan pasangan elektron berperan sebagai basa Lewis dan kita sebut ligan. Ketika ligan lain menggantikan molekul air di sekitar logam, terjadi **pertukaran ligan**. Untuk menyatakan berapa banyak atom donor yang terikat langsung pada satu ion logam, kita gunakan **bilangan koordinasi**. Nilai yang sering kita jumpai ialah 2, 4, atau 6.
+Dalam ikatan itu, ion logam menerima pasangan elektron sehingga berperan sebagai asam Lewis. Molekul air yang menyumbangkan pasangan elektron berperan sebagai basa Lewis dan kita sebut ligan. Ketika ligan lain menggantikan molekul air di sekitar logam, terjadi **pertukaran ligan**. Jadi, membentuk kompleks dalam air selalu berarti mengusir air, bukan sekadar menempelkan ligan pada ion yang "telanjang". Banyaknya atom donor yang terikat langsung pada satu ion logam disebut **bilangan koordinasi**; nilai yang sering kita jumpai adalah 2, 4, atau 6.
 
-Molekul H₂O menyumbangkan pasangan elektron melalui satu atom donor. Ligan seperti ini disebut **monodentat** (bergigi satu). Contoh lain ialah NH₃, Cl⁻ dan CN⁻. Sekarang perhatikan etilendiamina (en, H₂NCH₂CH₂NH₂). Kedua atom nitrogennya dapat berikatan dengan ion logam yang sama. Jika kita menelusuri ikatan dari logam ke salah satu atom nitrogen, lalu menyusuri rantai karbon hingga mencapai nitrogen yang satu lagi, ikatan terakhir membawa kita kembali ke logam.
+Molekul H₂O menyumbangkan pasangan elektron melalui satu atom donor. Ligan seperti ini disebut **monodentat** (bergigi satu); contoh lainnya adalah NH₃, Cl⁻ dan CN⁻. Sekarang perhatikan etilendiamina (en, H₂NCH₂CH₂NH₂), yang kedua atom nitrogennya dapat berikatan dengan ion logam yang sama. Jika kita menelusuri ikatan dari logam ke salah satu atom nitrogen, lalu menyusuri rantai karbon hingga mencapai nitrogen yang satu lagi, ikatan terakhir membawa kita kembali ke logam.
 
 Kompleks dengan cincin yang terbentuk dengan cara ini disebut **kelat** (dari bahasa Yunani *chele*, capit kepiting). Ligan yang dapat berikatan melalui dua atom donor atau lebih disebut **multidentat**. Etilendiamina bergigi dua, trietilentetramina bergigi empat, dan EDTA bergigi enam.
 
@@ -74,14 +74,14 @@ $$\text{Cd}^{2+} + 4\,\text{CH}_3\text{NH}_2 \rightleftharpoons \text{Cd(CH}_3\t
 
 $$\text{Cd}^{2+} + 2\,\text{en} \rightleftharpoons \text{Cd(en)}_2^{2+} \qquad \log\beta_2 = 10{,}62$$
 
-Keduanya membentuk empat ikatan Cd–N. Jika kita memakai aktivitas dengan keadaan standar yang sama, perbandingan kedua β sekitar 10⁴. Untuk mengetahui fraksi logam yang terikat dalam suatu larutan, kita masih memerlukan konsentrasi ligan bebas. Gejala ini, kelat lebih stabil dari kompleks ligan monodentat yang setara, disebut **efek kelat**.
+Keduanya membentuk empat ikatan Cd–N, tetapi β₂ untuk en sekitar 10⁴ kali β₄ untuk metilamina (10¹⁰·⁶² ÷ 10⁶·⁵⁵ = 10⁴·⁰⁷). Gejala ini, yaitu kelat lebih stabil daripada kompleks ligan monodentat yang setara, disebut **efek kelat**. Perbandingan kedua β hanya bermakna bila keduanya memakai keadaan standar yang sama, karena β₄ dan β₂ mempunyai pangkat konsentrasi yang berbeda. Untuk mengetahui fraksi logam yang benar-benar terikat dalam suatu larutan, kita masih memerlukan konsentrasi ligan bebas, seperti yang akan kita lihat di Otak-atik sesudah contoh berikut.
 
 ::: {.contoh}
 **Contoh 11.1 · Dari mana efek kelat datang?**
 
 Untuk latihan ini gunakan data entalpi yang hampir sama bagi kedua reaksi, yaitu −57,3 kJ/mol untuk metilamina dan −56,5 kJ/mol untuk etilendiamina. Hitung Δ*G*° dan Δ*S*° keduanya pada 25 °C, dan jelaskan sumber efek kelat.
 
-**Perkiraan.** Kedua reaksi melepaskan kalor dalam jumlah yang hampir sama. Padahal, perbedaan tetapan pembentukan sebesar faktor 10⁴ menunjukkan selisih energi bebas sekitar *RT* ln 10⁴, atau 23 kJ/mol. Karena selisih entalpinya kecil, hampir seluruh selisih energi bebas itu harus berasal dari suku entropi *T*Δ*S*°.
+**Perkiraan.** Kedua reaksi melepaskan kalor dalam jumlah yang hampir sama, padahal perbedaan tetapan pembentukan sebesar faktor 10⁴ menunjukkan selisih energi bebas sekitar *RT* ln 10⁴, atau 23 kJ/mol. Karena selisih entalpinya kecil, hampir seluruh selisih energi bebas itu harus berasal dari suku entropi *T*Δ*S*°.
 
 **Penyelesaian.** Kita perlakukan β yang diberikan sebagai tetapan tanpa dimensi untuk latihan ini. Pada suhu *T* = 298,15 K, hasil kali tetapan gas *R* dengan *T* adalah 2,479 kJ/mol. Karena tabel memberikan logaritma berbasis sepuluh, kita pakai ln β = 2,303 log β dalam hubungan Δ*G*° = −*RT* ln β. Selanjutnya kita cari *T*Δ*S*° dari selisih Δ*H*° dan Δ*G*°, lalu bagi dengan suhu mutlak. Untuk menyatakan entropi dalam J/(mol·K), kita kalikan hasil dalam kJ/(mol·K) dengan 1 000.
 
@@ -90,10 +90,10 @@ Untuk latihan ini gunakan data entalpi yang hampir sama bagi kedua reaksi, yaitu
 
 Selisih *T*Δ*S*° adalah 24,0 kJ/mol, sesuai perkiraan.
 
-**Memahami hasil.** Dua nilai entalpi yang hampir sama mencakup juga perubahan interaksi dengan pelarut. Salah satu petunjuk untuk memahami selisih entropinya ialah jumlah partikel yang bergabung. Dalam gambaran sederhana dengan empat molekul air tergantikan, reaksi metilamina menggabungkan lima partikel menjadi satu (dan melepas empat air), sedangkan reaksi en menggabungkan tiga partikel menjadi satu (dan juga melepas empat air). Reaksi kedua kehilangan lebih sedikit kebebasan translasi. Ada cara kedua melihatnya: setelah satu ujung en terikat, ujung lainnya sudah "berada di dekat" logam, sehingga peluang ia ikut terikat jauh lebih besar dari peluang molekul metilamina kedua datang dari larutan. Pada pasangan ini, sumbangan entropi menjelaskan hampir seluruh keunggulan kelat.
+**Memahami hasil.** Nilai entalpi kedua reaksi hampir sama, dan masing-masing sudah mencakup perubahan interaksi dengan pelarut. Jadi, kunci untuk memahami selisihnya terletak pada entropi, dan petunjuk pertamanya adalah jumlah partikel yang bergabung. Dalam gambaran sederhana dengan empat molekul air tergantikan, reaksi metilamina menggabungkan lima partikel menjadi satu (dan melepas empat air), sedangkan reaksi en menggabungkan tiga partikel menjadi satu (dan juga melepas empat air). Reaksi kedua kehilangan lebih sedikit kebebasan translasi. Ada cara kedua melihatnya: setelah satu ujung en terikat, ujung lainnya sudah "berada di dekat" logam, sehingga peluang ujung itu ikut terikat jauh lebih besar daripada peluang molekul metilamina kedua datang dari larutan. Pada pasangan ini, sumbangan entropi menjelaskan hampir seluruh keunggulan kelat. Kalau kamu menjumpai kelat lain yang jauh lebih stabil, periksa dulu suku entropinya sebelum mencari "ikatan yang lebih kuat".
 :::
 
-Besar tetapan saja belum menunjukkan apa yang terjadi ketika larutan kita encerkan. Kita dapat mengujinya dengan membandingkan dua larutan yang menyediakan jumlah atom donor nitrogen yang sama per liter.
+Besar tetapan saja belum menunjukkan apa yang terjadi ketika larutan kita encerkan, padahal titrasi selalu berlangsung dalam larutan encer. Kita dapat mengujinya dengan membandingkan dua larutan yang menyediakan jumlah atom donor nitrogen yang sama per liter.
 
 ::: {.otak}
 **Otak-atik: encerkan, dan lihat siapa yang bertahan**
@@ -107,10 +107,10 @@ Coba duga kompleks mana yang lebih banyak terurai bila konsentrasi ligan bebas t
 | 0,01 | 0,64 | 2,4 × 10⁻⁷ | 2,7 × 10⁶ |
 | 0,001 | 1,00 | 2,4 × 10⁻⁵ | 4,2 × 10⁴ |
 
-Saat *c* = 0,01 M, sekitar 36 % kadmium masih terikat metilamina, sedangkan en mengikat lebih dari 99,99 %. Setiap kali konsentrasi ligan bebas turun sepuluh kali, nisbah [CdLₙ]/[Cd²⁺] = β[L]ⁿ turun 10⁴ kali untuk metilamina dan 10² kali untuk en. Nilai β sendiri tetap. Pada pengenceran yang sangat besar kedua fraksi bebas akhirnya mendekati satu. Itulah sebabnya rasio di kolom terakhir mulai turun lagi. Untuk kompleks EDTA 1 : 1, konsentrasi ligan bebas hanya berpangkat satu.
+Saat *c* = 0,01 M, hanya sekitar 36 % kadmium yang masih terikat metilamina, sedangkan en mengikat lebih dari 99,99 %. Setiap kali konsentrasi ligan bebas turun sepuluh kali, nisbah [CdLₙ]/[Cd²⁺] = β[L]ⁿ turun 10⁴ kali untuk metilamina tetapi hanya 10² kali untuk en, walaupun nilai β sendiri tidak berubah. Makin banyak ligan yang harus berkumpul, makin peka kompleks terhadap pengenceran. Pada pengenceran yang sangat besar kedua fraksi bebas akhirnya mendekati satu, dan itulah sebabnya rasio di kolom terakhir mulai turun lagi. Untuk kompleks EDTA 1 : 1, konsentrasi ligan bebas hanya berpangkat satu, sehingga pengenceran paling sedikit merugikannya.
 :::
 
-Ada alasan kedua, dan ini yang menentukan bagi titrasi. Ligan monodentat terikat **bertahap**, dan tetapan bertahapnya biasanya tidak jauh berbeda. Akibatnya, pada perbandingan stoikiometri, larutan berisi campuran beberapa kompleks, bukan satu.
+Ada alasan kedua, dan alasan inilah yang menentukan bagi titrasi. Ligan monodentat terikat **bertahap**, dan tetapan bertahapnya biasanya tidak jauh berbeda. Akibatnya, pada perbandingan stoikiometri larutan berisi campuran beberapa kompleks, bukan satu kompleks yang jelas, sehingga tidak ada satu volume yang menandai "reaksi selesai".
 
 ::: {.contoh}
 **Contoh 11.2 · Mengapa Cu²⁺ tidak dititrasi dengan amonia**
@@ -119,16 +119,16 @@ Larutan Cu²⁺ 0,0100 M diberi amonia sampai konsentrasi total NH₃ 0,0400 M (
 
 **Perkiraan.** *K*₄ hanya 10¹·⁴⁸ = 30. Supaya ligan keempat terikat separuhnya, NH₃ bebas harus sekitar 1/30 = 0,03 M, padahal amonia total hanya 0,04 M dan sebagian besar dipakai tiga ligan pertama. Kompleks Cu(NH₃)₄²⁺ tidak mungkin dominan.
 
-**Penyelesaian.** Amonia yang kita tambahkan terbagi menjadi amonia bebas dan amonia yang terikat pada Cu. Satu ion CuL₃ menyumbang tiga ligan pada neraca amonia. Bila fraksi Cu dalam CuLₙ kita tulis $f_n$, jumlah rata-rata ligan per ion tembaga ialah $\bar n=\sum_{n=0}^4 n f_n$. Untuk konsentrasi amonia bebas *L* dalam mol/L, subbab 4.10 memberi
+**Penyelesaian.** Amonia yang kita tambahkan terbagi menjadi amonia bebas dan amonia yang terikat pada Cu. Satu ion CuL₃ menyumbang tiga ligan pada neraca amonia. Bila fraksi Cu dalam CuLₙ kita tulis $f_n$, jumlah rata-rata ligan per ion tembaga adalah $\bar n=\sum_{n=0}^4 n f_n$. Untuk konsentrasi amonia bebas *L* dalam mol/L, subbab 4.10 memberi
 
 $$f_n=\frac{\beta_n L^n}{\sum_{j=0}^4\beta_j L^j},\qquad \beta_0=1,\qquad L+0{,}0100\,\bar n=0{,}0400.$$
 
-Kita coba *L* antara nol dan 0,0400 M. Jika jumlah amonia bebas dan terikat terlalu besar, perkecil *L*. Pengulangan memberi *L* = 0,009328 M dan $\bar n$ = 3,067. Sebagai cek, 0,00933 + 0,0100 × 3,067 ≈ 0,0400 M. Fraksi Cu²⁺, CuL, CuL₂, CuL₃, dan CuL₄ berturut-turut 4,54 × 10⁻⁵, 0,00464, 0,1165, 0,6857, dan 0,1931. Jadi [Cu²⁺] = 0,0100 × 4,54 × 10⁻⁵ M dan pCu = **6,34**. Pada amonia total 0,0300 dan 0,0500 M, cara yang sama memberi pCu 4,99 dan 7,20.
+Persamaan ini tidak dapat diselesaikan langsung untuk *L*, jadi kita mencoba-coba nilai *L* antara nol dan 0,0400 M. Jika jumlah amonia bebas dan terikat yang dihasilkan melebihi 0,0400 M, perkecil *L*; jika kurang, perbesar. Pengulangan memberi *L* = 0,009328 M dan $\bar n$ = 3,067. Sebagai cek, 0,00933 + 0,0100 × 3,067 ≈ 0,0400 M. Fraksi Cu²⁺, CuL, CuL₂, CuL₃, dan CuL₄ berturut-turut 4,54 × 10⁻⁵, 0,00464, 0,1165, 0,6857, dan 0,1931. Jadi [Cu²⁺] = 0,0100 × 4,54 × 10⁻⁵ M dan pCu = **6,34**. Pada amonia total 0,0300 dan 0,0500 M, cara yang sama memberi pCu 4,99 dan 7,20.
 
-**Memahami hasil.** Pada perbandingan total NH₃ terhadap Cu sebesar 4 : 1, hanya 19 % tembaga berada sebagai Cu(NH₃)₄²⁺, dan dari 0,0300 ke 0,0500 M (dari 75 % ke 125 % stoikiometri) pCu naik bertahap 2,2 satuan tanpa lompatan. Kita sulit memilih satu volume sebagai titik akhir. Pada kurva EDTA di Gambar 11.1, pembentukan satu kompleks 1 : 1 yang cukup kuat menghasilkan bagian curam di sekitar volume stoikiometri.
+**Memahami hasil.** Pada perbandingan total NH₃ terhadap Cu sebesar 4 : 1, hanya 19 % tembaga berada sebagai Cu(NH₃)₄²⁺, dan dari 0,0300 ke 0,0500 M (dari 75 % ke 125 % stoikiometri) pCu naik bertahap 2,2 satuan tanpa lompatan. Kenaikan setara 50 % titran itu tersebar rata, sehingga kita sulit memilih satu volume sebagai titik akhir. Pada kurva EDTA di Gambar 11.1, pembentukan satu kompleks 1 : 1 yang cukup kuat menghasilkan bagian curam di sekitar volume stoikiometri.
 :::
 
-Kedua alasan itu membawa kita ke ligan yang bergigi banyak sekaligus terikat dengan perbandingan 1 : 1. Sebelum sampai ke sana, ada satu pengecualian lama yang menarik: titrasi kompleksometri dengan ligan monodentat yang berhasil, karena satu kompleks sangat dominan dan kelebihan titran menghasilkan kekeruhan.
+Kedua alasan itu membawa kita ke ligan yang bergigi banyak dan sekaligus terikat dengan perbandingan 1 : 1. Sebelum sampai ke sana, ada satu pengecualian lama yang menarik: titrasi kompleksometri dengan ligan monodentat yang tetap berhasil, karena satu kompleks sangat dominan dan kelebihan titran menghasilkan kekeruhan yang mudah dilihat.
 
 ![Gambar 11.1 Di kiri, L menyatakan NH₃. Garis putus-putus menandai empat mol amonia total per mol Cu. CuL₃ masih dominan. Di kanan, angka 1 menandai empat mol NH₃ atau satu mol EDTA per mol Cu. Model NH₃ memakai volume tetap. Model EDTA memakai volume titrasi yang berubah, pH 10 dan tanpa reaksi samping logam. Bandingkan bentuk kurvanya.](fig/cu-amonia.png)
 
@@ -140,7 +140,7 @@ Kedua alasan itu membawa kita ke ligan yang bergigi banyak sekaligus terikat den
 
 ## 11.2 Titrasi dengan ligan anorganik: metode Liebig
 
-Ketika setetes larutan perak nitrat masuk ke larutan sianida, endapan yang sempat terlihat dapat hilang kembali setelah pengadukan. Perubahan yang kita amati ialah saat kekeruhan mulai menetap. Pada tahun 1851 Justus von Liebig mengusulkan titrasi sianida dengan perak nitrat. Reaksinya membentuk kompleks larut:
+Ketika setetes larutan perak nitrat masuk ke larutan sianida, endapan yang sempat terlihat di tempat tetesan jatuh dapat hilang kembali setelah diaduk. Yang kita tunggu adalah saat kekeruhan tidak lagi hilang. Pada tahun 1851 Justus von Liebig mengusulkan titrasi sianida dengan perak nitrat. Reaksinya membentuk kompleks larut:
 
 $$2\,\text{CN}^- + \text{Ag}^+ \rightleftharpoons \text{Ag(CN)}_2^- \qquad \log\beta_2 \approx 20{,}5$$
 
@@ -148,9 +148,9 @@ Selama sianida masih berlebih, setiap tetes Ag⁺ langsung diikat sebagai Ag(CN)
 
 $$\text{Ag}^+ + \text{Ag(CN)}_2^- \rightleftharpoons \text{Ag[Ag(CN)}_2]\,(s)$$
 
-Kekeruhan pertama yang menetap menandai titik akhir. Walaupun kita mengamati endapan, hampir semua perak yang masuk sebelum titik akhir berada dalam kompleks terlarut. Karena itulah kita memakai perbandingan dalam reaksi pembentukan kompleks, yaitu **satu Ag⁺ untuk dua CN⁻**. Pada argentometri klorida di Bab 10, perbandingan Ag⁺ dan Cl⁻ yang membentuk endapan ialah 1 : 1.
+Kekeruhan pertama yang menetap menandai titik akhir. Walaupun yang kita amati adalah endapan, hampir semua perak yang masuk sebelum titik akhir berada dalam kompleks terlarut. Karena itu perhitungan memakai perbandingan dalam reaksi pembentukan kompleks, yaitu **satu Ag⁺ untuk dua CN⁻**, berbeda dengan argentometri klorida di Bab 10 yang perbandingan Ag⁺ dan Cl⁻-nya 1 : 1.
 
-Metode Liebig berhasil walaupun sianida monodentat, karena dua hal. Pertama, *K*₂ sangat besar sehingga kompleks antara AgCN hampir tidak ada di larutan bersianida berlebih. Kedua, titik akhirnya tidak bergantung pada lompatan pAg yang tajam, tetapi pada munculnya fase baru. Titik akhir kekeruhan sering datang sedikit terlambat dan sulit dilihat. Perbaikan Denigès menambahkan amonia dan sedikit kalium iodida: amonia mencegah Ag[Ag(CN)₂] mengendap terlalu dini, dan titik akhir menjadi kekeruhan kuning AgI yang lebih jelas. Suasana basa menekan pembentukan HCN, asam lemah (p*K*a 9,2) yang mudah menguap dan sangat beracun. **Keselamatan.** Contoh sianida dan raksa di bab ini adalah latihan penalaran dari data. Penanganannya memerlukan fasilitas khusus, personel terlatih, dan prosedur keselamatan serta pengelolaan limbah yang disetujui laboratorium. Jangan mengasamkan larutan sianida.
+Metode Liebig berhasil walaupun sianida monodentat. Ada dua alasannya. Pertama, *K*₂ sangat besar sehingga kompleks antara AgCN hampir tidak ada di larutan bersianida berlebih. Kedua, titik akhirnya tidak bergantung pada lompatan pAg yang tajam, tetapi pada munculnya fase baru. Titik akhir kekeruhan sering datang sedikit terlambat dan sulit dilihat. Perbaikan Denigès menambahkan amonia dan sedikit kalium iodida. Amonia mengikat sedikit Ag⁺ sehingga Ag[Ag(CN)₂] tidak mengendap terlalu dini, sedangkan AgI yang *K*sp-nya sangat kecil tetap mengendap begitu ada Ag⁺ bebas berlebih. Titik akhirnya menjadi kekeruhan kuning AgI yang lebih jelas. Suasana basa menekan pembentukan HCN, asam lemah (p*K*a 9,2) yang mudah menguap dan sangat beracun. **Keselamatan.** Contoh sianida dan raksa di bab ini adalah latihan penalaran dari data. Penanganannya memerlukan fasilitas khusus, personel terlatih, dan prosedur keselamatan serta pengelolaan limbah yang disetujui laboratorium. Jangan mengasamkan larutan sianida.
 
 ::: {.contoh}
 **Contoh 11.3 · Sianida dalam larutan penyepuhan**
@@ -159,12 +159,12 @@ Larutan penyepuhan perak mengandung NaCN bebas. Sebanyak 10,00 mL larutan dience
 
 **Perkiraan.** Sekitar 1,8 mmol Ag⁺, jadi sekitar 3,7 mmol CN⁻ dalam 10 mL, sekitar 0,37 M; dikali 49 g/mol, sekitar 18 g/L.
 
-**Penyelesaian.** Setiap mL titran membawa 0,1000 mmol Ag⁺. Jadi, 18,42 mL mengandung 1,842 mmol Ag⁺ yang mengikat 2 × 1,842 = 3,684 mmol CN⁻. Dengan massa molar NaCN 49,008 mg/mmol, hasilnya 180,545 mg dalam alikuot asal. Kita membagi dengan 10,00 mL karena pengenceran mempertahankan jumlah sianida dalam alikuot. Hasilnya **18,05 g/L**, mengingat 1 mg/mL = 1 g/L.
+**Penyelesaian.** Setiap mL titran membawa 0,1000 mmol Ag⁺. Jadi, 18,42 mL mengandung 1,842 mmol Ag⁺ yang mengikat 2 × 1,842 = 3,684 mmol CN⁻. Dengan massa molar NaCN 49,008 mg/mmol, massanya 180,545 mg dalam alikuot asal. Pengenceran tidak mengubah jumlah sianida, jadi kita membagi dengan volume alikuot asal, 10,00 mL. Hasilnya **18,05 g/L**, karena 1 mg/mL = 1 g/L.
 
-**Memahami hasil.** Kesalahan paling umum di sini adalah memakai perbandingan 1 : 1, yang memberi separuh jawaban. Satu hal lagi: yang diukur adalah sianida **bebas**. Sianida yang sudah terikat kuat pada perak dalam larutan penyepuhan, sebagai Ag(CN)₂⁻, tidak ikut terhitung, dan itulah yang diinginkan operator, karena sianida bebaslah yang menjaga mutu lapisan.
+**Memahami hasil.** Kesalahan paling umum di sini adalah memakai perbandingan 1 : 1, yang memberi separuh jawaban. Satu hal lagi: yang diukur adalah sianida **bebas**. Sianida yang sudah terikat pada perak dalam larutan penyepuhan sebagai Ag(CN)₂⁻ tidak ikut terhitung, dan justru itu yang diinginkan operator, karena sianida bebaslah yang menjaga mutu lapisan.
 :::
 
-Contoh lain dari golongan ini adalah **merkurimetri**: klorida dititrasi dengan Hg(NO₃)₂ membentuk HgCl₂ yang larut tetapi hampir tidak terion (log *K*₁ dan log *K*₂ sekitar 6,7 dan 6,5, sedangkan *K*₃ dan *K*₄ jauh lebih kecil, Lampiran D). Titik akhirnya ditandai difenilkarbazon yang membentuk kompleks ungu dengan Hg²⁺ berlebih. Karena merkuri sangat beracun, metode ini kini jarang dipakai. Kedua contoh menunjukkan syarat yang sama: titrasi dengan ligan sederhana dapat berhasil bila pembentukan kompleks pada perbandingan tertentu jauh lebih menguntungkan daripada pengikatan ligan berikutnya, sehingga larutan berperilaku seolah-olah satu kompleks mendominasi.
+Contoh lain dari golongan ini adalah **merkurimetri**: klorida dititrasi dengan Hg(NO₃)₂ membentuk HgCl₂ yang larut tetapi hampir tidak terion (log *K*₁ dan log *K*₂ sekitar 6,7 dan 6,5, sedangkan *K*₃ dan *K*₄ jauh lebih kecil, Lampiran D). Titik akhirnya ditandai difenilkarbazon yang membentuk kompleks ungu dengan Hg²⁺ berlebih. Karena merkuri sangat beracun, metode ini kini jarang dipakai. Kedua contoh ini menunjukkan syarat yang sama: titrasi dengan ligan sederhana dapat berhasil bila pembentukan kompleks pada perbandingan tertentu jauh lebih menguntungkan daripada pengikatan ligan berikutnya, sehingga larutan berperilaku seolah-olah satu kompleks mendominasi.
 
 ::: {.kuis}
 **Kuis cepat 11.2**
@@ -174,7 +174,7 @@ Contoh lain dari golongan ini adalah **merkurimetri**: klorida dititrasi dengan 
 
 ## 11.3 EDTA: struktur, spesies, dan kompleks logam
 
-Asam etilendiamintetraasetat pertama kali dibuat oleh Ferdinand Münz di Jerman pada pertengahan 1930-an untuk keperluan industri tekstil. Dengan mengikat kalsium dalam air sadah, zat ini mencegah kalsium mengganggu proses pewarnaan. Kemampuan mengikat kalsium ini juga memberi kita cara untuk mengukur jumlah kalsium dalam air. Untuk itu kita perlu tahu kapan pengikatan hampir lengkap.
+Asam etilendiamintetraasetat pertama kali dibuat oleh Ferdinand Münz di Jerman pada pertengahan 1930-an untuk keperluan industri tekstil. Dengan mengikat kalsium dalam air sadah, zat ini mencegah kalsium mengganggu proses pewarnaan. Kemampuan yang sama memberi kita cara untuk mengukur jumlah kalsium dalam air, asalkan kita dapat mengetahui kapan pengikatan hampir lengkap.
 
 ::: {.ilmuwan}
 **Jejak ilmuwan · Schwarzenbach dan "kompleksona"**
@@ -191,7 +191,7 @@ Gerold Schwarzenbach (1904–1978), yang saat itu bekerja di Universitas Zürich
 | proton dari | COOH | COOH | COOH | COOH | NH⁺ | NH⁺ |
 | nilai | 0,0 | 1,5 | 2,00 | 2,69 | 6,13 | 10,37 |
 
-Keempat tahap pertama terutama menyangkut gugus karboksil. Pada pH 3 masih ada sebagian molekul dengan gugus COOH. Dua proton terakhir milik nitrogen amina yang terprotonasi; p*K*a₆ = 10,37 berarti bentuk Y⁴⁻ baru dominan di atas pH 10,4.
+Keempat tahap pertama terutama menyangkut gugus karboksil, sehingga pada pH 3 masih ada sebagian molekul dengan gugus COOH. Dua proton terakhir milik nitrogen amina yang terprotonasi. Karena p*K*a₆ = 10,37, bentuk Y⁴⁻ baru dominan di atas pH 10,4, dan inilah sebabnya banyak titrasi EDTA dilakukan dalam larutan basa.
 
 ::: {.contoh}
 **Contoh 11.4 · Siapa yang ada dalam larutan EDTA pada pH 10 dan pH 5?**
@@ -215,13 +215,13 @@ Setiap suku dalam *D* dibagi *D* memberi satu fraksi, berurutan dari H₆Y²⁺ 
 **Memahami hasil.** Pada pH 10 kira-kira 30 % EDTA bebas siap mengikat logam sebagai Y⁴⁻. Pada pH 5 hanya tiga dari sepuluh juta. Kompleks logam terbentuk dengan Y⁴⁻ (atau, setara, dengan HₙY yang melepas proton saat terikat), sehingga di pH rendah proton bersaing dengan logam. Ketika sebagian Y⁴⁻ terikat, HY³⁻ dapat melepaskan proton dan memasok Y⁴⁻ lagi. Jadi, fraksi 0,299 tidak membatasi jumlah EDTA yang akhirnya dapat bereaksi menjadi 29,9 %.
 :::
 
-**Kompleks logam–EDTA.** Dalam cara pengikatan heksadentat, Y⁴⁻ membungkus ion logam dengan dua nitrogen dan empat oksigen karboksilat, membentuk lima cincin beranggota lima sekaligus. Hasilnya memiliki tiga sifat yang membuat EDTA menjadi titran yang hampir ideal:
+**Kompleks logam–EDTA.** Dalam cara pengikatan heksadentat, Y⁴⁻ membungkus ion logam dengan dua nitrogen dan empat oksigen karboksilat, membentuk lima cincin beranggota lima sekaligus. Kompleks yang terbentuk memiliki tiga sifat yang membuat EDTA menjadi titran yang hampir ideal:
 
 - **Perbandingan 1 : 1 dalam model ini**, apa pun muatan logamnya: Ca²⁺ + Y⁴⁻ → CaY²⁻; Al³⁺ + Y⁴⁻ → AlY⁻; Zr⁴⁺ + Y⁴⁻ → ZrY. Satu mol EDTA untuk satu mol logam.
 - **Stabil**: log *K*f berkisar dari sekitar 8–11 untuk logam alkali tanah sampai 25 untuk Fe³⁺ (Tabel D.2).
 - **Larut dan umumnya tidak berwarna**, kecuali kompleks logam yang memang berwarna (Cu, Ni, Co, Cr).
 
-Kita ingin membandingkan jumlah kompleks MY yang terbentuk dengan jumlah kedua pereaksi bebas. Untuk reaksi 1 : 1, penyebutnya memuat satu faktor konsentrasi ion logam bebas dan satu faktor konsentrasi Y⁴⁻. Seperti di Bab 4, tetapan termodinamika memakai aktivitas. Di sini kita memakai tetapan konsentrasi pada medium tertentu dan memasukkan nilai konsentrasi dalam mol/L. Logaritma mengacu pada nilai numerik dengan acuan 1 mol/L.
+Tetapan pembentukan membandingkan konsentrasi kompleks MY dengan hasil kali konsentrasi kedua pereaksi bebas. Karena reaksinya 1 : 1, penyebutnya hanya memuat satu faktor ion logam bebas dan satu faktor Y⁴⁻. Seperti di Bab 4, tetapan termodinamika memakai aktivitas; di sini kita memakai tetapan konsentrasi pada medium tertentu, dengan konsentrasi dalam mol/L, dan logaritmanya mengacu pada nilai numerik terhadap acuan 1 mol/L.
 
 $$\text{M}^{n+} + \text{Y}^{4-} \rightleftharpoons \text{MY}^{n-4} \qquad K_\text{f} = \frac{[\text{MY}^{n-4}]}{[\text{M}^{n+}][\text{Y}^{4-}]} \qquad \text{(11.1)}$$
 
@@ -230,16 +230,16 @@ $$\text{M}^{n+} + \text{Y}^{4-} \rightleftharpoons \text{MY}^{n-4} \qquad K_\tex
 ::: {.contoh}
 **Contoh 11.5 · Mengapa Cu di puncak dan Ca di atas Mg?**
 
-(a) Nyatakan log *K*f EDTA untuk Mn²⁺, Fe²⁺, Co²⁺, Ni²⁺, Cu²⁺, dan Zn²⁺ (Tabel D.2) sebagai Δ*G*° pembentukan pada 25 °C, dan periksa apakah urutannya mengikuti deret Irving–Williams. (b) Mg²⁺ (jari-jari 72 pm) lebih kecil dari Ca²⁺ (100 pm), tetapi log *K*f MgY²⁻ 8,79 lebih kecil dari CaY²⁻ 10,65. Berapa selisih Δ*G*°-nya, dan bagaimana kamu menjelaskannya?
+(a) Nyatakan log *K*f EDTA untuk Mn²⁺, Fe²⁺, Co²⁺, Ni²⁺, Cu²⁺, dan Zn²⁺ (Tabel D.2) sebagai Δ*G*° pembentukan pada 25 °C, dan periksa apakah urutannya mengikuti deret Irving–Williams. (b) Mg²⁺ (jari-jari 72 pm) lebih kecil daripada Ca²⁺ (100 pm), tetapi log *K*f MgY²⁻ (8,79) lebih kecil daripada CaY²⁻ (10,65). Berapa selisih Δ*G*°-nya, dan bagaimana kamu menjelaskannya?
 
 **Perkiraan.** (a) Δ*G*° = −5,71 log *K* kJ/mol; log *K* 14–19 berarti −80 sampai −107 kJ/mol. (b) Selisih 1,9 satuan log ≈ 11 kJ/mol.
 
-**Penyelesaian.** (a) Kita menaksir Δ*G*° dengan mengabaikan koreksi aktivitas pada data D.2. Hasil ini berlaku untuk perbandingan dalam model yang sama. Untuk Mn²⁺, misalnya, −5,708 × 13,89 = −79,3 kJ/mol. Dengan cara yang sama kita memperoleh Δ*G*° (kJ/mol): Mn **−79,3**; Fe **−81,6**; Co **−93,9**; Ni **−105,0**; Cu **−107,2**; Zn **−94,2**. Makin negatif Δ*G*°, makin besar tetapan pembentukannya. Urutan *K*f ialah Mn < Fe < Co < Ni < Cu > Zn. (b) Δ(Δ*G*°) = 5,71 × (10,65 − 8,79) = **10,6 kJ/mol** lebih menguntungkan untuk Ca²⁺.
+**Penyelesaian.** (a) Kita menaksir Δ*G*° dengan mengabaikan koreksi aktivitas pada data D.2. Hasil ini berlaku untuk perbandingan dalam model yang sama. Untuk Mn²⁺, misalnya, −5,708 × 13,89 = −79,3 kJ/mol. Dengan cara yang sama kita memperoleh Δ*G*° (kJ/mol): Mn **−79,3**; Fe **−81,6**; Co **−93,9**; Ni **−105,0**; Cu **−107,2**; Zn **−94,2**. Makin negatif Δ*G*°, makin besar tetapan pembentukannya. Urutan *K*f adalah Mn < Fe < Co < Ni < Cu > Zn. (b) Δ(Δ*G*°) = 5,71 × (10,65 − 8,79) = **10,6 kJ/mol** lebih menguntungkan untuk Ca²⁺.
 
-**Memahami hasil.** (a) Penurunan tajam dari Cu ke Zn adalah tanda bahwa bukan hanya ukuran ion yang bekerja: Zn²⁺ sedikit lebih besar dari Cu²⁺, tetapi kehilangan seluruh stabilisasi medan ligan. Deret ini berguna secara praktis. Bila sebuah ligan baru diketahui mengikat Ni²⁺ kuat, Cu²⁺ patut diuji sebagai pengganggu. (b) Mg²⁺ yang kecil memegang enam molekul airnya jauh lebih erat dari Ca²⁺, sehingga "harga" melepas air lebih mahal. Selain itu, rongga yang dibentuk enam atom donor EDTA lebih cocok untuk ion sebesar Ca²⁺. Selisih kecil ini, hanya 11 kJ/mol, adalah dasar trik magnesium (subbab 11.7) dan dasar kalsium dapat digeser dari air sadah oleh EDTA lebih dahulu dari magnesium. Ligan yang dirancang dengan rongga lebih besar, seperti EGTA, memperbesar selisih itu (subbab 11.10).
+**Memahami hasil.** (a) Penurunan tajam dari Cu ke Zn adalah tanda bahwa bukan hanya ukuran ion yang bekerja: Zn²⁺ hanya sedikit lebih besar daripada Cu²⁺, tetapi kehilangan seluruh stabilisasi medan ligan. Deret ini berguna secara praktis. Bila sebuah ligan baru diketahui mengikat Ni²⁺ kuat, Cu²⁺ patut diuji sebagai pengganggu. (b) Mg²⁺ yang kecil memegang enam molekul airnya jauh lebih erat daripada Ca²⁺, sehingga "harga" melepas air lebih mahal. Selain itu, rongga yang dibentuk enam atom donor EDTA lebih cocok untuk ion sebesar Ca²⁺. Selisih kecil ini, hanya 11 kJ/mol, adalah dasar trik magnesium (subbab 11.7) dan juga alasan EDTA mengikat kalsium dalam air sadah lebih dahulu daripada magnesium. Ligan yang dirancang dengan rongga lebih besar, seperti EGTA, memperbesar selisih itu (subbab 11.10).
 :::
 
-**Reagen.** EDTA sebagai asam bebas H₄Y sukar larut. Yang dipakai adalah garam dinatrium dihidrat, Na₂H₂Y·2H₂O (*M* = 372,24 g/mol), yang tersedia dalam mutu baku primer. Kadar air kristal menentukan massa molarnya, sehingga perlakuan bahan harus mengikuti sertifikat baku. Dalam praktik, larutan EDTA sering tetap dibakukan terhadap CaCO₃ baku primer atau logam seng murni, karena air suling dan wadah kaca dapat melepas sedikit ion logam. Larutan EDTA sebaiknya disimpan dalam botol polietilena, bukan kaca: EDTA perlahan melarutkan ion logam dari kaca.
+**Reagen.** EDTA sebagai asam bebas H₄Y sukar larut dalam air, sehingga yang dipakai adalah garam dinatrium dihidrat, Na₂H₂Y·2H₂O (*M* = 372,24 g/mol), yang tersedia dalam mutu baku primer. Kadar air kristal menentukan massa molarnya, sehingga perlakuan bahan harus mengikuti sertifikat baku. Dalam praktik, larutan EDTA sering tetap dibakukan terhadap CaCO₃ baku primer atau logam seng murni, karena air suling dan wadah kaca dapat melepas sedikit ion logam. Larutan EDTA sebaiknya disimpan dalam botol polietilena, bukan kaca, karena EDTA perlahan melarutkan ion logam dari kaca dan dengan itu menurunkan konsentrasi EDTA yang masih bebas.
 
 ::: {.contoh}
 **Contoh 11.6 · Membuat dan membakukan EDTA 0,01 M**
@@ -248,23 +248,23 @@ $$\text{M}^{n+} + \text{Y}^{4-} \rightleftharpoons \text{MY}^{n-4} \qquad K_\tex
 
 **Perkiraan.** (a) 0,01 mol × 372 g/mol ≈ 3,72 g. (b) 0,1 g CaCO₃ ≈ 1,00 mmol dalam 100 mL; seperempatnya 0,25 mmol dalam 25 mL titran, sekitar 0,010 M.
 
-**Penyelesaian.** (a) Untuk 1,000 L kita perlu 0,01000 mol garam dihidrat. Massanya 0,01000 mol × 372,24 g/mol = **3,722 g**. (b) Seluruh 100,1 mg CaCO₃ menghasilkan 100,1 mg ÷ 100,09 mg/mmol = 1,0001 mmol Ca²⁺. Alikuot memuat 25,00/100,0 bagian, yaitu 0,25002 mmol. Karena satu mol Ca²⁺ mengikat satu mol EDTA, konsentrasi titran ialah 0,25002 mmol ÷ 24,85 mL = **0,01006 M**.
+**Penyelesaian.** (a) Untuk 1,000 L kita perlu 0,01000 mol garam dihidrat. Massanya 0,01000 mol × 372,24 g/mol = **3,722 g**. (b) Seluruh 100,1 mg CaCO₃ menghasilkan 100,1 mg ÷ 100,09 mg/mmol = 1,0001 mmol Ca²⁺. Alikuot memuat 25,00/100,0 bagian, yaitu 0,25002 mmol. Karena satu mol Ca²⁺ mengikat satu mol EDTA, konsentrasi titran adalah 0,25002 mmol ÷ 24,85 mL = **0,01006 M**.
 
-**Memahami hasil.** Volume titran sedikit lebih kecil daripada perkiraan 25 mL. Arahnya sesuai dengan konsentrasi hasil pembakuan yang 0,6 % lebih tinggi daripada sasaran. Ca²⁺ atau Mg²⁺ yang sudah mengikat EDTA dalam botol justru akan menurunkan konsentrasi efektifnya. Satu hasil ini belum menunjukkan penyebab selisih. Kita dapat memeriksa volume pengenceran, blangko dan keterulangan titik akhir sebelum memakai hasil pembakuan.
+**Memahami hasil.** Volume titran sedikit lebih kecil daripada perkiraan 25 mL, sesuai dengan konsentrasi hasil pembakuan yang 0,6 % lebih tinggi daripada sasaran. Penyebabnya bukan ion logam dari kaca, karena Ca²⁺ atau Mg²⁺ yang sudah mengikat EDTA dalam botol justru menurunkan konsentrasi efektifnya. Satu hasil ini belum menunjukkan penyebab selisih yang sebenarnya. Kita dapat memeriksa volume pengenceran, blangko dan keterulangan titik akhir sebelum memakai hasil pembakuan.
 :::
 
 **Proton yang dilepaskan.** Larutan Na₂H₂Y bersifat agak asam (pH sekitar ½(p*K*a₄ + p*K*a₅) = 4,4), dan setiap ion logam yang terikat melepaskan proton yang tadinya terikat pada EDTA:
 
 $$\text{M}^{2+} + \text{H}_2\text{Y}^{2-} \longrightarrow \text{MY}^{2-} + 2\,\text{H}^+$$
 
-Dua mol H⁺ untuk setiap mol logam. Inilah pengamatan Schwarzenbach yang membuka jalan bagi titrasi EDTA, dan sekaligus alasan mengapa titrasi EDTA umumnya memerlukan bufer yang berkapasitas cukup. Bufer yang terlalu sedikit akan "habis" di tengah titrasi, pH turun, *K*′f turun, dan lompatan kurva menyusut tepat ketika kita memerlukannya.
+Setiap mol logam melepaskan dua mol H⁺. Inilah pengamatan Schwarzenbach yang membuka jalan bagi titrasi EDTA, dan sekaligus alasan titrasi EDTA umumnya memerlukan bufer yang berkapasitas cukup. Bufer yang terlalu sedikit akan "habis" di tengah titrasi, pH turun, *K*′f turun, dan lompatan kurva menyusut tepat ketika kita memerlukannya.
 
 ::: {.contoh}
 **Contoh 11.7 · Berapa banyak bufer amonia?**
 
 Sebanyak 50,00 mL Ca²⁺ 0,0100 M dititrasi dengan Na₂H₂Y 0,0200 M. Sebelumnya ditambahkan bufer pH 10,00 yang berisi NH₃ 1,00 M dan NH₄Cl 0,175 M (p*K*a NH₄⁺ 9,24). Hitung pH di titik ekuivalen bila bufer yang ditambahkan 2,0 mL dan 10,0 mL, dan hitung log *K*′f CaY²⁻ dan MgY²⁻ pada pH itu.
 
-**Perkiraan.** Ketika 0,500 mmol Ca²⁺ membentuk kompleks dengan H₂Y²⁻, setiap ion H₂Y²⁻ melepaskan dua proton. Jadi bufer perlu menetralkan 1,0 mmol H⁺. Dalam 2,0 mL bufer hanya ada 2 mmol NH₃, sehingga separuhnya akan berubah menjadi NH₄⁺. Perbandingan NH₃/NH₄⁺ pun turun dari 5,7 menjadi sekitar 0,7 dan pH turun hampir satu satuan. Dalam 10 mL bufer tersedia 10 mmol NH₃, sehingga bagian yang terpakai jauh lebih kecil dan pH diperkirakan hanya turun sekitar 0,25 satuan.
+**Perkiraan.** Ketika 0,500 mmol Ca²⁺ membentuk kompleks dengan H₂Y²⁻, setiap ion H₂Y²⁻ melepaskan dua proton, sehingga bufer perlu menetralkan 1,0 mmol H⁺. Dalam 2,0 mL bufer hanya ada 2 mmol NH₃, sehingga separuhnya akan berubah menjadi NH₄⁺. Perbandingan NH₃/NH₄⁺ pun turun dari 5,7 menjadi sekitar 0,7 dan pH turun hampir satu satuan. Dalam 10 mL bufer tersedia 10 mmol NH₃, sehingga bagian yang terpakai jauh lebih kecil dan pH diperkirakan hanya turun sekitar 0,25 satuan.
 
 **Penyelesaian.** Dalam model bufer ini 0,500 mmol Ca²⁺ mengikat 0,500 mmol H₂Y²⁻. Setiap mmol H⁺ yang dilepas mengubah satu mmol NH₃ menjadi NH₄⁺. Karena keduanya menempati volume yang sama, perbandingan jumlahnya dapat langsung dipakai pada persamaan Henderson–Hasselbalch (Bab 5). Untuk menghitung log *K*′f, kita tambahkan log fraksi Y⁴⁻ dari Contoh 11.4 ke log *K*f. Alasannya kita bahas di subbab 11.4.
 
@@ -272,7 +272,7 @@ Dalam 2,0 mL bufer mula-mula terdapat 2,00 mmol NH₃ dan 0,35 mmol NH₄⁺. Se
 
 Jika kita memakai 10,0 mL bufer, jumlah proton yang harus dinetralkan tetap sama. Sesudah reaksi, masih ada 9,00 mmol NH₃ bersama 2,75 mmol NH₄⁺. Perbandingan keduanya memberi pH = **9,75**. Pada pH ini kita memperoleh log *K*′CaY = **9,94** dan log *K*′MgY = **8,08**.
 
-**Memahami hasil.** Untuk kalsium, kedua jumlah bufer masih memberi tetapan yang cukup. Untuk magnesium, 2 mL bufer menurunkan log *K*′ ke 7,5, di bawah syarat titrasi tajam (subbab 11.4), sehingga perubahan warna EBT dapat mencakup rentang volume yang lebih lebar. Aturan praktisnya: jumlah basa bufer harus beberapa kali lebih besar dari dua kali jumlah logam yang dititrasi. Bila larutan sampel asam (misalnya sampel yang dilarutkan dalam HCl), asam itu juga harus dinetralkan lebih dahulu, kalau tidak seluruh bufer habis sebelum titrasi dimulai.
+**Memahami hasil.** Untuk kalsium, kedua jumlah bufer masih memberi tetapan yang cukup. Untuk magnesium, 2 mL bufer menurunkan log *K*′ ke 7,5, hampir empat kali lebih kecil daripada dengan 10 mL bufer dan di bawah syarat titrasi tajam (subbab 11.4), sehingga perubahan warna EBT dapat mencakup rentang volume yang lebih lebar. Aturan praktisnya: jumlah basa bufer harus beberapa kali lebih besar daripada dua kali jumlah logam yang dititrasi. Bila larutan sampel asam (misalnya sampel yang dilarutkan dalam HCl), asam itu juga harus dinetralkan lebih dahulu; kalau tidak, sebagian besar bufer sudah habis sebelum titrasi dimulai.
 :::
 
 ::: {.kuis}
@@ -283,25 +283,25 @@ Jika kita memakai 10,0 mL bufer, jumlah proton yang harus dinetralkan tetap sama
 
 ## 11.4 Fraksi αY⁴⁻ dan tetapan pembentukan bersyarat
 
-Bayangkan kita membagi larutan kalsium ke dalam dua labu dengan porsi yang sama, lalu menambahkan EDTA ke masing-masing labu. Masing-masing mengandung 1,00 mmol Ca dan 1,00 mmol EDTA dalam 100,0 mL. Labu pertama dibufer pada pH 10,00 dan labu kedua pada pH 5,00. Di kedua labu jumlah yang ditambahkan tepat menurut perbandingan 1 : 1. Namun, jika kita dapat mengukur Ca²⁺ bebas, pembacaannya akan berbeda.
+Bayangkan kita membagi larutan kalsium ke dalam dua labu dengan porsi yang sama, lalu menambahkan EDTA ke masing-masing labu sehingga setiap labu mengandung 1,00 mmol Ca dan 1,00 mmol EDTA dalam 100,0 mL. Labu pertama dibufer pada pH 10,00 dan labu kedua pada pH 5,00. Di kedua labu jumlah EDTA tepat menurut perbandingan 1 : 1. Namun, jika kita dapat mengukur Ca²⁺ bebas, pembacaannya akan sangat berbeda.
 
-Untuk menelusuri pengaruh pH saja, kita pertahankan suhu dan medium acuan yang sama serta menganggap bufer tidak mengikat logam. Jika hidrolisis, pengendapan, logam pengganggu dan kompleks lain dapat diabaikan, satu-satunya reaksi samping yang perlu kita perhitungkan ialah protonasi EDTA.
+Untuk menelusuri pengaruh pH saja, kita pertahankan suhu dan medium acuan yang sama serta menganggap bufer tidak mengikat logam. Jika hidrolisis, pengendapan, logam pengganggu dan kompleks lain dapat diabaikan, satu-satunya reaksi samping yang perlu kita perhitungkan adalah protonasi EDTA.
 
 Di setiap labu, konsentrasi analitik EDTA sebesar 0,0100 M terbagi menjadi [CaY²⁻] dan **EDTA bebas total**, [Y′]. Tanda aksen mengingatkan kita untuk menjumlahkan semua bentuk EDTA yang belum mengikat logam.
 
 $$[\text{Y}'] = [\text{H}_6\text{Y}^{2+}] + [\text{H}_5\text{Y}^+] + \cdots + [\text{HY}^{3-}] + [\text{Y}^{4-}], \qquad [\text{Y}^{4-}] = \alpha_{\text{Y}^{4-}}[\text{Y}']$$
 
-Pembagian [Y⁴⁻] dengan [Y′] memberi fraksi αY⁴⁻ yang kita hitung pada Contoh 11.4. Jika [Y′] tinggal sepersepuluh konsentrasi semula pada pH tetap, [Y⁴⁻] juga tinggal sepersepuluhnya. Fraksinya tetap. Kita dapat memakai [Y′] dalam neraca massa dengan mengganti [Y⁴⁻] pada persamaan (11.1) dan mengalikan kedua ruas dengan αY⁴⁻. Muatan M dan MY kita singkat agar hubungan antarbesaran terlihat.
+Pembagian [Y⁴⁻] dengan [Y′] memberi fraksi αY⁴⁻ yang kita hitung pada Contoh 11.4. Fraksi ini hanya bergantung pada pH: jika [Y′] tinggal sepersepuluh konsentrasi semula pada pH tetap, [Y⁴⁻] juga tinggal sepersepuluhnya. Kita dapat memakai [Y′] dalam neraca massa dengan mengganti [Y⁴⁻] pada persamaan (11.1) dan mengalikan kedua ruas dengan αY⁴⁻. Muatan M dan MY kita singkat agar hubungan antarbesaran terlihat.
 
 $$K_\text{f} = \frac{[\text{MY}]}{[\text{M}]\,\alpha_{\text{Y}^{4-}}[\text{Y}']} \quad\Longrightarrow\quad K'_\text{f} = \alpha_{\text{Y}^{4-}}K_\text{f} = \frac{[\text{MY}]}{[\text{M}][\text{Y}']} \qquad \text{(11.2)}$$
 
-*K*′f disebut **tetapan pembentukan bersyarat** (*conditional*): tetap pada satu pH, dan berubah bila pH berubah. Gunanya sangat praktis. Dalam bufer, [Y′] adalah besaran yang kita ketahui dari neraca massa (EDTA yang ditambahkan dikurangi yang terikat), sehingga dengan *K*′f titrasi EDTA dihitung persis seperti reaksi 1 : 1 sederhana, tanpa memikirkan tujuh spesies EDTA satu per satu.
+*K*′f disebut **tetapan pembentukan bersyarat** (*conditional*): tetap pada satu pH, dan berubah bila pH berubah. Gunanya sangat praktis. Dalam bufer, [Y′] adalah besaran yang dapat kita hitung dari neraca massa (EDTA yang ditambahkan dikurangi yang terikat), sehingga dengan *K*′f titrasi EDTA dihitung persis seperti reaksi 1 : 1 sederhana, tanpa memikirkan tujuh spesies EDTA satu per satu.
 
 | pH | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | log αY⁴⁻ | −13,59 | −10,69 | −8,52 | −6,53 | −4,74 | −3,43 | −2,38 | −1,39 | −0,52 | −0,09 | −0,01 | 0,00 |
 
-Di bawah pH 10, log αY⁴⁻ turun sekitar satu satuan per satuan pH (karena satu proton menempel pada N), lalu sekitar dua satuan per satuan pH di bawah pH 6 (proton kedua), dan seterusnya makin curam. Karena itu, dampak penurunan satu satuan pH bergantung pada pH awal.
+Di bawah pH 10, log αY⁴⁻ turun sekitar satu satuan per satuan pH (karena satu proton menempel pada N), lalu sekitar dua satuan per satuan pH di bawah pH 6 (proton kedua), dan seterusnya makin curam. Karena itu, dampak penurunan satu satuan pH bergantung pada pH awal: dari pH 10 ke 9, *K*′ turun sekitar 7 kali, sedangkan dari pH 5 ke 4 turun hampir 100 kali.
 
 ::: {.contoh}
 **Contoh 11.8 · Ca²⁺ pada pH 10 dan pH 5**
@@ -319,9 +319,9 @@ Kedua labu mempunyai konsentrasi analitik kalsium dan EDTA yang sama, *C* = 0,01
 
 $$K'_\text{f}=\frac{C-x}{x^2},\qquad K'_\text{f}x^2+x-C=0,\qquad x=\frac{2C}{1+\sqrt{1+4K'_\text{f}C}}.$$
 
-Kita pakai akar positif karena konsentrasi tidak mungkin negatif. Dengan fraksi sebelum pembulatan, pada pH 10,00 kita memperoleh *x* = 8,65 × 10⁻⁷ M. Persentase kalsium bebas ialah 100*x*/*C* = **0,00865 %**. Pada pH 5,00, *x* = 8,37 × 10⁻⁴ M atau **8,37 %**. Di labu kedua, konsentrasi kompleks masih 0,00916 M. Bila ditambah dengan konsentrasi kalsium bebas, hasilnya kembali ke 0,0100 M dalam batas pembulatan.
+Kita pakai akar positif karena konsentrasi tidak mungkin negatif. Dengan fraksi sebelum pembulatan, pada pH 10,00 kita memperoleh *x* = 8,65 × 10⁻⁷ M. Persentase kalsium bebas adalah 100*x*/*C* = **0,00865 %**. Pada pH 5,00, *x* = 8,37 × 10⁻⁴ M atau **8,37 %**. Di labu kedua, konsentrasi kompleks masih 0,00916 M. Bila ditambah dengan konsentrasi kalsium bebas, hasilnya kembali ke 0,0100 M dalam batas pembulatan.
 
-**Memahami hasil.** Kedua labu sudah menerima EDTA dalam jumlah stoikiometris. Pada pH 5 masih ada hampir seribu kali lebih banyak Ca²⁺ bebas daripada pada pH 10. Di sekitar titik ekuivalen pada pH 10, sedikit tambahan EDTA sudah cukup untuk menurunkan [Ca²⁺] beberapa kali lipat. Pada pH 5, tambahan yang sama hanya mengikat sebagian kecil Ca²⁺ yang tersisa. Akibatnya perubahan warna indikator yang merespons Ca²⁺ dapat tersebar sepanjang rentang volume yang lebih lebar. Di subbab 11.5 kita akan melihat perbedaan ini pada kemiringan kurva.
+**Memahami hasil.** Kedua labu sudah menerima EDTA dalam jumlah stoikiometris. Pada pH 5 masih ada hampir seribu kali lebih banyak Ca²⁺ bebas daripada pada pH 10, dan lebih dari 8 % kalsium belum terikat walaupun EDTA sudah cukup. Di sekitar titik ekuivalen pada pH 10, sedikit tambahan EDTA sudah cukup untuk menurunkan [Ca²⁺] beberapa kali lipat. Pada pH 5, tambahan yang sama hanya mengikat sebagian kecil Ca²⁺ yang tersisa. Akibatnya perubahan warna indikator yang merespons Ca²⁺ dapat tersebar sepanjang rentang volume yang lebih lebar. Di subbab 11.5 kita akan melihat perbedaan ini pada kemiringan kurva.
 :::
 
 Berapa besar *K*′f yang cukup? Dengan alasan yang sama seperti titrasi asam–basa dan pengendapan (subbab 8.3), untuk titrasi dengan galat sekitar 0,1 % dan konsentrasi sekitar 0,01 M diperlukan **log *K*′f ≳ 8**. Dari syarat ini kita dapat menghitung **pH minimum** untuk setiap logam.
@@ -334,7 +334,7 @@ Untuk menilai ketajaman kurva, misalkan titik akhir berada dalam rentang Δ*p*M 
 
 $$\log\left(K'_\text{f}\,C\right) \geq 6 \qquad \text{(11.4)}$$
 
-Pada *C* sekitar 0,01 M, syarat ini menjadi log *K*′ ≳ 8, angka yang kita pakai. Bentuk (11.4) lebih jujur: ia menunjukkan bahwa larutan yang lebih encer memerlukan tetapan yang lebih besar.
+Pada *C* sekitar 0,01 M, syarat ini menjadi log *K*′ ≳ 8, angka yang kita pakai. Bentuk (11.4) lebih lengkap karena menunjukkan bahwa larutan yang lebih encer memerlukan tetapan yang lebih besar: setiap pengenceran sepuluh kali menaikkan syarat log *K*′ satu satuan.
 
 ::: {.contoh}
 **Contoh 11.9 · pH minimum kalsium bergantung pada konsentrasi**
@@ -345,7 +345,7 @@ Pada *C* sekitar 0,01 M, syarat ini menjadi log *K*′ ≳ 8, angka yang kita pa
 
 **Penyelesaian.** (a) *C* = 5,0 × 10⁻³ M: log *K*′ ≥ 6 − log (0,0050) = 8,301. Kita cari log αY⁴⁻ = 8,301 − 10,65 = −2,349. Pada pH 8,00 nilainya −2,378, jadi pH harus sedikit dinaikkan. Dengan rumus Contoh 11.4, batasnya sekitar **8,03**. Untuk *C* = 1,0 × 10⁻⁴ M, log *K*′ ≥ 10,00, sehingga log αY⁴⁻ ≥ −0,65 dan batas pH sekitar **9,83**. (b) pH 8,0 (log *K*′ = 8,27): *E*t = 2,846/√(10⁸·²⁷ × 0,005) = **+0,29 %**. pH 10,0 (log *K*′ = 10,13): *E*t = **+0,035 %**.
 
-**Memahami hasil.** Mengencerkan sampel lima puluh kali menaikkan pH minimum hampir dua satuan. Untuk air yang sangat lunak, alikuot lebih besar membantu memperbesar volume titran yang terbaca. Titran lebih encer juga memperbesar volume bacaan, tetapi sekaligus memperkecil *C* di titik ekuivalen. Periksa kembali syarat (11.4) setelah memilih titran. Persamaan (11.3) juga menjelaskan mengapa titik akhir yang terlambat 0,5 satuan pM hampir tidak berarti pada pH 10, tetapi mulai terasa pada pH 8: galat titrasi berbanding terbalik dengan √(*K*′*C*), jadi setiap satuan log *K*′ yang hilang memperbesar galat sekitar tiga kali.
+**Memahami hasil.** Menurunkan konsentrasi lima puluh kali menaikkan pH minimum hampir dua satuan (dari 8,03 ke 9,83). Untuk air yang sangat lunak, alikuot lebih besar membantu memperbesar volume titran yang terbaca. Titran lebih encer juga memperbesar volume bacaan, tetapi sekaligus memperkecil *C* di titik ekuivalen. Periksa kembali syarat (11.4) setelah memilih titran. Persamaan (11.3) juga menjelaskan mengapa titik akhir yang terlambat 0,5 satuan pM hampir tidak berarti pada pH 10, tetapi mulai terasa pada pH 8: galat titrasi berbanding terbalik dengan √(*K*′*C*), jadi setiap satuan log *K*′ yang hilang memperbesar galat sekitar tiga kali.
 :::
 
 ::: {.otak}
@@ -365,7 +365,7 @@ Cari pH yang membuat log *K*f + log αY⁴⁻ = 8. Hasilnya (dari tetapan Tabel 
 | Mg²⁺ | 8,79 | 0,27 | 4,05 | 8,27 | 9,7 |
 | Ba²⁺ | 7,88 | — | 3,14 | 7,36 | tidak tercapai (7,88 pada pH 13) |
 
-Tiga pelajaran. Pertama, ion dengan *K*f besar seperti Fe³⁺, Bi³⁺ dan Th⁴⁺ dapat dititrasi dalam larutan asam, pH 1–2, ketika hampir semua logam lain belum bereaksi; ini dasar titrasi selektif di subbab 11.9. Kedua, logam alkali tanah memerlukan larutan basa: Ca dari pH sekitar 8, Mg dari pH sekitar 10. Ketiga, tabel ini hanya memperhitungkan persaingan dengan proton. Di larutan basa muncul persaingan sebaliknya: ion logam diambil OH⁻ dan mengendap sebagai hidroksida (Fe(OH)₃, Al(OH)₃, Zn(OH)₂, bahkan Mg(OH)₂ bila [Mg²⁺][OH⁻]² melampaui *K*sp). Batas atas pH ini yang membuat kita memerlukan ligan bantu (subbab 11.6).
+Ada tiga pelajaran dari tabel ini. Pertama, ion dengan *K*f besar seperti Fe³⁺, Bi³⁺ dan Th⁴⁺ dapat dititrasi dalam larutan asam, pH 1–2, ketika hampir semua logam lain belum bereaksi; ini dasar titrasi selektif di subbab 11.9. Kedua, logam alkali tanah memerlukan larutan basa: Ca dari pH sekitar 8, Mg dari pH sekitar 10. Ketiga, tabel ini hanya memperhitungkan persaingan dengan proton. Di larutan basa muncul persaingan sebaliknya: ion logam diambil OH⁻ dan mengendap sebagai hidroksida (Fe(OH)₃, Al(OH)₃, Zn(OH)₂, bahkan Mg(OH)₂ bila [Mg²⁺][OH⁻]² melampaui *K*sp). Batas atas pH inilah yang membuat kita memerlukan ligan bantu (subbab 11.6). Barium bahkan tidak mencapai log *K*′ = 8 pada pH berapa pun, sehingga titrasinya memerlukan larutan yang lebih pekat atau cara lain.
 :::
 
 ![Gambar 11.2 Potongan dengan garis log K′ = 8 memberi batas perkiraan bila hanya protonasi EDTA yang bersaing. Kurva Zn dan Al hampir berimpit. Panel kanan menunjukkan perubahan fraksi EDTA aktif.](fig/logk-ph.png)
