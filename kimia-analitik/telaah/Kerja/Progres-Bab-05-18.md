@@ -47,5 +47,11 @@
 - Semua angka Contoh 11.1–11.22, tabel Otak-atik, tabel log αY⁴⁻ dan pH minimum, serta kuis yang diacu dihitung ulang dengan Python (neraca lengkap, persamaan kuadrat, brentq).
 - Uji: periksa.py, cocokkan_soal.py (1202 cocok), periksa_proyek.py --ulang lolos.
 
+## Bab 12 — selesai dipoles
+- Berkas berubah: bab12/a-sel.md, b-formal.md, c-ise.md.
+- Koreksi isi: tidak ada angka yang salah. Alasan SO₂ dalam sari lemon dibetulkan (bereaksi di permukaan platina, bukan sekadar "mengganggu"). Ditambahkan: mengapa *E*°′ boleh dipakai langsung dengan konsentrasi analitik dan batasnya; bahwa γ saja hanya menggeser 0,02 V sehingga penurunan 0,33 V di H₃PO₄ berasal dari kompleks Fe(III)–fosfat; selisih 0,8 mV ≈ 3 % pada *K*sp; galat 1 mV = 4 % (ion +1) / 8 % (ion +2); keterbatasan persamaan Lewis–Sargent untuk KCl pekat; kepekaan adisi standar Ca²⁺ (±12 % per mV); batas deteksi ≠ batas kuantitasi; asal lapisan difusi dan peluruhan orde pertama pada kulometri; 1 C ≈ 93 μg air pada Karl Fischer. "ialah" → "adalah", "lebih … dari" → "daripada".
+- Semua angka Contoh 12.1–12.28 (Nernst, ΔG/ΔS/ΔH, potensial formal, *K*′ Ce/Fe 10¹²·⁸⁵, *K*sp AgCl, Lewis–Sargent 26,86/31,22 mV, kalibrasi pH, galat Na, ATC 37 °C, regresi fluorida, adisi standar, Nikolsky, batas deteksi, CO₂ Severinghaus, Cu/Pb, kuningan, kulometri eksponensial, As₂O₃, Karl Fischer) dihitung ulang dengan Python.
+- Uji: periksa.py, cocokkan_soal.py (1202 cocok), periksa_proyek.py --ulang lolos.
+
 ## Tindakan berikutnya
-- Bab 12 dan seterusnya dengan cara yang sama.
+- Bab 13 dan seterusnya dengan cara yang sama.
