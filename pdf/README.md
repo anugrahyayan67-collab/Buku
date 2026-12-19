@@ -11,8 +11,8 @@ Edisi Pertama buku-buku karya Septian Anugrah Dwi Putra.
 | `Kimia-Fisika-1-Edisi-1-cetak.pdf` | Kimia Fisika 1: Termodinamika Kimia, versi cetak bolak-balik A4, 472 halaman, 15 bab (revisi 1.2) |
 | `Kimia-Organik-1-Edisi-1-cetak.pdf` | Kimia Organik 1: Senyawa Monofungsi, versi cetak bolak-balik A4, 616 halaman |
 | `Kimia-Anorganik-1-Edisi-1.pdf` | Kimia Anorganik 1: Teori Dasar, versi digital (iPad), 448 halaman, 13 bab |
-| `Kimia-Analitik-1-Edisi-1.pdf` | Kimia Analitik 1: Dasar Analisis dan Pemisahan, Edisi Pertama, 18 bab + lampiran, versi digital (iPad), 910 halaman (14-12-2026). Naskah induk hasil telaah: 1.202 soal ditelaah per nomor |
-| `Kimia-Analitik-1-Edisi-1-cetak.pdf` | Kimia Analitik 1, Edisi Pertama, versi cetak bolak-balik A4, 924 halaman (14-12-2026) |
+| `Kimia-Analitik-1-Edisi-1.pdf` | Kimia Analitik 1: Dasar Analisis dan Pemisahan, Edisi Pertama, 18 bab + lampiran, versi digital (iPad), 935 halaman (19-12-2026). Naskah Induk 03, cetak coba: narasi Bab 1–18 diselaraskan, telaah mendalam Bab 1–3 |
+| `Kimia-Analitik-1-Edisi-1-cetak.pdf` | Kimia Analitik 1, Edisi Pertama, versi cetak bolak-balik A4, 944 halaman (19-12-2026) |
 | `Matematika-SD-Rangkuman.pdf` | Pintar Matematika Dasar: rangkuman untuk anak SD (11 bab, 39 halaman) |
 
 Versi cetak: setiap bab mulai di halaman kanan; sampul depan dan belakang adalah halaman pertama dan terakhir.
