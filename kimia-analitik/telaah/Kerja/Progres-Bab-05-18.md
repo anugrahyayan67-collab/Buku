@@ -65,5 +65,11 @@
 - Angka dihitung ulang: Contoh 14.1–14.18, tabel pencucian, tabel pH hidroksida (Fe, Mg), tabel kelarutan Al(OH)₃, tabel sulfida (CuS, CdS, ZnS), tabel pelucutan, tabel ekstraksi, tabel tahap pengayaan, tabel homogen/logaritmik, Otak-atik.
 - Uji: periksa.py (Bab 14: 16613 kata, 18 contoh, 55 soal), cocokkan_soal.py 1202 cocok, periksa_proyek.py --ulang lolos.
 
+## Bab 15 — selesai dipoles
+- Berkas berubah: a-uap.md (31 pasang), b-kolom.md (34), c-analisis.md (30), ditambah penyeragaman "ialah" → "adalah" dan "lebih … dari" → "lebih … daripada".
+- Koreksi isi: kalimat rancu "17,30 mol di labu" yang berulang di Contoh 15.6 diperbaiki; tidak ada angka yang salah. Ditambahkan penjelasan makna: titik didih bergantung tekanan; arti penyimpangan Trouton ke atas/bawah; bahaya semburan bagi distilat; mengapa uap pada 1 atm kurang kaya benzena daripada pada 25 °C; aturan tuas sebagai jungkat-jungkit; nisbah lebih jujur daripada fraksi mol di dekat ujung; pertukaran perolehan kembali vs kemurnian; dua batas refluks; *N*min ∝ 1/ln α; batu didih tak berguna dalam vakum; protein 16 % N vs melamin 67 % N; 1 g melamin tampil seperti > 4 g protein; arah pH sianida berlawanan dengan amonia.
+- Angka dihitung ulang: Antoine (empat zat), titik gelembung/embun, tabel *T–x–y*, Rayleigh (tabel 10–90 %), Contoh 15.7 (*f* = 0,324), tangga pelat Contoh 15.9, Fenske/Underwood/Eduljee, azeotrop, distilasi uap, Clevenger, Kjeldahl langsung/balik, Contoh 15.21–15.22.
+- Uji: periksa.py (Bab 15: 18390 kata, 22 contoh, 63 soal), cocokkan_soal.py 1202 cocok, periksa_proyek.py --ulang lolos.
+
 ## Tindakan berikutnya
-- Bab 15 dan seterusnya dengan cara yang sama.
+- Bab 16 dan seterusnya dengan cara yang sama.

@@ -1,8 +1,8 @@
 ## 15.8 Distilasi vakum
 
-Pada pembahasan azeotrop kita mengubah tekanan agar komposisi uap berbeda lagi dari komposisi cairan. Ada alasan lain untuk mengubah tekanan yang mungkin lebih sering kamu jumpai sewaktu memekatkan ekstrak. Pelarut perlu disingkirkan, tetapi sebagian zat yang ingin kita ukur dapat rusak bila terlalu lama dipanaskan. Karena itu, kita ingin pelarut mendidih pada suhu yang lebih rendah.
+Pada pembahasan azeotrop kita mengubah tekanan agar komposisi uap berbeda lagi dari komposisi cairan. Ada alasan lain untuk mengubah tekanan yang mungkin lebih sering kamu jumpai sewaktu memekatkan ekstrak. Pelarut perlu disingkirkan, tetapi sebagian zat yang ingin kita ukur dapat rusak bila terlalu lama dipanaskan. Karena itu, kita ingin pelarut mendidih pada suhu yang lebih rendah, dan cara paling langsung adalah menurunkan tekanan.
 
-Ingat kembali air di dataran tinggi pada Contoh 15.1. Air itu mendidih sebelum mencapai 100 °C karena tekanan uapnya sudah menyamai tekanan udara setempat. Pada **distilasi vakum**, kita menurunkan tekanan di dalam alat dengan pompa dan mengukur tekanan absolutnya dengan manometer. Prinsip yang sama dapat diterapkan ketika zat yang hendak kita suling sendiri bertitik didih tinggi, misalnya beberapa ester asam lemak. Jika dipanaskan sampai titik didih normal, zat itu mungkin telah mengalami penguraian, oksidasi, atau polimerisasi.
+Ingat kembali air di dataran tinggi pada Contoh 15.1. Air itu mendidih sebelum mencapai 100 °C karena tekanan uapnya sudah menyamai tekanan udara setempat. Pada **distilasi vakum**, kita menurunkan tekanan di dalam alat dengan pompa dan mengukur tekanan absolutnya dengan manometer. Prinsip yang sama dapat diterapkan ketika zat yang hendak kita suling sendiri bertitik didih tinggi, misalnya beberapa ester asam lemak. Jika dipanaskan sampai titik didih normal, zat itu mungkin telah mengalami penguraian, oksidasi, atau polimerisasi sebelum sempat menguap.
 
 Untuk memperkirakan suhu didih pada tekanan kerja, gunakan data tekanan uap zat tersebut jika tersedia. Jika hanya diketahui titik didih normal dan zatnya sesuai dengan aturan Trouton, kita dapat menaksir Δ*H*uap dari 88 J mol⁻¹ K⁻¹ × *T*b. Nilai inilah yang akan kita masukkan ke persamaan (15.1). Nomogram titik didih yang sering dijumpai di laboratorium menyediakan cara grafis untuk membuat taksiran serupa.
 
@@ -21,10 +21,10 @@ $$\frac{1}{T} = \frac{1}{523{,}15} - \frac{8{,}314}{46\,037}\ln\frac{10}{760} \a
 
 Membalik hasil itu memberi *T* ≈ 371,25 K atau sekitar **98 °C**. Pada 1 mmHg, ln(1/760) ≈ −6,633. Dengan suku pertama yang sama, suhu kebalikan kini sekitar 3,109 × 10⁻³ K⁻¹. Jadi, *T* ≈ 321,60 K atau **48 °C**.
 
-**Memahami hasil.** Pada 10 mmHg saja, taksiran suhu didih sudah sekitar 82 °C di bawah suhu awal penguraian yang diberikan. Sebelum memilih tekanan kerja, periksa data zat yang sebenarnya. Rentang antara 250 °C dan 98 °C cukup lebar sehingga Δ*H*uap dapat berubah banyak. Jika entalpi penguapan yang sebenarnya lebih besar daripada taksiran Trouton, penurunan suhu yang diperlukan untuk mencapai tekanan uap tertentu akan lebih kecil. Suhu didih sesungguhnya bisa lebih tinggi daripada taksiran kita.
+**Memahami hasil.** Pada 10 mmHg saja, taksiran suhu didih sudah sekitar 82 °C di bawah suhu awal penguraian yang diberikan. Sebelum memilih tekanan kerja, periksa data zat yang sebenarnya. Rentang antara 250 °C dan 98 °C cukup lebar sehingga Δ*H*uap dapat berubah banyak. Jika entalpi penguapan yang sebenarnya lebih besar daripada taksiran Trouton, penurunan suhu yang diperlukan untuk mencapai tekanan uap tertentu akan lebih kecil. Suhu didih sesungguhnya bisa lebih tinggi daripada taksiran kita. Taksiran Trouton cukup untuk memilih orde tekanan kerja, tetapi tidak untuk menetapkan suhu pemanasan dengan teliti.
 :::
 
-**Memekatkan ekstrak.** Pada penguap putar (*rotary evaporator*), bagian yang kita perlukan biasanya tertinggal di labu. Putaran labu menyebarkan cairan menjadi lapisan tipis pada dindingnya. Penangas memasok kalor melalui dinding tersebut, sementara uap pelarut mengalir ke pendingin, mengembun, dan terkumpul di labu penerima. Dengan begitu kita dapat mengurangi volume pelarut sambil membatasi suhu pemanasan.
+**Memekatkan ekstrak.** Pada penguap putar (*rotary evaporator*), bagian yang kita perlukan biasanya tertinggal di labu. Putaran labu menyebarkan cairan menjadi lapisan tipis pada dindingnya. Penangas memasok kalor melalui dinding tersebut, sementara uap pelarut mengalir ke pendingin, mengembun, dan terkumpul di labu penerima. Dengan begitu kita dapat mengurangi volume pelarut sambil membatasi suhu pemanasan. Lapisan tipis yang terus diperbarui memperluas permukaan penguapan, sehingga pemekatan berlangsung cepat walaupun suhunya rendah.
 
 Perhatikan kedua tempat yang dapat menerima analit. Bila analit cukup atsiri, sebagian dapat ikut berpindah sebagai uap. Bahkan analit yang sukar menguap dapat terbawa sebagai percikan jika tekanan turun terlalu cepat. Sisakan ruang yang cukup di labu, sesuaikan pengisian dengan petunjuk alat, dan turunkan tekanan secara bertahap. Untuk memeriksa kehilangan, kita dapat menganalisis kondensat atau menguji perolehan kembali setelah seluruh tahap pemekatan (14.8).
 
@@ -39,16 +39,16 @@ Ekstrak berisi analit yang peka panas harus dipekatkan dengan uap pelarut tidak 
 
 **Perkiraan.** Pada suhu yang sama, tekanan uap etanol lebih dari dua kali tekanan uap air. Untuk mendidihkan air pada 40 °C kita perlu menurunkan tekanan lebih jauh daripada untuk etanol.
 
-**Penyelesaian.** (a) Pada 40 °C, tekanan absolut saat mulai mendidih ialah sekitar **134 mmHg untuk etanol** dan **55 mmHg untuk air**. Dalam model pelarut murni, angka itu merupakan batas atas tekanan agar titik didih tidak melebihi 40 °C.
+**Penyelesaian.** (a) Pada 40 °C, tekanan absolut saat mulai mendidih adalah sekitar **134 mmHg untuk etanol** dan **55 mmHg untuk air**. Dalam model pelarut murni, angka itu merupakan batas atas tekanan agar titik didih tidak melebihi 40 °C.
 
 (b) Pada sisi yang kaya air, uap mengandung proporsi etanol lebih besar daripada cairan. Ketika uap keluar, cairan menjadi makin kaya air. Pada 40 °C tekanan gelembungnya kemudian turun mendekati tekanan uap air. Jika tekanan alat tetap, tekanan uap campuran pada suhu semula akhirnya tidak cukup tinggi untuk mempertahankan pendidihan. Campuran baru mendidih lagi pada suhu yang lebih tinggi. Untuk menjaga pendidihan di sekitar 40 °C, tekanan dapat diturunkan mengikuti perubahan komposisi.
 
 **Memahami hasil.** Ketika gelembung berhenti terbentuk di dalam cairan, molekul pelarut masih dapat meninggalkan permukaannya. Jadi, berkurangnya volume cairan saja belum cukup untuk menyimpulkan bahwa pelarut sedang mendidih. Angka 134 dan 55 mmHg berlaku bagi dua pelarut murni. Untuk campuran etanol–air, kita tidak dapat menentukan tekanan yang tepat hanya dengan merata-ratakan kedua angka itu karena campurannya tidak ideal. Zat terlarut yang makin pekat juga dapat mengubah tekanan uap.
 :::
 
-**Memperpendek lintasan uap.** Pada tekanan rendah, gas yang semula terperangkap dalam pori batu didih cepat keluar. Karena itu, pengadukan sering lebih efektif untuk meratakan suhu. Pada alat tertentu, kapiler dengan aliran gas kecil juga dapat menyediakan inti gelembung bila gasnya sesuai dengan bahan dan rancangan alat.
+**Memperpendek lintasan uap.** Pada tekanan rendah, gas yang semula terperangkap dalam pori batu didih cepat keluar, sehingga batu didih kehilangan fungsinya. Karena itu, pengadukan sering lebih efektif untuk meratakan suhu. Pada alat tertentu, kapiler dengan aliran gas kecil juga dapat menyediakan inti gelembung bila gasnya sesuai dengan bahan dan rancangan alat.
 
-Untuk sampel kecil yang peka panas, kita dapat mendekatkan permukaan pendingin ke permukaan penguapan. Susunan ini dipakai pada **distilasi jalur pendek** (*short-path*). Salah satu alat untuk skala kecil ialah **Kugelrohr**, rangkaian labu berbentuk bola yang berputar dengan bagian penguapan berada di ruang pemanas.
+Untuk sampel kecil yang peka panas, kita dapat mendekatkan permukaan pendingin ke permukaan penguapan. Susunan ini dipakai pada **distilasi jalur pendek** (*short-path*). Salah satu alat untuk skala kecil adalah **Kugelrohr**, rangkaian labu berbentuk bola yang berputar dengan bagian penguapan berada di ruang pemanas.
 
 Bila tekanan diturunkan lagi, jarak rata-rata yang ditempuh molekul uap sebelum bertumbukan dengan molekul lain bertambah. Ketika jarak bebas rata-rata ini sebanding dengan atau lebih besar daripada jarak ke permukaan pendingin, banyak molekul dapat mencapainya tanpa tumbukan di fase gas. Inilah dasar **distilasi molekuler**, yang antara lain digunakan dalam pemurnian vitamin dan monogliserida. Tekanan operasi dapat berorde 10⁻³ mmHg atau lebih rendah. Nilai yang dibutuhkan bergantung pada ukuran molekul, suhu dan jarak antarmuka.
 
@@ -60,7 +60,7 @@ Bila tekanan diturunkan lagi, jarak rata-rata yang ditempuh molekul uap sebelum 
 
 ## 15.9 Distilasi uap
 
-Kita sudah melihat bahwa menurunkan tekanan luar dapat membuat cairan mendidih pada suhu lebih rendah. Untuk minyak yang hampir tidak bercampur dengan air, kita punya pilihan lain. Bayangkan dua lapisan cairan, satu lapisan air dan satu lapisan zat organik, yang keduanya dapat bertukar molekul dengan ruang uap yang sama. Uap air ikut menyumbang tekanan, sehingga zat organik tidak perlu menghasilkan seluruh tekanan yang diperlukan untuk mendidih.
+Kita sudah melihat bahwa menurunkan tekanan luar dapat membuat cairan mendidih pada suhu lebih rendah. Untuk minyak yang hampir tidak bercampur dengan air, kita punya pilihan lain. Bayangkan dua lapisan cairan, satu lapisan air dan satu lapisan zat organik, yang keduanya dapat bertukar molekul dengan ruang uap yang sama. Uap air ikut menyumbang tekanan, sehingga zat organik tidak perlu menghasilkan seluruh tekanan yang diperlukan untuk mendidih. Uap air bekerja seperti "teman" yang menanggung sebagian besar beban tekanan.
 
 Di subbab 15.2 kita mengalikan tekanan uap murni dengan fraksi mol dalam cairan. Di sini kita harus lebih dahulu menentukan **cairan yang menjadi acuan fraksi mol**. Jika kedua zat praktis tidak saling melarutkan, fraksi mol air dalam lapisan air mendekati satu. Demikian pula fraksi mol zat organik dalam lapisan organik. Selama kedua fase cair masih ada dan masing-masing setimbang dengan uap, tekanan totalnya mendekati
 
@@ -72,7 +72,7 @@ Indeks o menyatakan zat organik. Pada tekanan luar 760 mmHg, jumlah kedua tekana
 
 $$\frac{m_\text{o}}{m_\text{air}} = \frac{p^*_\text{o}\, M_\text{o}}{p^*_\text{air}\, M_\text{air}} \qquad \text{(15.12)}$$
 
-Pada **distilasi uap**, aliran uap air membantu memindahkan zat organik pada suhu lebih rendah daripada titik didih normalnya. Karena massa molar air hanya 18,015 g/mol, sebagian kecil mol uap organik dapat menyumbang bagian massa yang cukup besar dalam distilat. Kita dapat memanfaatkan hal ini untuk menyuling minyak cengkih, nilam dan serai, serta memisahkan senyawa organik tertentu dari matriksnya. Minyak atsiri mengandung banyak komponen. Jika kita mewakili seluruh minyak dengan satu zat dalam perhitungan, hasilnya hanya taksiran.
+Pada **distilasi uap**, aliran uap air membantu memindahkan zat organik pada suhu lebih rendah daripada titik didih normalnya. Karena massa molar air hanya 18,015 g/mol, sebagian kecil mol uap organik dapat menyumbang bagian massa yang cukup besar dalam distilat. Kita dapat memanfaatkan hal ini untuk menyuling minyak cengkih, nilam dan serai, serta memisahkan senyawa organik tertentu dari matriksnya. Minyak atsiri mengandung banyak komponen. Jika kita mewakili seluruh minyak dengan satu zat dalam perhitungan, hasilnya hanya taksiran. Komponen yang tekanan uapnya lebih tinggi akan terbawa lebih awal, sehingga komposisi minyak dapat berubah sepanjang penyulingan.
 
 ::: {.contoh}
 **Contoh 15.16 · Bromobenzena dan minyak atsiri**
@@ -85,14 +85,14 @@ Pada **distilasi uap**, aliran uap air membantu memindahkan zat organik pada suh
 
 (b) Untuk komponen minyak, jumlah molnya hanya sekitar 1/70 jumlah mol air. Walaupun massa molarnya sekitar 8 kali massa molar air, kita hanya mengharapkan sekitar 0,1 g minyak per gram air.
 
-**Penyelesaian.** (a) Jumlah tekanan uap kedua cairan ialah 629 + 131 = 760 mmHg, sama dengan tekanan luar. Di dalam uap, perbandingan jumlah mol bromobenzena dan air sama dengan perbandingan tekanan parsialnya. Jadi, untuk setiap mol air yang mengembun, kita memperoleh 131/629 ≈ 0,208 mol bromobenzena. Massanya sekitar 0,2083 × 157,0 = 32,7 g. Karena satu mol air bermassa 18,015 g, nisbah massa bromobenzena terhadap air ialah (131 × 157,0)/(629 × 18,015) ≈ **1,81 g/g**.
+**Penyelesaian.** (a) Jumlah tekanan uap kedua cairan adalah 629 + 131 = 760 mmHg, sama dengan tekanan luar. Di dalam uap, perbandingan jumlah mol bromobenzena dan air sama dengan perbandingan tekanan parsialnya. Jadi, untuk setiap mol air yang mengembun, kita memperoleh 131/629 ≈ 0,208 mol bromobenzena. Massanya sekitar 0,2083 × 157,0 = 32,7 g. Karena satu mol air bermassa 18,015 g, nisbah massa bromobenzena terhadap air adalah (131 × 157,0)/(629 × 18,015) ≈ **1,81 g/g**.
 
-(b) Jumlah 749 + 10,6 = 759,6 mmHg sesuai dengan 760 mmHg dalam batas pembulatan. Untuk setiap mol air, hanya ada sekitar 10,6/749 = 0,0142 mol zat organik. Nisbah massanya ialah (10,6 × 150)/(749 × 18,015) ≈ **0,118 g/g**.
+(b) Jumlah 749 + 10,6 = 759,6 mmHg sesuai dengan 760 mmHg dalam batas pembulatan. Untuk setiap mol air, hanya ada sekitar 10,6/749 = 0,0142 mol zat organik. Nisbah massanya adalah (10,6 × 150)/(749 × 18,015) ≈ **0,118 g/g**.
 
 **Memahami hasil.** Bromobenzena ikut tersuling pada suhu sekitar 61 °C di bawah titik didih normalnya. Walaupun mol bromobenzena lebih sedikit daripada mol air, dari setiap 2,81 g distilat sekitar 1,81 g berupa bromobenzena. Untuk komponen minyak pada bagian (b), kita perlu mengembunkan sekitar 1/0,118 ≈ 8,5 g air untuk setiap gram zat organik. Jumlah uap yang harus dipasok ke bahan tumbuhan dapat lebih besar lagi karena minyak perlu keluar dari jaringan dan sebagian uap mengembun sebelum mencapai penampung. Taksiran ini memakai aturan Trouton. Gunakan tekanan uap terukur jika diperlukan hasil lebih teliti.
 :::
 
-**Bagaimana uap mencapai minyak di dalam daun?** Pada **distilasi air** (*hydrodistillation*), bahan terendam dalam air yang dididihkan. Kontak yang lama dengan air panas dapat menghidrolisis sebagian ester. Bahan yang menempel pada dasar ketel juga dapat mengalami pemanasan berlebihan. Pada **distilasi uap–air**, bahan diletakkan di atas saringan sehingga uap dari air yang mendidih di bawahnya melewati bahan. Pada **distilasi uap langsung**, uap berasal dari ketel terpisah. Laju pasokan uap dapat diatur tanpa harus mengubah pemanasan di wadah bahan.
+**Bagaimana uap mencapai minyak di dalam daun?** Pada **distilasi air** (*hydrodistillation*), bahan terendam dalam air yang dididihkan. Kontak yang lama dengan air panas dapat menghidrolisis sebagian ester. Bahan yang menempel pada dasar ketel juga dapat mengalami pemanasan berlebihan. Pada **distilasi uap–air**, bahan diletakkan di atas saringan sehingga uap dari air yang mendidih di bawahnya melewati bahan. Pada **distilasi uap langsung**, uap berasal dari ketel terpisah. Laju pasokan uap dapat diatur tanpa harus mengubah pemanasan di wadah bahan. Makin jauh bahan dari air mendidih, makin kecil risiko hidrolisis dan pemanasan berlebih, tetapi peralatannya makin rumit.
 
 Setelah uap mengembun, minyak dan air dapat membentuk dua lapisan kembali. Alat **Clevenger** memanfaatkan pemisahan ini dengan mengumpulkan minyak di bagian tabung yang berskala dan mengembalikan air ke labu. Untuk mengubah pembacaan volume menjadi kadar minyak, kita perlu mengetahui massa bahan yang dijadikan pembanding.
 
@@ -107,7 +107,7 @@ Sebanyak 50,0 g daun nilam kering-angin (kadar air 12,0 %) didistilasi dalam ala
 
 **Penyelesaian.** (a) Dari bahan seperti diterima, rendemennya (1,35 mL/50,0 g) × 100 g = 2,70 mL per 100 g atau **2,70 % v/b**.
 
-(b) Massa minyak ialah 1,35 mL × 0,960 g/mL = 1,296 g. Jadi, rendemen massa = (1,296/50,0) × 100 % ≈ **2,59 % b/b**.
+(b) Massa minyak adalah 1,35 mL × 0,960 g/mL = 1,296 g. Jadi, rendemen massa = (1,296/50,0) × 100 % ≈ **2,59 % b/b**.
 
 (c) Sebanyak 12,0 % massa bahan merupakan air. Massa keringnya 50,0 × (1 − 0,120) = 44,0 g. Dengan volume minyak yang sama kita memperoleh (1,35 mL/44,0 g) × 100 g ≈ 3,07 mL per 100 g bahan kering atau **3,07 % v/b**.
 
@@ -122,17 +122,17 @@ Sebanyak 50,0 g daun nilam kering-angin (kadar air 12,0 %) didistilasi dalam ala
 
 ## 15.10 Distilasi dalam analisis: Kjeldahl, sianida, fluorida, minyak atsiri
 
-Di tabung Clevenger kita dapat melihat dan mengukur lapisan minyak. Pada distilasi amonia, cairan yang terkumpul tetap jernih dan tidak membentuk lapisan kedua. Untuk mengetahui berapa banyak amonia yang masuk, kita menampungnya dalam larutan yang dapat mengikatnya, lalu mengukur jumlah yang terikat dengan titrasi. Inilah bagian percobaan yang menghubungkan tetes kondensat dengan kadar nitrogen pada contoh susu di awal bab.
+Di tabung Clevenger kita dapat melihat dan mengukur lapisan minyak. Pada distilasi amonia, cairan yang terkumpul tetap jernih dan tidak membentuk lapisan kedua. Untuk mengetahui berapa banyak amonia yang masuk, kita menampungnya dalam larutan yang dapat mengikatnya, lalu mengukur jumlah yang terikat dengan titrasi. Inilah bagian percobaan yang menghubungkan tetes kondensat dengan kadar nitrogen pada contoh susu di awal bab. Distilasi di sini bertugas memindahkan analit ke wadah yang bersih dari matriks.
 
 **Mengikuti nitrogen dalam metode Kjeldahl.** Protein dalam susu tidak ikut menguap bersama air. Agar nitrogennya dapat dipindahkan, kita perlu mengubah bentuk kimianya terlebih dahulu. Kita akan mengikuti satu atom nitrogen sejak masih terikat pada protein hingga akhirnya terhitung dari volume titran.
 
-**Destruksi.** Dalam metode Kjeldahl, bahan organik diuraikan dalam asam sulfat pekat dengan bantuan katalis. Sebagian besar nitrogen protein berubah menjadi NH₄⁺. Suasana yang sangat asam menahan nitrogen ini sebagai ion amonium dalam larutan. Pada tahap ini kita justru ingin mencegah nitrogen meninggalkan labu.
+**Destruksi.** Dalam metode Kjeldahl, bahan organik diuraikan dalam asam sulfat pekat dengan bantuan katalis. Sebagian besar nitrogen protein berubah menjadi NH₄⁺. Suasana yang sangat asam menahan nitrogen ini sebagai ion amonium dalam larutan. Pada tahap ini kita justru ingin mencegah nitrogen meninggalkan labu, dan ion bermuatan memang tidak dapat menguap.
 
 Kalium sulfat menaikkan titik didih campuran asam sehingga destruksi dapat berlangsung pada suhu lebih tinggi. Sebagai gambaran, titik didih asam sulfat pekat berorde 340 °C dan suhu destruksi dengan garam dapat mencapai sekitar 370–400 °C, bergantung pada komposisinya. Katalis, misalnya senyawa tembaga atau titanium, membantu mempercepat penguraian. Pada metode lama pernah digunakan senyawa raksa. Jika proporsi garam terhadap asam terlalu tinggi, suhu dapat meningkat sampai sebagian nitrogen hilang. Larutan yang tampak jernih setelah bahan organik terurai memberi petunjuk kemajuan destruksi. Untuk memastikan perolehan nitrogen, kita tetap memerlukan waktu destruksi yang sesuai dengan metode serta bahan uji yang diketahui kandungan nitrogennya.
 
 **Bentuk nitrogen yang terukur.** Nitrogen dalam amina, amida dan protein umumnya dapat diperoleh sebagai amonium. Nitrogen dalam beberapa senyawa heterosiklik, gugus nitro, azo atau hidrazin dapat memberi perolehan yang berbeda. Nitrat dan nitrit juga tidak terukur secara kuantitatif dengan Kjeldahl biasa. Jika nitrat termasuk besaran yang ingin ditentukan, diperlukan metode yang memperhitungkannya. Salah satu modifikasi klasik melibatkan pembentukan turunan nitro asam salisilat dan reduksi dengan tiosulfat atau seng sebelum destruksi. Pemilihan metode bergantung pada bentuk nitrogen dalam sampel.
 
-**Distilasi.** Sesudah destruksi, amonium masih berada bersama sulfat, sisa asam dan katalis. Untuk memindahkannya, kita beralih dari kondisi yang mempertahankan NH₄⁺ ke kondisi yang memperbanyak NH₃. Dalam larutan basa berlangsung reaksi NH₄⁺ + OH⁻ ⇌ NH₃ + H₂O. Molekul NH₃ dapat berpindah ke fase uap, sedangkan ion NH₄⁺ praktis tetap di dalam cairan. Ketika NH₃ terbawa oleh aliran uap, sebagian NH₄⁺ yang masih ada kembali membentuk NH₃.
+**Distilasi.** Sesudah destruksi, amonium masih berada bersama sulfat, sisa asam dan katalis. Untuk memindahkannya, kita beralih dari kondisi yang mempertahankan NH₄⁺ ke kondisi yang memperbanyak NH₃. Dalam larutan basa berlangsung reaksi NH₄⁺ + OH⁻ ⇌ NH₃ + H₂O. Molekul NH₃ dapat berpindah ke fase uap, sedangkan ion NH₄⁺ praktis tetap di dalam cairan. Ketika NH₃ terbawa oleh aliran uap, sebagian NH₄⁺ yang masih ada kembali membentuk NH₃. Jadi, dengan basa berlebih dan distilasi yang cukup lama, hampir semua amonium dapat dipindahkan.
 
 **Penangkapan dan titrasi.** Dalam penampung berisi larutan asam borat, amonia menerima proton. Untuk memperlihatkan bentuk borat yang dominan dalam model larutan encer, kita tulis asam borat sebagai B(OH)₃ dan menyertakan air dalam persamaan kesetimbangan.
 
@@ -142,13 +142,13 @@ Saat kita menambahkan HCl baku, ion borat menerima proton dan kembali menjadi as
 
 $$\mathrm{B(OH)_4^-+H^+\longrightarrow B(OH)_3+H_2O}$$
 
-Dengan menjumlahkan kedua reaksi, kita melihat bahwa satu mol NH₃ yang tertangkap setara dengan satu mol H⁺ dari titran. Setiap mol NH₃ membawa satu mol atom N. Karena itu, volume HCl pada titik akhir, misalnya dengan indikator campuran hijau bromkresol dan merah metil, memberi jalan untuk menghitung massa nitrogen. Asam borat perlu tersedia dalam jumlah memadai dan kondisi penangkapan harus seragam. Jumlah awalnya tidak muncul dalam neraca titran bersih.
+Dengan menjumlahkan kedua reaksi, kita melihat bahwa satu mol NH₃ yang tertangkap setara dengan satu mol H⁺ dari titran. Setiap mol NH₃ membawa satu mol atom N. Karena itu, volume HCl pada titik akhir, misalnya dengan indikator campuran hijau bromkresol dan merah metil, memberi jalan untuk menghitung massa nitrogen. Asam borat perlu tersedia dalam jumlah memadai dan kondisi penangkapan harus seragam. Jumlah awalnya tidak muncul dalam neraca titran bersih. Keuntungan praktisnya, asam borat tidak perlu dibakukan.
 
-Misalkan *V*s ialah volume HCl untuk sampel dan *V*b volume untuk blangko yang menjalani seluruh prosedur, keduanya dalam mL. Selisihnya memberi volume yang kita kaitkan dengan sampel. Bila konsentrasi HCl, *c*HCl, dalam mol/L, nilai angkanya sama dengan mmol/mL. Jadi, hasil kali volume bersih dan konsentrasi menyatakan mmol NH₃ sekaligus mmol N. Setiap mmol N bermassa 14,007 mg. Dengan massa sampel dalam mg, persentase massa nitrogen menjadi
+Misalkan *V*s adalah volume HCl untuk sampel dan *V*b volume untuk blangko yang menjalani seluruh prosedur, keduanya dalam mL. Selisihnya memberi volume yang kita kaitkan dengan sampel. Bila konsentrasi HCl, *c*HCl, dalam mol/L, nilai angkanya sama dengan mmol/mL. Jadi, hasil kali volume bersih dan konsentrasi menyatakan mmol NH₃ sekaligus mmol N. Setiap mmol N bermassa 14,007 mg. Dengan massa sampel dalam mg, persentase massa nitrogen menjadi
 
 $$\%\,\text{N} = \frac{(V_\text{s} - V_\text{b})\,c_\text{HCl} \times 14{,}007}{m_\text{sampel}\ (\text{mg})} \times 100 \qquad \text{(15.13)}$$
 
-**Dari nitrogen ke protein.** Jika suatu protein mengandung 16 g nitrogen per 100 g protein, setiap gram nitrogennya mewakili 100/16 = 6,25 g protein. Dengan anggapan itu, kadar nitrogen dikalikan 6,25 untuk menaksir **protein kasar**. Susunan asam amino dapat berbeda antarbahan. Karena itu, beberapa metode menetapkan faktor khusus, misalnya 6,38 untuk susu dan 5,70 untuk tepung terigu tertentu. Selalu sebutkan faktor yang dipakai. Pernyataan bahwa nitrogen yang kita ukur berasal dari protein masih perlu diperiksa, seperti yang akan kita lakukan pada Contoh 15.21–15.22.
+**Dari nitrogen ke protein.** Jika suatu protein mengandung 16 g nitrogen per 100 g protein, setiap gram nitrogennya mewakili 100/16 = 6,25 g protein. Dengan anggapan itu, kadar nitrogen dikalikan 6,25 untuk menaksir **protein kasar**. Susunan asam amino dapat berbeda antarbahan. Karena itu, beberapa metode menetapkan faktor khusus, misalnya 6,38 untuk susu dan 5,70 untuk tepung terigu tertentu. Selalu sebutkan faktor yang dipakai, karena perbedaan antara 6,25 dan 6,38 sudah mengubah hasil sekitar 2 %. Pernyataan bahwa nitrogen yang kita ukur berasal dari protein masih perlu diperiksa, seperti yang akan kita lakukan pada Contoh 15.21–15.22.
 
 **Berapa bagian yang dapat menguap?** Mari kembali sejenak ke labu distilasi. Untuk membedakan jumlah amonia yang bisa langsung berpindah ke uap dari jumlah total nitrogen amoniakal yang tersedia, kita bandingkan [NH₃] dengan [NH₃] + [NH₄⁺]. Dari kesetimbangan NH₄⁺ ⇌ NH₃ + H⁺, nisbah [NH₄⁺]/[NH₃] mendekati $10^{\mathrm{p}K_\mathrm{a}-\mathrm{pH}}$. Dengan membagi pembilang dan penyebut fraksi NH₃ dengan [NH₃], kita memperoleh
 
@@ -165,7 +165,7 @@ Hitung fraksi amonia dalam bentuk NH₃ pada pH 7; 9,25; 11; dan 13. Andaikan si
 
 **Perkiraan.** Pada pH yang sama dengan p*K*a, kedua bentuk sama banyaknya. Dua satuan pH lebih rendah membuat bentuk ion sekitar seratus kali lebih banyak. Sebaliknya pada pH 13, hampir seluruh nitrogen amoniakal terlarut berada dalam bentuk NH₃.
 
-**Penyelesaian.** Sebagai contoh, pada pH 11 nisbah [NH₄⁺]/[NH₃] = $10^{9{,}25-11}$ ≈ 0,0178. Jadi, dari 1 + 0,0178 bagian nitrogen amoniakal, satu bagian berupa NH₃. Fraksi NH₃ ialah 1/1,0178 ≈ 0,983. Hasil untuk keempat nilai pH ditunjukkan di bawah ini.
+**Penyelesaian.** Sebagai contoh, pada pH 11 nisbah [NH₄⁺]/[NH₃] = $10^{9{,}25-11}$ ≈ 0,0178. Jadi, dari 1 + 0,0178 bagian nitrogen amoniakal, satu bagian berupa NH₃. Fraksi NH₃ adalah 1/1,0178 ≈ 0,983. Hasil untuk keempat nilai pH ditunjukkan di bawah ini.
 
 | pH | 7 | 9,25 | 11 | 13 |
 |---|---|---|---|---|
@@ -187,7 +187,7 @@ Sebanyak 0,5000 g susu bubuk didestruksi, dibasakan, dan amonianya didistilasi k
 
 **Perkiraan.** Volume bersih mendekati 15 mL. Pada 0,1000 mmol/mL, jumlahnya sekitar 1,5 mmol atau 21 mg N. Dari 500 mg susu, sekitar 4 % berupa N sehingga taksiran protein kasar mendekati 26 %.
 
-**Penyelesaian.** Volume HCl yang berkaitan dengan sampel ialah 14,85 − 0,15 = 14,70 mL. Pada konsentrasi titran yang diberikan, jumlah HCl yang bereaksi ialah 14,70 mL × 0,1000 mmol/mL = 1,470 mmol. Setiap mol amonia yang tertangkap setara dengan satu mol HCl dan membawa satu mol atom nitrogen. Jadi, jumlah nitrogen dalam sampel ialah 1,470 mmol N atau 1,470 × 14,007 = 20,59029 mg N.
+**Penyelesaian.** Volume HCl yang berkaitan dengan sampel adalah 14,85 − 0,15 = 14,70 mL. Pada konsentrasi titran yang diberikan, jumlah HCl yang bereaksi adalah 14,70 mL × 0,1000 mmol/mL = 1,470 mmol. Setiap mol amonia yang tertangkap setara dengan satu mol HCl dan membawa satu mol atom nitrogen. Jadi, jumlah nitrogen dalam sampel adalah 1,470 mmol N atau 1,470 × 14,007 = 20,59029 mg N.
 
 Massa susu 0,5000 g sama dengan 500,0 mg. Kadar nitrogen = (20,59029/500,0) × 100 % ≈ **4,12 % N**. Dengan angka sebelum pembulatan, kadar protein kasar = 4,118058 % × 6,38 ≈ **26,3 %**.
 
@@ -207,7 +207,7 @@ Amonia dari 0,7500 g pakan didistilasi ke dalam 50,00 mL HCl 0,1000 M. Sisa HCl 
 
 **Penyelesaian.** Masing-masing penampung semula berisi 50,00 × 0,1000 = 5,000 mmol HCl. Pada sampel, NaOH menetralkan 35,30 × 0,1000 = 3,530 mmol HCl yang tersisa. Jadi, selama penangkapan tampak terpakai 5,000 − 3,530 = 1,470 mmol HCl.
 
-Pada blangko, asam yang tersisa sebanyak 49,85 × 0,1000 = 4,985 mmol. Selisih terhadap jumlah awal ialah 0,015 mmol. Setelah koreksi, jumlah HCl yang dikaitkan dengan sampel menjadi 1,470 − 0,015 = 1,455 mmol. Hasil yang sama diperoleh dari (49,85 − 35,30) × 0,1000 = 1,455 mmol.
+Pada blangko, asam yang tersisa sebanyak 49,85 × 0,1000 = 4,985 mmol. Selisih terhadap jumlah awal adalah 0,015 mmol. Setelah koreksi, jumlah HCl yang dikaitkan dengan sampel menjadi 1,470 − 0,015 = 1,455 mmol. Hasil yang sama diperoleh dari (49,85 − 35,30) × 0,1000 = 1,455 mmol.
 
 Massa N = 1,455 × 14,007 ≈ 20,380 mg. Dalam 750,0 mg sampel, kadarnya (20,380/750,0) × 100 % ≈ **2,72 % N**. Mengalikan hasil sebelum pembulatan dengan 6,25 memberi **17,0 % protein kasar**.
 
@@ -228,7 +228,7 @@ Kjeldahl mencari cara agar beberapa sampel dapat diolah bersamaan dalam larutan.
 *Pelajaran untuk kita.* Perubahan besar yang dilakukan Kjeldahl dapat kita ikuti pada dua catatan laboratorium. Pada metode pembakaran, analis mencatat jumlah gas nitrogen. Pada metode Kjeldahl, analis mencatat volume titran yang setara dengan amonia. Keduanya dapat dipakai untuk menaksir protein selama kita mengetahui hubungan nitrogen yang terukur dengan protein dalam bahan itu.
 :::
 
-**Sianida.** Perubahan pH yang kita pakai untuk memindahkan NH₃ mempunyai padanan pada pasangan HCN dan CN⁻. Dalam hal ini, bentuk netral yang mudah menguap ialah asamnya. Jika pH turun di bawah p*K*a HCN yang sekitar 9,2, proporsi HCN meningkat. Dalam air limbah, sebagian sianida dapat pula terikat pada logam. Karena kekuatan kompleks berbeda-beda, istilah **sianida total** perlu dibaca bersama metode yang dipakai untuk melepaskan, memisahkan dan menangkapnya. Beberapa prosedur distilasi baku menggunakan magnesium klorida dan penangkap basa. Sulfida dan zat pengoksidasi masih dapat mengganggu. HCN sangat beracun sehingga pembahasan kesetimbangan ini tidak dapat dijadikan petunjuk percobaan mandiri.
+**Sianida.** Perubahan pH yang kita pakai untuk memindahkan NH₃ mempunyai padanan pada pasangan HCN dan CN⁻. Dalam hal ini, bentuk netral yang mudah menguap adalah asamnya, sehingga arah pengaturan pH berkebalikan dengan amonia: sianida dilepaskan dalam suasana asam. Jika pH turun di bawah p*K*a HCN yang sekitar 9,2, proporsi HCN meningkat. Dalam air limbah, sebagian sianida dapat pula terikat pada logam. Karena kekuatan kompleks berbeda-beda, istilah **sianida total** perlu dibaca bersama metode yang dipakai untuk melepaskan, memisahkan dan menangkapnya. Beberapa prosedur distilasi baku menggunakan magnesium klorida dan penangkap basa. Sulfida dan zat pengoksidasi masih dapat mengganggu. HCN sangat beracun sehingga pembahasan kesetimbangan ini tidak dapat dijadikan petunjuk percobaan mandiri.
 
 **Fluorida.** Dalam contoh sianida, kita perlu memeriksa apakah kompleks semula sudah melepaskan analit. Persoalan serupa muncul pada analisis fluorida dalam batuan, tulang dan pangan. Al³⁺ dan Fe³⁺ dapat mengikat fluorida sehingga konsentrasi F⁻ bebas yang ditanggapi elektrode lebih kecil daripada kadar totalnya. Pada distilasi klasik Willard–Winter, fluor dipindahkan dari medium asam melalui spesies atsiri yang dapat melibatkan HF dan senyawa fluor silikon. Dalam distilat berair dapat terbentuk asam heksafluorosilikat, H₂SiF₆. Silika dan aluminium dalam sampel juga dapat memperlambat pemindahan. Setelah kondisi larutan ukur disesuaikan, fluorida dapat ditentukan dengan elektrode selektif ion (12.9) atau metode titrasi yang sesuai.
 
@@ -245,11 +245,11 @@ Catatan suatu sampel menunjukkan bahwa 1,00 kg susu berkadar protein kasar 3,20 
 
 **Perkiraan.** Mula-mula ada 32 g protein ekuivalen. Jika jumlah itu tersebar dalam 1,30 kg campuran, setiap kilogram memuat sekitar 25 g. Hasil pengujian masih setara dengan 32 g per kilogram, sehingga ada selisih sekitar 7 g protein ekuivalen atau sedikit lebih dari 1 g N per kilogram.
 
-**Penyelesaian.** (a) Mula-mula 1000 g × 0,0320 = 32,0 g protein ekuivalen. Massa campuran menjadi 1300 g. Kadar yang diharapkan ialah (32,0/1300) × 100 % ≈ **2,46 %**. Penambahan air sebesar 30 % dari massa susu awal berarti air tambahan menyumbang 300/1300 ≈ 23,1 % massa akhir.
+**Penyelesaian.** (a) Mula-mula 1000 g × 0,0320 = 32,0 g protein ekuivalen. Massa campuran menjadi 1300 g. Kadar yang diharapkan adalah (32,0/1300) × 100 % ≈ **2,46 %**. Penambahan air sebesar 30 % dari massa susu awal berarti air tambahan menyumbang 300/1300 ≈ 23,1 % massa akhir.
 
 (b) Hasil 3,20 % mewakili 32,0 g protein ekuivalen per kg sampel. Setelah pengenceran saja kita mengharapkan 32,0/1,30 ≈ 24,62 g per kg. Selisihnya 7,38 g per kg. Karena faktor 6,38 mengubah massa nitrogen menjadi massa protein ekuivalen, untuk kembali ke nitrogen kita membagi selisih tadi dengan 6,38. Kelebihannya sekitar **1,16 g N per kg sampel**.
 
-(c) Satu mol melamin bermassa sekitar 126,12 g dan mengandung 6 × 14,007 = 84,042 g N. Jadi, sekitar 66,6 % massanya berupa nitrogen. Sebagai pembanding, faktor 6,38 mengandaikan nitrogen menyumbang 100/6,38 ≈ 15,7 % massa protein. Jika seluruh nitrogen keduanya terukur, massa melamin yang sama dapat memberi respons nitrogen sekitar 0,666 × 6,38 ≈ 4,25 kali respons protein susu.
+(c) Satu mol melamin bermassa sekitar 126,12 g dan mengandung 6 × 14,007 = 84,042 g N. Jadi, sekitar 66,6 % massanya berupa nitrogen. Sebagai pembanding, faktor 6,38 mengandaikan nitrogen menyumbang 100/6,38 ≈ 15,7 % massa protein. Jika seluruh nitrogen keduanya terukur, massa melamin yang sama dapat memberi respons nitrogen sekitar 0,666 × 6,38 ≈ 4,25 kali respons protein susu. Artinya, satu gram melamin "tampil" seperti lebih dari empat gram protein dalam uji nitrogen, dan inilah yang membuatnya menarik bagi pemalsu.
 
 **Memahami hasil.** Hasil titrasi menunjukkan kelebihan nitrogen terhadap catatan pengenceran. Melamin dapat menjelaskan mengapa uji berbasis nitrogen sangat peka terhadap kontaminasi semacam ini, tetapi angka 1,16 g N/kg tidak mengenali senyawa penyebabnya. Urea dan senyawa nitrogen lain juga dapat ikut terukur. Untuk menyelidiki asal selisih itu, kita perlu memisahkan nitrogen yang menyertai protein dari nitrogen yang tetap berada dalam larutan.
 :::
@@ -287,7 +287,7 @@ Ketika membandingkan proporsi NPN, perhatikan apa yang menjadi pembandingnya. Ki
 
 **Memahami hasil.** Gunakan catatan pengenceran untuk memeriksa hasil ini. Jika susu acuan diencerkan dari 1,00 menjadi 1,30 kg, kadar nitrogen proteinnya diperkirakan 0,476/1,30 ≈ 0,366 %. Angka ini cocok dengan sampel yang diperiksa. Untuk NPN alami, kita hanya mengharapkan 0,026/1,30 = 0,020 %. Selisih 0,136 − 0,020 = 0,116 g N per 100 g sampel setara dengan **1,16 g N/kg**, sama dengan selisih yang kita temukan pada Contoh 15.21.
 
-Sekarang kita dapat menunjukkan di bagian mana kelebihan nitrogen itu ditemukan. Kelebihannya ada di filtrat. Sebelum menyimpulkan penyebabnya, periksa perolehan kembali, ketuntasan pengendapan protein dan kemungkinan adanya senyawa lain. Identitas melamin tetap memerlukan uji khusus.
+Sekarang kita dapat menunjukkan di bagian mana kelebihan nitrogen itu ditemukan. Kelebihannya ada di filtrat, bersama molekul kecil yang tidak mengendap dengan protein. Satu langkah pemisahan sebelum distilasi mengubah angka yang tidak dapat dibedakan menjadi petunjuk yang jelas. Sebelum menyimpulkan penyebabnya, periksa perolehan kembali, ketuntasan pengendapan protein dan kemungkinan adanya senyawa lain. Identitas melamin tetap memerlukan uji khusus.
 :::
 
 ::: {.kuis}
@@ -318,7 +318,7 @@ Pada penyulingan nilam (*Pogostemon cablin*) dan cengkih di Indonesia, volume mi
 
 Bayangkan kita menampung minyak nilam dalam beberapa fraksi sepanjang penyulingan. Komponen yang mudah keluar dari jaringan dan mudah menguap dapat terkumpul lebih awal. Komponen bertitik didih tinggi seperti alkohol nilam (*patchouli alcohol*) dapat terus terbawa pada fraksi berikutnya. Jika ingin mengetahui akibat menghentikan penyulingan lebih awal, ukur volume tiap fraksi dan analisis komposisinya dengan kromatografi gas. Dengan cara itu kita dapat menilai berapa banyak alkohol nilam yang masih diperoleh pada jam terakhir.
 
-Pengujian lain menjawab persoalan berbeda. Titrasi memberi bilangan asam, sedangkan pengukuran besi dapat membantu menelusuri kontaminasi dari peralatan yang mengalami korosi. Jika kadar besi tinggi, bandingkan bahan awal dan hasil dari peralatan yang berbeda sebelum menetapkan sumbernya. Data rendemen, komposisi dan kontaminasi bersama-sama membantu penyuling memilih lama penyulingan serta bahan ketel.
+Pengujian lain menjawab persoalan berbeda. Titrasi memberi bilangan asam, sedangkan pengukuran besi dapat membantu menelusuri kontaminasi dari peralatan yang mengalami korosi. Jika kadar besi tinggi, bandingkan bahan awal dan hasil dari peralatan yang berbeda sebelum menetapkan sumbernya. Data rendemen, komposisi dan kontaminasi bersama-sama membantu penyuling memilih lama penyulingan serta bahan ketel. Ketel baja tahan karat, misalnya, sering dipilih untuk mengurangi kontaminasi besi.
 :::
 
 ## Menuju bab berikutnya
