@@ -71,5 +71,11 @@
 - Angka dihitung ulang: Antoine (empat zat), titik gelembung/embun, tabel *T–x–y*, Rayleigh (tabel 10–90 %), Contoh 15.7 (*f* = 0,324), tangga pelat Contoh 15.9, Fenske/Underwood/Eduljee, azeotrop, distilasi uap, Clevenger, Kjeldahl langsung/balik, Contoh 15.21–15.22.
 - Uji: periksa.py (Bab 15: 18390 kata, 22 contoh, 63 soal), cocokkan_soal.py 1202 cocok, periksa_proyek.py --ulang lolos.
 
+## Bab 16 — selesai dipoles
+- Berkas berubah: `bab16/a-partisi.md`, `b-logam.md`, `c-modern.md`.
+- Koreksi isi: tidak ada galat angka. Ditambahkan penjelasan makna: KD sifat pasangan zat–pelarut vs perolehan sifat prosedur, batas exp(−a) pada ekstraksi berulang, mekanisme penggaraman, mengapa ion logam perlu pengkelat, kemiringan log D–pH sebagai uji model, aturan praktis selisih pH½ ≈ 4/n, peran penopeng, kenetralan listrik pasangan ion, mengapa sebaran Craig akhirnya terpisah, Soxhlet dibatasi difusi, SPE sebagai kolom pendek, SPME tanpa ukur volume, pengaruh berurutan dikalikan (36 % bukan 40 %).
+- Angka dihitung ulang: Contoh 16.1–16.22, tabel pH 8,3, Craig (binomial 100/300 pemindahan), Chrastil, Soxhlet, SPME, kafein, QuEChERS.
+- Uji: periksa.py (Bab 16: 19341 kata, 22 contoh, 60 soal), cocokkan_soal.py 1202 cocok, periksa_proyek.py --ulang lolos.
+
 ## Tindakan berikutnya
-- Bab 16 dan seterusnya dengan cara yang sama.
+- Bab 17 dan seterusnya dengan cara yang sama.
