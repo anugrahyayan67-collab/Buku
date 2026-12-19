@@ -1,17 +1,17 @@
 ﻿Komponen;No urut;Status;Pemeriksa;Bukti dan keputusan;Uji ulang
-Subbab;1;BELUM;;;
-Subbab;2;BELUM;;;
-Subbab;3;BELUM;;;
-Subbab;4;BELUM;;;
-Subbab;5;BELUM;;;
-Subbab;6;BELUM;;;
-Subbab;7;BELUM;;;
-Subbab;8;BELUM;;;
-Subbab;9;BELUM;;;
-Subbab;10;BELUM;;;
-Subbab;11;BELUM;;;
-Subbab;12;BELUM;;;
-Subbab;13;BELUM;;;
+Subbab;1;DIPOLES;Claude;kalimat dipoles | koreksi: spesies tidak bermuatan (bukan 'ion netral') tetap masuk neraca massa;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;2;DIPOLES;Claude;kalimat dipoles | koreksi: [H+] 'sepuluh juta' -> 'enam juta' kali (Python 5,86e6) | Contoh 5.2 menyatakan -5,2 % melampaui ±2 %;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;3;DIPOLES;Claude;kalimat dipoles | angka CaCO3 tertutup/terbuka dan Mg(OH)2 dicek Python | kalimat neraca massa Mg(OH)2 diperjelas;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;4;DIPOLES;Claude;kalimat dipoles | tabel CaF2 dan CaC2O4 dicek Python | koreksi: Ksp 'ribuan' -> 'ratusan sampai jutaan' (AgBr 360x);periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;5;DIPOLES;Claude;kalimat dipoles | Zn/Fe dicek Python | [Zn2+] sekitar lima ribu kali di bawah batas jenuh;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;6;DIPOLES;Claude;kalimat dipoles | pH penyangga HF dan h dicek Python;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;7;DIPOLES;Claude;kalimat dipoles | kapasitas 1/3 dan ±4 %, 5,74 mmol, Tris 37 °C dicek;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;8;DIPOLES;Claude;kalimat dipoles | H3PO4, oksalat, Na2CO3/Na3PO4 dicek;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;9;DIPOLES;Claude;kalimat dipoles | pH NaHCO3/NaH2PO4 tiga konsentrasi dicek Python;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;10;DIPOLES;Claude;kalimat dipoles | fraksi pH 7,40, n-bar, beta fosfat (rasio ±42) dicek Python | perbandingan pengenceran vs basa kuat diperjelas;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;11;DIPOLES;Claude;kalimat dipoles | pH asetat 3,387/8,378 dan karbonat 4,177/8,335/11,133 dicek Python | Perkiraan Contoh 5.20 diisi taksiran angka;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;12;DIPOLES;Claude;kalimat dipoles | glisin pH 6,074, fraksi pH 7,40 dicek Python;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;13;DIPOLES;Claude;kalimat dipoles | fosfat-NaOH 7,02292 dan +NH4Cl 7,01442 dicek Python | model bikarbonat 7,40/6,20/7,17 dicek;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
 Contoh;1;BELUM;;;
 Contoh;2;BELUM;;;
 Contoh;3;BELUM;;;
