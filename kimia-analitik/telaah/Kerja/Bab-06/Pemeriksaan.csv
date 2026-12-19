@@ -1,17 +1,17 @@
 ﻿Komponen;No urut;Status;Pemeriksa;Bukti dan keputusan;Uji ulang
-Subbab;1;BELUM;;;
-Subbab;2;BELUM;;;
-Subbab;3;BELUM;;;
-Subbab;4;BELUM;;;
-Subbab;5;BELUM;;;
-Subbab;6;BELUM;;;
-Subbab;7;BELUM;;;
-Subbab;8;BELUM;;;
-Subbab;9;BELUM;;;
-Subbab;10;BELUM;;;
-Subbab;11;BELUM;;;
-Subbab;12;BELUM;;;
-Subbab;13;BELUM;;;
+Subbab;1;DIPOLES;Claude;kalimat dipoles | sfalerit dibiarkan bersyarat (bila inti lambat terbentuk);periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;2;DIPOLES;Claude;kalimat dipoles | angka dicek Python: RCF 1006, sisa cucian 2,4 % / 0,23 % / 6,8e-5 (357 kali), 0,54 mg Ag;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;3;DIPOLES;Claude;kalimat dipoles | ambang pH sulfida -5,65 / -1,10 / 1,15 / 1,75 / 2,71 / 3,35 / 7,15 dan [S2-] 1,38e-21 pada 0,3 M dicek Python;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;4;DIPOLES;Claude;kalimat dipoles | Contoh 6.4 ditambah: Na tetap perlu uji nyala;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;5;DIPOLES;Claude;kalimat dipoles | Ag2SO4 0,0122 M dan 39 % dicek Python;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;6;DIPOLES;Claude;kalimat dipoles | koreksi: Fe3+ direduksi (bukan dioksidasi) oleh H2S | Contoh 6.6 menjelaskan Sn/Cd terbawa ke golongan III;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;7;DIPOLES;Claude;kalimat dipoles | Mn tetap terendap sebagai MnS | konteks DMG pada perhiasan | Mn 5,2e-4 dan fraksi S2- 2,3e-5 dicek;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;8;DIPOLES;Claude;kalimat dipoles | alfa karbonat 0,076 (pH 9,244) | kromat alfa 0,0153 / 0,756 | Ba 1,38e-6 / 2,78e-8 | jendela pH 3,83-5,96 dicek;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;9;DIPOLES;Claude;kalimat dipoles | Mg 2,96e-3, pH 10,62, 99,6 %, penyangga 0,023 M dicek | alasan lakmus/NaOH ditambahkan;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;10;DIPOLES;Claude;kalimat dipoles | tioasetamida 12,25 mL / 0,245 ppm / 200 ppm (sekitar 800 kali) dicek Python;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;11;DIPOLES;Claude;kalimat dipoles | tabel halida-amonia cocok Python | Ksp AgCl/AgI sekitar dua juta -> kelarutan sekitar seribu kali | nitrit di kedua daftar | cincin cokelat dengan H2SO4 pekat dilapiskan;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;12;DIPOLES;Claude;kalimat dipoles | hidrolisis Al3+ menjelaskan pH 3 | Perkiraan 6.12 ditulis ulang (tanpa CO3 2-/S2- pada pH 3);periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;13;DIPOLES;Claude;kalimat dipoles | Contoh 6.13 (3,2 ug/mL, pD 5,49, 5,45e-5 M, 18 kali) dan 6.14 (0,40 ug, 12,5 ug/L, 0,32/0,48 ug) dicek Python;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
 Contoh;1;BELUM;;;
 Contoh;2;BELUM;;;
 Contoh;3;BELUM;;;

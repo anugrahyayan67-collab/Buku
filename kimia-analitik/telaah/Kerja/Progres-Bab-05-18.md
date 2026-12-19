@@ -11,5 +11,11 @@
 - Uji: periksa.py, cocokkan_soal.py (1202 cocok), periksa_proyek.py --ulang lolos.
 - Temuan terbuka: tidak ada. Teks akhir bab (_akhir.md) belum dipoles.
 
+## Bab 6 — selesai dipoles
+- Berkas berubah: bab06/a-dasar.md, b-golongan.md, c-golongan.md, d-anion.md, e-modern.md ("coklat" → "cokelat").
+- Koreksi isi: Fe³⁺ "direduksi" oleh H₂S (rumusan sempat keliru saat poles, sudah dibetulkan); Na perlu uji nyala (Contoh 6.4); Sn/Cd terbawa ke golongan III (Contoh 6.6); Mn tetap mengendap sebagai MnS; hidrolisis Al³⁺ menjelaskan pH 3; Perkiraan Contoh 6.12 ditulis ulang; ICP-MS "ribuan kali" lebih encer.
+- Semua angka Contoh 6.1–6.14 yang disentuh dihitung ulang dengan Python (lihat kartu Bab-06).
+- Uji: periksa.py, cocokkan_soal.py (1202 cocok), periksa_proyek.py --ulang lolos.
+
 ## Tindakan berikutnya
-- Bab 6 dan seterusnya dengan cara yang sama.
+- Bab 7 dan seterusnya dengan cara yang sama.
