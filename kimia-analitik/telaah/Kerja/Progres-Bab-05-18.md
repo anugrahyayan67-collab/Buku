@@ -53,5 +53,11 @@
 - Semua angka Contoh 12.1–12.28 (Nernst, ΔG/ΔS/ΔH, potensial formal, *K*′ Ce/Fe 10¹²·⁸⁵, *K*sp AgCl, Lewis–Sargent 26,86/31,22 mV, kalibrasi pH, galat Na, ATC 37 °C, regresi fluorida, adisi standar, Nikolsky, batas deteksi, CO₂ Severinghaus, Cu/Pb, kuningan, kulometri eksponensial, As₂O₃, Karl Fischer) dihitung ulang dengan Python.
 - Uji: periksa.py, cocokkan_soal.py (1202 cocok), periksa_proyek.py --ulang lolos.
 
+## Bab 13 — selesai dipoles
+- Berkas berubah: bab13/a-kurva.md, b-pereaksi.md, c-iodo.md.
+- Koreksi isi: kalimat rusak di awal "Titrasi Karl Fischer volumetri" ("Dalam titrasi Ketika kadar air…") diperbaiki dan dilengkapi alasan mengapa air perlu dititrasi; rujukan "metil sulfit yang baru kita bahas" (padahal dibahas sesudahnya) dibetulkan. Ditambahkan: mengapa titik ekuivalen permanganat tidak di tengah lonjakan (12 vs 59 mV per dekade), arah galat Contoh 13.4 (negatif, melampaui 0,1 %), posisi dikromat di antara Fe³⁺/Fe²⁺ dan Cl₂/Cl⁻, peran amalgam, Ti³⁺ dan udara, alasan KMnO₄ bukan baku primer, Zimmermann–Reinhardt, peran iodida berlebih, hipoiodit, CuSCN, nitrit pada Winkler, Ag⁺ dan klorida pada COD, makna 200 mL/0,025 M pada Winkler, BOD₅ vs COD, perolehan kembali buta terhadap galat tetap. "ialah" → "adalah".
+- Semua angka Contoh 13.1–13.20 (kurva Ce/Fe dan MnO₄/Fe, akar kuadrat Otak-atik 0,817/0,863 V, E_ek bergantung pH, dikromat 1,252 V, galat indikator, Fe/Ti, Mn baja, oksalat–CaO, nitrit, dikromat–bijih, fumarat, KIO₃, kuningan, CuI 0,86 V, arsen–pH, fenol, KF, COD, DO, BOD, vitamin C) dihitung ulang dengan Python; tidak ada galat angka.
+- Uji: periksa.py, cocokkan_soal.py (1202 cocok), periksa_proyek.py --ulang lolos.
+
 ## Tindakan berikutnya
-- Bab 13 dan seterusnya dengan cara yang sama.
+- Bab 14 dan seterusnya dengan cara yang sama.
