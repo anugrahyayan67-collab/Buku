@@ -1,12 +1,12 @@
 ﻿Komponen;No urut;Status;Pemeriksa;Bukti dan keputusan;Uji ulang
-Subbab;1;BELUM;;;
-Subbab;2;BELUM;;;
-Subbab;3;BELUM;;;
-Subbab;4;BELUM;;;
-Subbab;5;BELUM;;;
-Subbab;6;BELUM;;;
-Subbab;7;BELUM;;;
-Subbab;8;BELUM;;;
+Subbab;1;DIPOLES;Claude;10.1 dipoles | Contoh 10.1 (K | pAg | f) | 10.2 Davies (0,902/0,781/0,733) | 10.3 tabel kompleks klorida dan minimum 5,30e-7 M (x 0,002208) | 10.4 (0,1007 M | 5,418 g/L) dihitung ulang;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;2;DIPOLES;Claude;10.2 dipoles | tabel Contoh 10.5 dengan akar kuadrat | Contoh 10.6 (24,8660 ... 25,7574 mL) | Contoh 10.7 turunan kedua 24,64 dan Gran 24,62 mL (regresi diulang) dihitung ulang;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;3;DIPOLES;Claude;10.3 dipoles | tabel Otak-atik (lompatan 1,43/0,21/0,02 dst.) | Contoh 10.8 (0,0573 M | 3,89e-5 M) | Contoh 10.9 tabel galat dan rentang 4,420-5,325 / 4,819-4,926 dihitung ulang;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;4;DIPOLES;Claude;10.4 dipoles | Contoh 10.10 (24,999984 mL | tabel pAg) | 10.11 (40,9 % NaCl | 30,9 % NaBr | +0,19 % | -0,54 %) | nisbah Br/Cl 1/360 dihitung ulang;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;5;DIPOLES;Claude;10.5 dipoles | Contoh 10.12 (6,67e-3 M | +0,0548 %) | tabel Otak-atik pH | Contoh 10.13 (pH 10,96/9,30 | neraca amonia | +7,79 %) dihitung ulang | taksiran tanpa neraca dikoreksi +20 % -> +19 % | ditambah batas pH praktis;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;6;DIPOLES;Claude;10.6 dipoles | Contoh 10.14 (899,6) | 10.15 (54,34 %) | 10.16 (163,6 | -0,255 % | -0,269 %) | 10.17 tabel ketidakpastian dihitung ulang;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;7;DIPOLES;Claude;10.7 dipoles | luas permukaan 21,6 m2/g dan kapasitas zat warna | Contoh 10.18 (0,899 %) | 10.19 tabel fraksi dihitung ulang | perbandingan kertas A4 dicek;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;8;DIPOLES;Claude;10.8 dipoles | Contoh 10.20 (33,2 mg/L) | 10.21 (98,41 %) | 10.22 (20,57 %) | 10.23 (19,08/19,07 g/kg | 34,45/34,46) dihitung ulang;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
 Contoh;1;BELUM;;;
 Contoh;2;BELUM;;;
 Contoh;3;BELUM;;;

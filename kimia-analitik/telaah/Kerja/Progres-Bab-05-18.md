@@ -35,5 +35,11 @@
 - Semua angka Contoh 9.1–9.20, tabel kurva, dan Kuis 9.6 dihitung ulang dengan Python (persamaan induk neraca muatan, pelarut brentq); tidak ditemukan galat angka.
 - Uji: periksa.py, cocokkan_soal.py (1202 cocok), periksa_proyek.py --ulang lolos.
 
+## Bab 10 — selesai dipoles
+- Berkas berubah: bab10/a-kurva.md, b-metode.md.
+- Koreksi isi: taksiran galat Mohr tanpa neraca amonia (Contoh 10.13) +20 % → +19 % (dihitung 18,9 %); ditambah batas pH praktis Mohr (±10, ±7 bila ada amonium), alasan Mohr tidak dipakai pada kecap, peran nitrat yang lemah teradsorpsi, asal faktor klorinitas 1940, dan perbandingan ketelitian titrasi langsung vs balik.
+- Semua angka Contoh 10.1–10.23, tabel Otak-atik, dan regresi Gran dihitung ulang dengan Python; tidak ditemukan galat angka di teks utama.
+- Uji: periksa.py, cocokkan_soal.py (1202 cocok), periksa_proyek.py --ulang lolos.
+
 ## Tindakan berikutnya
-- Bab 10 dan seterusnya dengan cara yang sama.
+- Bab 11 dan seterusnya dengan cara yang sama.
