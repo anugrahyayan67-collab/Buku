@@ -60,7 +60,9 @@ Ulangi perhitungan pH pada 10, 25, dan 40 mL untuk 50,00 mL asam kloroasetat 0,1
 
 **Perkiraan.** Karena p*K*a asam kloroasetat lebih rendah, pada volume yang sama kita mengharapkan lebih banyak H⁺ bebas. Untuk mengimbangi H⁺ itu dibutuhkan tambahan A⁻. Akibatnya pH yang dihitung dari nisbah stoikiometri diperkirakan terlalu rendah.
 
-**Penyelesaian.** Pada 10,00 mL, [Na⁺] = 1,000/60,00 = 0,01667 M dan jumlah konsentrasi HA serta A⁻ ialah 5,000/60,00 = 0,08333 M. Bila [H⁺] kita tulis *h*, neraca muatan memberi [A⁻] = 0,01667 + *h* − *K*w/*h*. Kurangkan hasil ini dari 0,08333 M untuk memperoleh [HA].
+**Penyelesaian.** Ketika 10,00 mL NaOH sudah masuk ke dalam labu, kita tahu pasti jumlah Na⁺ yang ditambahkan. Dalam campuran itu [Na⁺] = 1,000/60,00 = 0,01667 M. Jumlah konsentrasi HA dan A⁻ juga diketahui, yaitu 5,000/60,00 = 0,08333 M. Yang belum kita ketahui ialah bagaimana jumlah itu terbagi antara HA dan A⁻.
+
+Jika kita menyamakan [A⁻] dengan [Na⁺], kita mengabaikan muatan positif dari H⁺ dan muatan negatif dari OH⁻. Untuk menyertakan keduanya, tulis [H⁺] sebagai *h* dan [OH⁻] sebagai *K*w/*h*. Dari neraca muatan kita peroleh [A⁻] = 0,01667 + *h* − *K*w/*h*. Setiap kali kita mencoba suatu nilai *h*, kita dapat menghitung [A⁻], lalu mengurangkan [A⁻] dari 0,08333 M untuk memperoleh [HA].
 
 Sebagai contoh, pada pH 2,386 nilai *h* sekitar 0,00411 M. Maka [A⁻] ≈ 0,02078 M dan [HA] ≈ 0,06255 M. Periksa dengan memasukkan keduanya ke persamaan pH. Kita memperoleh 2,865 + log(0,02078/0,06255) ≈ 2,386. Dengan demikian pH yang dicoba memenuhi kesetimbangan dan neraca muatan sekaligus. Subbab 9.6 menunjukkan cara mencari nilai itu tanpa harus menebak dengan tepat sejak awal.
 
@@ -121,9 +123,13 @@ Sebanyak 50,00 mL NH₃ 0,1000 M (p*K*a NH₄⁺ = 9,244) dititrasi dengan HCl 0
 
 **Perkiraan.** Larutan mula-mula bersifat basa. Ketika kedua bentuk hampir sama banyak, pH akan mendekati 9,24. Pada ekuivalen amonium mendominasi sehingga pH turun ke bawah 7.
 
-**Penyelesaian.** Mula-mula p*K*b = 14,000 − 9,244 = 4,756. Dengan demikian [OH⁻] ≈ √(1,75 × 10⁻⁵ × 0,1000) dan pH ≈ **11,12**. Pada 10,00 mL tersisa 4,000 mmol NH₃ dan terbentuk 1,000 mmol NH₄⁺. Maka pH ≈ 9,244 + log 4 = 9,846. Pada 25,00 mL kedua jumlah sama dan pada 40,00 mL nisbahnya menjadi 1/4. Kita memperkirakan pH 9,244 dan 8,642.
+**Penyelesaian.** Sebelum HCl ditambahkan, NH₃ menerima proton dari air dan menghasilkan OH⁻. Untuk menghitung [OH⁻], kita memerlukan tetapan basa NH₃, sedangkan soal memberikan tetapan asam NH₄⁺. Keduanya berhubungan melalui p*K*b = 14,000 − 9,244 = 4,756. Dengan demikian [OH⁻] ≈ √(1,75 × 10⁻⁵ × 0,1000) dan pH ≈ **11,12**.
 
-Pada 49,00 mL, nisbah NH₃ terhadap NH₄⁺ tinggal 1/49. Pada 50,00 mL, konsentrasi formal NH₄Cl mencapai 5,000/100,00 = 0,05000 M. Dari [H⁺] ≈ √(5,70 × 10⁻¹⁰ × 0,05000) kita memperoleh pH **5,27**. Pada 51,00 mL kelebihan HCl ialah 0,100 mmol dalam 101,00 mL dan pada 60,00 mL menjadi 1,000 mmol dalam 110,00 mL. Hasil lengkapnya sebagai berikut.
+Setelah 10,00 mL HCl masuk, sebagian NH₃ telah menerima proton dari HCl. Tersisa 4,000 mmol NH₃ dan terbentuk 1,000 mmol NH₄⁺. Karena keduanya berada dalam volume yang sama, nisbah konsentrasinya sama dengan nisbah jumlah molnya. Kita peroleh pH ≈ 9,244 + log 4 = 9,846. Pada 25,00 mL jumlah kedua bentuk sama dan pada 40,00 mL nisbah NH₃ terhadap NH₄⁺ menjadi 1/4. Perkiraan pH pada kedua volume itu berturut-turut 9,244 dan 8,642.
+
+Pada 49,00 mL, nisbah NH₃ terhadap NH₄⁺ tinggal 1/49. Ketika volume HCl mencapai 50,00 mL, seluruh NH₃ semula secara stoikiometri sudah berubah menjadi NH₄⁺. Kini kita menghitung pH dari penguraian asam lemah NH₄⁺. Konsentrasi formal NH₄Cl ialah 5,000/100,00 = 0,05000 M, sehingga dari [H⁺] ≈ √(5,70 × 10⁻¹⁰ × 0,05000) kita memperoleh pH **5,27**.
+
+Setelah melewati titik ekuivalen, kelebihan HCl menentukan pH pada dua volume yang tersisa. Pada 51,00 mL terdapat 0,100 mmol HCl berlebih dalam 101,00 mL campuran, sedangkan pada 60,00 mL kelebihannya mencapai 1,000 mmol dalam 110,00 mL. Tabel berikut memperlihatkan hasil lengkapnya.
 
 | *V* HCl (mL) | 0 | 10 | 25 | 40 | 49 | 50 | 51 | 60 |
 |---|---|---|---|---|---|---|---|---|
@@ -150,7 +156,9 @@ Menurut definisi Bab 8, galat relatif bertanda *e* = (*V*akhir − *V*e)/*V*e. N
 
 Untuk melihat asal galat, misalkan *n*₀ mmol HA ada sejak awal. Pada saat kita berhenti, fraksi yang masih berbentuk HA ialah $\alpha_{\mathrm{HA}}$ = [HA]/([HA] + [A⁻]). Dengan demikian jumlah A⁻ ialah *n*₀(1 − $\alpha_{\mathrm{HA}}$). Karena larutan juga mengandung H⁺ dan OH⁻, jumlah Na⁺ yang masuk bersama titran harus sama dengan jumlah A⁻ ditambah kelebihan bersih OH⁻ terhadap H⁺.
 
-Tuliskan *c*T = *n*₀/(*V*a + *V*akhir), yaitu konsentrasi analitik seluruh bentuk asam **pada titik akhir**. Jika jumlah Na⁺ tadi kita bagi dengan *n*₀ dan kita kurangi satu, kita peroleh
+Setiap mol NaOH yang kita tambahkan membawa satu mol Na⁺. Tepat pada titik ekuivalen, jumlah Na⁺ yang masuk sama dengan *n*₀. Jadi, jika jumlah Na⁺ pada titik akhir kita bagi dengan *n*₀, hasilnya sama dengan perbandingan volume titik akhir terhadap volume ekuivalen. Untuk memperoleh galat relatif, kita tinggal mengurangi perbandingan itu dengan satu.
+
+Pada saat kita berhenti, H⁺ dan OH⁻ tersebar dalam volume *V*a + *V*akhir. Untuk menghitung selisih jumlah OH⁻ dan H⁺ dalam mmol, kita kalikan selisih konsentrasinya dengan volume tersebut. Jika hasilnya kita bagi dengan *n*₀, kita memperoleh faktor (*V*a + *V*akhir)/*n*₀. Kita dapat menuliskannya sebagai 1/*c*T karena konsentrasi analitik seluruh bentuk asam **pada titik akhir** ialah *c*T = *n*₀/(*V*a + *V*akhir). Dengan memasukkan hasil neraca muatan tadi, kita memperoleh
 
 $$e=\frac{V_\mathrm{akhir}-V_\mathrm e}{V_\mathrm e}=\frac{[\mathrm{OH^-}]-[\mathrm{H^+}]}{c_\mathrm T}-\alpha_\mathrm{HA}\qquad\text{(9.3)}$$
 
@@ -192,7 +200,7 @@ Untuk titrasi Contoh 9.6 (NH₃ 0,1000 M dengan HCl 0,1000 M, titik ekuivalen pH
 
 **Rencana.** Ikuti arah penambahan HCl. Semakin rendah pH akhir yang dituju, semakin banyak HCl yang perlu masuk. Hitung fraksi NH₃ bebas dari nisbah [NH₄⁺]/[NH₃] dan gunakan *q* untuk titran asam.
 
-**Perkiraan.** Merah metil hampir tepat di titik ekuivalen. Fenolftalein berada di daerah penyangga amonia; galatnya akan puluhan persen.
+**Perkiraan.** Warna akhir merah metil pada pH 5,3 kita capai hampir bersamaan dengan titik ekuivalen. Sebaliknya, saat fenolftalein berubah warna, larutan masih berada di daerah penyangga amonia. Sebagian besar HCl yang diperlukan sudah masuk, tetapi masih cukup banyak NH₃ yang belum menerima proton. Jika kita berhenti di sini, volume HCl yang tercatat dapat terlalu kecil hingga puluhan persen.
 
 **Penyelesaian.** Pada pH 4,70, [H⁺] ≈ 1,995 × 10⁻⁵ M dan [OH⁻] ≈ 5,01 × 10⁻¹⁰ M. Fraksi NH₃ ialah 1/(1 + $10^{9{,}244 - 4{,}70}$) ≈ 2,86 × 10⁻⁵. Karena *c*e = 0,05000 M, bagian *q*/*c*e sekitar 3,99 × 10⁻⁴. Setelah dikoreksi dengan fraksi basa bebas dan pengenceran, *e* ≈ 0,000371 atau **+0,0371 %**.
 
@@ -226,7 +234,9 @@ Sebut fraksi asam yang berupa A⁻ sebagai $\alpha_{\mathrm{A^-}}$ = *K*a/(*K*a 
 
 $$C_\mathrm b V+\Delta(V_\mathrm a+V)=\alpha_{\mathrm{A^-}}C_\mathrm a V_\mathrm a.$$
 
-Pindahkan suku yang mengandung volume awal ke kanan. Dengan demikian (*C*b + Δ)*V* = ($\alpha_{\mathrm{A^-}}$ × *C*a − Δ)*V*a. Bagi volume yang diperoleh dengan *V*e = *C*a × *V*a/*C*b. Nisbah *V*/*V*e kita sebut φ. Untuk asam monoprotik, φ = 0,50 berarti separuh volume ekuivalen sudah masuk.
+Pisahkan Δ(*V*a + *V*) menjadi Δ*V*a dan Δ*V*. Suku kedua masih memuat volume titran yang kita cari, sehingga kita gabungkan dengan *C*b × *V* di kiri. Suku pertama kita pindahkan ke kanan dan kita peroleh (*C*b + Δ)*V* = ($\alpha_{\mathrm{A^-}}$ × *C*a − Δ)*V*a.
+
+Kita dapat langsung mencari *V* dengan membagi kedua ruas dengan *C*b + Δ. Namun, untuk membandingkan titrasi dengan volume awal yang berbeda, kita akan menyatakan volume titran sebagai bagian dari volume ekuivalen *V*e = *C*a × *V*a/*C*b. Nisbah *V*/*V*e kita sebut φ. Untuk asam monoprotik, φ = 0,50 berarti separuh volume ekuivalen sudah masuk. Setelah membagi *V* dengan *V*e dan menyederhanakannya, kita memperoleh
 
 $$\varphi = \frac{\alpha_{\text{A}^-} - \dfrac{[\text{H}^+] - [\text{OH}^-]}{C_\text{a}}}{1 + \dfrac{[\text{H}^+] - [\text{OH}^-]}{C_\text{b}}} \qquad \text{(9.4)}$$
 
@@ -253,7 +263,7 @@ Gunakan (9.4) untuk titrasi Contoh 9.4 (asam asetat 0,1000 M, 50,00 mL; NaOH 0,1
 
 **Rencana.** Hitung $\alpha_{\mathrm{A^-}}$ dan Δ untuk setiap pH. Karena kedua konsentrasi sama, gunakan φ = ($\alpha_{\mathrm{A^-}}$ − Δ/0,1000)/(1 + Δ/0,1000), lalu kalikan φ dengan 50,00 mL.
 
-**Perkiraan.** pH 4,756 = p*K*a harus memberi sekitar 25 mL; pH 8,72 dekat titik ekuivalen, sekitar 50 mL; pH 3 hampir di awal kurva.
+**Perkiraan.** Ketika pH 4,756 sama dengan p*K*a, jumlah asam asetat dan asetat sama. Kita memperkirakan separuh volume ekuivalen atau sekitar 25 mL NaOH sudah masuk. Pada pH 8,72 kita sudah dekat dengan titik ekuivalen, sekitar 50 mL, sedangkan pH 3 masih dekat dengan pH awal.
 
 **Penyelesaian.** Pada pH 7,00, Δ = 0. Fraksi asetat = 1/(1 + $10^{4{,}756 - 7{,}00}$) = 0,99433. Jadi *V* = 50,00 × 0,99433 = **49,717 mL**. Dengan kata lain, larutan sudah netral ketika sebagian asam asetat masih tersisa.
 

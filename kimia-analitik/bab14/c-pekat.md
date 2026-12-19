@@ -33,7 +33,7 @@ Misalkan sampel air 5,00 mL dilucuti dengan helium 40 mL/menit selama 11 menit. 
 | MTBE | 2,11 | 0,121 | 88 % |
 | Nitrobenzena | 0,086 | 0,917 | 8 % |
 
-(b) Agar 1 % MTBE tertinggal, ln(0,01) = −0,024*V*g/5,00. Karena −ln(0,01) = ln 100, kita memperoleh *V*g = 5,00 ln 100/0,024 = 959 mL, yaitu **24 menit** pada 40 mL/menit.
+(b) Sekarang kita mencari volume helium yang membuat fraksi MTBE tersisa hanya 1 %. Karena volume gas muncul dalam pangkat pada fungsi eksponensial, kita ambil logaritma natural kedua ruas. Hasilnya ln(0,01) = −0,024*V*g/5,00. Karena −ln(0,01) = ln 100, kita memperoleh *V*g = 5,00 ln 100/0,024 = 959 mL. Dengan membagi volume ini dengan laju alir helium, kita memperoleh waktu sekitar **24 menit** pada 40 mL/menit.
 
 **Memahami hasil.** Mengapa MTBE baru terambil sekitar 88 % walaupun volume gas 88 kali volume air? Setiap gelembung yang lewat membawa zat lebih sedikit karena konsentrasi dalam air terus turun. Yang menentukan fraksi terambil ialah hasil kali *H*cc dengan perbandingan volume gas terhadap volume air. Angka ini juga bergantung pada suhu melalui *H*cc. Hasil model menyatakan bagian yang meninggalkan air. Untuk mengetahui berapa banyak yang terukur, periksa pula penangkapan, pelepasan kembali, serta respons alat dengan standar yang diperlakukan seperti sampel.
 :::
@@ -83,7 +83,7 @@ Krus porselen yang sudah dipijarkan sampai bobot tetap: 25,4312 g. Krus + tepung
 
 **Penyelesaian.** Sebelum pemijaran, massa tepung ialah 30,4318 − 25,4312 = 5,0006 g. Sesudah pemijaran, massa yang tertinggal di dalam krus ialah 25,4583 − 25,4312 = 0,0271 g. Dibandingkan dengan massa tepung semula, kadar abu menjadi (0,0271/5,0006) × 100 % ≈ **0,54 %**.
 
-**Memahami hasil.** Dari 5,0006 g tepung kita memperoleh 27,1 mg abu. Jika ketidakpastian massa bersih abu sekitar 0,2 mg, kontribusi relatifnya sudah sekitar 0,2/27,1 × 100 % = 0,74 %. Dengan sampel sepersepuluhnya, massa abu juga tinggal sepersepuluh dan ketidakpastian relatif dari penimbangan menjadi sekitar sepuluh kali lebih besar.
+**Memahami hasil.** Dari 5,0006 g tepung kita memperoleh 27,1 mg abu. Jika ketidakpastian massa bersih abu sekitar 0,2 mg, kontribusi relatifnya sudah sekitar 0,2/27,1 × 100 % = 0,74 %. Jika massa tepung kita kurangi menjadi sepersepuluhnya, massa abu yang diperoleh juga tinggal sepersepuluh. Selama ketidakpastian mutlak penimbangan tetap, ketidakpastian yang sama kini harus dibandingkan dengan massa abu yang jauh lebih kecil. Akibatnya, ketidakpastian relatif dari penimbangan menjadi sekitar sepuluh kali lebih besar.
 
 Kadar abu menyatakan banyaknya residu pada kondisi pemijaran yang ditentukan. Sebagian mineral tertinggal sebagai oksida, karbonat atau fosfat. Karena lapisan dedak gandum lebih kaya mineral daripada bagian dalam biji, kadar abu dapat membantu menilai seberapa banyak dedak yang ikut ke dalam tepung sewaktu penggilingan. Perbandingan antartepung memerlukan dasar kadar air dan kondisi pemijaran yang sama.
 
@@ -123,7 +123,7 @@ Alat yang tersedia mempunyai batas deteksi Pb 5 μg/L dalam larutan ukur. Sebany
 
 **Perkiraan.** Andaikan tidak ada Pb yang hilang, perubahan volume dari 1000 menjadi 10 mL akan menaikkan konsentrasi seratus kali. Dengan sedikit kehilangan, batas deteksi pada skala sampel seharusnya sedikit lebih tinggi daripada 5/100 = 0,05 μg/L.
 
-**Penyelesaian.** (a) Faktor pemekatan ialah 0,95 × 1000/10,00 = **95**. Batas deteksi alat setara dengan 5/95 ≈ **0,053 μg/L** dalam sampel awal.
+**Penyelesaian.** (a) Hanya sebagian Pb yang berhasil kita pindahkan. Karena itu, untuk memperoleh faktor pemekatan kita kalikan fraksi Pb yang diperoleh kembali dengan perbandingan volume awal dan akhir dalam mililiter. Hasilnya 0,95 × 1000/10,00 = **95**. Konsentrasi Pb dalam larutan ukur merupakan hasil kali konsentrasi awal dengan faktor pemekatan. Jadi, ketika kita ingin mengetahui konsentrasi awal yang tepat menghasilkan bacaan pada batas deteksi alat, kita bagi batas deteksi itu dengan faktor pemekatan. Hasilnya 5/95 ≈ **0,053 μg/L** dalam sampel awal.
 
 (b) Satu liter air tepat pada kadar batas memuat 10 μg Pb. Sebanyak 9,5 μg sampai ke larutan akhir 0,01000 L, sehingga konsentrasinya 950 μg/L. Alat seharusnya mampu mendeteksi Pb pada kadar itu. Namun, kita belum tahu apakah 950 μg/L masih berada dalam rentang kalibrasi. Jika terlalu tinggi, kita perlu mengencerkan larutan ukur dan memperhitungkan pengenceran tersebut.
 
@@ -137,7 +137,7 @@ Alat yang tersedia mempunyai batas deteksi Pb 5 μg/L dalam larutan ukur. Sebany
 
 Pada prosedur Contoh 14.14, tujuh blangko prosedur (1 L air murni yang dipekatkan dengan cara sama) memberi Pb dalam larutan ukur rata-rata 4,0 μg/L dengan simpangan baku 3,0 μg/L. (a) Hitung batas deteksi metode memakai 3*s* blangko. (b) Bandingkan dengan 0,053 μg/L dari Contoh 14.14. (c) Berapa yang harus dikurangkan dari hasil setiap sampel?
 
-**Rencana.** Karena simpangan baku dan rata-rata sama-sama dinyatakan dalam konsentrasi larutan ukur, keduanya harus dibagi dengan *F* bila ingin dinyatakan pada skala sampel. Pakai simpangan baku untuk menaksir batas deteksi di atas rata-rata blangko dan pakai rata-rata untuk mengoreksi pembacaan.
+**Rencana.** Rata-rata blangko memberi tahu kita seberapa besar sumbangan latar yang perlu dikurangkan dari pembacaan sampel. Untuk menilai seberapa jauh sinyal sampel harus melampaui latar itu agar dapat dibedakan, kita perlu mengetahui seberapa besar bacaan blangko berubah dari satu ulangan ke ulangan berikutnya. Besaran ini kita taksir dengan simpangan baku. Keduanya masih mengacu pada larutan ukur, sehingga kita membaginya dengan *F* untuk menyatakannya pada skala sampel.
 
 **Perkiraan.** Tiga kali simpangan baku memberi 9 μg/L dalam larutan ukur, hampir dua kali batas deteksi alat. Karena pemekatan mendekati seratus kali, kita mengharapkan batas sekitar 0,09 μg/L dalam sampel awal.
 
@@ -177,9 +177,11 @@ Dua zat A (*D* = 10) dan B (*D* = 0,10), masing-masing 1 mmol, terbagi antara fa
 
 **Rencana.** Gunakan persamaan (14.9) secara terpisah untuk A dan B. Setelah mendapatkan jumlah masing-masing zat dalam seluruh ekstrak, bagi mol A dengan jumlah mol A dan B. Dalam contoh ini kemurnian dinyatakan sebagai persen mol A di antara kedua zat terlarut itu.
 
-**Perkiraan.** Satu kali: A berpindah 10/11 ≈ 91 %, B 0,1/1,1 ≈ 9 %. Setiap ulangan mengambil lagi 91 % dari sisa A, tetapi juga 9 % dari sisa B.
+**Perkiraan.** Karena volume kedua fase sama, pada ekstraksi pertama kita mengambil 10/11 ≈ 91 % A dan 0,1/1,1 ≈ 9 % B. Setiap ulangan mengambil lagi 91 % dari sisa A, tetapi juga 9 % dari sisa B. Setelah ekstraksi pertama, yang tersisa di dalam air sebagian besar B. Jadi, kita perkirakan kemurnian A akan turun jika ekstrak berikutnya digabungkan dengan ekstrak pertama.
 
-**Penyelesaian.** (a) *q*A = 1/11, *q*B = 1/1,1. Sesudah dua kali, misalnya, fraksi A yang terambil ialah 1 − (1/11)² = 0,9917. Fraksi B yang terambil ialah 1 − (1/1,1)² = 0,1736. Dengan cara yang sama kita memperoleh tabel berikut.
+**Penyelesaian.** (a) Karena kedua volume sama, kita dapat membagi pembilang dan penyebut persamaan untuk *q* dengan volume yang sama itu. Penyebutnya kini tinggal satu ditambah nisbah distribusi masing-masing zat. Fraksi yang tertinggal setelah satu kali ekstraksi ialah *q*A = 1/11 dan *q*B = 1/1,1.
+
+Pada ekstraksi kedua, hanya sebagian dari sisa itu yang kembali tertinggal. Untuk memperoleh fraksi yang terkumpul dalam kedua ekstrak, kita kurangkan kuadrat fraksi sisa tadi dari satu. Jadi, fraksi A yang terambil ialah 1 − (1/11)² = 0,9917. Fraksi B yang terambil ialah 1 − (1/1,1)² = 0,1736. Dengan cara yang sama kita memperoleh tabel berikut.
 
 | *n* | A ke fase 2 | B ke fase 2 |
 |---|---|---|
@@ -188,9 +190,9 @@ Dua zat A (*D* = 10) dan B (*D* = 0,10), masing-masing 1 mmol, terbagi antara fa
 | 3 | 99,92 % | 24,9 % |
 | 5 | 99,9994 % | 37,9 % |
 
-(b) Kemurnian A = A/(A + B): satu kali 0,909/(0,909 + 0,091) = **90,9 %**; tiga kali 0,9992/(0,9992 + 0,2487) = **80,1 %**.
+(b) Karena kita mulai dengan satu milimol masing-masing zat, angka fraksi yang terambil juga menyatakan jumlah milimol dalam ekstrak. Kemurnian A kita hitung dengan membagi jumlah A dengan jumlah kedua zat. Untuk ekstrak pertama kita peroleh 0,909/(0,909 + 0,091) = **90,9 %**. Setelah tiga ekstrak digabung, kemurnian A turun menjadi 0,9992/(0,9992 + 0,2487) = **80,1 %**.
 
-**Memahami hasil.** Ekstrak pertama sudah mengambil sekitar 0,909 mmol A. Jadi, untuk semua ekstraksi berikutnya hanya tersisa sekitar 0,091 mmol A di fase 1, sementara B masih sekitar 0,909 mmol. Meski pelarut lebih menyukai A, pada ekstraksi kedua kedua zat kini terambil sama banyak, masing-masing sekitar 0,083 mmol. Mencampurkan ekstrak yang hanya memuat 50 % A itu ke ekstrak pertama tentu menurunkan kemurniannya.
+**Memahami hasil.** Ekstrak pertama sudah mengambil sekitar 0,909 mmol A. Jadi, untuk semua ekstraksi berikutnya hanya tersisa sekitar 0,091 mmol A di fase 1, sementara B masih sekitar 0,909 mmol. Walaupun fraksi A yang berpindah ke pelarut organik lebih besar daripada fraksi B, jumlah A yang tersedia kini jauh lebih kecil. Akibatnya, pada ekstraksi kedua kita mengambil A dan B sama banyak, masing-masing sekitar 0,083 mmol. Mencampurkan ekstrak yang hanya memuat 50 % A itu ke ekstrak pertama tentu menurunkan kemurniannya.
 
 Jika kita ingin mempertahankan kemurnian, kita dapat menampung fraksi belakangan secara terpisah atau mencuci ekstrak kaya A dengan fase 1 yang baru. Sebagian B akan kembali ke fase 1 bersama sedikit A. Agar A yang ikut berpindah tidak langsung terbuang, kita dapat mempertemukan kedua aliran secara bertahap dalam arah berlawanan. Inilah gagasan ekstraksi lawan arus. Dalam kristalisasi bertingkat Marie Curie, larutan induk yang masih mengandung radium juga diolah lagi.
 :::

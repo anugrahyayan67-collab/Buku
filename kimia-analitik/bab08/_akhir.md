@@ -100,7 +100,13 @@
 
 # Pembahasan soal terpilih
 
-**Soal {{rencana}}.** (a) Volume 30 mL HCl 0,1 M = 3,0 mmol H⁺, setara dengan 1,5 mmol Na₂CO₃ = 159,0 mg Na₂CO₃ murni, atau 159,0/0,95 = 167 mg soda abu. Untuk 45 mL: 2,25 mmol Na₂CO₃ = 238,5 mg murni, 251 mg soda abu. (b) Pada 20 mL, galat baca ±0,028 mL sudah 0,14 %; makin kecil volume, makin besar galat relatif. Di atas 50 mL buret harus diisi ulang, sehingga ada empat pembacaan, bukan dua, ditambah risiko kehilangan atau salah catat.
+**Soal {{rencana}}.** (a) Kita ingin mengetahui massa soda abu yang perlu ditimbang. Karena yang ditentukan lebih dahulu ialah rentang volume HCl, kita mulai dari jumlah asam yang keluar dari buret. Pada batas bawah, 30 mL HCl 0,1 M menyediakan 3,0 mmol H⁺.
+
+Untuk mencapai titik ekuivalen kedua, setiap ion karbonat menerima dua proton. Jadi, 3,0 mmol H⁺ dapat menetralkan 1,5 mmol Na₂CO₃, setara dengan 159,0 mg Na₂CO₃ murni. Jika hanya 95 % massa soda abu berupa Na₂CO₃, kita perlu menimbang lebih dari 159,0 mg. Taksiran massanya ialah 159,0/0,95 ≈ 167 mg.
+
+Pada batas atas, 45 mL HCl menetralkan 2,25 mmol Na₂CO₃. Ini setara dengan 238,5 mg Na₂CO₃ murni atau sekitar 251 mg soda abu. Karena kadar 95 % tadi masih berupa perkiraan, kita dapat memilih massa di tengah rentang agar volume titran tetap berada di antara kedua batas jika kadar sebenarnya sedikit berbeda.
+
+(b) Pada volume 20 mL, galat baca ±0,028 mL sudah menyumbang galat relatif sebesar 0,14 %. Makin kecil volume titran, makin besar pengaruh galat baca yang sama. Jika volume melebihi 50 mL, buret harus diisi ulang. Kita perlu mencatat pembacaan awal dan akhir untuk setiap pengisian, sehingga ada empat pembacaan dan lebih banyak kesempatan untuk kehilangan titran atau salah mencatat volume.
 
 *Cara berpikir:* rancang titrasi **dari belakang**: tentukan dulu volume titran yang baik (sekitar 60–90 % volume buret), lalu hitung massa sampel. Kadar sampel yang belum diketahui dapat diperkirakan dari keterangan pemasok atau titrasi percobaan yang kasar.
 

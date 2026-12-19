@@ -53,11 +53,11 @@ Saat menitrasi, kita melihat volume pada buret dan perubahan warna di dalam labu
 
 ## 8.1 Gagasan titrasi: mengukur dengan reaksi yang diketahui
 
-Bayangkan kamu ingin tahu berapa banyak asam asetat dalam cuka. Kamu dapat memisahkan asam itu dan menimbangnya, tetapi asam asetat mudah menguap dan sulit dipisahkan dari air. Cara yang jauh lebih sederhana: tambahkan basa yang konsentrasinya diketahui, sedikit demi sedikit, sampai semua asam tepat habis bereaksi. Bila kita tahu berapa mol basa yang ditambahkan dan tahu bahwa satu mol basa bereaksi dengan satu mol asam, kita tahu berapa mol asam yang ada.
+Kita ingin mengetahui berapa banyak asam asetat dalam cuka. Jika kita hendak menimbang asam asetat seperti endapan pada Bab 7, kita harus memisahkannya lebih dahulu dari air. Pemisahan ini sulit dilakukan karena asam asetat sendiri mudah menguap. Untungnya, kita dapat menentukan jumlah asam asetat selama zat itu masih berada dalam larutan. Caranya ialah menambahkan larutan NaOH yang konsentrasinya sudah kita ketahui dan mengukur berapa banyak yang diperlukan untuk menetralkan asam asetat.
 
 $$\text{CH}_3\text{COOH} + \text{OH}^- \rightarrow \text{CH}_3\text{COO}^- + \text{H}_2\text{O}$$
 
-Bayangkan sejenak tiap pasangan asam asetat dan OH⁻ yang bereaksi. Selama masih ada asam asetat dalam jumlah berarti, hampir seluruh OH⁻ yang masuk segera terpakai. Begitu jumlah yang ditambahkan melampaui kebutuhan asam, sedikit tambahan basa dapat mengubah pH dengan tajam. Perubahan inilah yang kita ikuti selama percobaan.
+Perhatikan koefisien kedua pereaksi. Setiap mol OH⁻ yang bereaksi mengubah satu mol asam asetat menjadi ion asetat. Selama masih banyak asam asetat dalam labu, hampir seluruh OH⁻ yang kita tambahkan segera terpakai. Mendekati saat jumlah OH⁻ yang ditambahkan setara dengan jumlah asam asetat semula, sedikit tambahan basa dapat menaikkan pH dengan tajam. Dengan mengikuti perubahan pH itu, kita dapat memperkirakan kapan harus menghentikan penambahan basa.
 
 - **Titran**: larutan pereaksi yang konsentrasinya diketahui, ditambahkan dari **buret**. Larutan yang konsentrasinya diketahui dengan teliti disebut **larutan baku** (subbab 8.4).
 - **Analit** ialah zat yang kadarnya dicari. Dalam percobaan ini analitnya asam asetat. Larutan di dalam Erlenmeyer yang menerima titran disebut **titrat**.
@@ -154,7 +154,9 @@ Titrasi sampel memerlukan 24,56 mL titran. Titrasi blanko (air suling dengan vol
 
 **Perkiraan.** Sebagian kecil titran diperlukan untuk mencapai warna indikator pada blanko. Volume yang mewakili reaksi dengan analit mestinya sedikit di bawah 24,56 mL.
 
-**Penyelesaian.** Volume terkoreksi = 24,56 − 0,04 = 24,52 mL. Bila blanko diabaikan, hasil terlalu tinggi sebesar 0,04/24,52 × 100 = 0,16 %.
+**Penyelesaian.** Dari 24,56 mL titran yang masuk ke dalam labu sampel, kita perkirakan 0,04 mL tetap akan diperlukan sekalipun analit tidak ada. Jadi, volume terkoreksi yang kita gunakan untuk menghitung jumlah analit ialah 24,56 − 0,04 = 24,52 mL.
+
+Jika seluruh titran dianggap bereaksi dengan analit, kita akan menghitung 0,04 mL terlalu banyak. Untuk menyatakan kelebihan itu sebagai galat relatif, kita membandingkannya dengan volume terkoreksi. Hasil analisis akan terlalu tinggi sebesar 0,04/24,52 × 100 = 0,16 %.
 
 **Memahami hasil.** Pada blanko, kita mencapai warna yang sama meskipun analit tidak ditambahkan. Mengurangkan 0,04 mL masuk akal jika kebutuhan tambahan itu juga terjadi pada sampel. Jumlah indikator, volume akhir, pereaksi dan kriteria warna perlu sebanding. Jika sampel memiliki daya penyangga yang berbeda jauh, blanko air saja belum tentu meniru pengaruh matriks.
 :::
@@ -206,7 +208,9 @@ Tidak setiap reaksi yang kita kenal dapat dipakai untuk titrasi. Reaksi yang bai
 3. **Lengkap.** Di titik ekuivalen, analit yang tidak bereaksi harus cukup sedikit sehingga galatnya dapat diabaikan. Ini syarat tentang **tetapan kesetimbangan**.
 4. **Titik akhirnya dapat dideteksi.** Harus ada perubahan yang dapat diamati di dekat titik ekuivalen: indikator, potensial elektrode, konduktivitas, absorbans, suhu (subbab 8.8).
 
-Syarat ketiga dapat dibuat kuantitatif. Misalkan analit A dan titran T bereaksi 1 : 1 membentuk produk P yang terlarut, dengan tetapan *K* = [P]/([A][T]). Di titik ekuivalen, A dan T dicampur dalam jumlah setara, sehingga yang tidak bereaksi [A] = [T] = *f* × *C*, dengan *C* konsentrasi analit total pada titik ekuivalen (setelah pengenceran) dan *f* fraksi yang tidak bereaksi. Produk [P] = (1 − *f*)*C*. Maka
+Untuk menilai syarat ketiga, kita perlu menentukan berapa bagian analit yang masih boleh tersisa pada titik ekuivalen. Misalkan analit A dan titran T bereaksi 1 : 1 membentuk produk terlarut P, dengan tetapan *K* = [P]/([A][T]). Nyatakan konsentrasi total analit setelah pengenceran pada titik ekuivalen sebagai *C*.
+
+Pada titik itu kita telah memasukkan A dan T dalam jumlah yang sama. Setiap kali satu mol A bereaksi, satu mol T ikut terpakai, sehingga jumlah keduanya yang tersisa pun sama. Jika fraksi A yang tersisa ialah *f*, maka [A] = [T] = *f* × *C*, sedangkan [P] = (1 − *f*)*C*. Dengan memasukkan ketiga konsentrasi ini ke dalam persamaan tetapan kesetimbangan, kita dapat menghitung *K* yang sesuai dengan fraksi tersebut. Bila *f* kita tetapkan sebagai batas maksimum, nilai *K* yang kita peroleh menjadi batas minimum.
 
 $$K = \frac{(1 - f)C}{(fC)^2} \quad\Rightarrow\quad K \ge \frac{1 - f}{f^2 C} \qquad \text{(8.3)}$$
 
@@ -221,11 +225,13 @@ Kita menuntut fraksi analit yang tidak bereaksi di titik ekuivalen tidak lebih d
 
 **Perkiraan.** Pada titik ekuivalen kita ingin menyisakan paling banyak seperseribu dari masing-masing pereaksi. Karena kedua konsentrasi sisa itu muncul sebagai hasil kali dalam penyebut tetapan kesetimbangan, fraksi 0,001 masuk dua kali. Untuk produk terlarut pada *C* = 0,050 M, kita memperkirakan *K* minimum sekitar 1/(10⁻⁶ × 0,05) = 2 × 10⁷.
 
-**Penyelesaian.** (a) *K* ≥ 0,999/(10⁻⁶ × 0,050) = 2,0 × 10⁷; pada *C* = 0,0050 M, 2,0 × 10⁸. Untuk pengendapan, *K*sp ≤ (0,001 × 0,050)² = 2,5 × 10⁻⁹.
+**Penyelesaian.** (a) Jika fraksi yang tersisa 0,001, fraksi yang telah menjadi produk ialah 0,999. Untuk produk terlarut, persamaan (8.3) memberi *K* ≥ 0,999/(10⁻⁶ × 0,050) = 2,0 × 10⁷. Ketika *C* turun sepuluh kali menjadi 0,0050 M, nilai minimum *K* naik sepuluh kali menjadi 2,0 × 10⁸.
+
+Pada pengendapan, yang kita batasi ialah hasil kali konsentrasi kedua ion yang masih bebas. Untuk masing-masing ion, konsentrasi tertinggi yang kita izinkan ialah 0,001 × 0,050 M. Karena itu, menurut persamaan (8.4), *K*sp ≤ (0,001 × 0,050)² = 2,5 × 10⁻⁹.
 
 (b) HCl + NaOH: di titik ekuivalen [H⁺] = [OH⁻] = 10⁻⁷ M, sehingga *f* = 10⁻⁷/0,050 = 2 × 10⁻⁶. Asam asetat + OH⁻: *K* = *K*a/*K*w = 1,75 × 10⁻⁵/10⁻¹⁴ = 1,75 × 10⁹; di titik ekuivalen asetat terhidrolisis sedikit, [HOAc] = [OH⁻] = √(*K*b*C*) = √(5,71 × 10⁻¹⁰ × 0,050) = 5,35 × 10⁻⁶ M, sehingga *f* = 1,07 × 10⁻⁴. NH₄⁺ + OH⁻ → NH₃ + H₂O: *K* = 1/*K*b(NH₃) = *K*a(NH₄⁺)/*K*w = 5,7 × 10⁴, sehingga *f* = 0,0186. Asam borat (*K*a = 5,75 × 10⁻¹⁰): *K* = 5,75 × 10⁴, *f* = 0,0185.
 
-(c) [Ag⁺] = [Cl⁻] = √*K*sp di titik ekuivalen: AgCl *f* = √(1,8 × 10⁻¹⁰)/0,050 = 2,7 × 10⁻⁴; BaSO₄ 2,1 × 10⁻⁴; PbSO₄ √(1,6 × 10⁻⁸)/0,050 = 2,5 × 10⁻³.
+(c) Pada titik ekuivalen pengendapan AgCl, [Ag⁺] = [Cl⁻] = √*K*sp. Untuk mencari fraksi yang masih terlarut, kita bagi konsentrasi salah satu ion itu dengan konsentrasi totalnya setelah pencampuran. Untuk AgCl, *f* = √(1,8 × 10⁻¹⁰)/0,050 = 2,7 × 10⁻⁴. Karena kedua garam sulfat juga menghasilkan ion dalam perbandingan satu banding satu, cara yang sama memberi *f* sebesar 2,1 × 10⁻⁴ untuk BaSO₄ dan √(1,6 × 10⁻⁸)/0,050 = 2,5 × 10⁻³ untuk PbSO₄.
 
 **Memahami hasil.** Dengan batas yang dipilih, asam asetat memenuhi syarat karena hanya sekitar 0,01 % yang tersisa dalam bentuk asam. Pada amonium dan asam borat, fraksinya mendekati 2 %. Untuk borat, pembentukan kompleks dengan poliol seperti manitol dapat meningkatkan keasaman efektif. Amonium dapat ditentukan melalui pemisahan amonia. Pada pengendapan, AgCl dan BaSO₄ memenuhi syarat kelengkapan untuk konsentrasi ini. Pengendapan BaSO₄ masih dapat menghadapi kendala laju dan kopresipitasi seperti yang kita bahas dalam Bab 7. Kelengkapan reaksi saja belum menjamin titik akhir mudah dikenali.
 :::

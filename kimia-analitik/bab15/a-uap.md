@@ -112,17 +112,17 @@ Pada contoh tadi kita mengetahui entalpi penguapan dan mencari suhu. Sekarang ba
 
 Tekanan uap benzena terukur 271 mmHg pada 50,0 °C dan 758 mmHg pada 80,0 °C. Hitung Δ*H*uap rata-rata dalam rentang ini, lalu periksa aturan Trouton dengan titik didih normal 80,1 °C.
 
-**Rencana.** Ubah kedua suhu menjadi kelvin. Karena tekanan meningkat, ln(*p*₂/*p*₁) positif. Kita tulis penyebut sebagai 1/*T*₁ − 1/*T*₂ agar hasil pembagian juga positif.
+**Rencana.** Sesudah mengubah kedua suhu menjadi kelvin, perhatikan bagaimana kenaikan suhu memengaruhi kedua ruas persamaan. Tekanan uap naik ketika suhu naik, sehingga ln(*p*₂/*p*₁) positif. Sebaliknya, kebalikan suhu makin kecil. Tanda minus dalam persamaan Clausius–Clapeyron dapat kita masukkan ke dalam selisih itu dengan membalik urutan pengurangannya menjadi 1/*T*₁ − 1/*T*₂. Dengan demikian, entalpi penguapan yang kita peroleh bernilai positif.
 
 **Perkiraan.** Benzena tidak membentuk ikatan hidrogen yang kuat antarmolekulnya. Aturan Trouton memberi 88 × 353 ≈ 31 000 J/mol. Jadi, kita mengharapkan hasil di sekitar 31 kJ/mol.
 
-**Penyelesaian.** Suhu pengukuran ialah 323,15 dan 353,15 K. Nisbah tekanannya 758/271 ≈ 2,80. Selisih suhu kebalikan dapat dihitung sebagai 30,00/(323,15 × 353,15) agar tidak perlu mengurangkan dua bilangan yang sudah dibulatkan.
+**Penyelesaian.** Suhu pengukuran ialah 323,15 dan 353,15 K. Nisbah tekanannya 758/271 ≈ 2,80. Untuk menghitung selisih dua kebalikan suhu, kita samakan dahulu penyebutnya. Pembilangnya kini berupa selisih suhu, sedangkan penyebutnya adalah hasil kali kedua suhu. Dengan menghitung 30,00/(323,15 × 353,15), kita menghindari pengurangan dua bilangan berdekatan yang mungkin sudah dibulatkan.
 
 $$\Delta H_\text{uap}=\frac{R\ln(p_2/p_1)}{1/T_1-1/T_2} =\frac{8{,}314\ln(758/271)}{1/323{,}15-1/353{,}15} \approx 32\,530\ \mathrm{J/mol}.$$
 
 Entalpi penguapan efektifnya sekitar **32,5 kJ/mol**. Jika kita memakai hasil ini sebagai pendekatan pada titik didih normal, kita memperoleh 32 530/353,25 ≈ **92 J mol⁻¹ K⁻¹**.
 
-**Memahami hasil.** Hasil 92 cukup dekat dengan 88. Untuk memeriksa aturan Trouton secara lebih langsung, gunakan entalpi penguapan benzena pada titik didihnya, sekitar 30,7 kJ/mol. Hasilnya 30 700/353,25 ≈ 87 J mol⁻¹ K⁻¹. Angka dari dua pengukuran mewakili rentang 50–80 °C, sedangkan nilai kedua berlaku di dekat ujung atas rentang itu. Entalpi penguapan umumnya turun ketika suhu naik dan mendekati nol saat perbedaan cairan dan uap lenyap di titik kritis.
+**Memahami hasil.** Entropi penguapan yang kita taksir sebesar 92 J mol⁻¹ K⁻¹, cukup dekat dengan nilai 88 J mol⁻¹ K⁻¹ menurut aturan Trouton. Untuk memeriksa aturan Trouton secara lebih langsung, gunakan entalpi penguapan benzena pada titik didihnya, sekitar 30,7 kJ/mol. Hasilnya 30 700/353,25 ≈ 87 J mol⁻¹ K⁻¹. Angka dari dua pengukuran mewakili rentang 50–80 °C, sedangkan nilai kedua berlaku di dekat ujung atas rentang itu. Entalpi penguapan umumnya turun ketika suhu naik dan mendekati nol saat perbedaan cairan dan uap lenyap di titik kritis.
 :::
 
 **Apa arti angka 88?** Pada titik didih, cairan dan uap berada dalam kesetimbangan sehingga perubahan energi Gibbs molar penguapan sama dengan nol. Dari Δ*G* = Δ*H* − *T*Δ*S* kita memperoleh Δ*S*uap = Δ*H*uap/*T*b. Jadi, besaran yang kita bandingkan pada aturan Trouton ialah **entropi penguapan** di titik didih normal.
@@ -223,9 +223,9 @@ Hubungan ini disebut **aturan tuas**. Pada garis mendatar, jarak dari *x* ke *z*
 
 **Perkiraan.** Toluena lebih sukar menguap sehingga tetes pertama seharusnya lebih kaya toluena daripada uap asalnya. Pada 95 °C, titik tengah antara 0,404 dan 0,626 adalah 0,515. Karena 0,500 sedikit lebih dekat ke ujung cairan, fraksi uap mestinya sedikit kurang dari separuh.
 
-**Penyelesaian.** (a) Kedua komponen dalam uap masing-masing menyumbang 0,50 × 760 = 380 mmHg. Dalam tetes yang setimbang dengannya, *x*B = 380/1306 ≈ **0,291** dan *x*T = 380/536 ≈ **0,709**. Jumlahnya 1,000 dalam batas pembulatan. Jadi, **98,8 °C** sesuai dengan titik embun uap ini.
+**Penyelesaian.** (a) Kedua komponen dalam uap masing-masing menyumbang 0,50 × 760 = 380 mmHg. Kita sudah mengetahui tekanan parsial masing-masing komponen dan ingin mencari komposisi tetes cairan pertama. Menurut hukum Raoult, kita perlu membagi tiap tekanan parsial dengan tekanan uap komponen murninya pada suhu yang sama. Dengan cara ini kita peroleh *x*B = 380/1306 ≈ **0,291** dan *x*T = 380/536 ≈ **0,709**. Jika suhu yang kita uji memang titik embun, kedua fraksi mol yang kita hitung secara terpisah harus berjumlah satu. Jumlahnya 1,000 dalam batas pembulatan. Jadi, **98,8 °C** sesuai dengan titik embun uap ini.
 
-(b) Dari aturan tuas, *V*/*F* = (0,500 − 0,404)/(0,626 − 0,404) = 0,096/0,222 ≈ **0,432**. Dari setiap 100 mol campuran, sekitar 43,2 mol berupa uap dan 56,8 mol berupa cairan.
+(b) Sekarang yang diketahui ialah komposisi kedua fase. Pada garis mendatar yang menghubungkan keduanya, kita ukur jarak dari komposisi cairan ke komposisi campuran keseluruhan. Menurut aturan tuas, jarak ini dibagi panjang seluruh garis memberi fraksi uap, yaitu *V*/*F* = (0,500 − 0,404)/(0,626 − 0,404) = 0,096/0,222 ≈ **0,432**. Dari setiap 100 mol campuran, sekitar 43,2 mol berupa uap dan 56,8 mol berupa cairan.
 
 **Memahami hasil.** Cek jumlah benzena dalam 100 mol campuran tadi. Dari uap kita memperoleh 43,2 × 0,626 ≈ 27,04 mol dan dari cairan 56,8 × 0,404 ≈ 22,95 mol. Dengan angka sebelum pembulatan, jumlahnya tepat 50 mol. Jika suhu naik ke 98 °C, sekitar 87 % mol campuran sudah berupa uap dan fraksi mol benzena di cairan tinggal sekitar 0,31. Pada 98,8 °C cairan terakhir akan habis menguap.
 
@@ -240,7 +240,7 @@ Neraca ini berlaku selama kedua fase masih kita perhitungkan bersama, seperti pa
 
 ## 15.3 Volatilitas relatif
 
-Pada Contoh 15.3, setiap satu mol toluena di cairan ditemani satu mol benzena. Di dalam uap, satu mol toluena ditemani sekitar 0,714/0,286 ≈ 2,5 mol benzena. Jadi, nisbah benzena terhadap toluena naik sekitar 2,5 kali hanya dengan satu kali kontak setimbang.
+Pada Contoh 15.3, jumlah mol benzena dan toluena dalam cairan mula-mula sama. Di dalam uap pertama, untuk setiap mol toluena terdapat sekitar 0,714/0,286 ≈ 2,5 mol benzena. Jadi, nisbah benzena terhadap toluena naik sekitar 2,5 kali hanya dengan satu kali kontak setimbang.
 
 Untuk menggunakan gagasan ini pada campuran mana pun, mulai sekarang kita tulis A untuk komponen yang lebih atsiri dan B untuk pasangannya. Pada contoh benzena–toluena, A kini mewakili benzena. Besarnya perubahan nisbah A terhadap B dari cairan ke uap disebut **volatilitas relatif**, αAB. Karena yang kita bandingkan adalah dua nisbah mol, αAB tidak bersatuan.
 
@@ -263,7 +263,7 @@ Dengan α = 2,5, hitung *y* untuk *x* = 0,10; 0,50; dan 0,90. Bandingkan jumlah 
 
 **Perkiraan.** Pada *x* = 0,50, nisbah A/B dalam cairan sama dengan satu. Dalam uap, nisbahnya menjadi 2,5 banding 1, sehingga *y* sekitar 0,7. Pada *x* = 0,90, ruang untuk menaikkan fraksi mol tinggal 0,10 meskipun nisbah A/B tetap naik 2,5 kali.
 
-**Penyelesaian.** Untuk *x* = 0,10, pembilangnya 0,25 dan penyebutnya 1,15. Kita peroleh *y* = 0,25/1,15 ≈ 0,217. Dari nilai ini kita hitung nisbah A/B di uap dengan membagi *y* dengan 1 − *y*.
+**Penyelesaian.** Untuk *x* = 0,10, pembilangnya 0,25 dan penyebutnya 1,15. Kita peroleh *y* = 0,25/1,15 ≈ 0,217. Karena uap hanya mengandung A dan B, bagian yang tersisa setelah kita menghitung fraksi mol A ialah fraksi mol B. Jadi, untuk memperoleh nisbah A/B dalam uap, kita bagi *y* dengan 1 − *y*.
 
 | *x* | 0,10 | 0,50 | 0,90 |
 |---|---|---|---|
@@ -273,7 +273,7 @@ Dengan α = 2,5, hitung *y* untuk *x* = 0,10; 0,50; dan 0,90. Bandingkan jumlah 
 
 **Memahami hasil.** Di antara tiga contoh ini, selisih *y* − *x* paling besar pada *x* = 0,50. Namun, lihat dua baris terakhir. Di setiap kolom, nisbah dalam uap 2,5 kali nisbah dalam cairan.
 
-Untuk menaikkan fraksi mol dari 0,90 ke 0,99, nisbah A/B harus naik dari 9 menjadi 99, yaitu 11 kali. Dari 0,10 ke 0,50, nisbah itu naik dari 1/9 menjadi 1, yaitu 9 kali. Jumlah tahap yang setara masing-masing ln 11/ln 2,5 ≈ 2,62 dan ln 9/ln 2,5 ≈ 2,40. Jika kita harus menyelesaikan tiap tahap secara utuh, **keduanya memerlukan tiga tahap**. Kenaikan sembilan poin persentase di dekat ujung kurva ternyata memerlukan pengayaan sedikit lebih besar daripada kenaikan empat puluh poin di bagian awal.
+Untuk menaikkan fraksi mol dari 0,90 ke 0,99, nisbah A/B harus naik dari 9 menjadi 99, yaitu 11 kali. Dari 0,10 ke 0,50, nisbah itu naik dari 1/9 menjadi 1, yaitu 9 kali. Setiap kali uap kita embunkan seluruhnya lalu kita uapkan sebagian lagi, nisbah A/B dalam uap baru bertambah dengan faktor yang sama. Setelah *n* tahap, faktor pengayaannya menjadi αⁿ. Dengan mengambil logaritma, kita peroleh jumlah tahap yang setara untuk kedua sasaran, masing-masing ln 11/ln 2,5 ≈ 2,62 dan ln 9/ln 2,5 ≈ 2,40. Jika kita harus menyelesaikan tiap tahap secara utuh, **keduanya memerlukan tiga tahap**. Kenaikan sembilan poin persentase di dekat ujung kurva ternyata memerlukan pengayaan sedikit lebih besar daripada kenaikan empat puluh poin di bagian awal.
 :::
 
 **Ketika campuran menyimpang dari hukum Raoult.** Pada suhu yang sama, dua larutan dengan fraksi mol A yang sama belum tentu menghasilkan tekanan parsial A yang sama jika pelarutnya berbeda. Untuk menggambarkan pengaruh lingkungan molekul A, kita pakai **koefisien aktivitas** γᵢ dengan acuan cairan murni. Bila uap mendekati ideal dan koreksi tekanan pada cairan dapat diabaikan, kita tulis

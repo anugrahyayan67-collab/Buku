@@ -43,6 +43,7 @@ apt-get install -y fonts-stix   # STIX Math: kurung matriks MathML merentang (Ki
 ## Kimia Analitik 1
 - Rencana bab dan subbab beserta status: `kimia-analitik/RENCANA.md`; pedoman khusus (cara mengajar seperti ilmuwan, kotak Jejak ilmuwan dan Otak-atik, langkah Perkiraan, pelajaran Bab 1–4): `kimia-analitik/PEDOMAN.md`; sumber fakta sejarah: `kimia-analitik/SUMBER.md`.
 - Satu sesi = satu atau dua bab. Setiap subbab minimal satu kotak contoh. Angka di `alat/hitung_babNN.py` dan `alat/hitung_soal0N.py`; tetapan di Lampiran B–D (`alat/lampiran_bcd.py`).
+- Sistem telaah lanjutan (Induk 03, dikerjakan ChatGPT per rentang bab): mulai dari `kimia-analitik/telaah/LANJUT.md`; kartu periksa per bab di `telaah/Kerja/Bab-NN/Pemeriksaan.csv`, usul lintas bab di `telaah/Kerja/Lintas.md`, bukti di `telaah/Bukti/`. Status narasi: `kimia-analitik/TAHAP-NARASI.md`; telaah Bab 1–3: `Telaah-Bab-01-03.md`. Label buku tetap "Edisi Pertama (cetak coba)" sampai telaah mendalam Bab 4–18 dan cek sumber primer selesai.
 - Cetak: `python3 kimia-analitik/edisi/cetak.py` (± 10 menit) lalu `--cetak --lewati-bab`; salin ke `pdf/` (`git add -f`), perbarui `pdf/README.md`.
 
 ## Bila penyusun mengirim hasil telaah AI lain (mis. ChatGPT)

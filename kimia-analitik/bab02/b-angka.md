@@ -10,7 +10,7 @@ Untuk menentukan apakah angka nol membawa informasi tentang ketelitian, perhatik
 
 - Nol **di antara** angka lain selalu penting: 1,005 g mempunyai empat angka penting.
 - Nol **di depan** tidak pernah penting; ia hanya menunjukkan letak koma: 0,000 51 mol mempunyai dua angka penting (lebih jelas ditulis 5,1 × 10⁻⁴ mol).
-- Nol **di belakang setelah koma** penting: 0,1200 M mempunyai empat angka penting. Nol ini menyatakan bahwa angka keempat sudah diukur dan hasilnya nol.
+- Nol **di belakang setelah koma** termasuk angka penting. Misalnya, 0,1200 M memiliki empat angka penting. Kedua nol terakhir memberi tahu kita sampai tempat desimal mana konsentrasi dilaporkan.
 - Nol **di belakang tanpa koma** ambigu: "500 mL" bisa satu, dua, atau tiga angka penting. Tulislah dengan notasi ilmiah: 5,00 × 10² mL (tiga angka penting).
 
 **Bilangan eksak** mempunyai angka penting tak terhingga dan tidak pernah membatasi hasil: bilangan cacahan (5 ulangan, 2 atom H dalam H₂O), koefisien stoikiometri, dan konstanta yang didefinisikan (1 L = 1000 mL tepat; massa satu mol ¹²C dahulu didefinisikan tepat 12 g).
@@ -21,7 +21,7 @@ Misalkan kita menambahkan 1,013 mL pada volume yang hanya tercatat sebagai 18,0 
 
 Pada **perkalian dan pembagian**, pengaruh suatu perubahan lebih mudah dilihat sebagai bagian dari nilai awal. Jika massa berubah 1 % dan volume tetap, konsentrasi massa berubah 1 % pula. Sebagai pedoman awal, laporkan hasil dengan jumlah angka penting yang sama dengan data terukur yang memiliki angka penting paling sedikit. Jika tersedia nilai ketidakpastian, gunakan perhitungan pada subbab 2.6 untuk menetapkan pembulatan akhir.
 
-Bandingkan logaritma 2,0 × 10⁻³ dan 2,0 × 10⁻⁴. Keduanya dapat kita tulis sebagai log₁₀(2,0) ditambah pangkat sepuluh masing-masing. Pergeseran pangkat dari −3 menjadi −4 hanya mengubah bagian bulat hasil logaritma. Ketelitian angka 2,0 terlihat pada bagian desimal. Inilah dasar aturan untuk **logaritma basis sepuluh** dan kebalikannya.
+Bandingkan logaritma 2,0 × 10⁻³ dan 2,0 × 10⁻⁴. Logaritma pertama sama dengan log₁₀(2,0) − 3, sedangkan yang kedua sama dengan log₁₀(2,0) − 4. Pergeseran pangkat dari −3 menjadi −4 hanya mengubah bagian bulat hasil logaritma. Ketelitian angka 2,0 terlihat pada bagian desimal. Inilah dasar aturan untuk **logaritma basis sepuluh** dan kebalikannya.
 
 - Banyaknya angka di belakang koma pada logaritma sama dengan banyaknya angka penting bilangan asalnya.
 - Sebaliknya, antilogaritma mempunyai angka penting sebanyak angka di belakang koma pada logaritmanya.
@@ -33,7 +33,7 @@ Sebagai contoh, dua tempat desimal pada pH 4,37 memberi kita pedoman untuk menya
 
 Hitung dengan angka penting yang benar: (a) 12,11 + 18,0 + 1,013; (b) $\dfrac{3{,}26 \times 10^{-5} \times 1{,}78}{4{,}4}$; (c) massa molar KHC₈H₄O₄ dari *A*ᵣ: K 39,098; H 1,008; C 12,011; O 15,999.
 
-**Perkiraan.** Pada (a), bilangan paling kasar adalah 18,0 yang hanya pasti sampai persepuluhan, jadi jawabannya akan berakhir di satu desimal, sekitar 31. Pada (b), 3 × 2/4 ≈ 1,5, jadi hasilnya berorde 10⁻⁵ dengan dua angka penting mengikuti 4,4. Massa molar KHP sudah kita kenal dari laboratorium, kira-kira 204 g/mol.
+**Perkiraan.** Pada (a), suku 18,0 hanya dilaporkan sampai tempat persepuluhan. Kita pun akan melaporkan jumlahnya, sekitar 31, hingga satu tempat desimal. Pada (b), taksiran 3 × 2/4 ≈ 1,5 menunjukkan bahwa hasilnya berorde 10⁻⁵. Pembagi 4,4 membatasi hasil itu hingga dua angka penting. Untuk (c), kita sudah pernah menggunakan massa molar KHP sekitar 204 g/mol.
 
 **Penyelesaian.** (a) Jumlah sebelum pembulatan adalah 31,123. Suku 18,0 dilaporkan hingga persepuluhan. Karena angka perseratus pada 31,123 adalah 2, hasil pada posisi persepuluhan tetap **31,1**.
 
@@ -71,7 +71,7 @@ Untuk membulatkan ke nilai terdekat, perhatikan seluruh bagian yang akan dibuang
 ::: {.awas}
 **Awas: angka penting bukan pengganti ketidakpastian**
 
-Aturan angka penting hanya cara kasar untuk tidak menulis angka yang tidak bermakna. Ia tidak memberi tahu berapa ketidakpastian sebenarnya. Hasil 0,1006 M bisa berarti ±0,0001 atau ±0,0005 M. Untuk hasil yang dilaporkan, hitunglah ketidakpastiannya (subbab 2.6 dan 2.8), lalu sesuaikan banyaknya angka dengan ketidakpastian itu (subbab 2.13).
+Dua laboratorium dapat sama-sama melaporkan 0,1006 M, padahal ketidakpastian hasil yang satu ±0,0001 M dan yang lain ±0,0005 M. Dari jumlah angka penting saja kita tidak dapat mengetahui perbedaan itu. Karena itu, hitung dahulu ketidakpastian hasil (subbab 2.6 dan 2.8), lalu gunakan nilainya untuk menetapkan pembulatan akhir (subbab 2.13).
 :::
 
 ::: {.kuis}
@@ -105,7 +105,7 @@ Buret mula-mula menunjukkan 0,05 mL dan pada titik akhir menunjukkan 24,85 mL. S
 
 **Perkiraan.** Untuk dua sumbangan yang sama, jumlah variansi menjadi dua kali variansi satu pembacaan. Akar dua sekitar 1,4. Jadi kita memperkirakan ketidakpastian volume sekitar 1,4 × 0,02 mL, mendekati 0,03 mL.
 
-**Penyelesaian.** Kurangkan pembacaan awal dari pembacaan akhir untuk memperoleh volume yang keluar. Untuk ketidakpastian volume, gunakan persamaan (2.3) dengan dua masukan.
+**Penyelesaian.** Volume yang keluar merupakan selisih pembacaan akhir dan awal. Apakah ketidakpastian kedua pembacaan itu juga saling mengurangi? Bayangkan pembacaan akhir sedikit terlalu tinggi dan pembacaan awal sedikit terlalu rendah. Kedua kekeliruan itu justru membuat selisih yang kita hitung terlalu besar. Karena kedua pembacaan saling bebas, kita jumlahkan variansinya sesuai persamaan (2.3), lalu ambil akar kuadratnya.
 $$V = 24{,}85 - 0{,}05 = 24{,}80\ \text{mL} \qquad u_V = \sqrt{0{,}02^2 + 0{,}02^2} = 0{,}028\ \text{mL}$$
 
 Dibandingkan dengan volume 24,80 mL, ketidakpastian ini setara dengan sekitar 0,11 %. Ketika penilaian warna ikut diperhitungkan, kita mempunyai tiga sumbangan yang sama besar. Nilai volume yang tercatat tetap 24,80 mL, sedangkan ketidakpastian bakunya menjadi
@@ -127,7 +127,7 @@ Ruas kanan tidak bersatuan. Untuk mendapatkan kembali ketidakpastian dalam satua
 
 Pada Contoh 1.15, 0,5105 g KHP memerlukan 24,85 mL NaOH. Massa KHP diperoleh dari dua penimbangan dengan ketidakpastian baku masing-masing 0,0001 g. Untuk volume, gunakan tiga sumbangan masing-masing 0,02 mL seperti pada Contoh 2.8. Fraksi kemurnian KHP dalam model latihan ini 1,0000 dengan ketidakpastian baku 0,0005. Anggap semua sumbangan independen dan ketidakpastian massa molar dapat diabaikan. Tentukan ketidakpastian baku konsentrasi dan sumber yang paling besar pengaruhnya.
 
-**Perkiraan.** Volume ±0,035 dari 25 mL sekitar 0,14 %; massa ±0,00014 dari 0,51 g sekitar 0,03 %; kemurnian 0,05 %. Volume tampaknya paling besar.
+**Perkiraan.** Agar dapat membandingkan ketiga sumber ketidakpastian, kita nyatakan masing-masing sebagai persentase dari besaran yang diukur. Ketidakpastian volume sebesar 0,035 mL dari sekitar 25 mL setara dengan 0,14 %. Untuk massa, 0,00014 g dari sekitar 0,51 g hanya sekitar 0,03 %, sedangkan untuk kemurnian kita memperoleh 0,05 %. Jadi, pengukuran volume tampaknya paling banyak menyumbang pada ketidakpastian konsentrasi.
 
 **Penyelesaian.** Jika fraksi kemurnian KHP adalah *w*, massa KHP murni yang bereaksi ialah *mw*. Setiap mol KHP bereaksi dengan satu mol NaOH, sehingga $c=mw/(MV)$ dengan *V* dalam liter dan *M* dalam g/mol. Persamaan ini menunjukkan di mana massa, kemurnian, dan volume memengaruhi konsentrasi.
 
@@ -165,7 +165,7 @@ Jika luas persegi dihitung dari panjang sisinya, $A=x^2$, pengukuran *x* yang sa
 
 $$\frac{u_y}{y} = |a|\,\frac{u_x}{x} \qquad \text{(2.5)}$$
 
-Bayangkan kita mengukur satu sisi ubin persegi, lalu memakai hasil itu dua kali untuk menghitung luasnya. Jika hasil ukur sisi sedikit terlalu besar, kedua faktor dalam perkalian ikut terlalu besar. Untuk ketidakpastian kecil, ketidakpastian relatif luas kira-kira dua kali ketidakpastian relatif sisi. Bandingkan dengan persegi panjang yang panjang dan lebarnya diukur secara independen. Jika kedua pengukuran memiliki ketidakpastian relatif yang sama, ketidakpastian relatif luasnya hanya sekitar √2 kali nilai itu. Yang menentukan cara menggabungkannya ialah asal kedua angka dalam perkalian.
+Untuk persegi tadi, pangkat dua membuat ketidakpastian relatif luas kira-kira dua kali ketidakpastian relatif panjang sisi. Bandingkan dengan ubin persegi panjang yang panjang dan lebarnya kita ukur secara independen. Jika kedua pengukuran memiliki ketidakpastian relatif yang sama, ketidakpastian relatif luasnya hanya sekitar √2 kali nilai itu. Yang menentukan cara menggabungkannya ialah asal kedua angka dalam perkalian.
 
 Pada skala logaritma, perubahan relatif konsentrasi menghasilkan perubahan absolut pada nilai logaritmanya. Untuk arah sebaliknya, perubahan absolut pada eksponen menghasilkan perubahan relatif pada konsentrasi. Dengan *x* menyatakan nilai numerik pada skala yang sesuai dan log berbasis sepuluh, pendekatannya ialah
 
@@ -180,7 +180,7 @@ Persamaan (2.7) menjelaskan mengapa angka penting logaritma dihitung dari mantis
 
 Sebuah larutan mempunyai pH terukur 4,37 dengan ketidakpastian baku 0,03 satuan pH. Dalam pendekatan larutan ideal, tentukan konsentrasi ion hidrogen beserta ketidakpastian relatif dan ketidakpastian bakunya.
 
-**Perkiraan.** Kenaikan pH mengurangi aktivitas ion hidrogen. Perubahan 0,03 pada skala logaritma menghasilkan faktor sekitar 1,07, sehingga ketidakpastian relatifnya beberapa persen.
+**Perkiraan.** Makin tinggi pH, makin rendah aktivitas ion hidrogen. Untuk memperkirakan besarnya perubahan, kita gunakan selisih pH sebesar 0,03 sebagai pangkat dari sepuluh. Hasilnya sekitar 1,07. Jadi, dalam pendekatan ideal kita mengharapkan ketidakpastian relatif konsentrasi ion hidrogen sekitar tujuh persen.
 
 **Penyelesaian.** Dari Contoh 2.7, nilai konsentrasi sebelum pembulatan sekitar 4,266 × 10⁻⁵ M. Karena pangkat dalam $10^{-\mathrm{pH}}$ adalah negatif pH, kenaikan pH menurunkan konsentrasi. Tanda ini hilang saat kita menghitung besar ketidakpastian. Persamaan (2.7) memberi ketidakpastian relatif. Untuk memperoleh ketidakpastian dalam mol/L, kita kalikan hasilnya dengan 4,266 × 10⁻⁵ M.
 $$\frac{u_{[\text{H}^+]}}{[\text{H}^+]} = 2{,}303 \times 0{,}03 = 0{,}069 = 6{,}9\,\% \qquad [\text{H}^+] = (4{,}3 \pm 0{,}3) \times 10^{-5}\ \text{M}$$
@@ -190,18 +190,20 @@ $$\frac{u_{[\text{H}^+]}}{[\text{H}^+]} = 2{,}303 \times 0{,}03 = 0{,}069 = 6{,}
 
 ### Rumus umum
 
-Semua aturan di atas adalah kasus khusus dari satu rumus. Bila $y = f(x_1, x_2, …)$ dan galat setiap $x_i$ kecil, acak, dan saling bebas:
+Semua aturan di atas adalah kasus khusus dari satu rumus. Misalkan $y = f(x_1, x_2, …)$ dan galat acak pada setiap masukan $x_i$ saling bebas. Bila perubahan masukan cukup kecil sehingga hubungan antara masukan dan hasil dapat didekati dengan garis lurus di sekitar nilai pengukuran, kita dapat menaksir variansi hasil sebagai berikut.
 
 $$u_y^2 = \left(\frac{\partial y}{\partial x_1}\right)^2 u_1^2 + \left(\frac{\partial y}{\partial x_2}\right)^2 u_2^2 + \cdots \qquad \text{(2.8)}$$
 
-Turunan parsial $\partial y/\partial x_i$ disebut **koefisien kepekaan**: ia menyatakan seberapa kuat *y* berubah bila $x_i$ berubah sedikit. Rumus ini berguna untuk fungsi yang tidak dapat dipecah menjadi perkalian dan penjumlahan sederhana. Cara praktis tanpa kalkulus: ubah satu besaran sebesar ketidakpastiannya, hitung ulang *y*, catat perubahannya, ulangi untuk besaran lain, lalu jumlahkan perubahan-perubahan itu secara kuadrat. Cara ini mudah dikerjakan di lembar kerja.
+Turunan parsial $\partial y/\partial x_i$ disebut **koefisien kepekaan**. Besaran ini menyatakan laju perubahan *y* terhadap $x_i$ ketika semua masukan lain dipertahankan tetap. Jika kita kalikan koefisien itu dengan ketidakpastian baku masukan yang bersangkutan, kita memperoleh taksiran perubahan hasil dalam satuan *y*. Kuadrat perubahan itulah yang masuk ke persamaan (2.8).
+
+Kamu dapat memperkirakan pengaruh tiap masukan di lembar kerja tanpa menghitung turunan. Catat dahulu nilai awal *y*. Ubah satu masukan sebesar ketidakpastian bakunya, lalu hitung selisih hasil baru dari nilai awal *y*. Kembalikan masukan itu ke nilai semula sebelum mengubah masukan berikutnya. Setelah semua masukan diperiksa, jumlahkan kuadrat selisih yang kamu peroleh. Akar jumlah tersebut memberi taksiran ketidakpastian baku hasil.
 
 ::: {.contoh}
 **Contoh 2.11 · Ketidakpastian pada titrasi balik**
 
 Pada Contoh 1.18 kita menghitung $n(\text{CaCO}_3)=\tfrac12(c_1V_1-c_2V_2)$. HCl yang ditambahkan memiliki $c_1=(0{,}2000\pm0{,}0002)$ M dengan $V_1=(50{,}00\pm0{,}05)$ mL. NaOH untuk sisa asam memiliki $c_2=(0{,}1000\pm0{,}0002)$ M dengan $V_2=(21{,}40\pm0{,}03)$ mL. Anggap setiap angka sesudah ± menyatakan ketidakpastian baku dan keempat masukan saling bebas. Hitung ketidakpastian jumlah CaCO₃.
 
-**Perkiraan.** Mengurangkan dua jumlah yang hampir sama menyisakan jawaban kecil. Ketidakpastian mutlak keduanya tetap berperan, sehingga ketidakpastian relatif sisa dapat membesar.
+**Perkiraan.** Dari volume dan konsentrasi kedua larutan, kita dapat memperkirakan bahwa HCl yang tersisa hanya sekitar seperlima jumlah awalnya. Jadi, sebagian besar asam bereaksi dengan tablet. Ketidakpastian jumlah asam yang bereaksi akan dipengaruhi oleh kedua pengukuran, tetapi kita menduga sumbangan terbesar berasal dari pengukuran jumlah awal karena jumlahnya jauh lebih besar dan ketidakpastian relatif keduanya sebanding.
 
 **Penyelesaian.** Kedua hasil kali menyatakan jumlah HCl dalam mmol. Hasil kali pertama memberi jumlah awal dan yang kedua memberi jumlah sisa karena HCl dan NaOH bereaksi satu banding satu. Untuk setiap hasil kali, gabungkan dahulu ketidakpastian relatif menurut persamaan (2.4). Kalikan kembali dengan jumlah zat agar kedua ketidakpastian dapat dibandingkan dalam mmol.
 $$c_1V_1 = 10{,}000\ \text{mmol};\quad \frac{u}{c_1V_1} = \sqrt{(0{,}10\,\%)^2 + (0{,}10\,\%)^2} = 0{,}141\,\% \Rightarrow u = 0{,}0141\ \text{mmol}$$
@@ -211,7 +213,7 @@ Kita memperoleh ketidakpastian baku sekitar 0,0141 mmol untuk jumlah awal dan 0,
 $$c_1V_1 - c_2V_2 = 7{,}860 \pm \sqrt{0{,}0141^2 + 0{,}0052^2} = 7{,}860 \pm 0{,}0151\ \text{mmol}$$
 $$n_\text{CaCO}_3 = 3{,}930 \pm 0{,}0075\ \text{mmol}\ (0{,}19\,\%)$$
 
-**Memahami hasil.** Membagi jumlah HCl yang terpakai dengan dua tidak mengubah ketidakpastian relatif karena pembilang dan penyebut dalam perbandingan itu ikut terbagi dua. Nilainya sekitar 0,0075/3,930 atau 0,19 %.
+**Memahami hasil.** Setiap dua mol HCl yang bereaksi mewakili satu mol kalsium karbonat. Ketika kita beralih dari jumlah asam ke jumlah kalsium karbonat, baik jumlah zat maupun ketidakpastian bakunya menjadi setengah dari semula. Karena keduanya berubah dengan faktor yang sama, ketidakpastian relatifnya tetap sekitar 0,0075/3,930 atau 0,19 %.
 
 Jika sisa asam memerlukan 40,00 mL NaOH dengan ketidakpastian volume yang sama, selisihnya tinggal 6,000 mmol. Ketidakpastian baku selisih sekitar 0,0165 mmol, setara dengan 0,28 %. Pengaruh relatif membesar karena jumlah HCl yang dikonsumsi sampel makin kecil dibandingkan dengan ketidakpastian kedua jumlah yang dikurangkan.
 :::
@@ -219,9 +221,11 @@ Jika sisa asam memerlukan 40,00 mL NaOH dengan ketidakpastian volume yang sama, 
 ::: {.dalam}
 **Pendalaman: mengapa variansi yang terjumlahkan**
 
-Ambil $y = a + b$ dengan galat acak $e_a$ dan $e_b$. Galat *y* adalah $e_y = e_a + e_b$, dan kuadratnya $e_y^2 = e_a^2 + e_b^2 + 2e_ae_b$. Rata-ratakan atas banyak sekali pengukuran. Rerata $e_a^2$ adalah variansi $u_a^2$, rerata $e_b^2$ adalah $u_b^2$. Suku $2e_ae_b$ positif bila kedua galat searah dan negatif bila berlawanan; bila keduanya bebas, kedua kasus sama seringnya, sehingga reratanya nol. Tersisa $u_y^2 = u_a^2 + u_b^2$.
+Ambil $y = a + b$ dengan galat acak $e_a$ dan $e_b$. Galat *y* adalah $e_y = e_a + e_b$, dan kuadratnya $e_y^2 = e_a^2 + e_b^2 + 2e_ae_b$. Bayangkan kita mengulangi pasangan pengukuran ini berkali-kali. Kita anggap koreksi sudah diterapkan dan rerata populasi masing-masing galat acak sama dengan nol. Dengan anggapan itu, rerata populasi $e_a^2$ adalah variansi $u_a^2$, rerata $e_b^2$ adalah $u_b^2$.
 
-Bila kedua galat **tidak** bebas (misalnya dua volume diukur dengan pipet yang sama dan pipet itu sendiri bias), suku silang tidak hilang. Rumus lengkapnya memuat kovariansi, $u_y^2 = u_a^2 + u_b^2 + 2u_{ab}$. Kasus ekstrem: bila galat *a* dan *b* selalu sama besar dan searah, $u_y = u_a + u_b$ untuk penjumlahan, dan untuk pengurangan $u_y = |u_a - u_b|$, sehingga galat yang sama itu saling meniadakan. Inilah alasan teknik "penimbangan dengan selisih" memakai neraca yang sama: bias neraca yang tetap ikut terkurangkan.
+Bagaimana dengan suku silang $2e_ae_b$? Jika kedua galat saling bebas, rerata hasil kalinya sama dengan hasil kali kedua rerata. Karena setiap rerata galat bernilai nol, suku silang juga memiliki rerata nol. Dengan demikian, kita memperoleh $u_y^2 = u_a^2 + u_b^2$.
+
+Jika kedua galat **tidak** bebas, rerata suku silang dapat berbeda dari nol. Misalnya, ketidakpastian koreksi kalibrasi satu pipet ikut memengaruhi kedua volume yang kita ukur dengan pipet tersebut. Rerata hasil kali kedua galat yang sudah berpusat di nol ini disebut kovariansi. Dengan memasukkan kembali suku silang, kita memperoleh $u_y^2 = u_a^2 + u_b^2 + 2u_{ab}$. Pada kasus korelasi positif sempurna, kedua galat selalu searah dengan perbandingan besar yang tetap. Untuk penjumlahan kita memperoleh $u_y = u_a + u_b$ dan untuk pengurangan $u_y = |u_a - u_b|$. Jika pengaruh bersama itu juga sama besar, pengaruhnya hilang dalam selisih. Misalnya, bila neraca selalu menambahkan massa yang sama pada dua pembacaan, tambahan itu hilang ketika kita mengurangkan kedua pembacaan. Variasi acak yang berbeda pada tiap penimbangan tetap perlu diperhitungkan.
 
 Persamaan (2.8) diperoleh dengan cara yang sama setelah *f* diuraikan menjadi deret Taylor orde pertama di sekitar nilai terbaiknya: $e_y \approx \sum (\partial y/\partial x_i)\, e_i$.
 :::

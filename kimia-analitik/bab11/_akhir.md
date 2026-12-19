@@ -13,7 +13,7 @@
 | Selektivitas | pengaturan pH (Fe³⁺ atau Bi³⁺ pada pH 1,5–2 lalu Zn atau Pb pada pH 5–6); penopengan (CN⁻, trietanolamina, F⁻); pembukaan topeng (formaldehida membebaskan Zn, Cd); kedalaman topeng dihitung dengan α (CN⁻ 0,07 M: log *K*″ZnY ≈ 1, NiY ≈ −8) | 11.9 |
 | Kesadahan | total pada pH 10 (EBT), Ca pada pH 12–13, Mg dari selisih; mg CaCO₃/L; 1 °dH = 17,85, 1 °fH = 10, 1 derajat Clark = 14,25 mg CaCO₃/L; EGTA: log *K* Ca 11,0, Mg 5,2, untuk Ca di samping Mg berlebih (air laut) | 11.10 |
 
-**Jawaban kuis cepat.** 
+**Jawaban kuis cepat.**
 
 **11.1** (a) 10^(10,62−6,55)^ = 10⁴·⁰⁷ = 1,2 × 10⁴, setara Δ*G*° 23,2 kJ/mol lebih negatif untuk kelat. (b) Kompleks terbentuk bertahap dengan tetapan bertahap yang berdekatan sehingga beberapa spesies hadir bersamaan; dan kompleks ligan monodentat sebanding dengan [L]ⁿ sehingga melemah tajam pada konsentrasi titrasi yang encer.
 
@@ -110,9 +110,15 @@
 
 # Pembahasan soal terpilih
 
-**Soal {{kelat}}.** Dengan amonia, Ni bebas = 1/(1 + 10⁸·³⁷[NH₃]⁶). Pada [NH₃] = 0,20 M: 10⁸·³⁷ × 6,4 × 10⁻⁵ = 1,5 × 10⁴, fraksi bebas 6,7 × 10⁻⁵. Dengan en 0,10 M: 10¹⁸·³ × 10⁻³ = 2,0 × 10¹⁵, fraksi bebas 5,0 × 10⁻¹⁶. Pada konsentrasi seratus kali lebih kecil: amonia 0,0020 M memberi 10⁸·³⁷ × 6,4 × 10⁻¹⁷ = 1,5 × 10⁻⁸, praktis semua nikel bebas (1,00), sedangkan en 0,0010 M memberi 10¹⁸·³ × 10⁻⁹ = 2,0 × 10⁹, fraksi bebas 5,0 × 10⁻¹⁰.
+**Soal {{kelat}}.** Kita diminta mencari bagian nikel yang masih berupa Ni²⁺ bebas. Dalam model soal ini hanya ada dua bentuk nikel, yaitu ion bebas dan kompleks akhir. Jika jumlah masing-masing kita bagi dengan jumlah ion bebas, bagian yang bebas menyumbang 1 pada penyebut, sedangkan bagian yang terikat menyumbang rasio konsentrasi kompleks terhadap konsentrasi Ni²⁺ bebas.
 
-*Cara berpikir:* pengenceran 100 kali melemahkan kompleks ber-[L]⁶ sebanyak 10¹², tetapi kompleks ber-[L]³ hanya 10⁶. Hitung pangkat ligan sebelum menghitung angka: ia langsung memberi tahu siapa yang bertahan di larutan encer.
+Satu ion nikel mengikat enam molekul NH₃, sehingga fraksi Ni²⁺ bebas ialah 1/(1 + 10⁸·³⁷[NH₃]⁶). Pada [NH₃] = 0,20 M, rasio kompleks terhadap ion bebas mencapai 10⁸·³⁷ × 6,4 × 10⁻⁵ = 1,5 × 10⁴. Fraksi bebasnya hanya 6,7 × 10⁻⁵.
+
+Dengan etilenadiamina (en), satu ion nikel mengikat tiga molekul ligan. Karena itu, konsentrasi en kita pangkatkan tiga. Pada konsentrasi en bebas 0,10 M, rasionya menjadi 10¹⁸·³ × 10⁻³ = 2,0 × 10¹⁵ dan fraksi bebasnya 5,0 × 10⁻¹⁶.
+
+Sekarang turunkan kedua konsentrasi ligan bebas menjadi seperseratus nilai semula. Pada [NH₃] = 0,0020 M, rasionya tinggal 10⁸·³⁷ × 6,4 × 10⁻¹⁷ = 1,5 × 10⁻⁸. Dibandingkan dengan 1 pada penyebut, suku ini begitu kecil sehingga fraksi nikel bebas praktis sama dengan 1,00. Sebaliknya, pada konsentrasi en bebas 0,0010 M, rasionya masih 10¹⁸·³ × 10⁻⁹ = 2,0 × 10⁹ dan fraksi bebasnya hanya 5,0 × 10⁻¹⁰.
+
+*Cara berpikir.* Ketika konsentrasi ligan bebas turun 100 kali, rasio kompleks terhadap ion bebas turun 10¹² kali untuk NH₃ dan 10⁶ kali untuk en. Tetapan pembentukan masing-masing kompleks tetap sama. Untuk memperkirakan berapa banyak nikel yang masih terikat, kita perlu memperhatikan nilai awal rasio itu sekaligus pangkat konsentrasi ligannya.
 
 **Soal {{baku}}.** mol CaCO₃ dalam alikuot = 251,2/100,09 × 25,00/250,0 = 0,2510 mmol; *C*EDTA = 0,2510/24,35 = 0,01031 M. Satu mL titran setara 0,01030695 mmol × 100,09 mg/mmol = 1,032 mg CaCO₃ (langsung dari 25,12 mg ÷ 24,35 mL sebelum pembulatan).
 
@@ -148,9 +154,21 @@
 
 **Soal {{irving}}.** Δ*G*° = −2,303*RT* log *K*f = −5,708 log *K*f kJ/mol: Co −93,9; Ni −105,0; Cu −107,2; Zn −94,2 kJ/mol. Selisih Cu − Zn = −13,0 kJ/mol. *Cara berpikir:* jari-jari Zn²⁺ (74 pm) hanya sedikit lebih besar dari Cu²⁺ (73 pm), jadi elektrostatik tidak dapat menjelaskan 13 kJ/mol. Yang berubah adalah konfigurasi elektron: d¹⁰ tidak mendapat energi stabilisasi medan ligan sama sekali. Penurunan ini juga muncul dengan ligan lain (amonia, en, oksalat), tanda bahwa ia sifat ion logamnya, bukan sifat EDTA.
 
-**Soal {{proton}}.** Zn = 25,00 × 0,0200 = 0,500 mmol; dengan Na₂H₂Y setiap Zn melepaskan 2 H⁺: 1,00 mmol. Bufer berisi NH₃ 5,00 mmol dan NH₄⁺ 0,875 mmol; sesudah netralisasi NH₃ 4,00 dan NH₄⁺ 1,875 mmol; pH = 9,24 + log (4,00/1,875) = 9,57; log αY⁴⁻ = −0,86. *Cara berpikir:* perlakukan proton yang dilepaskan sebagai asam kuat yang ditambahkan ke bufer, lalu hitung pH baru dengan Henderson–Hasselbalch. Untuk seng (log *K*′ sekitar 15,6 sebelum koreksi amonia) kita masih perlu menghitung *K*″ untuk memperhitungkan ligan bantu; untuk magnesium, yang tetapannya pas-pasan, ia menentukan.
+**Soal {{proton}}.** Sampel mengandung 25,00 × 0,0200 = 0,500 mmol Zn²⁺. Setiap kali satu Zn²⁺ membentuk kompleks dengan H₂Y²⁻ dari Na₂H₂Y, dua proton dilepaskan. Sampai titik ekuivalen, jumlah proton yang masuk ke dalam penyangga mencapai 1,00 mmol.
 
-**Soal {{galat}}.** Gunakan log *K*′ ≥ 6 − log *C*, sesuai (11.4). Pada *C* = 5,0 × 10⁻³ M, log *K*′ ≥ 8,301 dan log αY⁴⁻ ≥ −0,489. Rumus Contoh 11.4 memberi batas pH 10,0514. Sebagai cek, pada pH 10,00 hasil kali itu baru memberi log (*K*′*C*) = 5,965. Pada *C* = 5,0 × 10⁻⁴ M diperlukan log *K*′ ≥ 9,301, padahal log *K*f MgY hanya 8,79 dan αY⁴⁻ tidak dapat melebihi 1: syarat tidak pernah tercapai. *Cara berpikir:* syarat titrasi adalah syarat pada hasil kali *K*′*C*, sehingga pengenceran sepuluh kali menuntut *K*′ sepuluh kali lebih besar. Untuk Mg yang sangat encer, kita dapat mempertimbangkan titik akhir instrumental yang lebih teliti dari ±0,2 pM, atau memekatkan sampel.
+Mula-mula tersedia 5,00 mmol NH₃ dan 0,875 mmol NH₄⁺. Setiap proton mengubah satu NH₃ menjadi satu NH₄⁺. Karena amonia yang sempat terikat pada seng dianggap telah dilepaskan kembali, kita tinggal mengurangi jumlah NH₃ dan menambah jumlah NH₄⁺ masing-masing sebesar 1,00 mmol. Kini ada 4,00 mmol NH₃ dan 1,875 mmol NH₄⁺.
+
+Keduanya berada dalam volume akhir yang sama. Dalam persamaan Henderson–Hasselbalch, kita dapat langsung memakai perbandingan jumlah molnya sehingga pH = 9,24 + log (4,00/1,875) = 9,57. Pada pH ini kita memperoleh log αY⁴⁻ = −0,86.
+
+*Cara berpikir.* Setelah pH berubah, fraksi EDTA bebas yang berupa Y⁴⁻ juga berubah. Gunakan pH akhir untuk menghitung tetapan bersyarat. Untuk seng, log *K*′ sekitar 15,6 sebelum koreksi amonia. Jika amonia ikut mengikat logam, kita masih perlu menghitung *K*″. Koreksi ini terutama penting bila tetapan bersyarat sudah dekat dengan batas yang diperlukan untuk titrasi, seperti yang dapat terjadi pada magnesium.
+
+**Soal {{galat}}.** Persamaan (11.4) memberi syarat log (*K*′*C*) ≥ 6. Untuk mengetahui seberapa besar tetapan bersyarat yang diperlukan pada setiap konsentrasi, kita pisahkan kedua faktor itu sehingga log *K*′ ≥ 6 − log *C*.
+
+Pada *C* = 5,0 × 10⁻³ M diperlukan log *K*′ ≥ 8,301. Karena log *K*′ sama dengan log *K*f MgY ditambah log αY⁴⁻, kita dapat mengurangi 8,301 dengan 8,79 dan memperoleh log αY⁴⁻ ≥ −0,489. Rumus pada Contoh 11.4 memberi batas pH 10,0514. Sebagai pemeriksaan, pada pH 10,00 kita baru memperoleh log (*K*′*C*) = 5,965. Sebelum memilih pH kerja, periksa pula kemungkinan terbentuknya Mg(OH)₂.
+
+Pada *C* = 5,0 × 10⁻⁴ M diperlukan log *K*′ ≥ 9,301. Bahkan jika seluruh EDTA bebas berada dalam bentuk Y⁴⁻, nilai αY⁴⁻ paling besar hanya 1. Dengan demikian, log *K*′ paling tinggi sama dengan log *K*f MgY, yaitu 8,79. Menaikkan pH lebih jauh pun tidak dapat memenuhi syarat tersebut.
+
+*Cara berpikir.* Pengenceran sepuluh kali menuntut *K*′ sepuluh kali lebih besar agar hasil kali *K*′*C* tetap sama. Untuk magnesium yang sangat encer, kita dapat mempertimbangkan penetapan titik akhir secara instrumental dengan ketelitian lebih baik daripada ±0,2 pM atau memekatkan sampel.
 
 **Soal {{ebtgalat}}.** log *K*′MgY pada pH 10 = 8,27; *C* = 5,00 × 10⁻⁴ M; pMg ek = ½(8,27 + 3,30) = 5,78. pMg warna = 7,0 − 1,61 = 5,39. Δ*p*M ≈ −0,395. Untuk menjaga ketelitian, masukkan *m* = 10^−5,38914^ M ke (11.5). Kita peroleh 24,82955 mL, sehingga galat = (24,82955 − 25,00)/25,00 × 100 % = −0,68 %. *Cara berpikir:* pada soal 34 pMg ekuivalen 5,284 dan transisi 5,389 terjadi sesudahnya (+0,051 %). Pengenceran sepuluh kali menaikkan pMg ekuivalen menjadi 5,784, melewati pusat transisi yang tetap. Sekarang titik akhir mendahului ekuivalen.
 
@@ -158,7 +176,13 @@
 
 **Soal {{topeng}}.** log αHg = −(29,8 + 4 log 0,10) = −25,80; log *K*″HgY = 21,5 − 0,52 − 25,80 = −4,82. Sebagai ilustrasi, jika [Y′] di titik ekuivalen seng 10⁻⁹ M, perbandingan HgY/Hg′ sekitar 10⁻¹⁴: raksa sama sekali tidak terhitung. *Cara berpikir:* zat penopeng masuk ke pembukuan Ringbom sebagai ligan bantu dengan α yang sangat kecil. Iodida bekerja pada Hg²⁺ karena keduanya lunak; Zn²⁺ yang lebih keras hampir tidak membentuk kompleks iodida, sehingga tidak ikut ditopengi.
 
-**Soal {{egta}}.** αY EGTA dihitung dari keempat p*K*a: log αY = −2,37 (pH 8), −0,77 (pH 9), −0,12 (pH 10). log *K*′: pH 8 Ca 8,60, Mg 2,84; pH 9 Ca 10,20, Mg 4,44; pH 10 Ca 10,85, Mg 5,09. Syarat log (*K*′*C*) ≥ 6 dengan *C* = 5 × 10⁻³ M (log *K*′ ≥ 8,301) menuntut log αY ≥ −2,669. Substitusi ke rumus fraksi empat tahap memberi batas pH ≈ 7,841. Ketiga pH uji memenuhi. Selisih Ca–Mg 5,76 satuan log, tiga kali lipat selisih EDTA (1,86). *Cara berpikir:* selisih log *K*′ dua logam dengan ligan yang sama tidak bergantung pada pH (αY sama untuk keduanya), selama hanya protonasi ligan yang bersaing. Jumlah yang benar-benar terikat masih bergantung pada pH, konsentrasi dan reaksi samping logam.
+**Soal {{egta}}.** Kita mulai dengan menentukan bagian EGTA bebas yang dapat langsung mengikat logam. Dari keempat p*K*a EGTA, rumus fraksi untuk asam dengan empat tahap penguraian memberi log αY sebesar −2,37 pada pH 8, −0,77 pada pH 9, dan −0,12 pada pH 10.
+
+Pada setiap pH, tambahkan log αY yang sama pada log *K*f masing-masing kompleks. Misalnya, pada pH 8 kita memperoleh 10,97 − 2,37 = 8,60 untuk Ca dan 5,21 − 2,37 = 2,84 untuk Mg. Dengan urutan yang sama, nilai log *K*′ pada pH 9 ialah 10,20 dan 4,44. Pada pH 10 diperoleh 10,85 dan 5,09.
+
+Untuk kalsium dengan *C* = 5 × 10⁻³ M, syarat log (*K*′*C*) ≥ 6 berarti log *K*′ ≥ 8,301. Karena log *K*f CaEGTA sebesar 10,97, kita memerlukan log αY ≥ −2,669. Dengan memasukkan batas fraksi ini ke dalam rumus yang sama, kita memperoleh pH minimum sekitar 7,841. Ketiga pH yang diuji memenuhi syarat.
+
+*Cara berpikir.* Pada pH 8, selisih log *K*′ kedua kompleks ialah 8,60 − 2,84 = 5,76 satuan log, sekitar tiga kali selisih untuk EDTA (1,86). Coba ulangi pengurangan itu pada pH 9 dan 10. Selama hanya protonasi ligan yang bersaing, koreksi log αY saling meniadakan ketika kita menghitung selisihnya. Jumlah logam yang benar-benar terikat masih bergantung pada pH, konsentrasi dan reaksi samping logam.
 
 # Bacaan lanjut
 

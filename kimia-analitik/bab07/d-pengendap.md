@@ -16,9 +16,9 @@ Beberapa unsur diendapkan sebagai **unsur bebas** oleh pereduksi: emas direduksi
 
 ### Pengendap organik
 
-Sejak awal abad ke-20, kimiawan menemukan bahwa banyak molekul organik membentuk endapan dengan ion logam yang jauh lebih selektif. Pengendap organik terbagi dua.
+Jika beberapa ion logam dalam sampel mengendap dengan pereaksi anorganik yang sama, kita dapat mengalami kesulitan saat hendak menimbang salah satunya. Sejak awal abad ke-20, para kimiawan menemukan sejumlah pereaksi organik yang dapat mengendapkan ion logam secara lebih selektif. Berdasarkan cara pereaksi itu mengikat ion logam, kita dapat membedakan dua golongan.
 
-- **Pembentuk kelat**: molekul dengan dua atau lebih atom donor (N, O, S) yang mengikat ion logam membentuk cincin, dengan proton terlepas sehingga hasilnya **kelat netral** tanpa muatan. Karena netral dan permukaannya bergugus organik, kelat itu sangat sukar larut dalam air (tetapi sering larut dalam pelarut organik, sifat yang dipakai di ekstraksi pelarut, Bab 15).
+- **Pembentuk kelat**: molekul dengan dua atau lebih atom donor (N, O, S) yang mengikat ion logam membentuk cincin, dengan proton terlepas sehingga hasilnya **kelat netral** tanpa muatan. Karena netral dan permukaannya bergugus organik, kelat itu sangat sukar larut dalam air (tetapi sering larut dalam pelarut organik, sifat yang dipakai di ekstraksi pelarut, Bab 16).
 - **Pembentuk garam (pasangan ion)**: ion organik besar yang membentuk garam sukar larut dengan ion lawannya. Contoh terpenting adalah **natrium tetrafenilborat**, NaB(C₆H₅)₄, yang mengendapkan K⁺ sebagai KB(C₆H₅)₄ dari larutan asam encer (NH₄⁺, Rb⁺, Cs⁺, Ag⁺, dan Hg(II) mengganggu dan harus disingkirkan).
 
 Keunggulan pengendap organik dapat diringkas dalam empat hal: **selektivitas** tinggi yang dapat diatur dengan pH dan penopeng; **kelarutan endapan** yang sangat kecil; **massa molar besar** sehingga faktor gravimetri kecil; dan endapan yang sering cukup **dikeringkan** pada 110–150 °C tanpa dipijarkan. Kelemahannya juga empat: pereaksi sendiri sering sukar larut dalam air dan dapat ikut mengendap, endapan kelat kadang sangat ruah (memakan tempat) sehingga hanya sedikit analit yang dapat ditangani, endapan tidak tahan pemijaran, dan pereaksi organik lebih mahal.
@@ -68,7 +68,7 @@ Dalam rangka penelitian itu, pada 1905 Chugaev melaporkan dalam *Berichte der De
 
 Sampel mengandung 10,0 mg aluminium. Bandingkan massa endapan bila aluminium ditimbang sebagai Al(C₉H₆NO)₃ (dikeringkan pada sekitar 130 °C) dan sebagai Al₂O₃ (dipijarkan pada sekitar 1200 °C). Berapa galat relatif yang ditimbulkan galat penimbangan 0,2 mg pada masing-masing?
 
-**Perkiraan.** FG oksinat sekitar 0,06, FG oksida sekitar 0,5. Massa endapan sekitar 170 mg lawan 19 mg.
+**Perkiraan.** Faktor gravimetri (FG) oksinat sekitar 0,06. Artinya, Al hanya menyumbang sekitar enam perseratus massa endapan, sedangkan pada oksida, dengan FG sekitar 0,5, Al menyumbang kira-kira separuhnya. Untuk jumlah Al yang sama, kita akan menimbang sekitar 170 mg oksinat atau 19 mg oksida. Galat penimbangan yang sama akan lebih terasa pada oksida.
 
 **Penyelesaian.** Kita sudah mengetahui massa Al dan ingin memperkirakan berapa banyak endapan yang akan ditimbang. Karena setiap miligram Al-oksinat mewakili 0,05873 mg Al, untuk menampung 10,0 mg Al diperlukan 10,0/0,05873 ≈ 170,3 mg endapan. Bila Al ditimbang sebagai Al₂O₃, massanya hanya 10,0/0,5293 ≈ 18,89 mg.
 
@@ -121,7 +121,7 @@ Reaksi ini menghasilkan air, sehingga bagian akhir tabung askarit diisi pengerin
 
 Sebanyak 0,8000 g batu kapur diolah dengan asam klorida, dan CO₂ yang lepas diserap pada askarit. Massa tabung askarit naik 0,3416 g. Hitung kadar CO₂ dan, dengan menganggap semua karbonat sebagai CaCO₃, kadar kalsium karbonat.
 
-**Perkiraan.** CaCO₃ murni mengandung 44/100 = 44 % CO₂. Sampel memberi 0,34/0,80 ≈ 43 %: hampir murni.
+**Perkiraan.** Untuk setiap 100 g CaCO₃ murni, kita dapat memperoleh sekitar 44 g CO₂, atau 44/100 = 44 % dari massa semula. Pada sampel ini, perbandingan massa CO₂ terhadap massa batu kapur sekitar 0,34/0,80 ≈ 43 %. Jika semua CO₂ berasal dari CaCO₃, batu kapur itu hampir murni.
 
 **Penyelesaian.** Penyerap bertambah berat sebesar 0,3416 g. Bila seluruh kenaikan berasal dari CO₂ sampel, bagian CO₂ = 0,3416/0,8000 × 100 % = 42,70 %. Satu mol CaCO₃ menghasilkan satu mol CO₂. Setiap 44,01 g CO₂ dengan demikian mewakili 100,09 g CaCO₃. Dari sampel ini diperoleh 0,3416 × 100,09/44,01 ≈ 0,7769 g setara CaCO₃, atau **97,11 % sebagai CaCO₃**.
 
@@ -183,7 +183,9 @@ Sebanyak 1,2500 g semen diolah dan silikanya dipisahkan. Krus platina kosong ber
 
 **Perkiraan.** Susut sekitar 0,43 g dari 1,25 g: sekitar 34 %. Sisa setelah HF sekitar 11 mg dari 437 mg: endapan sekitar 97–98 % murni.
 
-**Penyelesaian.** Endapan kotor = 25,3176 − 24,8806 = 0,4370 g. SiO₂ murni (susut) = 25,3176 − 24,8915 = 0,4261 g. Sisa pengotor = 24,8915 − 24,8806 = 0,0109 g. Kadar SiO₂ = 0,4261/1,2500 × 100 = 34,09 %. Kemurnian endapan pertama = 0,4261/0,4370 × 100 = 97,51 %.
+**Penyelesaian.** Mula-mula kita kurangkan massa krus kosong dari massa krus beserta endapan pertama. Massa endapan yang masih mengandung pengotor itu ialah 25,3176 − 24,8806 = 0,4370 g. Setelah perlakuan dengan HF dan pemijaran ulang, massa berkurang sebesar 25,3176 − 24,8915 = 0,4261 g. Jika hanya silika yang tersingkir, susut inilah massa SiO₂ semula. Pengotor yang tertinggal dalam krus bermassa 24,8915 − 24,8806 = 0,0109 g.
+
+Kedua pertanyaan menggunakan massa SiO₂ yang sama. Untuk menghitung kadarnya dalam semen, kita bandingkan massa SiO₂ dengan massa sampel semen dan memperoleh 0,4261/1,2500 × 100 = 34,09 %. Untuk menilai kemurnian endapan pertama, kita bandingkan massa SiO₂ dengan massa endapan sebelum perlakuan dengan HF, sehingga hasilnya 0,4261/0,4370 × 100 = 97,51 %.
 
 **Memahami hasil.** Jika seluruh endapan awal dianggap silika, hasilnya 0,4370/1,2500 × 100 % = 34,96 %. Selisih 0,87 poin persentase itu dapat ditelusuri ke 0,0109 g residu. Periksa neraca massanya dengan menjumlahkan 0,4261 g dan 0,0109 g. Jumlahnya kembali ke 0,4370 g. Jika ada pengotor lain yang ikut menguap atau berubah massa, kita memerlukan koreksi tambahan.
 :::
@@ -196,7 +198,7 @@ Sebanyak 1,2500 g semen diolah dan silikanya dipisahkan. Krus platina kosong ber
 
 ## 7.10 Penerapan dan batas gravimetri
 
-Setelah sembilan subbab, kita dapat menilai gravimetri dengan adil: kapan ia tak tergantikan, dan kapan ia sebaiknya diganti.
+Bayangkan dua sampel air yang sama-sama mengandung sulfat. Pada sampel pertama, kita dapat mengumpulkan cukup BaSO₄ untuk ditimbang dari segelas air. Pada sampel kedua, kadar sulfat begitu rendah sehingga kita memerlukan beberapa liter air untuk memperoleh massa endapan yang sama. Sebelum memilih gravimetri, kita perlu menilai apakah ketelitian yang dapat kita capai sepadan dengan volume sampel dan waktu yang diperlukan.
 
 ### Kekuatan
 

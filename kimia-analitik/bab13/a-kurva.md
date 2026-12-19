@@ -62,7 +62,11 @@ $$\text{Ce}^{4+} + \text{Fe}^{2+} \rightarrow \text{Ce}^{3+} + \text{Fe}^{3+}.$$
 
 Setiap kali kita menambahkan titran, jumlah Fe³⁺ bertambah dan jumlah Fe²⁺ berkurang. Di subbab 12.4 kita sudah melihat bahwa kedua perubahan itu sama-sama menaikkan potensial kawat platina yang dicelupkan ke dalam larutan. Jadi, dengan mencatat **potensial** setelah setiap penambahan, kita dapat mengikuti kemajuan reaksi tanpa mengambil sedikit larutan untuk mengukur kadar besinya berulang kali. Grafik potensial terhadap volume titran inilah yang kita sebut **kurva titrasi redoks**.
 
-**Dari bacaan alat ke potensial dalam tabel.** Meter mengukur beda potensial antara kawat platina dan elektrode pembanding. Jika kita memakai elektrode kalomel jenuh (SCE), bacaan 0,439 V pada 25 °C setara dengan 0,439 + 0,241 = 0,680 V terhadap elektrode hidrogen baku (SHE). Kita akan memakai skala SHE agar angka pada kurva dapat langsung dibandingkan dengan Lampiran E. Sepanjang bab ini kita gunakan suhu 25 °C dan mengabaikan perubahan potensial sambungan, kecuali bila dinyatakan lain. Data contoh dan latihan yang tidak dirujuk ke sumber tertentu dipakai sebagai ilustrasi.
+**Dari bacaan alat ke potensial dalam tabel.** Misalkan layar menunjukkan 0,439 V ketika kawat platina terhubung ke terminal positif dan elektrode kalomel jenuh (SCE) ke terminal negatif. Angka itu menyatakan seberapa tinggi potensial platina dibandingkan dengan SCE. Sementara itu, angka dalam Lampiran E dinyatakan terhadap elektrode hidrogen baku (SHE). Agar keduanya dapat dibandingkan, kita perlu memakai titik acuan yang sama.
+
+Pada 25 °C, potensial SCE sekitar 0,241 V di atas SHE. Karena platina berada 0,439 V di atas SCE, potensial platina terhadap SHE adalah 0,439 + 0,241 = **0,680 V**. Kita dapat memeriksa arah koreksi ini dengan mengurangkan kembali potensial pembanding. Selisih 0,680 − 0,241 menghasilkan 0,439 V, tepat seperti bacaan alat.
+
+Selanjutnya kita memakai skala SHE pada kurva sehingga potensialnya dapat dibandingkan langsung dengan Lampiran E. Kecuali jika dinyatakan lain, perhitungan dalam bab ini memakai suhu 25 °C dan mengabaikan perubahan potensial sambungan. Data contoh dan latihan yang tidak dirujuk ke sumber tertentu digunakan sebagai ilustrasi.
 
 **Memilih pasangan untuk menghitung potensial.** Di dalam labu kini ada dua pasangan redoks. Sewaktu Fe²⁺ menyerahkan elektron kepada Ce⁴⁺, potensial pasangan besi naik, sedangkan terbentuknya Ce³⁺ menurunkan potensial pasangan serium. Setelah campuran mencapai kesetimbangan, kedua potensial sama. Kita dapat menghitung nilai yang sama itu dari pasangan yang jumlah kedua bentuknya paling mudah kita tentukan.
 
@@ -91,11 +95,11 @@ Sebanyak 50,00 mL Fe²⁺ 0,0500 M dititrasi dengan Ce⁴⁺ 0,1000 M dalam H₂
 
 **Penyelesaian.** Larutan besi mengandung 50,00 mL × 0,0500 mmol/mL = 2,500 mmol Fe²⁺. Kita simpan satu angka tambahan untuk menghitung selisih yang kecil di dekat titik ekuivalen. Karena satu mililiter titran mengandung 0,1000 mmol Ce⁴⁺, volume ekuivalennya ialah 2,500/0,1000 = 25,00 mL.
 
-Pada penambahan pertama, 5,00 mL titran membawa 0,500 mmol Ce⁴⁺. Sebanyak itu pula Fe²⁺ berubah menjadi Fe³⁺, sehingga dari 2,500 mmol Fe²⁺ semula masih tersisa 2,000 mmol. Dengan menempatkan bentuk teroksidasi di pembilang, kita dapat menulis persamaan Nernst dengan tanda tambah.
+Pada penambahan pertama, 5,00 mL titran membawa 0,500 mmol Ce⁴⁺. Sebanyak itu pula Fe²⁺ berubah menjadi Fe³⁺, sehingga dari 2,500 mmol Fe²⁺ semula masih tersisa 2,000 mmol. Persamaan Nernst memuat perbandingan konsentrasi, sedangkan yang baru kita hitung ialah jumlah ion dalam milimol. Kedua ion besi berada dalam labu yang sama, sehingga ketika kita membagi konsentrasi Fe³⁺ dengan konsentrasi Fe²⁺, volume larutan saling meniadakan. Kita dapat langsung memakai perbandingan jumlah ion. Karena bentuk teroksidasi kita tempatkan di pembilang, suku logaritma bertanda tambah.
 
 $$E=0{,}68+0{,}05916\log\frac{0{,}500}{2{,}000}=0{,}644\ \text{V}.$$
 
-Ketika volume titran mencapai 12,50 mL, jumlah kedua bentuk besi sudah sama. Sesudah itu Fe³⁺ mulai lebih banyak daripada Fe²⁺. Perubahan ini tampak pada tiga baris pertama tabel.
+Ketika volume titran mencapai 12,50 mL, jumlah kedua bentuk besi sudah sama. Rasionya satu, sehingga suku logaritma menjadi nol dan potensial larutan sama dengan potensial formal pasangan besi. Sesudah itu Fe³⁺ mulai lebih banyak daripada Fe²⁺, sehingga suku logaritma menjadi positif. Perubahan ini tampak pada tiga baris pertama tabel.
 
 | Volume titran (mL) | Pasangan yang dipakai | Rasio jumlah bentuk teroksidasi terhadap bentuk tereduksi (mmol/mmol) | *E* (V) |
 |---|---|---|---|
@@ -210,7 +214,9 @@ Seberapa jauh kedua tahap dapat dipisahkan bergantung pada jumlah kedua zat sert
 
 **Perkiraan.** Pada pH 0, lima dari enam bagian bobot berasal dari permanganat. Karena itu kita mengharapkan hasil sekitar 1,37 V, lebih dekat ke 1,507 V daripada ke 0,68 V. Dengan dikromat, rata-rata berbobotnya sekitar 1,24 V sebelum memperhitungkan konsentrasi Cr³⁺.
 
-**Penyelesaian.** (a) Penjumlahan 5 × Nernst Mn + 1 × Nernst Fe dengan [Fe³⁺] = 5[Mn²⁺] dan [Fe²⁺] = 5[MnO₄⁻] memberi
+**Penyelesaian.** (a) Setiap ion permanganat menerima elektron dari lima ion besi. Karena itu, kita kalikan persamaan Nernst pasangan mangan dengan 5 dan persamaan pasangan besi dengan 1 agar kedua suku logaritma memiliki koefisien yang sama.
+
+Dari jumlah produk kita tahu bahwa [Fe³⁺] = 5[Mn²⁺]. Reaksi balik menghasilkan kembali pereaksi dalam perbandingan yang sama, sehingga [Fe²⁺] = 5[MnO₄⁻]. Jika kedua hubungan ini kita masukkan sebelum menjumlahkan persamaan, faktor lima pada pembilang dan penyebut rasio besi saling meniadakan. Suku yang memuat perbandingan kedua bentuk mangan pun habis, sehingga yang tersisa di dalam logaritma hanya pengaruh keasaman. Hasilnya ialah
 
 $$E_\text{ek} = \frac{5(1{,}507) + 0{,}68}{6} - \frac{8(0{,}05916)}{6}\,\text{pH}$$
 
@@ -299,7 +305,7 @@ Pada titrasi Contoh 13.1, feroin (*E*°′ 1,06 V, *n* = 1) berubah dari merah k
 
 $$\frac{C_{\text{Ce(IV)}}}{C_{\text{Ce(III)}}}=10^{(1{,}11916-1{,}44)/0{,}05916}=3{,}77\times10^{-6}.$$
 
-Karena jumlah Ce³⁺ hampir sama dengan jumlah Fe²⁺ semula, rasio ini mendekati kelebihan relatif titran. Setelah kita kalikan dengan 100 %, galat volumenya sekitar **+0,00038 %**.
+Ce⁴⁺ pada pembilang mewakili titran yang berlebih, sedangkan Ce³⁺ pada penyebut hampir sama banyaknya dengan Fe²⁺ semula. Jadi, penyebut itu juga mewakili jumlah titran yang diperlukan untuk mencapai titik ekuivalen. Karena kita memakai larutan titran yang sama sepanjang titrasi, perbandingan jumlah titran ini sekaligus memberi kita taksiran kelebihan relatif volumenya. Setelah kita kalikan dengan 100 %, galat volumenya sekitar **+0,00038 %**.
 
 Sekarang Fe²⁺ yang berada di dalam buret. Ketika warna merah terlihat pada 1,060 − 0,05916 = 1,00084 V, zat yang berlebih ialah Fe²⁺. Untuk menempatkan zat berlebih di pembilang, kita perlu membalik rasio pasangan besi.
 

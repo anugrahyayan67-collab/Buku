@@ -105,7 +105,7 @@
 
 # Pembahasan soal terpilih
 
-**Soal {{larut}}.** (a) Di dalam asam, sebagian sulfat terlarut berbentuk HSO₄⁻. Dengan *K*a = 10⁻¹·⁹⁹, fraksi SO₄²⁻ adalah α = *K*a/(*K*a + 0,050) ≈ 0,16989. Tanpa kelebihan barium, [Ba²⁺] = *s* dan [SO₄²⁻] = α*s*. Dari α*s*² = 1,1 × 10⁻¹⁰ diperoleh *s* ≈ 2,54 × 10⁻⁵ M. Kalikan dengan 0,400 L dan 233 383 mg/mol untuk memperoleh **2,38 mg** BaSO₄ terlarut.
+**Soal {{larut}}.** (a) Di dalam asam, sebagian sulfat terlarut berbentuk HSO₄⁻. Dengan *K*a = 10⁻¹·⁹⁹, fraksi SO₄²⁻ adalah α = *K*a/(*K*a + 0,050) ≈ 0,16989. Setiap mol BaSO₄ yang larut memasok satu mol barium dan satu mol sulfat. Tanpa kelebihan barium, [Ba²⁺] = *s*. Dari seluruh sulfat yang terlarut, hanya fraksi α yang masih berupa SO₄²⁻, sehingga [SO₄²⁻] = α*s*. Dari α*s*² = 1,1 × 10⁻¹⁰ diperoleh *s* ≈ 2,54 × 10⁻⁵ M. Kalikan dengan 0,400 L dan 233 383 mg/mol untuk memperoleh **2,38 mg** BaSO₄ terlarut.
 
 (b) Batas 0,05 mg setara dengan *s* maksimum 0,05/(0,400 × 233 383) ≈ 5,36 × 10⁻⁷ M. Karena [Ba²⁺] × α*s* = *K*sp, makin kecil *s* yang diizinkan, makin tinggi konsentrasi Ba²⁺ bebas yang diperlukan. Batas bawahnya sekitar **1,21 × 10⁻³ M**.
 
@@ -143,7 +143,13 @@
 
 *Cara berpikir:* bandingkan dengan Contoh 7.12, yang penguatnya hanya 1,9. Sebelum memakai analisis tidak langsung, hitung dulu penguatnya: ia memberi tahu berapa ketelitian penimbangan yang diperlukan untuk ketelitian hasil yang diinginkan. Penguat 12 berarti neraca dengan galat 0,02 mg pun hanya memberi hasil ±0,06 %, sedangkan galat sampel lain (misalnya pemijaran tidak sempurna) ikut dikalikan 12.
 
-**Soal {{kalium}}.** (a) K₂O 0,1800 g = 1,911 mmol, jadi K⁺ 3,822 mmol dan KB(C₆H₅)₄ 3,822 × 358,33 mg = 1,3695 g. NH₄B(C₆H₅)₄ (*M* 337,27) 0,50 mmol = 0,1686 g, sehingga endapan sebenarnya 1,5381 g. (b) Dihitung sebagai KB(C₆H₅)₄: 1,5381 × 94,20/(2 × 358,33)/0,6000 × 100 = 33,69 % K₂O, galat +3,69 % mutlak (+12 % relatif). (c) Amonium diuapkan dengan memanaskan sampel dalam suasana basa, atau ditopengi dengan formaldehida yang mengubahnya menjadi heksametilenatetramina yang tidak mengendap.
+**Soal {{kalium}}.** (a) Massa kalium yang dinyatakan sebagai K₂O dalam sampel setara dengan 0,1800 g atau 1,911 mmol K₂O. Setiap satuan rumus K₂O mewakili dua ion kalium, sehingga ada 3,822 mmol K⁺. Jika hanya kalium yang mengendap, massa KB(C₆H₅)₄ yang kita timbang ialah 3,822 × 358,33 mg = 1,3695 g.
+
+Namun, 0,50 mmol NH₄⁺ ikut mengendap sebagai NH₄B(C₆H₅)₄. Dengan massa molar 337,27 g/mol, garam amonium ini menambah 0,1686 g pada hasil penimbangan, sehingga massa endapan sebenarnya 1,5381 g.
+
+(b) Jika seluruh endapan dianggap sebagai KB(C₆H₅)₄, setiap dua mol endapan akan dihitung sebagai satu mol K₂O. Kadar yang dilaporkan menjadi 1,5381 × 94,20/(2 × 358,33)/0,6000 × 100 = 33,69 % K₂O. Kadar ini terlalu tinggi sebesar 3,69 poin persentase (galat relatif +12 %).
+
+(c) Amonium disingkirkan sebagai NH₃ dengan memanaskan sampel dalam suasana basa, atau ditopengi dengan formaldehida yang mengubahnya menjadi heksametilenatetramina yang tidak mengendap.
 
 *Cara berpikir:* pengganggu yang **membentuk endapan sejenis** (di sini kristal yang hampir sama dengan K⁺ karena jari-jari NH₄⁺ mirip K⁺) tidak dapat diatasi dengan pencucian; ia harus dihilangkan atau ditopengi **sebelum** pengendapan. Pupuk sering mengandung amonium dan kalium sekaligus, sehingga langkah ini wajib dalam metode baku kalium pupuk.
 

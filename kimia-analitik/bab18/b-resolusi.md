@@ -39,7 +39,7 @@ Untuk suatu kolom KCKT, *A* = 5 µm, *B* = 4 µm mm s⁻¹, dan *C* = 3 µm s mm
 
 **Penyelesaian.** *u*opt = √(4/3) = **1,15 mm/s**; *H*min = 5 + 2√(4 × 3) = 5 + 6,93 = **11,9 µm**. Dengan persamaan (18.8): pada 0,3 mm/s, *H* = 5 + 13,3 + 0,9 = **19,2 µm**; pada 2 mm/s, *H* = 5 + 2 + 6 = **13,0 µm**; pada 4 mm/s, *H* = 5 + 1 + 12 = **18,0 µm**.
 
-**Memahami hasil.** Jika efisiensi per satuan panjang menjadi satu-satunya pertimbangan, pilih 1,15 mm/s. Namun, pada 2 mm/s, *H* hanya naik sekitar 9 %, sementara waktu lintas menjadi 1,15/2 ≈ 58 % dari semula. Penghematan waktu sekitar 42 % itu menarik jika tekanan masih diizinkan dan puncak yang paling berdekatan tetap terpisah.
+**Memahami hasil.** Pada kecepatan 1,15 mm/s, tinggi pelat mencapai nilai minimum. Setiap sentimeter kolom pun memberikan jumlah pelat terbanyak. Jika kita ingin mempersingkat waktu analisis, ada baiknya kita melihat seberapa banyak efisiensi yang harus kita korbankan. Pada 2 mm/s, *H* hanya naik sekitar 9 %, sementara waktu lintas menjadi 1,15/2 ≈ 58 % dari semula. Penghematan waktu sekitar 42 % itu menarik jika tekanan masih diizinkan dan puncak yang paling berdekatan tetap terpisah.
 :::
 
 ::: {.otak}
@@ -139,7 +139,7 @@ Di antara kedua keadaan itu terdapat waktu terpendek. Turunan logaritma alami fa
 
 Dua isomer memiliki α = 1,05. Dengan *k*₂ = 3, berapa pelat diperlukan untuk *R*s = 1,5? Berapa panjang kolom dengan *H* = 10 µm, dan berapa waktu retensinya bila *u* = 1,5 mm/s? Bagaimana jumlah pelat dan waktu bila *k*₂ = 1 atau 10?
 
-**Rencana.** Pakai *N* = 16*R*s²[α/(α − 1)]²[(1 + *k*)/*k*]², lalu *L* = *NH* dan *t*R = (*L*/*u*)(1 + *k*).
+**Rencana.** Agar ketiga pilihan dapat dibandingkan, kita pertahankan resolusi yang ingin dicapai. Untuk setiap faktor retensi, kita hitung dahulu jumlah pelat yang diperlukan dengan persamaan *N* = 16*R*s²[α/(α − 1)]²[(1 + *k*)/*k*]². Karena tinggi pelat diketahui, panjang kolomnya ialah *L* = *NH*. Dengan membagi panjang itu dengan kecepatan fase gerak, kita memperoleh waktu lintas penanda. Zat kedua tertahan lebih lama, sehingga waktu retensinya menjadi *t*R = (*L*/*u*)(1 + *k*).
 
 **Perkiraan.** Faktor α/(α − 1) mencapai 21. Setelah dikuadratkan dan dikalikan 16 × 1,5², hasilnya sudah hampir 16 000. Untuk *k*₂ = 3 kita masih harus mengalikannya dengan (4/3)², sehingga perlu sekitar 28 000 pelat.
 
@@ -147,7 +147,7 @@ Dua isomer memiliki α = 1,05. Dengan *k*₂ = 3, berapa pelat diperlukan untuk 
 
 Untuk *k*₂ = 1, diperlukan 15 876 × 2² = **63 504 pelat** atau 635,04 mm. Waktu keluarnya 2 × 635,04/1,5 = 846,72 s = **14,11 menit**. Untuk *k*₂ = 10, cukup 15 876 × 1,1² ≈ **19 210 pelat** atau 192,10 mm, tetapi waktu keluarnya 11 × 192,10/1,5 ≈ 1409 s = **23,48 menit**.
 
-**Memahami hasil.** Kolom terpendek justru membuat kita menunggu paling lama. Dari tiga pilihan tadi, *k*₂ = 3 paling dekat ke optimum dan memberi waktu tersingkat. Jika pelarut lain memberi α = 1,10 pada *k*₂ = 3, hitung lagi dengan mengganti 21 dengan 11. Kebutuhannya turun menjadi 36 × 11² × (4/3)² = 7744 pelat. Perubahan selektivitas sebesar itu jauh lebih berarti daripada menyetel retensi sedikit lebih dekat ke 2.
+**Memahami hasil.** Kolom terpendek justru membuat kita menunggu paling lama. Penanda memang lebih cepat melintasi kolom yang pendek, tetapi zat kedua menghabiskan begitu banyak waktu di fase diam sehingga keuntungan tadi hilang. Dari tiga pilihan tadi, *k*₂ = 3 paling dekat ke optimum dan memberi waktu tersingkat. Jika pelarut lain memberi α = 1,10 pada *k*₂ = 3, hitung lagi dengan mengganti 21 dengan 11. Kebutuhannya turun menjadi 36 × 11² × (4/3)² = 7744 pelat. Perubahan selektivitas sebesar itu jauh lebih berarti daripada menyetel retensi sedikit lebih dekat ke 2.
 :::
 
 Sejauh ini kita memilih sepasang puncak. Untuk ekstrak jamu, kita bahkan belum tahu berapa komponen yang akan keluar. Kita dapat mulai dengan memperkirakan **kapasitas puncak** *n*c, yaitu banyaknya pusat puncak yang secara ideal dapat ditempatkan dalam satu rentang waktu pada resolusi yang ditentukan.
@@ -235,7 +235,7 @@ Pada silika, produk sintesis memiliki *R*f 0,15 dengan etil asetat 10 % (fraksi 
 
 Sasaran *R*f = 0,30 setara dengan *R*M = log(0,70/0,30) = 0,3680. Dari log *X* = (*a* − *R*M)/*n* diperoleh log *X* ≈ −0,761 sehingga *X* ≈ **0,174**.
 
-**Memahami hasil.** Untuk setiap satu mol campuran, taksiran kita memerlukan 0,174 mol etil asetat dan 0,826 mol heksana. Jika menyiapkan campuran berdasarkan volume, gunakan massa molar dan massa jenis masing-masing cairan untuk mengubah mol menjadi mL. Mencampur 17,4 mL dengan 82,6 mL begitu saja akan memberi komposisi lain.
+**Memahami hasil.** Untuk setiap satu mol campuran, taksiran kita memerlukan 0,174 mol etil asetat dan 0,826 mol heksana. Satu mol etil asetat dan satu mol heksana menempati volume yang berbeda. Jika kita hendak menakar kedua cairan berdasarkan volume, kalikan jumlah mol masing-masing dengan massa molarnya untuk memperoleh massa, lalu bagi massa itu dengan massa jenis cairan yang bersangkutan untuk memperoleh volume dalam mL. Mencampur 17,4 mL dengan 82,6 mL begitu saja akan memberi komposisi lain.
 
 Dua titik percobaan selalu dapat dihubungkan dengan garis. Pelat ketiga pada komposisi yang kita hitung menguji kelayakan garis itu sekaligus memperlihatkan apakah bercak pengotor ikut mendekati produk.
 :::
@@ -273,7 +273,7 @@ Pada KLT, produk sintesis memiliki *R*f 0,35 dan pengotornya *R*f 0,20 dengan he
 
 **Penyelesaian.** Pusat pita produk diperkirakan keluar pada 1/0,35 = **2,86 CV** atau sekitar 171 mL. Pusat pita pengotor menyusul pada 1/0,20 = **5,00 CV** atau 300 mL. Selisihnya 2,14 CV, setara dengan sekitar 129 mL atau 6,4 kali volume satu fraksi.
 
-**Memahami hasil.** Jika penampungan dimulai saat elusi dimulai, pusat pita produk diperkirakan berada di fraksi ke-9 dan pusat pengotor dekat batas fraksi ke-15 dan ke-16. Jarak ini menjanjikan, tetapi ekor produk dan bagian depan pita pengotor dapat mengisi wadah di antaranya. Mulailah menampung sebelum pusat produk diperkirakan tiba. Uji fraksi berurutan dengan KLT dan pisahkan dahulu fraksi campuran dari fraksi yang hanya menunjukkan produk.
+**Memahami hasil.** Jika penampungan dimulai saat elusi dimulai, pusat pita produk diperkirakan berada di fraksi ke-9 dan pusat pengotor dekat batas fraksi ke-15 dan ke-16. Perkiraan tadi hanya menunjukkan letak pusat kedua pita. Kita belum mengetahui lebarnya, sehingga belum dapat menentukan fraksi mana yang aman untuk digabung. Ekor pita produk dan bagian depan pita pengotor dapat masuk ke wadah yang sama di antara kedua pusat itu. Mulailah menampung sebelum pusat produk diperkirakan tiba. Uji fraksi berurutan dengan KLT dan pisahkan dahulu fraksi campuran dari fraksi yang hanya menunjukkan produk.
 :::
 
 Ketika jumlah sampel dinaikkan, kita sering melihat produk mulai keluar lebih awal dan menyebar ke lebih banyak wadah. Pada kadar rendah, jumlah yang terjerap *q* per satuan massa silika hampir sebanding dengan konsentrasi *C* dalam cairan. Begitu banyak tempat penjerapan terisi, tambahan konsentrasi yang sama hanya menghasilkan sedikit tambahan zat terjerap.

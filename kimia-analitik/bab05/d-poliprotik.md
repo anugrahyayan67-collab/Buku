@@ -47,9 +47,9 @@ Hitung pH larutan (a) Na₂CO₃ 0,050 M; (b) Na₃PO₄ 0,10 M.
 
 **Perkiraan.** (a) *K*b₁ = 10⁻¹⁴/10⁻¹⁰·³³ ≈ 2 × 10⁻⁴; [OH⁻] ≈ $\sqrt{2 \times 10^{-4} \times 0{,}05} \approx 3 \times 10^{-3}$, pH sekitar 11,5. (b) *K*b₁ = 10⁻¹⁴/10⁻¹²·³⁵ ≈ 0,02, sebanding dengan *F*: basa ini kuat dan pendekatan akar pasti gagal.
 
-**Penyelesaian.** (a) *K*b₁ = 2,13 × 10⁻⁴. Rumus kuadrat $x^2/(0{,}050 - x) = 2{,}13 \times 10^{-4}$ memberi [OH⁻] = 3,16 × 10⁻³ M, pOH 2,50, pH 11,50. Bagian karbonat yang terprotonasi 6,3 %; pendekatan akar memberi 3,27 × 10⁻³ M, galat 3 %, masih dapat diterima. Tahap kedua (HCO₃⁻ → H₂CO₃, *K*b₂ = 2,2 × 10⁻⁸) diabaikan.
+**Penyelesaian.** (a) Pada tahap pertama, setiap ion karbonat yang menerima proton dari air menghasilkan satu ion HCO₃⁻ dan satu ion OH⁻. Jika konsentrasi OH⁻ yang terbentuk kita nyatakan dengan *x*, konsentrasi karbonat yang tersisa ialah 0,050 − *x* dalam mol/L. Dengan *K*b₁ = 2,13 × 10⁻⁴, persamaan kuadrat $x^2/(0{,}050 - x) = 2{,}13 \times 10^{-4}$ memberi [OH⁻] = 3,16 × 10⁻³ M, pOH 2,50, pH 11,50. Bagian karbonat yang terprotonasi 6,3 %; pendekatan akar memberi 3,27 × 10⁻³ M, galat 3 %, masih dapat diterima. Tahap kedua (HCO₃⁻ → H₂CO₃, *K*b₂ = 2,2 × 10⁻⁸) diabaikan.
 
-(b) *K*b₁ = 2,24 × 10⁻². Rumus kuadrat: [OH⁻] = 0,0374 M, pOH 1,43, pH 12,57. **37 %** fosfat berubah menjadi HPO₄²⁻.
+(b) Ketika ion fosfat menerima satu proton dari air, terbentuk HPO₄²⁻ dan OH⁻ dalam jumlah yang sama. Bentuk persamaannya tetap sama seperti pada bagian (a), tetapi sekarang konsentrasi awal fosfat 0,10 M dan *K*b₁ = 2,24 × 10⁻². Akar positif persamaan kuadrat memberi [OH⁻] = 0,0374 M, sehingga pOH = 1,43 dan pH = 12,57. Jadi, sekitar **37 %** fosfat berubah menjadi HPO₄²⁻. Jika kita mengabaikan jumlah yang berubah ini, konsentrasi fosfat bebas yang kita gunakan akan terlalu besar.
 
 **Memahami hasil.** Ion fosfat adalah basa yang cukup kuat sehingga larutannya hampir sebasa NaOH sepertiga konsentrasinya. Itulah sebabnya trinatrium fosfat (TSP) dipakai sebagai pembersih lemak yang keras. Na₂CO₃ ("soda abu") lebih lunak. Dua hasil ini juga menjadi titik awal kurva titrasi karbonat dan fosfat di Bab 9.
 :::
@@ -95,7 +95,7 @@ pH larutan NaHA tidak bergantung pada konsentrasinya, selama larutan tidak terla
 
 Hitung pH larutan NaHCO₃ dan NaH₂PO₄ masing-masing 0,10 M; 0,010 M; dan 0,0010 M dengan persamaan (5.8). Bandingkan dengan rata-rata p*K*a.
 
-**Perkiraan.** NaHCO₃: (6,351 + 10,329)/2 = 8,34. NaH₂PO₄: (2,148 + 7,199)/2 = 4,67. Untuk fosfat, *K*₁ = 0,007 tidak jauh lebih kecil dari *F* = 0,001, jadi rumus sederhana akan meleset untuk larutan yang encer.
+**Perkiraan.** Jika rata-rata kedua p*K*a dapat kita gunakan, pH larutan NaHCO₃ akan mendekati (6,351 + 10,329)/2 = 8,34 dan pH larutan NaH₂PO₄ mendekati (2,148 + 7,199)/2 = 4,67. Perhatikan larutan fosfat yang paling encer. Nilai *K*₁ = 0,007 justru lebih besar daripada *F* = 0,001, sehingga syarat untuk mengabaikan *K*₁ dalam penyebut tidak terpenuhi. Pada larutan inilah kita memperkirakan penyimpangan yang paling besar.
 
 **Penyelesaian.** Kita ambil satu larutan yang memperlihatkan perbedaan terbesar. Untuk NaH₂PO₄ 0,0010 M, H₂PO₄⁻ berada di antara H₃PO₄ dan HPO₄²⁻. Pasangan tetapan yang mengapitnya adalah *K*₁ = 7,11 × 10⁻³ dan *K*₂ = 6,32 × 10⁻⁸. Karena *K*₁ lebih besar daripada *F*, menghilangkan *K*₁ dari penyebut akan banyak mengubah hasil.
 
@@ -182,7 +182,7 @@ Untuk fosfat total 0,10 M (p*K* 2,148; 7,199; 12,35), hitung *n̄* dan sumbangan
 
 **Perkiraan.** Pada pH = p*K*, dua spesies masing-masing separuh, *n̄* berada di tengah (2,5; 1,5; 0,5) dan ragamnya ¼, sehingga β ≈ 2,303 × 0,10/4 = 0,058. Pada pH 4,67 dan 9,77, satu spesies amfoter mendominasi (*n̄* ≈ 2 dan 1), ragamnya hampir nol.
 
-**Penyelesaian.** Pada pH 7,40 kita pakai fraksi dari Contoh 5.17. Dua bentuk utama memberi rata-rata 2(0,386) + 1(0,614) = 1,386 proton. Ragamnya sekitar 0,386(2 − 1,386)² + 0,614(1 − 1,386)² = 0,237. Setelah dikalikan 2,303 × 0,10 M, sumbangan fosfat menjadi 0,0546 mol L⁻¹ per satuan pH. Tabel memakai keempat bentuk fosfat dan tidak memasukkan sumbangan air.
+**Penyelesaian.** Pada pH 7,40 kita pakai fraksi dari Contoh 5.17. Setiap H₂PO₄⁻ masih mengikat dua proton dan setiap HPO₄²⁻ mengikat satu proton. Karena itu, untuk mencari jumlah proton rata-rata per satuan fosfat, kita kalikan banyaknya proton pada tiap bentuk dengan fraksi bentuk tersebut. Kedua bentuk utama memberi rata-rata 2(0,386) + 1(0,614) = 1,386 proton. Ragamnya sekitar 0,386(2 − 1,386)² + 0,614(1 − 1,386)² = 0,237. Setelah dikalikan 2,303 × 0,10 M, sumbangan fosfat menjadi 0,0546 mol L⁻¹ per satuan pH. Tabel memakai keempat bentuk fosfat dan tidak memasukkan sumbangan air.
 
 | pH | 2,15 | 4,67 | 7,20 | 7,40 | 9,77 | 12,35 |
 |---|---|---|---|---|---|---|

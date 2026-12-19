@@ -39,7 +39,7 @@ Setahun kemudian Sørensen memperkenalkan skala pH (Bab 4). Karl Albert Hasselba
 
 **Perkiraan.** Perbandingan basa/asam sedikit di bawah 1, jadi pH sedikit di bawah 4,76. HCl 1 mmol akan mengubah 1 mmol asetat menjadi asam asetat; perbandingan berubah sekitar 20 %, pH turun sekitar 0,1.
 
-**Penyelesaian.** (a) $\text{pH} = 4{,}756 + \log(0{,}080/0{,}100) = 4{,}756 - 0{,}097 = 4{,}66$.
+**Penyelesaian.** (a) Sebelum HCl ditambahkan, basa yang dapat menerima proton ialah ion asetat dari natrium asetat. Dalam persamaan Henderson–Hasselbalch, konsentrasi ion ini menjadi pembilang dan konsentrasi asam asetat menjadi penyebut. Jadi, kita memperoleh $\text{pH} = 4{,}756 + \log(0{,}080/0{,}100) = 4{,}756 - 0{,}097 = 4{,}66$.
 
 (b) Dalam 100,0 mL larutan, jumlah asam asetat mula-mula (0,100 mmol/mL)(100,0 mL) = 10,0 mmol. Dengan cara yang sama kita memperoleh 8,0 mmol asetat. Setiap mmol HCl mengubah satu mmol asetat menjadi satu mmol asam asetat. Setelah 1,00 mmol HCl masuk, jumlah asetat tinggal 8,0 − 1,0 = 7,0 mmol dan jumlah asam asetat menjadi 10,0 + 1,0 = 11,0 mmol. Keduanya menempati 101,0 mL larutan, sehingga faktor volume saling menghapus.
 
@@ -47,9 +47,9 @@ $$\text{pH} = 4{,}756 + \log\frac{7{,}0}{11{,}0} = 4{,}56$$
 
 pH turun 0,10 satuan.
 
-(c) Dalam air: [H⁺] = 1,00 mmol/101,0 mL = 9,9 × 10⁻³ M, pH 2,00. pH turun 5 satuan, dari 7 ke 2.
+(c) Dalam air murni tidak ada ion asetat yang dapat menerima proton dari HCl. Karena itu, setelah pengenceran kita memperoleh [H⁺] = 1,00 mmol/101,0 mL = 9,9 × 10⁻³ M. Nilai ini memberi pH 2,00, sehingga pH turun 5 satuan, dari 7 ke 2.
 
-**Memahami hasil.** Asam yang sama menurunkan pH air sebesar 5 satuan dan pH penyangga hanya 0,1 satuan. Penyangga tidak "menghilangkan" asam; ia menukar H⁺ yang bebas dengan HOAc yang hampir tidak terurai. Pada titik (b), [H⁺] bebas hanya 2,8 × 10⁻⁵ M, padahal kita telah menambahkan asam yang cukup untuk membuat [H⁺] = 10⁻² M.
+**Memahami hasil.** Asam yang sama menurunkan pH air sebesar 5 satuan dan pH penyangga hanya 0,1 satuan. Dalam penyangga, hampir semua proton yang ditambahkan berikatan dengan ion asetat membentuk HOAc. Hanya sebagian kecil HOAc yang terurai kembali. Pada titik (b), [H⁺] bebas hanya 2,8 × 10⁻⁵ M, padahal kita telah menambahkan asam yang cukup untuk membuat [H⁺] = 10⁻² M.
 :::
 
 ### Kapan Henderson–Hasselbalch gagal
@@ -158,7 +158,11 @@ Pada pH 7, misalnya, fosfat menyumbang sekitar 0,0219 mol L⁻¹ per satuan pH. 
 | β campuran (M) | 0,0138 | 0,0132 | 0,0220 | 0,0099 | 0,0229 | 0,0157 | 0,0228 | 0,0124 | 0,0076 |
 | β asetat 0,12 M (M) | 0,0070 | 0,0353 | 0,0639 | 0,0141 | 0,0016 | 0,000 16 | 0,000 04 | 0,000 23 | 0,0023 |
 
-**Memahami hasil.** Penyangga universal menukar **tinggi** dengan **lebar**: tidak pernah sekuat asetat di puncaknya, tetapi kapasitasnya tidak pernah jatuh di bawah sepertiga puncaknya di seluruh rentang pH 3–11. Asetat 0,12 M lebih baik di pH 4–5, tetapi praktis tidak berguna di pH 7–10, tempat kapasitasnya ratusan kali lebih kecil. Lembah pada pH 6 dan 11 menunjukkan di mana campuran itu paling lemah; menambah asam ketiga dengan p*K*a sekitar 6 (misalnya sitrat, p*K*₃ 6,4) akan mengisinya. Harga kelebaran ini juga perlu diingat: setiap komponen dapat mengompleks ion logam (fosfat dan sitrat) atau mengganggu reaksi yang diteliti, sehingga penyangga universal dipakai untuk penjelajahan, sedangkan percobaan akhir memakai satu pasangan yang paling cocok.
+**Memahami hasil.** Pilihan penyangga bergantung pada rentang pH yang ingin kita teliti. Jika percobaan hanya dilakukan pada pH 4–5, penyangga asetat 0,12 M memberi kapasitas lebih besar. Pada pH 5, misalnya, kapasitasnya 0,0639 M, sedangkan kapasitas campuran hanya 0,0220 M. Dalam campuran, hanya sepertiga konsentrasi total yang berasal dari asam asetat dan pasangan basanya.
+
+Sekarang ikuti kedua baris tabel ke arah pH yang lebih tinggi. Pada pH 7, kapasitas campuran sudah sekitar 14 kali kapasitas penyangga asetat. Pada pH 9, perbandingannya mencapai sekitar 570 kali berdasarkan angka yang ditampilkan. Ketika asetat hampir seluruhnya berada dalam bentuk basa, pasangan asam–basa fosfat dan kemudian borat masih dapat menahan perubahan pH.
+
+Di antara nilai pH yang diuji, kapasitas campuran relatif rendah pada pH 6 dan paling rendah pada pH 11. Untuk memperbesar kapasitas di sekitar pH 6, kita dapat mempertimbangkan komponen tambahan seperti sitrat dengan p*K*₃ sekitar 6,4. Namun, fosfat dan sitrat juga dapat mengikat ion logam. Karena itu, setelah menemukan pH yang sesuai untuk percobaan, kita perlu memilih pasangan penyangga yang sesedikit mungkin mengganggu reaksi yang diteliti.
 :::
 
 ### Membuat penyangga
@@ -179,9 +183,11 @@ Ada dua cara mendapatkan perbandingan. Cara pertama mencampur asam dan garamnya 
 
 **Perkiraan.** (a) pH 7,00 sedikit di bawah p*K*a₂, jadi bentuk asam (H₂PO₄⁻) sedikit lebih banyak; total 0,050 mol. (b) pH 8,00 sedikit di bawah p*K*a, jadi sedikit lebih dari setengah Tris harus diprotonasi: sekitar 27 mmol HCl.
 
-**Penyelesaian.** (a) $[\text{HPO}_4^{2-}]/[\text{H}_2\text{PO}_4^-] = 10^{7{,}00 - 7{,}199} = 0{,}632$. Fraksi HPO₄²⁻ = 0,632/1,632 = 0,387. Mol total 0,0500: HPO₄²⁻ 0,01937 mol (2,750 g Na₂HPO₄), H₂PO₄⁻ 0,03063 mol (4,227 g NaH₂PO₄·H₂O). Larutkan dalam sekitar 450 mL air, ukur pH, sesuaikan, lalu encerkan sampai 500,0 mL.
+**Penyelesaian.** (a) Nilai pH yang kita inginkan menentukan perbandingan kedua bentuk fosfat. Dari persamaan Henderson–Hasselbalch kita memperoleh $[\text{HPO}_4^{2-}]/[\text{H}_2\text{PO}_4^-] = 10^{7{,}00 - 7{,}199} = 0{,}632$. Artinya, untuk setiap satu bagian H₂PO₄⁻ kita memerlukan 0,632 bagian HPO₄²⁻. Dari jumlah keduanya, fraksi HPO₄²⁻ = 0,632/1,632 = 0,387.
 
-(b) Tris 0,050 mol = 6,057 g. Perbandingan [Tris]/[Tris-H⁺] = 10^(8,00 − 8,07) = 0,851; fraksi terprotonasi 1/1,851 = 0,540. HCl yang diperlukan 0,540 × 0,050 = 0,0270 mol = 27,0 mL HCl 1,00 M. Larutkan Tris dalam sekitar 900 mL air, tambahkan HCl sambil memantau pH sampai 8,00, lalu encerkan sampai 1,000 L.
+Dalam 500,0 mL larutan 0,100 M kita memerlukan 0,0500 mol fosfat. Dengan memakai fraksi sebelum pembulatan, kita memperoleh 0,01937 mol HPO₄²⁻ dan sisanya 0,03063 mol H₂PO₄⁻. Setiap mol garam menyediakan satu mol fosfat, sehingga setelah dikalikan dengan massa molar masing-masing garam, jumlah itu setara dengan 2,750 g Na₂HPO₄ dan 4,227 g NaH₂PO₄·H₂O. Larutkan dalam sekitar 450 mL air, ukur pH, sesuaikan, lalu encerkan sampai 500,0 mL.
+
+(b) Kali ini kita mulai dengan satu bahan, yaitu 0,050 mol Tris basa atau 6,057 g. Sebagian Tris akan kita ubah menjadi Tris-H⁺ dengan menambahkan HCl. Pada pH yang diminta, perbandingan [Tris]/[Tris-H⁺] = 10^(8,00 − 8,07) = 0,851. Karena bentuk terprotonasi berada di penyebut, fraksinya dalam campuran ialah 1/1,851 = 0,540. Setiap mol Tris yang berubah menjadi Tris-H⁺ memerlukan satu mol HCl. Jadi, kita memerlukan 0,540 × 0,050 = 0,0270 mol HCl atau 27,0 mL HCl 1,00 M. Larutkan Tris dalam sekitar 900 mL air, tambahkan HCl sambil memantau pH sampai 8,00, lalu encerkan sampai 1,000 L.
 
 **Memahami hasil.** Massa kedua garam fosfat menentukan jumlah fosfat total dan perbandingan awalnya. Ion Na⁺ ikut menentukan kekuatan ion, sehingga pH terukur bisa berbeda dari 7,00. Pada resep Tris, setiap mol HCl mengubah satu mol Tris menjadi Tris-H⁺ dan sekaligus menambahkan satu mol Cl⁻. Periksa apakah klorida mengganggu analisis yang akan dilakukan.
 

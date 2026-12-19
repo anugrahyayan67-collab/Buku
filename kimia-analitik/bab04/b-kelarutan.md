@@ -53,7 +53,7 @@ Ion Pb²⁺ dan I⁻ dilepaskan dalam perbandingan 1 banding 2. Jadi [Pb²⁺] =
 
 $$K_\mathrm{sp}=s(2s)^2=4s^3=4(0{,}58/461{,}0)^3\approx8{,}0\times10^{-9}$$
 
-**Memahami hasil.** Nilai tabel $7{,}9 \times 10^{-9}$. Kesalahan yang sering terjadi adalah lupa mengkuadratkan 2*s*, atau memakai *s* untuk [I⁻]. Tuliskan selalu konsentrasi setiap ion sebelum memasukkannya ke ungkapan *K*sp. Perhatikan pula bahwa perhitungan ini menganggap semua timbal berupa Pb²⁺ bebas. Dalam larutan iodida, sebagian timbal membentuk PbI⁺ dan PbI₂(aq), sehingga *K*sp yang dihitung dengan cara ini sedikit menyimpang dari nilai termodinamika yang sebenarnya. Pengaruh semacam itu dibahas di subbab 4.10 dan 4.13.
+**Memahami hasil.** Hasil kita dekat dengan nilai tabel $7{,}9 \times 10^{-9}$. Perhatikan bahwa angka dua pada 2*s* dan pangkat dua pada [I⁻] mempunyai peran berbeda. Yang pertama menyatakan banyaknya iodida yang dilepas per satuan rumus PbI₂, sedangkan yang kedua berlaku untuk seluruh konsentrasi iodida dalam ungkapan *K*sp. Perhatikan pula bahwa perhitungan ini menganggap semua timbal berupa Pb²⁺ bebas. Dalam larutan iodida, sebagian timbal membentuk PbI⁺ dan PbI₂(aq), sehingga *K*sp yang dihitung dengan cara ini sedikit menyimpang dari nilai termodinamika yang sebenarnya. Pengaruh semacam itu dibahas di subbab 4.10 dan 4.13.
 :::
 
 ### Efek ion senama
@@ -102,7 +102,9 @@ Perhitungan efek ion senama menganggap tidak ada kesetimbangan lain. Pada konsen
 
 ### Meramalkan pengendapan
 
-Kuosien reaksi untuk pelarutan, yang dalam konteks ini disebut **hasil kali ion**, menjawab apakah endapan terbentuk:
+Ketika dua larutan baru dicampurkan, kita sudah dapat menghitung konsentrasi setiap ion dari jumlah mol yang masuk dan volume campuran. Namun, kita belum tahu apakah konsentrasi itu akan bertahan atau sebagian ion akan membentuk endapan.
+
+Untuk menilainya, kita masukkan konsentrasi ion bebas sesaat setelah pencampuran, sebelum pengendapan, ke dalam ungkapan yang bentuknya sama dengan *K*sp. Nilai yang kita peroleh ialah kuosien reaksi pelarutan, yang dalam konteks ini disebut **hasil kali ion**. Dengan membandingkannya terhadap *K*sp, kita dapat membedakan tiga keadaan.
 
 - $Q_\text{sp} < K_\text{sp}$: larutan belum jenuh, tidak ada endapan (endapan yang ada akan melarut);
 - $Q_\text{sp} = K_\text{sp}$: larutan tepat jenuh;
@@ -123,7 +125,7 @@ $$Q_\text{sp} = (5{,}0 \times 10^{-4})^2 = 2{,}5 \times 10^{-7} > 1{,}1 \times 1
 
 Campuran lewat jenuh terhadap BaSO₄. Pengendapan mengurangi kadar kedua ion sehingga hasil kali ion bergerak mendekati $K_\mathrm{sp}$.
 
-**Memahami hasil.** Kesalahan paling sering di sini adalah memakai konsentrasi sebelum pencampuran. Selalu hitung konsentrasi setelah pengenceran, lalu bandingkan. Meskipun *Q* lebih dari 2000 kali *K*sp, endapan BaSO₄ dari larutan encer dingin sering terbentuk lambat dan sangat halus. Dalam analisis gravimetri sulfat, larutan dipanaskan dan BaCl₂ ditambahkan perlahan sambil diaduk agar kristal tumbuh besar.
+**Memahami hasil.** Sesudah kedua larutan dicampurkan, jumlah mol setiap ion tetap sama sampai pengendapan dimulai. Karena volume yang ditempati tiap jenis ion menjadi dua kali semula, masing-masing konsentrasi tinggal separuh dan hasil kali keduanya tinggal seperempat dari hasil kali konsentrasi awal. Meskipun *Q* lebih dari 2000 kali *K*sp, endapan BaSO₄ dari larutan encer dingin sering terbentuk lambat dan sangat halus. Dalam analisis gravimetri sulfat, larutan dipanaskan dan BaCl₂ ditambahkan perlahan sambil diaduk agar kristal tumbuh besar.
 :::
 
 ### Pengendapan bertingkat

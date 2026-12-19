@@ -85,7 +85,7 @@ Suatu zat keluar dari kolom setelah 5,40 menit, sedangkan zat yang sama sekali t
 
 **Penyelesaian.** Dalam perjalanan selama 5,40 menit, waktu rata-rata yang diperlukan untuk menempuh kolom bersama fase gerak tetap 1,20 menit. Sisanya, 5,40 − 1,20 = 4,20 menit, merupakan jumlah dari banyak selang singkat di fase diam. Jadi bagian waktu di fase gerak adalah 1,20/5,40 = **0,222** dan di fase diam 4,20/5,40 = **0,778**.
 
-**Memahami hasil.** Kedua bagian itu berjumlah satu. Jika kita dapat mengamati banyak molekul sekaligus sewaktu pita masih di tengah kolom, dalam keadaan setimbang kita berharap menemukan kira-kira 22 dari setiap 100 molekul di fase gerak. Molekul mana yang termasuk dalam kelompok itu terus berganti.
+**Memahami hasil.** Kedua bagian itu berjumlah satu. Jika kita dapat mengamati banyak molekul sekaligus sewaktu pita masih di tengah kolom, dalam keadaan setimbang kita berharap menemukan kira-kira 22 dari setiap 100 molekul di fase gerak. Jika kita mengamati pita itu lagi sesaat kemudian, proporsinya kurang lebih tetap, tetapi molekul yang berada di fase gerak sudah berganti. Setiap molekul ikut maju selama berada di fase gerak dan berhenti sementara ketika berada di fase diam.
 :::
 
 Kita dapat menyatakan hasil tadi sebagai perbandingan waktu di fase diam terhadap waktu di fase gerak. Perbandingan ini disebut **faktor retensi** *k*. Pada Contoh 18.1 nilainya 4,20/1,20 = 3,50. Jadi, untuk setiap satu satuan waktu bersama aliran, zat menghabiskan rata-rata 3,50 satuan waktu di fase diam.
@@ -187,7 +187,7 @@ Pilih sistem kromatografi yang masuk akal untuk setiap tugas, dan sebutkan alasa
 
 (e) Untuk ibuprofen, uji **kolom kiral** dengan campuran kedua enansiomer. Gunakan baku enansiomer yang diketahui untuk menetapkan urutan puncak.
 
-**Memahami hasil.** Perhatikan perbedaan tugas pada (d) dan (e). Pada (d) kita justru memanfaatkan perbedaan ukuran. Pada (e) kedua molekul memiliki massa dan ukuran yang sama dalam lingkungan akiral, sehingga mengganti rentang ukuran pori saja tidak menyelesaikan persoalannya.
+**Memahami hasil.** Perhatikan perbedaan tugas pada (d) dan (e). Pada (d) kita justru memanfaatkan perbedaan ukuran. Pada (e) kedua molekul memiliki massa dan ukuran yang sama dalam lingkungan akiral, sehingga keduanya dapat memasuki pori yang sama. Mengganti rentang ukuran pori saja tetap membuat keduanya menempuh lintasan yang serupa. Untuk memisahkannya, kita perlu menyediakan lingkungan kiral tempat kedua molekul dapat berinteraksi dengan kekuatan yang berbeda.
 :::
 
 ::: {.kuis}
@@ -255,7 +255,7 @@ Suatu zat memiliki *k* = 6,0 pada 30 °C dan *k* = 3,8 pada 50 °C di kolom KCKT
 
 Dari 30 ke 40 °C perubahan ln *k* adalah 2230 × (1/313,15 − 1/303,15) ≈ −0,235. Dengan demikian *k* = 6,0 × exp(−0,235) ≈ **4,7**.
 
-**Memahami hasil.** Nilai 4,7 berada di antara kedua pengukuran. Bahkan kenaikan dari 30 ke 35 °C saja menurut model ini menurunkan *k* sekitar 11 %. Itulah sebabnya kita mengatur suhu kolom meskipun bekerja dekat suhu kamar. Dua pengukuran cukup untuk menarik garis, sedangkan pengukuran ketiga, misalnya pada 40 °C, memberi kita kesempatan untuk menguji apakah garis itu layak dipakai.
+**Memahami hasil.** Nilai 4,7 berada di antara kedua pengukuran. Bahkan kenaikan dari 30 ke 35 °C saja menurut model ini menurunkan *k* sekitar 11 %. Itulah sebabnya kita mengatur suhu kolom meskipun bekerja dekat suhu kamar. Melalui dua titik pengukuran kita selalu dapat menarik garis lurus. Untuk menguji apakah hubungan itu memang mendekati garis lurus, kita dapat memperkirakan *k* pada 40 °C dari garis tadi, lalu membandingkannya dengan hasil pengukuran pada suhu tersebut.
 :::
 
 ::: {.kuis}
@@ -327,7 +327,7 @@ Sebelum analisis rutin sebuah obat, laboratorium menyuntikkan larutan baku. Punc
 
 Untuk perhitungan pembanding, *W*₀,₁ = 0,115 + 0,184 = 0,299 menit. Kita memperoleh *N* ≈ 41,7 × (7,50/0,299)²/(1,60 + 1,25) ≈ **9200**.
 
-**Memahami hasil.** Selisih sekitar seperlima dari taksiran pertama cukup besar untuk diperhatikan. Pengukuran pada separuh tinggi kurang peka terhadap pelebaran di bagian bawah puncak ini. Ketika membandingkan kinerja kolom dari hari ke hari, gunakan cara ukur yang sama. Jika bentuk puncaknya berubah, periksa kromatogramnya kembali sekalipun nilai *N* masih memenuhi syarat.
+**Memahami hasil.** Selisih sekitar seperlima dari taksiran pertama cukup besar untuk diperhatikan. Bayangkan kita menarik garis mendatar pada separuh tinggi puncak. Jika pelebaran terutama terjadi di dekat alas, jarak antara kedua titik potong garis itu dengan sisi puncak hanya sedikit berubah. Itulah sebabnya lebar pada separuh tinggi kurang peka terhadap pelebaran ini. Ketika membandingkan kinerja kolom dari hari ke hari, gunakan cara ukur yang sama. Jika bentuk puncaknya berubah, periksa kromatogramnya kembali sekalipun nilai *N* masih memenuhi syarat.
 :::
 
 ::: {.kuis}

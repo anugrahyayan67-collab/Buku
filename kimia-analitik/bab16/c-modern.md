@@ -45,7 +45,7 @@ Ruang sampel Soxhlet berisi 60 mL sampai sifon bekerja, dan pendingin meneteskan
 
 (c) Agar 99,9 % terambil, sisanya harus paling banyak 0,001. Dari *q*ⁿ ≤ 0,001 kita peroleh *n* ≥ log 0,001/log *q*. Arah pertidaksamaan berbalik karena log *q* negatif. Untuk *q* = 0,80 hasilnya 30,96 sehingga perlu **31 siklus** atau 7 jam 45 menit. Untuk *q* = 0,90 hasilnya 65,56 sehingga perlu **66 siklus** atau 16 jam 30 menit.
 
-**Memahami hasil.** Dengan *q* = 0,80, enam jam sudah cukup jika sasaran kita 99 %, tetapi belum cukup untuk 99,9 %. Selisih dua sasaran itu kecil jika dilihat dari bagian yang sudah terambil. Dilihat dari sisa dalam selongsong, kita meminta sisa sepuluh kali lebih kecil.
+**Memahami hasil.** Dengan *q* = 0,80, enam jam sudah cukup jika sasaran kita 99 %, tetapi belum cukup untuk 99,9 %. Kedua sasaran itu tampak berdekatan sampai kita melihat apa yang tertinggal dalam selongsong. Untuk mencapai sasaran kedua, jumlah yang boleh tertinggal hanya sepersepuluh dari sisa yang masih dapat kita terima pada sasaran pertama.
 
 Di dalam padatan nyata, bagian yang mudah dijangkau mungkin keluar lebih dahulu. Jika bagian berikutnya lebih sulit dilepaskan, *q* akan bertambah dari satu siklus ke siklus berikutnya. Pemeriksaan yang berguna ialah mengekstraksi kembali residu padat dan mengukur berapa banyak analit yang masih dapat diperoleh.
 :::
@@ -86,7 +86,7 @@ Sebanyak 500 mL air sungai dilewatkan melalui kartrid C18; pestisida dielusi den
 
 Untuk mencapai 0,50 µg/L di dalam vial, air sungai semula harus mengandung 0,50/475 ≈ 0,00105 µg/L atau **sekitar 1,05 ng/L**. Sebagai pemeriksaan, setengah liter air pada kadar itu membawa sekitar 0,525 ng. Sebanyak 95 % darinya memberi kira-kira 0,50 ng dalam 1 mL, sesuai dengan 0,50 µg/L.
 
-**Memahami hasil.** Angka 1,05 ng/L adalah kadar ekuivalen dari perhitungan pemekatan. Untuk menentukan **batas deteksi metode**, kita masih memerlukan data dari seluruh prosedur, termasuk variasi blangko dan hasil pengulangan pada kadar rendah. Pengotor dari kartrid dapat masuk saat elusi dan pengotor dari air sungai dapat ikut dipekatkan. Keduanya belum tentu mengalami faktor pemekatan yang sama dengan analit.
+**Memahami hasil.** Angka 1,05 ng/L menyatakan kadar dalam air sungai yang, menurut perhitungan pemekatan kita, akan menghasilkan kadar pada batas deteksi alat. Dari angka itu saja, kita belum tahu seberapa besar sinyal dapat berubah ketika kita mengulangi ekstraksi. Untuk menentukan **batas deteksi metode**, kita masih memerlukan data dari seluruh prosedur, termasuk variasi blangko dan hasil pengulangan pada kadar rendah. Pengotor dari kartrid dapat masuk saat elusi dan pengotor dari air sungai dapat ikut dipekatkan. Keduanya belum tentu mengalami faktor pemekatan yang sama dengan analit.
 
 Di subbab 14.8 kita sudah melihat bahwa penurunan volume tidak selalu memperbaiki kemampuan deteksi sebesar yang diharapkan. Di sini kita bahkan belum menguji satu anggapan penting, yaitu apakah kartrid dapat menahan analit selama 500 mL air melewatinya.
 :::
@@ -173,7 +173,7 @@ Serat PDMS (*V*f = 0,612 µL) dicelupkan ke 10,0 mL sampel air. Hitung fraksi an
 
 Ketika *K*fs = 100 000, lapisannya tetap setipis semula. Yang berubah adalah hasil kali $K_\mathrm{fs}V_\mathrm{f}$, kini sebesar 61,2 mL. Fraksi di serat menjadi 61,2/(61,2 + 10,0) ≈ 0,860 atau **86,0 %**.
 
-**Memahami hasil.** Pada percobaan pertama, konsentrasi di air masih sekitar 94,23 % dari konsentrasi awal. Jika kita langsung memakai pendekatan untuk sampel sangat besar, kita menaksir fraksi 0,612/10,0 = 6,12 %. Selisihnya dari 5,77 % mungkin penting untuk pengukuran teliti. Pada percobaan kedua, pendekatan yang sama bahkan memberi 61,2/10,0 = 6,12 atau 612 %. Hasil yang melebihi jumlah awal segera menunjukkan bahwa kita harus memakai persamaan lengkap.
+**Memahami hasil.** Pada percobaan pertama, konsentrasi di air masih sekitar 94,23 % dari konsentrasi awal. Dalam pendekatan untuk sampel sangat besar, kita menganggap pengambilan analit oleh serat hampir tidak mengubah konsentrasinya di air. Jika kita memakai konsentrasi awal itu untuk menghitung jumlah yang masuk ke serat, kita menaksir fraksi 0,612/10,0 = 6,12 %. Selisihnya dari 5,77 % mungkin penting untuk pengukuran teliti. Pada percobaan kedua, pendekatan yang sama bahkan memberi 61,2/10,0 = 6,12 atau 612 %. Hasil yang melebihi jumlah awal segera menunjukkan bahwa kita harus memakai persamaan lengkap.
 :::
 
 ::: {.otak}
@@ -237,7 +237,7 @@ Kafein adalah basa sangat lemah (p*K*a asam konjugatnya sekitar 0,7), sehingga p
 
 **Penyelesaian.** Pada setiap tahap, fraksi kafein yang masih di air adalah *q* = 100/(100 + 8 × 20) = 5/13. Syarat (5/13)ⁿ ≤ 0,01 memberi *n* ≥ log 0,01/log(5/13) ≈ 4,82. Setelah empat tahap baru 100[1 − (5/13)⁴] ≈ 97,81 % yang terambil. Sesudah **lima tahap**, perolehannya menjadi **99,16 %** atau sekitar 99,2 %.
 
-**Memahami hasil.** Kelima porsi itu berjumlah 100 mL. Jika seluruh ekstrak digabung tanpa perubahan volume, hampir semua kafein telah berpindah dari 100 mL teh ke 100 mL ekstrak. Jadi, kita berhasil memisahkan kafein dari banyak komponen teh, tetapi konsentrasi kafein belum meningkat. Jika alat memerlukan kadar lebih tinggi, kita perlu menilai apakah ekstrak dapat dipekatkan dengan aman tanpa kehilangan analit.
+**Memahami hasil.** Kelima porsi itu berjumlah 100 mL. Jika seluruh ekstrak digabung tanpa perubahan volume, hampir semua kafein telah berpindah dari 100 mL teh ke 100 mL ekstrak. Kita berhasil memisahkan kafein dari banyak komponen teh. Namun, karena jumlah kafein hampir sama dan volume cairan yang menampungnya tetap, konsentrasi kafein pun hampir sama dengan kadarnya dalam teh semula. Jika alat memerlukan kadar lebih tinggi, kita perlu menilai apakah ekstrak dapat dipekatkan dengan aman tanpa kehilangan analit.
 
 Pada pH seduhan, kafein sudah banyak berada dalam bentuk netral. Karbonat membantu terutama dengan mengubah sebagian senyawa fenolik yang bersifat asam menjadi anion yang cenderung tinggal di air. Jika kita mempertimbangkan etil asetat sebagai pengganti diklorometana, kita perlu mengukur kembali *D* dalam sistem yang baru sebelum menetapkan jumlah tahap.
 :::

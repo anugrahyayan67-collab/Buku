@@ -34,7 +34,7 @@ Pada baris kedua, log(5/5) = 0. Kedua konsentrasi analitik cukup sama besar. Pad
 
 **Penyelesaian.** (a) Rasio koefisien aktivitas ialah 0,18/0,40 = 0,45. Karena *n* = 1, kita peroleh *E*°′ = 0,771 + 0,05916 log 0,45 = **0,750 V**.
 
-(b) Di dalam asam fosfat, koreksi terhadap potensial baku ialah 0,44 − 0,771 = −0,331 V. Kita bagi dengan 0,05916 V dan ambil antilogaritmanya.
+(b) Di dalam asam fosfat, koreksi terhadap potensial baku ialah 0,44 − 0,771 = −0,331 V. Dalam persamaan (12.6), koreksi ini sama dengan 0,05916 V dikalikan logaritma rasio yang kita cari. Setelah membagi dengan 0,05916 V, kita baru memperoleh logaritmanya. Untuk mendapatkan rasio itu sendiri, kita gunakan hasil pembagian sebagai pangkat dari sepuluh.
 
 $$(\gamma_3\alpha_3)/(\gamma_2\alpha_2)=10^{(0{,}44-0{,}771)/0{,}05916}\approx 2{,}5\times10^{-6}.$$
 
@@ -86,7 +86,7 @@ Hitung tetapan bersyarat *K*′ untuk Ce⁴⁺ + Fe²⁺ ⇌ Ce³⁺ + Fe³⁺ d
 
 **Perkiraan.** Selisih 0,76 V untuk satu elektron memberi log *K*′ sekitar 13. Pada titik ekuivalen kedua pereaksi tersisa sama banyak dan kedua produk terbentuk sama banyak. Karena itu rasio produk terhadap sisa pereaksi kira-kira sebesar akar kuadrat dari sepuluh triliun.
 
-**Penyelesaian.** Kita kurangkan potensial reduksi besi dari potensial reduksi serium. Hasilnya log *K*′ = (1,44 − 0,68)/0,05916 = **12,85**.
+**Penyelesaian.** Dalam reaksi yang ditanyakan, Ce⁴⁺ menerima satu elektron dari Fe²⁺. Karena serium mengalami reduksi dan besi mengalami oksidasi, kita kurangkan potensial reduksi besi dari potensial reduksi serium. Satu elektron berpindah untuk setiap ion Ce⁴⁺ yang bereaksi, sehingga *n* = 1 dalam (12.7). Hasilnya log *K*′ = (1,44 − 0,68)/0,05916 = **12,85**.
 
 Misalkan *C* konsentrasi total besi dalam campuran, dalam mol/L. Pada titik ekuivalen konsentrasi total serium juga *C*. Jika tersisa *x* mol/L Fe(II), tersisa pula *x* mol/L Ce(IV). Masing-masing produk terbentuk sebanyak (*C* − *x*) mol/L. Karena semua konsentrasi positif, kita dapat langsung menarik akar kedua ruas.
 
@@ -108,7 +108,9 @@ Hitung *K*sp AgCl dari *E*° Ag⁺/Ag = 0,7996 V dan *E*° AgCl/Ag = 0,2223 V.
 
 **Perkiraan.** Untuk reaksi yang melibatkan satu elektron pada 25 °C, perubahan potensial sekitar 0,059 V setara dengan satu satuan logaritma tetapan. Selisih 0,577 V berarti hampir sepuluh satuan logaritma. Karena yang kita cari adalah tetapan pelarutan AgCl, kita memperkirakan *K*sp sekitar 10⁻¹⁰.
 
-**Penyelesaian.** Reaksi pelarutan AgCl(s) ⇌ Ag⁺ + Cl⁻ adalah (AgCl + e⁻ → Ag + Cl⁻) dikurangi (Ag⁺ + e⁻ → Ag). log *K*sp = (0,2223 − 0,7996)/0,05916 = −9,758; *K*sp = **1,74 × 10⁻¹⁰**.
+**Penyelesaian.** Untuk memperoleh reaksi pelarutan AgCl(s) ⇌ Ag⁺ + Cl⁻, kita perlu menempatkan AgCl di ruas kiri dan Ag⁺ di ruas kanan. Kita pertahankan arah reduksi AgCl + e⁻ → Ag + Cl⁻, lalu membalik reaksi Ag⁺ + e⁻ → Ag. Ketika kedua reaksi dijumlahkan, logam perak dan elektron saling menghilangkan.
+
+Karena reaksi kedua dibalik, potensial reduksinya kita kurangkan dari potensial reduksi pertama. Dengan satu elektron yang dipertukarkan, kita peroleh log *K*sp = (0,2223 − 0,7996)/0,05916 = −9,758. Jadi *K*sp = **1,74 × 10⁻¹⁰**.
 
 **Memahami hasil.** Dibandingkan dengan 1,8 × 10⁻¹⁰ di Lampiran B, selisih relatifnya sekitar 3,1 %. Kita sekarang tahu mengapa Contoh 12.10 tidak tepat menghasilkan angka tabel. Kedua himpunan data memberi hasil berdekatan, tetapi tidak identik. Dengan mengabaikan reaksi samping dan mendekati aktivitas dengan konsentrasi relatif, kelarutan AgCl dalam air sekitar √*K*sp mol/L atau 1,3 × 10⁻⁵ mol/L. Dalam 100 mL hanya ada sekitar 0,19 mg AgCl terlarut. Mengukur beda potensial memberi jalan lain ketika massa sekecil itu sulit ditimbang.
 :::
@@ -172,9 +174,11 @@ $$\begin{aligned}
 
 **Rencana.** Tuliskan bacaan sebagai potensial indikator terhadap SHE dikurangi potensial pembanding terhadap SHE. Abaikan beda sambungan. Untuk kembali ke skala SHE, kita tambahkan lagi potensial pembanding.
 
-**Perkiraan.** Skala SCE "dimulai" 0,241 V di atas SHE, jadi semua potensial terhadap SCE lebih kecil 0,241 V.
+**Perkiraan.** Titik nol skala SCE berada 0,241 V di atas titik nol skala SHE. Karena itu, ketika kita mengganti pembanding dari SHE ke SCE, bacaan untuk elektrode yang sama akan turun 0,241 V.
 
-**Penyelesaian.** (a) Terhadap SCE: 0,70 − 0,241 = **0,46 V**; terhadap Ag/AgCl: 0,70 − 0,197 = **0,50 V**. (b) *E*(SHE) = −0,367 + 0,241 = **−0,126 V**.
+**Penyelesaian.** (a) Kedua pembanding mempunyai potensial positif terhadap SHE. Bila kita memakai SCE, beda potensial yang terbaca ialah 0,70 − 0,241 = **0,46 V**. Bila pembandingnya Ag/AgCl, kita peroleh 0,70 − 0,197 = **0,50 V**.
+
+(b) Kali ini kita mulai dari bacaan terhadap SCE. Potensial elektrode yang diukur berada 0,367 V di bawah potensial SCE. Karena SCE sendiri berada 0,241 V di atas SHE, kita peroleh *E*(SHE) = −0,367 + 0,241 = **−0,126 V**.
 
 **Memahami hasil.** Gambarkan sebuah garis bilangan potensial dengan SHE di 0, Ag/AgCl di 0,197, dan SCE di 0,241. Potensial suatu elektrode terhadap pembanding tertentu adalah selisih bertanda dari titik pembanding itu. Nilai −0,126 V dekat dengan potensial baku Pb²⁺/Pb, tetapi satu bacaan saja belum mengidentifikasi logam. Aktivitas ion juga menentukan potensial. Kebiasaan yang baik: selalu tuliskan "terhadap apa" setiap kali menulis potensial.
 :::
@@ -211,9 +215,13 @@ Titrasi 50,00 mL NaCl 0,0500 M dengan AgNO₃ 0,1000 M (Contoh 10.5) diikuti den
 
 ## 12.8 Elektrode kaca dan pengukuran pH
 
-**Elektrode kaca** adalah tabung dengan ujung berupa bola kaca khusus setipis 0,03–0,1 mm. Di dalamnya ada larutan dengan pH tetap (biasanya HCl 0,1 M atau bufer berklorida) dan elektrode Ag/AgCl dalam. Elektrode modern hampir selalu berupa **elektrode kombinasi**: elektrode kaca dan elektrode pembanding Ag/AgCl dalam satu badan, dengan sambungan cair berupa cincin keramik di dekat bola.
+**Elektrode kaca** yang kita celupkan ke dalam sampel berupa tabung. Ujung tabung itu berbentuk bola berdinding kaca khusus yang tebalnya hanya 0,03–0,1 mm. Di balik dinding kaca terdapat larutan dengan pH tetap, biasanya HCl 0,1 M atau bufer berklorida. Di dalam larutan itu tercelup elektrode Ag/AgCl.
 
-**Mengapa kaca merespons H⁺.** Kaca pH terbuat dari jaringan silikat dengan ion logam (Na⁺, Li⁺, Ca²⁺) di celahnya. Permukaan kaca yang terhidrasi membentuk lapisan gel setebal sekitar 10–100 nm dengan gugus ≡Si–O⁻ yang dapat mengikat H⁺. Di kedua permukaan bola, H⁺ dari larutan bertukar dengan ion logam kaca sampai setimbang. Bila aktivitas H⁺ di luar dan di dalam berbeda, muatan yang terikat di kedua permukaan berbeda, dan timbul beda potensial melintasi membran. Bagian dalam kaca yang kering menghantarkan arus melalui Na⁺ atau Li⁺ yang berpindah dari celah ke celah; **H⁺ tidak menembus kaca**. Membran kaca bekerja seperti dua elektrode H⁺ yang saling berhadapan.
+Pada **elektrode kombinasi** yang lazim kita gunakan sekarang, elektrode kaca dan elektrode pembanding Ag/AgCl berada dalam satu badan. Jika kamu melihat cincin keramik di dekat bola kaca, di situlah larutan elektrode pembanding berhubungan dengan sampel melalui sambungan cair.
+
+**Mengapa kaca merespons H⁺.** Kaca pH terbuat dari jaringan silikat dengan ion logam (Na⁺, Li⁺, Ca²⁺) di celahnya. Permukaan kaca yang terhidrasi membentuk lapisan gel setebal sekitar 10–100 nm dengan gugus ≡Si–O⁻ yang dapat mengikat H⁺. Permukaan luar bola bersentuhan dengan sampel, sedangkan permukaan dalam bersentuhan dengan larutan yang pH-nya tetap. Di masing-masing permukaan, H⁺ dari larutan bertukar dengan ion logam kaca sampai tercapai kesetimbangan. Jika aktivitas H⁺ di kedua larutan berbeda, jumlah muatan yang terikat pada kedua permukaan pun berbeda. Akibatnya, timbul beda potensial melintasi membran.
+
+Bagian dalam kaca yang kering menghantarkan arus melalui Na⁺ atau Li⁺ yang berpindah dari celah ke celah; **H⁺ tidak menembus kaca**. Membran kaca bekerja seperti dua elektrode H⁺ yang saling berhadapan.
 
 Bayangkan kita memindahkan elektrode dari bufer pH 4 ke bufer pH 5. Aktivitas H⁺ di luar turun sepuluh kali, sementara larutan di dalam tetap sama. Dengan sambungan meter seperti di subbab 12.7, potensial ideal turun 59,16 mV. Untuk menyatakan seberapa dekat perubahan yang kita amati dengan nilai ideal, kita gunakan rasio β. Jika *E*sel ditulis dalam volt, hubungannya menjadi
 
@@ -268,7 +276,7 @@ Respons elektrode kaca terhadap campuran H⁺ dan Na⁺ dapat ditulis seolah-ola
 
 **Perkiraan.** *a*H = 10⁻¹²·⁵ = 3 × 10⁻¹³; suku natrium 10⁻¹² × 1 = 10⁻¹², lebih besar. pH terbaca dekat 12, jauh di bawah 12,5.
 
-**Penyelesaian.** Aktivitas tampak = 3,16 × 10⁻¹³ + 1,0 × 10⁻¹² = 1,32 × 10⁻¹²; pH terbaca = **11,88**; galat −0,62 satuan pH.
+**Penyelesaian.** Pada pH 12,50, aktivitas H⁺ hanya 3,16 × 10⁻¹³. Sumbangan Na⁺ pada respons elektrode setara dengan tambahan aktivitas H⁺ sebesar 1,0 × 10⁻¹². Jadi, aktivitas H⁺ yang tampak ialah 3,16 × 10⁻¹³ + 1,0 × 10⁻¹² = 1,32 × 10⁻¹². Dengan mengambil negatif logaritma nilai ini, kita memperoleh pH terbaca **11,88**. Dibandingkan dengan pH sebenarnya, galatnya 11,88 − 12,50 = −0,62 satuan pH.
 
 **Memahami hasil.** Dalam sampel ini, rasio aktivitas Na⁺ terhadap H⁺ sekitar 3,16 × 10¹². Sesudah dikalikan dengan koefisien selektivitas sekecil 10⁻¹² pun, sumbangan natrium masih tiga kali sumbangan proton. Karena itu, untuk larutan basa berkadar natrium tinggi, pilih kaca dengan koefisien selektivitas terhadap natrium yang lebih kecil. Periksa pengaruhnya pada komposisi sampel yang sesungguhnya.
 :::

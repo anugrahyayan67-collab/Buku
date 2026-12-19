@@ -15,7 +15,7 @@ Suatu ester mendidih pada 250 °C pada 1 atm dan mulai terurai di atas 180 °C. 
 
 **Perkiraan.** Dengan menyisipkan aturan Trouton ke persamaan (15.1), kita memperoleh $T/T_\mathrm{b}\approx 1/[1+(R/88)\ln(760/P)]$ untuk *P* dalam mmHg. Pada 10 mmHg, ln 76 sekitar 4,3 dan *R*/88 sekitar 0,1. Jadi, suhu mutlaknya sekitar 523/1,43 ≈ 366 K atau sekitar 90–100 °C. Pada 1 mmHg suhunya mestinya lebih rendah lagi.
 
-**Penyelesaian.** Titik didih normal 250 °C sama dengan 523,15 K. Taksiran Δ*H*uap ialah 88 × 523,15 ≈ 46 037 J/mol. Pada 10 mmHg kita peroleh
+**Penyelesaian.** Titik didih normal 250 °C sama dengan 523,15 K. Aturan Trouton memberi taksiran entropi penguapan pada titik didih normal. Untuk memperoleh entalpi penguapan, kita kalikan entropi itu dengan suhu didih dalam kelvin. Hasilnya Δ*H*uap ≈ 88 × 523,15 ≈ 46 037 J/mol. Pada 10 mmHg kita peroleh
 
 $$\frac{1}{T} = \frac{1}{523{,}15} - \frac{8{,}314}{46\,037}\ln\frac{10}{760} \approx (1{,}9115\times10^{-3} + 7{,}82\times10^{-4})\ \mathrm{K}^{-1}.$$
 
@@ -41,9 +41,9 @@ Ekstrak berisi analit yang peka panas harus dipekatkan dengan uap pelarut tidak 
 
 **Penyelesaian.** (a) Pada 40 °C, tekanan absolut saat mulai mendidih ialah sekitar **134 mmHg untuk etanol** dan **55 mmHg untuk air**. Dalam model pelarut murni, angka itu merupakan batas atas tekanan agar titik didih tidak melebihi 40 °C.
 
-(b) Pada sisi yang kaya air, uap mengandung proporsi etanol lebih besar daripada cairan. Ketika uap keluar, cairan menjadi makin kaya air. Pada 40 °C tekanan gelembungnya kemudian turun mendekati tekanan uap air. Jika tekanan alat dipertahankan, suhu didih cenderung naik. Untuk menjaga pendidihan di sekitar 40 °C, tekanan dapat diturunkan mengikuti perubahan komposisi.
+(b) Pada sisi yang kaya air, uap mengandung proporsi etanol lebih besar daripada cairan. Ketika uap keluar, cairan menjadi makin kaya air. Pada 40 °C tekanan gelembungnya kemudian turun mendekati tekanan uap air. Jika tekanan alat tetap, tekanan uap campuran pada suhu semula akhirnya tidak cukup tinggi untuk mempertahankan pendidihan. Campuran baru mendidih lagi pada suhu yang lebih tinggi. Untuk menjaga pendidihan di sekitar 40 °C, tekanan dapat diturunkan mengikuti perubahan komposisi.
 
-**Memahami hasil.** Pada tekanan yang terlalu tinggi untuk mendidih, pelarut masih dapat menguap dari permukaan. Yang berkurang ialah laju penguapan akibat pendidihan. Angka 134 dan 55 mmHg berlaku bagi dua pelarut murni. Untuk campuran etanol–air, kita tidak dapat menentukan tekanan yang tepat hanya dengan merata-ratakan kedua angka itu karena campurannya tidak ideal. Zat terlarut yang makin pekat juga dapat mengubah tekanan uap.
+**Memahami hasil.** Ketika gelembung berhenti terbentuk di dalam cairan, molekul pelarut masih dapat meninggalkan permukaannya. Jadi, berkurangnya volume cairan saja belum cukup untuk menyimpulkan bahwa pelarut sedang mendidih. Angka 134 dan 55 mmHg berlaku bagi dua pelarut murni. Untuk campuran etanol–air, kita tidak dapat menentukan tekanan yang tepat hanya dengan merata-ratakan kedua angka itu karena campurannya tidak ideal. Zat terlarut yang makin pekat juga dapat mengubah tekanan uap.
 :::
 
 **Memperpendek lintasan uap.** Pada tekanan rendah, gas yang semula terperangkap dalam pori batu didih cepat keluar. Karena itu, pengadukan sering lebih efektif untuk meratakan suhu. Pada alat tertentu, kapiler dengan aliran gas kecil juga dapat menyediakan inti gelembung bila gasnya sesuai dengan bahan dan rancangan alat.
@@ -81,9 +81,11 @@ Pada **distilasi uap**, aliran uap air membantu memindahkan zat organik pada suh
 
 **Rencana.** Pastikan kedua tekanan uap pada suhu yang diberikan menjumlah ke sekitar 760 mmHg. Kemudian hitung nisbah mol dan ubah ke nisbah massa dengan membandingkan massa molar kedua zat.
 
-**Perkiraan.** (a) Mol bromobenzena kira-kira seperlima mol air, tetapi setiap molnya hampir 9 kali lebih berat: sekitar 1,8 g per gram air. (b) Mol minyak sekitar 1/70 mol air, dikalikan 8 untuk massa molar: sekitar 0,1 g per gram air.
+**Perkiraan.** (a) Dari perbandingan tekanan uap, kita perkirakan jumlah mol bromobenzena sekitar seperlima jumlah mol air. Karena massa molar bromobenzena hampir 9 kali massa molar air, kita mengharapkan sekitar 1,8 g bromobenzena per gram air.
 
-**Penyelesaian.** (a) Kedua tekanan uap menjumlah ke 629 + 131 = 760 mmHg. Untuk setiap mol air, ada 131/629 ≈ 0,208 mol bromobenzena. Massanya sekitar 0,2083 × 157,0 = 32,7 g. Karena satu mol air bermassa 18,015 g, nisbah massa bromobenzena terhadap air ialah (131 × 157,0)/(629 × 18,015) ≈ **1,81 g/g**.
+(b) Untuk komponen minyak, jumlah molnya hanya sekitar 1/70 jumlah mol air. Walaupun massa molarnya sekitar 8 kali massa molar air, kita hanya mengharapkan sekitar 0,1 g minyak per gram air.
+
+**Penyelesaian.** (a) Jumlah tekanan uap kedua cairan ialah 629 + 131 = 760 mmHg, sama dengan tekanan luar. Di dalam uap, perbandingan jumlah mol bromobenzena dan air sama dengan perbandingan tekanan parsialnya. Jadi, untuk setiap mol air yang mengembun, kita memperoleh 131/629 ≈ 0,208 mol bromobenzena. Massanya sekitar 0,2083 × 157,0 = 32,7 g. Karena satu mol air bermassa 18,015 g, nisbah massa bromobenzena terhadap air ialah (131 × 157,0)/(629 × 18,015) ≈ **1,81 g/g**.
 
 (b) Jumlah 749 + 10,6 = 759,6 mmHg sesuai dengan 760 mmHg dalam batas pembulatan. Untuk setiap mol air, hanya ada sekitar 10,6/749 = 0,0142 mol zat organik. Nisbah massanya ialah (10,6 × 150)/(749 × 18,015) ≈ **0,118 g/g**.
 
@@ -109,7 +111,7 @@ Sebanyak 50,0 g daun nilam kering-angin (kadar air 12,0 %) didistilasi dalam ala
 
 (c) Sebanyak 12,0 % massa bahan merupakan air. Massa keringnya 50,0 × (1 − 0,120) = 44,0 g. Dengan volume minyak yang sama kita memperoleh (1,35 mL/44,0 g) × 100 g ≈ 3,07 mL per 100 g bahan kering atau **3,07 % v/b**.
 
-**Memahami hasil.** Perubahan dari 2,70 menjadi 3,07 terjadi karena kita mengganti penyebut. Volume minyak di tabung tetap 1,35 mL. Untuk membandingkan dua panen, cocokkan satuan hasil dan dasar kadar airnya. Periksa pula posisi lapisan minyak. Minyak yang lebih rapat daripada air, seperti beberapa minyak cengkih, memerlukan susunan penampung yang sesuai agar minyak tidak kembali ke labu. Komponen yang larut sebagian dalam air juga dapat ikut aliran balik dan membuat volume minyak yang terbaca terlalu kecil.
+**Memahami hasil.** Rendemen naik dari 2,70 menjadi 3,07 mL per seratus gram ketika kita beralih ke dasar kering. Volume minyak di tabung tetap 1,35 mL, tetapi sekarang kita membandingkannya dengan massa bahan yang lebih kecil karena air tidak ikut dihitung. Untuk membandingkan dua panen, cocokkan satuan hasil dan dasar kadar airnya. Periksa pula posisi lapisan minyak. Minyak yang lebih rapat daripada air, seperti beberapa minyak cengkih, memerlukan susunan penampung yang sesuai agar minyak tidak kembali ke labu. Komponen yang larut sebagian dalam air juga dapat ikut aliran balik dan membuat volume minyak yang terbaca terlalu kecil.
 :::
 
 ::: {.kuis}
@@ -185,7 +187,7 @@ Sebanyak 0,5000 g susu bubuk didestruksi, dibasakan, dan amonianya didistilasi k
 
 **Perkiraan.** Volume bersih mendekati 15 mL. Pada 0,1000 mmol/mL, jumlahnya sekitar 1,5 mmol atau 21 mg N. Dari 500 mg susu, sekitar 4 % berupa N sehingga taksiran protein kasar mendekati 26 %.
 
-**Penyelesaian.** Volume HCl yang berkaitan dengan sampel ialah 14,85 − 0,15 = 14,70 mL. Jumlah HCl = 14,70 mL × 0,1000 mmol/mL = 1,470 mmol. Jadi, kita menangkap NH₃ yang mengandung 1,470 mmol N atau 1,470 × 14,007 = 20,59029 mg N.
+**Penyelesaian.** Volume HCl yang berkaitan dengan sampel ialah 14,85 − 0,15 = 14,70 mL. Pada konsentrasi titran yang diberikan, jumlah HCl yang bereaksi ialah 14,70 mL × 0,1000 mmol/mL = 1,470 mmol. Setiap mol amonia yang tertangkap setara dengan satu mol HCl dan membawa satu mol atom nitrogen. Jadi, jumlah nitrogen dalam sampel ialah 1,470 mmol N atau 1,470 × 14,007 = 20,59029 mg N.
 
 Massa susu 0,5000 g sama dengan 500,0 mg. Kadar nitrogen = (20,59029/500,0) × 100 % ≈ **4,12 % N**. Dengan angka sebelum pembulatan, kadar protein kasar = 4,118058 % × 6,38 ≈ **26,3 %**.
 
@@ -199,7 +201,7 @@ Massa susu 0,5000 g sama dengan 500,0 mg. Kadar nitrogen = (20,59029/500,0) × 1
 
 Amonia dari 0,7500 g pakan didistilasi ke dalam 50,00 mL HCl 0,1000 M. Sisa HCl dititrasi dengan 35,30 mL NaOH 0,1000 M. Blangko pereaksi yang dikerjakan sama memerlukan 49,85 mL NaOH. Hitung %N dan kadar protein (faktor 6,25).
 
-**Rencana.** Hitung dahulu HCl yang tampak terpakai pada sampel dan blangko secara terpisah. Karena keduanya menerima jumlah HCl awal yang sama, selisih kedua hasil dapat kita hitung langsung dari selisih volume NaOH.
+**Rencana.** Pada titrasi balik, NaOH mengukur HCl yang masih tersisa setelah amonia ditangkap. Makin banyak amonia yang masuk ke penampung, makin sedikit NaOH yang diperlukan. Itulah sebabnya kali ini kita mengurangkan volume NaOH untuk sampel dari volume untuk blangko. Untuk memeriksa arah pengurangan ini, kita hitung dahulu konsumsi HCl pada sampel dan blangko secara terpisah. Karena keduanya menerima jumlah HCl awal yang sama, selisih kedua hasil dapat kita hitung langsung dari selisih volume NaOH.
 
 **Perkiraan.** Sampel memerlukan sekitar 14,5 mL NaOH lebih sedikit daripada blangko. Selisih itu setara dengan 1,45 mmol atau sekitar 20 mg N. Dibandingkan dengan 750 mg pakan, kadarnya sekitar 2,7 % N atau 17 % protein kasar.
 
@@ -269,7 +271,9 @@ Jika proporsinya menyimpang jauh dari sampel pembanding, periksa juga kadar lema
 
 Sampel susu acuan mengandung 0,502 % N total dan 0,026 % NPN. Pada sampel yang diselidiki dalam Contoh 15.21, laboratorium melaporkan 0,502 % N total dan 0,136 % NPN. Semua persentase dinyatakan terhadap massa sampel masing-masing. Hitung protein kasar, protein sejati menurut pemisahan TCA, dan persentase NPN terhadap N total. Gunakan faktor 6,38.
 
-**Rencana.** Gunakan nitrogen total untuk menghitung protein kasar. Untuk protein sejati, kurangi dahulu nitrogen total dengan nitrogen dalam filtrat. Ketika membandingkan proporsi NPN, ganti penyebut dari massa sampel menjadi massa nitrogen total.
+**Rencana.** Dalam perhitungan protein kasar, seluruh nitrogen yang terukur ikut dihitung. Untuk menaksir protein sejati menurut pemisahan TCA, kita hanya ingin menghitung nitrogen yang ikut mengendap bersama protein. Jumlahnya dapat kita peroleh dengan mengurangkan nitrogen dalam filtrat dari nitrogen total.
+
+Ketika membandingkan proporsi NPN, perhatikan apa yang menjadi pembandingnya. Kita ingin tahu berapa bagian dari seluruh nitrogen yang masih dijumpai dalam filtrat, sehingga penyebutnya kini massa nitrogen total dalam masing-masing sampel.
 
 **Perkiraan.** Kedua hasil protein kasar akan sama karena kadar nitrogen totalnya sama. Pada sampel acuan, 0,026 hanya sekitar seperdua puluh dari 0,502. Pada sampel kedua, 0,136 sudah lebih dari seperempatnya. Karena itu selisih antara protein kasar dan protein sejati akan lebih besar pada sampel kedua.
 

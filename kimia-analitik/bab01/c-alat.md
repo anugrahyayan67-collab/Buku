@@ -1,6 +1,6 @@
 ## 1.12 Alat dasar: neraca analitik dan koreksi daya apung
 
-Untuk membakukan NaOH pada Contoh 1.15, kita memakai dua angka dari laboratorium, yaitu massa KHP 0,5105 g dan volume NaOH 24,85 mL. Jika massa KHP yang tercatat terlalu besar, konsentrasi NaOH yang kita hitung juga terlalu besar. Jika justru volume NaOH yang tercatat terlalu besar, konsentrasi hasil hitungan menjadi terlalu kecil. Untuk menelusuri asal penyimpangan itu, kita mulai dengan melihat bagaimana neraca menghasilkan angka massa.
+Untuk membakukan NaOH pada Contoh 1.15, kita memakai dua angka dari laboratorium, yaitu massa KHP 0,5105 g dan volume NaOH 24,85 mL. Untuk menghitung konsentrasi, kita membagi jumlah mol KHP yang bereaksi dengan volume larutan NaOH yang terpakai. Jika massa KHP yang tercatat terlalu besar, konsentrasi NaOH yang kita hitung juga terlalu besar. Jika justru volume NaOH yang tercatat terlalu besar, konsentrasi hasil hitungan menjadi terlalu kecil. Untuk menelusuri asal penyimpangan itu, kita mulai dengan melihat bagaimana neraca menghasilkan angka massa.
 
 ### Cara kerja neraca analitik
 
@@ -28,7 +28,7 @@ Anak timbangan baja yang dipakai untuk mengkalibrasi neraca juga mengalami gaya 
 
 Kita ingin menghitung massa sebenarnya *m* dari massa terbaca $m_\text{a}$. Misalkan kerapatan benda, anak timbangan, dan udara masing-masing $d_\text{b}$, $d_\text{a}$, dan $d_\text{u}$. Volume benda adalah $m/d_\text{b}$. Dengan mengalikannya dengan kerapatan udara, kita memperoleh massa udara yang dipindahkan. Kalikan lagi dengan percepatan gravitasi *g* untuk memperoleh gaya apung.
 
-Dalam model ini, pembacaan neraca menyatakan massa anak timbangan yang akan memberikan gaya bersih yang sama dengan benda. Pada masing-masing ruas, kita kurangkan gaya apung dari berat.
+Dalam model ini, pembacaan neraca menyatakan massa anak timbangan yang akan memberikan gaya bersih yang sama dengan benda. Kita tuliskan gaya bersih pada benda di ruas kiri dan gaya bersih pada anak timbangan di ruas kanan. Karena gaya apung mengarah ke atas dan berat mengarah ke bawah, gaya bersih ke bawah pada masing-masing benda sama dengan beratnya dikurangi gaya apung.
 
 $$m g - \frac{m}{d_\text{b}} d_\text{u} g = m_\text{a} g - \frac{m_\text{a}}{d_\text{a}} d_\text{u} g$$
 
@@ -51,12 +51,12 @@ Mulailah membaca Gambar 1.5 pada kerapatan 8,0 g/mL. Di titik ini kedua suku dal
 
 Air dalam botol timbang terbaca 9,9814 g pada neraca yang dikalibrasi dengan anak timbangan baja tahan karat. Kerapatan air pada 25 °C 0,997 05 g/mL. Hitung massa sebenarnya.
 
-**Perkiraan.** Air kurang rapat daripada baja, sehingga koreksinya positif. Dari Gambar 1.5 kita memperkirakan koreksi sekitar 0,1 % dari 10 g, yaitu 0,010 g. Dengan demikian, massa air seharusnya mendekati 9,991 g.
+**Perkiraan.** Untuk massa yang sama, air menempati volume lebih besar daripada baja, sehingga udara memberi gaya apung yang lebih besar pada air. Pembacaan neraca pun terlalu rendah. Dari Gambar 1.5 kita perkirakan bahwa massa yang perlu kita tambahkan sekitar 0,1 % dari 10 g, yaitu 0,010 g. Jadi, massa air seharusnya mendekati 9,991 g.
 
 **Penyelesaian.** Kita anggap massa botol sudah diperhitungkan dalam pembacaan 9,9814 g. Masukkan kerapatan air sebagai $d_\text{b}$ dan kerapatan baja sebagai $d_\text{a}$ pada persamaan (1.10). Ketiga kerapatan dinyatakan dalam g/mL.
 $$m = 9{,}9814\left[1 + 0{,}0012\left(\frac{1}{0{,}997\,05} - \frac{1}{8{,}0}\right)\right] = 9{,}9814 \times 1{,}001\,054 = 9{,}9919\ \text{g}$$
 
-**Memahami hasil.** Selisih 9,9919 g − 9,9814 g = 0,0105 g atau 10,5 mg. Pada neraca dengan resolusi 0,1 mg, selisih ini setara dengan 105 langkah pada angka terakhir. Mengulang penimbangan dalam kondisi yang sama tidak akan menghilangkan selisih tersebut.
+**Memahami hasil.** Selisih 9,9919 g − 9,9814 g = 0,0105 g atau 10,5 mg. Pada neraca dengan resolusi 0,1 mg, selisih ini setara dengan 105 langkah pada angka terakhir. Selama kerapatan udara, air, dan baja tetap, gaya apung memengaruhi setiap penimbangan dengan cara yang sama. Itu sebabnya selisih ini tetap ada sekalipun kita mengambil rerata dari banyak penimbangan.
 
 Dalam gravimetri, pengaruh koreksi pada perbandingan dua massa bergantung pada kerapatan kedua bahan. Jika kerapatannya hampir sama, sebagian besar koreksi dapat saling meniadakan. Saat kita mengubah massa air menjadi volume untuk mengkalibrasi pipet, koreksi ini langsung memengaruhi volume hasil hitungan (subbab 1.13).
 :::
@@ -72,7 +72,11 @@ Dalam gravimetri, pengaruh koreksi pada perbandingan dua massa bergantung pada k
 ::: {.ilmuwan}
 **Jejak ilmuwan · Theodore W. Richards dan galat yang tersembunyi**
 
-Pada awal abad ke-20, massa atom relatif unsur ditentukan dengan analisis gravimetri yang sangat teliti, misalnya mengukur berapa gram perak klorida yang terbentuk dari sejumlah perak. Theodore W. Richards dari Universitas Harvard mengulang pengukuran-pengukuran itu dan mendapati bahwa nilai yang diterima luas, termasuk nilai perak, natrium, dan klor dari ahli kimia Belgia Jean Servais Stas, sedikit menyimpang. Panitia Nobel mencatat salah satu kesimpulan penting Richards: dalam penentuan massa atom, langkah-langkah *kimia* (pengendapan, pencucian, pengeringan) cenderung memasukkan galat yang lebih besar dan lebih sulit dikendalikan daripada langkah *mekanis* (penimbangan). Ia menunjukkan antara lain bahwa hampir semua zat yang dipakai mengandung sedikit air yang tidak mudah dihilangkan, dan bahwa endapan yang dianggap "tak larut" ternyata sedikit larut. Untuk itu ia merancang cara mengeringkan, menyimpan, dan menimbang zat tanpa pernah terkena udara lembap. Richards menerima Hadiah Nobel Kimia untuk tahun 1914 "atas penentuan massa atom sejumlah besar unsur kimia secara teliti".
+Pada awal abad ke-20, massa atom relatif unsur ditentukan dengan analisis gravimetri yang sangat teliti, misalnya mengukur berapa gram perak klorida yang terbentuk dari sejumlah perak. Theodore W. Richards dari Universitas Harvard mengulang pengukuran-pengukuran itu dan mendapati bahwa nilai yang diterima luas, termasuk nilai perak, natrium, dan klor dari ahli kimia Belgia Jean Servais Stas, sedikit menyimpang.
+
+Untuk memahami asal penyimpangan itu, ikuti apa yang terjadi pada endapan sebelum ditimbang. Richards menunjukkan bahwa endapan yang dianggap “tak larut” ternyata dapat larut sedikit dan bahwa hampir semua zat yang dipakai mengandung sedikit air yang sulit dihilangkan. Ia pun merancang cara mengeringkan, menyimpan, dan menimbang zat tanpa membiarkannya bersentuhan dengan udara lembap.
+
+Dalam penilaiannya, Panitia Nobel menyoroti salah satu kesimpulan Richards. Pada penentuan massa atom, galat yang timbul selama tahap *kimia* seperti pengendapan, pencucian, dan pengeringan sering kali lebih besar dan lebih sulit dikendalikan daripada galat pada tahap *mekanis* penimbangan. Richards menerima Hadiah Nobel Kimia untuk tahun 1914 "atas penentuan massa atom sejumlah besar unsur kimia secara teliti".
 
 *Pelajaran untuk kita.* Jika endapan AgCl masih mengandung air, neraca ikut menimbang air itu. Jika sebagian AgCl larut selama pencucian, neraca hanya menimbang endapan yang tersisa. Dua sumber galat ini menggeser hasil ke arah berlawanan. Untuk menyelidikinya, kita perlu melihat kembali cara endapan disiapkan.
 :::
@@ -85,7 +89,7 @@ Seorang analis menimbang cawan kosong pada suhu ruang, lalu menimbang cawan beri
 
 ## 1.13 Alat ukur volume: labu takar, pipet, buret, dan kalibrasinya
 
-Untuk menyiapkan standar besi pada Contoh 1.14, kita perlu mengambil 10,00 mL larutan dan mengencerkannya sampai 100 mL. Untuk membakukan NaOH pada Contoh 1.15, kita justru baru mengetahui volume yang diperlukan setelah titik akhir tercapai. Ketiga pekerjaan ini menjelaskan mengapa kita menggunakan pipet, labu takar, dan buret untuk tujuan yang berbeda.
+Untuk menyiapkan standar besi pada Contoh 1.14, kita sudah tahu kedua volume yang kita perlukan. Kita menggunakan pipet untuk memindahkan 10,00 mL larutan dan labu takar untuk menetapkan volume akhir pengenceran sebesar 100 mL. Pada pembakuan NaOH dalam Contoh 1.15, kita baru tahu berapa banyak larutan yang harus ditambahkan ketika titik akhir tercapai. Di sinilah kita memerlukan buret, yang memungkinkan kita menambahkan larutan sedikit demi sedikit sambil mengukur volume yang keluar.
 
 ![Gambar 1.6 Tiga alat gelas volumetrik. Labu takar dikalibrasi untuk *menampung* (TC) volume tertentu sampai tanda batas; pipet volumetrik dikalibrasi untuk *mengeluarkan* (TD) satu volume tertentu; buret mengeluarkan volume yang dapat dibaca di mana pun di antara skalanya.](fig/gelas.png){width=88%}
 
@@ -139,7 +143,7 @@ Periksa ujung buret sebelum mencatat pembacaan awal. Jika ujungnya masih berisi 
 
 Untuk memeriksa volume yang dikeluarkan pipet, timbang wadah penerima sebelum dan sesudah air dimasukkan. Untuk labu takar, timbang labu kosong dan labu yang terisi sampai tanda batas. Selisih kedua penimbangan memberi massa air terbaca. Setelah koreksi daya apung, kita memperoleh massa air *m*. Karena kerapatan menyatakan massa per satuan volume, volume yang kita cari adalah $V=m/d_\text{air}$. Pembagian gram dengan gram per mililiter menghasilkan mililiter.
 
-Di sini $d_\text{air}$ menyatakan kerapatan **air cair** pada suhu pengukuran, yaitu 0,99820 g/mL pada 20 °C dan 0,99705 g/mL pada 25 °C. Kerapatan **udara** di dalam koreksi daya apung tetap kita lambangkan dengan $d_\text{u}$. Menggabungkan kedua langkah hitung menghasilkan faktor sekitar 1,00286 mL per gram terbaca pada 20 °C dan 1,00402 mL per gram terbaca pada 25 °C.
+Di sini $d_\text{air}$ menyatakan kerapatan **air cair** pada suhu pengukuran, yaitu 0,99820 g/mL pada 20 °C dan 0,99705 g/mL pada 25 °C. Kerapatan **udara** di dalam koreksi daya apung tetap kita lambangkan dengan $d_\text{u}$. Bayangkan neraca menunjukkan tepat satu gram. Kita koreksi dahulu angka itu terhadap daya apung, kemudian kita bagi massa terkoreksi dengan kerapatan air pada suhu pengukuran. Dengan cara ini kita memperoleh faktor konversi sekitar 1,00286 mL per gram terbaca pada 20 °C dan 1,00402 mL per gram terbaca pada 25 °C.
 
 Dalam dua latihan berikut, kita abaikan pemuaian kaca dan menilai hasil terhadap toleransi nominal sebagai pemeriksaan awal. Kalibrasi formal juga memperhitungkan suhu acuan, pengulangan pengukuran, serta ketidakpastian hasil.
 
@@ -150,7 +154,7 @@ Pipet volumetrik 10 mL mengeluarkan air pada 25 °C. Selisih penimbangan wadah s
 
 **Perkiraan.** Massa air yang terbaca sekitar 9,98 g. Pada 25 °C setiap gram air yang terbaca mewakili sekitar 1,004 mL, sehingga untuk hampir 10 g air kita perlu menambahkan kira-kira 0,04 mL pada taksiran awal 9,98 mL. Volume yang keluar diperkirakan 10,02 mL, begitu dekat dengan batas toleransi sehingga kita perlu menyimpan angka tambahan dalam hitungan berikutnya.
 
-**Penyelesaian.** Pertama kita koreksi massa air dengan faktor pada Contoh 1.20 karena suhu serta kerapatan yang dipakai sama. Massa terkoreksi adalah 9,9772 g × 1,001054 ≈ 9,9877 g. Selanjutnya kita ubah massa itu menjadi volume pada 25 °C.
+**Penyelesaian.** Pertama kita koreksi massa air dengan faktor pada Contoh 1.20 karena suhu serta kerapatan yang dipakai sama. Massa terkoreksi adalah 9,9772 g × 1,001054 ≈ 9,9877 g. Untuk mencari berapa mililiter air yang bermassa sebesar itu, kita bagi massa terkoreksi dengan massa tiap mililiter air pada 25 °C.
 
 $$V=\frac{9{,}9877\ \text{g}}{0{,}99705\ \text{g/mL}}\approx10{,}017\ \text{mL}.$$
 
@@ -168,7 +172,7 @@ Sebuah buret 50 mL dikalibrasi pada 25 °C dengan mengeluarkan air dari 0,00 mL 
 
 **Penyelesaian.** Kita ingin menyusun tabel yang dapat langsung dipakai untuk mengoreksi pembacaan buret. Karena itu, kita definisikan **koreksi** sebagai volume hasil kalibrasi dikurangi pembacaan skala, keduanya diukur dari nol. Jika koreksi negatif, volume yang keluar lebih kecil daripada angka pada skala.
 
-Pada 25 °C, faktor konversi dari massa terbaca ke volume adalah $[1+0{,}0012(1/0{,}99705-1/8)]/0{,}99705\approx1{,}0040154$ mL/g. Sebagai contoh, pada tanda 30,00 mL kita memperoleh 29,8680 g × 1,0040154 mL/g ≈ 29,98793 mL. Koreksinya 29,98793 − 30,00 = −0,01207 mL. Dengan mengulangi perhitungan ini untuk tiap tanda, kita memperoleh tabel berikut.
+Kita dapat menggabungkan dua langkah pada contoh pipet tadi karena semua penimbangan ini dilakukan pada suhu yang sama. Faktor koreksi daya apung kita bagi dengan kerapatan air. Pada 25 °C, faktor konversi dari massa terbaca ke volume adalah $[1+0{,}0012(1/0{,}99705-1/8)]/0{,}99705\approx1{,}0040154$ mL/g. Sebagai contoh, pada tanda 30,00 mL kita memperoleh 29,8680 g × 1,0040154 mL/g ≈ 29,98793 mL. Koreksinya 29,98793 − 30,00 = −0,01207 mL. Dengan mengulangi perhitungan ini untuk tiap tanda, kita memperoleh tabel berikut.
 
 | Pembacaan (mL) | Volume sebenarnya (mL) | Koreksi (mL) |
 |---|---|---|
@@ -180,7 +184,7 @@ Pada 25 °C, faktor konversi dari massa terbaca ke volume adalah $[1+0{,}0012(1/
 
 Tanda 35,00 mL berada tepat di tengah antara 30,00 dan 40,00 mL. Jika kita menganggap koreksi berubah secara linear di sepanjang bagian ini, koreksi di titik tengah sama dengan rata-rata kedua koreksi, yaitu (−0,012 − 0,029)/2 = −0,0205 mL. Cara memperkirakan nilai di antara dua titik yang diketahui ini disebut **interpolasi linear**. Karena pembacaan awal nol, volume terkoreksi ialah 35,00 mL − 0,0205 mL ≈ **34,98 mL**.
 
-**Memahami hasil.** Pada 20 mL koreksinya positif, sedangkan pada 30 mL koreksinya negatif. Perbedaan kecil pada luas penampang tabung sepanjang buret dapat menimbulkan pola ini. Semua penyimpangan pada titik yang diperiksa masih berada dalam ±0,05 mL. Jika titrasi dimulai pada tanda selain nol, koreksi dahulu pembacaan awal dan akhir secara terpisah. Selisih kedua pembacaan terkoreksi itulah volume yang keluar.
+**Memahami hasil.** Pada 20 mL koreksinya positif, sedangkan pada 30 mL koreksinya negatif. Perbedaan kecil pada luas penampang tabung sepanjang buret dapat menimbulkan pola ini. Semua penyimpangan pada titik yang diperiksa masih berada dalam ±0,05 mL. Ingat bahwa setiap koreksi dalam tabel berlaku untuk volume yang diukur dari tanda nol. Jika kita mulai menitrasi dari tanda lain, sebagian volume yang dihitung dari nol itu sudah keluar sebelum titrasi dimulai. Itulah sebabnya kita perlu mengoreksi kedua pembacaan, lalu mengurangkan pembacaan awal terkoreksi dari pembacaan akhir terkoreksi.
 :::
 
 ### Pengaruh suhu
@@ -211,7 +215,7 @@ Misalkan satu bagian tepung ditimbang segera setelah kemasannya dibuka. Bagian l
 
 Jika metode mensyaratkan pengeringan, panaskan bahan pada suhu dan selama waktu yang ditetapkan. Selanjutnya, dinginkan bahan dalam **desikator**, yaitu wadah tertutup yang berisi zat pengering seperti silika gel atau kalsium klorida anhidrat. Dengan cara ini bahan dapat mencapai suhu ruang tanpa banyak menyerap kembali uap air. Timbang bahan, lalu ulangi satu siklus pengeringan, pendinginan, dan penimbangan.
 
-Kita menyebut keadaan ini **bobot tetap** ketika selisih dua penimbangan berturut-turut tidak melebihi batas yang ditetapkan prosedur, misalnya 0,2 atau 0,3 mg. Jika batasnya 0,3 mg dan massa terakhir turun dari 1,4674 g menjadi 1,4672 g, selisihnya 0,0002 g atau 0,2 mg. Bahan itu sudah memenuhi kriteria meskipun masih mungkin mengandung air yang terikat kuat.
+Setelah setiap siklus, bandingkan massa yang baru saja diperoleh dengan massa pada akhir siklus sebelumnya. Bahan telah mencapai **bobot tetap** jika selisih dua penimbangan berturut-turut tidak melebihi batas yang ditetapkan prosedur, misalnya 0,2 atau 0,3 mg. Jika batasnya 0,3 mg dan massa terakhir turun dari 1,4674 g menjadi 1,4672 g, selisihnya 0,0002 g atau 0,2 mg. Bahan itu sudah memenuhi kriteria meskipun masih mungkin mengandung air yang terikat kuat.
 
 Penafsiran kehilangan massa bergantung pada sifat bahan. Jika komponen lain ikut menguap atau bahan terurai, menyamakan seluruh kehilangan massa dengan air akan memberi kadar air yang terlalu tinggi. Sebaliknya, air yang masih tertahan setelah pengeringan dapat membuat hasil terlalu rendah. Beberapa bahan memerlukan suhu lebih rendah atau pengeringan dalam vakum. Dalam gravimetri, kita kadang justru memijarkan endapan untuk mengubahnya menjadi senyawa stabil dengan komposisi yang diketahui (Bab 7).
 
@@ -230,17 +234,19 @@ Masukkan kadar air sebagai fraksi, misalnya 0,08 untuk 8 %. Penyebutnya tidak be
 
 Setelah dikeringkan hingga bobot tetap, massa 1,5034 g tepung turun menjadi 1,4672 g. Bagian lain yang mewakili tepung yang sama dianalisis tanpa pengeringan dan mengandung 18,6 % protein. Anggap seluruh massa yang hilang saat pengeringan berupa air dan kedua bagian mempunyai kadar air awal yang sama. Hitung (a) persentase air pada tepung semula dan (b) kadar protein pada basis kering.
 
-**Perkiraan.** Massa berkurang sekitar 0,04 g dari 1,5 g, hanya beberapa persen. Untuk analit yang tetap tertinggal, kadar berbasis kering mestinya sedikit lebih tinggi.
+**Perkiraan.** Tepung kehilangan sekitar 0,04 g air dari massa awal 1,5 g, atau hanya beberapa persen. Massa protein tetap, sedangkan massa tepung yang menjadi pembanding sedikit berkurang. Jadi, kadar protein pada basis kering seharusnya sedikit lebih tinggi.
 
 **Penyelesaian.** (a) Massa air yang hilang adalah 1,5034 g − 1,4672 g = 0,0362 g. Karena kita mencari kadar air tepung semula, massa pembandingnya adalah massa sebelum pengeringan.
 
 $$w_\text{air}=\frac{0{,}0362\ \text{g}}{1{,}5034\ \text{g}}\approx0{,}02408.$$
 
-Jadi, kadar air tepung sebesar 2,41 % massa. (b) Dari setiap gram tepung semula, sekitar 1 − 0,02408 = 0,97592 g berupa bahan kering. Kita gunakan fraksi ini dalam persamaan (1.11).
+Jadi, kadar air tepung sebesar 2,41 % massa.
+
+(b) Dari setiap gram tepung semula, sekitar 1 − 0,02408 = 0,97592 g berupa bahan kering. Karena kedua bagian tepung mempunyai kadar air awal yang sama, fraksi bahan kering ini juga berlaku untuk bagian yang kita gunakan dalam analisis protein. Agar massa protein kini dibandingkan dengan massa bahan kering saja, kita bagi kadar protein semula dengan fraksi bahan kering sesuai persamaan (1.11).
 
 $$P_\text{kering}=\frac{18{,}6\,\%}{0{,}97592}\approx19{,}1\,\%.$$
 
-**Memahami hasil.** Dalam 100 g tepung yang kita terima terdapat sekitar 18,6 g protein dan 97,59 g bahan kering. Jika kita menyatakan massa protein per 100 g bahan kering, angkanya memang harus sedikit lebih besar. Nilai 19,1 % sesuai dengan perkiraan itu. Untuk mengetahui berapa gram protein yang diperoleh dari satu kemasan tepung, gunakan kadar sebagaimana diterima. Untuk membandingkan tepung yang kadar airnya berbeda, gunakan kadar pada basis kering.
+**Memahami hasil.** Dalam 100 g tepung yang kita terima terdapat sekitar 18,6 g protein dan 97,59 g bahan kering. Untuk memperoleh 100 g bahan kering, kita perlu mengambil sedikit lebih banyak tepung dari kemasannya. Massa protein dalam porsi yang lebih besar itu pun bertambah. Nilai 19,1 % sesuai dengan perkiraan itu. Untuk mengetahui berapa gram protein yang diperoleh dari satu kemasan tepung, gunakan kadar sebagaimana diterima. Untuk membandingkan tepung yang kadar airnya berbeda, gunakan kadar pada basis kering.
 :::
 
 ### Buku catatan laboratorium
@@ -273,6 +279,6 @@ Sebuah sampel pupuk mengandung 3,5 % air dan 45,2 % nitrogen pada basis sebagaim
 
 Pada awal bab, kita mengikuti Patterson yang ingin mengetahui berapa banyak timbal dalam butiran mineral. Sekarang kita dapat membayangkan dua larutan di meja kerjanya. Larutan pertama berasal dari mineral yang telah diolah. Larutan kedua, blangko prosedur, mengalami perlakuan yang sama tanpa mineral. Ketika timbal juga terdeteksi dalam blangko, Patterson memperoleh alasan untuk memeriksa pereaksi, wadah, dan udara di ruang kerja.
 
-Ada persoalan yang masih tersisa meskipun sumber pencemaran sudah dikendalikan. Andaikan hari ini blangko memberi sinyal sedikit lebih besar daripada kemarin. Pengurangan sinyal blangko dari sinyal sampel akan memberikan hasil yang sedikit berbeda pula. Semakin kecil sumbangan timbal dari mineral, semakin besar pengaruh perubahan itu terhadap kadar yang kita laporkan.
+Ada persoalan yang masih tersisa meskipun sumber pencemaran sudah dikendalikan. Andaikan hari ini blangko memberi sinyal sedikit lebih besar daripada kemarin. Untuk sinyal sampel yang sama, mengurangkan sinyal blangko yang lebih besar akan membuat kadar timbal yang kita hitung hari ini sedikit lebih rendah. Semakin kecil sumbangan timbal dari mineral, semakin besar pengaruh perubahan itu terhadap kadar yang kita laporkan.
 
 Persoalan yang sama muncul pada bijih besi dalam Contoh 1.16. Kita memperoleh kadar besi 35,24 %. Jika analis lain melaporkan 35,41 % untuk bahan yang sama, selisihnya 0,17 poin persentase. Untuk menilai apakah selisih itu lebih besar daripada variasi yang lazim terjadi saat analisis diulang, kita perlu mengetahui **ketidakpastian** kedua hasil. Di Bab 2 kita akan menggunakan data pengulangan dan menelusuri bagaimana ketidakpastian penimbangan, pemipetan, serta pembacaan buret memengaruhi kadar akhir.

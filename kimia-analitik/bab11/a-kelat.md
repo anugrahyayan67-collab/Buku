@@ -58,9 +58,13 @@ Dua larutan yang mengandung jumlah logam sama dapat memberi perubahan warna yang
 
 ## 11.1 Kompleks, kelat, dan efek kelat
 
-Ion logam dalam air tidak pernah "telanjang". Ca²⁺ dikelilingi enam sampai delapan molekul air; Cu²⁺ membawa empat air dekat dan dua lebih jauh. Pembentukan kompleks adalah **pertukaran ligan**: molekul air diganti oleh ligan lain yang mempunyai pasangan elektron bebas. Ion logam adalah asam Lewis, ligan adalah basa Lewis, dan jumlah atom donor yang terikat langsung pada logam dalam contoh kita disebut **bilangan koordinasi** (umumnya 2, 4, atau 6).
+Ketika kita menulis Ca²⁺ dalam larutan, ada bagian dari lingkungan ion itu yang tidak tampak dalam rumusnya. Di sekeliling Ca²⁺ terdapat enam sampai delapan molekul air. Pada Cu²⁺, empat molekul air berada lebih dekat ke ion tembaga dan dua lainnya agak lebih jauh. Molekul air ini terikat pada ion logam melalui pasangan elektron bebas pada atom oksigen.
 
-Ligan yang berikatan lewat satu atom donor disebut **monodentat** (bergigi satu): NH₃, Cl⁻, CN⁻, H₂O. Ligan yang berikatan lewat dua atom donor atau lebih disebut **multidentat**; bila dua atau lebih atom donor ligan yang sama mengikat satu ion logam sehingga terbentuk cincin, kompleksnya disebut **kelat** (dari bahasa Yunani *chele*, capit kepiting). Etilendiamina (en, H₂NCH₂CH₂NH₂) bergigi dua; trietilentetramina bergigi empat; EDTA bergigi enam.
+Dalam ikatan itu, ion logam menerima pasangan elektron sehingga berperan sebagai asam Lewis. Molekul air yang menyumbangkan pasangan elektron berperan sebagai basa Lewis dan kita sebut ligan. Ketika ligan lain menggantikan molekul air di sekitar logam, terjadi **pertukaran ligan**. Untuk menyatakan berapa banyak atom donor yang terikat langsung pada satu ion logam, kita gunakan **bilangan koordinasi**. Nilai yang sering kita jumpai ialah 2, 4, atau 6.
+
+Molekul H₂O menyumbangkan pasangan elektron melalui satu atom donor. Ligan seperti ini disebut **monodentat** (bergigi satu). Contoh lain ialah NH₃, Cl⁻ dan CN⁻. Sekarang perhatikan etilendiamina (en, H₂NCH₂CH₂NH₂). Kedua atom nitrogennya dapat berikatan dengan ion logam yang sama. Jika kita menelusuri ikatan dari logam ke salah satu atom nitrogen, lalu menyusuri rantai karbon hingga mencapai nitrogen yang satu lagi, ikatan terakhir membawa kita kembali ke logam.
+
+Kompleks dengan cincin yang terbentuk dengan cara ini disebut **kelat** (dari bahasa Yunani *chele*, capit kepiting). Ligan yang dapat berikatan melalui dua atom donor atau lebih disebut **multidentat**. Etilendiamina bergigi dua, trietilentetramina bergigi empat, dan EDTA bergigi enam.
 
 <!-- CEK: Telusuri sumber primer pasangan data beta dan entalpi Cd pada medium yang sama. -->
 
@@ -144,7 +148,7 @@ Selama sianida masih berlebih, setiap tetes Ag⁺ langsung diikat sebagai Ag(CN)
 
 $$\text{Ag}^+ + \text{Ag(CN)}_2^- \rightleftharpoons \text{Ag[Ag(CN)}_2]\,(s)$$
 
-Kekeruhan pertama yang menetap adalah titik akhir. Perhatikan stoikiometrinya: **satu Ag⁺ untuk dua CN⁻**, bukan satu. Inilah titrasi kompleksometri; argentometri pengendapan biasa (Bab 10) akan memberi 1 : 1.
+Kekeruhan pertama yang menetap menandai titik akhir. Walaupun kita mengamati endapan, hampir semua perak yang masuk sebelum titik akhir berada dalam kompleks terlarut. Karena itulah kita memakai perbandingan dalam reaksi pembentukan kompleks, yaitu **satu Ag⁺ untuk dua CN⁻**. Pada argentometri klorida di Bab 10, perbandingan Ag⁺ dan Cl⁻ yang membentuk endapan ialah 1 : 1.
 
 Metode Liebig berhasil walaupun sianida monodentat, karena dua hal. Pertama, *K*₂ sangat besar sehingga kompleks antara AgCN hampir tidak ada di larutan bersianida berlebih. Kedua, titik akhirnya tidak bergantung pada lompatan pAg yang tajam, tetapi pada munculnya fase baru. Titik akhir kekeruhan sering datang sedikit terlambat dan sulit dilihat. Perbaikan Denigès menambahkan amonia dan sedikit kalium iodida: amonia mencegah Ag[Ag(CN)₂] mengendap terlalu dini, dan titik akhir menjadi kekeruhan kuning AgI yang lebih jelas. Suasana basa menekan pembentukan HCN, asam lemah (p*K*a 9,2) yang mudah menguap dan sangat beracun. **Keselamatan.** Contoh sianida dan raksa di bab ini adalah latihan penalaran dari data. Penanganannya memerlukan fasilitas khusus, personel terlatih, dan prosedur keselamatan serta pengelolaan limbah yang disetujui laboratorium. Jangan mengasamkan larutan sianida.
 
@@ -170,7 +174,7 @@ Contoh lain dari golongan ini adalah **merkurimetri**: klorida dititrasi dengan 
 
 ## 11.3 EDTA: struktur, spesies, dan kompleks logam
 
-Asam etilendiamintetraasetat pertama kali dibuat oleh Ferdinand Münz di Jerman pada pertengahan 1930-an, untuk keperluan industri tekstil: zat ini mengikat kalsium dalam air sadah sehingga tidak mengganggu pewarnaan. Kemampuan mengikat kalsium ini juga memberi kita cara untuk mengukur jumlah kalsium dalam air. Untuk itu kita perlu tahu kapan pengikatan hampir lengkap.
+Asam etilendiamintetraasetat pertama kali dibuat oleh Ferdinand Münz di Jerman pada pertengahan 1930-an untuk keperluan industri tekstil. Dengan mengikat kalsium dalam air sadah, zat ini mencegah kalsium mengganggu proses pewarnaan. Kemampuan mengikat kalsium ini juga memberi kita cara untuk mengukur jumlah kalsium dalam air. Untuk itu kita perlu tahu kapan pengikatan hampir lengkap.
 
 ::: {.ilmuwan}
 **Jejak ilmuwan · Schwarzenbach dan "kompleksona"**
@@ -260,11 +264,13 @@ Dua mol H⁺ untuk setiap mol logam. Inilah pengamatan Schwarzenbach yang membuk
 
 Sebanyak 50,00 mL Ca²⁺ 0,0100 M dititrasi dengan Na₂H₂Y 0,0200 M. Sebelumnya ditambahkan bufer pH 10,00 yang berisi NH₃ 1,00 M dan NH₄Cl 0,175 M (p*K*a NH₄⁺ 9,24). Hitung pH di titik ekuivalen bila bufer yang ditambahkan 2,0 mL dan 10,0 mL, dan hitung log *K*′f CaY²⁻ dan MgY²⁻ pada pH itu.
 
-**Perkiraan.** Kalsium 0,500 mmol melepaskan 1,0 mmol H⁺. Bufer 2,0 mL hanya berisi 2 mmol NH₃; perbandingan NH₃/NH₄⁺ turun dari 5,7 menjadi sekitar 0,7: pH turun hampir satu satuan. Bufer 10 mL berisi 10 mmol NH₃; pH turun hanya sekitar 0,25.
+**Perkiraan.** Ketika 0,500 mmol Ca²⁺ membentuk kompleks dengan H₂Y²⁻, setiap ion H₂Y²⁻ melepaskan dua proton. Jadi bufer perlu menetralkan 1,0 mmol H⁺. Dalam 2,0 mL bufer hanya ada 2 mmol NH₃, sehingga separuhnya akan berubah menjadi NH₄⁺. Perbandingan NH₃/NH₄⁺ pun turun dari 5,7 menjadi sekitar 0,7 dan pH turun hampir satu satuan. Dalam 10 mL bufer tersedia 10 mmol NH₃, sehingga bagian yang terpakai jauh lebih kecil dan pH diperkirakan hanya turun sekitar 0,25 satuan.
 
 **Penyelesaian.** Dalam model bufer ini 0,500 mmol Ca²⁺ mengikat 0,500 mmol H₂Y²⁻. Setiap mmol H⁺ yang dilepas mengubah satu mmol NH₃ menjadi NH₄⁺. Karena keduanya menempati volume yang sama, perbandingan jumlahnya dapat langsung dipakai pada persamaan Henderson–Hasselbalch (Bab 5). Untuk menghitung log *K*′f, kita tambahkan log fraksi Y⁴⁻ dari Contoh 11.4 ke log *K*f. Alasannya kita bahas di subbab 11.4.
 
-Bufer 2,0 mL: NH₃ 2,00 mmol, NH₄⁺ 0,35 mmol. Sesudah menetralkan 1,00 mmol H⁺: NH₃ 1,00, NH₄⁺ 1,35 mmol; pH = 9,24 + log (1,00/1,35) = **9,11**; log αY⁴⁻ = −1,28; log *K*′CaY = **9,37**; log *K*′MgY = **7,51**. Bufer 10,0 mL: NH₃ 9,00, NH₄⁺ 2,75 mmol; pH = **9,75**; log *K*′CaY = **9,94**; log *K*′MgY = **8,08**.
+Dalam 2,0 mL bufer mula-mula terdapat 2,00 mmol NH₃ dan 0,35 mmol NH₄⁺. Sesudah bufer menetralkan 1,00 mmol H⁺, jumlah NH₃ berkurang menjadi 1,00 mmol dan jumlah NH₄⁺ bertambah menjadi 1,35 mmol. Dengan demikian, pH = 9,24 + log (1,00/1,35) = **9,11**. Pada pH ini, log αY⁴⁻ = −1,28 sehingga log *K*′CaY = **9,37** dan log *K*′MgY = **7,51**.
+
+Jika kita memakai 10,0 mL bufer, jumlah proton yang harus dinetralkan tetap sama. Sesudah reaksi, masih ada 9,00 mmol NH₃ bersama 2,75 mmol NH₄⁺. Perbandingan keduanya memberi pH = **9,75**. Pada pH ini kita memperoleh log *K*′CaY = **9,94** dan log *K*′MgY = **8,08**.
 
 **Memahami hasil.** Untuk kalsium, kedua jumlah bufer masih memberi tetapan yang cukup. Untuk magnesium, 2 mL bufer menurunkan log *K*′ ke 7,5, di bawah syarat titrasi tajam (subbab 11.4), sehingga perubahan warna EBT dapat mencakup rentang volume yang lebih lebar. Aturan praktisnya: jumlah basa bufer harus beberapa kali lebih besar dari dua kali jumlah logam yang dititrasi. Bila larutan sampel asam (misalnya sampel yang dilarutkan dalam HCl), asam itu juga harus dinetralkan lebih dahulu, kalau tidak seluruh bufer habis sebelum titrasi dimulai.
 :::
@@ -277,9 +283,11 @@ Bufer 2,0 mL: NH₃ 2,00 mmol, NH₄⁺ 0,35 mmol. Sesudah menetralkan 1,00 mmol
 
 ## 11.4 Fraksi αY⁴⁻ dan tetapan pembentukan bersyarat
 
-Siapkan dalam pikiranmu dua labu dengan volume akhir yang sama. Masing-masing mengandung 1,00 mmol Ca dan 1,00 mmol EDTA dalam 100,0 mL. Labu pertama dibufer pada pH 10,00 dan labu kedua pada pH 5,00. Di kedua labu jumlah yang ditambahkan tepat menurut perbandingan 1 : 1. Namun, jika kita dapat mengukur Ca²⁺ bebas, pembacaannya akan berbeda.
+Bayangkan kita membagi larutan kalsium ke dalam dua labu dengan porsi yang sama, lalu menambahkan EDTA ke masing-masing labu. Masing-masing mengandung 1,00 mmol Ca dan 1,00 mmol EDTA dalam 100,0 mL. Labu pertama dibufer pada pH 10,00 dan labu kedua pada pH 5,00. Di kedua labu jumlah yang ditambahkan tepat menurut perbandingan 1 : 1. Namun, jika kita dapat mengukur Ca²⁺ bebas, pembacaannya akan berbeda.
 
-Kita pertahankan suhu dan medium acuan yang sama. Anggap bufer menetapkan pH tanpa mengikat logam. Kita abaikan hidrolisis, endapan, logam pengganggu dan kompleks lain. Satu-satunya reaksi samping yang kita hitung ialah protonasi EDTA. Di setiap labu, konsentrasi analitik EDTA sebesar 0,0100 M terbagi menjadi [CaY²⁻] dan **EDTA bebas total**, [Y′]. Tanda aksen mengingatkan kita untuk menjumlahkan semua bentuk EDTA yang belum mengikat logam.
+Untuk menelusuri pengaruh pH saja, kita pertahankan suhu dan medium acuan yang sama serta menganggap bufer tidak mengikat logam. Jika hidrolisis, pengendapan, logam pengganggu dan kompleks lain dapat diabaikan, satu-satunya reaksi samping yang perlu kita perhitungkan ialah protonasi EDTA.
+
+Di setiap labu, konsentrasi analitik EDTA sebesar 0,0100 M terbagi menjadi [CaY²⁻] dan **EDTA bebas total**, [Y′]. Tanda aksen mengingatkan kita untuk menjumlahkan semua bentuk EDTA yang belum mengikat logam.
 
 $$[\text{Y}'] = [\text{H}_6\text{Y}^{2+}] + [\text{H}_5\text{Y}^+] + \cdots + [\text{HY}^{3-}] + [\text{Y}^{4-}], \qquad [\text{Y}^{4-}] = \alpha_{\text{Y}^{4-}}[\text{Y}']$$
 
@@ -302,7 +310,7 @@ Kembali ke kedua labu di awal subbab. Hitung *K*′f CaY²⁻ dan persentase kal
 
 **Perkiraan.** Pada pH 10, log *K*′ ≈ 10,65 − 0,5 ≈ 10,1. Pada pH 5, log *K*′ ≈ 10,65 − 6,5 ≈ 4,1. Jadi tetapan bersyarat turun sekitar sejuta kali. Kita menduga jauh lebih banyak Ca²⁺ tersisa pada pH 5.
 
-**Penyelesaian.** log *K*′f = 10,65 + log αY⁴⁻:
+**Penyelesaian.** Tetapan pembentukan CaY²⁻ mengacu pada Y⁴⁻, sedangkan dalam kedua labu kita mengetahui jumlah seluruh bentuk EDTA yang ditambahkan. Untuk memakai konsentrasi EDTA bebas total, kita kalikan tetapan pembentukan dengan fraksi EDTA bebas yang berupa Y⁴⁻. Dalam bentuk logaritma, perkalian itu menjadi penjumlahan, yaitu log *K*′f = 10,65 + log αY⁴⁻. Nilai αY⁴⁻ kita ambil sesuai dengan pH masing-masing labu.
 
 - pH 10,00: log *K*′f = 10,65 − 0,52 = **10,13** (*K*′f = 1,3 × 10¹⁰).
 - pH 5,00: log *K*′f = 10,65 − 6,53 = **4,12**.

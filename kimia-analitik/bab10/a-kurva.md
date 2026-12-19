@@ -142,9 +142,9 @@ Hitung kelarutan AgCl bila hanya Ag⁺ dan Cl⁻ yang kita perhitungkan sebagai 
 
 **Rencana.** Kedua ion bermuatan satu dengan tanda berlawanan. Karena persamaan Davies memakai kuadrat muatan, nilai γ keduanya sama. Kita dapat menghitungnya sekali untuk setiap μ, lalu mencari konsentrasi yang membuat hasil kali aktivitas sama dengan *K*sp.
 
-**Perkiraan.** Pada μ = 0,1, γ ion bermuatan satu sekitar 0,8. Maka *s* = √*K*sp/γ naik sekitar 1/0,8, yaitu sekitar 25 %.
+**Perkiraan.** Pada μ = 0,1, γ ion bermuatan satu sekitar 0,8. Agar hasil kali aktivitas tetap sama, konsentrasi kedua ion harus lebih besar daripada dalam model ideal. Dari *s* = √*K*sp/γ, kita perkirakan kelarutannya menjadi 1/0,8 kali kelarutan ideal, atau naik sekitar 25 %.
 
-**Penyelesaian.** Dalam model ini *s*²γ² = *K*sp, sehingga *s* = √*K*sp/γ. Sebagai contoh, untuk μ = 0,10 kita peroleh √μ = 0,3162 dan log γ = −0,51(0,3162/1,3162 − 0,030) = −0,1072. Jadi γ = 0,781 dan *s* = 1,342 × 10⁻⁵/0,781 = 1,72 × 10⁻⁵ M.
+**Penyelesaian.** Setiap mol AgCl yang larut menghasilkan satu mol Ag⁺ dan satu mol Cl⁻. Dalam model ini, kedua ion memiliki konsentrasi yang sama, *s*, dan koefisien aktivitas yang sama, γ. Hasil kali aktivitasnya memenuhi *s*²γ² = *K*sp, sehingga *s* = √*K*sp/γ. Sebagai contoh, untuk μ = 0,10 kita peroleh √μ = 0,3162 dan log γ = −0,51(0,3162/1,3162 − 0,030) = −0,1072. Jadi γ = 0,781 dan *s* = 1,342 × 10⁻⁵/0,781 = 1,72 × 10⁻⁵ M.
 
 | μ (M) | 0 | 0,010 | 0,10 | 0,50 |
 |---|---|---|---|---|
@@ -168,7 +168,9 @@ Dengan (10.1) dan tetapan di atas (*K*sp 1,8 × 10⁻¹⁰), hitung kelarutan to
 
 **Perkiraan.** Di dekat minimum, suku yang turun dan suku yang naik sebanding dengan *x* diperkirakan sama besar. Dari *K*sp/*x* ≈ *K*sp β₂*x* kita peroleh *x* ≈ 1/√β₂ ≈ 0,0022 M. Bahkan di sana masih ada AgCl(aq) sebanyak 1,8 × 10⁻¹⁰ × $10^{3{,}31}$ ≈ 3,7 × 10⁻⁷ M.
 
-**Penyelesaian.** Ambil *x* = 0,010 M. Ion bebas menyumbang 1,8 × 10⁻⁸ M. Untuk AgCl₂⁻, kalikan 1,8 × 10⁻¹⁰ dengan 2,04 × 10⁵ dan 0,010 sehingga diperoleh 3,67 × 10⁻⁷ M. Jumlah ini sudah menyamai kontribusi AgCl(aq). Kompleks ketiga baru menyumbang 4,03 × 10⁻⁹ M. Setelah kita jumlahkan, diperoleh 7,57 × 10⁻⁷ M. Semua konsentrasi di tabel dinyatakan dalam mol/L.
+**Penyelesaian.** Untuk *x* = 0,010 M, kita mulai dengan menghitung [Ag⁺] dari hasil kali kelarutan. Dengan membagi 1,8 × 10⁻¹⁰ dengan 0,010, kita memperoleh 1,8 × 10⁻⁸ M. Jika kita berhenti di sini, kita baru menghitung perak yang ada sebagai ion bebas. Setiap kompleks terlarut juga membawa satu atom perak.
+
+Untuk AgCl₂⁻, kalikan 1,8 × 10⁻¹⁰ dengan 2,04 × 10⁵ dan 0,010 sehingga diperoleh 3,67 × 10⁻⁷ M. Jumlah ini sudah menyamai kontribusi AgCl(aq). Kompleks ketiga baru menyumbang 4,03 × 10⁻⁹ M. Setelah kita jumlahkan, diperoleh 7,57 × 10⁻⁷ M. Semua konsentrasi di tabel dinyatakan dalam mol/L.
 
 | [Cl⁻] (M) | [Ag⁺] | [AgCl(aq)] | [AgCl₂⁻] | [AgCl₃²⁻] | *s* total |
 |---|---|---|---|---|---|
@@ -225,7 +227,7 @@ Sesudah penambahan, penguji mengocok botol bertutup agar AgCl menggumpal dan cai
 
 ## 10.2 Kurva titrasi pengendapan
 
-Sekarang kita balik kembali letak kedua larutan. Klorida ada di dalam labu dan AgNO₃ ada di dalam buret. Setiap tetes membawa Ag⁺ dalam jumlah yang sama bila ukuran tetesnya sama. Namun, bagian yang tetap bebas di dalam larutan akan sangat berbeda antara tetes pertama dan tetes yang masuk setelah hampir semua klorida mengendap.
+Sekarang kita ikuti titrasi dari awal dengan larutan klorida di dalam labu dan AgNO₃ di dalam buret. Setiap tetes membawa Ag⁺ dalam jumlah yang sama bila ukuran tetesnya sama. Namun, bagian yang tetap bebas di dalam larutan akan sangat berbeda antara tetes pertama dan tetes yang masuk setelah hampir semua klorida mengendap.
 
 Untuk menggambarkan perubahan sebesar beberapa pangkat sepuluh, kita gunakan **pAg** = −log [Ag⁺] dan **pX** = −log [X⁻] pada skala konsentrasi. Seperti pada pH, tanda negatif membalik arah perubahan. Jika [Ag⁺] naik sepuluh kali, pAg turun satu satuan. Selama larutan setimbang dengan AgX padat dalam model ideal, [Ag⁺][X⁻] = *K*sp. Mengambil negatif logaritma kedua ruas memberi pAg + pX = p*K*sp. Jadi, setiap penurunan pAg disertai kenaikan pX yang sama besar.
 
@@ -300,7 +302,7 @@ Untuk titrasi Contoh 10.5, hitung dengan (10.3) volume AgNO₃ yang memberi pAg 
 
 **Perkiraan.** pAg 4,87 sangat dekat dengan 4,872 sehingga kita mengharapkan volume sekitar 25,00 mL. Pada pAg 3,00, Ag⁺ bebas sekitar 10⁻³ M. Dalam 75 mL kelebihan ini setara dengan 0,075 mmol, atau kira-kira 0,75 mL sesudah ekuivalen.
 
-**Penyelesaian.** Pada pAg 6,00, [Ag⁺] = 1,0 × 10⁻⁶ M dan [Cl⁻] = 1,8 × 10⁻⁴ M. Selisihnya −1,79 × 10⁻⁴ M, sesuai dengan keadaan sebelum ekuivalen. Masukkan tanda negatif itu bersama nilainya ke dalam (10.3).
+**Penyelesaian.** Pada pAg 6,00, [Ag⁺] = 1,0 × 10⁻⁶ M. Karena larutan masih setimbang dengan AgCl padat, kita bagi *K*sp dengan [Ag⁺] dan memperoleh [Cl⁻] = 1,8 × 10⁻⁴ M. Dalam (10.3), *d* menyatakan [Ag⁺] − [Cl⁻]. Jadi *d* = −1,79 × 10⁻⁴ M. Tanda negatif itu menunjukkan bahwa klorida masih berlebih, sehingga volume yang kita peroleh harus lebih kecil daripada volume ekuivalen.
 
 $$V=50{,}00\,\frac{0{,}0500-0{,}000179}{0{,}1000+0{,}000179}=24{,}8660\ \mathrm{mL}.$$
 
@@ -381,7 +383,7 @@ Pada plot Gran, menggeser semua potensial dengan angka yang sama hanya mengalika
 
 Dua analis dapat memperoleh volume ekuivalen yang sama, tetapi mengalami kesulitan yang berbeda ketika harus memutuskan kapan menutup keran buret. Untuk melihat penyebabnya, ambil dua labu berisi masing-masing 50,00 mL larutan klorida. Labu pertama berisi NaCl 0,0500 M dan labu kedua berisi NaCl 0,00500 M. Titran untuk labu kedua juga kita encerkan sepuluh kali. Keduanya mencapai ekuivalen pada 25,00 mL.
 
-Pada 24,95 mL, kita masih kekurangan 0,05 mL titran pada kedua labu. Namun dalam labu kedua, kekurangan itu hanya mewakili sepersepuluh jumlah klorida berlebih dalam labu pertama. Di sisi lain, √*K*sp AgCl tetap sama. Akibatnya, konsentrasi ion yang masih larut pada kesetimbangan makin besar artinya dibandingkan dengan selisih yang kita coba ukur.
+Pada 24,95 mL, kita masih kekurangan 0,05 mL titran pada kedua labu. Namun dalam labu kedua, kekurangan itu hanya mewakili sepersepuluh jumlah klorida berlebih dalam labu pertama. Pada titik ekuivalen, kedua labu justru memiliki [Ag⁺] yang sama, yaitu √*K*sp AgCl. Karena kelebihan klorida di labu kedua lebih kecil, [Ag⁺] di sana sudah lebih dekat ke nilai ekuivalennya. Ketika kita menambahkan sisa titran hingga mencapai ekuivalen, perubahan pAg di labu kedua pun lebih kecil.
 
 Untuk memisahkan pengaruh konsentrasi dari pengaruh kelarutan, pertahankan kedua volume pengamatan lalu ganti jenis halidanya. Kita akan menyebut penurunan pAg dari volume pertama ke volume kedua sebagai **lompatan pAg**. Menyebutkan selang volumenya penting karena kurva kesetimbangan tetap bersambung, betapapun curamnya kenaikan konsentrasi Ag⁺.
 
@@ -419,7 +421,7 @@ Untuk latihan ini, tetapkan syarat lompatan pAg sekurang-kurangnya satu satuan d
 
 **Perkiraan.** Untuk klorida, lompatan turun dari 1,43 menjadi 0,21 ketika konsentrasi titran diturunkan dari 0,1 M ke 0,01 M. Batas satu satuan tentu terletak di antara kedua konsentrasi ini. Untuk iodida, bahkan pada 0,001 M lompatannya masih 3,73 satuan. Kita perlu mencari batasnya pada konsentrasi yang lebih rendah lagi.
 
-**Penyelesaian.** Untuk klorida, coba 0,0500 M. Kita memperoleh *d* = −3,336 × 10⁻⁵ M dan +3,331 × 10⁻⁵ M pada kedua batas. Setelah dihitung dengan persamaan kuadrat, selisih pAg hanya 0,906. Jadi konsentrasi yang dicari berada di antara 0,0500 dan 0,1000 M. Dengan mempersempit selang, kita memperoleh **0,0573 M AgNO₃** dan sekitar **0,0286 M Cl⁻**.
+**Penyelesaian.** Untuk klorida, coba 0,0500 M. Kita memperoleh *d* = −3,336 × 10⁻⁵ M dan +3,331 × 10⁻⁵ M pada kedua batas. Setelah dihitung dengan persamaan kuadrat, selisih pAg hanya 0,906. Jadi konsentrasi yang dicari berada di antara 0,0500 dan 0,1000 M. Pada batas bawah selang ini, lompatan pAg masih terlalu kecil, sedangkan pada batas atas sudah melebihi satu satuan. Dengan mencoba konsentrasi di antara kedua batas dan setiap kali mempertahankan selang yang masih mengapit lompatan satu satuan, kita memperoleh **0,0573 M AgNO₃** dan sekitar **0,0286 M Cl⁻**.
 
 Untuk memperkirakan dari mana kita harus mulai pada iodida, perhatikan persamaan kuadrat untuk [Ag⁺]. Bila semua konsentrasi kita bagi dengan √*K*sp, akar itu hanya bergantung pada *d*/√*K*sp. Selisih dua pAg menyatakan logaritma nisbah dua konsentrasi, sehingga faktor √*K*sp yang sama pada keduanya hilang. Pada perbandingan volume yang sama, kita cukup mempertahankan nisbah *C*/√*K*sp.
 
@@ -475,7 +477,7 @@ Pada Bab 9 kita menelusuri satu kurva penetralan sebelum beralih ke campuran asa
 
 Ketika setetes AgNO₃ masuk ke dalam campuran iodida dan klorida, kedua anion berhadapan dengan konsentrasi Ag⁺ bebas yang sama. Masing-masing mempunyai ambang pengendapan sendiri. Untuk AgI ambangnya *K*sp(AgI)/[I⁻], sedangkan untuk AgCl ambangnya *K*sp(AgCl)/[Cl⁻]. Bandingkan kedua hasil bagi itu pada komposisi larutan yang sedang kita hadapi. Garam dengan ambang lebih rendah mencapai kejenuhan lebih dahulu.
 
-Pada campuran yang akan kita hitung, AgI mengendap lebih dahulu. Selama pengendapan ini, [I⁻] turun dan [Ag⁺] naik. Sementara itu, jumlah klorida hampir tetap, tetapi konsentrasinya ikut turun karena pengenceran. Kita perlu mengikuti kedua perubahan tersebut untuk menentukan kapan AgCl menyusul.
+Pada campuran yang akan kita hitung, AgI mengendap lebih dahulu. Setiap kali AgI terbentuk, sebagian iodida berpindah dari larutan ke endapan. Agar hasil kali [Ag⁺][I⁻] tetap sama dengan *K*sp AgI, [Ag⁺] harus naik ketika [I⁻] turun. Sementara itu, jumlah klorida hampir tetap, tetapi konsentrasinya ikut turun karena pengenceran. Kita perlu mengikuti kedua perubahan tersebut untuk menentukan kapan AgCl menyusul.
 
 ::: {.contoh}
 **Contoh 10.10 · Iodida dan klorida dalam satu titrasi**
@@ -522,9 +524,9 @@ Siapkan dua porsi homogen yang masing-masing bermassa 0,4000 g dan mengandung Na
 
 **Rencana.** Misalkan *x* dan *y* menyatakan mmol klorida dan bromida per porsi. Titrasi memberi *x* + *y* = 4,000. Dari massa molar AgCl dan AgBr dalam mg/mmol, penimbangan memberi 143,318*x* + 187,772*y* = 626,6. Kurangkan 143,318 kali persamaan pertama dari persamaan massa agar suku klorida hilang.
 
-**Perkiraan.** Jika seluruh endapan berupa AgCl, massanya sekitar 4,000 × 143,3 = 573 mg. Kelebihan 53 mg kira-kira mewakili 53/44,5 = 1,2 mmol bromida. Jadi kita mengharapkan sekitar 2,8 mmol klorida.
+**Perkiraan.** Jika seluruh endapan berupa AgCl, massanya sekitar 4,000 × 143,3 = 573 mg. Setiap milimol AgBr yang menggantikan satu milimol AgCl menambah massa endapan sekitar 44,5 mg tanpa mengubah jumlah perak yang dibutuhkan. Jadi kelebihan 53 mg kira-kira mewakili 53/44,5 = 1,2 mmol bromida. Jadi kita mengharapkan sekitar 2,8 mmol klorida.
 
-**Penyelesaian.** Massa tambahan yang disumbangkan bromida ialah 626,6 − 4,000 × 143,318 = 53,328 mg. Maka *y* = 53,328/44,454 = 1,1996 mmol. Sisanya *x* = 4,000 − 1,1996 = 2,8004 mmol. Massa NaCl ialah 2,8004 × 58,44 = 163,7 mg dan massa NaBr ialah 1,1996 × 102,89 = 123,4 mg. Dibandingkan dengan 400,0 mg per porsi, kita peroleh **40,9 % NaCl dan 30,9 % NaBr**.
+**Penyelesaian.** Massa tambahan yang disumbangkan bromida ialah 626,6 − 4,000 × 143,318 = 53,328 mg. Selisih massa per milimol kedua garam ialah 187,772 − 143,318 = 44,454 mg/mmol. Dengan membagi kelebihan massa endapan dengan selisih ini, kita peroleh *y* = 53,328/44,454 = 1,1996 mmol. Sisanya *x* = 4,000 − 1,1996 = 2,8004 mmol. Massa NaCl ialah 2,8004 × 58,44 = 163,7 mg dan massa NaBr ialah 1,1996 × 102,89 = 123,4 mg. Dibandingkan dengan 400,0 mg per porsi, kita peroleh **40,9 % NaCl dan 30,9 % NaBr**.
 
 Jika massa endapan terbaca 0,1 mg terlalu besar, kita menganggap seluruh kelebihan massa itu berasal dari bromida. Akibatnya *y* bertambah 0,1/44,454 = 0,00225 mmol, sekitar **+0,19 %** secara relatif.
 

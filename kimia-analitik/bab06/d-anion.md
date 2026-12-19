@@ -1,6 +1,8 @@
 ## 6.10 Skema tanpa pasokan gas H₂S dan skema bebas sulfida
 
-Dua laboratorium dapat sama-sama mengatakan bahwa mereka tidak lagi menggunakan tabung gas H₂S. Laboratorium pertama masih mengendapkan logam sebagai sulfida dengan senyawa yang terurai di dalam larutan. Laboratorium kedua memakai rangkaian reaksi asam–basa dan pembentukan kompleks. Untuk memahami risiko dan hasil pemisahannya, kita perlu mengetahui reaksi yang masih berlangsung di setiap skema.
+Dua laboratorium dapat sama-sama mengatakan bahwa mereka tidak lagi menggunakan tabung gas H₂S. Untuk mengetahui apakah keduanya masih mengendapkan logam sebagai sulfida, perhatikan reaksi yang berlangsung di dalam larutan.
+
+Laboratorium pertama menggunakan senyawa yang terurai dan menghasilkan H₂S di dalam larutan. Logam tetap dipisahkan sebagai sulfida, meskipun sumber H₂S sudah berubah. Laboratorium kedua memanfaatkan reaksi asam–basa dan pembentukan kompleks. Karena dasar pemisahannya berbeda, kita perlu meninjau kembali ion mana saja yang dapat dipisahkan pada setiap tahap.
 
 **Keselamatan.** H₂S dapat menghilangkan kepekaan penciuman dengan cepat. Hilangnya bau tidak membuktikan bahwa gas sudah hilang. NIOSH menetapkan 100 ppm sebagai konsentrasi yang langsung berbahaya bagi kehidupan atau kesehatan (*IDLH*). Kadar di bawah angka ini pun dapat membahayakan. Jangan memakai penciuman atau taksiran rata-rata ruangan sebagai dasar keputusan keselamatan.
 
@@ -54,7 +56,9 @@ Pelajaran umumnya: tidak ada satu skema yang "benar". Ada banyak skema yang meme
 
 ## 6.11 Analisis anion: uji pendahuluan dan uji khusus
 
-Anion tidak dianalisis dengan skema golongan yang panjang seperti kation. Alasannya praktis: kebanyakan anion umum dapat diuji langsung dengan uji yang cukup khas, asalkan gangguan dari kation dan dari anion lain sudah dikendalikan. Strateginya bertingkat: **uji pendahuluan** untuk mempersempit kemungkinan, **uji golongan** untuk mengelompokkan, dan **uji khusus** untuk menegaskan.
+Dalam analisis kation, kita memisahkan endapan setiap golongan, lalu meneruskan cairan yang tersisa ke tahap berikutnya. Untuk banyak anion umum, kita dapat langsung menguji bagian sampel yang terpisah, asalkan gangguan dari kation dan anion lain sudah dikendalikan.
+
+Kita mulai dengan **uji pendahuluan** untuk mempersempit daftar kemungkinan. Jika beberapa anion masih mungkin ada, **uji golongan** membantu kita mengelompokkannya berdasarkan reaksi yang sama. Selanjutnya kita pilih **uji khusus** untuk menegaskan identitas anion yang kita duga ada.
 
 ### Ekstrak soda
 
@@ -88,7 +92,7 @@ Bandingkan tiga tabung terpisah, masing-masing berisi salah satu padatan AgCl, A
 
 **Perkiraan.** Kelarutan dalam amonia sebanding dengan akar *K*sp, sehingga perbedaan *K*sp yang berjuta kali menyusut menjadi perbedaan kelarutan sekitar seribu kali. AgCl akan larut cukup banyak, beberapa miligram per mililiter, sedangkan AgI tetap hampir tidak larut. Karena kelarutan juga sebanding dengan [NH₃], menaikkan amonia enam kali seharusnya menaikkan kelarutan setiap garam kira-kira enam kali pula.
 
-**Penyelesaian.** Kita kerjakan AgCl sebagai contoh. Untuk setiap mol AgCl yang larut, hampir dua mol amonia masuk ke kompleks. Pada kadar awal *F*, [NH₃] bebas kira-kira *F* − 2*s*. Tuliskan $k=\sqrt{K_\mathrm{sp}\beta_2}$. Maka $s\approx k(F-2s)$, sehingga $s\approx kF/(1+2k)$. Untuk AgCl, *k* ≈ 0,0547 dan *F* = 1,0 M menghasilkan *s* ≈ 0,0493 mol/L.
+**Penyelesaian.** Kita kerjakan AgCl sebagai contoh. Setiap mol AgCl yang larut melepaskan satu mol Cl⁻. Hampir seluruh perak terlarut berada sebagai Ag(NH₃)₂⁺, sehingga setiap mol AgCl yang larut mengikat hampir dua mol amonia. Jika kelarutan AgCl ialah *s* mol/L dan kadar awal amonia *F*, [NH₃] bebas kira-kira *F* − 2*s*. Tuliskan $k=\sqrt{K_\mathrm{sp}\beta_2}$. Maka $s\approx k(F-2s)$. Pindahkan suku yang mengandung *s* ke ruas kiri. Setelah *s* dikeluarkan sebagai faktor bersama, kita dapat membagi kedua ruas dengan 1 + 2*k* dan memperoleh $s\approx kF/(1+2k)$. Untuk AgCl, *k* ≈ 0,0547 dan *F* = 1,0 M menghasilkan *s* ≈ 0,0493 mol/L.
 
 Setiap mol AgCl bermassa 143,32 g. Jadi 0,0493 mol/L setara dengan 7,07 g/L. Angka dalam mg/mL sama karena pembilang dan penyebut sama-sama dikalikan seribu. Tabel berikut memakai neraca yang juga mencakup AgNH₃⁺, seperti dalam Contoh 5.6.
 
@@ -124,7 +128,7 @@ Jika AgCl dan AgI ada dalam tabung yang sama, keduanya menyumbang perak ke larut
 
 ## 6.12 Menganalisis sampel tak dikenal: dari pengamatan awal sampai kesimpulan
 
-Semua yang kita bahas akhirnya dipakai pada satu tugas: sampel yang tidak dikenal. Di sini analisis kualitatif menjadi benar-benar seperti pekerjaan detektif. Urutan kerja yang baik kira-kira sebagai berikut.
+Bayangkan kita menerima sebotol larutan tanpa keterangan tentang ion penyusunnya. Begitu kita menambahkan pereaksi pertama, komposisi larutan berubah. Jika kemudian kita menemukan suatu ion, kita perlu mengetahui apakah ion itu sudah ada dalam sampel atau baru masuk bersama pereaksi. Itulah alasan kita mencatat keadaan awal dan menentukan sejak awal bagian sampel mana yang perlu disisihkan untuk uji tersendiri.
 
 1. **Catat keadaan awal.** Perhatikan wujud, kejernihan, warna dan data pH yang tersedia. Warna biru dapat mengarahkan perhatian ke Cu²⁺ dan warna hijau ke Ni²⁺ atau Cr³⁺. Larutan yang cukup encer bisa tampak bening walaupun mengandung ion berwarna.
 2. **Uji yang harus dilakukan pada sampel asli.** Amonium (NaOH, lakmus), karbonat (asam encer, air kapur), uji nyala, dan uji pendahuluan anion.
@@ -162,7 +166,11 @@ Pada tahap keempat, endapan putih yang larut dalam basa berlebih dan memberi res
 
 *Kesesuaian.* Nitrat dari timbal, aluminium dan strontium mudah larut. Jadi Pb²⁺, Al³⁺, Sr²⁺ dan NO₃⁻ dapat berada bersama dalam larutan jernih. Jika hanya ion-ion tersebut yang diperhitungkan, setiap mol Pb²⁺ dan Sr²⁺ memerlukan dua mol NO₃⁻, sedangkan setiap mol Al³⁺ memerlukan tiga. Tanpa data kadar, kita baru memeriksa kemungkinan komposisi. Kita belum membuktikan neraca muatan secara kuantitatif.
 
-**Memahami hasil.** Kesimpulan: sampel mengandung **Pb²⁺, Al³⁺, Sr²⁺, dan NO₃⁻**, misalnya campuran Pb(NO₃)₂, Al(NO₃)₃, dan Sr(NO₃)₂. Perhatikan bagaimana setiap pengamatan ditafsirkan dalam konteks yang lain: endapan hitam di golongan II tidak dibaca sebagai "Cu, Hg, Bi, atau Pb" begitu saja, tetapi ditelusuri sampai jelas bahwa ia timbal yang sudah diketahui ada. Kesimpulan negatif selalu ditulis "tidak terdeteksi". Dan kesimpulan diperiksa terhadap seluruh sifat sampel, bukan hanya terhadap uji terakhir. Inilah bentuk dasar penalaran ilmiah: hipotesis harus konsisten dengan **semua** data, bukan hanya dengan data yang mendukungnya.
+**Memahami hasil.** Seluruh pengamatan mendukung adanya **Pb²⁺, Al³⁺, Sr²⁺, dan NO₃⁻** dalam sampel. Salah satu campuran yang dapat menghasilkan ion-ion tersebut ialah Pb(NO₃)₂, Al(NO₃)₃, dan Sr(NO₃)₂.
+
+Perhatikan kembali endapan hitam pada golongan II. Jika kita hanya melihat warnanya, kita masih perlu mempertimbangkan Cu, Hg, Bi, dan Pb. Namun, pada tahap sebelumnya kita sudah menemukan timbal, dan sebagian timbal itu dapat terbawa ke tahap kedua. Hasil pemeriksaan endapan hitam mendukung penjelasan ini.
+
+Untuk ion yang tidak memberikan respons pada uji yang berfungsi baik, kita laporkan “tidak terdeteksi”. Terakhir, kita cocokkan kembali daftar ion dengan **semua** pengamatan, termasuk sifat larutan sebelum pereaksi pertama ditambahkan.
 :::
 
 ::: {.otak}

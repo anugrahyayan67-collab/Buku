@@ -63,7 +63,7 @@ $$[\mathrm{OH^-}]_\mathrm{jenuh}=\sqrt{\frac{4{,}8\times10^{-20}}{1{,}33\times10
 
 Pada 25 °C, pOH ≈ 4,22 sehingga pH ambang sekitar **9,78**.
 
-**Memahami hasil.** Rasio 0,7483/0,2478 ≈ 3,02 sesuai dengan perkiraan kita. Sekitar tiga perempat tembaga terlarut mengikat empat NH₃. Meskipun fraksi Cu²⁺ bebas sangat kecil, pengendapan tetap mungkin terjadi.
+**Memahami hasil.** Rasio 0,7483/0,2478 ≈ 3,02 sesuai dengan perkiraan kita. Sekitar tiga perempat tembaga terlarut mengikat empat NH₃. Ada dua pertanyaan berbeda di sini. Fraksi tadi memberi tahu kita bagaimana tembaga terlarut terbagi di antara berbagai bentuknya. Untuk menilai apakah endapan dapat terbentuk, kita perlu mengetahui berapa banyak Cu²⁺ bebas yang masih ada dalam setiap liter dan membandingkan hasil kali ion dengan *K*sp.
 
 Sebagai pemeriksaan, pertahankan [NH₃] bebas pada 0,10 M. Pada pH 9,00, [OH⁻] = 10⁻⁵ M dan *Q*sp ≈ 1,33 × 10⁻²¹, masih di bawah *K*sp. Pada pH 10,00, [OH⁻] naik sepuluh kali dan hasil kali ion awal naik seratus kali menjadi 1,33 × 10⁻¹⁹. Larutan kini lewat jenuh. Jika endapan terbentuk, kita perlu menghitung kembali jumlah tembaga yang masih terlarut.
 
@@ -131,7 +131,9 @@ Asam asetat menyumbangkan proton. Seperti pada Contoh 4.4, kurangi p*K*a asam pe
 
 $$\text{CH}_3\text{COOH} + \text{HPO}_4^{2-} \rightleftharpoons \text{CH}_3\text{COO}^- + \text{H}_2\text{PO}_4^- \qquad K = 10^{7{,}20 - 4{,}76} = 10^{2{,}44} = 2{,}8 \times 10^{2}$$
 
-Daerah dominan kedua produk bertumpang tindih antara pH 4,76 dan 7,20. Dalam model perpindahan satu proton dengan jumlah awal pereaksi sama, fraksi yang bereaksi ialah $\sqrt{K}/(1+\sqrt{K})$. Di sini √*K* ≈ 16,6 sehingga fraksinya sekitar 0,943.
+Daerah dominan kedua produk bertumpang tindih antara pH 4,76 dan 7,20. Dalam model perpindahan satu proton, kedua pereaksi mula-mula sama banyak dan berkurang dalam jumlah yang sama. Kedua produk pun terbentuk sama banyak. Karena itu, *K* merupakan hasil kali dua perbandingan yang nilainya sama, masing-masing membandingkan konsentrasi satu produk dengan konsentrasi satu pereaksi yang tersisa. Tiap perbandingan bernilai √*K*.
+
+Jika satu bagian pereaksi masih tersisa, berarti √*K* bagian telah bereaksi. Dengan membagi bagian yang bereaksi dengan jumlah keduanya, kita memperoleh fraksi yang bereaksi, yaitu $\sqrt{K}/(1+\sqrt{K})$. Di sini √*K* ≈ 16,6 sehingga fraksinya sekitar 0,943.
 
 **Memahami hasil.** Sekitar 94 % masing-masing pereaksi berubah menjadi produk dan sekitar 6 % masih tersisa. Untuk memeriksa perkiraan ini, bandingkan konsentrasi produk dengan pereaksi yang tersisa. Rasionya mendekati 16,6 untuk kedua pasangan, sehingga hasil kali kedua rasio mendekati 276, sesuai dengan *K*. Diagram tangga membantu menentukan arah perpindahan proton. Besarnya fraksi yang berubah baru terlihat setelah kita memperhitungkan jumlah awal.
 :::
@@ -156,7 +158,9 @@ Dengan tangga pH, ramalkan apakah pasangan berikut bereaksi bila dicampur dalam 
 
 Air murni dan larutan KNO₃ tidak menyumbangkan Ba²⁺ ataupun SO₄²⁻. Jika kita hanya melihat rumus $K_\mathrm{sp}=[\mathrm{Ba^{2+}}][\mathrm{SO_4^{2-}}]$, kita mungkin memperkirakan kelarutan BaSO₄ sama dalam kedua pelarut. Namun, ketika KNO₃ ditambahkan, lingkungan di sekitar setiap ion berubah. Untuk menjelaskan akibatnya, kita perlu membedakan konsentrasi dari aktivitas.
 
-Jawabannya: ion dalam larutan tidak sendirian. Setiap kation dikelilingi "awan" ion yang rata-rata sedikit lebih banyak bermuatan negatif, dan setiap anion oleh awan yang sedikit lebih positif. Awan ini **menyelubungi** muatan ion, sehingga daya tarik Ba²⁺ terhadap SO₄²⁻ melemah. Dengan selubung itu, Ba²⁺ dan SO₄²⁻ kurang "bersemangat" untuk bertemu dan mengendap; endapan menjadi lebih larut. Makin banyak ion di larutan, makin rapat selubungnya, dan makin besar pengaruhnya, berapa pun jenis ion itu.
+Bayangkan lingkungan di sekitar satu ion Ba²⁺. Karena muatan yang berlawanan saling menarik, secara rata-rata kita akan menemukan sedikit kelebihan muatan negatif di dekat ion itu. Di sekitar SO₄²⁻ berlaku keadaan sebaliknya. Ketika KNO₃ ditambahkan, ion K⁺ dan NO₃⁻ ikut membentuk lingkungan tersebut, meskipun keduanya tidak muncul dalam rumus BaSO₄.
+
+Akibat interaksi ini, dua larutan dengan konsentrasi Ba²⁺ yang sama dapat memiliki aktivitas Ba²⁺ yang berbeda. Pada suhu tetap, yang harus memenuhi tetapan kelarutan BaSO₄ ialah hasil kali aktivitas kedua ionnya. Untuk memahami mengapa konsentrasi ion dalam larutan jenuh dapat berubah, kita perlu mengukur lebih dahulu seberapa besar sumbangan semua ion terhadap lingkungan listrik dalam larutan.
 
 ### Kekuatan ion
 
@@ -187,12 +191,16 @@ $$\mu=\tfrac12(0{,}010+0{,}010+0{,}040+4\times0{,}020)=0{,}070\ \mathrm{M}$$
 
 Sebagai pemeriksaan, garam pertama menyumbang 0,010 M dan garam kedua menyumbang 3 × 0,020 M = 0,060 M.
 
-**Memahami hasil.** Untuk elektrolit 1:1, μ sama dengan konsentrasinya; untuk elektrolit 2:1 atau 1:2, μ tiga kali konsentrasinya; untuk 2:2 (MgSO₄), empat kali. Kekuatan ion campuran adalah jumlah sumbangan semua ion. Garam sukar larut yang konsentrasinya sangat kecil (BaSO₄ 10⁻⁵ M) hampir tidak menyumbang apa pun.
+**Memahami hasil.** Untuk elektrolit 1:1 seperti NaCl, μ sama dengan konsentrasi garam. Pada elektrolit 2:1 atau 1:2 seperti kedua garam pada bagian (b) dan (c), satu ion bermuatan ganda memberi bobot empat dan dua ion bermuatan tunggal masing-masing memberi bobot satu. Setelah jumlah bobot itu dibagi dua, kita memperoleh μ sebesar tiga kali konsentrasi garam. Untuk elektrolit 2:2 seperti MgSO₄, kedua ion bermuatan ganda sehingga faktornya menjadi empat.
+
+Dalam campuran, kita jumlahkan sumbangan semua ion. Besar kecilnya sumbangan suatu garam perlu dinilai dengan melihat garam lain yang ada. Misalnya, sumbangan BaSO₄ 10⁻⁵ M akan sangat kecil dibandingkan dengan sumbangan garam pada bagian (d), tetapi tetap perlu diperhitungkan bila BaSO₄ merupakan satu-satunya garam dalam air.
 :::
 
 ### Aktivitas dan koefisien aktivitas
 
-Misalkan konsentrasi ion bebas 0,050 mol/L dan koefisien aktivitasnya 0,85. Untuk membandingkan keadaan ion dengan acuan, bagi konsentrasi itu dengan konsentrasi standar 1 mol/L, lalu kalikan dengan 0,85. Hasilnya 0,0425. Satuan konsentrasi saling menghapus.
+Kekuatan ion menggambarkan larutan secara keseluruhan. Untuk menuliskan kesetimbangan BaSO₄, kita masih perlu mengetahui bagaimana lingkungan itu memengaruhi masing-masing ion yang terlibat. Pengaruhnya kita nyatakan melalui **koefisien aktivitas**, γᵢ.
+
+Misalkan konsentrasi suatu ion bebas 0,050 mol/L. Kita membandingkannya dengan konsentrasi standar 1 mol/L agar diperoleh rasio tanpa satuan, yaitu 0,050. Jika koefisien aktivitas ion tersebut 0,85, nilai yang masuk ke dalam persamaan kesetimbangan ialah 0,85 × 0,050 = 0,0425. Angka 0,0425 itu menyatakan aktivitas ion. Konsentrasi ion bebasnya tetap 0,050 mol/L.
 
 Pada skala konsentrasi, **aktivitas** ditulis
 
@@ -267,7 +275,9 @@ Hitung kelarutan BaSO₄ (*K*sp = $1{,}1 \times 10^{-10}$) dalam (a) air murni; 
 
 **Penyelesaian.** (a) Dalam air murni, satu mol BaSO₄ yang larut menghasilkan satu mol masing-masing ion. Bila γ ≈ 1, kita dapat memakai $s^2=1{,}1\times10^{-10}$ dengan *s* dalam mol/L. Jadi $s\approx1{,}05\times10^{-5}$ M. Kekuatan ion yang disumbangkan kedua ion itu hanya $\tfrac12(4s+4s)=4s\approx4{,}2\times10^{-5}$ M. Nilai ini kecil sehingga hasil ideal dapat dipakai sebagai pembanding awal.
 
-(b) KNO₃ 0,050 M sendiri menyumbang μ = 0,050 M. Kita abaikan dahulu tambahan dari BaSO₄. Untuk Ba²⁺, masukkan muatan +2 dan ukuran efektif 500 pm ke persamaan (4.23). Yang diperoleh mula-mula adalah log γ. Untuk kembali ke γ, pangkatkan sepuluh dengan hasil tersebut.
+(b) KNO₃ 0,050 M sendiri menyumbang μ = 0,050 M. Kita menghadapi dua besaran yang saling bergantung. Untuk menghitung kelarutan BaSO₄, kita perlu mengetahui kekuatan ion larutan, sedangkan banyaknya BaSO₄ yang larut ikut menentukan kekuatan ion itu. Hasil bagian (a) memberi kita titik awal. Sumbangan BaSO₄ dalam air murni jauh lebih kecil daripada sumbangan KNO₃ di sini, sehingga kita gunakan dahulu μ dari KNO₃ saja. Setelah kelarutan diperoleh, kita dapat memeriksa kembali anggapan ini.
+
+Untuk Ba²⁺, masukkan muatan +2 dan ukuran efektif 500 pm ke persamaan (4.23). Yang diperoleh mula-mula adalah log γ. Untuk kembali ke γ, pangkatkan sepuluh dengan hasil tersebut.
 
 $$\log\gamma = \frac{-0{,}51 \times 4 \times \sqrt{0{,}050}}{1 + 500\sqrt{0{,}050}/305} = \frac{-0{,}456}{1{,}367} = -0{,}334 \quad\Rightarrow\quad \gamma_{\text{Ba}^{2+}} = 0{,}46$$
 

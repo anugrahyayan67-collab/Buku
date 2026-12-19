@@ -1,5 +1,7 @@
 # Panduan dan templat buku (versi terbaru, Desember 2026)
 
+**Kimia Analitik 1 · Edisi Pertama (cetak coba).** Untuk bahasa dan alur penjelasan, dahulukan [panduan narasi jilid ini](kimia-analitik/PROMPT-GAYA-GPT.md). Contoh yang disetujui penyusun dikembangkan pada uraian potensiometri Bab 12 dan pembahasan resolusi Bab 18. Terapkan prinsipnya secara selektif di semua bab.
+
 Panduan ini merangkum susunan isi, gaya penulisan, desain, dan alur kerja yang dipakai **Fisika Umum Edisi 1** dan **Kimia Kuantum Edisi 1**. Buku baru di repo ini mengikuti panduan ini supaya semua buku terlihat satu seri.
 
 Contoh pelaksanaan paling lengkap: `kimia-kuantum/` (alat cetak di `kimia-kuantum/edisi/`).

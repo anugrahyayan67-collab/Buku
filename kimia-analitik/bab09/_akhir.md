@@ -113,7 +113,7 @@
 
 # Pembahasan soal terpilih
 
-**Soal {{indik}}.** Ketika HCl masuk, bentuk biru In⁻ menerima proton dan berubah menjadi HIn yang kuning. Pada saat 30 % sudah kuning, masih ada 70 % biru. Karena bentuk basa berada di pembilang, pH = 4,70 + log(0,70/0,30) = 5,068. Nilai itu sedikit di bawah pH ekuivalen 5,27. Kurva pada Gambar 9.2 menurun, sehingga kita sudah melewati ekuivalen.
+**Soal {{indik}}.** Ketika HCl masuk, bentuk biru In⁻ menerima proton dan berubah menjadi HIn yang kuning. Ketika 30 % indikator sudah berupa HIn yang kuning, 70 % sisanya masih berupa In⁻ yang biru. Kedua bentuk ini berada dalam volume larutan yang sama, sehingga rasio konsentrasi basa terhadap asam dapat langsung kita tulis sebagai 0,70/0,30. Dengan demikian, pH = 4,70 + log(0,70/0,30) = 5,068. Nilai itu sedikit di bawah pH ekuivalen 5,27. Pada Gambar 9.2, ikuti kurva dari titik ekuivalen ke arah volume HCl yang lebih besar. Karena pH terus turun, warna yang kita pilih baru tercapai setelah titik ekuivalen terlewati.
 
 Untuk mengetahui seberapa jauh, gunakan bentuk (9.3) untuk basa. Jumlah awal NH₃ sebesar 2,500 mmol tersebar dalam 50,00 mL pada ekuivalen, jadi *c*e = 0,05000 M. Pada pH 5,068, *q* = [H⁺] − [OH⁻] ≈ 8,55 × 10⁻⁶ M dan fraksi NH₃ bebas sekitar 6,67 × 10⁻⁵. Maka *e* = (*q*/0,05000 − 0,0000667)/(1 − *q*/0,1000) ≈ 0,000104. Galatnya **+0,0104 %**.
 

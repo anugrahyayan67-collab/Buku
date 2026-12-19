@@ -1,8 +1,10 @@
 # Lampiran E Potensial Elektrode
 
-Dua baris di Tabel E.1 dapat dipakai untuk menghitung potensial sel seng–tembaga pada keadaan baku. Pilih reduksi Cu²⁺ menjadi Cu pada katode dan oksidasi Zn menjadi Zn²⁺ pada anode. Karena kedua angka di tabel ditulis untuk arah reduksi, kurangkan nilai anode dari nilai katode. Hasilnya 0,3419 V − (−0,762 V) ≈ 1,104 V. Membalik arah reaksi sel membalik tanda hasilnya.
+Pada sel seng–tembaga yang menghasilkan arus, seng melepaskan elektron di anode dan Cu²⁺ menerima elektron di katode. Untuk menghitung potensial sel pada keadaan baku, carilah pasangan Cu²⁺/Cu dan Zn²⁺/Zn dalam Tabel E.1. Perhatikan arah kedua reaksi di tabel. Keduanya ditulis sebagai reduksi, sedangkan seng dalam sel kita mengalami oksidasi.
 
-**Cek acuan.** Mengalikan koefisien reaksi untuk menyamakan elektron tidak mengubah potensial. Jika medium sudah ditentukan, lihat apakah Tabel E.2 menyediakan potensial formal yang sesuai. Jika alat mengukur beda potensial terhadap elektrode pembanding, catat susunan sel dan gunakan acuan pada Tabel E.3 sebelum membandingkan angka.
+Karena reaksi seng berlangsung dalam arah sebaliknya, kita kurangkan potensial reduksi pasangan Zn²⁺/Zn dari potensial reduksi pasangan Cu²⁺/Cu. Potensial reduksi seng sudah bertanda negatif, sehingga hasilnya 0,3419 V − (−0,762 V) ≈ 1,104 V. Jika kita membalik arah reaksi sel, urutan pengurangan ikut berbalik dan tanda potensial sel berubah.
+
+**Cek acuan.** Mengalikan koefisien reaksi untuk menyamakan jumlah elektron tidak mengubah potensial. Jika medium sudah ditentukan, periksa apakah Tabel E.2 menyediakan potensial formal yang sesuai. Bila alat mengukur beda potensial terhadap elektrode pembanding, catat susunan sel dan gunakan Tabel E.3 untuk menyatakan kedua hasil terhadap acuan yang sama sebelum membandingkannya.
 
 Tabel E.1 Potensial reduksi baku *E*° pada 25 °C terhadap elektrode hidrogen baku, diurutkan dari oksidator terkuat. Nilai dari kompilasi yang berbeda dapat berbeda beberapa milivolt; untuk dikromat, nilai yang dilaporkan berkisar 1,23–1,36 V karena kinetika elektrodenya lambat. Cara memakainya: subbab 12.3–12.6.
 

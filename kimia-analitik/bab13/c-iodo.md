@@ -61,9 +61,9 @@ Hipoiodit yang terbentuk dapat berubah lebih lanjut menjadi iodat dan iodida. Da
 
 Dari jumlah itu terbentuk 3 × 0,140187 = 0,42056 mmol I₂. Untuk menitrasi seluruhnya diperlukan 2 × 0,42056 = 0,84112 mmol tiosulfat. Karena volume tiosulfat yang tercatat 33,65 mL, konsentrasinya 0,84112/33,65 = **0,02500 M**.
 
-(b) Untuk kuningan kita gunakan konsentrasi larutan kedua, 0,1000 M. Tiosulfat yang terpakai 29,80 × 0,1000 = 2,980 mmol. Sebanyak itu tiosulfat bereaksi dengan 1,490 mmol I₂.
+(b) Untuk kuningan kita gunakan konsentrasi larutan kedua, 0,1000 M. Tiosulfat yang terpakai 29,80 × 0,1000 = 2,980 mmol. Setiap mol I₂ bereaksi dengan dua mol tiosulfat, sehingga jumlah I₂ yang dibebaskan oleh reaksi tembaga dengan iodida ialah separuh jumlah tiosulfat, yaitu 1,490 mmol.
 
-Dalam reaksi pada soal, setiap I₂ berasal dari reduksi dua Cu²⁺ menjadi dua Cu(I) dalam endapan CuI. Jadi jumlah Cu dalam kuningan ialah 2 × 1,490 = 2,980 mmol. Massanya 2,980 mmol × 63,546 mg/mmol = 189,37 mg. Dibandingkan dengan 300,0 mg kuningan, kadarnya **63,12 % Cu**.
+Untuk membentuk satu molekul I₂, dua ion iodida melepaskan dua elektron. Dua ion Cu²⁺ masing-masing menerima satu elektron, lalu ion Cu⁺ yang terbentuk bergabung dengan iodida membentuk endapan CuI. Jadi jumlah Cu dalam kuningan ialah 2 × 1,490 = 2,980 mmol. Massanya 2,980 mmol × 63,546 mg/mmol = 189,37 mg. Dibandingkan dengan 300,0 mg kuningan, kadarnya **63,12 % Cu**.
 
 **Memahami hasil.** Kita memperoleh jumlah mol Cu yang sama dengan jumlah mol tiosulfat. Faktor dua yang kita pakai ketika beralih dari iodin ke tembaga tepat mengimbangi pembagian dengan dua ketika kita beralih dari tiosulfat ke iodin.
 
@@ -101,7 +101,7 @@ Untuk menghitung potensial pada rasio kedua bentuk asam sama dengan satu, gunaka
 
 (b) Jumlah As₂O₃ dalam baku ialah 125,0 mg/(197,84 mg/mmol) = 0,63182 mmol. Setelah pelarutan, ada 2 × 0,63182 = 1,26365 mmol As(III). Setiap As(III) melepaskan dua elektron ketika berubah menjadi As(V). Satu I₂ menerima kedua elektron itu, sehingga jumlah I₂ yang diperlukan juga 1,26365 mmol. Konsentrasi titran sebagai I₂ ialah 1,26365/24,65 = **0,05126 M**.
 
-**Memahami hasil.** Ketika pH naik dari 0 ke 4, log *K*′ bertambah delapan satuan. Tetapan termodinamika *K* untuk reaksi yang kita tulis tetap sama. Yang berubah ialah banyaknya H⁺ yang dipertahankan dalam larutan oleh medium. Pada pH tinggi, bufer mengikat sebagian besar H⁺ hasil reaksi sehingga oksidasi As(III) oleh iodin makin menguntungkan.
+**Memahami hasil.** Ketika pH naik dari 0 ke 4, log *K*′ bertambah delapan satuan. Tetapan termodinamika *K* untuk reaksi yang kita tulis tetap sama. Yang berubah ialah aktivitas H⁺ yang dipertahankan oleh bufer. Karena faktor ini sudah kita masukkan ke dalam *K*′, nilai *K*′ bergantung pada pH yang kita pilih. Pada pH tinggi, bufer mengikat sebagian besar H⁺ hasil reaksi sehingga oksidasi As(III) oleh iodin makin menguntungkan.
 
 Pada pH 8, sebagian besar As(V) sebenarnya sudah kehilangan proton. Karena itu angka 15,19 pada tabel hanya menunjukkan pengaruh dua proton yang tampak dalam persamaan soal. Untuk meramalkan kesetimbangan dari kadar arsen total, kita juga perlu menghitung fraksi masing-masing bentuk asam. Dalam suasana sangat asam dan dengan iodida berlebih, arah sebaliknya dapat dimanfaatkan untuk menentukan As(V) secara iodometri. Arah reaksi pada campuran tertentu tetap bergantung pada komposisi awalnya.
 
@@ -161,7 +161,7 @@ Sebanyak 25,00 mL air limbah diberi 25,00 mL KBrO₃ 0,01667 M, KBr berlebih, da
 
 **Penyelesaian.** Sebanyak 25,00 mL bromat 0,01667 M mengandung 0,41675 mmol BrO₃⁻. Karena satu bromat menghasilkan tiga brom, mula-mula tersedia 3 × 0,41675 = 1,25025 mmol Br₂.
 
-Setelah brom bereaksi dengan sampel, iodin yang dibebaskan oleh sisanya memerlukan 15,30 × 0,1000 = 1,530 mmol tiosulfat. Jadi jumlah I₂ ialah 1,530/2 = 0,7650 mmol. Inilah jumlah Br₂ yang masih tersisa ketika KI ditambahkan.
+Setelah brom bereaksi dengan sampel, iodin yang dibebaskan oleh sisanya memerlukan 15,30 × 0,1000 = 1,530 mmol tiosulfat. Karena setiap mol I₂ bereaksi dengan dua mol tiosulfat, jumlah I₂ yang terbentuk ialah 1,530/2 = 0,7650 mmol. Dari mana iodin itu berasal? Ketika kita menambahkan KI, setiap mol Br₂ yang tersisa mengoksidasi iodida dan membebaskan satu mol I₂. Jadi, jumlah I₂ yang baru kita hitung juga menyatakan jumlah Br₂ yang luput dari reaksi dengan fenol.
 
 Selisih 1,25025 − 0,7650 = 0,48525 mmol Br₂ menyatakan brom yang bereaksi dengan fenol. Pembagian dengan tiga memberi 0,16175 mmol fenol. Dengan massa molar 94,11 mg/mmol, jumlah ini setara dengan 15,22 mg fenol. Volume air limbah yang membawa fenol tersebut hanya 25,00 mL atau 0,02500 L. Jadi kadarnya 15,22/0,02500 ≈ **609 mg/L**.
 
@@ -207,7 +207,7 @@ Karl Fischer (1901–1958) adalah kimiawan minyak bumi Jerman yang memimpin labo
 
 (a) Sebanyak 0,1500 g natrium tartrat dihidrat (15,66 % air) memerlukan 4,72 mL pereaksi KF. Hitung titernya. (b) Sebanyak 1,250 g serbuk obat memerlukan 3,15 mL pereaksi itu. Hitung % air.
 
-**Rencana.** Gunakan kedua volume sesudah koreksi latar. Dari baku dihidrat kita tahu massa air dalam sel. Setelah massa itu kita bagi dengan volume titran, setiap mililiter titran yang dipakai untuk serbuk obat dapat langsung kita hubungkan dengan massa air.
+**Rencana.** Kita anggap kedua volume sudah dikoreksi terhadap latar. Dari massa baku dihidrat dan kadar airnya, kita dapat menghitung massa air yang masuk ke dalam sel. Dengan membagi massa air itu dengan volume titran yang terpakai, kita mengetahui berapa miligram air yang bereaksi dengan setiap mililiter titran. Nilai inilah yang kita perlukan untuk menafsirkan hasil titrasi serbuk obat.
 
 **Perkiraan.** Dari 150 mg baku, sekitar 16 % atau 24 mg berupa air. Jika perlu hampir 5 mL titran, setiap mililiternya bereaksi dengan sekitar 5 mg air. Jadi 3,15 mL titran untuk serbuk obat menunjukkan kira-kira 16 mg air dalam 1 250 mg serbuk, atau sekitar 1,3 %.
 
@@ -255,7 +255,7 @@ Sebanyak 20,00 mL limbah direfluks dengan 10,00 mL K₂Cr₂O₇ 0,04167 M dan a
 
 **Perkiraan.** Selisih pembacaan buret sekitar 8,5 mL. Pada konsentrasi FAS 0,1 M, jumlah ini setara dengan 0,85 mmol elektron atau hampir 7 mg O₂. Karena sampel hanya 20 mL, satu liter limbah diperkirakan mempunyai COD sekitar 350 mg O₂/L.
 
-**Penyelesaian.** Kita menggunakan 24,85 − 16,30 = 8,55 mL FAS lebih sedikit untuk sampel daripada untuk blangko. Selisih tersebut setara dengan 8,55 mL × 0,1000 mmol/mL = 0,855 mmol elektron.
+**Penyelesaian.** Kita menggunakan 24,85 − 16,30 = 8,55 mL FAS lebih sedikit untuk sampel daripada untuk blangko. Selama refluks, sebagian dikromat telah menerima elektron dari zat dalam sampel. Untuk mereduksi sisa dikromat, kita memerlukan lebih sedikit Fe²⁺ daripada pada titrasi blangko. Karena setiap ion Fe²⁺ melepaskan satu elektron, selisih volume itu setara dengan 8,55 mL × 0,1000 mmol/mL = 0,855 mmol elektron.
 
 Untuk menerima jumlah elektron yang sama diperlukan 0,855/4 = 0,21375 mmol O₂. Massanya 0,21375 × 32,00 = 6,84 mg O₂. Karena jumlah ini mewakili 20,00 mL limbah, kita peroleh COD = 6,84 mg/0,02000 L = **342 mg O₂/L**.
 
@@ -334,7 +334,7 @@ Sebanyak 15,0 mL limbah dari Contoh 13.16 dimasukkan ke botol BOD 300 mL dan dip
 
 **Penyelesaian.** Selama lima hari, DO turun 8,10 − 3,70 = 4,40 mg/L. Penurunannya lebih besar daripada 2 mg/L dan pada akhir inkubasi masih tersisa 3,70 mg/L, lebih besar daripada 1 mg/L. Pengenceran ini memenuhi kedua syarat DO.
 
-Karena *P* = 15,0/300 = 0,0500, kebutuhan oksigen per liter limbah semula ialah 4,40/0,0500 = **88,0 mg O₂/L**. Sekarang BOD₅ dan COD sama-sama mengacu pada satu liter limbah semula. Rasionya 88,0/342 = **0,26**.
+Penurunan DO tadi berlaku untuk satu liter campuran dalam botol. Fraksi volume limbah dalam campuran itu hanya *P* = 15,0/300 = 0,0500. Untuk menyatakan kebutuhan oksigen per liter limbah semula, kita bagi penurunan DO dengan fraksi tersebut dan memperoleh 4,40/0,0500 = **88,0 mg O₂/L**. Sekarang BOD₅ dan COD sama-sama mengacu pada satu liter limbah semula. Rasionya 88,0/342 = **0,26**.
 
 **Memahami hasil.** Untuk limbah ini, kebutuhan oksigen yang terukur selama lima hari sekitar seperempat dari nilai yang kita peroleh melalui oksidasi dengan dikromat. Kita belum dapat menyatakan bahwa tepat seperempat massa bahan organiknya telah terurai. Senyawa yang berbeda dapat memerlukan jumlah oksigen yang berbeda untuk setiap gramnya.
 
@@ -374,7 +374,7 @@ Misalkan hasil Contoh 13.19 dibulatkan menjadi 376 mg ekuivalen askorbat per tab
 
 **Penyelesaian.** A menghasilkan 376 + 40 = 416 mg ekuivalen. B menghasilkan 352 + 24 + 40 = 416 mg ekuivalen. Perolehan kembali tambahan pada keduanya ialah (416 − 376)/40 × 100 % = **100 %**. Untuk B, galat relatif laporan awal terhadap kadar sebenarnya ialah (376 − 352)/352 × 100 % = **+6,8 %**.
 
-**Memahami hasil.** Selisih dua pembacaan menghilangkan sumbangan tetap pengganggu. Uji itu memperlihatkan bahwa tambahan askorbat terukur dengan baik. Identitas seluruh zat yang menghabiskan iodin masih terbuka. Bandingkan dengan metode yang memisahkan askorbat dari pereduksi lain. Jika kedua hasil tetap berbeda, selidiki pula apakah penyiapan sampel mengubah askorbat.
+**Memahami hasil.** Pada larutan B, pengganggu menghabiskan iodin dalam jumlah yang sama sebelum dan sesudah penambahan baku. Ketika kita mengurangkan kedua hasil itu, sumbangan pengganggu ikut hilang dari hitungan. Jadi, kita tahu bahwa tambahan askorbat terukur dengan baik, tetapi kita belum tahu berapa banyak iodin yang semula bereaksi dengan askorbat saja. Untuk memeriksanya, bandingkan hasil titrasi dengan hasil metode yang memisahkan askorbat dari pereduksi lain. Jika kedua hasil tetap berbeda, selidiki pula apakah penyiapan sampel mengubah askorbat.
 :::
 
 ![Gambar 13.2 Dua sampel memberi kenaikan yang sama. Pada B, bagian jingga menyumbang 24 mg ekuivalen askorbat pada kedua pembacaan. Ketika kedua hasil dikurangkan, sumbangan ini saling menghapus. Semua nilai merupakan data ilustrasi.](fig/bias-tetap.png)

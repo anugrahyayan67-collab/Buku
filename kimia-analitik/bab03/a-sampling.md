@@ -41,7 +41,7 @@ Setelah mempelajari bab ini, kamu mampu:
 ::: {.mat}
 **Prasyarat**
 
-Bab 2, terutama rambatan galat (subbab 2.6), simpangan baku dan derajat kebebasan (2.7), selang kepercayaan dan *t* (2.8), serta uji *t* (2.9). Konsentrasi dan pengenceran (subbab 1.8–1.9). Nilai *t* ada di Tabel 2.1 dan Lampiran F.
+Untuk memisahkan variasi yang timbul di lapangan dari variasi di laboratorium, tinjau kembali rambatan galat (subbab 2.6), simpangan baku dan derajat kebebasan (2.7). Saat merencanakan jumlah sampel dan menilai hasil kalibrasi, kita akan menggunakan selang kepercayaan (2.8) dan uji *t* (2.9). Nilai *t* ada di Tabel 2.1 dan Lampiran F. Untuk mengikuti perhitungan kadar, ingat kembali hubungan antara konsentrasi dan volume pada pengenceran (subbab 1.8–1.9).
 :::
 
 ::: {.strategi}
@@ -58,17 +58,21 @@ Untuk menaksir kadar tembaga rata-rata dalam satu pengiriman, kita harus memperh
 
 Arti **mewakili** bergantung pada tujuan. Campuran bijih dari banyak bagian muatan dapat membantu kita menaksir kadar rata-rata. Namun, jika pembeli ingin mengetahui bagian muatan mana yang paling kaya tembaga, kita perlu menyimpan identitas dan hasil tiap bagian. Begitu semuanya dicampur, informasi itu hilang.
 
-Dalam statistika, kata "sampel" berarti kumpulan hasil pengukuran, seperti di Bab 2. Dalam kimia, kata itu berarti bahan fisik. Bila perlu dibedakan, bahan yang diambil dari lapangan disebut **sampel bruto** (*gross sample*), bagian yang dibawa ke laboratorium setelah diperkecil disebut **sampel laboratorium**, dan bagian yang benar-benar ditimbang atau dipipet untuk satu kali analisis disebut **alikuot** atau **porsi uji** (*test portion*). Dari sampel bruto berukuran ratusan kilogram sampai alikuot 0,2500 g, setiap langkah pengecilan dapat menimbulkan galat.
+Di Bab 2 kita memakai kata “sampel” untuk kumpulan hasil pengukuran. Di sini kita perlu mengikuti pula bahan fisik yang menghasilkan angka-angka itu. Seluruh bahan yang dikumpulkan di lapangan membentuk **sampel bruto** (*gross sample*). Setelah massanya diperkecil, bagian yang dikirim untuk diperiksa disebut **sampel laboratorium**. Dari bahan inilah kita menimbang atau memipet **porsi uji** (*test portion*) untuk satu analisis. Bagian terukur yang diambil dari bahan homogen, misalnya larutan yang sudah tercampur merata, disebut **alikuot**. Setiap kali kita mengurangi jumlah bahan, dari sampel bruto ratusan kilogram hingga porsi uji 0,2500 g, ada kemungkinan komposisi bagian yang terambil berbeda dari komposisi bahan semula.
 
 ### Mengapa sampel bisa tidak mewakili
 
-Bila populasinya homogen sempurna, misalnya larutan garam yang sudah diaduk rata, setiap tetes mewakili seluruh larutan, dan sampling tidak menimbulkan masalah. Masalah muncul karena kebanyakan bahan di alam dan di industri **heterogen**:
+Jika garam sudah tersebar merata dalam segelas air, dua porsi masing-masing 10 mL yang diambil dari kedalaman berbeda akan memiliki konsentrasi yang sama dalam batas ketelitian pengukuran biasa. Kita tetap perlu menjaga agar wadah tidak mencemari sampel dan agar air tidak menguap selama penyimpanan.
+
+Pada bijih tembaga di dalam tongkang, kesulitan sudah muncul sebelum sampel menyentuh alat pengambilnya. Kadar tembaga dapat berbeda dari satu bagian muatan ke bagian lain. Untuk memilih cara pengambilan sampel yang tepat, kita perlu mengenali skala variasi dalam bahan **heterogen** dan bagaimana bahan itu dapat terpisah selama penanganan.
 
 - **Heterogen dalam skala besar**: kadar polutan di sungai berbeda antara tepi dan tengah, antara permukaan dan dasar, antara pagi dan siang. Bijih di bagian atas tumpukan sudah tersortir oleh angin dan hujan. Tablet yang dibuat di awal produksi mungkin berbeda dengan yang dibuat di akhir.
 - **Heterogen dalam skala butir**: bahan padat tersusun atas partikel-partikel yang komposisinya berbeda. Dalam bijih emas, emas terkumpul dalam butir-butir kecil yang jarang. Sejumput bijih yang kebetulan memuat satu butir emas akan memberi kadar jauh lebih besar daripada sejumput yang tidak memuatnya.
-- **Segregasi**: partikel yang berbeda ukuran atau kerapatan cenderung memisah ketika bahan dipindahkan, digoyang, atau dituang. Partikel besar naik ke atas wadah yang digoyang (efek "kacang Brasil"), partikel berat tenggelam.
+- **Segregasi** terjadi ketika partikel yang semula tercampur mulai memisah akibat perbedaan ukuran atau kerapatan sewaktu bahan dipindahkan, digoyang, atau dituang. Misalnya, butiran besar dapat terkumpul di permukaan wadah yang digoyang (efek “kacang Brasil”). Akibatnya, mengambil bahan dari permukaan saja dapat membuat butiran besar terwakili secara berlebihan.
 
-Akibatnya, dua sampel dari populasi yang sama akan memberi hasil yang berbeda bahkan bila analisisnya sempurna. Perbedaan itu disebut **galat sampling**. Ia bersifat acak bila sampel diambil secara acak; ia menjadi sistematik bila cara pengambilannya condong ke satu bagian populasi, misalnya selalu mengambil air dari tepi sungai karena lebih mudah dijangkau.
+Andaikan kita dapat menentukan kadar dalam setiap sampel tanpa galat analisis. Kadar dalam sampel itu masih mungkin berbeda dari kadar rata-rata populasi yang hendak kita taksir. Selisih inilah yang disebut **galat sampling**. Kita jarang mengetahui kadar sebenarnya dalam seluruh populasi, tetapi dengan mengambil beberapa sampel secara independen kita dapat menaksir seberapa besar hasilnya bervariasi.
+
+Ada pula galat yang sulit dikenali dari sebaran hasil. Jika kita selalu mengambil air di tepi sungai dan kadar di sana cenderung lebih tinggi daripada di tengah, hasilnya dapat berdekatan satu sama lain sekaligus terlalu tinggi untuk mewakili sungai itu. Inilah contoh bias akibat cara pengambilan sampel.
 
 ### Variansi sampling dan variansi analisis dijumlahkan
 
@@ -91,7 +95,7 @@ Kadar tembaga dalam tanah sawah di sekitar suatu pabrik ditentukan dengan mengam
 
 **Penyelesaian.** (a) Kontribusi sampling pada variansi relatif sebesar 6,0² = 36, sedangkan kontribusi analisis 2,0² = 4. Dengan persamaan (3.1) kita memperoleh $s_\mathrm{o}=\sqrt{36+4}\,\%=6{,}3\,\%$. Jadi, 36 dari 40 bagian variansi, atau 90 %, berasal dari sampling.
 
-(b) $s_\text{o} = \sqrt{6{,}0^2 + 1{,}0^2} = 6{,}1\,\%$. Ketidakpastian keseluruhan turun dari 6,3 % menjadi 6,1 %, praktis tidak berubah.
+(b) Metode baru memperkecil variasi hasil pengukuran di laboratorium. Namun, metode ini tidak mengubah perbedaan kadar tembaga di antara sampel tanah yang sampai ke laboratorium. Jadi, hanya suku kedua di bawah tanda akar yang berubah. Kita memperoleh $s_\text{o} = \sqrt{6{,}0^2 + 1{,}0^2} = 6{,}1\,\%$. Ketidakpastian keseluruhan turun dari 6,3 % menjadi 6,1 %, praktis tidak berubah.
 
 (c) Bila yang kita perbaiki adalah sampling, kontribusinya turun dari 36 menjadi 9. Metode lama tetap menyumbang 4, sehingga $s_\mathrm{o}=\sqrt{9+4}\,\%=3{,}6\,\%$.
 
@@ -104,7 +108,7 @@ Pada keadaan awal, 2,0 % tepat sepertiga dari 6,0 %. Di titik ini, bahkan bila v
 
 Misalkan setiap sampel tanah tadi dibagi menjadi tiga porsi. Kita menyiapkan dan menganalisis setiap porsi secara independen, lalu melaporkan satu rerata untuk tiap titik. Ketiga porsi berasal dari titik yang sama. Mengambil reratanya memperkecil variasi analisis, sedangkan perbedaan kadar antartitik tetap ada.
 
-Jika ada *k* ulangan independen pada setiap sampel dengan variansi analisis yang sama, simpangan baku akibat analisis pada satu rerata menjadi $s_\mathrm{m}/\sqrt{k}$. Jadi, dari variansi antarrerata sampel, yang kita kurangkan hanyalah $s_\mathrm{m}^2/k$.
+Jika ada *k* ulangan independen pada setiap sampel dengan variansi analisis yang sama, simpangan baku akibat analisis pada satu rerata menjadi $s_\mathrm{m}/\sqrt{k}$. Rerata dari satu titik ke titik lain masih berbeda karena dua hal, yaitu perbedaan kadar tanah dan variasi yang tersisa setelah hasil analisis dirata-ratakan. Untuk menaksir variansi sampling, kita kurangkan sumbangan analisis pada **rerata** itu, yakni $s_\mathrm{m}^2/k$, dari variansi antarrerata sampel.
 
 $$s_\mathrm{s}^2\approx s_\mathrm{antarrerata}^2-\frac{s_\mathrm{m}^2}{k}$$
 
@@ -118,7 +122,7 @@ Enam tablet dianalisis satu per satu. Simpangan baku relatif keenam hasilnya 2,5
 
 ## 3.2 Berapa banyak sampel dan berapa besar: teori sampling sederhana
 
-Dua pertanyaan perencanaan muncul dalam setiap pekerjaan sampling: **berapa banyak** sampel yang harus diambil, dan **berapa besar** setiap sampel. Keduanya dapat dijawab secara kuantitatif.
+Jika kita membawa lebih banyak tanah dari satu titik, kita memperoleh gambaran yang lebih baik tentang tanah di titik itu. Namun, kita belum mengetahui apakah kadar di ujung sawah yang lain juga sama. Karena itu, kita perlu memutuskan **berapa banyak** titik yang harus dikunjungi dan **berapa besar** sampel yang perlu kita ambil dari setiap titik.
 
 ### Jumlah sampel
 
@@ -128,7 +132,7 @@ Anggap variasi sampling jauh lebih besar daripada variasi analisis. Untuk sampel
 
 $$n = \frac{t^2 s_\text{s}^2}{e^2} \qquad \text{(3.2)}$$
 
-dengan $s_\text{s}$ dan *e* dinyatakan dalam satuan yang sama (keduanya relatif, atau keduanya absolut). Ada satu kesulitan: *t* bergantung pada *n*, yang belum diketahui. Dalam perencanaan ini kita memakai taksiran variasi terdahulu sebagai perkiraan *s* yang akan dihitung dari sampel baru. Mulailah dengan *z* = 1,96 untuk tingkat kepercayaan 95 %, bulatkan *n* ke atas, lalu periksa apakah $t_{0{,}975,\,n-1}s_\text{s}/\sqrt{n} \leq e$. Naikkan *n* satu per satu sampai syarat terpenuhi. Periksa juga bahwa satu sampel lebih sedikit belum cukup. Jika langsung mengganti *n* dengan hasil perhitungan yang dibulatkan setiap kali, dua nilai bisa muncul bergantian. Jika σ populasi memang diketahui, gunakan *z* langsung. Hasil perencanaan ini tidak menjamin bahwa *s* pada data baru akan tepat sama.
+Dalam persamaan ini, $s_\text{s}$ dan *e* dinyatakan dalam satuan yang sama (keduanya relatif, atau keduanya absolut). Ada satu kesulitan: *t* bergantung pada *n*, yang belum diketahui. Dalam perencanaan ini kita memakai taksiran variasi terdahulu sebagai perkiraan *s* yang akan dihitung dari sampel baru. Mulailah dengan *z* = 1,96 untuk tingkat kepercayaan 95 %, bulatkan *n* ke atas, lalu periksa apakah $t_{0{,}975,\,n-1}s_\text{s}/\sqrt{n} \leq e$. Naikkan *n* satu per satu sampai syarat terpenuhi. Periksa juga bahwa satu sampel lebih sedikit belum cukup. Jika langsung mengganti *n* dengan hasil perhitungan yang dibulatkan setiap kali, dua nilai bisa muncul bergantian. Jika σ populasi memang diketahui, gunakan *z* langsung. Hasil perencanaan ini tidak menjamin bahwa *s* pada data baru akan tepat sama.
 
 ::: {.contoh}
 **Contoh 3.2 · Berapa titik sampling?**
@@ -137,7 +141,7 @@ Pengalaman dengan tanah sawah dari Contoh 3.1 memberi $s_\text{s}$ = 6,0 % (rela
 
 **Perkiraan.** Untuk selang 95 %, pengali normal mendekati dua. Agar 2 × 6,0 % turun menjadi 4,0 %, kita harus membaginya dengan tiga. Karena pembaginya √*n*, perkiraan awalnya 3² = 9 titik. Dengan sedikit titik, pengali *t* lebih besar sehingga kita perlu menambah beberapa titik.
 
-**Penyelesaian.** Dengan pengali 1,96, jumlah awalnya $(1{,}96\times 6{,}0/4{,}0)^2=8{,}64$. Kita mulai dari sembilan titik dan menghitung langsung setengah lebar selang untuk tiap calon jumlah titik.
+**Penyelesaian.** Dengan pengali 1,96, jumlah awalnya $(1{,}96\times 6{,}0/4{,}0)^2=8{,}64$. Kita bulatkan ke atas menjadi sembilan titik. Untuk memeriksa apakah jumlah ini memadai, kita perlu menggunakan pengali *t* yang sesuai dengan derajat kebebasan. Setiap kali kita menambah satu titik, derajat kebebasan ikut bertambah. Karena itu, pada setiap baris tabel kita pilih kembali nilai *t* sebelum menghitung setengah lebar selangnya.
 
 | Titik (*n*) | Derajat kebebasan | Pengali *t* | Setengah lebar relatif |
 |---:|---:|---:|---:|
@@ -149,12 +153,12 @@ Pengalaman dengan tanah sawah dari Contoh 3.1 memberi $s_\text{s}$ = 6,0 % (rela
 Sebelas titik masih memberi 4,03 %, sedikit di atas sasaran. Dengan **12 titik** kita pertama kali memperoleh nilai di bawah 4,0 %.
 
 
-**Memahami hasil.** Tebakan dengan *z* (9 sampel) terlalu optimistis karena tidak memperhitungkan bahwa $s_\text{s}$ sendiri diperkirakan dari data. Perhatikan juga betapa mahalnya ketelitian: untuk ±2 % alih-alih ±4 %, *n* meningkat dari 12 menjadi 38 sampel (untuk 37 sampel, 2,028 × 6/√37 ≈ 2,0005 %, sedikit di atas target). Itulah sebabnya tujuan ketelitian harus ditetapkan sesuai keperluan, bukan "seteliti mungkin".
+**Memahami hasil.** Taksiran awal dengan *z* (9 sampel) terlalu kecil karena kita masih harus menaksir $s_\text{s}$ dari data. Sekarang bayangkan kita menginginkan setengah lebar selang ±2 %, separuh dari sasaran semula, ±4 %. Jumlah sampel yang diperlukan naik dari 12 menjadi 38. Mengapa kita perlu mengambil sampel terakhir itu? Dengan 37 sampel, kita memperoleh 2,028 × 6/√37 ≈ 2,0005 %, yang masih sedikit di atas sasaran. Sebelum menambah pekerjaan di lapangan, pertimbangkan apakah kenaikan ketelitian itu akan memengaruhi keputusan yang hendak diambil.
 :::
 
 ### Ukuran sampel: konstanta sampling Ingamells
 
-Pertanyaan kedua lebih halus. Pada bahan padat yang heterogen dalam skala butir, sejumput kecil bahan memuat sedikit partikel, sehingga komposisinya sangat dipengaruhi kebetulan partikel mana yang ikut terambil. Sampel yang lebih besar memuat lebih banyak partikel, dan kebetulan itu saling meratakan. Untuk bahan yang tercampur rata, pengamatan menunjukkan bahwa simpangan baku relatif sampling *R* (dalam persen) dan massa sampel *m* memenuhi
+Setelah menentukan berapa banyak titik yang akan kita datangi, kita masih perlu memutuskan berapa banyak bahan yang akan kita timbang. Bayangkan bijih yang sebagian besar tembaganya terkumpul dalam beberapa butir mineral. Dalam sejumput bijih, terambilnya satu butir kaya tembaga saja dapat mengubah kadar yang kita ukur secara mencolok. Makin banyak butir yang kita ambil, makin kecil pengaruh satu butir terhadap kadar seluruh porsi. Untuk bahan yang tercampur rata, pengamatan menunjukkan bahwa simpangan baku relatif sampling *R* (dalam persen) dan massa sampel *m* memenuhi
 
 $$m R^2 = K_\text{s} \qquad \text{(3.3)}$$
 
@@ -165,24 +169,28 @@ Dalam hubungan empiris Ingamells ini, masukkan *R* sebagai angka persen. Untuk 5
 
 Serangkaian porsi 1,0 g dari bijih yang sudah digiling dan dicampur memberi simpangan baku relatif 5,0 % untuk kadar tembaganya, jauh lebih besar daripada simpangan baku metode. (a) Hitung $K_\text{s}$. (b) Berapa massa porsi agar *R* = 2,0 %? (c) Seorang analis ingin memakai porsi 0,25 g untuk menghemat pereaksi. Berapa *R* yang ia dapat?
 
-**Perkiraan.** Dari 5 % menuju 2 % berarti simpangan relatif perlu diperkecil 2,5 kali. Bila bervariasi menurut kebalikan akar massa, porsi perlu diperbesar lebih dari enam kali.
+**Perkiraan.** Agar simpangan baku relatif turun dari 5 % menjadi 2 %, kita perlu memperkecilnya dengan faktor 2,5. Karena hasil kali massa dan kuadrat simpangan baku relatif tetap, massa harus bertambah dengan faktor sebesar kuadrat perbandingan tadi. Jadi, kita perlu menimbang sedikit lebih dari enam kali massa semula.
 
-**Penyelesaian.** (a) $K_\text{s} = 1{,}0 \times 5{,}0^2 = 25$ g.
+**Penyelesaian.** (a) Sebaran hasil antarbagian bijih jauh lebih besar daripada sebaran akibat pengukuran. Kita dapat memakai simpangan baku relatif yang diamati sebagai taksiran variasi sampling. Dengan memasukkan massa dalam gram dan simpangan baku relatif sebagai angka persen, kita memperoleh $K_\text{s} = 1{,}0 \times 5{,}0^2 = 25$ g.
 
 (b) Karena *R* dikuadratkan, kita membagi konstanta dengan 2,0². Diperoleh $m=25/4=6{,}25$ g. Untuk memenuhi sasaran dengan penimbangan sampai persepuluhan gram, ambil sedikitnya **6,3 g**.
 
 (c) Untuk porsi 0,25 g, yang dicari kini *R*. Dari $R^2=25/0{,}25=100$ diperoleh $R=10\,\%$. Porsi itu hanya seperempat massa awal, sehingga simpangan baku relatifnya menjadi dua kali semula.
 
-**Memahami hasil.** Untuk menurunkan *R* menjadi setengahnya, massa harus empat kali lipat. Sebaliknya, memperkecil porsi empat kali menggandakan galat sampling. Bila 6,3 g terlalu banyak untuk satu analisis, ada dua jalan keluar: giling bahan lebih halus (yang menurunkan $K_\text{s}$, lihat contoh berikut), atau larutkan porsi besar lalu ambil alikuot dari larutannya, karena larutan homogen dan alikuotnya tidak menimbulkan galat sampling lagi.
+**Memahami hasil.** Untuk menurunkan *R* menjadi setengahnya, kita harus menimbang empat kali lebih banyak bijih. Sebaliknya, bila kita hanya mengambil seperempat porsi semula, simpangan baku relatif sampling menjadi dua kali lebih besar.
+
+Bagaimana jika 6,3 g bijih terlalu banyak untuk satu analisis? Kita dapat menggiling bijih lebih halus agar porsi kecil pun memuat lebih banyak partikel. Pada contoh berikut kita akan melihat bagaimana cara ini dapat menurunkan $K_\text{s}$. Jika seluruh analit dapat dilarutkan, kita juga dapat mengolah porsi besar sekaligus, mencampur larutannya hingga homogen, lalu mengambil alikuot. Dengan demikian, kadar dalam alikuot tidak lagi bergantung pada butir bijih mana yang kebetulan terambil.
 :::
 
 ### Mengapa menggiling begitu menolong: menghitung partikel
 
-Hubungan persamaan (3.3) dapat dipahami dari model paling sederhana. Andaikan bahan terdiri atas dua jenis partikel yang ukurannya sama: sebagian kecil *p* adalah partikel "kaya" yang mengandung analit, sisanya partikel "kosong". Mengambil *n* partikel secara acak seperti mengundi *n* kali dengan peluang *p*. Banyaknya partikel kaya mengikuti sebaran binomial, dengan simpangan baku $\sqrt{np(1-p)}$. Dibagi dengan banyaknya rata-rata *np*, simpangan baku relatifnya
+Untuk melihat mengapa persamaan (3.3) memuat kuadrat simpangan baku relatif, bayangkan butir bijih yang seragam ukuran dan massanya. Sebagian kecil butir, dengan fraksi *p*, mengandung analit dalam jumlah yang sama. Sisanya tidak mengandung analit. Kita sebut butir yang mengandung analit sebagai partikel “kaya”.
+
+Jika setiap pengambilan dapat dianggap independen, peluang memperoleh partikel kaya selalu *p*. Dalam *n* kali pengambilan, kita mengharapkan rata-rata *np* partikel kaya. Menurut sebaran binomial, simpangan baku jumlah partikel kaya itu ialah $\sqrt{np(1-p)}$. Untuk menyatakannya sebagai simpangan baku relatif, kita bagi dengan rerata *np*.
 
 $$\sigma_\text{r} = \sqrt{\frac{1-p}{np}} \qquad\Longrightarrow\qquad n = \frac{1-p}{p\,\sigma_\text{r}^2} \qquad \text{(3.4)}$$
 
-Massa sampel sebanding dengan *n* kali massa satu partikel, dan massa satu partikel sebanding dengan pangkat tiga diameternya. Itulah kuncinya: menggiling sampai diameter partikel setengahnya mengurangi massa yang diperlukan **delapan kali**.
+Bila *p* dan simpangan baku relatif yang kita inginkan tetap, persamaan (3.4) memberi jumlah partikel yang sama, berapa pun ukuran butirnya. Yang berubah ketika kita menggiling bijih ialah massa setiap butir. Untuk bentuk dan kerapatan yang sama, massa itu sebanding dengan pangkat tiga diameter. Jadi, jika diameter menjadi setengahnya, kita dapat mengumpulkan jumlah partikel yang diperlukan dengan massa **delapan kali** lebih kecil.
 
 ::: {.contoh}
 **Contoh 3.4 · Menggiling atau menimbang lebih banyak?**
@@ -197,11 +205,13 @@ Untuk mengubah jumlah itu menjadi massa, kita kalikan volume satu bola, $\pi d^3
 
 (a) Massa satu partikel: $\frac{\pi}{6}d^3\rho = 0{,}5236 \times (0{,}010\ \text{cm})^3 \times 2{,}6\ \text{g cm}^{-3} = 1{,}36 \times 10^{-6}$ g. Massa sampel $= 9{,}9 \times 10^5 \times 1{,}36 \times 10^{-6} = 1{,}35$ g.
 
-(b) Diameter setengahnya, massa partikel seperdelapannya: $1{,}70 \times 10^{-7}$ g; massa sampel 0,17 g.
+(b) Ketika diameter menjadi setengahnya, massa setiap partikel tinggal seperdelapan massa semula, yaitu $1{,}70 \times 10^{-7}$ g. Karena jumlah partikel yang kita perlukan tetap, massa sampel juga tinggal seperdelapannya, sekitar 0,17 g.
 
-(c) $1{,}09 \times 10^{-8}$ g per partikel; massa sampel 0,011 g = 11 mg.
+(c) Pada penggilingan paling halus, diameter tinggal seperlima diameter pada bagian (a). Massa setiap partikel turun menjadi $1{,}09 \times 10^{-8}$ g. Untuk mengumpulkan jumlah partikel yang sama, kita cukup menimbang 0,011 g = 11 mg.
 
-**Memahami hasil.** Penggilingan dari 0,1 mm menjadi 0,02 mm (lima kali lebih halus) mengurangi massa yang diperlukan 125 kali. Itulah sebabnya hampir setiap prosedur analisis bahan padat dimulai dengan menggiling dan mengayak. Model dua jenis partikel memang sederhana, tetapi ia menangkap inti persoalan: galat sampling ditentukan oleh **jumlah partikel** yang memuat analit, bukan oleh massa itu sendiri. Analit yang jarang (*p* kecil) memerlukan sampel jauh lebih besar; itulah sebabnya penentuan emas dalam bijih memakai porsi puluhan gram, sedangkan penentuan silikon dalam bijih yang sama cukup dengan sepersekiannya.
+**Memahami hasil.** Ketika diameter turun dari 0,1 mm menjadi 0,02 mm, massa sampel yang diperlukan turun dengan faktor lima pangkat tiga, yaitu 125. Perhatikan Gambar 3.2. Pilih satu nilai simpangan baku relatif pada sumbu tegak, lalu ikuti arah mendatar hingga memotong ketiga garis. Titik potong paling kiri menunjukkan massa terkecil yang diperlukan, yaitu untuk partikel paling halus.
+
+Dalam model ini, yang menentukan sebaran hasil ialah **jumlah partikel** kaya yang terambil. Makin jarang partikel kaya itu dijumpai, makin banyak butir yang harus kita kumpulkan. Itulah sebabnya untuk menentukan emas dalam bijih kita dapat memerlukan porsi puluhan gram, sedangkan untuk silikon yang melimpah dalam bijih yang sama kita cukup mengambil sebagian kecil dari massa itu.
 :::
 
 ![Gambar 3.2 Simpangan baku relatif sampling sebagai fungsi massa sampel (skala logaritma), dari model partikel pada Contoh 3.4, untuk tiga ukuran partikel. Setiap garis mempunyai kemiringan −1/2 (*R* ∝ 1/√*m*, persamaan (3.3)); menggiling menggeser garis ke kiri sebanding dengan pangkat tiga diameter.](fig/ukuran-sampel.png)
@@ -209,7 +219,7 @@ Untuk mengubah jumlah itu menjadi massa, kita kalikan volume satu bola, $\pi d^3
 ::: {.otak}
 **Otak-atik: sampel yang benar-benar sudah homogen**
 
-Pada larutan, "partikel"-nya adalah molekul atau ion. Satu mikroliter larutan 1 µM mengandung $10^{-6}\ \text{L} \times 10^{-6}\ \text{mol L}^{-1} \times 6{,}02 \times 10^{23} = 6 \times 10^{11}$ molekul analit. Dengan persamaan (3.4) dan *p* sangat kecil, $\sigma_\text{r} \approx 1/\sqrt{np} = 1/\sqrt{6 \times 10^{11}} \approx 10^{-6}$, yaitu satu per sejuta. Pada larutan homogen ini, fluktuasi akibat jumlah molekul yang terambil sangat kecil dibandingkan dengan variasi pengukuran biasa. Gradien konsentrasi atau pencampuran yang kurang baik tetap dapat memengaruhi keterwakilan sampel. Misalnya, satu femtoliter (10⁻¹⁵ L, kira-kira volume satu bakteri) larutan 1 nM hanya memuat rata-rata 0,6 molekul! Pada skala seperti itu, kimia analitik sel tunggal berhadapan dengan galat sampling yang sama dengan penambang emas, hanya saja "butirnya" molekul.
+Pada larutan, "partikel"-nya adalah molekul atau ion. Satu mikroliter larutan 1 µM mengandung $10^{-6}\ \text{L} \times 10^{-6}\ \text{mol L}^{-1} \times 6{,}02 \times 10^{23} = 6 \times 10^{11}$ molekul analit. Dengan persamaan (3.4) dan *p* sangat kecil, $\sigma_\text{r} \approx 1/\sqrt{np} = 1/\sqrt{6 \times 10^{11}} \approx 10^{-6}$, yaitu satu per sejuta. Pada larutan homogen ini, fluktuasi akibat jumlah molekul yang terambil sangat kecil dibandingkan dengan variasi pengukuran biasa. Gradien konsentrasi atau pencampuran yang kurang baik tetap dapat memengaruhi keterwakilan sampel. Bagaimana jika larutan sudah tercampur sempurna tetapi volume yang kita ambil sangat kecil? Satu femtoliter (10⁻¹⁵ L, kira-kira volume satu bakteri) larutan 1 nM hanya memuat rata-rata 0,6 molekul! Pada skala seperti itu, kimia analitik sel tunggal berhadapan dengan galat sampling yang sama dengan penambang emas, hanya saja "butirnya" molekul.
 :::
 
 ::: {.kuis}
@@ -225,11 +235,11 @@ Dua belas titik di sepanjang pematang mudah dijangkau, tetapi bagian tengah sawa
 ### Jenis-jenis rancangan sampling
 
 - **Sampling acak** (*random sampling*): titik sampling dipilih dengan bilangan acak, misalnya koordinat pada peta petak tanah atau nomor kemasan dalam satu gudang. Sampling acak tidak bias, tetapi dapat secara kebetulan melewatkan bagian populasi yang penting.
-- **Sampling sistematik**: sampel diambil pada selang yang teratur, misalnya setiap 10 m pada kisi, atau setiap jam dari aliran limbah. Mudah dilakukan dan meliput seluruh populasi secara merata. Bahayanya, bila populasi mempunyai pola yang berulang dengan periode yang sama dengan selang sampling (pabrik yang membuang limbah setiap jam tepat pada menit ke-30), hasilnya bias.
-- **Sampling berlapis** (*stratified*): populasi dibagi menjadi lapisan yang diketahui berbeda (kedalaman tanah 0–20 cm dan 20–40 cm, shift pagi dan malam, hulu dan hilir), lalu sampel diambil secara acak dari setiap lapisan. Cara ini memberi informasi tentang setiap lapisan dan, bila jumlah sampel tiap lapisan sebanding dengan ukurannya, rerata seluruh populasi yang lebih presisi daripada sampling acak murni.
+- **Sampling sistematik** dilakukan pada selang yang teratur, misalnya setiap 10 m pada kisi atau setiap jam dari aliran limbah. Perhatikan apakah selang itu bertepatan dengan suatu siklus. Jika pabrik membuang limbah sebentar setiap jam pada menit ke-30, pengambilan sampel setiap awal jam dapat terus-menerus melewatkan pembuangan itu.
+- Dalam **sampling berlapis** (*stratified*), kita membagi populasi menjadi kelompok yang diperkirakan berbeda, misalnya tanah pada kedalaman 0–20 cm dan 20–40 cm, hasil produksi pagi dan malam, atau air di hulu dan hilir. Kita mengambil sampel secara acak dari setiap lapisan. Jika kadar di dalam tiap lapisan lebih seragam daripada kadar dalam seluruh populasi, kita dapat memperoleh taksiran rerata yang lebih presisi dengan memperhitungkan ukuran setiap lapisan.
 - **Sampling berdasarkan pertimbangan** (*judgmental*): analis memilih titik yang dianggap paling penting, misalnya tepat di bawah pipa pembuangan. Berguna untuk mencari sumber pencemaran, tetapi hasilnya tidak mewakili rata-rata populasi dan tidak boleh dipakai untuk itu.
 
-Sampel yang diambil dari banyak titik dapat dianalisis satu per satu, atau dicampur menjadi satu **sampel komposit** yang dianalisis sekali. Sampel komposit menghemat biaya analisis dan memberi rerata yang baik, tetapi menghapus informasi tentang keragaman: kita tidak tahu lagi apakah ada satu titik dengan kadar sangat tinggi. Untuk memeriksa apakah tanah memenuhi batas rata-rata, komposit memadai. Untuk mencari titik panas pencemaran, sampel harus dianalisis terpisah.
+Pada Gambar 3.3, perhatikan letak titik-titik di dekat saluran pembuangan pada keempat rancangan. Jika kita ingin menemukan lokasi dengan kadar pencemar tertinggi, kita perlu mengetahui hasil tiap titik secara terpisah. Jika yang kita cari ialah kadar rata-rata, kita dapat menghemat biaya dengan menggabungkan bahan dari beberapa titik menjadi **sampel komposit**. Kita perlu mengatur banyaknya bahan yang disumbangkan setiap titik sesuai dengan bagian populasi yang diwakilinya. Setelah bahan tercampur, kita tidak dapat lagi mengetahui seberapa besar variasi kadar antartitik dari satu hasil analisis komposit.
 
 ![Gambar 3.3 Empat rancangan sampling pada petak berbentuk persegi panjang yang sama. Sampling acak, sistematik (kisi), berlapis (petak dibagi menjadi tiga lapisan yang diketahui berbeda, misalnya jarak dari sumber), dan berdasarkan pertimbangan (titik dipilih dekat saluran pembuangan).](fig/rancangan.png)
 
@@ -238,7 +248,7 @@ Sampel yang diambil dari banyak titik dapat dianalisis satu per satu, atau dicam
 Sampel bruto bahan padat bisa berupa puluhan kilogram. Untuk mengecilkannya tanpa kehilangan sifat mewakili, bahan digiling (mengurangi ukuran partikel), dicampur, lalu dibagi. Pembagian dilakukan dengan cara yang tidak memberi peluang pada analis untuk memilih:
 
 - **Pengerucutan dan pemerempatan** (*coning and quartering*): bahan ditumpuk menjadi kerucut, diratakan menjadi cakram, dibagi empat, dan dua perempat yang berseberangan dibuang. Langkah diulang sampai massanya cukup kecil.
-- **Pembagi riffle**: kotak bersekat-sekat sempit yang selang-seling mengalirkan bahan ke dua penampung. Bahan yang dituang dibagi dua secara otomatis, dan cara ini lebih cepat dan lebih tidak bias daripada pemerempatan.
+- Pada **pembagi riffle**, bahan yang dituang merata melewati deretan saluran sempit. Saluran yang bersebelahan mengarahkan bahan ke penampung yang berbeda. Dengan demikian, kedua penampung menerima bagian dari sepanjang aliran bahan dan analis tidak perlu memilih butir mana yang akan dipertahankan.
 
 Setiap kali bahan dibagi, ukuran partikel harus cukup kecil untuk massa yang tersisa, sesuai persamaan (3.3). Membagi bahan yang masih berbutir kasar menjadi porsi kecil adalah sumber galat sampling yang paling sering.
 
@@ -260,7 +270,7 @@ Setiap sampel juga memerlukan **rantai pengawasan** (*chain of custody*): catata
 
 Lahan 4,0 ha dibagi dua lapis: lapis A (1,0 ha, berbatasan dengan jalan) dan lapis B (3,0 ha, sisanya). Dari setiap lapis diambil 4 sampel tanah secara acak. Rerata kadar kadmium lapis A 2,6 mg/kg dan lapis B 0,8 mg/kg. (a) Berapa rerata kadar seluruh lahan? (b) Seorang teknisi mencampur kedelapan sampel dengan massa sama menjadi satu komposit. Kadar berapa yang akan ia dapat, dan apa salahnya? (c) Sampel bruto lapis B seberat 25 kg akan dikecilkan dengan pemerempatan sampai kurang dari 1 kg. Berapa kali pemerempatan diperlukan?
 
-**Perkiraan.** Lapis B tiga kali lebih luas, jadi rerata lahan harus lebih dekat ke 0,8 daripada ke 2,6.
+**Perkiraan.** Banyaknya sampel yang diambil dari kedua lapis sama, tetapi luas lahan yang diwakilinya berbeda. Karena lapis B tiga kali lebih luas daripada lapis A, kita mengharapkan rerata seluruh lahan lebih dekat ke 0,8 mg/kg daripada ke 2,6 mg/kg.
 
 **Penyelesaian.** (a) Kita mencari rerata menurut luas. Bayangkan lahan terbagi menjadi empat petak seluas satu hektare. Satu petak berada di lapis A dan tiga di lapis B. Jadi bobot A adalah 1/4 dan bobot B adalah 3/4, meskipun jumlah sampel dari setiap lapis sama. Jika yang dicari kadar rata-rata berdasarkan massa tanah, pembobotan ini memerlukan massa tanah per hektare yang sama pada kedalaman yang ditinjau.
 
@@ -268,7 +278,7 @@ $$\bar{x} = \frac{1{,}0 \times 2{,}6 + 3{,}0 \times 0{,}8}{4{,}0} = 1{,}25\ \tex
 
 (b) Komposit dengan massa sama dari 4 + 4 sampel memberi rerata tak berbobot $(2{,}6 + 0{,}8)/2 = 1{,}7$ mg/kg. Hasil ini terlalu tinggi 36 %, karena lapis A, yang hanya seperempat lahan, menyumbang separuh massa komposit. Komposit yang benar mengambil massa sebanding dengan luas: setiap sampel lapis A menyumbang 1 bagian massa dan setiap sampel lapis B 3 bagian.
 
-(c) Setiap pemerempatan membuang setengah bahan: 25 → 12,5 → 6,25 → 3,1 → 1,6 → 0,78 kg. Diperlukan 5 kali, dengan bahan digiling lebih halus sebelum langkah-langkah terakhir agar ukuran partikel sesuai dengan massa yang tersisa (persamaan (3.3)).
+(c) Pada setiap pemerempatan kita mempertahankan dua bagian yang berseberangan dari empat bagian yang sama besar. Jadi, setiap kali kita mengulangi langkah ini, massa yang tersisa menjadi separuh, dengan urutan 25 → 12,5 → 6,25 → 3,1 → 1,6 → 0,78 kg. Baru setelah 5 kali pemerempatan massanya kurang dari satu kilogram. Menjelang tahap akhir pemerempatan, bahan perlu digiling lebih halus agar porsi yang makin kecil itu masih memuat cukup banyak partikel sesuai persamaan (3.3).
 
 **Memahami hasil.** Rerata 1,25 mg/kg memang lebih dekat ke kadar lapis B. Untuk melihat akibat kesalahan pembobotan, gunakan batas ilustratif 1,5 mg/kg bagi rerata lahan. Komposit bermassa sama memberi 1,7 mg/kg dan akan mengubah kesimpulan. Hasil per lapis juga memperlihatkan bahwa kadar rata-rata di tepi jalan mencapai 2,6 mg/kg. Informasi lokasi ini penting jika kita perlu menelusuri sumber kadmium. Setelah semua sampel dicampur, pengukuran ulang komposit tidak akan mengembalikan informasi itu.
 :::
@@ -276,7 +286,7 @@ $$\bar{x} = \frac{1{,}0 \times 2{,}6 + 3{,}0 \times 0{,}8}{4{,}0} = 1{,}25\ \tex
 ::: {.awas}
 **Awas: sampel yang paling mudah diambil jarang mewakili**
 
-Bagian atas karung, tepi sungai yang dangkal, tablet di bagian atas botol: sampel seperti ini menggoda karena mudah dijangkau. Namun kemudahan bukan keacakan. Bahan di atas karung telah tersegregasi, air di tepi sungai mengalir lebih lambat dan menerima limpasan, tablet di atas botol mungkin mengalami kelembapan lebih banyak. Galat sampling sistematik semacam ini tidak dapat dideteksi dari data hasil analisis, sebanyak apa pun ulangannya. Ia hanya dapat dicegah oleh rencana sampling.
+Jika kita mengambil air hanya dari tepi sungai yang dangkal, kita mungkin terus mengambil air yang alirannya lebih lambat atau lebih banyak menerima limpasan. Hal serupa dapat terjadi ketika kita mengambil butiran dari permukaan karung yang sudah mengalami segregasi atau tablet dari bagian atas botol yang lebih sering terpapar udara lembap. Mengulangi analisis bahan yang sama hanya memberi tahu kita seberapa konsisten hasilnya. Untuk menyelidiki kemungkinan bias, kita juga harus mengambil bahan dari bagian yang selama ini terlewat.
 :::
 
 ::: {.kuis}
@@ -316,7 +326,11 @@ Pada analisis logam total dalam daun, ikan, darah atau makanan, salah satu cara 
 
 ### Peleburan
 
-Bahan yang tidak larut dalam asam (silikat, banyak oksida logam seperti Al₂O₃, TiO₂, Cr₂O₃, mineral seperti kromit dan kasiterit) dilarutkan dengan **peleburan**: sampel dicampur dengan garam (fluks) berlebih 5–20 kali, lalu dipanaskan sampai fluks meleleh pada 300–1100 °C. Lelehan garam pada suhu setinggi itu adalah pelarut yang sangat agresif. Setelah dingin, leburan larut dalam air atau asam encer. Fluks yang umum: Na₂CO₃ untuk silikat (fluks basa); K₂S₂O₇ (kalium pirosulfat) untuk oksida logam (fluks asam); litium metaborat LiBO₂ untuk silikat yang akan dianalisis dengan ICP atau fluoresensi sinar-X; Na₂O₂ untuk mineral yang sukar dioksidasi seperti kromit. Kerugian peleburan: fluks dalam jumlah besar membawa kontaminasi dan menghasilkan larutan dengan kadar garam tinggi, yang dapat mengganggu pengukuran (efek matriks, subbab 3.8).
+Sebagian silikat, oksida logam seperti Al₂O₃, TiO₂ dan Cr₂O₃, serta mineral seperti kromit dan kasiterit sukar larut dalam asam. Salah satu cara menguraikannya ialah **peleburan**. Sampel dicampur dengan garam yang disebut *fluks*, biasanya sebanyak 5–20 kali massa sampel. Pada suhu yang sesuai dengan jenis fluks (300–1100 °C), garam meleleh dan bereaksi dengan bahan yang sukar larut tadi. Setelah dingin, hasil peleburan dapat dilarutkan dalam air atau asam encer.
+
+Pilihan fluks bergantung pada bahan dan pengukuran berikutnya. Untuk silikat kita dapat menggunakan fluks basa Na₂CO₃, sedangkan untuk sejumlah oksida logam digunakan fluks asam K₂S₂O₇ (kalium pirosulfat). Litium metaborat LiBO₂ digunakan untuk silikat yang akan dianalisis dengan ICP atau fluoresensi sinar-X. Untuk mineral yang sukar dioksidasi, seperti kromit, salah satu pilihan ialah Na₂O₂.
+
+Perhatikan berapa banyak fluks yang masuk dibandingkan dengan massa sampel. Sedikit cemaran dalam setiap gram fluks dapat menyumbang cukup banyak analit. Selain itu, kadar garam yang tinggi dalam larutan akhir dapat mengubah respons alat terhadap analit (efek matriks, subbab 3.8).
 
 ::: {.contoh}
 **Contoh 3.6 · Dari larutan destruksi kembali ke sampel**
@@ -325,12 +339,14 @@ Sebanyak 0,5012 g tanah kering didestruksi dengan asam dalam gelombang mikro, la
 
 **Perkiraan.** Satu liter larutan mengandung sekitar 0,84 mg timbal sebelum koreksi blangko. Larutan yang kita buat hanya 50 mL, sehingga jumlah timbalnya sekitar 0,042 mg. Jumlah itu berasal dari setengah gram tanah, jadi kadarnya sekitar 84 mg/kg dan akan sedikit turun setelah koreksi blangko.
 
-**Penyelesaian.** Kita ingin mengetahui massa timbal per kilogram tanah kering. Mula-mula pisahkan kontribusi pereaksi dan wadah yang telah diukur melalui blangko metode. Konsentrasi bersihnya 0,842 − 0,012 = 0,830 mg/L.
+**Penyelesaian.** Alat memberi tahu kita kadar timbal dalam larutan, sedangkan yang perlu kita laporkan ialah massa timbal per kilogram tanah kering. Kita mulai dengan mencari bagian timbal dalam larutan yang berasal dari tanah. Karena blangko metode menjalani seluruh perlakuan yang sama tanpa tanah, kita gunakan hasilnya untuk menaksir sumbangan pereaksi dan wadah. Setelah sumbangan itu kita kurangkan, konsentrasi bersihnya menjadi 0,842 − 0,012 = 0,830 mg/L.
 
 Satu liter larutan mengandung 0,830 mg timbal, sedangkan volume yang tersedia hanya 50,00 mL atau 0,05000 L. Jadi seluruh larutan mengandung 0,830 × 0,05000 = 0,0415 mg timbal. Massa tanah asalnya 0,5012 g atau 0,0005012 kg. Dengan asumsi semua timbal berpindah ke larutan, kita peroleh
 $$w_\text{Pb} = \frac{0{,}830\ \text{mg L}^{-1} \times 0{,}05000\ \text{L}}{0{,}5012 \times 10^{-3}\ \text{kg}} = 82{,}8\ \text{mg/kg}$$
 
-**Memahami hasil.** Tanpa koreksi blangko hasilnya 84,0 mg/kg, sekitar 1,4 % terlalu tinggi. Koreksi blangko kecil pada contoh ini, tetapi pada kadar yang lebih rendah ia bisa menjadi sebagian besar sinyal. Perhatikan juga bahwa kadar dinyatakan per kilogram tanah **kering**; tanah yang ditimbang dalam keadaan lembap harus dikoreksi dengan kadar airnya, dan basis yang dipakai harus disebut dalam laporan (subbab 2.13).
+**Memahami hasil.** Tanpa koreksi blangko kita akan melaporkan 84,0 mg/kg, sekitar 1,4 % terlalu tinggi. Bayangkan kita memakai pereaksi dan wadah yang sama untuk tanah yang mengandung jauh lebih sedikit timbal. Jika sumbangan blangko tetap, bagian sinyal yang berasal dari blangko akan jauh lebih besar.
+
+Perhatikan pula bahwa kita melaporkan kadar per kilogram tanah **kering**. Jika tanah ditimbang dalam keadaan lembap, kita perlu menggunakan kadar airnya untuk menghitung massa tanah kering yang menjadi penyebut. Sebutkan dasar pelaporan ini agar pembaca dapat membandingkan hasil dari sampel yang kadar airnya berbeda (subbab 2.13).
 :::
 
 ::: {.kuis}
@@ -345,7 +361,7 @@ Dua laboratorium dapat membaca absorbansi yang sama dan tetap melaporkan kadar b
 
 ### Baku primer
 
-**Baku primer** adalah zat yang cukup murni dan stabil sehingga larutan dengan konsentrasi yang diketahui dapat dibuat langsung dengan menimbangnya. Syaratnya:
+Untuk memastikan konsentrasi larutan pembanding, kita perlu mengetahui berapa banyak zat murni yang masuk ke dalam labu takar. Jika kemurnian suatu zat diketahui dengan baik dan komposisinya tetap selama penimbangan, kita dapat menghitung jumlah zat itu dari massanya dan menyiapkan larutan dengan volume akhir yang diketahui. Zat yang dapat dijadikan acuan langsung seperti ini disebut **baku primer**. Berikut sifat yang kita pertimbangkan saat memilihnya.
 
 1. **Kemurnian tinggi** (umumnya ≥ 99,9 %) dan diketahui, dengan cara yang mapan untuk memastikannya.
 2. **Stabil di udara**: tidak menyerap air (tidak higroskopis), tidak bereaksi dengan CO₂ atau O₂, tidak kehilangan air kristal, sehingga massanya tetap selama ditimbang.
@@ -354,14 +370,16 @@ Dua laboratorium dapat membaca absorbansi yang sama dan tetap melaporkan kadar b
 5. **Bereaksi secara stoikiometris, cepat, dan lengkap** dengan zat yang dibakukan.
 6. Harga yang terjangkau dan ketersediaan yang baik memudahkan pemakaian rutin. Keduanya merupakan pertimbangan praktis.
 
-Contoh baku primer yang dipakai dalam buku ini: kalium hidrogen ftalat (KHP) dan asam benzoat untuk membakukan basa; natrium karbonat dan tris(hidroksimetil)aminometana (Tris) untuk membakukan asam; natrium oksalat untuk kalium permanganat; kalium dikromat dan kalium iodat sebagai pengoksidasi; natrium klorida dan perak nitrat untuk argentometri. Zat yang tidak memenuhi syarat, misalnya NaOH (higroskopis dan menyerap CO₂), KMnO₄ (mengandung MnO₂ dan terurai pelan), dan HCl (konsentrasinya tidak tetap), dibuat sebagai larutan dengan konsentrasi kira-kira lalu **dibakukan** terhadap baku primer. Larutan yang sudah dibakukan seperti itu disebut **baku sekunder**.
+Contoh baku primer yang dipakai dalam buku ini: kalium hidrogen ftalat (KHP) dan asam benzoat untuk membakukan basa; natrium karbonat dan tris(hidroksimetil)aminometana (Tris) untuk membakukan asam; natrium oksalat untuk kalium permanganat; kalium dikromat dan kalium iodat sebagai pengoksidasi; natrium klorida dan perak nitrat untuk argentometri.
+
+Bagaimana jika kita hendak menyiapkan larutan NaOH? Padatan yang kita timbang dapat mengandung air dan menyerap CO₂, sehingga massanya saja tidak cukup untuk menentukan jumlah NaOH. Kita buat larutan dengan konsentrasi mendekati sasaran, lalu tentukan konsentrasi sebenarnya melalui reaksi dengan baku primer. Proses ini disebut pembakuan. Larutan KMnO₄ juga perlu **dibakukan** karena pereaksinya dapat mengandung MnO₂ dan larutannya perlahan terurai. Hal yang sama berlaku untuk larutan HCl yang konsentrasinya dapat berubah. Larutan yang sudah dibakukan seperti itu disebut **baku sekunder**.
 
 ::: {.contoh}
 **Contoh 3.7 · Pengaruh massa per ekuivalen pada penimbangan**
 
 Larutan NaOH sekitar 0,1 M akan dibakukan dengan titrasi yang memerlukan sekitar 25 mL, yaitu 2,5 mmol NaOH. Dua baku primer yang dapat dipakai: KHP (*M* = 204,22 g/mol, satu proton asam) dan asam oksalat dihidrat H₂C₂O₄·2H₂O (*M* = 126,07 g/mol, dua proton). Neraca analitik mempunyai ketidakpastian baku 0,0001 g per pembacaan, dan setiap penimbangan memerlukan dua pembacaan. Bandingkan ketidakpastian relatif penimbangan.
 
-**Perkiraan.** Untuk jumlah ekuivalen yang sama, massa yang ditimbang bertambah sebanding dengan massa per ekuivalen. Galat penimbangan yang sama dalam miligram menjadi lebih kecil secara relatif.
+**Perkiraan.** Satu mol asam oksalat dapat menetralkan dua kali lebih banyak NaOH daripada satu mol KHP. Selain itu, massa satu mol asam oksalat dihidrat lebih kecil. Untuk menetralkan jumlah NaOH yang sama, kita tentu menimbang lebih banyak KHP. Karena ketidakpastian neraca dalam miligram tetap, penimbangan KHP seharusnya memberi ketidakpastian relatif yang lebih kecil.
 
 **Penyelesaian.** Sebanyak 25 mL NaOH 0,1 mol/L mengandung sekitar 0,0025 mol ion OH⁻. Setiap mol KHP menetralkan satu mol OH⁻, sedangkan setiap mol asam oksalat menetralkan dua mol OH⁻ sampai netralisasi lengkap. Karena itu, jumlah mol asam oksalat yang diperlukan hanya separuh jumlah mol KHP. Kita gunakan 2,5 mmol sebagai sasaran perbandingan dan simpan angka tambahan agar pengaruh penimbangan terlihat.
 $$m_\text{KHP} = 2{,}5 \times 10^{-3}\ \text{mol} \times 204{,}22\ \text{g/mol} = 0{,}5106\ \text{g}$$
@@ -382,7 +400,7 @@ Bayangkan dua laboratorium menguji seng dalam daun. Larutan seng murni dapat men
 
 ### Blangko
 
-**Blangko** adalah sampel yang tidak mengandung analit (atau mengandungnya dalam jumlah yang dapat diabaikan) yang menjalani sebagian atau seluruh prosedur, untuk mengukur sinyal yang tidak berasal dari analit dalam sampel. Jenis blangko dibedakan menurut langkah yang dijalaninya:
+Pada Contoh 3.6, alat masih memberikan bacaan timbal ketika kita menjalankan prosedur tanpa tanah. Untuk menaksir sumbangan semacam ini, kita memakai **blangko**, yaitu bahan yang mula-mula bebas analit atau mengandung analit dalam jumlah yang dapat diabaikan. Tahap yang kita sertakan dalam perlakuan blangko menentukan sumber sinyal yang dapat kita telusuri.
 
 - **Blangko kalibrasi** mengandung pelarut dan komponen lain yang sama dengan larutan standar tanpa tambahan analit. Ia menunjukkan respons pada kadar tambahan nol. Garis kalibrasi masih dapat memiliki intersep yang berbeda dari nol. **Blangko pereaksi** digunakan untuk menilai kontribusi pereaksi. Keduanya dapat memiliki komposisi sama apabila rancangan metode memang demikian.
 - **Blangko metode** (blangko prosedur): menjalani **seluruh** prosedur penyiapan sampel (destruksi, pengenceran, ekstraksi) dengan pereaksi yang sama, tetapi tanpa sampel. Ia mengukur analit yang masuk dari pereaksi, wadah, dan udara laboratorium, seperti pada Contoh 3.6.
@@ -395,7 +413,9 @@ Ukur pula beberapa blangko. Jika hasilnya berubah-ubah sebesar sinyal yang ingin
 ::: {.inti}
 **Inti**
 
-Sampel yang mewakili adalah prasyarat untuk hasil yang bermakna. Variansi sampling dan variansi analisis dijumlahkan, sehingga sumber yang lebih besar menentukan, dan sampling sering kali yang lebih besar. Jumlah sampel mengikuti $n = t^2 s_\text{s}^2/e^2$; massa sampel mengikuti $mR^2 = K_\text{s}$, dan menggiling mengurangi massa yang diperlukan sebanding pangkat tiga ukuran partikel. Penyiapan sampel harus lengkap, tanpa kehilangan, dan tanpa kontaminasi. Mutu hasil dibatasi oleh mutu standar; blangko mengukur apa yang bukan berasal dari sampel.
+Kita perlu memilih titik yang mewakili populasi sekaligus mengambil cukup bahan dari setiap titik. Jika variasi sampling dan analisis independen, kedua variansinya dapat dijumlahkan. Dengan membandingkan sumbangannya, kita dapat menentukan tahap mana yang paling perlu diperbaiki. Bila variasi sampling jauh lebih besar, kita dapat merencanakan jumlah sampel dengan $n = t^2 s_\text{s}^2/e^2$. Untuk bahan berbutir yang tercampur rata, hubungan $mR^2 = K_\text{s}$ membantu kita memilih massa porsi uji. Dalam model partikel seragam, massa yang diperlukan sebanding dengan pangkat tiga diameter butir.
+
+Sampel yang sudah mewakili populasi tetap perlu disiapkan tanpa kehilangan analit atau masuknya cemaran. Blangko membantu kita menelusuri sumber sinyal di luar sampel, sedangkan standar menghubungkan sinyal dengan kadar.
 :::
 
 ::: {.kuis}

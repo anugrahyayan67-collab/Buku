@@ -89,7 +89,7 @@ Suatu metode menanggapi pengganggu I dengan *k*I = 0,002. Dalam sampel, *C*I/*C*
 
 **Perkiraan.** Pada kadar yang sama, respons alat terhadap pengganggu hanya 0,002 kali responsnya terhadap analit. Namun, kadar pengganggu dalam sampel 500 kali kadar analit, sehingga keduanya menyumbang sinyal sama besar. Tanpa pemisahan, hasil akan terlalu tinggi sekitar 100 %. Agar galat turun seribu kali dengan jumlah analit tetap, kita hanya boleh menyisakan sekitar seperseribu pengganggu semula.
 
-**Penyelesaian.** (a) Perbandingan sinyalnya 0,002 × 500 = 1. Jadi, I menambah sinyal sebesar seluruh sinyal A. Hasil yang terbaca dua kali nilai sebenarnya, dengan galat **+100 %**.
+**Penyelesaian.** (a) Kita kalikan kepekaan relatif alat terhadap I dengan perbandingan kadar I dan A. Hasilnya 0,002 × 500 = 1, sehingga I dan A masing-masing menyumbang separuh sinyal yang terbaca. Jika seluruh sinyal kita anggap berasal dari A, kadar A yang kita laporkan menjadi dua kali kadar sebenarnya. Galat relatifnya **+100 %**.
 
 (b) Misalkan *R*I adalah fraksi I semula yang ikut terukur. Sesudah pemisahan, galat relatif menjadi 0,002 × 500 × *R*I = *R*I. Batas 0,1 % sama dengan 0,001 dalam bentuk fraksi. Agar galat lebih kecil dari batas itu, **$R_\mathrm{I}<10^{-3}$**. Kita perlu menyingkirkan lebih dari 99,9 % I.
 
@@ -143,7 +143,7 @@ Dengan demikian *R*A,total = 0,98 × 0,97 = 0,9506 dan *S*I,A,total = 0,001/0,95
 
 **Perkiraan.** Ketiga pemisahan kehilangan masing-masing 1 %, 2 %, dan 0,5 % A. Pada pemisahan ketiga, I masih memberi sinyal setara dengan 5 % A awal, sehingga hasilnya akan terlalu tinggi. Pada uji tanah, kenaikan sedikit kurang dari 5 mg/kg mengisyaratkan perolehan kembali mendekati 100 %.
 
-**Penyelesaian.** (a) Dari Contoh 14.1, hasil kali kepekaan relatif dengan nisbah konsentrasi awal sama dengan satu. Jadi, *E* = *R*A − 1 + *R*I. Untuk baris pertama, *S*I,A = 0,001/0,99 dan *E* = −0,010 + 0,001 = −0,009. Dengan mengalikan *E* dengan 100 %, kita memperoleh kolom terakhir.
+**Penyelesaian.** (a) Dari Contoh 14.1, hasil kali kepekaan relatif dengan nisbah konsentrasi awal sama dengan satu. Jadi, *E* = *R*A − 1 + *R*I. Perhatikan tanda kedua sumbangan ini. Kehilangan A menurunkan hasil, sedangkan I yang ikut terukur menaikkannya. Pada baris pertama kita peroleh *S*I,A = 0,001/0,99 dan *E* = −0,010 + 0,001 = −0,009. Dengan mengalikan *E* dengan 100 %, kita memperoleh kolom terakhir.
 
 | *R*A | *R*I | *S*I,A | *E* |
 |---|---|---|---|
@@ -153,7 +153,9 @@ Dengan demikian *R*A,total = 0,98 × 0,97 = 0,9506 dan *S*I,A,total = 0,001/0,95
 
 (b) Kadar Pb yang terukur bertambah 7,12 − 2,35 = 4,77 mg/kg. Dari tambahan 5,00 mg/kg kita memperoleh kembali 4,77/5,00 = 0,954 atau **95,4 %**.
 
-**Memahami hasil.** Pemisahan kedua menghasilkan nisbah I/A terkecil, tetapi kehilangan 2 % A hampir seluruhnya tampak pada hasil. Pemisahan pertama memberi galat mutlak terkecil di antara ketiganya. Pada uji tanah, angka 95,4 % berlaku untuk Pb tambahan. Pb yang sudah lama terikat di dalam mineral mungkin lebih sulit diekstraksi. Satu uji tambahan belum memberi batas pasti bagi perolehan kembali Pb asli.
+**Memahami hasil.** Pemisahan kedua menghasilkan nisbah I/A terkecil. Karena sumbangan I kini sangat kecil, hasil pengukuran turun hampir sebesar kehilangan A, yaitu 2 %. Jika yang kita cari ialah hasil yang paling dekat dengan kadar A semula, justru pemisahan pertama yang memberi galat mutlak terkecil di antara ketiganya.
+
+Pada uji tanah, angka 95,4 % berlaku untuk Pb tambahan. Pb yang sudah lama terikat di dalam mineral mungkin lebih sulit diekstraksi. Satu uji tambahan belum memberi batas pasti bagi perolehan kembali Pb asli.
 :::
 
 ::: {.contoh}
@@ -163,9 +165,13 @@ Tanah pada Contoh 14.2 dianalisis rutin dengan prosedur yang perolehan kembaliny
 
 **Rencana.** Jika perolehan kembali itu berlaku untuk sampel baru dan gangguan lain sudah dikoreksi, 3,80 mg/kg mewakili 0,954 bagian dari kadar semula. Kita dapat menghitung kadar semula lalu menilai apakah data mendukung penggunaan faktor tersebut.
 
-**Perkiraan.** Membagi dengan 0,954 menaikkan hasil sekitar 5 %: dari 3,8 menjadi sekitar 4,0 mg/kg.
+**Perkiraan.** Karena hanya 0,954 bagian Pb yang terukur, kita kehilangan kira-kira 5 % dari Pb semula. Jadi, setelah koreksi kita mengharapkan kadar yang sedikit lebih tinggi dari 3,8 mg/kg, yaitu sekitar 4,0 mg/kg.
 
-**Penyelesaian.** (a) Hasil terkoreksi = 3,80/0,954 = **3,98 mg/kg**. (b) Koreksi masuk akal bila perolehan kembali diukur dengan cara yang mewakili sampel (bahan acuan bermatriks sama, atau penambahan analit yang dibiarkan menyatu dengan matriks), bila perolehan kembalinya stabil dari hari ke hari, dan bila aturan yang dipakai memang meminta hasil terkoreksi. Koreksi tidak dikerjakan bila perolehan kembali hanya diukur sekali, bila nilainya berubah-ubah, atau bila hasil dibandingkan dengan batas peraturan yang ditetapkan untuk metode tanpa koreksi.
+**Penyelesaian.** (a) Untuk menaksir kadar sebelum ada Pb yang hilang, kita bagi kadar terukur dengan fraksi yang diperoleh kembali. Hasilnya 3,80/0,954 = **3,98 mg/kg**.
+
+(b) Sebelum memakai faktor koreksi itu, kita perlu memastikan bahwa Pb dalam uji perolehan kembali berperilaku seperti Pb dalam sampel. Kita dapat memakai bahan acuan dengan matriks yang sama atau memberi waktu agar analit yang ditambahkan menyatu dengan matriks. Perolehan kembali juga harus stabil dari hari ke hari. Satu kali pengukuran saja belum cukup untuk menilai kestabilannya.
+
+Selanjutnya, periksa dasar pelaporan yang diminta. Jika aturan yang berlaku meminta hasil terkoreksi dan faktor tadi dapat diandalkan, kita gunakan hasil bagian (a). Jika batas peraturan ditetapkan untuk hasil metode tanpa koreksi, kita bandingkan hasil terukur langsung dengan batas tersebut.
 
 **Memahami hasil.** Kalikan kembali 3,98 mg/kg dengan 0,954. Hasilnya mendekati 3,80 mg/kg sehingga arah koreksi sudah benar. Keandalan hasil tetap bergantung pada seberapa baik nilai 0,954 mewakili Pb asli. Sertakan ketidakpastian perolehan kembali dalam penilaian ketidakpastian hasil terkoreksi. Dalam laporan, bedakan hasil terukur 3,80 mg/kg dari hasil setelah koreksi 3,98 mg/kg dan sebutkan dasar penggunaan faktor itu.
 :::
@@ -216,7 +222,7 @@ Untuk setiap masalah berikut, sebutkan sifat yang berbeda antara analit dan peng
 
 (e) Perbedaan hidrasi Na⁺ dan K⁺ memengaruhi afinitas keduanya terhadap resin penukar kation. Dengan memilih resin dan eluen yang sesuai, kedua ion dapat keluar dari kolom pada waktu berbeda (Bab 17–18).
 
-**Memahami hasil.** Pada dialisis, kita dapat menunjukkan tempat protein dan garam setelah melewati satu membran. Di kolom penukar ion, Na⁺ dan K⁺ berulang kali berpindah antara larutan dan resin. Setiap perpindahan hanya sedikit membedakan keduanya, tetapi sepanjang kolom selisih waktu tinggal itu dapat menjadi cukup besar untuk diamati.
+**Memahami hasil.** Pada dialisis, protein tetap berada di dalam kantong, sedangkan ion garam dapat menembus membran dan berdifusi ke cairan di luar kantong. Pada kolom penukar ion, baik Na⁺ maupun K⁺ dapat terikat pada resin dan kembali ke larutan. Ion yang lebih lama terikat pada resin akan tertinggal dalam perjalanannya sepanjang kolom. Setelah berulang kali berpindah antara resin dan larutan, kedua jenis ion itu dapat keluar pada waktu yang cukup berjauhan untuk kita pisahkan.
 :::
 
 **Memilih metode pemisahan.** Memisahkan satu analit dari beberapa miligram sampel untuk diukur kadarnya merupakan pekerjaan yang berbeda dari memperoleh zat murni dalam jumlah kilogram. Pada pemisahan analitis, kita menilai apakah pengganggu yang tersisa masih memengaruhi hasil pengukuran. Pada pemisahan preparatif, kita juga perlu mempertimbangkan berapa banyak zat murni yang bisa dikumpulkan.

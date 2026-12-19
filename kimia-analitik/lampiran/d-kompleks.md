@@ -1,8 +1,10 @@
 # Lampiran D Tetapan Pembentukan Kompleks
 
-Untuk mengikuti pengikatan dua molekul NH₃ oleh Ag⁺, baca baris Ag⁺ dan NH₃ dari kiri ke kanan. Angka 3,31 adalah log *K*₁ untuk pengikatan ligan pertama. Angka 3,91 adalah log *K*₂ untuk pengikatan ligan kedua oleh Ag(NH₃)⁺. Untuk pembentukan Ag(NH₃)₂⁺ dari Ag⁺ dan dua NH₃, kedua tetapan dikalikan. Pada skala logaritma kita menjumlahkannya, sehingga log β₂ = 3,31 + 3,91 = 7,22.
+Untuk mengetahui seberapa kuat Ag⁺ mengikat dua molekul NH₃, perhatikan spesies perak yang ada pada awal setiap tahap. Pada tahap pertama, Ag⁺ mengikat satu NH₃ dan membentuk Ag(NH₃)⁺. Pada tahap kedua, kompleks yang baru terbentuk itu mengikat satu NH₃ lagi dan menghasilkan Ag(NH₃)₂⁺. Pada baris Ag⁺ dan NH₃ dalam Tabel D.1, kedua tahap ini berturut-turut memiliki log *K*₁ = 3,31 dan log *K*₂ = 3,91.
 
-**Cek bentuk ligan.** Dalam persamaan pembentukan kompleks ini gunakan konsentrasi NH₃ bebas. Sebagian amonia dapat terprotonasi menjadi NH₄⁺ atau terikat pada logam. Pada kompleks EDTA di Tabel D.2, perhatikan pula fraksi EDTA bebas dalam bentuk Y⁴⁻ seperti pada Bab 11.
+Jika kita menjumlahkan kedua reaksi, Ag(NH₃)⁺ muncul sebagai hasil tahap pertama dan pereaksi tahap kedua sehingga dapat dicoret dari kedua ruas. Reaksi keseluruhan menghubungkan Ag⁺ dan dua NH₃ langsung dengan Ag(NH₃)₂⁺. Tetapan pembentukannya, β₂, merupakan hasil kali kedua tetapan bertahap. Karena tabel menyajikan logaritmanya, kita menjumlahkan kedua angka itu dan memperoleh log β₂ = 3,31 + 3,91 = 7,22.
+
+**Cek bentuk ligan.** Sebagian amonia yang kita tambahkan dapat terprotonasi menjadi NH₄⁺ atau terikat pada logam. Hanya NH₃ yang masih bebas yang masuk sebagai pereaksi dalam persamaan pembentukan kompleks tadi. Untuk kompleks EDTA pada Tabel D.2, perhatikan pula berapa bagian EDTA bebas yang berada dalam bentuk Y⁴⁻ seperti pada Bab 11.
 
 Tabel D.1 Logaritma tetapan pembentukan bertahap (log *K*₁, log *K*₂, …) dan keseluruhan (log β*ₙ* untuk *n* terbesar) pada 25 °C, kekuatan ion nol atau rendah. Nilai dari kompilasi yang berbeda sering berbeda 0,1–0,3 satuan log. Cara memakainya: subbab 4.10–4.11.
 

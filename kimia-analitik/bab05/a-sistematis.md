@@ -54,13 +54,17 @@ Ketika sebagian asam asetat melepaskan proton, jumlah molekul CH₃COOH berkuran
 
 ## 5.1 Mengapa satu persamaan tidak cukup
 
-Mari mulai dengan soal yang tampaknya sudah kita kuasai: berapa kelarutan kalsium karbonat dalam air murni? Di Bab 4 kita akan menulis CaCO₃(s) ⇌ Ca²⁺ + CO₃²⁻, memisalkan [Ca²⁺] = [CO₃²⁻] = *s*, dan memperoleh $s = \sqrt{K_\text{sp}}$. Perhitungan itu memuat anggapan diam-diam: ion karbonat yang dilepas padatan **tetap** sebagai CO₃²⁻.
+Berapa banyak kalsium karbonat yang dapat larut dalam air murni? Jika kita mengikuti cara paling sederhana dari Bab 4, kita mulai dengan reaksi CaCO₃(s) ⇌ Ca²⁺ + CO₃²⁻. Karena setiap satuan rumus melepaskan satu ion dari masing-masing jenis, sekilas tampak wajar untuk menuliskan [Ca²⁺] = [CO₃²⁻] = *s*. Dengan memasukkan kedua konsentrasi itu ke dalam ungkapan hasil kali kelarutan, kita memperoleh $s = \sqrt{K_\text{sp}}$.
 
-Benarkah begitu? Ion karbonat adalah basa yang cukup kuat. Begitu ia berada di dalam air, ia menarik proton:
+Dalam langkah tadi, kita menyamakan jumlah ion yang dilepaskan kristal dengan jumlah ion bebas yang ada pada kesetimbangan. Untuk karbonat, ini berarti kita menganggap bahwa setiap ion yang dilepaskan **tetap** berupa CO₃²⁻.
+
+Anggapan itu perlu kita periksa karena ion karbonat dapat menerima proton dari air. Ketika hal ini terjadi, satu atom karbon yang semula berada dalam CO₃²⁻ kini berada dalam HCO₃⁻, sedangkan ion Ca²⁺ yang dilepaskan bersamanya tetap berada di dalam larutan.
 
 $$\text{CO}_3^{2-} + \text{H}_2\text{O} \rightleftharpoons \text{HCO}_3^- + \text{OH}^- \qquad K_\text{b1} = \frac{K_\text{w}}{K_\text{a2}} = 2{,}1 \times 10^{-4}$$
 
-Sekarang ada dua kesetimbangan yang berbagi satu spesies, CO₃²⁻. Setiap ion karbonat yang diubah menjadi HCO₃⁻ menurunkan [CO₃²⁻], sehingga hasil kali [Ca²⁺][CO₃²⁻] turun di bawah *K*sp, dan padatan melarut lagi untuk mengembalikannya (asas Le Châtelier). Reaksi kedua "menarik" reaksi pertama. Hasil akhirnya hanya dapat ditemukan dengan menyelesaikan keduanya **bersama-sama**.
+Seandainya sepuluh satuan rumus CaCO₃ larut, larutan menerima sepuluh ion kalsium dan sepuluh atom karbon. Jika tiga ion karbonat kemudian menerima proton, kita masih memiliki sepuluh atom karbon, tetapi hanya tujuh yang tersisa dalam bentuk CO₃²⁻. Tiga lainnya kini berada dalam HCO₃⁻. Angka ini hanya ilustrasi untuk membedakan **jumlah karbon terlarut** dari **jumlah karbonat bebas**.
+
+Perbedaan itu menentukan berapa banyak padatan yang dapat larut. Dalam model konsentrasi yang kita gunakan, hanya CO₃²⁻ bebas yang masuk ke hasil kali [Ca²⁺][CO₃²⁻]. Ketika sebagian karbonat berubah menjadi bikarbonat, hasil kali itu turun. Jika larutan semula jenuh dan masih ada padatan, lebih banyak CaCO₃ dapat larut. Pelarutan tambahan ini kembali memasok karbonat yang dapat menerima proton dari air. Karena kedua reaksi saling memengaruhi melalui CO₃²⁻, keadaan akhir harus memenuhi kedua kesetimbangan sekaligus.
 
 Kita bisa memperkirakan seberapa jauh reaksi kedua berlangsung sebelum menyelesaikan seluruh sistem. Caranya, gunakan dulu hasil hitungan paling sederhana sebagai dugaan awal, lalu periksa apakah dugaan itu sesuai dengan sifat ion karbonat.
 
@@ -145,7 +149,7 @@ Hasil analisis air sumur (mg/L): Ca²⁺ 48,1; Mg²⁺ 14,6; Na⁺ 18,4; K⁺ 3,
 
 **Perkiraan.** Kation terbesar adalah Ca²⁺, sekitar 2,4 meq/L, dan anion terbesar HCO₃⁻, sekitar 195/61 ≈ 3,2 meq/L. Karena ion lain kecil, jumlah kation mestinya sekitar 4,5 meq/L dan anion sekitar 5 meq/L. Kita sudah bisa menduga neraca ini meleset beberapa persen, bukan mendekati nol.
 
-**Penyelesaian.**
+**Penyelesaian.** Kita hitung sumbangan tiap ion seperti pada perhitungan Ca²⁺, lalu kita jumlahkan muatan positif dan negatif secara terpisah. Perhatikan kolom meq/L di kedua sisi tabel. Angka di kedua kolom itu sudah memperhitungkan besar muatan ion, sehingga dapat langsung kita bandingkan.
 
 | Ion | mg/L | *M* (g/mol) | meq/L | Ion | mg/L | *M* (g/mol) | meq/L |
 |---|---|---|---|---|---|---|---|
@@ -249,15 +253,17 @@ Hitung kelarutan Mg(OH)₂ dalam air murni dan pH larutan jenuhnya, dengan metod
 
 **Perkiraan.** Garam tipe MX₂: $s \approx (K_\text{sp}/4)^{1/3} = (1{,}8 \times 10^{-12})^{1/3} \approx 1 \times 10^{-4}$ M; [OH⁻] sekitar 2 × 10⁻⁴ M, pH sekitar 10,3.
 
-**Penyelesaian.** Reaksi: Mg(OH)₂(s) ⇌ Mg²⁺ + 2OH⁻ dan H₂O ⇌ H⁺ + OH⁻. Tak diketahui: [Mg²⁺], [OH⁻], [H⁺]. Persamaan: *K*sp, *K*w, dan neraca muatan $2[\text{Mg}^{2+}] + [\text{H}^+] = [\text{OH}^-]$. (Neraca massa tidak memberi persamaan baru: OH⁻ berasal dari dua sumber, dan neraca muatan sudah memuat keduanya.) Tiga persamaan, tiga tak diketahui.
+**Penyelesaian.** Setiap satuan rumus Mg(OH)₂ yang larut menghasilkan dua ion OH⁻ melalui reaksi Mg(OH)₂(s) ⇌ Mg²⁺ + 2OH⁻. Namun, ada sumber OH⁻ lain, yaitu reaksi H₂O ⇌ H⁺ + OH⁻. Untuk sementara kita perhitungkan kedua sumber ini.
 
-*Pendekatan:* larutan basa, jadi [H⁺] ≪ 2[Mg²⁺]. Neraca muatan menjadi [OH⁻] = 2[Mg²⁺] = 2*s*, dan $s(2s)^2 = K_\text{sp}$:
+Kita perlu menentukan tiga konsentrasi, yaitu [Mg²⁺], [OH⁻], dan [H⁺]. Kedua reaksi tadi memberi kita dua persamaan melalui *K*sp dan *K*w. Persamaan ketiga kita peroleh dengan menghitung muatan. Setiap ion Mg²⁺ membawa dua muatan positif, sedangkan H⁺ membawa satu. Seluruh muatan positif ini diimbangi oleh OH⁻, sehingga neraca muatannya ialah $2[\text{Mg}^{2+}] + [\text{H}^+] = [\text{OH}^-]$. Neraca massa tidak memberikan persamaan bebas tambahan di sini.
+
+*Pendekatan:* Kita perkirakan larutan cukup basa sehingga [H⁺] ≪ 2[Mg²⁺]. Jika perkiraan ini benar, neraca muatan menyederhana menjadi [OH⁻] = 2[Mg²⁺] = 2*s*. Dengan memasukkan kedua konsentrasi ion ke dalam ungkapan hasil kali kelarutan, kita memperoleh $s(2s)^2 = K_\text{sp}$.
 
 $$s = \left(\frac{7{,}1 \times 10^{-12}}{4}\right)^{1/3} = 1{,}21 \times 10^{-4}\ \text{M}$$
 
-[OH⁻] = 2,42 × 10⁻⁴ M, pH 10,38. *Uji:* [H⁺] = 4,1 × 10⁻¹¹ M, sepuluh juta kali lebih kecil daripada 2[Mg²⁺]. Pendekatan sangat aman.
+Dari kelarutan ini kita memperoleh [OH⁻] = 2,42 × 10⁻⁴ M dan pH 10,38. *Uji:* Pada pH itu, [H⁺] = 4,1 × 10⁻¹¹ M, sekitar sepuluh juta kali lebih kecil daripada 2[Mg²⁺]. Mengabaikan [H⁺] dalam neraca muatan tadi praktis tidak mengubah hasil.
 
-**Memahami hasil.** Langkah sistematis di sini tampak berlebihan, karena jawabannya sama dengan cara Bab 4. Justru itu gunanya: metode yang sama **membuktikan** bahwa cara singkat sah, bukan sekadar berharap. Bandingkan dengan HCl 1,0 × 10⁻⁸ M di Bab 4 (subbab 4.7), ketika langkah uji yang sama menunjukkan bahwa air *tidak* boleh diabaikan dan [H⁺] = 1,05 × 10⁻⁷ M, bukan 10⁻⁸ M. Kita juga mengabaikan pembentukan MgOH⁺; untuk perhitungan yang lebih teliti, kompleks hidrokso itu masuk sebagai reaksi tambahan, dan metode sistematis menampungnya tanpa perubahan cara.
+**Memahami hasil.** Kita sampai pada hasil yang sama dengan cara singkat di Bab 4. Kini kita juga dapat **membuktikan** mengapa cara itu sah dengan membandingkan dua suku pada neraca muatan. Bandingkan dengan HCl 1,0 × 10⁻⁸ M di Bab 4 (subbab 4.7), ketika langkah uji yang sama menunjukkan bahwa air *tidak* boleh diabaikan dan [H⁺] = 1,05 × 10⁻⁷ M, bukan 10⁻⁸ M. Kita juga mengabaikan pembentukan MgOH⁺; untuk perhitungan yang lebih teliti, kompleks hidrokso itu masuk sebagai reaksi tambahan, dan metode sistematis menampungnya tanpa perubahan cara.
 :::
 
 ::: {.kuis}

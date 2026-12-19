@@ -6,7 +6,9 @@ Bayangkan sebuah labu berisi larutan klorida yang sudah diberi sedikit kalium kr
 
 $$2\text{Ag}^+ + \text{CrO}_4^{2-} \rightarrow \text{Ag}_2\text{CrO}_4(s) \qquad K_\text{sp} = [\text{Ag}^+]^2[\text{CrO}_4^{2-}] = 1{,}2 \times 10^{-12}$$
 
-Kita mengenal cara yang diperkenalkan pada pertengahan abad ke-19 ini sebagai **metode Mohr**. Pangkat dua pada [Ag⁺] memberi petunjuk penting. Jika [Ag⁺] naik dua kali sementara [CrO₄²⁻] tetap, hasil kali ion untuk perak kromat naik empat kali. Sebaliknya, bila konsentrasi kromat kita kurangi, kita perlu mencapai [Ag⁺] yang lebih tinggi sebelum endapan merah dapat terbentuk.
+Kita mengenal cara yang diperkenalkan pada pertengahan abad ke-19 ini sebagai **metode Mohr**. Mengapa warna merah bata yang tadi sempat muncul dapat hilang lagi? Tepat di tempat tetesan jatuh, konsentrasi Ag⁺ sesaat cukup tinggi untuk mengendapkan perak kromat. Ketika larutan tercampur, Ag⁺ bereaksi dengan klorida yang masih berlebih. Konsentrasi Ag⁺ bebas pun turun dan perak kromat larut kembali.
+
+Pangkat dua pada [Ag⁺] menjelaskan mengapa sedikit perubahan konsentrasi perak bebas dapat begitu memengaruhi pembentukan endapan merah. Jika [Ag⁺] naik dua kali sementara [CrO₄²⁻] tetap, hasil kali ion untuk perak kromat naik empat kali. Sebaliknya, bila konsentrasi kromat kita kurangi, kita perlu mencapai [Ag⁺] yang lebih tinggi sebelum endapan merah dapat terbentuk.
 
 Ada dua peristiwa yang perlu kita bedakan. Pertama, larutan mencapai kejenuhan terhadap Ag₂CrO₄. Kedua, sudah cukup banyak Ag₂CrO₄ terbentuk sehingga warnanya dapat dikenali di antara AgCl putih dan kromat kuning. Hasil kali kelarutan membantu kita menghitung peristiwa pertama. Untuk peristiwa kedua kita memerlukan pengamatan.
 
@@ -27,7 +29,7 @@ $$[\mathrm{CrO_4^{2-}}]=\frac{K_{\mathrm{sp}}(\mathrm{Ag_2CrO_4})}{K_{\mathrm{sp
 
 Kita mungkin tergoda mengalikan seluruh [Ag⁺] tadi dengan volume untuk menghitung kelebihan titran. Ingat bahwa sebagian Ag⁺ bebas diimbangi oleh klorida yang juga masih bebas. Dari (10.2), yang perlu dikalikan dengan volume ialah selisihnya. Kita peroleh (2,191 × 10⁻⁵ − 8,216 × 10⁻⁶) × 100 = 0,001369 mmol. Dibandingkan dengan 2,50 mmol klorida, galatnya **+0,0548 %**. Untuk titran 0,1000 M, kelebihan ini hanya sekitar 0,014 mL.
 
-**Memahami hasil.** Ketika larutan baru mencapai kejenuhan, jumlah endapan merah yang terbentuk masih sangat kecil. Untuk membentuk setiap satu mmol Ag₂CrO₄ yang dapat kita lihat, diperlukan dua mmol Ag⁺ lagi. Karena itu, hasil +0,0548 % hanya menaksir galat pada awal pengendapan dalam model tadi. Kepekaan mata, pencahayaan dan latar putih ikut menentukan volume saat kita benar-benar berhenti.
+**Memahami hasil.** Ketika larutan baru mencapai kejenuhan, jumlah endapan merah yang terbentuk masih sangat kecil. Agar warna merah terlihat, kita masih harus menambahkan perak. Setiap satu mmol Ag₂CrO₄ yang terbentuk memerlukan dua mmol Ag⁺. Karena itu, hasil +0,0548 % hanya menaksir galat pada awal pengendapan dalam model tadi. Kepekaan mata, pencahayaan dan latar putih ikut menentukan volume saat kita benar-benar berhenti.
 
 Untuk menaksir kebutuhan pereaksi pada pengamatan warna, beberapa prosedur memakai **blanko indikator**. Analis menyiapkan larutan bebas klorida dengan volume, pH dan jumlah indikator yang sebanding. Jika prosedur menetapkannya, suspensi CaCO₃ bebas klorida dipakai untuk meniru latar putih AgCl. Volume hingga corak akhir yang sama dikurangkan dari volume sampel. Karena blanko tidak memiliki kesetimbangan AgCl yang sama dengan sampel, periksa hasil koreksi dengan larutan baku klorida.
 
@@ -147,7 +149,7 @@ Sebanyak 0,2500 g sampel garam dilarutkan, diasamkan dengan HNO₃, lalu ditamba
 
 **Perkiraan.** Dari 5,0 mmol perak yang ditambahkan, kira-kira 14,6 × 0,08 ≈ 1,2 mmol masih ada dalam filtrat. Sisanya sekitar 3,8 mmol mewakili 135 mg klorida. Terhadap 250 mg sampel, kadarnya sekitar 54 %.
 
-**Penyelesaian.** Perak yang ditambahkan berjumlah 50,00 × 0,1000 = 5,000 mmol. Filtrat dan air cucian membutuhkan 14,60 × 0,0800 = 1,168 mmol SCN⁻. Jadi perak yang sudah bereaksi dengan klorida ialah 5,000 − 1,168 = 3,832 mmol.
+**Penyelesaian.** Perak yang ditambahkan berjumlah 50,00 × 0,1000 = 5,000 mmol. Sebagian perak tertahan di kertas saring sebagai AgCl, sedangkan sisanya terkumpul dalam filtrat dan air cucian. Untuk mengendapkan sisa perak ini sebagai AgSCN diperlukan 14,60 × 0,0800 = 1,168 mmol SCN⁻. Karena satu mol SCN⁻ mengendapkan satu mol Ag⁺, kita dapat langsung mengurangkan jumlah tersebut dari jumlah awal perak. Jadi perak yang sudah bereaksi dengan klorida ialah 5,000 − 1,168 = 3,832 mmol.
 
 Karena satu AgCl mengandung satu Cl, massa klorida dalam sampel adalah 3,832 × 35,45 = 135,8444 mg. Terhadap 250,0 mg sampel, hasilnya **54,34 % Cl**.
 
@@ -252,7 +254,7 @@ Pemilihan tiosianat dan besi(III) memungkinkan penguji mempertahankan larutan da
 
 ## 10.7 Metode Fajans: indikator adsorpsi
 
-Ketika kita menguji perak dengan cara Gay-Lussac, penggumpalan AgCl memudahkan kita melihat kekeruhan baru. Sekarang bayangkan ada zat warna yang hanya tampak merah muda ketika menempel pada butiran AgCl. Agar warna itu mudah dilihat, kita justru ingin mempertahankan banyak butiran kecil yang permukaannya masih dapat dijangkau zat warna.
+Ketika kita menguji perak dengan cara Gay-Lussac, penggumpalan AgCl memudahkan kita melihat kekeruhan baru. Sekarang bayangkan ada zat warna yang hanya tampak merah muda ketika menempel pada butiran AgCl. Untuk massa AgCl yang sama, banyak butiran kecil menyediakan permukaan yang lebih luas bagi zat warna daripada beberapa gumpalan besar. Kali ini penggumpalan justru dapat menyulitkan kita melihat perubahan warna.
 
 Gagasan memanfaatkan **adsorpsi pada permukaan endapan** ini dikembangkan Kasimir Fajans dan Odd Hassel pada 1923. Untuk memahami mengapa warna berubah di dekat ekuivalen, ikuti sebuah butiran AgCl selama penambahan AgNO₃ ke dalam larutan NaCl.
 
@@ -277,9 +279,9 @@ Cairan infus "NaCl 0,9 %" dianalisis dengan metode Fajans. Sebanyak 5,00 mL cair
 
 **Rencana.** Dari volume AgNO₃ cari jumlah klorida dalam sampel asli. Penambahan air mengubah konsentrasi di dalam labu, tetapi seluruh klorida dari 5,00 mL sampel tetap dititrasi. Anggap semua klorida berasal dari NaCl dan titik akhir sudah sesuai dengan pembakuan.
 
-**Perkiraan.** 0,9 % b/v berarti 45 mg NaCl dalam 5 mL, sekitar 0,77 mmol, yang memerlukan sekitar 15,4 mL AgNO₃ 0,05 M.
+**Perkiraan.** Kadar 0,9 % b/v berarti ada 0,9 g NaCl dalam 100 mL cairan infus. Dalam 5 mL kita harapkan ada seperdua puluhnya, yaitu 45 mg NaCl atau sekitar 0,77 mmol. Karena tiap mol NaCl menyumbang satu mol klorida, kita memerlukan sekitar 15,4 mL AgNO₃ 0,05 M.
 
-**Penyelesaian.** Titrasi memerlukan 15,38 × 0,0500 = 0,7690 mmol Ag⁺. Jadi dalam sampel terdapat 0,7690 mmol NaCl atau 0,7690 × 58,44 = 44,94 mg. Untuk mengubahnya menjadi gram per 100 mL, tulis dahulu 44,94 mg sebagai 0,04494 g. Lalu kalikan dengan 100/5,00. Hasilnya **0,899 % b/v**.
+**Penyelesaian.** Titrasi memerlukan 15,38 × 0,0500 = 0,7690 mmol Ag⁺. Jadi dalam sampel terdapat 0,7690 mmol NaCl atau 0,7690 × 58,44 = 44,94 mg. Untuk mengubahnya menjadi gram per 100 mL, tulis dahulu 44,94 mg sebagai 0,04494 g. Cairan sebanyak 100 mL mengandung 100/5,00 kali massa NaCl dalam sampel yang kita titrasi. Hasilnya **0,899 % b/v**.
 
 **Memahami hasil.** Nilai ini dekat dengan angka pada label. Untuk memutuskan kesesuaian mutu sediaan diperlukan spesifikasi yang berlaku dan ketidakpastian pengukurannya. Pada contoh ini kita baru membandingkan kadar terhitung dengan kadar nominal.
 
@@ -346,9 +348,9 @@ Sebanyak 100,0 mL air sumur dititrasi dengan AgNO₃ 0,0141 M memakai kromat sam
 
 **Rencana.** Selisih volume sampel dan blanko memberi volume yang kita kaitkan dengan klorida. Setelah massa klorida diketahui, bagi dengan volume air sumur semula dalam liter. Anggap kontribusi anion pengganggu dapat diabaikan.
 
-**Perkiraan.** 1 mL AgNO₃ 0,0141 M sekitar 0,0141 × 35,45 ≈ 0,5 mg Cl⁻. 6,65 mL ≈ 3,3 mg dalam 100 mL, sekitar 33 mg/L.
+**Perkiraan.** Setiap 1 mL AgNO₃ 0,0141 M mengendapkan sekitar 0,0141 × 35,45 ≈ 0,5 mg Cl⁻. Setelah koreksi blangko, 6,65 mL titran mewakili sekitar 3,3 mg klorida dalam 100 mL air sumur. Dalam satu liter air yang sama, kita perkirakan ada sepuluh kali lipatnya, sehingga kadarnya sekitar 33 mg/L.
 
-**Penyelesaian.** Volume bersih ialah 6,85 − 0,20 = 6,65 mL. Jumlah klorida yang bersesuaian 6,65 × 0,0141 = 0,093765 mmol. Kalikan dengan 35,45 mg/mmol untuk memperoleh 3,324 mg klorida. Karena volume sampel 0,1000 L, konsentrasinya 3,324/0,1000 = **33,2 mg/L**.
+**Penyelesaian.** Air suling yang diberi indikator pun memerlukan sejumlah titran sebelum warna merah bata terlihat. Agar kebutuhan titran ini tidak ikut terhitung sebagai klorida dalam air sumur, kita kurangkan volume titran untuk blangko dari volume titran untuk sampel. Volume bersihnya ialah 6,85 − 0,20 = 6,65 mL. Jumlah klorida yang bersesuaian 6,65 × 0,0141 = 0,093765 mmol. Kalikan dengan 35,45 mg/mmol untuk memperoleh 3,324 mg klorida. Karena volume sampel 0,1000 L, konsentrasinya 3,324/0,1000 = **33,2 mg/L**.
 
 **Memahami hasil.** Satu mililiter AgNO₃ 0,0141 M mewakili 0,499845 mg klorida. Pemilihan titer ini memudahkan pemeriksaan cepat seperti pada larutan penguji perak Gay-Lussac. Tanpa mengurangkan blanko, kita akan melaporkan sekitar 34,2 mg/L. Selisih 1,0 mg/L itu sekitar 3 % dari hasil yang sudah dikoreksi.
 
@@ -380,7 +382,7 @@ Sebanyak 5,000 g kecap asin diencerkan menjadi 250,0 mL. Alikuot 25,00 mL diasam
 
 **Perkiraan.** Setelah sisa perak dikurangkan, setiap alikuot mengandung sekitar 2,5 − 0,74 = 1,76 mmol klorida. Seluruh sampel mengandung sepuluh kali jumlah ini, setara dengan sekitar 1 g NaCl dalam 5 g kecap. Jadi kita mengharapkan kadar sekitar 20 %.
 
-**Penyelesaian.** Alikuot menerima 25,00 × 0,1000 = 2,500 mmol perak. Dari volume KSCN kita tahu bahwa 7,40 × 0,1000 = 0,740 mmol perak masih tersisa. Berarti 1,760 mmol sudah dipakai klorida. Untuk seluruh sampel kita peroleh 1,760 × 250,0/25,00 = 17,60 mmol.
+**Penyelesaian.** Alikuot menerima 25,00 × 0,1000 = 2,500 mmol perak. Dari volume KSCN kita tahu bahwa 7,40 × 0,1000 = 0,740 mmol perak masih tersisa. Selisihnya, 1,760 mmol, adalah jumlah perak yang mengendap sebagai AgCl. Jadi, ada 1,760 mmol klorida dalam 25,00 mL larutan yang kita ambil. Karena pengenceran hanya mengubah konsentrasi, seluruh klorida dalam 250,0 mL larutan berasal dari 5,000 g kecap tadi. Jumlahnya 1,760 × 250,0/25,00 = 17,60 mmol.
 
 Jumlah itu setara dengan 17,60 × 58,44 = 1 028,54 mg NaCl. Dalam 5 000 mg sampel, kadarnya 1 028,54/5 000 × 100 % = **20,57 % b/b sebagai NaCl**.
 

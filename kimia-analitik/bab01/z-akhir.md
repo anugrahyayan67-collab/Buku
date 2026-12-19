@@ -28,7 +28,7 @@ Untuk meninjau kembali suatu analisis, mulai dari keputusan yang hendak diambil.
 
 **Jawaban kuis cepat.**
 
-**1.1** Setiap 100 g pupuk mengandung 44,8 g nitrogen. Selisihnya dari angka pada label ialah 1,2 poin persentase. Untuk menilai selisih ini, kita perlu mengetahui seberapa besar ketidakpastian hasil analisis.
+**1.1** Setiap 100 g pupuk mengandung 44,8 g nitrogen. Selisihnya dari angka pada label ialah 1,2 poin persentase. Jika selang ketidakpastian masih mencakup angka pada label, kita belum dapat menyimpulkan dari selisih itu saja bahwa kadar nitrogen pupuk lebih rendah daripada yang tertera pada kemasan.
 
 **1.2** Analitnya kalsium. Air dan protein kasein merupakan dua komponen matriks susu. Ion Mg²⁺ juga dapat mengikat EDTA. Jika seluruh EDTA yang terpakai dianggap bereaksi dengan kalsium, hasil penentuan kalsium akan terlalu tinggi.
 
@@ -44,7 +44,7 @@ Untuk meninjau kembali suatu analisis, mulai dari keputusan yang hendak diambil.
 
 **1.8** (a) Seperempat liter air mengandung 0,45 mg besi, sehingga satu liter mengandung empat kalinya, yaitu **1,8 mg/L** atau sekitar **1,8 ppm**. (b) Dalam 0,500 g lipstik terdapat 12 µg timbal. Kadarnya 12 µg ÷ 0,500 g = 24 µg/g = **24 ppm**. (c) Untuk mengubah mg/L menjadi mg/kg pada (a), kita memakai kerapatan air sekitar 1 kg/L. Pada (b), kedua data sejak awal sudah berupa massa.
 
-**1.9** Volume asal yang diperlukan ialah (0,10/6,0) × 500 mL ≈ **8,3 mL**. NaOH dapat menyerap CO₂ dari udara, sehingga kadar larutan asal perlu diperhatikan. Pengukuran volume juga menyumbang ketidakpastian. Pembakuan dengan baku primer seperti KHP memberi kita konsentrasi aktual larutan hasil pengenceran.
+**1.9** Kita perlu memindahkan seluruh NaOH yang dibutuhkan dalam larutan akhir sebelum menambahkan air. Jadi, volume larutan asal yang diperlukan ialah (0,10/6,0) × 500 mL ≈ **8,3 mL**. NaOH dapat menyerap CO₂ dari udara, sehingga kadar larutan asal perlu diperhatikan. Pengukuran volume juga menyumbang ketidakpastian. Pembakuan dengan baku primer seperti KHP memberi kita konsentrasi aktual larutan hasil pengenceran.
 
 **1.10** Persamaan reaksinya H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Dari 25,00 mL × 0,1000 mmol/mL kita memperoleh 2,500 mmol NaOH. Setiap dua mol NaOH menetralkan satu mol H₂SO₄, sehingga jumlah asam ialah 1,250 mmol. Dalam 25,00 mL sampel, konsentrasinya 1,250 mmol ÷ 25,00 mL = **0,05000 M**.
 
@@ -54,7 +54,7 @@ Untuk meninjau kembali suatu analisis, mulai dari keputusan yang hendak diambil.
 
 **1.13** Untuk labu, toleransi relatifnya (0,12/250) × 100 % = **0,048 %**. Untuk pipet, nilainya (0,03/25) × 100 % = **0,12 %**. Meskipun toleransi pipet dalam mililiter lebih kecil, pengaruh relatifnya 2,5 kali pengaruh toleransi labu.
 
-**1.14** Dalam 100 g pupuk terdapat 96,5 g bahan kering dan 45,2 g nitrogen. Jadi, kadar nitrogen pada basis kering ialah (45,2/96,5) × 100 % = **46,8 %**. Hasil ini sedikit melampaui kadar teoretis nitrogen dalam urea murni, sekitar 46,65 %. Jika seluruh nitrogen berasal dari urea, periksa ketidakpastian kedua pengukuran, keterwakilan bagian sampel, serta kemungkinan kesalahan penetapan air atau nitrogen sebelum menarik kesimpulan.
+**1.14** Dalam 100 g pupuk terdapat 96,5 g bahan kering dan 45,2 g nitrogen. Jadi, kadar nitrogen pada basis kering ialah (45,2/96,5) × 100 % = **46,8 %**. Hasil ini sedikit melampaui kadar teoretis nitrogen dalam urea murni, sekitar 46,65 %. Jika seluruh nitrogen berasal dari urea, bahkan bahan kering yang seluruhnya berupa urea pun tidak dapat melampaui kadar teoretis itu. Periksa ketidakpastian kedua pengukuran, keterwakilan bagian sampel, serta kemungkinan kesalahan penetapan air atau nitrogen sebelum menarik kesimpulan.
 
 # Pertanyaan
 
@@ -365,9 +365,9 @@ Gunakan massa atom relatif pada Lampiran A dan tetapan Avogadro sebesar 6,022 ×
 | 17 | Jika variasi antarlokasi dominan, pengambilan sampel independen yang lebih mewakili lahan biasanya lebih bermanfaat. | 63 | 6,704 % |
 | 18 | Hasil melampaui sasaran pertama sehingga pengolahan perlu dievaluasi. Sasaran kedua terpenuhi. | 64 | 87,68 % |
 | 19 | (a) makro, utama; (b) 0,0515 g: semimikro; 6,7 ppm: renik; (c) semimikro, renik | 65 | 41,2 mg/L |
-| 20 | (a) 3 µg. (b) 20 ng. (c) 0,40 mg. Pengaruh relatif terbesar pada (b) karena massa analitnya paling kecil. | 66 | 346,2 mg |
+| 20 | (a) 3 µg. (b) 20 ng. (c) 0,40 mg. Untuk massa cemaran yang sama, pengaruh relatifnya berurutan dari terbesar ke terkecil ialah (b), (a), lalu (c) karena massa analit bertambah dalam urutan itu. | 66 | 346,2 mg |
 | 21 | Sekitar 0,0098 ppb, tergolong ultrarenik. Pemekatan lima kali baru mencapai batas deteksi. Pelaporan kadar memerlukan pemeriksaan batas kuantitasi. | 67 | Faktor 0,6994 dan kadar Fe 29,45 %. |
-| 22 | Gravimetri dan titrasi indikator tergolong klasik. Spektrometri serapan atom dan kromatografi gas tergolong instrumental. Titrasi potensiometri memakai volume titran dan mendeteksi titik akhir secara instrumental. | 68 | CaCO₃ padat larut lambat sehingga titik akhir titrasi langsung sulit diamati; asam berlebih memastikan reaksi sempurna |
+| 22 | Gravimetri dan titrasi indikator tergolong klasik. Spektrometri serapan atom dan kromatografi gas tergolong instrumental. Titrasi potensiometri memakai volume titran dan mendeteksi titik akhir secara instrumental. | 68 | CaCO₃ padat dapat larut lambat sehingga titik akhir titrasi langsung sulit diamati. Biarkan CaCO₃ bereaksi tuntas dengan HCl berlebih sebelum menitrasi sisa asam. |
 | 23 | hubungan stoikiometri yang diketahui dapat menjadi pembanding independen. Neraca dan alat volume tetap perlu diperiksa, sedangkan titran perlu diketahui kadarnya melalui pembuatan teliti atau pembakuan | 69 | (a) 0,100 N. (b) 0,0800 N. (c) Berturut-turut 0,100 N dan 0,0600 N. |
 | 24 | BD ≈ 0,15 ppm dan BK ≈ 0,50 ppm. | 70 | KMnO₄ sebesar 31,61 g/ek. Asam oksalat dihidrat sebesar 63,03 g/ek untuk kedua reaksi. |
 | 25 | (0,112 − 0,008)/0,0418 ≈ 2,49 ppm. Nilainya melampaui BK. Periksa rentang kalibrasi dan hasil pengendalian mutu. | 71 | 125,7 mg |
@@ -397,11 +397,13 @@ Gunakan massa atom relatif pada Lampiran A dan tetapan Avogadro sebesar 6,022 ×
 
 # Pembahasan soal terpilih
 
-**Soal 27.** Kita ingin mengetahui bagian sinyal yang keliru dianggap berasal dari kalsium. Dengan konsentrasi dinyatakan pada dasar yang sama, rasio respons magnesium terhadap kalsium pada kadar yang sama ialah $k_\text{Mg,Ca}=0{,}012/0{,}30=0{,}040$. Di dalam air laut, kadar Mg lebih dari tiga kali kadar Ca. Karena kedua konsentrasi merujuk pada sampel yang sama, faktor konversi dari mg/L ke ppm massa saling meniadakan dalam perbandingannya. Jika kedua sinyal dapat dijumlahkan, galat relatif terhadap sinyal Ca ialah
+**Soal 27.** Kita ingin mengetahui bagian sinyal yang keliru dianggap berasal dari kalsium. Untuk memisahkan pengaruh kadar dari pengaruh kepekaan alat, bayangkan dahulu kedua ion hadir pada kadar yang sama. Dalam keadaan itu, perbandingan sinyalnya sama dengan perbandingan kemiringan kedua garis kalibrasi, yaitu $k_\text{Mg,Ca}=0{,}012/0{,}30=0{,}040$.
+
+Di dalam air laut, kadar Mg lebih dari tiga kali kadar Ca. Jadi, untuk menaksir besarnya gangguan, kita perlu mengalikan rasio respons tadi dengan perbandingan kadar Mg dan Ca. Karena kedua konsentrasi merujuk pada sampel yang sama, faktor konversi dari mg/L ke ppm massa saling meniadakan dalam perbandingannya. Jika kedua sinyal dapat dijumlahkan, galat relatif terhadap sinyal Ca ialah
 
 $$\frac{k\,c_\text{Mg}}{c_\text{Ca}} = 0{,}040 \times \frac{1290}{412} = 0{,}040 \times 3{,}13 = 0{,}125$$
 
-Kalsium terlaporkan 12,5 % terlalu tinggi. Supaya galat di bawah 1 %, perlu $k < 0{,}01 \times 412/1290 \approx 0{,}0031938$, sekitar dua belas kali lebih selektif. Coba masukkan 0,0032 ke persamaan. Galatnya 1,002 %, sedikit di atas batas. Pilih nilai seperti 0,0031 bila harus tetap di bawah 1 %.
+Jika seluruh sinyal kita anggap berasal dari kalsium, kadar kalsium yang kita laporkan akan terlalu tinggi 12,5 %. Agar galatnya kurang dari 1 %, kita perlu membatasi hasil kali koefisien selektivitas dan perbandingan kadar tadi. Dengan membagi batas galat relatif dengan rasio kadar Mg terhadap Ca, kita peroleh $k < 0{,}01 \times 412/1290 \approx 0{,}0031938$. Batas atas ini hanya sekitar delapan persen dari koefisien semula. Coba masukkan 0,0032 ke persamaan. Galatnya 1,002 %, sedikit di atas batas. Pilih nilai seperti 0,0031 bila harus tetap di bawah 1 %.
 
 *Cara berpikir.* Untuk melihat pengaruh matriks, pertimbangkan bersama-sama kepekaan terhadap Mg dan banyaknya Mg yang tersedia. Jika respons terhadap Mg sulit dikurangi, kita dapat memisahkan atau menutupi pengganggu, atau mengoreksi sinyalnya jika sumbangannya diketahui. Sebagai contoh pemisahan, dalam titrasi kalsium dengan EDTA kita dapat mengendapkan Mg sebagai Mg(OH)₂ pada pH sekitar 12–13 sehingga gangguannya berkurang (Bab 11).
 
@@ -411,11 +413,13 @@ $$\frac{x^2}{0{,}0500 - x} = 6{,}8 \times 10^{-4} \;\Rightarrow\; x^2 + 6{,}8 \t
 
 Hanya akar positif yang menyatakan konsentrasi, yaitu $x\approx5{,}5\times10^{-3}$ M. Jadi [F⁻] ≈ 0,0055 M dan [HF] ≈ 0,0500 − 0,0055 = 0,0445 M. Bagian yang terionisasi ialah 0,0055/0,0500 = 0,11 atau 11 %. Sebagai pemeriksaan, [HF] + [F⁻] kembali memberi 0,0500 M.
 
-*Cara berpikir.* Jika kita langsung mengganti penyebut dengan 0,0500, kita memperoleh $x\approx\sqrt{6{,}8\times10^{-4}\times0{,}0500}=5{,}8\times10^{-3}$ M. Nilai ini sekitar 12 % dari konsentrasi awal. Jadi bagian yang diabaikan melebihi patokan 5 % yang lazim digunakan untuk menguji pendekatan ini. Hasil pendekatan sekitar 6 % lebih tinggi daripada hasil persamaan kuadrat. Dalam model ini rasio $c/K_\text{a}$ sekitar 74, sedangkan untuk ionisasi paling banyak 5 % diperlukan rasio sedikitnya 380 (Bab 4).
+*Cara berpikir.* Jika kita langsung mengganti penyebut dengan 0,0500, kita memperoleh $x\approx\sqrt{6{,}8\times10^{-4}\times0{,}0500}=5{,}8\times10^{-3}$ M. Nilai ini sekitar 12 % dari konsentrasi awal. Jadi bagian yang diabaikan melebihi patokan 5 % yang lazim digunakan untuk menguji pendekatan ini. Hasil pendekatan sekitar 6 % lebih tinggi daripada hasil persamaan kuadrat.
+
+Kita juga dapat memeriksa syarat itu dari persamaan semula. Jika *c* menyatakan konsentrasi awal dan *f* menyatakan fraksi yang terionisasi, konsentrasi tiap ion ialah $fc$, sedangkan konsentrasi asam yang tersisa ialah $(1-f)c$. Setelah menyubstitusikan ketiganya ke dalam persamaan tetapan ionisasi dan menyederhanakannya, kita memperoleh $c/K_\text{a}=(1-f)/f^2$. Untuk HF pada soal ini rasio tersebut sekitar 74. Tepat pada batas ionisasi 5 %, nilai rasionya ialah $0{,}95/(0{,}05)^2=380$. Karena rasio pada soal lebih kecil, fraksi yang terionisasi lebih besar daripada batas itu (Bab 4).
 
 **Soal 57.** Setiap standar menempati volume akhir 50 mL. Karena jumlah zat dalam bagian yang diambil dari induk harus sama dengan jumlah zat dalam labu akhir, volume asal ialah $V=(c_\text{standar}/c_\text{induk})\times50$ mL. Untuk 0,5 ppm dari 100 ppm kita hanya memerlukan (0,5/100) × 50 mL = 0,25 mL. Tiga standar lain memerlukan 0,50 mL, 1,00 mL, dan 2,00 mL.
 
-Jika penyimpangan pengukuran sebesar 0,01 mL, pengaruhnya pada volume pertama mencapai (0,01/0,25) × 100 % = 4 %. Kita dapat memperbesar seluruh volume yang dipipet sepuluh kali dengan membuat larutan antara sepuluh kali lebih encer. Ambil 5,00 mL induk dan encerkan hingga 50 mL untuk memperoleh 10 ppm. Dari larutan ini, pindahkan berturut-turut 2,50 mL, 5,00 mL, 10,00 mL, dan 20,00 mL ke empat labu terpisah. Encerkan masing-masing sampai 50 mL.
+Jika penyimpangan pengukuran sebesar 0,01 mL, pengaruhnya pada volume pertama mencapai (0,01/0,25) × 100 % = 4 %. Untuk memperkecil pengaruh relatif penyimpangan yang sama, kita ingin memipet volume yang lebih besar tanpa mengubah massa zat yang dipindahkan. Jika larutan antara sepuluh kali lebih encer, kita dapat memipet sepuluh kali volume semula. Ambil 5,00 mL induk dan encerkan hingga 50 mL untuk memperoleh 10 ppm. Dari larutan ini, pindahkan berturut-turut 2,50 mL, 5,00 mL, 10,00 mL, dan 20,00 mL ke empat labu terpisah. Encerkan masing-masing sampai 50 mL.
 
 *Cara berpikir.* Mulailah dari standar terendah karena biasanya standar ini memerlukan volume terkecil. Jika kita memakai buret dengan ketidakpastian 0,03 mL untuk 2,50 mL, ketidakpastian relatifnya sekitar 1,2 %. Untuk 20,00 mL nilainya 0,15 %. Pipet volumetrik 5 dan 10 mL pada Tabel 1.1 masing-masing memiliki toleransi relatif 0,2 %. Saat membandingkan rancangan, perhitungkan pula pengenceran tambahan yang memengaruhi keempat standar.
 
@@ -423,7 +427,7 @@ Jika penyimpangan pengukuran sebesar 0,01 mL, pengaruhnya pada volume pertama me
 
 $$2\text{MnO}_4^-+5\text{C}_2\text{O}_4^{2-}+16\text{H}^+\rightarrow2\text{Mn}^{2+}+10\text{CO}_2+8\text{H}_2\text{O}.$$
 
-Jumlah permanganat ialah 1,95 mL × 0,001000 mmol/mL = 0,00195 mmol. Kalikan dengan 5/2 untuk memperoleh 0,004875 mmol oksalat. Jika pengendapan dan pemindahan berlangsung kuantitatif, sebanyak itu pula jumlah Ca dalam 2,00 mL serum.
+Jumlah permanganat ialah 1,95 mL × 0,001000 mmol/mL = 0,00195 mmol. Karena dua mol permanganat bereaksi dengan lima mol oksalat, tiap milimol permanganat mewakili 5/2 milimol oksalat. Perkalian ini memberi 0,004875 mmol oksalat. Jika pengendapan dan pemindahan berlangsung kuantitatif, sebanyak itu pula jumlah Ca dalam 2,00 mL serum.
 
 Massanya 0,004875 mmol × 40,08 mg/mmol ≈ 0,1954 mg. Karena 1 dL = 100 mL, kita perlu mengalikan massa dalam 2,00 mL dengan 50 untuk memperoleh **9,77 mg/dL**. Untuk kadar dalam mmol/L, kita langsung membagi 0,004875 mmol dengan 0,00200 L dan memperoleh **2,44 mmol/L**.
 
@@ -433,9 +437,9 @@ Massanya 0,004875 mmol × 40,08 mg/mmol ≈ 0,1954 mg. Karena 1 dL = 100 mL, kit
 
 Dari persamaan CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O, setiap mol CaCO₃ mengonsumsi dua mol HCl. Jumlah CaCO₃ ialah 4,380/2 = 2,190 mmol. Massanya 2,190 mmol × 100,09 mg/mmol ≈ 219,2 mg. Dibandingkan dengan 250,0 mg sampel awal, kadar CaCO₃ sebesar **87,68 % massa**.
 
-*Cara berpikir.* Jika CO₂ masih terlarut dan ikut mengonsumsi NaOH, volume basa akan tampak lebih besar. Kita lalu melebihkan sisa HCl dan meremehkan kadar CaCO₃. Perhatikan pula pengurangan dua hasil ukur. Jika jumlah awal dan sisa hampir sama, selisihnya kecil sehingga sedikit perubahan pembacaan dapat memberi perubahan relatif yang besar pada hasil. Pada soal ini, selisih 4,380 mmol masih cukup besar dibandingkan dengan sisa 0,620 mmol.
+*Cara berpikir.* Jika CO₂ masih terlarut dan ikut mengonsumsi NaOH, volume basa akan tampak lebih besar. Jika seluruh volume basa itu kita gunakan untuk menghitung sisa HCl, kita akan mengurangkan terlalu banyak asam dari jumlah awal. Akibatnya, kadar CaCO₃ yang kita hitung terlalu rendah. Perhatikan pula pengurangan dua hasil ukur. Jika jumlah awal dan sisa hampir sama, selisihnya kecil sehingga sedikit perubahan pembacaan dapat memberi perubahan relatif yang besar pada hasil. Pada soal ini, selisih 4,380 mmol masih cukup besar dibandingkan dengan sisa 0,620 mmol.
 
-**Soal 75.** Kerapatan kloroform lebih kecil daripada kerapatan baja. Pada massa yang sama, kloroform memindahkan lebih banyak udara. Kita memperkirakan koreksi positif. Karena seluruh kerapatan dinyatakan dalam g/mL, faktor koreksi pada persamaan (1.10) tidak bersatuan.
+**Soal 75.** Kerapatan kloroform lebih kecil daripada kerapatan baja. Pada massa yang sama, kloroform memindahkan lebih banyak udara. Karena itu, gaya apung pada kloroform lebih besar dan massa yang terbaca terlalu kecil. Kita perlu menambahkan koreksi positif. Karena seluruh kerapatan dinyatakan dalam g/mL, faktor koreksi pada persamaan (1.10) tidak bersatuan.
 
 $$m = 25{,}000\left[1 + 0{,}0012\left(\frac{1}{1{,}48} - \frac{1}{8{,}0}\right)\right] = 25{,}000 \times 1{,}000\,661 = 25{,}0165\ \text{g}$$
 
@@ -443,7 +447,7 @@ Selisih massanya sekitar 0,0165 g atau **+16,5 mg**. Kita menampilkan angka tamb
 
 *Cara berpikir.* Koreksi relatifnya hanya sekitar 0,066 %, tetapi 16,5 mg setara dengan 165 kali resolusi neraca 0,1 mg. Bandingkan besarnya koreksi dengan ketelitian yang diperlukan untuk pekerjaan tersebut, terutama saat massa pelarut digunakan untuk menghitung volume atau konsentrasi.
 
-**Soal 86.** Pada 20,00 mL koreksinya +0,009 mL, sedangkan pada 30,00 mL koreksinya −0,012 mL. Pembacaan akhir 27,62 mL sudah menempuh 7,62 mL dari selang 10,00 mL itu. Dengan interpolasi linear, tambahkan 0,762 kali perubahan koreksi pada koreksi di tanda 20,00 mL.
+**Soal 86.** Pada 20,00 mL koreksinya +0,009 mL, sedangkan pada 30,00 mL koreksinya −0,012 mL. Pembacaan akhir 27,62 mL terletak 7,62 mL di atas nilai skala yang lebih kecil. Jika jarak ini kita bagi dengan lebar selang 10,00 mL, kita memperoleh 0,762. Dengan asumsi koreksi berubah secara linear, kita tambahkan bagian sebesar itu dari perubahan koreksi pada nilai koreksi di tanda 20,00 mL.
 
 $$+0{,}009 + \frac{27{,}62 - 20{,}00}{10{,}00}(-0{,}012 - 0{,}009) = +0{,}009 - 0{,}016 = -0{,}007\ \text{mL}$$
 
@@ -451,7 +455,7 @@ Koreksi pada pembacaan awal 0,05 mL praktis nol karena koreksi di kedua ujung se
 
 *Cara berpikir.* Setiap koreksi pada tabel berlaku untuk satu posisi pada skala. Jika titrasi dimulai dari 25 mL, misalnya, kita perlu mencari koreksi di posisi itu juga. Secara umum, volume yang keluar sama dengan selisih pembacaan ditambah koreksi akhir dan dikurangi koreksi awal.
 
-**Soal 89.** Bayangkan pembeli menerima 100 g bahan. Sebanyak 8,0 g berupa air, sehingga tersisa 92,0 g bahan kering. Protein menyusun 25,0 % dari 92,0 g itu. Massanya 0,250 × 92,0 g = 23,0 g. Jadi kadar protein sebagaimana diterima adalah **23,0 %**. Hasil yang sama diperoleh dengan menyusun ulang persamaan (1.11), $P_\text{diterima}=P_\text{kering}(1-w_\text{air})$.
+**Soal 89.** Bayangkan pembeli menerima 100 g bahan. Sebanyak 8,0 g berupa air, sehingga tersisa 92,0 g bahan kering. Karena laboratorium melaporkan kadar pada basis kering, angka 25,0 % berlaku untuk 92,0 g bahan kering itu saja. Massanya 0,250 × 92,0 g = 23,0 g. Jadi kadar protein sebagaimana diterima adalah **23,0 %**. Hasil yang sama diperoleh dengan menyusun ulang persamaan (1.11), $P_\text{diterima}=P_\text{kering}(1-w_\text{air})$.
 
 *Cara berpikir.* Jika pembeli mengharapkan 25,0 g protein per 100 g bahan yang diterima, ia memperoleh 2,0 g lebih sedikit. Selisih kadarnya 2,0 poin persentase, sedangkan kekurangan relatif terhadap jumlah yang diharapkan adalah (2,0/25,0) × 100 % = 8 %. Cantumkan dasar pelaporan di samping hasil agar pembaca dapat memilih angka yang sesuai untuk membandingkan bahan kering atau menghitung protein dalam kemasan.
 

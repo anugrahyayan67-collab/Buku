@@ -25,7 +25,9 @@ $$K_\mathrm b=\frac{(2x+y)y}{0{,}50-2x-y},\qquad K_\mathrm{sp}=(0{,}010-x)y^2.$$
 
 Dari persamaan kedua, $x=0{,}010-K_\mathrm{sp}/y^2$. Substitusikan ke persamaan pertama dan cari akar positif seperti di Bab 5. Hasilnya *y* = 4,14 × 10⁻⁴ M, pH 10,62 dan [Mg²⁺] ≈ 4,15 × 10⁻⁵ M. Jadi sekitar **99,6 %** magnesium mengendap. Kita dapat mengecek hasil itu dengan mengalikan 4,15 × 10⁻⁵ dengan (4,14 × 10⁻⁴)². Nilainya kembali mendekati *K*sp.
 
-(b) Dengan NH₄Cl, kedua komponen penyangga sudah tersedia dalam jumlah hampir sama. pH ≈ 9,244 dan [OH⁻] ≈ 1,75 × 10⁻⁵ M. Batas magnesium sekarang menjadi
+(b) Dengan tambahan NH₄Cl, larutan sudah mengandung NH₄⁺ dalam jumlah yang hampir sama dengan NH₃. Karena perbandingan keduanya mendekati satu, pH penyangga hampir sama dengan p*K*a NH₄⁺. Kita memperoleh pH ≈ 9,244 dan [OH⁻] ≈ 1,75 × 10⁻⁵ M.
+
+Pada kadar OH⁻ ini, berapa banyak magnesium yang dapat tetap terlarut? Tepat pada keadaan jenuh, hasil kali [Mg²⁺] dan kuadrat [OH⁻] sama dengan *K*sp Mg(OH)₂. Jadi, batas konsentrasi magnesium bebas dapat kita hitung sebagai berikut.
 
 $$[\text{Mg}^{2+}]_\text{maks} = \frac{7{,}1 \times 10^{-12}}{(1{,}75 \times 10^{-5})^2} = 0{,}023\ \text{M}$$
 
@@ -104,7 +106,7 @@ $$K_\mathrm{sp}(\mathrm{BaCrO_4})=b(\alpha b),\qquad b=\sqrt{K_\mathrm{sp}/\alph
 
 Pada pH 4,70 kita memperoleh *b* = 1,17 × 10⁻⁴ M. Kromat bebas tinggal 1,79 × 10⁻⁶ M. Pada pH 7,00 kita memperoleh *b* = 1,67 × 10⁻⁵ M dan kromat bebas 1,26 × 10⁻⁵ M. Bahkan pada pH yang lebih tinggi ini, *Q* untuk SrCrO₄ hanya 0,010 × 1,26 × 10⁻⁵ = 1,26 × 10⁻⁷. Asumsi bahwa strontium tetap terlarut sesuai dengan hasil pemeriksaan.
 
-**Memahami hasil.** Pada pH 7,00, strontium ikut mengendap dalam keadaan A dan tetap larut dalam keadaan B. Perbedaan itu muncul karena barium sudah mengambil sebagian besar kromat dalam keadaan B. Sebelum mengalikan kadar total dengan α, periksa apakah jumlah yang tertera masih mencakup zat yang sudah masuk ke padatan.
+**Memahami hasil.** Pada pH 7,00, strontium ikut mengendap dalam keadaan A dan tetap larut dalam keadaan B. Pada kedua keadaan itu pH sama, sehingga fraksi Cr(VI) terlarut yang berupa CrO₄²⁻ juga sama. Yang berbeda ialah jumlah Cr(VI) yang masih berada dalam larutan. Pada keadaan A, kadar terlarut dipertahankan meskipun BaCrO₄ mengendap. Pada keadaan B, sebagian besar kromat yang ditambahkan sudah berada dalam endapan BaCrO₄. Karena itu, pada keadaan B hanya sedikit CrO₄²⁻ bebas yang dapat bereaksi dengan Sr²⁺.
 
 ![Gambar 6.6 Pengaruh jumlah kromat pada pemisahan Ba²⁺ dan Sr²⁺. Di kiri, baca konsentrasi Ba²⁺ setelah pengendapan. Di kanan, bandingkan hasil kali ion strontium sebelum pengendapannya dengan batas jenuh. Kurva A dan B mengikuti dua keadaan dalam Contoh 6.8.](fig/kromat.png)
 :::
@@ -154,7 +156,7 @@ Satu mililiter sampel mengandung NH₄⁺ 0,010 M. Selama skema golongan, prakti
 
 **Perkiraan.** Sampel hanya 1 mL × 0,010 M, sekitar seperseratus milimol amonium, sedangkan setengah mililiter NH₄Cl 6 M membawa beberapa milimol. Pereaksi itu saja sudah ratusan kali lebih banyak, jadi amonium dari sampel akan tenggelam sepenuhnya di golongan V.
 
-**Penyelesaian.** Amonium dari sampel: 1 mL × 0,010 M = 0,010 mmol. Amonium dari NH₄Cl: 0,5 mL × 6 M = 3,0 mmol. Pereaksi menyumbang **300 kali** lebih banyak amonium daripada sampel, belum termasuk NH₃, (NH₄)₂S, dan (NH₄)₂CO₃ yang juga ditambahkan.
+**Penyelesaian.** Kita perlu membandingkan jumlah amonium yang masuk dari kedua sumber karena volume sampel dan volume pereaksi berbeda. Dengan menyatakan konsentrasi dalam mmol/mL, kita memperoleh 1 mL × 0,010 M = 0,010 mmol amonium dari sampel. Setiap mol NH₄Cl menghasilkan satu mol NH₄⁺, sehingga pereaksi menambahkan 0,5 mL × 6 M = 3,0 mmol amonium. Pereaksi menyumbang **300 kali** lebih banyak amonium daripada sampel, belum termasuk NH₃, (NH₄)₂S, dan (NH₄)₂CO₃ yang juga ditambahkan.
 
 **Memahami hasil.** Bahkan jika sampel awal sama sekali tidak mengandung amonium, pereaksi tadi tetap memasok 3,0 mmol. Setelah keduanya bercampur, uji biasa tidak dapat membedakan asal ion itu. Karena itulah kita menyisihkan bagian sampel asli untuk uji amonium. Prinsip ujinya ialah perubahan NH₄⁺ menjadi NH₃ dalam suasana basa,
 

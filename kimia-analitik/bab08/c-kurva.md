@@ -4,12 +4,14 @@ Dari awal titrasi sampai 40 mL, pH pada Contoh 8.16 berubah kurang dari satu sat
 
 Dengan mencatat respons larutan setiap kali titran ditambahkan, kita dapat menggambar **kurva titrasi**. Sumbu mendatar menunjukkan volume titran yang sudah masuk. Pada sumbu tegak kita letakkan besaran yang kita ikuti, misalnya pH, potensial elektrode, konduktivitas, absorbans, pAg untuk ion perak atau pM untuk ion logam bebas.
 
-Ada dua bentuk dasar.
+Bentuk kurva bergantung pada hubungan antara besaran yang kita ukur dan konsentrasi zat dalam labu. Perhatikan bagaimana hubungan itu menentukan bagian kurva yang kita gunakan untuk menaksir titik ekuivalen.
 
 - **Kurva sigmoid** (berbentuk huruf S): sumbu tegak adalah besaran **logaritmik** (pH, pAg, pM, atau potensial, yang sebanding dengan logaritma konsentrasi menurut persamaan Nernst). Perubahan terbesar terjadi di sekitar titik ekuivalen, dan titik akhir dicari di daerah lompatan itu.
 - **Kurva segmen garis**: sumbu tegak sebanding **langsung** dengan konsentrasi (daya hantar, absorbans, arus). Kurva terdiri atas dua garis lurus dengan kemiringan berbeda, dan titik ekuivalen adalah perpotongan keduanya. Titik-titik di dekat titik ekuivalen justru kurang berguna, karena di sana reaksi belum lengkap dan garis melengkung.
 
-Mengapa skala logaritmik memberi lompatan? Bayangkan 50,00 mL HCl 0,1 M. Pada awal titrasi [H⁺] = 0,1 M. Setelah 90 % dititrasi, [H⁺] tinggal sekitar 0,005 M; pH baru naik sekitar 1,3 satuan walaupun 45 mL titran sudah ditambahkan. Tetapi antara 99,8 % dan 100,2 %, [H⁺] berubah dari sekitar 10⁻⁴ M menjadi 10⁻¹⁰ M: enam orde besaran dalam 0,2 mL. Logaritma memperbesar perubahan relatif yang raksasa ini, sehingga titik ekuivalen tampak sebagai tebing yang curam.
+Untuk memahami bagian curam pada kurva pH, bayangkan kita menitrasi 50,00 mL HCl 0,1 M dengan NaOH yang sama pekatnya. Pada awal titrasi [H⁺] = 0,1 M. Setelah 90 % asam dinetralkan, [H⁺] masih sekitar 0,005 M. Jadi, penambahan 45 mL titran baru menaikkan pH sekitar 1,3 satuan.
+
+Sekarang perhatikan selang dari 99,8 % hingga 100,2 % titrasi. Pada awal selang ini masih ada sedikit asam berlebih, sedangkan pada akhir selang sudah ada sedikit basa berlebih. Akibatnya, [H⁺] turun dari sekitar 10⁻⁴ M menjadi 10⁻¹⁰ M. Setiap kali [H⁺] turun sepuluh kali, pH naik satu satuan. Itulah sebabnya pada selang sesempit 0,2 mL ini pH naik sekitar enam satuan.
 
 ::: {.contoh}
 **Contoh 8.16 · Kurva titrasi asam kuat oleh basa kuat**
@@ -90,7 +92,9 @@ Dalam model ini λ dianggap tetap. Pada sampel nyata, interaksi antarion dan per
 
 Sebanyak 100,0 mL larutan berisi HCl 0,00500 M dan asam asetat 0,00500 M (p*K*a 4,756) dititrasi dengan NaOH 0,100 M. Daya hantar ionik molar seperti Contoh 8.17, ditambah OAc⁻ 40,9 S cm² mol⁻¹. Hitung daya hantar terkoreksi pengenceran pada 0–15 mL, tarik garis lurus pada tiga cabangnya, dan tentukan kedua titik ekuivalen.
 
-**Perkiraan.** Titik ekuivalen di 5,0 mL (HCl) dan 10,0 mL (HOAc). Kemiringan cabang pertama sekitar −0,1 × (349,65 − 50,08)/100 ≈ −0,30 mS/cm per mL; cabang kedua +0,1 × (50,08 + 40,9)/100 ≈ +0,091; cabang ketiga +0,1 × (50,08 + 198,0)/100 ≈ +0,248.
+**Perkiraan.** Pada 5,0 mL, basa yang ditambahkan setara dengan HCl. Untuk menetralkan HOAc yang jumlahnya sama banyak dengan HCl, kita memerlukan volume basa yang sama lagi, sehingga titik ekuivalen kedua berada di 10,0 mL.
+
+Pada cabang pertama, Na⁺ menggantikan H⁺ yang jauh lebih mudah bergerak. Kemiringannya sekitar −0,1 × (349,65 − 50,08)/100 ≈ −0,30 mS/cm per mL. Pada cabang kedua, reaksi NaOH dengan HOAc menambah Na⁺ dan OAc⁻ dalam larutan, sehingga kemiringannya menjadi +0,1 × (50,08 + 40,9)/100 ≈ +0,091. Sesudah kedua asam dinetralkan, OH⁻ yang masuk tetap bebas. Karena OH⁻ lebih mudah bergerak daripada OAc⁻, cabang ketiga naik lebih curam, dengan kemiringan +0,1 × (50,08 + 198,0)/100 ≈ +0,248.
 
 **Penyelesaian.** Setiap asam mula-mula berjumlah 0,500 mmol. HCl menyediakan Cl⁻ yang tetap berada di dalam labu. Asam asetat terbagi antara HOAc dan OAc⁻ sesuai pH. Jadi untuk mengetahui jumlah ion yang menghantarkan listrik, kita perlu menentukan pH campuran lebih dahulu.
 
@@ -161,7 +165,9 @@ Untuk menaksir **turunan kedua**, hitung seberapa cepat kemiringan tadi berubah.
 |---|---|---|---|---|---|---|---|
 | Δ²pH/Δ*V*² | 1,8 | 8,3 | 128 | −1,0 | −127 | −8,3 | −1,9 |
 
-Turunan kedua berganti tanda dari +128 (di 24,90 mL) ke −1,0 (di 25,00 mL). Interpolasi linear titik nolnya: 24,90 + 0,10 × 128/(128 + 1,0) = 24,999 mL.
+Selama turunan kedua positif, kurva pH makin curam. Ketika turunan kedua menjadi negatif, kurva mulai melandai. Kita mencari volume di antara kedua keadaan ini, saat turunan kedua melewati nol. Pada 24,90 mL nilainya masih +128, sedangkan pada 25,00 mL nilainya sudah −1,0.
+
+Jika perubahan itu kita anggap linear, penurunan dari +128 ke nol mencakup bagian 128/(128 + 1,0) dari seluruh penurunan. Kita tempuh bagian yang sama dari selang volume 0,10 mL mulai dari 24,90 mL. Hasil interpolasinya ialah 24,90 + 0,10 × 128/(128 + 1,0) = 24,999 mL.
 
 **Memahami hasil.** Kita boleh melaporkan perkiraan titik akhir sekitar **25,00 mL**. Angka 24,999 mL adalah hasil interpolasi. Banyaknya angka di belakang koma belum memberi tahu kita ketidakpastian pengukuran. Sebagian kecil perubahan pH yang dicatat dapat menggeser letak titik nol, terutama setelah dua kali menghitung selisih. Periksa apakah perubahan tanda itu berimpit dengan bagian paling curam pada kurva asli.
 
@@ -256,9 +262,11 @@ Dengan massa molar Cl dari Lampiran A, massa klorida = 0,927306 × 35,45 ≈ **3
 
 ### Titrator otomatis
 
-**Titrator otomatis** menggabungkan buret bermotor (piston yang digerakkan motor langkah, dengan resolusi sampai 1/10 000 volume buret), elektrode, dan komputer. Komputer menambahkan titran dalam langkah besar ketika potensial berubah lambat dan langkah kecil ketika potensial berubah cepat, mencatat seluruh kurva, lalu menghitung titik ekuivalen dari turunan atau dengan cara Gran. Mesin ini tidak lebih "pintar" dari analis; ia menerapkan prinsip subbab 8.7 dan 8.8 dengan konsistensi yang tidak dapat dicapai tangan manusia, siang malam, dan mencatat semua data untuk ditelusuri. Titrator otomatis juga memungkinkan titrasi yang hampir mustahil dikerjakan dengan tangan, misalnya titrasi Karl Fischer untuk kadar air (Bab 13) atau titrasi beberapa analit sekaligus yang memberi lebih dari satu titik ekuivalen.
+Bagaimana jika kita ingin memperkecil penambahan titran tepat ketika kurva mulai curam? Pada **titrator otomatis**, komputer mengatur buret bermotor berdasarkan perubahan potensial yang terbaca pada elektrode. Motor langkah menggerakkan piston buret dengan resolusi yang dapat mencapai 1/10 000 volume buret. Selama potensial berubah perlahan, alat menambahkan titran dalam porsi besar. Ketika potensial mulai berubah cepat, alat memperkecil setiap penambahan agar tersedia lebih banyak titik pengukuran di bagian kurva yang curam.
 
-Kekurangannya pun perlu diketahui. Titrator hanya sebaik elektrodenya dan algoritmenya: elektrode yang lambat memberi titik akhir yang terlambat, dan algoritme turunan dapat tertipu oleh derau atau oleh dua titik ekuivalen yang berdekatan. Analis yang memahami kurva titrasi dapat membaca grafik yang dicetak mesin dan melihat bila mesin salah; analis yang hanya menekan tombol tidak.
+Komputer merekam seluruh kurva dan dapat menaksir titik ekuivalen dari turunan atau dengan cara Gran, seperti yang kita pelajari di subbab 8.7 dan 8.8. Dengan demikian, kita dapat mengulang pengukuran secara konsisten dan menelusuri kembali data yang mendasari hasilnya. Pengaturan otomatis juga memudahkan titrasi Karl Fischer untuk kadar air (Bab 13) dan titrasi beberapa analit yang menghasilkan lebih dari satu titik ekuivalen.
+
+Saat menilai hasilnya, periksa kembali kurva yang direkam alat. Jika elektrode lambat menanggapi perubahan komposisi larutan, titran mungkin sudah terlanjur ditambahkan lagi sebelum alat mengenali titik akhir. Derau juga dapat menghasilkan puncak pada kurva turunan, sedangkan dua titik ekuivalen yang berdekatan dapat tampak sebagai satu puncak. Dengan membandingkan letak puncak itu terhadap bagian curam pada kurva asli, kita dapat menilai apakah titik akhir yang dipilih komputer masuk akal.
 
 ::: {.kuis}
 **Kuis cepat 8.9**

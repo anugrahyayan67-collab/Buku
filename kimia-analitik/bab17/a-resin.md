@@ -94,7 +94,7 @@ Resin penukar kation bentuk H⁺ yang setara dengan 1,000 g resin kering dibiark
 
 **Penyelesaian.** Sebanyak 48,60 mL NaOH menyediakan 48,60 mL × 0,1000 mmol/mL = 4,860 mmol OH⁻. Berarti dari 1,000 g resin dilepaskan 4,860 meq H⁺. Kapasitas yang terukur ialah 4,860 meq/1,000 g = **4,860 meq/g**, atau 100 % × 4,860/5,17 = **94,0 %** dari nilai model.
 
-**Memahami hasil.** Selisih sekitar 6 % itu belum memberi tahu kita penyebabnya. Jika resin masih mengandung air saat ditimbang, massa penyebut terlalu besar. Jika sebagian H⁺ belum terdesak oleh Na⁺, pembilangnya terlalu kecil. Keduanya menurunkan hasil. Kita dapat membedakan kemungkinan kedua dengan menampung eluat berikutnya secara terpisah dan memeriksa apakah masih ada asam yang keluar. Bahkan bila pertukaran sudah tuntas, jumlah gugus yang terpasang pada resin sesungguhnya bisa berbeda dari asumsi model.
+**Memahami hasil.** Selisih sekitar 6 % itu belum memberi tahu kita penyebabnya. Kita menghitung kapasitas dengan membagi jumlah ekuivalen H⁺ yang keluar dengan massa resin kering. Bila resin masih mengandung air saat ditimbang, kita membagi dengan massa yang terlalu besar. Sebaliknya, bila sebagian H⁺ belum terdesak oleh Na⁺, jumlah ekuivalen yang kita ukur terlalu kecil. Kedua keadaan itu sama-sama membuat kapasitas terukur terlalu rendah. Kita dapat membedakan kemungkinan kedua dengan menampung eluat berikutnya secara terpisah dan memeriksa apakah masih ada asam yang keluar. Bahkan bila pertukaran sudah tuntas, jumlah gugus yang terpasang pada resin sesungguhnya bisa berbeda dari asumsi model.
 :::
 
 ::: {.contoh}
@@ -190,7 +190,7 @@ Untuk resin sulfonat dengan *Q* = 1,9 eq/L, gunakan koefisien model $K_\mathrm{N
 
 Pada *x* = 0,05, nisbah muatan Ca terhadap Na dalam larutan ialah 0,05/0,95. Di resin, nisbah itu 0,82625/0,17375 pada air encer dan 0,12364/0,87636 pada air garam. Dengan membagi masing-masing nisbah dengan 0,05/0,95 kita memperoleh α sebesar **90,4** dan **2,68**.
 
-**Memahami hasil.** Ikuti dua baris yang nilai *x*-nya sama dengan 0,05. Dalam kedua larutan, kalsium membawa 5 % muatan kation. Namun, di dalam resin, bagian yang ditempatinya turun dari sekitar 83 % menjadi 12 % ketika kita beralih ke air garam. Jadi, meskipun kita mempertahankan nilai *K*, pengayaan kalsium di resin sangat berbeda. Pada grafik *y* terhadap *x*, kedua kurva ini terletak di atas diagonal dan melandai saat *x* mendekati satu.
+**Memahami hasil.** Ikuti dua baris yang nilai *x*-nya sama dengan 0,05. Dalam kedua larutan, kalsium membawa 5 % muatan kation. Namun, di dalam resin, bagian yang ditempatinya turun dari sekitar 83 % menjadi 12 % ketika kita beralih ke air garam. Kesamaan fraksi muatan di kedua larutan sering mengecoh kita. Di dalam air garam, konsentrasi masing-masing ion jauh lebih tinggi. Karena satu ion kalsium bertukar dengan dua ion natrium, kenaikan konsentrasi kedua ion dengan faktor yang sama tidak saling meniadakan dalam persamaan pertukaran. Itulah sebabnya pengayaan kalsium di resin berubah meskipun nilai *K* tetap. Pada grafik *y* terhadap *x*, kedua kurva ini terletak di atas diagonal dan melandai saat *x* mendekati satu.
 
 Baris terakhir menjelaskan mengapa air garam yang sudah dipakai tidak selalu dapat langsung dipakai lagi. Sesudah menerima banyak kalsium, air garam sendiri dapat mempunyai *x* sebesar 0,50. Jika dibiarkan setimbang dengan larutan itu, resin masih menyimpan sekitar dua pertiga kapasitasnya dalam bentuk kalsium. Untuk mengembalikan resin ke bentuk natrium, kita perlu mengalirkan larutan yang kaya Na⁺ sekaligus miskin Ca²⁺.
 :::
@@ -260,7 +260,7 @@ Kolom berisi 2,0 mL resin sulfonat (1,9 meq/mL) dipakai untuk memekatkan Cu²⁺
 
 (c) Karena Ca²⁺ begitu berlimpah, sebagian Cu²⁺ dapat lolos selama pemuatan. Untuk memperkecil persaingan itu, kita dapat memilih resin iminodiasetat pada pH yang mendukung pengikatan Cu²⁺. Keberhasilannya diperiksa dengan mengukur Cu dalam fraksi air yang keluar selama pemuatan serta dalam eluat yang kita kumpulkan sesudahnya.
 
-**Memahami hasil.** Angka 1,9 L menjawab berapa banyak air yang membawa 3,8 meq kalsium. Kita belum tahu pada volume berapa Cu²⁺ mulai muncul di keluaran. Meskipun muatan kedua ion sama, keduanya tidak harus mempunyai afinitas ataupun laju pertukaran yang sama. Bila kita hanya menganalisis eluat akhir dan menemukan terlalu sedikit Cu, kita juga belum tahu apakah Cu terlewat sewaktu pemuatan atau masih tertinggal pada resin setelah elusi. Itulah gunanya menampung kedua bagian secara terpisah.
+**Memahami hasil.** Angka 1,9 L menjawab berapa banyak air yang membawa 3,8 meq kalsium. Kita belum tahu pada volume berapa Cu²⁺ mulai muncul di keluaran. Meskipun muatan kedua ion sama, keduanya tidak harus mempunyai afinitas ataupun laju pertukaran yang sama. Bila kita hanya menganalisis eluat akhir dan menemukan terlalu sedikit Cu, kita juga belum tahu apakah Cu terlewat sewaktu pemuatan atau masih tertinggal pada resin setelah elusi. Tampunglah cairan yang keluar selama pemuatan secara terpisah dari eluat akhir. Jika kita menemukan Cu dalam cairan pertama, setidaknya sebagian kehilangan sudah terjadi sebelum elusi dimulai.
 :::
 
 Pada contoh tadi, banyaknya ion yang ikut tertahan menyulitkan pengukuran tembaga. Dalam analisis tanah, jumlah seluruh muatan yang dapat dipertukarkan itulah yang ingin kita ukur. Besaran ini disebut **kapasitas tukar kation** (KTK). Sebagian muatan negatif berasal dari struktur mineral lempung, sebagian lagi dari gugus pada permukaan lempung dan bahan organik yang dapat melepaskan proton.
@@ -314,7 +314,7 @@ Pelunak air berisi 20 L resin dengan kapasitas 1,9 eq/L. Air baku memiliki kesad
 
 (b) Untuk memasok 38 eq Na⁺ kita memerlukan 38 mol NaCl. Massanya 38 mol × 58,44 g/mol = 2.221 g atau **2,22 kg**. Jika dipakai tiga kali jumlah stoikiometrinya, kebutuhan garam menjadi **6,7 kg**.
 
-**Memahami hasil.** Pada pemakaian 500 L sehari, 7.600 L setara dengan sekitar 15 hari. Itu batas berdasarkan kapasitas total. Untuk menetapkan hari regenerasi, kita perlu melihat kapan kesadahan air yang keluar mulai melampaui batas yang diizinkan. Besarnya kelebihan garam saat regenerasi juga perlu ditentukan dari kinerja unggun. Sebagian Na⁺ meninggalkan kolom bersama Ca²⁺ dan Mg²⁺ yang terlepas, sehingga hanya sebagian garam yang kita alirkan benar-benar menggantikan ion pada resin.
+**Memahami hasil.** Pada pemakaian 500 L sehari, 7.600 L setara dengan sekitar 15 hari. Perkiraan ini mengandaikan bahwa seluruh kapasitas resin dapat kita manfaatkan. Padahal, sebagian ion penyebab kesadahan dapat mencapai ujung kolom selagi masih ada tempat pertukaran yang tersedia di dalam unggun. Untuk menetapkan hari regenerasi, kita perlu melihat kapan kesadahan air yang keluar mulai melampaui batas yang diizinkan. Besarnya kelebihan garam saat regenerasi juga perlu ditentukan dari kinerja unggun. Sebagian Na⁺ meninggalkan kolom bersama Ca²⁺ dan Mg²⁺ yang terlepas, sehingga hanya sebagian garam yang kita alirkan benar-benar menggantikan ion pada resin.
 :::
 
 ::: {.otak}

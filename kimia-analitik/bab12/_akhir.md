@@ -123,9 +123,13 @@
 
 # Pembahasan soal terpilih
 
-**Soal {{basa}}.** (a) Setengah reaksi dalam basa: MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻ dan SO₃²⁻ + 2OH⁻ → SO₄²⁻ + H₂O + 2e⁻. Kalikan 2 dan 3 lalu jumlahkan; coret H₂O dan OH⁻ yang muncul di kedua ruas: 2MnO₄⁻ + 3SO₃²⁻ + H₂O → 2MnO₂ + 3SO₄²⁻ + 2OH⁻. Muatan kedua ruas −8.
+**Soal {{basa}}.** (a) Dalam suasana basa, kita dapat memakai H₂O dan OH⁻ untuk menyetarakan oksigen dan hidrogen. Setelah muatan disetarakan dengan elektron, kita memperoleh dua setengah reaksi, yaitu MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻ dan SO₃²⁻ + 2OH⁻ → SO₄²⁻ + H₂O + 2e⁻.
 
-(b) H₂O₂ + 2e⁻ → 2OH⁻ dan Cr(OH)₄⁻ + 4OH⁻ → CrO₄²⁻ + 4H₂O + 3e⁻. Kalikan 3 dan 2: 3H₂O₂ + 2Cr(OH)₄⁻ + 2OH⁻ → 2CrO₄²⁻ + 8H₂O. Muatan di kiri −2 − 2 = −4 dan di kanan 2 × (−2) = −4.
+Setiap MnO₄⁻ menerima tiga elektron, sedangkan setiap SO₃²⁻ melepaskan dua elektron. Agar keenam elektron yang dilepaskan semuanya diterima, kita kalikan reaksi pertama dengan 2 dan reaksi kedua dengan 3. Setelah kedua reaksi dijumlahkan, kita kurangi jumlah H₂O dan OH⁻ yang sama di kedua ruas. Persamaan akhirnya ialah
+
+2MnO₄⁻ + 3SO₃²⁻ + H₂O → 2MnO₂ + 3SO₄²⁻ + 2OH⁻. Muatan kedua ruas −8.
+
+(b) H₂O₂ + 2e⁻ → 2OH⁻ dan Cr(OH)₄⁻ + 4OH⁻ → CrO₄²⁻ + 4H₂O + 3e⁻. Kali ini reaksi pertama memerlukan dua elektron dan reaksi kedua menghasilkan tiga elektron. Karena itu, kita kalikan reaksi pertama dengan 3 dan reaksi kedua dengan 2. Setelah suku yang sama di kedua ruas dicoret, kita memperoleh 3H₂O₂ + 2Cr(OH)₄⁻ + 2OH⁻ → 2CrO₄²⁻ + 8H₂O. Muatan di kiri −2 − 2 = −4 dan di kanan 2 × (−2) = −4.
 
 *Cara berpikir:* jumlah elektron setiap setengah reaksi harus sama dengan perubahan bilangan oksidasi (Mn +7 → +4; S +4 → +6; O −1 → −2 dua kali; Cr +3 → +6). Periksa kembali atom dan muatan jika kedua cara memberi jumlah elektron yang berbeda.
 

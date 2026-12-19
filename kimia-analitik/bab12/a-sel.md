@@ -10,9 +10,15 @@ Beckman memakai penguat tabung hampa yang hanya mengambil arus sangat kecil dari
 
 Kita akan menelusuri hubungan antara reaksi kimia dan tegangan mulai dari sel yang perubahan kimianya dapat kita lihat. Seng berangsur larut pada satu elektrode dan tembaga mengendap pada elektrode lain. Dengan mengikuti elektron yang dilepas dan diterima di kedua tempat itu (subbab 12.1–12.3), kita dapat menjelaskan mengapa mengubah komposisi larutan turut mengubah tegangan sel (subbab 12.4–12.6). Bekal ini akan kita pakai untuk memahami elektrode pembanding, pH meter, dan elektrode selektif ion (subbab 12.7–12.9).
 
-Dalam **potensiometri**, kita mengusahakan agar arus selama pembacaan dapat diabaikan. Pada elektrode yang merespons secara reversibel, permukaan elektrode dapat mencapai kesetimbangan dengan larutan di dekatnya. Kedua elektrode masih dapat menunjukkan beda potensial. Jika seluruh reaksi sel sudah mencapai kesetimbangan, beda potensial reversibel untuk reaksi itu justru nol.
+Bayangkan kita menghubungkan sebuah voltmeter ke sel seng–tembaga. Walaupun arus yang melewati alat ukur sangat kecil, layar voltmeter tetap menunjukkan beda potensial. Justru keadaan inilah yang kita usahakan dalam **potensiometri**, sebab makin sedikit muatan yang mengalir selama pengukuran, makin kecil pula perubahan komposisi larutan akibat pengukuran itu sendiri.
 
-Pada dua cara analisis di akhir bab, kita sengaja mengalirkan arus. Tembaga yang mengendap dapat kita timbang dengan **elektrogravimetri** (subbab 12.10). Kita juga dapat mengukur muatan yang diperlukan untuk mengendapkannya dengan **kulometri** (subbab 12.11). Kedua pengukuran itu dapat memberi jumlah tembaga dalam sampel yang sama.
+Untuk memahami mengapa tegangan masih terbaca, perhatikan dahulu permukaan seng. Di sana, atom Zn dapat melepaskan elektron dan masuk ke larutan sebagai Zn²⁺. Sebaliknya, ion Zn²⁺ dapat menerima elektron dan kembali menjadi logam. Ketika kedua proses berlangsung sama cepat, jumlah seng yang larut secara bersih menjadi nol. Kesetimbangan serupa dapat tercapai pada permukaan tembaga.
+
+Masing-masing elektrode kini setimbang dengan larutan di dekatnya. Namun, pasangan Zn²⁺/Zn dan Cu²⁺/Cu dapat memiliki potensial yang berbeda karena jenis zat dan keadaan kimia di kedua sisi sel berbeda. Selama rangkaian luar hampir tidak melewatkan elektron, reaksi yang menghubungkan kedua sisi itu praktis tidak berjalan, meskipun masih ada kecenderungan bagi seng untuk mereduksi Cu²⁺.
+
+Di sinilah kita perlu membedakan **kesetimbangan pada setiap permukaan elektrode** dari **kesetimbangan reaksi sel secara keseluruhan**. Pada keadaan pertama, voltmeter masih dapat menunjukkan tegangan. Barulah ketika reaksi sel secara keseluruhan mencapai kesetimbangan, dorongan bersih bagi reaksi itu menghilang dan tegangan reversibel sel menjadi nol.
+
+Pada dua metode di akhir bab, kita justru memanfaatkan perubahan yang terjadi ketika arus mengalir. Jika ion Cu²⁺ menerima elektron dan mengendap sebagai tembaga, kita dapat menentukan jumlah tembaga dengan menimbang logam yang terbentuk (**elektrogravimetri**, subbab 12.10) atau dengan mengukur muatan yang diperlukan untuk membentuknya (**kulometri**, subbab 12.11). Kedua cara ini akan lebih mudah dibandingkan setelah kita memahami hubungan antara jumlah ion yang bereaksi dan jumlah elektron yang berpindah.
 
 Kecuali bila disebutkan sumbernya, data percobaan dalam contoh dan latihan merupakan ilustrasi. Potensial dinyatakan terhadap elektrode hidrogen baku pada 25 °C kecuali jika dinyatakan lain.
 
@@ -107,7 +113,7 @@ Dalam larutan **basa**, kita dapat memakai H⁺ sebagai langkah sementara di ata
 
 Kita menambahkan sekitar 0,42 mmol dikromat. Sebanyak 1,7 mmol Fe²⁺ menunjukkan masih ada sekitar 1,7/6 atau 0,28 mmol dikromat. Jadi, sekitar 0,14 mmol dikromat telah bereaksi dengan 0,21 mmol etanol. Massanya hampir 10 mg dalam satu alikuot. Seluruh distilat memuat 50 alikuot, sehingga kita mengharapkan sekitar 0,5 g atau 0,6 mL etanol dalam 5 mL anggur. Kadar perkiraannya sekitar 12 % v/v.
 
-**Penyelesaian.** (a) Dengan cara penyeimbangan sementara memakai H⁺, kita peroleh MnO₄⁻ + 4H⁺ + 3e⁻ → MnO₂ + 2H₂O dan CN⁻ + H₂O → CNO⁻ + 2H⁺ + 2e⁻. Kalikan reaksi pertama dengan dua dan reaksi kedua dengan tiga. Sesudah enam elektron dicoret, tersisa 2MnO₄⁻ + 3CN⁻ + 2H⁺ → 2MnO₂ + 3CNO⁻ + H₂O. Untuk menghilangkan dua H⁺ di kiri, tambahkan dua OH⁻ pada kedua ruas. Dua molekul air terbentuk di kiri dan satu sudah ada di kanan. Setelah keduanya disederhanakan, kita peroleh
+**Penyelesaian.** (a) Walaupun reaksi berlangsung dalam larutan basa, kita dapat memakai H⁺ untuk sementara agar penyetaraan atom H dan muatan mengikuti cara yang sama seperti pada Contoh 12.1. Kita akan menetralkan H⁺ yang masih muncul setelah kedua setengah reaksi dijumlahkan. Mula-mula kita peroleh MnO₄⁻ + 4H⁺ + 3e⁻ → MnO₂ + 2H₂O dan CN⁻ + H₂O → CNO⁻ + 2H⁺ + 2e⁻. Permanganat menerima tiga elektron, sedangkan sianida melepaskan dua elektron. Agar jumlah elektron yang berpindah sama, kita kalikan reaksi pertama dengan dua dan reaksi kedua dengan tiga. Sesudah enam elektron dicoret, tersisa 2MnO₄⁻ + 3CN⁻ + 2H⁺ → 2MnO₂ + 3CNO⁻ + H₂O. Untuk menghilangkan dua H⁺ di kiri, tambahkan dua OH⁻ pada kedua ruas. Dua molekul air terbentuk di kiri dan satu sudah ada di kanan. Setelah keduanya disederhanakan, kita peroleh
 
 $$2\,\text{MnO}_4^- + 3\,\text{CN}^- + \text{H}_2\text{O} \longrightarrow 2\,\text{MnO}_2 + 3\,\text{CNO}^- + 2\,\text{OH}^-$$
 
@@ -142,7 +148,9 @@ Pada sebagian alat uji napas generasi awal, oksidasi etanol diikuti melalui peru
 
 Pada percobaan pertama, tembaga mengendap langsung pada seng. Sekarang kita tempatkan seng dalam larutan ZnSO₄ dan lempeng tembaga dalam larutan CuSO₄. Kita ingin agar tembaga mengendap pada lempeng Cu, sehingga elektron dari seng harus menempuh jalur yang dapat kita hubungkan ke alat ukur. Susunan pada Gambar 12.1 dinamakan sel Daniell.
 
-**Sel elektrokimia** terdiri atas dua **elektrode** (penghantar elektron, biasanya logam atau grafit) yang tercelup dalam **elektrolit** (penghantar ion), dihubungkan dari luar oleh kawat. Elektrode tempat reduksi terjadi disebut **katode**; tempat oksidasi, **anode**. Definisi ini berlaku untuk semua sel, apa pun tandanya.
+**Sel elektrokimia** ini terdiri atas dua penghantar elektron yang masing-masing bersentuhan dengan larutan penghantar ion. Penghantar elektron, biasanya logam atau grafit, disebut **elektrode**. Larutan yang menghantarkan listrik melalui gerak ion merupakan **elektrolit**. Di luar sel, kawat menghubungkan kedua elektrode.
+
+Pada sel Daniell yang menghasilkan arus, Cu²⁺ menerima elektron di permukaan tembaga. Elektrode tempat berlangsungnya reduksi ini disebut **katode**. Seng melepaskan elektron di sisi lain, sehingga elektrode seng menjadi **anode**, tempat berlangsungnya oksidasi. Pada jenis sel apa pun, kita dapat menentukan letak katode dan anode dengan memeriksa reaksi di tiap elektrode, apa pun tanda kutubnya.
 
 - **Sel galvani** (sel volta) menghasilkan energi listrik dari reaksi yang berlangsung spontan. Baterai adalah sel galvani.
 - **Sel elektrolisis** memerlukan sumber listrik dari luar untuk menjalankan reaksi yang tidak spontan, misalnya penyepuhan logam atau penguraian air.
@@ -223,7 +231,9 @@ Jika kita hubungkan sel Daniell ke sumber tegangan dengan arah yang menentang re
 
 Misalkan kita menukar sambungan kedua kabel voltmeter pada sel Daniell. Bacaan +1,104 V berubah menjadi −1,104 V, walaupun komposisi kedua larutan tetap. Yang berubah ialah urutan pengurangan. Dari satu bacaan saja kita belum dapat menetapkan angka untuk tiap elektrode secara terpisah.
 
-Kita hanya dapat mengukur **beda** potensial antara dua elektrode; potensial satu elektrode secara mutlak tidak dapat diukur. Karena itu dipilih satu elektrode acuan yang potensialnya **ditetapkan** nol: **elektrode hidrogen baku** (SHE, *standard hydrogen electrode*), yaitu lempeng platina berlapis hitam platina yang dicelupkan ke larutan dengan aktivitas H⁺ satu dan dialiri gas H₂ bertekanan 1 bar:
+Voltmeter hanya mengukur **beda** potensial antara dua elektrode. Jika kita menambahkan angka yang sama pada potensial kedua elektrode, selisihnya tetap. Agar hasil pengukuran di berbagai laboratorium dapat dibandingkan, kita perlu menyepakati letak angka nol pada skala potensial.
+
+Sebagai acuan, potensial **elektrode hidrogen baku** (SHE, *standard hydrogen electrode*) **ditetapkan** sama dengan nol. Elektrode ini berupa lempeng platina berlapis hitam platina yang dicelupkan ke dalam larutan dengan aktivitas H⁺ satu dan dialiri gas H₂ bertekanan 1 bar. Di permukaannya berlangsung kesetimbangan berikut.
 
 $$2\,\text{H}^+(aq, a = 1) + 2e^- \rightleftharpoons \text{H}_2(g, 1\ \text{bar}) \qquad E^\circ = 0 \ \text{V}$$
 
@@ -246,7 +256,7 @@ Dari Cu²⁺ + 2e⁻ ⇌ Cu (*E*° = 0,3419 V) dan Cu²⁺ + e⁻ ⇌ Cu⁺ (*E*
 
 **Penyelesaian.** Kita ingin agar Cu⁺ menjadi pereaksi. Balik reaksi Cu²⁺ + e⁻ → Cu⁺, lalu jumlahkan dengan Cu²⁺ + 2e⁻ → Cu. Setelah Cu²⁺ serta satu elektron di kedua ruas dicoret, hasilnya Cu⁺ + e⁻ → Cu.
 
-Untuk jalur dua tahap, perubahan energi bebas kedua tahap harus sama dengan perubahan energi bebas reduksi langsung. Kita sebut potensial tahap kedua *E*°₂. Dengan mempertahankan jumlah elektron pada setiap tahap, kita peroleh
+Kita dapat mencapai keadaan akhir yang sama dengan mereduksi Cu²⁺ langsung menjadi Cu atau melalui Cu⁺. Karena perubahan energi Gibbs hanya bergantung pada keadaan awal dan akhir, jumlah Δ*G*° kedua tahap harus sama dengan Δ*G*° reduksi langsung. Dalam hubungan Δ*G*° = −*nFE*°, reduksi langsung melibatkan dua elektron, sedangkan tiap tahap hanya melibatkan satu elektron. Jika potensial tahap kedua kita tulis *E*°₂, kita peroleh
 
 $$-2F(0{,}3419)=-F(0{,}153)-FE^\circ_2.$$
 
@@ -265,7 +275,7 @@ Kedua pilihan data memberi kesimpulan kimia yang sama. Karena potensial reduksi 
 
 ## 12.4 Persamaan Nernst
 
-Pada sel Daniell, larutan Cu²⁺ yang biru makin pucat selama sel menghasilkan arus. Jumlah Cu²⁺ yang masih dapat menerima elektron berkurang dan jumlah Zn²⁺ hasil oksidasi bertambah. Kita ingin tahu seberapa jauh tegangan yang akan kita baca jika sewaktu-waktu rangkaian dibuka dan kedua elektrode dibiarkan mencapai kesetimbangan lokal.
+Pada sel Daniell, larutan Cu²⁺ yang biru makin pucat selama sel menghasilkan arus. Jumlah Cu²⁺ yang masih dapat menerima elektron berkurang dan jumlah Zn²⁺ hasil oksidasi bertambah. Jika kita membuka rangkaian dan membiarkan tiap elektrode mencapai kesetimbangan dengan larutan di dekatnya, berapa tegangan yang akan terbaca? Untuk menjawabnya, kita perlu mengetahui sejauh mana perubahan komposisi kedua larutan memengaruhi tegangan sel.
 
 Di subbab 4.2 kita membandingkan keadaan campuran dengan keadaan baku melalui hasil bagi reaksi *Q*. Untuk menyusunnya, tempatkan aktivitas produk di pembilang dan aktivitas pereaksi di penyebut. Pangkat tiap aktivitas sama dengan koefisien zat itu. Elektron tidak dimasukkan ke *Q* karena pengaruhnya sudah dinyatakan melalui potensial elektrode. Perhatikan setengah reaksi umum berikut.
 
@@ -298,7 +308,7 @@ Anggap hanya pasangan MnO₄⁻/Mn²⁺ yang menentukan potensial dan abaikan ko
 
 **Perkiraan.** Pada Contoh 12.1 kita memerlukan delapan proton untuk setiap permanganat. Jika pH naik satu satuan, aktivitas H⁺ turun sepuluh kali. Karena aktivitas itu berpangkat delapan di penyebut, *Q* membesar 10⁸ kali. Untuk lima elektron, kita mengharapkan penurunan potensial sekitar 8 × 0,059/5 atau 0,095 V setiap kenaikan satu satuan pH.
 
-**Penyelesaian.** Dalam reaksi reduksi, Mn²⁺ muncul di kanan, sedangkan MnO₄⁻ dan H⁺ di kiri. Setelah aktivitas air dianggap satu, kita peroleh *Q* = 0,0010/(0,010 × *a*H⁸). Karena log *a*H = −pH, log *Q* = −1 + 8 pH.
+**Penyelesaian.** Dalam reaksi reduksi, Mn²⁺ muncul di kanan, sedangkan MnO₄⁻ dan H⁺ di kiri. Koefisien H⁺ dalam setengah reaksi itu delapan, sehingga aktivitas H⁺ masuk ke penyebut dengan pangkat delapan. Setelah aktivitas air dianggap satu, kita peroleh *Q* = 0,0010/(0,010 × *a*H⁸). Karena log *a*H = −pH, log *Q* = −1 + 8 pH.
 
 Pada pH 0, log *Q* = −1. Jadi *E* = 1,507 − (0,05916/5) × (−1) = 1,518832 V. Pada pH 1, log *Q* menjadi 7 dan *E* turun menjadi 1,424176 V. Dengan cara yang sama kita memperoleh tabel berikut.
 
@@ -318,7 +328,7 @@ Hitung potensial sel Zn | Zn²⁺ (0,10 M) ‖ Cu²⁺ (0,0010 M) | Cu.
 
 **Perkiraan.** Reaksi sel menghasilkan Zn²⁺ dan mengonsumsi Cu²⁺. Di sini hasil bagi reaksinya 0,10/0,0010 = 100. Karena log 100 = 2 dan dua elektron berpindah, tegangan seharusnya turun sekitar 0,06 V dari 1,104 V, menjadi kira-kira 1,04 V.
 
-**Penyelesaian.** Untuk kedua elektrode, reaksi reduksi menghasilkan logam murni dengan aktivitas satu. Dengan pendekatan konsentrasi, *Q* di kanan sama dengan 1/0,0010 = 1 000 dan di kiri 1/0,10 = 10. Jadi pada sisi Cu kita kurangi potensial baku sebanyak tiga kali 0,02958 V, sedangkan pada sisi Zn hanya satu kali.
+**Penyelesaian.** Untuk kedua elektrode, reaksi reduksi menghasilkan logam murni dengan aktivitas satu. Dengan pendekatan konsentrasi, *Q* di kanan sama dengan 1/0,0010 = 1 000 dan di kiri 1/0,10 = 10. Kedua reaksi melibatkan dua elektron, sehingga faktor pengali log *Q* ialah 0,05916/2 = 0,02958 V. Karena log 1 000 = 3 dan log 10 = 1, pada sisi Cu kita kurangi potensial baku sebanyak tiga kali 0,02958 V, sedangkan pada sisi Zn hanya satu kali.
 
 - Elektrode kanan memberi *E*Cu = 0,3419 − 3 × 0,02958 = 0,25316 V.
 - Elektrode kiri memberi *E*Zn = −0,762 − 0,02958 = −0,79158 V.

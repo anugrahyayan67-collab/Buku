@@ -56,7 +56,9 @@ Sebuah sampel mungkin mengandung Ag⁺, Cu²⁺, Zn²⁺, Ca²⁺ dan Na⁺. Pad
 
 Di cairan sisa, tidak munculnya endapan golongan III berarti Zn²⁺ tidak terdeteksi. Endapan putih tahap karbonat mendukung adanya Ca²⁺ karena dari daftar semula hanya kalsium yang termasuk golongan IV. Gunakan uji oksalat sebagai penegasan. Natrium belum diuji. Hasil empat tahap sebelumnya akan tetap sama sekalipun sampel mengandung Na⁺.
 
-**Memahami hasil.** Kesimpulan "Cu²⁺ ada" di sini hanya sah karena daftar kemungkinan sudah dibatasi. Dalam sampel yang benar-benar tidak dikenal, endapan hitam di golongan II dapat berasal dari Hg, Pb, Bi, atau Cu, dan harus dipisahkan lagi. Hasil negatif juga hanya berarti "di bawah batas deteksi", dan hanya bermakna bila langkahnya dikerjakan dengan benar (keasaman benar, pereaksi baik, kontrol positif memberi hasil). Pohon keputusan sama kuatnya dengan setiap cabangnya.
+**Memahami hasil.** Mengapa kita begitu cepat menduga adanya Cu²⁺ ketika melihat endapan hitam? Dari lima ion yang mungkin ada dalam soal, hanya Cu²⁺ yang membentuk sulfida hitam pada tahap itu. Jika daftar calon ion belum diketahui, endapan hitam golongan II juga dapat mengandung sulfida Hg, Pb, atau Bi. Kita perlu memisahkan dan menguji komponen endapan itu lebih lanjut.
+
+Hasil negatif pun perlu ditafsirkan dengan hati-hati. Sebelum melaporkan bahwa suatu ion tidak terdeteksi, periksa apakah keasaman larutan sudah sesuai, pereaksi masih bekerja dan kontrol positif memberikan hasil yang diharapkan. Sekalipun semua pemeriksaan itu berhasil, ion tersebut masih mungkin ada pada kadar di bawah batas deteksi.
 :::
 
 ![Gambar 6.2 Ikuti larutan ke bawah dan endapan ke kanan. Amonium diuji pada bagian sampel awal yang terpisah karena pereaksi golongan juga dapat menambahkan ion amonium. Bagan ini menjelaskan pemisahan konseptual.](fig/alur-ion.png)
@@ -88,7 +90,7 @@ $$[\text{Ag}^+] = \frac{1{,}8 \times 10^{-10}}{0{,}10} = 1{,}8 \times 10^{-9}\ \
 
 $$[\text{Pb}^{2+}] = \frac{1{,}7 \times 10^{-5}}{(0{,}10)^2} = 1{,}7 \times 10^{-3}\ \text{M}$$
 
-Perak dan merkurium(I) praktis habis. Timbal yang tersisa 1,7 × 10⁻³ M, yaitu **17 %** dari jumlah awal. Timbal bahkan baru mulai mengendap bila [Cl⁻] melampaui $\sqrt{1{,}7 \times 10^{-5}/0{,}010} = 0{,}041$ M.
+Hampir seluruh perak dan merkurium(I) sudah berpindah ke endapan. Sebaliknya, konsentrasi Pb²⁺ dalam cairan masih 1,7 × 10⁻³ M. Dibandingkan dengan konsentrasi semula, ini berarti **17 %** timbal masih terlarut. Timbal bahkan baru mulai mengendap bila [Cl⁻] melampaui $\sqrt{1{,}7 \times 10^{-5}/0{,}010} = 0{,}041$ M.
 
 **Memahami hasil.** Bayangkan semula ada 100 bagian timbal. Sekitar 83 bagian masuk ke endapan pertama dan 17 bagian masih terbawa cairan. Jika kita teruskan cairan itu ke tahap sulfida asam, konsentrasi Pb²⁺ turun lagi dari 1,7 × 10⁻³ menjadi sekitar 5,8 × 10⁻⁷ M. Ini setara dengan 0,034 % dari timbal yang masuk ke tahap kedua, atau 0,0058 % dari jumlah semula. Kedua persentase menjelaskan hasil yang sama dengan pembanding berbeda.
 
@@ -140,7 +142,7 @@ Seorang praktikan lupa menetralkan larutan dan mengendapkan golongan II dalam HC
 
 **Perkiraan.** [H⁺] naik dari 0,3 ke 2 M, hampir tujuh kali. Karena [S²⁻] ∝ 1/[H⁺]², [S²⁻] turun sekitar 45 kali, dan sisa setiap logam naik 45 kali.
 
-**Penyelesaian.** Terlebih dahulu kita bandingkan dua keadaan dalam model ideal dengan kadar H₂S molekuler tetap. Naiknya [H⁺] dari 0,30 menjadi 2,0 M menurunkan [S²⁻] dengan faktor (2,0/0,30)² ≈ 44,4. Selama padatannya masih ada, kadar logam bebas yang tersisa justru naik sebesar faktor yang sama.
+**Penyelesaian.** Terlebih dahulu kita bandingkan dua keadaan dalam model ideal dengan kadar H₂S molekuler tetap. Naiknya [H⁺] dari 0,30 menjadi 2,0 M menurunkan [S²⁻] dengan faktor (2,0/0,30)² ≈ 44,4. Untuk setiap sulfida pada tabel, hasil kali konsentrasi ion logam bebas dan S²⁻ pada keadaan jenuh harus tetap sama dengan *K*sp. Karena itu, selama padatannya masih ada, penurunan [S²⁻] tadi diimbangi oleh kenaikan konsentrasi ion logam bebas dengan faktor yang sama.
 
 Pada [H⁺] = 2,0 M diperoleh [S²⁻] = (1,24 × 10⁻²²)/2,0² = 3,1 × 10⁻²³ M. Untuk SnS, [Sn²⁺] = (1,0 × 10⁻²⁵)/(3,1 × 10⁻²³) = 0,0032 M. Dibandingkan dengan 0,010 M semula, sekitar 32 % masih terlarut. Dengan cara yang sama kita peroleh tabel berikut.
 

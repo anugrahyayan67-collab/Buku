@@ -1,6 +1,6 @@
 ## 1.7 Satuan, mol, dan massa molar
 
-Pada Contoh 1.1 kita menghitung bahwa 100 g pupuk mengandung 96,0 g urea. Untuk sampai ke hasil itu, kita memakai satu informasi dari rumus CO(NH₂)₂. Setiap molekul urea mengandung dua atom nitrogen. Jika kita mengambil seribu molekul urea, di dalamnya ada dua ribu atom nitrogen. Perbandingan satu banding dua ini tetap berlaku berapa pun banyaknya urea yang kita timbang.
+Pada Contoh 1.1 kita menghitung bahwa 100 g pupuk mengandung 96,0 g urea jika seluruh nitrogen berasal dari urea. Kita dapat menghubungkan kedua massa itu karena rumus CO(NH₂)₂ memberi tahu kita bahwa setiap molekul urea mengandung dua atom nitrogen. Jika kita mengambil seribu molekul urea, di dalamnya ada dua ribu atom nitrogen. Perbandingan satu banding dua ini tetap berlaku berapa pun banyaknya urea yang kita timbang.
 
 Di laboratorium, kita dapat menimbang beberapa gram urea dengan mudah. Untuk menghubungkan massa itu dengan banyaknya molekul, kita perlu mengetahui massa sekumpulan molekul yang jumlahnya sudah ditetapkan.
 
@@ -27,15 +27,15 @@ Hubungan serupa berlaku untuk volume. Jika satu liter larutan mengandung satu mo
 
 **Perkiraan.** Satu milimol NaCl bermassa hampir 60 mg. Jadi, 2 500 mg NaCl mengandung sedikit lebih dari 40 mmol. Untuk besi, 1 µmol bermassa sekitar 56 µg. Dalam 250 µg besi terdapat antara 4 dan 5 µmol.
 
-**Penyelesaian.** (a) Kita mulai dengan massa NaCl dalam miligram agar hasil pembagian langsung dalam milimol.
+**Penyelesaian.** (a) Jika kita menyatakan massa NaCl dalam miligram, kita dapat langsung membandingkannya dengan massa satu milimol NaCl. Hasil pembagian itu menyatakan berapa milimol NaCl yang kita timbang.
 
 $$n(\text{NaCl})=\frac{2\,500\ \text{mg}}{58{,}44\ \text{mg/mmol}}=42{,}78\ \text{mmol}.$$
 
-Jumlah Na⁺ juga 42,78 mmol karena setiap satuan rumus menyumbang satu ion Na⁺. Untuk memperoleh banyaknya ion, kita ubah dahulu 42,78 mmol menjadi 0,04278 mol. Untuk menghitung banyaknya ion, kita kalikan jumlah mol Na⁺ dengan tetapan Avogadro, $N_\mathrm{A}$. Satuan mol dan mol⁻¹ saling meniadakan.
+Setiap satuan rumus NaCl mengandung satu ion Na⁺, sehingga jumlah Na⁺ juga 42,78 mmol. Kita ingin mengetahui berapa banyak ion yang diwakili oleh jumlah itu. Karena tetapan Avogadro menyatakan banyaknya partikel per mol, kita ubah dahulu 42,78 mmol menjadi 0,04278 mol, lalu kalikan dengan tetapan Avogadro, $N_\mathrm{A}$. Satuan mol dan mol⁻¹ saling meniadakan.
 
 $$N(\text{Na}^+)=0{,}04278\ \text{mol}\times 6{,}02214\times10^{23}\ \text{mol}^{-1}\approx 2{,}576\times10^{22}.$$
 
-(b) Massa molar besi 55,845 g/mol setara dengan 55,845 µg/µmol. Karena 0,250 mg = 250 µg, kita memperoleh
+(b) Kali ini kita ingin memperoleh hasil dalam mikromol. Seperti pada bagian (a), kita dapat memilih satuan massa yang memudahkan perhitungan. Massa molar besi 55,845 g/mol setara dengan 55,845 µg/µmol. Karena 0,250 mg = 250 µg, kita memperoleh
 
 $$n(\text{Fe})=\frac{250\ \mathrm{\mu g}}{55{,}845\ \mathrm{\mu g/\mu mol}}\approx 4{,}48\ \mathrm{\mu mol}.$$
 
@@ -56,7 +56,7 @@ Berapa mg KHC₈H₄O₄ (kalium hidrogen ftalat, *M* = 204,22 g mol⁻¹) yang 
 
 ## 1.8 Menyatakan konsentrasi
 
-Dari satu botol larutan garam yang sudah tercampur merata, kita mengambil 10 mL untuk percobaan pertama dan 20 mL untuk percobaan kedua. Bagian kedua mengandung dua kali lebih banyak garam. Volumenya juga dua kali lebih besar. Jika jumlah garam pada tiap bagian kita bagi dengan volume bagian itu, kita memperoleh nilai yang sama. Nilai inilah yang memungkinkan kita membandingkan kepekatan larutan meskipun volume yang kita ambil berbeda.
+Dari satu botol larutan garam yang sudah tercampur merata, kita mengambil 10 mL untuk percobaan pertama dan 20 mL untuk percobaan kedua. Apakah larutan pada percobaan kedua lebih pekat? Bagian kedua memang mengandung dua kali lebih banyak garam, tetapi garam itu juga tersebar dalam volume dua kali lebih besar. Ketika jumlah garam kita bagi dengan volume larutan, kedua bagian memberikan hasil yang sama. Dengan cara inilah kita dapat membandingkan kepekatan larutan meskipun volume yang kita ambil berbeda.
 
 Untuk membaca suatu kadar, perhatikan apa yang dihitung dan apa yang dijadikan pembanding. Pada label pupuk, kita membandingkan massa nitrogen dengan massa seluruh pupuk. Pada botol larutan di laboratorium, kita sering menjumpai jumlah mol zat per liter larutan.
 
@@ -96,7 +96,7 @@ Larutan asam asetat 0,100 F mempunyai $K_\text{a} = 1{,}75 \times 10^{-5}$. Hitu
 
 $$K_\text{a}\approx\frac{[\text{H}^+][\text{CH}_3\text{COO}^-]}{[\text{CH}_3\text{COOH}]}.$$
 
-Jika hanya sedikit asam yang terionisasi, penyebutnya masih mendekati konsentrasi awal *c*. Pembilangnya sama dengan $x^2$. Dari $K_\text{a}\approx x^2/c$ kita peroleh $x\approx\sqrt{K_\text{a}c}$. Dengan data soal, perkiraan kita ialah $\sqrt{1{,}75\times10^{-5}\times0{,}100}\approx0{,}0013$ M, sekitar 1 % dari kadar awal.
+Jika hanya sedikit asam yang terionisasi, penyebutnya masih mendekati konsentrasi awal *c*. Karena setiap konsentrasi ion bernilai *x*, hasil kali keduanya pada pembilang sama dengan $x^2$. Dari $K_\text{a}\approx x^2/c$ kita peroleh $x\approx\sqrt{K_\text{a}c}$. Dengan data soal, perkiraan kita ialah $\sqrt{1{,}75\times10^{-5}\times0{,}100}\approx0{,}0013$ M, sekitar 1 % dari kadar awal.
 
 **Penyelesaian.** Sekarang kita perhitungkan berkurangnya konsentrasi molekul asam. Pembentukan *x* mol ion asetat per liter menyisakan $(0{,}100-x)$ mol molekul asam per liter. Dengan memasukkan nilai ini ke dalam persamaan tetapan ionisasi, kita memperoleh
 $$\frac{x^2}{0{,}100 - x} = 1{,}75 \times 10^{-5}$$
@@ -112,7 +112,7 @@ $$\text{Persen ionisasi}=\frac{0{,}00131}{0{,}100}\times100\,\%\approx1{,}31\,\%
 ::: {.otak}
 **Otak-atik**
 
-Encerkan larutan itu sepuluh kali dalam perhitungan. Pada 0,0100 F, kita memperoleh [CH₃COO⁻] ≈ 4,10 × 10⁻⁴ M dan sekitar 4,1 % asam terionisasi. Setelah pengenceran sepuluh kali lagi, pada 0,00100 F, nilainya menjadi 1,24 × 10⁻⁴ M dan 12,4 %.
+Bayangkan volume larutan kita perbesar sepuluh kali dengan menambahkan air. Sebelum menghitung, coba perkirakan apakah konsentrasi ion asetat dan persentase asam yang terionisasi akan berubah ke arah yang sama. Untuk mengujinya, gunakan kembali persamaan kuadrat tadi dengan mengganti konsentrasi awal asam. Pada 0,0100 F, kita memperoleh [CH₃COO⁻] ≈ 4,10 × 10⁻⁴ M dan sekitar 4,1 % asam terionisasi. Setelah pengenceran sepuluh kali lagi, pada 0,00100 F, nilainya menjadi 1,24 × 10⁻⁴ M dan 12,4 %.
 
 Perhatikan dua perubahan yang arahnya berbeda. Dalam setiap liter terdapat lebih sedikit ion asetat. Namun, dari seluruh asam yang ada di dalam liter itu, bagian yang terionisasi justru lebih besar. Sesaat setelah pengenceran sepuluh kali, hasil kali konsentrasi kedua ion turun seratus kali, sedangkan konsentrasi molekul asam hanya turun sepuluh kali. Agar perbandingannya kembali sesuai dengan $K_\text{a}$, sebagian molekul asam terionisasi lagi. Pada pengenceran yang sangat besar, kita perlu memperhitungkan pula H⁺ dari air (Bab 4).
 :::
@@ -158,7 +158,7 @@ Di Bab 10 kita akan menjumpai pAg untuk ion perak bebas, dan di Bab 11 pCa serta
 
 Larutan dibuat dengan melarutkan NaCl dan CaCl₂ sehingga konsentrasi analitiknya 0,0200 M NaCl dan 0,005 00 M CaCl₂. Hitung pNa, pCa, dan pCl.
 
-**Perkiraan.** Setiap satuan CaCl₂ menyumbangkan dua klorida. Jika tidak ada ion lain yang bereaksi, konsentrasi klorida harus lebih tinggi daripada konsentrasi setiap kation, sehingga nilai p untuk klorida paling kecil.
+**Perkiraan.** Setiap ion Na⁺ dari NaCl disertai satu ion Cl⁻, sedangkan setiap ion Ca²⁺ dari CaCl₂ disertai dua ion Cl⁻. Jika ion-ion itu tidak bereaksi lebih lanjut, konsentrasi klorida akan melebihi konsentrasi masing-masing kation. Karena fungsi p memakai tanda negatif di depan logaritma, klorida justru akan mempunyai nilai p terkecil.
 
 **Penyelesaian.** Kita anggap kedua garam terdisosiasi sempurna dan ion-ionnya tidak mengalami reaksi lanjutan yang berarti. Setiap mol NaCl menghasilkan satu mol Na⁺ dan satu mol Cl⁻. Setiap mol CaCl₂ menghasilkan satu mol Ca²⁺ dan dua mol Cl⁻. Jadi, [Na⁺] = 0,0200 M dan [Ca²⁺] = 0,00500 M. Untuk klorida, kita perlu menjumlahkan sumbangan kedua garam.
 
@@ -190,13 +190,13 @@ Botol HCl pekat bertuliskan 37 % (b/b), kerapatan 1,19 g/mL. Berapa molaritasnya
 
 **Perkiraan.** Satu liter larutan bermassa sekitar 1,2 kg. Sedikit lebih dari sepertiganya berupa HCl, kira-kira 440 g. Dengan massa molar sekitar 36 g/mol, kita memperkirakan ada sekitar 12 mol HCl dalam satu liter.
 
-**Penyelesaian.** Kita gunakan satu liter larutan sebagai dasar perhitungan. Massa larutan itu 1 000 mL × 1,19 g/mL = 1 190 g. Dari setiap 100 g larutan, 37 g berupa HCl. Jadi, massa HCl dalam satu liter ialah 0,37 × 1 190 g = 440,3 g sebelum pembulatan.
+**Penyelesaian.** Angka pada label menyatakan bagian massa HCl, sedangkan molaritas menyatakan jumlah mol per liter larutan. Karena itu, kita mulai dengan mencari massa satu liter larutan dari kerapatannya. Massa larutan itu 1 000 mL × 1,19 g/mL = 1 190 g. Dari setiap 100 g larutan, 37 g berupa HCl. Jadi, massa HCl dalam satu liter ialah 0,37 × 1 190 g = 440,3 g sebelum pembulatan.
 
 Massa molar HCl sebesar 36,46 g/mol. Dengan membagi massa HCl dalam satu liter dengan massa per molnya, kita memperoleh
 
 $$c=\frac{440{,}3\ \text{g/L}}{36{,}46\ \text{g/mol}}\approx12{,}1\ \text{mol/L}.$$
 
-Kita akan menyimpan nilai antara 12,1 M untuk Contoh 1.13. Dengan ketelitian kadar pada label, konsentrasi yang layak kita nyatakan ialah sekitar 12 M.
+Angka 12,1 M di atas sudah dibulatkan. Untuk pengenceran pada Contoh 1.13, kita simpan hasil pembagian sebelum pembulatan agar angka antara tidak menggeser hasil hitungan. Ketelitian kadar pada label sendiri hanya mendukung pelaporan konsentrasi sekitar 12 M.
 
 **Memahami hasil.** Kita dapat menelusuri perhitungan ini dari arah sebaliknya. Jika setiap liter mengandung sekitar 12 mol HCl, massanya sekitar 12 × 36,46 g = 438 g. Dibandingkan dengan massa larutan 1 190 g, bagian HCl mendekati 37 %.
 
@@ -230,7 +230,7 @@ Setelah padatan larut dalam sebagian pelarut, tuangkan larutan ke dalam labu tak
 
 ### Pengenceran
 
-Jika bahan awal berupa larutan pekat, kita hanya perlu mengambil bagian yang mengandung jumlah zat yang diperlukan. Selama pengenceran, kita menambahkan pelarut. Selama zat terlarut tidak hilang atau berubah melalui reaksi, jumlahnya dalam bagian yang dipipet sama dengan jumlahnya dalam seluruh larutan akhir. Dengan menuliskan kedua jumlah itu sebagai $cV$, kita memperoleh
+Jika bahan awal berupa larutan pekat, kita hanya perlu mengambil bagian yang mengandung jumlah zat yang diperlukan. Penambahan pelarut memperbesar volume yang ditempati zat terlarut. Jika tidak ada zat terlarut yang hilang atau berubah melalui reaksi, seluruh larutan encer itu tetap mengandung zat terlarut sebanyak yang kita pindahkan dengan pipet. Dengan menuliskan kedua jumlah itu sebagai $cV$, kita memperoleh
 
 $$c_\text{pekat} V_\text{pekat} = c_\text{encer} V_\text{encer} \qquad \text{(1.7)}$$
 
@@ -249,7 +249,7 @@ $$m=0{,}05000\ \text{mol}\times105{,}99\ \text{g/mol}=5{,}2995\ \text{g}.$$
 
 Timbang mendekati 5,300 g dan catat angka neraca sampai 0,1 mg. Larutkan padatan dalam sekitar 200 mL air, pindahkan larutan ke labu takar 500 mL dan bilas gelas kimia tiga kali. Masukkan semua bilasan ke labu, tambahkan air sampai tanda batas pada suhu kerja, lalu homogenkan.
 
-Misalkan massa yang tercatat 5,3127 g. Untuk mengetahui konsentrasi larutan yang benar-benar kita buat, kita hitung jumlah mol dari massa tersebut, kemudian kita bagi dengan volume akhir.
+Misalkan massa yang tercatat 5,3127 g. Seluruh padatan itu masuk ke dalam labu, sedangkan volume akhirnya tetap seperti yang direncanakan. Untuk mengetahui konsentrasi larutan yang benar-benar kita buat, kita hitung jumlah mol dari massa tersebut, kemudian kita bagi dengan volume akhir.
 
 $$c=\frac{5{,}3127\ \text{g}}{105{,}99\ \text{g/mol}\times0{,}5000\ \text{L}}=0{,}1003\ \text{mol/L}.$$
 
@@ -261,15 +261,15 @@ $$c=\frac{5{,}3127\ \text{g}}{105{,}99\ \text{g/mol}\times0{,}5000\ \text{L}}=0{
 
 Berapa mL HCl pekat (12,1 M, Contoh 1.11) yang diperlukan untuk membuat 1,00 L HCl sekitar 0,100 M?
 
-**Perkiraan.** Larutan asal sekitar 120 kali lebih pekat. Volume yang menyumbang jumlah mol yang diperlukan sekitar seperatus liter, sedikit di bawah 10 mL.
+**Perkiraan.** Larutan asal sekitar 120 kali lebih pekat daripada larutan yang ingin kita buat. Seandainya perbandingannya tepat seratus kali, kita cukup mengambil seperatus liter larutan asal. Karena larutan yang tersedia lebih pekat lagi, volume yang kita perlukan sedikit di bawah 10 mL.
 
-**Penyelesaian.** Kita mencari volume larutan pekat yang mengandung 0,100 mol HCl. Dengan membagi kedua ruas persamaan (1.7) dengan konsentrasi larutan pekat, kita memperoleh
+**Penyelesaian.** Setiap liter larutan yang ingin kita buat harus mengandung 0,100 mol HCl. Karena kita hanya membuat satu liter, seluruh jumlah itu harus sudah ada dalam larutan pekat yang kita ambil. Kita bagi kedua ruas persamaan (1.7) dengan konsentrasi larutan pekat. Dalam penyebut, kita gunakan kembali hasil pembagian massa HCl per liter dengan massa molarnya dari contoh sebelumnya.
 
-$$V_\text{pekat}=\frac{c_\text{encer}V_\text{encer}}{c_\text{pekat}}=\frac{0{,}100\ \text{M}\times1\,000\ \text{mL}}{12{,}1\ \text{M}}\approx8{,}28\ \text{mL}.$$
+$$V_\text{pekat}=\frac{c_\text{encer}V_\text{encer}}{c_\text{pekat}}=\frac{0{,}100\ \text{M}\times1\,000\ \text{mL}}{(440{,}3/36{,}46)\ \text{M}}\approx8{,}28\ \text{mL}.$$
 
 Untuk sasaran perkiraan ini, gunakan sekitar 8,3 mL. Ikuti prosedur laboratorium untuk asam pekat. Tambahkan asam perlahan ke dalam sekitar 500 mL air sambil mengaduk. Biarkan larutan kembali ke suhu kerja sebelum menambahkan air hingga volume akhir 1,00 L.
 
-**Memahami hasil.** Jika kita mengalikan 8,3 mL dengan 12,1 mmol/mL, hasilnya sekitar 100 mmol HCl. Setelah pengenceran hingga satu liter, konsentrasinya sekitar 0,100 mol/L. Angka 8,28 mL berasal dari perhitungan dengan kadar perkiraan pada label. Mengukur volume itu dengan lebih teliti masih menyisakan ketidakpastian kadar asal. Untuk memakai larutan ini sebagai titran, kita dapat membakukannya dengan natrium karbonat sebagai baku primer (Bab 9).
+**Memahami hasil.** Jika kita mengalikan 8,3 mL dengan 12,1 mmol/mL, hasilnya sekitar 100 mmol HCl. Setelah pengenceran hingga satu liter, konsentrasinya sekitar 0,100 mol/L. Jika kamu langsung menggunakan 12,1 M yang tertera pada soal, kamu akan memperoleh 8,26 mL. Baik nilai ini maupun hasil 8,28 mL sebelum pembulatan akhir memberi volume yang sama pada ketelitian yang kita perlukan. Mengukur volume itu dengan lebih teliti masih menyisakan ketidakpastian kadar asal. Untuk memakai larutan ini sebagai titran, kita dapat membakukannya dengan natrium karbonat sebagai baku primer (Bab 9).
 :::
 
 ### Larutan standar logam dan pengenceran berseri
@@ -289,7 +289,7 @@ Untuk mengencerkan larutan seratus kali, kita dapat memipet 1 mL ke labu 100 mL 
 
 Dari larutan induk Fe 1000 mg/L, buatlah larutan kerja 10,0 mg/L, lalu dari larutan kerja itu deret standar 0,50; 1,00; 2,00; dan 4,00 mg/L masing-masing 50,00 mL.
 
-**Perkiraan.** Dari 1000 ke 10 mg/L diperlukan pengenceran seratus kali. Satu langkah 1 mL ke 100 mL memakai volume pipet yang kecil sehingga kurang teliti, jadi lebih aman dua langkah sepuluh kali dengan pipet 10 mL. Untuk standar 0,50 sampai 4,00 mg/L dalam 50 mL, larutan kerja yang diambil kira-kira 2,5 sampai 20 mL.
+**Perkiraan.** Untuk menurunkan kadar besi dari 1000 menjadi 10 mg/L, kita perlu mengencerkan larutan seratus kali. Kita bisa saja mengambil 1 mL dan mengencerkannya hingga 100 mL. Namun, untuk selisih volume yang sama, galat relatif akan lebih kecil jika kita memipet 10 mL. Karena itu, kita pertimbangkan dua pengenceran berturut-turut, masing-masing sepuluh kali. Untuk membuat standar 0,50 sampai 4,00 mg/L dalam labu 50 mL, kita akan memerlukan sekitar 2,5 sampai 20 mL larutan kerja.
 
 **Penyelesaian.** Pipet 10,00 mL larutan induk ke dalam labu takar 100 mL. Encerkan sampai tanda batas dan homogenkan. Jumlah besi yang semula berada dalam 10 mL kini tersebar dalam volume sepuluh kali lipat, sehingga kadarnya turun dari 1 000 menjadi 100 mg/L. Ambil 10,00 mL larutan ini dan ulangi pengenceran dalam labu 100 mL yang lain. Kita memperoleh larutan kerja 10,0 mg/L.
 
@@ -306,7 +306,7 @@ Pindahkan setiap volume ke labu tersendiri, tambahkan pelarut sampai tanda batas
 
 **Memahami hasil.** Pada volume akhir yang sama, menaikkan kadar dari 0,50 menjadi 1,00 mg/L harus menggandakan volume larutan kerja. Pola ini berlaku di seluruh tabel. Untuk volume seperti 2,50 mL, kita dapat memilih buret atau pipet ukur yang sesuai dengan ketelitian yang diperlukan.
 
-Sekarang andaikan kadar larutan induk sesungguhnya 2 % lebih tinggi daripada angka pada label. Setiap standar ikut mengandung 2 % lebih banyak besi daripada yang kita tulis. Titik-titik kalibrasi masih dapat membentuk garis lurus, tetapi kemiringannya terhadap kadar yang tertulis terlalu besar. Akibatnya, kadar sampel yang dihitung dari garis itu akan terlalu rendah. Kita dapat menemukan masalah ini dengan mengukur bahan acuan yang disiapkan secara independen (Bab 3).
+Sekarang andaikan kadar larutan induk sesungguhnya 2 % lebih tinggi daripada angka pada label. Setiap standar ikut mengandung 2 % lebih banyak besi daripada yang kita tulis. Titik-titik kalibrasi masih dapat membentuk garis lurus, tetapi kemiringannya terhadap kadar yang tertulis terlalu besar. Untuk memperoleh kadar sampel, kita membagi serapan yang sudah dikoreksi terhadap blangko dengan kemiringan itu. Pembagi yang terlalu besar membuat kadar sampel yang kita laporkan terlalu rendah. Kita dapat menemukan masalah ini dengan mengukur bahan acuan yang disiapkan secara independen (Bab 3).
 :::
 
 ::: {.kuis}
@@ -317,7 +317,7 @@ Berapa mL larutan NaOH 6,0 M yang harus diencerkan untuk membuat 500 mL NaOH sek
 
 ## 1.10 Stoikiometri dalam analisis
 
-Pada pengenceran, jumlah zat yang kita pindahkan tetap sama. Dalam titrasi, kita justru mengamati dua zat yang saling bereaksi. Volume larutan yang keluar dari buret memberi tahu kita jumlah zat yang ditambahkan. Untuk mengetahui jumlah zat dalam sampel, kita perlu membaca koefisien persamaan reaksi yang sudah setara.
+Pada pengenceran kita dapat mengikuti jumlah zat yang sama dari pipet ke labu takar. Dalam titrasi, zat yang keluar dari buret bereaksi dengan zat yang ingin kita tentukan di dalam labu. Dari volume larutan yang keluar dan konsentrasinya, kita dapat menghitung berapa mol pereaksi yang kita tambahkan. Untuk mengetahui berapa mol zat dalam sampel yang bereaksi dengan pereaksi itu, kita perlu melihat koefisien dalam persamaan reaksi setara.
 
 Sebagai contoh, satu mol HCl menetralkan satu mol NaOH. Untuk menetralkan satu mol H₂SO₄ sampai kedua protonnya bereaksi, kita memerlukan dua mol NaOH. Jadi, volume NaOH yang sama dapat mewakili jumlah mol asam yang berbeda. Perbandingan mol yang ditunjukkan oleh koefisien reaksi ini disebut **perbandingan stoikiometri**. Kita dapat menggunakannya dalam tiga langkah.
 
@@ -339,7 +339,7 @@ $$\text{HP}^-+\text{OH}^-\rightarrow\text{P}^{2-}+\text{H}_2\text{O}.$$
 Setiap milimol KHP memerlukan satu milimol NaOH. Kita anggap titik akhir yang diamati cukup dekat dengan titik ketika keduanya tepat habis bereaksi dalam perbandingan tersebut. Dari massa KHP sebesar 0,5105 g atau 510,5 mg, kita peroleh
 $$n_\text{KHP}=\frac{510{,}5\ \text{mg}}{204{,}22\ \text{mg/mmol}}\approx2{,}4998\ \text{mmol}.$$
 
-Jumlah NaOH sebanyak itu terdapat dalam 24,85 mL larutan yang keluar dari buret. Volume inilah yang kita pakai untuk menghitung konsentrasi NaOH. Air yang kita gunakan untuk melarutkan KHP tidak mengubah jumlah KHP yang bereaksi.
+Jumlah NaOH sebanyak itu terdapat dalam 24,85 mL larutan yang keluar dari buret. Karena yang dicari ialah konsentrasi larutan di dalam buret, kita membagi jumlah NaOH itu dengan volume yang keluar dari buret. Volume campuran dalam labu tentu lebih besar karena sudah ada air di dalamnya. Air yang kita gunakan untuk melarutkan KHP tidak mengubah jumlah KHP yang bereaksi.
 
 $$c_\text{NaOH}=\frac{2{,}4998\ \text{mmol}}{24{,}85\ \text{mL}}=0{,}1006\ \text{M}.$$
 
@@ -353,7 +353,7 @@ Pelet NaOH mudah menyerap air dan CO₂ dari udara. Neraca ikut menimbang bahan 
 
 Sebanyak 0,4500 g bijih besi dilarutkan. Seluruh besi direduksi menjadi Fe²⁺, lalu dititrasi dalam suasana asam dengan KMnO₄ 0,02000 M. Volume titran yang diperlukan 28,40 mL. Hitung persentase massa besi dalam bijih jika hanya Fe²⁺ yang bereaksi dengan permanganat.
 
-**Perkiraan.** Ketika Mn dalam permanganat berubah dari bilangan oksidasi +7 menjadi +2, setiap atom Mn menerima lima elektron. Setiap Fe²⁺ yang berubah menjadi Fe³⁺ hanya melepaskan satu elektron. Jadi, sekitar 0,6 mmol permanganat akan bereaksi dengan sekitar 3 mmol Fe²⁺. Dengan massa sekitar 56 mg per mmol Fe, kita memperkirakan ada sekitar 160–170 mg besi dalam 450 mg bijih, sedikit lebih dari sepertiga massa sampel.
+**Perkiraan.** Ketika Mn dalam permanganat berubah dari bilangan oksidasi +7 menjadi +2, setiap atom Mn menerima lima elektron. Setiap Fe²⁺ yang berubah menjadi Fe³⁺ hanya melepaskan satu elektron. Jika volume titran kita bulatkan menjadi sekitar tiga puluh mililiter dan kita kalikan dengan konsentrasinya, kita memperoleh sekitar 0,6 mmol permanganat. Untuk memasok elektron sebanyak yang diterima permanganat itu diperlukan sekitar 3 mmol Fe²⁺. Dengan massa sekitar 56 mg per mmol Fe, kita memperkirakan ada sekitar 160–170 mg besi dalam 450 mg bijih, sedikit lebih dari sepertiga massa sampel.
 
 **Penyelesaian.** Dalam suasana asam, persamaan reaksi setaranya ialah
 
@@ -377,7 +377,7 @@ Perhatikan juga alasan seluruh besi direduksi lebih dahulu. Fe³⁺ yang tersisa
 
 Sebanyak 0,6000 g pupuk dilarutkan dan sulfatnya diendapkan dengan BaCl₂ berlebih. Endapan BaSO₄ yang sudah dipijarkan beratnya 0,7354 g. Hitung persen SO₄²⁻ dan persen S.
 
-**Perkiraan.** Sulfat menyumbang sekitar dua perlima massa BaSO₄. Dari 0,74 g endapan kita mengharapkan kira-kira 0,3 g sulfat, sekitar setengah massa pupuk.
+**Perkiraan.** Dari massa atom dalam tabel periodik, massa satu mol sulfat mendekati seratus gram, sedangkan massa satu mol BaSO₄ mendekati dua ratus tiga puluh gram. Jadi, kira-kira dua perlima massa endapan berasal dari sulfat. Dari 0,74 g endapan kita mengharapkan kira-kira 0,3 g sulfat, sekitar setengah massa pupuk.
 
 **Penyelesaian.** Endapan terbentuk ketika Ba²⁺ bereaksi dengan SO₄²⁻. Setiap mol BaSO₄ mengandung satu mol SO₄²⁻ dan, di dalam sulfat itu, satu mol atom S. Kita anggap seluruh sulfat mengendap dan padatan yang ditimbang berupa BaSO₄ murni serta kering.
 
@@ -398,9 +398,9 @@ Nilai 16,84 % menyatakan kadar belerang yang terukur sebagai sulfat. Jika seluru
 
 ### Titrasi langsung, titrasi balik, dan analisis tidak langsung
 
-Dalam Contoh 1.15 dan 1.16, zat yang keluar dari buret bereaksi langsung dengan zat yang sedang kita tentukan. Cara ini disebut **titrasi langsung**. Untuk padatan yang larut perlahan, kita mungkin harus menunggu lama setelah setiap penambahan titran. Perubahan warna indikator pun dapat muncul ketika masih ada padatan yang belum sempat bereaksi.
+Dalam Contoh 1.15 kita menentukan konsentrasi NaOH yang keluar dari buret dengan mereaksikannya langsung dengan KHP. Pada Contoh 1.16, kita menentukan jumlah besi di dalam labu melalui reaksinya dengan permanganat dari buret. Cara ini disebut **titrasi langsung**. Untuk padatan yang larut perlahan, kita mungkin harus menunggu lama setelah setiap penambahan titran. Perubahan warna indikator pun dapat muncul ketika masih ada padatan yang belum sempat bereaksi.
 
-Kita dapat memberi reaksi itu cukup waktu dengan menambahkan sekaligus pereaksi dalam jumlah berlebih yang diketahui. Setelah reaksi selesai, kita ukur berapa banyak pereaksi yang tersisa melalui titrasi kedua. Selisih antara jumlah awal dan jumlah sisa menyatakan bagian yang dikonsumsi sampel. Cara ini disebut **titrasi balik**.
+Kita dapat memberi reaksi itu cukup waktu dengan menambahkan sekaligus pereaksi dalam jumlah berlebih yang diketahui. Setelah reaksi selesai, kita ukur berapa banyak pereaksi yang tersisa dengan menitrasinya menggunakan larutan baku lain. Selisih antara jumlah awal dan jumlah sisa menyatakan bagian yang dikonsumsi sampel. Cara ini disebut **titrasi balik**.
 
 $$n_\text{terpakai}=n_\text{awal}-n_\text{sisa}.$$
 
@@ -421,7 +421,7 @@ Pada reaksi kedua, satu mol NaOH menetralkan satu mol HCl. Karena itu, jumlah Na
 $$n_\text{HCl, awal}=50{,}00\ \text{mL}\times0{,}2000\ \text{mmol/mL}=10{,}00\ \text{mmol}.$$
 
 $$n_\text{HCl, sisa}=21{,}40\ \text{mL}\times0{,}1000\ \text{mmol/mL}=2{,}140\ \text{mmol}.$$
-Selisihnya 7,860 mmol HCl jika kita menyimpan angka tambahan selama perhitungan. Pada reaksi pertama, setiap mol CaCO₃ memerlukan dua mol HCl. Karena itu, jumlah CaCO₃ sama dengan setengah jumlah HCl yang dikonsumsi tablet.
+Bagian HCl yang sudah bereaksi dengan tablet tidak lagi tersedia untuk dinetralkan oleh NaOH. Jadi, dengan mengurangkan jumlah HCl yang tersisa dari jumlah semula, kita memperoleh 7,860 mmol HCl yang bereaksi dengan tablet. Kita masih menyimpan angka tambahan selama perhitungan. Karena setiap mol CaCO₃ menghabiskan dua mol HCl, jumlah CaCO₃ dalam tablet sama dengan setengah jumlah HCl yang baru kita hitung.
 
 $$n(\text{CaCO}_3)=\frac{7{,}860}{2}\ \text{mmol}=3{,}930\ \text{mmol}.$$
 
@@ -437,11 +437,13 @@ Sisa CO₂ terlarut dapat ikut mengonsumsi NaOH pada titrasi kedua. Jika itu ter
 ::: {.ilmuwan}
 **Jejak ilmuwan · Gay-Lussac dan larutan yang "menghitung" perak**
 
-Sampai awal abad ke-19, kadar perak dalam uang logam ditentukan dengan kupelasi, yaitu pemanasan dengan timbal sampai logam lain teroksidasi dan perak tertinggal. Cara ini lambat dan galatnya sulit dikendalikan. Pada 1832 Joseph Louis Gay-Lussac menyusun cara basah: perak dilarutkan dalam asam nitrat, lalu larutan natrium klorida ditambahkan sedikit demi sedikit sampai tidak ada lagi endapan AgCl yang terbentuk. Gagasannya yang paling cerdik ada pada larutan pereaksinya. Larutan garam dibuat dengan kekuatan sedemikian rupa sehingga 100 mL larutan tepat mengendapkan 1 g perak. Dengan begitu, volume yang terpakai langsung "terbaca" sebagai massa perak, tanpa perhitungan. Metode ini kemudian dipakai di percetakan uang untuk paduan perak standar.
+Sampai awal abad ke-19, kadar perak dalam uang logam ditentukan dengan kupelasi, yaitu pemanasan dengan timbal sampai logam lain teroksidasi dan perak tertinggal. Cara ini lambat dan galatnya sulit dikendalikan. Pada 1832 Joseph Louis Gay-Lussac mengembangkan cara basah untuk menentukan kadar perak dalam uang logam. Setelah perak dilarutkan dalam asam nitrat, larutan natrium klorida ditambahkan sedikit demi sedikit hingga penambahan berikutnya tidak lagi menghasilkan endapan AgCl.
 
-Agar 100 mL larutan mengendapkan 1,000 g perak, satu liter harus mengendapkan 10,00 g perak. Setiap satu mol Ag⁺ bereaksi dengan satu mol Cl⁻. Karena itu, massa NaCl yang diperlukan per liter adalah $(10{,}00/107{,}87)\times58{,}44\approx5{,}418$ g, setara dengan konsentrasi sekitar 0,0927 M.
+Gay-Lussac memilih konsentrasi larutan garam sedemikian rupa sehingga 100 mL larutan tepat mengendapkan 1 g perak. Dengan begitu, volume yang terpakai langsung "terbaca" sebagai massa perak, tanpa perhitungan. Metode ini kemudian dipakai di percetakan uang untuk paduan perak standar.
 
-Dalam contoh ini, setiap mililiter pereaksi setara dengan 10,00 mg perak. Massa analit yang setara dengan satu mililiter pereaksi disebut **titer**. Nilainya selalu dikaitkan dengan analit dan reaksi tertentu. Misalnya, pada oksidasi Fe²⁺ menjadi Fe³⁺, titer larutan kalium dikromat 0,01667 M adalah 5,586 mg Fe per mL.
+Agar 100 mL larutan mengendapkan 1,000 g perak, satu liter harus mengendapkan 10,00 g perak. Karena satu mol Ag⁺ bereaksi dengan satu mol Cl⁻, jumlah mol NaCl yang kita perlukan sama dengan jumlah mol perak yang hendak diendapkan. Kita bagi massa perak dengan massa molarnya, lalu kalikan hasilnya dengan massa molar NaCl. Massa NaCl yang diperlukan per liter adalah $(10{,}00/107{,}87)\times58{,}44\approx5{,}418$ g, setara dengan konsentrasi sekitar 0,0927 M.
+
+Dalam contoh ini, setiap mililiter pereaksi setara dengan 10,00 mg perak. Massa analit yang setara dengan satu mililiter pereaksi disebut **titer**. Nilainya selalu dikaitkan dengan analit dan reaksi tertentu. Misalnya, pada oksidasi Fe²⁺ menjadi Fe³⁺, titer larutan kalium dikromat 0,01667 M adalah 5,586 mg Fe per mL. Untuk menelusuri asal angka ini, perhatikan bahwa satu ion dikromat menerima enam elektron dalam suasana asam, sedangkan setiap ion besi(II) melepaskan satu elektron. Jadi, tiap mol dikromat dapat mengoksidasi enam mol ion besi(II).
 
 *Pelajaran untuk kita.* Jika titer terhadap perak telah diketahui, pembacaan 75,00 mL langsung dapat diubah menjadi 750,0 mg perak. Perbandingan mol dari persamaan reaksi sudah diperhitungkan saat menetapkan titer itu.
 :::
@@ -485,13 +487,13 @@ Persamaan ini berlaku pada titik ekuivalen jika kedua normalitas ditetapkan berd
 
 Tentukan normalitas (a) KMnO₄ 0,02000 M untuk titrasi Fe²⁺ dalam suasana asam hingga permanganat menjadi Mn²⁺ dan (b) H₂SO₄ 0,0500 M untuk penetralan kedua protonnya dengan NaOH. (c) Larutan K₂Cr₂O₇ berlabel 0,1000 N untuk reaksi Cr₂O₇²⁻ menjadi Cr³⁺. Tentukan molaritas dan massa K₂Cr₂O₇ per liter.
 
-**Perkiraan.** Tandai dahulu apa yang dipertukarkan. Jika satu mol pereaksi menerima beberapa mol elektron, nilai numerik normalitasnya lebih besar daripada molaritasnya.
+**Perkiraan.** Satu mol permanganat maupun dikromat dapat menerima beberapa mol elektron. Karena itu, untuk kedua larutan tersebut kita mengharapkan angka normalitas yang lebih besar daripada angka molaritas. Pada penetralan lengkap asam sulfat, kita bahkan dapat memperkirakan perbandingannya secara langsung. Setiap molekul melepaskan dua proton, sehingga angka normalitasnya dua kali angka molaritasnya.
 
 **Penyelesaian.** (a) Mn berubah dari +7 menjadi +2. Setiap mol permanganat menerima lima mol elektron, sehingga *z* = 5. Normalitasnya 5 × 0,02000 = **0,1000 N**.
 
 (b) Satu mol H₂SO₄ menyediakan dua mol proton untuk penetralan lengkap. Dengan *z* = 2, normalitasnya 2 × 0,0500 = **0,100 N**.
 
-(c) Setiap ion dikromat mengandung dua atom Cr. Masing-masing berubah dari +6 menjadi +3 dan menerima tiga elektron. Satu mol dikromat menerima enam mol elektron. Kali ini yang diketahui adalah normalitas, sehingga kita membagi dengan enam untuk mencari molaritas.
+(c) Setiap ion dikromat mengandung dua atom Cr. Bilangan oksidasi tiap atom Cr turun dari +6 menjadi +3, sehingga setiap atom menerima tiga elektron. Satu mol dikromat menerima enam mol elektron. Kali ini yang diketahui adalah normalitas, sehingga kita membagi dengan enam untuk mencari molaritas.
 
 $$c=\frac{0{,}1000\ \text{ek/L}}{6\ \text{ek/mol}}\approx0{,}01667\ \text{mol/L}.$$
 

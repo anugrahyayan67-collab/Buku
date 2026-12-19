@@ -2,7 +2,7 @@
 
 Pada titrasi air sadah, buret berisi EDTA. Pada penetapan aluminium dalam tablet, kita dapat memasukkan EDTA ke dalam erlenmeyer dan mengisi buret dengan larutan seng. Dalam kedua percobaan ini, satu mol EDTA tetap mengikat satu mol logam. Yang perlu kita telusuri ialah jumlah zat yang diwakili oleh pembacaan buret.
 
-**Titrasi langsung.** Logam dalam bufer dititrasi dengan EDTA memakai indikator yang cocok. Ini cara terbaik bila ada indikator yang baik dan reaksinya cepat: Ca, Mg, Zn, Cd, Pb, Mn (dengan asam askorbat supaya tidak teroksidasi), Cu dengan indikator yang sesuai.
+**Titrasi langsung.** Jika logam cepat bereaksi dengan EDTA dan tersedia indikator yang berubah warna di dekat titik ekuivalen, kita dapat langsung menitrasi logam dalam larutan berbufer dengan EDTA. Cara ini dapat digunakan untuk Ca, Mg, Zn, Cd dan Pb. Untuk Mn kita tambahkan asam askorbat agar Mn tidak teroksidasi. Cu juga dapat dititrasi langsung dengan indikator yang sesuai.
 
 **Titrasi balik.** EDTA berlebih yang diketahui jumlahnya ditambahkan ke sampel, lalu kelebihannya dititrasi dengan larutan baku logam kedua (biasanya Zn²⁺ atau Mg²⁺). Cara ini dipakai bila:
 
@@ -48,7 +48,7 @@ Sebanyak 50,00 mL air sumur (setelah kation dihilangkan dengan penukar ion) dias
 
 **Perkiraan.** Ba 0,5 mmol, EDTA 0,18 mmol, sulfat sekitar 0,32 mmol dalam 50 mL, sekitar 6 mmol/L × 96 ≈ 600 mg/L.
 
-**Penyelesaian.** Kita menambahkan 25,00 × 0,02000 = 0,5000 mmol Ba²⁺. Sebanyak 18,40 × 0,01000 = 0,1840 mmol terukur dalam filtrat. Dengan demikian, 0,3160 mmol masuk ke endapan. Setiap mol BaSO₄ mengandung satu mol sulfat. Massa sulfat dalam 50,00 mL air semula ialah 0,3160 mmol × 96,06 mg/mmol = 30,355 mg. Pembagian dengan 0,05000 L memberi **607,1 mg/L**.
+**Penyelesaian.** Kita menambahkan 25,00 × 0,02000 = 0,5000 mmol Ba²⁺. Setelah BaSO₄ disaring, yang kita titrasi dengan EDTA ialah barium yang lolos bersama filtrat. Jumlahnya 18,40 × 0,01000 = 0,1840 mmol. Dengan mengurangkan jumlah ini dari barium yang kita tambahkan, kita tahu bahwa 0,3160 mmol barium masuk ke endapan. Setiap mol BaSO₄ mengandung satu mol sulfat. Massa sulfat dalam 50,00 mL air semula ialah 0,3160 mmol × 96,06 mg/mmol = 30,355 mg. Pembagian dengan 0,05000 L memberi **607,1 mg/L**.
 
 **Memahami hasil.** Hasilnya dekat dengan perkiraan 600 mg/L. Jika Ca²⁺ dan Mg²⁺ ikut dititrasi, Ba²⁺ sisa tampak terlalu banyak dan sulfat terhitung terlalu rendah. Jika endapan masih bercampur dengan filtrat, EDTA dapat melarutkan sebagian BaSO₄ sehingga arah galatnya sama.
 
@@ -81,9 +81,9 @@ Jika endapan yang tersedia kurang dari kapasitas pelarutan ini, seluruhnya dapat
 
 ## 11.9 Selektivitas: pengaturan pH, penopengan, dan pembukaan topeng
 
-EDTA hampir tidak memilih. Untuk menitrasi satu logam di tengah logam lain, kita mengubah persaingannya, dengan tiga cara.
+Jika larutan mengandung besi(III) dan seng, keduanya dapat mengikat EDTA. Seandainya keduanya bereaksi sampai tuntas, volume titran memberi tahu kita jumlah kedua logam, padahal kita mungkin hanya ingin menentukan kadar besi. Ada tiga cara untuk mengatur logam mana yang bereaksi dengan EDTA dan kapan reaksi itu berlangsung.
 
-**Pengaturan pH.** Logam dengan *K*f sangat besar dapat dititrasi dalam larutan asam, ketika logam lain belum bereaksi dengan EDTA (Otak-atik subbab 11.4). Syarat kasarnya: log *K*′ analit ≳ 8 dan log *K*′ pengganggu ≲ 1–2 pada pH yang sama.
+**Pengaturan pH.** Dalam larutan asam, hanya sebagian kecil EDTA bebas yang berupa Y⁴⁻. Bila *K*f untuk analit jauh lebih besar daripada untuk logam pengganggu, kita dapat mencari pH saat analit hampir seluruhnya terikat, sementara pengganggu masih sedikit bereaksi dengan EDTA (Otak-atik subbab 11.4). Sebagai pedoman awal, kita mencari pH yang sekaligus memberi log *K*′ analit ≳ 8 dan log *K*′ pengganggu ≲ 1–2.
 
 ::: {.contoh}
 **Contoh 11.17 · Besi(III) di samping seng pada pH 2**
@@ -190,9 +190,9 @@ Anggapan bahwa Mg tetap terlarut pada pH 10 perlu diperiksa. Dengan *K*sp Mg(OH)
 
 Sebanyak 50,00 mL air sumur dititrasi pada pH 10 (EBT) dengan EDTA 0,01000 M sampai 21,38 mL. Alikuot 50,00 mL lain, pada pH 12,5 dengan kalkon, memerlukan 14,06 mL. Hitung kesadahan total dalam mg CaCO₃/L, °dH, °fH, dan derajat Clark, serta Ca dan Mg dalam mg/L.
 
-**Perkiraan.** 0,21 mmol dalam 50 mL ≈ 4,3 mmol/L ≈ 430 mg CaCO₃/L: sangat sadah, khas air dari batuan kapur.
+**Perkiraan.** Pada pH 10, volume titran yang terpakai mewakili sekitar 0,21 mmol kalsium dan magnesium dalam 50 mL air. Satu liter air yang sama mengandung sekitar 4,3 mmol kedua logam itu. Karena setiap milimol setara dengan kira-kira 100 mg CaCO₃, kesadahan air ini sekitar 430 mg CaCO₃/L. Airnya sangat sadah, seperti yang sering kita jumpai di daerah batuan kapur.
 
-**Penyelesaian.** Kedua alikuot sama besar dan titrannya sama. Jadi selisih 21,38 − 14,06 = 7,32 mL langsung mewakili Mg. Untuk mengubah jumlah dalam mmol menjadi mmol/L, kita bagi dengan 0,05000 L air semula.
+**Penyelesaian.** Pada pH 10, EDTA mengikat kalsium dan magnesium. Pada pH 12,5, magnesium mengendap sebagai hidroksida sehingga yang kita titrasi hanya kalsium. Karena kedua alikuot sama besar dan konsentrasi titrannya sama, selisih 21,38 − 14,06 = 7,32 mL langsung mewakili Mg. Untuk mengubah jumlah dalam mmol menjadi mmol/L, kita bagi dengan 0,05000 L air semula.
 
 - Ca + Mg = 21,38 × 0,01000/50,00 = 4,276 × 10⁻³ M = 4,276 mmol/L; kesadahan total = 4,276 × 100,09 = **428,0 mg CaCO₃/L** = 428,0/17,85 = **24,0 °dH** = **42,8 °fH** = 428,0/14,25 = **30,0 derajat Clark**.
 - Ca = 14,06 × 0,01000/0,05000 = 2,812 mmol/L. Kadar massa Ca = 2,812 × 40,078 = **112,7 mg/L**.
@@ -213,9 +213,9 @@ Sebanyak 50,00 mL air sumur dititrasi pada pH 10 (EBT) dengan EDTA 0,01000 M sam
 
 Satu tablet suplemen kalsium (dengan label 500 mg Ca sebagai CaCO₃) dilarutkan dalam HCl encer dan diencerkan menjadi 250,0 mL. Alikuot 10,00 mL diencerkan hingga 100 mL untuk menjaga [Ca²⁺] awal di bawah batas jenuh Ca(OH)₂, dibasakan sampai pH 12,5 dan dititrasi dengan EDTA 0,02000 M memakai kalkon sampai 24,92 mL. Seberapa dekat hasil pengukuran dengan kadar pada label?
 
-**Perkiraan.** 500 mg Ca = 12,5 mmol per tablet; per alikuot 0,50 mmol; dibagi 0,02 M = 25 mL. Volume yang teramati sangat dekat.
+**Perkiraan.** Bila satu tablet mengandung 500 mg Ca seperti pada label, kita akan memperoleh sekitar 12,5 mmol Ca dalam larutan awal. Alikuot yang diambil mewakili seperdua puluh lima bagian larutan itu, sehingga mengandung sekitar 0,50 mmol Ca. Dengan EDTA 0,02 M, kita memerlukan sekitar 25 mL titran, dekat dengan volume yang teramati.
 
-**Penyelesaian.** Pengenceran alikuot tidak mengubah jumlah Ca di dalamnya. Karena kita menitrasi seluruh hasil pengenceran, faktor untuk kembali ke satu tablet ialah 250,0/10,00 = 25,00. Jumlah Ca per alikuot = 24,92 × 0,02000 = 0,4984 mmol; per tablet 0,4984 × 25,00 = 12,46 mmol; massa Ca = 12,46 × 40,078 = **499,4 mg**, yaitu 99,9 % dari label.
+**Penyelesaian.** Pengenceran alikuot tidak mengubah jumlah Ca di dalamnya. Karena kita menitrasi seluruh hasil pengenceran, faktor untuk kembali ke satu tablet ialah 250,0/10,00 = 25,00. Dari volume EDTA, kita peroleh 24,92 × 0,02000 = 0,4984 mmol Ca dalam alikuot atau 0,4984 × 25,00 = 12,46 mmol Ca per tablet. Karena yang tercantum pada label ialah massa Ca, kita gunakan massa molar Ca dan memperoleh 12,46 × 40,078 = **499,4 mg**, yaitu 99,9 % dari label.
 
 **Memahami hasil.** Selisih dari label hanya sekitar −0,6 mg. Untuk memutuskan kesesuaian produk kita memerlukan toleransi dan ketidakpastian hasil. Pada pH 12,5, *K*sp Ca(OH)₂ = 6,5 × 10⁻⁶ memberi batas jenuh sekitar 0,0065 M. Setelah pengenceran, [Ca²⁺] awal sekitar 0,0050 M sehingga masih di bawah batas itu, sedangkan Mg dapat mengendap. Volume titran dekat 25 mL juga memudahkan pembacaan. Misalnya, penyimpangan 0,025 mL hanya menyumbang sekitar 0,1 % dari volume ini.
 :::
@@ -271,6 +271,10 @@ EDTA dan garamnya diproduksi dalam jumlah besar untuk keperluan yang semuanya me
 
 ## Menuju bab berikutnya
 
-Sekarang kita dapat menjawab pertanyaan di awal bab. Sabun Clark adalah "titran" dengan banyak kelemahan sekaligus: ia membentuk endapan, bukan kompleks; ia bereaksi dengan kalsium dan magnesium dengan cara yang berbeda; dan "titik akhirnya" adalah busa yang bertahan, yang bergantung pada cara mengocok. EDTA membentuk satu kompleks 1 : 1 dengan setiap ion. Titrasinya dikerjakan pada pH 10 karena di sana log *K*′ kalsium (10,1) dan magnesium (8,3) sama-sama cukup besar, sementara EBT berwarna biru sebagai indikator bebas. Pada pH 12 magnesium mengendap sebagai hidroksida dan tinggal kalsium yang terhitung. Dan sedikit magnesium yang ditambahkan Schwarzenbach bukan pencemar, melainkan perantara: ia membuat indikator yang buruk untuk kalsium berubah warna setajam titrasi magnesium.
+Sekarang kita dapat menjawab pertanyaan di awal bab. Ketika Clark menambahkan sabun ke dalam air sadah, kalsium dan magnesium membentuk endapan dengan sabun. Kedua logam itu bereaksi dengan cara yang berbeda, dan lamanya busa bertahan juga dipengaruhi oleh cara kita mengocok botol. Akibatnya, sulit menghubungkan volume larutan sabun yang terpakai dengan jumlah kedua logam.
 
-Di seluruh bab ini, dan di Bab 10, kita mengikuti titrasi lewat pM, pAg, atau pH, lalu mencari cara melihat besaran itu dengan mata: endapan berwarna, kompleks berwarna, zat warna yang teradsorpsi, zat warna yang mengikat logam. Schwarzenbach sendiri, juga mengikuti perubahan pH dengan elektrode, yang memberi beda potensial sebanding dengan logaritma aktivitas ion. Di bab berikutnya kita masuk ke dunia itu: bagaimana sel elektrokimia bekerja, dari mana potensial elektrode datang, dan mengapa persamaan Nernst membuat sebatang kawat perak atau sebuah membran kaca dapat "membaca" pAg dan pH secara langsung.
+Dengan EDTA, setiap ion kalsium maupun magnesium membentuk kompleks 1 : 1. Pada pH 10, log *K*′ kalsium (10,1) dan magnesium (8,3) sama-sama cukup besar untuk menitrasi keduanya. Ketika EDTA mengikat magnesium dari kompleksnya dengan EBT, indikator kembali ke bentuk bebasnya yang berwarna biru. Itulah sebabnya sedikit magnesium yang ditambahkan Schwarzenbach dapat membantu kita melihat titik akhir titrasi kalsium. Jika kita ingin mengukur kalsium secara terpisah, kita dapat menaikkan pH alikuot lain ke pH 12 agar magnesium mengendap sebagai hidroksida dan menggunakan indikator yang sesuai untuk kalsium.
+
+Perubahan warna memberi kita tanda kapan harus menghentikan titrasi. Namun, untuk menggambar seluruh kurva pM, pAg, atau pH, kita perlu mengikuti perubahan larutan sejak tetes pertama. Di Bab 10 kita sudah melihat bagaimana sebuah elektrode perak memungkinkan kita mengikuti perubahan pAg. Schwarzenbach pun menggunakan elektrode untuk mengikuti perubahan pH.
+
+Yang terbaca pada alat ukur dalam kedua percobaan itu ialah beda potensial listrik. Bagaimana kita dapat menghubungkan tegangan yang terukur dengan aktivitas ion dalam larutan? Di bab berikutnya kita akan menelusuri apa yang terjadi di permukaan kawat perak dan pada membran kaca, lalu menggunakan persamaan Nernst untuk memahami hubungan itu.

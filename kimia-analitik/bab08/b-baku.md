@@ -59,7 +59,7 @@ Untuk membandingkan pengaruh neraca, bagi ketidakpastian baku 0,14 mg dengan mas
 
 Sebanyak 220,8 mg Na₂CO₃ (sudah dikeringkan) dilarutkan dan dititrasi dengan HCl sampai titik ekuivalen kedua (indikator merah metil, larutan dididihkan sebentar sebelum titik akhir untuk mengusir CO₂). Volume HCl 39,42 mL. Hitung konsentrasi HCl.
 
-**Perkiraan.** 221 mg/106 ≈ 2,1 mmol karbonat, perlu 4,2 mmol HCl dalam sekitar 40 mL: sekitar 0,105 M.
+**Perkiraan.** Dengan massa molar Na₂CO₃ sekitar 106 mg/mmol, jumlah karbonat yang kita timbang ialah 221/106 ≈ 2,1 mmol karbonat. Untuk mencapai titik ekuivalen kedua, setiap ion karbonat perlu menerima dua proton. Jadi, sekitar 40 mL titran memasok 4,2 mmol HCl, sehingga konsentrasinya mendekati 0,105 M.
 
 **Penyelesaian.** Ion karbonat menerima proton pertama membentuk HCO₃⁻. Pada tahap kedua, HCO₃⁻ menerima satu proton lagi hingga terbentuk asam karbonat yang dapat melepaskan CO₂ dan air. Jadi setiap mol Na₂CO₃ menghabiskan dua mol HCl sampai titik ekuivalen kedua.
 
@@ -77,7 +77,7 @@ Setiap larutan baku sekunder membawa ketidakpastian dari pembakuannya. Bila NaOH
 
 Untuk membakukan NaOH, kita menimbang 510 mg KHP dan menghabiskan sekitar 25 mL titran. Ketidakpastian baku massa KHP 0,14 mg dan volume titran 0,028 mL. Kemudian 25,00 mL HCl yang diambil dengan pipet (ketidakpastian baku 0,03 mL) memerlukan sekitar 25 mL NaOH dari buret (ketidakpastian baku 0,028 mL). Hitung ketidakpastian baku relatif kedua konsentrasi. Anggap semua masukan independen dan kontribusi kemurnian serta massa molar dapat diabaikan.
 
-**Perkiraan.** Galat terbesar adalah volume buret dan pipet, masing-masing sekitar 0,1 %. NaOH sekitar 0,1 %, HCl sekitar 0,2 %.
+**Perkiraan.** Ketidakpastian baku relatif tiap pengukuran volume dengan buret dan pipet sekitar 0,1 %, sedangkan sumbangan penimbangan KHP lebih kecil. Saat membakukan NaOH, kita hanya mengukur satu volume, sehingga ketidakpastian relatif konsentrasinya kita perkirakan sekitar 0,1 %. Pada pembakuan HCl, dua pengukuran volume lagi ikut menyumbang. Jika ketiga sumbangan volume yang independen itu digabungkan dengan cara akar jumlah kuadrat, taksirannya mendekati 0,2 %.
 
 **Penyelesaian.** Pada pembakuan pertama, konsentrasi NaOH sebanding dengan massa KHP dan berbanding terbalik dengan volume basa yang keluar. Untuk perkalian dan pembagian dengan masukan independen, jumlahkan kuadrat ketidakpastian relatif, lalu ambil akarnya.
 
@@ -117,7 +117,9 @@ Larutan KMnO₄ 0,02000 M dipakai untuk menitrasi Fe²⁺ dalam asam sulfat: MnO
 
 **Perkiraan.** Satu mililiter memuat 0,020 mmol permanganat, setara dengan 0,10 mmol besi. Titernya sekitar 5,6 mg Fe per mililiter.
 
-**Penyelesaian.** Satu mL titran berisi 0,02000 mmol MnO₄⁻, setara dengan 5 × 0,02000 = 0,1000 mmol Fe. Titer = 0,1000 × 55,845 = 5,5845 mg Fe/mL. Karena 1 mmol Fe setara dengan 0,5 mmol Fe₂O₃, titer = 0,1000 × 0,5 × 159,69 = 7,984 mg Fe₂O₃/mL.
+**Penyelesaian.** Setiap mL titran mengandung 0,02000 mmol MnO₄⁻. Menurut persamaan reaksi, setiap ion permanganat mengoksidasi lima ion Fe²⁺, sehingga satu mililiter titran mewakili 5 × 0,02000 = 0,1000 mmol Fe. Dengan massa molar Fe sebesar 55,845 mg/mmol, kita memperoleh titer 0,1000 × 55,845 = 5,5845 mg Fe/mL.
+
+Jika laporan diminta dalam bentuk Fe₂O₃, jumlah besi yang kita ukur tetap sama. Setiap satuan rumus Fe₂O₃ memuat dua atom Fe, sehingga 1 mmol Fe setara dengan 0,5 mmol Fe₂O₃. Titer yang sesuai ialah 0,1000 × 0,5 × 159,69 = 7,984 mg Fe₂O₃/mL.
 
 **Memahami hasil.** Analis bijih yang menghabiskan 32,15 mL titran cukup menghitung 32,15 × 5,5845 = 179,5 mg Fe. Perhatikan bahwa titer bergantung pada bentuk yang dilaporkan: titran yang sama mempunyai titer berbeda untuk Fe, FeO, dan Fe₂O₃.
 :::
@@ -157,7 +159,9 @@ Dalam titrasi cuka kita dapat langsung menambahkan basa dan mengikuti perubahan 
 
 ### Titrasi balik dan blankonya
 
-Pada titrasi balik, kadar analit berasal dari **selisih** dua jumlah: pereaksi yang ditambahkan dikurangi pereaksi yang tersisa. Seperti setiap besaran yang dihitung dari selisih (Otak-atik subbab 7.7), galatnya dapat membesar, dan jumlah pereaksi yang ditambahkan harus diketahui dengan teliti. Cara terbaik untuk mengetahuinya adalah **titrasi blanko**: pereaksi berlebih dengan volume yang sama dititrasi balik tanpa sampel, dengan perlakuan yang sama (pemanasan, waktu). Blanko sekaligus menangkap perubahan pereaksi selama perlakuan, misalnya NaOH yang menyerap CO₂ saat dipanaskan.
+Pada titrasi balik, kita perlu mengetahui berapa banyak pereaksi yang tersedia sejak awal dan berapa banyak yang tersisa setelah bereaksi dengan analit. Jumlah yang dikonsumsi analit adalah **selisih** keduanya. Jika kedua jumlah itu hampir sama, galat kecil pada salah satunya dapat menjadi besar dibandingkan dengan selisih yang kita cari (Otak-atik subbab 7.7).
+
+Selama pemanasan, misalnya, NaOH dapat menyerap CO₂. Bagaimana kita dapat memperkirakan berapa banyak basa yang masih tersedia seandainya tidak ada analit? Kita siapkan labu kedua berisi volume pereaksi yang sama tanpa sampel. Setelah kedua labu mengalami perlakuan yang sama, termasuk lama pemanasan, kita titrasi sisa pereaksi dalam masing-masing labu. Hasil **titrasi blanko** pada labu kedua memberi kita dasar untuk menghitung berapa banyak pereaksi yang terpakai oleh analit.
 
 ::: {.contoh}
 **Contoh 8.12 · Asam asetilsalisilat (aspirin) dengan titrasi balik**
@@ -172,7 +176,7 @@ Selisih volume = 49,85 − 16,62 = 33,23 mL. Karena setiap mmol HCl menetralkan 
 
 Satu molekul aspirin menghabiskan dua OH⁻. Jadi jumlah aspirin = 16,615/2 = 8,3075 mmol. Massanya 8,3075 × 180,16 ≈ 1496,68 mg. Dalam 1502,0 mg serbuk, kadarnya 1496,68/1502,0 × 100 % ≈ **99,65 %**.
 
-Tanpa blanko (dengan anggapan NaOH yang ditambahkan setara 50,00 mL HCl): (50,00 − 16,62) × 0,5000/2 = 8,345 mmol, 1503,4 mg, 100,10 %.
+Tanpa koreksi blanko, kita menganggap seluruh NaOH yang ditambahkan setara dengan 50,00 mL HCl. Jika kita memakai volume ini sebagai pengganti 49,85 mL, jumlah aspirin menjadi (50,00 − 16,62) × 0,5000/2 = 8,345 mmol. Massa aspirin yang terhitung menjadi 1503,4 mg atau 100,10 % dari massa serbuk.
 
 **Memahami hasil.** Selisih antara 50,00 dan 49,85 mL setara dengan 0,075 mmol basa. Catatan volume saja belum menunjukkan penyebabnya. Periksa konsentrasi pereaksi dan perlakuan selama pemanasan. Dengan mengasumsikan pengaruhnya sama di kedua labu, koreksi blanko menurunkan kadar sekitar 0,45 poin persentase. Kita juga mengasumsikan bahan pengisi tidak mengonsumsi basa. Jika asumsi itu gagal, blanko tanpa tablet tidak menangkap gangguan tersebut.
 :::

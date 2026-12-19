@@ -40,7 +40,7 @@ Sebuah uji bintik untuk nikel memberi hasil positif yang jelas untuk 0,16 µg Ni
 
 **Penyelesaian.** Kita mencari konsentrasi dalam tetes paling encer yang masih menunjukkan nikel. Bagilah massa analit dengan volume tetes. Hasilnya 0,16 µg/0,050 mL = 3,2 µg/mL.
 
-Untuk menghitung p*D*, ubah mikrogram menjadi gram. Angka 3,2 µg/mL menjadi 3,2 × 10⁻⁶ g/mL. Kebalikannya, 312 500 mL per gram, memberi batas pengenceran 1 : 312 500. Logaritmanya adalah p*D* = 5,49.
+Untuk menyatakan batas pengenceran, kita perlu mengetahui berapa mililiter larutan yang mengandung satu gram nikel pada kadar batas itu. Kita ubah dahulu 3,2 µg/mL menjadi 3,2 × 10⁻⁶ g/mL. Dengan membalik perbandingan massa terhadap volume ini, kita memperoleh 312 500 mL per gram. Jadi, batas pengencerannya 1 : 312 500 dan logaritma dari 312 500 memberi p*D* = 5,49.
 
 Untuk membandingkannya dengan sampel dalam mol/L, gunakan 3,2 µg/mL = 3,2 mg/L = 3,2 × 10⁻³ g/L. Membagi dengan massa molar nikel 58,69 g/mol menghasilkan 5,45 × 10⁻⁵ mol/L.
 

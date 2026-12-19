@@ -30,13 +30,13 @@ Sebanyak 50,00 mL Ca²⁺ 0,0100 M dalam bufer pH 10,00 dititrasi dengan EDTA 0,
 
 **Perkiraan.** Titik ekuivalen di 25,00 mL. Sebelumnya pCa sekitar 2–4,6; di titik ekuivalen sekitar ½(log *K*′ + p*C*) ≈ ½(10,1 + 2,2) ≈ 6,2; sesudahnya pCa sekitar log *K*′ − log([MY]/[Y′]).
 
-**Penyelesaian.** Sampel mengandung 50,00 × 0,0100 = 0,500 mmol Ca²⁺. Setiap mL EDTA membawa 0,0200 mmol, sehingga volume ekuivalen ialah 0,500/0,0200 = 25,00 mL. Kita gunakan kelebihan pereaksi di kedua sisi titik itu dan periksa pendekatannya dengan persamaan kuadrat.
+**Penyelesaian.** Sampel mengandung 50,00 × 0,0100 = 0,500 mmol Ca²⁺. Setiap mL EDTA membawa 0,0200 mmol, sehingga volume ekuivalen ialah 0,500/0,0200 = 25,00 mL. Sebelum volume ini tercapai, kita dapat menaksir jumlah kalsium bebas dari kelebihan kalsium terhadap EDTA. Sesudahnya, EDTA yang berlebih justru membantu kita menghitung berapa banyak Ca²⁺ yang masih bebas. Tepat pada 25,00 mL, kedua pereaksi habis menurut hitungan stoikiometri. Untuk mengetahui [Ca²⁺] di sana, kita perlu memperhitungkan penguraian sebagian kecil kompleks seperti pada Contoh 11.8. Kita akan memeriksa pendekatan ini dengan persamaan kuadrat.
 
 - 0 mL: pCa = −log 0,0100 = **2,00**.
 - 10,00 mL: Ca sisa = 0,5000 − 0,2000 = 0,3000 mmol dalam 60,00 mL, [Ca²⁺] = 5,00 × 10⁻³ M, pCa = **2,30**.
 - 24,90 mL: Ca sisa = 0,5000 − 0,4980 = 0,0020 mmol dalam 74,90 mL, [Ca²⁺] = 2,67 × 10⁻⁵ M, pCa = **4,57**.
 - 25,00 mL: *C*CaY = 0,5000/75,00 = 6,67 × 10⁻³ M; [Ca²⁺] = √[(6,67 × 10⁻³)/(1,34 × 10¹⁰)] = 7,1 × 10⁻⁷ M, pCa = **6,15**.
-- 25,10 mL: [Y′] = 0,0020/75,10, [CaY] = 0,5000/75,10; [Ca²⁺] = [CaY]/(*K*′f[Y′]) = 250/(1,34 × 10¹⁰) = 1,87 × 10⁻⁸ M, pCa = **7,73**.
+- 25,10 mL: Sebanyak 0,10 mL EDTA yang ditambahkan sesudah ekuivalen menyumbang 0,0020 mmol EDTA berlebih. Kita taksir [Y′] = 0,0020/75,10, [CaY] = 0,5000/75,10. Karena kedua konsentrasi dihitung untuk volume larutan yang sama, perbandingan konsentrasinya cukup kita hitung dari 0,5000/0,0020. Jadi [Ca²⁺] = [CaY]/(*K*′f[Y′]) = 250/(1,34 × 10¹⁰) = 1,87 × 10⁻⁸ M, pCa = **7,73**.
 - 26,00 mL: [CaY]/[Y′] = 0,5000/0,0200 = 25; [Ca²⁺] = 25/(1,34 × 10¹⁰) = 1,87 × 10⁻⁹ M, pCa = **8,73**.
 
 Pada 24,90 mL, neraca lengkap memberi [Ca²⁺] ≈ 2,672 × 10⁻⁵ M. Pendekatan dari sisa logam berbeda sekitar 0,07 %. Pada 25,10 mL, hasil kali [Ca²⁺] dan *K*′f sekitar 250, sesuai dengan perbandingan [CaY]/[Y′]. Nilai pCa di keenam titik sama sampai dua tempat desimal jika dihitung dengan neraca lengkap.
@@ -67,9 +67,11 @@ Pada pH 6 lompatannya praktis lenyap; pada pH 8 lompatan 1,3 satuan sudah cukup 
 
 ## 11.6 Pengaruh pH dan ligan bantu
 
-Bayangkan larutan seng yang semula jernih menjadi keruh ketika kita menaikkan pH. Fraksi Y⁴⁻ memang meningkat, tetapi sebagian seng dapat keluar dari larutan sebagai Zn(OH)₂. Pada pH 10, [OH⁻] ≈ 10⁻⁴ M. Dengan *K*sp = 3,0 × 10⁻¹⁶ (Lampiran B), batas jenuh [Zn²⁺] hanya 3,0 × 10⁻⁸ M. Kita perlu menjaga konsentrasi ion bebas di bawah batas itu walaupun konsentrasi total seng jauh lebih besar. Hidroksida yang mengendap bereaksi lambat dengan EDTA, sehingga titik akhirnya merayap. Jalan keluarnya adalah **ligan bantu**: ligan yang mengikat logam cukup kuat untuk menahannya dalam larutan, tetapi cukup lemah untuk diambil alih oleh EDTA. Contoh klasiknya adalah amonia untuk Zn²⁺, Cu²⁺, Ni²⁺, Cd²⁺ dalam bufer NH₃/NH₄⁺ pH 10, dan tartrat atau sitrat untuk Pb²⁺.
+Bayangkan larutan seng yang semula jernih menjadi keruh ketika kita menaikkan pH. Fraksi Y⁴⁻ memang meningkat, tetapi sebagian seng dapat keluar dari larutan sebagai Zn(OH)₂. Pada pH 10, [OH⁻] ≈ 10⁻⁴ M. Dengan *K*sp = 3,0 × 10⁻¹⁶ (Lampiran B), batas jenuh [Zn²⁺] hanya 3,0 × 10⁻⁸ M. Kita perlu menjaga konsentrasi ion bebas di bawah batas itu walaupun konsentrasi total seng jauh lebih besar. Jika seng sudah mengendap, reaksinya dengan EDTA berlangsung lambat sehingga warna indikator masih dapat berubah setelah penambahan titran dihentikan.
 
-Ligan bantu adalah reaksi samping pada **logam**, sejajar dengan proton sebagai reaksi samping pada EDTA. Logam yang tidak terikat EDTA, [M′], tersebar di M bebas dan kompleks dengan ligan bantu L:
+Kita dapat mempertahankan seng dalam larutan dengan menambahkan **ligan bantu**. Ketika sebagian besar seng terikat dalam kompleks yang larut, [Zn²⁺] dapat tetap rendah. Namun, kompleks ini juga harus cukup mudah melepaskan seng ketika EDTA ditambahkan agar kita tetap dapat menitrasi seluruh seng. Contoh klasiknya adalah amonia untuk Zn²⁺, Cu²⁺, Ni²⁺, Cd²⁺ dalam bufer NH₃/NH₄⁺ pH 10, dan tartrat atau sitrat untuk Pb²⁺.
+
+Di subbab 11.4 kita memperhitungkan berbagai bentuk EDTA yang dapat mengikat proton. Sekarang kita perlu melakukan hal serupa untuk **logam**. Konsentrasi total logam yang belum terikat EDTA, [M′], mencakup logam bebas M dan semua kompleksnya dengan ligan bantu L.
 
 $$[\text{M}'] = [\text{M}] + [\text{ML}] + [\text{ML}_2] + \cdots, \qquad \alpha_\text{M} = \frac{[\text{M}]}{[\text{M}']} = \frac{1}{1 + \beta_1[\text{L}] + \beta_2[\text{L}]^2 + \cdots}$$
 
@@ -158,9 +160,11 @@ Log *K*f MgIn⁻ = 7,0 dan CaIn⁻ = 5,4 (terhadap In³⁻). Hitung pMg dan pCa 
 
 Pakai persamaan galat titrasi (11.3) dengan angka Contoh 11.12 (pH 10, *C*MY di titik ekuivalen = 0,5000/75,00 = 6,67 × 10⁻³ M) untuk menghitung galat bila titrasi dihentikan tepat pada pM perubahan warna EBT, untuk magnesium dan untuk kalsium.
 
-**Perkiraan.** Mg: Δ*p*M ≈ 5,39 − 5,22 ≈ +0,2, √(*K*′*C*) ≈ √(10⁸·³ × 0,007) ≈ 1100: galat sekitar +0,07 %. Ca: Δ*p*M ≈ 3,8 − 6,2 ≈ −2,4; 10²·⁴ ≈ 250; √(10¹⁰·¹ × 0,007) ≈ 9000: galat sekitar −2,5 %.
+**Perkiraan.** Selama titrasi, pM naik ketika EDTA mengikat logam. Untuk Mg, titik tengah perubahan warna tercapai sedikit sesudah ekuivalen karena Δ*p*M ≈ 5,39 − 5,22 ≈ +0,2. Dengan √(*K*′*C*) ≈ √(10⁸·³ × 0,007) ≈ 1100, kita perkirakan galatnya sekitar +0,07 %.
 
-**Penyelesaian.** Ambil titik tengah warna sebagai titik akhir model dan abaikan jumlah logam yang diikat indikator. Gunakan pM sebelum pembulatan dalam hitungan akhir.
+Untuk Ca, indikator sudah berubah warna jauh sebelum ekuivalen. Selisihnya Δ*p*M ≈ 3,8 − 6,2 ≈ −2,4. Karena 10²·⁴ ≈ 250 dan √(10¹⁰·¹ × 0,007) ≈ 9000, kita perkirakan galatnya sekitar −2,5 %.
+
+**Penyelesaian.** Ambil titik tengah warna sebagai titik akhir model dan abaikan jumlah logam yang diikat indikator. Untuk masing-masing logam, kita kurangkan pM pada ekuivalen dari pM di titik tengah perubahan warna, lalu masukkan selisih itu ke dalam (11.3). Dalam hitungan akhir kita gunakan nilai pM sebelum pembulatan.
 
 Mg: Δ*p*M = 5,39 − 5,22 = +0,17; *E*t = (10⁰·¹⁷ − 10⁻⁰·¹⁷)/√(10⁸·²⁷ × 6,67 × 10⁻³) = **+0,07 %**. Ca: Δ*p*M = 3,79 − 6,15 = −2,36; *E*t = (10⁻²·³⁶ − 10²·³⁶)/√(10¹⁰·¹³ × 6,67 × 10⁻³) = **−2,4 %**.
 

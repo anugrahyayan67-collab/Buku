@@ -1,5 +1,7 @@
 # Panduan penyuntingan · revisi isi dan gambar
 
+**Kimia Analitik 1 · Edisi Pertama (cetak coba).** Untuk bahasa dan alur penjelasan, dahulukan [panduan narasi jilid ini](PROMPT-GAYA-GPT.md). Contoh yang disetujui penyusun dikembangkan pada uraian potensiometri Bab 12 dan pembahasan resolusi Bab 18. Terapkan prinsipnya secara selektif di semua bab.
+
 ## Prinsip untuk jilid ini
 
 **Gaya uraian Kimia Analitik 1.** Baca [PROMPT-GAYA-GPT.md](PROMPT-GAYA-GPT.md) sebagai acuan utama bahasa jilid ini. Tulislah seperti dosen yang membimbing mahasiswa tahun pertama menalar dari pengamatan menuju konsep. Sebelum memberi perintah atau rumus, jelaskan persoalan yang membuat langkah itu diperlukan. Tunjukkan apa yang berubah pada zat, mengapa perubahan itu terjadi, dan bagaimana kita mengenali hasilnya. Hubungkan paragraf melalui gagasan yang baru saja dipahami pembaca. Beri ruang untuk penalaran yang sulit tanpa memaksakan panjang seragam.
@@ -91,6 +93,16 @@ Gaya Edisi seri (`edisi/`), palet sendiri **toska petrol** (kesan larutan dan al
 Bab 1 → 18 berurutan (Bab 6–13 memakai Bab 4–5; Bab 16 memakai Bab 4–5; Bab 18 memakai Bab 14 dan 16). Satu sesi satu bab.
 
 ## Daftar periksa mutu tiap bab
+
+Pada putaran narasi, baca pengantar, Jalur baca, semua subbab, kotak belajar, contoh, gambar, ringkasan dan pembahasan terpilih. Simpan catatan singkat tentang lokasi, kesulitan pembaca dan perbaikan yang dilakukan. Pisahkan persoalan fakta dari persoalan bahasa. Jangan menyatakan satu bab tuntas hanya berdasarkan contoh yang sudah dipoles.
+
+- Setelah membaca uraian, mahasiswa bisa menjelaskan hubungan antara dua keadaan yang dibahas.
+- Pada hitungan, asal besaran, syarat rumus, perubahan satuan dan cara menguji hasil dapat ditelusuri.
+- Pada grafik, pembaca dapat menunjukkan bukti yang mendukung penafsiran.
+- Saat berpindah bagian, pembaca tahu mengapa hasil sebelumnya diperlukan. Penjelasan yang sudah jelas dibiarkan utuh.
+
+Pemeriksaan struktur berikut tetap berlaku.
+
 1. **Kelengkapan**: cocokkan subbab dengan bab yang sama di Skoog, Harris, Harvey, Christian, Day & Underwood (dan Vogel/Svehla untuk Bab 6), serta RPS. Topik yang ada di sedikitnya dua buku acuan harus ada.
 2. **Kebenaran**: setiap fakta, tetapan, dan prosedur dicek ke sedikitnya satu buku acuan; angka dihitung Python (`alat/hitung_babNN.py`).
 3. **Cara berpikir**: ada *Perkiraan* pada contoh hitungan, pendekatan selalu diuji, ada kotak *Otak-atik* dan *Jejak ilmuwan*, pertanyaan wajar dijawab.

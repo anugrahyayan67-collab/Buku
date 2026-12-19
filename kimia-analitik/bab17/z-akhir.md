@@ -299,9 +299,9 @@ Data: indeks relatif untuk model resin sulfonat: Li⁺ 0,85; H⁺ 1,27; Na⁺ 2,
 
 # Pembahasan soal terpilih
 
-**Soal 1.** Mula-mula kita hitung H⁺ yang keluar dari seluruh sampel resin. Karena satu OH⁻ menetralkan satu H⁺, volume titran memberi 75,40 mL × 0,1200 mmol/mL = 9,048 mmol H⁺. Jumlah ini setara dengan 9,048 meq. Dibagi dengan massa 2,000 g, kapasitasnya **4,524 meq/g**.
+**Soal 1.** Ketika larutan NaCl berlebih melewati resin, Na⁺ menggantikan H⁺ pada tempat pertukaran. Jika pertukaran berlangsung tuntas dan semula tidak ada asam bebas, setiap H⁺ yang kita temukan dalam eluat mewakili satu muatan pada resin. Dengan demikian, kita dapat menentukan kapasitas resin dari titrasi eluat. Karena satu OH⁻ menetralkan satu H⁺, volume titran memberi 75,40 mL × 0,1200 mmol/mL = 9,048 mmol H⁺. Karena H⁺ bermuatan satu, jumlah ini setara dengan 9,048 meq. Untuk menyatakan kapasitas per gram resin kering, kita bagi 9,048 meq dengan 2,000 g dan memperoleh **4,524 meq/g**.
 
-Pada bagian kedua, massa resin tinggal 1,000 g sehingga tersedia 4,524 meq. Satu mmol Cu²⁺ mengimbangi dua meq, maka batasnya 4,524/2 = 2,262 mmol. Dengan massa 63,55 mg per mmol, kita peroleh 2,262 × 63,55 = 143,75 mg atau sekitar **144 mg Cu²⁺**.
+Untuk bagian kedua kita hanya memakai 1,000 g resin, sehingga tersedia 4,524 meq. Setiap Cu²⁺ memerlukan dua tempat pertukaran yang semula masing-masing ditempati satu H⁺. Karena itu, jumlah maksimum Cu²⁺ yang dapat ditahan ialah 4,524/2 = 2,262 mmol. Dengan massa 63,55 mg per mmol, kita peroleh 2,262 × 63,55 = 143,75 mg atau sekitar **144 mg Cu²⁺**.
 
 *Cara berpikir.* Periksa kembali dengan berjalan dari massa ke muatan. Sebanyak 144 mg Cu²⁺ membawa sekitar 4,53 meq, sesuai dengan kapasitas satu gram resin. Jawaban dua kali lebih besar akan memerlukan seluruh sampel 2,000 g.
 

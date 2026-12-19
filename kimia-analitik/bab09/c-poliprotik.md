@@ -78,9 +78,11 @@ Sebanyak 25,00 mL campuran HCl dan H₃PO₄ dititrasi dengan NaOH 0,1000 M. Den
 
 **Rencana.** Misalkan *x* dan *y* berturut-turut jumlah awal HCl dan H₃PO₄ dalam mmol. Tulis kebutuhan basa kumulatif sampai H₂PO₄⁻ dan sampai HPO₄²⁻.
 
-**Perkiraan.** Antara titik akhir pertama dan kedua hanya proton kedua H₃PO₄ yang dititrasi, sekitar 11 mL, jadi sekitar 1,1 mmol H₃PO₄. Titik akhir pertama memuat HCl ditambah proton pertama H₃PO₄, jadi HCl sekitar 18 − 11 = 7 mL, sekitar 0,7 mmol.
+**Perkiraan.** Dari titik akhir pertama ke titik akhir kedua kita menambahkan sekitar 11 mL basa untuk menetralkan proton kedua H₃PO₄. Tambahan itu setara dengan sekitar 1,1 mmol H₃PO₄. Untuk proton pertamanya kita juga memerlukan sekitar 11 mL basa. Jadi, dari sekitar 18 mL basa yang sudah masuk pada titik akhir pertama, bagian yang dipakai untuk menetralkan HCl kira-kira 18 − 11 = 7 mL, setara dengan 0,7 mmol HCl.
 
-**Penyelesaian.** Pada titik pertama, *x* + *y* = 18,40 × 0,1000 = 1,840 mmol. Pada titik kedua, *x* + 2*y* = 29,15 × 0,1000 = 2,915 mmol. Selisih kedua persamaan memberi *y* = 1,075 mmol. Dengan demikian *x* = 1,840 − 1,075 = 0,765 mmol.
+**Penyelesaian.** Pada titik akhir pertama, basa yang masuk sudah cukup untuk menetralkan seluruh HCl dan mengubah H₃PO₄ menjadi H₂PO₄⁻. Karena masing-masing asam menyumbangkan satu proton per molekul sampai tahap ini, *x* + *y* = 18,40 × 0,1000 = 1,840 mmol.
+
+Pada titik akhir kedua, setiap molekul H₃PO₄ semula telah menyumbangkan dua proton. Volume 29,15 mL dihitung sejak awal titrasi, sehingga jumlah basa itu masih mencakup bagian yang digunakan oleh HCl. Jadi, *x* + 2*y* = 29,15 × 0,1000 = 2,915 mmol. Dengan mengurangkan persamaan pertama dari persamaan kedua, kita memperoleh *y* = 1,075 mmol. Sisanya pada tahap pertama memberi *x* = 1,840 − 1,075 = 0,765 mmol.
 
 Kedua jumlah itu berasal dari sampel semula, sehingga pembaginya sama-sama 25,00 mL. Konsentrasi awal H₃PO₄ ialah 1,075/25,00 = **0,04300 M** dan konsentrasi awal HCl ialah 0,765/25,00 = **0,03060 M**.
 
@@ -107,11 +109,13 @@ Ketika karbonat telah menerima rata-rata satu proton, bentuk utama HCO₃⁻ dap
 
 Pada **metode dua indikator** atau metode Warder, catat volume HCl sampai warna fenolftalein hilang sebagai *V*F. Teruskan titrasi hingga warna akhir jingga metil yang ditetapkan dan catat *V*J **dari awal**. Hanya *V*J − *V*F yang menyatakan tambahan asam di antara dua warna itu. Jika warna saling mengganggu, gunakan dua alikuot sama besar dengan indikator terpisah dan ukur kedua volume dari nol.
 
-Misalkan jumlah formal OH⁻, CO₃²⁻ dan HCO₃⁻ dalam sampel berturut-turut *x*, *y* dan *z* mmol. Untuk HCl berkonsentrasi *C* mol/L, pembacaan pertama memberi *C* × *V*F ≈ *x* + *y*. Pembacaan kedua memberi *C* × *V*J ≈ *x* + 2*y* + *z*. Jika hanya dua persamaan ini yang kita miliki, tiga jumlah bebas belum dapat ditentukan.
+Misalkan jumlah formal OH⁻, CO₃²⁻ dan HCO₃⁻ dalam sampel berturut-turut *x*, *y* dan *z* mmol. Sampai warna fenolftalein hilang, asam yang masuk menetralkan OH⁻ dan mengubah CO₃²⁻ menjadi HCO₃⁻. Jika konsentrasi HCl ialah *C* mol/L, maka *C* × *V*F ≈ *x* + *y*.
+
+Sekarang perhatikan HCO₃⁻ yang harus kita titrasi pada tahap kedua. Sebanyak *y* mmol baru terbentuk dari karbonat, sedangkan *z* mmol sudah ada sejak awal. Jadi, tahap kedua memerlukan tambahan *y* + *z* mmol asam. Jika kita jumlahkan kebutuhan kedua tahap, kita memperoleh *C* × *V*J ≈ *x* + 2*y* + *z*. Kedua pembacaan buret ini baru memberi dua persamaan untuk tiga besaran yang belum kita ketahui.
 
 Ada hubungan kimia tambahan. Hidroksida bereaksi dengan hidrogen karbonat membentuk karbonat dan air, dengan *K* ≈ $10^{14 - 10{,}329}$ ≈ 4700. Untuk campuran yang cukup pekat, kita dapat menghitung komposisi formal sesudah keduanya saling menetralkan. Salah satu dari *x* atau *z* kita ambil nol. Ini tidak menyatakan bahwa konsentrasi setimbang ion tersebut tepat nol.
 
-Kurangkan persamaan kedua dari dua kali persamaan pertama. Hasilnya *C*(2*V*F − *V*J) ≈ *x* − *z*. Tandanya memberi tahu kita komponen mana yang masih bersisa. Tabel berikut merangkum hasilnya untuk sampel yang hanya memiliki tiga sumber alkalinitas tersebut.
+Perhatikan bahwa karbonat memerlukan asam sama banyak pada kedua tahap. Untuk mengetahui apakah sampel juga mengandung hidroksida atau hidrogen karbonat, kita dapat membandingkan kebutuhan asam pada tahap pertama dengan kebutuhan pada tahap kedua. Selisih volumenya ialah *V*F − (*V*J − *V*F), sehingga *C*(2*V*F − *V*J) ≈ *x* − *z*. Jika tahap pertama memerlukan lebih banyak asam, kelebihan itu berasal dari hidroksida. Jika tahap kedua yang memerlukan lebih banyak asam, hidrogen karbonat sudah ada sejak awal. Tabel berikut merangkum hasilnya untuk sampel yang hanya memiliki tiga sumber alkalinitas tersebut.
 
 | Komposisi | Hubungan volume | OH⁻ | CO₃²⁻ | HCO₃⁻ |
 |---|---|---|---|---|
@@ -188,7 +192,7 @@ Larutan NaOH 0,1000 M menyerap CO₂ sebanyak 0,00100 mol per liter (2 OH⁻ + C
 
 **Rencana.** Anggap volume larutan tidak berubah saat menyerap CO₂ dan karbon anorganik tetap berada dalam sistem selama titrasi. Bandingkan kapasitas per liter pada kedua pH akhir menurut model dua tahap. Kita pisahkan pengaruh ini dari galat warna indikator.
 
-**Perkiraan.** Sampai fenolftalein memudar saat asam ditambahkan ke karbonat, tiap ion karbonat menerima satu proton. Untuk mencapai daerah jingga metil diperlukan satu proton lagi. Pada kadar karbonat 0,00100 M, perbedaan ini setara dengan sekitar 1 % kapasitas awal.
+**Perkiraan.** Pada pH akhir pembakuan dengan fenolftalein, setiap ion karbonat yang masuk bersama titran telah menerima kira-kira satu proton. Pada pH akhir analisis HCl dengan jingga metil, setiap ion karbonat dapat menerima satu proton lagi. Jadi, setiap liter titran dapat menetralkan lebih banyak HCl daripada yang kita perkirakan dari pembakuan. Pada kadar karbonat 0,00100 M, kita menduga hasil perhitungan jumlah HCl akan terlalu rendah sekitar 1 %.
 
 **Penyelesaian.** Setiap liter kehilangan 2 × 0,00100 = 0,00200 mol OH⁻. Tersisa 0,09800 mol OH⁻ dan terbentuk 0,00100 mol CO₃²⁻. Sampai titik akhir fenolftalein, kapasitasnya 0,09800 + 0,00100 = **0,09900 mol H⁺/L**. Sampai titik akhir jingga metil, kapasitasnya 0,09800 + 2 × 0,00100 = **0,10000 mol H⁺/L**.
 

@@ -122,7 +122,7 @@ Tiga tetes (0,15 mL) larutan hijau bromkresol 0,04 % b/v (*M* 698,0 g/mol) ditam
 
 **Rencana.** Ubah persen massa per volume menjadi mg/mL. Dengan massa molar dalam mg/mmol, kita dapat langsung membandingkan kebutuhan indikator dengan 2,5 mmol titran untuk analit.
 
-**Perkiraan.** Tiga tetes larutan 0,04 % berisi sekitar 0,06 mg indikator, atau sekitar 10⁻⁴ mmol. Dibanding 2,5 mmol, sekitar 0,004 %.
+**Perkiraan.** Tiga tetes larutan 0,04 % mengandung sekitar 0,06 mg atau 10⁻⁴ mmol indikator. Karena setiap mol indikator memerlukan satu mol OH⁻ untuk berubah bentuk, kita dapat langsung membandingkan jumlah itu dengan 2,5 mmol titran yang diperlukan analit. Tambahannya kira-kira 0,004 %.
 
 **Penyelesaian.** Larutan 0,04 % b/v mengandung 0,04 g dalam 100 mL, setara dengan 0,40 mg/mL. Tiga tetes mengandung 0,15 × 0,40 = 0,060 mg indikator. Dengan massa molar 698,0 mg/mmol, jumlahnya 0,060/698,0 = 8,60 × 10⁻⁵ mmol. Jika seluruhnya berubah, persentase tambahan titran terhadap kebutuhan analit ialah (8,60 × 10⁻⁵/2,5) × 100 % ≈ **0,0034 %**.
 
@@ -155,9 +155,11 @@ Misalkan *V*a mL HCl berkonsentrasi *C*a dititrasi dengan *V* mL NaOH berkonsent
 2. **Pada titik ekuivalen**, kedua pereaksi habis menurut stoikiometri. Larutan NaCl masih mengandung H⁺ dan OH⁻ dari air. Karena konsentrasi Na⁺ sama dengan Cl⁻, keseimbangan muatan menuntut [H⁺] = [OH⁻]. Dengan demikian [H⁺] = √*K*w.
 3. **Sesudah titik ekuivalen**, selisih jumlah kini memihak basa. Bagi *C*b × *V* − *C*a × *V*a dengan volume total untuk memperkirakan [OH⁻]. Hitung pOH lalu gunakan pH = p*K*w − pOH.
 
-Di dekat sekali dengan titik ekuivalen, membagi sisa asam dengan volume dapat memberi angka sekecil 10⁻⁸ M. Jika kita langsung menganggapnya [H⁺], kita memperoleh pH 8, padahal asam masih berlebih. Kesulitan ini muncul karena selisih stoikiometri menyatakan **selisih** konsentrasi kedua ion air.
+Tepat sebelum mencapai titik ekuivalen, kita mungkin memperoleh sisa asam yang sangat kecil. Misalnya, setelah jumlah asam yang berlebih kita bagi dengan volume campuran, kita memperoleh 10⁻⁸ M. Jika angka itu langsung kita pakai sebagai [H⁺], hasilnya pH 8. Bagaimana mungkin larutan bersifat basa padahal HCl masih berlebih?
 
-Tuliskan *D* = (*C*a × *V*a − *C*b × *V*)/(*V*a + *V*). Dari neraca muatan, *D* = [H⁺] − [OH⁻]. Ganti [OH⁻] dengan *K*w/[H⁺], lalu pilih akar positif persamaan kuadratnya.
+Ingat bahwa di dalam air selalu ada H⁺ dan OH⁻. Selama asam masih jauh berlebih, kita dapat mengabaikan [OH⁻] dibandingkan dengan [H⁺]. Di dekat titik ekuivalen, kedua konsentrasi itu hampir sama besar. Angka 10⁻⁸ M tadi menyatakan **selisih** keduanya, yaitu seberapa besar [H⁺] melebihi [OH⁻].
+
+Kita nyatakan kelebihan asam per satuan volume dengan *D* = (*C*a × *V*a − *C*b × *V*)/(*V*a + *V*). Di dalam labu, kelebihan Cl⁻ dari HCl terhadap Na⁺ dari NaOH harus diimbangi oleh kelebihan H⁺ terhadap OH⁻. Jadi, *D* = [H⁺] − [OH⁻]. Dengan mengganti [OH⁻] dengan *K*w/[H⁺], kita memperoleh persamaan kuadrat dalam [H⁺]. Karena konsentrasi tidak mungkin negatif, kita pakai akar positifnya.
 
 $$[\mathrm H^+]=\frac{D+\sqrt{D^2+4K_\mathrm w}}{2}$$
 

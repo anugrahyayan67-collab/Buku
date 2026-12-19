@@ -12,7 +12,11 @@ Kemiringan *m* menyatakan perubahan sinyal untuk setiap kenaikan satu satuan kon
 
 ### Gagasan kuadrat terkecil
 
-Misalkan garis yang kita coba meramalkan absorbansi 0,400, sedangkan pembacaan alat 0,397. Titik pengamatan berada 0,003 di bawah garis. Selisih bertanda ini disebut **residu**, $d_i=y_i-(mx_i+b)$. Kita mengukur jaraknya secara vertikal karena ketidakpastian konsentrasi standar dianggap kecil dibandingkan dengan ketidakpastian sinyal setelah keduanya dinyatakan pada skala yang sama.
+Untuk salah satu larutan standar, garis yang sedang kita uji memberikan perkiraan absorbansi 0,400, sedangkan alat membaca 0,397. Titik pengamatan terletak 0,003 di bawah garis. Bila kita mengurangkan nilai perkiraan dari hasil ukur, kita memperoleh **residu** $d_i=y_i-(mx_i+b)$ sebesar 0,397 − 0,400 = −0,003. Tanda negatif menunjukkan di sisi mana titik itu berada terhadap garis.
+
+Jarak vertikal pada grafik menyatakan selisih absorbansi pada konsentrasi yang sama. Sebelum memakai konsentrasi standar sebagai patokan, kita perlu menilai seberapa besar ketidakpastian konsentrasi itu memengaruhi absorbansi yang diperkirakan. Kemiringan garis memberi kita cara untuk membandingkan keduanya dalam satuan yang sama.
+
+Sebagai ilustrasi, misalkan kemiringannya 0,20 L/mg dan ketidakpastian baku konsentrasi standar 0,001 mg/L. Perkalian kedua angka itu menghasilkan 0,0002 pada skala absorbansi karena satuan L/mg dan mg/L saling menghapus. Jika ketidakpastian baku pembacaan absorbansi sebesar 0,002, sumbangan dari konsentrasi standar hanya sepersepuluhnya. Bila perbandingan ini berlaku di seluruh rentang kalibrasi, kita mempunyai alasan untuk mengabaikan sumbangan tersebut dalam pendekatan awal.
 
 Jika kita menjumlahkan residu begitu saja, selisih +0,003 dan −0,003 akan saling menghapus. Padahal kedua titik sama-sama meleset. **Metode kuadrat terkecil** mengukur keseluruhan penyimpangan melalui jumlah kuadrat residu
 
@@ -20,13 +24,13 @@ $$S = \sum_i \left[y_i - (mx_i + b)\right]^2$$
 
 dan memilih kemiringan serta intersep yang membuat *S* sekecil mungkin. Residu dua kali lebih besar memberi sumbangan empat kali lipat pada *S*. Dalam regresi tanpa pembobotan di sini, galat sinyal dianggap independen, berpusat di nol, dan mempunyai variansi yang sama di seluruh rentang. Bila galat itu juga normal, pilihan ini memaksimumkan kemungkinan memperoleh data yang diamati menurut model tersebut.
 
-Dengan mendiferensialkan *S* terhadap *m* dan *b* dan menyamakannya dengan nol (kotak *Pendalaman*), diperoleh
+Bagaimana kita menemukan garis itu tanpa mencoba kemiringan dan intersep satu demi satu? Di titik minimum, perubahan yang sangat kecil pada *m* atau *b* tidak lagi menurunkan *S*. Dengan menyamakan kedua turunan parsial *S* dengan nol (kotak *Pendalaman*), kita memperoleh
 
 $$m = \frac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sum (x_i - \bar{x})^2} = \frac{S_{xy}}{S_{xx}} \qquad \text{(3.5)}$$
 
 $$b = \bar{y} - m\bar{x} \qquad \text{(3.6)}$$
 
-Persamaan (3.6) mengatakan bahwa garis terbaik selalu melalui titik pusat data $(\bar{x}, \bar{y})$. Persamaan (3.5) dapat dibaca sebagai rata-rata kemiringan dari titik pusat ke setiap titik data, yang diberi bobot $(x_i - \bar{x})^2$: titik yang jauh dari pusat lebih menentukan kemiringan daripada titik yang dekat.
+Persamaan (3.6) menunjukkan bahwa garis terbaik selalu melalui pusat data $(\bar{x}, \bar{y})$. Bayangkan kita memutar garis sedikit terhadap titik ini. Di dekat pusat, posisi garis hampir tidak berubah, sedangkan di kedua ujung perubahan itu mudah terlihat. Itulah sebabnya standar yang jauh dari pusat lebih banyak menentukan kemiringan. Dalam persamaan (3.5), bobot kemiringan dari pusat ke suatu titik sebanding dengan $(x_i - \bar{x})^2$. Titik yang konsentrasinya tepat sama dengan rerata tidak menyumbang langsung pada pembilang maupun penyebut.
 
 Seberapa jauh titik-titik tersebar di sekitar garis diukur oleh **simpangan baku regresi** (simpangan baku residu)
 
@@ -45,14 +49,16 @@ Pada persamaan (3.8), $S_{xx}$ bertambah ketika konsentrasi standar tersebar leb
 ::: {.dalam}
 **Pendalaman: menurunkan rumus kuadrat terkecil**
 
-Turunan *S* terhadap *b* dan *m*:
+Kita cari dahulu nilai *b* yang membuat *S* minimum pada suatu kemiringan *m*, lalu tentukan kemiringan yang paling sesuai. Pada pasangan nilai yang kita cari, turunan parsial terhadap *b* dan *m* sama-sama nol.
 $$\frac{\partial S}{\partial b} = -2\sum (y_i - mx_i - b) = 0 \qquad \frac{\partial S}{\partial m} = -2\sum x_i(y_i - mx_i - b) = 0$$
 
-Persamaan pertama memberi $\sum y_i = m\sum x_i + nb$, yaitu $\bar{y} = m\bar{x} + b$: persamaan (3.6). Ganti *b* dalam persamaan kedua dengan $\bar{y} - m\bar{x}$:
+Dari persamaan pertama kita peroleh $\sum y_i = m\sum x_i + nb$. Jika semua suku dibagi dengan jumlah titik, hasilnya $\bar{y} = m\bar{x} + b$. Inilah hubungan pada persamaan (3.6). Untuk menghilangkan intersep dari persamaan kedua, kita ganti *b* dengan $\bar{y} - m\bar{x}$ dan mengumpulkan suku yang memuat *m* di kanan.
 $$\sum x_i(y_i - \bar{y}) = m\sum x_i(x_i - \bar{x})$$
-Karena $\sum \bar{x}(y_i - \bar{y}) = 0$ dan $\sum \bar{x}(x_i - \bar{x}) = 0$, kedua jumlah dapat ditulis dengan $(x_i - \bar{x})$ di depan, dan diperoleh persamaan (3.5). Turunan keduanya positif, jadi titik ini memang minimum.
+Jumlah simpangan terhadap rerata selalu nol. Mengalikan semua simpangan dengan bilangan tetap seperti rerata konsentrasi tidak mengubah hasil ini. Karena $\sum \bar{x}(y_i - \bar{y}) = 0$ dan $\sum \bar{x}(x_i - \bar{x}) = 0$, kita dapat mengganti faktor pertama pada setiap hasil kali dengan $(x_i - \bar{x})$. Membagi kedua ruas dengan jumlah kuadrat simpangan konsentrasi memberi persamaan (3.5).
 
-Satu hal penting: rumus ini menganggap galat hanya pada *y* dan sama besar untuk semua titik. Bila galat *y* bertambah besar seiring *y* (yang sering terjadi pada rentang konsentrasi yang lebar), titik-titik besar perlu diberi bobot lebih kecil: kuadrat terkecil berbobot. Bila galat pada *x* dan *y* sebanding, misalnya membandingkan dua metode, dipakai regresi yang memperhitungkan galat keduanya.
+Mengapa hasil itu benar-benar minimum? Pada kemiringan tetap, *S* merupakan fungsi kuadrat dari *b* dengan koefisien kuadrat positif sebesar *n*. Sesudah kita memasukkan intersep terbaik untuk tiap kemiringan, *S* menjadi fungsi kuadrat dari *m*. Koefisien kuadratnya ialah jumlah kuadrat simpangan konsentrasi, yang positif selama ada sedikitnya dua konsentrasi berbeda. Jadi, kedua tahap itu masing-masing memberi nilai minimum.
+
+Perhitungan tanpa pembobotan ini sesuai bila ketidakpastian *x* dapat diabaikan dan variansi galat *y* hampir sama di seluruh rentang. Jika sinyal pada konsentrasi tinggi jauh lebih bervariasi, residu di ujung atas dapat mendominasi jumlah kuadrat. Dalam **kuadrat terkecil berbobot**, kita dapat memberi bobot lebih kecil kepada titik yang variansinya lebih besar. Jika kedua sumbu sama-sama mengandung galat yang berarti, seperti pada perbandingan dua metode, kita perlu memakai regresi yang memperhitungkan keduanya.
 :::
 
 ::: {.contoh}
@@ -68,9 +74,9 @@ Hitung *m*, *b*, $s_y$, $s_m$, dan $s_b$. Apakah titik potongnya berbeda nyata d
 
 **Perkiraan.** Dari standar pertama hingga terakhir, absorbansi bertambah hampir satu satuan, dari 0,004 menjadi 0,998, untuk kenaikan konsentrasi 5 mg/L. Jadi, setiap kenaikan 1 mg/L diperkirakan menambah absorbansi sekitar 0,20. Kemiringan garis yang dihitung dari semua titik seharusnya dekat dengan 0,20 L/mg.
 
-**Penyelesaian.** Jumlah enam konsentrasi adalah 15,00 mg/L dan jumlah absorbansinya 2,995. Setelah masing-masing dibagi enam, kita memperoleh $\bar{x}=2{,}500$ mg/L dan $\bar{y}\approx0{,}4992$.
+**Penyelesaian.** Untuk menghitung kemiringan garis, kita perlu mengetahui seberapa jauh konsentrasi dan absorbansi tiap standar menyimpang dari rerata masing-masing. Kita mulai dengan mencari kedua rerata itu. Jumlah enam konsentrasi adalah 15,00 mg/L dan jumlah absorbansinya 2,995. Setelah masing-masing dibagi enam, kita memperoleh $\bar{x}=2{,}500$ mg/L dan $\bar{y}\approx0{,}4992$.
 
-Ikuti baris pertama tabel. Konsentrasi nol berada 2,5 mg/L di bawah rerata, sehingga simpangannya −2,5. Absorbansinya juga di bawah rerata. Hasil kali kedua simpangan itu positif. Kita jumlahkan kolom terakhir untuk memperoleh $S_{xy}$ dan kolom di sebelah kirinya untuk memperoleh $S_{xx}$. Angka pada tabel dibulatkan untuk dibaca, sedangkan perhitungan memakai nilai sebelum pembulatan.
+Ikuti baris pertama tabel. Konsentrasi nol berada 2,5 mg/L di bawah rerata, sehingga simpangannya −2,5. Absorbansinya juga di bawah rerata, sehingga kedua simpangan bertanda negatif dan hasil kalinya positif. Bandingkan dengan baris terakhir. Di sana kedua pengamatan berada di atas rerata masing-masing, sehingga hasil kali simpangannya juga positif. Kedua titik ini sama-sama mendukung garis yang menanjak. Kita jumlahkan kolom terakhir untuk memperoleh $S_{xy}$ dan kolom di sebelah kirinya untuk memperoleh $S_{xx}$. Angka pada tabel dibulatkan untuk dibaca, sedangkan perhitungan memakai nilai sebelum pembulatan.
 
 | *x*ᵢ | *y*ᵢ | *x*ᵢ − *x̄* | *y*ᵢ − *ȳ* | (*x*ᵢ − *x̄*)² | (*x*ᵢ − *x̄*)(*y*ᵢ − *ȳ*) |
 |---|---|---|---|---|---|
@@ -104,9 +110,9 @@ Kita tetap mempertahankan intersep. Bila garis dipaksa melalui titik asal, kemir
 
 ### Koefisien korelasi bukan bukti kelurusan
 
-Program pengolah data hampir selalu menampilkan **koefisien korelasi** *r* atau **koefisien determinasi** *R*² untuk garis kalibrasi. Nilai *r* yang dekat 1 berarti titik-titik dekat dengan *suatu* garis lurus. Namun ia bukan ukuran yang baik untuk menilai kalibrasi. Data pada Contoh 3.8 memberi *r* = 0,999 96. Kurva yang jelas melengkung pun dapat memberi *r* = 0,995 atau lebih, karena *r* terutama dipengaruhi rentang *x* yang lebar. Sebaliknya, *r* tidak mengatakan apa pun tentang ketelitian konsentrasi yang akan dibaca dari kurva.
+Pada Contoh 3.8, **koefisien korelasi** *r* = 0,999 96. Program pengolah data juga sering menampilkan **koefisien determinasi** *R*². Sebelum menerima garis kalibrasi hanya karena *r* mendekati 1, perhatikan rentang sinyal dari standar pertama sampai standar terakhir. Jika kenaikannya besar, penyimpangan yang kecil dibandingkan dengan kenaikan itu masih mungkin cukup besar untuk memengaruhi kadar yang kita laporkan. Bahkan kurva yang melengkung dapat memberi *r* = 0,995 atau lebih.
 
-Cara yang benar untuk menilai kurva kalibrasi adalah **melihat residunya**. Residu yang membentuk pola lengkung (negatif di tengah, positif di kedua ujung, atau sebaliknya) menandakan model garis lurus tidak cocok. Residu yang makin lebar ke arah konsentrasi tinggi menandakan galat tidak seragam. Satu residu yang jauh lebih besar daripada yang lain menandakan pencilan.
+Untuk melihat penyimpangan itu dengan lebih jelas, **periksa residunya**. Jika residu di kedua ujung positif dan residu di tengah negatif, garis terletak di bawah titik-titik ujung dan di atas titik-titik tengah. Pola ini atau kebalikannya mengisyaratkan kelengkungan. Jika sebaran residu makin lebar pada konsentrasi tinggi, periksa apakah variansi galat berubah. Satu residu yang sangat besar memberi alasan untuk menelusuri kembali pengamatan itu sebelum memutuskan apakah titiknya merupakan pencilan.
 
 ::: {.awas}
 **Awas: empat data, satu persamaan garis**
@@ -123,7 +129,7 @@ Carl Friedrich Gauss, saat itu berusia 24 tahun, menghitung orbitnya dari pengam
 
 Namun yang pertama kali **menerbitkan** metode kuadrat terkecil adalah Adrien-Marie Legendre, pada 1805, dalam lampiran karyanya tentang orbit komet. Ia menyajikannya sebagai cara yang praktis dan adil untuk menyelesaikan persamaan yang jumlahnya lebih banyak daripada yang tidak diketahui. Gauss menerbitkannya pada 1809 dalam *Theoria Motus*, dengan sesuatu yang tidak ada pada Legendre: pembenaran dari teori peluang. Bila galat pengamatan tersebar menurut kurva lonceng, yang kini kita sebut sebaran normal atau Gauss, garis kuadrat terkecil adalah garis yang paling mungkin. Perselisihan tentang siapa yang lebih dulu tidak pernah selesai.
 
-*Pelajaran untuk kita:* metode yang kita pakai setiap kali membuat kurva kalibrasi lahir dari masalah yang sama dengan masalah analis: menarik kesimpulan terbaik dari data yang terbatas dan bergalat. Legendre memberi resepnya, Gauss memberi alasannya. Menguasai keduanya, cara dan alasan, membuat kita tahu kapan resep itu boleh dipakai dan kapan tidak.
+*Pelajaran untuk kita:* pada pengamatan Ceres, yang perlu diramalkan ialah posisi benda langit dari beberapa posisi yang sudah tercatat. Pada kalibrasi, kita ingin meramalkan sinyal pada konsentrasi yang belum kita ukur. Dalam kedua persoalan ini, cara menyesuaikan model dengan data perlu disertai penjelasan tentang sifat galat pengamatannya.
 :::
 
 ::: {.kuis}
@@ -146,10 +152,10 @@ $$s_x = \frac{s_y}{\lvert m\rvert}\sqrt{\frac{1}{k} + \frac{1}{n} + \frac{(\bar{
 
 Di sini *n* menyatakan banyaknya pengamatan kalibrasi dan $\bar{y}$ rerata sinyal standar. Faktor $s_y/|m|$ mengubah sebaran sinyal menjadi sebaran konsentrasi. Semua suku di bawah akar tak berdimensi. Untuk galat normal, selang kepercayaan pendekatan ialah $x\pm t s_x$. Kita menggunakan *n* − 2 derajat kebebasan karena $s_y$ ditaksir dari garis kalibrasi.
 
-Tiga suku di bawah akar memberi tahu cara merancang kalibrasi yang baik:
+Perhatikan bagaimana masing-masing suku di bawah akar berubah jika kita mengulang sebagian pekerjaan di laboratorium.
 
-- **1/*k***: mengukur sampel berulang kali mengurangi suku pertama, yang biasanya terbesar.
-- **1/*n***: lebih banyak standar mengurangi suku kedua.
+- **1/*k*** mengecil jika kita menambah pembacaan sampel yang independen. Rerata sinyal sampel menjadi lebih pasti, sedangkan garis kalibrasi tetap sama.
+- **1/*n*** mengecil jika kita menambah pengamatan standar yang independen. Dengan lebih banyak data, kita dapat menaksir rerata sinyal standar dengan lebih teliti.
 - **Suku ketiga** mengukur pengaruh jarak sinyal sampel dari pusat data. Tepat di pusat, suku ini nol. Di kedua ujung, perubahan kecil pada kemiringan lebih terasa pengaruhnya. Jika sinyal sampel berada di luar rentang yang sudah diuji, sesuaikan pengenceran atau buat kalibrasi baru yang sesuai.
 
 ::: {.contoh}
@@ -157,9 +163,9 @@ Tiga suku di bawah akar memberi tahu cara merancang kalibrasi yang baik:
 
 Sampel air sumur yang diperlakukan sama dengan standar Contoh 3.8 diukur tiga kali: *A* = 0,452; 0,447; 0,455. Hitung konsentrasi besi dan selang kepercayaan 95 %-nya. Bandingkan dengan ketidakpastian bila sampel hanya diukur sekali.
 
-**Perkiraan.** Ketiga serapan berkumpul dekat 0,45. Dengan kemiringan sekitar 0,2 per mg/L, besinya kira-kira 0,45/0,2 ≈ 2,2 mg/L, dekat tengah deret standar. Sampel di tengah kurva memberi ketidakpastian paling kecil, dan tiga ulangan seharusnya menyusutkan ketidakpastian itu dibanding satu pengukuran.
+**Perkiraan.** Ketiga pembacaan absorbansi mendekati 0,45. Karena setiap kenaikan kadar besi satu miligram per liter menambah absorbansi sekitar 0,2, dengan mengabaikan intersep yang kecil kita perkirakan kadar besi sekitar 0,45/0,2 ≈ 2,2 mg/L. Kadar ini dekat dengan pusat deret standar, tempat ketidakpastian akibat kalibrasi paling kecil. Dengan merata-ratakan tiga pembacaan, kita juga memperkecil pengaruh variasi acak sinyal sampel.
 
-**Penyelesaian.** Rerata tiga pembacaan ialah (0,452 + 0,447 + 0,455)/3 = 0,45133. Nilai ini berada di antara absorbansi standar 2 dan 3 mg/L. Setelah mengurangi intersep, kita membagi sisanya dengan kemiringan dari Contoh 3.8.
+**Penyelesaian.** Rerata tiga pembacaan ialah (0,452 + 0,447 + 0,455)/3 = 0,45133. Nilai ini berada di antara absorbansi standar 2 dan 3 mg/L. Pada garis kalibrasi, intersep menyatakan absorbansi yang diperkirakan saat kadar besi nol. Kita kurangkan dahulu intersep dari rerata pembacaan agar yang tersisa hanya kenaikan absorbansi yang kita kaitkan dengan besi. Karena kemiringan menyatakan kenaikan absorbansi per satuan kadar, kita bagi selisih tadi dengan kemiringan dari Contoh 3.8.
 $$x = \frac{0{,}4513 - 0{,}0028}{0{,}198\,54} = 2{,}259\ \text{mg/L}$$
 
 Ada tiga pembacaan sampel (*k* = 3) dan enam titik kalibrasi (*n* = 6). Perhatikan bahwa 0,4513 adalah rerata sampel, sedangkan 0,4992 adalah rerata standar. Selisih kedua angka inilah yang masuk ke suku terakhir persamaan (3.10).
@@ -167,13 +173,17 @@ $$\frac{(0{,}4513-0{,}4992)^2}{0{,}19854^2\times17{,}50}\approx0{,}0033$$
 
 $$s_x=\frac{0{,}00393}{0{,}19854}\sqrt{\frac{1}{3}+\frac{1}{6}+0{,}0033}\approx0{,}0140\ \text{mg/L}$$
 
-Untuk ν = 4, *t* = 2,776: selang kepercayaan $\pm 2{,}776 \times 0{,}0140 = \pm 0{,}039$ mg/L.
+Untuk memilih pengali *t*, kita kembali ke enam titik standar yang dipakai untuk menaksir kemiringan dan intersep. Setelah dua parameter itu ditaksir, tersisa ν = 4 derajat kebebasan. Pada tingkat kepercayaan 95 %, *t* = 2,776. Jadi, batas selang berada pada jarak $\pm 2{,}776 \times 0{,}0140 = \pm 0{,}039$ mg/L dari taksiran kadar.
 
-Hasil: **Fe = 2,26 ± 0,04 mg/L** (95 %).
+Setelah pembulatan, kita laporkan **Fe = 2,26 ± 0,04 mg/L** (95 %).
 
 Untuk membandingkan pengaruh jumlah ulangan saja, pertahankan sinyal di sekitar 0,4513 dan ganti 1/3 dengan 1 di bawah akar. Kini $s_x$ menjadi 0,0214 mg/L, sekitar 50 % lebih besar. Dua suku lain tetap sama karena deret standar yang kita pakai tetap sama.
 
-**Memahami hasil.** Sampel jatuh dekat pusat kurva, sehingga suku ketiga hanya 0,0033, sangat kecil dibandingkan 1/*k* + 1/*n* = 0,500. Ketidakpastian didominasi oleh sinyal sampel dan oleh jumlah standar. Seandainya sampel memberi *A* = 0,95, di dekat ujung atas, $s_x$ akan menjadi 0,0176 mg/L, sekitar 25 % lebih besar. Perhatikan pula bahwa selang ini hanya memuat galat acak kalibrasi dan pengukuran. Galat dari pengenceran sampel, kemurnian bahan standar, dan efek matriks harus ditambahkan secara terpisah (subbab 2.6).
+**Memahami hasil.** Sampel jatuh dekat pusat kurva, sehingga suku ketiga hanya 0,0033, sangat kecil dibandingkan 1/*k* + 1/*n* = 0,500. Ketidakpastian didominasi oleh sinyal sampel dan oleh jumlah standar. Seandainya sampel memberi *A* = 0,95, di dekat ujung atas, $s_x$ akan menjadi 0,0176 mg/L, sekitar 25 % lebih besar. 
+
+Pada Gambar 3.5, temukan titik gelap di panel kanan. Ikuti kurvanya ke kedua ujung rentang standar. Kenaikan kurva menunjukkan bagaimana ketidakpastian bertambah ketika hasil makin jauh dari pusat. Panel kiri memperlihatkan gejala serupa untuk rerata respons, tetapi lebar pita di sana sengaja diperbesar.
+
+Selang yang kita hitung di sini hanya memuat galat acak kalibrasi dan pengukuran. Pengaruh pengenceran sampel, kemurnian bahan standar, dan efek matriks perlu dinilai secara terpisah (subbab 2.6).
 :::
 
 ![Gambar 3.5 Panel kiri memperlihatkan pita kepercayaan 95 % untuk rerata respons dari Contoh 3.8. Lebar pita diperbesar 20 kali agar terlihat. Panel kanan menunjukkan simpangan baku konsentrasi untuk tiga pembacaan sampel. Titik gelap menandai air sumur dari Contoh 3.9. Daerah berarsir abu-abu menunjukkan rentang standar.](fig/pita.png)
@@ -186,7 +196,9 @@ Dalam persamaan (3.10), suku mana yang tidak dapat diperkecil dengan menambah ul
 
 ## 3.8 Adisi standar
 
-Kalibrasi eksternal menganggap bahwa satu mikrogram analit memberi sinyal yang sama, baik dalam larutan standar maupun dalam sampel. Anggapan ini sering tidak berlaku. Komponen lain dalam sampel, yaitu **matriks**, dapat memperbesar atau memperkecil sinyal analit tanpa menghasilkan sinyal sendiri. Garam berkadar tinggi mengubah kekentalan larutan dan efisiensi pengabutan pada AAS nyala; fosfat mengikat kalsium menjadi senyawa yang sukar teratomisasi; protein dalam serum mengubah respons elektrode; komponen sampel yang terelusi bersama analit menekan ionisasi pada spektrometri massa. Gejala ini disebut **efek matriks**: kemiringan kurva kalibrasi dalam sampel berbeda dengan kemiringan dalam larutan standar.
+Dalam kalibrasi eksternal, kita mengharapkan kenaikan konsentrasi analit yang sama menghasilkan kenaikan sinyal yang sama pada standar dan sampel. Bagaimana jika komponen lain dalam sampel mengubah respons alat? Pada AAS nyala, misalnya, kadar garam yang tinggi dapat mengubah kekentalan larutan. Akibatnya, pengabutan larutan berubah dan jumlah analit yang mencapai nyala pun dapat berubah meskipun konsentrasinya tetap.
+
+Komponen lain dalam sampel membentuk **matriks**. Fosfat dapat mengikat kalsium menjadi senyawa yang sukar teratomisasi, protein dalam serum dapat mengubah respons elektrode, dan komponen yang terelusi bersama analit dapat menekan ionisasi pada spektrometri massa. Dalam contoh-contoh ini, **efek matriks** dapat mengubah kemiringan kurva kalibrasi meskipun komponen matriks sendiri tidak menghasilkan sinyal pada pengukuran analit.
 
 Cobalah membandingkan dua larutan dengan kadar tembaga sama, satu dibuat dengan air suling dan satu lagi dengan air yang banyak mengandung garam. Jika larutan kedua memberi sinyal lebih kecil, kurva dalam air suling akan membuat kita menaksir kadar tembaga terlalu rendah. Kita dapat menyiapkan standar dalam matriks yang menyerupai sampel (*matrix matching*), misalnya air laut buatan.
 
@@ -204,18 +216,22 @@ Suku tetapnya adalah $b=m x_\mathrm{labu}$. Di sini $x_\mathrm{labu}$ menyatakan
 
 $$x_\text{labu} = \frac{b}{m} \qquad \text{(3.11)}$$
 
-Pada grafik, perpanjang garis ke kiri hingga *y* = 0. Di sana $x_\mathrm{tambah}=-b/m$. Tanda negatif menunjukkan letak perpotongan di sebelah kiri nol. **Jarak** perpotongan itu dari nol memberi kadar positif dalam labu. Karena kita memperpanjang garis di luar daerah yang diukur, ketidakpastian kemiringan perlu diperhitungkan. Simpangan baku pendekatan untuk koordinat perpotongan ini adalah
+Ada dua titik potong pada grafik adisi standar yang mudah tertukar. Untuk membaca titik potong pada sumbu tegak, perhatikan labu tanpa tambahan standar. Sinyalnya sebesar *b* karena analit dari sampel sudah ada di dalamnya.
+
+Untuk melihat konsentrasi analit asal pada grafik, ikuti garis ke kiri sampai respons yang diperkirakan oleh model menjadi nol. Dari $0=m x_\mathrm{tambah}+b$ kita peroleh $x_\mathrm{tambah}=-b/m$. Untuk kemiringan positif, tanda negatif memberi tahu kita bahwa titik potong terletak di sebelah kiri titik awal penambahan baku. **Jarak** dari titik potong ke nol itulah yang menyatakan konsentrasi analit asal dalam labu, sesuai dengan persamaan (3.11).
+
+Karena titik potong berada di luar rentang pengukuran, sedikit perubahan kemiringan dapat menggeser letaknya. Untuk memperkirakan seberapa besar pergeseran itu, kita gunakan pendekatan berikut untuk simpangan baku koordinat titik potong.
 
 $$s_{x_\text{E}} = \frac{s_y}{\lvert m\rvert}\sqrt{\frac{1}{n} + \frac{\bar{y}^2}{m^2 S_{xx}}} \qquad \text{(3.12)}$$
 
-yang merupakan persamaan (3.10) dengan $\bar{y}_\text{s}$ = 0 dan tanpa suku 1/*k* (tidak ada pengukuran sampel yang terpisah). Karena titik yang dicari berada di luar rentang data, ketidakpastian adisi standar umumnya lebih besar daripada kalibrasi eksternal dengan jumlah titik yang sama. Itulah harga yang dibayar untuk bebas dari efek matriks.
+Bandingkan persamaan (3.12) dengan persamaan (3.10). Kali ini kita mencari posisi pada garis ketika $\bar{y}_\text{s}$ = 0. Nilai nol ini kita tetapkan untuk mencari titik potong, sehingga tidak ada pengukuran sampel terpisah yang menyumbang suku 1/*k*. Karena titik potong terletak di luar rentang pengamatan, ketidakpastian hasil adisi standar umumnya lebih besar daripada hasil kalibrasi eksternal dengan jumlah titik yang sama. Keuntungannya, kita mengukur kemiringan dalam matriks sampel. Jika ada zat lain yang ikut menyumbang sinyal tetap, sumbangannya masih perlu dikoreksi.
 
 ::: {.contoh}
 **Contoh 3.10 · Tembaga dalam limbah industri yang kaya garam**
 
 Sampel limbah cair dari industri pelapisan logam dianalisis dengan AAS nyala. Ke dalam lima labu takar 25,00 mL masing-masing dimasukkan 10,00 mL sampel, lalu 0; 1,00; 2,00; 3,00; dan 4,00 mL larutan standar Cu 10,0 mg/L, dan semuanya diencerkan sampai tanda. Setelah koreksi latar, absorbansinya 0,218; 0,316; 0,415; 0,509; 0,611. (a) Hitung kadar Cu dalam sampel limbah beserta selang kepercayaan 95 %. (b) Kurva kalibrasi eksternal dalam air suling mempunyai kemiringan 0,2950 L/mg. Berapa hasil yang akan diperoleh dengan kalibrasi eksternal, dan apa artinya?
 
-**Perkiraan.** Tambahan 0,4 mg/L Cu (1 mL standar dalam 25 mL) menaikkan absorbansi sekitar 0,098. Absorbansi tanpa tambahan 0,218 setara dengan 0,218/0,098 × 0,4 ≈ 0,89 mg/L dalam labu.
+**Perkiraan.** Bandingkan dua labu pertama. Tambahan Cu sebesar 0,4 mg/L dari 1 mL larutan standar dalam volume akhir 25 mL menaikkan absorbansi sekitar 0,098. Tanpa penambahan standar pun, Cu dari sampel sudah menghasilkan absorbansi 0,218, sedikit lebih dari dua kali kenaikan tadi. Jadi, kita perkirakan kadar Cu dari sampel dalam labu sebesar 0,218/0,098 × 0,4 ≈ 0,89 mg/L.
 
 **Penyelesaian.** (a) Dalam labu kedua, 1,00 mL larutan standar menyumbang 1,00/25,00 dari konsentrasi stok, yaitu 0,400 mg/L. Dengan cara yang sama kita memperoleh pasangan data berikut.
 
@@ -227,7 +243,7 @@ Sampel limbah cair dari industri pelapisan logam dianalisis dengan AAS nyala. Ke
 | 3,00 | 1,200 | 0,509 |
 | 4,00 | 1,600 | 0,611 |
 
-Gunakan kolom kedua untuk *x* dan kolom terakhir untuk *y*. Regresi memberi *m* = 0,24475 L/mg, *b* = 0,2180 dan $s_y$ = 0,001889. Konsentrasi Cu yang berasal dari sampel dalam setiap labu ialah
+Gunakan kolom kedua untuk *x* dan kolom terakhir untuk *y*. Regresi memberi *m* = 0,24475 L/mg, *b* = 0,2180 dan $s_y$ = 0,001889. Saat konsentrasi Cu tambahan sama dengan nol, garis memotong sumbu absorbansi pada *b*. Karena semua labu mengandung volume sampel yang sama dan diencerkan sampai tanda yang sama, absorbansi ini mewakili sumbangan Cu dari sampel di setiap labu. Kita anggap Cu dari sampel dan dari standar memberi respons yang sama per satuan konsentrasi. Jadi, untuk mencari konsentrasi Cu dari sampel dalam labu, kita bagi intersep itu dengan kemiringan garis.
 
 $$x_\mathrm{labu}=\frac{0{,}2180}{0{,}24475}=0{,}8907\ \text{mg/L}.$$
 
@@ -249,7 +265,7 @@ $$c_\mathrm{Cu}=2{,}5\times(0{,}891\pm0{,}035)=(2{,}23\pm0{,}09)\ \text{mg/L}$$
 
 ### Adisi standar tunggal
 
-Bila waktu atau sampel terbatas, cukup satu tambahan. Misalkan sinyal sampel tanpa tambahan $I_\text{X}$ dan dengan tambahan $I_\text{S+X}$, keduanya diencerkan sampai volume akhir yang sama, sehingga konsentrasi analit asli dalam kedua labu sama, $[\text{X}]_\text{f}$, dan konsentrasi tambahan $[\text{S}]_\text{f}$. Karena sinyal sebanding dengan konsentrasi:
+Jika sampel terbatas dan hubungan linear sudah teruji, kita dapat memakai dua porsi sampel dengan volume sama. Tambahkan standar hanya pada porsi kedua, lalu encerkan keduanya hingga volume akhir yang sama. Setelah koreksi latar, nyatakan sinyal porsi pertama sebagai $I_\text{X}$ dan sinyal porsi kedua sebagai $I_\text{S+X}$. Konsentrasi analit asli setelah pengenceran sama dalam kedua labu, yaitu $[\text{X}]_\text{f}$. Hanya labu kedua yang mendapat tambahan sebesar $[\text{S}]_\text{f}$. Jika kedua larutan mempunyai kepekaan yang sama, perbandingan sinyalnya sama dengan perbandingan konsentrasi total analitnya.
 
 $$\frac{I_\text{X}}{I_\text{S+X}} = \frac{[\text{X}]_\text{f}}{[\text{X}]_\text{f} + [\text{S}]_\text{f}} \quad\Longrightarrow\quad [\text{X}]_\text{f} = \frac{I_\text{X}\,[\text{S}]_\text{f}}{I_\text{S+X} - I_\text{X}} \qquad \text{(3.13)}$$
 
@@ -263,15 +279,19 @@ Mengapa adisi standar tidak dapat mengoreksi galat yang disebabkan oleh zat peng
 
 ## 3.9 Standar internal
 
-Pada beberapa teknik, sinyal berubah dari pengukuran ke pengukuran karena hal-hal yang sulit dikendalikan: volume yang disuntikkan ke kromatograf gas tidak persis sama (suntikan manual 1 µL dapat bervariasi beberapa persen), laju aspirasi nebulizer berubah, suhu plasma bergeser, sebagian sampel hilang ketika diekstraksi. Galat-galat ini mempengaruhi semua komponen dalam satu suntikan atau satu larutan dengan cara yang sama.
+Bayangkan kita menyuntikkan larutan yang sama dua kali ke dalam kromatograf gas. Puncak analit pada suntikan kedua lebih kecil. Apakah kadar analit dalam larutan berubah? Pada penyuntikan manual, volume yang kita maksudkan sebesar 1 µL dapat berbeda beberapa persen dari satu suntikan ke suntikan berikutnya. Jika volume yang masuk lebih kecil, jumlah analit yang sampai ke detektor ikut berkurang meskipun kadar dalam larutan tetap.
 
-**Standar internal** memanfaatkan sifat itu. Sejumlah tetap senyawa lain, S, yang tidak ada dalam sampel dan berperilaku mirip analit X, ditambahkan ke setiap standar dan setiap sampel. Yang diukur bukan sinyal analit saja, melainkan **perbandingan** sinyal analit terhadap sinyal standar internal. Bila volume suntikan 5 % terlalu kecil, kedua sinyal turun 5 %, dan perbandingannya tetap. Gambar 3.7 memperlihatkannya.
+Kita dapat memeriksa dugaan itu dengan mengikuti puncak zat lain yang ikut masuk dalam suntikan yang sama. Jika perubahan volume merupakan satu-satunya penyebab dan respons alat linear, luas kedua puncak akan berkurang dalam proporsi yang sama.
+
+**Standar internal** ialah zat pembanding yang kita gunakan untuk tujuan ini. Kita pilih senyawa S yang tidak ada dalam sampel dan berperilaku mirip dengan analit X, lalu menambahkannya pada kadar yang sama ke dalam setiap larutan standar dan sampel yang akan diukur. Sekarang kita dapat mengikuti **perbandingan** sinyal analit terhadap sinyal standar internal. Bila volume suntikan 5 % terlalu kecil dan kedua sinyal turun 5 %, perbandingannya tetap.
+
+Prinsip yang sama dapat membantu ketika laju aspirasi nebulizer berubah, suhu plasma bergeser, atau sebagian zat hilang selama ekstraksi. Dalam setiap kasus, kita perlu memastikan bahwa perubahan tersebut memengaruhi kedua sinyal secara sebanding. Untuk mengikuti kehilangan selama ekstraksi, misalnya, standar internal harus sudah ada sebelum ekstraksi dimulai. Untuk melihat bagaimana pengaruh volume suntikan dapat dikoreksi, perhatikan Gambar 3.7.
 
 Pada Gambar 3.7, suntikan kedua hanya membawa 80 % volume suntikan pertama. Bila kedua luas puncak ikut menjadi 80 %, faktor 0,80 muncul sekaligus di pembilang dan penyebut rasio luas. Rasionya tetap. Namun, konsentrasi yang sama dari dua zat belum tentu menghasilkan luas puncak yang sama. Untuk memperhitungkan perbedaan itu, kita gunakan **faktor respons relatif** *F*. Dalam buku ini, respons per satuan konsentrasi analit X dibagi dengan respons per satuan konsentrasi standar internal S.
 
 $$\frac{A_\text{X}}{[\text{X}]} = F\,\frac{A_\text{S}}{[\text{S}]} \qquad \text{(3.14)}$$
 
-dengan *A* sinyal (misalnya luas puncak). *F* ditentukan dari campuran yang konsentrasi X dan S-nya diketahui, lalu dipakai untuk sampel yang mengandung S dengan konsentrasi yang diketahui. Bila rentang konsentrasinya lebar, yang dibuat adalah kurva kalibrasi perbandingan sinyal $A_\text{X}/A_\text{S}$ terhadap perbandingan konsentrasi.
+Dalam persamaan ini, *A* menyatakan sinyal, misalnya luas puncak. Mula-mula kita mengukur campuran yang konsentrasi X dan S-nya sudah diketahui untuk menentukan *F*. Sesudah itu, kita dapat menghitung kadar X dalam sampel dari rasio sinyal dan kadar S yang kita tambahkan. Untuk rentang konsentrasi yang lebar, kita periksa hubungan ini pada beberapa campuran dengan memetakan perbandingan sinyal $A_\text{X}/A_\text{S}$ terhadap perbandingan konsentrasi.
 
 ![Gambar 3.7 Prinsip standar internal pada kromatografi gas. Dua suntikan larutan yang sama, dengan volume yang berbeda 20 %: luas setiap puncak berubah, tetapi perbandingan luas puncak etanol (X) terhadap 1-propanol (S) tetap.](fig/standar-internal.png)
 
@@ -282,7 +302,7 @@ Kadar etanol dalam gel pembersih tangan ditentukan dengan kromatografi gas memak
 
 **Perkiraan.** Propanol di kedua larutan berkadar sama. Rasio luas etanol terhadap propanol naik dari sekitar 2,2 menjadi 3,0. Kadar etanol dalam larutan ukur diperkirakan sekitar 3,0/2,2 kali 5 %, atau hampir 7 %. Karena sampel diencerkan sepuluh kali, kadar awalnya seharusnya mendekati 70 % v/v.
 
-**Penyelesaian.** (a) Untuk campuran standar, bagi setiap luas puncak dengan kadar zat yang menghasilkan puncak tersebut. Kedua kadar memakai satuan yang sama sehingga perbandingan responsnya tak berdimensi.
+**Penyelesaian.** (a) Dalam campuran standar, kadar etanol dan propanol berbeda. Jika kita langsung membandingkan luas puncaknya, kita belum tahu seberapa besar perbedaan itu berasal dari respons alat terhadap masing-masing zat. Karena itu, kita bagi dahulu luas setiap puncak dengan kadar zat yang menghasilkannya. Perbandingan kedua respons per satuan kadar ini tidak berdimensi karena kita menggunakan satuan yang sama untuk kedua zat.
 $$F = \frac{A_\text{X}/[\text{X}]}{A_\text{S}/[\text{S}]} = \frac{41\,250/5{,}00}{18\,910/2{,}00} = \frac{8250}{9455} = 0{,}8726$$
 
 (b) Pada larutan ukur, rasio luas puncak etanol terhadap propanol ialah 58 900/19 475 ≈ 3,024. Menurut persamaan (3.14), rasio ini sama dengan *F* dikalikan rasio konsentrasi. Untuk mendapatkan konsentrasi etanol, kita kalikan rasio luas dengan kadar propanol lalu membaginya dengan *F*.
@@ -295,7 +315,9 @@ Sampel diencerkan 10 kali, jadi kadar etanol dalam pembersih tangan **69,3 % v/v
 
 ### Memilih standar internal
 
-Standar internal yang baik mempunyai sifat kimia dan fisika semirip mungkin dengan analit, sehingga ia mengalami perlakuan yang sama, tetapi sinyalnya dapat dibedakan. Pada kromatografi, dipakai homolog atau isomer analit yang tidak ada dalam sampel. Pada ICP, dipakai unsur yang tidak ada dalam sampel dan energi ionisasinya mirip (misalnya Y, In, atau Rh). Pilihan terbaik pada spektrometri massa adalah **analit yang dilabel isotop** (misalnya analit dengan beberapa atom H diganti deuterium atau ¹²C diganti ¹³C): sifat kimianya praktis identik, tetapi massanya berbeda. Bila standar internal ditambahkan pada awal prosedur, sebelum ekstraksi dan pemurnian, ia juga mengoreksi kehilangan analit selama penyiapan sampel. Teknik ini, pengenceran isotop, adalah salah satu cara pengukuran paling akurat dalam kimia analitik.
+Kita menginginkan zat yang mengalami perubahan serupa dengan analit selama penyiapan dan pengukuran, tetapi sinyal keduanya harus dapat dibedakan. Pada kromatografi, kita dapat memilih homolog atau isomer analit yang tidak ada dalam sampel dan menghasilkan puncak terpisah. Pada ICP, kita dapat memilih unsur yang tidak ada dalam sampel dan mempunyai energi ionisasi yang mirip dengan analit, misalnya Y, In, atau Rh.
+
+Dalam spektrometri massa, perbedaan massa dapat membantu kita membedakan dua zat yang sifat kimianya hampir sama. Salah satu pilihan ialah **analit yang dilabel isotop**, misalnya dengan mengganti beberapa atom H dengan deuterium atau ¹²C dengan ¹³C. Jika kita menambahkan pembanding ini sebelum ekstraksi dan pemurnian, kehilangan yang sebanding pada kedua bentuk analit tidak mengubah rasionya. Prinsip ini mendasari pengenceran isotop, yang dapat memberikan hasil sangat akurat bila kedua bentuk sudah tercampur merata dan berperilaku sama selama analisis.
 
 ::: {.strategi}
 **Strategi: memilih cara kalibrasi**

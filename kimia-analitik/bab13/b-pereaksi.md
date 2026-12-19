@@ -51,7 +51,7 @@ Sebanyak 1,0000 g bijih yang mengandung besi dan titanium dilarutkan. Larutan di
 
 Dengan massa molar Fe sebesar 55,845 mg/mmol, massa besi itu 2,140 × 55,845 = 119,51 mg. Karena wadah kedua mewakili 500,0 mg bijih, kadar besinya (119,51/500,0) × 100 % = **23,90 % Fe**.
 
-Wadah pertama mewakili massa bijih yang sama. Dari 31,25 mL titran yang masuk ke dalamnya, sebanyak 21,40 mL sudah dapat kita jelaskan dari kandungan besi tadi. Selisih 31,25 − 21,40 = 9,85 mL mengukur Fe²⁺ tambahan yang terbentuk ketika Ti³⁺ bertemu Fe³⁺.
+Kedua wadah mewakili massa bijih yang sama dan kita memakai titran dengan konsentrasi yang sama pula. Jadi, dari 31,25 mL titran yang masuk ke wadah pertama, sebanyak 21,40 mL diperlukan untuk mengoksidasi besi yang berasal dari bijih. Selisih 31,25 − 21,40 = 9,85 mL mengukur Fe²⁺ tambahan yang terbentuk ketika Ti³⁺ bertemu Fe³⁺.
 
 Jumlah Fe²⁺ tambahan ini 5 × 9,85 × 0,02000 = 0,985 mmol. Karena satu Ti³⁺ menghasilkan satu Fe²⁺, jumlah titanium juga 0,985 mmol. Massanya 0,985 mmol × 47,867 mg/mmol = 47,15 mg, sehingga kadarnya (47,15/500,0) × 100 % = **9,43 % Ti**.
 
@@ -67,7 +67,7 @@ Untuk menguji kerja kolom, kita dapat mengolah bahan acuan yang kadar Fe dan Ti-
 
 Sebanyak 1,000 g baja dilarutkan dalam HNO₃. Mn²⁺ dioksidasi menjadi MnO₄⁻ dengan NaBiO₃ padat, dan kelebihan bismutat disaring dengan corong gelas sinter. Ke filtrat ditambahkan 25,00 mL besi(II) amonium sulfat (FAS) 0,1000 M, yang berlebih. Sisa Fe²⁺ dititrasi dengan KMnO₄ 0,02000 M sampai 12,30 mL. Hitung % Mn.
 
-**Rencana.** Permanganat muncul dua kali dalam soal ini. Yang pertama terbentuk dari mangan dalam baja dan menghabiskan sebagian Fe²⁺. Yang kedua datang dari buret dan mengukur Fe²⁺ yang tersisa. Selisih jumlah Fe²⁺ sebelum dan sesudah bereaksi dengan filtrat akan membawa kita kembali ke mangan dalam baja.
+**Rencana.** Ada dua sumber permanganat dalam percobaan ini. Permanganat yang terbentuk dari mangan dalam baja mengoksidasi sebagian Fe²⁺ yang kita tambahkan. Kita lalu menitrasi Fe²⁺ yang masih tersisa dengan permanganat dari buret. Semakin banyak mangan dalam baja, semakin sedikit Fe²⁺ yang tersisa untuk titrasi terakhir itu. Selisih jumlah Fe²⁺ sebelum dan sesudah bereaksi dengan filtrat akan membawa kita kembali ke mangan dalam baja.
 
 **Perkiraan.** Kita menambahkan 2,5 mmol Fe²⁺. Dari volume permanganat pada titrasi terakhir, kira-kira 1,2 mmol Fe²⁺ masih tersisa. Jadi permanganat dari baja telah menerima sekitar 1,3 mmol elektron. Jumlah mangannya sekitar seperlima angka itu, atau 0,26 mmol. Dengan massa molar hampir 55 mg/mmol, kita mengharapkan sekitar 14 mg Mn dalam satu gram baja.
 
@@ -118,7 +118,9 @@ Pada cara pembakuan Fowler–Bright, sekitar 90–95 % dari perkiraan volume per
 
 **Bila sampel mengandung klorida.** Sampai di sini kita memilih asam sulfat untuk menyediakan H⁺. Dalam analisis bijih, larutan yang kita terima sering sudah mengandung HCl dari tahap pelarutan. Jika kita langsung menitrasi Fe²⁺ dalam larutan itu, sebagian permanganat dapat ikut mengoksidasi Cl⁻ menjadi Cl₂. Permanganat tambahan ini ikut terbaca pada buret, sehingga kadar besi tampak terlalu tinggi.
 
-Gangguan ini bisa lebih besar selama titrasi Fe²⁺ daripada dalam blangko HCl saja. Selama Fe²⁺ bereaksi dengan permanganat, terbentuk spesies mangan antara yang dapat ikut mengoksidasi klorida. Reaksi pertama dengan demikian mempercepat reaksi kedua yang semula lambat. Gejala ini disebut **reaksi terinduksi**. Kita perlu membedakannya dari autokatalisis tadi. Pada pembakuan oksalat, yang dipercepat ialah reaksi yang kita kehendaki. Di sini yang ikut dipercepat justru reaksi pengganggu.
+Dalam blangko HCl, oksidasi klorida oleh permanganat dapat berlangsung begitu lambat sehingga hanya sedikit titran yang terpakai. Ketika sampel mengandung Fe²⁺, keadaannya berubah. Selama permanganat mengoksidasi Fe²⁺, terbentuk spesies antara mangan yang dapat ikut mengoksidasi klorida. Akibatnya, lebih banyak titran dapat terpakai untuk reaksi pengganggu daripada yang kita perkirakan dari blangko.
+
+Percepatan suatu reaksi oleh berlangsungnya reaksi lain ini disebut **reaksi terinduksi**. Untuk membedakannya dari autokatalisis pada pembakuan oksalat, perhatikan reaksi mana yang dipercepat. Dalam pembakuan oksalat, Mn²⁺ yang terbentuk mempercepat reaksi yang menghasilkan Mn²⁺ itu sendiri. Pada titrasi besi dalam HCl, berlangsungnya oksidasi Fe²⁺ dapat mempercepat reaksi lain, yaitu oksidasi klorida.
 
 Salah satu cara klasik untuk menekan gangguan tersebut menggunakan **pereaksi Zimmermann–Reinhardt** yang mengandung MnSO₄, H₃PO₄ dan H₂SO₄. Pada kadar Mn(III) tertentu, tambahan Mn²⁺ menurunkan potensial pasangan Mn(III)/Mn(II). Fosfat turut mengikat Mn(III) dan mengurangi warna kuning Fe(III), sedangkan asam sulfat menjaga keasaman. Dengan demikian, kita lebih mudah mengenali sedikit kelebihan permanganat pada titik akhir.
 
@@ -149,7 +151,7 @@ Kalsium tidak menyerahkan elektron kepada permanganat dalam kondisi ini. Akan te
 
 Dari 39,90 mL yang terbaca di buret, 0,03 mL diperlukan untuk menghasilkan warna pada blangko. Volume yang kita hubungkan dengan oksalat ialah 39,90 − 0,03 = 39,87 mL. Karena itu konsentrasi permanganatnya 0,799415 mmol/39,87 mL = **0,02005 M**.
 
-(b) Volume 35,62 mL pada bagian ini sudah dikoreksi. Dengan memakai nilai konsentrasi sebelum pembulatan, kita peroleh 35,62 × 0,02005054 = 0,71420 mmol permanganat. Sekarang kita mencari oksalat dari permanganat, sehingga faktor yang kita gunakan menjadi 5/2. Hasilnya 1,78550 mmol oksalat, setara dengan 1,78550 mmol Ca²⁺.
+(b) Volume 35,62 mL pada bagian ini sudah dikoreksi. Dengan memakai nilai konsentrasi sebelum pembulatan, kita peroleh 35,62 × 0,02005054 = 0,71420 mmol permanganat. Pada pembakuan tadi kita mencari jumlah permanganat dari jumlah oksalat. Sekarang arah hitungannya terbalik. Setiap dua mol permanganat bereaksi dengan lima mol oksalat, sehingga kita kalikan jumlah permanganat dengan 5/2. Hasilnya 1,78550 mmol oksalat. Karena setiap satuan rumus kalsium oksalat mengandung satu ion kalsium dan satu ion oksalat, endapan itu berasal dari 1,78550 mmol Ca²⁺.
 
 Untuk melaporkan kalsium sebagai CaO, kita gunakan massa molar CaO 56,077 mg/mmol. Massa setara CaO ialah 1,78550 × 56,077 = 100,13 mg. Dibandingkan dengan 250,0 mg batu kapur, kadarnya **40,05 % sebagai CaO**.
 
@@ -173,7 +175,7 @@ Sebanyak 20,00 mL larutan NaNO₂ dialirkan ke dalam 25,00 mL KMnO₄ 0,02000 M 
 
 **Penyelesaian.** Pada titrasi terakhir kita memakai 4,10 × 0,02000 = 0,0820 mmol permanganat. Jadi, tepat sebelum titrasi terakhir masih ada (5/2) × 0,0820 = 0,2050 mmol oksalat.
 
-Semula kita menambahkan 15,00 × 0,05000 = 0,7500 mmol oksalat. Selisih 0,7500 − 0,2050 = 0,5450 mmol adalah oksalat yang sudah bereaksi dengan permanganat sisa. Permanganat sisa itu berjumlah (2/5) × 0,5450 = 0,2180 mmol.
+Semula kita menambahkan 15,00 × 0,05000 = 0,7500 mmol oksalat. Selisih 0,7500 − 0,2050 = 0,5450 mmol adalah oksalat yang sudah bereaksi dengan permanganat sisa. Untuk mengetahui berapa banyak permanganat yang tersisa setelah bereaksi dengan nitrit, kita gunakan kembali perbandingan dua mol permanganat untuk setiap lima mol oksalat. Jumlah permanganat yang tersisa itu ialah (2/5) × 0,5450 = 0,2180 mmol.
 
 Dari 25,00 × 0,02000 = 0,5000 mmol permanganat yang tersedia sejak awal, sebanyak 0,5000 − 0,2180 = 0,2820 mmol telah bereaksi dengan nitrit. Berdasarkan persamaan reaksi pada soal, jumlah nitritnya (5/2) × 0,2820 = 0,7050 mmol. Seluruh nitrit itu berasal dari 20,00 mL sampel, sehingga konsentrasi NaNO₂ ialah 0,7050/20,00 = **0,03525 M**.
 
@@ -229,7 +231,7 @@ Dengan demikian, dalam 0,4000 g bijih terdapat 30,12 × 0,1000 = 3,012 mmol Fe. 
 
 Untuk melaporkannya sebagai Fe₂O₃, kita perlu memasangkan setiap dua atom Fe dalam satu satuan rumus oksida. Jumlah Fe₂O₃ yang setara ialah 3,012/2 = 1,506 mmol. Massanya 1,506 × 159,69 = 240,49 mg, sehingga hasilnya **60,12 % sebagai Fe₂O₃**.
 
-**Memahami hasil.** Angka kedua lebih besar karena massa oksigen ikut diperhitungkan. Kita dapat memeriksanya dengan mengalikan 60,12 % dengan fraksi massa besi dalam Fe₂O₃, yaitu (2 × 55,845)/159,69. Hasilnya kembali ke sekitar 42,05 %. Kedua angka berasal dari satu pengukuran sehingga kita belum mengetahui mineral apa saja yang menyusun bijih itu.
+**Memahami hasil.** Kadar yang dinyatakan sebagai Fe₂O₃ lebih besar karena kita ikut memperhitungkan massa oksigen yang akan terikat pada besi jika seluruh besi itu berupa Fe₂O₃. Kita dapat memeriksanya dengan mengalikan 60,12 % dengan fraksi massa besi dalam Fe₂O₃, yaitu (2 × 55,845)/159,69. Hasilnya kembali ke sekitar 42,05 %. Kedua angka berasal dari satu pengukuran sehingga kita belum mengetahui mineral apa saja yang menyusun bijih itu.
 
 :::
 
@@ -242,7 +244,7 @@ Satu tablet suplemen besi berlabel 200 mg besi(II) fumarat (FeC₄H₂O₄, 169,
 
 **Perkiraan.** Sebanyak 11,85 mL titran 0,1 M setara dengan sekitar 1,19 mmol Fe²⁺. Setiap milimol besi(II) fumarat mengandung satu milimol Fe²⁺, sehingga massa garam dalam tablet diperkirakan sekitar 1,19 × 170 mg, hampir sama dengan 200 mg yang tertera pada label.
 
-**Penyelesaian.** Tepat pada titik akhir, jumlah Ce⁴⁺ yang ditambahkan ialah 11,85 mL × 0,1000 mmol/mL = 1,185 mmol. Jika selama titrasi hanya Fe²⁺ yang bereaksi, tablet itu mengandung 1,185 mmol besi(II) fumarat.
+**Penyelesaian.** Tepat pada titik akhir, jumlah Ce⁴⁺ yang ditambahkan ialah 11,85 mL × 0,1000 mmol/mL = 1,185 mmol. Setiap ion Ce⁴⁺ menerima satu elektron, tepat sebanyak yang dilepaskan oleh satu ion Fe²⁺. Jika selama titrasi hanya Fe²⁺ yang bereaksi dengan titran, jumlah Fe²⁺ sama dengan jumlah Ce⁴⁺ yang kita tambahkan. Dengan demikian, tablet itu mengandung 1,185 mmol besi(II) fumarat.
 
 Setiap milimol garam bermassa 169,90 mg. Massa garam dalam satu tablet menjadi 1,185 × 169,90 = **201,3 mg**. Dibandingkan dengan 200 mg yang tertera pada label, hasilnya (201,3315/200) × 100 % = **100,7 %**. Dari massa garam tersebut, yang berasal dari unsur Fe ialah 1,185 × 55,845 = **66,18 mg**.
 

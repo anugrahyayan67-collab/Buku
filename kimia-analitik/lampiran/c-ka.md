@@ -1,8 +1,10 @@
 # Lampiran C Tetapan Penguraian Asam
 
-Jika soal menyebut amonia, carilah juga pasangan asamnya, NH₄⁺. Tabel C.1 memberi p*K*a untuk NH₄⁺ ⇌ NH₃ + H⁺. Untuk reaksi NH₃ dengan air, gunakan p*K*b = p*K*w − p*K*a pada suhu yang sama. Pada 25 °C, hasilnya 14,00 − 9,244 ≈ 4,76. Nilai 9,25 dalam beberapa latihan merupakan nilai pendekatan yang ditetapkan di soal.
+Untuk menghitung pH larutan amonia, kita memerlukan tetapan basa NH₃. Mengapa yang kita cari dalam Tabel C.1 justru NH₄⁺? Ketika NH₃ menerima proton dari air, terbentuk NH₄⁺ dan OH⁻. Ion NH₄⁺ itulah asam konjugat NH₃, dan tabel memuat p*K*a untuk reaksi NH₄⁺ ⇌ NH₃ + H⁺.
 
-**Cek suhu.** Pada 50 °C, Tabel C.2 memberi p*K*w = 13,28. Dalam air netral, aktivitas H⁺ dan OH⁻ sama. Keduanya menyumbang bagian yang sama pada p*K*w sehingga pH netralnya 13,28/2 = 6,64. Untuk menghitung kesetimbangan asam tertentu pada suhu tersebut, kita juga memerlukan tetapan asam pada suhu yang sesuai.
+Jika kita menjumlahkan reaksi penguraian NH₄⁺ dengan reaksi NH₃ dalam air, NH₃ dan NH₄⁺ muncul di kedua ruas dan saling meniadakan. Yang tersisa ialah pengionan air. Karena itu, hasil kali kedua tetapan sama dengan *K*w pada suhu yang sama. Dalam bentuk logaritma kita memperoleh p*K*b = p*K*w − p*K*a. Pada 25 °C, p*K*b amonia ialah 14,00 − 9,244 ≈ 4,76. Nilai 9,25 dalam beberapa latihan merupakan pendekatan untuk p*K*a yang ditetapkan di soal.
+
+**Cek suhu.** Pada 50 °C, Tabel C.2 memberi p*K*w = 13,28. Dalam air netral, aktivitas H⁺ dan OH⁻ sama sehingga pH dan pOH juga sama. Karena jumlah keduanya 13,28, pH netral pada suhu itu ialah 13,28/2 = 6,64. Untuk menghitung kesetimbangan asam tertentu pada suhu tersebut, kita juga memerlukan tetapan asam pada suhu yang sesuai.
 
 Tabel C.1 Tetapan penguraian asam pada 25 °C dan kekuatan ion nol, dinyatakan sebagai p*K*a = −log *K*a. Untuk basa, tabel memuat p*K*a asam konjugatnya; *K*b dihitung dengan $K_\text{b} = K_\text{w}/K_\text{a}$ (subbab 4.9), dengan $K_\text{w} = 1{,}0 \times 10^{-14}$ (lebih tepat 1,01 × 10⁻¹⁴, p*K*w = 13,995). Untuk asam poliprotik, p*K*a ditulis berurutan dari proton pertama. Nilai p*K*a₂ H₂S dan interpretasi S²⁻ bebas di air diperdebatkan. Gunakan pasangan tetapan yang ditetapkan di subbab 6.3 hanya untuk model latihan di sana.
 

@@ -1,8 +1,10 @@
 # Lampiran A Massa Atom Relatif dan Massa Molar
 
-Jika neraca menunjukkan 0,5844 g NaCl, tabel mana yang kita perlukan? Pada Tabel A.1, angka 22,99 untuk Na dan 35,45 untuk Cl menyatakan massa atom relatif, besaran tanpa satuan. Dalam satu satuan rumus NaCl terdapat satu Na dan satu Cl. Jumlah keduanya 58,44. Untuk mengubah massa garam menjadi mol, gunakan massa molar 58,44 g/mol pada Tabel A.2. Hasil bagi 0,5844 g dengan 58,44 g/mol adalah 0,01000 mol atau 10,00 mmol.
+Kita menimbang 0,5844 g NaCl dan ingin mengetahui berapa mol garam yang ada di atas neraca. Jika rumus garam itu sudah tercantum dalam Tabel A.2, kita dapat langsung membaca massa molarnya, yaitu 58,44 g/mol. Artinya, satu mol NaCl bermassa 58,44 g. Dengan membagi 0,5844 g dengan 58,44 g/mol, kita memperoleh 0,01000 mol atau 10,00 mmol NaCl.
 
-**Cek sebelum menghitung.** Cocokkan rumus pada label dengan baris tabel. Air kristal ikut tertimbang dalam garam hidrat. Jika soal memberikan massa molar dengan angka tambahan, pertahankan angka itu sampai hasil akhir. Misalnya, beberapa contoh memakai 107,868 g/mol untuk Ag, sedangkan tabel ringkas menampilkan 107,87.
+Bagaimana jika senyawa yang kita timbang tidak tercantum dalam Tabel A.2? Kita dapat menyusun sendiri massa molarnya dari data unsur dalam Tabel A.1. Ambil kembali NaCl sebagai contoh. Karena perbandingan Na dan Cl dalam rumusnya satu banding satu, kita cukup menjumlahkan massa atom relatif keduanya, yaitu 22,99 + 35,45 = 58,44. Massa atom relatif tidak bersatuan. Ketika kita menyatakan massa satu mol NaCl dalam gram, kita memperoleh kembali angka yang sama dengan satuan g/mol.
+
+**Cek sebelum menghitung.** Cocokkan rumus pada label dengan baris tabel. Jika kita menimbang garam hidrat, air kristalnya ikut tertimbang sehingga massanya juga harus masuk dalam perhitungan massa molar. Bila soal memberikan massa molar dengan angka tambahan, pertahankan angka itu sampai hasil akhir. Misalnya, beberapa contoh memakai 107,868 g/mol untuk Ag, sedangkan tabel ringkas menampilkan 107,87.
 
 Tabel A.1 Massa atom relatif unsur yang sering dijumpai dalam kimia analitik, diurutkan menurut nama. Nilai mengikuti massa atom baku ringkas IUPAC; untuk unsur yang massa atomnya bervariasi di alam (misalnya H, Li, B, C, N, O, Mg, Si, S, Cl, Br, Tl, Pb) dipakai nilai konvensional. Untuk perhitungan dengan empat angka penting, nilai ini lebih dari cukup.
 

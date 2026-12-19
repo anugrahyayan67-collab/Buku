@@ -25,7 +25,7 @@ Sebanyak 0,5000 g susu bubuk didestruksi, amonianya didistilasi ke dalam asam bo
 
 **Rencana.** Kurangkan volume blanko dari pembacaan sampel. Ikuti urutan mmol HCl, mmol NH₃, mmol N, lalu mg N. Terapkan faktor protein hanya setelah mendapatkan persen massa nitrogen.
 
-**Perkiraan.** Sekitar 15 mL × 0,1 M = 1,5 mmol N = 21 mg N dalam 500 mg, sekitar 4 % N. Protein sekitar 4 × 6,4 ≈ 26 %.
+**Perkiraan.** Sekitar 15 mL HCl 0,1 M memasok 1,5 mmol proton. Setiap mol amonia yang tertangkap mewakili satu mol N dan memerlukan satu mol proton dalam titrasi. Jadi, kita memperkirakan ada 1,5 mmol N atau sekitar 21 mg N. Dalam 500 mg susu bubuk, kadar N itu sekitar 4 %. Dengan faktor konversi susu, kita memperkirakan kadar protein kasar sekitar 4 × 6,4 ≈ 26 %.
 
 **Penyelesaian.** Dari 14,85 mL yang terbaca pada buret, blanko memerlukan 0,15 mL. Sisanya 14,70 mL mewakili 14,70 × 0,1000 = 1,470 mmol HCl. Karena satu NH₃ mengandung satu N dan menerima satu proton, jumlah N yang terukur juga 1,470 mmol.
 
@@ -49,11 +49,11 @@ Dalam penyelidikan suatu sampel susu bubuk, metode selektif menemukan melamin, C
 
 **Rencana.** Gunakan dasar 100 g sampel akhir agar persen massa langsung menyatakan gram. Hitung hanya bagian sinyal yang berasal dari melamin. Dengan dasar ini kita dapat menilai sumbangannya tanpa mengandaikan berapa kadar protein susu semula.
 
-**Perkiraan.** Melamin sekitar dua pertiga nitrogen. Satu persen melamin memberi sekitar 0,67 % N, dikali 6,4 menjadi sekitar 4 % protein.
+**Perkiraan.** Sekitar dua pertiga massa melamin berasal dari nitrogen. Jadi, jika satu persen massa sampel berupa melamin, melamin menyumbang sekitar 0,67 % N. Jika kita mengalikan angka ini dengan faktor protein susu sekitar 6,4, sumbangannya pada angka protein kasar akan mencapai sekitar 4 poin persentase.
 
 **Penyelesaian.** Satu mol melamin memuat 6 × 14,007 = 84,042 g N. Jadi fraksi massa N ialah 84,042/126,12 = 0,66637. Dalam 100 g sampel yang mengandung 1,00 g melamin, sekitar 0,666 g N berasal dari melamin. Bila N itu ikut dikalikan dengan 6,38, sumbangannya pada laporan protein kasar mencapai **4,25 poin persentase**.
 
-Jika seluruh selisih 1,00 poin berasal dari sumber itu, fraksi massa yang setara dalam model ialah (1,00/4,2514) % ≈ **0,235 %**. Angka ini hanya menyatakan kesetaraan sinyal.
+Sekarang kita balik perhitungannya. Dalam model ini, setiap satu persen melamin menyumbang 4,2514 poin persentase pada laporan protein kasar bila kita mempertahankan angka sebelum pembulatan. Jika seluruh selisih 1,00 poin berasal dari melamin, kadar yang setara ialah (1,00/4,2514) % ≈ **0,235 %**. Angka ini hanya menyatakan kesetaraan sinyal.
 
 **Memahami hasil.** Dua sampel dapat memberikan angka nitrogen Kjeldahl yang sama walaupun jumlah proteinnya berbeda. Selisih terhadap metode lain juga dapat timbul dari faktor konversi yang berbeda, pemulihan yang kurang baik atau zat bernitrogen lain. Karena itu, kita memerlukan pemeriksaan selektif seperti kromatografi dengan deteksi yang sesuai untuk menetapkan keberadaan melamin. Pengulangan titrasi dapat memperkecil ketidakpastian pembacaan buret, tetapi tidak membedakan sumber nitrogennya.
 :::
@@ -81,7 +81,7 @@ Sebanyak 10,00 mL sari jeruk yang disaring dititrasi dengan NaOH 0,1000 M memaka
 
 **Rencana.** Gunakan tiga ekuivalen OH⁻ per mol asam sitrat anhidrat. Kita pernah melihat pada Contoh 9.11 bahwa dua tahap pertama saling tumpang tindih tetapi kenaikan di tahap terakhir cukup jelas. Ubah massa yang setara dalam 10,00 mL menjadi gram per 100 mL.
 
-**Perkiraan.** Sekitar 1,2 mmol OH⁻ untuk asam triprotik, jadi sekitar 0,4 mmol asam sitrat, sekitar 80 mg dalam 10 mL, kira-kira 0,8 %.
+**Perkiraan.** Sekitar 1,2 mmol OH⁻ diperlukan untuk menetralkan asam dalam sari jeruk. Karena setiap molekul asam sitrat dapat melepaskan tiga proton, jumlah basa itu setara dengan sekitar 0,4 mmol atau 80 mg asam sitrat dalam 10 mL sari jeruk. Dalam volume sepuluh kali lebih besar, kita akan memperoleh sekitar 0,8 g per 100 mL atau 0,8 % b/v.
 
 **Penyelesaian.** Volume NaOH mewakili 12,40 × 0,1000 = 1,240 mmol OH⁻. Jumlah asam sitrat yang setara ialah 1,240/3 = 0,4133 mmol. Dengan massa molar 192,12 mg/mmol diperoleh 79,41 mg dalam 10,00 mL. Jadi dalam 100 mL terdapat setara 794,1 mg atau 0,7941 g asam sitrat. Keasaman tertitrasi = **0,794 % b/v sebagai asam sitrat anhidrat**.
 
@@ -103,7 +103,7 @@ Sebanyak 100,0 mL air sumur dititrasi dengan H₂SO₄ 0,0200 M. Volume sampai p
 
 **Rencana.** Dalam selang pH ini perlakukan setiap mol H₂SO₄ sebagai pemasok dua ekuivalen asam. Kalikan mmol ekuivalen dengan 50,045 mg CaCO₃ per mmol H⁺ lalu bagi dengan volume awal air dalam liter.
 
-**Perkiraan.** 5,8 mL × 0,02 M × 2 ≈ 0,23 mmol H⁺. Setengahnya, 0,12 mmol CaCO₃, sekitar 12 mg dalam 100 mL, jadi T sekitar 120 mg/L.
+**Perkiraan.** Sampai pH 4,5, titran memasok sekitar 5,8 mL × 0,02 M × 2 ≈ 0,23 mmol H⁺. Karena tiap mol CaCO₃ menetralkan dua mol H⁺, kita memerlukan sekitar separuh jumlah itu, yakni 0,12 mmol CaCO₃. Massanya sekitar 12 mg untuk sampel 100 mL, sehingga kita memperkirakan T sekitar 120 mg/L.
 
 **Penyelesaian.** Sampai pH 8,3 diperlukan 0,60 × 0,0200 × 2 = 0,0240 mmol ekuivalen H⁺. Dalam 0,1000 L air, P = 0,0240 × 50,045/0,1000 ≈ **12,0 mg CaCO₃/L**. Sampai pH 4,5 diperlukan 5,80 × 0,0200 × 2 = 0,2320 mmol ekuivalen H⁺. Dengan demikian T = 0,2320 × 50,045/0,1000 ≈ **116,1 mg CaCO₃/L**.
 
@@ -141,7 +141,9 @@ Piridin (p*K*a asam konjugatnya 5,23) 0,0500 M (konsentrasi di titik ekuivalen) 
 
 **Perkiraan.** Tetapan protonasi sekitar 10⁵. Dengan *C* = 0,0500 M, taksiran fraksi bebas √(*K*a/*C*) mendekati 0,01. Jadi kita masih dapat menemukan sekitar satu molekul piridin bebas di antara seratus molekul seluruh bentuknya.
 
-**Penyelesaian.** Dengan keadaan standar yang sama, tetapan protonasi *K* = 1/*K*a = $10^{5{,}23}$ ≈ **1,70 × 10⁵**. Pada ekuivalen, [Cl⁻] sama dengan konsentrasi formal piridin. Jika [OH⁻] kecil terhadap [H⁺], neraca muatan memberi [Py] ≈ [H⁺] = *x*. Karena [PyH⁺] = 0,0500 − *x*, kita memperoleh
+**Penyelesaian.** Tetapan *K*a yang kita peroleh dari p*K*a dalam soal menyatakan kecenderungan PyH⁺ untuk melepaskan proton. Reaksi titrasi berlangsung dalam arah sebaliknya. Dengan keadaan standar yang sama, tetapan protonasi *K* = 1/*K*a = $10^{5{,}23}$ ≈ **1,70 × 10⁵**.
+
+Pada titik ekuivalen, jumlah Cl⁻ yang masuk bersama HCl sama dengan jumlah piridin semula. Jika semua piridin tetap berupa PyH⁺, muatan positif PyH⁺ saja sudah cukup untuk mengimbangi Cl⁻. Namun, setiap kali satu ion PyH⁺ menyerahkan proton kepada air, terbentuk satu molekul Py bebas dan satu ion hidronium. Selama [OH⁻] kecil dibandingkan dengan [H⁺], neraca muatan memberi [Py] ≈ [H⁺] = *x*. Karena [PyH⁺] = 0,0500 − *x*, persamaan penguraian asam konjugatnya menjadi
 
 $$\frac{x^2}{0{,}0500-x}=10^{-5{,}23}.$$
 

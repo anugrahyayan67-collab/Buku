@@ -259,9 +259,11 @@ Data: massa atom dari Lampiran A; potensial baku dan formal dari Lampiran E (25 
 
 **Soal 1.** Sampel memuat 25,00 × 0,1000 = 2,500 mmol Fe²⁺. Karena konsentrasi titran sama dengan konsentrasi besi dan keduanya bereaksi dalam perbandingan 1 banding 1, titik ekuivalen tercapai pada 25,00 mL.
 
-Pada 10,00 mL, sebanyak 1,000 mmol Fe²⁺ telah berubah menjadi Fe³⁺ dan sisanya 1,500 mmol. Rasio 1,000/1,500 memberi *E* = 0,68 + 0,05916 log(1,000/1,500) = 0,670 V. Ketika seluruh 25,00 mL masuk, rata-rata kedua potensial formal memberi (0,68 + 1,44)/2 = 1,060 V.
+Pada 10,00 mL, sebanyak 1,000 mmol Fe²⁺ telah berubah menjadi Fe³⁺ dan sisanya 1,500 mmol. Sebelum titik ekuivalen, Fe³⁺ yang terbentuk dan Fe²⁺ yang masih tersisa berada dalam larutan yang sama. Ketika konsentrasi Fe³⁺ dibagi dengan konsentrasi Fe²⁺, volume larutan saling meniadakan. Rasio 1,000/1,500 memberi *E* = 0,68 + 0,05916 log(1,000/1,500) = 0,670 V.
 
-Pada 25,05 mL, kita hanya perlu menghitung Ce⁴⁺ dalam 0,05 mL terakhir. Jumlahnya 0,005 mmol, sedangkan Ce³⁺ yang terbentuk 2,500 mmol. Jadi *E* = 1,44 + 0,05916 log(0,005/2,500) = 1,280 V. Pada 40,00 mL, kelebihan Ce⁴⁺ menjadi 1,500 mmol. Dengan mengganti pembilang menjadi 1,500 kita peroleh 1,427 V.
+Ketika seluruh 25,00 mL masuk, kita mencapai titik ekuivalen. Karena kedua pasangan redoks masing-masing melibatkan satu elektron, kedua potensial formal mempunyai bobot yang sama. Rata-ratanya memberi (0,68 + 1,44)/2 = 1,060 V.
+
+Pada 25,05 mL, Ce⁴⁺ sudah berlebih sehingga kita dapat memakai pasangan Ce⁴⁺/Ce³⁺. Hanya Ce⁴⁺ dalam 0,05 mL terakhir yang tersisa setelah seluruh Fe²⁺ praktis habis bereaksi. Jumlahnya 0,005 mmol, sedangkan Ce³⁺ yang terbentuk 2,500 mmol. Jadi *E* = 1,44 + 0,05916 log(0,005/2,500) = 1,280 V. Pada 40,00 mL, kelebihan Ce⁴⁺ menjadi 1,500 mmol. Dengan mengganti pembilang menjadi 1,500 kita peroleh 1,427 V.
 
 *Cara berpikir:* setelah titik ekuivalen, jumlah Ce³⁺ praktis tetap karena Fe²⁺ yang dapat mereduksi Ce⁴⁺ hampir habis. Itulah sebabnya hanya pembilang yang berubah pada dua hitungan terakhir.
 

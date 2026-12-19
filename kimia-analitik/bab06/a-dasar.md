@@ -92,13 +92,13 @@ Kita mulai dengan membandingkan kelarutan garam yang terbentuk jika masing-masin
 
 **Perkiraan.** Di antara keempat kation, hanya Ag⁺ yang membentuk klorida sukar larut. Jika kita menambahkan HCl terlebih dahulu, sebagian besar perak akan tertahan sebagai AgCl saat campuran disaring, sedangkan Cu²⁺, Fe³⁺, dan Ba²⁺ tetap berada dalam filtrat. Dengan *K*sp AgCl sebesar 1,8 × 10⁻¹⁰ dan konsentrasi Cl⁻ bebas 0,10 M, konsentrasi Ag⁺ yang tersisa diperkirakan hanya sekitar 2 × 10⁻⁹ M, jauh di bawah 0,010 M semula.
 
-**Penyelesaian.** *Langkah 1, HCl sampai [Cl⁻] = 0,10 M.* Hanya AgCl yang sukar larut; klorida Cu, Fe, dan Ba mudah larut. Sisa perak:
+**Penyelesaian.** *Langkah 1, HCl sampai [Cl⁻] = 0,10 M.* Setelah endapan putih AgCl dipisahkan, sebagian kecil perak tetap terlarut. Untuk menaksir konsentrasi Ag⁺ bebas dalam filtrat, kita tinjau keadaan tepat sebelum penyaringan. Saat larutan setimbang dengan endapan, hasil kali [Ag⁺] dan [Cl⁻] sama dengan *K*sp AgCl dalam model ini. Karena konsentrasi Cl⁻ bebas sudah diketahui, kita dapat membagi *K*sp dengan konsentrasi tersebut.
 
 $$[\text{Ag}^+] = \frac{1{,}8 \times 10^{-10}}{0{,}10} = 1{,}8 \times 10^{-9}\ \text{M}$$
 
 Hasilnya kurang dari sepersejuta kadar awal. Setelah AgCl dipisahkan, filtrat membawa hampir seluruh Ba²⁺, Fe³⁺, dan Cu²⁺.
 
-*Langkah 2.* Pada [SO₄²⁻] bebas 0,10 M, kita memperoleh [Ba²⁺] = (1,1 × 10⁻¹⁰)/0,10 = 1,1 × 10⁻⁹ M. BaSO₄ tertahan di penyaring kedua. Tembaga dan besi masih berada dalam filtrat.
+*Langkah 2.* Dari ketiga ion dalam filtrat, Ba²⁺ membentuk sulfat yang sukar larut. Karena itu kita tambahkan H₂SO₄. Pada [SO₄²⁻] bebas 0,10 M, kita memperoleh [Ba²⁺] = (1,1 × 10⁻¹⁰)/0,10 = 1,1 × 10⁻⁹ M. BaSO₄ tertahan di penyaring kedua. Tembaga dan besi masih berada dalam filtrat.
 
 *Langkah 3.* Di dalam penyangga amonia pH 9,24, [OH⁻] = 10⁻⁴·⁷⁶ M. Batas [Fe³⁺] menjadi (2 × 10⁻³⁹)/(10⁻⁴·⁷⁶)³ = 3,8 × 10⁻²⁵ M. Jadi Fe(OH)₃ mengendap. Dengan NH₃ bebas 0,50 M, sebagian besar tembaga membentuk kompleks biru tua. Seperti hasil Soal 23 Bab 5, kadar Cu²⁺ bebas sekitar 2,7 × 10⁻¹³ M, jauh di bawah batas jenuh Cu(OH)₂. Kita menemukan tembaga pada cairan terakhir.
 
@@ -106,7 +106,9 @@ Bagaimana jika langkah 1 dan 2 ditukar? Dengan [SO₄²⁻] = 0,10 M, perak baru
 
 $$[\text{Ag}^+] > \sqrt{\frac{1{,}5 \times 10^{-5}}{0{,}10}} = 0{,}012\ \text{M}$$
 
-Perak 0,010 M berada sedikit di bawah batas itu: ia tidak mengendap, tetapi nyaris. Jika konsentrasinya sedikit lebih tinggi, sebagian perak ikut mengendap bersama BaSO₄ dan "golongan barium" menjadi tercemar. Bagaimana jika NH₃ dipakai lebih dulu? Perak akan larut sebagai Ag(NH₃)₂⁺ bersama tembaga, dan harus dipisahkan lagi kemudian.
+Pada kadar awal 0,010 M, larutan belum jenuh terhadap Ag₂SO₄. Namun, batasnya hanya sedikit lebih tinggi. Jika kadar perak melampaui batas itu, endapan BaSO₄ yang kita pisahkan juga mengandung Ag₂SO₄.
+
+Jika NH₃ digunakan terlebih dahulu dalam jumlah berlebih, perak tetap berada dalam larutan sebagai Ag(NH₃)₂⁺ bersama kompleks tembaga. Kita masih perlu memisahkan keduanya pada tahap berikutnya.
 
 **Memahami hasil.** Pada kadar yang diberikan, kedua urutan pertama sama-sama mungkin. Kelebihan mendahulukan klorida terlihat jika kadar perak ternyata 0,020 M. Sulfat akan menyisakan sekitar 0,0122 M Ag⁺ sehingga 0,0078 M perak, hampir 39 % dari jumlah awal, ikut masuk ke endapan barium. Kita memilih urutan yang tetap memisahkan kedua ion meskipun taksiran kadar awal sedikit meleset.
 :::
@@ -152,7 +154,7 @@ Endapan menahan 0,05 mL larutan. Kamu mempunyai 2 mL air untuk mencucinya. Bandi
 
 **Perkiraan.** Pencucian pertama menyisakan sekitar *v*/*V*. Setiap pencucian berikutnya mengalikan sisa itu lagi, jadi beberapa pencucian kecil seharusnya jauh lebih baik.
 
-**Penyelesaian.** Untuk dua kali pencucian dengan 1,00 mL, setiap putaran menyisakan 0,05/(0,05 + 1,00) = 1/21 dari pengotor yang masuk ke putaran itu. Jika semula ada 441 bagian pengotor, setelah pencucian pertama tersisa 21 bagian dan setelah pencucian kedua tinggal satu. Kita hitung dua pilihan lain dengan cara serupa.
+**Penyelesaian.** Perhatikan pilihan dua kali pencucian dengan 1,00 mL air. Pada pencucian pertama, pengotor dalam 0,05 mL larutan yang tertahan pada endapan tersebar merata ke seluruh cairan setelah pencampuran. Setelah cairan dipisahkan, endapan kembali menahan 0,05 mL larutan. Jadi, setiap putaran menyisakan 0,05/(0,05 + 1,00) = 1/21 dari pengotor yang masuk ke putaran itu. Jika semula ada 441 bagian pengotor, setelah pencucian pertama tersisa 21 bagian dan setelah pencucian kedua tinggal satu. Kita hitung dua pilihan lain dengan cara serupa.
 
 | Cara | Sisa pengotor |
 |---|---|
@@ -224,7 +226,7 @@ Untuk ion logam 0,010 M dalam larutan H₂S jenuh, hitung pH pada saat pengendap
 
 **Perkiraan.** Setiap kali *K*sp turun 100 kali, [H⁺] batas naik 10 kali dan pH batas turun satu satuan. CuS (10⁻³⁵) dan MnS (10⁻¹⁰) terpisah 25 orde besaran, jadi pH batasnya terpisah sekitar 12 satuan.
 
-**Penyelesaian.** Kita ikuti seng lebih dahulu. Untuk ZnS segar, 0,010 M Zn²⁺ memerlukan [S²⁻] sebesar (2,5 × 10⁻²²)/0,010 = 2,5 × 10⁻²⁰ M untuk mencapai kejenuhan. Persamaan (6.4) memberi [H⁺] = √[(1,24 × 10⁻²²)/(2,5 × 10⁻²⁰)] = 0,0704 M, setara dengan pH 1,15 dalam model ideal. Kita ulangi perhitungan dengan *C* yang sama untuk logam lainnya.
+**Penyelesaian.** Kita mulai dari syarat terbentuknya ZnS, lalu mencari pH yang memenuhi syarat itu. Tepat ketika larutan jenuh, hasil kali [Zn²⁺] dan [S²⁻] sama dengan *K*sp. Karena itu, untuk ZnS segar, 0,010 M Zn²⁺ memerlukan [S²⁻] sebesar (2,5 × 10⁻²²)/0,010 = 2,5 × 10⁻²⁰ M untuk mencapai kejenuhan. Nilai ini memberi tahu kita berapa banyak sulfida bebas yang diperlukan. Untuk mengetahui pada keasaman berapa nilai itu tercapai, kita gunakan hubungan antara [S²⁻] dan [H⁺] dalam persamaan (6.4). Hasilnya [H⁺] = √[(1,24 × 10⁻²²)/(2,5 × 10⁻²⁰)] = 0,0704 M, setara dengan pH 1,15 dalam model ideal. Kita ulangi perhitungan dengan *C* yang sama untuk logam lainnya.
 
 | Sulfida | *K*sp | [S²⁻] perlu (M) | pH mulai mengendap |
 |---|---|---|---|

@@ -1,4 +1,10 @@
 # Kimia Analitik 1 · Dasar Analisis dan Pemisahan
+
+**Tahap terbaru · Bab 1–3.** Lihat [laporan telaah lengkap](Telaah-Bab-01-03.md) untuk hasil dan catatan per subbab. Informasi di bawah ini mencatat putaran sebelumnya.
+
+**Pembaruan 19 Desember 2026.** Baca [catatan penyelarasan narasi](TAHAP-NARASI.md) untuk cakupan suntingan Bab 1–18, Lampiran A–F dan daftar pemeriksaan berikutnya. Informasi putaran sebelumnya di bawah ini disimpan sebagai riwayat.
+
+**Kimia Analitik 1 · Edisi Pertama (cetak coba).** Untuk bahasa dan alur penjelasan, dahulukan [panduan narasi jilid ini](PROMPT-GAYA-GPT.md). Contoh yang disetujui penyusun dikembangkan pada uraian potensiometri Bab 12 dan pembahasan resolusi Bab 18. Terapkan prinsipnya secara selektif di semua bab.
  
 **Naskah induk gabungan Bab 1–18 dan Lampiran A–F.** Bab 1–8 berasal dari revisi akun A. Bab 9–18 berasal dari paket terakhir akun B. Gunakan naskah dalam folder ini untuk penataan halaman. Semua revisi sudah tergabung.
 

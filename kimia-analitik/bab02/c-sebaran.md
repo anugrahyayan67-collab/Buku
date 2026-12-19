@@ -48,7 +48,7 @@ Luas di kiri batas ini sekitar 0,9832. Jadi, peluang di kanannya adalah $1-\Phi(
 
 ### Dari populasi ke sampel: rerata dan simpangan baku sampel
 
-Dalam percobaan sehari-hari kita biasanya hanya memiliki beberapa hasil. Keenam titrasi jus, misalnya, merupakan **sampel statistik** dari semua hasil yang mungkin kita peroleh. Di sini kata *sampel* merujuk pada kumpulan angka. Dalam pembahasan pengambilan sampel di Bab 3, kata itu juga dipakai untuk bagian bahan yang kita bawa ke laboratorium.
+Dalam percobaan sehari-hari kita biasanya hanya memiliki beberapa hasil. Jika kita menitrasi jus enam kali, misalnya, keenam hasil itu merupakan **sampel statistik** dari semua hasil yang mungkin kita peroleh. Di sini kata *sampel* merujuk pada kumpulan angka. Dalam pembahasan pengambilan sampel di Bab 3, kata itu juga dipakai untuk bagian bahan yang kita bawa ke laboratorium.
 
 Untuk memperkirakan pusat sebaran, jumlahkan seluruh hasil $x_i$, lalu bagi dengan banyaknya pengamatan *N*. Huruf *i* menandai urutan pengamatan dan tanda $\sum$ menyatakan penjumlahan. Kita sebut hasilnya **rerata sampel**.
 
@@ -64,20 +64,20 @@ $$\text{RSD} = \frac{s}{\bar{x}} \times 100\,\% \qquad \text{(2.13)}$$
 
 Untuk memahami pembagi *N* − 1, ambil tiga hasil dengan rerata 10. Jika dua hasil pertama 9 dan 11, jumlah keduanya 20. Jumlah ketiga hasil harus 30, sehingga hasil terakhir harus 10. Begitu rerata dan dua hasil pertama diketahui, tidak ada lagi pilihan bebas untuk hasil terakhir.
 
-Hal yang sama berlaku pada simpangan dari rerata. Karena jumlah semua simpangan harus nol, hanya *N* − 1 simpangan yang bebas. Banyaknya ini disebut **derajat kebebasan**, dilambangkan dengan $\nu$. Untuk pengamatan independen dari populasi yang sama dengan variansi berhingga, pembagian dengan *N* − 1 membuat $s^2$ menjadi penaksir tak bias bagi variansi populasi. Dengan satu pengamatan saja, kita belum dapat memperkirakan sebaran dari pengulangan.
+Hal yang sama berlaku pada simpangan dari rerata. Karena jumlah semua simpangan harus nol, hanya *N* − 1 simpangan yang bebas. Jumlah simpangan yang bebas ini disebut **derajat kebebasan**, dilambangkan dengan $\nu$. Untuk pengamatan independen dari populasi yang sama dengan variansi berhingga, pembagian dengan *N* − 1 membuat $s^2$ menjadi penaksir tak bias bagi variansi populasi. Dengan satu pengamatan saja, kita belum dapat memperkirakan sebaran dari pengulangan.
 
 ::: {.contoh}
 **Contoh 2.13 · Rerata, simpangan baku, dan RSD**
 
 Kadar vitamin C sebuah jus jeruk dititrasi enam kali dengan 2,6-diklorofenolindofenol. Hasilnya (mg/100 mL): 48,2; 47,6; 48,9; 48,0; 47,8; 48,4. Hitung rerata, simpangan baku, variansi, dan RSD.
 
-**Perkiraan.** Data berkisar 47,6–48,9; reratanya sekitar 48,2. Rentangnya 1,3; untuk 6 data simpangan baku kira-kira rentang dibagi 2,5, yaitu sekitar 0,5.
+**Perkiraan.** Keenam kadar berkisar antara 47,6 dan 48,9 dengan pusat sekitar 48,2. Dari rentang sebesar 1,3 kita dapat menaksir secara kasar seberapa jauh hasil individual menyebar di sekitar rerata. Untuk 6 pengamatan dari sebaran normal, rentang rata-rata kira-kira 2,5 kali simpangan bakunya. Dengan membagi rentang yang kita amati dengan faktor itu, kita memperoleh taksiran awal sekitar 0,5.
 
 **Penyelesaian.** Mula-mula tentukan kadar yang menjadi pusat keenam hasil. Semua kadar dalam hitungan berikut dinyatakan dalam mg/100 mL.
 $$\bar{x} = \frac{48{,}2 + 47{,}6 + 48{,}9 + 48{,}0 + 47{,}8 + 48{,}4}{6} = \frac{288{,}9}{6} = 48{,}15$$
 
 
-Pada kolom pertama tabel, hasil 48,2 berada 0,05 di atas rerata. Pada kolom berikutnya, hasil 47,6 berada 0,55 di bawah rerata. Setelah dikuadratkan, keduanya memberi sumbangan positif. Lakukan langkah yang sama untuk keempat hasil lain.
+Pada kolom data pertama setelah kolom label, hasil 48,2 berada 0,05 di atas rerata. Pada kolom berikutnya, hasil 47,6 berada 0,55 di bawah rerata. Setelah dikuadratkan, keduanya memberi sumbangan positif. Lakukan langkah yang sama untuk keempat hasil lain.
 
 
 | $x_i$ | 48,2 | 47,6 | 48,9 | 48,0 | 47,8 | 48,4 |
@@ -99,14 +99,14 @@ Apabila kelompok-kelompok tersebut independen dan mempunyai variansi pengukuran 
 
 $$s_\text{gab} = \sqrt{\frac{\sum_{i} (x_i - \bar{x}_1)^2 + \sum_{j} (x_j - \bar{x}_2)^2 + \cdots}{N_1 + N_2 + \cdots - N_\text{set}}} \qquad \text{(2.14)}$$
 
-Simpangan setiap data dihitung dari rerata set-nya sendiri, dan satu derajat kebebasan hilang untuk setiap rerata yang dihitung.
+Pada pembilang, setiap kelompok menyumbang jumlah kuadrat simpangan dari reratanya sendiri. Pada penyebut, setiap kelompok menyumbang banyaknya pengamatan dikurangi satu. Karena itu, kelompok dengan lebih banyak ulangan ikut menentukan hasil gabungan dengan bobot lebih besar.
 
 ::: {.contoh}
 **Contoh 2.14 · Simpangan baku gabungan dari tiga sampel pupuk**
 
 Kadar kalium (% K) tiga sampel pupuk ditentukan dengan metode yang sama: sampel 1: 2,31; 2,27; 2,35. Sampel 2: 4,82; 4,90; 4,85; 4,87. Sampel 3: 1,12; 1,09; 1,15. Hitung simpangan baku gabungan.
 
-**Perkiraan.** Tiga sampel mungkin mempunyai kadar rata-rata berbeda. Ukur penyebaran di sekitar rerata masing-masing. Hasil gabungan harus berada di antara simpangan baku terkecil dan terbesar.
+**Perkiraan.** Bayangkan kita membandingkan dua hasil dari pupuk yang berbeda. Selisihnya dapat mencerminkan perbedaan kadar kalium dalam kedua pupuk, padahal yang kita cari ialah seberapa jauh hasil berubah ketika pupuk yang sama diukur berulang kali. Karena itu, kita menilai sebaran hasil di sekitar rerata masing-masing pupuk dahulu. Simpangan baku gabungannya harus berada di antara simpangan baku terkecil dan terbesar.
 
 **Penyelesaian.** Untuk pupuk pertama, rerata kadar K adalah 2,310 %. Ketiga simpangan dari rerata itu, dalam poin persentase, ialah 0, −0,04, dan +0,04. Jumlah kuadratnya 0² + (−0,04)² + 0,04² = 0,0032. Dengan cara yang sama, kita memperoleh hasil untuk ketiga pupuk.
 
@@ -160,7 +160,9 @@ Jika hanya enam titrasi tadi yang tersedia, kita harus menaksir $\sigma$ dengan 
 
 $$\bar{x}\ \pm\ t\,\frac{s}{\sqrt{N}}\qquad\text{(2.17)}$$
 
-Nilai *t* bergantung pada tingkat kepercayaan dan pada derajat kebebasan ν = *N* − 1 (Tabel 2.1 dan Lampiran F). Untuk sedikit data, *t* jauh lebih besar daripada *z*: dengan dua data (ν = 1), *t*₉₅ % = 12,7! Bila ν bertambah, *s* makin mendekati σ, dan *t* mendekati *z*; pada ν = ∞, *t* = *z* = 1,96.
+Perhatikan kolom 95 % pada Tabel 2.1. Dengan hanya dua hasil, kita memiliki satu derajat kebebasan (ν = 1). Nilai kritis *t* untuk selang dua sisi 95 % mencapai 12,7. Artinya, untuk membentuk selang kita perlu menjangkau 12,7 galat baku ke setiap sisi rerata.
+
+Ikuti kolom itu ke bawah. Ketika derajat kebebasan ν = *N* − 1 bertambah, taksiran *s* umumnya makin stabil dan nilai kritis *t* mendekati *z*. Baris ν = ∞ menunjukkan nilai batasnya, yaitu *t* = *z* = 1,96 untuk 95 %. Kolom lain menunjukkan bagaimana nilai kritis berubah jika kita memilih tingkat kepercayaan yang berbeda (lihat juga Lampiran F).
 
 Tabel 2.1 Nilai *t* Student untuk selang kepercayaan dua sisi (ν = *N* − 1). Tabel lebih lengkap di Lampiran F.
 
@@ -186,7 +188,7 @@ Tabel 2.1 Nilai *t* Student untuk selang kepercayaan dua sisi (ν = *N* − 1). 
 
 Dari data Contoh 2.13 ($\bar{x}$ = 48,15; *s* = 0,464; *N* = 6), hitung selang kepercayaan 90 %, 95 %, dan 99 % untuk μ.
 
-**Perkiraan.** Ketiga selang berpusat pada 48,15. Selang 99 % harus paling lebar karena prosedurnya perlu lebih sering mencakup rerata populasi.
+**Perkiraan.** Kita menggunakan data yang sama untuk ketiga selang, sehingga pusatnya tetap di 48,15. Bayangkan kita mengulangi seluruh percobaan berkali-kali dan membuat selang baru dari setiap rangkaian hasil. Agar lebih banyak selang mencakup rerata populasi, kita perlu menjangkau lebih jauh di kedua sisi rerata sampel. Jadi, selang kepercayaan 99 % akan paling lebar.
 
 **Penyelesaian.** Enam pengamatan memberi $\nu=6-1=5$. Pada baris 5 Tabel 2.1, pilih kolom 90 %, 95 %, dan 99 %. Nilai kritis *t* yang sesuai ialah 2,015, 2,571, dan 4,032. Galat bakunya sama untuk ketiga perhitungan, yaitu 0,464/√6 ≈ 0,189 mg/100 mL. Kalikan nilai ini dengan tiap nilai kritis untuk memperoleh setengah lebar selang. Semua kadar dalam tabel berikut dinyatakan dalam mg/100 mL.
 
@@ -216,7 +218,7 @@ Di awal abad ke-20, pabrik bir Guinness di Dublin mempekerjakan lulusan kimia da
 
 Ia lalu menghitung sebaran yang tepat untuk perbandingan $(\bar{x} - \mu)/(s/\sqrt{N})$ bila *s* dihitung dari data yang sama, dan mengujinya dengan percobaan acak yang ia kerjakan dengan tangan. Hasilnya terbit pada 1908 di jurnal *Biometrika* dengan judul "The probable error of a mean". Gosset tidak memakai namanya sendiri, karena Guinness tidak mengizinkan karyawannya menerbitkan hasil kerja perusahaan atas nama mereka; ia menulis dengan nama samaran "Student". Ronald Fisher kemudian mengembangkan dan menyebarluaskan karya itu, dan sebaran itu sejak lama dikenal sebagai sebaran *t* Student.
 
-*Pelajaran untuk kita:* Gosset tidak menerima metode yang tidak cocok dengan kenyataan pekerjaannya. Ia bertanya "apa yang sebenarnya saya ketahui dari lima angka ini?", dan pertanyaan jujur itu melahirkan alat yang sekarang dipakai setiap laboratorium analitik di dunia.
+*Pelajaran untuk kita:* Bayangkan kita hanya mempunyai lima hasil seperti yang sering dihadapi Gosset. Kita memakai kelima angka itu sekaligus untuk menaksir rerata dan sebarannya. Ketika memilih nilai kritis, kita harus memperhitungkan bahwa taksiran sebaran dari lima hasil saja masih mudah berubah.
 :::
 
 ### Merencanakan jumlah ulangan
@@ -225,14 +227,14 @@ Misalkan pelanggan menetapkan jarak maksimum *E* antara rerata dan masing-masing
 
 $$N\geq\left(\frac{z\,\sigma}{E}\right)^2\qquad\text{(2.18)}$$
 
-Bila hanya *s* yang diketahui, *t* bergantung pada *N* yang belum diketahui, sehingga perhitungannya dicoba-ulang: tebak *N*, cari *t*, hitung *N* lagi, sampai stabil.
+Jika kita hanya memiliki taksiran *s* dari percobaan pendahuluan, gunakan nilai itu sebagai perkiraan awal simpangan baku. Mulailah dengan dua ulangan, cari nilai kritis *t* yang sesuai, lalu hitung setengah lebar selang dengan persamaan (2.17). Jika selang masih terlalu lebar, tambah satu ulangan dan perbarui nilai *t*. Ulangi sampai kita menemukan jumlah ulangan terkecil yang memenuhi sasaran. Rencana ini tetap berupa taksiran karena nilai *s* dari percobaan berikutnya dapat berubah.
 
 ::: {.contoh}
 **Contoh 2.16 · Berapa ulangan yang diperlukan?**
 
 Metode vitamin C laboratorium mempunyai σ = 0,40 mg/100 mL (dari ratusan data kendali mutu). Pelanggan meminta hasil dengan selang kepercayaan 95 % tidak lebih lebar daripada ±0,30 mg/100 mL. Berapa ulangan harus dikerjakan?
 
-**Perkiraan.** Lebar selang menyusut menurut kebalikan akar jumlah ulangan. Untuk membagi dua lebarnya kita perlu kira-kira empat kali jumlah pengukuran.
+**Perkiraan.** Pada tingkat kepercayaan yang sama, lebar selang berbanding terbalik dengan akar jumlah ulangan. Jika kita ingin memperkecil lebarnya menjadi separuh, akar jumlah ulangan harus menjadi dua kali semula. Itu berarti kita perlu melakukan empat kali lebih banyak pengukuran.
 
 **Penyelesaian.** Pelanggan mengizinkan setengah lebar selang 0,30 mg/100 mL. Karena $\sigma$ juga dinyatakan dalam mg/100 mL, perbandingannya dengan *E* tidak bersatuan. Gunakan *z* = 1,96 untuk selang dua sisi 95 %.
 $$N\geq\left(\frac{1{,}96\times0{,}40}{0{,}30}\right)^2\approx6{,}83.$$
@@ -244,7 +246,7 @@ Ambil bilangan bulat terkecil yang memenuhi syarat, yaitu **7 ulangan**. Dengan 
 ::: {.otak}
 **Otak-atik: σ diketahui atau tidak?**
 
-Kembali ke data Contoh 2.13, tetapi kali ini anggap hanya tiga hasil pertama yang ada: 48,2; 47,6; 48,9. Reratanya 48,23 dan *s* = 0,65. Dengan *t* (ν = 2): selang 95 % = $48{,}23 \pm 4{,}303 \times 0{,}65/\sqrt{3} = 48{,}23 \pm 1{,}62$. Bila laboratorium sudah tahu σ = 0,40 dari pengalaman panjang, selangnya $48{,}23 \pm 1{,}96 \times 0{,}40/\sqrt{3} = 48{,}23 \pm 0{,}45$, hampir empat kali lebih sempit dengan data yang sama. Pengetahuan tentang presisi metode yang dikumpulkan dari waktu ke waktu (kartu kendali, subbab 3.12) bernilai sama dengan banyak sekali ulangan tambahan.
+Kembali ke data Contoh 2.13, tetapi kali ini anggap hanya tiga hasil pertama yang ada: 48,2; 47,6; 48,9. Reratanya 48,23 dan *s* = 0,65. Dengan *t* (ν = 2): selang 95 % = $48{,}23 \pm 4{,}303 \times 0{,}65/\sqrt{3} = 48{,}23 \pm 1{,}62$. Bila laboratorium sudah tahu σ = 0,40 dari pengalaman panjang, selangnya $48{,}23 \pm 1{,}96 \times 0{,}40/\sqrt{3} = 48{,}23 \pm 0{,}45$, hampir empat kali lebih sempit dengan data yang sama. Ada dua hal yang mempersempit selang kedua. Nilai kritisnya lebih kecil dan simpangan baku jangka panjang kebetulan lebih kecil daripada *s* yang kita peroleh dari tiga titrasi ini. Sebelum menggunakan data jangka panjang, periksa apakah kondisi pengukuran masih sebanding dan presisi metode tetap stabil (kartu kendali, subbab 3.12).
 :::
 
 ::: {.inti}

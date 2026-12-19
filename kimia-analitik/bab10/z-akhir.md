@@ -279,7 +279,7 @@ Gunakan data Lampiran A–D pada 25 °C kecuali bila nilai lain diberikan. Abaik
 
 # Pembahasan soal terpilih
 
-**Soal 6.** Agar galat volume 0,028 mL menyumbang paling banyak 0,10 %, kita memerlukan 0,028/*V* ≤ 0,001. Jadi volume minimum ialah 28,0 mL. Perhatikan bahwa pembaginya ialah volume yang benar-benar keluar dari buret, meskipun kapasitas buret 50 mL.
+**Soal 6.** Galat volume 0,028 mL akan lebih terasa jika titran yang keluar hanya sedikit. Untuk mengetahui volume terkecil yang masih dapat kita gunakan, kita bandingkan galat itu dengan volume titran *V*. Batas 0,10 % setara dengan fraksi 0,001, sehingga kita memerlukan 0,028/*V* ≤ 0,001. Jadi volume minimum ialah 28,0 mL. Perhatikan bahwa pembaginya ialah volume yang benar-benar keluar dari buret, meskipun kapasitas buret 50 mL.
 
 Pada volume ini jumlah Ag⁺ = 28,0 × 0,1000 = 2,80 mmol. Jumlah Cl⁻ yang sama terdapat dalam 2,80 × 58,44 = 163,6 mg NaCl. Jika menimbang sampai miligram, ambil sedikitnya **164 mg NaCl**.
 

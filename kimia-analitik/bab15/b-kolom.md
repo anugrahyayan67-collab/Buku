@@ -37,7 +37,7 @@ $$\frac{\ln(x/0{,}50)+2{,}5\ln[0{,}50/(1-x)]}{1{,}5}=-0{,}69315.$$
 
 Kita dapat mempersempit rentang jawaban dengan mencoba beberapa nilai. Pada *x* = 0,30 ruas kiri bernilai sekitar −0,901, sedangkan pada *x* = 0,40 nilainya sekitar −0,453. Karena ruas kiri naik ketika *x* naik, jawaban berada di antara keduanya. Pada *x* = 0,35 hasilnya sekitar −0,675. Kita perlu menurunkan *x* sedikit lagi. Pengulangan langkah ini memberi *x* = 0,345955 atau **0,346**.
 
-Dari 50,00 mol benzena semula, kini tersisa 50 × 0,345955 ≈ 17,30 mol di labu. Jadi, dalam 50 mol distilat terdapat sekitar 32,70 mol benzena. Fraksi mol rata-ratanya ialah 32,70/50 = **0,654**.
+Fraksi mol yang baru kita peroleh menyatakan komposisi cairan di dalam labu. Untuk mengetahui komposisi isi botol, kita telusuri ke mana perginya 50,00 mol benzena semula. Di dalam labu masih tersisa 50 × 0,345955 ≈ 17,30 mol di labu. Jadi, dalam 50 mol distilat terdapat sekitar 32,70 mol benzena. Fraksi mol rata-ratanya ialah 32,70/50 = **0,654**.
 
 Jika kita teruskan hingga 80 mol tertampung, nisbah *L*/*L*₀ tinggal 0,20. Dengan cara yang sama diperoleh *x* ≈ 0,1624. Di labu masih ada 20 × 0,1624 ≈ 3,25 mol benzena, sehingga fraksi mol rata-rata dalam 80 mol distilat ialah (50 − 3,25)/80 ≈ **0,584**.
 
@@ -67,13 +67,13 @@ Dari campuran benzena–toluena *x*₀ = 0,50 (α = 2,5), seorang analis memerlu
 
 **Perkiraan.** Ketika 30 % tertampung, fraksi mol benzena masih 0,683. Ketika 50 % tertampung, nilainya tinggal 0,654. Karena 0,680 lebih dekat ke 0,683, batasnya mestinya sedikit di atas 30 %. Botol B mulai diisi belakangan, sehingga kadar benzena di B mestinya lebih rendah daripada di A.
 
-**Penyelesaian.** (a) Berdasarkan tabel saja, pilihan yang memenuhi syarat ialah menampung 30 % campuran. Saat itu sekitar 41 % benzena awal sudah diperoleh. Untuk mencari **batas maksimum**, misalkan *f* adalah fraksi jumlah mol awal yang tertampung. Dari setiap satu mol campuran awal, botol berisi *f* mol distilat dan labu masih berisi 1 − *f* mol cairan. Tepat pada batas kemurnian, benzena dalam botol berjumlah 0,680*f* mol. Jadi, fraksi mol benzena yang tertinggal di labu harus memenuhi
+**Penyelesaian.** (a) Berdasarkan tabel saja, pilihan yang memenuhi syarat ialah menampung 30 % campuran. Saat itu sekitar 41 % benzena awal sudah diperoleh. Untuk mencari **batas maksimum**, misalkan *f* adalah fraksi jumlah mol awal yang tertampung. Untuk setiap mol campuran awal, botol berisi *f* mol distilat dan labu masih berisi 1 − *f* mol cairan. Tepat pada batas kemurnian, benzena dalam botol berjumlah 0,680*f* mol. Jika jumlah ini kita kurangkan dari jumlah benzena semula, kita memperoleh jumlah benzena yang masih berada di labu. Untuk mendapatkan fraksi molnya, kita bagi dengan jumlah mol seluruh cairan yang tersisa di labu. Dengan demikian,
 
 $$x=\frac{0{,}500-0{,}680f}{1-f}.$$
 
 Masukkan nilai ini dan *L*/*L*₀ = 1 − *f* ke persamaan (15.7). Kita mencari penyelesaian dalam rentang 0,30–0,50. Sebagai pemeriksaan, pada *f* = 0,324 kita mendapat *x* ≈ 0,414. Kedua ruas persamaan Rayleigh mendekati ln 0,676 ≈ −0,392. Jadi, kita boleh menampung sekitar **32,4 %** campuran. Dari 50 mol benzena semula, 32,4 × 0,680 ≈ 22,03 mol masuk botol, setara dengan perolehan kembali **44,1 %**.
 
-(b) Gunakan lagi dasar 100 mol campuran awal. Saat 20 mol pertama tertampung, botol A berisi 20 × 0,69473 ≈ 13,895 mol benzena. Setelah 50 mol tertampung, kedua botol bersama-sama memuat sekitar 32,702 mol benzena. Jadi, fraksi mol benzena di botol B ialah (32,702 − 13,895)/30 ≈ **0,627**.
+(b) Gunakan lagi dasar 100 mol campuran awal. Saat 20 mol pertama tertampung, botol A berisi 20 × 0,69473 ≈ 13,895 mol benzena. Setelah 50 mol tertampung, kedua botol bersama-sama memuat sekitar 32,702 mol benzena. Selisih kedua jumlah benzena itu masuk ke botol B. Kita perlu membaginya dengan jumlah mol distilat yang tertampung sejak botol diganti, sehingga fraksi mol benzena di botol B ialah (32,702 − 13,895)/30 ≈ **0,627**.
 
 **Memahami hasil.** Menampung 30 % memberi sedikit kelonggaran terhadap syarat kemurnian. Menampung 32,4 % memberi perolehan kembali terbesar menurut model, tetapi hampir tidak menyisakan kelonggaran. Jika semua isi A dan B dicampur, kadar rata-ratanya kembali ke 65,4 % mol, di bawah sasaran. Memisahkan botol memungkinkan kita mempertahankan bagian yang sudah memenuhi syarat sambil mengolah bagian berikutnya secara terpisah.
 :::
@@ -117,7 +117,9 @@ Uji kolom dengan campuran baku menunjukkan bahwa kolom isian 60 cm setara 6 pela
 
 **Perkiraan.** Jika kolom sepanjang 60 cm menghasilkan enam pelat teoretis, setiap pelat mewakili panjang kolom sekitar 10 cm. Dengan efisiensi yang sama, dua puluh pelat memerlukan kolom sepanjang kira-kira 200 cm atau 2 m.
 
-**Penyelesaian.** (a) HETP = 60 cm/6 = **10 cm**. (b) Untuk 20 tahap pada isian, kita memerlukan 20 × 10 cm = **200 cm** atau **2,0 m**.
+**Penyelesaian.** (a) HETP menyatakan panjang isian yang setara dengan satu pelat teoretis. Dengan membagi panjang isian yang diuji dengan jumlah pelat yang dihasilkannya, kita peroleh HETP = 60 cm/6 = **10 cm**.
+
+(b) Untuk menyediakan 20 tahap dengan isian yang sama, kita kalikan jumlah tahap dengan panjang isian per tahap. Panjang yang diperlukan ialah 20 × 10 cm = **200 cm** atau **2,0 m**.
 
 **Memahami hasil.** Jika ruang di meja terbatas, kita dapat mempertimbangkan isian lain. Misalnya, isian dengan HETP 1,5 cm hanya memerlukan panjang 30 cm untuk 20 tahap yang sama. Sebelum memilihnya, periksa apakah HETP itu dicapai pada laju aliran yang sesuai untuk sampel kita. Uap yang bergerak terlalu cepat atau pembasahan yang tidak merata dapat memperbesar HETP.
 :::
@@ -147,7 +149,11 @@ Distilat benzena–toluena *x*D = 0,95 diambil dengan perbandingan refluks *R* =
 
 **Perkiraan.** Pada refluks total, nisbah benzena terhadap toluena harus turun dari 19 ke bawah 1 jika kita menelusuri kolom dari atas. Karena 2,5³ = 15,625 dan 2,5⁴ ≈ 39, kita akan melewati sasaran pada pelat keempat. Bila sebagian distilat diambil, kita menduga perlu lebih banyak pelat.
 
-**Penyelesaian.** Karena seluruh uap yang meninggalkan pelat teratas mengembun di pendingin, komposisinya sama dengan komposisi distilat, yakni *y*₁ = *x*D = 0,95. Dari komposisi uap ini kita dapat menghitung komposisi cairan yang meninggalkan pelat yang sama, yaitu *x*₁ = *y*/(α − (α − 1)*y*) = 0,95/(2,5 − 1,5 × 0,95) = 0,884. Cairan itu turun dan berpapasan dengan uap dari pelat 2. Untuk mencari komposisi uap tersebut, kita masukkan *x*₁ ke garis operasi. Hasilnya *y*₂ = 0,75 × 0,88372 + 0,2375 ≈ 0,90029, sehingga *x*₂ = 0,783. Untuk *R* = 1,5, persamaan yang sama memberi *y*₂ = 0,60 × 0,88372 + 0,38 ≈ 0,91023. Pada refluks total kita langsung memakai *y*₂ = *x*₁. Tabel berikut mempertahankan angka penjaga selama perhitungan dan membulatkan hasil tiap pelat saat ditampilkan.
+**Penyelesaian.** Karena seluruh uap yang meninggalkan pelat teratas mengembun di pendingin, komposisinya sama dengan komposisi distilat, yakni *y*₁ = *x*D = 0,95. Dari komposisi uap ini kita dapat menghitung komposisi cairan yang meninggalkan pelat yang sama, yaitu *x*₁ = *y*/(α − (α − 1)*y*) = 0,95/(2,5 − 1,5 × 0,95) = 0,884.
+
+Cairan itu turun dan berpapasan dengan uap dari pelat 2. Kedua aliran ini meninggalkan pelat yang berbeda, sehingga komposisinya tidak dapat kita hubungkan langsung dengan persamaan kesetimbangan. Untuk mencari komposisi uap tersebut, kita masukkan *x*₁ ke garis operasi. Hasilnya *y*₂ = 0,75 × 0,88372 + 0,2375 ≈ 0,90029, sehingga dari hubungan kesetimbangan pada pelat kedua kita peroleh *x*₂ = 0,783.
+
+Untuk *R* = 1,5, persamaan yang sama memberi *y*₂ = 0,60 × 0,88372 + 0,38 ≈ 0,91023. Pada refluks total kita langsung memakai *y*₂ = *x*₁. Tabel berikut mempertahankan angka penjaga selama perhitungan dan membulatkan hasil tiap pelat saat ditampilkan.
 
 | Pelat | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---|---|---|---|---|---|
@@ -233,11 +239,13 @@ Sesudah menghitung *X* dan *Y*, kita peroleh $N=(N_\text{min}+Y)/(1-Y)$. Periksa
 
 Untuk pemisahan Contoh 15.10 (*N*min = 6,4, *R*min = 1,10), perkirakan jumlah tahap yang diperlukan pada *R*/*R*min = 1,1; 1,3; 1,5; 2; dan 3.
 
-**Rencana.** Pertahankan *N*min = 6,42687 dari hitungan sebelum pembulatan. Ubah setiap kelipatan menjadi *R* aktual, kemudian hitung *X*, *Y*, dan akhirnya *N*.
+**Rencana.** Pertahankan *N*min = 6,42687 dari hitungan sebelum pembulatan. Soal memberi perbandingan refluks kerja terhadap refluks minimum. Kita kalikan setiap nilai perbandingan itu dengan refluks minimum untuk memperoleh *R* yang diperlukan dalam rumus *X*. Dari *X* kita dapat menaksir *Y*, lalu menentukan berapa tahap yang perlu ditambahkan di atas jumlah minimum.
 
 **Perkiraan.** Pada kelipatan 1,1, garis operasi masih dekat dengan kurva kesetimbangan di sekitar umpan. Karena itu, kita memperkirakan kebutuhan tahap terbesar pada pilihan pertama. Ketika refluks diperbesar, pengurangan tahap akan makin kecil.
 
-**Penyelesaian.** Untuk *R*/*R*min = 1,3: *R* = 1,43; *X* = (1,43 − 1,10)/2,43 = 0,136; $X^{0{,}5668}$ = 0,323; *Y* = 0,75 × 0,677 = 0,508; *N* = (*N*min + *Y*)/(1 − *Y*) = (6,43 + 0,508)/0,492 = **14,1 tahap**. Perhitungan yang sama untuk empat pilihan lain memberi hasil berikut.
+**Penyelesaian.** Ambil pilihan *R*/*R*min = 1,3. Dengan mengalikan nisbah ini dengan refluks minimum, kita peroleh *R* = 1,43. Selisih refluks kerja dan refluks minimum kita bagi dengan refluks kerja ditambah satu, sehingga *X* = (1,43 − 1,10)/2,43 = 0,136.
+
+Dalam korelasi Eduljee, $X^{0{,}5668}$ = 0,323. Jika hasil ini kita kurangkan dari satu, kita peroleh faktor pengali dalam *Y* = 0,75 × 0,677 = 0,508. Sekarang kita dapat menghitung jumlah tahap dari hubungan *N* = (*N*min + *Y*)/(1 − *Y*) = (6,43 + 0,508)/0,492 = **14,1 tahap**. Perhitungan yang sama untuk empat pilihan lain memberi hasil berikut.
 
 | *R*/*R*min | 1,1 | 1,3 | 1,5 | 2 | 3 |
 |---|---|---|---|---|---|
@@ -276,7 +284,7 @@ Campuran yang mendidih tanpa mengalami perubahan komposisi pada tekanan tertentu
 
 (b) Satu liter larutan bermassa 1000 mL × 1,098 g/mL = 1098 g. Sebanyak 0,2022 × 1098 ≈ 222,0 g di antaranya berupa HCl. Dengan massa molar 36,46 g/mol, kita memperoleh 222,0/36,46 ≈ 6,09 mol HCl dalam satu liter, sehingga molaritasnya **6,09 M**.
 
-**Memahami hasil.** Air yang hanya menyumbang 4,4 % massa ternyata menyumbang sekitar 10,5 % jumlah mol. Jika hendak menempatkan azeotrop pada diagram dengan sumbu fraksi mol etanol, kita gunakan 0,895. Pada larutan HCl kita memerlukan satu data tambahan, yaitu massa jenis pada suhu pengukuran. Komposisi HCl bertitik didih tetap pernah dimanfaatkan untuk membuat larutan baku dengan merujuk pada tabel komposisi terhadap tekanan barometer. Angka 20,22 % dari latihan ini tidak dapat langsung dipakai untuk semua tekanan.
+**Memahami hasil.** Air yang hanya menyumbang 4,4 % massa ternyata menyumbang sekitar 10,5 % jumlah mol. Perbedaan ini masuk akal karena massa molar air lebih kecil daripada massa molar etanol. Untuk massa yang sama, kita memperoleh lebih banyak mol air daripada mol etanol. Jika hendak menempatkan azeotrop pada diagram dengan sumbu fraksi mol etanol, kita gunakan 0,895. Pada larutan HCl kita memerlukan satu data tambahan, yaitu massa jenis pada suhu pengukuran. Komposisi HCl bertitik didih tetap pernah dimanfaatkan untuk membuat larutan baku dengan merujuk pada tabel komposisi terhadap tekanan barometer. Angka 20,22 % dari latihan ini tidak dapat langsung dipakai untuk semua tekanan.
 :::
 
 ::: {.awas}
@@ -308,7 +316,7 @@ Etanol 95,6 % massa bermassa jenis sekitar 0,804 g/mL. Untuk latihan ini anggap 
 
 **Penyelesaian.** Satu liter larutan bermassa 1000 mL × 0,804 g/mL = 804 g. Fraksi massa air ialah 1 − 0,956 = 0,044 sehingga ada 0,044 × 804 = 35,376 g air. Dengan kapasitas 0,20 g air per gram penyaring, kita memerlukan 35,376/0,20 = 176,88 g atau sekitar **177 g penyaring kering**.
 
-**Memahami hasil.** Sebagai pemeriksaan, 177 g penyaring dengan kapasitas tersebut dapat menahan sekitar 35,4 g air. Ini batas bawah dari neraca massa. Saat kadar air makin kecil, kapasitas yang dapat dipakai pada kesetimbangan bisa lebih rendah. Kandungan air awal pada penyaring, waktu kontak, suhu dan sasaran kadar air akhir juga memengaruhi kebutuhan sebenarnya. Regenerasi dengan pemanasan atau penurunan tekanan mengikuti ketentuan bahan dan alat yang digunakan.
+**Memahami hasil.** Sebagai pemeriksaan, 177 g penyaring dengan kapasitas tersebut dapat menahan sekitar 35,4 g air. Angka ini mengandaikan bahwa setiap gram penyaring dapat digunakan sampai kapasitas yang disebutkan dalam soal. Jadi, massa penyaring yang kita hitung merupakan batas bawah menurut neraca massa. Saat kadar air makin kecil, kapasitas yang dapat dipakai pada kesetimbangan bisa lebih rendah. Kandungan air awal pada penyaring, waktu kontak, suhu dan sasaran kadar air akhir juga memengaruhi kebutuhan sebenarnya. Regenerasi dengan pemanasan atau penurunan tekanan mengikuti ketentuan bahan dan alat yang digunakan.
 :::
 
 ::: {.kuis}

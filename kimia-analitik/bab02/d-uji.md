@@ -33,11 +33,11 @@ Bandingkan hasilnya dengan nilai kritis *t* dua sisi untuk $\nu=N-1$. Bila nilai
 
 Nilai sertifikat bahan acuan bijih ialah 35,24 % Fe. Lima penentuan independen memberi kadar Fe berturut-turut 35,08 %, 35,12 %, 35,03 %, 35,15 %, dan 35,09 %. Uji kemungkinan bias dalam kedua arah pada taraf 5 %. Anggap ketidakpastian sertifikat dapat diabaikan dan model normal sesuai untuk data ini.
 
-**Perkiraan.** Data berkisar 35,03–35,15, dan semuanya di bawah 35,24. Tidak satu pun hasil mencapai nilai sertifikat: tampaknya bias.
+**Perkiraan.** Kelima hasil berkisar antara 35,03 dan 35,15 % Fe. Bahkan hasil tertinggi masih di bawah nilai sertifikat sebesar 35,24 % Fe. Kita punya alasan untuk menduga adanya bias negatif. Untuk menilai seberapa kuat dugaan itu, kita perlu membandingkan selisih rerata dari nilai sertifikat dengan galat baku rerata.
 
 **Penyelesaian.** Kita menguji H₀ bahwa rerata populasi sama dengan 35,24 % Fe terhadap kemungkinan bahwa reratanya berbeda dari nilai itu. Simpan angka tambahan dari lima pengamatan, sehingga $\bar{x}=35{,}094$ % dan *s* ≈ 0,04506 poin persentase. Galat baku rerata sekitar 0,04506/√5 = 0,02015 poin. Selisih bertanda adalah 35,094 − 35,24 = −0,146 poin. Untuk membandingkan dengan nilai kritis dua sisi, gunakan besar selisih itu.
 $$t_\text{hitung}=\frac{|35{,}094-35{,}24|}{0{,}04506/\sqrt{5}}\approx7{,}25.$$
-Dengan empat derajat kebebasan, nilai kritis dua sisi pada taraf 5 % adalah 2,776. Rerata kita berjarak sekitar 7,25 galat baku dari acuan, jauh di luar daerah yang dipertahankan. Kita menolak H₀. Bahkan pada taraf 1 %, nilai kritisnya 4,604 dan keputusan tetap sama.
+Dengan empat derajat kebebasan, nilai kritis dua sisi pada taraf 5 % adalah 2,776. Jarak rerata kita dari acuan mencapai sekitar 7,25 galat baku. Karena jarak ini melampaui batas 2,776 galat baku, kita menolak H₀. Bahkan pada taraf 1 %, nilai kritisnya 4,604 dan keputusan tetap sama.
 
 **Memahami hasil.** Selang kepercayaan 95 % untuk rerata adalah 35,094 ± 2,776 × 0,02015 poin, atau sekitar 35,038 % hingga 35,150 %. Seluruh selang berada di bawah 35,24 %. Jadi, ada bukti bahwa hasil pada bahan acuan ini cenderung terlalu rendah dalam kondisi yang diuji.
 
@@ -101,7 +101,7 @@ Derajat kebebasan ini dapat berupa pecahan. Gunakan nilai yang belum dibulatkan 
 
 Rayleigh melaporkan massa nitrogen (g) dalam bolanya pada keadaan baku. Nitrogen dari udara (oksigen diikat dengan tembaga panas, besi panas, dan besi(II) hidroksida): 2,3103; 2,3100; 2,3102. Nitrogen kimia (dari nitrogen monoksida, dinitrogen oksida, dua sediaan amonium nitrit, dan urea): 2,3001; 2,2990; 2,2987; 2,2985; 2,2987. Apakah perbedaannya nyata?
 
-**Perkiraan.** Rerata kira-kira 2,3102 dan 2,2990; selisihnya 0,011 g. Sebaran di dalam setiap kelompok hanya beberapa persepuluh ribu gram, puluhan kali lebih kecil daripada selisihnya. Hampir pasti nyata.
+**Perkiraan.** Dari kedua kelompok penimbangan kita menaksir rerata sekitar 2,3102 g dan 2,2990 g. Selisihnya mendekati 0,011 g, sedangkan hasil penimbangan dalam tiap kelompok hanya menyebar beberapa persepuluh miligram di sekitar reratanya. Karena selisih antarrerata puluhan kali lebih besar daripada sebaran itu, kita menduga variasi acak penimbangan saja sulit menjelaskan perbedaan tersebut.
 
 **Penyelesaian.** Kita gunakan penimbangan dari udara sebagai kelompok 1 dan penimbangan gas dari senyawa kimia sebagai kelompok 2. Untuk latihan ini kita perlakukan penimbangan sebagai pengamatan independen. Dengan persamaan (2.11) dan (2.12), kita memperoleh
 
@@ -143,7 +143,7 @@ William Ramsay kemudian mengusulkan kebalikannya: bukan nitrogen kimia yang terl
 
 Misalkan dua rerata independen 10,0 dan 11,7 masing-masing mempunyai galat baku 0,50. Anggap sebarannya normal dan galat bakunya diketahui. Selang 95 % masing-masing ialah 9,02–10,98 dan 10,72–12,68. Keduanya beririsan. Apakah selisih rerata masih mungkin berbeda nyata dari nol?
 
-Yang perlu kamu ukur ialah **selisih** 1,70. Galat bakunya √(0,50² + 0,50²) = 0,707. Dengan faktor 1,96, selang 95 % untuk selisih itu ialah 0,31–3,09. Seluruhnya di atas nol. Jika galat baku ditaksir dari sampel kecil, gunakan distribusi *t* dan derajat kebebasan yang sesuai. Bila setiap sampel diukur oleh kedua laboratorium, periksa hubungan antarpasangan lebih dahulu.
+Yang perlu kamu ukur ialah **selisih** 1,70. Galat bakunya √(0,50² + 0,50²) = 0,707. Dengan faktor 1,96, selang 95 % untuk selisih itu ialah 0,31–3,09. Seluruhnya di atas nol. Jika galat baku ditaksir dari sampel kecil, gunakan distribusi *t* dan derajat kebebasan yang sesuai. Bila setiap sampel diukur oleh kedua laboratorium, pertahankan pasangan hasil dari sampel yang sama dan periksa selisihnya seperti pada pembahasan berikut.
 :::
 
 ![Gambar 2.13 Dua rerata dan selisihnya. Bandingkan irisan berwarna di panel atas dengan letak nol di panel bawah. Ini data ilustrasi dari kotak Awas pada subbab 2.10.](fig/selang-beda.png)
@@ -174,13 +174,13 @@ Uji apakah rerata selisih kedua metode berbeda dari nol pada taraf 5 %. Gunakan 
 
 **Perkiraan.** Pada lima dari enam jus, titrasi memberi hasil lebih tinggi. Dari tabel, kita bisa memperkirakan selisih rata-ratanya sekitar 0,6 mg/100 mL. Untuk menilai seberapa kuat bukti perbedaan ini, kita perlu melihat juga seberapa besar variasi selisih antarjus.
 
-**Penyelesaian.** Untuk jus pertama, selisihnya 52,4 − 51,6 = +0,8 mg/100 mL. Pada jus kelima, selisihnya 29,8 − 29,9 = −0,1 mg/100 mL. Pertahankan tanda ini agar arah perbedaan tidak hilang.
+**Penyelesaian.** Agar tanda selisih selalu mempunyai arti yang sama, untuk tiap jus kita kurangkan hasil KCKT dari hasil titrasi. Pada jus pertama kita memperoleh 52,4 − 51,6 = +0,8 mg/100 mL. Pada jus kelima, hasilnya 29,8 − 29,9 = −0,1 mg/100 mL. Selisih negatif ini menunjukkan bahwa titrasi memberi hasil lebih rendah untuk jus tersebut, sehingga akan mengurangi rerata selisih yang kita hitung.
 
 Keenam selisih dalam mg/100 mL ialah +0,8, +0,3, +1,3, +0,4, −0,1, dan +1,2. Jumlahnya 3,9, sehingga reratanya 3,9/6 = 0,65 mg/100 mL. Simpangan baku keenam selisih sekitar 0,5468 mg/100 mL. Galat baku rerata selisih menjadi 0,5468/√6 ≈ 0,2232 mg/100 mL.
 $$t_\text{hitung}=\frac{|0{,}65|}{0{,}5468/\sqrt{6}}\approx2{,}91.$$
 Nilai kritis dua sisi untuk lima derajat kebebasan ialah 2,571. Karena 2,91 lebih besar, kita menolak H₀. Selang kepercayaan 95 % untuk rerata selisih adalah 0,65 ± 2,571 × 0,2232, atau sekitar **0,08 sampai 1,22 mg/100 mL**. Seluruh selang berada di atas nol.
 
-**Memahami hasil.** Untuk keenam jus ini, titrasi memberi hasil rata-rata 0,65 mg/100 mL lebih tinggi daripada KCKT. Jika hubungan antarpasangan diabaikan, variasi kadar antarjus akan ikut terhitung dan mengaburkan selisih kecil tersebut.
+**Memahami hasil.** Untuk keenam jus ini, titrasi memberi hasil rata-rata 0,65 mg/100 mL lebih tinggi daripada KCKT. Jika kita mengabaikan bahwa kedua hasil dalam setiap pasangan berasal dari jus yang sama, variasi kadar antarjus akan ikut terhitung dan mengaburkan selisih kecil tersebut.
 
 Salah satu kemungkinan penjelasan ialah adanya zat pereduksi lain dalam jus yang ikut bereaksi dengan indikator 2,6-diklorofenolindofenol (DCPIP). KCKT dapat memisahkan beberapa zat itu dari asam askorbat. Untuk memastikan penyebab selisih dan menentukan metode mana yang lebih dekat dengan kadar sebenarnya, kita masih perlu memeriksa gangguan atau memakai bahan acuan yang sesuai.
 :::
@@ -208,16 +208,16 @@ Kedua cara memerlukan kelompok pengukuran yang independen dan populasi yang dapa
 
 Metode KCKT baru untuk suatu obat diuji dengan enam ulangan dan memberi *s* = 0,12 %. Metode titrasi lama memberi *s* = 0,31 % dari enam ulangan pada sampel yang sama. (a) Apakah metode baru lebih presisi? (b) Bagaimana bila pertanyaannya hanya "apakah presisinya berbeda?"
 
-**Perkiraan.** Simpangan baku lama sekitar dua setengah kali yang baru. Karena uji memakai varians, rasio yang lebih besar terhadap yang lebih kecil akan berada di sekitar enam sampai tujuh.
+**Perkiraan.** Simpangan baku hasil titrasi lama sekitar dua setengah kali simpangan baku hasil KCKT. Uji *F* membandingkan variansi, sehingga kita perlu menguadratkan perbandingan simpangan baku tadi. Kita perkirakan variansi hasil titrasi sekitar enam sampai tujuh kali variansi hasil KCKT.
 
-**Penyelesaian.** Untuk menguji dugaan bahwa metode baru lebih presisi, tetapkan variansi metode lama sebagai pembilang. Jika simpangan baku metode baru lebih kecil, rasio ini akan lebih besar daripada satu. Setiap kelompok memiliki enam hasil, sehingga masing-masing menyumbang lima derajat kebebasan.
+**Penyelesaian.** Kita anggap kedua rangkaian pengukuran dilakukan secara independen pada bahan homogen dan hasil tiap metode mengikuti sebaran normal. Untuk menguji dugaan bahwa metode baru lebih presisi, kita tempatkan variansi metode lama di pembilang. Jika simpangan baku metode baru lebih kecil, rasio ini akan lebih besar daripada satu. Setiap kelompok memiliki enam hasil, sehingga masing-masing menyumbang lima derajat kebebasan.
 $$F = \frac{0{,}31^2}{0{,}12^2} = 6{,}67 \qquad \nu_1 = \nu_2 = 5$$
 
 (a) Bila sejak awal kita ingin menguji peningkatan presisi, gunakan seluruh taraf 5 % di ekor atas. Nilai kritisnya 5,05. Rasio 6,67 melampaui batas itu, sehingga ada bukti yang mendukung peningkatan presisi metode baru.
 
 (b) Bila sejak awal kita ingin mendeteksi perubahan presisi ke arah mana pun, masing-masing ekor mendapat 2,5 %. Batas atas kini menjadi 7,15. Rasio 6,67 belum cukup untuk menolak kesamaan variansi dengan uji dua sisi.
 
-**Memahami hasil.** Rasio 6,67 terletak di antara 5,05 dan 7,15. Perbedaan keputusan dapat kita telusuri ke cara membagi peluang galat jenis I di antara kedua ekor. Kedua bagian soal menggambarkan dua rancangan yang mungkin dipilih sebelum percobaan. Dalam satu penelitian, pertahankan arah uji yang sudah ditentukan sebelum hasil dibaca.
+**Memahami hasil.** Rasio 6,67 terletak di antara 5,05 dan 7,15. Dalam uji dua sisi, sebagian peluang galat jenis I disisihkan untuk mendeteksi kemungkinan bahwa presisi metode baru justru lebih rendah. Akibatnya, peluang yang tersisa di ekor atas lebih kecil dan kita memerlukan rasio yang lebih besar untuk menyimpulkan bahwa presisi meningkat. Kedua bagian soal menggambarkan dua rancangan yang mungkin dipilih sebelum percobaan. Dalam satu penelitian, pertahankan arah uji yang sudah ditentukan sebelum hasil dibaca.
 :::
 
 ::: {.kuis}
@@ -264,15 +264,15 @@ Tabel 2.2 Nilai kritis uji *Q* (Dixon) dan uji Grubbs *G*, tingkat kepercayaan 9
 
 Untuk data klorida di atas (20,15; 20,22; 20,18; 20,61; 20,19; 20,24 %), tidak ada catatan laboratorium yang menjelaskan hasil 20,61. Uji dengan uji *Q* dan uji Grubbs pada 95 %.
 
-**Perkiraan.** Jarak 20,61 ke tetangga terdekatnya, 20,24, adalah 0,37, padahal kelima data lain hanya tersebar dalam 0,09. Celah sekitar empat kali sebaran data lainnya kemungkinan besar akan ditolak oleh kedua uji. Kita tetap perlu menghitung, karena dengan hanya enam data kebetulan semacam itu bisa saja terjadi.
+**Perkiraan.** Hasil 20,61 % dan tetangga terdekatnya, 20,24 %, terpisah sejauh 0,37 poin persentase, sedangkan kelima hasil lain hanya mencakup rentang 0,09 poin persentase. Celah sebesar kira-kira empat kali rentang kelima hasil itu membuat kita menduga bahwa kedua uji akan menandai hasil tertinggi sebagai pencilan.
 
-**Penyelesaian.** Urutkan: 20,15; 20,18; 20,19; 20,22; 20,24; 20,61.
+**Penyelesaian.** Agar mudah mengenali kedua ujung rentang dan tetangga terdekat hasil yang kita curigai, kita urutkan dahulu keenam kadar dari yang terkecil hingga yang terbesar. Urutannya ialah 20,15, 20,18, 20,19, 20,22, 20,24, dan 20,61 %.
 
-*Uji Q:*
+*Uji Q.* Kita ingin mengetahui berapa bagian dari seluruh rentang data yang ditempati oleh celah antara dua hasil tertinggi. Karena itu, kita bagi selisih kedua hasil tersebut dengan selisih antara hasil tertinggi dan terendah.
 $$Q = \frac{20{,}61 - 20{,}24}{20{,}61 - 20{,}15} = \frac{0{,}37}{0{,}46} = 0{,}80$$
 Pada *N* = 6, nilai kritis *Q* dalam Tabel 2.2 ialah 0,625. Celah 0,37 poin persentase mencakup sekitar 80 % rentang data. Karena 0,80 > 0,625, uji ini menandai 20,61 % sebagai pencilan.
 
-*Uji Grubbs:* dengan semua data, $\bar{x}$ = 20,265 dan *s* = 0,172.
+*Uji Grubbs.* Sekarang kita ukur jarak hasil tertinggi dari rerata dalam satuan simpangan baku. Untuk menghitung keduanya, kita tetap menyertakan hasil yang sedang diuji. Dari keenam hasil kita peroleh $\bar{x}$ = 20,265 dan *s* = 0,172.
 $$G = \frac{|20{,}61 - 20{,}265|}{0{,}172} = 2{,}01$$
 Nilai kritis *G* untuk enam pengamatan ialah 1,887. Hasil 2,01 juga melampaui batas. Kedua perhitungan menggunakan data yang sama, jadi keduanya tidak memberikan dua bukti independen.
 
@@ -284,15 +284,17 @@ Untuk melihat pengaruh hasil itu, hitung kembali statistik dari lima nilai lain.
 ::: {.otak}
 **Otak-atik: pencilan dalam tiga data**
 
-Andaikan hanya tiga hasil yang ada: 20,15; 20,18; 20,61. Hasil terakhir tampak lebih "aneh" lagi. Namun $Q = (20{,}61 - 20{,}18)/(20{,}61 - 20{,}15) = 0{,}93$, lebih kecil daripada *Q*_kritis = 0,970 untuk *N* = 3. Data itu **tidak dapat** ditolak!
+Andaikan hanya tiga hasil yang ada: 20,15; 20,18; 20,61. Celah antara dua hasil terbesar kini mencakup hampir seluruh rentang. Apakah itu sudah cukup untuk menandai hasil terakhir sebagai pencilan? Kita memperoleh $Q = (20{,}61 - 20{,}18)/(20{,}61 - 20{,}15) = 0{,}93$, lebih kecil daripada *Q*_kritis = 0,970 untuk *N* = 3. Dengan kriteria ini, kita **tidak dapat** menyisihkan hasil terakhir.
 
-Mengapa? Dengan tiga data, kita tidak punya gambaran sebaran yang baik. Bisa saja 20,61 benar dan dua data lainnya kebetulan berdekatan. Statistika jujur mengatakan: data terlalu sedikit untuk memutuskan. Ada tiga jalan keluar yang lebih baik daripada membuang data dengan perasaan: (1) kerjakan ulangan tambahan, karena dengan lebih banyak data pencilan akan tampak jelas atau ternyata bukan pencilan; (2) laporkan **median** (nilai tengah, di sini 20,18), yang tidak terpengaruh oleh satu nilai ekstrem; (3) bila presisi metode sudah diketahui dari pengalaman panjang (σ), uji apakah simpangan 20,61 lebih dari 3σ dari dua data lainnya.
+Pada tiga hasil saja, sulit membedakan dua kemungkinan. Hasil 20,61 mungkin menyimpang, tetapi dua hasil yang lain juga bisa kebetulan sangat berdekatan. Ulangan tambahan yang direncanakan dengan baik dapat memperlihatkan apakah hasil berikutnya mengelompok dekat dua angka pertama atau justru tersebar lebih lebar.
+
+Sebagai ringkasan tambahan, kita dapat melaporkan **median**, yaitu nilai tengah setelah pengurutan. Di sini mediannya 20,18. Selama 20,61 tetap menjadi nilai terbesar, perubahan pada angka itu tidak mengubah median. Bila kita memiliki simpangan baku jangka panjang (σ) yang sesuai dengan kondisi percobaan, kita juga dapat memeriksa seberapa besar penyimpangan terhadap acuan independen. Jarak lebih dari 3σ dapat menjadi alasan untuk menyelidiki hasil itu lebih lanjut.
 :::
 
 ::: {.awas}
 **Awas: uji pencilan bukan izin membuang data yang tidak disukai**
 
-- Jangan menerapkan uji pencilan berulang-ulang pada data yang sama: setelah satu data dibuang, data berikutnya selalu tampak "lebih menyimpang" terhadap simpangan baku yang mengecil.
+- Hindari mengulangi uji satu pencilan setiap kali sebuah nilai disisihkan. Rerata dan simpangan baku berubah setelah penyisihan, dan pengujian berulang dapat meningkatkan peluang membuang hasil yang sah.
 - Uji *Q* dan Grubbs mengandaikan sebaran normal. Untuk sebaran yang condong (misalnya kadar renik yang dekat batas deteksi), data ekstrem bisa wajar.
 - Bila pencilan tidak dibuang tetapi dicurigai, pertimbangkan median atau statistika tahan pencilan (*robust*), yang dipakai luas pada uji profisiensi.
 :::
@@ -324,7 +326,7 @@ Umumnya kita menyajikan ketidakpastian dengan satu atau dua angka penting. Setel
 | 7,860 ± 0,0151 | 7,860 ± 0,015 | dua angka penting |
 | 35,094 ± 0,0559 | 35,09 ± 0,06 | |
 
-Simpan semua angka selama perhitungan; pembulatan ini hanya untuk laporan akhir.
+Pada baris terakhir tabel, 0,0559 dibulatkan menjadi 0,06. Karena angka terakhir ketidakpastian berada di tempat perseratus, kita juga membulatkan 35,094 sampai tempat perseratus. Simpan angka sebelum pembulatan dalam catatan agar hasilnya masih dapat digunakan dalam perhitungan lanjutan.
 
 ### Hasil di sekitar batas deteksi
 
@@ -341,15 +343,15 @@ Misalnya, jika $u_\mathrm{c}$ sebesar 0,03 poin persentase dan *k* = 2, maka *U*
 
 Empat pembakuan independen larutan NaOH dengan KHP dan indikator fenolftalein menghasilkan 0,1012 M, 0,1007 M, 0,1015 M, dan 0,1010 M. Catatan laboratorium tidak menunjukkan masalah. Susun laporan rerata konsentrasi dengan selang kepercayaan dua sisi 95 %.
 
-**Perkiraan.** Keempat hasil berbeda paling banyak 0,0008 M, kurang dari 1 % dari 0,101 M, jadi tidak ada yang tampak menyimpang dan simpangan bakunya hanya beberapa persepuluh persen. Dengan empat data, nilai *t* untuk 95 % sekitar 3, sehingga selang kepercayaannya kira-kira satu setengah kali simpangan baku, sekitar ±0,0005 M.
+**Perkiraan.** Keempat hasil berbeda paling banyak 0,0008 M, kurang dari 1 % dari konsentrasi sekitar 0,101 M. Kita perkirakan simpangan baku relatifnya hanya beberapa persepuluh persen. Dengan empat pembakuan independen, galat baku rerata sama dengan separuh simpangan baku satu pembakuan. Nilai kritis *t* untuk tingkat kepercayaan 95 % mendekati 3. Jadi, dari rerata kita perlu menjangkau sekitar satu setengah kali simpangan baku ke tiap sisi, atau kira-kira ±0,0005 M.
 
 **Penyelesaian.**
 
-Setelah diurutkan, hasilnya 0,1007 M, 0,1010 M, 0,1012 M, dan 0,1015 M. Kedua celah terluar sama besar. Pemeriksaan dengan bentuk *Q* pada persamaan (2.24) memberi 0,0003/0,0008 ≈ 0,38. Nilai ini di bawah batas 0,829 pada Tabel 2.2. Kita pertahankan keempat hasil.
+Kita periksa lebih dahulu apakah ada hasil yang terpisah jauh dari kelompoknya. Setelah diurutkan, hasilnya 0,1007 M, 0,1010 M, 0,1012 M, dan 0,1015 M. Kedua celah terluar sama besar. Pemeriksaan dengan bentuk *Q* pada persamaan (2.24) memberi 0,0003/0,0008 ≈ 0,38. Nilai ini di bawah batas 0,829 pada Tabel 2.2. Kita pertahankan keempat hasil.
 
 Jumlah keempat konsentrasi adalah 0,4044 M, sehingga reratanya 0,10110 M. Jumlah kuadrat simpangan dari rerata ialah 0,00000034 M². Setelah dibagi dengan tiga derajat kebebasan lalu diambil akarnya, kita memperoleh *s* ≈ 0,000337 M. RSD sekitar 0,33 %.
 
-Untuk memperkirakan rerata, gunakan galat baku 0,000337/√4 ≈ 0,000168 M. Pada tiga derajat kebebasan, nilai kritis *t* dua sisi untuk 95 % ialah 3,182. Setengah lebar selangnya adalah
+Simpangan baku tadi menggambarkan sebaran hasil satu per satu. Karena yang akan kita laporkan ialah rerata empat pembakuan independen, kita gunakan galat baku rerata sebesar 0,000337/√4 ≈ 0,000168 M. Pada tiga derajat kebebasan, nilai kritis *t* dua sisi untuk 95 % ialah 3,182. Setengah lebar selangnya adalah
 $$3{,}182\times\frac{0{,}000337}{2}\ \text{M}\approx0{,}000536\ \text{M}.$$
 
 *Laporan.* Pembakuan NaOH dengan KHP menggunakan indikator fenolftalein menghasilkan konsentrasi rata-rata **(0,1011 ± 0,0005) mol/L**. Angka setelah tanda ± menyatakan setengah lebar selang kepercayaan 95 % untuk rerata empat pembakuan independen. Seluruh hasil digunakan.
@@ -371,7 +373,7 @@ Perbedaan antara dua angka pertama dapat mendorong kita memeriksa penilaian titi
 | Satu hasil ekstrem dalam kelompok kecil | Periksa catatan, lalu terapkan uji pencilan sesuai rencana | (2.24) atau (2.25) |
 | Jumlah ulangan untuk mencapai sasaran setengah lebar selang jika σ diketahui | Perencanaan berdasarkan galat baku rerata | (2.18) |
 
-Untuk setiap uji: tetapkan α dan arah (satu atau dua sisi) **sebelum** melihat data, dan ingat bahwa "tidak nyata" tidak sama dengan "terbukti sama".
+Tetapkan α dan arah uji (satu atau dua sisi) **sebelum** melihat data. Jika perbedaan tidak signifikan, periksa selang kepercayaan untuk melihat seberapa besar perbedaan yang masih sesuai dengan hasil pengukuran.
 :::
 
 ::: {.inti}

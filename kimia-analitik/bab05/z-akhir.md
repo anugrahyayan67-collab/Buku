@@ -336,9 +336,15 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 
 # Pembahasan soal terpilih
 
-**Soal 8.** (a) Ubah ke meq/L: Ca²⁺ 60,1/40,078 × 2 = 2,999; Mg²⁺ 9,7/24,305 × 2 = 0,798; K⁺ 2,0/39,098 = 0,051; jumlah kation tanpa Na⁺ = 3,848 meq/L. Anion: HCO₃⁻ 244/61,017 = 3,999; Cl⁻ 35,5/35,45 = 1,001; SO₄²⁻ 48,0/96,06 × 2 = 0,999; jumlah 5,999 meq/L. Na⁺ yang diperlukan = 5,999 − 3,848 = 2,151 meq/L = 2,151 × 22,990 = 49,5 mg/L.
+**Soal 8.** (a) Air sumur secara keseluruhan netral. Untuk mencari berapa banyak Na⁺ yang belum terhitung, kita perlu membandingkan muatan positif dan negatif dalam satu liter air. Membagi kadar dalam mg/L dengan massa molar dalam mg/mmol memberi mmol ion per liter. Setiap mmol Ca²⁺ menyumbang dua kali muatan satu mmol K⁺, sehingga hasil untuk Ca²⁺ masih harus kita kalikan dua untuk memperoleh meq/L.
 
-(b) Dengan Na⁺ terukur 46,0 mg/L = 2,001 meq/L, jumlah kation 5,849 meq/L. Galat = (5,849 − 5,999)/(5,849 + 5,999) × 100 % = −1,3 %, di dalam ± 2 %: data diterima.
+Untuk Ca²⁺ kita peroleh 60,1/40,078 × 2 = 2,999 meq/L. Dengan cara yang sama, Mg²⁺ menyumbang 9,7/24,305 × 2 = 0,798 meq/L dan K⁺ menyumbang 2,0/39,098 = 0,051 meq/L. Jumlah muatan positif yang sudah terhitung ialah 3,848 meq/L.
+
+Di antara anion, hanya SO₄²⁻ yang bermuatan rangkap. Besar sumbangan HCO₃⁻ ialah 244/61,017 = 3,999 meq/L, Cl⁻ sebesar 35,5/35,45 = 1,001 meq/L, dan SO₄²⁻ sebesar 48,0/96,06 × 2 = 0,999 meq/L. Jumlahnya 5,999 meq/L.
+
+Jika seluruh kekurangan muatan positif berasal dari Na⁺, sumbangannya harus sebesar 5,999 − 3,848 = 2,151 meq/L. Karena Na⁺ bermuatan satu, jumlah itu setara dengan 2,151 mmol/L. Kadar natrium yang kita perkirakan ialah 2,151 × 22,990 = 49,5 mg/L.
+
+(b) Hasil pengukuran Na⁺ sebesar 46,0 mg/L setara dengan 2,001 meq/L. Dengan memasukkan hasil ini, kita memperoleh jumlah muatan positif 5,849 meq/L. Nilai ini sedikit lebih kecil daripada besar muatan negatif, sehingga tanda galat neraca ion seharusnya negatif. Hasilnya (5,849 − 5,999)/(5,849 + 5,999) × 100 % = −1,3 %. Data dapat diterima karena galatnya masih dalam batas ± 2 %.
 
 *Cara berpikir:* neraca muatan dapat dipakai dua arah: menghitung ion yang tidak diukur (dulu natrium sering "dihitung dari selisih"), atau memeriksa data bila semua ion diukur. Cara pertama berbahaya karena semua galat pengukuran lain bertumpuk pada angka natrium; cara kedua memberi pengujian yang independen. Galat −1,3 % juga mengingatkan bahwa ion minor (NO₃⁻, F⁻, Fe, Mn) dan galat pengukuran masing-masing beberapa persen selalu membuat neraca tidak tepat nol.
 

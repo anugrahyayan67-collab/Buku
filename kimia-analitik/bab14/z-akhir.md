@@ -275,7 +275,9 @@ Data: *K*sp dan tetapan asam dari Lampiran B–C (25 °C); massa atom dari Lampi
 
 # Pembahasan soal terpilih
 
-**Soal 6.** Dari 10,00 mg A kita memperoleh 9,85 mg, jadi *R*A = 0,985. Dari 250,0 mg I yang ikut hanya 0,40 mg, sehingga *R*I = 0,0016. Nisbah I/A kini tinggal *S*I,A = 0,0016/0,985 ≈ 0,00162 kali nisbah awal. Karena setiap mg I terbaca sebagai 0,010 mg A, alat akan melaporkan 9,85 + 0,010 × 0,40 = 9,854 mg ekuivalen A. Dibandingkan dengan 10,00 mg, galatnya (9,854 − 10,00)/10,00 × 100 % = **−1,46 %**.
+**Soal 6.** Dari 10,00 mg A kita memperoleh 9,85 mg, jadi *R*A = 0,985. Dari 250,0 mg pengganggu I, hanya 0,40 mg yang ikut terbawa bersama A, sehingga *R*I = 0,0016. Untuk mengetahui seberapa jauh pemisahan ini mengurangi gangguan, kita bandingkan nisbah massa I terhadap A sebelum dan sesudah pemisahan. Massa I berubah dengan faktor *R*I dan massa A dengan faktor *R*A. Jadi, nisbah I/A kini tinggal *S*I,A = 0,0016/0,985 ≈ 0,00162 kali nisbah awal.
+
+Karena setiap mg I terbaca sebagai 0,010 mg A, alat akan melaporkan 9,85 + 0,010 × 0,40 = 9,854 mg ekuivalen A. Dibandingkan dengan 10,00 mg, galatnya (9,854 − 10,00)/10,00 × 100 % = **−1,46 %**.
 
 *Cara berpikir:* Gunakan jumlah awal sebagai penyebut bagi kedua sumber galat. Kehilangan 0,15 mg menyumbang −1,50 % dan tambahan semu 0,004 mg menyumbang +0,04 %. Memperbaiki perolehan kembali A lebih menjanjikan daripada sekadar menyingkirkan sisa I.
 
@@ -299,7 +301,15 @@ Data: *K*sp dan tetapan asam dari Lampiran B–C (25 °C); massa atom dari Lampi
 
 *Cara berpikir:* Persamaan (14.9) memberi bentuk yang sama jika *D* = 1 dan volume yang tertahan dianggap sebagai *V*₁. Bahkan dalam batas porsi sangat kecil, fraksi sisa mendekati exp(−20/0,50) = exp(−40). Model ini hanya mengikuti pengotor yang berhubungan dengan pencuci. Ion yang terkurung dalam kisi tidak termasuk dalam perhitungan.
 
-**Soal 22.** (a) *a* = 1,0 × 10⁻⁷ m; *v* = 2(1,0 × 10⁻⁷)² × 4563 × 9,81/(9 × 0,89 × 10⁻³) = 1,12 × 10⁻⁷ m/s; *t* = 0,050/(1,118 × 10⁻⁷) = 4,47 × 10⁵ s = 5,2 hari. Agar 600 s, RCF = 4,47 × 10⁵/600 ≈ 746. (b) *m*ef = (4π/3)(1,0 × 10⁻⁷)³ × 4563 = 1,91 × 10⁻¹⁷ kg; *H* = 4,12 × 10⁻²¹/(1,91 × 10⁻¹⁷ × 9,81) = 2,2 × 10⁻⁵ m. Partikel 20 nm bervolume seribu kali lebih kecil, sehingga *H* seribu kali lebih besar: 2,2 cm, sebanding dengan tinggi cairan di dalam gelas kimia. (c) Untuk diameter 0,20 μm, *H* hanya 22 μm sehingga partikel dapat terkonsentrasi dekat dasar meskipun memerlukan waktu lama. Untuk 20 nm, *H* = 2,2 cm dan perbedaan konsentrasi sepanjang 5 cm lebih landai. Pencernaan memperbesar kristal dan koagulasi membentuk gumpalan yang lebih mudah ditahan serta dicuci pada penyaring. Sentrifugasi saja tidak memperbesar kristal.
+**Soal 22.** (a) Hukum Stokes memakai jari-jari partikel. Untuk diameter 0,20 μm, kita gunakan *a* = 1,0 × 10⁻⁷ m. Selisih kerapatan AgCl dan air sebesar 4563 kg/m³ memberi kecepatan pengendapan *v* = 2(1,0 × 10⁻⁷)² × 4563 × 9,81/(9 × 0,89 × 10⁻³) = 1,12 × 10⁻⁷ m/s.
+
+Untuk menempuh 5,0 cm, partikel memerlukan waktu *t* = 0,050/(1,118 × 10⁻⁷) = 4,47 × 10⁵ s atau 5,2 hari. Kita ingin memperpendek waktu itu menjadi 600 s. Dalam model ini kecepatan berbanding lurus dengan percepatan, sehingga percepatan perlu diperbesar dengan faktor yang sama dengan perbandingan waktu tadi. Kita memperoleh RCF = 4,47 × 10⁵/600 ≈ 746.
+
+(b) Untuk mengetahui bagaimana partikel tersebar menurut ketinggian setelah mencapai kesetimbangan, kita perlu memperhitungkan daya apung. Massa efektif partikel sama dengan volumenya dikalikan selisih kerapatan partikel dan air, yaitu *m*ef = (4π/3)(1,0 × 10⁻⁷)³ × 4563 = 1,91 × 10⁻¹⁷ kg. Tinggi skala sedimentasinya *H* = 4,12 × 10⁻²¹/(1,91 × 10⁻¹⁷ × 9,81) = 2,2 × 10⁻⁵ m.
+
+Diameter partikel 20 nm hanya sepersepuluh diameter partikel pertama. Karena volume berbanding lurus dengan pangkat tiga diameter, massa efektifnya tinggal seperseribu. Massa efektif berada di penyebut dalam persamaan *H*, sehingga tinggi skalanya menjadi seribu kali lebih besar, yaitu 2,2 cm.
+
+(c) Untuk diameter 0,20 μm, *H* hanya 22 μm. Partikel akhirnya dapat terkonsentrasi dekat dasar meskipun memerlukan waktu lama untuk sampai ke sana. Untuk diameter 20 nm, *H* = 2,2 cm sehingga perubahan konsentrasi sepanjang 5 cm lebih landai. Sentrifugasi mempercepat pengendapan, tetapi ukuran kristal tetap kecil. Dalam gravimetri kita juga perlu menyaring dan mencuci endapan. Pencernaan memperbesar kristal, sedangkan koagulasi menyatukan partikel menjadi gumpalan yang lebih mudah ditahan dan dicuci pada penyaring.
 
 *Cara berpikir:* kecepatan Stokes menjelaskan waktu tempuh, sedangkan *H* menjelaskan sebaran akhir. Jika jari-jari naik sepuluh kali pada kerapatan tetap, kecepatan naik seratus kali dan tinggi skala turun seribu kali.
 

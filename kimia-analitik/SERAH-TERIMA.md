@@ -1,5 +1,13 @@
 # Serah terima revisi isi dan gambar
 
+**Tahap terbaru · Bab 1–3.** Lihat [laporan telaah lengkap](Telaah-Bab-01-03.md) untuk hasil dan catatan per subbab. Informasi di bawah ini mencatat putaran sebelumnya.
+
+**Pembaruan 19 Desember 2026.** Baca [catatan penyelarasan narasi](TAHAP-NARASI.md) untuk cakupan suntingan Bab 1–18, Lampiran A–F dan daftar pemeriksaan berikutnya. Informasi putaran sebelumnya di bawah ini disimpan sebagai riwayat.
+
+**Kimia Analitik 1 · Edisi Pertama (cetak coba).** Untuk bahasa dan alur penjelasan, dahulukan [panduan narasi jilid ini](PROMPT-GAYA-GPT.md). Contoh yang disetujui penyusun dikembangkan pada uraian potensiometri Bab 12 dan pembahasan resolusi Bab 18. Terapkan prinsipnya secara selektif di semua bab.
+
+**Untuk Claude.** Gunakan sumber Markdown dalam paket ini. Pertahankan alasan di antara dua langkah hitung saat mengatur halaman. Jika contoh melewati satu halaman, pisahkan setelah satu tahap penalaran selesai dan pertahankan rumus bersama penjelasannya. Periksa label cetak coba pada sampul, halaman judul, keterangan edisi dan metadata. Hindari pemadatan otomatis demi mengejar jumlah halaman sebelumnya.
+
 Masuk ke direktori kimia-analitik. Semua jalur di bawah relatif terhadap direktori itu. Lingkungan pengujian isi memakai Python 3.12, NumPy, SciPy, Pillow dan Matplotlib. Untuk tahap cetak diperlukan Pandoc, pypdf, reportlab, Node.js dengan Playwright dan Chromium, serta font yang digunakan CSS, terutama Inter, Caladea, Liberation Sans dan font matematika yang mendukung MathML.
 
 ## Naskah gabungan

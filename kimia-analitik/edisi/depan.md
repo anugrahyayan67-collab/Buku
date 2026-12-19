@@ -39,15 +39,17 @@ Soal di akhir bab dikelompokkan per subbab. Soal bertanda **[P]** dibahas lengka
 
 ## Cara belajar dengan buku ini
 
-Bayangkan kamu ingin mengetahui keasaman cuka. Di Bab 1 kamu perlu memilih arti “kadar”. Di Bab 8 kamu mengikuti volume basa yang terpakai. Di Bab 9 kamu menyelidiki pengaruh indikator. Ketika sampai pada laporan, pertanyaan Bab 2 muncul kembali. Seberapa teliti kadar yang dapat kamu tulis? Kamu boleh mengikuti satu masalah seperti ini melintasi beberapa bab.
+Misalkan kamu ingin memeriksa kadar asam pada sebotol cuka. Sebelum mengambil pipet, lihat dahulu satuan yang tercantum pada label. Jika kadar dinyatakan sebagai gram asam asetat per 100 mL cuka, itulah bentuk jawaban yang perlu kamu peroleh. Bab 1 membantumu membaca satuan tersebut, sedangkan Contoh 8.1 menunjukkan cara menelusuri volume NaOH yang keluar dari buret sampai menjadi kadar dalam cuka asli.
 
-**Jika baru mulai**, baca cerita pembuka dan gunakan kotak *Jalur baca* untuk memilih subbab. Simpan pertanyaan pembuka sebagai petunjuk hal yang perlu diperhatikan. Baca satu contoh lengkap sebelum berlatih. Pada bacaan pertama kamu boleh melewati kotak *Lebih dalam* dan kembali sesudah memahami gagasan pokok.
+Selama titrasi, warna larutanlah yang memberi tanda untuk berhenti. Karena warna yang kamu pilih ikut menentukan volume yang tercatat, dua orang dapat memperoleh kadar yang berbeda dari cuka yang sama. Bab 9 membahas pengaruh pilihan indikator. Jika kamu ingin menilai apakah selisih hasil kedua orang itu cukup berarti, kembalilah ke Bab 2. Dengan mengikuti satu sampel seperti ini, kamu dapat memilih bagian buku yang menjawab persoalanmu saat itu.
 
-**Jika ingin memahami hitungannya**, tutup penyelesaian setelah melihat contohnya satu kali. Mulailah dari satuan jawaban, lalu telusuri data yang dapat menghasilkan satuan itu. Perkirakan hasilnya. Setelah menghitung, cek dengan cara kedua, misalnya menjumlahkan kembali mol di dua fase pada ekstraksi.
+**Untuk mengenal materi**, baca cerita pembuka dan ikuti subbab yang ditunjukkan dalam *Jalur baca*. Pilih satu contoh lengkap sebelum mencoba kuis. Kamu bisa kembali ke kotak *Lebih dalam* setelah memahami gagasan pokoknya.
+
+**Untuk latihan perkuliahan**, pelajari satu contoh sampai kamu tahu mengapa langkah pertamanya dipilih. Tutup penyelesaian dan coba kerjakan kembali dari satuan hasil yang diminta. Sesudah itu, pilih soal bertanda [P] pada subbab yang sama agar kamu bisa membandingkan alasanmu dengan pembahasan di akhir bab.
 
 **Jika hasilmu berbeda**, cari baris pertama yang berbeda. Periksa secara berurutan bentuk kimia yang dipilih, reaksi, satuan, batas pendekatan, lalu pembulatan. Gunakan kotak *Otak-atik* untuk mengubah satu syarat. Kembali ke soal semula dan jelaskan mengapa arahnya masuk akal.
 
-**Jika sudah lancar**, pilih soal tanpa tanda [P] dengan konteks yang berbeda. Pada kesempatan berikutnya, coba gambar ulang kurva atau bagan tanpa melihat buku. Cocokkan letak sumbu, arah perubahan, dan satu titik penting. Jika ada yang meleset, kembali ke subbab yang membahas alasannya.
+**Untuk mendalami materi**, ubah satu kondisi melalui kotak *Otak-atik*. Pada contoh cuka, misalnya, bayangkan kamu mengambil alikuot dua kali lebih besar dari larutan encer yang sama. Perkirakan dahulu apa yang terjadi pada volume titran dan pada kadar cuka yang dilaporkan. Jika keduanya ikut berubah dalam hitunganmu, periksa kembali volume cuka asli yang diwakili alikuot itu.
 
 ## Jalur lintas bab
 

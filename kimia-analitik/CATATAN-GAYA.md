@@ -1,4 +1,12 @@
-# Catatan penyuntingan Bab 1–18
+# Catatan penyuntingan dan status penerapan
+
+**Tahap terbaru · Bab 1–3.** Lihat [laporan telaah lengkap](Telaah-Bab-01-03.md) untuk hasil dan catatan per subbab. Informasi di bawah ini mencatat putaran sebelumnya.
+
+**Pembaruan 19 Desember 2026.** Baca [catatan penyelarasan narasi](TAHAP-NARASI.md) untuk cakupan suntingan Bab 1–18, Lampiran A–F dan daftar pemeriksaan berikutnya. Informasi putaran sebelumnya di bawah ini disimpan sebagai riwayat.
+
+**Kimia Analitik 1 · Edisi Pertama (cetak coba).** Untuk bahasa dan alur penjelasan, dahulukan [panduan narasi jilid ini](PROMPT-GAYA-GPT.md). Contoh yang disetujui penyusun dikembangkan pada uraian potensiometri Bab 12 dan pembahasan resolusi Bab 18. Terapkan prinsipnya secara selektif di semua bab.
+
+**Cakupan putaran ini.** Pedoman berlaku untuk 18 bab. Penerapan awal terbatas pada pengantar pembaca, pembacaan grafik (3), aktivitas (4), kesetimbangan karbonat (5), potensiometri (12), acuan potensial dan reaksi terinduksi (13), serta soal resolusi (18). Belum ada bab yang ditandai selesai untuk penyelarasan penuh putaran ini. Catatan di bawah merekam pekerjaan sebelumnya.
 
 Bab 1–8 dan Bab 9–18 telah digabung. Untuk penyelarasan bahasa, gunakan PROMPT-GAYA-GPT.md serta contoh hitungan dari Bab 7–10. Pertahankan variasi cara menjelaskan, syarat rumus, pemeriksaan hasil dan gaya visual.
 

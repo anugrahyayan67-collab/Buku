@@ -37,7 +37,7 @@ Jika seluruh 1.500 mL dipakai sekaligus, konsentrasi akhirnya 0,50 × 5,0/1.505 
 
 (b) Protein tidak memasuki pori sehingga pusat pitanya keluar pada **8,0 mL**. Garam menjangkau seluruh cairan pori sehingga pusat pitanya keluar pada 8,0 + 12,0 = **20,0 mL**.
 
-**Memahami hasil.** Kedua cara dialisis menghabiskan volume penyangga yang sama. Keuntungan membagi penyangga muncul saat kita membuang bagian pertama. Pada saat itu 100 dari setiap 101 bagian garam sudah ikut terbuang, sehingga penyangga berikutnya hanya perlu menerima sebagian dari sisa yang sangat kecil. Keuntungan ini harus kita timbang bersama waktu untuk mencapai kesetimbangan tiga kali.
+**Memahami hasil.** Kedua cara dialisis menghabiskan volume penyangga yang sama. Keuntungan membagi penyangga muncul saat kita membuang bagian pertama. Pada saat itu 100 dari setiap 101 bagian garam sudah ikut terbuang, sehingga penyangga berikutnya hanya perlu menerima sebagian dari sisa yang sangat kecil. Setiap kali penyangga diganti, perbedaan konsentrasi garam di kedua sisi membran kembali membesar sehingga garam kembali berdifusi keluar. Keuntungan ini perlu kita timbang dengan waktu yang diperlukan untuk mencapai kesetimbangan tiga kali.
 
 Pada SEC, kita dapat segera menampung fraksi di sekitar 8 mL. Berapa banyak yang boleh kita tampung sebelum garam ikut masuk bergantung pada lebar kedua pita. Fraksi yang lebih lebar dapat meningkatkan perolehan protein, tetapi juga memperbesar volume sampel dan mungkin membawa sebagian garam.
 :::
@@ -145,7 +145,7 @@ Pada uji Contoh 17.12 (fluks 48 LMH, sulfat 200 mg/L di umpan dan 12 mg/L di per
 
 Selisih kadar dalam umpan dan permeat ialah 200 − 12 = 188 mg/L. Di permukaan membran, selisih itu menjadi 188 × 1,948 ≈ 366 mg/L. Dengan menambahkan kembali kadar permeat, kita peroleh *c*m = 12 + 366 = **378 mg/L**. Rejeksi sejatinya 1 − 12/378 ≈ **0,968**.
 
-**Memahami hasil.** Perhatikan bahwa pembilang dalam kedua hitungan tetap 12 mg/L. Yang berubah hanya larutan pembandingnya. Dibandingkan dengan 200 mg/L di bagian umpan yang tercampur, kadarnya 6 %. Dibandingkan dengan 378 mg/L tepat di permukaan, kadarnya tinggal 3,2 %. Jadi, data pengukuran yang sama memberi dua nilai rejeksi karena keduanya menjawab pertanyaan yang berbeda.
+**Memahami hasil.** Perhatikan bahwa pembilang dalam kedua hitungan tetap 12 mg/L. Yang berubah hanya larutan pembandingnya. Dibandingkan dengan 200 mg/L di bagian umpan yang tercampur, kadarnya 6 %. Dibandingkan dengan 378 mg/L tepat di permukaan, kadarnya tinggal 3,2 %. Jika kita ingin menilai seberapa jauh kadar sulfat turun dari umpan ke permeat, gunakan konsentrasi dalam umpan yang tercampur. Jika kita ingin menilai kemampuan membran menahan sulfat yang sampai ke permukaannya, gunakan konsentrasi tepat di permukaan itu.
 
 Untuk memperkirakan kemungkinan terbentuknya kerak, justru kadar setempat yang kita perlukan. Jika Ca²⁺ juga terkumpul di permukaan, hasil kali keaktifan Ca²⁺ dan SO₄²⁻ di sana dapat melampaui hasil kali kelarutan CaSO₄ meskipun larutan yang kita ambil dari tangki masih belum jenuh.
 :::
@@ -189,7 +189,7 @@ Sebanyak 100 mL larutan enzim 0,50 mg/mL dipekatkan dengan tabung ultrafiltrasi 
 
 **Penyelesaian.** (a) Dengan persamaan (17.9): *c*r = 0,50 × 20⁰·⁹⁸ = **9,4 mg/mL**; perolehan = (1/20)⁰·⁰² = **0,942** (94,2 %). (b) *c*r = 0,50 × 20⁰·⁹⁰ = **7,4 mg/mL**; perolehan = (1/20)⁰·¹⁰ = **0,741** (74,1 %).
 
-**Memahami hasil.** Pada membran pertama, dari 50 mg semula kita memperoleh kembali sekitar 47 mg. Pada membran kedua tinggal 37 mg. Selisih 10 mg ini mudah terlewat kalau kita hanya membandingkan angka rejeksi 98 % dan 90 %. Selama 95 mL cairan keluar, setiap tetes mengambil sedikit enzim dari larutan yang makin pekat. Karena itu, untuk pemekatan yang besar, kita biasanya mulai menguji membran dengan MWCO cukup jauh di bawah massa molekul protein. Pilihan akhirnya perlu mempertimbangkan perolehan yang terukur dan waktu penyaringan.
+**Memahami hasil.** Pada membran pertama, dari 50 mg semula kita memperoleh kembali sekitar 47 mg. Pada membran kedua tinggal 37 mg. Selisih 10 mg ini mudah terlewat kalau kita hanya membandingkan angka rejeksi 98 % dan 90 %. Selama penyaringan, enzim yang tertahan makin pekat karena volume larutan terus menyusut. Pada rejeksi yang tetap, kadar enzim dalam permeat pun ikut naik. Dari 95 mL permeat yang kita tampung, mililiter terakhir membawa lebih banyak enzim daripada mililiter pertama. Karena itu, untuk pemekatan yang besar, kita biasanya mulai menguji membran dengan MWCO cukup jauh di bawah massa molekul protein. Pilihan akhirnya perlu mempertimbangkan perolehan yang terukur dan waktu penyaringan.
 :::
 
 Sekarang bayangkan volume protein yang kita inginkan sudah tercapai, tetapi kadar garamnya masih terlalu tinggi. Jika garam lolos bebas, meneruskan pemekatan tidak akan menurunkan kadarnya. Kita dapat melihat alasannya dari batas *R* = 0 pada persamaan (17.9). Agar kadar garam turun, setiap mililiter permeat yang keluar perlu kita ganti dengan satu mililiter penyangga bebas garam yang hendak dibuang. Proses ini disebut **diafiltrasi pada volume tetap**.

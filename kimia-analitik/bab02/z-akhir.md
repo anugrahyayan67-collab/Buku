@@ -32,7 +32,7 @@ Jika dua hasil berbeda, periksa dahulu apa yang diwakili setiap angka. Selisih d
 
 **2.4** Kesesuaian hasil dengan sertifikat memberi informasi untuk matriks dan kadar yang diuji. Sampel pupuk dari pabrik dapat mengandung pengganggu yang berbeda. Periksa bahan acuan dengan matriks serupa, gunakan metode independen, atau nilai perolehan kembali analit yang ditambahkan pada sampel pabrik.
 
-**2.5** (a) Empat angka penting, yaitu 2, 0, 3, dan 0. (b) Empat angka penting pada 6,022. (c) Dua tempat desimal pH memberi dua angka penting untuk aktivitas H⁺. (d) Tiga ulangan merupakan hitungan eksak. (e) $25{,}00\times0{,}1052/1{,}2=2{,}1916\ldots$ dibulatkan menjadi **2,2** karena pembagi hanya memiliki dua angka penting.
+**2.5** (a) Empat angka penting, yaitu 2, 0, 3, dan 0. (b) Empat angka penting pada 6,022. (c) Dua tempat desimal pH memberi dua angka penting untuk aktivitas H⁺. (d) Tiga ulangan merupakan hitungan eksak, sehingga pembagian dengan tiga tidak membatasi angka penting rerata. (e) $25{,}00\times0{,}1052/1{,}2=2{,}1916\ldots$ dibulatkan menjadi **2,2** karena pembagi hanya memiliki dua angka penting.
 
 **2.6** Masukan saling bebas, sehingga ketidakpastian relatifnya $\sqrt{0{,}15^2+0{,}12^2+0{,}02^2}\,\%\approx0{,}19\,\%$. Faktor 5 menyatakan perbandingan mol eksak dalam persamaan reaksi. Faktor ini mengalikan nilai dan ketidakpastian absolut dengan angka yang sama, sehingga ketidakpastian relatif tetap.
 
@@ -42,7 +42,7 @@ Jika dua hasil berbeda, periksa dahulu apa yang diwakili setiap angka. Selisih d
 
 **2.9** Untuk tiga ulangan, $t=0{,}08/(0{,}05/\sqrt{3})\approx2{,}77$. Batas dua sisi pada dua derajat kebebasan 4,303, sehingga kita belum dapat menolak H₀. Jika enam pengamatan independen memberi rerata dan simpangan baku yang sama, nilai hitung menjadi 3,92 dan batasnya turun menjadi 2,571. Pada keadaan kedua ada bukti penyimpangan dari acuan.
 
-**2.10** Setiap tepung mempunyai kadar abu sendiri. Mengurangkan hasil dua analis pada tepung yang sama membantu memisahkan perbedaan antaranalis dari variasi antarjenis tepung. Lima tepung memberi lima selisih dengan empat derajat kebebasan. Untuk dua rangkaian independen tanpa pasangan alami, gunakan perbandingan dua rerata independen.
+**2.10** Setiap tepung mempunyai kadar abu sendiri. Mengurangkan hasil dua analis pada tepung yang sama membantu memisahkan perbedaan antaranalis dari variasi antarjenis tepung. Lima tepung memberi lima selisih dengan empat derajat kebebasan. Sebaliknya, bayangkan kedua analis menerima bagian yang diambil secara acak dari satu persediaan tepung homogen. Jika mereka melakukan pengukuran secara independen dan tidak ada pasangan alami antarhasil, kita dapat membandingkan dua rerata independen.
 
 **2.11** Rasio variansi $F=0{,}12^2/0{,}08^2=2{,}25$. Dengan sembilan derajat kebebasan pada tiap kelompok, nilai ini di bawah batas atas 4,03 untuk uji dua sisi. Data belum memperlihatkan perbedaan presisi yang signifikan pada taraf 5 %.
 
@@ -343,14 +343,14 @@ Gunakan Tabel 2.1, Tabel 2.2, dan Lampiran F untuk nilai kritis serta Lampiran A
 | 8 | Hasil dikalikan 24,96/25,00 = 0,9984. Galat konsentrasi −0,16 %, sebanding dengan konsentrasi. Penyebabnya penyimpangan volume pipet yang tetap. | 54 | 12,66 ± 0,57 % dengan pembulatan ke genap dari 12,665. Hanya satu derajat bebas sehingga *t* kritis mencapai 12,706 |
 | 9 | 300 mg | 55 | (a) (12,64 ± 0,05) %. (b) 11 ulangan. (c) (12,64 ± 0,08) %. |
 | 10 | Jika respons linear, galat absolut massa Ca menjadi dua kali lipat. Galat relatif hampir tetap, ciri galat sebanding. | 56 | Pada 95 % diperlukan 10 ulangan dan pada 99 % diperlukan 17 ulangan. |
-| 11 | 6/16 = 37,5 %; 8/16 = 50 %; 2/16 = 12,5 %; galat kecil paling sering; dengan banyak sumber sebarannya mendekati normal | 57 | kadar sebenarnya tetap, bukan acak; yang benar: 95 % selang yang dibuat dengan prosedur ini memuat nilai sebenarnya |
+| 11 | 6/16 = 37,5 %; 8/16 = 50 %; 2/16 = 12,5 %; galat kecil paling sering; dengan banyak sumber sebarannya mendekati normal | 57 | Kadar sebenarnya tetap. Jika asumsi terpenuhi, dalam jangka panjang sekitar 95 % selang yang dibuat dengan prosedur ini memuat rerata populasi hasil pengukuran. Bias dapat menggeser rerata itu dari kadar sebenarnya. |
 | 12 | Pembacaan dapat condong ke angka yang diharapkan. Minta analis kedua membaca skala tanpa mengetahui taksiran pertama. | 58 | 4,303; 2,571; 2,228; 2,086; mendekati *z* = 1,96 |
 | 13 | Simpangan baku kecil dapat menyamarkan penyimpangan sistematik. Bandingkan dengan kalibrasi independen. | 59 | selang 5,13–5,29 dan 5,28–5,40 beririsan pada 5,28–5,29. Perbedaan masih mungkin nyata. Untuk data independen, gunakan uji *t* Welch dengan ukuran sampel dan simpangan baku tiap kelompok. Untuk pasangan, uji selisih tiap pasangan |
 | 14 | +0,0007 M; +0,68 %; +6,8 ppt | 60 | dengan σ diketahui dipakai *z* = 1,96 alih-alih *t* = 4,30; ketidakpastian *s* tidak perlu ditebus |
 | 15 | −0,08 mg/L; −1,7 % | 61 | Rerata 2,510 %, simpangan baku 0,037 poin, dan *t* ≈ 0,55, di bawah 3,182. Belum ada bukti bias pada kondisi ini. |
 | 16 | A memiliki rerata 10,08 %, rentang 0,06 poin dan galat +0,08 poin. B memiliki rerata 9,97 %, rentang 0,62 poin dan galat −0,03 poin. Rerata B lebih dekat ke acuan, sedangkan hasil A lebih rapat. | 62 | Uji satu sisi atas. Rerata 10,82 µg/L, *s* ≈ 0,32 µg/L, dan *t* ≈ 5,74 > 2,132. Ada bukti pelampauan. |
 | 17 | analis/alat/waktu sama; laboratorium sama tetapi hari/analis berbeda; laboratorium berbeda; keterulangan paling kecil | 63 | $\bar{x}$ = 494,8; *s* = 4,8; *t* = 2,64 > 2,571; berbeda nyata (lebih rendah), walaupun hanya 1 % |
-| 18 | rerata dapat dekat dengan acuan meski satu hasil sangat tersebar. Nilai kegunaan satu hasil dari ketidakpastiannya dibandingkan dengan tujuan pengukuran | 64 | Selisih tetap 0,08 mg/kg. Galat baku mengecil. Untuk tiga ulangan *t* ≈ 2,77 < 4,303, sedangkan untuk enam ulangan *t* ≈ 3,92 > 2,571. |
+| 18 | Rerata dapat dekat dengan acuan meskipun hasil antarulangan sangat tersebar. Bandingkan ketidakpastian satu hasil dengan batas yang dapat diterima untuk tujuan pengukuran. | 64 | Selisih tetap 0,08 mg/kg. Galat baku mengecil. Untuk tiga ulangan *t* ≈ 2,77 < 4,303, sedangkan untuk enam ulangan *t* ≈ 3,92 > 2,571. |
 | 19 | −1,0 %; −0,25 % | 65 | bila H₀ menyatakan kadar tidak melebihi batas, galat jenis I berarti menyatakan terjadi pelampauan padahal tidak. Galat jenis II berarti gagal mendeteksi pelampauan. Yang kedua lebih merugikan konsumen dalam skenario ini. Gagal menolak H₀ belum membuktikan air aman |
 | 20 | Kadar 17,58 %, 18,05 %, 18,23 %, dan 18,35 %. Kemiringan 184,4 mg/g dan titik potong −0,95 mg. Perkiraan kadar 18,44 %. | 66 | pada ukuran sampel dan efek tetap, α lebih kecil mengurangi peluang galat jenis I dan dapat menurunkan daya uji. Tambah data atau perbaiki presisi |
 | 21 | 2,330 mmol; tanpa koreksi 2,345 mmol; +0,64 % | 67 | tidak menolak H₀ bukan bukti H₀ benar; mungkin datanya terlalu sedikit atau terlalu tersebar untuk mendeteksi bias |
@@ -371,7 +371,7 @@ Gunakan Tabel 2.1, Tabel 2.2, dan Lampiran F untuk nilai kritis serta Lampiran A
 | 36 | Sekitar 0,085 %. | 82 | *Q* = 0,74 < 0,829; tidak boleh; tambah ulangan atau laporkan median (0,5165) |
 | 37 | Fe (35,24 ± 0,08) % massa. Konsentrasi menyumbang 71 %, volume 27 %, dan massa 2 % dari variansi. Periksa pembakuan permanganat. | 83 | *Q* ≈ 0,647 < 0,710 dan *G* ≈ 1,685 < 1,715. Kedua uji tidak menandai 43,6 mg/L sebagai pencilan. |
 | 38 | 3,0 % | 84 | pemilihan dan pengujian berulang dapat menaikkan risiko membuang data yang sah. Tentukan dulu aturan dan metode yang sesuai untuk jumlah pencilan yang dicurigai |
-| 39 | (a) (4,0 ± 0,2) × 10⁻⁸ M (4,6 %); (b) 7,40 ± 0,02 | 85 | periksa catatan laboratorium; bila ada sebab teknis, data dibuang karena sebab itu; uji statistik hanya bila tidak ada sebab yang diketahui |
+| 39 | (a) (4,0 ± 0,2) × 10⁻⁸ M (4,6 %); (b) 7,40 ± 0,02 | 85 | Periksa catatan dan data asli. Perbaiki salah salin dengan mencatat koreksinya. Jika bukti teknis menunjukkan pengukuran tidak sah, dokumentasikan alasan pengecualiannya. Bila penyebab belum diketahui, periksa syarat uji pencilan. |
 | 40 | 1,9800 ± 0,0066 mmol (0,34 %) | 86 | (a) 0,2564 ± 0,0018 M; (b) 1535 ± 26 mg/kg; (c) 7,420 ± 0,012; (d) 98,2 ± 0,6 % |
 | 41 | 0,36 % bila semua kontribusi independen. Jika setiap alat membawa komponen yang sama persis pada ketiga tahap, dan kedua alat saling independen, hasilnya 0,62 % | 87 | *G* ≈ 2,01 dan *Q* ≈ 0,84. Sesuai kriteria soal, sisihkan 17,96 % b/v. Hasil lima pengamatan (18,41 ± 0,04) % b/v dengan RSD 0,18 %. |
 | 42 | Turunan terhadap A dan B berturut-turut $B/(A+B)^2$ dan $-A/(A+B)^2$. Hasilnya 0,667 ± 0,010 atau sekitar 1,5 % relatif. | 88 | Analit tidak terdeteksi dengan batas deteksi 0,005 mg/L. Kadar di bawah kemampuan deteksi masih mungkin ada. |
@@ -384,7 +384,7 @@ Gunakan Tabel 2.1, Tabel 2.2, dan Lampiran F untuk nilai kritis serta Lampiran A
 
 # Pembahasan soal terpilih
 
-**Soal 20.** Pada porsi pertama, massa sampel 0,1000 g setara dengan 100,0 mg. Kadar kloridanya (17,58/100,0) × 100 % = 17,58 %. Untuk porsi berikutnya, massa pembanding berturut-turut 250,0 mg, 500,0 mg, dan 1 000,0 mg. Kadar yang diperoleh ialah 18,05 %, 18,23 %, dan 18,35 %.
+**Soal 20.** Porsi yang lebih besar tentu dapat menghasilkan lebih banyak klorida meskipun komposisi sampelnya sama. Agar keempat porsi dapat dibandingkan, kita hitung massa klorida sebagai persentase massa masing-masing porsi. Untuk porsi pertama, kita nyatakan massa sampel dan massa klorida dalam satuan yang sama. Massa sampel 0,1000 g setara dengan 100,0 mg. Kadar kloridanya (17,58/100,0) × 100 % = 17,58 %. Untuk tiga porsi berikutnya, massa sampel yang menjadi penyebut berturut-turut 250,0 mg, 500,0 mg, dan 1 000,0 mg. Kadar yang diperoleh ialah 18,05 %, 18,23 %, dan 18,35 %.
 
 Besarnya kadar meningkat saat massa sampel diperbesar. Jika setiap porsi kehilangan massa klorida yang hampir sama, persentase kehilangan memang paling besar pada sampel terkecil. Untuk memeriksanya, gambarkan massa klorida dalam mg sebagai fungsi massa sampel dalam g. Pencocokan garis kuadrat terkecil pada keempat titik memberi
 
@@ -394,11 +394,11 @@ Titik potong −0,95 mg mempunyai galat baku sekitar 0,10 mg. Pada model ini, ha
 
 *Cara berpikir.* Bandingkan arah perubahan kadar dengan Contoh 2.5. Di sana tambahan tetap membuat kadar pada porsi terkecil terlalu tinggi. Di sini kehilangan tetap membuatnya terlalu rendah. Salah satu cara menguji dugaan kehilangan saat pencucian adalah memeriksa klorida yang ikut terbawa dalam cairan pencuci.
 
-**Soal 37.** Setiap mol permanganat mengoksidasi lima mol Fe²⁺. Dengan konsentrasi dalam mmol/mL dan volume dalam mL, hasil kali *cV* menyatakan mmol permanganat. Setelah dikalikan lima dan massa molar Fe dalam mg/mmol, kita memperoleh massa besi dalam mg. Ubah juga 0,4500 g bijih menjadi 450,0 mg agar pembilang dan penyebut sebanding.
+**Soal 37.** Setiap mol permanganat mengoksidasi lima mol Fe²⁺. Dengan konsentrasi dalam mmol/mL dan volume dalam mL, hasil kali *cV* menyatakan mmol permanganat. Setelah dikalikan lima dan massa molar Fe dalam mg/mmol, kita memperoleh massa besi dalam mg. Ubah juga 0,45000 g bijih menjadi 450,00 mg agar pembilang dan penyebut sebanding.
 
-$$\%\text{Fe} = \frac{5 \times 0{,}020\,00 \times 28{,}40 \times 55{,}845}{450{,}0} \times 100 = 35{,}24\,\%$$
+$$\%\text{Fe} = \frac{5 \times 0{,}020\,00 \times 28{,}400 \times 55{,}845}{450{,}00} \times 100 = 35{,}24\,\%$$
 
-Untuk hasil kali dan hasil bagi dengan masukan independen, kita gunakan ketidakpastian relatif. Konsentrasi memberi 0,00004/0,02000 = 0,200 %, volume memberi 0,035/28,40 ≈ 0,123 %, dan massa memberi 0,00014/0,4500 ≈ 0,031 %. Faktor 5 berasal dari persamaan reaksi dan tidak menyumbang ketidakpastian.
+Untuk hasil kali dan hasil bagi dengan masukan independen, kita gunakan ketidakpastian relatif. Konsentrasi memberi 0,00004/0,02000 = 0,200 %, volume memberi 0,035/28,400 ≈ 0,123 %, dan massa memberi 0,00014/0,45000 ≈ 0,031 %. Faktor 5 berasal dari persamaan reaksi dan tidak menyumbang ketidakpastian.
 
 $$\sqrt{0{,}200^2 + 0{,}123^2 + 0{,}031^2} = 0{,}237\,\% \quad\Rightarrow\quad u = 0{,}00237 \times 35{,}24 = 0{,}08\,\%\,\text{Fe}$$
 
@@ -408,7 +408,7 @@ Untuk menghitung sumbangan konsentrasi pada variansi, bagi 0,200² dengan jumlah
 
 **Soal 39.** (a) Dalam model ideal, pH 7,40 sesuai dengan [H⁺] ≈ $10^{-7{,}40}$ M atau 3,98 × 10⁻⁸ M. Karena kita mengubah eksponen menjadi konsentrasi, persamaan (2.7) memberi ketidakpastian relatif 2,303 × 0,02 = 0,046 atau 4,6 %. Kalikan 0,046 dengan 3,98 × 10⁻⁸ M untuk memperoleh ketidakpastian baku sekitar 0,18 × 10⁻⁸ M. Setelah pembulatan, [H⁺] = **(4,0 ± 0,2) × 10⁻⁸ M**.
 
-(b) $\text{pH} = -\log(4{,}0 \times 10^{-8}) = 7{,}398$. Dengan persamaan (2.6): $u_\text{pH} = 0{,}434 \times 0{,}2/4{,}0 = 0{,}022$. Jadi pH = 7,40 ± 0,02.
+(b) $\text{pH} = -\log(4{,}0 \times 10^{-8}) = 7{,}398$. Kali ini kita beralih dari konsentrasi ke skala logaritma. Karena itu, kita bagi ketidakpastian konsentrasi dengan nilai konsentrasinya, lalu kalikan hasilnya dengan faktor untuk logaritma berbasis sepuluh pada persamaan (2.6). Faktor pangkat sepuluh yang sama pada kedua konsentrasi saling meniadakan. Hasilnya $u_\text{pH} = 0{,}434 \times 0{,}2/4{,}0 = 0{,}022$. Jadi pH = 7,40 ± 0,02.
 
 *Cara berpikir.* Pada bagian (a), perubahan absolut pada pH menentukan perubahan relatif konsentrasi. Pada bagian (b) kita menempuh arah sebaliknya. Sedikit perbedaan antara 4,6 % dan 0,2/4,0 = 5 % timbul dari pembulatan jawaban pertama. Pertahankan angka tambahan jika hasil akan digunakan untuk hitungan berikutnya.
 
@@ -416,7 +416,7 @@ Untuk menghitung sumbangan konsentrasi pada variansi, bagi 0,200² dengan jumlah
 
 (b) Kita menginginkan setengah lebar paling besar 0,03 poin. Persamaan (2.18) memberi $N\geq(1{,}96\times0{,}05/0{,}03)^2\approx10{,}67$. Pada sepuluh ulangan, setengah lebarnya 0,0310 poin. Pada sebelas ulangan nilainya sekitar 0,0295 poin. Jadi, **11 ulangan** adalah jumlah terkecil yang memenuhi syarat.
 
-(c) Bila hanya *s* dari empat data itu yang ada: $t = 3{,}182$ (ν = 3), sehingga selangnya $12{,}64 \pm 3{,}182 \times 0{,}05/2 = 12{,}64 \pm 0{,}08\,\%$, sekitar 60 % lebih lebar.
+(c) Jika kita harus menaksir simpangan baku dengan *s* dari keempat pengamatan, galat bakunya tetap sama seperti pada bagian (a). Namun, kita perlu memakai nilai kritis $t = 3{,}182$ (ν = 3), sehingga selangnya $12{,}64 \pm 3{,}182 \times 0{,}05/2 = 12{,}64 \pm 0{,}08\,\%$, sekitar 60 % lebih lebar.
 
 *Cara berpikir.* Pada (a) dan (c), angka simpangan bakunya kebetulan sama. Perbedaan lebar selang berasal dari seberapa banyak informasi yang tersedia untuk menaksir simpangan baku populasi. Pada (c) informasi itu terbatas pada empat hasil yang juga digunakan untuk menghitung rerata.
 
@@ -432,7 +432,9 @@ Nilai kritis dua sisi untuk tiga derajat kebebasan ialah 3,182. Karena 0,55 lebi
 
 $$t = \frac{0{,}090}{0{,}041/\sqrt{7}} = 5{,}8 > t_\text{kritis}(\nu = 6) = 2{,}447$$
 
-Statistik uji melebihi nilai kritis dua sisi. Metode Gerber memberi hasil rata-rata **0,09 poin persentase lebih tinggi**. Interval 95 % untuk rerata selisih sekitar 0,090 ± 2,447 × 0,0408/√7, atau 0,052 hingga 0,128 poin. Jika keterkaitan data diabaikan, rerata 2,917 % dan 2,827 % akan dibandingkan menggunakan sebaran yang juga memuat variasi kadar antarsusu. Hasil hitung *t* hanya sekitar 0,21.
+Statistik uji melebihi nilai kritis dua sisi. Metode Gerber memberi hasil rata-rata **0,09 poin persentase lebih tinggi**. Interval 95 % untuk rerata selisih sekitar 0,090 ± 2,447 × 0,0408/√7, atau 0,052 hingga 0,128 poin. Seluruh selang bernilai positif, sesuai dengan urutan pengurangan Gerber dikurangi Soxhlet.
+
+Jika keterkaitan data diabaikan, rerata 2,917 % dan 2,827 % akan dibandingkan menggunakan sebaran yang juga memuat variasi kadar antarsusu. Hasil hitung *t* hanya sekitar 0,21.
 
 *Cara berpikir.* Setiap pasangan membandingkan dua metode pada bahan yang sama. Dengan cara ini, perbedaan besar antara susu berkadar lemak rendah dan tinggi tidak langsung masuk ke dalam selisih yang diuji. Penetapan metode yang lebih akurat masih memerlukan acuan independen.
 
@@ -450,7 +452,7 @@ $$54{,}44 \pm \frac{2{,}306 \times 0{,}23}{\sqrt{9}} = 54{,}44 \pm 0{,}18\ \text
 
 **Soal 87.** Setelah diurutkan, hasil terendah 17,96 % terpisah dari 18,37 % oleh celah 0,41 poin. Rentang totalnya 18,45 − 17,96 = 0,49 poin. Jadi *Q* ≈ 0,84, lebih besar daripada 0,625. Keenam hasil memberi rerata 18,338 % dan simpangan baku 0,188 poin. Uji utama yang ditetapkan dalam latihan memberi *G* ≈ (18,338 − 17,96)/0,188 ≈ 2,01, melebihi nilai kritis 1,887.
 
-Lima hasil yang dipertahankan memberi rerata 18,414 %, *s* ≈ 0,0336 poin persentase dan RSD ≈ 0,18 %. Dengan empat derajat kebebasan, setengah lebar selang nominal 95 % adalah 2,776 × 0,0336/√5 ≈ 0,042 poin.
+Karena *G* melampaui nilai kritis, aturan soal mengharuskan kita menyisihkan 17,96 % dari perhitungan berikutnya. Lima hasil yang dipertahankan memberi rerata 18,414 %, *s* ≈ 0,0336 poin persentase dan RSD ≈ 0,18 %. Dengan empat derajat kebebasan, setengah lebar selang nominal 95 % adalah 2,776 × 0,0336/√5 ≈ 0,042 poin.
 
 *Laporan.* Kadar asam asetat dalam sampel cuka berdasarkan titrasi NaOH baku dengan indikator fenolftalein adalah **(18,41 ± 0,04) % b/v**. Angka setelah tanda ± menyatakan setengah lebar selang *t* nominal 95 % dari lima hasil yang dipertahankan. Dari enam hasil awal, satu hasil sebesar 17,96 % b/v dikecualikan sesuai kriteria Grubbs dua sisi pada taraf 5 %.
 

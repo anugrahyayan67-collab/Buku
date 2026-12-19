@@ -38,7 +38,9 @@ Dengan diagram log konsentrasi untuk sistem asetat *F* = 0,010 M (p*K*a = 4,756)
 
 (b) Bahan awal OAc⁻ dan H₂O. Kondisi proton: [H⁺] + [HOAc] = [OH⁻]. Di daerah basa, garis H⁺ jauh di bawah garis HOAc, sehingga cari perpotongan garis HOAc (turun) dengan garis OH⁻ (naik). Dari tabel, pada pH 8, log [HOAc] = −5,24 dan log [OH⁻] = −6; titik temu sedikit di atas 8, yaitu pH 8,38. Penyelesaian lengkap: 8,378.
 
-**Memahami hasil.** Kedua larutan bercermin terhadap titik sistem: asam 0,010 M jatuh 1,37 satuan di bawah p*K*a, garamnya 3,62 di atas p*K*a. Diagram juga menunjukkan apa yang terjadi bila larutan diencerkan: titik sistem turun, garis-garis HOAc dan OAc⁻ ikut turun, dan perpotongan dengan garis H⁺ bergeser ke kanan. Ketika *F* turun mendekati 10⁻⁶ M, perpotongan berada di dekat garis OH⁻, dan sumbangan air tidak lagi dapat diabaikan; diagram memperingatkannya secara visual.
+**Memahami hasil.** Pada diagram yang sama kita memperoleh dua titik potong yang berbeda. Untuk asam asetat 0,010 M, pH berada 1,37 satuan di bawah p*K*a, sedangkan untuk garamnya pH berada 3,62 satuan di atas p*K*a.
+
+Sekarang ikuti perubahan pada larutan asam asetat ketika kita menambahkan air. Titik sistem turun dan garis HOAc serta OAc⁻ ikut turun. Garis H⁺ tetap di tempatnya, sehingga perpotongannya dengan garis OAc⁻ bergeser ke kanan, ke arah pH yang lebih tinggi. Ketika *F* turun mendekati 10⁻⁶ M, titik potong itu mendekati garis OH⁻. Pada keadaan ini, [OH⁻] sudah cukup besar sehingga kita perlu memasukkannya kembali ke dalam neraca muatan.
 :::
 
 ::: {.contoh}
@@ -64,7 +66,9 @@ Buat diagram log konsentrasi sistem karbonat dengan *F* = 0,010 M (p*K*₁ = 6,3
 
 Kurva HCO₃⁻ yang sebenarnya sedikit melengkung karena sebagian karbonat sudah berubah menjadi bikarbonat. Perpotongannya dengan OH⁻ memberi pH sekitar **11,13**, sesuai dengan hasil neraca lengkap 11,133. Selisih 0,03 itu menunjukkan batas ketelitian penggunaan garis lurus.
 
-**Memahami hasil.** Satu sketsa menjawab tiga soal yang dengan aljabar memerlukan tiga cara berbeda (asam lemah, amfoter, basa lemah), dan sekaligus menunjukkan suku mana yang boleh diabaikan. Pada (b) terlihat mengapa pH NaHCO₃ tidak bergantung pada *F*: kedua garis yang berpotongan sama-sama ikut turun bila *F* turun, sehingga titik potongnya hanya bergeser ke bawah, bukan ke samping, sampai garis H⁺ dan OH⁻ ikut berperan. Selisih 0,04 pada (c) juga terbaca: titik potongnya hanya 0,8 satuan dari p*K*₂, tempat kurva HCO₃⁻ yang sebenarnya mulai membulat dan [CO₃²⁻] tidak lagi tepat sama dengan *F*.
+**Memahami hasil.** Pada ketiga larutan ini, kita memakai diagram yang sama. Yang berubah ialah bentuk awal karbonat, sehingga pasangan kurva yang perlu kita ikuti juga berbeda. Untuk NaHCO₃ pada bagian (b), misalnya, perhatikan garis H₂CO₃ dan CO₃²⁻. Jika *F* diperkecil, kedua garis turun sama jauh. Titik potongnya ikut turun, tetapi pH pada titik itu tetap. Itulah sebabnya taksiran pH tadi hampir tidak bergantung pada *F* selama sumbangan H⁺ dan OH⁻ masih dapat diabaikan.
+
+Pada bagian (c), titik potong hanya berjarak sekitar 0,8 satuan pH dari p*K*₂. Di daerah ini, sebagian karbonat sudah berubah menjadi HCO₃⁻ sehingga [CO₃²⁻] lebih kecil daripada *F*. Jika kita tetap memakai *F* untuk menaksir [CO₃²⁻], pH yang kita peroleh sedikit terlalu tinggi.
 :::
 
 ![Gambar 5.5 Cara membaca pH dari diagram log konsentrasi, dengan kadar total 0,010 M. Di kiri, titik (a) dan (b) menunjukkan larutan HOAc dan NaOAc. Di kanan, baca dari kiri ke kanan untuk H₂CO₃, NaHCO₃ dan Na₂CO₃. Lingkaran menandai perpotongan kurva yang dipakai dalam pendekatan. Kotak menandai titik sistem pada perpotongan perpanjangan garis lurus.](fig/diagram-log.png)
@@ -104,7 +108,7 @@ Kita perlu membedakan pI dari pH larutan yang dibuat dengan melarutkan asam amin
 
 **Perkiraan.** (a) Zwiter ion adalah bentuk HA; pH ≈ (2,35 + 9,78)/2 ≈ 6,1. (b) pH 7,40 jauh dari kedua p*K*: zwiter ion hampir 100 %, bentuk anion sekitar $10^{7{,}40 - 9{,}78} \approx 0{,}4$ %.
 
-**Penyelesaian.** (a) Untuk pI, kedua bentuk bermuatan harus sama banyak. Kita memperoleh (2,35 + 9,78)/2 = 6,065. Kita simpan angka itu sebelum pembulatan agar selisihnya terlihat. Untuk pH larutan, kita pakai persamaan (5.8) dengan *F* = 0,10 M. Hasilnya sekitar 6,074, sesuai dengan neraca lengkap. Keduanya hanya berbeda sekitar 0,009 satuan pH.
+**Penyelesaian.** (a) Pada titik isoelektrik, muatan rata-rata glisin sama dengan nol. Zwiter ion sendiri sudah memiliki muatan bersih nol. Karena kation dan anion glisin masing-masing membawa satu muatan dengan tanda berlawanan, jumlah keduanya harus sama agar muatannya saling mengimbangi. Dengan mengambil rata-rata kedua p*K*a, kita memperoleh (2,35 + 9,78)/2 = 6,065. Kita simpan angka itu sebelum pembulatan agar selisihnya terlihat. Untuk pH larutan, kita pakai persamaan (5.8) dengan *F* = 0,10 M. Hasilnya sekitar 6,074, sesuai dengan neraca lengkap. Keduanya hanya berbeda sekitar 0,009 satuan pH.
 
 (b) Dengan persamaan (5.9): kation ⁺H₃NCH₂COOH 8,9 × 10⁻⁶; zwiter ion 0,9958; anion H₂NCH₂COO⁻ 0,0042.
 
@@ -182,7 +186,7 @@ Sebanyak 25,0 mL H₃PO₄ 0,100 M dicampur dengan 35,0 mL NaOH 0,100 M lalu die
 
 **Penyelesaian.** (a) Setelah pengenceran, *P* = 2,50 mmol/100,0 mL = 0,0250 M dan *N* = 3,50 mmol/100,0 mL = 0,0350 M. Seluruh Na⁺ tetap berada di dalam larutan meski OH⁻ sudah bereaksi. Program memberi pH 7,02292. Fraksi H₂PO₄⁻ dan HPO₄²⁻ berturut-turut 0,600 dan 0,400. Dari perbandingan mol setelah netralisasi kita memperoleh 7,199 + log(1,00/1,50) = 7,023. Kedua cara cocok sampai tiga tempat desimal.
 
-(b) Anggap volume tetap. Setiap mol NH₄Cl memberi satu mol Cl⁻, tetapi sebagian NH₄⁺ melepaskan proton menjadi NH₃. Tambahkan 0,020 M ke ruas anion dan $0{,}020h/(h+K_\mathrm a)$ ke ruas kation. Dengan p*K*a NH₄⁺ = 9,244, tambahkan selisih kedua suku itu pada akhir ekspresi yang dikembalikan oleh fungsi selisih, yaitu $+0{,}020K_\mathrm a/(h+K_\mathrm a)$. Hasilnya pH 7,01442.
+(b) Anggap volume tetap. Setiap mol NH₄Cl memberi satu mol Cl⁻, tetapi sebagian NH₄⁺ melepaskan proton menjadi NH₃. Tambahkan 0,020 M ke ruas anion dan $0{,}020h/(h+K_\mathrm a)$ ke ruas kation. Untuk memasukkan kedua ion ke dalam program, perhatikan urutan pengurangannya. Fungsi selisih menghitung muatan negatif dikurangi muatan positif. Sumbangan Cl⁻ masuk seluruhnya, sedangkan sumbangan NH₄⁺ yang kita kurangkan hanya berasal dari bagian yang masih bermuatan. Dengan p*K*a NH₄⁺ = 9,244, selisih kedua suku yang perlu ditambahkan pada akhir fungsi itu ialah $+0{,}020K_\mathrm a/(h+K_\mathrm a)$. Hasilnya pH 7,01442.
 
 **Memahami hasil.** Pada pH sekitar 7, hanya sekitar 0,6 % amonium yang melepas proton. Jumlah itu cukup untuk mengubah sedikit perbandingan kedua bentuk fosfat. Pergeseran pH sekitar 0,009 menjadi masuk akal ketika kita melihat besarnya perubahan komposisi ini.
 :::

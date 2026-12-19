@@ -133,9 +133,11 @@
 
 # Pembahasan soal terpilih
 
-**Soal {{tm}}.** Dari diameter dalam 3,0 mm kita memperoleh jari-jari 0,150 cm. Panjang 100 mm setara dengan 10,0 cm. Tabung kosong memuat π × 0,150² × 10,0 = 0,707 cm³. Hanya 60 % volume ini yang tersedia bagi fase gerak, sehingga *V*M ≈ 0,424 mL.
+**Soal {{tm}}.** Untuk memperoleh volume dalam mL, kita nyatakan kedua ukuran kolom dalam sentimeter karena satu sentimeter kubik sama dengan satu mililiter. Diameter dalam 3,0 mm memberi jari-jari 0,150 cm dan panjang 100 mm setara dengan 10,0 cm. Seandainya tabung kosong, volumenya π × 0,150² × 10,0 = 0,707 cm³. Di dalam kolom terisi, sebagian ruang ditempati bahan pengisi. Porositas 0,60 berarti hanya 60 % volume tabung yang tersedia bagi fase gerak, sehingga *V*M ≈ 0,424 mL.
 
-Dengan laju 0,50 mL/menit, *t*M = 0,4241/0,50 ≈ 0,848 menit atau 50,89 s. Penanda menempuh 100 mm selama itu. Jadi *u* ≈ 1,96 mm/s. Pita dengan *k* = 4 memerlukan lima kali waktu penanda, sehingga kecepatannya 1,9649/5 ≈ **0,393 mm/s**.
+Dengan laju 0,50 mL/menit, *t*M = 0,4241/0,50 ≈ 0,848 menit atau 50,89 s. Penanda menempuh 100 mm selama itu. Jadi *u* ≈ 1,96 mm/s.
+
+Faktor retensi *k* = 4 berarti waktu tambahan yang dihabiskan zat dalam fase diam sama dengan empat kali waktu penanda. Jika waktu dalam fase gerak ikut dihitung, pita zat memerlukan lima kali waktu penanda untuk menempuh panjang kolom yang sama. Karena itu, kecepatan rata-ratanya hanya seperlima kecepatan penanda, yaitu 1,9649/5 ≈ **0,393 mm/s**.
 
 *Cara berpikir.* Cek dengan membagi 100 mm dengan 0,393 mm/s. Hasilnya sekitar 254 s, tepat lima kali waktu penanda. Jika justru mendapat kecepatan lebih besar daripada penanda, periksa kembali letak faktor 1 + *k*.
 
@@ -175,11 +177,21 @@ Untuk butir 5,0 µm, *H* = 10 µm sehingga *N* = 150 000/10 = **15 000**. Kecepa
 
 *Cara berpikir.* Kolom pertama lebih pendek sehingga satu faktor menurunkan tekanan. Dua faktor lain menaikkannya karena aliran lebih cepat dan celah lebih sempit. Menggunakan kuadrat perbandingan diameter saja akan melewatkan dua perubahan kondisi kerja.
 
-**Soal {{resolusi}}.** Untuk *k*₂ = 3, faktor retensi 3/4. Untuk α = 1,08, faktor selektivitas 0,08/1,08. Hasil kali keduanya tepat 1/18. Maka (18.10) menjadi *R*s ≈ √*N*/72. Pada 8000 pelat, *R*s ≈ **1,24**.
+**Soal {{resolusi}}.** Kita ingin mengetahui apakah kolom sepanjang 15 cm sudah mampu memisahkan kedua zat hingga mencapai resolusi 1,5. Untuk menjawabnya, kita perlu memperkirakan resolusi kolom yang ada, lalu melihat seberapa besar pengaruh penambahan panjang kolom jika selektivitas dan faktor retensi tetap.
 
-Untuk mencapai 1,5 diperlukan √*N* ≈ 72 × 1,5 = 108, atau **11 664 pelat**. Pada *H* tetap, panjangnya 15 × 11 664/8000 = **21,87 cm**, sekitar 22 cm.
+Dalam persamaan (18.10), faktor retensi zat kedua, $k_2=3{,}0$, masuk melalui suku $k_2/(1+k_2)$. Nilai suku ini adalah 3/4. Sementara itu, selektivitas $\alpha=1{,}08$ memberi suku $(\alpha-1)/\alpha=0{,}08/1{,}08$. Hasil kali kedua suku tersebut adalah 1/18. Dengan memasukkan keduanya, kita dapat melihat langsung bagaimana resolusi bergantung pada jumlah pelat teoretis, *N*.
 
-*Cara berpikir.* Kenaikan resolusi sekitar 21 % memerlukan tambahan panjang sekitar 46 %. Periksa kemampuan pompa sebelum memilih kolom lebih panjang, karena pada kecepatan tetap tekanan dan waktu juga naik kira-kira 46 %.
+$$R_\mathrm{s}\simeq\frac{\sqrt{N}}{4}\times\frac{1}{18}=\frac{\sqrt{N}}{72}.$$
+
+Kolom semula memiliki 8 000 pelat, sehingga resolusinya diperkirakan sebesar $\sqrt{8\,000}/72\approx$ **1,24**. Nilai ini masih di bawah sasaran. Untuk mencari jumlah pelat yang diperlukan, kita gunakan hubungan yang sama dengan menetapkan $R_\mathrm{s}=1{,}5$. Hasilnya $\sqrt{N}\approx72\times1{,}5=108$. Karena yang kita peroleh baru akar jumlah pelat, kita kuadratkan 108 dan memperoleh **11 664 pelat**.
+
+Sekarang kita perlu menghubungkan jumlah pelat dengan panjang kolom. Tinggi pelat *H* menyatakan panjang kolom per pelat teoretis. Jika *H* tetap, setiap sentimeter tambahan menyediakan jumlah pelat yang sama seperti pada kolom semula. Dengan demikian, perbandingan panjang kedua kolom sama dengan perbandingan jumlah pelatnya.
+
+$$L_\mathrm{baru}=15\ \mathrm{cm}\times\frac{11\,664}{8\,000}=21{,}87\ \mathrm{cm}.$$
+
+Panjang yang diperlukan menurut model ini sekitar **22 cm**. Perbandingan jumlah pelat tidak bersatuan, sehingga hasil akhirnya tetap dalam sentimeter.
+
+*Cara berpikir.* Resolusi yang kita inginkan hanya sekitar 21 % lebih besar, sedangkan panjang kolom perlu bertambah sekitar 46 %. Perbedaan itu masuk akal karena resolusi mengikuti akar kuadrat jumlah pelat. Kita dapat memeriksanya dari arah sebaliknya. Akar dari perbandingan panjang 21,87/15 mendekati 1,21. Jika angka ini dikalikan dengan resolusi awal 1,24, hasilnya mendekati 1,5. Pada kecepatan linear yang sama, dengan bahan pengisi dan fase gerak yang sama, waktu retensi dan penurunan tekanan sepanjang kolom juga naik sekitar 46 %. Karena itu, periksa kemampuan pompa sebelum memilih kolom yang lebih panjang.
 
 **Soal {{mahal}}.** Karena *k*₂ = 4, faktor retensi sudah 4/5. Kesulitannya ada pada faktor selektivitas yang hanya 0,03/1,03. Dari (18.10), √*N* ≈ 4 × 1,5 × (1,03/0,03) × (5/4) = 257,5. Kuadratnya **66 306,25**. Jika diminta banyaknya pelat bulat yang sekurang-kurangnya memenuhi taksiran, gunakan **66 307**. Dengan *H* = 8 µm, panjangnya sekitar 530 450 µm atau **53,0 cm**.
 

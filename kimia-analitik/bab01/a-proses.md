@@ -2,7 +2,7 @@
 
 Pada akhir 1940-an, Clair Patterson, mahasiswa doktoral di Universitas Chicago, berusaha mengukur sejumlah kecil timbal dalam butiran mineral. Sebagian timbal di dalam mineral terbentuk dari peluruhan uranium. Karena laju peluruhan itu diketahui, perbandingan jumlah isotop tertentu dari kedua unsur tersebut dapat memberi petunjuk tentang umur batuan.
 
-Patterson menggunakan spektrometer massa yang cukup peka untuk mendeteksi timbal dalam jumlah sangat kecil. Namun, setiap kali ia mengulangi analisis, kadar timbal yang diperolehnya berubah-ubah dan sering kali jauh lebih tinggi daripada yang ia perkirakan. Ada satu kemungkinan yang sulit diperiksa hanya dengan membaca angka pada alat. Timbal yang terukur dalam larutan mungkin berasal dari beberapa sumber, sedangkan Patterson hanya ingin mengetahui berapa banyak yang berasal dari butiran mineral.
+Patterson menggunakan spektrometer massa yang cukup peka untuk mendeteksi timbal dalam jumlah sangat kecil. Namun, setiap kali ia mengulangi analisis, kadar timbal yang diperolehnya berubah-ubah dan sering kali jauh lebih tinggi daripada yang ia perkirakan. Bayangkan ada sedikit timbal yang masuk ke dalam larutan ketika butiran mineral itu diolah. Alat yang sangat peka pun akan mengukur timbal tambahan itu bersama timbal dari mineral. Dari angka yang terbaca saja, bagaimana Patterson dapat mengetahui berapa banyak timbal yang sejak semula ada dalam butiran mineral?
 
 Perbedaan antara apa yang kita ukur dan apa yang ingin kita ketahui akan sering kita jumpai dalam kimia analitik. Ketika menguji pupuk, misalnya, laboratorium dapat mengukur kadar nitrogen. Petani yang membeli pupuk itu mungkin ingin tahu berapa banyak urea yang ia peroleh. Untuk menjawabnya, kita perlu mengetahui hubungan antara massa nitrogen dan massa urea, serta memastikan apakah bahan lain dalam pupuk juga menyumbang nitrogen.
 
@@ -46,25 +46,33 @@ Di bab ini kita akan memakai persamaan reaksi setara untuk menghitung jumlah zat
 
 Jika dua gelas diisi air dari botol yang sama, gelas yang lebih penuh mengandung lebih banyak mineral. Kadar mineral dalam kedua gelas itu tetap sama. Perbedaan antara jumlah zat dan kadar inilah yang perlu kita pahami sebelum membaca laporan analisis air. Di subbab 1.2 kita mengenali zat yang hendak diukur di antara berbagai zat lain dalam sampel. Setelah mengikuti perjalanan sampel dari pengambilan hingga pelaporan di subbab 1.4, kita akan melihat di subbab 1.8 bagaimana pilihan satuan menentukan arti angka yang dilaporkan.
 
-**Cek setelah contoh.** Bacalah satuan hasilmu sebagai kalimat lengkap. Misalnya, 2 mg/L besi berarti setiap liter air mengandung 2 mg besi, sehingga setengah liter air yang sama mengandung 1 mg besi.
+**Cek setelah contoh.** Bacalah satuan hasilmu sebagai kalimat lengkap. Misalnya, 2 mg/L besi berarti setiap liter air mengandung 2 mg besi, sehingga setengah liter air yang sama mengandung 1 mg besi. Jika massa besi yang kamu hitung tetap sama saat volume air berkurang separuh, periksa apakah kamu sudah mengalikan kadar dengan volume air dalam liter.
 :::
 
 ## 1.1 Apa yang dikerjakan kimia analitik
 
-Pada karung pupuk urea tercantum tulisan “N 46 %”. Seorang petani membawa sebagian pupuk itu ke laboratorium untuk memeriksa keterangan pada kemasannya. Dari 100 g pupuk, ia berharap memperoleh 46 g nitrogen. Hasil uji yang menyatakan bahwa pupuk itu mengandung nitrogen tentu benar jika memang ada urea di dalamnya. Namun, petani masih memerlukan satu informasi lagi, yaitu massa nitrogen yang terdapat dalam setiap 100 g pupuk.
+Pada karung pupuk urea tertulis “N 46 %”. Seorang petani membawa sebagian pupuk itu ke laboratorium untuk memeriksa apakah kadarnya sesuai dengan angka pada karung. Andaikan laporan laboratorium hanya berbunyi “sampel mengandung nitrogen”, apa yang masih perlu ia tanyakan?
 
-Kebutuhan serupa muncul ketika pabrik memeriksa kadar timbal dalam air kemasan atau laboratorium klinik mengukur glukosa dalam darah. Adakalanya justru identitas zat yang belum kita ketahui, seperti ketika peneliti memeriksa apakah suatu ekstrak daun mengandung senyawa yang sama dengan zat aktif dalam obat. **Kimia analitik** mempelajari cara memperoleh, mengolah, dan menyampaikan informasi tentang komposisi dan struktur materi.
+Dari rumus urea, CO(NH₂)₂, kita sudah tahu bahwa urea mengandung nitrogen. Yang ingin dipastikan petani ialah apakah setiap 100 g pupuk yang dibelinya mengandung 46 g nitrogen, seperti yang dijanjikan pada label. Untuk menjawabnya, laboratorium perlu mengukur kadar nitrogen dalam sampel pupuk.
 
-Untuk memahami mengapa sebuah hasil perlu disertai keterangan tentang cara memperolehnya, bayangkan kita menerima laporan “timbal tidak terdeteksi”. Setiap metode memiliki batas kemampuan untuk mendeteksi timbal. Dua laboratorium dapat memeriksa air yang sama dan hanya satu yang berhasil mendeteksinya karena metode yang dipakai lebih peka pada kadar rendah. Dengan mencantumkan batas deteksi, kita memberi pembaca cara untuk menafsirkan laporan itu. Bila kita melaporkan suatu kadar, kita juga perlu menyertakan satuan dan ketidakpastian pengukurannya.
+Dalam pemeriksaan lain, mengenali zat yang ada dalam sampel justru menjadi tujuan utama. Seorang peneliti, misalnya, ingin mengetahui apakah ekstrak daun mengandung senyawa yang sama dengan zat aktif dalam suatu obat. Bila senyawa itu ditemukan, barulah peneliti dapat menanyakan berapa kadarnya dalam ekstrak. Pertanyaan tentang identitas dan kadar zat ini memberi gambaran tentang ruang lingkup **kimia analitik**, cabang ilmu kimia yang mempelajari cara memperoleh, mengolah, dan menyampaikan informasi tentang komposisi dan struktur materi.
 
-Kesulitan lain muncul ketika beberapa zat dalam sampel memberi sinyal yang serupa. Untuk membedakannya, kita dapat memanfaatkan perbedaan kesetimbangan atau laju reaksi zat-zat tersebut. Perubahan warna atau beda potensial listrik yang menyertai reaksi kemudian dapat kita ukur dengan spektroskopi atau elektrokimia. Statistika membantu kita menilai seberapa jauh hasil itu dapat dipercaya.
+Cara kita menyampaikan hasil ikut menentukan kesimpulan yang dapat diambil pembaca. Bayangkan dua laboratorium memeriksa air kemasan dari botol yang sama. Laboratorium pertama melaporkan “timbal tidak terdeteksi”, sedangkan laboratorium kedua melaporkan kadar timbal yang rendah. Mungkinkah kedua hasil itu sama-sama benar?
+
+Pada kadar yang sangat rendah, sinyal dari timbal bisa begitu kecil sehingga sulit dibedakan dari variasi bacaan alat ketika tidak ada timbal. Kadar timbal dalam air itu mungkin terlalu rendah untuk dideteksi dengan metode pertama, tetapi masih cukup tinggi untuk diukur dengan metode kedua. Itulah sebabnya keterangan “tidak terdeteksi” perlu disertai batas deteksi metode yang digunakan. Bila kita melaporkan kadar, kita juga perlu mencantumkan satuan dan ketidakpastian pengukurannya.
+
+Sekalipun sinyalnya cukup kuat, kita masih perlu memastikan zat mana yang menghasilkannya. Misalnya, jika dua zat membentuk senyawa berwarna serupa dengan pereaksi yang sama, warna larutan dapat berasal dari keduanya. Jika zat yang kita cari bereaksi jauh lebih cepat daripada zat pengganggu, kita dapat mengukur warna larutan sebelum pengganggu memberi sumbangan yang berarti.
+
+Untuk menyatakan intensitas warna itu dengan angka, kita dapat mengukur seberapa banyak cahaya yang diserap larutan pada panjang gelombang tertentu. Pengukuran semacam ini merupakan salah satu penerapan spektroskopi.
+
+Bagaimana jika kedua zat bereaksi sama cepat? Kita masih dapat memanfaatkan perbedaan kesetimbangan reaksi, misalnya dengan memilih kondisi yang membuat hanya salah satu zat membentuk senyawa berwarna dalam jumlah yang cukup untuk diukur. Jika perubahan yang paling mudah kita amati justru berupa beda potensial listrik, kita dapat memilih teknik elektrokimia. Apa pun teknik yang kita gunakan, kita memerlukan statistika untuk menilai seberapa jauh hasil pengukuran dapat dipercaya.
 
 Hasil analisis juga menjadi dasar bagi penelitian di cabang kimia lain. Misalnya, untuk mempelajari laju reaksi, kita mengukur konsentrasi pereaksi pada beberapa waktu yang berbeda. Untuk menentukan tetapan kesetimbangan, kita perlu mengetahui komposisi campuran setelah kesetimbangan tercapai. Bahkan penetapan rumus suatu senyawa dapat berawal dari pengukuran perbandingan massa unsur-unsur penyusunnya.
 
 ::: {.terapan}
 **Analisis di sekitar kita**
 
-Beberapa menit sebelum baja cair dituang, analis mengukur kadar karbonnya. Selama baja masih cair, operator masih dapat menyesuaikan komposisi campuran. Hasil yang sama akuratnya, jika baru tersedia setelah baja membeku, sudah terlambat untuk memperbaiki campuran itu.
+Beberapa menit sebelum baja cair dituang, analis mengukur kadar karbonnya. Jika kadarnya belum sesuai, operator masih sempat menyesuaikan komposisi campuran. Setelah baja membeku, kesempatan itu sudah lewat, betapapun akuratnya hasil pengukuran.
 
 Waktu yang tersedia berbeda untuk setiap keperluan. Laboratorium klinik menyesuaikan waktu pelaporan dengan kebutuhan penanganan pasien. Dalam pemantauan udara, pengukuran partikel halus dan ozon secara berkala membantu kita mengenali kapan kadarnya meningkat. Pada pengawasan obat dan pangan, hasil uji kadar zat aktif atau cemaran dapat menentukan apakah suatu produk memenuhi persyaratan sebelum diedarkan.
 :::
@@ -74,7 +82,7 @@ Waktu yang tersedia berbeda untuk setiap keperluan. Laboratorium klinik menyesua
 
 Pada karung pupuk urea, CO(NH₂)₂, tertulis “N 46 %”. (a) Bandingkan kadar pada label dengan kadar nitrogen dalam urea murni. (b) Laboratorium menemukan bahwa sampel pupuk mengandung 44,8 % nitrogen berdasarkan massa. Hitung persentase massa urea dalam pupuk jika seluruh nitrogen berasal dari urea.
 
-**Perkiraan.** Setiap molekul urea mengandung dua atom nitrogen. Dalam satu mol urea yang massanya sekitar 60 g, kedua atom N itu menyumbang sekitar 2 × 14 g = 28 g. Jadi, bagian massa urea yang berasal dari nitrogen kira-kira 28/60 atau 47 %. Kadar pada label mendekati nilai ini. Kadar yang terukur sedikit lebih rendah, sehingga kita memperkirakan sebagian besar massa pupuk berupa urea.
+**Perkiraan.** Karena setiap molekul urea mengandung dua atom N, satu mol urea mengandung dua mol atom N. Dari sekitar 60 g urea dalam satu mol, nitrogen menyumbang kira-kira 2 × 14 g = 28 g. Jadi, kadar nitrogen dalam urea murni sekitar 28/60 atau 47 %, dekat dengan angka pada label. Jika seluruh nitrogen dalam pupuk berasal dari urea, kadar nitrogen sebesar 44,8 % menunjukkan bahwa hampir seluruh massa pupuk berupa urea.
 
 **Penyelesaian.** (a) Kita mulai dari satu mol urea karena rumus CO(NH₂)₂ langsung memberi tahu kita jumlah mol setiap unsur di dalamnya. Satu mol urea mengandung satu mol atom C, satu mol atom O, dua mol atom N, dan empat mol atom H. Di subbab 1.7 kita akan melihat mengapa perbandingan jumlah atom dalam satu molekul juga berlaku untuk jumlah mol atom dalam sampel yang kita timbang. Dengan menjumlahkan sumbangan massa keempat unsur, kita memperoleh massa molar urea.
 
@@ -86,17 +94,19 @@ Fraksi massa N = 28,014 g / 60,056 g ≈ 0,4665.
 
 Satuan gram pada pembilang dan penyebut saling meniadakan. Artinya, setiap gram urea murni mengandung sekitar 0,4665 g nitrogen. Dalam 100 g urea murni terdapat sekitar 46,65 g nitrogen. Kadar 46 % pada label sedikit di bawah kadar teoretis tersebut.
 
-(b) Sekarang ambil 100 g *pupuk* sebagai dasar perhitungan. Dari hasil analisis, kita tahu bahwa di dalamnya terdapat 44,8 g nitrogen. Setiap gram urea menyumbang 0,4665 g nitrogen, sehingga massa urea yang diperlukan untuk menyumbang seluruh nitrogen itu adalah
+(b) Kita masih memakai massa 100 g sebagai dasar perhitungan. Namun, angka 46,65 g nitrogen tadi berlaku untuk *urea murni*. Dalam 100 g *pupuk*, berapa banyak nitrogen yang ditemukan laboratorium? Kadar 44,8 % massa berarti bahwa setiap 100 g pupuk mengandung 44,8 g nitrogen.
+
+Berapa gram urea yang diperlukan untuk menyumbang 44,8 g nitrogen itu? Dari bagian (a) kita tahu bahwa setiap gram urea menyumbang 0,4665 g nitrogen. Jika seluruh nitrogen berasal dari urea, kita dapat membagi massa nitrogen yang terukur dengan massa nitrogen per gram urea.
 
 $m_{\text{urea}} = \frac{44{,}8\ \text{g N}}{0{,}4665\ \text{g N per g urea}} = 96{,}0\ \text{g urea}.$
 
-Jadi, dalam 100 g pupuk terdapat 96,0 g urea. Kadar urea dalam pupuk itu **96,0 % massa**.
+Dalam 100 g pupuk terdapat 96,0 g urea, sehingga kadar urea dalam pupuk itu **96,0 % massa**.
 
-**Memahami hasil.** Kita dapat memeriksa jawaban dengan menghitung kembali massa nitrogen dalam 96,0 g urea. Hasilnya, 96,0 × 0,4665 ≈ 44,8 g, sesuai dengan hasil laboratorium.
+**Memahami hasil.** Sesuai dengan perkiraan kita, hampir seluruh massa pupuk berupa urea. Untuk memeriksa hitungan ini, kita dapat menelusurinya dari arah sebaliknya. Sebanyak 96,0 g urea mengandung 96,0 × 0,4665 ≈ 44,8 g nitrogen, sesuai dengan hasil laboratorium untuk 100 g pupuk setelah pembulatan.
 
-Andaikan sebagian nitrogen berasal dari amonium sulfat yang juga dicampurkan ke dalam pupuk. Dalam keadaan itu, urea hanya menyumbang sebagian dari 44,8 g nitrogen. Perhitungan tadi akan memberi kadar urea yang terlalu tinggi. Untuk memastikan kadar urea, kita perlu mengetahui berapa banyak nitrogen yang berasal dari sumber lain.
+Namun, kecocokan itu belum memberi tahu kita dari senyawa mana nitrogen dalam pupuk berasal. Andaikan pupuk juga mengandung amonium sulfat. Sebagian dari 44,8 g nitrogen tadi berasal dari amonium sulfat, sehingga urea yang diperlukan untuk menyumbang sisanya tentu kurang dari 96,0 g. Untuk memperbaiki hitungan tadi, mula-mula kita kurangi 44,8 g itu dengan massa nitrogen dari semua sumber selain urea. Hanya massa nitrogen yang tersisa itulah yang kita bagi dengan 0,4665 g nitrogen per gram urea.
 
-Masih ada selisih antara kadar nitrogen pada label dan hasil laboratorium, yaitu 46 − 44,8 = 1,2 poin persentase. Di Bab 2 kita akan belajar menilai selisih seperti ini dengan mempertimbangkan ketidakpastian pengukuran.
+Untuk menjawab pertanyaan petani tentang label, kita dapat langsung membandingkan kedua kadar *nitrogen*. Hasil laboratorium lebih rendah sebesar 46 − 44,8 = 1,2 poin persentase. Apakah selisih itu besar dibandingkan dengan ketidakpastian pengukurannya? Di Bab 2 kita akan belajar menilai selisih seperti ini.
 :::
 
 ::: {.kuis}
@@ -109,7 +119,7 @@ Seorang petani menerima laporan “kadar nitrogen dalam pupuk 44,8 % massa”. J
 
 Pada contoh pupuk, kita mengandaikan bahwa semua nitrogen berasal dari urea. Untuk memeriksa anggapan itu, kita dapat mencari senyawa lain yang juga mengandung nitrogen, misalnya amonium sulfat. Pemeriksaan untuk mengenali zat yang ada dalam sampel disebut **analisis kualitatif**. Jika kita kemudian mengukur berapa gram amonium sulfat yang terdapat dalam setiap 100 g pupuk, kita melakukan **analisis kuantitatif**. Hasilnya dapat berupa jumlah zat dalam seluruh sampel atau kadar zat dalam bahan tersebut.
 
-Kedua jenis analisis itu sering saling melengkapi. Ketika komposisi bahan belum diketahui, hasil pemeriksaan kualitatif membantu kita memilih cara mengukur kadar dan mengenali zat lain yang mungkin mengganggu pengukuran. Di Bab 6 kita akan mempelajari cara mengenali ion anorganik secara sistematis. Sebagian besar bab lainnya membahas cara menentukan jumlah atau kadar zat.
+Seandainya kita menemukan amonium sulfat, kita sudah tahu bahwa perhitungan kadar urea tadi perlu diperbaiki. Untuk mengetahui seberapa besar perbaikannya, kita masih perlu mengukur kadar amonium sulfat. Begitulah kedua jenis analisis itu saling melengkapi. Ketika komposisi bahan belum diketahui, hasil pemeriksaan kualitatif membantu kita memilih cara mengukur kadar dan mengenali zat lain yang mungkin mengganggu pengukuran. Di Bab 6 kita akan mempelajari cara mengenali ion anorganik secara sistematis. Sebagian besar bab lainnya membahas cara menentukan jumlah atau kadar zat.
 
 Ada kalanya kita sudah mengetahui unsur yang terdapat dalam sampel dan kadar totalnya, tetapi masih perlu membedakan bentuk kimianya. Misalnya, hasil “kromium total 0,2 mg/L” tidak memberi tahu kita berapa bagian kromium yang terdapat sebagai Cr(III) dan berapa bagian sebagai Cr(VI). Untuk mengetahuinya, kita melakukan **analisis spesiasi**. Contoh lain akan kita jumpai di Bab 4–5 ketika membahas bagaimana pH memengaruhi perbandingan jumlah CH₃COOH dan CH₃COO⁻ dalam larutan. Jika yang ingin kita ketahui adalah bagaimana atom-atom tersusun dan saling terikat dalam suatu molekul, kita memerlukan **analisis struktur**.
 
@@ -128,11 +138,11 @@ Sebuah laboratorium diminta memeriksa apakah kadar timbal dalam lipstik impor me
 
 **Perkiraan.** Lipstik yang mengandung sedikit timbal dan lipstik yang kadar timbalnya melebihi batas sama-sama dapat memberi hasil positif pada uji keberadaan timbal. Untuk membedakan keduanya, kita perlu mengukur kadarnya. Kita juga perlu memperhatikan apa yang terjadi pada lilin, minyak, dan pigmen saat lipstik diolah menjadi larutan.
 
-**Penyelesaian.** Laboratorium melakukan **analisis kuantitatif**. Analitnya ialah timbal, dan kadar yang hendak dibandingkan dengan batas adalah massa timbal per satuan massa lipstik. Matriksnya mencakup lilin, minyak, pigmen seperti oksida besi dan titanium dioksida, serta bahan pengawet.
+**Penyelesaian.** Alat mengukur timbal dalam larutan hasil pengolahan, sedangkan batas yang ditetapkan berlaku untuk lipstik. Karena itu, kita perlu menelusuri berapa banyak timbal yang ada dalam seluruh larutan, lalu membandingkan massanya dengan massa lipstik yang diolah. Jadi, laboratorium melakukan **analisis kuantitatif** dengan timbal sebagai analit. Lilin, minyak, pigmen seperti oksida besi dan titanium dioksida, serta bahan pengawet membentuk matriks sampel.
 
 Pada pengukuran ini, seberkas cahaya melewati nyala yang mengandung atom timbal. Dari banyaknya cahaya yang diserap pada panjang gelombang tertentu, kita dapat memperkirakan kadar timbal. Jika sisa bahan organik ikut menyerap atau menghamburkan cahaya, lebih sedikit cahaya yang mencapai detektor. Tanpa koreksi, kita dapat keliru menganggap seluruh penurunan intensitas cahaya itu sebagai serapan oleh timbal. Akibatnya, hasil pengukuran terlalu tinggi. Garam dalam jumlah besar juga dapat mengubah banyaknya atom timbal bebas yang terbentuk di dalam nyala.
 
-**Memahami hasil.** Kesalahan dengan arah sebaliknya dapat terjadi saat menyiapkan sampel. Misalnya, sebagian timbal tertinggal dalam residu padat yang dibuang. Sekalipun pengukuran timbal dalam larutan itu tepat, kadar yang dihitung untuk lipstik semula akan terlalu rendah. Untuk menilai hasilnya, kita perlu memeriksa baik pemindahan timbal ke dalam larutan maupun pengaruh matriks terhadap pengukuran.
+**Memahami hasil.** Sekarang bayangkan apa yang terjadi jika sebagian timbal tertinggal dalam residu padat yang dibuang saat menyiapkan sampel. Hanya timbal yang masuk ke dalam larutan yang sampai ke nyala. Sekalipun pengukuran timbal dalam larutan itu tepat, kadar yang dihitung untuk lipstik semula akan terlalu rendah. Untuk menilai hasilnya, kita perlu memeriksa baik pemindahan timbal ke dalam larutan maupun pengaruh matriks terhadap pengukuran.
 :::
 
 ::: {.awas}
@@ -152,11 +162,11 @@ Dalam penentuan kalsium dalam susu dengan titrasi EDTA, sebutkan analit, dua kom
 Seorang rekan ingin mengulangi penentuan besi dalam air yang kita lakukan. Kita memberi tahu dia bahwa kita memakai spektrofotometri. Ia pun menyiapkan alat, tetapi belum tahu pereaksi mana yang perlu disiapkan atau pada panjang gelombang berapa ia harus mengukur serapan. Untuk melihat informasi apa saja yang masih ia perlukan, kita dapat membedakan empat istilah yang dipakai Harvey (2016).
 
 1. **Teknik** menjelaskan prinsip pengukuran. Dalam spektrofotometri serapan, kita mengukur seberapa besar cahaya diserap oleh larutan. Teknik lain memanfaatkan besaran yang berbeda, misalnya volume pereaksi dalam titrimetri volumetrik, massa dalam gravimetri, dan beda potensial dalam potensiometri.
-2. **Metode** menjelaskan penerapan teknik untuk analit dan matriks tertentu. Untuk menentukan besi dalam air, kita dapat mereaksikan Fe(II) dengan 1,10-fenantrolin. Kompleks yang terbentuk berwarna, sehingga serapan larutannya dapat kita ukur. Metode ini juga menjelaskan cara menangani zat pengganggu dan menghubungkan serapan dengan kadar besi.
+2. **Metode** menjelaskan penerapan teknik untuk analit dan matriks tertentu. Untuk menentukan besi dalam air, kita dapat mereaksikan Fe(II) dengan 1,10-fenantrolin. Kompleks yang terbentuk berwarna, sehingga serapan larutannya dapat kita ukur. Agar besi yang semula berupa Fe(III) juga ikut terukur, kita perlu mengubahnya dahulu menjadi Fe(II). Metode ini juga menjelaskan cara menangani zat pengganggu dan menghubungkan serapan dengan kadar besi.
 3. **Prosedur** memuat langkah kerja yang memungkinkan rekan kita mengulangi analisis. Di sini ia dapat menemukan volume sampel, jumlah pereaksi, waktu yang harus ditunggu sampai warna berkembang, dan panjang gelombang yang digunakan untuk mengukur serapan.
 4. **Protokol** menetapkan ketentuan yang harus dipenuhi agar hasil dapat diterima untuk tujuan tertentu. Misalnya, suatu lembaga dapat mewajibkan laboratorium memeriksa blangko dan bahan acuan setiap kali menganalisis satu kelompok sampel. Protokol dapat menetapkan pula tindakan yang harus diambil jika hasil pemeriksaan mutu itu menyimpang.
 
-Misalkan dua analis memperoleh kadar besi yang berbeda. Analis pertama mengukur serapan segera setelah mencampur pereaksi, sedangkan analis kedua menunggu sampai warna larutan stabil. Jika petunjuk kerja mereka tidak mencantumkan waktu tunggu, kita dapat memperbaiki *prosedurnya*. Jika ternyata zat lain dalam sampel ikut membentuk kompleks berwarna yang menyerap cahaya pada panjang gelombang yang sama, menyamakan waktu tunggu saja belum tentu membantu. Kita perlu meninjau kembali *metodenya*, misalnya dengan memisahkan zat pengganggu terlebih dahulu.
+Misalkan dua analis memperoleh kadar besi yang berbeda. Analis pertama mengukur serapan segera setelah mencampur pereaksi, sedangkan analis kedua menunggu sampai warna larutan stabil. Selama warna masih berkembang, serapan dapat meningkat meskipun kedua analis memulai dengan kadar besi yang sama. Jika petunjuk kerja mereka tidak mencantumkan waktu tunggu, kita dapat memperbaiki *prosedurnya*. Jika ternyata zat lain dalam sampel ikut membentuk kompleks berwarna yang menyerap cahaya pada panjang gelombang yang sama, menyamakan waktu tunggu saja belum tentu membantu. Kita perlu meninjau kembali *metodenya*, misalnya dengan memisahkan zat pengganggu terlebih dahulu.
 
 ::: {.contoh}
 **Contoh 1.3 · Menempatkan pernyataan pada tingkat yang benar**
@@ -165,13 +175,13 @@ Golongkan setiap pernyataan berikut sebagai teknik, metode, prosedur, atau proto
 
 **Perkiraan.** Bayangkan kamu diminta menyiapkan percobaan dari setiap keterangan di atas. Pernyataan (c) sudah cukup rinci untuk memandu pekerjaan di meja laboratorium. Pernyataan (d) jauh lebih singkat, tetapi memuat ketentuan yang mengikat laboratorium. Perbedaan fungsi ini membantu kita menggolongkan keduanya.
 
-**Penyelesaian.** (a) Titrasi kompleksometri merupakan **teknik**. Prinsipnya ialah mengukur volume larutan pereaksi yang diperlukan untuk membentuk kompleks dengan ion logam.
+**Penyelesaian.** (a) Dari istilah titrasi kompleksometri kita tahu bahwa volume pereaksi yang diperlukan untuk membentuk kompleks dengan ion logam akan diukur. Kita belum tahu ion logam mana yang akan ditentukan atau dalam sampel apa. Jadi, keterangan ini baru menyebutkan **teknik**.
 
 (b) Penentuan kesadahan total air dengan EDTA merupakan **metode**. Kita sudah mengetahui ion yang terutama menyumbang kesadahan, yaitu Ca²⁺ dan Mg²⁺, serta kondisi reaksi dan indikator yang dipilih.
 
-(c) Petunjuk memipet sampel, menambahkan penyangga dan indikator, lalu menitrasi sampai warna berubah merupakan **prosedur**.
+(c) Kita kini tahu berapa banyak sampel yang harus dipipet serta kapan kita perlu menambahkan penyangga dan indikator. Bahkan perubahan warna yang menandai saat kita harus menghentikan titrasi sudah disebutkan. Rangkaian petunjuk kerja ini merupakan **prosedur**.
 
-(d) Ketentuan resmi tentang frekuensi pemeriksaan blangko dan bahan acuan merupakan bagian dari **protokol**.
+(d) Untuk mengetahui kapan laboratorium wajib memeriksa blangko dan bahan acuan, kita merujuk pada **protokol**. Ketentuan ini berlaku untuk serangkaian pemeriksaan sampel.
 
 **Memahami hasil.** Keterangan pH 10 muncul pada (b) dan (c). Dalam metode, pH dipilih karena memengaruhi kekuatan ikatan EDTA dengan ion logam dan perubahan warna indikator (Bab 11). Dalam prosedur, kita menjelaskan cara mencapai kondisi itu dengan menambahkan 2 mL larutan penyangga pada 50,00 mL sampel. Informasi yang sama dapat muncul di dua tempat karena pembaca memerlukannya untuk dua tujuan yang berbeda.
 :::
@@ -247,7 +257,9 @@ Seorang warga mengeluh air sumurnya berbau logam dan meninggalkan noda kuning ke
 8. *Penilaian.* Analisis dua bagian sampel secara terpisah dan periksa satu standar kontrol yang disiapkan secara independen. Jika kita hanya memeriksa kesesuaian kedua hasil sampel, kesalahan pada larutan induk yang dipakai untuk kalibrasi dapat luput dari perhatian.
 9. *Laporan.* Misalkan hasilnya 1,6 ± 0,1 mg/L dengan tingkat kepercayaan 95 %. Kita dapat menyampaikan bahwa kadar besi terlarut jauh melebihi sasaran contoh 0,3 mg/L dan menyarankan uji penyaringan. Untuk mengetahui apakah saringan yang dipilih efektif, bandingkan kadar besi sebelum dan sesudah pengolahan. Menjanjikan bahwa sembarang saringan akan menghilangkan noda berarti menarik kesimpulan yang belum kita uji.
 
-**Memahami hasil.** Selang hasil pengukuran membentang dari 1,5 sampai 1,7 mg/L. Seluruh selang itu berada di atas 0,3 mg/L. Namun, jika air yang kita ambil semalaman berada di dalam pipa berkarat, hasil itu masih menyisakan keraguan tentang sumber besinya. Sebelum menyarankan pengolahan air sumur, kita dapat membandingkan air pertama yang keluar dengan air yang diambil setelah keran mengalir beberapa menit.
+**Memahami hasil.** Seluruh selang hasil pengukuran, dari 1,5 sampai 1,7 mg/L, berada di atas 0,3 mg/L. Jadi, kita cukup yakin bahwa kadar besi dalam air yang kita periksa melampaui sasaran pembanding. Karena kita sudah membiarkan air mengalir sebelum mengambil sampel, hasil ini menggambarkan air yang baru dipompa. Warga mungkin juga memakai air pertama yang keluar setelah menggenang semalaman di dalam pipa. Apakah pipa ikut menyumbang besi pada air itu?
+
+Sebelum menyarankan pengolahan air sumur, kita dapat membandingkan air pertama yang keluar dengan air yang diambil setelah keran mengalir beberapa menit. Jika kadar besi dalam air pertama lebih tinggi, kita punya alasan untuk memeriksa kondisi pipa juga.
 :::
 
 ::: {.otak}
@@ -255,7 +267,7 @@ Seorang warga mengeluh air sumurnya berbau logam dan meninggalkan noda kuning ke
 
 *Jika tujuan pemeriksaan berubah.* Warga kemudian ingin mengetahui apakah air itu aman diminum. Hasil untuk besi saja tidak cukup untuk mengambil keputusan tersebut. Pemeriksaan perlu mempertimbangkan pula cemaran lain, misalnya arsen, nitrat, serta indikator pencemaran mikrobiologis. Daftar pengujian, kebutuhan sampel, dan biayanya ikut berubah.
 
-*Jika pengukuran tertunda seminggu.* Fe(II) dapat teroksidasi selama penyimpanan. Walaupun seluruh besi masih berada dalam botol, perbandingan Fe(II) dan Fe(III) mungkin sudah berubah. Untuk penelitian spesiasi, kita perlu merencanakan cara mempertahankan atau mengukur kedua bentuk besi itu sejak pengambilan sampel.
+*Jika pengukuran tertunda seminggu.* Bayangkan kita mengukur kembali kadar besi total dan memperoleh hasil yang sama. Dapatkah kita menyimpulkan bahwa kadar Fe(II) juga tetap? Selama penyimpanan, sebagian Fe(II) dapat teroksidasi menjadi Fe(III). Walaupun seluruh besi masih berada dalam botol, perbandingan Fe(II) dan Fe(III) mungkin sudah berubah. Untuk penelitian spesiasi, kita perlu merencanakan cara mempertahankan atau mengukur kedua bentuk besi itu sejak pengambilan sampel.
 :::
 
 ::: {.inti}
@@ -286,7 +298,7 @@ Untuk mengenali teknik yang digunakan dalam suatu analisis, perhatikan dahulu be
 
 Gravimetri dan volumetri sering disebut **metode klasik**. Keduanya berkembang pesat pada abad ke-18 dan ke-19. Banyak pengerjaannya melibatkan reaksi dalam larutan sehingga kita juga sering menjumpai istilah *analisis basah*. Metode yang mengandalkan pengukuran sinyal listrik atau optik lazim dikelompokkan sebagai **metode instrumental**.
 
-Untuk melihat mengapa metode klasik tetap digunakan, perhatikan endapan BaSO₄. Setiap mol BaSO₄ mengandung satu mol sulfat. Jika sulfat mengendap secara kuantitatif dan endapan yang ditimbang murni serta kering, massa endapan langsung memberi kita jumlah mol sulfat melalui massa molar BaSO₄. Kita dapat menentukan kadar tanpa menyiapkan deret standar sulfat. Hubungan langsung ini berguna pula dalam penetapan kadar bahan acuan.
+Untuk melihat mengapa metode klasik tetap digunakan, perhatikan endapan BaSO₄. Setiap mol BaSO₄ mengandung satu mol sulfat. Jika seluruh sulfat mengendap dan padatan yang kita timbang murni serta kering, kita cukup membagi massa endapan dengan massa molar BaSO₄. Hasilnya memberi tahu kita jumlah mol BaSO₄ yang terbentuk dan, sekaligus, jumlah mol sulfat dalam sampel. Kita dapat menentukan kadar tanpa menyiapkan deret standar sulfat. Hubungan langsung ini berguna pula dalam penetapan kadar bahan acuan.
 
 Sekarang bayangkan kadar sulfat begitu rendah sehingga massa endapannya lebih kecil daripada perubahan massa yang dapat dibaca neraca dengan andal. Dalam keadaan seperti ini, metode instrumental yang peka terhadap sulfat dapat lebih sesuai. Metode instrumental juga sering dipilih untuk menangani banyak sampel atau ketika sulit menemukan reaksi yang berlangsung cukup lengkap dan selektif.
 
@@ -316,15 +328,15 @@ Hitung massa mutlak analit dalam setiap kasus dan golongkan analisisnya. (a) 0,5
 
 **Perkiraan.** Besi menyusun kira-kira sepertiga dari setengah gram bijih, jadi massanya sekitar 0,2 g. Untuk air, bayangkan satu liter dibagi rata ke dalam 40 wadah, masing-masing berisi 25 mL. Sebanyak 8 µg arsen ikut terbagi rata, sehingga tiap wadah mendapat sekitar 0,2 µg. Serbuk obat hampir seluruhnya berupa parasetamol, jadi massa parasetamol mendekati 2 mg.
 
-**Penyelesaian.** Pada (a) dan (c), kadar menyatakan bagian massa sampel yang berupa analit. Kita kalikan massa sampel dengan fraksi massa analit. Pada (b), kadar menyatakan massa arsen per liter air. Kita perlu mengalikan kadar itu dengan volume air dalam liter agar satuan liter saling meniadakan.
+**Penyelesaian.** Perhatikan dahulu satuan kadar pada tiap sampel. Pada (a) dan (c), persentase massa memberi tahu kita berapa bagian dari massa sampel yang berupa analit. Setelah mengubah persentase itu menjadi fraksi, kita kalikan fraksi tersebut dengan massa sampel. Pada (b), kita sudah tahu massa arsen dalam setiap liter air. Karena itu, kita ubah dulu volume air yang diambil ke dalam liter, lalu kalikan dengan kadar arsen.
 
-(a) Massa besi = 0,500 g × 0,35 = 0,175 g. Massa bijih 0,500 g menempatkan analisis pada skala **makro**. Kadar 35 % menempatkan besi dalam golongan komponen **utama**.
+(a) Massa besi = 0,500 g × 0,35 = 0,175 g sebelum pembulatan. Massa bijih 0,500 g menempatkan analisis pada skala **makro**. Kadar 35 % menempatkan besi dalam golongan komponen **utama**.
 
-(b) Massa arsen = 8 µg/L × 0,025 L = 0,20 µg. Dengan kerapatan air sekitar 1 g/mL, massa 25 mL air sekitar 25 g. Analisis ini berskala **makro**. Satu liter air massanya sekitar satu kilogram, sehingga 8 µg/L setara dengan sekitar 8 µg/kg atau 8 ppb. Arsen tergolong komponen **renik**.
+(b) Massa arsen = 8 µg/L × 0,025 L = 0,20 µg sebelum pembulatan. Dengan kerapatan air sekitar 1 g/mL, massa 25 mL air sekitar 25 g. Analisis ini berskala **makro**. Satu liter air massanya sekitar satu kilogram, sehingga 8 µg/L setara dengan sekitar 8 µg/kg atau 8 ppb. Arsen tergolong komponen **renik**.
 
 (c) Massa parasetamol = 2,0 mg × 0,98 = 1,96 mg sebelum pembulatan, atau sekitar 2,0 mg pada dua angka penting. Massa serbuk 2,0 mg menempatkan analisis pada skala **mikro**. Dengan kadar 98 %, parasetamol tergolong komponen **utama**.
 
-**Memahami hasil.** Walaupun persentase parasetamol lebih besar daripada persentase besi, massa parasetamol yang tersedia hanya 1,96 mg, sedangkan massa besi mencapai 175 mg. Pada sampel obat, kemampuan neraca untuk menimbang beberapa miligram dengan teliti perlu kita perhatikan.
+**Memahami hasil.** Walaupun persentase parasetamol lebih besar daripada persentase besi, massa parasetamol yang tersedia hanya 1,96 mg, sedangkan massa besi mencapai 175 mg. Perbedaan ini mudah dipahami bila kita melihat kembali massa bahan yang ditimbang. Seluruh serbuk obat pun jauh lebih ringan daripada besi dalam bijih tadi. Jadi, sekalipun kadar parasetamol tinggi, kita tetap memerlukan neraca yang dapat menimbang beberapa miligram dengan teliti.
 
 Pada sampel air, kesulitannya berbeda. Air yang kita ambil bermassa sekitar 25 g, tetapi hanya mengandung 0,20 µg arsen. Andaikan 1 mg debu dengan kadar arsen 100 ppm masuk ke dalam sampel. Setiap gram debu itu mengandung 100 µg arsen, sehingga 0,001 g debu membawa 0,10 µg arsen. Jika seluruhnya ikut terukur, hasil kita menjadi 0,30 µg, atau 50 % terlalu tinggi.
 :::
@@ -390,7 +402,7 @@ $$c_\text{BK} = \frac{10 \times 0{,}0012}{0{,}155\ \text{ppm}^{-1}} = 0{,}077\ \
 
 **Memahami hasil.** Batas deteksi 0,023 ppm berada dalam kisaran yang kita perkirakan. Batas kuantitasi sekitar 3,3 kali lebih tinggi, sesuai dengan perbandingan 10/3. Sekarang misalkan serapan sampel memberi taksiran kadar 0,05 ppm. Nilai itu berada di antara kedua batas. Dengan kriteria yang kita gunakan, kita dapat melaporkan “tembaga terdeteksi, kadarnya di bawah batas kuantitasi 0,077 ppm”.
 
-Jika tujuan analisis mengharuskan kita mengukur 0,05 ppm secara kuantitatif, kita perlu menurunkan BK. Misalnya, jika variasi blangko berasal dari kondisi kuvet yang tidak seragam, kita dapat memperbaiki cara membersihkan dan menempatkan kuvet. Pilihan lain ialah memperbesar kemiringan kurva dengan menggunakan kuvet yang lintasan cahayanya lebih panjang. Setelah mengubah kondisi pengukuran, kita perlu mengukur kembali blangko dan standar untuk melihat apakah BK benar-benar turun.
+Jika tujuan analisis mengharuskan kita mengukur 0,05 ppm secara kuantitatif, kita perlu menurunkan BK. Dari persamaan untuk BK, kita dapat melihat dua cara untuk mencapainya. Kita dapat memperkecil sebaran serapan blangko atau memperbesar perubahan serapan untuk setiap kenaikan kadar. Misalnya, jika variasi blangko berasal dari kondisi kuvet yang tidak seragam, kita dapat memperbaiki cara membersihkan dan menempatkan kuvet. Pilihan lain ialah memperbesar kemiringan kurva dengan menggunakan kuvet yang lintasan cahayanya lebih panjang. Setelah mengubah kondisi pengukuran, kita perlu mengukur kembali blangko dan standar untuk melihat apakah BK benar-benar turun.
 :::
 
 ::: {.contoh}
@@ -398,9 +410,9 @@ Jika tujuan analisis mengharuskan kita mengukur 0,05 ppm secara kuantitatif, kit
 
 Pada panjang gelombang yang digunakan dalam Contoh 1.6, nikel juga menyerap cahaya. Kemiringan kurva kalibrasi nikel sebesar 0,0062 ppm⁻¹. Sampel mengandung 2,0 ppm tembaga dan 10 ppm nikel. Anggap serapan kedua logam setelah koreksi blangko dapat dijumlahkan dan respons keduanya linear pada kadar tersebut. Hitung koefisien selektivitas dan galat relatif kadar tembaga jika serapan nikel diabaikan.
 
-**Perkiraan.** Kepekaan nikel kira-kira seperdua puluh lima kepekaan tembaga (0,0062 lawan 0,155), tetapi nikel hadir lima kali lebih banyak. Sumbangannya terhadap sinyal karena itu sekitar 5/25, atau seperlima sinyal tembaga, sehingga kadar tembaga akan terbaca kira-kira 20 % terlalu tinggi.
+**Perkiraan.** Jika kita bagi kemiringan kurva tembaga dengan kemiringan kurva nikel, kita memperoleh 0,155 ÷ 0,0062 = 25. Artinya, pada kadar yang sama, serapan tembaga dua puluh lima kali serapan nikel. Dalam sampel ini kadar nikel lima kali kadar tembaga, sehingga serapannya mencapai kira-kira 5/25 atau seperlima serapan tembaga. Jika seluruh serapan kita anggap berasal dari tembaga, kadar tembaga yang kita laporkan akan terlalu tinggi sekitar 20 %.
 
-**Penyelesaian.** Untuk membandingkan respons kedua logam pada kadar yang sama, kita gunakan kemiringan kurva nikel sebagai pembilang karena nikel adalah pengganggu. Tembaga adalah analit yang menjadi dasar perbandingan.
+**Penyelesaian.** Kita ingin tahu seberapa besar serapan yang ditimbulkan oleh nikel dibandingkan dengan serapan tembaga pada kadar yang sama. Karena kemiringan kurva menyatakan kenaikan serapan per satuan kadar, kita cukup membagi kemiringan kurva nikel dengan kemiringan kurva tembaga. Tembaga menjadi dasar perbandingan karena kadarnyalah yang ingin kita tentukan.
 
 $$k_\text{Ni,Cu} = \frac{0{,}0062\ \text{ppm}^{-1}}{0{,}155\ \text{ppm}^{-1}} = 0{,}040.$$
 

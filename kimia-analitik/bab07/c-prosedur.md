@@ -69,7 +69,9 @@ Ikuti padatan yang tertinggal pada setiap tahap. Gas dari tahap sebelumnya sudah
 
 **Perkiraan.** Massa molar CaC₂O₄·H₂O sekitar 146 g/mol. Air (18) sekitar 12 %, CO (28) sekitar 19 %, CO₂ (44) sekitar 30 % dari 146. Sisa akhir CaO (56) sekitar 38 %.
 
-**Penyelesaian.** Dengan *M* = 146,11 (CaC₂O₄·H₂O), 128,10 (CaC₂O₄), 100,09 (CaCO₃), dan 56,08 (CaO):
+**Penyelesaian.** Selama pemanasan, sebagian zat meninggalkan krus sebagai gas, sedangkan seluruh kalsium tetap berada dalam padatan. Setiap satuan rumus padatan pada ketiga dataran mengandung satu atom Ca. Jadi, dari satu mol hidrat semula kita memperoleh satu mol padatan pada setiap dataran. Untuk mencari bagian massa yang tersisa, kita bagi massa molar padatan pada dataran itu dengan massa molar hidrat semula.
+
+Nilai *M* yang kita gunakan, dalam g/mol, ialah 146,11 (CaC₂O₄·H₂O), 128,10 (CaC₂O₄), 100,09 (CaCO₃), dan 56,08 (CaO).
 
 | Dataran | Zat | Sisa (% massa awal) | Sisa dari 25,00 mg | Tahap yang baru lewat |
 |---|---|---|---|---|
@@ -77,7 +79,7 @@ Ikuti padatan yang tertinggal pada setiap tahap. Gas dari tahap sebelumnya sudah
 | 2 | CaCO₃ | 68,50 | 17,13 mg | kehilangan CO, 19,17 % |
 | 3 | CaO | 38,38 | 9,60 mg | kehilangan CO₂, 30,12 % |
 
-Pada dataran kedua, satu mol CaC₂O₄·H₂O semula telah menjadi satu mol CaCO₃. Jumlah mol kalsium tetap, jadi perbandingan massa padatan sama dengan perbandingan massa molarnya. Sisa padatan = 25,00 mg × 100,09/146,11 = **17,13 mg**. Sebagai cek, jumlahkan tiga susut massa dengan sisa akhir. Hasilnya harus kembali ke 25,00 mg, dalam batas pembulatan.
+Perhatikan, misalnya, dataran kedua. Massa CaCO₃ yang tertinggal ialah 25,00 mg × 100,09/146,11 = **17,13 mg**. Untuk mengetahui berapa massa yang hilang selama tahap ini saja, bandingkan dataran kedua dengan dataran pertama. Persentase susut pada kolom terakhir tetap dihitung terhadap massa awal hidrat. Sebagai cek, jumlah ketiga susut massa dan sisa akhir harus kembali ke 25,00 mg, dalam batas pembulatan.
 
 **Memahami hasil.** Baca kurva dari kiri ke kanan. Di bagian yang menurun, massa masih berubah. Pada bagian yang mendatar, terdapat rentang suhu untuk menimbang bentuk padat tertentu jika identitasnya sudah diketahui. Untuk CaO, cegah penyerapan air dan CO₂ saat pendinginan.
 
@@ -158,16 +160,24 @@ Sebelum menimbang sampel, analis bertanya: **berapa massa endapan yang saya ingi
 
 Analis ingin memperoleh sekitar 0,30 g Fe₂O₃ dari bijih besi. Berapa gram sampel yang harus ditimbang bila kadar besinya diperkirakan (a) 25 %, (b) 35 %? Jika galat penimbangan gabungan (krus kosong dan krus berisi) sekitar 0,2 mg, berapa galat relatif pada Fe₂O₃?
 
-**Perkiraan.** 0,30 g Fe₂O₃ mengandung sekitar 0,7 × 0,30 = 0,21 g Fe. Untuk bijih 25 %, sampel sekitar 0,21/0,25 ≈ 0,84 g.
-**Penyelesaian.** Kita dapat bekerja mundur dari massa yang ingin ditimbang. Sebanyak 0,30 g Fe₂O₃ mewakili 0,30 × 0,6994 ≈ 0,2098 g Fe. Setiap gram bijih berkadar 25 % menyediakan 0,25 g Fe. Maka kita memerlukan sekitar 0,2098/0,25 = **0,839 g bijih**. Pada kadar 35 %, kebutuhannya sekitar 0,2098/0,35 ≈ **0,600 g**. Untuk 300 mg oksida, galat 0,2 mg setara dengan 0,2/300 × 100 % ≈ 0,067 %.
-**Penyelesaian.** Massa Fe = 0,30 × 0,6994 = 0,2098 g. (a) *m*sampel = 0,2098/0,25 = 0,839 g; (b) 0,2098/0,35 = 0,600 g. Galat relatif penimbangan = 0,2/300 × 100 = 0,067 %.
+**Perkiraan.** Dari 0,30 g Fe₂O₃, kira-kira 0,7 × 0,30 = 0,21 g berupa Fe. Jika seperempat massa bijih berupa Fe, massa bijih yang diperlukan sekitar 0,21/0,25 ≈ 0,84 g. Untuk bijih yang lebih kaya besi, kita dapat mengambil sampel lebih sedikit.
+
+**Penyelesaian.** Kita dapat bekerja mundur dari massa oksida yang ingin ditimbang. Sebanyak 0,30 g Fe₂O₃ mewakili 0,30 × 0,6994 ≈ 0,2098 g Fe.
+
+(a) Setiap gram bijih berkadar 25 % menyediakan 0,25 g Fe. Untuk memperoleh 0,2098 g Fe, massa bijih yang diperlukan ialah 0,2098/0,25 = **0,839 g bijih**.
+
+(b) Jika kadar Fe mencapai 35 %, massa bijih yang diperlukan turun menjadi 0,2098/0,35 ≈ **0,600 g**.
+
+Pada kedua percobaan, yang ditimbang sesudah pemijaran ialah 0,30 g atau 300 mg oksida. Karena itu, galat penimbangan 0,2 mg perlu kita bandingkan dengan massa oksida tersebut. Galat relatifnya sama untuk kedua sampel, yaitu 0,2/300 × 100 % ≈ 0,067 %.
+
 **Memahami hasil.** Jika kadar hanya diketahui berada antara 25 dan 35 % dan kita ingin mendapat sedikitnya 0,30 g oksida, gunakan perkiraan kadar terendah. Ambil sekitar 0,84 g bijih. Coba periksa pilihan sebaliknya. Jika kita mengambil 0,60 g dan ternyata kadar Fe hanya 25 %, oksida yang diperoleh sekitar 0,60 × 0,25/0,6994 = 0,21 g. Perkiraan ini mengandaikan pemisahan kuantitatif.
-**Memahami hasil.** Analis tidak perlu tahu kadar dengan tepat untuk merencanakan sampel: perkiraan kasar dari analisis sebelumnya atau dari jenis bijih sudah cukup, karena sasaran 0,2–0,5 g cukup lebar. Bila kadar sama sekali tidak diketahui, sebuah analisis pendahuluan dengan sampel kecil (atau metode instrumen yang cepat) dikerjakan lebih dulu. Galat penimbangan 0,07 % menunjukkan bahwa dengan 0,3 g endapan, neraca bukan lagi sumber galat terbesar; kopresipitasi dan kelarutan yang menentukan.
+
+Dalam praktik, perkiraan dari analisis sebelumnya atau dari jenis bijih sering sudah memadai karena rentang sasaran 0,2–0,5 g cukup lebar. Jika kadar belum diketahui sama sekali, kita dapat melakukan analisis pendahuluan dengan sampel kecil atau metode instrumental yang cepat. Pada massa endapan 0,3 g, galat penimbangan sekitar 0,07 %. Untuk menilai galat keseluruhan, kita masih harus memperhitungkan kopresipitasi dan kehilangan akibat kelarutan.
 :::
 
 ### Analisis tidak langsung: dua komponen, satu penimbangan
 
-Kadang dua zat yang mirip tidak dapat dipisahkan dengan mudah, tetapi keduanya memberi endapan yang sama. Campuran NaCl dan KCl, misalnya, memberi satu endapan AgCl. Bila massa total campuran juga diketahui, kita mempunyai dua persamaan untuk dua bilangan yang tidak diketahui.
+Jika kita mengendapkan klorida dari campuran NaCl dan KCl, semua AgCl yang terkumpul tampak sama. Lalu bagaimana kita dapat mengetahui berapa bagian klorida yang berasal dari setiap garam? Massa molar NaCl lebih kecil daripada massa molar KCl. Karena itu, satu gram NaCl mengandung lebih banyak mol klorida dan menghasilkan lebih banyak AgCl daripada satu gram KCl. Untuk massa campuran yang sama, makin besar bagian NaCl, makin banyak pula AgCl yang kita timbang. Hubungan ini memberi kita persamaan kedua selain persamaan massa total campuran.
 
 ::: {.contoh}
 **Contoh 7.12 · NaCl dan KCl dari satu endapan AgCl**

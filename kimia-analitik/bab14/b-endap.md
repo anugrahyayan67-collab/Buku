@@ -40,7 +40,7 @@ Untuk turun sejauh 0,050 m diperlukan 0,050/(2,145 × 10⁻⁶) = 2,33 × 10⁴ 
 
 (b) Pada jarak 10 cm, RCF = 1,118 × 10⁻⁵ × 10 × 3000² ≈ **1006**. Taksiran waktu turun menjadi (2,33 × 10⁴ s)/1006 ≈ **23 s**.
 
-**Memahami hasil.** Kita juga dapat mempercepat pengendapan dengan memperbesar partikelnya. Bila pencernaan endapan (Bab 7) memperbesar diameter dari 1 menjadi 10 μm, waktu 6,5 jam tadi berkurang menjadi sekitar 4 menit. Sebaliknya, untuk diameter 0,1 μm, taksirannya mencapai 27 hari. Selama itu gerak acak partikel dapat memengaruhi sebarannya. Kita perlu membedakan waktu untuk menempuh 5 cm dari waktu yang diperlukan agar cairan di atas endapan tampak jernih.
+**Memahami hasil.** Dalam persamaan Stokes, kecepatan pengendapan sebanding dengan kuadrat jari-jari partikel. Jadi, untuk menempuh jarak yang sama, partikel dengan diameter sepuluh kali lebih besar hanya memerlukan seperseratus waktu semula selama pendekatan Stokes masih berlaku. Bila pencernaan endapan (Bab 7) memperbesar diameter dari 1 menjadi 10 μm, waktu 6,5 jam tadi berkurang menjadi sekitar 4 menit. Sebaliknya, untuk diameter 0,1 μm, taksirannya mencapai 27 hari. Selama itu gerak acak partikel dapat memengaruhi sebarannya. Kita perlu membedakan waktu untuk menempuh 5 cm dari waktu yang diperlukan agar cairan di atas endapan tampak jernih.
 :::
 
 ::: {.otak}
@@ -72,7 +72,7 @@ Partikel hidroksida besi (ρ = 3,8 g/cm³) dalam air 25 °C (ρ = 0,997 g/cm³, 
 
 **Perkiraan.** Untuk diameter 100 nm, volume bola sekitar 5 × 10⁻²² m³. Selisih kerapatan sekitar 2800 kg/m³ memberi massa efektif 1,4 × 10⁻¹⁸ kg. Dengan energi termal sekitar 4 × 10⁻²¹ J, tinggi skalanya sekitar 0,3 mm. Pada diameter 10 nm, tinggi itu menjadi sekitar 30 cm, sepuluh kali tinggi cairan.
 
-**Penyelesaian.** (a) *k*B*T* = 1,381 × 10⁻²³ × 298,15 = 4,12 × 10⁻²¹ J. Untuk diameter 100 nm, *a* = 5,0 × 10⁻⁸ m dan selisih kerapatan 3800 − 997 = 2803 kg/m³. Jadi, *m*ef = (4π/3)(5,0 × 10⁻⁸)³ × 2803 = 1,47 × 10⁻¹⁸ kg. Pembagian energi termal dengan berat efektif memberi *H* = 2,86 × 10⁻⁴ m. Untuk dua diameter lain kita kalikan nilai ini dengan pangkat tiga nisbah diameter lama terhadap diameter baru. Pada kolom terakhir, semua tinggi skala dibagi 10 000.
+**Penyelesaian.** (a) *k*B*T* = 1,381 × 10⁻²³ × 298,15 = 4,12 × 10⁻²¹ J. Untuk diameter 100 nm, *a* = 5,0 × 10⁻⁸ m dan selisih kerapatan 3800 − 997 = 2803 kg/m³. Jadi, *m*ef = (4π/3)(5,0 × 10⁻⁸)³ × 2803 = 1,47 × 10⁻¹⁸ kg. Pembagian energi termal dengan berat efektif memberi *H* = 2,86 × 10⁻⁴ m. Pada kerapatan yang sama, massa efektif berbanding lurus dengan volume partikel, sehingga massa itu berubah menurut pangkat tiga diameter. Karena massa efektif berada di penyebut rumus *H*, makin kecil diameternya, makin besar tinggi skalanya. Untuk dua diameter lain, kita kalikan nilai *H* tadi dengan pangkat tiga nisbah diameter lama terhadap diameter baru. Pada kolom terakhir, percepatan bertambah dengan faktor 10 000 sehingga tinggi skala berkurang dengan faktor yang sama.
 
 | Diameter | *H* (1 *g*) | *H* (10 000 *g*) |
 |---|---|---|
@@ -104,7 +104,7 @@ Endapan di atas penyaring menahan 1,0 mL larutan induk yang mengandung pengotor 
 
 **Perkiraan.** Sekali tuang menyisakan 1 dari 31 mL, atau sekitar 3 % pengotor. Dengan porsi 5 mL, sekali cuci memang masih menyisakan seperenamnya. Namun, setelah tiga kali saja sisanya sudah 1/216, sehingga enam kali cuci seharusnya memberi sisa paling kecil.
 
-**Penyelesaian.** Konsentrasi 0,10 mol/L sama dengan 0,10 mmol/mL. Jadi, 1,0 mL larutan induk memuat 0,10 mmol pengotor. Untuk porsi 10 mL, setiap kali meniris kita menahan 1,0 dari 11,0 mL. Sesudah tiga kali, jumlah yang tersisa ialah 0,10 mmol × (1/11)³.
+**Penyelesaian.** Konsentrasi 0,10 mol/L sama dengan 0,10 mmol/mL. Jadi, 1,0 mL larutan induk memuat 0,10 mmol pengotor. Ketika kita menambahkan 10 mL cairan pencuci, pengotor tersebar merata di seluruh campuran. Setelah cairan meniris, hanya 1,0 dari 11,0 mL campuran itu yang tertahan pada endapan. Fraksi pengotor yang tertahan pun sama dengan fraksi cairan yang tertahan. Setiap porsi berikutnya menyisakan fraksi yang sama dari pengotor yang masih ada. Sesudah tiga kali pencucian, jumlah yang tersisa ialah 0,10 mmol × (1/11)³.
 
 | Cara | Fraksi tersisa | Pengotor tersisa |
 |---|---|---|
@@ -155,7 +155,7 @@ Selama endapan tumbuh, pembentukan setiap mol Fe(OH)₃ menghabiskan tiga mol OH
 
 Larutan mengandung Fe³⁺ 0,010 M dan Mg²⁺ 0,010 M. (a) Tentukan jendela pH untuk mengendapkan Fe(OH)₃ tuntas tanpa mengendapkan Mg(OH)₂. (b) Apakah bufer NH₃ 0,10 M + NH₄Cl 1,0 M cocok? Bagaimana dengan NH₃ 1,0 M + NH₄Cl 0,10 M? (p*K*a NH₄⁺ 9,24.)
 
-**Rencana.** Gunakan kadar sisa untuk Fe³⁺ dan kadar awal untuk Mg²⁺. Bandingkan kedua batas dengan pH yang diberikan oleh nisbah basa terhadap asam konjugatnya. Anggap komposisi bufer yang disebutkan mewakili konsentrasi bebas setelah pengendapan.
+**Rencana.** Batas bawah pH kita tentukan saat pengendapan besi sudah tuntas, sehingga yang masuk ke persamaan kelarutan ialah konsentrasi Fe³⁺ yang masih boleh tersisa. Untuk batas atas, kita mencari saat magnesium baru akan mulai mengendap. Pada saat itu konsentrasi Mg²⁺ praktis masih sama dengan konsentrasi awalnya. Sesudah mengetahui kedua batas ini, kita periksa apakah pH masing-masing bufer berada di antaranya. Anggap komposisi bufer yang disebutkan mewakili konsentrasi bebas setelah pengendapan.
 
 **Perkiraan.** Dari tabel, kita memiliki ruang dari sekitar pH 3 sampai sedikit di bawah 9,4. Jika NH₄⁺ sepuluh kali lebih banyak daripada NH₃, pH sekitar satu satuan di bawah 9,24. Membalik perbandingannya akan menaikkan pH hingga melewati batas magnesium.
 
@@ -187,7 +187,7 @@ Setiap kenaikan satu satuan pH menurunkan suku pertama seribu kali dan menaikkan
 
 Larutan mengandung Al³⁺ dan Fe³⁺ masing-masing 0,010 M. Sebagai data model dua spesies, gunakan *K*sp Al(OH)₃ = 3 × 10⁻³⁴, log *β*₄ Al(OH)₄⁻ = 33,0, *K*sp Fe(OH)₃ = 2 × 10⁻³⁹, log *β*₄ Fe(OH)₄⁻ = 34,4. (a) Pada pH berapa Al(OH)₃ paling sukar larut, dan berapa kelarutannya? (b) Pada rentang pH berapa sedikitnya 99,9 % Al mengendap? (c) Di atas pH berapa seluruh Al larut kembali, dan berapa persen Fe ikut larut pada pH 13?
 
-**Rencana.** Cari dahulu minimum kurva. Untuk mendapatkan kedua batas pengendapan, bandingkan kelarutan dengan 0,1 % dari kadar awal. Untuk mencari saat padatan habis, bandingkan kelarutan dengan seluruh kadar awal.
+**Rencana.** Di titik terendah kurva kelarutan, jumlah aluminium yang tertinggal dalam larutan paling sedikit. Jika kita bergerak dari titik itu ke arah yang lebih asam atau lebih basa, kelarutan kembali naik. Kita cari pH di kedua sisi saat kelarutan mencapai 0,1 % dari kadar awal. Untuk mengetahui kapan padatan habis larut dalam basa berlebih, kita perlu mengikuti kenaikan kelarutan lebih jauh sampai seluruh aluminium yang tersedia dapat larut.
 
 **Perkiraan.** Untuk Al, *K*₄ = 3 × 10⁻³⁴ × 10³³ = 0,3. Di dekat minimum, kedua suku dalam persamaan (14.7) seorde. Jika untuk sementara kita samakan keduanya, kita memperoleh [OH⁻]⁴ ≈ 10⁻³³. Akar pangkat empatnya berorde 10⁻⁸ M, sehingga kita mengharapkan minimum di sekitar pH 6. Jauh di sisi basa, seluruh Al baru dapat larut jika 0,3[OH⁻] mencapai 0,010 M. Ini memerlukan [OH⁻] sekitar 0,03 M atau pH sekitar 12,5.
 
@@ -246,7 +246,7 @@ Sebagai contoh, hidrolisis tioasetamida (CH₃CSNH₂) dapat menghasilkan H₂S 
 
 Larutan mengandung Cu²⁺, Cd²⁺, dan Zn²⁺, masing-masing 0,010 M, dan dijenuhkan dengan H₂S (0,10 M). (a) Pada pH 0,5, hitung [Cu²⁺] dan [Cd²⁺] yang tersisa, dan periksa apakah ZnS mengendap. (b) Ulangi pada pH 1,0. Pada pH mana pemisahan lebih baik?
 
-**Rencana.** Hitung [S²⁻] pada tiap pH. Bila *Q* = [M²⁺][S²⁻] mula-mula melebihi *K*sp, kita dapat menghitung kadar ion bebas yang tersisa dari *K*sp. Jika *Q* masih lebih kecil, seluruh ion logam tetap terlarut dalam model ini.
+**Rencana.** Hitung [S²⁻] pada tiap pH. Sebelum menghitung sisa ion logam, kita perlu memastikan bahwa sulfida logam itu dapat mengendap. Jika hasil kali ion awal *Q* = [M²⁺][S²⁻] melebihi *K*sp, pengendapan dapat berlangsung hingga larutan jenuh. Barulah kita dapat membagi *K*sp dengan [S²⁻] untuk memperoleh konsentrasi ion logam bebas pada kesetimbangan. Jika *Q* masih lebih kecil daripada *K*sp, seluruh ion logam tetap terlarut dalam model ini.
 
 **Perkiraan.** Pada pH 0,5 tersedia sekitar 10⁻²¹ M S²⁻. Membagi *K*sp CuS dan CdS dengan angka ini memberi sisa sekitar 10⁻¹⁴ dan 10⁻⁵ M. Untuk ZnS, kita baru mencapai kejenuhan saat [S²⁻] sekitar 2,5 × 10⁻²⁰ M. Bila pH naik setengah satuan, [S²⁻] naik sepuluh kali. Kenaikan itu mungkin cukup untuk menuntaskan Cd tanpa mengendapkan Zn.
 
@@ -254,7 +254,7 @@ Larutan mengandung Cu²⁺, Cd²⁺, dan Zn²⁺, masing-masing 0,010 M, dan dij
 
 Dengan padatan CuS dan CdS yang sudah terbentuk, kita memperoleh [Cu²⁺] = (6,3 × 10⁻³⁶)/(1,24 × 10⁻²¹) = **5,1 × 10⁻¹⁵ M** dan [Cd²⁺] = (8,0 × 10⁻²⁷)/(1,24 × 10⁻²¹) = **6,5 × 10⁻⁶ M**. Masih ada sekitar 0,065 % Cd semula.
 
-(b) Pada pH 1,0, [S²⁻] menjadi 1,24 × 10⁻²⁰ M. Karena penyebutnya sepuluh kali lebih besar, [Cu²⁺] turun menjadi **5,1 × 10⁻¹⁶ M** dan [Cd²⁺] menjadi **6,5 × 10⁻⁷ M**. Untuk ZnS, *Q*/*K*sp naik menjadi **0,496**, masih di bawah satu.
+(b) Pada pH 1,0, [S²⁻] menjadi 1,24 × 10⁻²⁰ M. Konsentrasi sulfida yang sepuluh kali lebih besar ini memperkecil konsentrasi logam bebas yang setimbang dengan endapannya. Akibatnya, [Cu²⁺] turun menjadi **5,1 × 10⁻¹⁶ M** dan [Cd²⁺] menjadi **6,5 × 10⁻⁷ M**. Untuk ZnS, *Q*/*K*sp naik menjadi **0,496**, masih di bawah satu.
 
 **Memahami hasil.** Di antara kedua pilihan, **pH 1,0** memenuhi kedua syarat. Batas sisa Cd tercapai sekitar pH 0,905 dan ZnS segar mulai jenuh sekitar pH 1,152. Kenaikan sekitar 0,15 satuan dari pH 1,0 saja sudah cukup untuk mendekati kejenuhan ZnS. Nilai *K*sp sulfida sangat bergantung pada bentuk padatannya, sehingga ketelitian angka ini berguna untuk membandingkan hasil hitungan dalam satu model. Rentang yang dapat dipakai di laboratorium tetap harus diuji.
 :::

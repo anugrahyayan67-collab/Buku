@@ -45,7 +45,7 @@ Gunakan model dengan [HL]org bebas 0,10 M dalam kloroform dan kedua volume sama.
 
 (c) Pada pH 1,50, log *D* Cu = 2,80 dan log *D* Ni = −1,20. Nilai *D* masing-masing sekitar 631 dan 0,0631. Kini sekitar **99,84 % Cu** dan **5,94 % Ni** ikut terambil.
 
-**Memahami hasil.** Kenaikan pH tadi hanya menambah perolehan Cu kurang dari satu poin persentase, tetapi bagian Ni yang terbawa naik sekitar enam kali. Rentang yang memenuhi kedua syarat hanya selebar 0,00436 satuan pH. Ketelitian data ilustrasi ini tidak mendukung pengaturan pH seteliti itu. Apalagi pada pH sangat rendah sebagian oksin dapat terprotonasi dan berpindah ke air. Hasil ini memberi alasan untuk mencari cara menahan Ni di air sebelum kita mencoba memisahkan kedua logam.
+**Memahami hasil.** Kenaikan pH tadi hanya menambah perolehan Cu kurang dari satu poin persentase, tetapi bagian Ni yang terbawa naik sekitar enam kali. Rentang yang memenuhi kedua syarat hanya selebar 0,00436 satuan pH. Dengan rentang sesempit itu, sedikit saja pH bergeser ke bawah, terlalu banyak Cu dapat tertinggal di air. Jika pH bergeser ke atas, terlalu banyak Ni dapat ikut terekstraksi. Data ilustrasi ini pun belum cukup teliti untuk menetapkan kedua batas pH sedekat itu. Apalagi pada pH sangat rendah sebagian oksin dapat terprotonasi dan berpindah ke air. Hasil ini memberi alasan untuk mencari cara menahan Ni di air sebelum kita mencoba memisahkan kedua logam.
 :::
 
 ::: {.dalam}
@@ -149,7 +149,7 @@ Anion X⁻ diekstraksi ke kloroform sebagai pasangan ion dengan Bu₄N⁺. Angga
 | 1,0 × 10⁻³ | 10 | 90,9 % | 0,0010 | 0,10 % |
 | 1,0 × 10⁻² | 100 | 99,0 % | 0,010 | 0,99 % |
 
-**Memahami hasil.** Ketika konsentrasi Q⁺ naik sepuluh kali, nisbah *D* perklorat terhadap *D* klorida tetap 10⁴. Namun, bagian perklorat yang kita ambil hanya meningkat dari 90,9 % menjadi 99,0 %, sedangkan bagian klorida yang ikut naik hampir sepuluh kali. Nisbah *D* kedua zat dan nisbah perolehannya memberi informasi yang berbeda.
+**Memahami hasil.** Ketika konsentrasi Q⁺ naik sepuluh kali, nisbah *D* perklorat terhadap *D* klorida tetap 10⁴. Namun, bagian perklorat yang kita ambil hanya meningkat dari 90,9 % menjadi 99,0 %, sedangkan bagian klorida yang ikut naik hampir sepuluh kali. Mengapa kenaikannya begitu berbeda? Sejak awal hampir seluruh perklorat sudah berada di fase organik, sehingga hanya sedikit yang masih dapat berpindah. Sebaliknya, sebagian besar klorida masih tersedia di air. Jadi, meskipun nisbah *D* tetap, perbandingan jumlah kedua ion dalam ekstrak dapat berubah.
 
 Misalkan jumlah awal klorida 1 000 kali jumlah perklorat. Pada konsentrasi Q⁺ yang lebih tinggi, dari setiap 1 mol perklorat awal kita akan memperoleh 0,990 mol perklorat bersama 1 000 × 0,00990 = 9,90 mol klorida. Jadi, klorida di ekstrak masih sepuluh kali sebanyak perklorat. Perhitungan seperti ini membantu kita memutuskan apakah kenaikan perolehan sepadan dengan bertambahnya pengganggu.
 :::
@@ -204,7 +204,7 @@ $$n=100\left(\frac{1{,}5}{0{,}857864}\right)^2\approx305{,}74.$$
 
 Kita harus melakukan sedikitnya **306 pemindahan** dalam model ini.
 
-**Memahami hasil.** Dengan 300 pemindahan, resolusi sudah sekitar 1,486. Jika angka itu dibulatkan menjadi 1,5 sebelum dibandingkan dengan sasaran, kita bisa berhenti terlalu awal. Namun, untuk memutuskan tabung mana yang perlu digabung, nilai resolusi saja belum cukup. Kita perlu mengetahui jumlah setiap zat di kedua sisi batas pengumpulan. Hubungan antara resolusi dan akar jumlah tahap ini akan kita jumpai lagi pada pembahasan pelat teoretis di Bab 18.
+**Memahami hasil.** Dengan 300 pemindahan, resolusi sudah sekitar 1,486. Jika angka itu dibulatkan menjadi 1,5 sebelum dibandingkan dengan sasaran, kita bisa berhenti terlalu awal. Namun, untuk memutuskan tabung mana yang perlu digabung, nilai resolusi saja belum cukup. Jika kita menyertakan satu tabung lagi di dekat batas pengumpulan, kita mungkin memperoleh lebih banyak zat yang dicari sekaligus membawa lebih banyak pengotor. Untuk menilai untung ruginya, kita perlu mengetahui jumlah setiap zat di kedua sisi batas itu. Hubungan antara resolusi dan akar jumlah tahap ini akan kita jumpai lagi pada pembahasan pelat teoretis di Bab 18.
 :::
 
 Misalkan kita ingin mengumpulkan zat pertama. Tabung di ujung kiri biasanya mengandung sangat sedikit zat kedua, tetapi jumlah zat pertama di sana juga sedikit. Setiap tabung tambahan yang kita gabungkan meningkatkan perolehan zat pertama. Ketika mendekati pusat sebaran kedua, kita juga memasukkan makin banyak pengotor. Untuk menilai akibat satu pilihan batas, kita jumlahkan fraksi *T*ₙ,ᵣ dari tabung 0 sampai tabung terakhir yang kita pilih.

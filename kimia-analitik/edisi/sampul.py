@@ -52,7 +52,7 @@ open(f'{K}/sampul.html', 'w').write(f'''<!doctype html><html><head><meta charset
 @page{{size:A4;margin:0}} body{{margin:0;font-family:Inter,sans-serif}}
 .pg{{width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page;color:#0b3a44;background:#f7fcfc}}
 .bar{{position:absolute;left:0;top:0;bottom:0;width:9mm;background:#0b3a44}}
-.ed{{position:absolute;top:24mm;left:22mm;font-size:9pt;letter-spacing:6px;font-weight:800;color:#b9801a}}
+.ed{{position:absolute;top:24mm;left:22mm;font-size:9pt;letter-spacing:3px;font-weight:800;color:#b9801a}}
 .pen{{position:absolute;top:24mm;right:18mm;font-size:9pt;font-weight:800;letter-spacing:6px;color:#0b3a44}}
 .jd{{position:absolute;top:36mm;left:20mm;font-size:54pt;font-weight:900;line-height:.88;letter-spacing:-1px;color:#0b3a44}}
 .jd span{{color:#13808f}}
@@ -69,7 +69,7 @@ open(f'{K}/sampul.html', 'w').write(f'''<!doctype html><html><head><meta charset
 .tp{{position:absolute;left:22mm;right:20mm;bottom:22mm;background:#eef8f9;padding:5mm 6mm;font-family:Caladea,serif;font-size:10pt;line-height:1.55;color:#1f3438}}
 .tp b{{font-family:Inter,sans-serif;font-size:8.5pt;letter-spacing:2px;color:#13808f;display:block;margin-bottom:1.5mm}}
 </style></head><body>
-<div class="pg"><div class="bar"></div><div class="ed">EDISI PERTAMA</div><div class="pen">SEPTIAN ANUGRAH DWI PUTRA</div>
+<div class="pg"><div class="bar"></div><div class="ed">EDISI PERTAMA (CETAK COBA)</div><div class="pen">SEPTIAN ANUGRAH DWI PUTRA</div>
 <div class="jd">KIMIA<br><span>ANALITIK 1</span></div>
 <div class="sb">Dasar Analisis dan Pemisahan · dari sampel sampai angka yang dapat dipercaya</div>
 <div class="panel"><img src="sampul-latar.png"></div></div>

@@ -57,7 +57,7 @@ ax.text(7.375, 1.78, '35,24 %', ha='center', fontsize=15, fontweight='bold', fam
 ax.text(7.375, 1.45, '± 0,05 %', ha='center', fontsize=10, **F)
 ax.text(7.375, 3.0, 'angka yang\ndapat dipercaya', ha='center', fontsize=10.5, **F)
 ax.text(W / 2, 4.65, 'dari sampel sampai angka', ha='center', fontsize=14, fontweight='bold', family='Liberation Sans', color=TUA)
-simpan(1, f, 'Proses analisis klasik dalam tiga langkah: sampel ditimbang dengan neraca analitik, dititrasi sampai titik akhir, lalu hasilnya dilaporkan sebagai angka beserta ketidakpastiannya.')
+simpan(1, f, 'Dari penimbangan kita tahu massa sampel. Volume titran yang diperlukan hingga titik akhir membantu kita menghitung massa besi di dalamnya. Perbandingan kedua massa itu memberi kadar besi.')
 print('ok1')
 
 # Bab 2: dari ulangan sampai keputusan — titik-titik ulangan, kurva normal, selang kepercayaan
@@ -106,7 +106,7 @@ ax.text(7.375, 2.05, '35,09 %', ha='center', fontsize=15, fontweight='bold', fam
 ax.text(7.375, 1.72, '± 0,06 %', ha='center', fontsize=10, **F)
 ax.text(7.375, 1.35, 'acuan 35,24 %', ha='center', fontsize=8, **F)
 ax.text(7.375, 3.25, 'ada bias\nnyata?', ha='center', fontsize=10.5, **F)
-simpan(2, f, 'Lima ulangan tidak pernah sama persis. Sebarannya mengikuti kurva normal, rerata diberi selang kepercayaan, dan uji statistik memutuskan apakah selisih dengan nilai acuan nyata atau hanya kebetulan.')
+simpan(2, f, 'Rerata lima hasil pengukuran kadar besi lebih rendah daripada nilai acuan. Untuk menilai apakah selisih itu dapat dijelaskan oleh variasi acak, kita perlu melihat seberapa jauh hasil ulangan tersebar.')
 print('ok2')
 
 # Bab 3: dari lahan sampai kartu kendali — petak berlapis, kurva kalibrasi, kartu kendali
@@ -147,7 +147,7 @@ ax.plot(px, yc + np.array(vals), color=UT, lw=1.3)
 for a, b in zip(px, vals): ax.add_patch(Circle((a, yc + b), 0.045, fc=UT, ec=TUA, lw=0.6, zorder=5))
 ax.text(x0 + w / 2, 3.85, 'jaminan mutu', ha='center', fontsize=11, **F)
 ax.text(x0 + w / 2, 1.2, 'terkendali', ha='center', fontsize=9.5, color=UT, family='Liberation Sans')
-simpan(3, f, 'Hasil analisis hanya sebaik rantainya: sampel diambil dengan rencana (di sini sampling berlapis), sinyal diubah menjadi konsentrasi lewat kurva kalibrasi, dan mutu pengukuran dijaga setiap hari dengan kartu kendali.')
+simpan(3, f, 'Sampel dari kedua bagian lahan perlu mewakili lahan yang kita teliti. Kurva kalibrasi menghubungkan sinyal dengan konsentrasi, sedangkan kartu kendali membantu kita memantau kestabilan pengukuran.')
 print('ok3')
 
 # Bab 4: kesetimbangan dalam gelas — endapan dan ion, Q lawan K, skala pH

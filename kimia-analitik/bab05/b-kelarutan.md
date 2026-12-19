@@ -1,6 +1,8 @@
 ## 5.4 Kelarutan yang dipengaruhi pH
 
-Contoh CaCO₃ di subbab sebelumnya memuat gagasan umum yang sangat berguna: bila anion garam sukar larut adalah basa, asam "mencuri" anion itu dari kesetimbangan kelarutan, sehingga lebih banyak padatan melarut. Hampir semua anion yang membentuk endapan penting dalam analisis adalah basa: OH⁻, CO₃²⁻, C₂O₄²⁻, PO₄³⁻, F⁻, CrO₄²⁻, dan S²⁻. Hanya anion dari asam kuat (Cl⁻, Br⁻, I⁻, SO₄²⁻ pada pH di atas 2) yang praktis tidak terpengaruh.
+Pada contoh CaCO₃, kita melihat bahwa sebagian karbonat terlarut menerima proton dan berubah menjadi bikarbonat. Apa yang terjadi jika kita menurunkan pH larutan yang sudah jenuh dan masih bersentuhan dengan padatan? Makin banyak karbonat menerima proton, sehingga konsentrasi CO₃²⁻ bebas turun. Hasil kali ion pun turun ke bawah *K*sp dan lebih banyak CaCO₃ dapat larut.
+
+Kita dapat menggunakan penalaran yang sama untuk anion lain yang juga dapat menerima proton. Contohnya ialah OH⁻, CO₃²⁻, C₂O₄²⁻, PO₄³⁻, F⁻, CrO₄²⁻, dan S²⁻. Pada kondisi yang sama, Cl⁻, Br⁻, dan I⁻ praktis tetap dalam bentuk ionnya. Untuk SO₄²⁻, kita perlu memperhatikan seberapa dekat pH larutan dengan p*K*a HSO₄⁻, yaitu 1,99 (Tabel C.1). Di sekitar pH 2, konsentrasi HSO₄⁻ dan SO₄²⁻ masih hampir sama. Baru ketika pH jauh lebih tinggi, bagian sulfat yang terprotonasi menjadi kecil.
 
 ### Kelarutan pada pH yang dikendalikan
 
@@ -143,7 +145,7 @@ Sebelum AgCl ditambahkan, jumlah NH₃ dan NH₄⁺ dalam setiap larutan adalah 
 
 **Perkiraan.** Bila Ag(NH₃)₂⁺ dominan, AgCl + 2NH₃ ⇌ Ag(NH₃)₂⁺ + Cl⁻ dengan *K* = *K*sp β₂ = 1,8 × 10⁻¹⁰ × 1,7 × 10⁷ = 3,0 × 10⁻³, sehingga *s*² = *K*[NH₃]² dan *s* ≈ 0,055[NH₃]. Pada pH 8, hanya sekitar 5 % amonia berupa NH₃ (0,027 M), jadi *s* ≈ 1,5 × 10⁻³ M. Pada pH 11 hampir semua berupa NH₃, *s* ≈ 0,025 M.
 
-**Penyelesaian.** Pisahkan dulu amonia yang terikat pada perak. Dari sisa yang belum terikat, hanya fraksi $a=1/(1+10^{9{,}244-\mathrm{pH}})$ yang berupa NH₃. Sisanya berupa NH₄⁺. Karena itu, pada neraca Contoh 5.6 kita ganti suku *L* dengan *L*/*a*, yaitu jumlah NH₃ dan NH₄⁺ yang belum terikat.
+**Penyelesaian.** Dalam neraca amonia, kita perlu menghitung bagian yang terikat pada perak dan bagian yang belum terikat secara terpisah. Dari sisa yang belum terikat, hanya fraksi $a=1/(1+10^{9{,}244-\mathrm{pH}})$ yang berupa NH₃. Sisanya berupa NH₄⁺. Misalkan *L* menyatakan konsentrasi NH₃ bebas seperti pada Contoh 5.6. Karena *L* hanya mencakup fraksi *a* dari seluruh amonia yang belum terikat, konsentrasi gabungan NH₃ dan NH₄⁺ ialah *L*/*a*. Besaran inilah yang menggantikan suku *L* dalam neraca amonia.
 
 $$0{,}50=\frac{L}{a}+s\frac{\beta_1 L+2\beta_2 L^2}{1+\beta_1L+\beta_2 L^2}.$$
 

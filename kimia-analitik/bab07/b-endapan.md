@@ -10,7 +10,7 @@ Bayangkan AgCl yang baru mengendap ketika AgNO₃ sudah ditambahkan sedikit berl
 
 Partikel bermuatan positif menarik anion dari larutan (di sini NO₃⁻) membentuk lapisan kedua yang lebih longgar, **lapisan ion lawan**, yang menetralkan muatan partikel secara keseluruhan. Kedua lapisan bersama-sama disebut **lapisan listrik ganda**. Ketika dua partikel saling mendekat, lapisan ion lawannya (bermuatan sama) lebih dulu bersentuhan dan saling menolak. Makin tebal lapisan ion lawan, makin jauh jarak yang harus ditempuh partikel sebelum gaya tarik van der Waals yang berjangkauan pendek dapat merekatkannya, dan makin stabil koloid itu.
 
-Pemikiran ini langsung meramalkan beberapa hal:
+Jika kestabilan koloid bergantung pada muatan permukaan dan tebal lapisan ion lawan, apa yang dapat kita ubah agar partikel AgCl lebih mudah menggumpal?
 
 - Muatan partikel bergantung pada ion kisi mana yang berlebih. Bila Cl⁻ berlebih, AgCl menyerap Cl⁻ dan bermuatan negatif dengan ion lawan Na⁺ (atau H⁺). **Tepat di titik ekuivalen**, ketika tidak ada ion kisi yang berlebih, partikel hampir tidak bermuatan dan menggumpal paling mudah. Gejala ini akan kita manfaatkan lagi dalam indikator adsorpsi (metode Fajans, Bab 10).
 - Penambahan elektrolit memampatkan lapisan ion lawan: ion lawan yang diperlukan untuk menetralkan muatan partikel kini tersedia dalam volume larutan yang lebih kecil di dekat permukaan. Partikel dapat saling mendekat sampai jarak yang cukup untuk melekat. Inilah **koagulasi** (penggumpalan) oleh elektrolit.
@@ -49,9 +49,9 @@ Dalam model ini, fraksi Ag⁺ yang berada di permukaan juga 0,1576. Setiap mol A
 
 ### Peptisasi: ketika mencuci justru merusak
 
-Endapan koloid yang sudah menggumpal harus dicuci untuk membuang pengotor. Jika dicuci dengan **air murni**, elektrolit di sekitar gumpalan ikut tercuci, lapisan ion lawan mengembang lagi, dan partikel kembali saling menolak. Gumpalan pecah menjadi koloid yang menembus penyaring. Gejala ini disebut **peptisasi**. Analis yang tidak mengenalnya hanya melihat filtrat yang tiba-tiba keruh pada pencucian ketiga atau keempat, dan hasil yang terlalu rendah.
+Bayangkan filtrat yang semula jernih tiba-tiba keruh pada pencucian ketiga atau keempat dengan **air murni**. Mengapa partikel yang semula tertahan pada penyaring kini dapat lolos? Setiap kali kita mencuci endapan, sebagian elektrolit di sekitar gumpalan ikut terbuang. Lapisan ion lawan kembali mengembang sehingga tolakan antarpartikel dapat memecah gumpalan menjadi partikel koloid. Peristiwa ini disebut **peptisasi**. Partikel yang lolos bersama filtrat tidak ikut tertimbang, sehingga hasil analisis menjadi terlalu rendah.
 
-Penyelesaiannya: cuci dengan larutan **elektrolit yang mudah menguap** ketika endapan dikeringkan atau dipijarkan. AgCl dicuci dengan HNO₃ encer (misalnya 0,01 M); oksida besi atau aluminium terhidrat dicuci dengan larutan NH₄NO₃ atau NH₄Cl encer, yang terurai atau menyublim ketika dipijarkan. Elektrolit pencuci menjaga gumpalan tetap utuh, menggantikan ion lawan yang tidak diinginkan, lalu hilang sendiri.
+Kita tetap perlu membuang pengotor, tetapi selama pencucian harus ada cukup elektrolit untuk mempertahankan gumpalan. Karena itu, kita memilih **elektrolit yang mudah menguap** atau terurai saat endapan dikeringkan atau dipijarkan, agar elektrolit pencuci tidak ikut tertimbang. Untuk AgCl kita gunakan HNO₃ encer (misalnya 0,01 M). Untuk oksida besi atau aluminium terhidrat, kita dapat menggunakan larutan NH₄NO₃ atau NH₄Cl encer yang terurai atau menyublim ketika dipijarkan.
 
 ### Pencernaan
 
@@ -81,7 +81,9 @@ Endapan yang RSS-nya dapat dibuat kecil (BaSO₄, CaC₂O₄, MgNH₄PO₄·6H�
 
 ### Pematangan Ostwald
 
-Mengapa pencernaan memperbesar kristal? Partikel kecil sedikit lebih larut daripada partikel besar (kotak *dalam* di subbab 7.2). Dalam larutan yang jenuh terhadap kristal besar, kristal kecil sebenarnya sedikit di bawah jenuh: ia melarut perlahan, dan zat yang dilepasnya mengendap di kristal besar. Seiring waktu partikel kecil lenyap dan partikel besar tumbuh. Gejala ini disebut **pematangan Ostwald**. Pada saat yang sama, kristal yang tumbuh perlahan mempunyai susunan yang lebih teratur, dan pengotor yang sempat terjebak di cacat kisi atau di kantong larutan berkesempatan lepas. Endapan yang dicerna lebih **besar** dan lebih **murni**.
+Mengapa pencernaan memperbesar kristal? Bayangkan sebuah kristal kecil dan sebuah kristal besar dalam larutan induk yang sama. Kristal kecil sedikit lebih mudah larut daripada kristal besar (kotak *dalam* di subbab 7.2). Ketika larutan sudah jenuh terhadap kristal besar, larutan itu masih dapat melarutkan sebagian kristal kecil. Zat yang baru larut membuat larutan lewat jenuh terhadap kristal besar, sehingga zat itu dapat mengendap di permukaannya.
+
+Lama-kelamaan, kristal kecil menghilang dan kristal besar tumbuh. Peristiwa ini disebut **pematangan Ostwald**. Selama pelarutan dan pertumbuhan kembali itu, pengotor yang terjebak di cacat kisi atau di kantong larutan berkesempatan lepas. Dengan demikian, pencernaan dapat menghasilkan kristal yang lebih **besar** dan lebih **murni**.
 
 Pematangan bekerja lebih baik pada suhu tinggi (kelarutan dan laju pelarutan lebih besar), dan hasilnya dapat dibayangkan dengan angka sederhana: bila partikel rata-rata tumbuh dari 0,1 µm menjadi 1 µm tanpa kehilangan massa, jumlah partikel turun seribu kali dan luas permukaan total turun sepuluh kali (Contoh 7.4).
 
@@ -187,9 +189,9 @@ Selain empat jenis itu, ada gejala yang mirip tetapi berbeda waktu: **pascapenge
 
 ### Galat dapat positif atau negatif
 
-Pengotor tidak selalu menambah massa. Tandanya bergantung pada **apa yang terbawa** dan **apa yang terjadi padanya** ketika endapan dikeringkan atau dipijarkan. Dua aturan berpikir:
+Untuk menentukan tanda galat, bayangkan lebih dahulu berapa massa yang akan kita timbang seandainya seluruh analit menjadi bentuk timbang yang murni. Sekarang periksa **apa yang terbawa** bersama endapan dan **apa yang terjadi padanya** selama pengeringan atau pemijaran. Ada dua keadaan yang perlu kita bedakan.
 
-- Bila pengotor yang terbawa **tidak mengandung analit** (misalnya garam asing), massa endapan bertambah: galat **positif**.
+- Bila pengotor **tidak mengandung analit** dan masih menyisakan padatan setelah pemijaran, massa padatan itu menambah massa bentuk timbang. Galatnya **positif**.
 - Bila pengotor **mengandung analit** dalam bentuk yang lebih ringan per mol analit dibandingkan bentuk timbang, atau bila sebagian analitnya hilang ketika dipijarkan, galatnya **negatif**.
 
 ::: {.contoh}
@@ -197,7 +199,7 @@ Pengotor tidak selalu menambah massa. Tandanya bergantung pada **apa yang terbaw
 
 Pada penetapan sulfat, seluruh sulfat sampel seharusnya menghasilkan 0,5000 g BaSO₄. Tinjau empat kemungkinan terpisah. Masing-masing endapan membawa 2,0 mg pengotor sebelum pemijaran. Anggap sulfat dalam Fe₂(SO₄)₃ dan Na₂SO₄ berasal dari sampel. Gunakan model perubahan berikut selama pemijaran. (a) Fe₂(SO₄)₃ menghasilkan Fe₂O₃ dan melepaskan SO₃. (b) BaCl₂ tetap. (c) Ba(NO₃)₂ menghasilkan BaO. (d) Na₂SO₄ tetap. Hitung massa akhir dan galat relatif tiap kasus.
 
-**Perkiraan.** BaCl₂ dan Ba(NO₃)₂ adalah barium yang "menumpang" tanpa membawa sulfat: hasil tinggi. Fe₂(SO₄)₃ dan Na₂SO₄ membawa **sulfat sampel** dalam bentuk lain; sulfat itu seharusnya menjadi BaSO₄ yang lebih berat: hasil rendah.
+**Perkiraan.** BaCl₂ dan Ba(NO₃)₂ tidak membawa sulfat sampel. Padatan yang tersisa dari kedua garam itu akan menambah massa BaSO₄ yang ditimbang. Sebaliknya, setiap mol **sulfat sampel** yang masuk ke dalam Fe₂(SO₄)₃ atau Na₂SO₄ mengurangi jumlah BaSO₄ yang terbentuk. Karena sisa pemijaran kedua garam ini lebih ringan daripada BaSO₄ yang seharusnya terbentuk dari sulfat tersebut, kita memperkirakan hasilnya terlalu rendah.
 
 **Penyelesaian.** (a) Fe₂(SO₄)₃ 2,0 mg mengandung 3 × 2,0/399,86 = 0,01501 mmol sulfat. Seandainya sulfat itu mengendap sebagai BaSO₄, massanya 0,01501 × 233,39 = 3,502 mg. Yang tertimbang justru Fe₂O₃: 2,0 × 159,69/399,86 = 0,799 mg. Selisih: 0,799 − 3,502 = −2,70 mg, galat relatif −2,70/500,0 = −0,54 %. Massa akhir = 500,0 − 3,502 + 0,799 ≈ **497,30 mg**.
 
@@ -212,7 +214,7 @@ Pada penetapan sulfat, seluruh sulfat sampel seharusnya menghasilkan 0,5000 g Ba
 
 ### Pengendapan ulang
 
-Untuk pengotor permukaan dan pengotor yang terperangkap, ada obat yang ampuh walaupun memakan waktu: endapan disaring, **dilarutkan kembali**, lalu **diendapkan sekali lagi**. Pada pengendapan kedua, larutan hanya berisi pengotor yang sempat terbawa endapan pertama, sehingga konsentrasi pengotor jauh lebih rendah, dan jumlah yang terbawa ikut turun sebanding.
+Jika pengotor melekat pada permukaan atau terperangkap dalam endapan, kita dapat menyaring endapan, **melarutkannya kembali**, lalu **mengendapkannya sekali lagi**. Mengapa mengulangi pekerjaan yang sama dapat menghasilkan endapan yang lebih murni? Sebagian besar pengotor sudah kita pisahkan bersama filtrat pertama. Ketika endapan dilarutkan kembali, hanya pengotor yang ikut tertahan pada penyaring yang masuk ke larutan kedua. Kalaupun bagian pengotor yang terbawa tetap sama secara persentase, massanya kini jauh lebih kecil.
 
 ::: {.contoh}
 **Contoh 7.7 · Mengapa besi(III) diendapkan dua kali bila ada nikel**

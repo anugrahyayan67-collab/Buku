@@ -111,7 +111,7 @@ Sebanyak 25,0 mL larutan analit 0,0200 M dalam air dikocok dengan 10,0 mL oktano
 
 (c) Dari 1-butanol ke 1-pentanol ada penambahan satu gugus CH₂. Dengan taksiran yang diberikan, log *P* naik menjadi 0,88 + 0,5 = 1,38 atau sekitar **1,4**. Kenaikan 0,5 pada skala logaritma berarti *P* menjadi $10^{0{,}5}$ ≈ 3,16 kali semula.
 
-**Memahami hasil.** Andaikan sebagian analit pada (a) menempel di dinding. Kita akan keliru memasukkan jumlah yang hilang itu ke dalam 0,4125 mmol dan memperoleh *K*D yang terlalu besar. Pada (b), nilai energi yang sama berlaku untuk contoh sebelumnya meskipun hanya 94,4 % I₂ berpindah. Mengubah volume dapat mengubah perolehan tanpa mengubah energi transfer baku. Pada (c), sumbangan gugus terhadap log *P* dapat diperkirakan secara aditif hanya bila lingkungan kimianya cukup serupa.
+**Memahami hasil.** Pada (a) kita menyimpulkan bahwa 0,4125 mmol analit masuk ke oktanol hanya dari berkurangnya jumlah analit di air. Seandainya sebagian analit menempel pada dinding wadah, kita akan ikut menghitungnya sebagai analit dalam oktanol. Akibatnya, konsentrasi yang kita hitung untuk fase oktanol terlalu tinggi dan *K*D yang kita peroleh pun terlalu besar. Pada (b), nilai energi yang sama berlaku untuk contoh sebelumnya meskipun hanya 94,4 % I₂ berpindah. Mengubah volume dapat mengubah perolehan tanpa mengubah energi transfer baku. Pada (c), sumbangan gugus terhadap log *P* dapat diperkirakan secara aditif hanya bila lingkungan kimianya cukup serupa.
 :::
 
 ::: {.kuis}
@@ -149,7 +149,7 @@ Untuk I₂ antara CCl₄ dan air, *K*D = 85; dalam air, I₂ + I⁻ ⇌ I₃⁻ 
 
 **Penyelesaian.** Di air, [I₃⁻]/[I₂] = *K*[I⁻] = (710 M⁻¹)(0,10 M) = 71. Untuk setiap satu bagian I₂ bebas, ada 71 bagian lagi dalam bentuk I₃⁻. Konsentrasi total analit di air menjadi 72[I₂]aq, sedangkan konsentrasi di CCl₄ masih 85[I₂]aq jika pengaruh garam terhadap partisi I₂ kita abaikan. Dengan demikian, *D* = 85/72 ≈ **1,18**.
 
-**Memahami hasil.** Kita dapat melihat besarnya perubahan ini dengan memakai volume pada Contoh 16.1. Nisbah jumlah di CCl₄ terhadap jumlah di air sekarang hanya 1,18 × 10/50 ≈ 0,236. Bagian yang masuk ke CCl₄ turun dari 94,4 % menjadi 0,236/1,236 atau sekitar 19,1 %. Pembentukan I₃⁻ yang membantu melarutkan iodin dalam larutan baku Bab 13 juga dapat membantu mengambil kembali iodin dari fase organik ke larutan KI.
+**Memahami hasil.** Kita dapat melihat besarnya perubahan ini dengan memakai volume pada Contoh 16.1. Nisbah jumlah di CCl₄ terhadap jumlah di air sekarang hanya 1,18 × 10/50 ≈ 0,236. Artinya, untuk setiap satu bagian iodin yang tertinggal di air, hanya ada sekitar seperempat bagian di fase organik. Jika kita membandingkan jumlah di fase organik dengan jumlah di kedua fase, tampak bahwa fraksi yang masuk ke CCl₄ turun dari 94,4 % menjadi 0,236/1,236 atau sekitar 19,1 %. Pembentukan I₃⁻ yang membantu melarutkan iodin dalam larutan baku Bab 13 juga dapat membantu mengambil kembali iodin dari fase organik ke larutan KI.
 :::
 
 Kali ini bayangkan reaksi berlangsung di lapisan yang lain. Dalam pelarut nonpolar seperti benzena, dua molekul asam karboksilat dapat berikatan hidrogen membentuk dimer (HA)₂. Satu mol dimer menyumbang **dua mol** asam pada neraca analit. Jika *K*₂ = [(HA)₂]org/[HA]org² dalam M⁻¹, konsentrasi total di fase organik menjadi [HA]org + 2*K*₂[HA]org².
@@ -217,7 +217,7 @@ Analit dengan *D* = 3,0 diekstraksi dari 50,0 mL air dengan total 50,0 mL pelaru
 |---|---|---|---|---|---|
 | Terekstraksi | 75,0 % | 84,0 % | 90,5 % | 92,7 % | 95,0 % |
 
-**Memahami hasil.** Perubahan dari satu ke dua porsi menaikkan perolehan sebesar 9 poin persentase. Untuk beralih dari lima ke sepuluh porsi kita harus melakukan lima pemisahan lapisan tambahan dan hanya memperoleh sekitar 2,2 poin lagi. Jika sasaran kita 90 %, lima porsi sudah memadai dalam model ini. Jika sasarannya 99 %, kita perlu menambah jumlah pelarut atau mencari kondisi yang memberi *D* lebih besar. Di laboratorium, pertimbangkan juga waktu, emulsi dan cairan yang tertinggal setiap kali lapisan dipisahkan.
+**Memahami hasil.** Perubahan dari satu ke dua porsi menaikkan perolehan sebesar 9 poin persentase. Setelah beberapa kali ekstraksi, hanya sedikit analit yang tersisa di air. Pelarut segar masih dapat mengambil sebagian dari sisa itu, tetapi jumlah yang kita peroleh setiap kali makin kecil. Untuk beralih dari lima ke sepuluh porsi kita harus melakukan lima pemisahan lapisan tambahan dan hanya memperoleh sekitar 2,2 poin lagi. Jika sasaran kita 90 %, lima porsi sudah memadai dalam model ini. Jika sasarannya 99 %, kita perlu menambah jumlah pelarut atau mencari kondisi yang memberi *D* lebih besar. Di laboratorium, pertimbangkan juga waktu, emulsi dan cairan yang tertinggal setiap kali lapisan dipisahkan.
 :::
 
 Salah satu cara yang dapat kita uji ialah menambahkan garam ke fase air. Untuk banyak zat organik netral, penambahan NaCl membuat kelarutannya di air berkurang. Pada konsentrasi zat yang sama, aktivitasnya dalam air bergaram dapat lebih tinggi daripada dalam air murni. Setelah kedua fase mencapai kesetimbangan baru, konsentrasi zat dalam air pun lebih rendah dan *D* meningkat. Gejala ini disebut **penggaraman** (*salting out*). Besarnya bergantung pada jenis garam dan zat terlarut. Garam kadang juga membantu memisahkan emulsi, tetapi pengaruhnya terhadap distribusi analit perlu diuji.
@@ -283,7 +283,7 @@ Pada pH yang sama, nisbah [BH⁺]/[B] mencapai $10^{9{,}50-2{,}0}$ = $10^{7{,}5}
 
 (b) Setelah eter pertama dipisahkan, hampir semua amina masih di air. Pada pH 12,0 kita memperoleh *D* = 50/(1 + $10^{9{,}50-12{,}0}$) ≈ 49,84. Jadi, eter kedua mengambil (49,84/50,84) × 100 % ≈ **98,0 %** amina yang tersisa. Pada ketelitian ini hasilnya juga 98,0 % dari jumlah semula.
 
-**Memahami hasil.** Pada pH 2, nisbah kedua nilai *D* sekitar 6,3 × 10⁷. Untuk mengetahui komposisi ekstrak kita tetap perlu mengalikan jumlah awal tiap zat dengan fraksi yang terambil. Dengan volume yang sama, bahkan *D* = 50 hanya memberi perolehan 50/51. Aturan memilih pH dua satuan di bawah p*K*a untuk asam atau dua satuan di atas p*K*a BH⁺ untuk basa membantu mendapatkan sekitar 99 % bentuk netral **di air**. Perolehan ekstraksi masih bergantung pada *K*D dan volume.
+**Memahami hasil.** Pada pH 2, nisbah kedua nilai *D* sekitar 6,3 × 10⁷. Nisbah sebesar ini belum menjamin bahwa ekstrak yang kita kumpulkan hampir murni. Jika jumlah awal pengganggu sangat besar, sebagian kecil saja yang ikut terekstraksi dapat menyumbang cukup banyak pengganggu. Untuk mengetahui komposisi ekstrak, kita perlu mengalikan jumlah awal tiap zat dengan fraksi yang terambil. Dengan volume yang sama, bahkan *D* = 50 hanya memberi perolehan 50/51. Aturan memilih pH dua satuan di bawah p*K*a untuk asam atau dua satuan di atas p*K*a BH⁺ untuk basa membantu mendapatkan sekitar 99 % bentuk netral **di air**. Perolehan ekstraksi masih bergantung pada *K*D dan volume.
 :::
 
 ::: {.otak}

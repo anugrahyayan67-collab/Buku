@@ -305,7 +305,7 @@ Gunakan p*K*a yang diberikan dalam soal atau nilai pendekatan dari Lampiran C. K
 
 # Pembahasan soal terpilih
 
-**Soal 1.** Mula-mula ada (0,0500 mmol/mL)(25,0 mL) = 1,25 mmol zat dalam air. Sesudah setimbang, air mengandung 0,00320 × 25,0 = 0,0800 mmol. Dengan menganggap tidak ada kehilangan, kita dapat menempatkan selisih 1,17 mmol itu di dalam 10,0 mL oktanol. Konsentrasi di oktanol ialah 1,17/10,0 = **0,117 M**.
+**Soal 1.** Mula-mula ada (0,0500 mmol/mL)(25,0 mL) = 1,25 mmol zat dalam air. Sesudah setimbang, air mengandung 0,00320 × 25,0 = 0,0800 mmol. Jika tidak ada zat yang hilang, seluruh zat yang meninggalkan air harus berada dalam oktanol. Selisih 1,25 − 0,0800 = 1,17 mmol itulah yang kini tersebar dalam 10,0 mL oktanol. Untuk menghitung konsentrasinya, kita bagi jumlah ini dengan volume fase oktanol sehingga diperoleh 1,17/10,0 = **0,117 M**.
 
 Sekarang kedua konsentrasi yang kita bandingkan berasal dari keadaan setimbang yang sama. Kita peroleh *K*D = 0,117/0,00320 = 36,5625 atau **36,6**. Untuk zat netral ini log *P* = log 36,5625 ≈ **1,56**.
 

@@ -325,7 +325,7 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 
 # Pembahasan soal terpilih
 
-**Soal 9.** (a) Pelarutan AgCl bersifat endotermik. Kita mengharapkan *K*sp naik ketika suhu naik. Untuk menghitung besarnya kenaikan, gunakan ΔH° = 65 430 J/mol agar satuannya sesuai dengan *R*. Anggap ΔH° hampir tetap dari 25 °C hingga 80 °C. Suhu mutlaknya 298,15 K dan 353,15 K.
+**Soal 9.** (a) Pelarutan AgCl menyerap kalor. Jika suhu campuran jenuh dinaikkan dan masih ada AgCl padat, sebagian padatan akan larut sampai tercapai kesetimbangan baru. Karena itu, kita mengharapkan *K*sp yang lebih besar pada suhu yang lebih tinggi. Untuk menghitung besarnya kenaikan, gunakan ΔH° = 65 430 J/mol agar satuannya sesuai dengan *R*. Anggap ΔH° hampir tetap dari 25 °C hingga 80 °C. Suhu mutlaknya 298,15 K dan 353,15 K.
 
 $$\ln\frac{K_2}{K_1} = -\frac{65\,430}{8{,}314}\left(\frac{1}{353{,}15} - \frac{1}{298{,}15}\right) = 4{,}11$$
 

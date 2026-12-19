@@ -202,5 +202,7 @@ def sp(h): D=h*h+c1*h+c1*c2; return F*h*h/D,F*c1*h/D,F*c1*c2/D
 for pH in (2,4,6,6.351,8,8.34,10,10.329,12):
     h=10**-pH; a=sp(h); print('n5 pH',pH,[round(_m.log10(x),2) for x in a])
 for nm,cond in (('H2CO3',lambda h: h-(sp(h)[1]+2*sp(h)[2]+_Kw/h)),('NaHCO3',lambda h: h+sp(h)[0]-(sp(h)[2]+_Kw/h)),('Na2CO3',lambda h: h+2*sp(h)[0]+sp(h)[1]-_Kw/h)):
-    hh=_bq(cond,1e-14,1); print('n5',nm,'pH tepat',-_m.log10(hh))
+    # Cari akar pada skala pH agar toleransi mutlak konsisten hingga daerah basa.
+    ph_root = _bq(lambda ph: cond(10**(-ph)), 0, 14)
+    print('n5',nm,'pH tepat',ph_root)
 print('   garis: H2CO3 pH',(6.351+2)/2,'Na2CO3 pH',(10.329-2+14)/2,'NaHCO3',(6.351+10.329)/2)

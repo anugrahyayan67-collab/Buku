@@ -34,7 +34,7 @@ Pada KG isotermal dengan kolom polidimetilsiloksan, *t*M = 0,80 menit. Oktana ke
 
 **Penyelesaian.** Waktu terkoreksi oktana, X dan nonana berturut-turut 4,20, 5,60 dan 7,80 menit. Dengan menulis selisih logaritma sebagai logaritma hasil bagi, bagian selang yang ditempuh X ialah log(5,60/4,20)/log(7,80/4,20) = 0,46472. Maka *I* = 800 + 100 × 0,46472 ≈ **846** jika dibulatkan dari nilai sebelum pembulatan.
 
-**Memahami hasil.** Pada skala ini X sedikit lebih dekat ke oktana. Nilai 846 menyatakan posisi elusi, sehingga tidak memberi tahu berapa atom karbon yang sebenarnya ada dalam X. Jika dua calon senyawa dalam pustaka memiliki indeks yang berdekatan, spektrum massa atau kolom dengan selektivitas lain dapat membantu membedakannya.
+**Memahami hasil.** Pada skala ini X sedikit lebih dekat ke oktana. Kita menggunakan deret alkana sebagai pembanding karena urutan elusinya diketahui. Nilai 846 menunjukkan letak puncak X di antara puncak alkana pembanding. Senyawa dengan susunan atom yang berbeda dapat memiliki retensi serupa, sehingga dari letak ini saja kita belum dapat menentukan jumlah atom karbon dalam X. Jika dua calon senyawa dalam pustaka memiliki indeks yang berdekatan, spektrum massa atau kolom dengan selektivitas lain dapat membantu membedakannya.
 :::
 
 Posisi puncak baru berguna bila puncaknya cukup jelas untuk diukur. Pada minyak atsiri, puncak komponen utama dapat terlalu besar sementara komponen renik hampir tak terlihat. Kedua keadaan itu dapat terjadi dari satu suntikan. Untuk memahaminya, ikuti neraca massa di injektor. Jika perbandingan aliran ke pembuangan terhadap aliran ke kolom ialah *r* : 1 dan uap terbagi merata tanpa kehilangan lain, fraksi yang masuk kolom ialah 1/(*r* + 1).
@@ -90,7 +90,7 @@ Suatu obat memiliki *k* = 12 dengan asetonitril–air 40 : 60. Analis mengingink
 
 **Penyelesaian.** Δφ = log(12/3)/4 = 0,1505. Maka φ akhir = 0,4000 + 0,1505 = 0,5505, atau sekitar **55 % asetonitril**. Pada 50 %, log *k* = log 12 − 4(0,50 − 0,40) = 0,6792 dan *k* ≈ **4,78**.
 
-**Memahami hasil.** Bila *t*M = 1,0 menit, perubahan dari *k* = 12 ke 3 memajukan puncak dari menit ke-13 ke menit ke-4. Waktu retensi tidak menjadi seperempat karena masih ada satu menit yang diperlukan untuk melintasi kolom. Periksa juga puncak di depannya. Bila puncak itu ikut mendekati penanda, kita mungkin perlu mempertahankan pelarut awal yang lemah sampai puncak awal terpisah, lalu menaikkan kadar organik. Perubahan komposisi selama analisis ini disebut **elusi bergradien**.
+**Memahami hasil.** Bila *t*M = 1,0 menit, perubahan dari *k* = 12 ke 3 memajukan puncak dari menit ke-13 ke menit ke-4. Yang berkurang menjadi seperempat ialah waktu tambahan akibat retensi. Untuk melintasi kolom bersama fase gerak, zat itu tetap memerlukan satu menit. Itulah sebabnya waktu retensi totalnya masih lebih dari seperempat waktu semula. Periksa juga puncak di depannya. Bila puncak itu ikut mendekati penanda, kita mungkin perlu mempertahankan pelarut awal yang lemah sampai puncak awal terpisah, lalu menaikkan kadar organik. Perubahan komposisi selama analisis ini disebut **elusi bergradien**.
 :::
 
 Kadang yang hendak kita geser hanya satu puncak, misalnya puncak asam benzoat yang berdekatan dengan fenol. Dalam selang pH tempat fenol masih netral, asam benzoat dapat berubah dari HA menjadi A⁻. Pada C18 bentuk ion biasanya lebih mudah terbawa fase gerak. Jika pertukaran proton jauh lebih cepat daripada pemisahan, molekul berganti bentuk berkali-kali selama perjalanan. Kita melihat satu pita yang posisinya bergantung pada pH.
@@ -177,7 +177,7 @@ Dengan kapiler dan tegangan Contoh 18.21 (*L*t 60 cm, *L*d 50 cm, 25 kV), penand
 
 **Penyelesaian.** Dari persamaan (18.16), μ = *L*d*L*t/(*tV*). Penanda netral: μeo = (50 × 60)/(240 × 25 000) = **5,0 × 10⁻⁴ cm² V⁻¹ s⁻¹**. Kation: μapp = 3000/(180 × 25 000) = 6,67 × 10⁻⁴, sehingga μep = **+1,67 × 10⁻⁴**. Anion: μapp = 3000/(360 × 25 000) = 3,33 × 10⁻⁴, sehingga μep = **−1,67 × 10⁻⁴** cm² V⁻¹ s⁻¹.
 
-**Memahami hasil.** Kation tiba satu menit sebelum penanda, sedangkan anion tertinggal dua menit. Meskipun selisih waktunya berbeda, besar mobilitas elektroforetik keduanya sama. Penyebabnya terlihat pada (18.16). Mobilitas sebanding dengan kebalikan waktu, sehingga yang harus dikurangkan ialah mobilitas hasil perhitungan.
+**Memahami hasil.** Kation tiba satu menit sebelum penanda, sedangkan anion tertinggal dua menit. Meskipun selisih waktunya berbeda, besar mobilitas elektroforetik keduanya sama. Untuk melihat alasannya, ingat bahwa ketiganya menempuh jarak yang sama. Kita memperoleh kecepatan masing-masing dengan membagi jarak itu dengan waktu tempuhnya. Pada medan listrik yang sama, mobilitas pun sebanding dengan kebalikan waktu, seperti terlihat pada (18.16). Setelah mengubah waktu tempuh menjadi mobilitas, barulah kita dapat memisahkan kedua gerak itu dengan mengurangkan mobilitas penanda dari mobilitas tampak ion.
 
 Dua zat netral yang ikut aliran tanpa interaksi akan tiba bersama. Pada **kromatografi elektrokinetik misel** (MEKC), kita tambahkan surfaktan pada kadar yang cukup untuk membentuk misel. Misel bermuatan bergerak dengan kecepatan berbeda dari cairan dan berperan sebagai fase semu yang juga bergerak. Dua zat netral yang menghabiskan bagian waktu berbeda di dalam misel kini dapat dipisahkan.
 :::
@@ -246,7 +246,7 @@ Kromatogram KCKT-UV memperlihatkan 90,0 % luas untuk obat dan 10,0 % untuk pengo
 
 **Penyelesaian.** Dengan respons obat sebagai acuan satu, massa relatif obat ialah 90/1 = 90 dan massa relatif pengotor 10/0,40 = 25. Jumlahnya 115. Persen massa obat = 100 × 90/115 = **78,3 %**, sedangkan persen massa pengotor = 100 × 25/115 = **21,7 %**.
 
-**Memahami hasil.** Sebagai cek, 25 bagian massa pengotor hanya menghasilkan 25 × 0,40 = 10 satuan luas. Jika sampel juga mengandung air yang tidak terukur pada panjang gelombang ini, angka 78,3 % hanya berlaku di antara dua komponen yang terukur. Kita belum dapat menyebutnya kemurnian seluruh sampel.
+**Memahami hasil.** Sebagai cek, 25 bagian massa pengotor hanya menghasilkan 25 × 0,40 = 10 satuan luas. Bayangkan kita menambahkan air yang tidak menyerap cahaya pada panjang gelombang pengukuran. Pengenceran itu memperkecil luas kedua puncak dengan faktor yang sama selama respons detektor linear dan volume injeksi tetap. Perbandingan luasnya tetap, padahal fraksi massa zat utama dalam sampel berkurang. Jadi, bila sampel mengandung air yang tidak terukur, angka 78,3 % hanya berlaku di antara dua komponen yang terukur. Kita belum dapat menyebutnya kemurnian seluruh sampel.
 :::
 
 Pengotor yang memberi respons lemah akhirnya sulit dibedakan dari fluktuasi garis dasar. Untuk menaksir batas pengukuran, kita bandingkan tinggi sinyal dengan derau pada bagian kromatogram yang mewakili latar di sekitar waktu retensi analit, misalnya dari blanko matriks.

@@ -66,8 +66,8 @@ Arti angka setelah tanda ± perlu dicantumkan dalam laporan. Angka itu dapat men
 
 Untuk menyusun perkiraan ketidakpastian dan memeriksa keandalan hasil, kita dapat memanfaatkan tiga sumber informasi yang saling melengkapi.
 
-1. **Mengulang pengukuran** dan melihat sebaran hasilnya (subbab 2.7). Ulangan memperlihatkan variasi yang terjadi pada kondisi pengulangan. Bias tetap dapat luput dari pengamatan.
-2. **Menggabungkan komponen ketidakpastian** dari spesifikasi alat dan pengalaman (subbab 2.6). Cara ini memperlihatkan langkah mana yang paling banyak menyumbang, sehingga kita tahu di mana harus memperbaiki.
+1. **Mengulang pengukuran** dan melihat sebaran hasilnya (subbab 2.7). Ulangan memperlihatkan variasi yang terjadi pada kondisi pengulangan. Bila semua ulangan bergeser ke arah yang sama, misalnya karena konsentrasi larutan baku yang kita pakai keliru, sebaran hasil saja tidak akan mengungkap penyimpangan bersama itu. Penyimpangan sistematik seperti ini dapat menimbulkan bias pada rerata.
+2. **Menggabungkan komponen ketidakpastian** dari spesifikasi alat dan pengalaman (subbab 2.6). Cara ini memperlihatkan langkah mana yang paling banyak menyumbang, sehingga kita dapat memilih langkah yang paling bermanfaat untuk diperbaiki.
 3. **Memeriksa pembanding independen.** Bahan acuan bersertifikat, metode lain, atau hasil laboratorium lain membantu kita menyelidiki kemungkinan bias. Ketidakpastian pembanding juga perlu diperhitungkan (subbab 2.4 dan 2.9).
 
 Misalkan anak timbangan dengan nilai acuan 10,000 g terbaca 10,002 g. Selisih pembacaan terhadap acuan, yaitu +0,002 g, disebut **galat** terhadap nilai acuan itu. Jika pemeriksaan berulang menunjukkan penyimpangan yang stabil di sekitar beban tersebut, kita dapat menerapkan koreksi −0,002 g pada pembacaan yang relevan.
@@ -79,7 +79,7 @@ Nilai acuan dan besarnya koreksi sendiri diketahui dengan ketelitian terbatas. B
 
 (a) Gunakan enam volume titrasi di awal subbab untuk menghitung rerata dan rentang pengamatan. (b) Hasil pemeriksaan timbal dalam air sebesar 11,0 µg/L. Batas pembanding dalam latihan ini 10 µg/L. Terapkan aturan keputusan di atas untuk dua laporan yang memiliki setengah lebar selang 95 % masing-masing 0,5 µg/L dan 3 µg/L.
 
-**Perkiraan.** Keenam hasil berkisar antara 24,8 dan 24,9 mL, jadi reratanya sekitar 24,87 mL dan selisih hasil terbesar dan terkecil kurang dari dua persepuluh mililiter. Pada (b), yang menentukan adalah apakah seluruh rentang ketidakpastian berada di atas 10 µg/L: rentang ±0,5 tidak menjangkau batas itu, sedangkan ±3 jelas menjangkaunya.
+**Perkiraan.** Keenam volume mengelompok di sekitar 24,8 hingga 24,9 mL. Kita perkirakan reratanya sekitar 24,87 mL dan jarak antara hasil terbesar dan terkecil kurang dari dua persepuluh mililiter. Untuk bagian (b), bayangkan kita bergerak dari kadar yang dilaporkan ke arah batas 10 µg/L. Dengan selang ±0,5 µg/L kita belum sampai ke batas itu, sedangkan dengan selang ±3 µg/L kita sudah melewatinya.
 
 **Penyelesaian.** (a) Jumlah enam volume itu 149,23 mL. Setiap pengamatan mendapat bobot yang sama, sehingga reratanya 149,23 mL ÷ 6 ≈ **24,87 mL**. Untuk memperoleh rentang pengamatan, kurangkan nilai terkecil dari nilai terbesar. Hasilnya 24,93 mL − 24,80 mL = **0,13 mL**.
 
@@ -87,7 +87,7 @@ Nilai acuan dan besarnya koreksi sendiri diketahui dengan ketelitian terbatas. B
 
 Pada laporan kedua, selangnya membentang dari 8 sampai 14 µg/L. Nilai 10 µg/L berada di dalam selang itu. Dengan aturan yang telah kita pilih, bukti untuk menyatakan pelampauan belum cukup. Kita juga belum dapat menyatakan kadar pasti berada di bawah batas.
 
-**Memahami hasil.** Pada bagian (a), rentang 0,13 mL menggambarkan jarak antara dua pengamatan terluar. Pada bagian (b), batas selang membantu kita mengambil keputusan tentang kadar. Jika laporan kedua hanya memuat angka 11,0 µg/L, pembaca tidak akan mengetahui bahwa selangnya masih mencakup kadar di bawah 10 µg/L.
+**Memahami hasil.** Pada bagian (a), rentang 0,13 mL menggambarkan jarak antara dua pengamatan terluar. Pada bagian (b), kita justru mendapat dua laporan dengan taksiran kadar yang sama. Keputusan kita berbeda karena hanya selang pada laporan pertama yang seluruhnya berada di atas batas pembanding. Jika laporan kedua hanya memuat angka 11,0 µg/L, pembaca tidak akan mengetahui bahwa selangnya masih mencakup kadar di bawah 10 µg/L.
 :::
 
 ::: {.kuis}
@@ -108,9 +108,9 @@ Jika sebagian endapan tumpah sebelum ditimbang, massa yang tersisa tidak lagi me
 
 Pipet bertanda 25,00 mL ternyata berulang kali mengeluarkan volume sekitar 24,96 mL. Pada setiap pemakaian, sampel yang masuk ke labu cenderung kurang sekitar 0,04 mL. Bagian galat yang tetap atau berubah menurut pola yang dapat diperkirakan ini disebut **galat sistematik** (*systematic error*). Kita dapat menelusuri sumbernya pada alat, pada reaksi yang digunakan, atau pada cara pengamatan.
 
-- **Galat alat**: pipet yang volumenya sebenarnya 24,96 mL padahal tertulis 25,00 mL; neraca yang belum dikalibrasi; elektrode pH yang kalibrasinya bergeser; labu takar yang dipakai pada suhu jauh dari suhu kalibrasinya.
-- **Galat metode**: berasal dari kimia sistemnya sendiri. Endapan yang sedikit larut ketika dicuci, reaksi yang tidak berjalan sempurna, indikator yang berubah warna sedikit sebelum atau sesudah titik ekuivalen, zat lain dalam matriks yang ikut bereaksi. Galat metode paling sulit ditemukan karena ia melekat pada prosedurnya.
-- **Galat pribadi**: kebiasaan analis, misalnya selalu menilai titik akhir sedikit terlambat karena kurang peka terhadap warna pucat, atau membaca meniskus selalu dari posisi yang sedikit lebih tinggi. Termasuk di sini **prasangka angka**: kecenderungan tanpa sadar untuk membaca skala ke arah nilai yang diharapkan atau ke angka "bulat".
+- **Galat alat** dapat kita telusuri dengan memeriksa kalibrasi dan kondisi pemakaian alat. Contohnya ialah pipet 25,00 mL yang hanya mengeluarkan 24,96 mL, neraca yang penunjukannya menyimpang dari nilai acuan, elektrode pH yang kalibrasinya bergeser, dan labu takar yang dipakai jauh dari suhu kalibrasinya.
+- **Galat metode** dapat timbul sekalipun semua alat bekerja dengan baik. Jika sebagian endapan larut saat dicuci, massa yang kita timbang akan terlalu kecil. Pada titrasi, indikator dapat berubah warna sebelum atau sesudah titik ekuivalen. Reaksi yang tidak berlangsung sempurna atau komponen matriks yang ikut bereaksi juga dapat menggeser hasil. Karena sumbernya melekat pada prosedur, mengulangi prosedur yang sama sering kali tidak mengungkap galat ini.
+- **Galat pribadi** dapat berasal dari kebiasaan analis, misalnya selalu membaca meniskus dari posisi yang terlalu tinggi. Analis yang sulit membedakan warna pucat juga dapat berulang kali melewati titik akhir. Bahkan ketika skala terlihat jelas, kita bisa tanpa sadar membaca angka yang lebih dekat ke hasil yang kita harapkan atau ke angka bulat. Kecenderungan ini disebut **prasangka angka**.
 
 Jika kita mengulang pemipetan sepuluh kali, rerata volume yang keluar mungkin makin dekat ke 24,96 mL. Pengulangan justru memperjelas perilaku pipet tersebut. Untuk mengetahui bahwa rerata itu menyimpang dari volume nominal, kita perlu mengukur volume secara independen, misalnya dengan menimbang air seperti pada Contoh 1.21.
 
@@ -118,9 +118,11 @@ Jika kita mengulang pemipetan sepuluh kali, rerata volume yang keluar mungkin ma
 
 Cara lain untuk menelusuri galat sistematik ialah mengubah banyaknya sampel. Perhatikan apa yang terjadi ketika jumlah analit kita lipatgandakan. Sebagian sumber galat menyumbang selisih massa yang tetap, sedangkan sebagian lainnya membuat selisih massa ikut berlipat dua.
 
-**Galat tetap** (*constant error*) besarnya sama, tidak bergantung pada banyaknya analit. Contohnya kehilangan endapan karena kelarutan ketika dicuci dengan volume air pencuci yang sama, atau jumlah titran yang diperlukan untuk mengubah warna indikator (galat indikator), atau kontaminasi dari pereaksi. Karena besarnya tetap, galat relatifnya mengecil bila sampelnya besar.
+Bayangkan kita mencuci dua endapan dari senyawa yang sama, yang satu bermassa dua kali lipat dari yang lain. Jika suhu dan volume air pencuci sama serta air pencuci menjadi jenuh pada kedua percobaan, massa yang larut akan sama. **Galat tetap** (*constant error*) seperti ini tidak bergantung pada massa awal endapan. Karena massa yang hilang sama, persentase kehilangan pada endapan yang lebih berat hanya separuhnya.
 
-**Galat sebanding** (*proportional error*) besarnya sebanding dengan banyaknya analit, sehingga galat relatifnya sama untuk semua ukuran sampel. Contohnya konsentrasi titran yang salah, pengganggu yang terdapat dalam sampel dengan perbandingan tetap terhadap analit, atau kalibrasi alat dengan larutan standar yang konsentrasinya keliru.
+Kita juga dapat menjumpai galat tetap bila volume titran tambahan yang diperlukan untuk mengubah warna indikator selalu sama (galat indikator), atau bila pereaksi membawa masuk cemaran dalam jumlah yang sama pada setiap analisis.
+
+Sekarang bayangkan ada pengganggu yang kadarnya selalu sebanding dengan kadar analit. Jika kita mengambil dua kali lebih banyak bahan, kita juga memasukkan dua kali lebih banyak pengganggu. Bila sumbangan pengganggu pada hasil ikut berlipat dua, galat relatifnya tetap. **Galat sebanding** (*proportional error*) seperti ini juga dapat timbul bila kita memakai nilai konsentrasi yang keliru untuk titran atau untuk larutan standar yang dipakai saat mengkalibrasi alat.
 
 ![Gambar 2.1 Galat tetap dan galat sebanding. Kiri: massa analit yang ditemukan terhadap massa analit yang sebenarnya; galat tetap menggeser garis (titik potong tidak nol), galat sebanding mengubah kemiringannya. Kanan: galat relatif akibat kehilangan tetap 0,40 mg mengecil ketika massa analit bertambah.](fig/galat-tetap.png)
 
@@ -142,14 +144,14 @@ $$\frac{-0{,}40}{50} \times 100 = -0{,}80\,\% \qquad \frac{-0{,}40}{200} \times 
 
 Seorang analis memakai larutan KMnO₄ yang di labelnya tertulis 0,020 00 M, padahal konsentrasinya sudah naik menjadi 0,020 20 M karena sebagian air menguap. Ke arah mana dan berapa persen hasil kadar besinya bergeser? Apakah bergantung pada massa sampel?
 
-**Perkiraan.** Setiap mililiter membawa lebih banyak permanganat daripada yang diduga. Jika konsentrasi di label dipakai, jumlah analit akan ditaksir terlalu rendah, kira-kira satu persen.
+**Perkiraan.** Setelah sebagian air menguap, setiap mililiter titran mengandung lebih banyak permanganat daripada yang tercantum pada label. Akibatnya, kita memerlukan volume titran yang lebih kecil untuk mengoksidasi besi dalam sampel yang sama. Jika volume itu dikalikan dengan konsentrasi lama, kita akan menaksir kadar besi terlalu rendah, kira-kira satu persen.
 
 **Penyelesaian.** Untuk setiap mililiter titran, analis mencatat 0,02000 mmol permanganat, padahal yang bereaksi 0,02020 mmol. Jika volume yang keluar *V* mL, kedua jumlah itu masing-masing dikalikan dengan *V*. Saat kita membagi jumlah yang dihitung dengan jumlah yang sebenarnya, volume dan faktor stoikiometri yang sama saling meniadakan. Untuk mengubah rasio menjadi galat relatif, kurangi rasio dengan satu dan nyatakan dalam persen.
 $$\frac{0{,}02000}{0{,}02020}=0{,}9901,\qquad E_\mathrm{r}=(0{,}9901-1)\times100\,\%=-0{,}99\,\%.$$
 
 Dengan demikian, untuk setiap 100 mg analit yang sebenarnya ada, perhitungan memberi sekitar 99,01 mg. Jika massa analit sebenarnya 200 mg, perhitungan akan memberi sekitar 198,02 mg.
 
-**Memahami hasil.** Menggandakan massa sampel juga menggandakan besarnya selisih dalam miligram. Persentase selisih tetap −0,99 %. Pada Contoh 2.2 memperbesar sampel membantu karena massa yang hilang tetap. Di sini yang perlu diperiksa ialah konsentrasi permanganat. Setelah pembakuan ulang, gunakan nilai yang telah diperbarui untuk menghitung hasil titrasi.
+**Memahami hasil.** Bayangkan kita menimbang dua kali lebih banyak sampel dari bahan yang sama. Jumlah besi yang harus dioksidasi menjadi dua kali lipat, begitu pula volume permanganat yang terpakai. Selisih massa besi dalam miligram pun berlipat dua, sehingga galat relatifnya tetap −0,99 %. Pada Contoh 2.2 memperbesar sampel membantu karena massa yang hilang tetap. Di sini yang perlu diperiksa ialah konsentrasi permanganat. Setelah pembakuan ulang, gunakan nilai yang telah diperbarui untuk menghitung hasil titrasi.
 :::
 
 ### Galat acak
@@ -186,9 +188,9 @@ Dalam buku ini, **galat absolut** *E* berarti selisih bertanda dalam satuan besa
 
 Pada **galat relatif** $E_\mathrm{r}$, satuan pembilang dan penyebut saling meniadakan. Selisih +0,1 mL pada volume acuan 10 mL berarti +1 %, sedangkan selisih yang sama pada 40 mL hanya +0,25 %. Untuk selisih kecil, kita juga dapat memakai bagian per seribu (‰). Dalam latihan bab ini singkatan ppt berarti bagian per seribu.
 
-**Presisi** (ketelitian) menyatakan kedekatan hasil-hasil ulangan satu sama lain, tanpa peduli nilai sebenarnya. Ukurannya adalah simpangan baku *s*, variansi *s*², dan simpangan baku relatif RSD, yang dibahas lengkap di subbab 2.7. Ukuran sederhana lain adalah **rentang** (*range*), selisih hasil terbesar dan terkecil, yang cukup baik untuk 3–5 data.
+**Presisi** (ketelitian) menyatakan seberapa dekat hasil pengulangan satu sama lain. Kita dapat menilainya meskipun belum mengetahui nilai benar. Untuk melihat sekilas sebaran 3–5 hasil, kita dapat menghitung **rentang** (*range*), yaitu selisih antara hasil terbesar dan terkecil. Karena rentang hanya menggunakan dua hasil terluar, kita juga memerlukan ukuran yang memperhitungkan semua hasil. Di subbab 2.7 kita akan menghitung simpangan baku *s*, variansi *s*², dan simpangan baku relatif RSD.
 
-Presisi juga dibedakan menurut kondisi ulangannya:
+Sebelum membandingkan presisi, perhatikan apa saja yang berubah ketika pengukuran diulang. Berdasarkan kondisi pengulangan itu, kita membedakan tiga jenis presisi.
 
 - **Keterulangan** (*repeatability*): presisi bila semua ulangan dikerjakan oleh analis yang sama, dengan alat dan pereaksi yang sama, dalam waktu singkat.
 - **Presisi antara** (*intermediate precision*): ulangan di laboratorium yang sama, tetapi pada hari berbeda, oleh analis berbeda, atau dengan alat berbeda.
@@ -196,14 +198,14 @@ Presisi juga dibedakan menurut kondisi ulangannya:
 
 Jika hari, alat, dan analis ikut berubah, sumber variasi yang tercakup menjadi lebih banyak. Karena itu, simpangan baku antarlaboratorium sering lebih besar daripada simpangan baku dalam satu rangkaian pengukuran. Untuk membandingkan dua laporan presisi secara adil, periksa dulu kondisi pengulangan yang dipakai masing-masing laboratorium.
 
-![Gambar 2.2 Akurasi dan presisi sebagai sebaran hasil ulangan. Metode A tidak bias (pusat sebarannya tepat pada nilai sebenarnya μ) tetapi kurang presisi; metode B presisi tetapi bias. Bias adalah jarak antara rerata dan μ; presisi adalah lebar sebaran.](fig/bias-sebaran.png)
+![Gambar 2.2 Akurasi dan presisi sebagai sebaran hasil ulangan. Metode A tidak bias (pusat sebarannya tepat pada nilai sebenarnya μ) tetapi kurang presisi; metode B presisi tetapi bias. Bias ialah selisih bertanda antara rerata populasi hasil pengukuran dan μ. Jarak pusat sebaran dari μ menunjukkan besar bias. Makin sempit sebarannya, makin tinggi presisinya.](fig/bias-sebaran.png)
 
 ::: {.contoh}
 **Contoh 2.4 · Galat absolut dan relatif terhadap bahan acuan**
 
 Sebuah bahan acuan bijih besi bersertifikat mengandung 35,24 % Fe. Seorang mahasiswa memperoleh rerata 35,09 % dari lima ulangan. Hitung galat absolut dan relatifnya dalam persen dan dalam ppt.
 
-**Perkiraan.** Rerata berada di bawah nilai acuan. Galatnya harus negatif. Selisih sekitar 0,15 terhadap 35 memberi besar galat relatif kurang dari satu persen.
+**Perkiraan.** Karena rerata hasil mahasiswa lebih rendah daripada nilai acuan, kita akan memperoleh galat negatif saat mengurangkan nilai acuan dari rerata. Selisih sekitar 0,15 poin persentase dibandingkan dengan kadar acuan sekitar 35 % menunjukkan bahwa besar galat relatifnya kurang dari satu persen.
 
 **Penyelesaian.** Karena kedua kadar sudah dinyatakan dalam persen massa, pengurangan langsung memberi selisih dalam **poin persentase**. Untuk mendapatkan galat relatif, gunakan kadar acuan 35,24 % sebagai pembanding.
 $$E=35{,}09-35{,}24=-0{,}15\ \text{poin persentase}.$$
@@ -237,7 +239,9 @@ Kita dapat membandingkan dua metode yang mengandalkan sifat kimia atau fisika be
 
 Pada percobaan Patterson di Bab 1, timbal yang masuk bersama debu dan pereaksi ikut terukur dalam blangko. **Blangko prosedur** menjalani tahapan yang sama dengan sampel tanpa penambahan bahan uji. Jika sumbangan itu dapat dijumlahkan dengan sinyal sampel dan cukup stabil, kita dapat mengurangkan rata-rata sinyal blangko. Variasi blangko tetap ikut menyumbang pada ketidakpastian hasil.
 
-Blangko tidak dapat menangkap galat yang hanya terjadi bila ada analit atau matriks, misalnya analit yang hilang karena menguap atau pengganggu dari matriks sampel. Untuk itu dipakai **blangko matriks** (matriks tanpa analit, bila tersedia) atau uji perolehan kembali (subbab 3.11).
+Karena blangko prosedur tidak mengandung sampel, kita belum dapat mengetahui apakah ada zat dalam sampel yang ikut memberi sinyal. Bila tersedia, **blangko matriks** membantu kita memeriksa kemungkinan ini. Blangko tersebut mengandung komponen matriks tanpa analit.
+
+Untuk menyelidiki kemungkinan hilangnya analit, misalnya karena menguap, kita perlu mengikuti apa yang terjadi pada analit selama pengerjaan. Salah satu caranya ialah menambahkan sejumlah analit yang diketahui sebelum tahap yang dicurigai, lalu memeriksa berapa banyak tambahan yang dapat kita temukan kembali. Cara ini disebut uji perolehan kembali (subbab 3.11).
 
 ### 4. Variasi ukuran sampel
 
@@ -264,13 +268,13 @@ Hitung persentase massa analit yang tampak pada tiap porsi. Gunakan pola hasilny
 
 Untuk memperkirakan banyaknya analit yang bertambah setiap kali kita menambah sampel, bandingkan dahulu porsi terbesar dengan yang terkecil. Penambahan 0,8000 g sampel diikuti kenaikan massa analit 106,11 − 22,31 = 83,80 mg. Setiap gram tambahan sampel kira-kira menyumbang 83,80/0,8000 = 104,75 mg analit. Dalam pengurangan ini, tambahan tetap pada dua porsi saling meniadakan.
 
-Kita dapat memakai seluruh lima titik sekaligus dengan metode kuadrat terkecil (subbab 3.6). Garis yang diperoleh, dengan massa sampel dalam gram, ialah
+Jika tambahan massa itu sama pada setiap porsi, selisih massa analit antara dua porsi hanya berasal dari selisih massa sampelnya. Jadi, kemiringan garis yang menghubungkan massa analit terukur dengan massa sampel memberi tahu kita berapa banyak analit yang berasal dari setiap gram bahan. Untuk menaksir kemiringan itu dari kelima titik sekaligus, kita gunakan metode kuadrat terkecil (subbab 3.6). Dengan massa sampel dalam gram, kita memperoleh garis berikut.
 
 $$m_\text{analit} = 104{,}9\ \text{mg g}^{-1} \times m_\text{sampel} + 1{,}27\ \text{mg}$$
 
 Kemiringan 104,9 mg/g menyatakan bahwa dalam 1 000 mg bahan terdapat sekitar 104,9 mg analit. Dengan asumsi soal, taksiran kadarnya **10,49 %**. Titik potong +1,27 mg menyatakan massa yang diprediksi oleh garis ketika massa sampel nol. Galat baku titik potong sekitar 0,15 mg. Besarnya titik potong dibandingkan dengan galat bakunya memberi alasan untuk menyelidiki tambahan tetap, misalnya dari pereaksi atau wadah.
 
-**Memahami hasil.** Pada porsi 0,2000 g, massa analit dari sampel diperkirakan 104,94 mg/g × 0,2000 g ≈ 20,99 mg. Tambahan 1,27 mg setara dengan sekitar 6 % dari jumlah itu. Pada porsi 1,0000 g, pengaruhnya tinggal sekitar 1,2 %. Untuk menguji dugaan pencemaran, jalankan blangko dengan jumlah pereaksi dan perlakuan yang sama. Grafik memberi kita perkiraan besarnya tambahan, sedangkan asal tambahan itu perlu diperiksa melalui percobaan.
+**Memahami hasil.** Dengan menyimpan satu angka tambahan pada kemiringan garis, kita dapat menaksir sumbangan sampel pada tiap porsi. Pada porsi 0,2000 g, massa analit dari sampel diperkirakan 104,94 mg/g × 0,2000 g ≈ 20,99 mg. Tambahan 1,27 mg setara dengan sekitar 6 % dari jumlah itu. Pada porsi 1,0000 g, pengaruhnya tinggal sekitar 1,2 %. Untuk menguji dugaan pencemaran, jalankan blangko dengan jumlah pereaksi dan perlakuan yang sama. Grafik memberi kita perkiraan besarnya tambahan, sedangkan asal tambahan itu perlu diperiksa melalui percobaan.
 :::
 
 ![Gambar 2.3 Data Contoh 2.5. Garis lurus terbaik melalui massa analit yang ditemukan memotong sumbu tegak di +1,27 mg, bukan di nol (perbesaran di kiri bawah): tanda galat tetap. Garis putus-putus adalah hasil yang diharapkan tanpa galat tetap.](fig/ukuran-sampel.png)

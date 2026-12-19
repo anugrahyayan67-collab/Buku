@@ -125,7 +125,15 @@
 
 # Pembahasan soal terpilih
 
-**Soal {{rancang}}.** (a) Dengan *C* = 0,010 M, PbCl₂ baru mulai mengendap bila [Cl⁻] > √(1,7 × 10⁻⁵/0,010) = 0,041 M, dan pada [Cl⁻] = 0,10 M timbal yang tersisa masih 1,7 × 10⁻⁵/(0,10)² = 1,7 × 10⁻³ M (17 %). (b) Sulfat lebih baik: dengan [SO₄²⁻] = 0,10 M, sisa Pb²⁺ = 1,6 × 10⁻⁸/0,10 = 1,6 × 10⁻⁷ M (0,0016 %); CuSO₄ dan Al₂(SO₄)₃ mudah larut. Sentrifugat lalu diberi NH₄Cl dan NH₃ berlebih (pH 9,24, [OH⁻] = 1,74 × 10⁻⁵ M). Al(OH)₃ mengendap: [Al³⁺] ≤ 3 × 10⁻³⁴/(1,74 × 10⁻⁵)³ = 5,7 × 10⁻²⁰ M. Tembaga tetap larut sebagai Cu(NH₃)₄²⁺ biru tua (lihat pemeriksaan ion bebas pada Soal 23 Bab 5).
+**Soal {{rancang}}.** (a) Saat PbCl₂ mulai mengendap, hampir seluruh timbal masih ada dalam larutan. Karena satu satuan rumus PbCl₂ mengandung dua ion klorida, konsentrasi Cl⁻ masuk ke hasil kali ion dengan pangkat dua. Dengan *C* = 0,010 M, pengendapan baru mungkin terjadi bila [Cl⁻] > √(1,7 × 10⁻⁵/0,010) = 0,041 M.
+
+Untuk menilai pemisahan, kita perlu mengetahui berapa banyak timbal yang tertinggal setelah endapan terbentuk. Bahkan pada [Cl⁻] = 0,10 M, konsentrasi Pb²⁺ masih 1,7 × 10⁻⁵/(0,10)² = 1,7 × 10⁻³ M. Artinya, 17 % timbal semula masih terlarut.
+
+(b) Sekarang bandingkan dengan penambahan H₂SO₄. Dalam PbSO₄, perbandingan timbal dan sulfat satu banding satu. Pada [SO₄²⁻] bebas 0,10 M, konsentrasi Pb²⁺ tinggal 1,6 × 10⁻⁸/0,10 = 1,6 × 10⁻⁷ M atau 0,0016 % dari semula. Karena CuSO₄ dan Al₂(SO₄)₃ mudah larut, setelah PbSO₄ dipisahkan kita masih dapat menemukan tembaga dan aluminium dalam sentrifugat.
+
+Untuk memisahkan keduanya, kita tambahkan NH₄Cl dan NH₃ berlebih ke dalam sentrifugat. Pada pH 9,24, [OH⁻] = 1,74 × 10⁻⁵ M. Al(OH)₃ mengendap dan konsentrasi aluminium bebas turun hingga [Al³⁺] ≤ 3 × 10⁻³⁴/(1,74 × 10⁻⁵)³ = 5,7 × 10⁻²⁰ M.
+
+Mengapa Cu(OH)₂ tidak ikut mengendap? Pada pH 9,24 dan konsentrasi NH₃ bebas 0,50 M, kita dapat memakai hasil Soal 23 Bab 5 karena konsentrasi awal tembaganya juga sama. Dari 0,010 M tembaga terlarut, hanya sekitar 2,67 × 10⁻¹³ M yang masih berupa Cu²⁺ bebas. Nilai itu jauh di bawah batas jenuh 1,59 × 10⁻¹⁰ M pada pH tersebut. Sebagian besar tembaga tetap berada dalam larutan sebagai kompleks Cu(NH₃)₄²⁺ yang berwarna biru tua.
 
 *Cara berpikir:* untuk setiap ion yang harus mengendap, cari anion yang membentuk senyawa **paling** sukar larut dengannya dan **mudah** larut dengan ion lain. Kata "sukar larut" saja tidak cukup; yang menentukan adalah apakah *Q* pada konsentrasi yang ada jauh melampaui *K*sp. PbCl₂ "sukar larut" di tabel kelarutan, tetapi *K*sp-nya terlalu besar untuk pemisahan kuantitatif dari larutan 0,01 M. Urutan juga penting: amonia lebih dulu akan mengendapkan Pb(OH)₂ bersama Al(OH)₃.
 
@@ -145,7 +153,9 @@ Dalam HCl 0,10 M sudah ada Cl⁻ sebelum padatan larut. Setelah setimbang, [Cl�
 
 *Cara berpikir:* timbal "dibagi" antara dua golongan, dan pembagiannya dapat dihitung. Dalam sampel pekat, sebagian besar timbal tertangkap di golongan I; dalam sampel encer (di bawah sekitar 0,02 M), sebagian besar atau seluruhnya lolos ke golongan II. Volume air panas minimum di (b) adalah batas teoretis; dalam praktik dipakai sekitar 1 mL dan pencucian diulang, karena endapan harus berhubungan dengan air panas cukup lama dan air mendingin selama dipindahkan.
 
-**Soal {{asam}}.** (a) [S²⁻] = 1,24 × 10⁻²²/(0,050)² = 5,0 × 10⁻²⁰ M. *Q* = 0,010 × 5,0 × 10⁻²⁰ = 5,0 × 10⁻²². *Q*/*K*sp: ZnS (segar) 2,0; CoS 0,12; NiS 0,0016. (b) Seng berada dua kali di atas batas kelarutan ZnS segar, sehingga dapat mengendap, terutama bila larutan dibiarkan atau dihangatkan. ZnS bukan sulfida asam, jadi tidak larut dalam polisulfida dan masuk subgolongan tembaga. Di sana ia larut dalam HNO₃, tetap larut ketika NH₃ ditambahkan (Zn(NH₃)₄²⁺ tidak berwarna, seperti Cd(NH₃)₄²⁺), dan akhirnya memberi endapan putih ZnS ketika H₂S dialirkan dalam uji kadmium. Endapan campuran ZnS putih dan CdS kuning tampak kuning pucat; jika kadmium tidak ada, endapan putih dapat membingungkan.
+**Soal {{asam}}.** (a) [S²⁻] = 1,24 × 10⁻²²/(0,050)² = 5,0 × 10⁻²⁰ M. Ketiga ion logam mempunyai konsentrasi awal yang sama, sehingga untuk setiap sulfida kita peroleh *Q* = 0,010 × 5,0 × 10⁻²⁰ = 5,0 × 10⁻²². Jika nilai ini dibagi dengan *K*sp masing-masing, kita memperoleh 2,0 untuk ZnS segar, 0,12 untuk CoS, dan 0,0016 untuk NiS.
+
+(b) Hanya untuk ZnS segar hasil kali ion melebihi *K*sp. Nilainya mencapai dua kali *K*sp sehingga ZnS dapat mengendap, terutama bila larutan dibiarkan atau dihangatkan. ZnS bukan sulfida asam, jadi tidak larut dalam polisulfida dan masuk subgolongan tembaga. Di sana ia larut dalam HNO₃, tetap larut ketika NH₃ ditambahkan (Zn(NH₃)₄²⁺ tidak berwarna, seperti Cd(NH₃)₄²⁺), dan akhirnya memberi endapan putih ZnS ketika H₂S dialirkan dalam uji kadmium. Endapan campuran ZnS putih dan CdS kuning tampak kuning pucat; jika kadmium tidak ada, endapan putih dapat membingungkan.
 
 *Cara berpikir:* keasaman golongan II mempunyai batas bawah dan batas atas. Soal ini menyelidiki batas bawah: terlalu sedikit asam, dan ion golongan III mulai "naik kelas". Perhatikan urutan yang menyerang lebih dulu: ZnS (segar), lalu CoS, lalu NiS, persis urutan pH mulai mengendap di Contoh 6.3. Tanda awal yang berguna: endapan golongan II yang lebih banyak atau lebih putih dari dugaan.
 
@@ -183,7 +193,13 @@ Massa AgI terlarut = (9,33 × 10⁻⁸ mol/L)(0,00100 L)(234,77 g/mol)(1000 mg/g
 
 *Cara berpikir.* Saat AgI sendirian, setiap ion iodida yang masuk ke larutan membawa satu ion perak. Dalam campuran, AgCl sudah menyumbang hampir seluruh perak terlarut. Itu sebabnya faktor *i*² pada hitungan garam tunggal berubah menjadi *i*(*c* + *i*) di sini. Kita dapat mengenali pengaruh ion senama meskipun sebagian besar peraknya terikat amonia.
 
-**Soal {{sampel}}.** Kation: NH₄⁺ (lakmus, sampel asli) dan K⁺ (nyala lila melalui kaca kobalt) terdeteksi; golongan I tidak terdeteksi; endapan kuning golongan II yang tidak larut dalam polisulfida adalah subgolongan tembaga, dan satu-satunya sulfida kuning di sana adalah CdS: Cd²⁺ terdeteksi (uji penegasan kadmium tetap dianjurkan). Endapan hitam golongan III yang tidak larut dalam HCl 1 M adalah CoS atau NiS; DMG merah menegaskan Ni²⁺, SCN⁻ negatif: Co²⁺ tidak terdeteksi. Golongan IV tidak terdeteksi. Anion: endapan BaCl₂ yang tidak larut dalam HCl adalah BaSO₄: SO₄²⁻ terdeteksi; halida tidak terdeteksi. Kesesuaian: semua sulfat dari NH₄⁺, K⁺, Cd²⁺, dan Ni²⁺ mudah larut; warna hijau sangat pucat cocok dengan Ni²⁺ encer; satu anion menyeimbangkan semua kation.
+**Soal {{sampel}}.** Pada sampel asli, gas yang membirukan lakmus merah setelah penambahan NaOH menunjukkan adanya NH₄⁺. Nyala lila yang terlihat melalui kaca kobalt menunjukkan adanya K⁺. Penambahan HCl tidak menghasilkan endapan, sehingga kation golongan I tidak terdeteksi.
+
+Untuk mengenali endapan kuning golongan II, perhatikan apa yang terjadi ketika endapan itu diberi amonium polisulfida. Endapan tetap tidak larut, sehingga kita dapat mempersempit pilihan ke subgolongan tembaga. Di antara sulfida dalam subgolongan ini, hanya CdS yang berwarna kuning. Hasil ini menunjukkan adanya Cd²⁺, meskipun uji penegasan kadmium tetap dianjurkan.
+
+Endapan hitam golongan III yang tidak larut dalam HCl 1 M masih menyisakan dua kemungkinan, yaitu CoS dan NiS. Endapan merah dengan DMG menegaskan adanya Ni²⁺, sedangkan uji SCN⁻ tidak menghasilkan warna biru sehingga Co²⁺ tidak terdeteksi. Kation golongan IV juga tidak terdeteksi.
+
+Pada uji anion, endapan putih yang terbentuk dengan BaCl₂ tetap tidak larut dalam HCl. Sifat ini sesuai dengan BaSO₄ dan menunjukkan adanya SO₄²⁻. Halida tidak terdeteksi. Hasil kedua kelompok uji ini selaras karena garam sulfat dari NH₄⁺, K⁺, Cd²⁺, dan Ni²⁺ semuanya mudah larut. Warna hijau yang sangat pucat pada sampel semula juga sesuai dengan adanya Ni²⁺ dalam larutan encer.
 
 *Cara berpikir:* perhatikan bagaimana uji golongan IV yang negatif dan uji sulfat yang positif saling menguatkan: jika Ba²⁺, Sr²⁺, atau Pb²⁺ ada, sulfat tidak mungkin ada dalam larutan jernih. Perhatikan juga bahwa amonium dan kalium diuji pada sampel asli, sebelum pereaksi amonium ditambahkan. Endapan kuning di golongan II menuntut satu kehati-hatian: pada subgolongan arsen ada sulfida kuning juga (As₂S₃, SnS₂), dan yang membedakannya di sini adalah kelarutan dalam polisulfida. Satu pengamatan yang tampak kecil, "tidak larut dalam polisulfida", mengubah daftar tersangka dari empat menjadi satu.
 

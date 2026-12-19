@@ -90,7 +90,7 @@ Elektrode K⁺ dengan membran valinomisin mempunyai *k*K,Na = 2 × 10⁻⁴. Dal
 
 **Perkiraan.** Suku pengganggu 2 × 10⁻⁴ × 0,14 ≈ 3 × 10⁻⁵, dibandingkan 4 × 10⁻³: sekitar 0,7 %.
 
-**Penyelesaian.** *a*K + *k*K,Na*a*Na = 4,0 × 10⁻³ + 2,8 × 10⁻⁵ = 4,028 × 10⁻³; galat **+0,70 %**.
+**Penyelesaian.** Kita kalikan aktivitas Na⁺ dengan koefisien selektivitas untuk mengetahui seberapa besar sumbangannya pada bacaan kalium. Hasilnya 2 × 10⁻⁴ × 0,14 = 2,8 × 10⁻⁵. Jika seluruh respons dianggap berasal dari K⁺, aktivitas kalium yang terbaca ialah *a*K + *k*K,Na*a*Na = 4,0 × 10⁻³ + 2,8 × 10⁻⁵ = 4,028 × 10⁻³. Dibandingkan dengan aktivitas K⁺ yang sebenarnya, galat relatifnya (2,8 × 10⁻⁵)/(4,0 × 10⁻³) × 100 % = **+0,70 %**.
 
 **Memahami hasil.** Na⁺ 35 kali lebih banyak daripada K⁺. Kita dapat memeriksa jawaban langsung dari 35 × 0,0002 = 0,007. Jika *k* = 0,1, sumbangan natrium saja setara dengan 3,5 kali kadar kalium sehingga galatnya +350 %. Kelayakan elektrode ditentukan bersama oleh komposisi sampel dan batas galat analisis.
 :::
@@ -136,7 +136,9 @@ Lapisan elektrolit elektrode CO₂ berisi HCO₃⁻ 10,0 mM. Pada 37 °C, p*K*a�
 
 **Perkiraan.** (a) Pada 40 mmHg, CO₂ terlarut sekitar 1,2 mM; perbandingan 10/1,2 ≈ 8, log 8 ≈ 0,9; pH sekitar 7,0. Setiap penggandaan *p*CO₂ menurunkan pH 0,3. (b) 0,3 × 61,5 ≈ 18 mV.
 
-**Penyelesaian.** (a) CO₂ terlarut = 0,614; 1,228; 2,456 mM. pH = 6,10 + log (10,0/0,614) = **7,31**; 6,10 + log (10,0/1,228) = **7,01**; 6,10 + log (10,0/2,456) = **6,71**. 
+**Penyelesaian.** (a) Pada tekanan parsial 20 mmHg, konsentrasi CO₂ terlarut dalam lapisan elektrolit ialah 0,0307 × 20 = 0,614 mM. Karena konsentrasi bikarbonat juga dinyatakan dalam mM, kita dapat langsung memakai perbandingan keduanya dalam persamaan Henderson–Hasselbalch. Kita peroleh pH = 6,10 + log (10,0/0,614) = **7,31**.
+
+Pada 40 dan 80 mmHg, konsentrasi CO₂ terlarut berturut-turut menjadi 1,228 dan 2,456 mM. Dengan konsentrasi bikarbonat tetap, pH lapisan turun menjadi 6,10 + log (10,0/1,228) = **7,01** dan 6,10 + log (10,0/2,456) = **6,71**.
 
 (b) Ketika tekanan naik dua kali, penyebut rasio dalam logaritma naik dua kali. Jadi ΔpH = −log 2 = −0,301. Dengan kemiringan −61,54 mV per satuan pH, Δ*E* = (−61,54) × (−0,301) mV = **+18,5 mV**.
 
@@ -185,9 +187,11 @@ Larutan mengandung Cu²⁺ 0,10 M dan Pb²⁺ 0,010 M dalam asam. Tembaga diangg
 
 **Perkiraan.** Pengurangan Cu²⁺ 10⁵ kali menggeser potensial 5 × 0,0296 ≈ 0,15 V dari sekitar 0,31 V ke 0,16 V. Timbal di sekitar −0,13 − 0,06 = −0,19 V. Ada celah sekitar 0,35 V.
 
-**Penyelesaian.** (a) *E* = 0,3419 + 0,02958 log[Cu²⁺]: mulai pada [Cu²⁺] = 0,10 M, **0,312 V**; selesai pada 1,0 × 10⁻⁶ M, **0,164 V**. (b) *E* = −0,126 + 0,02958 log(0,010) = **−0,185 V**. 
+**Penyelesaian.** (a) Ketika Cu²⁺ mengendap sebagai logam, konsentrasinya dalam larutan berkurang. Menurut persamaan Nernst, potensial kesetimbangan tembaga dalam volt ialah *E* = 0,3419 + 0,02958 log[Cu²⁺]. Pada konsentrasi awal [Cu²⁺] = 0,10 M, nilainya **0,312 V**. Ketika [Cu²⁺] tinggal 1,0 × 10⁻⁶ M, yaitu batas yang kita tetapkan untuk pengendapan tuntas, potensial kesetimbangannya turun menjadi **0,164 V**.
 
-(c) Untuk kedua logam saja, selang yang memenuhi syarat ialah −0,185 V < *E*katode < +0,164 V. Kita dapat memilih **+0,100 V terhadap SHE** atau +0,100 − 0,241 = **−0,141 V terhadap SCE**.
+(b) Selama timbal belum mengendap, kita masih dapat memakai konsentrasi awal Pb²⁺ untuk menghitung batas pengendapannya. Hasilnya *E* = −0,126 + 0,02958 log(0,010) = **−0,185 V**.
+
+(c) Agar tembaga masih dapat mengendap ketika konsentrasinya sudah sangat rendah, potensial katode harus lebih negatif daripada 0,164 V. Agar timbal tetap dalam larutan, potensial katode harus lebih positif daripada −0,185 V. Jika kita hanya memperhitungkan kedua logam ini, selang yang memenuhi syarat ialah −0,185 V < *E*katode < +0,164 V. Kita dapat memilih **+0,100 V terhadap SHE** atau +0,100 − 0,241 = **−0,141 V terhadap SCE**.
 
 **Memahami hasil.** Saat Cu²⁺ tinggal 10⁻⁶ M, potensial pilihan kita masih 64 mV lebih negatif daripada potensial kesetimbangan tembaga dan 285 mV lebih positif daripada batas timbal. Pada pH 0 dan tekanan hidrogen 1 bar, potensial kesetimbangan H⁺/H₂ sekitar 0 V. Pilihan +0,100 V juga berada di sisi yang lebih positif dari batas itu. Dalam percobaan nyata kita tetap perlu memeriksa pengaruh kompleksasi, laju pengendapan dan mutu lapisan. Pada prosedur tertentu, nitrat dari HNO₃ dapat ikut direduksi di katode sehingga mengurangi pembentukan gelembung H₂ yang membuat endapan berpori. Peran ini disebut depolarisasi katode.
 :::
@@ -253,9 +257,9 @@ Jika *D*, *A*, *V* dan δ tetap, fraksi yang hilang tiap selang waktu pendek jug
 
 $$I = I_0\,e^{-kt}, \qquad k = \frac{DA}{V\delta}, \qquad Q = \int_0^\infty I\,dt = \frac{I_0}{k} \qquad \text{(12.15)}$$
 
-Periksa satuannya. Hasil bagi *DA*/(*V*δ) bersatuan s⁻¹, sehingga *I*₀/*k* bersatuan A s atau C. Kita kembali ke sari lemon Glenn Joseph. Ketika warna indikator memudar, perubahan warna sukar dipakai untuk menentukan keasaman. Pada pH meter, pembacaan berasal dari pertukaran ion di permukaan kaca yang terhidrasi. Selama larutan di dalam elektrode tetap, perubahan aktivitas H⁺ di luar sepuluh kali lipat mengubah potensial ideal sebesar 59,16 mV pada 25 °C. Warna sari lemon tidak masuk ke dalam perhitungan.
+Periksa satuannya. Hasil bagi *DA*/(*V*δ) bersatuan s⁻¹, sehingga *I*₀/*k* bersatuan A s atau C. Dengan demikian, kita dapat menaksir muatan total dari arus awal dan laju penurunan arus, bahkan ketika arus pada akhir elektrolisis sudah terlalu kecil untuk diukur dengan teliti.
 
-Namun, mengetahui angka 59,16 mV saja belum cukup untuk mengubah satu bacaan menjadi pH. Bufer pertama memberi titik acuan, bufer kedua menunjukkan kemiringan aktual. Ketika kita berpindah dari bufer ke sari lemon, perubahan potensial sambungan hanya 1,2 mV sudah setara dengan sekitar 0,02 satuan pH. Menambah angka desimal pada layar tidak menghilangkan selisih ini.
+Untuk menggunakan hubungan ini pada data percobaan, kita perlu mengetahui *I*₀ dan *k*. Dua bacaan arus pada waktu yang berbeda sudah memberi kita cara untuk mencari keduanya, asalkan arus analit mengikuti model eksponensial di atas.
 
 ::: {.contoh}
 **Contoh 12.26 · Tembaga dengan kulometri potensial terkendali**
@@ -288,7 +292,7 @@ Larutan As(III) dalam bufer hidrogenkarbonat yang mengandung KI dititrasi dengan
 
 **Perkiraan.** *Q* ≈ 2,5 C ≈ 2,5 × 10⁻⁵ mol e⁻; setiap As(III) melepas 2 e⁻, jadi 1,3 × 10⁻⁵ mol As, sekitar 0,6 × 10⁻⁵ mol As₂O₃ × 198 ≈ 1,3 mg.
 
-**Penyelesaian.** Arus 10,00 mA sama dengan 0,01000 C/s. Muatan yang dialirkan sampai titik akhir adalah 0,01000 C/s × 245,6 s = 2,456 C. Ini setara dengan 2,456/(4 × 96 485) = 6,364 × 10⁻⁶ mol As₂O₃. Dikalikan dengan 197,84 g/mol, hasilnya 0,001259 g atau **1,259 mg As₂O₃**.
+**Penyelesaian.** Arus 10,00 mA sama dengan 0,01000 C/s. Muatan yang dialirkan sampai titik akhir adalah 0,01000 C/s × 245,6 s = 2,456 C. Untuk menghasilkan iodin yang mengoksidasi satu mol As₂O₃, kita memerlukan muatan sebesar empat kali tetapan Faraday. Karena itu, jumlah As₂O₃ yang terukur ialah 2,456/(4 × 96 485) = 6,364 × 10⁻⁶ mol As₂O₃. Dikalikan dengan 197,84 g/mol, hasilnya 0,001259 g atau **1,259 mg As₂O₃**.
 
 **Memahami hasil.** Jika dipakai larutan I₂ 0,050 M, sebanyak 1,273 × 10⁻⁵ mol I₂ hanya menempati sekitar 0,25 mL. Selisih pembacaan buret 0,01 mL sudah sekitar 4 % dari volume itu. Pada arus tetap tadi, selisih waktu satu sekon hanya sekitar 0,4 % dari waktu titrasi. Keuntungan ini baru terasa bila titik akhir dan efisiensi pembangkitan iodin juga terkendali.
 :::
@@ -308,7 +312,7 @@ Sebanyak 0,5012 g minyak disuntikkan ke sel Karl Fischer kulometri. Sampai titik
 
 **Perkiraan.** Untuk setiap miligram air diperlukan muatan sekitar 10,7 C. Muatan 12,4 C menunjukkan bahwa setengah gram minyak mengandung sedikit lebih dari 1 mg air, kira-kira 1,16 mg. Jika dinyatakan per gram minyak, hasilnya sekitar 2300 µg/g atau 2300 ppm.
 
-**Penyelesaian.** Massa satu mol air ialah 18 015 mg. Muatan per miligram air = (2 × 96 485 C/mol)/(18 015 mg/mol) = 10,7116 C/mg. Massa air = 12,43 C/(10,7116 C/mg) = 1,1604 mg atau 1 160,4 μg. Kadarnya 1 160,4 μg/0,5012 g = **2 315 μg/g**, sama dengan **2 315 ppm** atau 0,2315 % massa.
+**Penyelesaian.** Massa satu mol air ialah 18 015 mg. Karena penetapan satu mol air memerlukan dua mol elektron, kita perlu menyediakan dua kali tetapan Faraday untuk setiap 18 015 mg air. Jadi muatan yang diperlukan per miligram air ialah (2 × 96 485 C/mol)/(18 015 mg/mol) = 10,7116 C/mg. Dengan membagi muatan yang terukur dengan kebutuhan muatan per miligram, kita peroleh massa air sebesar 12,43 C/(10,7116 C/mg) = 1,1604 mg atau 1 160,4 μg. Kadarnya 1 160,4 μg/0,5012 g = **2 315 μg/g**, sama dengan **2 315 ppm** atau 0,2315 % massa.
 
 **Memahami hasil.** Periksa dengan membalik hitungan. Sekitar 0,23 % dari setengah gram ialah 0,00115 g, dekat dengan 1,16 mg tadi. Air yang terbawa oleh alat suntik atau masuk dari udara juga menghabiskan iodin. Karena itu, pengukuran latar dan keterwakilan bagian minyak yang diambil perlu diperiksa sebelum kadar ini dibandingkan dengan spesifikasi minyak.
 :::
@@ -341,6 +345,10 @@ Pada sebagian strip glukometer, reaksi glukosa dengan bantuan enzim dihubungkan 
 
 ## Menuju bab berikutnya
 
-Sekarang kita dapat menjawab pertanyaan di awal bab. Membran kaca menghasilkan beda potensial karena permukaannya bertukar H⁺ dengan larutan di kedua sisi, dan potensial yang timbul adalah bentuk listrik dari Δ*G* pemindahan H⁺ dari satu aktivitas ke aktivitas lain: tepat (*RT* ln 10)/*F* = 59,16 mV per satuan pH pada 25 °C, karena muatannya satu. Elektrode tetap harus dikalibrasi karena "konstanta" dalam persamaannya memuat potensial asimetri dan potensial sambungan cair yang tidak dapat dihitung dan berubah dari hari ke hari, dan karena efisiensinya tidak pernah persis 100 %. Batas 0,02 satuan pH adalah batas potensial sambungan cair, bukan batas voltmeter. Dan masalah Glen Joseph, sari lemon yang memucatkan indikator, terjawab karena elektrode kaca tidak peduli warna dan tidak bereaksi dengan SO₂; ia hanya bertukar proton.
+Kita kembali ke sari lemon Glenn Joseph. Belerang dioksida (SO₂) yang ditambahkan sebagai pengawet memudarkan warna indikator. Dengan elektrode kaca, Joseph dapat menentukan keasaman sari lemon tanpa harus mengenali perubahan warna. Yang diukur alat ialah beda potensial yang timbul ketika ion bertukar di kedua permukaan kaca yang terhidrasi.
+
+Selama komposisi larutan di dalam elektrode tetap, kita dapat mengikuti perubahan pH sampel dari perubahan beda potensial. Misalnya, jika aktivitas H⁺ dalam sampel meningkat sepuluh kali lipat, pH sampel turun satu satuan. Kita dapat menghitung besar perubahan potensial ideal dari hubungan antara perubahan energi Gibbs Δ*G* dan kerja listrik. Karena bilangan muatan H⁺ sama dengan satu, pada 25 °C kita memperoleh (*RT* ln 10)/*F* = 59,16 mV per satuan pH.
+
+Untuk mengubah tegangan yang terbaca menjadi pH, kita masih perlu mengalibrasi elektrode. Potensial asimetri dan potensial sambungan cair ikut memengaruhi bacaan, sedangkan kemiringan respons elektrode dapat berbeda dari nilai ideal. Bufer pertama memberi titik acuan. Dengan mencelupkan elektrode ke dalam bufer kedua yang pH-nya juga diketahui, kita dapat membagi perubahan tegangan dengan selisih pH kedua bufer untuk memperoleh kemiringan aktual. Ketika kita berpindah dari bufer ke sari lemon, perubahan potensial sambungan hanya 1,2 mV sudah setara dengan sekitar 0,02 satuan pH. Menambah angka desimal pada layar tidak menghilangkan selisih ini.
 
 Pada Contoh 12.15, kita mengikuti titrasi klorida dengan mencatat potensial kawat perak setiap kali titran ditambahkan. Sekarang gantilah kawat itu dengan platina dan larutan klorida dengan Fe(II). Ketika kita menambahkan Ce(IV), perbandingan Fe(III) terhadap Fe(II) berubah. Sesudah titik ekuivalen, sedikit kelebihan Ce(IV) membuat pasangan serium mudah dipakai untuk menghitung potensial. Dalam Bab 13 kita akan menyusun kurva **titrasi redoks** dari kedua sisi titik ekuivalen itu, lalu mempelajari cara mengenali titik akhir pada permanganometri, dikromatometri, serimetri dan iodometri.

@@ -43,7 +43,7 @@ Pada 0 °C, p*K*w ≈ 14,94 dan pH netral ≈ 7,47. Pada 25 °C, p*K*w ≈ 14,00
 
 **Perkiraan.** (a) Selisih pH sekitar 3, jadi sekitar seribu kali. (b) [OH⁻] sekitar 10⁻²·⁵, jadi pOH sekitar 2,5 dan pH sekitar 11,5 pada 25 °C.
 
-**Penyelesaian.** (a) Balik definisi pH untuk mendapatkan aktivitas H⁺, yaitu $a_{\mathrm{H^+}}=10^{-\mathrm{pH}}$. Karena yang dicari aktivitas dalam jus dibandingkan dengan air hujan, letakkan aktivitas jus di pembilang.
+**Penyelesaian.** (a) Kita ingin membandingkan aktivitas H⁺ dalam dua cairan, sedangkan yang kita ketahui ialah pH masing-masing. Dalam definisi pH, logaritma aktivitas H⁺ sama dengan −pH. Jadi, aktivitas H⁺ dapat kita hitung dengan memangkatkan sepuluh dengan −pH, yaitu $a_{\mathrm{H^+}}=10^{-\mathrm{pH}}$. Karena yang dicari aktivitas dalam jus dibandingkan dengan air hujan, letakkan aktivitas jus di pembilang.
 
 $$\frac{10^{-2{,}30}}{10^{-5{,}60}}=10^{-2{,}30-(-5{,}60)}=10^{3{,}30}\approx2{,}0\times10^3$$
 
@@ -70,7 +70,9 @@ Konsentrasi adalah besaran rata-rata, dan ia bermakna bila jumlah partikelnya be
 
 ## 4.7 Asam dan basa kuat; asam dan basa sangat encer
 
-Asam kuat terurai sempurna dalam air. Asam kuat yang umum hanya sedikit: HCl, HBr, HI, HNO₃, HClO₄, dan H₂SO₄ (proton pertamanya). Basa kuat: hidroksida logam alkali (LiOH, NaOH, KOH) dan sebagian logam alkali tanah (Ca(OH)₂, Sr(OH)₂, Ba(OH)₂, sejauh larut).
+Dalam perhitungan larutan encer, kita menganggap asam kuat terurai sempurna dalam air. Anggapan ini berlaku untuk HCl, HBr, HI, HNO₃, HClO₄, dan pelepasan proton pertama H₂SO₄.
+
+Hidroksida logam alkali seperti LiOH, NaOH, dan KOH tergolong basa kuat. Demikian pula beberapa hidroksida logam alkali tanah, yaitu Ca(OH)₂, Sr(OH)₂, dan Ba(OH)₂. Untuk basa ini kita perlu membedakan banyaknya padatan yang larut dari banyaknya ion yang dihasilkan. Bagian yang larut kita anggap terdisosiasi sempurna, sekalipun masih ada padatan yang tertinggal.
 
 Untuk HCl, setiap mol asam menyumbang satu mol Cl⁻ dan satu ekuivalen proton. Jika sumbangan autoionisasi air sangat kecil, kita dapat memakai [H⁺] ≈ *c* untuk asam kuat monoprotik ini. Dalam pendekatan ideal, HCl 0,10 M memberi pH 1,00 dan HCl 1,0 × 10⁻⁴ M memberi pH 4,00. Untuk basa, hitung dahulu jumlah OH⁻ yang dilepaskan. Setiap mol Ba(OH)₂ terlarut menghasilkan dua mol OH⁻. Jadi pada 0,0050 M, [OH⁻] ≈ 0,010 M, pOH = 2,00 dan pH = 12,00 pada 25 °C.
 
@@ -167,7 +169,7 @@ Hitung pH (a) KOH $2{,}0 \times 10^{-3}$ M; (b) HNO₃ $5{,}0 \times 10^{-8}$ M.
 
 ## 4.8 Asam dan basa lemah: *K*a, *K*b, dan pendekatan yang diuji
 
-Asam lemah HA hanya terurai sebagian:
+Pada larutan HCl tadi, kita dapat menghitung konsentrasi Cl⁻ langsung dari jumlah asam yang dilarutkan. Jika yang kita larutkan ialah asam lemah HA, sebagian asam masih berupa molekul HA dan hanya sebagian yang menghasilkan A⁻. Untuk mengetahui berapa banyak yang terurai, kita perlu menghubungkan konsentrasi kedua bentuk itu dengan konsentrasi H⁺ pada kesetimbangan.
 
 $$\text{HA} \rightleftharpoons \text{H}^+ + \text{A}^- \qquad K_\text{a} = \frac{[\text{H}^+][\text{A}^-]}{[\text{HA}]} \qquad \text{(4.11)}$$
 
@@ -232,7 +234,9 @@ $$K_\mathrm{b}=\frac{1{,}0\times10^{-14}}{5{,}70\times10^{-10}}=1{,}75\times10^{
 
 Dengan *x* = [OH⁻], pendekatan akar memberi $x\approx\sqrt{1{,}75\times10^{-5}\times0{,}10}=1{,}32\times10^{-3}$ M. Fraksi yang berubah sekitar 1,3 %, sehingga pendekatan memadai. Dari pOH ≈ 2,88 diperoleh pH = 14,00 − 2,88 = **11,12**.
 
-**Memahami hasil.** Hanya 1,3 % amonia yang berupa NH₄⁺; sisanya molekul NH₃. Itu sebabnya larutan amonia berbau tajam: banyak NH₃ bebas yang dapat menguap. Kebetulan *K*b amonia hampir sama dengan *K*a asam asetat, sehingga angkanya mirip dengan Contoh 4.14; pH-nya "bercermin" terhadap 7.
+**Memahami hasil.** Hanya 1,3 % amonia yang berubah menjadi NH₄⁺. Sebagian besar masih berupa molekul NH₃ yang dapat menguap, sehingga larutan amonia berbau tajam.
+
+Bandingkan hasil ini dengan larutan asam asetat yang sama pekatnya pada Contoh 4.14. Karena *K*b amonia hampir sama dengan *K*a asam asetat, konsentrasi OH⁻ dalam larutan amonia hampir sama dengan konsentrasi H⁺ dalam larutan asam asetat. Jadi, pOH larutan amonia hampir sama dengan pH larutan asam asetat. Pada suhu yang kita gunakan, pH kedua larutan itu hampir sama jauhnya dari 7, masing-masing di sisi basa dan di sisi asam.
 :::
 
 ::: {.kuis}
@@ -243,7 +247,9 @@ Hitung pH HF 0,010 M (*K*a = $6{,}8 \times 10^{-4}$). Apakah pendekatan $\sqrt{K
 
 ## 4.9 Pasangan asam–basa konjugat dan garam
 
-Bila HA melepas proton, ia menjadi A⁻, yang dapat menerima proton kembali: A⁻ adalah **basa konjugat** dari HA. Untuk setiap pasangan konjugat, menjumlahkan reaksi penguraian asam dan reaksi basa konjugatnya dengan air menghasilkan autoionisasi air:
+Ketika HA melepaskan proton, ion A⁻ yang terbentuk masih dapat menerima proton kembali. Karena itulah A⁻ disebut **basa konjugat** dari HA. Jika A⁻ menerima proton dari air, kita memperoleh kembali HA dan satu ion OH⁻.
+
+Perhatikan letak HA dan A⁻ pada dua persamaan berikut. Masing-masing muncul sekali sebagai pereaksi dan sekali sebagai produk, sehingga keduanya hilang ketika kita menjumlahkan persamaan. Reaksi yang tersisa ialah autoionisasi air.
 
 $$\begin{aligned}
 \text{HA} &\rightleftharpoons \text{H}^+ + \text{A}^- & K_\text{a}\\

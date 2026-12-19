@@ -299,7 +299,7 @@ Data: tetapan Antoine (mmHg, °C): air 8,07131/1730,63/233,426; etanol 8,20417/1
 
 # Pembahasan soal terpilih
 
-**Soal 2.** Suhu pertama ialah 298,15 K dan suhu kedua 333,15 K. Untuk memperoleh entalpi positif, pasangkan ln(149,0/23,69) dengan 1/298,15 − 1/333,15. Sesudah menyusun ulang (15.1), kita memperoleh
+**Soal 2.** Ketika suhu naik dari 298,15 K ke 333,15 K, tekanan uap air naik dari 23,69 menjadi 149,0 mmHg. Dalam persamaan Clausius–Clapeyron, perubahan tekanan kita nyatakan sebagai ln(149,0/23,69). Perhatikan urutan suhu pada selisih kebalikannya. Karena kebalikan suhu justru mengecil ketika suhu naik, tanda negatif dalam persamaan dapat kita masukkan dengan membalik urutan pengurangan menjadi 1/298,15 − 1/333,15. Sesudah menyusun ulang (15.1), kita memperoleh
 
 $$\Delta H_\mathrm{uap}=\frac{8{,}314\ln(149{,}0/23{,}69)}{1/298{,}15-1/333{,}15}\approx 43\,388\ \mathrm{J/mol}.$$
 

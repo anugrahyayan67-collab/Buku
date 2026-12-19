@@ -78,7 +78,7 @@ Misalnya, jika 1 mg air masih melekat pada padatan, persamaan (7.1) akan menghit
 4. **Komposisinya diketahui dan tetap** setelah dikeringkan atau dipijarkan. Endapan tidak harus ditimbang dalam bentuk ketika ia mengendap; yang penting, bentuk yang **ditimbang** rumusnya pasti. Fe(OH)₃ yang mengendap, misalnya, mengandung air dalam jumlah tidak tentu dan ditulis Fe₂O₃·*x*H₂O; setelah dipijarkan pada sekitar 1000 °C ia menjadi Fe₂O₃ yang rumusnya pasti.
 5. **Tidak bereaksi dengan udara** selama ditimbang: tidak menyerap air atau CO₂, tidak teroksidasi. CaO hasil pemijaran, misalnya, menyerap air dan CO₂ sehingga harus ditimbang cepat dalam botol timbang tertutup.
 
-Ada sifat keenam yang tidak wajib tetapi sangat disukai: **massa molar bentuk timbang besar** dibanding massa analit. Bila 1 mg analit menghasilkan 5 mg endapan, galat penimbangan 0,1 mg hanya berarti 0,02 mg analit. Pengendap organik unggul dalam hal ini (subbab 7.8).
+Jika tersedia beberapa bentuk timbang yang memenuhi kelima syarat itu, kita masih dapat memilih bentuk yang memberi **massa endapan lebih besar** untuk jumlah analit yang sama. Misalnya, bila 1 mg analit menghasilkan 5 mg endapan, setiap miligram endapan mewakili seperlima miligram analit. Galat penimbangan 0,1 mg pada endapan itu hanya setara dengan 0,02 mg analit. Keuntungan ini sering kita peroleh dengan pengendap organik (subbab 7.8).
 
 ::: {.contoh}
 **Contoh 7.1 · Klorida dalam garam dapur sebagai AgCl**
@@ -106,14 +106,14 @@ Angka 98,06 % dapat disebut kadar NaCl jika seluruh klorida berasal dari NaCl. B
 
 ### Kelarutan: berapa analit yang hilang?
 
-Syarat pertama dapat diperiksa dengan hitungan. Pertanyaan yang tepat bukan "apakah endapan larut?", karena semua endapan larut sedikit, tetapi "**berapa miligram** analit yang tertinggal di larutan dan air pencuci, dibandingkan dengan massa yang ditimbang?" Jawabannya bergantung pada volume larutan, kelebihan pengendap, dan pH.
+Kembali ke syarat pertama, sedikit endapan selalu larut. Untuk menilai apakah kehilangan itu berarti bagi hasil penimbangan, kita perlu mengetahui **berapa miligram** endapan yang hilang bersama larutan induk dan air pencuci. Sekalipun kelarutannya kecil, jumlah yang hilang dapat menjadi berarti jika volume cairannya besar. Pada contoh berikut kita akan melihat bagaimana kelebihan pengendap dan pH memengaruhi kehilangan itu pada volume yang sama.
 
 ::: {.contoh}
 **Contoh 7.2 · Berapa barium sulfat yang hilang ke larutan?**
 
 Sulfat diendapkan sebagai BaSO₄ (*K*sp = 1,1 × 10⁻¹⁰) dalam volume akhir 300 mL, dan endapan yang ditimbang sekitar 0,5 g. Hitung massa BaSO₄ yang tetap larut bila (a) larutan netral dan barium ditambahkan tepat setara; (b) Ba²⁺ berlebih 0,001 M dan 0,01 M; (c) larutan mengandung H⁺ 0,1 M (p*K*a HSO₄⁻ = 1,99), tanpa dan dengan Ba²⁺ berlebih 0,01 M.
 
-**Perkiraan.** Akar dari 10⁻¹⁰ adalah 10⁻⁵ M. Dalam 0,3 L itu 3 × 10⁻⁶ mol, kira-kira 0,7 mg BaSO₄: cukup besar untuk terdeteksi neraca. Ion senama akan menekannya ratusan kali.
+**Perkiraan.** Dalam larutan netral tanpa kelebihan barium, setiap mol BaSO₄ yang larut menyumbang Ba²⁺ dan SO₄²⁻ dalam jumlah yang sama. Hasil kali kedua konsentrasi itu sekitar 10⁻¹⁰, sehingga masing-masing konsentrasi mendekati 10⁻⁵ M. Dalam 0,3 L larutan terdapat sekitar 3 × 10⁻⁶ mol atau 0,7 mg BaSO₄ terlarut. Jika kita menaikkan konsentrasi Ba²⁺ hingga ratusan kali nilai semula, konsentrasi sulfat pada kesetimbangan akan turun dengan faktor yang hampir sama.
 
 **Penyelesaian.** (a) Setiap mol BaSO₄ yang larut menghasilkan satu mol Ba²⁺ dan satu mol SO₄²⁻. Pada keadaan netral dan tanpa kelebihan pereaksi, keduanya berkonsentrasi hampir sama, *s*. Jadi *K*sp = *s*² dan *s* = √(1,1 × 10⁻¹⁰) = 1,05 × 10⁻⁵ mol/L.
 
@@ -177,7 +177,7 @@ Jika kondisi lain serupa, RSS besar cenderung mendukung pembentukan banyak inti 
 2. **Perbesar *S***: endapkan pada suhu tinggi (kelarutan kebanyakan garam naik dengan suhu), atau dalam pH yang sedikit menaikkan kelarutan, lalu kembalikan pH secara perlahan setelah inti terbentuk.
 3. **Bangkitkan pengendap perlahan di dalam larutan** sehingga *Q* tidak pernah melonjak (pengendapan dari larutan homogen, subbab 7.4).
 
-Tuas kedua menjelaskan mengapa BaSO₄ diendapkan dari larutan **asam encer yang panas**: asam menaikkan kelarutan (Contoh 7.2 menunjukkan 3,3 kali pada H⁺ 0,1 M) dan panas menaikkannya lagi. Kerugian berupa kehilangan karena kelarutan diatasi kemudian dengan kelebihan barium dan pendinginan sebelum penyaringan.
+Sekarang tampak mengapa kita mengendapkan BaSO₄ dari larutan **asam encer yang panas**, padahal sebagian sulfat justru lebih mudah tertinggal dalam larutan itu. Pada tahap pembentukan kristal, kenaikan kelarutan membantu memperkecil RSS. Dalam Contoh 7.2, H⁺ 0,1 M saja sudah menaikkan kelarutan sekitar 3,3 kali, dan pemanasan menaikkannya lagi. Menjelang penyaringan, kita ingin sesedikit mungkin sulfat tertinggal dalam larutan. Kelebihan barium dan pendinginan membantu menurunkan kembali kelarutan BaSO₄.
 
 ::: {.contoh}
 **Contoh 7.3 · Mengapa sebagian endapan selalu koloid**
@@ -186,7 +186,7 @@ Hitung RSS sesaat untuk keadaan berikut, dengan anggapan konsentrasi lokal di ti
 
 **Perkiraan.** RSS ≈ *Q*/*S* bila *Q* ≫ *S*. Untuk BaSO₄, 0,01/10⁻⁵ ≈ 10³. Untuk Fe(OH)₃, *S* sangat kecil sehingga RSS akan luar biasa besar.
 
-**Penyelesaian.** Untuk baris (a), hitung dahulu *S* = √(1,1 × 10⁻¹⁰) = 1,0488 × 10⁻⁵ M. Setiap 0,010 mol/L konsentrasi sesaat itu setara dengan sekitar 953,46 kali konsentrasi jenuh. Kurangi satu untuk memperoleh RSS ≈ 952. Baris lain dihitung dengan cara yang sama menggunakan angka sebelum pembulatan.
+**Penyelesaian.** Untuk baris (a), hitung dahulu *S* = √(1,1 × 10⁻¹⁰) = 1,0488 × 10⁻⁵ M. Konsentrasi sesaat sebesar 0,010 mol/L itu sekitar 953,46 kali konsentrasi jenuh. Karena RSS menyatakan seberapa jauh konsentrasi sesaat **melampaui** konsentrasi jenuh, kita kurangi perbandingan itu dengan satu dan memperoleh RSS ≈ 952. Baris lain dihitung dengan cara yang sama menggunakan angka sebelum pembulatan.
 
 | Keadaan | *Q* (M) | *S* (M) | RSS |
 |---|---|---|---|

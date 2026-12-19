@@ -95,7 +95,7 @@ Hitung konsentrasi kesetimbangan ion dalam larutan 0,020 M Al₂(SO₄)₃, deng
 
 $$[\text{Al}^{3+}] = 2 \times 0{,}020 = 0{,}040\ \text{M} \qquad [\text{SO}_4^{2-}] = 3 \times 0{,}020 = 0{,}060\ \text{M}$$
 
-**Memahami hasil.** Di setiap liter, Al³⁺ membawa 3 × 0,040 = 0,120 mol muatan positif elementer. Sulfat membawa 2 × 0,060 = 0,120 mol muatan negatif elementer. Muatan seimbang meskipun jumlah kedua jenis ion berbeda.
+**Memahami hasil.** Larutan ini mengandung lebih banyak ion sulfat daripada ion aluminium. Bagaimana muatannya dapat seimbang? Setiap Al³⁺ membawa tiga muatan positif, sedangkan setiap SO₄²⁻ membawa dua muatan negatif. Dalam satu liter, jumlah muatan positif elementer ialah 3 × 0,040 = 0,120 mol dan jumlah muatan negatif elementer ialah 2 × 0,060 = 0,120 mol. Jadi, kelebihan jumlah ion sulfat tepat diimbangi oleh muatan yang lebih besar pada tiap ion aluminium.
 
 Angka 0,040 M juga menyatakan konsentrasi total aluminium. Dalam larutan nyata, sebagian ion aluminium terhidrasi melepaskan proton dari molekul air yang terikat dan membentuk Al(OH)²⁺. Akibatnya, larutan bersifat asam dan konsentrasi Al³⁺ bebas lebih rendah daripada kadar aluminium total. Kita akan menghitung pengaruh reaksi semacam ini di subbab 4.9.
 :::
@@ -118,7 +118,9 @@ Tabel kelarutan di buku kimia dasar menggolongkan zat menjadi "larut" dan "tidak
 
 ## 4.2 Tetapan kesetimbangan dan hubungannya dengan ΔG°
 
-Masukkan AgCl padat ke dalam air dan biarkan hingga tercapai kejenuhan dengan sedikit padatan tersisa. Konsentrasi Ag⁺ dan Cl⁻ sekarang tetap. Pada permukaan kristal, ion masih dapat lepas ke air dan ion dari larutan masih dapat bergabung kembali dengan kristal. Kedua proses itu berlangsung dengan laju yang sama. Inilah arti **kesetimbangan dinamis**.
+Bayangkan kita membiarkan AgCl dalam air hingga larutan jenuh dan masih ada sedikit padatan di dasar gelas. Jika kita mengukur konsentrasi Ag⁺ dan Cl⁻ beberapa kali, hasilnya tetap. Apakah ini berarti kristal AgCl sudah berhenti melarut?
+
+Di permukaan kristal, ion terus lepas ke dalam air. Dalam selang waktu yang sama, rata-rata ada sama banyak ion dari larutan yang kembali bergabung dengan kristal. Karena kedua proses berlangsung sama cepat, konsentrasi ion dalam larutan tetap. Keadaan inilah yang disebut **kesetimbangan dinamis**.
 
 Jika percobaan diulang dengan massa padatan awal yang berbeda, kita dapat memperoleh konsentrasi ion yang sama. Keteraturan semacam inilah yang mendorong kimiawan mencari hubungan kuantitatif antara komposisi dan kesetimbangan.
 
@@ -216,7 +218,9 @@ Dari $\Delta G^\circ = -RT\ln K$, menaikkan *K* sepuluh kali sama dengan menurun
 
 ## 4.3 Memanipulasi tetapan kesetimbangan; asas Le Châtelier
 
-Reaksi analitik jarang muncul dalam bentuk yang sama dengan tabel. Tabel memberi *K*sp, *K*a, dan tetapan pembentukan kompleks secara terpisah, sedangkan reaksi yang kita pedulikan sering merupakan gabungannya. Tiga aturan cukup untuk semua kebutuhan.
+Misalkan kita ingin mengetahui seberapa mudah AgCl larut dalam amonia. Dalam tabel kita menemukan *K*sp untuk pelarutan AgCl dalam air dan tetapan pembentukan kompleks perak dengan amonia. Kedua reaksi itu melibatkan Ag⁺, sehingga kita dapat menggabungkannya untuk memperoleh reaksi yang kita perlukan.
+
+Cara menggabungkan tetapan bergantung pada apa yang kita lakukan terhadap persamaan reaksinya. Tiga aturan berikut juga berlaku bila salah satu reaksi yang terlibat ialah penguraian asam dengan tetapan *K*a.
 
 1. **Membalik reaksi** membalik *K*: bila A ⇌ B mempunyai *K*, maka B ⇌ A mempunyai 1/*K*.
 2. **Mengalikan reaksi dengan *n*** memangkatkan *K* dengan *n*: 2A ⇌ 2B mempunyai *K*². (Mengalikan dengan ½ memberi $\sqrt{K}$.)
@@ -240,7 +244,7 @@ $$\begin{aligned}
 \text{AgCl(s)} + 2\text{NH}_3 &\rightleftharpoons \text{Ag(NH}_3)_2^+ + \text{Cl}^- & K &= K_\text{sp}\beta_2 = 3{,}0 \times 10^{-3}
 \end{aligned}$$
 
-**Memahami hasil.** *K* masih lebih kecil dari 1, tetapi jauh lebih besar daripada *K*sp. Ion Ag⁺ yang dilepas AgCl segera "ditangkap" amonia, sehingga reaksi kelarutan terus ditarik ke kanan. Di subbab 4.10 kita akan menghitung bahwa dalam amonia 1 M, kelarutan AgCl naik hampir 4000 kali. Reaksi ini adalah dasar pemisahan Ag⁺ dari Hg₂²⁺ dan Pb²⁺ dalam analisis kualitatif golongan I (Bab 6).
+**Memahami hasil.** *K* masih lebih kecil dari 1, tetapi jauh lebih besar daripada *K*sp. Ketika Ag⁺ berikatan dengan amonia, konsentrasi Ag⁺ bebas berkurang. Akibatnya, hasil kali aktivitas Ag⁺ dan Cl⁻ dalam larutan yang semula jenuh turun ke bawah *K*sp. Selama masih ada padatan, AgCl dapat larut lagi hingga larutan kembali jenuh. Di subbab 4.10 kita akan menghitung bahwa dalam amonia 1 M, kelarutan AgCl naik hampir 4000 kali. Reaksi ini adalah dasar pemisahan Ag⁺ dari Hg₂²⁺ dan Pb²⁺ dalam analisis kualitatif golongan I (Bab 6).
 :::
 
 ::: {.contoh}
