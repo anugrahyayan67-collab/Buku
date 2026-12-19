@@ -1,15 +1,15 @@
 ﻿Komponen;No urut;Status;Pemeriksa;Bukti dan keputusan;Uji ulang
-Subbab;1;BELUM;;;
-Subbab;2;BELUM;;;
-Subbab;3;BELUM;;;
-Subbab;4;BELUM;;;
-Subbab;5;BELUM;;;
-Subbab;6;BELUM;;;
-Subbab;7;BELUM;;;
-Subbab;8;BELUM;;;
-Subbab;9;BELUM;;;
-Subbab;10;BELUM;;;
-Subbab;11;BELUM;;;
+Subbab;1;DIPOLES;Claude;9.1 dipoles | Contoh 9.1 fraksi warna dan 9.2 galat 8,60e-5 mmol (0,0034 %/0,34 %) dihitung ulang | contoh indikator NaOH-HCl diganti merah metil/biru bromtimol/fenolftalein (jingga metil terlambat ±0,3 mL);periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;2;DIPOLES;Claude;9.2 dipoles | tabel Contoh 9.3 (12,45 mL → pH 10,13) dan pH 6,98 pada D = 1e-8 dihitung ulang dengan neraca muatan;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;3;DIPOLES;Claude;9.3 dipoles | Contoh 9.4 dan 9.5 (2,386/2,898/3,483) serta tabel Otak-atik dihitung ulang dengan persamaan induk | ditambah perbandingan 2,55 vs 1,20 satuan pH dan kaitan kapasitas penyangga-kemiringan;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;4;DIPOLES;Claude;9.4 dipoles | Contoh 9.6 dan keterangan Gambar 9.2 (38,883 mL) dihitung ulang;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;5;DIPOLES;Claude;9.5 dipoles | tabel galat Contoh 9.7 dan 9.8 dihitung ulang | ditambah sisa asam asetat ±0,6 % pada pH 7;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;6;DIPOLES;Claude;9.6 dipoles | Contoh 9.9 (8,72754) dan Kuis 9.6a (45,45 mL) dihitung ulang | catatan batas pH titran 13,0;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;7;DIPOLES;Claude;9.7 dipoles | Contoh 9.10 dan 9.11 (oksalat | sitrat | K ≈ 45) dihitung ulang;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;8;DIPOLES;Claude;9.8 dipoles | Contoh 9.12 (pH 4,73/9,61) dan 9.13 dihitung ulang | kemiringan dua titik akhir karbonat 1,27 dan 1,29 per mL;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;9;DIPOLES;Claude;9.9 dipoles | tabel karbonat tertutup (1,267 | 2,585 | 8,34 | K 4700) dihitung ulang | rujukan azeotrop HCl ke Bab 15 dicek;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;10;DIPOLES;Claude;9.10 dipoles | Contoh 9.15 (4,118 % N | 26,27 %) | 9.16 (0,66637 | 4,25 | 0,235 %) | 9.17 (0,794 % | nisbah 79) | 9.18 (12,0/116,1/24,0/92,1) | bilangan asam 5,61 dihitung ulang | ditambah alasan K ≈ 1 pada penangkap borat;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
+Subbab;11;DIPOLES;Claude;9.11 dipoles | Contoh 9.19 (1,70e5 | x 5,40e-4 | 1,08 % | pH 3,27) dan 9.20 (0,09927 | 0,09873 M) dihitung ulang | ditambah contoh pelarut pembeda HClO4 > HCl dalam asam asetat dan muai asam asetat ±5 kali air;periksa.py, cocokkan_soal.py, periksa_proyek.py --ulang lolos
 Contoh;1;BELUM;;;
 Contoh;2;BELUM;;;
 Contoh;3;BELUM;;;

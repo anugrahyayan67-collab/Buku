@@ -29,5 +29,11 @@
 - Semua angka Contoh 8.1–8.21 yang disentuh dihitung ulang dengan Python (termasuk penyelesaian numerik neraca muatan Contoh 8.18).
 - Uji: periksa.py, cocokkan_soal.py (1202 cocok), periksa_proyek.py --ulang lolos.
 
+## Bab 9 — selesai dipoles
+- Berkas berubah: bab09/a-indikator.md, b-lemah.md, c-poliprotik.md, d-terapan.md.
+- Koreksi isi: contoh indikator untuk titrasi NaOH dengan HCl (jingga metil diganti merah metil/biru bromtimol karena titik akhirnya ±0,3 mL terlambat); penangkap asam borat diberi alasan K ≈ 1; tambahan penjelasan efek perataan/pembeda (HClO₄ > HCl dalam asam asetat) dan muai asam asetat; kalimat azeotrop HCl dirujuk ke Bab 15.
+- Semua angka Contoh 9.1–9.20, tabel kurva, dan Kuis 9.6 dihitung ulang dengan Python (persamaan induk neraca muatan, pelarut brentq); tidak ditemukan galat angka.
+- Uji: periksa.py, cocokkan_soal.py (1202 cocok), periksa_proyek.py --ulang lolos.
+
 ## Tindakan berikutnya
-- Bab 9 dan seterusnya dengan cara yang sama.
+- Bab 10 dan seterusnya dengan cara yang sama.
