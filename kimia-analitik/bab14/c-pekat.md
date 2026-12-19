@@ -1,19 +1,19 @@
 ## 14.7 Penguapan, sublimasi, dan pembentukan zat atsiri
 
-Pada pengendapan kita mengikuti zat yang keluar dari larutan sebagai padatan. Cara lain untuk memisahkan zat terlarut ialah mengubahnya menjadi gas. Ambil contoh ion amonium. Dalam suasana basa, sebagian besar ion itu dapat berubah menjadi NH₃ yang mudah meninggalkan larutan. Jika kita hendak mengukur amonia, gas itu perlu ditangkap. Jika amonium justru mengganggu penetapan zat lain, bagian yang kita perlukan ialah larutan yang tertinggal. Jadi, zat yang sama dapat menempuh jalur yang sama untuk dua tujuan berbeda.
+Pada pengendapan kita mengikuti zat yang keluar dari larutan sebagai padatan. Cara lain untuk memisahkan zat terlarut adalah mengubahnya menjadi gas. Ambil contoh ion amonium. Dalam suasana basa, sebagian besar ion itu dapat berubah menjadi NH₃ yang mudah meninggalkan larutan. Jika kita hendak mengukur amonia, gas itu perlu ditangkap. Jika amonium justru mengganggu penetapan zat lain, bagian yang kita perlukan adalah larutan yang tertinggal. Jadi, zat yang sama dapat menempuh jalur yang sama untuk dua tujuan berbeda; yang berubah hanyalah bagian mana yang kita simpan.
 
 - **Bagian yang tertinggal diukur.** Silikat dalam batuan dihilangkan sebagai SiF₄ dengan HF dan H₂SO₄; asam berlebih (HCl, HNO₃) diusir dengan penguapan hampir kering; karbonat diusir sebagai CO₂; amonium diusir dengan pemanasan dalam basa.
 - **Analit dipindahkan ke fase gas.** Amonia dari sampel Kjeldahl didistilasi ke dalam asam borat atau asam baku (Bab 15); karbonat ditentukan dari CO₂ yang diserap atau dari kehilangan massa; boron diusir sebagai trimetil borat B(OCH₃)₃; arsen, antimon, dan timah sebagai klorida atau bromida atsiri; arsen dan selenium sebagai hidrida (AsH₃, H₂Se) dalam spektrometri hidrida; raksa sebagai uap atom.
 
-**Pelucutan dengan gas.** Bayangkan satu gelembung helium memasuki sampel air yang mengandung benzena. Ketika gelembung masuk, belum ada benzena di dalamnya. Selama gelembung naik, sebagian benzena berpindah dari air ke gelembung. Saat gelembung keluar, air sudah sedikit lebih encer. Gelembung berikutnya pun membawa lebih sedikit benzena. Proses yang sama dapat memindahkan kloroform dan trikloroetilena dari air tanpa harus mendidihkan sampel.
+**Pelucutan dengan gas.** Bayangkan satu gelembung helium memasuki sampel air yang mengandung benzena. Ketika gelembung masuk, belum ada benzena di dalamnya. Selama gelembung naik, sebagian benzena berpindah dari air ke gelembung. Saat gelembung keluar, air sudah sedikit lebih encer. Gelembung berikutnya pun membawa lebih sedikit benzena. Proses yang sama dapat memindahkan kloroform dan trikloroetilena dari air tanpa harus mendidihkan sampel, sehingga senyawa yang mudah terurai oleh panas tetap utuh.
 
 Untuk menaksir berapa banyak benzena yang tertinggal, anggap setiap gelembung sempat mencapai kesetimbangan dengan air yang tercampur rata. Pada suhu tetap dan kadar rendah, hukum Henry memberi nisbah tetap antara konsentrasi zat di gas dan di cairan. Di sini kita memakai $H_\text{cc}=C_\text{gas}/C_\text{cair}$ dengan kedua konsentrasi dalam mol/L. Nisbah ini tidak bersatuan. Makin besar nilainya, makin banyak zat yang dibawa oleh setiap liter gas pada konsentrasi cairan yang sama.
 
-Misalkan konsentrasi dalam air saat ini *C* dan volume air tetap *V*c liter. Gelembung kecil bervolume d*V*g liter membawa keluar $H_\text{cc}C\,dV_\text{g}$ mol zat. Jumlah dalam air berkurang sebanyak itu, sehingga $V_\text{c}\,dC=-H_\text{cc}C\,dV_\text{g}$. Tanda negatif menyatakan bahwa setiap tambahan volume gas mengurangi konsentrasi di air. Setelah kedua ruas dibagi dengan *V*c*C*, kita jumlahkan perubahan kecil itu dari konsentrasi awal *C*₀ hingga *C*. Ruas kiri menjadi ln(*C*/*C*₀) dan ruas kanan menjadi −*H*cc*V*g/*V*c, dengan *V*g volume total gas yang telah lewat. Fraksi yang masih tertinggal di air dengan demikian ialah
+Misalkan konsentrasi dalam air saat ini *C* dan volume air tetap *V*c liter. Gelembung kecil bervolume d*V*g liter membawa keluar $H_\text{cc}C\,dV_\text{g}$ mol zat. Jumlah dalam air berkurang sebanyak itu, sehingga $V_\text{c}\,dC=-H_\text{cc}C\,dV_\text{g}$. Tanda negatif menyatakan bahwa setiap tambahan volume gas mengurangi konsentrasi di air. Setelah kedua ruas dibagi dengan *V*c*C*, kita jumlahkan perubahan kecil itu dari konsentrasi awal *C*₀ hingga *C*. Ruas kiri menjadi ln(*C*/*C*₀) dan ruas kanan menjadi −*H*cc*V*g/*V*c, dengan *V*g volume total gas yang telah lewat. Fraksi yang masih tertinggal di air dengan demikian adalah
 
 $$\frac{C}{C_0} = \exp\left(-\frac{H_\text{cc}\,V_\text{g}}{V_\text{c}}\right) \qquad \text{(14.8)}$$
 
-Bila kita ingin mengukur zat yang keluar, kita perlu mengikutinya satu langkah lagi. Pada teknik **purge-and-trap**, gas pembawa mengalir melalui perangkap berisi sorben yang menahan senyawa organik atsiri. Pada teknik **uap dingin** untuk raksa, Hg²⁺ direduksi, misalnya dengan SnCl₂, dan uap Hg dibawa ke sel pengukuran serapan atom. Dalam kedua cara ini, jumlah yang meninggalkan air baru merupakan batas atas jumlah yang sampai ke alat. Di subbab 14.9 kita akan melihat mengapa pembaruan gas sedikit demi sedikit ini menghasilkan bentuk matematika yang sama dengan ekstraksi berulang.
+Bila kita ingin mengukur zat yang keluar, kita perlu mengikutinya satu langkah lagi. Pada teknik **purge-and-trap**, gas pembawa mengalir melalui perangkap berisi sorben yang menahan senyawa organik atsiri. Pada teknik **uap dingin** untuk raksa, Hg²⁺ direduksi, misalnya dengan SnCl₂, dan uap Hg dibawa ke sel pengukuran serapan atom. Dalam kedua cara ini, jumlah yang meninggalkan air baru merupakan batas atas jumlah yang sampai ke alat, karena sebagian zat dapat lolos dari perangkap atau tertahan di saluran. Di subbab 14.9 kita akan melihat mengapa pembaruan gas sedikit demi sedikit ini menghasilkan bentuk matematika yang sama dengan ekstraksi berulang.
 
 ::: {.contoh}
 **Contoh 14.11 · Berapa banyak zat yang meninggalkan air?**
@@ -24,7 +24,7 @@ Misalkan sampel air 5,00 mL dilucuti dengan helium 40 mL/menit selama 11 menit. 
 
 **Perkiraan.** Selama 11 menit, volume helium mencapai 440 mL atau 88 kali volume air. Untuk benzena, 0,23 × 88 mendekati 20 sehingga sisanya sangat kecil. Untuk MTBE hasil kalinya sekitar 2 dan sisa sekitar 14 %. Untuk nitrobenzena hasilnya kurang dari 0,1 sehingga sebagian besar tetap di air.
 
-**Penyelesaian.** (a) Volume gas ialah (40 mL/menit)(11 menit) = 440 mL. Sebagai contoh, untuk MTBE kita memperoleh 0,024 × 440/5,00 = 2,112. Fraksi yang masih ada di air ialah exp(−2,112) = 0,121. Komplemennya, 1 − 0,121 = 0,879, memberi fraksi yang terambil. Kolom terakhir menyatakannya dalam persen.
+**Penyelesaian.** (a) Volume gas adalah (40 mL/menit)(11 menit) = 440 mL. Sebagai contoh, untuk MTBE kita memperoleh 0,024 × 440/5,00 = 2,112. Fraksi yang masih ada di air adalah exp(−2,112) = 0,121. Komplemennya, 1 − 0,121 = 0,879, memberi fraksi yang terambil. Kolom terakhir menyatakannya dalam persen.
 
 | Zat | *H*cc*V*g/*V*c | Fraksi tersisa | Terambil |
 |---|---|---|---|
@@ -35,7 +35,7 @@ Misalkan sampel air 5,00 mL dilucuti dengan helium 40 mL/menit selama 11 menit. 
 
 (b) Sekarang kita mencari volume helium yang membuat fraksi MTBE tersisa hanya 1 %. Karena volume gas muncul dalam pangkat pada fungsi eksponensial, kita ambil logaritma natural kedua ruas. Hasilnya ln(0,01) = −0,024*V*g/5,00. Karena −ln(0,01) = ln 100, kita memperoleh *V*g = 5,00 ln 100/0,024 = 959 mL. Dengan membagi volume ini dengan laju alir helium, kita memperoleh waktu sekitar **24 menit** pada 40 mL/menit.
 
-**Memahami hasil.** Mengapa MTBE baru terambil sekitar 88 % walaupun volume gas 88 kali volume air? Setiap gelembung yang lewat membawa zat lebih sedikit karena konsentrasi dalam air terus turun. Yang menentukan fraksi terambil ialah hasil kali *H*cc dengan perbandingan volume gas terhadap volume air. Angka ini juga bergantung pada suhu melalui *H*cc. Hasil model menyatakan bagian yang meninggalkan air. Untuk mengetahui berapa banyak yang terukur, periksa pula penangkapan, pelepasan kembali, serta respons alat dengan standar yang diperlakukan seperti sampel.
+**Memahami hasil.** Mengapa MTBE baru terambil sekitar 88 % walaupun volume gas 88 kali volume air? Setiap gelembung yang lewat membawa zat lebih sedikit karena konsentrasi dalam air terus turun. Yang menentukan fraksi terambil adalah hasil kali *H*cc dengan perbandingan volume gas terhadap volume air, bukan volume gas saja. Karena itu satu waktu pelucutan yang sama dapat menuntaskan benzena tetapi hampir tidak menyentuh nitrobenzena. Angka ini juga bergantung pada suhu melalui *H*cc. Hasil model menyatakan bagian yang meninggalkan air. Untuk mengetahui berapa banyak yang terukur, periksa pula penangkapan, pelepasan kembali, serta respons alat dengan standar yang diperlakukan seperti sampel.
 :::
 
 ::: {.otak}
@@ -48,11 +48,11 @@ Di sini kita memperoleh 0,009 × 88 = 0,792. Angka itu sedikit melebihi ln 2 seh
 
 ![Gambar 14.1 Persentase analit yang meninggalkan air menurut persamaan (14.8). Huruf H pada legenda menyatakan Hcc. Pada garis vertikal di rasio volume 88, baca titik dari bawah ke atas. Sekitar 8,4 %, 54,7 %, dan 87,9 % analit telah keluar. Kurva paling bawah memakai 0,001, sedikit berbeda dari 0,000 98 untuk nitrobenzena pada Contoh 14.11.](fig/terambil.png)
 
-**Pengabuan.** Pada analisis logam dalam tepung, justru sebagian besar bahan sampel yang ingin kita singkirkan. Jika tepung dipanaskan dalam udara, sebagian besar karbon dan hidrogennya meninggalkan krus sebagai CO₂ dan uap air. Residu anorganik yang tertinggal disebut abu. Dalam **pengabuan kering**, suhu tanur disesuaikan dengan metode, misalnya 450–550 °C. Bentuk kimia unsur ikut menentukan apakah unsur itu tertahan. Raksa, arsen, selenium, serta sebagian kadmium dan timbal dapat hilang sebagai spesies atsiri.
+**Pengabuan.** Pada analisis logam dalam tepung, justru sebagian besar bahan sampel yang ingin kita singkirkan. Jika tepung dipanaskan dalam udara, sebagian besar karbon dan hidrogennya meninggalkan krus sebagai CO₂ dan uap air. Residu anorganik yang tertinggal disebut abu. Dalam **pengabuan kering**, suhu tanur disesuaikan dengan metode, misalnya 450–550 °C. Bentuk kimia unsur ikut menentukan apakah unsur itu tertahan. Raksa, arsen, selenium, serta sebagian kadmium dan timbal dapat hilang sebagai spesies atsiri, sehingga hasilnya terlalu rendah tanpa ada tanda yang terlihat.
 
 Untuk mengurangi risiko kehilangan itu, kita dapat menggunakan **destruksi basah**. Dalam cara ini bahan organik dioksidasi dalam larutan, misalnya dengan asam nitrat dan hidrogen peroksida. Pemanasan gelombang mikro dalam bejana tertutup dapat membatasi lepasnya zat atsiri. Kita tetap perlu menguji perolehan kembali setelah bejana didinginkan, dibuka, dan larutan dipindahkan. Beberapa metode lama memakai asam perklorat. Kontak asam perklorat panas dengan bahan organik berisiko ledakan dan memerlukan fasilitas serta prosedur khusus.
 
-**Sublimasi.** Ada pula padatan yang dapat berpindah langsung ke fase gas tanpa melalui fase cair. Iodin, naftalena, kafein dan asam benzoat mempunyai tekanan uap yang cukup berarti pada kondisi yang sesuai di bawah titik lelehnya. Bila uap dikumpulkan pada permukaan dingin, terbentuk kembali kristal yang terpisah dari pengotor sukar menguap. Untuk pemurnian, sejumlah kecil kristal yang menempel di dinding mungkin tidak menjadi masalah. Untuk penetapan kadar, kehilangan sekecil itu ikut menentukan hasil.
+**Sublimasi.** Ada pula padatan yang dapat berpindah langsung ke fase gas tanpa melalui fase cair. Iodin, naftalena, kafein dan asam benzoat mempunyai tekanan uap yang cukup berarti pada kondisi yang sesuai di bawah titik lelehnya. Bila uap dikumpulkan pada permukaan dingin, terbentuk kembali kristal yang terpisah dari pengotor sukar menguap. Untuk pemurnian, sejumlah kecil kristal yang menempel di dinding mungkin tidak menjadi masalah. Untuk penetapan kadar, kehilangan sekecil itu ikut menentukan hasil. Tujuan yang berbeda menuntut ukuran keberhasilan yang berbeda: pemurnian menilai kemurnian, penetapan kadar menilai perolehan kembali.
 
 ::: {.contoh}
 **Contoh 14.12 · Silika dengan penguapan HF**
@@ -63,12 +63,12 @@ Silika tak murni yang diperoleh dari 1,0000 g batuan dipijarkan dalam krus plati
 
 **Perkiraan.** Massa awal isi krus sekitar 0,47 g. Karena sekitar 0,01 g masih tertinggal setelah perlakuan dengan HF, massa yang hilang mendekati 0,46 g. Untuk satu gram batuan, ini berarti sekitar 46 % SiO₂.
 
-**Penyelesaian.** Massa residu awal ialah 20,4562 − 19,9874 = 0,4688 g. Setelah perlakuan dengan HF masih tersisa 19,9986 − 19,9874 = 0,0112 g padatan. Jika hanya SiO₂ yang hilang, massanya 0,4688 − 0,0112 = 0,4576 g. Jadi, kadar SiO₂ dalam batuan ialah (0,4576 g/1,0000 g) × 100 % = **45,76 %**.
+**Penyelesaian.** Massa residu awal adalah 20,4562 − 19,9874 = 0,4688 g. Setelah perlakuan dengan HF masih tersisa 19,9986 − 19,9874 = 0,0112 g padatan. Jika hanya SiO₂ yang hilang, massanya 0,4688 − 0,0112 = 0,4576 g. Jadi, kadar SiO₂ dalam batuan adalah (0,4576 g/1,0000 g) × 100 % = **45,76 %**.
 
 **Memahami hasil.** Selisih langsung kedua massa krus berisi residu juga memberi 0,4576 g. Selisih ini mewakili SiO₂ yang bereaksi menurut persamaan bersih SiO₂ + 4HF → SiF₄↑ + 2H₂O. Kita boleh menafsirkannya demikian hanya jika silika sudah terpisah secara kuantitatif dari batuan dan pengotor seperti oksida Fe, Al dan Ti kembali ke bentuk timbang yang sama. H₂SO₄ membantu menekan hilangnya unsur pengotor sebagai fluorida atsiri. Bila krus ikut terkikis, kita akan keliru menghitung kehilangan massa krus sebagai silika. Karena HF menyerang bahan bersilikat seperti kaca dan porselen, penimbangan dan pemijaran ini memakai krus platina.
 :::
 
-**Memilih cara menghilangkan bahan organik.** Pertimbangan serupa berlaku saat menyiapkan sampel pangan. Jika kita hendak mengukur sedikit sekali logam, pengabuan kering memungkinkan kita memulai dengan sampel cukup besar dan hanya sedikit pereaksi, sehingga sumbangan blangko pereaksi dapat ditekan. Namun, selain berisiko menguap, analit dapat melekat pada krus atau membentuk silikat yang sukar dilarutkan kembali.
+**Memilih cara menghilangkan bahan organik.** Pertimbangan serupa berlaku saat menyiapkan sampel pangan. Jika kita hendak mengukur sedikit sekali logam, pengabuan kering memungkinkan kita memulai dengan sampel cukup besar dan hanya sedikit pereaksi, sehingga sumbangan blangko pereaksi dapat ditekan. Namun, selain berisiko menguap, analit dapat melekat pada krus atau membentuk silikat yang sukar dilarutkan kembali. Tidak ada cara yang unggul untuk semua analit; pilihan bergantung pada unsur yang dicari dan kadar yang diharapkan.
 
 Pada destruksi basah dalam bejana tertutup, kapasitas bejana dan banyaknya gas yang terbentuk membatasi massa sampel. Kemurnian asam juga menentukan berapa banyak logam yang ikut masuk. Untuk raksa, misalnya, kita perlu memilih prosedur yang sudah terbukti menahan atau menangkapnya. Jika yang dicari justru massa residu setelah pemijaran, kita harus mempertahankan kondisi pemijaran yang ditentukan metode. Massa residu inilah yang dipakai untuk melaporkan **kadar abu**.
 
@@ -81,9 +81,9 @@ Krus porselen yang sudah dipijarkan sampai bobot tetap: 25,4312 g. Krus + tepung
 
 **Perkiraan.** Massa abu yang tersisa sekitar 27 mg, sedangkan massa awal sampel sekitar 5,0 g atau 5000 mg. Setelah keduanya dinyatakan dalam satuan yang sama, terlihat bahwa abu hanya menyumbang sekitar 27/5000 dari massa awal, yaitu 0,54 %.
 
-**Penyelesaian.** Sebelum pemijaran, massa tepung ialah 30,4318 − 25,4312 = 5,0006 g. Sesudah pemijaran, massa yang tertinggal di dalam krus ialah 25,4583 − 25,4312 = 0,0271 g. Dibandingkan dengan massa tepung semula, kadar abu menjadi (0,0271/5,0006) × 100 % ≈ **0,54 %**.
+**Penyelesaian.** Sebelum pemijaran, massa tepung adalah 30,4318 − 25,4312 = 5,0006 g. Sesudah pemijaran, massa yang tertinggal di dalam krus adalah 25,4583 − 25,4312 = 0,0271 g. Dibandingkan dengan massa tepung semula, kadar abu menjadi (0,0271/5,0006) × 100 % ≈ **0,54 %**.
 
-**Memahami hasil.** Dari 5,0006 g tepung kita memperoleh 27,1 mg abu. Jika ketidakpastian massa bersih abu sekitar 0,2 mg, kontribusi relatifnya sudah sekitar 0,2/27,1 × 100 % = 0,74 %. Jika massa tepung kita kurangi menjadi sepersepuluhnya, massa abu yang diperoleh juga tinggal sepersepuluh. Selama ketidakpastian mutlak penimbangan tetap, ketidakpastian yang sama kini harus dibandingkan dengan massa abu yang jauh lebih kecil. Akibatnya, ketidakpastian relatif dari penimbangan menjadi sekitar sepuluh kali lebih besar.
+**Memahami hasil.** Dari 5,0006 g tepung kita memperoleh 27,1 mg abu. Jika ketidakpastian massa bersih abu sekitar 0,2 mg, kontribusi relatifnya sudah sekitar 0,2/27,1 × 100 % = 0,74 %. Jika massa tepung kita kurangi menjadi sepersepuluhnya, massa abu yang diperoleh juga tinggal sepersepuluh. Selama ketidakpastian mutlak penimbangan tetap, ketidakpastian yang sama kini harus dibandingkan dengan massa abu yang jauh lebih kecil. Akibatnya, ketidakpastian relatif dari penimbangan menjadi sekitar sepuluh kali lebih besar, sekitar 7 %. Inilah alasan penetapan abu memakai beberapa gram sampel.
 
 Kadar abu menyatakan banyaknya residu pada kondisi pemijaran yang ditentukan. Sebagian mineral tertinggal sebagai oksida, karbonat atau fosfat. Karena lapisan dedak gandum lebih kaya mineral daripada bagian dalam biji, kadar abu dapat membantu menilai seberapa banyak dedak yang ikut ke dalam tepung sewaktu penggilingan. Perbandingan antartepung memerlukan dasar kadar air dan kondisi pemijaran yang sama.
 
@@ -98,13 +98,13 @@ Jika abu masih hitam karena karbon tersisa, hasilnya dapat terlalu tinggi. Sebal
 
 ## 14.8 Pemisahan sebagai pemekatan
 
-Massa abu pada Contoh 14.13 cukup besar untuk ditimbang karena kita mulai dengan beberapa gram tepung. Pada analisis air, kita juga dapat memulai dengan sampel lebih banyak agar tersedia cukup analit. Namun, bila alat mengukur konsentrasi, mengambil satu liter air sebagai ganti sepuluh mililiter belum mengubah pembacaannya. Kita baru memperoleh keuntungan bila analit dari satu liter tadi dapat kita kumpulkan dalam volume yang lebih kecil.
+Massa abu pada Contoh 14.13 cukup besar untuk ditimbang karena kita mulai dengan beberapa gram tepung. Pada analisis air, kita juga dapat memulai dengan sampel lebih banyak agar tersedia cukup analit. Namun, bila alat mengukur konsentrasi, mengambil satu liter air sebagai ganti sepuluh mililiter belum mengubah pembacaannya. Kita baru memperoleh keuntungan bila analit dari satu liter tadi dapat kita kumpulkan dalam volume yang lebih kecil. Pemekatan adalah pemisahan yang tujuannya mengubah volume, bukan hanya membuang pengganggu.
 
-Misalkan konsentrasi awal *C*₀ dalam μg/L dan volume sampel *V*sampel dalam liter. Jumlah analit yang tersedia ialah *C*₀*V*sampel dalam μg. Jika fraksi yang berhasil dipindahkan sebesar *R*A, jumlah yang masuk ke larutan ukur tinggal *R*A*C*₀*V*sampel. Bagilah jumlah itu dengan volume akhir untuk mendapatkan konsentrasi yang dibaca alat. Perbandingan konsentrasi akhir dengan konsentrasi awal disebut **faktor pemekatan** *F*.
+Misalkan konsentrasi awal *C*₀ dalam μg/L dan volume sampel *V*sampel dalam liter. Jumlah analit yang tersedia adalah *C*₀*V*sampel dalam μg. Jika fraksi yang berhasil dipindahkan sebesar *R*A, jumlah yang masuk ke larutan ukur tinggal *R*A*C*₀*V*sampel. Bagilah jumlah itu dengan volume akhir untuk mendapatkan konsentrasi yang dibaca alat. Perbandingan konsentrasi akhir dengan konsentrasi awal disebut **faktor pemekatan** *F*.
 
 $$F=\frac{C_\text{akhir}}{C_0}=R_\text{A}\,\frac{V_\text{sampel}}{V_\text{akhir}}$$
 
-Karena kedua volume muncul sebagai nisbah, keduanya boleh dinyatakan dalam mL asalkan satuannya sama. Jika *F* = 100, setiap 1 μg/L dalam sampel menghasilkan 100 μg/L dalam larutan ukur. Untuk menyatakan batas deteksi alat pada skala sampel awal, kita menempuh arah sebaliknya dengan membaginya dengan *F*. Hasil ini baru taksiran ideal, dengan anggapan preparasi tidak menambah variasi yang berarti dan respons alat sesuai dengan kalibrasi.
+Karena kedua volume muncul sebagai nisbah, keduanya boleh dinyatakan dalam mL asalkan satuannya sama. Jika *F* = 100, setiap 1 μg/L dalam sampel menghasilkan 100 μg/L dalam larutan ukur. Untuk menyatakan batas deteksi alat pada skala sampel awal, kita menempuh arah sebaliknya dengan membaginya dengan *F*. Hasil ini baru taksiran ideal, dengan anggapan preparasi tidak menambah variasi yang berarti dan respons alat sesuai dengan kalibrasi. Dalam praktik, pemekatan juga memekatkan pengotor dari pereaksi dan wadah, sehingga batas yang sebenarnya hampir selalu lebih tinggi.
 
 Cara-cara pemekatan yang umum:
 
@@ -125,7 +125,7 @@ Alat yang tersedia mempunyai batas deteksi Pb 5 μg/L dalam larutan ukur. Sebany
 
 **Penyelesaian.** (a) Hanya sebagian Pb yang berhasil kita pindahkan. Karena itu, untuk memperoleh faktor pemekatan kita kalikan fraksi Pb yang diperoleh kembali dengan perbandingan volume awal dan akhir dalam mililiter. Hasilnya 0,95 × 1000/10,00 = **95**. Konsentrasi Pb dalam larutan ukur merupakan hasil kali konsentrasi awal dengan faktor pemekatan. Jadi, ketika kita ingin mengetahui konsentrasi awal yang tepat menghasilkan bacaan pada batas deteksi alat, kita bagi batas deteksi itu dengan faktor pemekatan. Hasilnya 5/95 ≈ **0,053 μg/L** dalam sampel awal.
 
-(b) Satu liter air tepat pada kadar batas memuat 10 μg Pb. Sebanyak 9,5 μg sampai ke larutan akhir 0,01000 L, sehingga konsentrasinya 950 μg/L. Alat seharusnya mampu mendeteksi Pb pada kadar itu. Namun, kita belum tahu apakah 950 μg/L masih berada dalam rentang kalibrasi. Jika terlalu tinggi, kita perlu mengencerkan larutan ukur dan memperhitungkan pengenceran tersebut.
+(b) Satu liter air tepat pada kadar batas memuat 10 μg Pb. Sebanyak 9,5 μg sampai ke larutan akhir 0,01000 L, sehingga konsentrasinya 950 μg/L. Alat seharusnya mampu mendeteksi Pb pada kadar itu. Namun, kita belum tahu apakah 950 μg/L masih berada dalam rentang kalibrasi. Jika terlalu tinggi, kita perlu mengencerkan larutan ukur dan memperhitungkan pengenceran tersebut. Pemekatan yang berguna untuk kadar rendah dapat berlebihan untuk kadar yang mendekati batas.
 
 **Memahami hasil.** Membedakan air yang mengandung 9,9 μg/L dari air yang mengandung 10,1 μg/L jauh lebih menuntut daripada sekadar mendeteksi Pb. Untuk menilai kepatuhan, kita masih memerlukan data batas kuantitasi, bias, presisi dan ketidakpastian di sekitar 10 μg/L serta aturan keputusan. Kita juga perlu memeriksa berapa banyak Pb yang masuk dari pereaksi dan wadah selama pemekatan.
 :::
@@ -145,7 +145,7 @@ Pada prosedur Contoh 14.14, tujuh blangko prosedur (1 L air murni yang dipekatka
 
 (b) Kedua taksiran memakai pembagi yang sama. Jadi, batas berdasarkan sebaran blangko prosedur sekitar 9/5 = **1,8 kali** taksiran berdasarkan alat saja.
 
-(c) Jika pembacaan belum dikoreksi dan blangko mewakili sampel, kurangkan 4,0 μg/L dari konsentrasi dalam larutan ukur sebelum membagi dengan 95. Cara yang setara ialah mengurangkan 4,0/95 ≈ **0,042 μg/L** dari hasil yang sudah dikonversi ke skala sampel. Lakukan koreksi hanya sekali.
+(c) Jika pembacaan belum dikoreksi dan blangko mewakili sampel, kurangkan 4,0 μg/L dari konsentrasi dalam larutan ukur sebelum membagi dengan 95. Cara yang setara adalah mengurangkan 4,0/95 ≈ **0,042 μg/L** dari hasil yang sudah dikonversi ke skala sampel. Lakukan koreksi hanya sekali; mengurangkan blangko dua kali adalah kesalahan yang sering terjadi.
 
 **Memahami hasil.** Jika setiap blangko selalu memberi hasil yang sama, kita dapat mengoreksi rata-ratanya dengan baik. Di sini hasilnya berfluktuasi sehingga pengurangan rata-rata masih menyisakan ketidakpastian. Bandingkan pengulangan pembacaan satu larutan dengan pengulangan seluruh preparasi untuk menelusuri sumber variasi. Jika variasi terutama timbul selama preparasi, periksa kemurnian asam, pengendap pembawa, dan kebersihan wadah. Pendekatan tiga simpangan baku ini berguna untuk latihan. Validasi batas deteksi mengikuti metode yang dipakai dan dapat pula memerlukan pengulangan sampel berkadar rendah.
 :::
@@ -164,11 +164,11 @@ Bayangkan zat A mula-mula berada di dalam air. Setelah kita menambahkan pelarut 
 
 $$D = \frac{C_2}{C_1}$$
 
-Bila *D* = 10, setiap mL fase 2 memuat A sepuluh kali sebanyak setiap mL fase 1. Untuk mengetahui jumlah A dalam seluruh fase, kita masih perlu mengalikan konsentrasi dengan volumenya. Jika volume masing-masing *V*₁ dan *V*₂, jumlah total A ialah *C*₁*V*₁ + *DC*₁*V*₂. Dengan membagi jumlah A di fase 1 dengan jumlah total ini, faktor *C*₁ saling menghapus. Kita memperoleh fraksi yang tertinggal, *q*, dan fraksi sisa setelah *n* kali kontak, *qₙ*.
+Bila *D* = 10, setiap mL fase 2 memuat A sepuluh kali sebanyak setiap mL fase 1. Untuk mengetahui jumlah A dalam seluruh fase, kita masih perlu mengalikan konsentrasi dengan volumenya. Jika volume masing-masing *V*₁ dan *V*₂, jumlah total A adalah *C*₁*V*₁ + *DC*₁*V*₂. Dengan membagi jumlah A di fase 1 dengan jumlah total ini, faktor *C*₁ saling menghapus. Kita memperoleh fraksi yang tertinggal, *q*, dan fraksi sisa setelah *n* kali kontak, *qₙ*.
 
 $$q = \frac{V_1}{V_1 + D V_2}, \qquad q_n = q^n \qquad \text{(14.9)}$$
 
-Setiap kali kita mengambil fase 2 dan menggantinya dengan porsi baru yang bebas A, hanya *q* bagian dari sisa sebelumnya yang kembali tertinggal. Itulah asal pangkat *n* dalam persamaan (14.9). Kita mengandaikan kesetimbangan tercapai setiap kali, *D* tetap, volume fase 1 tetap, dan setiap porsi fase 2 sama besar. Jika semua porsi fase 2 dikumpulkan tanpa kehilangan, fraksi A yang kita peroleh ialah 1 − *qₙ*. Untuk mengetahui kemurnian kumpulan itu, kita perlu melakukan perhitungan yang sama bagi setiap pengganggu.
+Setiap kali kita mengambil fase 2 dan menggantinya dengan porsi baru yang bebas A, hanya *q* bagian dari sisa sebelumnya yang kembali tertinggal. Itulah asal pangkat *n* dalam persamaan (14.9). Kita mengandaikan kesetimbangan tercapai setiap kali, *D* tetap, volume fase 1 tetap, dan setiap porsi fase 2 sama besar. Jika semua porsi fase 2 dikumpulkan tanpa kehilangan, fraksi A yang kita peroleh adalah 1 − *qₙ*. Untuk mengetahui kemurnian kumpulan itu, kita perlu melakukan perhitungan yang sama bagi setiap pengganggu.
 
 ::: {.contoh}
 **Contoh 14.16 · Mengulang tidak sama dengan memurnikan**
@@ -179,9 +179,9 @@ Dua zat A (*D* = 10) dan B (*D* = 0,10), masing-masing 1 mmol, terbagi antara fa
 
 **Perkiraan.** Karena volume kedua fase sama, pada ekstraksi pertama kita mengambil 10/11 ≈ 91 % A dan 0,1/1,1 ≈ 9 % B. Setiap ulangan mengambil lagi 91 % dari sisa A, tetapi juga 9 % dari sisa B. Setelah ekstraksi pertama, yang tersisa di dalam air sebagian besar B. Jadi, kita perkirakan kemurnian A akan turun jika ekstrak berikutnya digabungkan dengan ekstrak pertama.
 
-**Penyelesaian.** (a) Karena kedua volume sama, kita dapat membagi pembilang dan penyebut persamaan untuk *q* dengan volume yang sama itu. Penyebutnya kini tinggal satu ditambah nisbah distribusi masing-masing zat. Fraksi yang tertinggal setelah satu kali ekstraksi ialah *q*A = 1/11 dan *q*B = 1/1,1.
+**Penyelesaian.** (a) Karena kedua volume sama, kita dapat membagi pembilang dan penyebut persamaan untuk *q* dengan volume yang sama itu. Penyebutnya kini tinggal satu ditambah nisbah distribusi masing-masing zat. Fraksi yang tertinggal setelah satu kali ekstraksi adalah *q*A = 1/11 dan *q*B = 1/1,1.
 
-Pada ekstraksi kedua, hanya sebagian dari sisa itu yang kembali tertinggal. Untuk memperoleh fraksi yang terkumpul dalam kedua ekstrak, kita kurangkan kuadrat fraksi sisa tadi dari satu. Jadi, fraksi A yang terambil ialah 1 − (1/11)² = 0,9917. Fraksi B yang terambil ialah 1 − (1/1,1)² = 0,1736. Dengan cara yang sama kita memperoleh tabel berikut.
+Pada ekstraksi kedua, hanya sebagian dari sisa itu yang kembali tertinggal. Untuk memperoleh fraksi yang terkumpul dalam kedua ekstrak, kita kurangkan kuadrat fraksi sisa tadi dari satu. Jadi, fraksi A yang terambil adalah 1 − (1/11)² = 0,9917. Fraksi B yang terambil adalah 1 − (1/1,1)² = 0,1736. Dengan cara yang sama kita memperoleh tabel berikut.
 
 | *n* | A ke fase 2 | B ke fase 2 |
 |---|---|---|
@@ -192,7 +192,7 @@ Pada ekstraksi kedua, hanya sebagian dari sisa itu yang kembali tertinggal. Untu
 
 (b) Karena kita mulai dengan satu milimol masing-masing zat, angka fraksi yang terambil juga menyatakan jumlah milimol dalam ekstrak. Kemurnian A kita hitung dengan membagi jumlah A dengan jumlah kedua zat. Untuk ekstrak pertama kita peroleh 0,909/(0,909 + 0,091) = **90,9 %**. Setelah tiga ekstrak digabung, kemurnian A turun menjadi 0,9992/(0,9992 + 0,2487) = **80,1 %**.
 
-**Memahami hasil.** Ekstrak pertama sudah mengambil sekitar 0,909 mmol A. Jadi, untuk semua ekstraksi berikutnya hanya tersisa sekitar 0,091 mmol A di fase 1, sementara B masih sekitar 0,909 mmol. Walaupun fraksi A yang berpindah ke pelarut organik lebih besar daripada fraksi B, jumlah A yang tersedia kini jauh lebih kecil. Akibatnya, pada ekstraksi kedua kita mengambil A dan B sama banyak, masing-masing sekitar 0,083 mmol. Mencampurkan ekstrak yang hanya memuat 50 % A itu ke ekstrak pertama tentu menurunkan kemurniannya.
+**Memahami hasil.** Ekstrak pertama sudah mengambil sekitar 0,909 mmol A. Jadi, untuk semua ekstraksi berikutnya hanya tersisa sekitar 0,091 mmol A di fase 1, sementara B masih sekitar 0,909 mmol. Walaupun fraksi A yang berpindah ke pelarut organik lebih besar daripada fraksi B, jumlah A yang tersedia kini jauh lebih kecil. Akibatnya, pada ekstraksi kedua kita mengambil A dan B sama banyak, masing-masing sekitar 0,083 mmol. Mencampurkan ekstrak yang hanya memuat 50 % A itu ke ekstrak pertama tentu menurunkan kemurniannya. Perolehan kembali dan kemurnian sering bergerak berlawanan arah, dan kita harus memutuskan mana yang lebih penting bagi tujuan analisis.
 
 Jika kita ingin mempertahankan kemurnian, kita dapat menampung fraksi belakangan secara terpisah atau mencuci ekstrak kaya A dengan fase 1 yang baru. Sebagian B akan kembali ke fase 1 bersama sedikit A. Agar A yang ikut berpindah tidak langsung terbuang, kita dapat mempertemukan kedua aliran secara bertahap dalam arah berlawanan. Inilah gagasan ekstraksi lawan arus. Dalam kristalisasi bertingkat Marie Curie, larutan induk yang masih mengandung radium juga diolah lagi.
 :::
@@ -214,7 +214,7 @@ Andaikan setiap tahap ideal menghasilkan fraksi kristal dengan nisbah Ra/Ba sebe
 | 1,5 | 17,04 → **18** | 34,07 → **35** |
 | 2,0 | 9,97 → **10** | 19,93 → **20** |
 
-**Memahami hasil.** Ketika α mendekati satu, log α mendekati nol. Karena itulah penurunan α dari 2,0 menjadi 1,1 menaikkan kebutuhan dari 10 menjadi 73 tahap untuk sasaran pertama. Hitungan ini hanya mengikuti satu rangkaian fraksi yang makin kaya radium. Kita belum menghitung pengolahan larutan induk, kehilangan saat pemindahan, atau perubahan komposisi antartahap. Tanpa data itu, tabel tidak dapat dipakai untuk menghitung jumlah kristalisasi yang benar-benar dilakukan Curie. Di Bab 15 kita akan menjumpai bentuk logaritmik serupa pada persamaan Fenske.
+**Memahami hasil.** Ketika α mendekati satu, log α mendekati nol. Karena itulah penurunan α dari 2,0 menjadi 1,1 menaikkan kebutuhan dari 10 menjadi 73 tahap untuk sasaran pertama. Pemisahan zat yang sangat mirip, seperti radium dan barium, menuntut kesabaran luar biasa. Hitungan ini hanya mengikuti satu rangkaian fraksi yang makin kaya radium. Kita belum menghitung pengolahan larutan induk, kehilangan saat pemindahan, atau perubahan komposisi antartahap. Tanpa data itu, tabel tidak dapat dipakai untuk menghitung jumlah kristalisasi yang benar-benar dilakukan Curie. Di Bab 15 kita akan menjumpai bentuk logaritmik serupa pada persamaan Fenske.
 :::
 
 **Bagaimana radium masuk ke kristal barium?** Untuk mengetahui dari mana pengayaan per tahap berasal, bayangkan satu kristal garam barium yang tumbuh dalam larutan dengan sedikit sekali radium. Ion Ra²⁺ dapat menggantikan sebagian Ba²⁺ dalam kisi tanpa mengubah keseimbangan muatan. Jika seluruh kristal terus bertukar zat dengan larutan sampai setimbang, komposisi bagian dalam maupun permukaan mengikuti komposisi larutan akhir. Keadaan ini disebut **distribusi homogen**.
@@ -229,7 +229,7 @@ Misalkan *u* dan *v* adalah mol Ra dan Ba yang masih di larutan. Selama satu lap
 
 $$\ln\frac{\text{Ra}_0}{\text{Ra}_\text{larutan}} = \lambda\,\ln\frac{\text{Ba}_0}{\text{Ba}_\text{larutan}} \qquad \text{(14.11)}$$
 
-Ra₀ dan Ba₀ menyatakan mol masing-masing unsur sebelum pengkristalan. Dengan membalik kedua nisbah dan menghilangkan logaritma, kita memperoleh cara baca yang sederhana. Jika fraksi Ba yang masih terlarut sebesar *q*, fraksi Ra yang masih terlarut ialah $q^\lambda$. Koefisien λ untuk pertumbuhan lapisan dan *D* untuk kristal yang setimbang seluruhnya kita beri nilai sama dalam latihan agar pengaruh kedua anggapan mudah dibandingkan.
+Ra₀ dan Ba₀ menyatakan mol masing-masing unsur sebelum pengkristalan. Dengan membalik kedua nisbah dan menghilangkan logaritma, kita memperoleh cara baca yang sederhana. Jika fraksi Ba yang masih terlarut sebesar *q*, fraksi Ra yang masih terlarut adalah $q^\lambda$. Karena *q* < 1, pangkat λ > 1 membuat fraksi Ra yang tertinggal jauh lebih kecil daripada fraksi Ba. Koefisien λ untuk pertumbuhan lapisan dan *D* untuk kristal yang setimbang seluruhnya kita beri nilai sama dalam latihan agar pengaruh kedua anggapan mudah dibandingkan.
 
 ::: {.contoh}
 **Contoh 14.18 · Bawang atau adonan rata?**
@@ -240,7 +240,7 @@ Larutan mengandung Ba²⁺ dengan Ra²⁺ renik; gunakan nilai ilustratif *D* = 
 
 **Perkiraan.** Bila separuh Ba mengkristal, model logaritmik menyisakan 0,5⁵ atau sekitar 3 % Ra dalam larutan. Pada model homogen, Ba terbagi rata sehingga nisbah Ra dalam kristal terhadap Ra dalam larutan langsung sama dengan 5 banding 1. Jadi, sekitar lima perenam atau 83 % Ra masuk kristal. Kita menduga model berlapis akan memberi perolehan kembali lebih tinggi.
 
-**Penyelesaian.** (a) Menurut persamaan (14.10), nisbah mol Ra di kristal terhadap mol Ra di larutan ialah $r=Df/(1-f)$. Jika ada *r* bagian Ra di kristal untuk setiap satu bagian di larutan, fraksi Ra dalam kristal ialah $r/(1+r)$. Dalam model logaritmik, kita cukup mengurangkan fraksi yang tertinggal dari satu.
+**Penyelesaian.** (a) Menurut persamaan (14.10), nisbah mol Ra di kristal terhadap mol Ra di larutan adalah $r=Df/(1-f)$. Jika ada *r* bagian Ra di kristal untuk setiap satu bagian di larutan, fraksi Ra dalam kristal adalah $r/(1+r)$. Dalam model logaritmik, kita cukup mengurangkan fraksi yang tertinggal dari satu.
 
 | Ba mengkristal | *r* | Ra di kristal, homogen | Ra di kristal, logaritmik |
 |---|---|---|---|
@@ -263,7 +263,7 @@ Kamu mempunyai 100 mL pelarut untuk mengambil A dengan *D* = 10 dari 100 mL air.
 
 Jika semua pelarut dipakai sekaligus, *q* = 100/(100 + 10 × 100) = 1/11. Jadi, 90,9 % A terambil. Dengan porsi 20 mL, setiap kontak menyisakan 100/(100 + 10 × 20) = 1/3 dari jumlah yang masuk. Sesudah lima kali, sisa (1/3)⁵ ≈ 0,41 %, sehingga **99,59 %** A terambil.
 
-Coba lanjutkan dengan seratus porsi masing-masing 1 mL. Setiap kontak menyisakan 1/1,1 bagian, sehingga setelah seratus kali fraksi sisa sekitar 7,26 × 10⁻⁵. Jika volume total pelarut *V*₂ dibagi menjadi *n* porsi yang sama, sisa akhirnya ialah $(1+DV_2/(nV_1))^{-n}$. Saat *n* makin besar, nilai ini mendekati $\exp(-DV_2/V_1)$, di sini 4,54 × 10⁻⁵. Bentuk yang sama muncul pada pelucutan gas dalam persamaan (14.8). Dengan volume total tetap, keuntungan setiap pembagian tambahan makin kecil, sementara kesempatan kehilangan zat selama pemindahan terus bertambah.
+Coba lanjutkan dengan seratus porsi masing-masing 1 mL. Setiap kontak menyisakan 1/1,1 bagian, sehingga setelah seratus kali fraksi sisa sekitar 7,26 × 10⁻⁵. Jika volume total pelarut *V*₂ dibagi menjadi *n* porsi yang sama, sisa akhirnya adalah $(1+DV_2/(nV_1))^{-n}$. Saat *n* makin besar, nilai ini mendekati $\exp(-DV_2/V_1)$, di sini 4,54 × 10⁻⁵. Bentuk yang sama muncul pada pelucutan gas dalam persamaan (14.8). Dengan volume total tetap, keuntungan setiap pembagian tambahan makin kecil, sementara kesempatan kehilangan zat selama pemindahan terus bertambah.
 :::
 
 ::: {.ilmuwan}
@@ -300,15 +300,15 @@ Pada pecahan kedua, pembilang lebih kecil daripada penyebut. Jadi, pengayaan sat
 **Inti bab**
 
 - Dalam model sinyal aditif, pengaruh I ditentukan oleh kepekaan relatif *k*I dan nisbah kadar I terhadap A. Bila matriks mengubah kemiringan kalibrasi, periksa kecocokan matriks atau gunakan adisi standar dengan syarat yang sesuai.
-- Bandingkan jumlah analit yang diperoleh dengan jumlah awal untuk mendapatkan *R*A. Perubahan nisbah I/A dinyatakan oleh *S*I,A = *R*I/*R*A. Sebelum koreksi perolehan kembali, galat relatif ialah $E=R_\mathrm{A}-1+k_\mathrm{I}R_\mathrm{I}C_\mathrm{I}^\circ/C_\mathrm{A}^\circ$.
+- Bandingkan jumlah analit yang diperoleh dengan jumlah awal untuk mendapatkan *R*A. Perubahan nisbah I/A dinyatakan oleh *S*I,A = *R*I/*R*A. Sebelum koreksi perolehan kembali, galat relatif adalah $E=R_\mathrm{A}-1+k_\mathrm{I}R_\mathrm{I}C_\mathrm{I}^\circ/C_\mathrm{A}^\circ$.
 - Untuk tahap yang berurutan, kalikan fraksi yang diteruskan. Bila beberapa fraksi digabung, jumlahkan mol atau massa yang terdapat di setiap fraksi.
 - Pilih sifat yang membedakan komponen, misalnya ukuran, kerapatan, kelarutan, keatsirian atau afinitas terhadap fase lain. Tentukan apakah pemisahan memanfaatkan pembagian saat setimbang atau perbedaan laju perpindahan.
 - Kecepatan Stokes sebanding dengan kuadrat jari-jari. RCF = 1,118 × 10⁻⁵ *rN*² untuk *r* dalam cm dan *N* dalam rpm. Tinggi skala *H* menentukan sebaran pada kesetimbangan. Koloid yang lolos membran 0,45 μm dapat ikut terukur sebagai zat terlarut.
 - Bandingkan pH saat ion pertama mencapai batas sisa dengan pH saat ion kedua mulai jenuh. Periksa kemungkinan kompleksasi, perubahan bilangan oksidasi, kopresipitasi, dan pelarutan kembali hidroksida amfoter.
 - Jika konsentrasi H₂S molekuler tetap, setiap kenaikan satu satuan pH menaikkan [S²⁻] seratus kali. Pembentukan pereaksi secara merata membantu mengendalikan kejenuhan setempat.
-- Pada penguapan, sublimasi dan pengabuan, tentukan apakah kita mengikuti zat yang keluar, residu, atau selisih massa. Pada pelucutan ideal, fraksi yang tertinggal di air ialah $\exp(-H_\mathrm{cc}V_\mathrm{g}/V_\mathrm{c})$.
+- Pada penguapan, sublimasi dan pengabuan, tentukan apakah kita mengikuti zat yang keluar, residu, atau selisih massa. Pada pelucutan ideal, fraksi yang tertinggal di air adalah $\exp(-H_\mathrm{cc}V_\mathrm{g}/V_\mathrm{c})$.
 - Faktor pemekatan *F* memperhitungkan perolehan kembali dan perubahan volume. Membagi batas deteksi alat dengan *F* memberi taksiran ideal. Periksa variasi blangko prosedur dan hasil pengukuran sampel berkadar rendah.
-- Dalam ekstraksi berulang dengan porsi baru yang sama, fraksi tersisa ialah *q*ⁿ. Pencucian endapan mengikuti pola serupa untuk pengotor di dalam cairan yang tertahan. Penggabungan ekstrak dapat mengurangi kemurnian walaupun perolehan kembali naik.
+- Dalam ekstraksi berulang dengan porsi baru yang sama, fraksi tersisa adalah *q*ⁿ. Pencucian endapan mengikuti pola serupa untuk pengotor di dalam cairan yang tertahan. Penggabungan ekstrak dapat mengurangi kemurnian walaupun perolehan kembali naik.
 - Jika pengayaan tiap tahap tetap sebesar α > 1, jumlah tahap utuh untuk mencapai *G* diperoleh dengan membulatkan log *G*/log α ke atas.
 - Dalam kristal campuran, periksa apakah seluruh kristal setimbang dengan larutan akhir atau hanya lapisan yang sedang tumbuh yang setimbang dengan larutan saat itu. Kedua anggapan menghasilkan distribusi homogen dan logaritmik.
 :::
@@ -316,7 +316,7 @@ Pada pecahan kedua, pembilang lebih kecil daripada penyebut. Jadi, pengayaan sat
 ::: {.terapan}
 **Terapan: pemisahan di industri nikel Indonesia**
 
-Pada pengolahan bijih laterit di Indonesia, misalnya di Pulau Obi, nikel dan kobalt dapat diperoleh bersama sebagai **endapan hidroksida campuran** (*mixed hydroxide precipitate*, MHP). Mengapa kedua logam justru dikumpulkan bersama padahal tujuan kita memisahkan zat?
+Pada pengolahan bijih laterit di Indonesia, misalnya di Pulau Obi, nikel dan kobalt dapat diperoleh bersama sebagai **endapan hidroksida campuran** (*mixed hydroxide precipitate*, MHP). Mengapa kedua logam justru dikumpulkan bersama padahal tujuan kita memisahkan zat? Jawabannya terletak pada pengganggu yang ingin disingkirkan: dalam bijih laterit, besi, aluminium dan magnesium umumnya jauh lebih banyak daripada nikel dan kobalt.
 
 Pada salah satu jalur pengolahan, pelindian dengan asam sulfat pada suhu dan tekanan tinggi (*high pressure acid leaching*, HPAL) memindahkan nikel dan kobalt ke larutan. Sebagian besar besi dapat tertinggal dalam residu sebagai hematit. Ketika larutan dinetralkan bertahap, misalnya dengan batu kapur, besi dan aluminium yang masih terlarut dapat dikurangi sebelum pH dinaikkan lebih lanjut untuk mengendapkan nikel dan kobalt. Pada tahap ini kita ingin sebanyak mungkin magnesium tetap di dalam larutan.
 

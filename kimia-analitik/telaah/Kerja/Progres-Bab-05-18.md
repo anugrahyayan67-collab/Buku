@@ -59,5 +59,11 @@
 - Semua angka Contoh 13.1–13.20 (kurva Ce/Fe dan MnO₄/Fe, akar kuadrat Otak-atik 0,817/0,863 V, E_ek bergantung pH, dikromat 1,252 V, galat indikator, Fe/Ti, Mn baja, oksalat–CaO, nitrit, dikromat–bijih, fumarat, KIO₃, kuningan, CuI 0,86 V, arsen–pH, fenol, KF, COD, DO, BOD, vitamin C) dihitung ulang dengan Python; tidak ada galat angka.
 - Uji: periksa.py, cocokkan_soal.py (1202 cocok), periksa_proyek.py --ulang lolos.
 
+## Bab 14 — selesai dipoles
+- Berkas berubah: a-dasar.md (38 pasang), b-endap.md (35), c-pekat.md (32), ditambah penyeragaman "ialah" → "adalah" dan "lebih … dari" → "lebih … daripada".
+- Koreksi isi: tidak ada angka yang salah. Ditambahkan kalimat "mengapa/apa artinya": dua pertanyaan setiap pemisahan (berapa pengganggu tersingkir, berapa analit tertahan); galat bergantung pada *k*I dan nisbah kadar; gangguan aditif vs multiplikatif; hasil benar karena dua galat saling menutupi tidak dapat diandalkan; *S* terbaik belum tentu galat terkecil; tiga cara mempercepat pengendapan (Stokes); RCF bergantung *r*; sentrifus memisahkan fase, bukan zat terlarut; *H* menjawab "ke mana", Stokes menjawab "berapa lama"; pengulangan pencucian; lebar jendela pH Fe/Mg (> 6 satuan) vs Cd/Zn (± 0,25 satuan); pengendapan ulang; perolehan kembali vs kemurnian; pemekatan juga memekatkan blangko.
+- Angka dihitung ulang: Contoh 14.1–14.18, tabel pencucian, tabel pH hidroksida (Fe, Mg), tabel kelarutan Al(OH)₃, tabel sulfida (CuS, CdS, ZnS), tabel pelucutan, tabel ekstraksi, tabel tahap pengayaan, tabel homogen/logaritmik, Otak-atik.
+- Uji: periksa.py (Bab 14: 16613 kata, 18 contoh, 55 soal), cocokkan_soal.py 1202 cocok, periksa_proyek.py --ulang lolos.
+
 ## Tindakan berikutnya
-- Bab 14 dan seterusnya dengan cara yang sama.
+- Bab 15 dan seterusnya dengan cara yang sama.
