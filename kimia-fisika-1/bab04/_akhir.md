@@ -29,6 +29,8 @@ Dua piston pada pembuka memperlihatkan bahwa menyamakan suhu, tekanan dan jumlah
 
 **4.6** Pada 25 °C atau 298,15 K, amonia berada di bawah suhu kritisnya dan dapat diembunkan dengan pemampatan isotermal. Metana sudah berada di atas suhu kritisnya, 190,6 K, sehingga perlu didinginkan dahulu.
 
+**4.6, latihan lanjutan.** Gas B, karena $T_\mathrm{r}=300/300=1$ dan $p_\mathrm{r}=1$. Untuk gas A, $T_\mathrm{r}=300/150=2$. Persamaan (4.8) memberi $Z$ sekitar 0,96 pada $T_\mathrm{r}=2$ dan $p_\mathrm{r}=1$, jadi gas A jauh lebih dekat dengan perilaku ideal. Pada titik kritis model yang sama memberi 0,375.
+
 **4.7** Ketika suhu naik, pengaruh relatif tarikan berkurang. Dalam model van der Waals, suku $a/(RT)$ mengecil sementara *b* tetap. Untuk CO₂, 600 K lebih dekat ke suhu Boyle daripada 273 K sehingga koefisien negatif itu mendekati nol.
 
 **4.8** Dua zat dengan skala kritis serupa masih dapat memiliki tekanan uap tereduksi berbeda di bawah titik kritis. Faktor asentrik memasukkan informasi tambahan dari tekanan uap pada $T_\mathrm{r}=0{,}7$.
@@ -67,6 +69,54 @@ Dua piston pada pembuka memperlihatkan bahwa menyamakan suhu, tekanan dan jumlah
 # Jawaban
 
 %%JAWABAN%%
+
+## Menilai alasan untuk pertanyaan konsep
+
+Nomornya mengikuti bagian **Pertanyaan**. Bandingkan alasannya, lalu sebutkan data yang akan kamu cari bila keadaannya diubah.
+
+**1.** Volumenya lebih kecil daripada volume ideal, karena $Z$ adalah perbandingan keduanya pada *T* dan *p* yang sama. Contoh $Z>1$ adalah nitrogen pada 350 K dan 100 bar, dengan $Z$ sekitar 1,027.
+
+**2.** Yang diukur adalah volume yang ditempati sejumlah gas pada suhu dan tekanan tertentu. Penurunan $Z$ berarti jarak rata-rata antarmolekul lebih kecil daripada ramalan ideal. Ukuran molekulnya sendiri tidak ikut diukur.
+
+**3.** Sebaran elektron dalam atom berubah-ubah, sehingga suatu saat satu sisi lebih negatif daripada sisi lain. Dipol sesaat itu menggeser elektron atom tetangganya ke arah yang membuat keduanya saling tertarik. Rata-rata dipolnya nol, tetapi rata-rata tarikannya tidak.
+
+**4.** Di ujung kiri Gambar 4.1, $Z$ mendekati satu karena molekul jarang berdekatan. Di dekat 450 bar, kurva model CO₂ juga melewati satu, tetapi di sana dua koreksi yang sama-sama besar saling menghapus. Kemiringan kurva di sekitar titik itu membedakannya. Pada gas rapat, $Z$ segera menjauh dari satu ketika tekanan digeser.
+
+**5.** Suku tarikan menjadi $2^6=64$ kali dan suku tolakan $2^{12}=4096$ kali. Bila jarak terus diperkecil, tolakan akhirnya jauh lebih besar.
+
+**6.** Arah gaya ditentukan oleh kemiringan. Di antara $\sigma$ dan $2^{1/6}\sigma$, energi masih turun bila jarak diperbesar, jadi kedua atom saling menolak. Energi yang negatif hanya menunjukkan bahwa keadaan itu lebih rendah daripada ketika keduanya berjauhan.
+
+**7.** Molekul di dekat dinding mempunyai lebih banyak tetangga di sisi dalam gas. Tarikan mereka mengarah menjauhi dinding, sehingga dorongan pada dinding berkurang. Molekul di tengah wadah ditarik hampir sama kuat dari semua arah.
+
+**8.** Pusat bola kedua tidak dapat masuk ke dalam bola berjari-jari $2s$ di sekitar pusat bola pertama, dan volumenya delapan kali volume satu bola. Ruang terlarang itu milik satu pasangan, jadi bagian tiap molekul adalah separuhnya, yaitu empat kali. Hitungan ini berlaku selama bola ketiga jarang ikut berdekatan.
+
+**9.** Banyaknya molekul di dekat dinding menjadi dua kali lipat, dan setiap molekul itu ditarik oleh kira-kira dua kali lebih banyak tetangga. Hasil kali kedua faktor adalah empat.
+
+**10.** Volume total dan jumlah zat di setiap fase berubah. Suhu dijaga tetap, sehingga tekanan jenuh serta volume molar masing-masing fase ikut tetap. Keadaan itu berakhir ketika salah satu fase habis.
+
+**11.** Tidak. Pada kemiringan positif, volume yang mengecil menurunkan tekanan gas. Tekanan luar kini lebih besar dan mendorong piston makin jauh ke dalam. Penyimpangan kecil karena itu membesar.
+
+**12.** Volume molar cairan bertambah karena cairan memuai, sedangkan volume molar uap berkurang karena uapnya makin rapat. Selisihnya mengecil dan menjadi nol di suhu kritis.
+
+**13.** Suhu 25 °C berada di bawah suhu kritis CO₂, 304,1 K, sehingga ada tekanan ketika cairan dan uapnya setimbang. Bagi nitrogen, 25 °C jauh di atas 126,2 K. Penekanan hanya membuatnya makin rapat tanpa membentuk permukaan cairan.
+
+**14.** Gas-gas yang dibandingkan pada $T_\mathrm{r}$ dan $p_\mathrm{r}$ yang sama mempunyai $Z$ yang hampir sama. Dua parameter cukup bila bentuk interaksinya serupa dan hanya berbeda ukuran serta kekuatannya. Atom argon hampir bulat. Tarikan antarmolekul air bergantung pada arah karena ikatan hidrogen, dan hal itu tidak tertampung oleh dua parameter.
+
+**15.** Tidak harus. Yang sama adalah $V_\mathrm{r}$. Volume molarnya $V_\mathrm{m}=V_\mathrm{r}V_\mathrm{c}$, sehingga gas dengan volume kritis lebih besar juga mempunyai volume molar lebih besar.
+
+**16.** Pada suhu rendah pengaruh tarikan lebih besar dan *B* negatif. Ketika suhu naik, pengaruh relatifnya mengecil sampai seimbang dengan pengaruh ukuran di suhu Boyle, lalu *B* menjadi positif. Kemiringan awal $Z$ terhadap *p* adalah $B/(RT)$, sehingga berubah dari menurun menjadi mendatar, kemudian menanjak.
+
+**17.** Uraikan $1/(1-b/V_\mathrm{m})$ dalam pangkat $b/V_\mathrm{m}$, lalu kumpulkan suku yang mengalikan $1/V_\mathrm{m}$. Batasnya datang dari dua tempat. Suku berpangkat lebih tinggi dibuang, dan persamaan van der Waals sendiri hanya sebuah model.
+
+**18.** Dalam persamaan van der Waals, *a* bersatuan L² bar mol⁻². Suku tarikan Redlich–Kwong masih dibagi $\sqrt T$, sehingga *a*-nya harus bersatuan L² bar K½ mol⁻². Bila angka pertama dimasukkan, hasil suku itu tidak bersatuan tekanan. Kekeliruan itu tampak bahkan sebelum angkanya dihitung.
+
+**19.** Kita memerlukan tekanan terukur atau nilai persamaan acuan untuk gas yang sama pada suhu dan volume molar itu, beserta ketidakpastiannya. Satu titik belum cukup bila persamaan akan dipakai pada suatu rentang. Uji juga di kedua ujung rentang dan di dekat pengembunan.
+
+**20.** Di atas suhu kritis, perubahan tekanan mengubah massa jenis CO₂ secara sinambung, dan daya larutnya ikut berubah. Kelarutan juga bergantung pada tekanan uap zat terlarut dan tarikan antara zat itu dan CO₂. Karena itu diperlukan data kelarutan pada suhu dan tekanan yang dipakai.
+
+**21.** Pada suhu kamar CO₂ berada di bawah suhu kritisnya, sehingga tabungnya dapat berisi cairan dan uap dengan tekanan yang bertahan selama keduanya ada. Oksigen berada di atas suhu kritisnya dan hanya membentuk satu fase, jadi tekanannya turun sejak awal pemakaian. Untuk mempelajari pendinginan di katup, ukur suhu gas sebelum dan sesudah katup serta suhu dinding tabung. Dengan begitu pendinginan karena penguapan di dalam tabung dapat dibedakan dari perubahan suhu di katup.
+
+**22.** Mulai dari gas di bawah suhu kritis. Panaskan pada tekanan rendah sampai di atas $T_\mathrm{c}$. Pada suhu itu naikkan tekanan sampai di atas $p_\mathrm{c}$. Kemudian dinginkan sambil menjaga tekanan tetap di atas $p_\mathrm{c}$. Pada diagram tekanan–suhu, lintasannya mengitari ujung garis cair–uap, sehingga tidak pernah muncul permukaan cairan.
 
 # Pembahasan soal terpilih
 

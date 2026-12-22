@@ -66,6 +66,38 @@ Sebelum memilih persamaan, bayangkan apa yang dapat bergerak atau berpindah. Pis
 
 %%JAWABAN%%
 
+## Menilai alasan untuk pertanyaan konsep
+
+Nomornya mengikuti bagian **Pertanyaan**. Setelah membandingkan alasanmu, coba ubah satu keadaan dan periksa apakah jawabannya masih berlaku.
+
+**1.** Pada suhu tetap, pola kelajuan molekul tidak berubah. Ruang yang lebih sempit membuat dinding lebih sering ditumbuk pada setiap satuan luas, sehingga tekanan naik. Bila gas dipanaskan pada volume tetap, molekul bergerak lebih cepat. Tumbukan menjadi lebih sering dan setiap tumbukan mendorong dinding lebih kuat.
+
+**2.** Catat suhu dan tekanan pada volume tetap sampai keduanya berhenti berubah. Pengaruh pemanasan sementara akan hilang ketika suhu pulih. Kebocoran ke luar justru membuat tekanan terus turun walaupun suhunya sudah tetap. Setelah itu kembalikan piston ke volume awal. Bila tekanannya tidak kembali ke nilai awal pada suhu yang sama, jumlah gasnya patut dicurigai.
+
+**3.** Volume gas ideal sebanding dengan suhu mutlak, jadi setiap garis menuju volume nol pada 0 K, yaitu −273,15 °C. Jumlah zat dan tekanan hanya mengubah kemiringannya. Untuk gas nyata, titik potong itu diperoleh dengan memperpanjang garis dari daerah gas renggang. Gas sudah mengembun atau menyimpang jauh sebelum mencapai suhu tersebut.
+
+**4.** Sebelum menyentuh penahan, volume naik sepanjang garis lurus yang bila diperpanjang melalui 0 K. Setelah menyentuhnya, volume tetap, sehingga grafiknya mendatar. Pada bagian mendatar itu gas tetap dipanaskan, dan yang naik adalah tekanannya.
+
+**5.** Pada tekanan rendah, sebagian besar ruang di dalam wadah berada di antara molekul. Mengganti molekul kecil dengan molekul besar hanya mengubah bagian ruang yang memang kecil. Pada gas yang rapat alasan ini melemah, dan jenis gas mulai berpengaruh.
+
+**6.** Koefisien dapat langsung dibaca sebagai perbandingan volume bila semua zat yang dibandingkan berupa gas pada suhu dan tekanan yang sama. Bila air mengembun, jumlah mol air yang terbentuk tetap mengikuti koefisien. Volume gas yang tersisa hanya mewakili uap yang masih ada.
+
+**7.** Yang sama pada kedua keadaan adalah $R$, sehingga nilainya tidak perlu dimasukkan. Jumlah mol ikut saling menghapus hanya bila tidak ada gas yang masuk, keluar, terbentuk, atau mengembun. Selain itu $n_1$ dan $n_2$ harus tetap ditulis.
+
+**8.** Menurunkan tekanan pada suhu tetap memperbesar jarak rata-rata antarmolekul. Tarikan antarmolekul dan ruang yang ditempati molekul menjadi kurang berarti dibandingkan dengan gerak bebasnya. Syarat suhu disebut karena gas yang hampir mengembun masih dapat menyimpang pada tekanan yang tidak tinggi.
+
+**9.** Massa jenis hanya memberi massa per mol. Data itu tidak memuat keterangan tentang susunan atomnya. Spektrum inframerah, reaksi kimia yang khas, atau titik didih dapat membedakan kedua kandidat karena ketiganya peka terhadap struktur dan gaya antarmolekul.
+
+**10.** Neraca hanya mencatat gas yang ditambahkan, sehingga massa yang dipakai terlalu kecil. Tekanan akhir berasal dari seluruh gas, termasuk sisa awal. Pembilang $\rho RT/p$ terlalu kecil sedangkan penyebutnya benar, jadi taksiran massa molar terlalu rendah.
+
+**11.** Anggapan itu dipakai ketika kita menulis $p_J=n_JRT/V$ dengan volume seluruh wadah. Bila molekul dua gas saling menarik kuat, tumbukan gas pertama pada dinding tidak lagi sama seperti ketika gas itu sendirian. Tekanan total lalu tidak tepat sama dengan jumlah tekanan masing-masing gas murni.
+
+**12.** Fraksi mol dibagi dengan jumlah seluruh mol, dan penyebut itu bertambah. Tekanan parsial gas pertama hanya bergantung pada jumlah gas itu sendiri, volume, dan suhu. Dalam $p_J=x_Jp$, fraksi mol turun dengan faktor yang sama seperti kenaikan tekanan total.
+
+**13.** Tekanan uap air masih harus dikurangkan. Permukaan yang sama tinggi hanya menunjukkan bahwa tekanan total di dalam sama dengan tekanan udara luar. Di dalam tekanan total itu masih ada sumbangan uap air.
+
+**14.** Tekanan uap air sebenarnya lebih kecil daripada nilai jenuhnya. Mengurangkan nilai jenuh berarti mengurangi terlalu banyak, sehingga tekanan gas kering dan jumlah molnya terlalu rendah. Kelembapan ruang gas perlu diketahui untuk memperbaikinya.
+
 # Pembahasan soal terpilih
 
 **Soal {{uji}}.** Acuan kita sendiri mempunyai rentang, sehingga prediksi yang dibandingkan dengan alat juga harus berupa rentang. Pada suhu tetap, volume berkurang dari 2,00 menjadi 1,50 L. Tekanan harus meningkat dengan faktor $2{,}00/1{,}50=4/3$. Mengalikan kedua ujung selang 2,97–3,03 bar dengan faktor itu memberi 3,96–4,04 bar. Bahkan bacaan terendah, 4,17 bar, masih melampaui prediksi tertinggi sebesar 0,13 bar.
@@ -86,7 +118,7 @@ Alat membandingkan tekanan akhir itu dengan udara luar yang sama. Kita masih har
 
 *Cara berpikir:* Setarakan atom dahulu. Setelah itu periksa apakah setiap volume yang dibandingkan merujuk pada gas pada kondisi yang sama.
 
-**Soal {{sisa}}.** Wadah yang masih bertekanan 1,00 atm belum kosong. Pada suhu tetap, besaran $pV$ sebanding dengan jumlah mol. Selisih antara isi awal dan akhir karena itu setara dengan $(150-1)\times50{,}0=7450$ L atm. Satu kantong memerlukan 5,00 L atm sehingga hasil model adalah 1.490 kantong. Jika seluruh isi awal ikut dihitung, hasilnya lebih besar sepuluh kantong. Itulah jumlah yang setara dengan gas tersisa.
+**Soal {{sisa}}.** Wadah yang masih bertekanan 1,00 atm belum kosong. Pada suhu tetap, besaran $pV$ sebanding dengan jumlah mol. Selisih antara isi awal dan akhir karena itu setara dengan $(150-1)\times50{,}0=7450$ L atm. Satu kantong memerlukan 5,00 L atm sehingga hasil model adalah 1490 kantong. Jika seluruh isi awal ikut dihitung, hasilnya lebih besar sepuluh kantong. Itulah jumlah yang setara dengan gas tersisa.
 
 *Cara berpikir:* Hitung selisih persediaan pada dua keadaan. Di Bab 4 kita akan menguji seberapa jauh gas bertekanan tinggi menyimpang dari model ini.
 

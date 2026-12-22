@@ -29,7 +29,9 @@ $$
 **Persamaan van der Waals.** Tetapan *a* menyatakan besarnya koreksi tarikan. Tetapan *b* menyatakan volume yang dikecualikan per mol, yang berbeda dari volume geometris molekul.
 :::
 
-Parameter *a* dan *b* dipilih untuk tiap gas berdasarkan data percobaan (Tabel 4.1). Pola nilainya sesuai dengan dugaan dari gaya antarmolekul: *a* kecil untuk helium dan hidrogen yang tarikannya lemah, dan besar untuk molekul polar seperti NH₃ dan H₂O; *b* naik dengan ukuran molekul.
+Parameter *a* dan *b* dipilih untuk tiap gas berdasarkan data percobaan (Tabel 4.1). Nilai *a* paling kecil untuk helium dan hidrogen, yang tarikan antarmolekulnya lemah. Nilai yang besar dijumpai pada NH₃ dan H₂O, yang molekulnya polar dan saling berikatan hidrogen.
+
+Jangan membaca *a* sebagai ukuran kepolaran saja. Molekul CO₂ tidak mempunyai momen dipol, tetapi nilai *a*-nya 3,640, mendekati nilai NH₃. Awan elektronnya lebih besar daripada awan elektron helium atau nitrogen, sehingga tarikan dispersinya juga lebih kuat. Urutan *b* pun hanya mengikuti ukuran molekul secara kasar. Dalam tabel, *b* untuk N₂ lebih besar daripada *b* untuk O₂ dan Ar. Kedua angka itu dipilih supaya persamaan cocok dengan data suatu gas, jadi kekurangan modelnya ikut terbawa di dalamnya.
 
 | Gas | *a* (L² bar mol⁻²) | *b* (L mol⁻¹) |
 |---|---|---|

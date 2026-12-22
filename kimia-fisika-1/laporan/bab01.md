@@ -47,3 +47,12 @@ Induk 01, Akun 1, 22 Desember 2026. Uji ulang mandiri selesai. Pembuka dua alat 
 **Gerbang akhir.** Bab 1: 7/7 subbab, 5930 kata (lama 2138), 8 contoh, 3 gambar, 58 soal. LOLOS.
 
 **Lanjut dari sini.** Pemeriksaan independen oleh Claude, lalu pembacaan Septian. LANJUT.md tetap seperti pada induk sesuai pembagian tugas.
+
+## Polesan 22 Desember 2026 (atas permintaan Septian)
+
+| Lokasi | Simpulan keliru atau kekurangan | Alasan yang ditambahkan | Keadaan yang diubah |
+|---|---|---|---|
+| Penutup | Tekanan absolut saja dianggap cukup untuk mengetahui jumlah gas | Volume dan suhu juga diperlukan, dirujuk ke 2.4 | Dua tabung bertekanan sama tetapi berbeda volume atau suhu |
+| 1.4 | "Namun" berulang dan digit penjaga berlebih (370,600045) | Kalimat dihaluskan, angka ditulis 370,600 | tidak ada |
+
+Seluruh materi, akhir bab, dan soal dibaca. Gerbang dan skrip hitung lolos. Ini pemeriksaan mandiri. Uji pembaca belum dilakukan. Status tetap TINJAU.

@@ -70,3 +70,12 @@ Naskah dan soal versi Astra 05 dipertahankan. Kartu memperoleh contoh tambahan u
 **Uji.** `gerbang.py 10` lolos. Angka materi di `alat/hitung_bab10.py`, kunci soal di `alat/hitung_soal10.py`. Ini uji ulang mandiri, belum pemeriksaan oleh orang lain.
 
 **Lanjut dari sini.** Dibaca Septian. Data berstatus "belum terverifikasi" di `sumber/bab10.md` dicek bersama Lampiran C.
+
+## Polesan 22 Desember 2026 (atas permintaan Septian)
+
+| Lokasi | Simpulan keliru atau kekurangan | Alasan yang ditambahkan | Keadaan yang diubah |
+|---|---|---|---|
+| 10.5 | "Tarikan CO₂ lemah" dipakai sebagai alasan tekanan tripel yang tinggi. Argon, yang tarikannya lebih lemah, membantahnya | Letak titik leleh terhadap suhu kritis zat itu sendiri | Enam zat dalam tabel |
+| Akhir bab | 24 pertanyaan konsep tanpa alasan jawaban | Alasan untuk semuanya | disebut di tiap jawaban |
+
+Data timah, raksa, toluena, eter, entropi es dan air, grafit–intan diperiksa. Rinciannya di sumber/bab10.md. Pemeriksaan mandiri. Status tetap TINJAU.

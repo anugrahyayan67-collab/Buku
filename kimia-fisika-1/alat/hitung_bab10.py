@@ -55,6 +55,8 @@ if __name__ == '__main__':
     print('--- 10.7'); J('kombinasi 4C3, 5C3', 4, 10); print('--- 10.8'); J('dSfus', Hf / T0, 'R ln 2', R * log(2))
     J('belerang dS', 400 / 368.65)
     print('=== pendalaman')
+    J('T tripel/T kritis O2 H2O NH3 N2 Ar CO2', 54.4 / 154.6, 273.16 / 647.1, 195.5 / 405.6, 63.2 / 126.2, 83.8 / 150.7, 216.6 / 304.1)
+    J('S air dan es 0 C dari S(298,15)=69,95', 69.95 - 75.3 * log(298.15 / 273.15), 69.95 - 75.3 * log(298.15 / 273.15) - 6010 / 273.15)
     J('intan: dV, p seimbang kbar', 12.011 / 3.513 - 12.011 / 2.26, 2900 / (12.011 / 2.26 - 12.011 / 3.513) / 1e-6 / 1e8, 'bila 3170', 3170 / (12.011 / 2.26 - 12.011 / 3.513) / 1e-6 / 1e8)
     M = 18.015; m = 10.; rl, rv = 997.003, .0230748; mv = (1e-3 - m / 1e3 / rl) / (1 / rv - 1 / rl) * 1e3; J('botol 1 L 10 g air 25 C: g uap, mL cair', mv, (m - mv) / .997003); J('batas massa uap jenuh 1 L 25 C mg; 100 C g', rv * 1e3, .59817)
     J('0,015 g air 1 L 25 C ideal kPa', .015 / M * R * 298.15 / 1e-3 / 1e3)

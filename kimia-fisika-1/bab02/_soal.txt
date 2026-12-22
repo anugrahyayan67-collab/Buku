@@ -24,7 +24,7 @@ Balon cuaca berisi 3,00 L gas pada 1,00 atm dan 25 °C naik ke ketinggian dengan
 Berapa mol CO₂ yang ada dalam 5,00 L pada 1,00 bar dan 25 °C? ||| 0,202 mol
 Berapa volume 1,00 mol gas ideal pada 100 °C dan 1,00 atm? ||| 30,6 L
 Sebanyak 0,243 g Mg (24,31 g mol⁻¹) bereaksi sempurna dengan HCl berlebih. Tiap mol Mg menghasilkan satu mol H₂. Berapa volume H₂ kering pada 25 °C dan 1,00 atm? ||| 0,245 L
-@sisa [P] Dalam model ideal, gas dari wadah 50,0 L pada 150 atm dipindah ke kantong kosong 5,00 L pada 1,00 atm. Wadah asal masih bertekanan 1,00 atm. Pada suhu sama, berapa kantong penuh yang setara dengan gas yang berpindah? Mengapa hasilnya hanya perkiraan? ||| 1.490 kantong. Pada 150 atm idealitas perlu diuji.
+@sisa [P] Dalam model ideal, gas dari wadah 50,0 L pada 150 atm dipindah ke kantong kosong 5,00 L pada 1,00 atm. Wadah asal masih bertekanan 1,00 atm. Pada suhu sama, berapa kantong penuh yang setara dengan gas yang berpindah? Mengapa hasilnya hanya perkiraan? ||| 1490 kantong. Pada 150 atm idealitas perlu diuji.
 Hitung volume molar gas ideal pada 0 °C dan 1 bar, lalu pada 0 °C dan 1 atm. ||| 22,71 L mol⁻¹; 22,41 L mol⁻¹
 Ruang 4,0 m × 5,0 m × 3,0 m berisi udara pada 1,00 atm dan 25 °C. Hitung mol dan massa udara dengan M = 28,97 g mol⁻¹. ||| Sekitar 2,5 × 10³ mol dan 71 kg.
 @airbag [P] Dalam model kantong udara, setiap 2 mol zat sumber A menghasilkan 3 mol N₂. Jika massa molar A sebesar 65,01 g mol⁻¹, berapa massa A yang setara dengan 60,0 L N₂ pada 1,15 atm dan 25 °C? ||| 2,82 mol N₂ membutuhkan 122 g A.

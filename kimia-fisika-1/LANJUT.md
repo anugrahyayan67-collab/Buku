@@ -33,3 +33,5 @@ Teruskan tugas aktif dari butir **Lanjut dari sini** di catatan serah terakhir u
 Jumlah dasar empat draf adalah 31 subbab, 57 contoh, 25 gambar dan 271 soal berkunci. Angka itu tidak menghitung kuis dan pertanyaan konsep sebagai soal tambahan. Log putaran ini tersimpan di laporan/cek-06. Catatan lebih tua adalah riwayat, termasuk instruksi untuk membuat bagian yang kini sudah ada.
 
 Sesudah dasar Astra 06, Bab 11 selesai ditulis (22 Desember 2026). Jumlah naskah menjadi 40 subbab, 84 contoh, 38 gambar, dan 364 soal berkunci pada lima bab.
+
+Bab 1, 2, 4, dan 10 dipoles atas permintaan Septian pada 22 Desember 2026. Status keempatnya tetap TINJAU. Pekerjaan berikutnya bagi Claude adalah Bab 12.

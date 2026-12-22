@@ -44,7 +44,11 @@ Di subbab 1.1–1.3 kita memilih batas sampel dan membedakan massa, jumlah zat, 
 ::: {.strategi}
 **Jalur baca**
 
-Untuk mengikuti percobaan pembuka, mulai dari grafik di subbab 2.1, telusuri bagaimana ketiga perbandingan disatukan di subbab 2.4, lalu uji pilihan tekanan pada gas basah di subbab 2.7. Jika kamu ingin menelusuri asal setiap faktor dalam persamaan gas, kerjakan dahulu perubahan suhu dan jumlah zat di subbab 2.2–2.3. Subbab 2.5–2.6 membantu ketika jenis gas atau komposisinya belum diketahui.
+**Saat pertama membaca**, ikuti 2.1 sampai 2.4 berurutan. Pada setiap percobaan, tanyakan besaran apa yang dijaga tetap dan bagian alat mana yang menjaganya. Subbab 2.4 menyatukan ketiga hasilnya. Setelah itu lanjutkan ke 2.6, karena campuran gas akan sering muncul di bab-bab berikutnya.
+
+**Untuk mendalami cara menguji model**, kerjakan Otak-atik di 2.1 sebelum membaca pembahasannya, lalu bandingkan dengan kotak *Lebih dalam* tentang helium dan argon di 2.4. Yang pertama menguji satu titik terhadap ketidakpastian alat. Yang kedua menguji model terhadap gas nyata. Kotak itu boleh dilewati pada pembacaan pertama.
+
+**Untuk mencari cara menghitung**, lihat Contoh 2.4 bila kamu perlu jumlah gas dari satu keadaan dan Contoh 2.6 bila gas yang sama berpindah ke keadaan lain. Contoh 2.7 menaksir massa molar, sedangkan Contoh 2.10 menghitung gas yang bercampur dengan uap air.
 
 **Cek setelah contoh.** Pada Contoh 2.1, kalikan tekanan akhir sebelum pembulatan dengan volume akhir. Hasilnya harus sama dengan hasil kali awal. Bila berbeda, periksa apakah kamu memakai tekanan absolut dan apakah perbandingan volumenya terbalik. Pada percobaan sungguhan, periksa juga apakah suhu sudah pulih.
 :::

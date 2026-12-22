@@ -44,3 +44,15 @@ LOLOS
 ```
 
 Lanjut dari sini — pemeriksaan independen oleh penyunting proyek, terutama sumber primer virial serta penyelarasan dengan versi gabungan bab tetangga. Arsip ini meneruskan paket Bab 4 materi dan tidak menyatukan hasil kerja akun atau percakapan lain.
+
+## Polesan 22 Desember 2026 (atas permintaan Septian)
+
+| Lokasi | Simpulan keliru atau kekurangan | Alasan yang ditambahkan | Keadaan yang diubah |
+|---|---|---|---|
+| 4.1 Awas | Titik potong model dikira milik CO₂ | Persamaan acuan baru kembali ke Z = 1 di sekitar 614 bar | Model diganti persamaan acuan |
+| 4.4 setelah Tabel 4.1 | *a* dikira ukuran kepolaran dan *b* selalu mengikuti ukuran | CO₂ tanpa momen dipol mempunyai *a* mendekati NH₃, *b* N₂ lebih besar daripada O₂ dan Ar | Gas pembanding |
+| 4.9 | Pertanyaan lepas tanpa jawaban dan daftar terputus | Diganti uraian tentang data kelarutan yang masih diperlukan | Air yang terlalu renggang |
+| Akhir bab | Latihan lanjutan 4.6 tanpa kunci, 22 pertanyaan tanpa alasan | Kunci dan alasan ditambahkan | disebut di tiap jawaban |
+| Jalur baca | Hanya satu alur | Tiga alur pembacaan | tidak ada |
+
+Seluruh materi, akhir bab, dan soal dibaca. Pemeriksaan mandiri. Status tetap TINJAU.

@@ -70,6 +70,22 @@ Andaikan ada gelembung udara tertinggal di dalam gelas sebelum oksigen masuk. Se
 Sebaliknya, sebagian oksigen hasil reaksi mungkin larut dalam air. Massa di ruang gas kemudian lebih kecil daripada seluruh massa oksigen yang dihasilkan. Untuk mengetahui selisihnya kita memerlukan data tambahan tentang gas terlarut. Jika campuran belum jenuh dengan uap air, mengurangkan tekanan jenuh penuh juga membuat hasil terlalu rendah. Ketiga persoalan ini tidak dapat diselesaikan hanya dengan membaca skala volume lebih teliti.
 :::
 
+::: {.otak}
+**Otak-atik · Lebih berat mana, udara kering atau udara lembap?**
+
+Kita baru saja mengurangkan sumbangan uap air dari tekanan total. Sekarang gunakan pembagian tekanan yang sama untuk satu liter udara pada 25 °C dan 1,00 atm. Udara lembap berisi air, jadi mudah untuk menduga bahwa satu liternya lebih berat. Tentukan dugaanmu sebelum melanjutkan.
+
+Pada suhu dan tekanan total yang sama, satu liter gas ideal berisi jumlah mol yang sama, apa pun campurannya. Uap air yang masuk karena itu menggantikan sebagian molekul udara. Massa molar air 18,02 g mol⁻¹, sedangkan rata-rata udara kering 28,97 g mol⁻¹. Bila udara jenuh dengan uap air bertekanan 3,17 kPa, fraksi mol airnya $3{,}17/101{,}325=0{,}0313$ dan massa molar rata-ratanya
+
+$$
+M=(0{,}9687)(28{,}97\ \mathrm{g\,mol^{-1}})+(0{,}0313)(18{,}02\ \mathrm{g\,mol^{-1}})\approx28{,}63\ \mathrm{g\,mol^{-1}}.
+$$
+
+Menurut persamaan (2.6), massa jenisnya sekitar 1,170 g L⁻¹, sedangkan udara kering 1,184 g L⁻¹. Udara lembap lebih ringan sekitar 1,2%.
+
+Dugaan awal akan benar untuk keadaan lain. Bila uap yang sama dimasukkan ke dalam botol tertutup yang sudah berisi udara, tidak ada udara yang keluar. Massa isinya bertambah dan tekanan totalnya ikut naik. Sebelum menjawab, periksa dahulu apakah yang dijaga tetap adalah tekanan total atau jumlah udara di dalam ruang.
+:::
+
 ::: {.kuis}
 **Kuis cepat 2.7** Pada Contoh 2.10, misalkan permukaan air di dalam gelas lebih tinggi dan beda tinggi air itu setara dengan tekanan 20 mmHg. Barometer dan suhu tetap. Berapa tekanan total dan tekanan parsial oksigen sekarang? Jelaskan mengapa kedua pengurangan dalam hitunganmu mempunyai alasan yang berbeda.
 :::

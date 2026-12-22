@@ -53,7 +53,11 @@ Gunakan tekanan absolut dan suhu dalam kelvin. Ingat kembali volume molar $V_\ma
 ::: {.strategi}
 **Jalur baca**
 
-Untuk memahami posisi kedua piston, mulailah dari perbandingan volume di subbab 4.1. Untuk menghitung isi tabung, ikuti cara memasukkan ukuran dan tarikan molekul di subbab 4.4, kemudian periksa pilihan akar di subbab 4.5. Untuk menilai apakah pendekatan yang lebih sederhana cukup teliti, bandingkan kemiringan awal kurva dengan titik potongnya di subbab 4.7.
+**Saat pertama membaca**, ikuti 4.1, 4.2, 4.4, 4.5, lalu bagian awal 4.6 sampai kuis pertamanya. Urutan ini membawa kita dari dua piston yang berhenti di tempat berbeda ke penjelasannya, lalu ke syarat agar gas dapat mengembun. Kotak *Lebih dalam* tentang luas Maxwell dan penurunan titik kritis boleh dilewati dahulu.
+
+**Pendalaman.** Subbab 4.3 memberi bentuk pada tarikan dan tolakan yang sudah kita bahas dengan kata-kata. Sisa 4.6 membandingkan gas pada skala kritisnya masing-masing. Subbab 4.7 memperlihatkan mengapa sebuah model dapat tepat di satu tekanan tetapi meleset di tekanan lain.
+
+**Pencarian kembali.** Untuk menghitung isi tabung bertekanan, lihat Contoh 4.5. Bila yang diketahui hanya suhu dan tekanan kritis, lihat Contoh 4.8. Untuk koreksi pada tekanan rendah, pakai Contoh 4.10. Bila persamaan kubik memberi tiga akar, Contoh 4.6 menunjukkan cara memilihnya.
 
 **Cek setelah contoh.** Setelah Contoh 4.1, kalikan tekanan ideal dengan faktor kompresi yang kamu peroleh. Hasilnya harus mengembalikan 40,0 bar sampai batas pembulatan. Jika hasilnya justru melebihi tekanan ideal, periksa urutan pembagian dan pastikan kedua tekanan dibandingkan pada volume yang sama.
 :::
@@ -99,7 +103,7 @@ Misalkan kita ingin membandingkan kedua model dan hanya menerima selisih volume 
 Bila langkahnya diperkecil menjadi 5 bar, model memberi $Z=0{,}99240$ pada 445 bar dan $Z=1{,}00995$ pada 455 bar. Keduanya masih memenuhi batas 1%. Pada 440 dan 460 bar, selisihnya sudah mencapai 1,64% dan 1,87%. Jadi kita telah mengapit kedua batas daerah itu dalam model.
 
 ::: {.awas}
-**Garis mana yang sedang kita uji?** Lihat tanda silang pada 450 bar. Untuk CO₂, perhitungan acuan memberi $Z=0{,}7903$. Jika kita memakai persamaan ideal, volume yang kita ramalkan terlalu besar sekitar $(1/0{,}7903-1)\times100\%=26{,}5\%$. Kita baru saja menemukan tempat dua persamaan sederhana hampir sepakat. Untuk memutuskan apakah salah satunya cukup teliti bagi CO₂, kita tetap memerlukan pembanding dari luar kedua persamaan itu.
+**Garis mana yang sedang kita uji?** Lihat tanda silang pada 450 bar. Untuk CO₂, perhitungan acuan memberi $Z=0{,}7903$. Jika kita memakai persamaan ideal, volume yang kita ramalkan terlalu besar sekitar $(1/0{,}7903-1)\times100\%=26{,}5\%$. Menurut persamaan acuan itu, CO₂ pada 350 K baru kembali ke $Z=1$ di sekitar 614 bar, jauh di luar rentang gambar. Kita baru saja menemukan tempat dua persamaan sederhana hampir sepakat. Untuk memutuskan apakah salah satunya cukup teliti bagi CO₂, kita tetap memerlukan pembanding dari luar kedua persamaan itu.
 :::
 
 Mengapa model van der Waals bisa kembali memberi volume ideal pada satu tekanan tinggi? Simpan pertanyaan ini sewaktu kita beralih dari volume satu mol gas ke jarak antara dua molekul.

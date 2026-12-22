@@ -130,7 +130,9 @@ Sesudah 300,6 K keadaannya berbeda sama sekali. Isi wadah tinggal satu fase, seh
 
 Keadaan (a) juga dapat kita lihat pada diagram tekanan–volume dari subbab 4.5. Di sana cairan dan uap yang setimbang terletak di kedua ujung sebuah garis mendatar, dan keadaan campurannya berada di antaranya. Letak titik campuran itu menentukan perbandingan jumlah kedua fase. Di subbab 14.3 kita akan memakai cara yang sama untuk campuran dua zat.
 
-Mengapa titik tripel CO₂ setinggi itu, sedangkan titik tripel air hanya 0,006 bar? Tekanan di titik tripel adalah tekanan uap padatan pada suhu lelehnya. Molekul CO₂ saling menarik dengan lemah. Pada suhu ketika kristalnya baru mulai kurang stabil daripada cairannya, tekanan uapnya sudah mencapai 5 bar. Es ditahan oleh ikatan hidrogen, dan pada 0 °C hanya sedikit molekulnya yang lepas menjadi uap.
+Mengapa tekanan titik tripel CO₂ setinggi itu, sedangkan untuk air hanya 0,006 bar? Tekanan di titik tripel adalah tekanan uap padatan pada suhu lelehnya. Kita mungkin tergoda menjawab bahwa molekul CO₂ saling menarik lebih lemah daripada molekul air. Jawaban itu belum cukup. Atom argon saling menarik lebih lemah lagi, tetapi tekanan tripelnya hanya 0,69 bar, karena argon juga meleleh pada suhu yang jauh lebih rendah.
+
+Yang perlu dibandingkan adalah letak titik lelehnya terhadap suhu kritis zat itu sendiri. Suhu kritis memberi ukuran bagi tarikan yang menahan cairannya. Air meleleh pada 0,42 kali suhu kritisnya, argon pada 0,56 kali, dan CO₂ pada 0,71 kali. Kristal CO₂ bertahan sampai suhu yang bagi zat itu sudah tinggi, dan pada suhu setinggi itu tekanan uapnya telah mencapai 5 bar. Perbandingan ini menunjukkan di mana letak perbedaannya. Untuk mengetahui mengapa kristal CO₂ sekukuh itu, kita memerlukan keterangan tentang susunan molekul di dalam kristalnya.
 
 ::: {.terapan}
 **CO₂ superkritis sebagai pelarut.** Suhu kritis CO₂ mudah dicapai. Di atas suhu dan tekanan kritisnya, massa jenis fluida itu dapat diatur dengan tekanan, dan daya larutnya ikut berubah (subbab 4.9). Cara ini dipakai antara lain untuk mengambil kafein dari biji kopi dan minyak atsiri dari rempah-rempah. Setelah tekanannya diturunkan, CO₂ kembali menjadi gas dan memisah dari hasilnya.
@@ -149,7 +151,9 @@ Dengan letak titik tripel dan titik kritis saja, kita sudah dapat menduga banyak
 | karbon dioksida | 216,6 | 5,18 | 304,1 | 73,8 |
 | air | 273,16 | 0,00612 | 647,1 | 220,6 |
 
-Di antara zat ini, hanya karbon dioksida yang tekanan tripelnya melebihi 1 atm. Zat lainnya meleleh dahulu sebelum mendidih pada tekanan udara. Amonia mempunyai suhu kritis jauh di atas suhu kamar, sehingga pada 25 °C dapat dicairkan dengan tekanan saja. Oksigen dan nitrogen tidak dapat. Keduanya harus didinginkan sampai di bawah suhu kritisnya lebih dahulu, dan itulah sebabnya udara cair baru dapat dibuat setelah orang menguasai cara mencapai suhu yang cukup rendah.
+Di antara zat ini, hanya karbon dioksida yang tekanan tripelnya melebihi 1 atm. Zat lainnya meleleh dahulu sebelum mendidih pada tekanan udara. Bagilah suhu titik tripel setiap zat dengan suhu kritisnya. Hasilnya, dari oksigen, air, amonia, nitrogen, argon, sampai karbon dioksida, berturut-turut 0,35; 0,42; 0,48; 0,50; 0,56; dan 0,71. Tekanan tripel dalam tabel naik menurut urutan yang sama. Enam zat belum cukup untuk membuat hukum, tetapi polanya mendukung penjelasan tentang CO₂ tadi.
+
+Amonia mempunyai suhu kritis jauh di atas suhu kamar, sehingga pada 25 °C dapat dicairkan dengan tekanan saja. Oksigen dan nitrogen tidak dapat. Keduanya harus didinginkan sampai di bawah suhu kritisnya lebih dahulu, dan itulah sebabnya udara cair baru dapat dibuat setelah orang menguasai cara mencapai suhu yang cukup rendah.
 
 Helium tidak dapat dimasukkan ke dalam tabel ini. Pada tekanan uapnya sendiri, helium tetap cair sampai suhu yang mendekati nol mutlak. Padatannya baru terbentuk bila cairannya ditekan sampai sekitar 25 bar. Garis lelehnya tidak pernah bertemu dengan garis cair–gas, sehingga helium-4 tidak mempunyai titik tripel padat–cair–gas. Atom helium sangat ringan dan saling menarik sangat lemah, sehingga gerak yang tersisa bahkan pada suhu terendah cukup untuk mencegahnya tersusun menjadi kristal. Jadi letak "padat di suhu rendah, cair, lalu gas" yang kita lihat pada air merupakan pola yang umum, dan helium menunjukkan bahwa pola itu mempunyai kekecualian.
 

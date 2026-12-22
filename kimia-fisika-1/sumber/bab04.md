@@ -63,3 +63,8 @@ Nomor cetak mengacu pada z-akhir.md. Kolom lokasi di kerja/bab04.csv menghubungk
 - Peng dan Robinson, *A New Two-Constant Equation of State*, 1976. https://doi.org/10.1021/i160057a011
 
 Tahun dicocokkan dengan hasil penelusuran bibliografis penerbit. Ini tidak menyatakan seluruh artikel sudah dibaca. Tiga nilai B pada 273 K tetap memerlukan bukti eksperimen asli.
+
+## Tambahan polesan · pembanding B dan Z
+
+- CoolProp pada 273,15 K memberi B sebesar 11,95 untuk He, −10,30 untuk N₂, −21,2 untuk Ar, −21,74 untuk O₂, dan −150,3 cm³ mol⁻¹ untuk CO₂. Tiga nilai pustaka pada Tabel 4.3 (N₂ −10,5, Ar −21,7, CO₂ −149,7) berbeda paling banyak 0,6 cm³ mol⁻¹. Ini mendukung besarnya. Data eksperimen aslinya tetap belum dibuka.
+- Z acuan CO₂ pada 350 K kembali ke satu pada 614 bar (CoolProp).

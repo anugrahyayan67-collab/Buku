@@ -95,5 +95,7 @@ Kita akhirnya bisa melengkapi kolom kosong di buku praktikum. Untuk keadaan awal
 
 Misalkan barometer kini membaca 0,98 bar. Jika kedua bacaan itu kita gabungkan, tekanan absolut tetap 3,00 bar. Jika barometer tetap di 1,00 bar, gabungan kedua bacaan justru memberi 3,02 bar. Barulah pada kemungkinan kedua kita perlu menilai apakah selisih 0,02 bar itu cukup besar dibandingkan dengan ketidakpastian pengukuran. Satu angka yang sama pada alat pertama bisa membawa kita ke dua penyelidikan berbeda.
 
+Catatan tekanan yang sudah rapi itu pun belum memberi tahu kita berapa mol gas yang ada di dalam tabung. Dua tabung yang sama-sama bertekanan 3,00 bar dapat berisi jumlah gas yang berbeda bila volumenya atau suhunya berbeda. Karena itu, di sebelah kolom tekanan kita sediakan kolom untuk volume dan suhu. Di subbab 2.4 ketiga bacaan tersebut akan kita gabungkan untuk menghitung jumlah gas.
+
 Sejauh ini perubahan pada alat pertama bisa berasal dari udara di luar tabung. Pada percobaan berikutnya kita akan menjaga tekanan udara tetap dan sengaja mengubah ruang yang ditempati gas. Salah satu dinding tabung kita ganti dengan piston. Setelah katup ditutup, piston digeser sampai volume tinggal separuh dan kita menunggu hingga suhu gas kembali seperti semula. Kedua alat akan mencatat kenaikan tekanan yang sama besar. Apakah itu juga berarti bacaan keduanya bertambah dengan faktor yang sama?
 

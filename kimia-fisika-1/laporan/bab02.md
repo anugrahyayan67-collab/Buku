@@ -32,3 +32,14 @@ Akun 1, tahap materi. Dilanjutkan atas arahan penyusun dari KF1-Bab-01-selesai.z
 Bab 2: 7/7 subbab, 6385 kata (lama 2016), 10 contoh, 3 gambar, 0 soal
 LOLOS
 ```
+
+## Polesan 22 Desember 2026 (atas permintaan Septian)
+
+| Lokasi | Simpulan keliru atau kekurangan | Alasan yang ditambahkan | Keadaan yang diubah |
+|---|---|---|---|
+| Contoh 2.4 | Suhu Celsius langsung dimasukkan ke persamaan gas | Hasil 9,75 mol diuji dengan ruang per mol, menggantikan uraian digit pembulatan | T = 25 alih-alih 298,15 K |
+| Otak-atik 2.7 (baru) | Udara lembap disangka lebih berat | Uap menggantikan molekul udara pada tekanan total tetap | Ruang tertutup, ketika uap menambah massa |
+| Jalur baca | Hanya satu alur | Tiga alur pembacaan | tidak ada |
+| Akhir bab | 14 pertanyaan konsep tanpa alasan jawaban | Alasan untuk semuanya | disebut di tiap jawaban |
+
+Seluruh materi, akhir bab, soal, dan Gambar 2.4 dibaca. Angka baru ada di alat/hitung_bab02.py. Pemeriksaan mandiri. Status tetap TINJAU.

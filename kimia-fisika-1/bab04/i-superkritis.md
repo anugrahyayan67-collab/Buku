@@ -9,7 +9,6 @@ CO₂ banyak dipakai karena daerah superkritisnya dapat dicapai sedikit di atas 
 * **Dekafeinasi kopi.** CO₂ superkritis dapat mengekstrak kafein dari biji kopi. Kadar air biji dan kondisi ekstraksi ikut memengaruhi hasilnya.
 * **Ekstraksi bahan alam.** Tekanan dapat diatur untuk membantu memisahkan komponen minyak atsiri atau ekstrak tumbuhan.
 * **Kromatografi fluida superkritis.** Perubahan tekanan membantu mengatur laju pergerakan komponen campuran di dalam kolom.
-
 * **Pencucian kering.** Pada peralatan khusus, CO₂ dapat dipakai untuk melarutkan kotoran. Periksa suhu dan tekanannya dahulu karena sebagian proses menggunakan CO₂ cair.
 
 Dalam penilaian **kimia hijau**, penggunaan CO₂ dapat mengurangi kebutuhan akan pelarut organik. Untuk menilai manfaat lingkungannya kita juga perlu memperhitungkan energi pemampatan serta berapa banyak CO₂ yang dipakai kembali.
@@ -48,7 +47,7 @@ Dengan demikian, pada suhu ini penurunan tekanan 10% mengubah massa jenis lebih 
 
 Kita dapat menguji gagasan yang sama pada air. Dalam air cair pada suhu kamar, banyak molekul air terhubung oleh ikatan hidrogen. Dalam air superkritis dengan kerapatan cukup rendah, jarak antarmolekul lebih besar dan jaringan ikatan hidrogen jauh berkurang. Dalam keadaan ini air kurang efektif menstabilkan muatan yang terpisah, sedangkan beberapa senyawa organik nonpolar menjadi lebih mudah larut. Pengaruhnya bergantung pada kerapatan serta jenis zat terlarut.
 
-**Coba jelaskan.** Mengapa sebagian komponen minyak dapat lebih mudah larut dalam air superkritis yang renggang? Data apa yang masih diperlukan sebelum kamu menyimpulkan bahwa seluruh minyak akan larut?
+Kita belum boleh menyimpulkan bahwa seluruh minyak akan larut. Minyak berisi banyak komponen, dan air yang terlalu renggang juga kehilangan daya tariknya terhadap zat terlarut. Untuk memutuskan, kita memerlukan data kelarutan setiap komponen pada suhu dan massa jenis air yang dipakai.
 
 ::: {.kuis}
 **Kuis cepat 4.9** Pada 40 °C, tekanan CO₂ diubah dari 60 menjadi 100 bar. Kapan CO₂ memasuki daerah superkritis? Apakah akan terbentuk permukaan cairan selama pemampatan ini?

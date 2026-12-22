@@ -31,3 +31,7 @@ Sumber angka adalah alat/hitung_bab02.py. Skrip alat/gambar/bab02.py menghasilka
 ## Tambahan Astra · perangkat latihan
 
 Latihan disusun dari 28 butir bahan lama dan 17 butir tambahan. Angka merupakan masukan latihan. Tekanan uap 17,54 mmHg diwarisi dari S23 sebagai data soal, bukan hasil pengukuran baru. Rujukan untuk bacaan stoikiometri gas dan campuran https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions . Gambar 2.4 adalah sketsa asli dalam alat/gambar/gas_basah.py. Tekanan pada gambar menggunakan acuan absolut. Garis setinggi permukaan cairan mengandaikan air diam dan terhubung.
+
+## Tambahan polesan · Otak-atik 2.7
+
+Tekanan uap air 25 °C sebesar 3,17 kPa sama dengan 23,76 mmHg pada Contoh 2.10. Massa molar udara kering 28,97 g mol⁻¹ berasal dari komposisi pada soal 2.6. Massa jenis adalah hasil model ideal.

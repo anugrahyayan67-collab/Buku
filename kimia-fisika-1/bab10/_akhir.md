@@ -97,6 +97,58 @@
 
 %%JAWABAN%%
 
+## Menilai alasan untuk pertanyaan konsep
+
+Nomornya mengikuti bagian **Pertanyaan**. Setiap alasan bertumpu pada keadaan tertentu. Cobalah menyebutkan keadaan yang akan mengubah jawabannya.
+
+**1.** Fase dihitung dari keseragaman sifatnya. Ketiga bongkah mempunyai susunan kristal, massa jenis, dan potensial kimia yang sama, sehingga bersama-sama merupakan satu fase.
+
+**2.** Pada suhu dan tekanan tetap, perubahan spontan menurunkan energi Gibbs sistem. Untuk zat murni, setiap mol yang pindah ke fase dengan $G_\text{m}$ lebih rendah menurunkan jumlah itu. Penurunan berhenti setelah semua zat berada di sana.
+
+**3.** Es harus dimulai dari kristal yang sangat kecil, dan pembentukan permukaannya menaikkan energi Gibbs. Selama belum ada kristal yang cukup besar, perubahan yang spontan itu belum dapat berjalan. Tanda $\Delta G$ tidak memuat keterangan tentang penghalang tersebut.
+
+**4.** Keduanya menunjukkan arah perpindahan, dari nilai tinggi ke nilai rendah, dan perpindahan bersih berhenti ketika nilainya sama. Perumpamaannya berhenti di situ. Potensial kimia dapat diubah dengan suhu atau tekanan tanpa memindahkan apa pun ke tempat yang lebih tinggi, dan perbedaannya tidak memberi tahu laju perpindahan.
+
+**5.** Di titik leleh, μ es dan μ air sama. Memindahkan satu mol dari es ke air tidak mengubah energi Gibbs total, sehingga setiap perbandingan jumlahnya sama-sama setimbang. Jumlahnya ditentukan oleh keterangan lain, misalnya kalor yang sudah masuk.
+
+**6.** Syarat itu dipakai ketika kita menyamakan perubahan μ kedua fase, $d\mu(\alpha) = d\mu(\beta)$. Kesamaan itu hanya berlaku bila titik awal dan titik akhirnya sama-sama terletak pada garis batas.
+
+**7.** Peleburan selalu menaikkan entropi pada zat yang kita bahas, sehingga pembilang $\Delta S/\Delta V$ positif. Tanda kemiringannya tinggal ditentukan oleh penyebut. Volume yang bertambah memberi kemiringan positif.
+
+**8.** Tekanan yang bekerja langsung pada wadah eter akan memperkecil wadah itu dan mendorong eter naik. Termometer lalu tampak menunjukkan suhu lebih tinggi. Karena penurunan yang dicari hanya seperempat derajat Fahrenheit, bacaan palsu seperti itu dapat menutupinya.
+
+**9.** Volume cairan diabaikan terhadap volume uap, dan uap dianggap ideal. Yang pertama gagal ketika kedua volume molar mulai sebanding, terutama di dekat titik kritis. Yang kedua gagal pada tekanan tinggi. Pada garis padat–cair tidak ada fase gas, jadi keduanya tidak dapat dipakai.
+
+**10.** Tekanan di dalam panci lebih tinggi. Garis mendatar pada tekanan itu memotong garis cair–gas di suhu yang lebih tinggi. Air tetap cair pada sekitar 120 °C, dan perubahan yang mematangkan makanan berlangsung lebih cepat pada suhu itu.
+
+**11.** Kemiringannya $-\Delta_\text{vap}H/R$, dan entalpi penguapan mengecil ketika suhu naik. Pada rentang yang sempit perubahannya tidak terlihat. Pada rentang lebar kemiringan di kedua ujung sudah berbeda.
+
+**12.** Pada suhu dan tekanan yang sama, kemiringan kedua garis sebanding dengan entalpinya. Entalpi penyubliman lebih besar karena mencakup peleburan dan penguapan.
+
+**13.** Pada suhu di bawah 0 °C, μ air dingin-lewat lebih tinggi daripada μ es. Uap yang setimbang dengan tetes air mempunyai μ yang sama dengan tetes itu, jadi lebih tinggi daripada μ es. Uap mengendap pada es, lalu tetes air menguap untuk menggantikannya.
+
+**14.** Es lebih renggang daripada air karena ikatan hidrogennya menyisakan rongga di dalam kristal. Volumenya mengecil ketika meleleh, sehingga kemiringannya negatif. Pada kebanyakan zat, padatannya lebih rapat dan kemiringannya positif.
+
+**15.** Tekanan tripel air jauh di bawah 1 atm, sehingga garis 1 atm melewati daerah cair. Tekanan tripel CO₂ 5,18 bar, di atas 1 atm, sehingga garis yang sama langsung berpindah dari daerah padat ke daerah gas.
+
+**16.** Selama cairan dan uap ada bersama, tekanannya hanya bergantung pada suhu. Bacaan yang sama dapat berasal dari tabung yang hampir penuh atau hampir habis. Massa memberi keterangan yang tidak dimiliki tekanan.
+
+**17.** Kompresibilitas fluida sangat besar di dekat titik kritis, sehingga gangguan kecil menimbulkan daerah yang lebih rapat dan lebih renggang. Bila ukuran daerah itu sebanding dengan panjang gelombang cahaya, cahaya dihamburkan ke segala arah.
+
+**18.** Cairan dan gas dapat dibuat makin serupa sampai perbedaannya nol. Kristal mempunyai susunan berulang yang tidak dimiliki cairan. Susunan itu tidak dapat dihilangkan sedikit demi sedikit tanpa melewati suatu transisi.
+
+**19.** Massa jenis cairan turun dan massa jenis uap naik sampai keduanya sama. Entalpi penguapan mengecil sampai nol, karena molekul tidak lagi berpindah ke lingkungan yang berbeda.
+
+**20.** Empat fase memerlukan tiga persamaan, sedangkan yang dapat diatur hanya suhu dan tekanan. Pada umumnya tidak ada satu pasangan nilai yang memenuhi ketiganya.
+
+**21.** Aturan itu hanya menghitung variabel dan persamaan. Letaknya memerlukan data zat yang bersangkutan, misalnya satu titik pada setiap garis batas beserta entalpi dan volume transisinya.
+
+**22.** Pada orde pertama, kurva $G_\text{m}$ patah karena kemiringannya melompat. Pada orde kedua kemiringannya sinambung, dan yang melompat adalah kelengkungannya. Melihat nilai $G_\text{m}$ saja tidak cukup, karena pada keduanya nilai itu sinambung.
+
+**23.** Pada besi, yang hilang adalah kesejajaran momen magnet atom-atomnya. Pada kuningan β, yang hilang adalah letak tembaga dan seng yang bergantian di dalam kisi.
+
+**24.** Puncak itu menunjukkan bahwa sampel menyerap lebih banyak kalor per kelvin. Kapasitas kalor yang memuncak pada transisi λ memberi gambaran serupa tanpa kalor laten. Ulangi pengukuran dengan laju pemanasan yang lebih rendah. Bila puncaknya menyempit sampai batas alat dan luasnya tetap, dugaan adanya kalor laten lebih kuat.
+
 # Pembahasan soal terpilih
 
 **Soal {{inti}}.** Wadahnya terisolasi dan tekanannya tetap, sehingga entalpi isi wadah tidak berubah. Entalpi adalah fungsi keadaan, jadi kita boleh memilih jalan yang mudah. Panaskan dahulu semua air dari −15 °C ke 0 °C, lalu bekukan sebagian. Untuk setiap mol air, pemanasannya memerlukan $(75{,}3)(15) = 1130$ J. Kalor itu harus dipasok oleh pembekuan sebanyak *x* bagian,

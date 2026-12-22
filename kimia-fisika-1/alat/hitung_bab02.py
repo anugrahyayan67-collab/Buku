@@ -52,6 +52,13 @@ if __name__=='__main__':
     print('2.10 mmHg, Pa, mol, g, galat %',d,d*133.3224,N,N*32,100*23.76/d,N*32*755/d)
     print('kontrol',100*(4.2/4-1),100*(3.77/3.75-1))
     print('kuis',1.2*2,44/2,2/2,1.25*2,3/2,755-20-23.76)
+    # Contoh 2.4: suhu Celsius dimasukkan tanpa konversi; ruang sepuluh mol pada 2 atm
+    cek('2.4 salah suhu mol',20/(.08206*25),9.75,.005); cek('2.4 L untuk 10 mol',10*.08206*298.15/2,122.3,.1)
+    # Otak-atik 2.7: udara jenuh uap air pada 25 C, 1 atm
+    xw=3.17/101.325; Ml=(1-xw)*28.97+xw*18.02
+    cek('2.7 x air',xw,.0313,5e-5); cek('2.7 M lembap',Ml,28.63,.005)
+    cek('2.7 rho lembap',Ml/(.08206*298.15),1.170,5e-4); cek('2.7 rho kering',28.97/(.08206*298.15),1.184,5e-4)
+    cek('2.7 selisih %',100*(1-Ml/28.97),1.2,.05)
     cek('perbandingan bacaan',5/2,2.5)
     cek('batas bawah uji',4.20-u,4.17)
     cek('taksiran awal balon %',100*(.8/(1.2*(T0-78)/T)-1),1.9,.05)

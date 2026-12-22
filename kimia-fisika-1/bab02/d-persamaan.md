@@ -74,7 +74,9 @@ m&\approx(0{,}817455\ \mathrm{mol})(32{,}00\ \mathrm{g\,mol^{-1}})
 \end{aligned}
 $$
 
-**Memahami hasil.** Kita menyimpan angka tambahan saat menghitung massa. Sebagai pemeriksaan, gunakan $202\,650\ \mathrm{Pa}$ dan $0{,}0100\ \mathrm{m^3}$ dengan $R=8{,}314\ \mathrm{J\,K^{-1}\,mol^{-1}}$. Hasilnya sekitar 0,817526 mol, berbeda sekitar 0,009% dari 0,817455 mol. Kedua angka mengapit batas pembulatan 0,8175 mol sehingga digit terakhir yang dilaporkan dapat berbeda. Selisih kecil ini timbul dari dua pembulatan $R$.
+**Memahami hasil.** Hasilnya sedikit di bawah satu mol, sesuai dengan perkiraan. Sebagai pemeriksaan dengan satuan lain, gunakan $202\,650\ \mathrm{Pa}$ dan $0{,}0100\ \mathrm{m^3}$ dengan $R=8{,}314\ \mathrm{J\,K^{-1}\,mol^{-1}}$. Hasilnya 0,8175 mol. Kedua jalan berbeda kurang dari 0,01% karena kedua nilai $R$ dibulatkan secara terpisah.
+
+Seandainya angka 25 langsung dimasukkan sebagai suhu, kita memperoleh 9,75 mol, hampir dua belas kali hasil yang benar. Satuan pada kertas tampak tetap rapi, sehingga kekeliruan itu mudah lolos. Perkiraan ruang per mol yang kita buat di awal segera memperlihatkannya, sebab sepuluh mol pada keadaan ini memerlukan lebih dari 120 L.
 :::
 
 ::: {.terapan}

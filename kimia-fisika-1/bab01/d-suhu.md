@@ -40,7 +40,7 @@ Mengetahui bahwa angka pada alat naik sudah cukup untuk mengurutkan dua suhu. Un
 
 Dari baris pertama ke baris kedua, suhu naik seperlima dari nilai awalnya. Tekanan juga naik seperlima. Jika hanya mengetahui bahwa tekanan naik ketika gas dipanaskan, kita belum dapat meramalkan bacaan ketiga. Namun, bila perbandingan tekanan terhadap suhu tetap, pada 350 K kita mengharapkan 35,0 kPa. Baris terakhir memperlihatkan cara menguji dugaan itu.
 
-Nilai 0,100 kPa K⁻¹ hanya berlaku untuk isian dan volume pada tabel. Namun, kita bisa memanfaatkan sesuatu yang tetap berguna meskipun nilai itu berbeda pada termometer lain. Namakan tekanan per kelvin tadi $c$. Pada suhu acuan $T_3$, tekanan gas $p_3$ mendekati $cT_3$. Pada suhu $T$ yang ingin kita ketahui, tekanan $p$ dari isian gas yang sama mendekati $cT$. Dengan membagi kedua tekanan, kita memperoleh
+Nilai 0,100 kPa K⁻¹ hanya berlaku untuk isian dan volume pada tabel. Termometer dengan isian lain akan memberi nilai yang berbeda, tetapi cara membandingkan dua tekanannya tetap sama. Namakan tekanan per kelvin tadi $c$. Pada suhu acuan $T_3$, tekanan gas $p_3$ mendekati $cT_3$. Pada suhu $T$ yang ingin kita ketahui, tekanan $p$ dari isian gas yang sama mendekati $cT$. Dengan membagi kedua tekanan, kita memperoleh
 
 $$
 \frac{p}{p_3}\approx\frac{cT}{cT_3}=\frac{T}{T_3}.
@@ -73,7 +73,7 @@ $$
 Dengan menyimpan angka tambahan sampai akhir, kita peroleh
 
 $$
-\theta\approx(370{,}600045-273{,}15)\,{}^\circ\mathrm{C}\approx97{,}5\,{}^\circ\mathrm{C}.
+\theta\approx(370{,}600-273{,}15)\,{}^\circ\mathrm{C}\approx97{,}5\,{}^\circ\mathrm{C}.
 $$
 
 **Memahami hasil.** Gas di dalam termometer sudah mencapai suhu air, sehingga 97,5 °C juga merupakan taksiran suhu air mendidih. Perhatikan apa yang dapat kita simpulkan dari kesetimbangan termal itu. Dinding bola memungkinkan kalor berpindah, tetapi cukup kaku untuk menahan perbedaan tekanan. Karena itulah kita dapat memakai suhu gas sebagai suhu air, sementara angka 36,17 kPa tetap milik gas di dalam bola. Kita perlu alat lain untuk mengetahui tekanan udara di atas air.
@@ -94,7 +94,7 @@ Jika kita menggambarkan rasio itu terhadap $p_3$, kita dapat memperkirakan nilai
 Untuk melihat seberapa dekat perkiraan kita dengan hasil pembanding, misalkan pengukuran terpisah memberi suhu acuan 370,50 K. Selisihnya sekitar 0,10 K. Besar selisih yang sama akan jauh lebih berarti jika kita sedang mengukur suhu 1 K. Karena itu kita membandingkannya dengan nilai acuan yang tidak nol. Dengan memakai angka sebelum pembulatan, **besar galat relatif** dalam persen menjadi
 
 $$
-\frac{|370{,}600045\ \mathrm{K}-370{,}50\ \mathrm{K}|}{370{,}50\ \mathrm{K}}\times100\%
+\frac{|370{,}600\ \mathrm{K}-370{,}50\ \mathrm{K}|}{370{,}50\ \mathrm{K}}\times100\%
 \approx0{,}027\%.
 $$
 

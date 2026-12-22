@@ -95,4 +95,13 @@ def main():
  v=roots(313.15,100)[0]
  print('4.14',v,R*313.15,4401/R/313.15,44.01/v,err(44.01/v,628.61173),err(4401/R/313.15,628.61173),err(485.50196,628.61173))
  assert abs(z(350,1e-6)-1)<1e-7
-if __name__=='__main__':main()
+# Latihan lanjutan 4.6: Tr = 2, pr = 1 pada persamaan (4.8). Awas 4.1: Z acuan CO2 kembali satu di 350 K.
+def tambahan():
+ v=[x.real for x in np.roots([3,-17,9,-3]) if abs(x.imag)<1e-9]
+ print('4.6 lanjutan',v,.375*v[0]/2); assert len(v)==1 and abs(.375*v[0]/2-.96)<.005
+ try:
+  import CoolProp.CoolProp as C
+  from scipy.optimize import brentq
+ except ImportError: print('4.1 potong Z=1: 614 bar (tersimpan)'); return
+ q=brentq(lambda p:C.PropsSI('Z','T',350,'P',p*1e5,'CO2')-1,450,790);print('4.1 potong Z=1 bar',q);assert abs(q-614)<1
+if __name__=='__main__':main();tambahan()
