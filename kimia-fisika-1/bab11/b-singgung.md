@@ -19,16 +19,16 @@ $$
 Faktor $1 - x$ masuk akal. Dalam campuran yang sudah hampir seluruhnya etanol, tambahan etanol nyaris tidak menggeser komposisi. Pergeseran ini mengubah volume per mol sebesar kemiringan grafik dikali $(1 - x)\,dn$. Jumlahkan kedua sumbangan, lalu bagi dengan $dn$.
 
 $$
-V_\text{E} = V_\text{m} + (1 - x)\frac{dV_\text{m}}{dx} . \qquad \text{(11.eC)}
+V_\text{E} = V_\text{m} + (1 - x)\frac{dV_\text{m}}{dx} . \qquad \text{(11.3)}
 $$
 
 Untuk air, penambahan $dn$ mol menurunkan fraksi mol etanol sebesar $x\,dn$. Dengan jalan yang sama,
 
 $$
-V_\text{W} = V_\text{m} - x\,\frac{dV_\text{m}}{dx} . \qquad \text{(11.eD)}
+V_\text{W} = V_\text{m} - x\,\frac{dV_\text{m}}{dx} . \qquad \text{(11.4)}
 $$
 
-Lihat persamaan (11.eC) sebagai petunjuk menggambar. Mulai dari titik pada kurva di $x$, setinggi $V_\text{m}$. Dari sana berjalanlah ke kanan sepanjang **garis singgung** sampai $x = 1$. Jarak mendatarnya $1 - x$, sehingga ketinggiannya berubah sebesar $(1 - x)$ kali kemiringan. Ketinggian akhirnya tepat $V_\text{E}$. Persamaan (11.eD) menyuruh kita berjalan ke kiri sejauh $x$ sampai $x = 0$ dan membaca $V_\text{W}$ di sana.
+Lihat persamaan (11.3) sebagai petunjuk menggambar. Mulai dari titik pada kurva di $x$, setinggi $V_\text{m}$. Dari sana berjalanlah ke kanan sepanjang **garis singgung** sampai $x = 1$. Jarak mendatarnya $1 - x$, sehingga ketinggiannya berubah sebesar $(1 - x)$ kali kemiringan. Ketinggian akhirnya tepat $V_\text{E}$. Persamaan (11.4) menyuruh kita berjalan ke kiri sejauh $x$ sampai $x = 0$ dan membaca $V_\text{W}$ di sana.
 
 ::: {.inti}
 **Metode titik potong.** Tarik garis singgung pada kurva $V_\text{m}$ terhadap $x_\text{B}$ di komposisi yang diinginkan. Titik potongnya dengan sumbu tegak di $x_\text{B} = 0$ adalah $V_\text{A}$, dan titik potongnya di $x_\text{B} = 1$ adalah $V_\text{B}$. Keduanya berlaku untuk komposisi di titik singgung.
@@ -41,17 +41,17 @@ Ada pembagian tugas yang mudah diingat. Kemiringan garis memberi **selisih** $V_
 Volume per mol etanol–air naik dari 18,07 cm³ mol⁻¹ (air murni) sampai 58,68 cm³ mol⁻¹ (etanol murni). Penyimpangannya dari garis lurus hanya sekitar 1 cm³ mol⁻¹, sehingga sukar dilihat pada skala itu. Kita kurangkan saja volume yang diharapkan bila kedua cairan mempertahankan volumenya. Sisanya disebut **volume pencampuran** per mol,
 
 $$
-\Delta_\text{mix}V_\text{m} = V_\text{m} - \left(x_\text{A}V^*_\text{A} + x_\text{B}V^*_\text{B}\right) . \qquad \text{(11.eE)}
+\Delta_\text{mix}V_\text{m} = V_\text{m} - \left(x_\text{A}V^*_\text{A} + x_\text{B}V^*_\text{B}\right) . \qquad \text{(11.5)}
 $$
 
 Bagian yang dikurangkan adalah garis lurus dari $V^*_\text{A}$ ke $V^*_\text{B}$. Mengurangkan garis lurus menurunkan kedua titik potong masing-masing sebesar $V^*_\text{A}$ dan $V^*_\text{B}$. Titik potong pada grafik $\Delta_\text{mix}V_\text{m}$ karena itu memberi **selisih** $V_\text{A} - V^*_\text{A}$ dan $V_\text{B} - V^*_\text{B}$.
 
-![Gambar 11.gC Volume pencampuran etanol dan air pada 25 °C per mol campuran. Mulailah dari lingkaran besar di x = 0,30, lalu ikuti garis putus-putus sampai kedua tepi. Kedua kotak menunjukkan selisih volume molar parsial terhadap zat murninya.](fig/titik-potong.png){width=82%}
+![Gambar 11.3 Volume pencampuran etanol dan air pada 25 °C per mol campuran. Mulailah dari lingkaran besar di x = 0,30, lalu ikuti garis putus-putus sampai kedua tepi. Kedua kotak menunjukkan selisih volume molar parsial terhadap zat murninya.](fig/titik-potong.png){width=82%}
 
 ::: {.contoh}
-**Contoh 11.nH · Membaca kedua ujung garis singgung**
+**Contoh 11.6 · Membaca kedua ujung garis singgung**
 
-Pada $x_\text{E} = 0{,}30$, volume pencampuran etanol–air −1,036 cm³ mol⁻¹. Garis singgung di titik itu pada Gambar 11.gC memotong sumbu kiri di −0,76 dan sumbu kanan di −1,68 cm³ mol⁻¹. Tentukan volume molar parsial air dan etanol, lalu periksa hasilnya.
+Pada $x_\text{E} = 0{,}30$, volume pencampuran etanol–air −1,036 cm³ mol⁻¹. Garis singgung di titik itu pada Gambar 11.3 memotong sumbu kiri di −0,76 dan sumbu kanan di −1,68 cm³ mol⁻¹. Tentukan volume molar parsial air dan etanol, lalu periksa hasilnya.
 
 **Perkiraan.** Kedua titik potong berada di bawah nol, jadi kedua volume molar parsial lebih kecil daripada volume molar zat murninya. Etanol menyimpang lebih jauh.
 
@@ -76,16 +76,16 @@ $$
 
 ### Membaca seluruh rentang komposisi
 
-Dengan memindahkan titik singgung sepanjang kurva, kita memperoleh volume molar parsial pada setiap komposisi. Hasilnya terlihat pada Gambar 11.gD.
+Dengan memindahkan titik singgung sepanjang kurva, kita memperoleh volume molar parsial pada setiap komposisi. Hasilnya terlihat pada Gambar 11.4.
 
-![Gambar 11.gD Volume molar parsial etanol (atas) dan air (bawah) dalam campurannya pada 25 °C. Kedua panel memakai panjang skala yang berbeda. Garis tegak menandai x sekitar 0,06, tempat kurva etanol mencapai nilai terendah dan kurva air mencapai nilai tertinggi.](fig/parsial.png){width=80%}
+![Gambar 11.4 Volume molar parsial etanol (atas) dan air (bawah) dalam campurannya pada 25 °C. Kedua panel memakai panjang skala yang berbeda. Garis tegak menandai x sekitar 0,06, tempat kurva etanol mencapai nilai terendah dan kurva air mencapai nilai tertinggi.](fig/parsial.png){width=80%}
 
 Mulailah dari ujung kanan panel bawah. Air yang sangat encer dalam etanol hanya menyumbang sekitar 14 cm³ mol⁻¹. Bejana kedua pada pembuka berada di $x_\text{E} = 0{,}90$, dan pada panel itu nilainya 14,8 cm³ mol⁻¹. Sekarang lihat ujung kiri. Di bejana pertama, $x_\text{E} = 0{,}05$ dan nilainya 18,1 cm³ mol⁻¹, bahkan sedikit di atas air murni. Kedua angka pembuka kini mempunyai tempat pada satu kurva.
 
 Kurva etanol di panel atas tidak naik terus. Nilainya turun lebih dahulu sampai sekitar 53 cm³ mol⁻¹ di dekat $x_\text{E} = 0{,}06$, lalu naik kembali. Tepat di sana kurva air mencapai puncaknya. Kebetulan seperti itu patut dicurigai. Kita akan menjelaskannya di subbab 11.6.
 
 ::: {.contoh}
-**Contoh 11.nI · Menyiapkan satu liter campuran**
+**Contoh 11.7 · Menyiapkan satu liter campuran**
 
 Kita memerlukan 1000 cm³ campuran etanol–air dengan $x_\text{E} = 0{,}500$ pada 25 °C. Pada komposisi itu $V_\text{E} = 57{,}86$ dan $V_\text{W} = 16{,}76$ cm³ mol⁻¹. Berapa volume etanol murni dan air murni yang harus diambil?
 
@@ -105,7 +105,7 @@ $$
 ::: {.otak}
 **Otak-atik · Mendorong titik singgung ke tepi**
 
-Pada Gambar 11.gC, geser titik singgung ke kiri sampai hampir menyentuh $x_\text{E} = 0$. Duga ke mana kedua titik potong menuju sebelum membaca lanjutannya.
+Pada Gambar 11.3, geser titik singgung ke kiri sampai hampir menyentuh $x_\text{E} = 0$. Duga ke mana kedua titik potong menuju sebelum membaca lanjutannya.
 
 Titik potong kiri mendekati nol, karena titik singgungnya sendiri hampir berada di sumbu kiri. Air yang hampir murni bervolume molar parsial sama dengan air murni. Titik potong kanan tidak menuju nol. Di sana kita membaca etanol yang sangat encer, yang setiap molekulnya hanya bertetangga dengan air. Nilai seperti ini disebut volume molar parsial pada **pengenceran tak hingga**. Pada data ini nilainya sukar ditentukan dengan teliti, sebab garis singgung yang ditarik dari titik di tepi kiri harus dibaca di tepi kanan, dan sedikit kesalahan kemiringan membesar sepanjang jalan.
 :::
@@ -122,7 +122,7 @@ Di Bab 10 kita memindahkan sedikit zat dari es ke air dan memeriksa perubahan en
 **Potensial kimia** komponen J dalam campuran adalah kemiringan energi Gibbs campuran terhadap jumlah mol J, dengan suhu, tekanan, dan jumlah mol komponen lain ditahan,
 
 $$
-\mu_\text{J} = \left(\frac{\partial G}{\partial n_\text{J}}\right)_{T,\,p,\,n'} . \qquad \text{(11.eF)}
+\mu_\text{J} = \left(\frac{\partial G}{\partial n_\text{J}}\right)_{T,\,p,\,n'} . \qquad \text{(11.6)}
 $$
 
 Satuannya J mol⁻¹. Untuk zat murni, $\mu = G_\text{m}$ seperti di Bab 10.
@@ -131,7 +131,7 @@ Satuannya J mol⁻¹. Untuk zat murni, $\mu = G_\text{m}$ seperti di Bab 10.
 Volume dapat dibaca di leher bejana, sedangkan energi Gibbs tidak. Angka mutlaknya pun tidak kita ketahui. Yang dapat kita bandingkan adalah selisihnya terhadap keadaan acuan yang dipilih, misalnya kedua zat murni pada suhu dan tekanan yang sama. Untuk perpindahan zat hal itu sudah cukup, karena yang menentukan hanya selisih.
 
 ::: {.contoh}
-**Contoh 11.nK · Rata-rata per mol dan kemiringan**
+**Contoh 11.8 · Rata-rata per mol dan kemiringan**
 
 Tiga mol A dan satu mol B bercampur pada 25 °C. Energi Gibbs campuran terhadap kedua zat murni *G* = −5,576 kJ. Ketika jumlah A ditahan 3,000 mol, nilainya berubah seperti berikut. Angka-angka ini dihitung dari model campuran ideal yang akan kita peroleh di subbab 11.7.
 
@@ -153,10 +153,10 @@ $$
 
 (c) Tidak. Perubahan *G* terhadap zat murninya mengikuti kemiringan, $(-3{,}44)(0{,}010) = -0{,}034$ kJ. Rata-rata akan memberi −0,014 kJ, kurang dari separuhnya.
 
-**Memahami hasil.** Pada Gambar 11.gE, rata-rata diperoleh dari **ketinggian** titik dibagi jumlah mol, sedangkan potensial kimia dibaca dari **kemiringan** di titik itu. Kesimpulan tentang perpindahan zat memerlukan yang kedua. Satu mol B tambahan masuk ke campuran yang tiga perempatnya A, dan perubahan yang ditimbulkannya tidak dibagi rata dengan molekul A yang sudah ada.
+**Memahami hasil.** Pada Gambar 11.5, rata-rata diperoleh dari **ketinggian** titik dibagi jumlah mol, sedangkan potensial kimia dibaca dari **kemiringan** di titik itu. Kesimpulan tentang perpindahan zat memerlukan yang kedua. Satu mol B tambahan masuk ke campuran yang tiga perempatnya A, dan perubahan yang ditimbulkannya tidak dibagi rata dengan molekul A yang sudah ada.
 :::
 
-![Gambar 11.gE Energi Gibbs campuran 3 mol A dengan berbagai jumlah B, dihitung dengan model campuran ideal pada 25 °C. Ketinggian titik memberi energi Gibbs seluruh campuran. Kemiringan garis putus-putus memberi potensial kimia B terhadap B murni.](fig/gibbs-total.png){width=80%}
+![Gambar 11.5 Energi Gibbs campuran 3 mol A dengan berbagai jumlah B, dihitung dengan model campuran ideal pada 25 °C. Ketinggian titik memberi energi Gibbs seluruh campuran. Kemiringan garis putus-putus memberi potensial kimia B terhadap B murni.](fig/gibbs-total.png){width=80%}
 
 ### Persamaan untuk komposisi yang berubah
 
@@ -164,7 +164,7 @@ Bab 9 memberi $dG = -S\,dT + V\,dp$ untuk sistem yang jumlah zatnya tetap. Sekar
 
 ::: {.inti}
 $$
-dG = -S\,dT + V\,dp + \sum_\text{J}\mu_\text{J}\,dn_\text{J} . \qquad \text{(11.eG)}
+dG = -S\,dT + V\,dp + \sum_\text{J}\mu_\text{J}\,dn_\text{J} . \qquad \text{(11.7)}
 $$
 :::
 
@@ -175,7 +175,7 @@ Lambang Σ berarti menjumlahkan semua komponen. Untuk etanol dan air, suku terak
 Misalkan zat J dapat berpindah antara dua tempat, α dan β, pada suhu dan tekanan yang sama. Keduanya dapat berupa dua fase atau dua larutan yang dipisahkan membran. Ketika $dn$ mol J meninggalkan α, energi Gibbs α berubah sebesar $-\mu_\text{J}(\alpha)\,dn$. Ketika zat itu tiba di β, energi Gibbs β berubah sebesar $+\mu_\text{J}(\beta)\,dn$. Jumlahnya
 
 $$
-dG = \left[\mu_\text{J}(\beta) - \mu_\text{J}(\alpha)\right]dn . \qquad \text{(11.eH)}
+dG = \left[\mu_\text{J}(\beta) - \mu_\text{J}(\alpha)\right]dn . \qquad \text{(11.8)}
 $$
 
 Persamaan ini sama dengan persamaan untuk es dan air di subbab 10.2, tetapi $G_\text{m}$ kini diganti dengan potensial kimia J di dalam campuran masing-masing. Perpindahan yang menurunkan *G* berlangsung spontan.
@@ -187,7 +187,7 @@ Persamaan ini sama dengan persamaan untuk es dan air di subbab 10.2, tetapi $G_\
 Syarat itu diperiksa untuk setiap zat secara terpisah. Dua zat dapat melewati membran yang sama ke arah yang berlawanan, karena masing-masing mempunyai selisih potensial kimianya sendiri. Kata cenderung juga perlu diperhatikan. Selisih potensial kimia menentukan arah, sedangkan kecepatannya bergantung pada jalan yang tersedia. Membran yang rapat dapat menahan zat meskipun selisihnya besar.
 
 ::: {.contoh}
-**Contoh 11.nL · Arah dan besarnya penurunan energi Gibbs**
+**Contoh 11.9 · Arah dan besarnya penurunan energi Gibbs**
 
 Potensial kimia zat J di larutan α −20,0 kJ mol⁻¹ dan di larutan β −22,5 kJ mol⁻¹, keduanya terhadap acuan yang sama. (a) Ke arah mana J berpindah? (b) Berapa perubahan *G* bila 0,010 mol berpindah dan kedua larutan sangat banyak? (c) Seorang mahasiswa mengalikan selisih yang sama dengan seluruh 2,0 mol J yang ada di α. Apakah hasilnya dapat dipercaya?
 
@@ -199,7 +199,7 @@ Potensial kimia zat J di larutan α −20,0 kJ mol⁻¹ dan di larutan β −22,
 :::
 
 ::: {.contoh}
-**Contoh 11.nM · Iodin di antara dua cairan**
+**Contoh 11.10 · Iodin di antara dua cairan**
 
 Larutan iodin dalam air dikocok bersama tetraklorometana, CCl₄, yang tidak bercampur dengan air. Mula-mula CCl₄ tidak mengandung iodin. Sesudah setimbang, konsentrasi iodin dalam CCl₄ sekitar 85 kali konsentrasinya dalam air. (a) Apa yang sama pada kedua cairan? (b) Dari 50,0 mL larutan air, berapa bagian iodin yang tersisa setelah dikocok sekali dengan 10,0 mL CCl₄? (c) Bagaimana bila dikocok dua kali, masing-masing dengan 5,0 mL CCl₄ baru?
 
@@ -223,13 +223,13 @@ $$
 Di Bab 9, kemiringan $G_\text{m}$ terhadap suhu adalah $-S_\text{m}$ dan kemiringannya terhadap tekanan adalah $V_\text{m}$. Untuk komponen campuran, bentuknya sama dengan besaran molar parsial sebagai pengganti besaran molar,
 
 $$
-\left(\frac{\partial\mu_\text{J}}{\partial p}\right)_{T,\,n} = V_\text{J} ,\qquad \left(\frac{\partial\mu_\text{J}}{\partial T}\right)_{p,\,n} = -S_\text{J} . \qquad \text{(11.eI)}
+\left(\frac{\partial\mu_\text{J}}{\partial p}\right)_{T,\,n} = V_\text{J} ,\qquad \left(\frac{\partial\mu_\text{J}}{\partial T}\right)_{p,\,n} = -S_\text{J} . \qquad \text{(11.9)}
 $$
 
 Alasannya adalah hubungan Maxwell yang sudah kita kenal di subbab 9.6. Kemiringan *G* terhadap *p* adalah *V*. Bila kita lebih dahulu mengambil kemiringan terhadap $n_\text{J}$ lalu terhadap *p*, hasilnya sama dengan urutan sebaliknya. Urutan pertama memberi perubahan $\mu_\text{J}$ terhadap *p*, dan urutan kedua memberi perubahan *V* terhadap $n_\text{J}$, yaitu $V_\text{J}$. Besaran yang kita ukur dengan susah payah di subbab 11.2 ternyata menentukan bagaimana tekanan mengubah potensial kimia.
 
 ::: {.contoh}
-**Contoh 11.nN · Menahan air agar tidak masuk ke air laut**
+**Contoh 11.11 · Menahan air agar tidak masuk ke air laut**
 
 Pada 25 °C, potensial kimia air di dalam air laut 46,8 J mol⁻¹ lebih rendah daripada air murni. Nilai ini diperoleh dari pengukuran sifat air laut, dan cara menghitungnya dari komposisi dibahas di Bab 12 dan 13. Air laut dan air murni dipisahkan oleh membran yang hanya dapat dilewati air. (a) Ke arah mana air mengalir? (b) Berapa tekanan tambahan pada air laut supaya aliran bersihnya berhenti? Pakai volume molar parsial air 18,07 cm³ mol⁻¹.
 
@@ -249,7 +249,7 @@ $$
 Bila tekanan pada air laut dinaikkan melebihi 25,9 bar, potensial kimia airnya menjadi lebih tinggi daripada air murni dan arah alirannya berbalik. Pada 60 bar, kenaikannya $60\times10^5 \times 18{,}07\times10^{-6} = 108$ J mol⁻¹, jauh di atas selisih awal. Cara ini disebut **osmosis balik** dan dipakai untuk memperoleh air tawar dari air laut.
 
 ::: {.dalam}
-**Lebih dalam: empat cara menulis potensial kimia.** Energi Gibbs didefinisikan sebagai $G = U + pV - TS$ (subbab 9.2). Bila persamaan (11.eG) digabungkan dengan perubahan $pV$ dan $TS$, diperoleh $dU = T\,dS - p\,dV + \sum\mu_\text{J}\,dn_\text{J}$. Suku komposisinya sama. Hal yang serupa terjadi untuk *H* dan *A*, sehingga
+**Lebih dalam: empat cara menulis potensial kimia.** Energi Gibbs didefinisikan sebagai $G = U + pV - TS$ (subbab 9.2). Bila persamaan (11.7) digabungkan dengan perubahan $pV$ dan $TS$, diperoleh $dU = T\,dS - p\,dV + \sum\mu_\text{J}\,dn_\text{J}$. Suku komposisinya sama. Hal yang serupa terjadi untuk *H* dan *A*, sehingga
 
 $$
 \mu_\text{J} = \left(\frac{\partial U}{\partial n_\text{J}}\right)_{S,V,n'} = \left(\frac{\partial H}{\partial n_\text{J}}\right)_{S,p,n'} = \left(\frac{\partial A}{\partial n_\text{J}}\right)_{T,V,n'} = \left(\frac{\partial G}{\partial n_\text{J}}\right)_{T,p,n'} .

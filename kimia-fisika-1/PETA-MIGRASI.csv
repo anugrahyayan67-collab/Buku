@@ -73,13 +73,13 @@ subbab lama,judul lama,bab baru,judul bab baru,status,lokasi akhir
 8.7,Titik tripel dan titik kritis,10,Fase zat murni,TINJAU,10.6
 8.8,Aturan fasa Gibbs untuk satu komponen,10,Fase zat murni,TINJAU,10.7
 8.9,Klasifikasi transisi fasa,10,Fase zat murni,TINJAU,10.8
-9.1,Besaran molar parsial,11,Potensial kimia dan komposisi,BELUM,
-9.2,Volume molar parsial,11,Potensial kimia dan komposisi,BELUM,
-9.3,Potensial kimia,11,Potensial kimia dan komposisi,BELUM,
-9.4,Persamaan Gibbs–Duhem,11,Potensial kimia dan komposisi,BELUM,
-9.5,Potensial kimia gas ideal dan gas nyata,11,Potensial kimia dan komposisi,BELUM,
-9.6,Entalpi molar parsial dan kalor pelarutan,11,Potensial kimia dan komposisi,BELUM,
-9.7,Potensial kimia dalam medan gravitasi dan medan listrik,11,Potensial kimia dan komposisi,BELUM,
+9.1,Besaran molar parsial,11,Potensial kimia dan komposisi,TINJAU,"11.2, 11.5"
+9.2,Volume molar parsial,11,Potensial kimia dan komposisi,TINJAU,11.2–11.3
+9.3,Potensial kimia,11,Potensial kimia dan komposisi,TINJAU,11.4
+9.4,Persamaan Gibbs–Duhem,11,Potensial kimia dan komposisi,TINJAU,11.6
+9.5,Potensial kimia gas ideal dan gas nyata,11,Potensial kimia dan komposisi,TINJAU,11.7
+9.6,Entalpi molar parsial dan kalor pelarutan,11,Potensial kimia dan komposisi,TINJAU,11.8
+9.7,Potensial kimia dalam medan gravitasi dan medan listrik,11,Potensial kimia dan komposisi,TINJAU,11.9
 10.1,Termodinamika pencampuran,12,Larutan ideal dan sifat koligatif,BELUM,
 10.2,Hukum Raoult dan larutan ideal,12,Larutan ideal dan sifat koligatif,BELUM,
 10.3,Hukum Henry dan larutan encer ideal,12,Larutan ideal dan sifat koligatif,BELUM,

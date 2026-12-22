@@ -11,8 +11,8 @@ Baca catatan serah untuk nomor bab yang diminta. Pada cabang kerja, catatan terb
 | 5–6 | Akun 1 | BELUM | Sambungkan tanda kerja ke kalorimetri. |
 | 7–9 | Akun 2 | BELUM | Bawa dua kemiringan energi Gibbs di Bab 9 ke contoh koeksistensi Bab 10. |
 | 10 | Claude | TINJAU · 8 subbab, 25 contoh, 11 gambar, 87 soal | Tutup data yang ditandai di sumber/bab10.md. Cek rujukan 9 dan 18. |
-| 11 | Claude | PROSES · 11.1–11.4 | Lihat serah/bab11.md. |
-| 12 | Claude | BELUM | Lanjutkan dari zat murni ke campuran dan larutan. |
+| 11 | Claude | TINJAU · 9 subbab, 27 contoh, 13 gambar, 93 soal | Telaah independen. Tutup data di sumber/bab11.md. |
+| 12 | Claude | BELUM | Mulai dari tekanan uap di atas larutan, sambungan Bab 11. |
 | 13–18 | Akun 3 | BELUM | Lihat kartu individual dan urutan konsep di KESEPAKATAN.md. |
 | Lampiran A | Akun 3 | BELUM | Matematika pendukung. |
 | Lampiran C | Akun 2 | BELUM | Data termodinamika dan rujukan utama. |
@@ -31,3 +31,5 @@ Teruskan tugas aktif dari butir **Lanjut dari sini** di catatan serah terakhir u
 - **LULUS** memerlukan cakupan tuntas, telaah isi independen, sumber dan angka beres, pembacaan utuh, uji visual, dan penyelesaian temuan sesuai arahan Septian. Persetujuan akhir penerbitan tetap pada Septian.
 
 Jumlah dasar empat draf adalah 31 subbab, 57 contoh, 25 gambar dan 271 soal berkunci. Angka itu tidak menghitung kuis dan pertanyaan konsep sebagai soal tambahan. Log putaran ini tersimpan di laporan/cek-06. Catatan lebih tua adalah riwayat, termasuk instruksi untuk membuat bagian yang kini sudah ada.
+
+Sesudah dasar Astra 06, Bab 11 selesai ditulis (22 Desember 2026). Jumlah naskah menjadi 40 subbab, 84 contoh, 38 gambar, dan 364 soal berkunci pada lima bab.

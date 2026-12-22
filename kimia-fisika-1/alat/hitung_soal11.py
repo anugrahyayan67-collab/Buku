@@ -1,0 +1,28 @@
+"""Kunci hitungan soal Bab 11. python3 alat/hitung_soal11.py   (urutan mengikuti _soal.txt)"""
+import os, sys, numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from hitung_bab11 import *
+L = np.log; V = lambda b: 1002.96 + 16.62 * b + 1.77 * b ** 1.5 + .12 * b * b; dV = lambda b: 16.62 + 2.655 * b ** .5 + .24 * b
+def p(n, *a): print(n, *[f'{x:.5g}' if isinstance(x, (float, np.floating)) else x for x in a])
+n = 10 / 342.3; p('11.1 sukrosa 10% massa', n / (n + 90 / 18.015), n / .09, n / (100 / 1.0381 / 1000))
+p('NaCl 3,5%', 3.5 / 58.44 / .0965, 2 * 3.5 / 58.44, 'x garam', (3.5 / 58.44) / (3.5 / 58.44 + 96.5 / 18.015))
+p('x dari b=1', 1 / (1 + 1000 / 18.015), 'b dari x=0,01', .01 / .99 / 18.015 * 1000)
+p('udara massa', .79 * 28.014 / (.79 * 28.014 + .21 * 31.998)); p('etanol 60% massa x', X[60], 'c 25', 600 / ME / (1000 / D25[60]) * 1000)
+p('es keluar: gula 0,10 mol dlm 9,90 mol air, 4,90 mol es', .1 / 5.1)
+p('11.2 NaCl b=.1', dV(.1), V(.1)); p('sukrosa', (1068.3 - 1063.9) / .02, 'galat 0,1', .2 / .02); p('0,5 mol NaCl', V(.5) - V(0), .5 * 16.62); p('MgSO4 0,010', -7.4 * .01)
+p('tambah air ke x=.9', vW(.9) * .05); p('air ke etanol murni', vW(.985), vW(.97))
+p('11.3 x=.4', vE(.4), vW(.4), .4 * vE(.4) + .6 * vW(.4), vx(.4)); p('1 L x=.3', *(1000 / (.3 * vE(.3) + .7 * vW(.3)) * k for k in (.3 * VE0, .7 * VW0)))
+p('garis singgung x=.6: potong', vW(.6) - VW0, vE(.6) - VE0, 'VX', vx(.6), 'cek', .4 * (vW(.6) - VW0) + .6 * (vE(.6) - VE0))
+p('air b=.5', (V(.5) - .5 * dV(.5)) / (1000 / 18.015)); p('kemiringan VE-VW x=.3', vE(.3) - vW(.3))
+p('11.4 dG .1', -.25); p('darah', 7.7e5 * 18.07e-6); p('RO', 108.4 - 46.8); p('100 bar', 1e7 * 18.07e-6); p('sukrosa .1 M', .1 * 1000 * R * T0 / 1000)
+p('iodin 50/10', 50 / 900, (50 / 475) ** 2, 'tiga x 3,33', (50 / (50 + 85 * 10 / 3)) ** 3); p('G tabel: mu', (-7.96 + 7.41) / .2)
+p('11.5', 2 * 40 + 3 * 55., 56 + 17., VE0 + VW0); p('entalpi', 2 * -.8 + 3 * -.3); p('cek konsisten', 1 * 57.2 + 3 * 17.3, 'V_W', (109.8 - 57.2) / 3)
+p('11.6', -.6 / .4 * 30, -.25 / .75 * .1, -.3 / .7 * .8); p('dua set', .5 * .4 - .5 * .4, .2 * .5 - .8 * .3)
+p('11.7 N2', RT * L(.79)); p('He Ar', 2 * RT * L(.5), -2 * R * L(.5)); p('pendaki', R * 310.15 * L(.13 / .21)); p('N2 min', -RT * L(.79)); p('N2 50 bar', np.exp(-4.9e-6 * 5e6 / RT), 50 * np.exp(-4.9e-6 * 5e6 / RT)); p('H2 100', np.exp(14.5e-6 * 1e7 / RT), 100 * np.exp(14.5e-6 * 1e7 / RT))
+p('O2 50x', RT * L(50)); p('O2 .21->1', RT * L(1 / .21)); p('1->100', RT * L(100)); p('H2 300: 1,20', RT * L(1.2)); B = .04278 - 2.283 / (.08314 * T0); p('B CH4 vdW', B * 1000, np.exp(B * 10 / (.08314 * T0)), 'acuan .983'); p('CO2 galat', np.exp(-123e-6 * 1e5 / RT)); p('mix .5', RT * L(.5)); p('x .5 .9', RT * L(.5), RT * L(.9))
+p('tiga gas sama', RT * L(1 / 3)); p('11.8 w=4', 4 * .25, 4 * .25); w = -6; p('x .1', w * .01, w * .81, w * .09); p('integral .25', w * .75 * .25 / .25, w * .75 ** 2)
+p('HCl', -167.16 + 92.31); p('KCl', -1720 / (107.46 * 4.18)); m = 5 * 1.84; mol = m * .98 / 98.08; p('H2SO4 5 mL', mol, 'r', (m * .02 + 249.3) / 18.015 / mol, 'q', mol * (74 - 3.5), mol * (74 - 3.5) * 1000 / (m + 249.3) / 4)
+p('asam r=4', (-58.03 + 48.99) / 2, -54.06 + 4 * 4.52); p('S', -R * L(.75))
+p('11.9 skala', R * 288 / .04401 / 9.81, R * 288 / .028014 / 9.81); q = (2 * np.pi * 8000 / 60) ** 2 * (.072 ** 2 - .068 ** 2); Mm = 17.8 * (1 - .741 * .998); p('mio', np.exp(Mm * q / 2 / R / 293.15)); Mi = 150 * (1 - .739 * .998); p('IgG', Mi, Mi * q / 2 / R / 293.15, np.exp(Mi * q / 2 / R / 293.15))
+o2 = 2 * R * 293.15 * L(4) / Mm / (.072 ** 2 - .068 ** 2); p('rpm', o2, o2 ** .5, o2 ** .5 * 60 / 2 / np.pi); p('fraksi', 1 - .73 * .998)
+rt = R * 310.15 / 1000; p('Cl', -1000 * rt / 96.485 * L(110 / 10), rt * L(10 / 110) + 96.485 * .07); p('H+', rt * L(10 ** -.75), -96.485 * .16, rt * L(10 ** -.75) - 96.485 * .16, 53 / 19.9); p('Na Nernst', 1000 * rt / 96.485 * L(145 / 12))

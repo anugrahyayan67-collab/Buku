@@ -2,7 +2,7 @@
 
 Dua bejana berleher sempit masing-masing berisi 10,0 L campuran etanol dan air pada 25 °C. Dalam bejana pertama, 95% molekulnya adalah air. Dalam bejana kedua hanya 10%. Ke dalam setiap bejana kita tuangkan 18 g air, yaitu satu mol, lalu kita tunggu sampai campurannya merata dan suhunya kembali 25 °C. Pada bejana pertama, volume bertambah 18,1 mL. Pada bejana kedua, pertambahannya hanya 14,8 mL.
 
-![Gambar 11.gA Satu mol air ditambahkan ke dua campuran yang volumenya sama. Bandingkan pertambahan volume di leher kedua bejana. Angkanya dihitung dari tabel massa jenis campuran etanol dan air pada 25 °C. Tinggi cairan di leher digambar tanpa skala.](fig/dua-bejana.png){width=82%}
+![Gambar 11.1 Satu mol air ditambahkan ke dua campuran yang volumenya sama. Bandingkan pertambahan volume di leher kedua bejana. Angkanya dihitung dari tabel massa jenis campuran etanol dan air pada 25 °C. Tinggi cairan di leher digambar tanpa skala.](fig/dua-bejana.png){width=82%}
 
 Hasil pada bejana pertama terasa wajar. Satu mol air murni menempati 18,07 mL, dan di sana air masuk ke lingkungan yang hampir seluruhnya air. Dari hasil itu saja kita mungkin menyimpulkan bahwa satu mol air selalu membawa sekitar 18 mL ke mana pun ia dituang. Bejana kedua menolak kesimpulan itu. Air yang ditambahkan berasal dari botol yang sama dan jumlahnya juga sama. Tidak ada cairan yang tumpah, dan massanya dapat kita periksa dengan neraca. Yang berbeda adalah molekul-molekul yang sudah ada di dalam bejana.
 
@@ -54,11 +54,11 @@ dibaca sebagai berikut. Ubah sedikit jumlah etanol $n_\text{E}$, tahan ketiga be
 ::: {.strategi}
 **Jalur baca**
 
-**Pembacaan pertama.** Ikuti subbab 11.1 sampai 11.6 berurutan, lalu baca subbab 11.7 sampai *Energi Gibbs pencampuran*. Bila arti kemiringan dan rata-rata masih tertukar, berhentilah di Contoh 11.nK dan kembali ke Gambar 11.gE sebelum melanjutkan. Kotak *Lebih dalam* boleh dilewati.
+**Pembacaan pertama.** Ikuti subbab 11.1 sampai 11.6 berurutan, lalu baca subbab 11.7 sampai *Energi Gibbs pencampuran*. Bila arti kemiringan dan rata-rata masih tertukar, berhentilah di Contoh 11.8 dan kembali ke Gambar 11.5 sebelum melanjutkan. Kotak *Lebih dalam* boleh dilewati.
 
 **Pendalaman.** Fugasitas di bagian akhir 11.7 diperlukan ketika gas bertekanan tinggi ikut bereaksi, misalnya di Bab 15. Subbab 11.8 menghubungkan kemiringan dengan kalor pelarutan. Subbab 11.9 boleh ditunda sampai kamu memerlukan potensial listrik di Bab 16. Bab 12 tidak memerlukan ketiganya.
 
-**Pencarian kembali.** Untuk membaca volume molar parsial dari grafik, lihat Contoh 11.nH. Untuk menentukan arah perpindahan, lihat Contoh 11.nL. Untuk memeriksa apakah dua set data saling cocok, lihat Contoh 11.nR.
+**Pencarian kembali.** Untuk membaca volume molar parsial dari grafik, lihat Contoh 11.6. Untuk menentukan arah perpindahan, lihat Contoh 11.9. Untuk memeriksa apakah dua set data saling cocok, lihat Contoh 11.14.
 
 **Cek setelah contoh.** Setiap kali memperoleh dua besaran molar parsial, kalikan masing-masing dengan jumlah molnya lalu jumlahkan. Hasilnya harus kembali ke besaran total yang diukur. Bila tidak, periksa apakah kedua nilai itu benar-benar berasal dari komposisi yang sama.
 :::
@@ -70,13 +70,13 @@ Seorang rekan ingin menyiapkan ulang isi bejana kedua di laboratorium lain. Kete
 **Fraksi mol** membandingkan jumlah mol satu komponen dengan jumlah mol seluruh campuran,
 
 $$
-x_\text{J} = \frac{n_\text{J}}{n_\text{total}} . \qquad \text{(11.eA)}
+x_\text{J} = \frac{n_\text{J}}{n_\text{total}} . \qquad \text{(11.1)}
 $$
 
 Skala ini memperlakukan semua komponen setara dan berlaku dari zat murni sampai larutan sangat encer. Karena yang dibandingkan adalah banyaknya molekul, kita akan paling sering memakainya untuk teori. **Molalitas** *b* membagi jumlah mol zat terlarut dengan massa pelarut dalam kilogram. **Konsentrasi** *c* membagi jumlah mol zat terlarut dengan volume larutan. Pelarut adalah komponen yang kita pilih sebagai medium, biasanya yang terbanyak.
 
 ::: {.contoh}
-**Contoh 11.nA · Satu larutan, empat angka**
+**Contoh 11.1 · Satu larutan, empat angka**
 
 Suatu larutan mengandung 40,0% massa etanol. Pada 25 °C massa jenisnya 0,9315 g mL⁻¹. Massa molar etanol 46,07 g mol⁻¹ dan air 18,02 g mol⁻¹. Hitung (a) fraksi mol etanol, (b) molalitas etanol dalam air, (c) konsentrasinya, dan (d) kadar etanol dalam persen volume, yaitu volume etanol murni (massa jenis 0,7850 g mL⁻¹) per 100 mL larutan.
 
@@ -102,7 +102,7 @@ Suatu larutan mengandung 40,0% massa etanol. Pada 25 °C massa jenisnya 0,9315 g
 Bayangkan larutan etanol 20% massa dalam labu tertutup dihangatkan dari 20 ke 30 °C. Massa kedua zat tidak berubah, jadi fraksi mol dan molalitasnya juga tidak berubah. Volume larutannya memuai. Konsentrasi, yang dibagi dengan volume, karena itu turun walaupun tidak satu molekul pun keluar.
 
 ::: {.contoh}
-**Contoh 11.nB · Konsentrasi yang turun tanpa kehilangan zat**
+**Contoh 11.2 · Konsentrasi yang turun tanpa kehilangan zat**
 
 Massa jenis larutan etanol 20,0% massa adalah 0,96864 g mL⁻¹ pada 20 °C dan 0,96395 g mL⁻¹ pada 30 °C. Hitung molalitas dan konsentrasinya pada kedua suhu.
 
@@ -124,7 +124,7 @@ Rekan kita masih memerlukan satu angka lagi bila ingin meniru ukuran sampelnya, 
 Ada dua cara mengubah campuran yang perlu kita bedakan sejak sekarang. Kita dapat menuangkan campuran yang **sama** ke dalam bejana. Jumlah etanol dan air bertambah bersama-sama, dan komposisinya tetap. Kita juga dapat menuangkan air saja. Jumlah etanol tetap, tetapi fraksi molnya turun. Pada cara pertama volume bertambah sebanding dengan jumlah campuran yang dituang. Pada cara kedua, setiap mol air masuk ke lingkungan yang sedikit berbeda dari sebelumnya. Kedua bejana pada pembuka mengalami cara kedua.
 
 ::: {.contoh}
-**Contoh 11.nC · Cukupkah keterangannya?**
+**Contoh 11.3 · Cukupkah keterangannya?**
 
 Berapa angka yang diperlukan untuk menetapkan (a) keadaan intensif udara yang dianggap terdiri atas N₂, O₂, dan Ar; (b) volume sampel udara itu; (c) keadaan intensif larutan garam dalam air, bila garamnya dihitung sebagai satu komponen?
 
@@ -156,15 +156,15 @@ Kita dapat mengurangi masalahnya dengan menambahkan etanol lebih sedikit.
 
 Pembilang dan penyebutnya sama-sama mengecil, tetapi perbandingannya mendekati satu nilai, 55,26 cm³ mol⁻¹. Nilai itulah yang menjadi milik campuran dengan 10,0 mol air dan 2,00 mol etanol, karena tambahan yang sangat sedikit tidak sempat mengubah komposisinya. Pada grafik volume terhadap jumlah etanol, nilai itu adalah kemiringan garis singgung di titik awal.
 
-![Gambar 11.gB Kiri: volume campuran terhadap jumlah etanol, dengan 10,0 mol air yang tidak berubah. Kelengkungannya terlalu kecil untuk terlihat pada skala ini. Kanan: pertambahan volume per mol untuk tambahan yang makin kecil. Ikuti titik-titiknya ke kiri sampai mendekati garis putus-putus. Dihitung dari tabel massa jenis.](fig/tambahan.png){width=100%}
+![Gambar 11.2 Kiri: volume campuran terhadap jumlah etanol, dengan 10,0 mol air yang tidak berubah. Kelengkungannya terlalu kecil untuk terlihat pada skala ini. Kanan: pertambahan volume per mol untuk tambahan yang makin kecil. Ikuti titik-titiknya ke kiri sampai mendekati garis putus-putus. Dihitung dari tabel massa jenis.](fig/tambahan.png){width=100%}
 
-Panel kiri Gambar 11.gB hampir lurus, sehingga garis singgungnya nyaris menutupi kurvanya. Panel kanan memperlihatkan informasi yang tersembunyi di sana. Titik paling kanan berasal dari tambahan 4 mol. Makin ke kiri, tambahannya makin sedikit dan hasilnya makin dekat ke 55,26.
+Panel kiri Gambar 11.2 hampir lurus, sehingga garis singgungnya nyaris menutupi kurvanya. Panel kanan memperlihatkan informasi yang tersembunyi di sana. Titik paling kanan berasal dari tambahan 4 mol. Makin ke kiri, tambahannya makin sedikit dan hasilnya makin dekat ke 55,26.
 
 ::: {.inti}
 **Volume molar parsial** komponen J adalah kemiringan volume campuran terhadap jumlah mol J, dengan suhu, tekanan, dan jumlah mol semua komponen lain ditahan,
 
 $$
-V_\text{J} = \left(\frac{\partial V}{\partial n_\text{J}}\right)_{T,\,p,\,n'} . \qquad \text{(11.eB)}
+V_\text{J} = \left(\frac{\partial V}{\partial n_\text{J}}\right)_{T,\,p,\,n'} . \qquad \text{(11.2)}
 $$
 
 Lambang $n'$ berarti jumlah mol semua komponen selain J.
@@ -185,7 +185,7 @@ Gambaran ini membantu, tetapi data volume saja tidak membuktikan susunan molekul
 Larutkan garam dapur dalam air. Ion Na⁺ dan Cl⁻ menarik molekul air di sekitarnya sehingga air di dekat ion tersusun lebih rapat daripada air biasa. Gejala ini disebut **elektrostriksi**. Volume larutan bertambah karena ion memerlukan ruang, tetapi berkurang karena air di sekelilingnya merapat. Volume molar parsial mencatat hasil bersih keduanya.
 
 ::: {.contoh}
-**Contoh 11.nD · Dua mol yang tidak sama di dalam larutan garam**
+**Contoh 11.4 · Dua mol yang tidak sama di dalam larutan garam**
 
 Pada 25 °C, volume larutan yang dibuat dari 1,000 kg air dan *n* mol NaCl mengikuti rumus yang dicocokkan pada data,
 
@@ -215,7 +215,7 @@ Pada garam yang ionnya kecil dan bermuatan besar, perapatan air dapat melebihi r
 :::
 
 ::: {.contoh}
-**Contoh 11.nE · Seberapa teliti volume harus diukur?**
+**Contoh 11.5 · Seberapa teliti volume harus diukur?**
 
 Di laboratorium kita tidak mempunyai rumusnya. Kita hanya mempunyai tiga larutan NaCl, masing-masing dengan 1,000 kg air pada 25 °C.
 
@@ -239,7 +239,7 @@ $$
 
 (c) Dengan cara yang sama, simpangannya $1{,}0/0{,}200 = 5$ cm³ mol⁻¹.
 
-**Memahami hasil.** Taksiran (a) cocok dengan 19,52 dari Contoh 11.nD. Pada bagian (c), ketidakpastiannya hampir seperempat nilai yang dicari, sehingga gelas ukur tidak dapat menunjukkan perbedaan antara larutan encer dan larutan pekat. Kita sedang mengurangkan dua angka yang hampir sama besar, dan galat kecil pada keduanya menjadi galat besar pada selisihnya. Itulah sebabnya data semacam ini diperoleh dengan mengukur massa jenis sampai lima atau enam angka penting.
+**Memahami hasil.** Taksiran (a) cocok dengan 19,52 dari Contoh 11.4. Pada bagian (c), ketidakpastiannya hampir seperempat nilai yang dicari, sehingga gelas ukur tidak dapat menunjukkan perbedaan antara larutan encer dan larutan pekat. Kita sedang mengurangkan dua angka yang hampir sama besar, dan galat kecil pada keduanya menjadi galat besar pada selisihnya. Itulah sebabnya data semacam ini diperoleh dengan mengukur massa jenis sampai lima atau enam angka penting.
 :::
 
 ::: {.otak}
