@@ -1,6 +1,6 @@
 # Bab 15 Kesetimbangan kimia
 
-Bahan lama: subbab 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7, 12.8, 12.9 dari Edisi 1 (7017 kata, 20 contoh, 81 soal) di `bahan/bab15/`.
+Bahan lama: subbab 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7, 12.8, 12.9 dari naskah lama (7017 kata, 20 contoh, 81 soal) di `bahan/bab15/`.
 
 ## Pembuka
 Gambarkan perubahan energi Gibbs total sepanjang kemajuan reaksi. Kaitkan arah kemiringan dengan perbandingan hasil bagi reaksi dan tetapan, lalu tentukan komposisi yang mungkin secara fisik.

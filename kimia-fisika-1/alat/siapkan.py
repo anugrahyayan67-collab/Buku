@@ -1,4 +1,4 @@
-"""Sekali jalan: pecah naskah Edisi 1 (termodinamika-kimia/) menurut peta 18 bab Edisi 2.
+"""Sekali jalan: pecah naskah lama (termodinamika-kimia/) menurut susunan baru 18 bab.
 Keluaran: bahan/babNN/ (isi.md, akhir.md, soal.txt, fig/), kartu/babNN.md, PETA-MIGRASI.csv."""
 import csv, glob, os, re, shutil
 R = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); L = f'{R}/../termodinamika-kimia'
@@ -13,7 +13,7 @@ KHUSUS = {
  5: 'Bandingkan dua konvensi kerja dengan satu peristiwa. Bila gas melakukan kerja 40 J dan menyerap kalor 15 J, maka w = −40 J dan ΔU = −25 J.',
  9: 'Tunjukkan kembali arti koefisien Joule–Thomson lewat hubungan sifat termodinamika. Contoh pembacaan kurva Gibbs ada di RANCANGAN halaman 12–13.',
  10: 'Pernyataan lama "setiap zat akhirnya menguap" melampaui isi grafik. Sebutkan tekanan, fase yang dibandingkan, kestabilan zat, dan batas gambar.',
- 13: 'Contoh 10.16 lama membandingkan NaCl 0,0010 mol/kg dengan CaCl₂ 0,010 mol/kg, jadi dua variabel berubah sekaligus. Tambahkan pembanding terkendali: molalitas sama, lalu kekuatan ion sama. Nilai "terukur" harus bersumber, dengan suhu dan skalanya. Bahan lama hanya dua subbab, jadi bab ini banyak ditulis baru.',
+ 13: 'Contoh 10.16 lama membandingkan NaCl 0,0010 mol/kg dengan CaCl₂ 0,010 mol/kg, jadi dua variabel berubah sekaligus. Tambahkan pembanding terkendali: molalitas sama, lalu kekuatan ion sama. Nilai "terukur" harus bersumber, dengan suhu dan skalanya. Bahan lama hanya dua subbab, jadi subbab yang belum punya bahan perlu diisi.',
  16: 'Kenalkan volt sebagai joule per coulomb lewat pemindahan muatan. Latih penyetaraan satu reaksi redoks sebelum menghitung elektron.',
  17: 'Jangan meminta pembaca mengenal model kuantum lebih dahulu. Mulai dari dua molekul berlabel dengan dua tingkat energi, hitung keempat susunannya. Jelaskan bentuk tingkat energi tanpa menyelesaikan persamaan Schrödinger.',
  1: 'Bab 1 menetapkan pola untuk semua bab. Contoh naskah pembuka ada di RANCANGAN halaman 11.'}
@@ -61,7 +61,7 @@ for n in PETA:
     open(f'{d}/isi.md', 'w').write('\n'.join(isi)); open(f'{d}/soal.txt', 'w').write('\n'.join(soal))
     open(f'{d}/akhir.md', 'w').write('\n'.join(ring) + '\n# Pertanyaan (lama)\n' + ''.join(tanya) + '\n# Pembahasan (lama)\n' + ''.join(bahas))
     ns = '\n'.join(soal).count('|||'); nc = '\n'.join(isi).count('{.contoh}'); nw = len('\n'.join(isi).split())
-    K = [f'# Bab {n} {judul}', '', f'Bahan lama: subbab {", ".join(f"{b}.{k}" for b, k in PETA[n])} dari Edisi 1 ({nw} kata, {nc} contoh, {ns} soal) di `bahan/bab{n:02d}/`.', '',
+    K = [f'# Bab {n} {judul}', '', f'Bahan lama: subbab {", ".join(f"{b}.{k}" for b, k in PETA[n])} dari naskah lama ({nw} kata, {nc} contoh, {ns} soal) di `bahan/bab{n:02d}/`.', '',
          '## Pembuka', buka, '', '## Subbab (nomor tetap, judul boleh dilengkapi)'] + [f'- {n}.{i} {x[0].upper() + x[1:]}' for i, x in enumerate(topik, 1)]
     K += ['', '## Cara mengajar (Rev04, yang didahulukan bila berbeda)', rev, '', '## Gambar dan latihan', rap(gbr)]
     if n in KHUSUS: K += ['', '## Perbaikan khusus', KHUSUS[n]]

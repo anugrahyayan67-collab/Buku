@@ -1,6 +1,6 @@
 # Bab 12 Larutan ideal dan sifat koligatif
 
-Bahan lama: subbab 10.1, 10.2, 10.3, 10.4, 10.5, 10.6 dari Edisi 1 (5809 kata, 13 contoh, 62 soal) di `bahan/bab12/`.
+Bahan lama: subbab 10.1, 10.2, 10.3, 10.4, 10.5, 10.6 dari naskah lama (5809 kata, 13 contoh, 62 soal) di `bahan/bab12/`.
 
 ## Pembuka
 Ikuti pelarut dari cairan murni ke larutan, lalu amati konsekuensi perubahan potensial kimianya bagi tekanan uap, pembekuan, pendidihan dan osmosis.

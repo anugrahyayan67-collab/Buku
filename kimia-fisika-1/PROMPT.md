@@ -1,7 +1,7 @@
 # Prompt siap tempel (ganti NN dan X)
 
 ## Chat 1: materi
-> Buka ZIP ini. Baca BACA-DULU.md, KESEPAKATAN.md, CONTOH-GAYA.md, kartu/babNN.md, dan bahan/babNN saja. Kerjakan bagian "Chat 1: materi" untuk Bab NN sampai selesai. Jangan memakai subagen dan jangan meminta persetujuan rencana. Kirim KF1-Akun-X-Bab-NN.zip berisi berkas baru dan LAPORAN.md.
+> Buka ZIP ini. Baca BACA-DULU.md, KESEPAKATAN.md, CONTOH-GAYA.md, kartu/babNN.md, dan bahan/babNN saja. Ini pekerjaan menyusun ulang naskah Edisi Pertama: pindahkan dan sambungkan bahan lama, dan tulis baru hanya untuk celah yang disebut di kartu. Kerjakan bagian "Chat 1: materi" untuk Bab NN sampai selesai. Jangan memakai subagen dan jangan meminta persetujuan rencana. Kirim KF1-Akun-X-Bab-NN.zip berisi berkas baru dan LAPORAN.md.
 
 ## Chat 2: akhir bab dan uji ulang (chat baru; unggah paket akun dan hasil Chat 1)
 > Terapkan KF1-Akun-X-Bab-NN.zip di atas paket ini. Baca BACA-DULU.md, KESEPAKATAN.md, kartu/babNN.md, dan bab NN yang baru. Kerjakan bagian "Chat 2: akhir bab dan uji ulang". Kamu pemeriksa baru: hitung ulang setiap contoh dari data awal sebelum melihat jawabannya. Kirim ZIP akhir Bab NN lengkap dengan LAPORAN.md.

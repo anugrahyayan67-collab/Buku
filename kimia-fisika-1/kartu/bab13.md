@@ -1,6 +1,6 @@
 # Bab 13 Larutan nyata, aktivitas, dan elektrolit
 
-Bahan lama: subbab 10.7, 10.8 dari Edisi 1 (2873 kata, 5 contoh, 20 soal) di `bahan/bab13/`.
+Bahan lama: subbab 10.7, 10.8 dari naskah lama (2873 kata, 5 contoh, 20 soal) di `bahan/bab13/`.
 
 ## Pembuka
 Kembangkan dua subbab lama menjadi satu penyelidikan tentang selisih hasil model dan pengukuran. Pisahkan pengaruh jumlah partikel, interaksi, dan pilihan keadaan standar.
@@ -23,4 +23,4 @@ Tulis keadaan standar di samping setiap nilai aktivitas. Minta pembaca memeriksa
 Bandingkan NaCl dan CaCl₂ pada molalitas sama, lalu pada kekuatan ion sama. Minta pembaca menjelaskan mengapa dua perbandingan itu menjawab pertanyaan berbeda.
 
 ## Perbaikan khusus
-Contoh 10.16 lama membandingkan NaCl 0,0010 mol/kg dengan CaCl₂ 0,010 mol/kg, jadi dua variabel berubah sekaligus. Tambahkan pembanding terkendali: molalitas sama, lalu kekuatan ion sama. Nilai "terukur" harus bersumber, dengan suhu dan skalanya. Bahan lama hanya dua subbab, jadi bab ini banyak ditulis baru.
+Contoh 10.16 lama membandingkan NaCl 0,0010 mol/kg dengan CaCl₂ 0,010 mol/kg, jadi dua variabel berubah sekaligus. Tambahkan pembanding terkendali: molalitas sama, lalu kekuatan ion sama. Nilai "terukur" harus bersumber, dengan suhu dan skalanya. Bahan lama hanya dua subbab, jadi subbab yang belum punya bahan perlu diisi.

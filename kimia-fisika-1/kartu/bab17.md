@@ -1,6 +1,6 @@
 # Bab 17 Dari tingkat energi ke termodinamika statistik
 
-Bahan lama: subbab 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 14.8, 14.9 dari Edisi 1 (9165 kata, 18 contoh, 82 soal) di `bahan/bab17/`.
+Bahan lama: subbab 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 14.8, 14.9 dari naskah lama (9165 kata, 18 contoh, 82 soal) di `bahan/bab17/`.
 
 ## Pembuka
 Mulai dari sejumlah kecil molekul yang masing-masing memiliki dua tingkat energi. Hitung susunan secara langsung sampai pembaca merasakan alasan perlunya fungsi partisi.

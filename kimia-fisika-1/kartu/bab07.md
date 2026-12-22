@@ -1,6 +1,6 @@
 # Bab 7 Arah proses dan entropi
 
-Bahan lama: subbab 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8 dari Edisi 1 (7065 kata, 18 contoh, 81 soal) di `bahan/bab07/`.
+Bahan lama: subbab 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8 dari naskah lama (7065 kata, 18 contoh, 81 soal) di `bahan/bab07/`.
 
 ## Pembuka
 Dua benda yang berbeda suhu memperlihatkan bahwa kekekalan energi saja masih mengizinkan perpindahan ke dua arah. Ikuti perubahan kedua benda sebelum melangkah ke mesin kalor.

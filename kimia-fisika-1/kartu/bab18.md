@@ -1,6 +1,6 @@
 # Bab 18 Permukaan dan antarmuka
 
-Bahan lama: subbab 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8, 15.9 dari Edisi 1 (7267 kata, 18 contoh, 80 soal) di `bahan/bab18/`.
+Bahan lama: subbab 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8, 15.9 dari naskah lama (7267 kata, 18 contoh, 80 soal) di `bahan/bab18/`.
 
 ## Pembuka
 Bandingkan satu tetes besar dan banyak tetes kecil dengan volume total sama. Perubahan luas memunculkan biaya energi yang belum muncul dalam pembahasan sistem curah.

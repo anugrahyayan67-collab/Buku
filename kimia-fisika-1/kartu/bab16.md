@@ -1,6 +1,6 @@
 # Bab 16 Kerja listrik dan kesetimbangan sel
 
-Bahan lama: subbab 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.7, 13.8, 13.9 dari Edisi 1 (6622 kata, 19 contoh, 81 soal) di `bahan/bab16/`.
+Bahan lama: subbab 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.7, 13.8, 13.9 dari naskah lama (6622 kata, 19 contoh, 81 soal) di `bahan/bab16/`.
 
 ## Pembuka
 Awali dengan tegangan yang terbaca ketika arus sangat kecil. Bangun makna kerja per satuan muatan, lalu bedakan keadaan di antarmuka elektrode dari kesetimbangan seluruh reaksi sel.

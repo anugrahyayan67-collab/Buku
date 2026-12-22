@@ -1,6 +1,6 @@
 # Bab 3 Gerak molekul dan perpindahan gas
 
-Bahan lama: subbab 1.7, 1.8, 1.9, 1.10 dari Edisi 1 (2834 kata, 5 contoh, 33 soal) di `bahan/bab03/`.
+Bahan lama: subbab 1.7, 1.8, 1.9, 1.10 dari naskah lama (2834 kata, 5 contoh, 33 soal) di `bahan/bab03/`.
 
 ## Pembuka
 Kembali ke aroma parfum dari pembuka lama. Pisahkan kelajuan sepanjang lintasan, perpindahan bersih, dan gerakan udara. Bangun tekanan dari perubahan momentum satu tumbukan sebelum merata-ratakan seluruh molekul.

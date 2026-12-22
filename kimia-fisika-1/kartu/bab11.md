@@ -1,6 +1,6 @@
 # Bab 11 Potensial kimia dan komposisi
 
-Bahan lama: subbab 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7 dari Edisi 1 (8431 kata, 19 contoh, 83 soal) di `bahan/bab11/`.
+Bahan lama: subbab 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7 dari naskah lama (8431 kata, 19 contoh, 83 soal) di `bahan/bab11/`.
 
 ## Pembuka
 Campuran dua cairan yang volumenya tidak aditif memberi alasan untuk membedakan rata- rata per mol dari perubahan akibat penambahan sedikit komponen.

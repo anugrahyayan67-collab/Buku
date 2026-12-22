@@ -1,6 +1,6 @@
 # Bab 2 Gas ideal sebagai model yang dapat diuji
 
-Bahan lama: subbab 1.4, 1.5, 1.6 dari Edisi 1 (2245 kata, 8 contoh, 28 soal) di `bahan/bab02/`.
+Bahan lama: subbab 1.4, 1.5, 1.6 dari naskah lama (2245 kata, 8 contoh, 28 soal) di `bahan/bab02/`.
 
 ## Pembuka
 Gunakan pengukuran gas dalam silinder untuk memperlihatkan apa yang perlu dijaga tetap saat menyelidiki pengaruh volume. Hukum gas muncul dari perbandingan percobaan.

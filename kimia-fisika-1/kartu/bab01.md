@@ -1,6 +1,6 @@
 # Bab 1 Sistem, pengukuran, dan keadaan
 
-Bahan lama: subbab 1.1, 1.2, 1.3 dari Edisi 1 (2189 kata, 3 contoh, 26 soal) di `bahan/bab01/`.
+Bahan lama: subbab 1.1, 1.2, 1.3 dari naskah lama (2189 kata, 3 contoh, 26 soal) di `bahan/bab01/`.
 
 ## Pembuka
 Dua pembacaan tekanan yang berbeda pada tabung yang sama membuka persoalan pertama. Sebelum menafsirkan angka, pembaca menentukan apa yang diukur, terhadap acuan mana, dan bagian mana yang dianggap sebagai sistem.

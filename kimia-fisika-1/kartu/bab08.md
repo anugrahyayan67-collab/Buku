@@ -1,6 +1,6 @@
 # Bab 8 Menghitung entropi dan membaca data
 
-Bahan lama: subbab 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8 dari Edisi 1 (6252 kata, 20 contoh, 76 soal) di `bahan/bab08/`.
+Bahan lama: subbab 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8 dari naskah lama (6252 kata, 20 contoh, 76 soal) di `bahan/bab08/`.
 
 ## Pembuka
 Gunakan ekspansi bebas untuk membedakan lintasan aktual dan lintasan pembanding. Bawa cara berpikir ini ke pemanasan, pencampuran, perubahan fase, dan pengukuran entropi mutlak.

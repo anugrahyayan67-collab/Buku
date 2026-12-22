@@ -1,6 +1,6 @@
 # Bab 10 Fase zat murni
 
-Bahan lama: subbab 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9 dari Edisi 1 (8779 kata, 21 contoh, 76 soal) di `bahan/bab10/`.
+Bahan lama: subbab 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9 dari naskah lama (8779 kata, 21 contoh, 76 soal) di `bahan/bab10/`.
 
 ## Pembuka
 Telusuri pemanasan zat pada dua tekanan berbeda agar pembaca melihat kapan lintasan memotong garis kesetimbangan fase. Hubungkan pengamatan dengan persilangan kurva energi Gibbs molar.

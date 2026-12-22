@@ -1,6 +1,8 @@
-# Kimia Fisika 1 Edisi Kedua: pembagian kerja tiga akun ChatGPT
+# Kimia Fisika 1 (Edisi Pertama, susun ulang 18 bab): pembagian kerja tiga akun ChatGPT
 
-Dibuat 22 Desember 2026 dari *Rancangan Kimia Fisika 1 Rev04*. Naskah Edisi 1 tetap utuh di `termodinamika-kimia/`. Edisi 2 dibangun di folder ini.
+Dibuat 22 Desember 2026 dari *Rancangan Kimia Fisika 1 Rev04*. Naskah lama 15 bab tetap utuh di `termodinamika-kimia/`, dan susunan barunya dibangun di folder ini.
+
+**Keputusan Septian (22 Desember 2026): labelnya tetap Edisi Pertama, dan pekerjaannya adalah menyusun ulang dengan sempurna.** Tulisan "edisi kedua" di `RANCANGAN-Rev04.txt` tidak berlaku lagi, sedangkan urutan bab dan perbaikannya tetap dipakai. Isi lama dipindahkan dan disambungkan. Tulisan baru hanya untuk subbab yang belum punya bahan, sambungan, dan perbaikan di kartu.
 
 ## Yang sudah disiapkan
 Lima belas bab lama (134 subbab) sudah dipecah otomatis menjadi bahan untuk 18 bab baru, lengkap dengan contoh, soal, kunci, pembahasan, dan gambarnya. Setiap bab baru punya satu kartu tugas. Tidak ada akun yang perlu membaca buku lama atau rancangan utuh.
@@ -14,7 +16,7 @@ Lima belas bab lama (134 subbab) sudah dipecah otomatis menjadi bahan untuk 18 b
 | 3 | 13–18 | larutan nyata, diagram fase, kesetimbangan, sel, statistik, permukaan | Lampiran A: alat matematika |
 | Claude | semua | memeriksa hitungan, menyatukan, menyunting sambungan, indeks, desain, cetak | Lampiran B, D, E |
 
-Akun 1 mendapat bahan lama paling sedikit karena Bab 1–3 paling banyak ditulis baru. Akun 3 menulis banyak hal baru di Bab 13, yang bahan lamanya hanya dua subbab.
+Bab 1–3 dan 13 bahan lamanya paling sedikit (sekitar 2200–2900 kata), jadi di sanalah sebagian besar pengisian celah terjadi. Bab lain sudah punya sekitar 5800–9100 kata dan terutama perlu ditata, disambungkan, dan diperiksa.
 
 ## Urutan
 1. **Putaran 1, pola.** Akun 1 mengerjakan Bab 1 sampai utuh. Pada saat yang sama Akun 2 mengecek Lampiran C dan Akun 3 menulis Lampiran A. Ketiganya tidak saling menunggu.
@@ -26,7 +28,7 @@ Akun 1 mendapat bahan lama paling sedikit karena Bab 1–3 paling banyak ditulis
 
 ## Supaya hemat tanpa menurunkan mutu
 - **Dua chat per bab.** Chat pertama menulis materi, contoh, dan gambar. Chat kedua, yang masih segar, menulis akhir bab dan menguji ulang semua contoh. Chat pendek lebih murah, dan pemeriksanya tidak terpengaruh oleh penulisnya.
-- **Bahan lama dipakai ulang.** Hitungan, soal, dan gambar yang sudah benar dipindahkan, tidak dibuat dari nol.
+- **Menyusun ulang, tidak menulis ulang.** Penjelasan, hitungan, soal, dan gambar yang sudah benar dipindahkan. Batasnya tertulis di `BACA-DULU.md`.
 - **Paket hanya berisi milik akun itu,** dan yang dikirim balik hanya berkas baru atau berubah.
 - **Kesepakatan simbol dan istilah ditetapkan sekali** di `KESEPAKATAN.md`, sehingga tidak perlu diselaraskan belakangan.
 - **Tanpa subagen.** Pencarian web hanya untuk data ukur dan sejarah.

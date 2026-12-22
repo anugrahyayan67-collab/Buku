@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Pemeriksaan otomatis naskah Kimia Fisika 1 Edisi 2.
+# Pemeriksaan otomatis naskah Kimia Fisika 1 (susunan 18 bab).
 # python3 alat/periksa.py          -> semua bab
 # python3 alat/periksa.py 3 4      -> bab tertentu
 # Memeriksa: rujukan silang, kelengkapan contoh/kuis, sebaran tingkat soal,

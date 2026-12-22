@@ -1,6 +1,6 @@
 # Bab 5 Energi, kalor, dan kerja
 
-Bahan lama: subbab 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9 dari Edisi 1 (6282 kata, 15 contoh, 77 soal) di `bahan/bab05/`.
+Bahan lama: subbab 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9 dari naskah lama (6282 kata, 15 contoh, 77 soal) di `bahan/bab05/`.
 
 ## Pembuka
 Ikuti dua lintasan yang menghubungkan keadaan awal dan akhir gas yang sama. Luas yang berbeda di bawah lintasan menimbulkan kebutuhan untuk membedakan perpindahan energi dari energi dalam.

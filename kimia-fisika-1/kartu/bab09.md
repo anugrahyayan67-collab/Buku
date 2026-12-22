@@ -1,6 +1,6 @@
 # Bab 9 Energi bebas dan hubungan Maxwell
 
-Bahan lama: subbab 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8, 7.9 dari Edisi 1 (7036 kata, 20 contoh, 78 soal) di `bahan/bab09/`.
+Bahan lama: subbab 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8, 7.9 dari naskah lama (7036 kata, 20 contoh, 78 soal) di `bahan/bab09/`.
 
 ## Pembuka
 Mulai dari biaya menghitung perubahan entropi seluruh lingkungan untuk setiap percobaan. Tunjukkan bagaimana kendali suhu dan tekanan memungkinkan pengujian arah perubahan melalui besaran sistem.

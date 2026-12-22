@@ -1,6 +1,6 @@
 # Bab 6 Entalpi, kalorimetri, dan termokimia
 
-Bahan lama: subbab 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 2.9 dari Edisi 1 (7381 kata, 21 contoh, 95 soal) di `bahan/bab06/`.
+Bahan lama: subbab 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 2.9 dari naskah lama (7381 kata, 21 contoh, 95 soal) di `bahan/bab06/`.
 
 ## Pembuka
 Bandingkan pengukuran kalor reaksi di wadah kaku dan di bawah piston. Setelah asal suku pV jelas, gunakan kembali besaran yang sama untuk mengikuti energi fluida yang melewati katup.

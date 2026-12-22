@@ -1,6 +1,6 @@
 # Bab 14 Diagram fase campuran
 
-Bahan lama: subbab 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 11.8, 11.9 dari Edisi 1 (8064 kata, 19 contoh, 81 soal) di `bahan/bab14/`.
+Bahan lama: subbab 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 11.8, 11.9 dari naskah lama (8064 kata, 19 contoh, 81 soal) di `bahan/bab14/`.
 
 ## Pembuka
 Gunakan satu campuran dalam bejana tertutup sebagai benang merah. Pisahkan komposisi keseluruhan, komposisi tiap fase, dan banyaknya fase sebelum memperkenalkan teknik pemisahan.
