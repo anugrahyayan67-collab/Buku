@@ -64,15 +64,15 @@ subbab lama,judul lama,bab baru,judul bab baru,status,lokasi akhir
 7.7,Ketergantungan G pada suhu: persamaan Gibbs–Helmholtz,9,Energi bebas dan hubungan Maxwell,BELUM,
 7.8,Ketergantungan G pada tekanan,9,Energi bebas dan hubungan Maxwell,BELUM,
 7.9,Energi bebas Gibbs reaksi standar,9,Energi bebas dan hubungan Maxwell,BELUM,
-8.1,"Fasa, transisi fasa, dan kestabilan",10,Fase zat murni,BELUM,
-8.2,Syarat kesetimbangan fasa,10,Fase zat murni,BELUM,
-8.3,Persamaan Clapeyron,10,Fase zat murni,BELUM,
-8.4,Persamaan Clausius–Clapeyron,10,Fase zat murni,BELUM,
-8.5,Diagram fasa air,10,Fase zat murni,BELUM,
-8.6,Diagram fasa CO₂,10,Fase zat murni,BELUM,
-8.7,Titik tripel dan titik kritis,10,Fase zat murni,BELUM,
-8.8,Aturan fasa Gibbs untuk satu komponen,10,Fase zat murni,BELUM,
-8.9,Klasifikasi transisi fasa,10,Fase zat murni,BELUM,
+8.1,"Fasa, transisi fasa, dan kestabilan",10,Fase zat murni,"SELESAI, menunggu dibaca",10.1
+8.2,Syarat kesetimbangan fasa,10,Fase zat murni,"SELESAI, menunggu dibaca",10.2
+8.3,Persamaan Clapeyron,10,Fase zat murni,"SELESAI, menunggu dibaca",10.3
+8.4,Persamaan Clausius–Clapeyron,10,Fase zat murni,"SELESAI, menunggu dibaca",10.4
+8.5,Diagram fasa air,10,Fase zat murni,"SELESAI, menunggu dibaca",10.5
+8.6,Diagram fasa CO₂,10,Fase zat murni,"SELESAI, menunggu dibaca",10.5
+8.7,Titik tripel dan titik kritis,10,Fase zat murni,"SELESAI, menunggu dibaca",10.6
+8.8,Aturan fasa Gibbs untuk satu komponen,10,Fase zat murni,"SELESAI, menunggu dibaca",10.7
+8.9,Klasifikasi transisi fasa,10,Fase zat murni,"SELESAI, menunggu dibaca",10.8
 9.1,Besaran molar parsial,11,Potensial kimia dan komposisi,BELUM,
 9.2,Volume molar parsial,11,Potensial kimia dan komposisi,BELUM,
 9.3,Potensial kimia,11,Potensial kimia dan komposisi,BELUM,

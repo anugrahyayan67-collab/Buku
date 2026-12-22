@@ -48,7 +48,7 @@ if not materi:
         wajib(re.search(rf'\*\*{re.escape(s)}\.?\*\*', ring), f'jawaban kuis {s} tidak ada di Ringkasan'); wajib(so.get(s, '').count('|||') >= 5, f'soal subbab {s} baru {so.get(s, "").count("|||")}, perlu 5'); wajib('[P]' in so.get(s, ''), f'subbab {s} tanpa soal [P]')
     wajib(len(re.findall(r'^\d+\. ', tanya, re.M)) >= 2 * len(sub), 'pertanyaan konsep kurang dari dua per subbab')
     ls = baca(f'{R}/bahan/bab{n:02d}/soal.txt').count('|||'); wajib(soal.count('|||') >= ls, f'soal {soal.count("|||")}, bahan lama {ls}')
-    ids = set(re.findall(r'^@(\w+) ', soal, re.M)); bh = set(re.findall(r'\*\*Soal \{\{(\w+)', akhir)); wajib(ids == bh, f'soal [P] dan pembahasan tidak cocok: {sorted(ids ^ bh)}'); wajib(akhir.count('Cara berpikir') >= len(bh) > 0, 'ada pembahasan tanpa "Cara berpikir:"')
+    ids = set(re.findall(r'^@(\w+) \[P\]', soal, re.M)); bh = set(re.findall(r'\*\*Soal \{\{(\w+)', akhir)); wajib(ids == bh, f'soal [P] dan pembahasan tidak cocok: {sorted(ids ^ bh)}'); wajib(akhir.count('Cara berpikir') >= len(bh) > 0, 'ada pembahasan tanpa "Cara berpikir:"')
     wajib(os.path.exists(f'{B}/z-akhir.md'), 'jalankan alat/soal.py')
 print(f'Bab {n}: {len(potong)}/{len(sub)} subbab, {hit(isi)} kata (lama {hit(lama)}), {len(ct)} contoh, {len(g)} gambar, {soal.count("|||")} soal')
 for x in K: print('  KURANG ', x)

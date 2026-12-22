@@ -109,7 +109,7 @@ Palet buku ini `#3d1418`, `#b4442b`, `#f4a261`, `#e9b949`, bukan palet biru di p
 Bawaannya bekerja sendiri. Hanya bila Septian memintanya, pakai paling banyak dua subagen untuk bab biasa dan tiga untuk bab 14, 15, 16, atau 17. Tiap subagen memegang kelompok subbab utuh, membaca aturan yang sama, dan AI utama tetap menulis bagiannya, menyatukan, serta membaca bab utuh.
 
 ## Wilayah
-Akun 1 memegang Bab 1–6, Akun 2 Bab 7–12 dan Lampiran C, Akun 3 Bab 13–18 dan Lampiran A. Berkas yang boleh diubah hanya: `babNN/`, `alat/gambar/babNN.py`, `alat/hitung_babNN.py`, `alat/hitung_soalNN.py`, `kerja/babNN.csv`, `sumber/babNN.md`, `laporan/babNN.md`, dan untuk lampiran `lampiran/`, `alat/gambar/lampiran-….py`, `sumber/lampiran-….md`, `laporan/lampiran-….md`. Usul untuk aturan atau bab lain ditulis di laporan.
+Akun 1 memegang Bab 1–6, Akun 2 Bab 7–9 dan Lampiran C, Claude Bab 10–12, Akun 3 Bab 13–18 dan Lampiran A. Berkas yang boleh diubah hanya: `babNN/`, `alat/gambar/babNN.py`, `alat/hitung_babNN.py`, `alat/hitung_soalNN.py`, `kerja/babNN.csv`, `sumber/babNN.md`, `laporan/babNN.md`, dan untuk lampiran `lampiran/`, `alat/gambar/lampiran-….py`, `sumber/lampiran-….md`, `laporan/lampiran-….md`. Usul untuk aturan atau bab lain ditulis di laporan.
 
 ## Laporan dan penyerahan
 `laporan/babNN.md`, sekitar satu halaman: apa yang ditulis baru dan alasannya, angka yang dikoreksi, butir yang digabung atau dikeluarkan, yang belum terverifikasi, usul untuk bab lain, keluaran `gerbang.py`, dan "Lanjut dari sini".

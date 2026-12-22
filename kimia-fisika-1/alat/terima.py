@@ -2,7 +2,7 @@
 import difflib, json, os, re, sys, zipfile
 import hashlib
 D = os.path.dirname(os.path.abspath(__file__)); R = os.path.normpath(f'{D}/..'); sidik = lambda b: hashlib.sha256(b).hexdigest()
-AKUN = {1: range(1, 7), 2: range(7, 13), 3: range(13, 19)}; LAMP = {1: 'x', 2: 'c', 3: 'a'}; a = int(sys.argv[1]); dasar = json.load(open(f'{R}/DASAR.json'))
+AKUN = {1: range(1, 7), 2: range(7, 10), 3: range(13, 19)}; LAMP = {1: 'x', 2: 'c', 3: 'a'}; a = int(sys.argv[1]); dasar = json.load(open(f'{R}/DASAR.json'))
 bab = '|'.join(f'{n:02d}' for n in AKUN[a]); L = LAMP[a]
 BOLEH = re.compile(rf'^(bab({bab})/(_?[a-z0-9-]+\.(md|txt)|fig/[A-Za-z0-9-]+\.png)|alat/gambar/(bab({bab})|lampiran-{L})\.py|alat/hitung_(bab|soal)({bab})\.py|kerja/bab({bab})\.csv|(sumber|laporan)/(bab({bab})|lampiran-{L})\.md|lampiran/({L}-[a-z-]+\.md|fig/{L}-[a-z0-9-]+\.png))$')
 tolak, ubah, laporan = [], [], ''
