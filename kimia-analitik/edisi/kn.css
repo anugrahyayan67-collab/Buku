@@ -208,3 +208,7 @@ body > p.langkah { text-indent: -1.6em !important; padding-left: 1.6em; margin-b
 .toc .sub .t { padding-left: 10mm; text-indent: -10mm; max-width: 128mm; }
 .toc .sub .t b { min-width: 10mm; text-indent: 0; }
 .toc .akhir .t { padding-left: 10mm; }
+
+/* Subskrip lambang dan lebar kolom tabel mengikuti isi */
+sub { font-size: 70%; line-height: 0; vertical-align: -.28em; }
+div.panjang table, table { table-layout: auto; }

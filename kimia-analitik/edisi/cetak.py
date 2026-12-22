@@ -18,9 +18,17 @@ JUDUL = {n: re.match(r'# Bab \d+ (.*)', open(sorted(glob.glob(f'{R}/bab{n:02d}/[
 def koma(s):
     s = re.sub(r'<mn>(\d+)</mn><mo>,</mo><mn>(\d+)</mn>', r'<mn>\1,\2</mn>', s)
     return re.sub(r'<mn>(\d+)</mn><mo>,</mo><msup><mn>(\d+)</mn>', r'<msup><mn>\1,\2</mn>', s)
+def subskrip(s):
+    """*K*sp di naskah -> K dengan subskrip sp. Koefisien reaksi (aA, tT, ne⁻) dan n₁Oks dibiarkan."""
+    def g(m):
+        x, tanda, t = m.groups()
+        if (x, t) in (('a', 'A'), ('t', 'T')): return m.group(0)
+        if t[0].islower(): t = t.translate(str.maketrans('₀₁₂₃₄₅₆₇₈₉', '0123456789'))
+        return f'<em>{x}</em>{tanda}<sub>{t}</sub>'
+    return re.sub(r'<em>([A-Za-z])</em>([°′″]*)(?!e⁻)([A-Za-z][A-Za-z₀-₉0-9]*(?:,(?:[A-Z][A-Za-z₀-₉]*|aq|org|bebas|total)\b)?)', g, s)
 def md2html(md, out, css):
     src = out[:-5] + '.md'; open(src, 'w').write(md)
-    cmd = ['pandoc', '-f', 'markdown-fancy_lists', src, '-s', '--mathml', '--metadata', 'pagetitle=Kimia Analitik 1', '-o', out] + sum([['-c', c] for c in css], [])
+    cmd = ['pandoc', '-f', 'markdown-fancy_lists', src, '-s', '--mathml', '--columns=100000', '--wrap=none', '--metadata', 'pagetitle=Kimia Analitik 1', '-o', out] + sum([['-c', c] for c in css], [])
     subprocess.run(cmd, check=True, cwd=os.path.dirname(out), stderr=subprocess.DEVNULL)
     s = koma(open(out).read()); open(out, 'w').write(s)
     s = open(out).read().replace('<h1\n', '<h1 ').replace('<h2\n', '<h2 ').replace('<h3\n', '<h3 ')
@@ -34,7 +42,7 @@ def md2html(md, out, css):
     s = re.sub(r'<strong>(Contoh \d+\.\d+) · ', r'<strong><span class="cno">\1</span>', s)
     s = s.replace('<strong class="lk">Memahami hasil.</strong>', '<strong class="lk periksa">Memahami hasil.</strong>')
     s = re.sub(r'\n<p><strong>(\d+\. )', r'\n<p class="langkah"><strong>\1', s)   # langkah bernomor: indentasi gantung seragam
-    open(out, 'w').write(s)
+    open(out, 'w').write(subskrip(s))
 def pembuka(n, out):
     s = open(out).read(); P = f'{E}/_kerja/pembuka'
     cap = open(f'{P}/b{n:02d}.txt').read().strip()
