@@ -105,3 +105,8 @@
 ## Tindakan berikutnya
 - Tinjau usul 04-A sampai 04-C di `Lintas.md`.
 - Cek sumber primer yang tertunda, lampiran A–F, dan indeks sebelum label "cetak coba" dilepas.
+
+## Perbaikan tata letak cetakan (22 Desember 2026)
+- `edisi/cetak.py`: lambang seperti *K*sp, *V*R, αM, dan [HA]org kini tercetak dengan subskrip; lebar kolom tabel mengikuti isinya.
+- Contoh 16.4: rumus *K*a = [H⁺] × (*K*D/*D* − 1) sebelumnya terpotong karena `](` terbaca sebagai tautan. Pola yang sama tidak ditemukan di bab lain.
+- Ejaan "blangko" diseragamkan.
