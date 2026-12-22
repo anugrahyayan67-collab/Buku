@@ -48,10 +48,10 @@ Larutan Co dan Ni dibagi dua. **Nikel** ditegaskan dengan dimetilglioksim (DMG) 
 **Terapan pada permukaan logam.** Uji DMG dipakai untuk memeriksa apakah perhiasan atau gesper melepaskan nikel ke kulit. Dua benda dapat memiliki kadar nikel total yang sama tetapi melepaskan jumlah nikel yang berbeda karena lapisan permukaannya berbeda. Noda merah muda pada kapas yang dibasahi DMG menunjukkan bahwa nikel dapat berpindah dari permukaan dalam kondisi uji, bukan berapa persen nikel dalam paduannya; untuk itu diperlukan cara pengambilan sampel dan pengukuran yang lain.
 :::
 
-**NaOH dan H₂O₂ memisahkan amfoter dari bukan-amfoter.** Larutan yang berisi Al³⁺, Cr³⁺, Fe²⁺, Mn²⁺, dan Zn²⁺ ditambah NaOH berlebih dan H₂O₂, lalu dipanaskan. Dalam basa, hidrogen peroksida mengoksidasi Fe(II) menjadi Fe(III), Mn(II) menjadi MnO₂ (atau MnO(OH)₂), dan Cr(III) menjadi kromat. Hasilnya:
+**NaOH dan H₂O₂ memisahkan amfoter dari bukan-amfoter.** Larutan yang berisi Al³⁺, Cr³⁺, Fe²⁺, Mn²⁺, dan Zn²⁺ ditambah NaOH berlebih dan H₂O₂, lalu dipanaskan. Dalam basa, hidrogen peroksida mengoksidasi Fe(II) menjadi Fe(III), Mn(II) menjadi MnO₂ (atau MnO(OH)₂), dan Cr(III) menjadi kromat. Sekarang kelima logam terbagi menjadi dua kelompok.
 
-- **endapan**: Fe(OH)₃ cokelat kemerahan dan MnO₂ cokelat kehitaman, keduanya bukan amfoter;
-- **larutan**: Al(OH)₄⁻ (tidak berwarna), CrO₄²⁻ (**kuning**), dan Zn(OH)₄²⁻ (tidak berwarna), dari tiga logam yang hidroksidanya amfoter atau yang telah dioksidasi menjadi anion.
+- Di dalam **endapan** tertinggal Fe(OH)₃ yang cokelat kemerahan dan MnO₂ yang cokelat kehitaman. Keduanya bukan amfoter.
+- Di dalam **larutan** terdapat Al(OH)₄⁻ dan Zn(OH)₄²⁻ yang tidak berwarna serta CrO₄²⁻ yang **kuning**. Aluminium dan zink larut karena hidroksidanya amfoter, sedangkan kromium larut karena telah dioksidasi menjadi anion.
 
 Warna kuning larutan sudah menjadi petunjuk kuat kromium. Kromium ditegaskan dengan Pb²⁺ atau Ba²⁺ dalam larutan asam asetat (endapan kuning PbCrO₄ atau BaCrO₄), atau dengan mengasamkan larutan, menambahkan H₂O₂ dingin, lalu mengocoknya dengan eter atau amil alkohol: lapisan organik menjadi **biru** karena CrO₅, warna yang cepat memudar sehingga harus segera diamati.
 

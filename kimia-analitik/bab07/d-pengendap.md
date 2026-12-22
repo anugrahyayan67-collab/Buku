@@ -18,10 +18,12 @@ Beberapa unsur diendapkan sebagai **unsur bebas** oleh pereduksi: emas direduksi
 
 Bila beberapa ion logam dalam sampel mengendap dengan pereaksi anorganik yang sama, menimbang salah satunya menjadi sulit. Sejak awal abad ke-20, para kimiawan menemukan sejumlah pereaksi organik yang mengendapkan ion logam jauh lebih selektif. Menurut cara mengikat ion logam, pereaksi itu terbagi menjadi dua golongan.
 
-- **Pembentuk kelat**: molekul dengan dua atau lebih atom donor (N, O, S) yang mengikat ion logam membentuk cincin, sambil melepas proton sehingga hasilnya **kelat netral** tanpa muatan. Karena netral dan permukaannya bergugus organik, kelat itu sangat sukar larut dalam air, tetapi sering larut dalam pelarut organik (sifat yang dimanfaatkan dalam ekstraksi pelarut, Bab 16).
-- **Pembentuk garam (pasangan ion)**: ion organik besar yang membentuk garam sukar larut dengan ion lawannya. Contoh terpenting adalah **natrium tetrafenilborat**, NaB(C₆H₅)₄, yang mengendapkan K⁺ sebagai KB(C₆H₅)₄ dari larutan asam encer (NH₄⁺, Rb⁺, Cs⁺, Ag⁺, dan Hg(II) mengganggu dan harus disingkirkan).
+- **Pembentuk kelat** adalah molekul dengan dua atau lebih atom donor (N, O, S) yang mengikat ion logam membentuk cincin. Pengikatan ini melepas proton sehingga hasilnya **kelat netral** tanpa muatan. Karena netral dan permukaannya bergugus organik, kelat itu sangat sukar larut dalam air, tetapi sering larut dalam pelarut organik. Sifat ini akan kita manfaatkan dalam ekstraksi pelarut (Bab 16).
+- **Pembentuk garam (pasangan ion)** adalah ion organik besar yang membentuk garam sukar larut dengan ion lawannya. Contoh terpenting adalah **natrium tetrafenilborat**, NaB(C₆H₅)₄, yang mengendapkan K⁺ sebagai KB(C₆H₅)₄ dari larutan asam encer. Ion NH₄⁺, Rb⁺, Cs⁺, Ag⁺, dan Hg(II) mengganggu dan harus disingkirkan lebih dahulu.
 
-Keunggulan pengendap organik dapat diringkas dalam empat hal: **selektivitas** tinggi yang dapat diatur dengan pH dan penopeng; **kelarutan endapan** yang sangat kecil; **massa molar besar** sehingga faktor gravimetri kecil; dan endapan yang sering cukup **dikeringkan** pada 110–150 °C tanpa dipijarkan. Kelemahannya juga empat: pereaksinya sendiri sering sukar larut dalam air dan dapat ikut mengendap; endapan kelat kadang sangat ruah (memakan tempat) sehingga hanya sedikit analit yang dapat ditangani; endapan tidak tahan pemijaran; dan pereaksi organik lebih mahal.
+Mengapa memilih pengendap organik? **Selektivitasnya** tinggi dan dapat diatur dengan pH serta penopeng, sedangkan **kelarutan endapannya** sangat kecil. **Massa molarnya besar** sehingga faktor gravimetrinya kecil. Endapannya pun sering cukup **dikeringkan** pada 110–150 °C tanpa dipijarkan.
+
+Pengendap ini juga mempunyai kelemahan. Pereaksinya sendiri sering sukar larut dalam air dan dapat ikut mengendap. Endapan kelat kadang sangat ruah (memakan tempat) sehingga hanya sedikit analit yang dapat ditangani. Selain itu, endapannya tidak tahan pemijaran dan pereaksinya lebih mahal.
 
 ### Dimetilglioksim
 
@@ -87,8 +89,8 @@ Galat neraca yang sama memberi 0,2/170,3 × 100 % ≈ **0,12 %** pada oksinat da
 
 Gravimetri tidak harus menimbang endapan. Bila analit dapat diubah menjadi **gas** yang dapat dilepaskan dengan pemanasan atau reaksi kimia, ada dua cara menimbangnya:
 
-- **Cara tidak langsung**: timbang sampel sebelum dan sesudah gas dilepaskan; selisihnya adalah massa gas. Cara ini sederhana, tetapi menganggap hanya analit yang lepas.
-- **Cara langsung**: alirkan gas melalui **penyerap** yang mengikatnya secara khusus, lalu timbang penyerap sebelum dan sesudahnya. Cara ini lebih selektif karena penyerap dapat dipilih untuk satu gas.
+- Pada **cara tidak langsung**, kita menimbang sampel sebelum dan sesudah gas dilepaskan. Selisihnya adalah massa gas. Cara ini sederhana, tetapi menganggap hanya analit yang lepas.
+- Pada **cara langsung**, kita mengalirkan gas melalui **penyerap** yang mengikatnya secara khusus, lalu menimbang penyerap sebelum dan sesudahnya. Cara ini lebih selektif karena penyerap dapat dipilih untuk satu gas.
 
 ### Kadar air
 
@@ -210,7 +212,7 @@ Bayangkan dua sampel air yang sama-sama mengandung sulfat. Dari sampel pertama, 
 ### Batas
 
 1. **Lambat.** Satu penentuan dengan pengendapan, pencernaan, penyaringan, dan pemijaran sampai massa tetap dapat memakan setengah hari sampai dua hari, walaupun banyak sampel dapat dikerjakan sejajar.
-2. **Memerlukan analit cukup banyak.** Endapan harus berbobot puluhan sampai ratusan miligram supaya galat penimbangan kecil. Untuk analit kelumit (ppm ke bawah), sampel yang diperlukan menjadi tidak masuk akal (Contoh 7.19).
+2. **Memerlukan analit cukup banyak.** Endapan harus berbobot puluhan sampai ratusan miligram supaya galat penimbangan kecil. Untuk analit renik (ppm ke bawah), sampel yang diperlukan menjadi tidak masuk akal (Contoh 7.19).
 3. **Selektivitas terbatas.** Kecuali dengan pengendap organik, pengganggu harus disingkirkan dulu.
 4. **Bergantung pada keterampilan.** Kopresipitasi, kelarutan, dan pemijaran menuntut teknik yang teliti dan pengalaman; kesalahannya tidak akan muncul sebagai peringatan di layar mana pun.
 

@@ -251,7 +251,7 @@ Gunakan massa atom pada Lampiran A dan p*K*a pada Lampiran C, kecuali bila soal 
 
 ## Subbab 9.11: Titrasi dalam pelarut bukan air
 
-**62.** Basa B dititrasi dengan HCl dalam air. Pada ekuivalen, konsentrasi formal total B dan BH⁺ ialah 0,0500 M. Jika p*K*a BH⁺ = 4,00, berapa fraksi B bebas? Uji syarat bahwa fraksi bebas harus di bawah 0,1 %. Apakah fraksi itu langsung menyatakan galat volume?
+**62.** Basa B dititrasi dengan HCl dalam air. Pada ekuivalen, konsentrasi formal total B dan BH⁺ adalah 0,0500 M. Jika p*K*a BH⁺ = 4,00, berapa fraksi B bebas? Uji syarat bahwa fraksi bebas harus di bawah 0,1 %. Apakah fraksi itu langsung menyatakan galat volume?
 
 **63.** [P] Sebanyak 0,2856 g KHP dititrasi dengan HClO₄ dalam asam asetat glasial sampai 13,92 mL (kristal violet) pada 22 °C. Hitung konsentrasinya, lalu konsentrasinya pada 27 °C (koefisien muai 0,0011 per °C). Gunakan massa molar KHP 204,22 g/mol, anggap blanko sudah dikoreksi dan simpan lima angka penting untuk membandingkan suhu.
 
@@ -291,7 +291,7 @@ Gunakan massa atom pada Lampiran A dan p*K*a pada Lampiran C, kecuali bila soal 
 | 20 | Hijau bromkresol mencakup pH 4,69. Merah metil juga dapat dipertimbangkan. Fenolftalein memudar sewaktu Tris masih menyangga larutan sehingga volume HCl terlalu kecil. | 54 | Gunakan bagian jernih larutan NaOH pekat karena kelarutan karbonat di dalamnya rendah. Gunakan air rendah CO₂ yang sudah dingin dan simpan dalam wadah polietilena tertutup dengan pelindung terhadap CO₂. |
 | 21 | 11,81 dan 10,63; metilamina cukup kuat sebagai basa sehingga reaksinya dengan air mengubah perbandingan [B]/[BH⁺] (cerminan asam kloroasetat) | 55 | 5,947 % N; 37,17 % protein |
 | 22 | 3,25, 3,11 dan 2,97. Perubahan hanya 0,27 satuan sebelum pembulatan. Titik akhir visual dalam air sulit ditetapkan dengan teliti. | 56 | 3,729 % |
-| 23 | Pada 25 °C dengan tetapan buku, p*K*b NH₃ = p*K*a asam asetat = 4,756. Untuk volume dan konsentrasi yang berpadanan, [H⁺] bertukar peran dengan [OH⁻]. Jumlah kedua pH ialah 14. | 57 | Urea mengandung 46,64 % N dan menyumbang 2,92 poin persentase. Melamin mengandung 66,64 % N dan menyumbang 4,16 poin persentase. |
+| 23 | Pada 25 °C dengan tetapan buku, p*K*b NH₃ = p*K*a asam asetat = 4,756. Untuk volume dan konsentrasi yang berpadanan, [H⁺] bertukar peran dengan [OH⁻]. Jumlah kedua pH adalah 14. | 57 | Urea mengandung 46,64 % N dan menyumbang 2,92 poin persentase. Melamin mengandung 66,64 % N dan menyumbang 4,16 poin persentase. |
 | 24 | Untuk asam asetat, K ≈ 3,1 × 10⁴. Kedua pasangan konjugat menyangga perubahan pH di sekitar ekuivalen. HCl memindahkan proton lebih tuntas dan memberi perubahan lebih curam. | 58 | 8,22 % b/v |
 | 25 | −0,5669 %, −0,0530 %, +0,0343 % dan +0,4002 % | 59 | 0,162 % |
 | 26 | −1,73 % | 60 | Dalam mg CaCO₃/L diperoleh P = 48,0 dan T = 152,1. Karena P < T/2, kontribusi karbonat 96,1 dan hidrogen karbonat 56,1. |

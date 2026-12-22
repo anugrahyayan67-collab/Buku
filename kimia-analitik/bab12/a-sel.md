@@ -53,7 +53,7 @@ Setelah mempelajari bab ini, kamu mampu:
 ::: {.mat}
 **Prasyarat**
 
-Bilangan oksidasi dan penyetaraan reaksi; Δ*G*° = −*RT* ln *K* dan aktivitas (subbab 4.2 dan 4.13); pH dan bufer (Bab 5); kurva titrasi pengendapan dan pAg (Bab 10); kompleks dan koefisien α (Bab 11). Potensial baku dan formal dari Lampiran E pada 25 °C. Konstanta: *F* = 96 485 C/mol, *R* = 8,314 J/(mol·K); pada 25 °C (*RT* ln 10)/*F* = 0,05916 V.
+Kamu perlu dapat menentukan bilangan oksidasi dan menyetarakan reaksi redoks. Dari bab sebelumnya kita memakai hubungan Δ*G*° = −*RT* ln *K* dan aktivitas (subbab 4.2 dan 4.13), pH dan bufer (Bab 5), kurva titrasi pengendapan dan pAg (Bab 10), serta kompleks dan koefisien α (Bab 11). Potensial baku dan formal diambil dari Lampiran E pada 25 °C, dengan *F* = 96 485 C/mol dan *R* = 8,314 J/(mol·K). Pada 25 °C, (*RT* ln 10)/*F* = 0,05916 V.
 :::
 
 ::: {.strategi}

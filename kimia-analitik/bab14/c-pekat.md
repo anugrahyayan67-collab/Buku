@@ -3,7 +3,7 @@
 Pada pengendapan kita mengikuti zat yang keluar dari larutan sebagai padatan. Cara lain untuk memisahkan zat terlarut adalah mengubahnya menjadi gas. Ambil contoh ion amonium. Dalam suasana basa, sebagian besar ion itu dapat berubah menjadi NH₃ yang mudah meninggalkan larutan. Jika kita hendak mengukur amonia, gas itu perlu ditangkap. Jika amonium justru mengganggu penetapan zat lain, bagian yang kita perlukan adalah larutan yang tertinggal. Jadi, zat yang sama dapat menempuh jalur yang sama untuk dua tujuan berbeda; yang berubah hanyalah bagian mana yang kita simpan.
 
 - **Bagian yang tertinggal diukur.** Silikat dalam batuan dihilangkan sebagai SiF₄ dengan HF dan H₂SO₄; asam berlebih (HCl, HNO₃) diusir dengan penguapan hampir kering; karbonat diusir sebagai CO₂; amonium diusir dengan pemanasan dalam basa.
-- **Analit dipindahkan ke fase gas.** Amonia dari sampel Kjeldahl didistilasi ke dalam asam borat atau asam baku (Bab 15); karbonat ditentukan dari CO₂ yang diserap atau dari kehilangan massa; boron diusir sebagai trimetil borat B(OCH₃)₃; arsen, antimon, dan timah sebagai klorida atau bromida atsiri; arsen dan selenium sebagai hidrida (AsH₃, H₂Se) dalam spektrometri hidrida; raksa sebagai uap atom.
+- **Analit dipindahkan ke fase gas.** Amonia dari sampel Kjeldahl didistilasi ke dalam asam borat atau asam baku (Bab 15). Karbonat ditentukan dari CO₂ yang diserap atau dari kehilangan massa. Beberapa unsur lain diubah dahulu menjadi senyawa atsiri. Boron diusir sebagai trimetil borat B(OCH₃)₃, sedangkan arsen, antimon, dan timah sebagai klorida atau bromida. Dalam spektrometri hidrida, arsen dan selenium diubah menjadi AsH₃ dan H₂Se. Raksa cukup diuapkan sebagai atom.
 
 **Pelucutan dengan gas.** Bayangkan satu gelembung helium memasuki sampel air yang mengandung benzena. Ketika gelembung masuk, belum ada benzena di dalamnya. Selama gelembung naik, sebagian benzena berpindah dari air ke gelembung. Saat gelembung keluar, air sudah sedikit lebih encer. Gelembung berikutnya pun membawa lebih sedikit benzena. Proses yang sama dapat memindahkan kloroform dan trikloroetilena dari air tanpa harus mendidihkan sampel, sehingga senyawa yang mudah terurai oleh panas tetap utuh.
 
@@ -109,10 +109,10 @@ Karena kedua volume muncul sebagai nisbah, keduanya boleh dinyatakan dalam mL as
 Cara-cara pemekatan yang umum:
 
 - **Penguapan** pelarut: sederhana tetapi ikut memekatkan semua garam matriks.
-- **Kopresipitasi dengan pengumpul**: sedikit pengendap pembawa (misalnya Fe(OH)₃ atau Al(OH)₃) diendapkan dalam sampel besar, dan analit renik ikut terseret ke dalam endapan; endapan dilarutkan dalam volume kecil asam. Gejala yang merugikan pada gravimetri (Bab 7) di sini menjadi alat.
-- **Ekstraksi cair–cair** ke volume pelarut organik yang kecil (Bab 16).
-- **Ekstraksi fase padat** (SPE): sampel dialirkan melalui kartrid berisi sorben yang menahan analit, lalu analit dielusi dengan sedikit pelarut (Bab 16).
-- **Pertukaran ion**: logam renik ditahan resin kelat lalu dielusi dengan asam (Bab 17).
+- Pada **kopresipitasi dengan pengumpul**, sedikit pengendap pembawa, misalnya Fe(OH)₃ atau Al(OH)₃, diendapkan dalam sampel besar. Analit renik ikut terseret ke dalam endapan, yang kemudian dilarutkan dalam sedikit asam. Gejala yang merugikan pada gravimetri (Bab 7) di sini justru kita manfaatkan.
+- **Ekstraksi cair–cair** memindahkan analit ke pelarut organik yang volumenya kecil (Bab 16).
+- Pada **ekstraksi fase padat** (SPE), sampel dialirkan melalui kartrid berisi sorben yang menahan analit, lalu analit dielusi dengan sedikit pelarut (Bab 16).
+- Pada **pertukaran ion**, logam renik ditahan resin kelat lalu dielusi dengan asam (Bab 17).
 
 ::: {.contoh}
 **Contoh 14.14 · Timbal dalam air minum**

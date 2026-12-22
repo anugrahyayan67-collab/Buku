@@ -97,7 +97,7 @@ Untuk menyiapkan standar besi pada Contoh 1.14, kita sudah tahu kedua volume yan
 
 **Pipet volumetrik** atau pipet gondok dikalibrasi untuk **mengeluarkan** satu volume tertentu. Tanda TD (*to deliver*) atau Ex menunjukkan fungsi ini. Pada pipet volumetrik biasa yang dikalibrasi untuk mengalir bebas, sedikit cairan tertinggal di ujung setelah aliran berhenti. Sisa ini sudah diperhitungkan saat kalibrasi. Ikuti waktu tunggu yang ditentukan, sentuhkan ujung pipet ke dinding wadah, dan biarkan sisa tersebut di dalam pipet. Meniupnya keluar akan menambah volume yang diterima wadah. Keluarkan sisa dengan bantuan pengisi pipet hanya jika petunjuk alat memang menetapkannya. Untuk memindahkan berbagai volume, kita juga dapat memakai pipet berskala seperti pipet Mohr.
 
-**Buret** memungkinkan kita menambahkan larutan sedikit demi sedikit melalui keran dan mengetahui volume total yang keluar. Pada buret dengan angka skala membesar ke bawah, kurangkan pembacaan awal dari pembacaan akhir. Misalnya, jika mula-mula terbaca 0,35 mL dan pada titik akhir terbaca 25,20 mL, volume titran yang keluar ialah 25,20 − 0,35 = 24,85 mL. Inilah volume yang dipakai pada Contoh 1.15.
+**Buret** memungkinkan kita menambahkan larutan sedikit demi sedikit melalui keran dan mengetahui volume total yang keluar. Pada buret dengan angka skala membesar ke bawah, kurangkan pembacaan awal dari pembacaan akhir. Misalnya, jika mula-mula terbaca 0,35 mL dan pada titik akhir terbaca 25,20 mL, volume titran yang keluar adalah 25,20 − 0,35 = 24,85 mL. Inilah volume yang dipakai pada Contoh 1.15.
 
 ### Toleransi
 
@@ -182,7 +182,7 @@ Kita dapat menggabungkan dua langkah pada contoh pipet tadi karena semua penimba
 | 40,00 | 39,971 | −0,029 |
 | 50,00 | 49,982 | −0,018 |
 
-Tanda 35,00 mL berada tepat di tengah antara 30,00 dan 40,00 mL. Jika kita menganggap koreksi berubah secara linear di sepanjang bagian ini, koreksi di titik tengah sama dengan rata-rata kedua koreksi, yaitu (−0,012 − 0,029)/2 = −0,0205 mL. Cara memperkirakan nilai di antara dua titik yang diketahui ini disebut **interpolasi linear**. Karena pembacaan awal nol, volume terkoreksi ialah 35,00 mL − 0,0205 mL ≈ **34,98 mL**.
+Tanda 35,00 mL berada tepat di tengah antara 30,00 dan 40,00 mL. Jika kita menganggap koreksi berubah secara linear di sepanjang bagian ini, koreksi di titik tengah sama dengan rata-rata kedua koreksi, yaitu (−0,012 − 0,029)/2 = −0,0205 mL. Cara memperkirakan nilai di antara dua titik yang diketahui ini disebut **interpolasi linear**. Karena pembacaan awal nol, volume terkoreksi adalah 35,00 mL − 0,0205 mL ≈ **34,98 mL**.
 
 **Memahami hasil.** Pada 20 mL koreksinya positif, sedangkan pada 30 mL koreksinya negatif. Perbedaan kecil pada luas penampang tabung sepanjang buret dapat menimbulkan pola ini. Semua penyimpangan pada titik yang diperiksa masih berada dalam ±0,05 mL. Ingat bahwa setiap koreksi dalam tabel berlaku untuk volume yang diukur dari tanda nol. Jika kita mulai menitrasi dari tanda lain, sebagian volume yang dihitung dari nol itu sudah keluar sebelum titrasi dimulai. Itulah sebabnya kita perlu mengoreksi kedua pembacaan, lalu mengurangkan pembacaan awal terkoreksi dari pembacaan akhir terkoreksi.
 :::
@@ -191,7 +191,7 @@ Tanda 35,00 mL berada tepat di tengah antara 30,00 dan 40,00 mL. Jika kita menga
 
 Misalkan kita membuat satu liter larutan encer pada 20 °C, menutup botolnya rapat, lalu menggunakannya pada 30 °C. Jumlah zat di dalam botol tetap sama. Namun, larutan memuai dan jumlah zat terlarut per mililiter kini sedikit berkurang.
 
-Untuk memperkirakan perubahannya, anggap kerapatan larutan sama dengan kerapatan air. Pada 20 °C, massa 1 000 mL larutan ialah 1 000 mL × 0,99820 g/mL = 998,20 g. Pada 30 °C, massa yang sama menempati volume 998,20 g ÷ 0,99565 g/mL ≈ 1 002,6 mL. Karena jumlah mol tetap, molaritasnya menjadi sekitar 1 000/1 002,6 kali semula, atau turun sekitar 0,26 %.
+Untuk memperkirakan perubahannya, anggap kerapatan larutan sama dengan kerapatan air. Pada 20 °C, massa 1 000 mL larutan adalah 1 000 mL × 0,99820 g/mL = 998,20 g. Pada 30 °C, massa yang sama menempati volume 998,20 g ÷ 0,99565 g/mL ≈ 1 002,6 mL. Karena jumlah mol tetap, molaritasnya menjadi sekitar 1 000/1 002,6 kali semula, atau turun sekitar 0,26 %.
 
 Kapasitas alat gelas juga berubah dari nilai pada suhu acuan, biasanya 20 °C. Untuk kaca borosilikat, perubahan volumenya sekitar 0,001 % per derajat, jauh lebih kecil daripada perubahan volume air di sekitar suhu kamar. Jika diperlukan ketelitian tinggi, usahakan suhu saat pembakuan dan pemakaian larutan berdekatan serta catat keduanya.
 

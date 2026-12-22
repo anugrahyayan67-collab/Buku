@@ -9,11 +9,11 @@ Saat menyalin hasil pengukuran, kita perlu mempertahankan angka yang membawa inf
 Untuk menentukan apakah angka nol membawa informasi tentang ketelitian, perhatikan letaknya. Cobalah menulis nilai yang sama dalam notasi ilmiah.
 
 - Nol **di antara** angka lain selalu penting: 1,005 g mempunyai empat angka penting.
-- Nol **di depan** tidak pernah penting; ia hanya menunjukkan letak koma: 0,000 51 mol mempunyai dua angka penting (lebih jelas ditulis 5,1 × 10⁻⁴ mol).
+- Nol **di depan** tidak pernah termasuk angka penting karena hanya menunjukkan letak koma. Jadi, 0,000 51 mol mempunyai dua angka penting. Hal ini lebih jelas bila kita menulisnya sebagai 5,1 × 10⁻⁴ mol.
 - Nol **di belakang setelah koma** termasuk angka penting. Misalnya, 0,1200 M memiliki empat angka penting. Kedua nol terakhir memberi tahu kita sampai tempat desimal mana konsentrasi dilaporkan.
-- Nol **di belakang tanpa koma** ambigu: "500 mL" bisa satu, dua, atau tiga angka penting. Tulislah dengan notasi ilmiah: 5,00 × 10² mL (tiga angka penting).
+- Nol **di belakang tanpa koma** dapat ditafsirkan dengan beberapa cara. Tulisan "500 mL" bisa berarti satu, dua, atau tiga angka penting. Jika yang dimaksud tiga angka penting, tulislah 5,00 × 10² mL.
 
-**Bilangan eksak** mempunyai angka penting tak terhingga dan tidak pernah membatasi hasil: bilangan cacahan (5 ulangan, 2 atom H dalam H₂O), koefisien stoikiometri, dan konstanta yang didefinisikan (1 L = 1000 mL tepat; massa satu mol ¹²C dahulu didefinisikan tepat 12 g).
+Ada pula **bilangan eksak**, yang tidak berasal dari pengukuran sehingga tidak pernah membatasi angka penting hasil. Contohnya adalah bilangan cacahan seperti 5 ulangan atau 2 atom H dalam H₂O, koefisien stoikiometri, dan hubungan satuan yang ditetapkan seperti 1 L = 1000 mL.
 
 ### Angka penting dalam perhitungan
 
@@ -90,7 +90,7 @@ Pada contoh berikut, masukan dianggap saling bebas kecuali dinyatakan lain. Kita
 
 ### Penjumlahan dan pengurangan
 
-Volume titran kita peroleh dengan mengurangkan pembacaan awal dari pembacaan akhir. Jika keduanya dapat berubah secara independen, ketidakpastian kedua pembacaan ikut memengaruhi selisih. Untuk menjumlahkan pengaruh acaknya, kita gunakan **variansi**, yaitu kuadrat simpangan baku. Misalnya, untuk $y=a+b-c$ dengan semua masukan dalam satuan yang sama, variansi hasil ialah jumlah ketiga variansi. Ambil akar kuadrat untuk mengembalikan satuannya ke satuan semula.
+Volume titran kita peroleh dengan mengurangkan pembacaan awal dari pembacaan akhir. Jika keduanya dapat berubah secara independen, ketidakpastian kedua pembacaan ikut memengaruhi selisih. Untuk menjumlahkan pengaruh acaknya, kita gunakan **variansi**, yaitu kuadrat simpangan baku. Misalnya, untuk $y=a+b-c$ dengan semua masukan dalam satuan yang sama, variansi hasil adalah jumlah ketiga variansi. Ambil akar kuadrat untuk mengembalikan satuannya ke satuan semula.
 
 $$u_y = \sqrt{u_a^2 + u_b^2 + u_c^2} \qquad \text{(2.3)}$$
 
@@ -129,7 +129,7 @@ Pada Contoh 1.15, 0,5105 g KHP memerlukan 24,85 mL NaOH. Massa KHP diperoleh dar
 
 **Perkiraan.** Agar dapat membandingkan ketiga sumber ketidakpastian, kita nyatakan masing-masing sebagai persentase dari besaran yang diukur. Ketidakpastian volume sebesar 0,035 mL dari sekitar 25 mL setara dengan 0,14 %. Untuk massa, 0,00014 g dari sekitar 0,51 g hanya sekitar 0,03 %, sedangkan untuk kemurnian kita memperoleh 0,05 %. Jadi, pengukuran volume tampaknya paling banyak menyumbang pada ketidakpastian konsentrasi.
 
-**Penyelesaian.** Jika fraksi kemurnian KHP adalah *w*, massa KHP murni yang bereaksi ialah *mw*. Setiap mol KHP bereaksi dengan satu mol NaOH, sehingga $c=mw/(MV)$ dengan *V* dalam liter dan *M* dalam g/mol. Persamaan ini menunjukkan di mana massa, kemurnian, dan volume memengaruhi konsentrasi.
+**Penyelesaian.** Jika fraksi kemurnian KHP adalah *w*, massa KHP murni yang bereaksi adalah *mw*. Setiap mol KHP bereaksi dengan satu mol NaOH, sehingga $c=mw/(MV)$ dengan *V* dalam liter dan *M* dalam g/mol. Persamaan ini menunjukkan di mana massa, kemurnian, dan volume memengaruhi konsentrasi.
 
 Dari dua penimbangan yang dikurangkan, kita memperoleh $u_m=\sqrt{2}\times0{,}0001$ g. Dari tiga sumbangan pada pengukuran volume, kita memperoleh $u_V=\sqrt{3}\times0{,}02$ mL. Untuk memakai persamaan (2.4), bagi setiap ketidakpastian dengan nilai besarannya. Kolom ketiga berisi kuadrat perbandingan tersebut dalam bentuk pecahan. Misalnya, untuk massa diperoleh $(0{,}0001414/0{,}5105)^2\approx0{,}77\times10^{-7}$.
 
@@ -165,15 +165,15 @@ Jika luas persegi dihitung dari panjang sisinya, $A=x^2$, pengukuran *x* yang sa
 
 $$\frac{u_y}{y} = |a|\,\frac{u_x}{x} \qquad \text{(2.5)}$$
 
-Untuk persegi tadi, pangkat dua membuat ketidakpastian relatif luas kira-kira dua kali ketidakpastian relatif panjang sisi. Bandingkan dengan ubin persegi panjang yang panjang dan lebarnya kita ukur secara independen. Jika kedua pengukuran memiliki ketidakpastian relatif yang sama, ketidakpastian relatif luasnya hanya sekitar √2 kali nilai itu. Yang menentukan cara menggabungkannya ialah asal kedua angka dalam perkalian.
+Untuk persegi tadi, pangkat dua membuat ketidakpastian relatif luas kira-kira dua kali ketidakpastian relatif panjang sisi. Bandingkan dengan ubin persegi panjang yang panjang dan lebarnya kita ukur secara independen. Jika kedua pengukuran memiliki ketidakpastian relatif yang sama, ketidakpastian relatif luasnya hanya sekitar √2 kali nilai itu. Yang menentukan cara menggabungkannya adalah asal kedua angka dalam perkalian.
 
-Pada skala logaritma, perubahan relatif konsentrasi menghasilkan perubahan absolut pada nilai logaritmanya. Untuk arah sebaliknya, perubahan absolut pada eksponen menghasilkan perubahan relatif pada konsentrasi. Dengan *x* menyatakan nilai numerik pada skala yang sesuai dan log berbasis sepuluh, pendekatannya ialah
+Pada skala logaritma, perubahan relatif konsentrasi menghasilkan perubahan absolut pada nilai logaritmanya. Untuk arah sebaliknya, perubahan absolut pada eksponen menghasilkan perubahan relatif pada konsentrasi. Dengan *x* menyatakan nilai numerik pada skala yang sesuai dan log berbasis sepuluh, pendekatannya adalah
 
 $$y = \log x:\quad u_y = \frac{1}{\ln 10}\,\frac{u_x}{x} = 0{,}434\,\frac{u_x}{x} \qquad \text{(2.6)}$$
 
 $$y = 10^x:\quad \frac{u_y}{y} = \ln 10 \times u_x = 2{,}303\,u_x \qquad \text{(2.7)}$$
 
-Persamaan (2.7) menjelaskan mengapa angka penting logaritma dihitung dari mantisanya: ketidakpastian *absolut* pada pH berubah menjadi ketidakpastian *relatif* pada [H⁺].
+Persamaan (2.7) menjelaskan mengapa angka penting pada logaritma dihitung dari angka di belakang koma. Ketidakpastian *absolut* pada pH berubah menjadi ketidakpastian *relatif* pada [H⁺].
 
 ::: {.contoh}
 **Contoh 2.10 · Seberapa pasti [H⁺] dari pembacaan pH?**
@@ -211,7 +211,7 @@ $$c_2V_2 = 2{,}140\ \text{mmol};\quad \frac{u}{c_2V_2} = \sqrt{(0{,}20\,\%)^2 + 
 
 Kita memperoleh ketidakpastian baku sekitar 0,0141 mmol untuk jumlah awal dan 0,0052 mmol untuk sisa. Saat kedua jumlah itu dikurangkan, gunakan ketidakpastian dalam mmol pada persamaan (2.3). Setiap mol CaCO₃ mengonsumsi dua mol HCl. Pembagian dengan dua berlaku untuk nilai selisih dan ketidakpastian bakunya sekaligus.
 $$c_1V_1 - c_2V_2 = 7{,}860 \pm \sqrt{0{,}0141^2 + 0{,}0052^2} = 7{,}860 \pm 0{,}0151\ \text{mmol}$$
-$$n_\text{CaCO}_3 = 3{,}930 \pm 0{,}0075\ \text{mmol}\ (0{,}19\,\%)$$
+$$n_{\text{CaCO}_3} = 3{,}930 \pm 0{,}0075\ \text{mmol}\ (0{,}19\,\%)$$
 
 **Memahami hasil.** Setiap dua mol HCl yang bereaksi mewakili satu mol kalsium karbonat. Ketika kita beralih dari jumlah asam ke jumlah kalsium karbonat, baik jumlah zat maupun ketidakpastian bakunya menjadi setengah dari semula. Karena keduanya berubah dengan faktor yang sama, ketidakpastian relatifnya tetap sekitar 0,0075/3,930 atau 0,19 %.
 

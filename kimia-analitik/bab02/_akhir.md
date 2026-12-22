@@ -38,7 +38,7 @@ Jika dua hasil berbeda, periksa dahulu apa yang diwakili setiap angka. Selisih d
 
 **2.7** Rerata keempat kadar klorida 20,185 %. Jumlah kuadrat simpangannya 0,0025 dalam kuadrat poin persentase. Setelah dibagi tiga dan diambil akarnya, diperoleh *s* ≈ 0,0289 poin persentase. RSD sekitar 0,14 % dan galat baku rerata 0,0289/√4 ≈ 0,0144 poin. Agar galat baku tinggal separuh, diperlukan 16 ulangan independen secara keseluruhan.
 
-**2.8** Dengan empat data, $\nu=3$ dan *t* = 3,182. Setengah lebar selang ialah 3,182 × 0,029/√4 ≈ 0,046 poin. Selang kepercayaan 95 % dapat dilaporkan sebagai **(20,185 ± 0,046) %**. Nilai kritis *t* lebih besar daripada 1,96 karena kita menaksir simpangan baku populasi dari empat hasil saja.
+**2.8** Dengan empat data, $\nu=3$ dan *t* = 3,182. Setengah lebar selang adalah 3,182 × 0,029/√4 ≈ 0,046 poin. Selang kepercayaan 95 % dapat dilaporkan sebagai **(20,185 ± 0,046) %**. Nilai kritis *t* lebih besar daripada 1,96 karena kita menaksir simpangan baku populasi dari empat hasil saja.
 
 **2.9** Untuk tiga ulangan, $t=0{,}08/(0{,}05/\sqrt{3})\approx2{,}77$. Batas dua sisi pada dua derajat kebebasan 4,303, sehingga kita belum dapat menolak H₀. Jika enam pengamatan independen memberi rerata dan simpangan baku yang sama, nilai hitung menjadi 3,92 dan batasnya turun menjadi 2,571. Pada keadaan kedua ada bukti penyimpangan dari acuan.
 
@@ -48,7 +48,7 @@ Jika dua hasil berbeda, periksa dahulu apa yang diwakili setiap angka. Selisih d
 
 **2.12** Celah di ujung atas 43,6 − 42,5 = 1,1 mg/L dan rentang 43,6 − 41,9 = 1,7 mg/L. Jadi *Q* ≈ 0,65, di bawah 0,710. Dengan rerata 42,48 mg/L dan *s* ≈ 0,66483 mg/L, nilai *G* ≈ 1,685, di bawah 1,715. Pertahankan hasil 43,6 mg/L. Karena nilai *G* dekat batas, lakukan perbandingan sebelum membulatkan.
 
-**2.13** (a) Fe = (35,09 ± 0,06) %. Keterangan asal perlu dilengkapi dengan arti tanda ±. (b) Pb tidak terdeteksi pada batas deteksi 0,005 mg/L. (c) Dengan $\nu=2$, setengah lebar selang ialah $4{,}303\times0{,}4/\sqrt{3}\approx0{,}99$ poin persentase. Kadar air rata-rata **(12,3 ± 1,0) %**, selang kepercayaan 95 % untuk tiga ulangan.
+**2.13** (a) Fe = (35,09 ± 0,06) %. Keterangan asal perlu dilengkapi dengan arti tanda ±. (b) Pb tidak terdeteksi pada batas deteksi 0,005 mg/L. (c) Dengan $\nu=2$, setengah lebar selang adalah $4{,}303\times0{,}4/\sqrt{3}\approx0{,}99$ poin persentase. Kadar air rata-rata **(12,3 ± 1,0) %**, selang kepercayaan 95 % untuk tiga ulangan.
 
 # Pertanyaan
 
@@ -125,7 +125,7 @@ Jika dua hasil berbeda, periksa dahulu apa yang diwakili setiap angka. Selisih d
 
 # Pembahasan soal terpilih
 
-**Soal {{tetap}}.** Porsi yang lebih besar tentu dapat menghasilkan lebih banyak klorida meskipun komposisi sampelnya sama. Agar keempat porsi dapat dibandingkan, kita hitung massa klorida sebagai persentase massa masing-masing porsi. Untuk porsi pertama, kita nyatakan massa sampel dan massa klorida dalam satuan yang sama. Massa sampel 0,1000 g setara dengan 100,0 mg. Kadar kloridanya (17,58/100,0) × 100 % = 17,58 %. Untuk tiga porsi berikutnya, massa sampel yang menjadi penyebut berturut-turut 250,0 mg, 500,0 mg, dan 1 000,0 mg. Kadar yang diperoleh ialah 18,05 %, 18,23 %, dan 18,35 %.
+**Soal {{tetap}}.** Porsi yang lebih besar tentu dapat menghasilkan lebih banyak klorida meskipun komposisi sampelnya sama. Agar keempat porsi dapat dibandingkan, kita hitung massa klorida sebagai persentase massa masing-masing porsi. Untuk porsi pertama, kita nyatakan massa sampel dan massa klorida dalam satuan yang sama. Massa sampel 0,1000 g setara dengan 100,0 mg. Kadar kloridanya (17,58/100,0) × 100 % = 17,58 %. Untuk tiga porsi berikutnya, massa sampel yang menjadi penyebut berturut-turut 250,0 mg, 500,0 mg, dan 1 000,0 mg. Kadar yang diperoleh adalah 18,05 %, 18,23 %, dan 18,35 %.
 
 Besarnya kadar meningkat saat massa sampel diperbesar. Jika setiap porsi kehilangan massa klorida yang hampir sama, persentase kehilangan memang paling besar pada sampel terkecil. Untuk memeriksanya, gambarkan massa klorida dalam mg sebagai fungsi massa sampel dalam g. Pencocokan garis kuadrat terkecil pada keempat titik memberi
 
@@ -143,7 +143,7 @@ Untuk hasil kali dan hasil bagi dengan masukan independen, kita gunakan ketidakp
 
 $$\sqrt{0{,}200^2 + 0{,}123^2 + 0{,}031^2} = 0{,}237\,\% \quad\Rightarrow\quad u = 0{,}00237 \times 35{,}24 = 0{,}08\,\%\,\text{Fe}$$
 
-Untuk menghitung sumbangan konsentrasi pada variansi, bagi 0,200² dengan jumlah ketiga kuadrat di atas. Hasilnya sekitar 71 %. Volume menyumbang sekitar 27 % dan massa sekitar 2 %. Laporan dengan ketidakpastian baku gabungan ialah **Fe = (35,24 ± 0,08) % massa**.
+Untuk menghitung sumbangan konsentrasi pada variansi, bagi 0,200² dengan jumlah ketiga kuadrat di atas. Hasilnya sekitar 71 %. Volume menyumbang sekitar 27 % dan massa sekitar 2 %. Laporan dengan ketidakpastian baku gabungan adalah **Fe = (35,24 ± 0,08) % massa**.
 
 *Cara berpikir.* Nilai 0,237 % menyatakan ketidakpastian relatif terhadap kadar 35,24 %. Setelah dikalikan dengan kadar, kita memperoleh sekitar 0,08 poin persentase. Karena konsentrasi permanganat menyumbang bagian terbesar pada variansi, periksa proses pembakuannya lebih dahulu.
 
@@ -165,11 +165,11 @@ Untuk menghitung sumbangan konsentrasi pada variansi, bagi 0,200² dengan jumlah
 
 $$t=\frac{|2{,}510-2{,}50|}{0{,}0365/\sqrt{4}}\approx0{,}55.$$
 
-Nilai kritis dua sisi untuk tiga derajat kebebasan ialah 3,182. Karena 0,55 lebih kecil, kita belum menemukan bukti bias pada taraf 5 %.
+Nilai kritis dua sisi untuk tiga derajat kebebasan adalah 3,182. Karena 0,55 lebih kecil, kita belum menemukan bukti bias pada taraf 5 %.
 
 *Cara berpikir.* Selang kepercayaan 95 % untuk rerata sekitar 2,510 ± 0,058 %, atau dari 2,452 % hingga 2,568 %. Jika kedua batas dikurangi 2,50 %, rentang selisih yang masih sesuai dengan data kira-kira −0,048 sampai +0,068 poin persentase. Toleransi 1 % relatif dari 2,50 % hanya 0,025 poin. Selang selisih itu masih melampaui toleransi di kedua arah. Untuk menunjukkan bahwa penyimpangan cukup kecil, kita memerlukan data yang lebih teliti dan kriteria kesetaraan yang sesuai.
 
-**Soal {{berpasangan}}.** Kurangkan hasil Soxhlet dari hasil Gerber untuk susu yang sama. Untuk sampel pertama, 2,15 − 2,08 = 0,07 poin persentase. Dengan urutan pengurangan yang sama, ketujuh selisihnya ialah 0,07, 0,12, 0,02, 0,11, 0,13, 0,06, dan 0,12 poin. Rerata selisih 0,090 poin dan simpangan bakunya sekitar 0,0408 poin. Karena ada tujuh pasangan, gunakan enam derajat kebebasan.
+**Soal {{berpasangan}}.** Kurangkan hasil Soxhlet dari hasil Gerber untuk susu yang sama. Untuk sampel pertama, 2,15 − 2,08 = 0,07 poin persentase. Dengan urutan pengurangan yang sama, ketujuh selisihnya adalah 0,07, 0,12, 0,02, 0,11, 0,13, 0,06, dan 0,12 poin. Rerata selisih 0,090 poin dan simpangan bakunya sekitar 0,0408 poin. Karena ada tujuh pasangan, gunakan enam derajat kebebasan.
 
 $$t = \frac{0{,}090}{0{,}041/\sqrt{7}} = 5{,}8 > t_\text{kritis}(\nu = 6) = 2{,}447$$
 
@@ -179,13 +179,13 @@ Jika keterkaitan data diabaikan, rerata 2,917 % dan 2,827 % akan dibandingkan me
 
 *Cara berpikir.* Setiap pasangan membandingkan dua metode pada bahan yang sama. Dengan cara ini, perbedaan besar antara susu berkadar lemak rendah dan tinggi tidak langsung masuk ke dalam selisih yang diuji. Penetapan metode yang lebih akurat masih memerlukan acuan independen.
 
-**Soal {{pencilan}}.** Susun seluruh hasil klorida dari yang terkecil. Dalam mg/L, urutannya ialah 53,1, 54,1, 54,2, 54,3, 54,4, 54,4, 54,5, 54,6, 54,7, dan 54,8. Nilai terendah berjarak 1,0 mg/L dari tetangga terdekatnya.
+**Soal {{pencilan}}.** Susun seluruh hasil klorida dari yang terkecil. Dalam mg/L, urutannya adalah 53,1, 54,1, 54,2, 54,3, 54,4, 54,4, 54,5, 54,6, 54,7, dan 54,8. Nilai terendah berjarak 1,0 mg/L dari tetangga terdekatnya.
 
 *Uji Q.* Rentang seluruh data 54,8 − 53,1 = 1,7 mg/L. Jadi, *Q* = 1,0/1,7 ≈ 0,59. Untuk sepuluh hasil, batas tabel 0,466. Nilai hitung melampaui batas itu.
 
 *Uji Grubbs.* Gunakan seluruh sepuluh hasil untuk memperoleh rerata 54,31 mg/L dan *s* ≈ 0,477 mg/L. Jarak nilai terendah terhadap rerata adalah 1,21 mg/L. Maka *G* = 1,21/0,477 ≈ 2,54. Nilai ini melebihi batas 2,290 yang telah ditetapkan sebagai kriteria latihan.
 
-Mengikuti aturan latihan, kita sisihkan 53,1 mg/L dari perhitungan lanjutan dan tetap menyimpannya dalam catatan. Sembilan hasil lain memberi rerata sekitar 54,444 mg/L dan *s* ≈ 0,229 mg/L. Untuk delapan derajat kebebasan, *t* kritis dua sisi 95 % ialah 2,306. Dengan angka sebelum pembulatan, kita memperoleh
+Mengikuti aturan latihan, kita sisihkan 53,1 mg/L dari perhitungan lanjutan dan tetap menyimpannya dalam catatan. Sembilan hasil lain memberi rerata sekitar 54,444 mg/L dan *s* ≈ 0,229 mg/L. Untuk delapan derajat kebebasan, *t* kritis dua sisi 95 % adalah 2,306. Dengan angka sebelum pembulatan, kita memperoleh
 
 $$54{,}44 \pm \frac{2{,}306 \times 0{,}23}{\sqrt{9}} = 54{,}44 \pm 0{,}18\ \text{mg/L}$$
 

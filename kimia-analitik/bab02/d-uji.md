@@ -31,7 +31,7 @@ Bandingkan hasilnya dengan nilai kritis *t* dua sisi untuk $\nu=N-1$. Bila nilai
 ::: {.contoh}
 **Contoh 2.17 · Menguji hasil penentuan besi terhadap nilai sertifikat**
 
-Nilai sertifikat bahan acuan bijih ialah 35,24 % Fe. Lima penentuan independen memberi kadar Fe berturut-turut 35,08 %, 35,12 %, 35,03 %, 35,15 %, dan 35,09 %. Uji kemungkinan bias dalam kedua arah pada taraf 5 %. Anggap ketidakpastian sertifikat dapat diabaikan dan model normal sesuai untuk data ini.
+Nilai sertifikat bahan acuan bijih adalah 35,24 % Fe. Lima penentuan independen memberi kadar Fe berturut-turut 35,08 %, 35,12 %, 35,03 %, 35,15 %, dan 35,09 %. Uji kemungkinan bias dalam kedua arah pada taraf 5 %. Anggap ketidakpastian sertifikat dapat diabaikan dan model normal sesuai untuk data ini.
 
 **Perkiraan.** Kelima hasil berkisar antara 35,03 dan 35,15 % Fe. Bahkan hasil tertinggi masih di bawah nilai sertifikat sebesar 35,24 % Fe. Kita punya alasan untuk menduga adanya bias negatif. Untuk menilai seberapa kuat dugaan itu, kita perlu membandingkan selisih rerata dari nilai sertifikat dengan galat baku rerata.
 
@@ -50,7 +50,7 @@ Uji ini belum menunjukkan tahap mana yang menyebabkan selisih. Kita dapat memeri
 
 Pada Contoh 2.17, rerata yang terlalu rendah maupun terlalu tinggi sama-sama dapat menunjukkan bias terhadap nilai acuan 35,24. Karena penyimpangan ke kedua arah sama pentingnya, kita menggunakan **uji dua sisi**. Taraf nyata α = 0,05 dibagi rata sehingga setiap ekor sebaran memuat 2,5 %.
 
-Ada kalanya hanya satu arah yang menjawab persoalan kita. Untuk menguji apakah kadar timbal melampaui batas, misalnya, yang mendukung dugaan itu ialah rerata yang cukup jauh di atas batas. Pada **uji satu sisi** ini seluruh 5 % berada di ekor kanan. Untuk ν = 4, nilai kritisnya menjadi 2,132, lebih kecil daripada 2,776 pada uji dua sisi. Arah pengujian harus ditetapkan **sebelum** melihat data. Jika kita selalu memilih sisi yang sesuai dengan hasil yang sudah terlihat, kita memberi diri sendiri dua kesempatan untuk menolak hipotesis nol pada taraf 5 %.
+Ada kalanya hanya satu arah yang menjawab persoalan kita. Untuk menguji apakah kadar timbal melampaui batas, misalnya, yang mendukung dugaan itu adalah rerata yang cukup jauh di atas batas. Pada **uji satu sisi** ini seluruh 5 % berada di ekor kanan. Untuk ν = 4, nilai kritisnya menjadi 2,132, lebih kecil daripada 2,776 pada uji dua sisi. Arah pengujian harus ditetapkan **sebelum** melihat data. Jika kita selalu memilih sisi yang sesuai dengan hasil yang sudah terlihat, kita memberi diri sendiri dua kesempatan untuk menolak hipotesis nol pada taraf 5 %.
 
 **Periksa tanda sebelum membandingkan.** Untuk uji satu sisi ke atas, gunakan $t=(\bar{x}-\mu_0)/(s/\sqrt{N})$ tanpa nilai mutlak. Bila rerata di bawah batas, *t* negatif dan tidak mendukung klaim bahwa batas dilampaui. Untuk uji ke bawah, bandingkan dengan nilai kritis negatif di ekor kiri.
 
@@ -121,7 +121,7 @@ Dengan enam derajat kebebasan, nilai kritis dua sisi pada taraf 5 % sebesar 2,44
 
 **Memahami hasil.** Pada kedua model, selisih rerata sekitar 11 mg jauh lebih besar daripada variasi rerata yang diperkirakan dari data. Gas yang diperoleh dari udara secara konsisten lebih berat untuk volume dan kondisi yang dibandingkan. Perhatikan Gambar 2.12. Bahkan penimbangan terendah kelompok udara masih melebihi penimbangan tertinggi kelompok kedua.
 
-Data ini memberi alasan untuk memeriksa komposisi kedua gas. Salah satu kemungkinan ialah ada komponen udara yang lebih berat dan tetap tertinggal setelah oksigen dipisahkan. Untuk mengenali komponen tersebut, Rayleigh dan Ramsay masih harus memisahkan dan memeriksa gasnya.
+Data ini memberi alasan untuk memeriksa komposisi kedua gas. Salah satu kemungkinan adalah ada komponen udara yang lebih berat dan tetap tertinggal setelah oksigen dipisahkan. Untuk mengenali komponen tersebut, Rayleigh dan Ramsay masih harus memisahkan dan memeriksa gasnya.
 :::
 
 ![Gambar 2.12 Data nitrogen Rayleigh. Setiap titik adalah satu hasil penimbangan; garis pendek adalah rerata kelompok. Selisih antarkelompok (sekitar 11 mg) jauh lebih besar daripada sebaran di dalam setiap kelompok.](fig/rayleigh.png)
@@ -129,11 +129,11 @@ Data ini memberi alasan untuk memeriksa komposisi kedua gas. Salah satu kemungki
 ::: {.ilmuwan}
 **Jejak ilmuwan · Lord Rayleigh dan William Ramsay, 1892–1894**
 
-Ketika Rayleigh pertama kali melihat bahwa nitrogen dari udara sedikit lebih berat daripada nitrogen dari amonia, selisihnya hanya sekitar seperseribu. Dalam ceramahnya di Royal Institution, ia mengakui bahwa ia memandang perbedaan itu dengan kesal dan tidak sabar, dan bahkan menulis surat ke majalah *Nature* meminta saran para kimiawan. Penjelasan yang diusulkan beragam: barangkali nitrogen dari amonia sebagian terurai menjadi atom-atom yang lebih ringan.
+Ketika Rayleigh pertama kali melihat bahwa nitrogen dari udara sedikit lebih berat daripada nitrogen dari amonia, selisihnya hanya sekitar seperseribu. Dalam ceramahnya di Royal Institution, ia mengakui bahwa perbedaan itu membuatnya kesal dan tidak sabar. Ia bahkan menulis surat ke majalah *Nature* untuk meminta saran para kimiawan. Salah satu penjelasan yang diusulkan adalah bahwa sebagian nitrogen dari amonia terurai menjadi atom-atom yang lebih ringan.
 
-Langkah Rayleigh berikutnya adalah pelajaran berpikir yang berharga. Naluri pertama, katanya, adalah menghilangkan perbedaan; tetapi yang seharusnya dilakukan adalah *memperbesarnya* supaya penyebabnya tampak. Pada cara amonia yang pertama, hanya sekitar sepertujuh nitrogennya berasal dari amonia, sisanya dari udara. Ia lalu mengganti udara dengan oksigen murni, sehingga seluruh nitrogen berasal dari amonia. Perbedaannya membesar kira-kira lima kali, menjadi setengah persen. Ia membuat nitrogen kimia dari beberapa sumber lain, dan semuanya sama ringannya. Ia menyimpan nitrogen kimia selama delapan bulan untuk menguji gagasan atom yang terurai: kerapatannya tidak berubah. Kemungkinan itu gugur.
+Langkah Rayleigh berikutnya patut kita tiru. Naluri pertama, katanya, adalah menghilangkan perbedaan. Yang seharusnya dilakukan justru *memperbesarnya* supaya penyebabnya tampak. Pada cara amonia yang pertama, hanya sekitar sepertujuh nitrogen berasal dari amonia, sedangkan sisanya dari udara. Ia lalu mengganti udara dengan oksigen murni sehingga seluruh nitrogen berasal dari amonia. Perbedaannya membesar kira-kira lima kali, menjadi setengah persen. Nitrogen dari beberapa sumber kimia lain ternyata sama ringannya. Untuk menguji gagasan atom yang terurai, ia menyimpan nitrogen kimia selama delapan bulan. Kerapatannya tidak berubah, sehingga kemungkinan itu gugur.
 
-William Ramsay kemudian mengusulkan kebalikannya: bukan nitrogen kimia yang terlalu ringan, melainkan nitrogen udara yang mengandung gas berat yang belum dikenal. Ia mengalirkan nitrogen udara berulang-ulang di atas magnesium panas yang mengikat nitrogen; volume gas menyusut, dan kerapatan sisanya naik. Penemuan argon diumumkan pada pertemuan British Association pada Agustus 1894. Sepuluh tahun kemudian, Rayleigh menerima Hadiah Nobel Fisika dan Ramsay Hadiah Nobel Kimia.
+William Ramsay kemudian memeriksa kemungkinan sebaliknya. Bagaimana jika nitrogen dari udaralah yang terlalu berat karena mengandung gas lain yang belum dikenal? Ia mengalirkan nitrogen udara berulang-ulang di atas magnesium panas yang mengikat nitrogen. Volume gas menyusut dan kerapatan sisanya naik. Penemuan argon diumumkan pada pertemuan British Association pada Agustus 1894. Sepuluh tahun kemudian, Rayleigh menerima Hadiah Nobel Fisika dan Ramsay Hadiah Nobel Kimia.
 
 *Pelajaran untuk kita.* Sebelum menggabungkan hasil yang diperoleh melalui dua cara penyiapan, pertahankan keterangan asal tiap pengamatan. Jika delapan massa gas tadi langsung dirata-ratakan, pola yang memisahkan kedua kelompok akan sulit dikenali.
 :::
@@ -141,9 +141,9 @@ William Ramsay kemudian mengusulkan kebalikannya: bukan nitrogen kimia yang terl
 ::: {.awas}
 **Awas · Dua selang yang beririsan**
 
-Misalkan dua rerata independen 10,0 dan 11,7 masing-masing mempunyai galat baku 0,50. Anggap sebarannya normal dan galat bakunya diketahui. Selang 95 % masing-masing ialah 9,02–10,98 dan 10,72–12,68. Keduanya beririsan. Apakah selisih rerata masih mungkin berbeda nyata dari nol?
+Misalkan dua rerata independen 10,0 dan 11,7 masing-masing mempunyai galat baku 0,50. Anggap sebarannya normal dan galat bakunya diketahui. Selang 95 % masing-masing adalah 9,02–10,98 dan 10,72–12,68. Keduanya beririsan. Apakah selisih rerata masih mungkin berbeda nyata dari nol?
 
-Yang perlu kamu ukur ialah **selisih** 1,70. Galat bakunya √(0,50² + 0,50²) = 0,707. Dengan faktor 1,96, selang 95 % untuk selisih itu ialah 0,31–3,09. Seluruhnya di atas nol. Jika galat baku ditaksir dari sampel kecil, gunakan distribusi *t* dan derajat kebebasan yang sesuai. Bila setiap sampel diukur oleh kedua laboratorium, pertahankan pasangan hasil dari sampel yang sama dan periksa selisihnya seperti pada pembahasan berikut.
+Yang perlu kamu ukur adalah **selisih** 1,70. Galat bakunya √(0,50² + 0,50²) = 0,707. Dengan faktor 1,96, selang 95 % untuk selisih itu adalah 0,31–3,09. Seluruhnya di atas nol. Jika galat baku ditaksir dari sampel kecil, gunakan distribusi *t* dan derajat kebebasan yang sesuai. Bila setiap sampel diukur oleh kedua laboratorium, pertahankan pasangan hasil dari sampel yang sama dan periksa selisihnya seperti pada pembahasan berikut.
 :::
 
 ![Gambar 2.13 Dua rerata dan selisihnya. Bandingkan irisan berwarna di panel atas dengan letak nol di panel bawah. Ini data ilustrasi dari kotak Awas pada subbab 2.10.](fig/selang-beda.png)
@@ -176,13 +176,13 @@ Uji apakah rerata selisih kedua metode berbeda dari nol pada taraf 5 %. Gunakan 
 
 **Penyelesaian.** Agar tanda selisih selalu mempunyai arti yang sama, untuk tiap jus kita kurangkan hasil KCKT dari hasil titrasi. Pada jus pertama kita memperoleh 52,4 − 51,6 = +0,8 mg/100 mL. Pada jus kelima, hasilnya 29,8 − 29,9 = −0,1 mg/100 mL. Selisih negatif ini menunjukkan bahwa titrasi memberi hasil lebih rendah untuk jus tersebut, sehingga akan mengurangi rerata selisih yang kita hitung.
 
-Keenam selisih dalam mg/100 mL ialah +0,8, +0,3, +1,3, +0,4, −0,1, dan +1,2. Jumlahnya 3,9, sehingga reratanya 3,9/6 = 0,65 mg/100 mL. Simpangan baku keenam selisih sekitar 0,5468 mg/100 mL. Galat baku rerata selisih menjadi 0,5468/√6 ≈ 0,2232 mg/100 mL.
+Keenam selisih dalam mg/100 mL adalah +0,8, +0,3, +1,3, +0,4, −0,1, dan +1,2. Jumlahnya 3,9, sehingga reratanya 3,9/6 = 0,65 mg/100 mL. Simpangan baku keenam selisih sekitar 0,5468 mg/100 mL. Galat baku rerata selisih menjadi 0,5468/√6 ≈ 0,2232 mg/100 mL.
 $$t_\text{hitung}=\frac{|0{,}65|}{0{,}5468/\sqrt{6}}\approx2{,}91.$$
-Nilai kritis dua sisi untuk lima derajat kebebasan ialah 2,571. Karena 2,91 lebih besar, kita menolak H₀. Selang kepercayaan 95 % untuk rerata selisih adalah 0,65 ± 2,571 × 0,2232, atau sekitar **0,08 sampai 1,22 mg/100 mL**. Seluruh selang berada di atas nol.
+Nilai kritis dua sisi untuk lima derajat kebebasan adalah 2,571. Karena 2,91 lebih besar, kita menolak H₀. Selang kepercayaan 95 % untuk rerata selisih adalah 0,65 ± 2,571 × 0,2232, atau sekitar **0,08 sampai 1,22 mg/100 mL**. Seluruh selang berada di atas nol.
 
 **Memahami hasil.** Untuk keenam jus ini, titrasi memberi hasil rata-rata 0,65 mg/100 mL lebih tinggi daripada KCKT. Jika kita mengabaikan bahwa kedua hasil dalam setiap pasangan berasal dari jus yang sama, variasi kadar antarjus akan ikut terhitung dan mengaburkan selisih kecil tersebut.
 
-Salah satu kemungkinan penjelasan ialah adanya zat pereduksi lain dalam jus yang ikut bereaksi dengan indikator 2,6-diklorofenolindofenol (DCPIP). KCKT dapat memisahkan beberapa zat itu dari asam askorbat. Untuk memastikan penyebab selisih dan menentukan metode mana yang lebih dekat dengan kadar sebenarnya, kita masih perlu memeriksa gangguan atau memakai bahan acuan yang sesuai.
+Salah satu kemungkinan penjelasan adalah adanya zat pereduksi lain dalam jus yang ikut bereaksi dengan indikator 2,6-diklorofenolindofenol (DCPIP). KCKT dapat memisahkan beberapa zat itu dari asam askorbat. Untuk memastikan penyebab selisih dan menentukan metode mana yang lebih dekat dengan kadar sebenarnya, kita masih perlu memeriksa gangguan atau memakai bahan acuan yang sesuai.
 :::
 
 ::: {.kuis}
@@ -197,7 +197,7 @@ Dua metode dapat menghasilkan rerata yang hampir sama, tetapi metode pertama mun
 
 $$F = \frac{s_1^2}{s_2^2} \qquad \text{(2.23)}$$
 
-Misalkan kita ingin menguji klaim bahwa alat baru lebih presisi. Kalau klaim itu benar, variansi alat baru lebih kecil. Maka rasio variansi lama terhadap variansi baru cenderung lebih besar dari satu. Untuk **uji satu sisi** ini, taruh variansi alat lama di atas sejak awal. Contohnya, jika *s* lama 0,12 dan *s* baru 0,31, rasio yang kita dapat hanya 0,15. Arah hasilnya berlawanan dengan klaim. Membalik rasio setelah melihat hasil justru dapat membuat kita mendukung klaim yang keliru.
+Misalkan kita ingin menguji klaim bahwa alat baru lebih presisi. Kalau klaim itu benar, variansi alat baru lebih kecil. Maka rasio variansi lama terhadap variansi baru cenderung lebih besar daripada satu. Untuk **uji satu sisi** ini, taruh variansi alat lama di atas sejak awal. Contohnya, jika *s* lama 0,12 dan *s* baru 0,31, rasio yang kita dapat hanya 0,15. Arah hasilnya berlawanan dengan klaim. Membalik rasio setelah melihat hasil justru dapat membuat kita mendukung klaim yang keliru.
 
 Untuk **uji dua sisi**, pertanyaannya cukup apakah presisi berbeda. Kita boleh meletakkan variansi sampel yang lebih besar di atas dan memakai batas atas 97,5 % untuk taraf nyata total 5 %. Ikut pindahkan derajat kebebasan saat menukar posisi. Kolom Tabel F.3 mengikuti kelompok di atas dan barisnya mengikuti kelompok di bawah.
 
@@ -262,19 +262,19 @@ Tabel 2.2 Nilai kritis uji *Q* (Dixon) dan uji Grubbs *G*, tingkat kepercayaan 9
 ::: {.contoh}
 **Contoh 2.21 · Menilai hasil klorida 20,61 %**
 
-Untuk data klorida di atas (20,15; 20,22; 20,18; 20,61; 20,19; 20,24 %), tidak ada catatan laboratorium yang menjelaskan hasil 20,61. Uji dengan uji *Q* dan uji Grubbs pada 95 %.
+Untuk data klorida di atas, yaitu 20,15; 20,22; 20,18; 20,61; 20,19; dan 20,24 %, tidak ada catatan laboratorium yang menjelaskan hasil 20,61 %. Ujilah hasil itu dengan uji *Q* dan uji Grubbs pada tingkat kepercayaan 95 %.
 
 **Perkiraan.** Hasil 20,61 % dan tetangga terdekatnya, 20,24 %, terpisah sejauh 0,37 poin persentase, sedangkan kelima hasil lain hanya mencakup rentang 0,09 poin persentase. Celah sebesar kira-kira empat kali rentang kelima hasil itu membuat kita menduga bahwa kedua uji akan menandai hasil tertinggi sebagai pencilan.
 
-**Penyelesaian.** Agar mudah mengenali kedua ujung rentang dan tetangga terdekat hasil yang kita curigai, kita urutkan dahulu keenam kadar dari yang terkecil hingga yang terbesar. Urutannya ialah 20,15, 20,18, 20,19, 20,22, 20,24, dan 20,61 %.
+**Penyelesaian.** Agar mudah mengenali kedua ujung rentang dan tetangga terdekat hasil yang kita curigai, kita urutkan dahulu keenam kadar dari yang terkecil hingga yang terbesar. Urutannya adalah 20,15, 20,18, 20,19, 20,22, 20,24, dan 20,61 %.
 
 *Uji Q.* Kita ingin mengetahui berapa bagian dari seluruh rentang data yang ditempati oleh celah antara dua hasil tertinggi. Karena itu, kita bagi selisih kedua hasil tersebut dengan selisih antara hasil tertinggi dan terendah.
 $$Q = \frac{20{,}61 - 20{,}24}{20{,}61 - 20{,}15} = \frac{0{,}37}{0{,}46} = 0{,}80$$
-Pada *N* = 6, nilai kritis *Q* dalam Tabel 2.2 ialah 0,625. Celah 0,37 poin persentase mencakup sekitar 80 % rentang data. Karena 0,80 > 0,625, uji ini menandai 20,61 % sebagai pencilan.
+Pada *N* = 6, nilai kritis *Q* dalam Tabel 2.2 adalah 0,625. Celah 0,37 poin persentase mencakup sekitar 80 % rentang data. Karena 0,80 > 0,625, uji ini menandai 20,61 % sebagai pencilan.
 
 *Uji Grubbs.* Sekarang kita ukur jarak hasil tertinggi dari rerata dalam satuan simpangan baku. Untuk menghitung keduanya, kita tetap menyertakan hasil yang sedang diuji. Dari keenam hasil kita peroleh $\bar{x}$ = 20,265 dan *s* = 0,172.
 $$G = \frac{|20{,}61 - 20{,}265|}{0{,}172} = 2{,}01$$
-Nilai kritis *G* untuk enam pengamatan ialah 1,887. Hasil 2,01 juga melampaui batas. Kedua perhitungan menggunakan data yang sama, jadi keduanya tidak memberikan dua bukti independen.
+Nilai kritis *G* untuk enam pengamatan adalah 1,887. Hasil 2,01 juga melampaui batas. Kedua perhitungan menggunakan data yang sama, jadi keduanya tidak memberikan dua bukti independen.
 
 Untuk melihat pengaruh hasil itu, hitung kembali statistik dari lima nilai lain. Rerata turun dari 20,265 % menjadi 20,196 % dan *s* turun dari sekitar 0,172 menjadi 0,035 poin persentase.
 
@@ -349,9 +349,9 @@ Empat pembakuan independen larutan NaOH dengan KHP dan indikator fenolftalein me
 
 Kita periksa lebih dahulu apakah ada hasil yang terpisah jauh dari kelompoknya. Setelah diurutkan, hasilnya 0,1007 M, 0,1010 M, 0,1012 M, dan 0,1015 M. Kedua celah terluar sama besar. Pemeriksaan dengan bentuk *Q* pada persamaan (2.24) memberi 0,0003/0,0008 ≈ 0,38. Nilai ini di bawah batas 0,829 pada Tabel 2.2. Kita pertahankan keempat hasil.
 
-Jumlah keempat konsentrasi adalah 0,4044 M, sehingga reratanya 0,10110 M. Jumlah kuadrat simpangan dari rerata ialah 0,00000034 M². Setelah dibagi dengan tiga derajat kebebasan lalu diambil akarnya, kita memperoleh *s* ≈ 0,000337 M. RSD sekitar 0,33 %.
+Jumlah keempat konsentrasi adalah 0,4044 M, sehingga reratanya 0,10110 M. Jumlah kuadrat simpangan dari rerata adalah 0,00000034 M². Setelah dibagi dengan tiga derajat kebebasan lalu diambil akarnya, kita memperoleh *s* ≈ 0,000337 M. RSD sekitar 0,33 %.
 
-Simpangan baku tadi menggambarkan sebaran hasil satu per satu. Karena yang akan kita laporkan ialah rerata empat pembakuan independen, kita gunakan galat baku rerata sebesar 0,000337/√4 ≈ 0,000168 M. Pada tiga derajat kebebasan, nilai kritis *t* dua sisi untuk 95 % ialah 3,182. Setengah lebar selangnya adalah
+Simpangan baku tadi menggambarkan sebaran hasil satu per satu. Karena yang akan kita laporkan adalah rerata empat pembakuan independen, kita gunakan galat baku rerata sebesar 0,000337/√4 ≈ 0,000168 M. Pada tiga derajat kebebasan, nilai kritis *t* dua sisi untuk 95 % adalah 3,182. Setengah lebar selangnya adalah
 $$3{,}182\times\frac{0{,}000337}{2}\ \text{M}\approx0{,}000536\ \text{M}.$$
 
 *Laporan.* Pembakuan NaOH dengan KHP menggunakan indikator fenolftalein menghasilkan konsentrasi rata-rata **(0,1011 ± 0,0005) mol/L**. Angka setelah tanda ± menyatakan setengah lebar selang kepercayaan 95 % untuk rerata empat pembakuan independen. Seluruh hasil digunakan.

@@ -21,7 +21,7 @@ Kedua pilihan itu akan kita bandingkan untuk asam dan basa (subbab 16.1–16.4),
 2. Bila sejumlah pelarut tertentu tersedia, mengapa lebih baik dipakai dalam beberapa bagian kecil daripada sekaligus?
 3. Bagaimana asam benzoat dapat dipisahkan dari anilina hanya dengan mengatur pH?
 4. Mengapa ion Cu²⁺ yang larut dalam air dapat berpindah ke kloroform bila ditambah 8-hidroksikuinolina?
-5. Apa keuntungan ekstraksi fase padat dibandingkan corong pisah untuk sampel air sebanyak 1 L?
+5. Apa keuntungan ekstraksi fase padat dibandingkan dengan corong pisah untuk sampel air sebanyak 1 L?
 6. Mengapa CO₂ superkritis dapat menjadi pelarut yang "dapat disetel"?
 :::
 
@@ -43,7 +43,7 @@ Setelah mempelajari bab ini, kamu mampu:
 ::: {.mat}
 **Prasyarat**
 
-Asam lemah, basa lemah, dan fraksi α (subbab 5.10); pembentukan kompleks dan tetapan pembentukan (Bab 11); faktor perolehan kembali, faktor pemisahan, dan ekstraksi berulang (subbab 14.2 dan 14.9); keatsirian dan penguap putar (subbab 15.8). p*K*a dari Lampiran C.
+Untuk melihat pengaruh pH, tinjau asam lemah, basa lemah, dan fraksi α (subbab 5.10). Ekstraksi logam memerlukan pembentukan kompleks dan tetapan pembentukan (Bab 11). Faktor perolehan kembali, faktor pemisahan, dan ekstraksi berulang sudah dibahas di subbab 14.2 dan 14.9, sedangkan keatsirian dan penguap putar di subbab 15.8. Nilai p*K*a diambil dari Lampiran C.
 :::
 
 ::: {.strategi}

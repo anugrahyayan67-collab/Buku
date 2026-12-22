@@ -41,7 +41,7 @@ Setelah mempelajari bab ini, kamu mampu:
 ::: {.mat}
 **Prasyarat**
 
-Setengah reaksi, persamaan Nernst, potensial formal, dan log *K* dari potensial (subbab 12.1–12.6); elektrode indikator platina dan elektrode pembanding (subbab 12.7); stoikiometri dan pembakuan titrasi (Bab 8); bentuk umum kurva titrasi (Bab 9–11). Data potensial baku dan formal diambil dari Lampiran E. Pada 25 °C, 0,05916 V = (*RT* ln 10)/*F*.
+Bab ini melanjutkan Bab 12. Pastikan kamu menguasai setengah reaksi, persamaan Nernst, potensial formal, dan log *K* dari potensial (subbab 12.1–12.6), serta elektrode platina dan elektrode pembanding (subbab 12.7). Stoikiometri dan pembakuan titrasi ada di Bab 8, sedangkan bentuk umum kurva titrasi di Bab 9–11. Data potensial baku dan formal diambil dari Lampiran E. Pada 25 °C, 0,05916 V = (*RT* ln 10)/*F*.
 :::
 
 ::: {.strategi}

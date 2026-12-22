@@ -41,7 +41,7 @@ Setelah mempelajari bab ini, kamu mampu:
 ::: {.mat}
 **Prasyarat**
 
-Kesetimbangan kelarutan dan *K*sp (subbab 4.4–4.5); pengaruh pH pada kelarutan dan pemisahan sulfida (subbab 6.3); kopresipitasi dan kemurnian endapan (Bab 7); penopengan dan pengaturan pH pada titrasi (subbab 11.9); galat sistematis dan acak (Bab 2); batas deteksi (Bab 3). *K*sp dari Lampiran B, p*K*a dari Lampiran C.
+Banyak pemisahan di bab ini bertumpu pada kesetimbangan kelarutan dan *K*sp (subbab 4.4–4.5), pengaruh pH pada kelarutan dan pemisahan sulfida (subbab 6.3), serta kopresipitasi (Bab 7). Tinjau pula penopengan dan pengaturan pH (subbab 11.9). Untuk menilai mutu pemisahan, kita memerlukan galat sistematik dan acak (Bab 2) dan batas deteksi (Bab 3). Nilai *K*sp diambil dari Lampiran B dan p*K*a dari Lampiran C.
 :::
 
 ::: {.strategi}

@@ -1,8 +1,6 @@
 # Ringkasan Bab 3
 
-
 Sebelum memakai angka dari laboratorium, tentukan bahan yang diwakilinya. Periksa bagaimana analit berpindah dari bahan ke larutan, bagaimana sinyal diubah menjadi kadar, dan bukti apa yang menunjukkan bahwa metode bekerja pada matriks dan rentang kadar tersebut.
-
 
 | Gagasan | Isi pokok | Subbab |
 |---|---|---|
@@ -35,7 +33,7 @@ Sebelum memakai angka dari laboratorium, tentukan bahan yang diwakilinya. Periks
 
 **3.5** Blangko lapangan lebih tinggi 0,32 − 0,05 = 0,27 µg/L. Periksa langkah tambahan yang dilalui blangko ini, termasuk botol, pengawet, pembukaan wadah, dan pengangkutan. Satu pasang hasil belum menunjukkan sumbernya secara pasti. Periksa blangko botol dan pengawet secara terpisah serta ulangi pemeriksaan. Tinjau kelayakan sampel berkadar sekitar 0,3 µg/L sebelum pelaporan dan ulangi sampling bila perlu.
 
-**3.6** Rerata *x* = 2,0 dan rerata *y* = 4,0. Simpangan *x* ialah −1, 0, dan +1. Jadi $S_{xx}=1+0+1=2$ dan $S_{xy}=(-1)(-1{,}9)+0+(1)(2{,}0)=3{,}9$. Kemiringannya 3,9/2 = 1,95 dan intersepnya 4,0 − 1,95 × 2,0 = 0,10. Garis ini melalui titik (2,0; 4,0), sesuai dengan pusat data.
+**3.6** Rerata *x* = 2,0 dan rerata *y* = 4,0. Simpangan *x* adalah −1, 0, dan +1. Jadi $S_{xx}=1+0+1=2$ dan $S_{xy}=(-1)(-1{,}9)+0+(1)(2{,}0)=3{,}9$. Kemiringannya 3,9/2 = 1,95 dan intersepnya 4,0 − 1,95 × 2,0 = 0,10. Garis ini melalui titik (2,0; 4,0), sesuai dengan pusat data.
 
 **3.7** Menambah ulangan sampel hanya mengurangi 1/*k*. Untuk mengurangi 1/*n*, tambah pengamatan kalibrasi independen. Untuk mengecilkan suku terakhir, tempatkan sampel dekat pusat standar atau tingkatkan sebaran konsentrasi standar di dalam daerah linear. Perbaikan presisi sinyal juga memperkecil faktor $s_y/|m|$.
 
@@ -136,15 +134,15 @@ Kita mulai dengan 10 sampel, lalu setiap kali jumlah sampel bertambah, kita pili
 
 $$\frac{0{,}0174\ \text{mg}}{0{,}7520 \times 10^{-3}\ \text{kg}} = 23{,}1\ \text{mg/kg}$$
 
-Daun kering udara masih mengandung 12,0 % air. Jadi, setiap gram daun yang ditimbang hanya menyumbang 0,880 g bahan kering. Massa kering sampel ialah $0{,}7520 \times (1 - 0{,}120) = 0{,}66176$ g sebelum pembulatan. Kita gunakan massa ini dalam kilogram agar hasilnya langsung menyatakan berapa miligram seng yang terdapat dalam satu kilogram bahan kering.
+Daun kering udara masih mengandung 12,0 % air. Jadi, setiap gram daun yang ditimbang hanya menyumbang 0,880 g bahan kering. Massa kering sampel adalah $0{,}7520 \times (1 - 0{,}120) = 0{,}66176$ g sebelum pembulatan. Kita gunakan massa ini dalam kilogram agar hasilnya langsung menyatakan berapa miligram seng yang terdapat dalam satu kilogram bahan kering.
 
 $$\frac{0{,}0174\ \text{mg}}{0{,}66176 \times 10^{-3}\ \text{kg}} \approx 26{,}3\ \text{mg/kg}.$$
 
 **Cara berpikir.** Massa seng dalam kedua perhitungan tetap 0,0174 mg. Saat air tidak lagi diperhitungkan, massa bahan pada penyebut lebih kecil. Karena itu kadar berbasis massa kering harus lebih tinggi. Untuk memeriksa hasil, kalikan nilai sebelum pembulatan, sekitar 26,294 mg/kg, dengan fraksi bahan kering 0,880. Kita memperoleh kembali sekitar 23,1 mg/kg pada basis kering udara.
 
-**Soal {{kalibrasi}}.** (a) Kita gunakan konsentrasi fosfor sebagai *x* dan absorbansi sebagai *y*. Dari enam standar, kita peroleh rerata konsentrasi $\bar{x}$ = 5,00 mg/L dan rerata absorbansi $\bar{y}$ = 0,376 67. Jumlah kuadrat simpangan konsentrasi terhadap reratanya ialah $S_{xx}$ = 70,0. Dengan membagi jumlah hasil kali simpangan kedua besaran dengan jumlah kuadrat simpangan konsentrasi, lalu menggunakan pusat data untuk menentukan intersep, kita memperoleh *m* = 0,074 49 L/mg dan *b* = 0,0042.
+**Soal {{kalibrasi}}.** (a) Kita gunakan konsentrasi fosfor sebagai *x* dan absorbansi sebagai *y*. Dari enam standar, kita peroleh rerata konsentrasi $\bar{x}$ = 5,00 mg/L dan rerata absorbansi $\bar{y}$ = 0,376 67. Jumlah kuadrat simpangan konsentrasi terhadap reratanya adalah $S_{xx}$ = 70,0. Dengan membagi jumlah hasil kali simpangan kedua besaran dengan jumlah kuadrat simpangan konsentrasi, lalu menggunakan pusat data untuk menentukan intersep, kita memperoleh *m* = 0,074 49 L/mg dan *b* = 0,0042.
 
-Untuk standar tanpa fosfor, garis meramalkan absorbansi 0,0042, sedangkan alat membaca 0,003. Residu pertama karena itu bertanda negatif. Menurut urutan konsentrasi, keenam residunya ialah −0,0012; −0,0012; +0,0048; −0,0022; +0,0009; −0,0011. Dari jumlah kuadrat residu dengan empat derajat kebebasan, kita peroleh $s_y = \sqrt{\sum d_i^2/(n-2)} = 0{,}0029$. Dari persamaan (3.8) dan (3.9) kita peroleh $s_m = s_y/\sqrt{S_{xx}} = 0{,}000\,34$ dan $s_b = 0{,}0021$. Koefisien korelasinya *r* = 0,999 96.
+Untuk standar tanpa fosfor, garis meramalkan absorbansi 0,0042, sedangkan alat membaca 0,003. Residu pertama karena itu bertanda negatif. Menurut urutan konsentrasi, keenam residunya adalah −0,0012; −0,0012; +0,0048; −0,0022; +0,0009; −0,0011. Dari jumlah kuadrat residu dengan empat derajat kebebasan, kita peroleh $s_y = \sqrt{\sum d_i^2/(n-2)} = 0{,}0029$. Dari persamaan (3.8) dan (3.9) kita peroleh $s_m = s_y/\sqrt{S_{xx}} = 0{,}000\,34$ dan $s_b = 0{,}0021$. Koefisien korelasinya *r* = 0,999 96.
 
 (b) Residu terbesar hanya sekitar 1,7 $s_y$ dan urutan tandanya tidak memperlihatkan pola lengkung yang jelas.
 
@@ -156,15 +154,15 @@ Untuk standar tanpa fosfor, garis meramalkan absorbansi 0,0042, sedangkan alat m
 
 $$s_x = \frac{0{,}002\,86}{0{,}074\,49}\sqrt{\frac{1}{2} + \frac{1}{6} + \frac{(0{,}380 - 0{,}3767)^2}{0{,}074\,49^2 \times 70{,}0}} = 0{,}0384 \times 0{,}817 = 0{,}031\ \text{mg/L}$$
 
-Dari enam standar kita memperoleh empat derajat kebebasan. Dengan $t_4$ = 2,776, selang kepercayaan 95 % untuk kadar fosfor ialah 5,04 ± 0,09 mg/L.
+Dari enam standar kita memperoleh empat derajat kebebasan. Dengan $t_4$ = 2,776, selang kepercayaan 95 % untuk kadar fosfor adalah 5,04 ± 0,09 mg/L.
 
 (b) Jika rerata absorbansi yang sama diperoleh dari empat pembacaan, taksiran kadarnya tetap. Namun, dengan *k* = 4, nilai akar pada persamaan (3.10) turun menjadi 0,646. Kini $s_x$ = 0,025 mg/L dan batas selang hanya berjarak ±0,07 mg/L dari taksiran kadar.
 
 (c) Kita kembali memakai dua pembacaan. Untuk *A* = 0,050, kita memperoleh *x* = 0,61 mg/L. Karena sinyal jauh dari pusat data, suku ketiga di bawah akar meningkat menjadi 0,275. Hasilnya $s_x$ = 0,037 mg/L dengan setengah lebar selang 0,10 mg/L (17 % relatif). Di ujung lain, *A* = 0,700 memberi *x* = 9,34 mg/L dan $s_x$ = 0,037 mg/L. Setengah lebar selangnya juga 0,10 mg/L, tetapi hanya 1,1 % dari kadar yang terukur.
 
-**Cara berpikir.** Ketika jumlah ulangan berubah dari dua menjadi empat, hanya suku 1/*k* yang menyusut dari 0,50 menjadi 0,25. Akibatnya setengah lebar selang turun dari 0,09 menjadi 0,07 mg/L. Di kedua ujung, setengah lebarnya hampir sama dalam mg/L. Pada kadar rendah, 0,10 mg/L mencakup bagian yang jauh lebih besar dari kadar yang dilaporkan.
+**Cara berpikir.** Ketika jumlah ulangan berubah dari dua menjadi empat, hanya suku 1/*k* yang menyusut dari 0,50 menjadi 0,25. Akibatnya setengah lebar selang turun dari 0,09 menjadi 0,07 mg/L. Di kedua ujung, setengah lebarnya hampir sama dalam mg/L. Pada kadar rendah, 0,10 mg/L mencakup bagian yang jauh lebih besar daripada kadar yang dilaporkan.
 
-**Soal {{adisi}}.** (a) Setiap labu berisi volume sampel yang sama. Pada sumbu mendatar kita tempatkan hanya sumbangan Pb dari standar setelah pengenceran. Dengan volume standar dalam mL, konsentrasi tambahannya ialah $V_\text{std} \times 50{,}0/10{,}00$ = 0; 2,50; 5,00; 7,50; 10,00 µg/L. Jika kita tempatkan arus puncak pada sumbu tegak, regresi kuadrat terkecil memberi *m* = 0,1988 µA·L/µg, *b* = 0,820 µA, $s_y$ = 0,012 µA.
+**Soal {{adisi}}.** (a) Setiap labu berisi volume sampel yang sama. Pada sumbu mendatar kita tempatkan hanya sumbangan Pb dari standar setelah pengenceran. Dengan volume standar dalam mL, konsentrasi tambahannya adalah $V_\text{std} \times 50{,}0/10{,}00$ = 0; 2,50; 5,00; 7,50; 10,00 µg/L. Jika kita tempatkan arus puncak pada sumbu tegak, regresi kuadrat terkecil memberi *m* = 0,1988 µA·L/µg, *b* = 0,820 µA, $s_y$ = 0,012 µA.
 
 Setelah koreksi latar, intersep mewakili arus yang dihasilkan Pb dari sampel. Untuk mengubah arus itu menjadi konsentrasi, kita bagi dengan kemiringan sesuai persamaan (3.11), sehingga $x_\text{labu} = 0{,}820/0{,}1988 = 4{,}125$ µg/L. Sampel diencerkan dua kali (5,00 → 10,00 mL), sehingga kadar sampel **8,25 µg/L**.
 
@@ -172,7 +170,7 @@ Untuk menaksir ketidakpastian titik potong, kita gunakan persamaan (3.12) dengan
 
 $$s_{x_\text{E}} = \frac{0{,}0120}{0{,}1988}\sqrt{\frac{1}{5} + \frac{1{,}814^2}{0{,}1988^2 \times 62{,}5}} = 0{,}0602 \times 1{,}238 = 0{,}075\ \mu\text{g/L}$$
 
-Pengenceran dua kali juga mengalikan simpangan baku dengan dua. Dengan angka sebelum pembulatan kita memperoleh 2 × 0,07454 = 0,1491 µg/L. Setengah lebar selang 95 % ialah 3,182 × 0,1491 ≈ 0,47 µg/L. Taksiran sebelum pembulatan 8,2495 µg/L memberikan **(8,2 ± 0,5) µg/L** bila ketidakpastian ditulis dengan satu angka penting.
+Pengenceran dua kali juga mengalikan simpangan baku dengan dua. Dengan angka sebelum pembulatan kita memperoleh 2 × 0,07454 = 0,1491 µg/L. Setengah lebar selang 95 % adalah 3,182 × 0,1491 ≈ 0,47 µg/L. Taksiran sebelum pembulatan 8,2495 µg/L memberikan **(8,2 ± 0,5) µg/L** bila ketidakpastian ditulis dengan satu angka penting.
 
 (b) Labu pertama dan ketiga berbeda sebesar 5,00 µg/L dalam konsentrasi Pb tambahan. Selisih arus keduanya memberi respons terhadap tambahan itu dalam matriks sampel. Dengan persamaan (3.13), $[\text{X}]_\text{f} = 0{,}82 \times 5{,}00/(1{,}83 - 0{,}82) = 4{,}06$ µg/L, sehingga setelah memperhitungkan pengenceran dua kali kita memperoleh kadar Pb dalam sampel sebesar 8,1 µg/L.
 
@@ -188,7 +186,7 @@ Pada larutan ukur, rasio luas puncak sama dengan rasio kadar dikalikan *F*. Untu
 
 **Soal {{lod}}.** (a) Untuk menilai satu pembacaan, kita tentukan dahulu ambang keputusan. Pada pendekatan normal satu sisi dengan risiko positif palsu sekitar 5 %, ambangnya berada 1,645 simpangan baku di atas rerata blangko, yaitu $0{,}012 + 1{,}645 \times 0{,}0021 = 0{,}0155$. Untuk menaksir rerata sinyal pada batas deteksi praktis, kita gunakan tiga simpangan baku sehingga $y_\text{BD} = 0{,}012 + 3 \times 0{,}0021 = 0{,}0183$.
 
-Untuk mengubah sinyal menjadi kadar, kita kurangi dahulu rerata blangko dan bagi kenaikan sinyal dengan kemiringan. Taksiran batas deteksi ialah $3 \times 0{,}0021/0{,}0748 = 0{,}084$ mg/L. Dengan sepuluh simpangan baku, taksiran batas kuantitasinya ialah $10 \times 0{,}0021/0{,}0748 = 0{,}28$ mg/L.
+Untuk mengubah sinyal menjadi kadar, kita kurangi dahulu rerata blangko dan bagi kenaikan sinyal dengan kemiringan. Taksiran batas deteksi adalah $3 \times 0{,}0021/0{,}0748 = 0{,}084$ mg/L. Dengan sepuluh simpangan baku, taksiran batas kuantitasinya adalah $10 \times 0{,}0021/0{,}0748 = 0{,}28$ mg/L.
 
 (b) Bandingkan dahulu pembacaan 0,026 dengan ambang keputusan 0,0155. Karena sinyal melewati ambang, analit dinyatakan terdeteksi. Taksiran kadarnya (0,026 − 0,012)/0,0748 ≈ 0,19 mg/L. Nilai ini lebih rendah daripada BK 0,28 mg/L. Menurut aturan latihan, tuliskan **“terdeteksi, di bawah batas kuantitasi (< 0,28 mg/L)”**. Angka 0,19 mg/L dapat dicatat sebagai perkiraan internal.
 

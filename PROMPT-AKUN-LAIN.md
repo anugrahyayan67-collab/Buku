@@ -78,7 +78,7 @@ Cara kerja:
 
 Daftar pekerjaan yang belum selesai, **berurutan**. Bila tidak ada perintah khusus, kerjakan butir ☐ pertama. Setelah selesai, ubah menjadi ☑ (dengan tanggal) di daftar ini juga.
 
-1. ◐ **Kimia Analitik 1** (`kimia-analitik/`): isi, gambar, dan pembuka Bab 1–18 ☑; kalimat Bab 4–18 dipoles dan angka contoh dihitung ulang ☑ (22-12-2026). Tersisa: usul 04-A sampai 04-C di `kimia-analitik/telaah/Kerja/Lintas.md`, cek sumber primer, pemeriksaan lintas bab, Lampiran A–F, dan indeks. Label "Edisi Pertama (cetak coba)" dilepas sesudah itu. Mulai dari `kimia-analitik/telaah/LANJUT.md`.
+1. ◐ **Kimia Analitik 1** (`kimia-analitik/`): isi, gambar, dan pembuka Bab 1–18 ☑; kalimat Bab 1–18 (materi, ringkasan, pembahasan) dipoles dan angka contoh dihitung ulang ☑ (22-12-2026). Tersisa: usul 04-A sampai 04-C di `kimia-analitik/telaah/Kerja/Lintas.md`, cek sumber primer, pemeriksaan lintas bab, Lampiran A–F, dan indeks. Label "Edisi Pertama (cetak coba)" dilepas sesudah itu. Mulai dari `kimia-analitik/telaah/LANJUT.md`.
 2. ☑ (21-11-2026) **Kimia Fisika 1, Bab 15 Termodinamika Permukaan** (`termodinamika-kimia/`). Lihat catatan status di `termodinamika-kimia/RENCANA.md`; bila sudah ☑ di sana, lewati. Subbab: tegangan permukaan dan energi permukaan · persamaan Young–Laplace · kapilaritas dan sudut kontak · persamaan Kelvin dan nukleasi · persamaan adsorpsi Gibbs · surfaktan dan misel · isoterm adsorpsi (Langmuir, BET). Setelah selesai, "Penutup" buku ada di akhir Bab 15 (bukan Bab 14).
 3. ☐ **Kimia Fisika 1: soal Bab 3, 6, 7, 8 dilengkapi sampai ± 80** (pakai `alat/tebal.py`).
 4. ☐ **Kimia Fisika 1: baca ulang kejelasan Bab 1–15**, satu bab per putaran; catat temuan dan perbaikan di `termodinamika-kimia/REVISI.md`.

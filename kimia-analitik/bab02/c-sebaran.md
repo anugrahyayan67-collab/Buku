@@ -30,7 +30,7 @@ Agar satu tabel peluang dapat dipakai untuk kadar dengan berbagai satuan, kita n
 
 $$z = \frac{x - \mu}{\sigma} \qquad \text{(2.10)}$$
 
-Jika *z* = −2, hasil berada dua simpangan baku di bawah rerata. Jika *z* = +2, jaraknya sama tetapi letaknya di atas rerata. Pada tabel normal kumulatif, nilai yang dibaca untuk *z* ialah luas di sebelah kiri *z*. Untuk mencari peluang di sebelah kanan, kurangkan luas tersebut dari satu. Fungsi kumulatif ini lazim ditulis $\Phi(z)$.
+Jika *z* = −2, hasil berada dua simpangan baku di bawah rerata. Jika *z* = +2, jaraknya sama tetapi letaknya di atas rerata. Pada tabel normal kumulatif, nilai yang dibaca untuk *z* adalah luas di sebelah kiri *z*. Untuk mencari peluang di sebelah kanan, kurangkan luas tersebut dari satu. Fungsi kumulatif ini lazim ditulis $\Phi(z)$.
 
 ::: {.contoh}
 **Contoh 2.12 · Seberapa jarang sebuah hasil?**
@@ -106,9 +106,9 @@ Pada pembilang, setiap kelompok menyumbang jumlah kuadrat simpangan dari reratan
 
 Kadar kalium (% K) tiga sampel pupuk ditentukan dengan metode yang sama: sampel 1: 2,31; 2,27; 2,35. Sampel 2: 4,82; 4,90; 4,85; 4,87. Sampel 3: 1,12; 1,09; 1,15. Hitung simpangan baku gabungan.
 
-**Perkiraan.** Bayangkan kita membandingkan dua hasil dari pupuk yang berbeda. Selisihnya dapat mencerminkan perbedaan kadar kalium dalam kedua pupuk, padahal yang kita cari ialah seberapa jauh hasil berubah ketika pupuk yang sama diukur berulang kali. Karena itu, kita menilai sebaran hasil di sekitar rerata masing-masing pupuk dahulu. Simpangan baku gabungannya harus berada di antara simpangan baku terkecil dan terbesar.
+**Perkiraan.** Bayangkan kita membandingkan dua hasil dari pupuk yang berbeda. Selisihnya dapat mencerminkan perbedaan kadar kalium dalam kedua pupuk, padahal yang kita cari adalah seberapa jauh hasil berubah ketika pupuk yang sama diukur berulang kali. Karena itu, kita menilai sebaran hasil di sekitar rerata masing-masing pupuk dahulu. Simpangan baku gabungannya harus berada di antara simpangan baku terkecil dan terbesar.
 
-**Penyelesaian.** Untuk pupuk pertama, rerata kadar K adalah 2,310 %. Ketiga simpangan dari rerata itu, dalam poin persentase, ialah 0, −0,04, dan +0,04. Jumlah kuadratnya 0² + (−0,04)² + 0,04² = 0,0032. Dengan cara yang sama, kita memperoleh hasil untuk ketiga pupuk.
+**Penyelesaian.** Untuk pupuk pertama, rerata kadar K adalah 2,310 %. Ketiga simpangan dari rerata itu, dalam poin persentase, adalah 0, −0,04, dan +0,04. Jumlah kuadratnya 0² + (−0,04)² + 0,04² = 0,0032. Dengan cara yang sama, kita memperoleh hasil untuk ketiga pupuk.
 
 | Pupuk | Banyak hasil | Rerata K (%) | Jumlah kuadrat simpangan (poin persentase)² | Derajat kebebasan |
 |---|---|---|---|---|
@@ -190,7 +190,7 @@ Dari data Contoh 2.13 ($\bar{x}$ = 48,15; *s* = 0,464; *N* = 6), hitung selang k
 
 **Perkiraan.** Kita menggunakan data yang sama untuk ketiga selang, sehingga pusatnya tetap di 48,15. Bayangkan kita mengulangi seluruh percobaan berkali-kali dan membuat selang baru dari setiap rangkaian hasil. Agar lebih banyak selang mencakup rerata populasi, kita perlu menjangkau lebih jauh di kedua sisi rerata sampel. Jadi, selang kepercayaan 99 % akan paling lebar.
 
-**Penyelesaian.** Enam pengamatan memberi $\nu=6-1=5$. Pada baris 5 Tabel 2.1, pilih kolom 90 %, 95 %, dan 99 %. Nilai kritis *t* yang sesuai ialah 2,015, 2,571, dan 4,032. Galat bakunya sama untuk ketiga perhitungan, yaitu 0,464/√6 ≈ 0,189 mg/100 mL. Kalikan nilai ini dengan tiap nilai kritis untuk memperoleh setengah lebar selang. Semua kadar dalam tabel berikut dinyatakan dalam mg/100 mL.
+**Penyelesaian.** Enam pengamatan memberi $\nu=6-1=5$. Pada baris 5 Tabel 2.1, pilih kolom 90 %, 95 %, dan 99 %. Nilai kritis *t* yang sesuai adalah 2,015, 2,571, dan 4,032. Galat bakunya sama untuk ketiga perhitungan, yaitu 0,464/√6 ≈ 0,189 mg/100 mL. Kalikan nilai ini dengan tiap nilai kritis untuk memperoleh setengah lebar selang. Semua kadar dalam tabel berikut dinyatakan dalam mg/100 mL.
 
 | Tingkat kepercayaan | $t\,s/\sqrt{N}$ | Selang kepercayaan |
 |---|---|---|
@@ -200,7 +200,7 @@ Dari data Contoh 2.13 ($\bar{x}$ = 48,15; *s* = 0,464; *N* = 6), hitung selang k
 
 **Memahami hasil.** Untuk tingkat kepercayaan 95 %, batas bawahnya 48,15 − 0,49 = 47,66 mg/100 mL dan batas atasnya 48,64 mg/100 mL. Pada tingkat 99 %, kita perlu menjangkau lebih jauh di kedua sisi rerata agar prosedur ini mencakup rerata populasi lebih sering. Data dan rerata sampel tetap sama.
 
-Kita sekarang juga dapat memeriksa angka pembuka di subbab 2.1. Enam titrasi asam memberi rerata 24,8717 mL dan *s* ≈ 0,0462 mL. Dengan *t* = 2,571, setengah lebar selang 95 % ialah 2,571 × 0,0462/√6 ≈ 0,0485 mL. Setelah pembulatan, kita memperoleh kembali (24,87 ± 0,05) mL.
+Kita sekarang juga dapat memeriksa angka pembuka di subbab 2.1. Enam titrasi asam memberi rerata 24,8717 mL dan *s* ≈ 0,0462 mL. Dengan *t* = 2,571, setengah lebar selang 95 % adalah 2,571 × 0,0462/√6 ≈ 0,0485 mL. Setelah pembulatan, kita memperoleh kembali (24,87 ± 0,05) mL.
 :::
 
 ### Apa arti "95 %" sebenarnya?
@@ -214,11 +214,11 @@ Jika percobaan ini diulang sangat banyak kali dengan asumsi model terpenuhi, sek
 ::: {.ilmuwan}
 **Jejak ilmuwan · William S. Gosset, "Student", 1908**
 
-Di awal abad ke-20, pabrik bir Guinness di Dublin mempekerjakan lulusan kimia dan matematika untuk mengendalikan mutu bahan bakunya: barli, hop, dan ragi. Salah satunya William Sealy Gosset. Masalahnya sangat praktis: setiap percobaan di ladang atau tempat pembuatan bir mahal dan lambat, sehingga Gosset sering hanya punya empat atau lima hasil. Statistika pada masa itu dibangun untuk data yang banyak, dan memperlakukan simpangan baku dari beberapa data seolah-olah ia simpangan baku sebenarnya. Gosset menyadari bahwa untuk sampel kecil cara ini terlalu optimistis: selang yang dihitung terlalu sempit, dan kesimpulan "berbeda nyata" terlalu sering salah.
+Di awal abad ke-20, pabrik bir Guinness di Dublin mempekerjakan lulusan kimia dan matematika untuk mengendalikan mutu bahan bakunya, yaitu barli, hop, dan ragi. Salah satunya adalah William Sealy Gosset. Persoalan yang ia hadapi sangat praktis. Setiap percobaan di ladang atau di tempat pembuatan bir mahal dan lambat, sehingga ia sering hanya mempunyai empat atau lima hasil. Padahal, statistika pada masa itu dibangun untuk data yang banyak. Simpangan baku dari beberapa data saja diperlakukan seolah-olah sama dengan simpangan baku populasi. Gosset menyadari bahwa untuk sampel kecil cara ini terlalu optimistis. Selang yang dihitung terlalu sempit, sehingga orang terlalu sering menyimpulkan bahwa dua hasil berbeda nyata.
 
-Ia lalu menghitung sebaran yang tepat untuk perbandingan $(\bar{x} - \mu)/(s/\sqrt{N})$ bila *s* dihitung dari data yang sama, dan mengujinya dengan percobaan acak yang ia kerjakan dengan tangan. Hasilnya terbit pada 1908 di jurnal *Biometrika* dengan judul "The probable error of a mean". Gosset tidak memakai namanya sendiri, karena Guinness tidak mengizinkan karyawannya menerbitkan hasil kerja perusahaan atas nama mereka; ia menulis dengan nama samaran "Student". Ronald Fisher kemudian mengembangkan dan menyebarluaskan karya itu, dan sebaran itu sejak lama dikenal sebagai sebaran *t* Student.
+Ia lalu mencari sebaran yang tepat untuk perbandingan $(\bar{x} - \mu)/(s/\sqrt{N})$ bila *s* dihitung dari data yang sama, dan mengujinya dengan percobaan acak yang ia kerjakan dengan tangan. Hasilnya terbit pada 1908 di jurnal *Biometrika* dengan judul "The probable error of a mean". Guinness tidak mengizinkan karyawannya menerbitkan hasil kerja perusahaan atas nama mereka, sehingga Gosset memakai nama samaran "Student". Ronald Fisher kemudian mengembangkan dan menyebarluaskan karya itu. Sampai sekarang kita mengenalnya sebagai sebaran *t* Student.
 
-*Pelajaran untuk kita:* Bayangkan kita hanya mempunyai lima hasil seperti yang sering dihadapi Gosset. Kita memakai kelima angka itu sekaligus untuk menaksir rerata dan sebarannya. Ketika memilih nilai kritis, kita harus memperhitungkan bahwa taksiran sebaran dari lima hasil saja masih mudah berubah.
+*Pelajaran untuk kita.* Bayangkan kita hanya mempunyai lima hasil seperti yang sering dihadapi Gosset. Kelima angka itu kita pakai sekaligus untuk menaksir rerata dan sebarannya. Karena taksiran sebaran dari lima hasil masih mudah berubah, nilai kritis yang kita pakai harus lebih besar daripada nilai untuk data yang banyak.
 :::
 
 ### Merencanakan jumlah ulangan
@@ -246,7 +246,9 @@ Ambil bilangan bulat terkecil yang memenuhi syarat, yaitu **7 ulangan**. Dengan 
 ::: {.otak}
 **Otak-atik: σ diketahui atau tidak?**
 
-Kembali ke data Contoh 2.13, tetapi kali ini anggap hanya tiga hasil pertama yang ada: 48,2; 47,6; 48,9. Reratanya 48,23 dan *s* = 0,65. Dengan *t* (ν = 2): selang 95 % = $48{,}23 \pm 4{,}303 \times 0{,}65/\sqrt{3} = 48{,}23 \pm 1{,}62$. Bila laboratorium sudah tahu σ = 0,40 dari pengalaman panjang, selangnya $48{,}23 \pm 1{,}96 \times 0{,}40/\sqrt{3} = 48{,}23 \pm 0{,}45$, hampir empat kali lebih sempit dengan data yang sama. Ada dua hal yang mempersempit selang kedua. Nilai kritisnya lebih kecil dan simpangan baku jangka panjang kebetulan lebih kecil daripada *s* yang kita peroleh dari tiga titrasi ini. Sebelum menggunakan data jangka panjang, periksa apakah kondisi pengukuran masih sebanding dan presisi metode tetap stabil (kartu kendali, subbab 3.12).
+Kembali ke data Contoh 2.13, tetapi kali ini anggap hanya ada tiga hasil pertama, yaitu 48,2; 47,6; dan 48,9. Reratanya 48,23 dan *s* = 0,65. Dengan nilai *t* untuk ν = 2, selang 95 % menjadi $48{,}23 \pm 4{,}303 \times 0{,}65/\sqrt{3} = 48{,}23 \pm 1{,}62$. Bila laboratorium sudah mengetahui σ = 0,40 dari pengalaman panjang, selangnya $48{,}23 \pm 1{,}96 \times 0{,}40/\sqrt{3} = 48{,}23 \pm 0{,}45$, hampir empat kali lebih sempit dengan data yang sama.
+
+Ada dua hal yang mempersempit selang kedua. Nilai kritisnya lebih kecil, dan simpangan baku jangka panjang kebetulan lebih kecil daripada *s* dari tiga titrasi ini. Sebelum memakai data jangka panjang, periksa apakah kondisi pengukuran masih sebanding dan presisi metode tetap stabil (kartu kendali, subbab 3.12).
 :::
 
 ::: {.inti}

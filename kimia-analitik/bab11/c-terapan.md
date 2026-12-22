@@ -98,7 +98,7 @@ Larutan mengandung Fe³⁺ dan Zn²⁺, masing-masing 0,0100 M. Untuk model ini,
 
 $$\frac{C}{1+K'_{\mathrm{Fe}}y}=y+\frac{C K'_{\mathrm{Zn}}y}{1+K'_{\mathrm{Zn}}y}.$$
 
-Ruas kiri berkurang ketika *y* bertambah, sedangkan ruas kanan bertambah, jadi hanya ada satu jawaban. Pada *y* = 5 × 10⁻⁸ M ruas kiri masih lebih besar, dan pada 6 × 10⁻⁸ M sudah lebih kecil; mempersempit selang ini memberi *y* ≈ 5,55 × 10⁻⁸ M. Maka [ZnY²⁻]/[Zn′] = *K*′Zn*y* ≈ **4,49 × 10⁻⁵**. Hanya sekitar 0,0045 % seng terikat. Walaupun kecil dibandingkan jumlah seng, [ZnY²⁻] ≈ 2,24 × 10⁻⁷ M masih empat kali [Y′], sehingga mengabaikannya dalam neraca EDTA akan memberi taksiran [Y′] terlalu besar. Bagi titrasi besi, seng praktis tidak ada.
+Ruas kiri berkurang ketika *y* bertambah, sedangkan ruas kanan bertambah, jadi hanya ada satu jawaban. Pada *y* = 5 × 10⁻⁸ M ruas kiri masih lebih besar, dan pada 6 × 10⁻⁸ M sudah lebih kecil; mempersempit selang ini memberi *y* ≈ 5,55 × 10⁻⁸ M. Maka [ZnY²⁻]/[Zn′] = *K*′Zn*y* ≈ **4,49 × 10⁻⁵**. Hanya sekitar 0,0045 % seng terikat. Walaupun kecil dibandingkan dengan jumlah seng, [ZnY²⁻] ≈ 2,24 × 10⁻⁷ M masih empat kali [Y′], sehingga mengabaikannya dalam neraca EDTA akan memberi taksiran [Y′] terlalu besar. Bagi titrasi besi, seng praktis tidak ada.
 
 (c) Sesudah titik akhir besi, pH dinaikkan ke 5–6 dengan bufer asetat, lalu seng dititrasi dengan EDTA memakai jingga xilenol. FeY⁻ tetap terikat karena pada pH yang lebih tinggi kompleks itu malah makin stabil. Untuk menghitung seng, kita gunakan pertambahan volume sejak titik akhir pertama.
 
@@ -179,8 +179,8 @@ Menurut pengelompokan USGS, air dengan kesadahan sampai 60 mg CaCO₃/L tergolon
 
 **Prosedurnya** adalah hasil langsung dari subbab 11.4–11.7:
 
-- **Kesadahan total**: sampel dibufer pada pH 10 dengan NH₃/NH₄Cl, diberi EBT atau kalmagit (dengan MgY²⁻ bila magnesium kurang), dititrasi dengan EDTA sampai merah anggur menjadi biru. Ca dan Mg sama-sama terhitung.
-- **Kesadahan kalsium**: sampel dibasakan dengan NaOH sampai pH 12–13. Mg²⁺ mengendap sebagai Mg(OH)₂ dan tidak bereaksi; Ca²⁺ dititrasi dengan murexida atau kalkon.
+- Untuk **kesadahan total**, sampel dibufer pada pH 10 dengan NH₃/NH₄Cl dan diberi EBT atau kalmagit (dengan MgY²⁻ bila magnesium kurang). Titrasi dengan EDTA dihentikan ketika merah anggur berubah menjadi biru. Ca dan Mg sama-sama terhitung.
+- Untuk **kesadahan kalsium**, sampel dibasakan dengan NaOH sampai pH 12–13. Mg²⁺ mengendap sebagai Mg(OH)₂ dan tidak bereaksi, sehingga hanya Ca²⁺ yang dititrasi, dengan indikator murexida atau kalkon.
 - **Magnesium** diperoleh dari selisih keduanya setelah hasil dinyatakan dalam satuan setara yang sama (mmol/L). Gunakan dua alikuot terpisah agar EDTA yang telah mengikat Mg pada pH 10 tidak ikut terbawa ke penetapan Ca.
 
 Anggapan bahwa Mg tetap terlarut pada pH 10 perlu diperiksa. Dengan *K*sp Mg(OH)₂ = 7,1 × 10⁻¹², batas jenuh [Mg²⁺] sekitar 7,1 × 10⁻⁴ M pada pH 10, cukup untuk air tawar biasa, tetapi hanya 7,1 × 10⁻⁹ M pada pH 12,5. Selain kesetimbangan, kecepatan pembentukan dan pelarutan endapan ikut menentukan hasil. Karena itu, ikuti batas waktu metode dan periksa kekeruhan serta perolehan kembali. Kurva Mg di subbab 11.7 menggambarkan model tanpa endapan.

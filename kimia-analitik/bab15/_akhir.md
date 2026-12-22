@@ -19,7 +19,7 @@
 
 **15.2** (a) Sumbangan benzena 0,20 × 95,2 = 19,04 mmHg dan toluena 0,80 × 28,4 = 22,72 mmHg. Jadi, *y*B = 19,04/(19,04 + 22,72) ≈ **0,456**. (b) Uap mengeluarkan benzena dalam proporsi lebih besar daripada kandungannya di labu. Residu makin kaya toluena sehingga pada tekanan tetap suhu didihnya naik.
 
-**15.3** (a) Nisbah dalam uap ialah 0,376/0,624 dan dalam cairan 0,20/0,80. Membagi keduanya memberi α ≈ **2,41**. (b) Jika pengayaan tiap tahap diteruskan seluruhnya, nisbah akhir menjadi 1,05¹⁰ ≈ **1,63 kali** nisbah semula.
+**15.3** (a) Nisbah dalam uap adalah 0,376/0,624 dan dalam cairan 0,20/0,80. Membagi keduanya memberi α ≈ **2,41**. (b) Jika pengayaan tiap tahap diteruskan seluruhnya, nisbah akhir menjadi 1,05¹⁰ ≈ **1,63 kali** nisbah semula.
 
 **15.4** (a) Dalam 50 mol distilat ada 50 × 0,654 = 32,7 mol benzena. Dibandingkan dengan 50 mol benzena semula, perolehan kembali **65,4 %**. (b) Setiap tetes berasal dari residu yang makin miskin benzena. Pada α tetap di atas satu, turunnya *x* diikuti turunnya *y*.
 
@@ -33,7 +33,7 @@
 
 **15.9** (a) Selama kedua fase cair masih ada, jumlah kedua tekanan uap mencapai tekanan luar lebih dahulu daripada masing-masing secara terpisah. (b) Untuk satu fase cair, kontribusi setiap zat bergantung pada aktivitasnya dalam campuran. Gunakan hukum Raoult jika ideal atau hukum Henry dalam batas pengenceran yang sesuai. Zat yang larut dalam air masih dapat ikut ke fase uap.
 
-**15.10** (a) Selisih volume 8,30 mL setara dengan 8,30 × 0,0500 = 0,415 mmol N atau 5,813 mg N. Dari 250,0 mg tepung kita peroleh **2,33 % N**. Dengan angka penjaga dan faktor 6,25 dari soal, hasilnya **14,5 % protein kasar**. (b) Asam borat membantu menangkap NH₃ dan terbentuk kembali selama titrasi. Jumlah yang ditentukan dari HCl ialah ekuivalen basa yang tertangkap. Pada titrasi balik, jumlah HCl awal saling menghapus jika sampel dan blangko menerima jumlah asam awal yang sama dan seluruh sisa asam dititrasi dengan cara yang sama.
+**15.10** (a) Selisih volume 8,30 mL setara dengan 8,30 × 0,0500 = 0,415 mmol N atau 5,813 mg N. Dari 250,0 mg tepung kita peroleh **2,33 % N**. Dengan angka penjaga dan faktor 6,25 dari soal, hasilnya **14,5 % protein kasar**. (b) Asam borat membantu menangkap NH₃ dan terbentuk kembali selama titrasi. Jumlah yang ditentukan dari HCl adalah ekuivalen basa yang tertangkap. Pada titrasi balik, jumlah HCl awal saling menghapus jika sampel dan blangko menerima jumlah asam awal yang sama dan seluruh sisa asam dititrasi dengan cara yang sama.
 
 # Pertanyaan
 
@@ -120,13 +120,13 @@
 
 $$\Delta H_\mathrm{uap}=\frac{8{,}314\ln(149{,}0/23{,}69)}{1/298{,}15-1/333{,}15}\approx 43\,388\ \mathrm{J/mol}.$$
 
-Jadi, taksiran entalpi penguapan dalam rentang 25–60 °C ialah **43,4 kJ/mol**.
+Jadi, taksiran entalpi penguapan dalam rentang 25–60 °C adalah **43,4 kJ/mol**.
 
-*Cara berpikir:* kedua titik memberi kemiringan rata-rata garis pada grafik ln tekanan terhadap 1/*T*. Nilai 43,4 berada di antara 43,99 dan 40,7 kJ/mol, lebih dekat ke nilai pada 25 °C. Kedua suhu pengukuran memang berada di bagian bawah rentang 25–100 °C.
+*Cara berpikir:* dua titik memberi kemiringan rata-rata grafik ln tekanan terhadap 1/*T*. Hasil 43,4 kJ/mol masuk akal karena terletak di antara nilai pada 25 °C (43,99) dan pada titik didih (40,7 kJ/mol). Letaknya lebih dekat ke nilai pertama, sebab pengukurannya memang dilakukan pada 25–60 °C.
 
-**Soal {{raoult}}.** Toluena mengisi sisa fraksi mol cairan, yaitu 1 − 0,30 = 0,70. Menurut hukum Raoult, tekanan parsial benzena ialah 0,30 × 95,2 = 28,56 mmHg dan tekanan parsial toluena 0,70 × 28,4 = 19,88 mmHg. Jumlahnya 48,44 mmHg atau sekitar **48,4 mmHg**. Fraksi mol benzena di uap ialah 28,56/48,44 ≈ **0,590**.
+**Soal {{raoult}}.** Toluena mengisi sisa fraksi mol cairan, yaitu 1 − 0,30 = 0,70. Menurut hukum Raoult, tekanan parsial benzena adalah 0,30 × 95,2 = 28,56 mmHg dan tekanan parsial toluena 0,70 × 28,4 = 19,88 mmHg. Jumlahnya 48,44 mmHg atau sekitar **48,4 mmHg**. Fraksi mol benzena di uap adalah 28,56/48,44 ≈ **0,590**.
 
-*Cara berpikir:* gunakan tekanan tanpa pembulatan untuk menghitung fraksi mol. Sebagai pemeriksaan, bandingkan nisbah benzena terhadap toluena di uap dengan nisbahnya di cairan. Hasilnya (28,56/19,88)/(0,30/0,70) = 95,2/28,4 ≈ 3,35. Faktor ini cocok dengan nisbah tekanan uap murni.
+*Cara berpikir:* uap lebih kaya benzena daripada cairannya. Untuk memeriksa seberapa kaya, bandingkan nisbah benzena terhadap toluena di kedua fase. Hasilnya (28,56/19,88)/(0,30/0,70) = 95,2/28,4 ≈ 3,35, tepat sama dengan nisbah tekanan uap murninya.
 
 **Soal {{tuas}}.** Pada suhu yang diberikan, kedua tekanan uap murni sudah diketahui. Dengan *x*B untuk benzena dan 1 − *x*B untuk toluena, syarat tekanan total menjadi 760 = 1021*x*B + 407(1 − *x*B). Maka *x*B = (760 − 407)/(1021 − 407) = 353/614 ≈ **0,575**. Tekanan parsial benzena dibagi 760 memberi *y*B = (353/614) × 1021/760 ≈ **0,772**.
 
@@ -136,7 +136,7 @@ Dengan angka penjaga, *V*/*F* = (0,60 − 0,574919)/(0,772358 − 0,574919) ≈ 
 
 **Soal {{alpha}}.** Jika α = 2, persamaan (15.6) menjadi *y* = 2*x*/(1 + *x*). Untuk *x* = 0,20, kita mendapat 0,40/1,20 ≈ **0,333**. Untuk *x* = 0,50 hasilnya 1,00/1,50 ≈ **0,667**. Untuk *x* = 0,80 hasilnya 1,60/1,80 ≈ **0,889**.
 
-*Cara berpikir:* pada contoh terakhir, nisbah A/B dalam cairan ialah 0,80/0,20 = 4. Dalam uap kita memperoleh *y* = 8/9 sehingga nisbah A/B ialah 8. Jadi, nisbahnya tepat dua kali semula walaupun kenaikan fraksi mol hanya sekitar 0,089.
+*Cara berpikir:* α = 2 berarti setiap penguapan melipatduakan **nisbah** A/B, bukan fraksi molnya. Pada *x* = 0,80, nisbah dalam cairan 0,80/0,20 = 4 dan dalam uap menjadi 8. Fraksi molnya hanya naik sekitar 0,089. Itulah sebabnya pemurnian terasa makin lambat di dekat ujung.
 
 **Soal {{rayleigh}}.** Ambil 100 mol campuran yang mengandung 40 mol A. Setelah 40 mol distilat terkumpul, sisa cairan 60 mol. Untuk mencari komposisi residu, pada persamaan (15.7) kita samakan ruas berikut dengan ln 0,60 ≈ −0,51083.
 
@@ -148,21 +148,21 @@ Pada *x* = 0,25 hasilnya sekitar −0,570. Pada *x* = 0,30 hasilnya sekitar −0
 
 **Soal {{operasi}}.** Pada *R* = 4 dan *x*D = 0,98, garis operasi memberi $y_{n+1}=0{,}80x_n+0{,}196$. Untuk α = 2, persamaan kesetimbangan yang telah dibalik memberi $x_n=y_n/(2-y_n)$. Pendingin total membuat komposisi uap puncak sama dengan komposisi distilat, sehingga *y*₁ = 0,98.
 
-Cairan yang setimbang dengan uap ini mempunyai *x*₁ = 0,98/(2 − 0,98) ≈ 0,96078. Dari garis operasi, *y*₂ = 0,80 × 0,96078 + 0,196 ≈ 0,96463. Kembali ke persamaan kesetimbangan kita memperoleh *x*₂ ≈ 0,93167. Fraksi mol cairan dari pelat pertama sampai kedelapan berturut-turut ialah 0,961, 0,932, 0,889, 0,830, 0,755, 0,667, 0,574, dan 0,487. Jadi, pelat ke-**8** yang pertama memenuhi syarat.
+Cairan yang setimbang dengan uap ini mempunyai *x*₁ = 0,98/(2 − 0,98) ≈ 0,96078. Dari garis operasi, *y*₂ = 0,80 × 0,96078 + 0,196 ≈ 0,96463. Kembali ke persamaan kesetimbangan kita memperoleh *x*₂ ≈ 0,93167. Fraksi mol cairan dari pelat pertama sampai kedelapan berturut-turut adalah 0,961, 0,932, 0,889, 0,830, 0,755, 0,667, 0,574, dan 0,487. Jadi, pelat ke-**8** yang pertama memenuhi syarat.
 
-*Cara berpikir:* bandingkan pelat ketujuh dan kedelapan dengan 0,50. Pada refluks total, ln 49/ln 2 ≈ 5,61 sehingga enam tahap utuh sudah cukup untuk melampaui batas itu. Perlu lebih banyak tahap ketika sebagian kondensat diambil sebagai produk.
+*Cara berpikir:* pada refluks total, ln 49/ln 2 ≈ 5,61, sehingga enam tahap utuh sudah cukup. Dengan *R* = 4 diperlukan delapan. Selisih dua tahap itu adalah harga yang dibayar karena sebagian kondensat diambil sebagai produk.
 
 **Soal {{fenske}}.** Pada kedua ujung, nisbah A/B berubah dari 0,02/0,98 = 1/49 ke 0,98/0,02 = 49. Faktor pengayaannya 49² = 2401. Dari Fenske, *N*min = ln 2401/ln 2 ≈ **11,23 tahap** atau 12 tahap utuh pada refluks total.
 
 Untuk umpan cair jenuh dengan *x*F = 0,40, persamaan (15.10) memberi *R*min = [0,98/0,40 − 2 × 0,02/0,60]/(2 − 1) ≈ **2,3833**. Mengalikan dengan 1,3 memberi *R* kerja ≈ **3,10**.
 
-*Cara berpikir:* kita dapat menghitung jumlah tahap minimum tanpa mengetahui komposisi umpan karena pada refluks total yang kita ikuti adalah pengayaan dari ujung ke ujung. Saat produk diambil, komposisi dan keadaan umpan memengaruhi batas refluks. Soal 38 menggunakan kedua batas ini untuk menaksir jumlah tahap kerja.
+*Cara berpikir:* *N*min dapat dihitung tanpa mengetahui komposisi umpan, sebab pada refluks total yang penting hanya komposisi di kedua ujung kolom. *R*min berbeda. Begitu produk diambil, komposisi dan keadaan umpan ikut menentukan. Soal 38 memakai kedua batas ini untuk menaksir jumlah tahap kerja.
 
 **Soal {{azeotrop}}.** Dalam 100 g campuran terdapat 95,6/46,07 ≈ 2,075 mol etanol dan 4,4/18,015 ≈ 0,244 mol air. Jadi, fraksi mol etanol sekitar 2,075/(2,075 + 0,244) = **0,895**.
 
-Sebelum pencampuran, volume etanol ialah 95,6/0,789 ≈ 121,17 mL dan volume air 4,4/0,997 ≈ 4,41 mL. Jika volume dianggap aditif seperti diminta soal, volume akhir sekitar 125,58 mL. Persentase volumenya (121,17/125,58) × 100 % ≈ **96,5 % v/v**.
+Sebelum pencampuran, volume etanol adalah 95,6/0,789 ≈ 121,17 mL dan volume air 4,4/0,997 ≈ 4,41 mL. Jika volume dianggap aditif seperti diminta soal, volume akhir sekitar 125,58 mL. Persentase volumenya (121,17/125,58) × 100 % ≈ **96,5 % v/v**.
 
-*Cara berpikir:* untuk persen volume, penyebut yang sebenarnya adalah volume akhir larutan pada suhu acuan. Etanol dan air mengalami penyusutan volume ketika dicampur. Dengan demikian, volume terukur lebih kecil daripada jumlah kedua volume awal dan persentase volume sebenarnya lebih tinggi daripada taksiran aditif.
+*Cara berpikir:* angka 96,5 % ini taksiran yang sedikit terlalu rendah. Etanol dan air menyusut ketika dicampur, sehingga volume akhir yang sebenarnya lebih kecil daripada jumlah kedua volume awal, dan persentase volume etanolnya sedikit lebih tinggi.
 
 **Soal {{vakum}}.** Titik didih normal 300 °C sama dengan 573,15 K. Menurut aturan Trouton, Δ*H*uap ≈ 88 × 573,15 ≈ 50 437 J/mol. Untuk tekanan *P* dalam mmHg, persamaan (15.1) memberi
 
@@ -170,21 +170,21 @@ $$\frac{1}{T}=\frac{1}{573{,}15}-\frac{8{,}314}{50\,437}\ln\frac{P}{760}.$$
 
 Pada 1,0 mmHg diperoleh 352,34 K atau sekitar **79 °C**. Pada 10 mmHg diperoleh 406,73 K atau sekitar **134 °C**.
 
-*Cara berpikir:* urutannya sesuai dengan dugaan karena pada tekanan lebih rendah cairan dapat mendidih pada suhu lebih rendah. Selisih kedua taksiran sekitar 55 °C untuk contoh ini. Besarnya selisih tidak tetap untuk semua cairan dan semua tekanan. Periksa tekanan uap terukur sebelum menerapkan hasilnya pada alat.
+*Cara berpikir:* menurunkan tekanan dari 760 menjadi 10 mmHg sudah menurunkan suhu didih lebih dari 160 °C. Menurunkannya lagi sampai 1,0 mmHg menambah penurunan sekitar 55 °C. Angka ini berasal dari aturan Trouton, jadi periksa data tekanan uap yang terukur sebelum memakainya pada alat.
 
-**Soal {{uap}}.** Kedua lapisan bersama-sama menyumbang 760 mmHg. Jika air menyumbang 729 mmHg, sumbangan nitrobenzena ialah 760 − 729 = **31 mmHg**. Nisbah mol nitrobenzena terhadap air 31/729. Setelah memperhitungkan massa molar, nisbah massanya (31 × 123,1)/(729 × 18,015) ≈ **0,291 g per g air**.
+**Soal {{uap}}.** Kedua lapisan bersama-sama menyumbang 760 mmHg. Jika air menyumbang 729 mmHg, sumbangan nitrobenzena adalah 760 − 729 = **31 mmHg**. Nisbah mol nitrobenzena terhadap air 31/729. Setelah memperhitungkan massa molar, nisbah massanya (31 × 123,1)/(729 × 18,015) ≈ **0,291 g per g air**.
 
-*Cara berpikir:* pengurangan dua tekanan besar menyisakan selisih kecil. Jika kita menyelesaikan persamaan tekanan total dengan data Antoine dan Trouton sampai 98,8301 °C, kita memperoleh 728,764 mmHg untuk air dan 31,236 mmHg untuk nitrobenzena. Nisbahnya kini sekitar 0,293 g/g. Kedua cara memberi sekitar 0,29 g/g, setara dengan sekitar 22,5 % massa nitrobenzena dalam distilat. Ketidakpastian model Trouton dapat jauh lebih besar daripada selisih akibat pembulatan ini.
+*Cara berpikir:* tekanan nitrobenzena diperoleh dari selisih dua angka besar, sehingga peka terhadap pembulatan. Sebagai pembanding, penyelesaian lengkap dengan data Antoine dan Trouton memberi 98,8301 °C, dengan 728,764 mmHg untuk air dan 31,236 mmHg untuk nitrobenzena. Nisbahnya sekitar 0,293 g/g, hampir sama. Jadi, walaupun tekanan uapnya hanya sekitar 4 % tekanan uap air, nitrobenzena mengisi sekitar 22,5 % massa distilat karena molekulnya berat. Ketidakpastian model Trouton sendiri lebih besar daripada selisih akibat pembulatan ini.
 
-**Soal {{kjeldahl}}.** Titrasi langsung memberi volume bersih 25,60 − 0,20 = 25,40 mL. Dengan 0,1000 mmol HCl per mL, kita memperoleh 2,540 mmol N atau 2,540 × 14,007 ≈ 35,58 mg N. Massa sampel 0,5000 g sama dengan 500,0 mg. Dari angka sebelum pembulatan, kadar nitrogen ialah (35,57778/500,0) × 100 % ≈ **7,116 % N**. Hasil kali dengan faktor 6,25 memberi sekitar **44,5 % protein kasar**.
+**Soal {{kjeldahl}}.** Titrasi langsung memberi volume bersih 25,60 − 0,20 = 25,40 mL. Dengan 0,1000 mmol HCl per mL, kita memperoleh 2,540 mmol N atau 2,540 × 14,007 ≈ 35,58 mg N. Massa sampel 0,5000 g sama dengan 500,0 mg. Dari angka sebelum pembulatan, kadar nitrogen adalah (35,57778/500,0) × 100 % ≈ **7,116 % N**. Hasil kali dengan faktor 6,25 memberi sekitar **44,5 % protein kasar**.
 
-*Cara berpikir:* volume blangko berkontribusi pada volume asam yang dibaca. Jika kita tidak mengurangkannya, hasil N dan protein kasar keduanya terlalu tinggi. Sekalipun koreksi ini tepat, nitrogen bukan protein yang berasal dari sampel masih dapat ikut terhitung.
+*Cara berpikir:* blangko mengukur asam yang terpakai bukan oleh nitrogen sampel. Jika tidak dikurangkan, kadar N dan protein kasar sama-sama terlalu tinggi. Namun, blangko tidak dapat mengoreksi nitrogen bukan protein yang memang berasal dari sampel.
 
-**Soal {{npn}}.** Kedua sampel memberi 0,540 × 6,38 ≈ **3,45 % protein kasar**. Untuk susu A, nitrogen protein = 0,540 − 0,031 = 0,509 %, sehingga protein sejati sekitar **3,25 %**. Bagian NPN dari seluruh nitrogen ialah (0,031/0,540) × 100 % ≈ **5,7 %**.
+**Soal {{npn}}.** Kedua sampel memberi 0,540 × 6,38 ≈ **3,45 % protein kasar**. Untuk susu A, nitrogen protein = 0,540 − 0,031 = 0,509 %, sehingga protein sejati sekitar **3,25 %**. Bagian NPN dari seluruh nitrogen adalah (0,031/0,540) × 100 % ≈ **5,7 %**.
 
 Pada susu B, nitrogen protein = 0,540 − 0,148 = 0,392 %. Jadi, protein sejatinya sekitar **2,50 %**, sedangkan bagian NPN mencapai (0,148/0,540) × 100 % ≈ **27,4 %**.
 
-*Cara berpikir:* perbedaan 0,117 poin persentase NPN muncul kembali sebagai selisih sekitar 0,117 × 6,38 ≈ 0,75 poin persentase protein sejati. Lebih dari seperempat nitrogen B berada di filtrat. Periksa dasar pengenceran dan mutu pemisahan, lalu selidiki senyawa penyumbang NPN bila hasilnya terkonfirmasi. Kadar N total maupun NPN saja belum dapat menetapkan identitas senyawa itu.
+*Cara berpikir:* menurut Kjeldahl biasa kedua susu tampak sama, padahal protein sejatinya berselisih sekitar 0,117 × 6,38 ≈ 0,75 poin persentase. Lebih dari seperempat nitrogen susu B bukan protein, dan itu patut dicurigai. Periksa dahulu pengenceran dan mutu pemisahannya, lalu cari senyawa penyumbangnya dengan metode lain. Kadar N total maupun NPN tidak dapat menunjukkan senyawa apa itu.
 
 # Bacaan lanjut
 

@@ -4,10 +4,10 @@ Pada Contoh 12.17, sedikit kepekaan kaca terhadap Na⁺ menimbulkan galat ketika
 
 Elektrode kaca termasuk keluarga **elektrode selektif ion** (ESI). Pada setiap jenis membran, ada ion yang lebih mudah masuk, bertukar atau berikatan daripada ion lain. Akibatnya, satu jenis ion memberi sumbangan terbesar pada perubahan potensial meskipun di dalam larutan ada banyak ion lain. Kata kuncinya "selektif", bukan "spesifik": ion lain tetap dapat menyumbang sedikit, dan besar sumbangan itu harus kita taksir. Membran dipilih sesuai dengan ion yang hendak diukur.
 
-- **Membran kaca**: H⁺, juga Na⁺ (kaca natrium khusus).
-- **Membran kristal**: kristal tunggal LaF₃ yang didoping EuF₂ untuk F⁻ (salah satu ESI terbaik); Ag₂S untuk Ag⁺ dan S²⁻; campuran AgCl, AgBr, AgI dengan Ag₂S untuk halida.
-- **Membran polimer dengan ionofor**: membran PVC yang mengandung senyawa pengikat ion yang sangat selektif, misalnya valinomisin (antibiotik siklik) untuk K⁺, ionofor kalsium untuk Ca²⁺, dan penukar ion untuk NO₃⁻. Elektrode jenis ini bekerja di alat analisis darah rumah sakit setiap hari.
-- **Elektrode penginderaan gas**: elektrode pH di balik membran yang hanya dilalui gas (NH₃, CO₂). Gas diukur secara tidak langsung, melalui perubahan pH lapisan tipis larutan di antara membran dan elektrode.
+- **Membran kaca** dipakai untuk H⁺, dan dengan kaca khusus juga untuk Na⁺.
+- **Membran kristal** memanfaatkan garam padat yang sukar larut. Kristal tunggal LaF₃ yang didoping EuF₂ dipakai untuk F⁻ dan termasuk ESI terbaik. Ag₂S dipakai untuk Ag⁺ dan S²⁻, sedangkan campuran AgCl, AgBr, atau AgI dengan Ag₂S dipakai untuk halida.
+- **Membran polimer dengan ionofor** terbuat dari PVC yang mengandung senyawa pengikat ion yang sangat selektif. Contohnya valinomisin (antibiotik siklik) untuk K⁺, ionofor kalsium untuk Ca²⁺, dan penukar ion untuk NO₃⁻. Elektrode jenis ini bekerja di alat analisis darah rumah sakit setiap hari.
+- **Elektrode penginderaan gas** adalah elektrode pH di balik membran yang hanya dilalui gas (NH₃, CO₂). Gas diukur secara tidak langsung, melalui perubahan pH lapisan tipis larutan di antara membran dan elektrode.
 
 Misalkan A ion yang hendak kita ukur dan B ion pengganggu yang muatannya bertanda sama. Kita gunakan bilangan muatan beserta tandanya, misalnya *z*A = −1 untuk F⁻ dan +2 untuk Ca²⁺. Koefisien selektivitas *k*A,B menyatakan seberapa besar sumbangan B dalam respons terhadap A; makin kecil nilainya, makin selektif elektrode. Pada 25 °C, salah satu model untuk menaksir potensial dalam volt adalah **persamaan Nikolsky–Eisenman**.
 
@@ -88,7 +88,7 @@ Elektrode K⁺ dengan membran valinomisin mempunyai *k*K,Na = 2 × 10⁻⁴. Dal
 
 **Rencana.** Kedua ion bermuatan +1, sehingga pangkat *z*A/*z*B pada persamaan (12.10) sama dengan satu. Kita hitung berapa banyak K⁺ semu yang disumbangkan oleh Na⁺, lalu kita bagi sumbangan itu dengan kadar K⁺ yang sebenarnya.
 
-**Perkiraan.** Suku pengganggu 2 × 10⁻⁴ × 0,14 ≈ 3 × 10⁻⁵, dibandingkan 4 × 10⁻³: sekitar 0,7 %.
+**Perkiraan.** Suku pengganggu 2 × 10⁻⁴ × 0,14 ≈ 3 × 10⁻⁵, dibandingkan dengan 4 × 10⁻³: sekitar 0,7 %.
 
 **Penyelesaian.** Kita kalikan aktivitas Na⁺ dengan koefisien selektivitas untuk mengetahui seberapa besar sumbangannya pada bacaan kalium. Hasilnya 2 × 10⁻⁴ × 0,14 = 2,8 × 10⁻⁵. Jika seluruh respons dianggap berasal dari K⁺, aktivitas kalium yang terbaca adalah *a*K + *k*K,Na*a*Na = 4,0 × 10⁻³ + 2,8 × 10⁻⁵ = 4,028 × 10⁻³. Dibandingkan dengan aktivitas K⁺ yang sebenarnya, galat relatifnya (2,8 × 10⁻⁵)/(4,0 × 10⁻³) × 100 % = **+0,70 %**.
 
@@ -238,8 +238,8 @@ Michael Faraday (1791–1867) memulai karier sebagai pembantu laboratorium Humph
 
 Muatan dapat kita ukur dengan dua cara, bergantung pada besaran yang kita pertahankan tetap: potensial atau arus.
 
-- **Kulometri potensial terkendali**: analit dielektrolisis pada potensial tetap sampai arus mendekati arus latar; muatan dihitung dengan mengintegralkan arus terhadap waktu.
-- **Titrasi kulometri** (arus tetap): titran **dibangkitkan secara elektrolitik** di dalam sel dengan arus tetap, dan waktu sampai titik akhir diukur. Contoh titran yang dibangkitkan: I₂ dari I⁻, Br₂ dari Br⁻, Ag⁺ dari anode perak, OH⁻ dan H⁺ dari air, Ce⁴⁺ dari Ce³⁺. Titran yang tidak stabil (Br₂, Cu⁺, Ti³⁺) pun dapat dipakai, karena dibuat tepat saat dibutuhkan.
+- Pada **kulometri potensial terkendali**, analit dielektrolisis pada potensial tetap sampai arus mendekati arus latar. Muatannya dihitung dengan mengintegralkan arus terhadap waktu.
+- Pada **titrasi kulometri** (arus tetap), titran **dibangkitkan secara elektrolitik** di dalam sel dengan arus tetap, dan yang diukur adalah waktu sampai titik akhir. Titran yang dapat dibangkitkan antara lain I₂ dari I⁻, Br₂ dari Br⁻, Ag⁺ dari anode perak, OH⁻ dan H⁺ dari air, serta Ce⁴⁺ dari Ce³⁺. Titran yang tidak stabil (Br₂, Cu⁺, Ti³⁺) pun dapat dipakai karena dibuat tepat saat dibutuhkan.
 
 ::: {.otak}
 **Otak-atik: kapan elektrolisis "selesai"?**

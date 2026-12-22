@@ -40,7 +40,7 @@ Setelah mempelajari bab ini, kamu mampu:
 ::: {.mat}
 **Prasyarat**
 
-Stoikiometri, mol, dan normalitas (subbab 1.10–1.11); alat ukur volume, kalibrasinya, dan neraca (subbab 1.12–1.13); rambatan galat (Bab 2); asam–basa kuat dan lemah, *K*w, dan larutan penyangga (subbab 4.6–4.9 dan Bab 5); *K*sp (subbab 4.4). *K*w = 1,0 × 10⁻¹⁴ dan tetapan dari Lampiran B dan C pada 25 °C.
+Kita akan memakai stoikiometri, mol, dan normalitas (subbab 1.10–1.11) serta cara menggunakan neraca dan alat ukur volume (subbab 1.12–1.13). Untuk menilai ketelitian titrasi, tinjau rambatan galat di Bab 2. Dari pembahasan kesetimbangan diperlukan asam–basa kuat dan lemah, *K*w, larutan penyangga (subbab 4.6–4.9 dan Bab 5), dan *K*sp (subbab 4.4). *K*w = 1,0 × 10⁻¹⁴ dan tetapan lain diambil dari Lampiran B dan C pada 25 °C.
 :::
 
 ::: {.strategi}
@@ -59,11 +59,11 @@ $$\text{CH}_3\text{COOH} + \text{OH}^- \rightarrow \text{CH}_3\text{COO}^- + \te
 
 Setiap mol OH⁻ yang bereaksi mengubah satu mol asam asetat menjadi ion asetat. Selama asam asetat dalam labu masih banyak, hampir seluruh OH⁻ yang ditambahkan segera terpakai. Begitu jumlah OH⁻ yang ditambahkan mendekati jumlah asam asetat semula, sedikit tambahan basa menaikkan pH dengan tajam, dan perubahan pH inilah yang memberi tahu kapan penambahan harus dihentikan.
 
-- **Titran**: larutan pereaksi yang konsentrasinya diketahui, ditambahkan dari **buret**. Larutan yang konsentrasinya diketahui dengan teliti disebut **larutan baku** (subbab 8.4).
-- **Analit**: zat yang kadarnya dicari, di sini asam asetat. Larutan di dalam Erlenmeyer yang menerima titran disebut **titrat**.
-- **Titrasi**: penambahan titran secara terukur sambil mengikuti perubahan pada larutan.
-- **Titik ekuivalen**: keadaan ketika jumlah titran yang ditambahkan tepat setara secara stoikiometri dengan analit.
-- **Titik akhir**: saat munculnya tanda yang kita pilih, misalnya warna merah muda pucat yang bertahan sesuai kriteria metode. Tanda itu bisa muncul sedikit sebelum atau sesudah titik ekuivalen.
+- **Titran** adalah larutan pereaksi yang konsentrasinya diketahui dan ditambahkan dari **buret**. Larutan yang konsentrasinya diketahui dengan teliti disebut **larutan baku** (subbab 8.4).
+- **Analit** adalah zat yang kadarnya dicari, di sini asam asetat. Larutan di dalam Erlenmeyer yang menerima titran disebut **titrat**.
+- **Titrasi** adalah penambahan titran secara terukur sambil mengikuti perubahan pada larutan.
+- **Titik ekuivalen** tercapai ketika jumlah titran yang ditambahkan tepat setara secara stoikiometri dengan analit.
+- **Titik akhir** adalah saat munculnya tanda yang kita pilih, misalnya warna merah muda pucat yang bertahan sesuai kriteria metode. Tanda itu bisa muncul sedikit sebelum atau sesudah titik ekuivalen.
 
 Yang dicari ialah jumlah mol analit semula. Dalam persamaan setara *a*A + *t*T → produk, setiap *t* mol titran T bereaksi dengan *a* mol analit A, sehingga setiap mol titran mewakili *a/t* mol analit. Jumlah mol titran sendiri adalah konsentrasi dikalikan volume yang diperlukan untuk mencapai ekuivalensi. Bila reaksi berlangsung kuantitatif dan tidak ada zat lain yang ikut menghabiskan titran, berlaku
 

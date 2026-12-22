@@ -41,7 +41,7 @@ Setelah mempelajari bab ini, kamu mampu:
 ::: {.mat}
 **Prasyarat**
 
-Kesetimbangan dan tetapan kesetimbangan (Bab 4); titrasi asam basa dan indikator (Bab 9); faktor perolehan kembali dan satu tahap kesetimbangan antara dua fase (subbab 14.2 dan 14.9); hukum gas ideal, tekanan parsial, dan energi Gibbs dari kimia dasar. Logaritma natural dan persamaan dengan eksponen.
+Kita memerlukan pengertian kesetimbangan dan tetapan kesetimbangan (Bab 4), titrasi asam–basa dan indikator (Bab 9), serta faktor perolehan kembali dan satu tahap kesetimbangan antara dua fase (subbab 14.2 dan 14.9). Dari kimia dasar, tinjau hukum gas ideal, tekanan parsial, dan energi Gibbs. Beberapa hitungan memakai logaritma natural dan persamaan dengan eksponen.
 :::
 
 ::: {.strategi}

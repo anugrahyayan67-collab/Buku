@@ -110,7 +110,7 @@ Data: massa atom dari Lampiran A; log *K*f kompleks EDTA dari Tabel D.2 (25 °C,
 
 **2.** Reaksi Ni²⁺ dengan enam NH₃ mempunyai log β₆ = 8,37, sedangkan dengan tiga etilendiamina log β₃ sekitar 18,3. Hitung selisih Δ*G*° pada 25 °C dan jelaskan mengapa keduanya membentuk enam ikatan Ni–N tetapi kestabilannya sangat berbeda.
 
-**3.** [P] Dengan tetapan soal sebelumnya (gunakan konsentrasi ligan bebas dan abaikan spesies antara), hitung fraksi Ni²⁺ bebas dalam NH₃ 0,20 M dibandingkan en 0,10 M, lalu dalam NH₃ 0,0020 M dibandingkan en 0,0010 M.
+**3.** [P] Dengan tetapan soal sebelumnya (gunakan konsentrasi ligan bebas dan abaikan spesies antara), hitung fraksi Ni²⁺ bebas dalam NH₃ 0,20 M dibandingkan dengan en 0,10 M, lalu dalam NH₃ 0,0020 M dibandingkan dengan en 0,0010 M.
 
 **4.** Dalam larutan dengan NH₃ bebas 0,0100 M, hitung fraksi Cu²⁺, Cu(NH₃)²⁺, …, Cu(NH₃)₄²⁺ (log *K*₁…*K*₄ = 4,04; 3,43; 2,80; 1,48). Apa artinya bagi titrasi Cu²⁺ dengan amonia?
 

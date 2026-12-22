@@ -58,7 +58,7 @@
 ## Subbab 7.4: Endapan kristal dan pengendapan dari larutan homogen
 
 10. Jelaskan pematangan Ostwald dan mengapa pencernaan menghasilkan endapan yang lebih murni.
-11. Apa kelebihan pengendapan dari larutan homogen dibandingkan penetesan pengendap yang sangat perlahan?
+11. Apa kelebihan pengendapan dari larutan homogen dibandingkan dengan penetesan pengendap yang sangat perlahan?
 12. Pilih dua pereaksi dari tabel PFHS dan jelaskan mengapa reaksi pembangkitannya cukup lambat untuk tujuan ini.
 
 ## Subbab 7.5: Kopresipitasi: adsorpsi permukaan, kristal campuran, oklusi, inklusi
@@ -93,7 +93,7 @@
 ## Subbab 7.10: Penerapan dan batas gravimetri
 
 27. Dalam keadaan apa gravimetri masih menjadi pilihan terbaik di laboratorium modern?
-28. Mengapa gravimetri tidak cocok untuk analit kelumit?
+28. Mengapa gravimetri tidak cocok untuk analit renik?
 
 # Soal
 

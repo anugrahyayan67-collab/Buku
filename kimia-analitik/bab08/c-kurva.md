@@ -6,8 +6,8 @@ Dengan mencatat tanggapan larutan setiap kali titran ditambahkan, kita dapat men
 
 Bentuk kurva bergantung pada hubungan antara besaran yang diukur dan konsentrasi zat dalam labu, dan hubungan itu pula yang menentukan bagian kurva mana yang dipakai untuk menaksir titik ekuivalen.
 
-- **Kurva sigmoid** (berbentuk huruf S): sumbu tegak adalah besaran **logaritmik** (pH, pAg, pM, atau potensial, yang sebanding dengan logaritma konsentrasi menurut persamaan Nernst). Perubahan terbesar terjadi di sekitar titik ekuivalen, dan titik akhir dicari di daerah lompatan itu.
-- **Kurva segmen garis**: sumbu tegak sebanding **langsung** dengan konsentrasi (daya hantar, absorbans, arus). Kurva terdiri atas dua garis lurus dengan kemiringan berbeda, dan titik ekuivalen adalah perpotongan keduanya. Titik-titik di dekat titik ekuivalen justru kurang berguna, karena di sana reaksi belum lengkap dan garis melengkung.
+- **Kurva sigmoid** berbentuk huruf S. Sumbu tegaknya adalah besaran **logaritmik**, yaitu pH, pAg, pM, atau potensial, yang sebanding dengan logaritma konsentrasi menurut persamaan Nernst. Perubahan terbesar terjadi di sekitar titik ekuivalen, dan titik akhir dicari di daerah lompatan itu.
+- **Kurva segmen garis** mempunyai sumbu tegak yang sebanding **langsung** dengan konsentrasi, misalnya daya hantar, absorbans, atau arus. Kurva terdiri atas dua garis lurus dengan kemiringan berbeda, dan titik ekuivalen adalah perpotongan keduanya. Titik-titik di dekat titik ekuivalen justru kurang berguna, karena di sana reaksi belum lengkap dan garis melengkung.
 
 Untuk memahami bagian curam pada kurva pH, bayangkan kita menitrasi 50,00 mL HCl 0,1 M dengan NaOH yang sama pekatnya. Pada awal titrasi [H⁺] = 0,1 M; setelah 90 % asam dinetralkan, [H⁺] masih sekitar 0,005 M. Jadi 45 mL titran pertama hanya menaikkan pH sekitar 1,3 satuan.
 

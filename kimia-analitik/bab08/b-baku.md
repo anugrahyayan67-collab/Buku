@@ -2,15 +2,15 @@
 
 Andaikan kita melarutkan 4,000 g NaOH lalu mengencerkannya sampai 1,000 L. Jika padatan itu NaOH murni, konsentrasinya hampir tepat 0,1000 M. Namun butiran NaOH menyerap air dan CO₂ dari udara, dan neraca menimbang semua yang ada di atasnya, termasuk air dan karbonat. Jadi angka di neraca saja belum memberi tahu berapa mol OH⁻ yang tersedia. Ada dua cara menetapkan konsentrasi larutan baku.
 
-- **Cara langsung**: zat padat yang sangat murni ditimbang, dilarutkan, dan diencerkan tepat sampai volume tertentu dalam labu takar, lalu konsentrasinya dihitung dari massa dan volume. Zat yang memungkinkan cara ini disebut **baku primer**.
-- **Pembakuan** (**standardisasi**): larutan yang konsentrasinya baru perkiraan direaksikan dengan sejumlah zat yang jumlah molnya diketahui secara teliti, misalnya NaOH dengan KHP. Larutan NaOH yang sudah dibakukan itu disebut **larutan baku sekunder**.
+- Pada **cara langsung**, zat padat yang sangat murni ditimbang, dilarutkan, dan diencerkan tepat sampai volume tertentu dalam labu takar. Konsentrasinya dihitung dari massa dan volume itu. Zat yang memungkinkan cara ini disebut **baku primer**.
+- Pada **pembakuan** (**standardisasi**), larutan yang konsentrasinya baru perkiraan direaksikan dengan sejumlah zat yang jumlah molnya diketahui secara teliti, misalnya NaOH dengan KHP. Larutan NaOH yang sudah dibakukan itu disebut **larutan baku sekunder**.
 
 ### Syarat baku primer
 
 Zat yang dipakai sebagai baku primer harus memenuhi sebanyak mungkin syarat berikut:
 
 1. **Kemurnian sangat tinggi** dan diketahui (biasanya ≥ 99,9 %), dengan cara yang mapan untuk memastikannya.
-2. **Stabil di udara dan pada pengeringan**: tidak menyerap air atau CO₂, tidak teroksidasi, tidak terurai pada suhu pengeringan.
+2. **Stabil di udara dan pada pengeringan.** Zat itu tidak menyerap air atau CO₂, tidak teroksidasi, dan tidak terurai pada suhu pengeringan.
 3. **Tidak mengandung air hidrat**, atau mengandung air hidrat yang komposisinya sangat stabil, supaya rumusnya pasti.
 4. **Mudah diperoleh dan tidak terlalu mahal.**
 5. **Cukup larut** dalam pelarut titrasi.
@@ -152,14 +152,14 @@ Buku lama dan banyak prosedur industri menyatakan konsentrasi titran dalam **nor
 
 Pada cuka, basa dapat langsung ditambahkan sambil mengikuti perubahan warna. Pada aspirin, sebagian basa dipakai untuk hidrolisis ester yang memerlukan waktu, sehingga sulit menentukan kapan berhenti bila tetes berikutnya sudah masuk sebelum reaksi sebelumnya selesai. Jalan keluarnya: beri reaksi itu waktu dengan menambahkan basa berlebih, lalu ukur sisanya. Jadi pilihan cara titrasi bergantung pada zat mana yang dapat diukur dengan andal.
 
-1. **Titrasi langsung**: titran ditambahkan langsung ke analit sampai titik akhir. Ini cara paling sederhana dan paling disukai bila syarat subbab 8.3 terpenuhi.
-2. **Titrasi balik**: pereaksi ditambahkan **berlebih** dalam jumlah yang diketahui tepat, dibiarkan bereaksi sempurna dengan analit (sering dengan pemanasan), lalu **kelebihan** pereaksi dititrasi dengan titran kedua. Dipakai bila reaksi dengan analit lambat, analit tidak larut, atau titik akhir langsung tidak tajam.
-3. **Titrasi tidak langsung**: analit diubah lebih dulu menjadi zat lain yang jumlahnya setara secara stoikiometri, lalu zat itu yang dititrasi. Contoh: kalsium diendapkan sebagai CaC₂O₄, endapan dilarutkan dalam asam, dan oksalatnya dititrasi dengan permanganat.
-4. **Titrasi penggantian** (substitusi): analit melepaskan spesies lain dari suatu pereaksi dalam jumlah setara, lalu spesies yang dilepaskan itu dititrasi. Contoh: Ag⁺ menggantikan Ni²⁺ dari Ni(CN)₄²⁻, lalu Ni²⁺ dititrasi dengan EDTA.
+1. Pada **titrasi langsung**, titran ditambahkan langsung ke analit sampai titik akhir. Cara ini paling sederhana dan paling disukai bila syarat subbab 8.3 terpenuhi.
+2. Pada **titrasi balik**, pereaksi ditambahkan **berlebih** dalam jumlah yang diketahui tepat dan dibiarkan bereaksi sempurna dengan analit, sering dengan pemanasan. **Kelebihan** pereaksi kemudian dititrasi dengan titran kedua. Cara ini dipakai bila reaksi dengan analit lambat, analit tidak larut, atau titik akhir langsung tidak tajam.
+3. Pada **titrasi tidak langsung**, analit diubah lebih dahulu menjadi zat lain yang jumlahnya setara secara stoikiometri, lalu zat itu yang dititrasi. Kalsium, misalnya, diendapkan sebagai CaC₂O₄. Endapannya dilarutkan dalam asam, dan oksalatnya dititrasi dengan permanganat.
+4. Pada **titrasi penggantian** (substitusi), analit melepaskan spesies lain dari suatu pereaksi dalam jumlah setara, lalu spesies yang dilepaskan itu dititrasi. Ag⁺, misalnya, menggantikan Ni²⁺ dari Ni(CN)₄²⁻, lalu Ni²⁺ dititrasi dengan EDTA.
 
 ### Titrasi balik dan blankonya
 
-Pada titrasi balik, kita perlu tahu berapa pereaksi yang tersedia sejak awal dan berapa yang tersisa setelah bereaksi dengan analit; jumlah yang dipakai analit adalah **selisih** keduanya. Bila kedua jumlah itu hampir sama, galat kecil pada salah satunya menjadi besar dibandingkan selisih yang dicari (Otak-atik subbab 7.7).
+Pada titrasi balik, kita perlu tahu berapa pereaksi yang tersedia sejak awal dan berapa yang tersisa setelah bereaksi dengan analit; jumlah yang dipakai analit adalah **selisih** keduanya. Bila kedua jumlah itu hampir sama, galat kecil pada salah satunya menjadi besar dibandingkan dengan selisih yang dicari (Otak-atik subbab 7.7).
 
 Selama pemanasan, misalnya, NaOH dapat menyerap CO₂. Bagaimana memperkirakan berapa basa yang masih tersedia seandainya tidak ada analit? Siapkan labu kedua berisi volume pereaksi yang sama tanpa sampel, beri kedua labu perlakuan yang sama (termasuk lama pemanasan), lalu titrasi sisa pereaksi di masing-masing labu. Hasil **titrasi blanko** pada labu kedua menjadi dasar untuk menghitung berapa pereaksi yang terpakai oleh analit.
 

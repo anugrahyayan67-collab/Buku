@@ -4,7 +4,7 @@
 |---|---|---|
 | Koefisien distribusi | Bandingkan konsentrasi spesies yang sama dalam dua fase setimbang (16.1). Untuk I₂, *K*D = 85 memberi 94,4 % terekstraksi jika volume air lima kali volume organik. Periksa neraca massa saat mengukur log *P* dengan labu kocok. | 16.1 |
 | Perbandingan distribusi | Hitung semua bentuk dalam satuan analit (16.2). Satu I₃⁻ menyimpan satu I₂, sedangkan satu dimer asam menyimpan dua HA. Bila hanya HA monomer masuk ke fase organik, *D* = *K*D αHA (16.3). Dimerisasi dapat membuat *D* bergantung pada konsentrasi (16.4). | 16.2 |
-| Ekstraksi berulang | Sisa setelah beberapa tahap adalah hasil kali fraksi sisa (16.5). Pada volume total tetap, batas sisa ialah exp(−*D V*total/*V*aq). Dalam ekstraksi balik, dua cucian masing-masing 50 mL menghasilkan 100 mL air untuk tahap berikutnya. | 16.3 |
+| Ekstraksi berulang | Sisa setelah beberapa tahap adalah hasil kali fraksi sisa (16.5). Pada volume total tetap, batas sisa adalah exp(−*D V*total/*V*aq). Dalam ekstraksi balik, dua cucian masing-masing 50 mL menghasilkan 100 mL air untuk tahap berikutnya. | 16.3 |
 | Pengaruh pH | Asam lebih banyak berbentuk netral pada pH rendah dan basa pada pH tinggi (16.6). Gunakan p*K*a BH⁺ untuk basa. Pada pH 8,3 dan volume sama, sekitar 96,7 % fenol dan hanya 0,79 % asam benzoat tetap di eter. | 16.4 |
 | Pengkelat | Untuk pembentukan MLₙ dari Mⁿ⁺ dan *n* HL, log *D* naik *n* satuan tiap kenaikan satu satuan pH jika HL bebas dan fraksi logam bebas tetap (16.7). Pada volume sama, [HL]org sepuluh kali lebih besar menurunkan pH½ satu satuan (16.8). Penopeng menggeser pH½ sebesar −(log αM)/*n* bila αM tetap. | 16.5 |
 | Pasangan ion | Untuk pasangan QX, *D* anion sebanding dengan [Q⁺] bebas. Pada pemisahan Fe(III) dari Ni kita simpan fase air. Pada uji MBAS kita ukur warna fase organik. | 16.6 |
@@ -26,7 +26,7 @@
 
 **16.5** (a) Pada persamaan (16.8), suku −log [HL]org berubah dari +1 menjadi 0. Jadi pH½ **turun satu satuan**. Dalam model ini, kenaikan sepuluh kali konsentrasi HL bebas mengimbangi kenaikan sepuluh kali [H⁺] untuk setiap *n*. (b) Pelepasan tiga proton membuat kemiringan log *D* terhadap pH menjadi 3. Peralihan 1–99 % hanya memerlukan 2 log 99/3 ≈ 1,33 satuan pH, dibandingkan dengan sekitar 2,00 untuk dua proton.
 
-**16.6** (a) Bila yang berlipat dua ialah konsentrasi bebas Bu₄N⁺, *D* perklorat juga berlipat dua. (b) Sulfat terhidrasi kuat dan memerlukan dua kation monovalen untuk menyeimbangkan muatannya. Persamaan pasangan 1 : 1 tidak dapat langsung digunakan.
+**16.6** (a) Bila yang berlipat dua adalah konsentrasi bebas Bu₄N⁺, *D* perklorat juga berlipat dua. (b) Sulfat terhidrasi kuat dan memerlukan dua kation monovalen untuk menyeimbangkan muatannya. Persamaan pasangan 1 : 1 tidak dapat langsung digunakan.
 
 **16.7** (a) Ada 20!/(10!10!) = 184 756 urutan untuk tiba di tabung 10. Setiap urutan menyumbang (½)²⁰. Fraksi totalnya 184 756/1 048 576 ≈ **0,1762**. (b) Bila jumlah pemindahan menjadi empat kali, jarak menjadi empat kali dan lebar menjadi dua kali. Resolusi naik 4/2 = 2 kali.
 
@@ -107,7 +107,7 @@
 
 ## Subbab 16.10: Ekstraksi fluida superkritis dan teknik modern
 
-39. Apa keuntungan CO₂ superkritis dibandingkan pelarut organik cair, dan mengapa pengubah seperti metanol kadang ditambahkan?
+39. Apa keuntungan CO₂ superkritis dibandingkan dengan pelarut organik cair, dan mengapa pengubah seperti metanol kadang ditambahkan?
 40. Jika SPME hanya mengambil sebagian kecil analit, syarat apa yang harus dipenuhi agar konsentrasi sampel tetap dapat dihitung dari kalibrasi?
 41. Mengapa pengaruh tekanan pada kelarutan menurut Chrastil dapat menjadi besar di daerah tempat kerapatan CO₂ sangat peka terhadap tekanan?
 
@@ -132,7 +132,7 @@
 
 Sekarang kedua konsentrasi yang kita bandingkan berasal dari keadaan setimbang yang sama. Kita peroleh *K*D = 0,117/0,00320 = 36,5625 atau **36,6**. Untuk zat netral ini log *P* = log 36,5625 ≈ **1,56**.
 
-*Cara berpikir.* Jika kamu membagi 0,117 M dengan konsentrasi awal 0,0500 M, kamu memperoleh 2,34. Itu faktor pemekatan. Jika kamu membagi jumlah di oktanol dengan jumlah awal, kamu memperoleh 1,17/1,25 = 93,6 %. Ketiga angka ini menjawab pertanyaan yang berbeda.
+*Cara berpikir.* Dari data yang sama dapat dihitung tiga angka yang mudah tertukar. *K*D (36,6) membandingkan kedua fase yang setimbang. Faktor pemekatan, 0,117/0,0500 = 2,34, membandingkan oktanol dengan larutan awal. Perolehan, 1,17/1,25 = 93,6 %, membandingkan jumlah zatnya. Pastikan angka yang dilaporkan sesuai dengan pertanyaannya.
 
 **Soal {{dpka}}.** Pada pH 1,5 kita menduga sebagian besar asam masih netral. Dengan taksiran *K*D ≈ 85,0, pengukuran pada pH 5,0 memberi *K*a ≈ 10⁻⁵(85,0/9,0 − 1) = 8,44 × 10⁻⁵. Hasil ini membantu kita memeriksa hitungan yang memakai kedua titik secara serentak.
 
@@ -144,7 +144,7 @@ Pindahkan kedua suku yang mengandung *K*a ke satu sisi. Hasilnya *K*a = (85,0 �
 
 *Cara berpikir.* Nilai 85,0 yang terukur pada pH 1,5 sedikit lebih rendah daripada *K*D karena sekitar 0,27 % asam di air masih terionisasi. Koreksi kecil ini mengubah angka terakhir *K*D yang kita laporkan, sedangkan p*K*a tetap 4,07 pada dua desimal.
 
-**Soal {{ulang}}.** Tuliskan volume satu porsi sebagai 60/*n* mL. Karena *D* = 5,0 dan volume air 100 mL, fraksi sisa satu tahap ialah 1/(1 + 3/*n*). Ada *n* tahap sehingga sisa akhirnya (1 + 3/*n*)⁻ⁿ.
+**Soal {{ulang}}.** Tuliskan volume satu porsi sebagai 60/*n* mL. Karena *D* = 5,0 dan volume air 100 mL, fraksi sisa satu tahap adalah 1/(1 + 3/*n*). Ada *n* tahap sehingga sisa akhirnya (1 + 3/*n*)⁻ⁿ.
 
 | Porsi pelarut | Sisa satu tahap | Sisa akhir | Perolehan |
 |---|---|---|---|
@@ -153,7 +153,7 @@ Pindahkan kedua suku yang mengandung *K*a ke satu sisi. Hasilnya *K*a = (85,0 �
 | 3 × 20 mL | 1/2 | 0,1250 | 87,5 % |
 | 6 × 10 mL | 2/3 | 0,0878 | 91,2 % |
 
-*Cara berpikir.* Untuk enam tahap, setiap porsi hanya mengambil sepertiga dari analit yang ditemuinya. Namun, pengulangan enam kali meninggalkan lebih sedikit daripada satu porsi besar. Ketika *n* bertambah tanpa batas, sisa mendekati exp(−3) ≈ 0,04979. Perolehan paling tinggi yang dapat didekati dengan persediaan ini ialah **95,0 %**.
+*Cara berpikir.* Pada enam porsi, setiap tahap hanya mengambil sepertiga dari analit yang ditemuinya, tetapi hasil akhirnya tetap lebih baik daripada satu porsi besar. Perbaikannya ada batasnya. Bila *n* bertambah terus, sisanya mendekati exp(−3) ≈ 0,04979, sehingga perolehan tertinggi dengan 60 mL pelarut hanya **95,0 %**.
 
 **Soal {{balik}}.** Ketika 40 mL eter bertemu 40 mL air, fraksi zat netral yang tetap di eter adalah 500/501. Pencucian kedua mengambil sebagian dari yang masih tertinggal. Karena itu, kedua lapisan air bersama-sama menerima 100[1 − (500/501)²] ≈ **0,399 %** zat netral semula.
 
@@ -165,7 +165,7 @@ $$\frac{59{,}81\times40}{80+59{,}81\times40}\approx0{,}96764.$$
 
 Perkalian dengan fraksi yang masuk ke air tidak mengubah hasil pada ketelitian yang kita perlukan. Jadi **96,8 %** asam awal diperoleh kembali.
 
-*Cara berpikir.* Nisbah konsentrasi hampir 60 banding 1, tetapi volume eter hanya separuh volume air. Nisbah jumlah asam dalam eter dan air karena itu sekitar 30 banding 1. Hitungan singkat 30/31 memberi hasil yang dekat dengan jawaban kita.
+*Cara berpikir.* Periksa dengan hitungan singkat. Nisbah konsentrasinya hampir 60 banding 1, tetapi volume eter hanya separuh volume air, sehingga nisbah jumlahnya sekitar 30 banding 1. Bagian di eter kira-kira 30/31, dekat dengan jawaban kita. Kesalahan yang sering terjadi adalah lupa bahwa dua cucian 40 mL sudah menjadi 80 mL.
 
 **Soal {{asam}}.** Mula-mula bandingkan fenolat dengan fenol netral di air. Pada pH 10,00 perbandingannya $10^{10{,}00-9{,}99}$ ≈ 1,0233. Jadi, fraksi netral di air 1/(1 + 1,0233) dan *D* = 30/2,0233 ≈ 14,83. Dari jumlah di kedua lapisan, sekitar 14,83/15,83 = 93,7 % berada di eter.
 
@@ -183,7 +183,7 @@ Untuk 1 % logam di fase organik, *D* = 1/99. Untuk 99 %, *D* = 99. Dengan kemiri
 
 M perlu memenuhi pH ≥ 3,0 + (log 99)/2 ≈ 3,9978. Untuk N berlaku pH ≤ 6,0 − (log 99)/2 ≈ 5,0022. Dengan demikian, kita dapat memilih pH antara **4,00 dan 5,00**.
 
-*Cara berpikir.* Tanpa penopeng, batas atas untuk N hanya sekitar 3,00, lebih rendah daripada batas bawah untuk M. Penopeng membuat kedua syarat dapat dipenuhi bersama. Periksa kembali kesimpulan ini jika penopeng juga mengikat M atau fraksi bebas berubah dengan pH.
+*Cara berpikir.* Tanpa penopeng, batas atas untuk N hanya sekitar pH 3,00, lebih rendah daripada batas bawah untuk M, sehingga tidak ada pH yang memenuhi keduanya. Penopeng menggeser batas N ke atas dan membuka jendela selebar satu satuan pH. Periksa kembali kesimpulan ini jika penopeng juga mengikat M atau fraksi bebasnya berubah dengan pH.
 
 **Soal {{pasangan}}.** Pada [Bu₄N⁺] bebas 1,0 × 10⁻³ M, kedua satuan konsentrasi dalam (2,0 × 10³ M⁻¹)(1,0 × 10⁻³ M) saling menghapus. Hasilnya *D* = **2,0**. Dari setiap tiga bagian perklorat, dua bagian berada di fase organik sehingga perolehannya **66,7 %**.
 
@@ -191,7 +191,7 @@ Pada 5,0 × 10⁻³ M, *D* menjadi **10**. Sepuluh dari sebelas bagian perklorat
 
 *Cara berpikir.* Konsentrasi kation bebas naik lima kali dan *D* juga naik lima kali. Perolehan mengikuti *D*/(1 + *D*) sehingga makin dekat ke 100 %, makin kecil tambahan perolehan untuk kenaikan *D* yang sama.
 
-**Soal {{craig}}.** Karena *R* = 1, bagian yang maju *p* = 3/(1 + 3) = 0,75 dan bagian yang tinggal *q* = 0,25. Sesudah 30 pemindahan, rata-rata nomor tabung ialah 30 × 0,75 = **22,5** dan simpangan bakunya √(30 × 0,75 × 0,25) ≈ **2,37 tabung**.
+**Soal {{craig}}.** Karena *R* = 1, bagian yang maju *p* = 3/(1 + 3) = 0,75 dan bagian yang tinggal *q* = 0,25. Sesudah 30 pemindahan, rata-rata nomor tabung adalah 30 × 0,75 = **22,5** dan simpangan bakunya √(30 × 0,75 × 0,25) ≈ **2,37 tabung**.
 
 Untuk mencari tabung dengan isi terbanyak, ambil bagian bulat dari (30 + 1) × 0,75 = 23,25, yaitu **23**. Dari (16.9) diperoleh
 
@@ -199,27 +199,27 @@ $$T_{30,23}=\frac{30!}{23!\,7!}(0{,}75)^{23}(0{,}25)^7\approx0{,}1662.$$
 
 *Cara berpikir.* Bandingkan dua tabung di sekitarnya. Dari tabung 22 ke 23, nisbah isinya (8/23) × 3 = 24/23, sedikit lebih dari satu. Dari 23 ke 24, nisbahnya (7/24) × 3 = 21/24, kurang dari satu. Nilai di tabung 22 sekitar 0,1593, sehingga 22 dan 23 tidak memiliki tinggi yang sama meskipun rata-ratanya tepat di tengah.
 
-**Soal {{potong}}.** Misalkan masing-masing zat mula-mula 1 mmol. Dalam A ada 0,740521 mmol zat 1 dan 0,177862 mmol zat 2. Jadi, jumlah dalam A 0,918383 mmol. Kemurnian zat 1 ialah (0,740521/0,918383) × 100 % ≈ **80,6 %**. Untuk menghitung perolehannya, penyebut kita ganti dengan jumlah awal zat 1, yaitu 1 mmol. Hasilnya **74,1 %**.
+**Soal {{potong}}.** Misalkan masing-masing zat mula-mula 1 mmol. Dalam A ada 0,740521 mmol zat 1 dan 0,177862 mmol zat 2. Jadi, jumlah dalam A 0,918383 mmol. Kemurnian zat 1 adalah (0,740521/0,918383) × 100 % ≈ **80,6 %**. Untuk menghitung perolehannya, penyebut kita ganti dengan jumlah awal zat 1, yaitu 1 mmol. Hasilnya **74,1 %**.
 
 *Cara berpikir.* Pusat kedua sebaran ada di tabung 30 dan 36, sementara simpangan bakunya √15 ≈ 3,87 dan √14,4 ≈ 3,79. Jarak enam tabung memberi resolusi 6/[2(3,87 + 3,79)] ≈ 0,39. Jika kita hanya mengambil tabung lebih awal, kemurnian A dapat naik tetapi lebih banyak zat 1 tertinggal di B. Dengan kedua *p* yang sama seperti pada Soal 38, kita memerlukan 882 pemindahan untuk mencapai resolusi 1,5.
 
-**Soal {{spe}}.** Jika seluruh analit berpindah dari 250 mL ke 0,500 mL, konsentrasi akan naik 500 kali. Karena hanya 92 % yang pulih, faktor pemekatannya 0,92 × 500 = **460**. Maka kadar ekuivalen dalam sampel ialah 2,0/460 µg/L ≈ 0,004348 µg/L atau **4,3 ng/L** pada dua angka penting.
+**Soal {{spe}}.** Jika seluruh analit berpindah dari 250 mL ke 0,500 mL, konsentrasi akan naik 500 kali. Karena hanya 92 % yang pulih, faktor pemekatannya 0,92 × 500 = **460**. Maka kadar ekuivalen dalam sampel adalah 2,0/460 µg/L ≈ 0,004348 µg/L atau **4,3 ng/L** pada dua angka penting.
 
 *Cara berpikir.* Masukkan kembali 4,348 ng/L ke dalam neraca. Sebanyak 0,250 L mengandung sekitar 1,087 ng. Setelah 92 % diambil, kita mempunyai sekitar 1,00 ng dalam 0,500 mL. Hasilnya 2,0 ng/mL, sama dengan 2,0 µg/L. Untuk menetapkan batas deteksi metode, kita tetap perlu memeriksa variasi blangko dan ulangan sampel berkadar rendah yang melewati seluruh proses.
 
 **Soal {{tembus}}.** Zat yang tidak tertahan melewati kartrid dengan 0,30 mL fase gerak. Dengan *k* = 800, pusat pita analit memerlukan (1 + 800) × 0,30 mL = 240,3 mL. Karena √25 = 5, simpangan bakunya 240,3/5 = 48,06 mL. Titik dua simpangan baku sebelum pusat berada pada 240,3 − 2 × 48,06 ≈ **144 mL**.
 
-*Cara berpikir.* Pada pemuatan 250 mL, kita telah melewati taksiran volume tembus. Kita belum dapat menyebutkan berapa persen yang lolos hanya dari selisih 250 dan 144 mL. Untuk itu, ukur konsentrasi analit dalam beberapa fraksi cairan keluar dan jumlahkan massa yang terbawa. Uji volume lebih kecil atau sorben yang menahan analit lebih kuat.
+*Cara berpikir.* Volume 250 mL sudah melampaui taksiran volume tembus 144 mL, bahkan melewati pusat pitanya. Artinya, menjelang akhir pemuatan kadar analit dalam cairan yang keluar sudah mencapai kira-kira separuh kadar sampel. Volume tembus sendiri belum memberi tahu berapa persen yang hilang, jadi ukurlah analit dalam beberapa fraksi cairan yang keluar. Untuk memperbaikinya, kurangi volume sampel atau pakai sorben yang menahan analit lebih kuat.
 
-**Soal {{spme}}.** Volume lapisan 0,612 µL setara dengan 0,000612 mL. Setelah dikalikan 500, kita memperoleh 0,306 mL. Dalam model dua fase, bagian yang masuk ke serat ialah 0,306/(20,0 + 0,306) = 0,015069 atau **1,51 %**.
+**Soal {{spme}}.** Volume lapisan 0,612 µL setara dengan 0,000612 mL. Setelah dikalikan 500, kita memperoleh 0,306 mL. Dalam model dua fase, bagian yang masuk ke serat adalah 0,306/(20,0 + 0,306) = 0,015069 atau **1,51 %**.
 
 Jumlah awal dalam 20,0 mL adalah (50 µg/L)(0,0200 L) = 1,00 µg = 1 000 ng. Kalikan dengan fraksi tadi untuk memperoleh 1 000 × 0,015069 ≈ **15,1 ng** pada serat.
 
-*Cara berpikir.* Sekitar 985 ng masih tersisa di air. Jumlah pada serat hanya sebagian kecil dari semula. Apakah 15,1 ng cukup untuk diukur bergantung pada pelepasan dari serat, respons alat dan variasi blangko.
+*Cara berpikir.* Sekitar 985 ng masih tertinggal di air. SPME memang tidak dirancang untuk mengambil semuanya. Yang penting, bagian yang terambil sebanding dengan kadarnya dan dapat diulang. Cukup tidaknya 15,1 ng bergantung pada pelepasan dari serat, respons alat, dan variasi blangko.
 
 **Soal {{valid}}.** Dari 25,0 ng yang ditambahkan, kita ukur kembali 19,8 ng. Jadi, perolehan pada pengujian ini (19,8/25,0) × 100 % = **79,2 %**. Nilai tersebut berada dalam rentang 70–120 %. Dengan anggapan bahwa faktor perolehan yang sama berlaku untuk sampel dan belum diperhitungkan dalam kalibrasi, kadar semula diperkirakan 8,6/0,792 ≈ **10,9 µg/kg** sebelum pembulatan pelaporan.
 
-*Cara berpikir.* Penambahan 25,0 ng ke dalam 5,00 g beras setara dengan 5,00 ng/g atau 5,00 µg/kg. Satu hasil pada kadar ini belum menunjukkan apakah faktor tersebut stabil di sekitar 8,6 µg/kg. Sebelum membenarkan koreksi, periksa ulangan, rentang kadar, kesesuaian matriks, cara kalibrasi, ketidakpastian dan ketentuan metode.
+*Cara berpikir.* Penambahan 25,0 ng ke dalam 5,00 g beras setara dengan 5,00 µg/kg, sedangkan kadar sampelnya sekitar 8,6 µg/kg. Satu uji pada satu kadar belum membuktikan bahwa faktor 79,2 % berlaku juga di kadar sampel. Sebelum hasil dikoreksi, periksa ulangan pada beberapa kadar, kesesuaian matriks, cara kalibrasi, dan ketentuan metodenya.
 
 # Bacaan lanjut
 

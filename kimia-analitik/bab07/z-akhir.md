@@ -58,7 +58,7 @@
 ## Subbab 7.4: Endapan kristal dan pengendapan dari larutan homogen
 
 10. Jelaskan pematangan Ostwald dan mengapa pencernaan menghasilkan endapan yang lebih murni.
-11. Apa kelebihan pengendapan dari larutan homogen dibandingkan penetesan pengendap yang sangat perlahan?
+11. Apa kelebihan pengendapan dari larutan homogen dibandingkan dengan penetesan pengendap yang sangat perlahan?
 12. Pilih dua pereaksi dari tabel PFHS dan jelaskan mengapa reaksi pembangkitannya cukup lambat untuk tujuan ini.
 
 ## Subbab 7.5: Kopresipitasi: adsorpsi permukaan, kristal campuran, oklusi, inklusi
@@ -93,7 +93,7 @@
 ## Subbab 7.10: Penerapan dan batas gravimetri
 
 27. Dalam keadaan apa gravimetri masih menjadi pilihan terbaik di laboratorium modern?
-28. Mengapa gravimetri tidak cocok untuk analit kelumit?
+28. Mengapa gravimetri tidak cocok untuk analit renik?
 
 # Soal
 
@@ -253,7 +253,7 @@ Data: massa atom dari Lampiran A; *K*sp dari Lampiran B dan p*K*a dari Lampiran 
 
 **67.** Sebuah tepung mengandung air 12,0 %, abu 0,6 %, lemak 1,4 %, dan protein 10,5 %. Hitung karbohidrat "secara selisih". Jika tiap komponen mempunyai ketidakpastian baku 0,2 poin persentase dan keempatnya independen, berapa ketidakpastian baku karbohidrat?
 
-**68.** Analit kelumit 5 µg/g akan ditentukan gravimetri dengan bentuk timbang yang FG-nya 0,5. Berapa gram sampel diperlukan untuk memperoleh 50 mg endapan? Apa kesimpulanmu?
+**68.** Analit renik 5 µg/g akan ditentukan gravimetri dengan bentuk timbang yang FG-nya 0,5. Berapa gram sampel diperlukan untuk memperoleh 50 mg endapan? Apa kesimpulanmu?
 
 **69.** [P] Analis memvalidasi metode turbidimetri sulfat dengan membandingkannya terhadap gravimetri BaSO₄ pada lima sampel air (sulfat sekitar 300 mg/L). Gravimetri memakai 200 mL sampel. (a) Berapa massa BaSO₄ yang diharapkan? (b) Bila batas galat penimbangan gabungan ±0,2 mg dan kehilangan karena kelarutan di bawah 0,05 mg, berapa batas galat relatif dari kedua sumber itu saja? (c) Bagaimana kelayakannya sebagai acuan berubah pada 10 mg/L?
 

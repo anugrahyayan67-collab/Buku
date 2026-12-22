@@ -118,7 +118,7 @@ $$\text{Ag(NH}_3)_2^+ + \text{Cl}^- + 2\text{H}^+ \rightarrow \text{AgCl(s)} + 2
 Munculnya kembali AgCl putih menegaskan perak dalam fraksi tersebut. Klorida yang diperlukan sudah ikut masuk ke larutan ketika AgCl melarut, jadi asam yang dipakai tidak perlu memasok Cl⁻. HNO₃ dipilih justru karena tidak memasok Cl⁻ baru, sehingga endapan yang muncul pasti berasal dari klorida endapan semula; HCl pun akan mengendapkan perak, tetapi informasi itu hilang.
 
 ::: {.awas}
-**Kesalahan yang sering terjadi di golongan I.** (1) PbCl₂ tidak dicuci tuntas dengan air panas, sehingga sebagian masih tertinggal ketika amonia ditambahkan; timbal lalu membentuk Pb(OH)Cl putih yang tidak larut dan "menutupi" warna hitam merkurium. Cuci dengan air panas dua kali. (2) Larutan amonia kurang diasamkan, sehingga AgCl tidak muncul karena masih ada NH₃ bebas. Periksa dengan kertas lakmus bahwa larutan sudah asam. (3) Hg₂²⁺ sering teroksidasi menjadi Hg²⁺ oleh udara atau asam nitrat dalam sampel; Hg²⁺ tidak mengendap dengan klorida dan baru muncul di golongan II sebagai HgS.
+**Kesalahan yang sering terjadi di golongan I.** (1) PbCl₂ tidak dicuci tuntas dengan air panas, sehingga sebagian masih tertinggal ketika amonia ditambahkan. Timbal lalu membentuk Pb(OH)Cl putih yang tidak larut dan "menutupi" warna hitam merkurium. Cucilah dengan air panas dua kali. (2) Larutan amonia kurang diasamkan, sehingga AgCl tidak muncul karena masih ada NH₃ bebas. Periksa dengan kertas lakmus bahwa larutan sudah asam. (3) Hg₂²⁺ sering teroksidasi menjadi Hg²⁺ oleh udara atau asam nitrat dalam sampel. Hg²⁺ tidak mengendap dengan klorida dan baru muncul di golongan II sebagai HgS.
 :::
 
 ![Gambar 6.3 Ikuti endapan golongan I. Pada pemisahan pertama, sebagian besar PbCl₂ masuk ke dalam air panas. Perilaku sisa padatan terhadap amonia membantu membedakan perak dari merkurium(I).](fig/gol-i.png)
@@ -131,7 +131,7 @@ Munculnya kembali AgCl putih menegaskan perak dalam fraksi tersebut. Klorida yan
 
 ## 6.6 Golongan II: sulfida dalam asam (Cu, Bi, Cd, Hg, Pb; As, Sb, Sn)
 
-Keasaman larutan sisa golongan I diatur sampai sekitar 0,3 M HCl, lalu larutan dijenuhkan dengan H₂S (atau dipanaskan dengan tioasetamida, subbab 6.10). Sulfida yang mengendap berwarna-warni: HgS, PbS, dan CuS hitam; Bi₂S₃ cokelat tua; SnS cokelat; CdS, As₂S₃, dan SnS₂ kuning; Sb₂S₃ jingga. Warna campuran endapan sudah memberi petunjuk; endapan yang kuning murni, misalnya, tidak mungkin mengandung banyak HgS atau CuS.
+Keasaman larutan sisa golongan I diatur sampai sekitar 0,3 M HCl, lalu larutan dijenuhkan dengan H₂S (atau dipanaskan dengan tioasetamida, subbab 6.10). Warna sulfida yang mengendap bermacam-macam. HgS, PbS, dan CuS berwarna hitam, Bi₂S₃ cokelat tua, dan SnS cokelat. CdS, As₂S₃, dan SnS₂ berwarna kuning, sedangkan Sb₂S₃ jingga. Warna campuran endapan sudah memberi petunjuk. Endapan yang kuning murni, misalnya, tidak mungkin mengandung banyak HgS atau CuS.
 
 Yang menentukan dalam persamaan (6.3) ialah kadar H⁺ bebas pada tahap sulfida, dan asam yang terbawa dari tahap klorida ikut menentukan kadar itu. Karena itu, bila keasaman awal berbeda antarsampel, penambahan volume asam yang sama belum tentu menghasilkan pemisahan yang sama; keasaman perlu diperiksa, bukan hanya ditambahkan.
 

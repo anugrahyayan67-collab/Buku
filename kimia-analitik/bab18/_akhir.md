@@ -4,7 +4,7 @@
 |---|---|---|
 | Perjalanan pita | Pada kolom Tswett, perbedaan waktu penjerapan terlihat sebagai jarak antarpita. Penanda memberi *t*M = *V*M/*F*. Pusat pita bergerak dengan *u*/(1 + *k*) menurut (18.1). | 18.1 |
 | Memilih sistem | Bedakan fase pembawa, bentuk tempat pemisahan dan mekanisme retensi. Pilih di antara adsorpsi, partisi, pertukaran ion, eksklusi ukuran dan afinitas menurut sifat pembeda. Pertimbangkan HILIC untuk gula dan penyeleksi kiral untuk enansiomer. | 18.2 |
-| Retensi | Kurangi waktu penanda sebelum membandingkan retensi. Dari (18.2) dan (18.3), *k* 3,50 dan 4,00 memberi α = 1,143. Pada kondisi (18.4), kemiringan ln *k* terhadap 1/*T* ialah −Δ*H*°/*R*. | 18.3 |
+| Retensi | Kurangi waktu penanda sebelum membandingkan retensi. Dari (18.2) dan (18.3), *k* 3,50 dan 4,00 memberi α = 1,143. Pada kondisi (18.4), kemiringan ln *k* terhadap 1/*T* adalah −Δ*H*°/*R*. | 18.3 |
 | Efisiensi | Gunakan *N* = 16(*t*R/*W*)² atau 5,54(*t*R/*W*½)² untuk puncak Gauss dan *H* = *L*/*N* menurut (18.5)–(18.7). Ekor dapat luput pada separuh tinggi. Periksa definisi asimetri dalam metode. | 18.4 |
 | Pelebaran | Dalam (18.8), *H* minimum saat *B*/*u* = *Cu*. Jumlahkan varians dalam satuan sama. Pada Contoh 18.10, kolom berbutir 1,7 µm memberi *N* hampir sama dalam 1/8,8 waktu semula dengan tekanan 8,5 kali. | 18.5 |
 | Resolusi | Persamaan (18.9) memakai dua lebar. Pendekatan (18.10) memakai lebar kedua dan membantu membandingkan pengaruh *N*, α dan *k*₂. Kapasitas pada (18.11) mengandaikan penempatan ideal. Kapasitas 59 belum menjamin 20 komponen terpisah. | 18.6 |
@@ -35,7 +35,7 @@
 
 **18.9** (a) Kenaikan suhu mengurangi retensi komponen akhir dan dapat mempersempit rentang waktu kedatangannya dibandingkan dengan elusi pada suhu rendah tetap. (b) Air hampir tidak menghasilkan respons ionisasi pada FID. TCD dapat digunakan jika air terpisah dan kontras konduktivitas termalnya memadai.
 
-**18.10** (a) Dalam fase terbalik, banyak zat hidrofobik sukar dibawa oleh air. Pada silika polar, air justru bersaing kuat menempati permukaan dan dapat mengubah aktivitas lapisan. (b) Glukosa tidak memiliki gugus penyerap yang kuat pada panjang gelombang UV yang lazim digunakan. Salah satu pilihan untuk kondisi isokratik ialah detektor indeks bias.
+**18.10** (a) Dalam fase terbalik, banyak zat hidrofobik sukar dibawa oleh air. Pada silika polar, air justru bersaing kuat menempati permukaan dan dapat mengubah aktivitas lapisan. (b) Glukosa tidak memiliki gugus penyerap yang kuat pada panjang gelombang UV yang lazim digunakan. Salah satu pilihan untuk kondisi isokratik adalah detektor indeks bias.
 
 **18.11** (a) SDS membuat muatan per massa hampir sama. Rantai yang lebih besar lebih terhambat oleh gel. (b) Jika mobilitas, suhu dan difusi tetap, waktu menjadi 25/30 kali atau 250 s untuk Contoh 18.21. Batas *N* naik 30/25 kali menjadi 500 000. Pemanasan dapat mengurangi keuntungan ini.
 
@@ -139,19 +139,19 @@ Dengan laju 0,50 mL/menit, *t*M = 0,4241/0,50 ≈ 0,848 menit atau 50,89 s. Pena
 
 Faktor retensi *k* = 4 berarti waktu tambahan yang dihabiskan zat dalam fase diam sama dengan empat kali waktu penanda. Jika waktu dalam fase gerak ikut dihitung, pita zat memerlukan lima kali waktu penanda untuk menempuh panjang kolom yang sama. Karena itu, kecepatan rata-ratanya hanya seperlima kecepatan penanda, yaitu 1,9649/5 ≈ **0,393 mm/s**.
 
-*Cara berpikir.* Cek dengan membagi 100 mm dengan 0,393 mm/s. Hasilnya sekitar 254 s, tepat lima kali waktu penanda. Jika justru mendapat kecepatan lebih besar daripada penanda, periksa kembali letak faktor 1 + *k*.
+*Cara berpikir.* Periksa dengan membagi 100 mm dengan 0,393 mm/s. Hasilnya sekitar 254 s, tepat lima kali waktu penanda. Zat yang tertahan tidak mungkin lebih cepat daripada penanda, jadi hasil seperti itu menandakan faktor 1 + *k* salah tempat.
 
 **Soal {{retensi}}.** Dari 7,20 dan 8,10 menit, masing-masing 1,50 menit diperlukan untuk perjalanan bersama aliran. Waktu tambahannya 5,70 dan 6,60 menit. Membagi keduanya dengan 1,50 menit memberi *k*₁ = **3,80** dan *k*₂ = **4,40**. Maka α = 4,40/3,80 ≈ **1,158**.
 
 Untuk kembali dari nisbah jumlah zat ke nisbah konsentrasi, kalikan *k* dengan *V*M/*V*S. Jadi *K*₁ = 3,80 × 6,0 = **22,8** dan *K*₂ = 4,40 × 6,0 = **26,4**.
 
-*Cara berpikir.* Fase diam volumenya hanya seperenam volume fase gerak. Jika jumlah zat di fase diam sudah 3,8 kali lebih besar, konsentrasinya tentu jauh lebih besar lagi. Ini membantu kita memilih antara mengalikan dan membagi dengan enam.
+*Cara berpikir.* Harus dikali atau dibagi enam? Volume fase diam hanya seperenam volume fase gerak. Jika jumlah zat di fase diam sudah 3,8 kali lebih besar dan ruangnya enam kali lebih sempit, konsentrasinya pasti jauh lebih besar lagi. Jadi, dikali.
 
 **Soal {{suhu}}.** Ubah kedua suhu ke 298,15 dan 318,15 K. Ketika suhu naik, ln *k* berubah sebesar ln(5,2/9,5) ≈ −0,603, sedangkan 1/*T* berubah sebesar −2,108 × 10⁻⁴ K⁻¹. Kemiringannya sekitar 2858 K. Karena kemiringan sama dengan −Δ*H*°/*R*, kita memperoleh −2858 × 8,314 J/mol ≈ **−23,8 kJ/mol**.
 
 Untuk 35 °C, mulailah dari titik pertama. Perubahan ln *k* = 2858 × (1/308,15 − 1/298,15) ≈ −0,311. Dengan demikian *k* = 9,5 exp(−0,311) ≈ **6,96** atau **7,0**.
 
-*Cara berpikir.* Pada grafik terhadap kebalikan suhu, titik bersuhu lebih tinggi terletak di kiri. Ia juga lebih rendah. Garis yang naik ke kanan memberi entalpi negatif, sesuai dengan retensi yang melemah saat suhu dinaikkan.
+*Cara berpikir.* Pada grafik ln *k* terhadap 1/*T*, titik bersuhu tinggi terletak di kiri dan lebih rendah, sehingga garisnya naik ke kanan. Kemiringan positif berarti entalpi negatif: perpindahan ke fase diam melepaskan kalor. Ini sesuai dengan retensi yang melemah saat suhu dinaikkan.
 
 **Soal {{pelat}}.** Lebar 0,42 menit merupakan lebar alas, sehingga σ = 0,42/4 = 0,105 menit. Perbandingan 9,80/0,105 ≈ 93,33 menyatakan berapa simpangan baku yang termuat dalam waktu retensi. Kuadratnya memberi *N* ≈ **8711**.
 
@@ -163,19 +163,19 @@ Untuk menyatakan tinggi pelat dalam mm, ubah 25 m menjadi 25 000 mm. Dengan memb
 
 Lebar penuh pada 10 % tinggi adalah 0,10 + 0,25 = 0,35 menit. Dengan Foley–Dorsey, *N* ≈ 41,7 × (12,0/0,35)²/(2,50 + 1,25) ≈ **13 072**.
 
-*Cara berpikir.* Keputusan sudah dapat diambil segera setelah menghitung asimetri. Sistem gagal memenuhi syarat itu, berapa pun jumlah pelatnya. Selisih dua taksiran *N* membantu menunjukkan seberapa banyak bentuk bagian bawah puncak memengaruhi penilaian.
+*Cara berpikir.* Setelah asimetri dihitung, keputusannya sudah jelas. Sistem tidak memenuhi syarat, berapa pun jumlah pelatnya. Selisih antara 19 944 dan 13 072 menunjukkan betapa besar pengaruh ekor yang luput bila efisiensi hanya diukur pada separuh tinggi.
 
 **Soal {{vandeemter}}.** Pada minimum, 0,25/*u* = 0,010*u*. Jadi *u*² = 25 cm²/s². Akar positifnya **5,0 cm/s**. Kedua suku yang bergantung pada kecepatan masing-masing bernilai 0,050 cm sehingga *H*min = 0,10 + 2 × 0,050 = **0,20 cm**.
 
 Pada 10 cm/s kita memperoleh 0,10 + 0,025 + 0,10 = **0,225 cm**. Pada 2,5 cm/s hasilnya 0,10 + 0,10 + 0,025 = **0,225 cm**.
 
-*Cara berpikir.* Kecepatan pertama dua kali optimum, yang kedua separuh optimum. Karena saat optimum kedua suku sama, menggandakan dan membagi dua kecepatan saling menukar kedua sumbangan itu. Jarak kedua titik dari minimum pada sumbu kecepatan biasa tetap berbeda.
+*Cara berpikir.* Mengapa hasilnya sama? Kecepatan pertama dua kali optimum dan yang kedua separuhnya. Karena pada optimum kedua suku sama besar, menggandakan atau membagi dua kecepatan hanya menukar kedua sumbangan itu. Namun, bekerja di atas optimum lebih menguntungkan, sebab waktu analisisnya seperempat.
 
 **Soal {{butir}}.** Gunakan *D*m = 1000 µm²/s. Untuk butir 3,0 µm, *H* = 6,0 µm sehingga *N* = 100 000/6 ≈ **16 667**. Pada ν = 3, *u* = 3 × 1000/3 = 1000 µm/s atau 1,0 mm/s. Penanda memerlukan 100 s untuk melewati 100 mm.
 
-Untuk butir 5,0 µm, *H* = 10 µm sehingga *N* = 150 000/10 = **15 000**. Kecepatan 3 × 1000/5 = 600 µm/s atau 0,60 mm/s memberi waktu 150/0,60 = 250 s. Nisbah waktu kolom pertama terhadap kedua ialah **0,40**. Nisbah tekanannya (100/150) × (1,0/0,60) × (5/3)² ≈ **3,09**.
+Untuk butir 5,0 µm, *H* = 10 µm sehingga *N* = 150 000/10 = **15 000**. Kecepatan 3 × 1000/5 = 600 µm/s atau 0,60 mm/s memberi waktu 150/0,60 = 250 s. Nisbah waktu kolom pertama terhadap kedua adalah **0,40**. Nisbah tekanannya (100/150) × (1,0/0,60) × (5/3)² ≈ **3,09**.
 
-*Cara berpikir.* Kolom pertama lebih pendek sehingga satu faktor menurunkan tekanan. Dua faktor lain menaikkannya karena aliran lebih cepat dan celah lebih sempit. Menggunakan kuadrat perbandingan diameter saja akan melewatkan dua perubahan kondisi kerja.
+*Cara berpikir.* Kolom berbutir kecil memberi pelat sedikit lebih banyak dalam 40 % waktu, dengan tekanan tiga kali lipat. Tiga faktor menentukan tekanan itu. Kolom yang lebih pendek menurunkannya, sedangkan aliran yang lebih cepat dan celah yang lebih sempit menaikkannya. Jangan hanya memakai kuadrat perbandingan diameter.
 
 **Soal {{resolusi}}.** Kita ingin mengetahui apakah kolom sepanjang 15 cm sudah mampu memisahkan kedua zat hingga mencapai resolusi 1,5. Untuk menjawabnya, kita perlu memperkirakan resolusi kolom yang ada, lalu melihat seberapa besar pengaruh penambahan panjang kolom jika selektivitas dan faktor retensi tetap.
 
@@ -209,17 +209,17 @@ Untuk puncak tunggal kita memerlukan ruang di kedua sisi. Peluangnya sekitar 0,7
 
 A bergerak lebih pendek sehingga lebih tertahan. Dengan menempatkan *k*(A) di pembilang dan memakai nilai sebelum pembulatan, kita memperoleh α ≈ **2,37**.
 
-*Cara berpikir.* Jika kita langsung membagi 0,48 dengan 0,28, yang diperoleh ialah nisbah jarak. Untuk mengukur selektivitas, ubah dahulu kedua jarak relatif menjadi taksiran retensi. Di sinilah pengurangan satu pada rumus *k* berperan.
+*Cara berpikir.* Jika kita langsung membagi 0,48 dengan 0,28, yang diperoleh adalah nisbah jarak. Untuk mengukur selektivitas, ubah dahulu kedua jarak relatif menjadi taksiran retensi. Di sinilah pengurangan satu pada rumus *k* berperan.
 
 **Soal {{soczewinski}}.** Untuk *R*f = 0,12 kita peroleh *R*M = log(0,88/0,12) = 0,8653. Untuk 0,40 hasilnya log(0,60/0,40) = 0,1761. Ketika fraksi mol naik dua kali, log *X* bertambah log 2. Jadi *n* = (0,8653 − 0,1761)/log 2 ≈ **2,29**.
 
 Pada sasaran 0,25, *R*M = log 3 = 0,4771. Gunakan titik pertama sebagai acuan sehingga log(*X*/0,15) = (0,8653 − 0,4771)/2,29 ≈ 0,1695. Dengan mengambil antilogaritma kita memperoleh *X* ≈ **0,222**.
 
-*Cara berpikir.* Hasilnya terletak antara 0,15 dan 0,30. Menggunakan selisih terhadap titik pertama menghindarkan kita dari pembulatan intersep. Untuk menyiapkan eluen, ingat bahwa 0,222 menyatakan fraksi mol metanol.
+*Cara berpikir.* Hasil 0,222 terletak di antara 0,15 dan 0,30, seperti seharusnya. Dengan memakai selisih terhadap titik pertama, kita tidak perlu menghitung intersep dan terhindar dari pembulatannya. Saat menyiapkan eluen, ingat bahwa 0,222 adalah fraksi mol metanol, bukan fraksi volume.
 
 **Soal {{kovats}}.** Dekana dan undekana menandai indeks 1000 dan 1100. Setelah waktu penanda 1,00 menit dikurangkan, urutan waktu terkoreksinya adalah 8,20 menit untuk dekana, 10,50 menit untuk X dan 13,60 menit untuk undekana.
 
-Bagian selang logaritmik yang ditempuh X ialah log(10,50/8,20)/log(13,60/8,20) ≈ 0,4887. Tambahkan 48,87 ke 1000 untuk memperoleh **1049** setelah pembulatan.
+Bagian selang logaritmik yang ditempuh X adalah log(10,50/8,20)/log(13,60/8,20) ≈ 0,4887. Tambahkan 48,87 ke 1000 untuk memperoleh **1049** setelah pembulatan.
 
 *Cara berpikir.* Rata-rata geometrik kedua waktu pembatas sekitar 10,56 menit. Karena 10,50 sedikit di bawahnya, indeks X harus sedikit di bawah 1050. Cek ini berlaku untuk interpolasi logaritmik pada suhu tetap.
 
@@ -227,7 +227,7 @@ Bagian selang logaritmik yang ditempuh X ialah log(10,50/8,20)/log(13,60/8,20) �
 
 Sekarang balik arah hitungannya. Agar 0,50 ng mencapai kolom, injektor harus menerima 101 × 0,50 = 50,5 ng. Dalam 2,0 µL, konsentrasi yang bersesuaian adalah **25,25 ng/µL** atau **25,25 µg/mL** sebelum pembulatan.
 
-*Cara berpikir.* Kadar ambang sekitar sepersepuluh kadar awal, sesuai dengan perbandingan 0,50 terhadap 4,95 ng. Kita baru menghitung ambang deteksi ideal. Untuk menetapkan batas kuantitasi diperlukan data kinerja pada kadar rendah.
+*Cara berpikir.* Kadar ambangnya sekitar sepersepuluh kadar awal, sebanding dengan 0,50 terhadap 4,95 ng, jadi hasilnya masuk akal. Angka ini baru ambang deteksi ideal. Batas kuantitasi harus ditetapkan dari pengukuran pada kadar rendah.
 
 **Soal {{gradien}}.** Dalam dua percobaan isokratik, selisih log *k* menghilangkan intersep. Jadi 4,5Δφ = log 15 − log 4 = log 3,75 = 0,5740. Maka Δφ = 0,5740/4,5 = 0,1276.
 
@@ -245,7 +245,7 @@ Jika setiap pH dinaikkan 0,01, penurunan *k* masing-masing sekitar 0,0041, 0,066
 
 Selama itu varians posisi = 2 × 8,0 × 10⁻⁶ × 333,33 ≈ 0,00533 cm². Membagi kuadrat jarak tempuh dengan varians memberi *N* = 40²/0,005333… = **3,0 × 10⁵**.
 
-*Cara berpikir.* Bayangkan detektor dipindahkan lebih dekat ke titik suntik tanpa memotong kapiler. Medan tetap karena jarak antarelektrode tetap. Yang berkurang ialah jarak yang harus ditempuh pita untuk diamati.
+*Cara berpikir.* Dua panjang kapiler mempunyai peran berbeda. Panjang total 50 cm menentukan kuat medan, sedangkan jarak 40 cm ke detektor menentukan jarak tempuh. Jika detektor digeser mendekati titik suntik tanpa memotong kapiler, medannya tetap dan hanya jarak tempuhnya yang berkurang.
 
 **Soal {{eof}}.** Untuk kapiler ini *L*d × *L*t/*V* = 40 × 50/20 000 = 0,100 cm²/V. Bagi angka tersebut dengan waktu dalam sekon untuk memperoleh mobilitas dalam cm² V⁻¹ s⁻¹. Penanda memerlukan 216 s, jadi μeo = 0,100/216 = **4,63 × 10⁻⁴**.
 
@@ -257,7 +257,7 @@ A memerlukan 144 s. Setelah gerak cairan dikurangkan, μep(A) = 0,100/144 − 0,
 
 Dalam sampel, nisbah luas 2210/4100 ≈ 0,5390. Nisbah konsentrasi hanya 0,5390/1,567 ≈ 0,344 karena respons kafein lebih besar. Mengalikan dengan kadar baku internal 10,0 µg/mL memberi **3,44 µg/mL** kafein dalam larutan akhir.
 
-*Cara berpikir.* Bila kita mengabaikan perbedaan respons, hasilnya 5,39 µg/mL. Karena setiap satuan konsentrasi kafein menghasilkan luas lebih besar, koreksi harus menurunkan hasil itu. Ini cara cepat memeriksa apakah *F* digunakan pada sisi yang benar.
+*Cara berpikir.* Untuk memeriksa apakah *F* dipakai di sisi yang benar, bayangkan respons keduanya sama. Hasilnya akan menjadi 5,39 µg/mL. Karena kafein memberi luas lebih besar per satuan konsentrasi, angka itu pasti terlalu tinggi, dan koreksinya harus menurunkan hasil.
 
 **Soal {{normal}}.** Gunakan 100 satuan luas. Setelah dibagi respons relatifnya, massa relatif ketiga komponen berturut-turut 60/1,0 = 60, 30/1,8 ≈ 16,67 dan 10/0,5 = 20. Jumlah massa relatif kini 96,67.
 

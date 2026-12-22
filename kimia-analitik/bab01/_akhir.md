@@ -9,10 +9,10 @@ Untuk meninjau kembali suatu analisis, mulai dari keputusan yang hendak diambil.
 | Analit, matriks, dan sampel | Kita menganalisis sampel untuk menentukan analit. Komponen sampel lainnya membentuk matriks. Pengaruhnya pada hasil bergantung pada metode. | 1.2 |
 | Teknik, metode, prosedur, dan protokol | Teknik menyatakan prinsip pengukuran. Metode menerapkannya pada analit dan matriks tertentu. Prosedur merinci langkah kerja. Protokol menetapkan ketentuan yang harus dipenuhi. | 1.3 |
 | Proses analisis | Rumuskan masalah, pilih metode, ambil dan siapkan sampel, kendalikan gangguan, lalu lakukan kalibrasi dan pengukuran. Hitung dan nilai hasil sebelum menyampaikan keputusan. Blangko prosedur membantu menelusuri cemaran. | 1.4 |
-| Skala sampel | makro > 0,1 g; semimikro 0,01–0,1 g; mikro 0,1 hingga < 10 mg; ultramikro < 0,1 mg | 1.5 |
-| Skala kadar | utama 1–100 %; minor 0,01 hingga < 1 %; renik 1 ppb hingga < 100 ppm; ultrarenik < 1 ppb | 1.5 |
-| Ciri kinerja | Bandingkan hasil dengan nilai acuan untuk menilai akurasi dan dengan ulangan untuk menilai presisi. Periksa rentang kerja dan selektivitas. Untuk kalibrasi linear dengan kemiringan positif *m*, taksiran BD dan BK ialah $3s_\text{bl}/m$ dan $10s_\text{bl}/m$. | 1.6 |
-| Kepekaan dan gangguan | Kepekaan analitik ialah $m/s_S$. Untuk sinyal yang dapat dijumlahkan, gangguan relatif B terhadap A ialah $k_\text{B,A}c_\text{B}/c_\text{A}$ dengan $k_\text{B,A}=m_\text{B}/m_\text{A}$. | 1.6 |
+| Skala sampel | Analisis disebut makro bila sampelnya lebih dari 0,1 g, semimikro bila 0,01–0,1 g, mikro bila mulai dari 0,1 mg hingga kurang dari 10 mg, dan ultramikro bila kurang dari 0,1 mg. | 1.5 |
+| Skala kadar | Analit disebut komponen utama pada kadar 1–100 %, minor mulai dari 0,01 % hingga kurang dari 1 %, renik mulai dari 1 ppb hingga kurang dari 100 ppm, dan ultrarenik di bawah 1 ppb. | 1.5 |
+| Ciri kinerja | Bandingkan hasil dengan nilai acuan untuk menilai akurasi dan dengan ulangan untuk menilai presisi. Periksa rentang kerja dan selektivitas. Untuk kalibrasi linear dengan kemiringan positif *m*, taksiran BD dan BK adalah $3s_\text{bl}/m$ dan $10s_\text{bl}/m$. | 1.6 |
+| Kepekaan dan gangguan | Kepekaan analitik adalah $m/s_S$. Untuk sinyal yang dapat dijumlahkan, gangguan relatif B terhadap A adalah $k_\text{B,A}c_\text{B}/c_\text{A}$ dengan $k_\text{B,A}=m_\text{B}/m_\text{A}$. | 1.6 |
 | Jumlah zat | Gunakan $n=m/M$. Massa molar mempunyai nilai numerik yang sama dalam g/mol dan mg/mmol. | 1.7 |
 | Molaritas | $c=n/V$ memakai volume akhir larutan. Konsentrasi formal menghitung zat yang dimasukkan. [X] menyatakan konsentrasi spesies X pada kesetimbangan. | 1.8 |
 | Molalitas dan fraksi mol | Molalitas menyatakan jumlah mol zat terlarut per kilogram pelarut. Fraksi mol membandingkan jumlah mol satu komponen dengan jumlah mol semua komponen. | 1.8 |
@@ -28,11 +28,11 @@ Untuk meninjau kembali suatu analisis, mulai dari keputusan yang hendak diambil.
 
 **Jawaban kuis cepat.**
 
-**1.1** Setiap 100 g pupuk mengandung 44,8 g nitrogen. Selisihnya dari angka pada label ialah 1,2 poin persentase. Jika selang ketidakpastian masih mencakup angka pada label, kita belum dapat menyimpulkan dari selisih itu saja bahwa kadar nitrogen pupuk lebih rendah daripada yang tertera pada kemasan.
+**1.1** Setiap 100 g pupuk mengandung 44,8 g nitrogen. Selisihnya dari angka pada label adalah 1,2 poin persentase. Jika selang ketidakpastian masih mencakup angka pada label, kita belum dapat menyimpulkan dari selisih itu saja bahwa kadar nitrogen pupuk lebih rendah daripada yang tertera pada kemasan.
 
 **1.2** Analitnya kalsium. Air dan protein kasein merupakan dua komponen matriks susu. Ion Mg²⁺ juga dapat mengikat EDTA. Jika seluruh EDTA yang terpakai dianggap bereaksi dengan kalsium, hasil penentuan kalsium akan terlalu tinggi.
 
-**1.3** Gravimetri menyebut prinsip pengukuran massa sehingga tergolong teknik. Penentuan sulfat dalam pupuk sebagai BaSO₄ menyebut analit, matriks, dan bentuk yang ditimbang sehingga tergolong metode. Salah satu kalimat prosedurnya ialah “Tambahkan larutan BaCl₂ 5 % tetes demi tetes ke dalam larutan sampel yang telah diasamkan dan dipanaskan sampai BaCl₂ sedikit berlebih.”
+**1.3** Gravimetri menyebut prinsip pengukuran massa sehingga tergolong teknik. Penentuan sulfat dalam pupuk sebagai BaSO₄ menyebut analit, matriks, dan bentuk yang ditimbang sehingga tergolong metode. Salah satu kalimat prosedurnya adalah “Tambahkan larutan BaCl₂ 5 % tetes demi tetes ke dalam larutan sampel yang telah diasamkan dan dipanaskan sampai BaCl₂ sedikit berlebih.”
 
 **1.4** Pelarut yang langsung diukur belum bersentuhan dengan semua wadah dan pereaksi yang dipakai selama penyiapan mineral. Jika timbal masuk saat pelarutan, pelarut murni bisa memberi sinyal rendah walaupun blangko prosedur memberi sinyal tinggi. Perbedaan ini membantu kita menelusuri asal kelebihan timbal dalam percobaan Patterson.
 
@@ -40,13 +40,13 @@ Untuk meninjau kembali suatu analisis, mulai dari keputusan yang hendak diambil.
 
 **1.6** Untuk ikan asin, pilih titrasi klorida dengan perak nitrat. Kadar klorida cukup tinggi dan, jika klorida berasal dari NaCl, jumlah mol klorida memberi jumlah mol NaCl. Periksa apakah ion lain juga mengendap dengan perak dan apakah galat relatif memenuhi sasaran 2 %. Untuk timbal dalam darah, pilih spektrometri serapan atom tungku grafit. Titrasi klorida tidak menentukan timbal. Pastikan metode serapan atom telah diuji untuk matriks darah dan batas kuantitasinya di bawah 30 µg/L.
 
-**1.7** Setiap milimol KHP bermassa 204,22 mg. Jadi, massa yang diperlukan ialah 4,000 mmol × 204,22 mg/mmol = **816,9 mg**. Satuan mmol saling meniadakan.
+**1.7** Setiap milimol KHP bermassa 204,22 mg. Jadi, massa yang diperlukan adalah 4,000 mmol × 204,22 mg/mmol = **816,9 mg**. Satuan mmol saling meniadakan.
 
 **1.8** (a) Seperempat liter air mengandung 0,45 mg besi, sehingga satu liter mengandung empat kalinya, yaitu **1,8 mg/L** atau sekitar **1,8 ppm**. (b) Dalam 0,500 g lipstik terdapat 12 µg timbal. Kadarnya 12 µg ÷ 0,500 g = 24 µg/g = **24 ppm**. (c) Untuk mengubah mg/L menjadi mg/kg pada (a), kita memakai kerapatan air sekitar 1 kg/L. Pada (b), kedua data sejak awal sudah berupa massa.
 
-**1.9** Kita perlu memindahkan seluruh NaOH yang dibutuhkan dalam larutan akhir sebelum menambahkan air. Jadi, volume larutan asal yang diperlukan ialah (0,10/6,0) × 500 mL ≈ **8,3 mL**. NaOH dapat menyerap CO₂ dari udara, sehingga kadar larutan asal perlu diperhatikan. Pengukuran volume juga menyumbang ketidakpastian. Pembakuan dengan baku primer seperti KHP memberi kita konsentrasi aktual larutan hasil pengenceran.
+**1.9** Kita perlu memindahkan seluruh NaOH yang dibutuhkan dalam larutan akhir sebelum menambahkan air. Jadi, volume larutan asal yang diperlukan adalah (0,10/6,0) × 500 mL ≈ **8,3 mL**. NaOH dapat menyerap CO₂ dari udara, sehingga kadar larutan asal perlu diperhatikan. Pengukuran volume juga menyumbang ketidakpastian. Pembakuan dengan baku primer seperti KHP memberi kita konsentrasi aktual larutan hasil pengenceran.
 
-**1.10** Persamaan reaksinya H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Dari 25,00 mL × 0,1000 mmol/mL kita memperoleh 2,500 mmol NaOH. Setiap dua mol NaOH menetralkan satu mol H₂SO₄, sehingga jumlah asam ialah 1,250 mmol. Dalam 25,00 mL sampel, konsentrasinya 1,250 mmol ÷ 25,00 mL = **0,05000 M**.
+**1.10** Persamaan reaksinya H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Dari 25,00 mL × 0,1000 mmol/mL kita memperoleh 2,500 mmol NaOH. Setiap dua mol NaOH menetralkan satu mol H₂SO₄, sehingga jumlah asam adalah 1,250 mmol. Dalam 25,00 mL sampel, konsentrasinya 1,250 mmol ÷ 25,00 mL = **0,05000 M**.
 
 **1.11** Setiap mol Ba(OH)₂ menyediakan dua mol OH⁻, sehingga normalitasnya 2 × 0,0250 = **0,0500 N**. Larutan basa ini mempunyai separuh normalitas HCl. Untuk menyediakan jumlah ekuivalen yang sama, kita perlu dua kali volume HCl, yaitu **40,0 mL**.
 
@@ -54,7 +54,7 @@ Untuk meninjau kembali suatu analisis, mulai dari keputusan yang hendak diambil.
 
 **1.13** Untuk labu, toleransi relatifnya (0,12/250) × 100 % = **0,048 %**. Untuk pipet, nilainya (0,03/25) × 100 % = **0,12 %**. Meskipun toleransi pipet dalam mililiter lebih kecil, pengaruh relatifnya 2,5 kali pengaruh toleransi labu.
 
-**1.14** Dalam 100 g pupuk terdapat 96,5 g bahan kering dan 45,2 g nitrogen. Jadi, kadar nitrogen pada basis kering ialah (45,2/96,5) × 100 % = **46,8 %**. Hasil ini sedikit melampaui kadar teoretis nitrogen dalam urea murni, sekitar 46,65 %. Jika seluruh nitrogen berasal dari urea, bahkan bahan kering yang seluruhnya berupa urea pun tidak dapat melampaui kadar teoretis itu. Periksa ketidakpastian kedua pengukuran, keterwakilan bagian sampel, serta kemungkinan kesalahan penetapan air atau nitrogen sebelum menarik kesimpulan.
+**1.14** Dalam 100 g pupuk terdapat 96,5 g bahan kering dan 45,2 g nitrogen. Jadi, kadar nitrogen pada basis kering adalah (45,2/96,5) × 100 % = **46,8 %**. Hasil ini sedikit melampaui kadar teoretis nitrogen dalam urea murni, sekitar 46,65 %. Jika seluruh nitrogen berasal dari urea, bahkan bahan kering yang seluruhnya berupa urea pun tidak dapat melampaui kadar teoretis itu. Periksa ketidakpastian kedua pengukuran, keterwakilan bagian sampel, serta kemungkinan kesalahan penetapan air atau nitrogen sebelum menarik kesimpulan.
 
 # Pertanyaan
 
@@ -136,7 +136,7 @@ Untuk meninjau kembali suatu analisis, mulai dari keputusan yang hendak diambil.
 
 **Soal {{selektif}}.** Kita ingin mengetahui bagian sinyal yang keliru dianggap berasal dari kalsium. Untuk memisahkan pengaruh kadar dari pengaruh kepekaan alat, bayangkan dahulu kedua ion hadir pada kadar yang sama. Dalam keadaan itu, perbandingan sinyalnya sama dengan perbandingan kemiringan kedua garis kalibrasi, yaitu $k_\text{Mg,Ca}=0{,}012/0{,}30=0{,}040$.
 
-Di dalam air laut, kadar Mg lebih dari tiga kali kadar Ca. Jadi, untuk menaksir besarnya gangguan, kita perlu mengalikan rasio respons tadi dengan perbandingan kadar Mg dan Ca. Karena kedua konsentrasi merujuk pada sampel yang sama, faktor konversi dari mg/L ke ppm massa saling meniadakan dalam perbandingannya. Jika kedua sinyal dapat dijumlahkan, galat relatif terhadap sinyal Ca ialah
+Di dalam air laut, kadar Mg lebih dari tiga kali kadar Ca. Jadi, untuk menaksir besarnya gangguan, kita perlu mengalikan rasio respons tadi dengan perbandingan kadar Mg dan Ca. Karena kedua konsentrasi merujuk pada sampel yang sama, faktor konversi dari mg/L ke ppm massa saling meniadakan dalam perbandingannya. Jika kedua sinyal dapat dijumlahkan, galat relatif terhadap sinyal Ca adalah
 
 $$\frac{k\,c_\text{Mg}}{c_\text{Ca}} = 0{,}040 \times \frac{1290}{412} = 0{,}040 \times 3{,}13 = 0{,}125$$
 
@@ -148,13 +148,13 @@ Jika seluruh sinyal kita anggap berasal dari kalsium, kadar kalsium yang kita la
 
 $$\frac{x^2}{0{,}0500 - x} = 6{,}8 \times 10^{-4} \;\Rightarrow\; x^2 + 6{,}8 \times 10^{-4}x - 3{,}4 \times 10^{-5} = 0$$
 
-Hanya akar positif yang menyatakan konsentrasi, yaitu $x\approx5{,}5\times10^{-3}$ M. Jadi [F⁻] ≈ 0,0055 M dan [HF] ≈ 0,0500 − 0,0055 = 0,0445 M. Bagian yang terionisasi ialah 0,0055/0,0500 = 0,11 atau 11 %. Sebagai pemeriksaan, [HF] + [F⁻] kembali memberi 0,0500 M.
+Hanya akar positif yang menyatakan konsentrasi, yaitu $x\approx5{,}5\times10^{-3}$ M. Jadi [F⁻] ≈ 0,0055 M dan [HF] ≈ 0,0500 − 0,0055 = 0,0445 M. Bagian yang terionisasi adalah 0,0055/0,0500 = 0,11 atau 11 %. Sebagai pemeriksaan, [HF] + [F⁻] kembali memberi 0,0500 M.
 
 *Cara berpikir.* Jika kita langsung mengganti penyebut dengan 0,0500, kita memperoleh $x\approx\sqrt{6{,}8\times10^{-4}\times0{,}0500}=5{,}8\times10^{-3}$ M. Nilai ini sekitar 12 % dari konsentrasi awal. Jadi bagian yang diabaikan melebihi patokan 5 % yang lazim digunakan untuk menguji pendekatan ini. Hasil pendekatan sekitar 6 % lebih tinggi daripada hasil persamaan kuadrat.
 
-Kita juga dapat memeriksa syarat itu dari persamaan semula. Jika *c* menyatakan konsentrasi awal dan *f* menyatakan fraksi yang terionisasi, konsentrasi tiap ion ialah $fc$, sedangkan konsentrasi asam yang tersisa ialah $(1-f)c$. Setelah menyubstitusikan ketiganya ke dalam persamaan tetapan ionisasi dan menyederhanakannya, kita memperoleh $c/K_\text{a}=(1-f)/f^2$. Untuk HF pada soal ini rasio tersebut sekitar 74. Tepat pada batas ionisasi 5 %, nilai rasionya ialah $0{,}95/(0{,}05)^2=380$. Karena rasio pada soal lebih kecil, fraksi yang terionisasi lebih besar daripada batas itu (Bab 4).
+Kita juga dapat memeriksa syarat itu dari persamaan semula. Jika *c* menyatakan konsentrasi awal dan *f* menyatakan fraksi yang terionisasi, konsentrasi tiap ion adalah $fc$, sedangkan konsentrasi asam yang tersisa adalah $(1-f)c$. Setelah menyubstitusikan ketiganya ke dalam persamaan tetapan ionisasi dan menyederhanakannya, kita memperoleh $c/K_\text{a}=(1-f)/f^2$. Untuk HF pada soal ini rasio tersebut sekitar 74. Tepat pada batas ionisasi 5 %, nilai rasionya adalah $0{,}95/(0{,}05)^2=380$. Karena rasio pada soal lebih kecil, fraksi yang terionisasi lebih besar daripada batas itu (Bab 4).
 
-**Soal {{deret}}.** Setiap standar menempati volume akhir 50 mL. Karena jumlah zat dalam bagian yang diambil dari induk harus sama dengan jumlah zat dalam labu akhir, volume asal ialah $V=(c_\text{standar}/c_\text{induk})\times50$ mL. Untuk 0,5 ppm dari 100 ppm kita hanya memerlukan (0,5/100) × 50 mL = 0,25 mL. Tiga standar lain memerlukan 0,50 mL, 1,00 mL, dan 2,00 mL.
+**Soal {{deret}}.** Setiap standar menempati volume akhir 50 mL. Karena jumlah zat dalam bagian yang diambil dari induk harus sama dengan jumlah zat dalam labu akhir, volume asal adalah $V=(c_\text{standar}/c_\text{induk})\times50$ mL. Untuk 0,5 ppm dari 100 ppm kita hanya memerlukan (0,5/100) × 50 mL = 0,25 mL. Tiga standar lain memerlukan 0,50 mL, 1,00 mL, dan 2,00 mL.
 
 Jika penyimpangan pengukuran sebesar 0,01 mL, pengaruhnya pada volume pertama mencapai (0,01/0,25) × 100 % = 4 %. Untuk memperkecil pengaruh relatif penyimpangan yang sama, kita ingin memipet volume yang lebih besar tanpa mengubah massa zat yang dipindahkan. Jika larutan antara sepuluh kali lebih encer, kita dapat memipet sepuluh kali volume semula. Ambil 5,00 mL induk dan encerkan hingga 50 mL untuk memperoleh 10 ppm. Dari larutan ini, pindahkan berturut-turut 2,50 mL, 5,00 mL, 10,00 mL, dan 20,00 mL ke empat labu terpisah. Encerkan masing-masing sampai 50 mL.
 
@@ -164,7 +164,7 @@ Jika penyimpangan pengukuran sebesar 0,01 mL, pengaruhnya pada volume pertama me
 
 $$2\text{MnO}_4^-+5\text{C}_2\text{O}_4^{2-}+16\text{H}^+\rightarrow2\text{Mn}^{2+}+10\text{CO}_2+8\text{H}_2\text{O}.$$
 
-Jumlah permanganat ialah 1,95 mL × 0,001000 mmol/mL = 0,00195 mmol. Karena dua mol permanganat bereaksi dengan lima mol oksalat, tiap milimol permanganat mewakili 5/2 milimol oksalat. Perkalian ini memberi 0,004875 mmol oksalat. Jika pengendapan dan pemindahan berlangsung kuantitatif, sebanyak itu pula jumlah Ca dalam 2,00 mL serum.
+Jumlah permanganat adalah 1,95 mL × 0,001000 mmol/mL = 0,00195 mmol. Karena dua mol permanganat bereaksi dengan lima mol oksalat, tiap milimol permanganat mewakili 5/2 milimol oksalat. Perkalian ini memberi 0,004875 mmol oksalat. Jika pengendapan dan pemindahan berlangsung kuantitatif, sebanyak itu pula jumlah Ca dalam 2,00 mL serum.
 
 Massanya 0,004875 mmol × 40,08 mg/mmol ≈ 0,1954 mg. Karena 1 dL = 100 mL, kita perlu mengalikan massa dalam 2,00 mL dengan 50 untuk memperoleh **9,77 mg/dL**. Untuk kadar dalam mmol/L, kita langsung membagi 0,004875 mmol dengan 0,00200 L dan memperoleh **2,44 mmol/L**.
 
@@ -172,7 +172,7 @@ Massanya 0,004875 mmol × 40,08 mg/mmol ≈ 0,1954 mg. Karena 1 dL = 100 mL, kit
 
 **Soal {{balik}}.** Dari 50,00 mL HCl 0,1000 mmol/mL kita memasukkan 5,000 mmol HCl. NaOH hanya mengukur bagian yang tersisa. Karena HCl dan NaOH bereaksi satu banding satu, sisa HCl sama dengan 6,20 mL × 0,1000 mmol/mL = 0,620 mmol. Jadi, batu kapur mengonsumsi 5,000 − 0,620 = 4,380 mmol HCl.
 
-Dari persamaan CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O, setiap mol CaCO₃ mengonsumsi dua mol HCl. Jumlah CaCO₃ ialah 4,380/2 = 2,190 mmol. Massanya 2,190 mmol × 100,09 mg/mmol ≈ 219,2 mg. Dibandingkan dengan 250,0 mg sampel awal, kadar CaCO₃ sebesar **87,68 % massa**.
+Dari persamaan CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O, setiap mol CaCO₃ mengonsumsi dua mol HCl. Jumlah CaCO₃ adalah 4,380/2 = 2,190 mmol. Massanya 2,190 mmol × 100,09 mg/mmol ≈ 219,2 mg. Dibandingkan dengan 250,0 mg sampel awal, kadar CaCO₃ sebesar **87,68 % massa**.
 
 *Cara berpikir.* Jika CO₂ masih terlarut dan ikut mengonsumsi NaOH, volume basa akan tampak lebih besar. Jika seluruh volume basa itu kita gunakan untuk menghitung sisa HCl, kita akan mengurangkan terlalu banyak asam dari jumlah awal. Akibatnya, kadar CaCO₃ yang kita hitung terlalu rendah. Perhatikan pula pengurangan dua hasil ukur. Jika jumlah awal dan sisa hampir sama, selisihnya kecil sehingga sedikit perubahan pembacaan dapat memberi perubahan relatif yang besar pada hasil. Pada soal ini, selisih 4,380 mmol masih cukup besar dibandingkan dengan sisa 0,620 mmol.
 

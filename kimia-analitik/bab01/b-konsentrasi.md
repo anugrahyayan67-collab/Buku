@@ -96,7 +96,7 @@ Larutan asam asetat 0,100 F mempunyai $K_\text{a} = 1{,}75 \times 10^{-5}$. Hitu
 
 $$K_\text{a}\approx\frac{[\text{H}^+][\text{CH}_3\text{COO}^-]}{[\text{CH}_3\text{COOH}]}.$$
 
-Jika hanya sedikit asam yang terionisasi, penyebutnya masih mendekati konsentrasi awal *c*. Karena setiap konsentrasi ion bernilai *x*, hasil kali keduanya pada pembilang sama dengan $x^2$. Dari $K_\text{a}\approx x^2/c$ kita peroleh $x\approx\sqrt{K_\text{a}c}$. Dengan data soal, perkiraan kita ialah $\sqrt{1{,}75\times10^{-5}\times0{,}100}\approx0{,}0013$ M, sekitar 1 % dari kadar awal.
+Jika hanya sedikit asam yang terionisasi, penyebutnya masih mendekati konsentrasi awal *c*. Karena setiap konsentrasi ion bernilai *x*, hasil kali keduanya pada pembilang sama dengan $x^2$. Dari $K_\text{a}\approx x^2/c$ kita peroleh $x\approx\sqrt{K_\text{a}c}$. Dengan data soal, perkiraan kita adalah $\sqrt{1{,}75\times10^{-5}\times0{,}100}\approx0{,}0013$ M, sekitar 1 % dari kadar awal.
 
 **Penyelesaian.** Sekarang kita perhitungkan berkurangnya konsentrasi molekul asam. Pembentukan *x* mol ion asetat per liter menyisakan $(0{,}100-x)$ mol molekul asam per liter. Dengan memasukkan nilai ini ke dalam persamaan tetapan ionisasi, kita memperoleh
 $$\frac{x^2}{0{,}100 - x} = 1{,}75 \times 10^{-5}$$
@@ -175,7 +175,7 @@ Dengan memakai nilai masing-masing konsentrasi dalam mol/L pada persamaan (1.5),
 
 ### Dari persen dan kerapatan ke molaritas
 
-Label HCl 37 % b/b memberi tahu kita massa HCl dalam 100 g larutan. Untuk memperoleh molaritas, kita perlu mengetahui jumlah mol HCl dalam satu liter larutan. Informasi yang menghubungkan kedua keterangan itu ialah kerapatan larutan, $\rho$, dalam g/mL.
+Label HCl 37 % b/b memberi tahu kita massa HCl dalam 100 g larutan. Untuk memperoleh molaritas, kita perlu mengetahui jumlah mol HCl dalam satu liter larutan. Informasi yang menghubungkan kedua keterangan itu adalah kerapatan larutan, $\rho$, dalam g/mL.
 
 Bayangkan kita mengambil tepat satu liter larutan. Karena setiap mililiter bermassa $\rho$ gram, massa larutan dalam satu liter adalah $1000\rho$ gram. Hanya sebagian dari massa ini yang berupa HCl. Kalikan massa larutan dengan fraksi massa *w* untuk memperoleh massa HCl, lalu bagi dengan massa molar *M* untuk mendapatkan jumlah molnya. Jika ketiga langkah itu digabungkan, kita memperoleh
 
@@ -190,7 +190,7 @@ Botol HCl pekat bertuliskan 37 % (b/b), kerapatan 1,19 g/mL. Berapa molaritasnya
 
 **Perkiraan.** Satu liter larutan bermassa sekitar 1,2 kg. Sedikit lebih dari sepertiganya berupa HCl, kira-kira 440 g. Dengan massa molar sekitar 36 g/mol, kita memperkirakan ada sekitar 12 mol HCl dalam satu liter.
 
-**Penyelesaian.** Angka pada label menyatakan bagian massa HCl, sedangkan molaritas menyatakan jumlah mol per liter larutan. Karena itu, kita mulai dengan mencari massa satu liter larutan dari kerapatannya. Massa larutan itu 1 000 mL × 1,19 g/mL = 1 190 g. Dari setiap 100 g larutan, 37 g berupa HCl. Jadi, massa HCl dalam satu liter ialah 0,37 × 1 190 g = 440,3 g sebelum pembulatan.
+**Penyelesaian.** Angka pada label menyatakan bagian massa HCl, sedangkan molaritas menyatakan jumlah mol per liter larutan. Karena itu, kita mulai dengan mencari massa satu liter larutan dari kerapatannya. Massa larutan itu 1 000 mL × 1,19 g/mL = 1 190 g. Dari setiap 100 g larutan, 37 g berupa HCl. Jadi, massa HCl dalam satu liter adalah 0,37 × 1 190 g = 440,3 g sebelum pembulatan.
 
 Massa molar HCl sebesar 36,46 g/mol. Dengan membagi massa HCl dalam satu liter dengan massa per molnya, kita memperoleh
 
@@ -224,7 +224,7 @@ Untuk menyiapkan larutan NaCl, kita dapat menimbang kristal garam atau mengambil
 
 ### Dari padatan
 
-Misalkan kita ingin membuat *V* liter larutan berkonsentrasi *c* mol/L. Setiap liter memerlukan *c* mol, sehingga seluruh larutan memerlukan $n=cV$ mol. Neraca menunjukkan massa, maka kita kalikan jumlah mol itu dengan massa molar *M* dalam g/mol. Untuk padatan murni dengan rumus yang diketahui, massa dalam gram yang perlu ditimbang ialah $m=cVM$. Jika padatan berupa hidrat, massa molar harus mencakup air kristalnya.
+Misalkan kita ingin membuat *V* liter larutan berkonsentrasi *c* mol/L. Setiap liter memerlukan *c* mol, sehingga seluruh larutan memerlukan $n=cV$ mol. Neraca menunjukkan massa, maka kita kalikan jumlah mol itu dengan massa molar *M* dalam g/mol. Untuk padatan murni dengan rumus yang diketahui, massa dalam gram yang perlu ditimbang adalah $m=cVM$. Jika padatan berupa hidrat, massa molar harus mencakup air kristalnya.
 
 Setelah padatan larut dalam sebagian pelarut, tuangkan larutan ke dalam labu takar. Cairan yang membasahi dinding gelas kimia masih mengandung zat terlarut. Bilas gelas beberapa kali dengan sedikit pelarut dan masukkan setiap bilasan ke dalam labu. Pemindahan yang membawa seluruh zat ke wadah tujuan tanpa kehilangan berarti disebut **pemindahan kuantitatif**. Setelah suhu larutan sesuai dengan suhu kerja, tambahkan pelarut sampai tanda batas. Tutup labu dan balikkan berulang kali hingga larutan homogen.
 
@@ -243,7 +243,7 @@ Bagaimana membuat 500,0 mL Na₂CO₃ 0,1000 M dari padatan murni yang sudah dik
 
 **Perkiraan.** Setengah liter larutan 0,1 M memerlukan 0,05 mol. Massa molar natrium karbonat sedikit di atas 100 g/mol, jadi kita perlu sedikit di atas 5 g.
 
-**Penyelesaian.** Volume 500,0 mL setara dengan 0,5000 L. Kita memerlukan 0,1000 mol/L × 0,5000 L = 0,05000 mol Na₂CO₃ anhidrat. Massa yang sesuai ialah
+**Penyelesaian.** Volume 500,0 mL setara dengan 0,5000 L. Kita memerlukan 0,1000 mol/L × 0,5000 L = 0,05000 mol Na₂CO₃ anhidrat. Massa yang sesuai adalah
 
 $$m=0{,}05000\ \text{mol}\times105{,}99\ \text{g/mol}=5{,}2995\ \text{g}.$$
 
@@ -276,7 +276,7 @@ Untuk sasaran perkiraan ini, gunakan sekitar 8,3 mL. Ikuti prosedur laboratorium
 
 Dalam Contoh 1.4 kita memerlukan beberapa larutan besi dengan kadar berbeda untuk membuat kurva kalibrasi. Kita dapat menyiapkan satu larutan pekat yang kadarnya diketahui, lalu mengambil sebagian untuk setiap pengenceran. Larutan awal ini disebut **larutan induk**. Larutan yang lebih encer dan dipakai untuk menyiapkan deret standar disebut **larutan kerja**.
 
-Misalkan kita memerlukan satu liter larutan induk yang mengandung 1 000 mg Fe. Bahan yang tersedia adalah garam Mohr, Fe(NH₄)₂(SO₄)₂·6H₂O, dengan massa molar 392,13 g/mol. Setiap mol garam ini mengandung satu mol Fe. Jadi, untuk setiap 55,845 g Fe yang kita perlukan, kita harus menimbang 392,13 g garam. Untuk menyediakan 1,000 g Fe, massa garam murni yang diperlukan ialah
+Misalkan kita memerlukan satu liter larutan induk yang mengandung 1 000 mg Fe. Bahan yang tersedia adalah garam Mohr, Fe(NH₄)₂(SO₄)₂·6H₂O, dengan massa molar 392,13 g/mol. Setiap mol garam ini mengandung satu mol Fe. Jadi, untuk setiap 55,845 g Fe yang kita perlukan, kita harus menimbang 392,13 g garam. Untuk menyediakan 1,000 g Fe, massa garam murni yang diperlukan adalah
 
 $$m_\text{garam}=1{,}000\ \text{g Fe}\times\frac{392{,}13\ \text{g garam}}{55{,}845\ \text{g Fe}}=7{,}022\ \text{g garam}.$$
 
@@ -339,7 +339,7 @@ $$\text{HP}^-+\text{OH}^-\rightarrow\text{P}^{2-}+\text{H}_2\text{O}.$$
 Setiap milimol KHP memerlukan satu milimol NaOH. Kita anggap titik akhir yang diamati cukup dekat dengan titik ketika keduanya tepat habis bereaksi dalam perbandingan tersebut. Dari massa KHP sebesar 0,5105 g atau 510,5 mg, kita peroleh
 $$n_\text{KHP}=\frac{510{,}5\ \text{mg}}{204{,}22\ \text{mg/mmol}}\approx2{,}4998\ \text{mmol}.$$
 
-Jumlah NaOH sebanyak itu terdapat dalam 24,85 mL larutan yang keluar dari buret. Karena yang dicari ialah konsentrasi larutan di dalam buret, kita membagi jumlah NaOH itu dengan volume yang keluar dari buret. Volume campuran dalam labu tentu lebih besar karena sudah ada air di dalamnya. Air yang kita gunakan untuk melarutkan KHP tidak mengubah jumlah KHP yang bereaksi.
+Jumlah NaOH sebanyak itu terdapat dalam 24,85 mL larutan yang keluar dari buret. Karena yang dicari adalah konsentrasi larutan di dalam buret, kita membagi jumlah NaOH itu dengan volume yang keluar dari buret. Volume campuran dalam labu tentu lebih besar karena sudah ada air di dalamnya. Air yang kita gunakan untuk melarutkan KHP tidak mengubah jumlah KHP yang bereaksi.
 
 $$c_\text{NaOH}=\frac{2{,}4998\ \text{mmol}}{24{,}85\ \text{mL}}=0{,}1006\ \text{M}.$$
 
@@ -355,14 +355,14 @@ Sebanyak 0,4500 g bijih besi dilarutkan. Seluruh besi direduksi menjadi Fe²⁺,
 
 **Perkiraan.** Ketika Mn dalam permanganat berubah dari bilangan oksidasi +7 menjadi +2, setiap atom Mn menerima lima elektron. Setiap Fe²⁺ yang berubah menjadi Fe³⁺ hanya melepaskan satu elektron. Jika volume titran kita bulatkan menjadi sekitar tiga puluh mililiter dan kita kalikan dengan konsentrasinya, kita memperoleh sekitar 0,6 mmol permanganat. Untuk memasok elektron sebanyak yang diterima permanganat itu diperlukan sekitar 3 mmol Fe²⁺. Dengan massa sekitar 56 mg per mmol Fe, kita memperkirakan ada sekitar 160–170 mg besi dalam 450 mg bijih, sedikit lebih dari sepertiga massa sampel.
 
-**Penyelesaian.** Dalam suasana asam, persamaan reaksi setaranya ialah
+**Penyelesaian.** Dalam suasana asam, persamaan reaksi setaranya adalah
 
 $$\text{MnO}_4^-+5\,\text{Fe}^{2+}+8\,\text{H}^+\rightarrow\text{Mn}^{2+}+5\,\text{Fe}^{3+}+4\,\text{H}_2\text{O}.$$
 
-Kita mulai dari permanganat karena konsentrasi dan volumenya diketahui. Karena 0,02000 M setara dengan 0,02000 mmol/mL, jumlah permanganat yang bereaksi ialah
+Kita mulai dari permanganat karena konsentrasi dan volumenya diketahui. Karena 0,02000 M setara dengan 0,02000 mmol/mL, jumlah permanganat yang bereaksi adalah
 $$n(\text{MnO}_4^-)=0{,}02000\ \text{mmol/mL}\times28{,}40\ \text{mL}=0{,}5680\ \text{mmol}.$$
 
-Koefisien Fe²⁺ lima kali koefisien permanganat. Dengan demikian, jumlah besi dalam sampel ialah 5 × 0,5680 mmol = 2,840 mmol. Kita kalikan jumlah ini dengan massa molar besi, kemudian bandingkan massa besi yang diperoleh dengan massa awal bijih, yaitu 450,0 mg.
+Koefisien Fe²⁺ lima kali koefisien permanganat. Dengan demikian, jumlah besi dalam sampel adalah 5 × 0,5680 mmol = 2,840 mmol. Kita kalikan jumlah ini dengan massa molar besi, kemudian bandingkan massa besi yang diperoleh dengan massa awal bijih, yaitu 450,0 mg.
 $$m_\text{Fe}=2{,}840\ \text{mmol}\times55{,}845\ \text{mg/mmol}=158{,}5998\ \text{mg}.$$
 
 $$\%\,\text{Fe}=\frac{158{,}5998\ \text{mg}}{450{,}0\ \text{mg}}\times100\,\%=35{,}24\,\%.$$
@@ -375,7 +375,7 @@ Perhatikan juga alasan seluruh besi direduksi lebih dahulu. Fe³⁺ yang tersisa
 ::: {.contoh}
 **Contoh 1.17 · Sulfat dalam pupuk sebagai barium sulfat**
 
-Sebanyak 0,6000 g pupuk dilarutkan dan sulfatnya diendapkan dengan BaCl₂ berlebih. Endapan BaSO₄ yang sudah dipijarkan beratnya 0,7354 g. Hitung persen SO₄²⁻ dan persen S.
+Sebanyak 0,6000 g pupuk dilarutkan dan sulfatnya diendapkan dengan BaCl₂ berlebih. Endapan BaSO₄ yang sudah dipijarkan bermassa 0,7354 g. Hitung persen SO₄²⁻ dan persen S.
 
 **Perkiraan.** Dari massa atom dalam tabel periodik, massa satu mol sulfat mendekati seratus gram, sedangkan massa satu mol BaSO₄ mendekati dua ratus tiga puluh gram. Jadi, kira-kira dua perlima massa endapan berasal dari sulfat. Dari 0,74 g endapan kita mengharapkan kira-kira 0,3 g sulfat, sekitar setengah massa pupuk.
 
@@ -425,7 +425,7 @@ Bagian HCl yang sudah bereaksi dengan tablet tidak lagi tersedia untuk dinetralk
 
 $$n(\text{CaCO}_3)=\frac{7{,}860}{2}\ \text{mmol}=3{,}930\ \text{mmol}.$$
 
-Dengan massa molar 100,09 mg/mmol kita memperoleh sekitar 393,4 mg CaCO₃. Massa serbuk tablet semula 500,0 mg. Dengan menggunakan hasil perkalian sebelum pembulatan, kadar yang kita peroleh ialah
+Dengan massa molar 100,09 mg/mmol kita memperoleh sekitar 393,4 mg CaCO₃. Massa serbuk tablet semula 500,0 mg. Dengan menggunakan hasil perkalian sebelum pembulatan, kadar yang kita peroleh adalah
 
 $$\%\,\text{CaCO}_3=\frac{3{,}930\times100{,}09}{500{,}0}\times100\,\%=78{,}67\,\%.$$
 

@@ -43,7 +43,7 @@ Setelah mempelajari bab ini, kamu mampu:
 ::: {.mat}
 **Prasyarat**
 
-*K*sp, hasil kali ion *Q*, dan pengaruh ion senama (subbab 4.4–4.5); asam–basa lemah dan poliprotik (subbab 4.8 dan 5.8); kelarutan yang dipengaruhi pH dan kompleks (subbab 5.4–5.5); fraksi α (subbab 5.10). Tetapan dari Lampiran B, C, dan D pada 25 °C. Untuk H₂S dipakai p*K*a₁ = 7,02 dan *K*a₂ = 1,3 × 10⁻¹⁴, konvensi yang sesuai dengan nilai *K*sp sulfida di Lampiran B (lihat subbab 6.3).
+Dari Bab 4 dan 5 kita memerlukan *K*sp, hasil kali ion *Q*, dan pengaruh ion senama (subbab 4.4–4.5), serta asam–basa lemah dan poliprotik (subbab 4.8 dan 5.8). Tinjau pula pengaruh pH dan kompleks pada kelarutan (subbab 5.4–5.5) dan fraksi α (subbab 5.10). Tetapannya diambil dari Lampiran B, C, dan D pada 25 °C. Untuk H₂S dipakai p*K*a₁ = 7,02 dan *K*a₂ = 1,3 × 10⁻¹⁴, konvensi yang sesuai dengan nilai *K*sp sulfida di Lampiran B (lihat subbab 6.3).
 :::
 
 ::: {.strategi}

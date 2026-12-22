@@ -39,7 +39,7 @@ Setelah mempelajari bab ini, kamu mampu:
 ::: {.mat}
 **Prasyarat**
 
-Stoikiometri dan faktor gravimetri sederhana (subbab 1.10, Contoh 1.17); galat sistematik dan acak (Bab 2); *K*sp, kelarutan, dan pengaruh ion senama (subbab 4.4–4.5); kelarutan yang dipengaruhi pH dan pembentukan kompleks (subbab 5.4–5.5); fraksi α (subbab 5.10); teknik pencucian endapan (subbab 6.2). Tetapan dari Lampiran B dan C pada 25 °C; massa atom dari Lampiran A.
+Bab ini memakai stoikiometri dan faktor gravimetri sederhana (subbab 1.10, Contoh 1.17) serta pembedaan galat sistematik dan acak (Bab 2). Dari pembahasan kesetimbangan, tinjau kembali *K*sp, kelarutan, dan pengaruh ion senama (subbab 4.4–4.5), pengaruh pH dan pembentukan kompleks pada kelarutan (subbab 5.4–5.5), dan fraksi α (subbab 5.10). Teknik mencuci endapan sudah dibahas di subbab 6.2. Tetapan diambil dari Lampiran B dan C pada 25 °C, sedangkan massa atom dari Lampiran A.
 :::
 
 ::: {.strategi}
@@ -148,14 +148,14 @@ Namun penambahan pereaksi berlebih juga punya sisi lain: bila terlalu banyak gar
 
 ## 7.2 Ukuran partikel dan supersaturasi relatif
 
-Dua analis mengendapkan sulfat yang sama dengan barium klorida. Analis A menuangkan BaCl₂ pekat sekaligus ke larutan sulfat pekat yang dingin; endapannya seputih susu dengan butiran sangat halus, dan sebagian menembus kertas saring sehingga filtratnya keruh. Analis B mengencerkan larutan, memanaskannya hampir mendidih, lalu meneteskan BaCl₂ encer perlahan sambil diaduk; endapannya berupa butiran kristal yang cepat turun ke dasar gelas dan tersaring bersih. Zatnya sama dan *K*sp-nya sama. Mengapa ukuran partikelnya dapat berbeda sampai seribu kali?
+Dua analis mengendapkan sulfat yang sama dengan barium klorida. Analis A menuangkan BaCl₂ pekat sekaligus ke larutan sulfat pekat yang dingin. Endapannya seputih susu dengan butiran sangat halus, dan sebagian menembus kertas saring sehingga filtratnya keruh. Analis B mengencerkan larutan, memanaskannya hampir mendidih, lalu meneteskan BaCl₂ encer perlahan sambil diaduk. Endapannya berupa butiran kristal yang cepat turun ke dasar gelas dan tersaring bersih. Zatnya sama dan *K*sp-nya sama. Mengapa ukuran partikelnya dapat berbeda sampai seribu kali?
 
 ### Dua proses yang bersaing: pengintian dan pertumbuhan
 
 Ketika hasil kali ion melampaui *K*sp, larutan berada dalam keadaan **lewat jenuh** dan endapan dapat terbentuk. Tetapi "terbentuk" melibatkan dua proses yang berbeda:
 
-- **Pengintian** (*nukleasi*): beberapa ion atau molekul (mungkin hanya beberapa puluh) bergabung membentuk partikel padat terkecil yang stabil, yang disebut **inti**. Pengintian dapat terjadi pada permukaan pengotor padat (debu, goresan kaca), atau langsung di dalam larutan.
-- **Pertumbuhan partikel**: ion-ion dari larutan menempel pada inti yang sudah ada, sehingga partikel membesar.
+- Pada **pengintian** (*nukleasi*), beberapa ion atau molekul, mungkin hanya beberapa puluh, bergabung membentuk partikel padat terkecil yang stabil, yang disebut **inti**. Pengintian dapat terjadi pada permukaan pengotor padat (debu, goresan kaca) atau langsung di dalam larutan.
+- Pada **pertumbuhan partikel**, ion-ion dari larutan menempel pada inti yang sudah ada sehingga partikel membesar.
 
 Kedua proses memperebutkan ion yang sama. Bila pengintian menang, terbentuk sangat banyak inti yang masing-masing tidak sempat tumbuh, sehingga hasilnya banyak partikel kecil. Bila pertumbuhan menang, hanya sedikit inti terbentuk dan masing-masing tumbuh besar. Karena massa endapan total sudah ditentukan oleh jumlah analit, ukuran akhir partikel ditentukan oleh **berapa banyak inti** yang terbentuk.
 

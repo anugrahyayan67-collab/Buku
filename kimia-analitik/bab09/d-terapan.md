@@ -10,7 +10,7 @@ Ambil kembali sampel susu bubuk dari pembuka bab. Jika kita langsung menambahkan
 2. **Distilasi.** Agar nitrogen dapat dipisahkan, larutan hasil destruksi dibasakan dengan NaOH pekat sehingga kesetimbangan NH₄⁺ + OH⁻ ⇌ NH₃ + H₂O bergeser ke arah NH₃. Amonia yang mudah menguap terbawa uap air dan dikumpulkan dalam larutan penangkap. Setiap mol NH₃ yang tertangkap mewakili satu mol atom N.
 3. **Titrasi.** Jika penangkapnya HCl baku berlebih, satu mol NH₃ menghabiskan satu mol HCl. Sisa HCl diukur dengan NaOH baku, lalu dikurangkan dari jumlah HCl semula; inilah titrasi balik yang kita pelajari di Bab 8. Apabila penangkapnya larutan asam borat, kita langsung mengukur berapa banyak asam baku yang diperlukan untuk membawa larutan penangkap ke titik akhir yang ditentukan.
 
-Untuk memahami cara kedua, perhatikan bentuk borat di dalam air. Asam borat bersifat asam bukan karena melepaskan proton dari molekulnya sendiri, melainkan karena menerima OH⁻ dari air sehingga menjadi B(OH)₄⁻. Ketika amonia masuk, reaksi bersih yang berguna untuk mencatat perpindahan proton adalah
+Untuk memahami cara kedua, perhatikan bentuk borat di dalam air. Asam borat tidak melepaskan proton dari molekulnya sendiri. Sifat asamnya muncul karena molekul itu menerima OH⁻ dari air dan menjadi B(OH)₄⁻. Ketika amonia masuk, reaksi bersih yang berguna untuk mencatat perpindahan proton adalah
 
 $$\mathrm{NH_3+B(OH)_3+H_2O\rightleftharpoons NH_4^++B(OH)_4^-}.$$
 

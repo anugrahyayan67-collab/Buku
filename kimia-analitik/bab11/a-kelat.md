@@ -45,7 +45,7 @@ Setelah mempelajari bab ini, kamu mampu:
 ::: {.mat}
 **Prasyarat**
 
-Tetapan pembentukan bertahap dan keseluruhan, fraksi spesies kompleks (subbab 4.10–4.11); fraksi α asam poliprotik (subbab 5.10); bufer (Bab 5); dasar titrimetri, titrasi balik, dan galat titrasi (Bab 8); titrasi pengendapan dan neraca massa kurva titrasi (Bab 10). Tetapan dari Lampiran C dan D pada 25 °C; untuk EDTA dipakai tetapan pada kekuatan ion 0,1 M (Tabel D.2), sesuai kondisi titrasi yang lazim.
+Dasar terpenting bab ini adalah tetapan pembentukan bertahap dan keseluruhan serta fraksi spesies kompleks (subbab 4.10–4.11). Fraksi α asam poliprotik (subbab 5.10) dan bufer (Bab 5) diperlukan untuk memahami pengaruh pH. Untuk titrasinya, tinjau dasar titrimetri, titrasi balik, dan galat titrasi (Bab 8) serta neraca massa kurva titrasi (Bab 10). Tetapan diambil dari Lampiran C dan D pada 25 °C. Untuk EDTA dipakai tetapan pada kekuatan ion 0,1 M (Tabel D.2), sesuai kondisi titrasi yang lazim.
 :::
 
 ::: {.strategi}
@@ -217,9 +217,9 @@ Setiap suku dalam *D* dibagi *D* memberi satu fraksi, berurutan dari H₆Y²⁺ 
 
 **Kompleks logam–EDTA.** Dalam cara pengikatan heksadentat, Y⁴⁻ membungkus ion logam dengan dua nitrogen dan empat oksigen karboksilat, membentuk lima cincin beranggota lima sekaligus. Kompleks yang terbentuk memiliki tiga sifat yang membuat EDTA menjadi titran yang hampir ideal:
 
-- **Perbandingan 1 : 1 dalam model ini**, apa pun muatan logamnya: Ca²⁺ + Y⁴⁻ → CaY²⁻; Al³⁺ + Y⁴⁻ → AlY⁻; Zr⁴⁺ + Y⁴⁻ → ZrY. Satu mol EDTA untuk satu mol logam.
-- **Stabil**: log *K*f berkisar dari sekitar 8–11 untuk logam alkali tanah sampai 25 untuk Fe³⁺ (Tabel D.2).
-- **Larut dan umumnya tidak berwarna**, kecuali kompleks logam yang memang berwarna (Cu, Ni, Co, Cr).
+- **Perbandingannya 1 : 1 dalam model ini**, apa pun muatan logamnya. Contohnya Ca²⁺ + Y⁴⁻ → CaY²⁻, Al³⁺ + Y⁴⁻ → AlY⁻, dan Zr⁴⁺ + Y⁴⁻ → ZrY. Satu mol logam selalu memerlukan satu mol EDTA.
+- **Kompleksnya stabil.** Nilai log *K*f berkisar dari sekitar 8–11 untuk logam alkali tanah sampai 25 untuk Fe³⁺ (Tabel D.2).
+- **Kompleksnya larut dan umumnya tidak berwarna**, kecuali untuk logam yang ionnya memang berwarna (Cu, Ni, Co, Cr).
 
 Tetapan pembentukan membandingkan konsentrasi kompleks MY dengan hasil kali konsentrasi kedua pereaksi bebas. Karena reaksinya 1 : 1, penyebutnya hanya memuat satu faktor ion logam bebas dan satu faktor Y⁴⁻. Seperti di Bab 4, tetapan termodinamika memakai aktivitas; di sini kita memakai tetapan konsentrasi pada medium tertentu, dengan konsentrasi dalam mol/L, dan logaritmanya mengacu pada nilai numerik terhadap acuan 1 mol/L.
 

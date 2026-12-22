@@ -106,7 +106,7 @@ Gunakan data Lampiran A–D pada 25 °C kecuali bila nilai lain diberikan. Abaik
 
 **5.** Berapa gram AgNO₃ harus ditimbang untuk membuat 500,0 mL larutan yang 1,00 mL-nya setara dengan 1,00 mg Cl⁻?
 
-**6.** [P] Untuk titrasi klorida dengan AgNO₃ 0,1000 M tersedia buret 50 mL. Batas galat volume yang dikeluarkan ialah ±0,028 mL. Berapa massa minimum NaCl agar sumbangan galat relatif dari buret tidak melebihi 0,10 %? Jika garam diperkirakan mengandung 98 % NaCl, berapa massa yang perlu ditimbang agar titrasi memerlukan sekitar 35 mL?
+**6.** [P] Untuk titrasi klorida dengan AgNO₃ 0,1000 M tersedia buret 50 mL. Batas galat volume yang dikeluarkan adalah ±0,028 mL. Berapa massa minimum NaCl agar sumbangan galat relatif dari buret tidak melebihi 0,10 %? Jika garam diperkirakan mengandung 98 % NaCl, berapa massa yang perlu ditimbang agar titrasi memerlukan sekitar 35 mL?
 
 **7.** [P] Hitung kelarutan AgBr (*K*sp 5,0 × 10⁻¹³) dalam air murni dan dalam HNO₃ 0,10 M (μ = 0,10), memakai persamaan Davies. Berapa persen kenaikannya? Anggap HNO₃ hanya berperan sebagai elektrolit pendukung dan abaikan kekuatan ion dari AgBr sendiri.
 

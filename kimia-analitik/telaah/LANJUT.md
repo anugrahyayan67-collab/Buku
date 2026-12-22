@@ -8,4 +8,4 @@ Setelah semua hasil digabungkan, catat versi gabungan di sini. Selesaikan pemeri
 
 Induk 03 menyelaraskan panduan dan kartu Bab 4–18 untuk subagen hemat. Tidak ada perubahan isi buku atau status penyelesaian bab. Bila tinggal satu bagian terbuka, lanjutkan hanya bagian tersebut beserta pemeriksaan dampaknya.
 
-**Keadaan 22 Desember 2026.** Telaah ChatGPT untuk Bab 4 (Induk 02, KA1-04-08-r01) sudah digabung. Kalimat Bab 4–18 sudah dipoles dan angka pada contoh Bab 5–18 dihitung ulang. Rinciannya ada di Kerja/Progres-Bab-05-18.md. Yang masih terbuka: usul 04-A sampai 04-C di Kerja/Lintas.md, cek sumber primer, lampiran A–F, dan indeks. Label tetap "Edisi Pertama (cetak coba)".
+**Keadaan 22 Desember 2026.** Telaah ChatGPT untuk Bab 4 (Induk 02, KA1-04-08-r01) sudah digabung. Kalimat Bab 1–18, termasuk ringkasan dan pembahasan soal, sudah dipoles dan angka pada contoh Bab 5–18 dihitung ulang. Rinciannya ada di Kerja/Progres-Bab-05-18.md. Yang masih terbuka: usul 04-A sampai 04-C di Kerja/Lintas.md, cek sumber primer, lampiran A–F, dan indeks. Label tetap "Edisi Pertama (cetak coba)".

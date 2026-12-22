@@ -192,7 +192,7 @@ Selain empat jenis itu, ada gejala yang mirip tetapi berbeda waktu: **pascapenge
 Untuk menentukan tanda galat, bayangkan dulu massa yang akan ditimbang seandainya seluruh analit menjadi bentuk timbang yang murni. Lalu periksa **apa yang terbawa** bersama endapan dan **apa yang terjadi padanya** selama pengeringan atau pemijaran. Ada dua keadaan yang perlu dibedakan.
 
 - Bila pengotor **tidak mengandung analit** dan masih menyisakan padatan setelah pemijaran, massa padatan itu menambah massa bentuk timbang. Galatnya **positif**.
-- Bila pengotor **mengandung analit** dalam bentuk yang lebih ringan per mol analit dibandingkan bentuk timbang, atau bila sebagian analitnya hilang ketika dipijarkan, galatnya **negatif**.
+- Bila pengotor **mengandung analit** dalam bentuk yang lebih ringan per mol analit dibandingkan dengan bentuk timbang, atau bila sebagian analitnya hilang ketika dipijarkan, galatnya **negatif**.
 
 ::: {.contoh}
 **Contoh 7.6 · Tanda galat kopresipitasi pada barium sulfat**
@@ -229,7 +229,7 @@ Larutan sampel berisi besi yang akan diendapkan sebagai Fe₂O₃·*x*H₂O deng
 :::
 
 ::: {.inti}
-**Inti kopresipitasi.** Tanyakan dua hal: *di mana pengotor duduk* (permukaan, kisi, atau kantong yang terperangkap) dan *apa yang terjadi padanya ketika dipanaskan*. Pengotor permukaan diatasi dengan pencucian elektrolit menguap, pencernaan, dan pengendapan ulang; pengotor dalam kisi hanya dapat dicegah dengan menyingkirkan ion pengganggu atau mengganti pengendap; pengotor terperangkap dikurangi dengan RSS kecil dan pencernaan. Tanda galat dapat positif maupun negatif.
+**Inti kopresipitasi.** Untuk setiap pengotor, tanyakan *di mana ia duduk* dan *apa yang terjadi padanya ketika dipanaskan*. Pengotor di permukaan dapat diatasi dengan pencucian memakai elektrolit yang menguap, pencernaan, dan pengendapan ulang. Pengotor di dalam kisi hanya dapat dicegah dengan menyingkirkan ion pengganggu atau mengganti pengendap. Pengotor yang terperangkap dalam kantong dikurangi dengan RSS kecil dan pencernaan. Galat yang ditimbulkannya dapat positif maupun negatif.
 :::
 
 ::: {.kuis}

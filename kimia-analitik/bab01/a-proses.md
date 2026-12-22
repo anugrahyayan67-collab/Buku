@@ -53,7 +53,7 @@ Jika dua gelas diisi air dari botol yang sama, gelas yang lebih penuh mengandung
 
 Pada karung pupuk urea tertulis “N 46 %”. Seorang petani membawa sebagian pupuk itu ke laboratorium untuk memeriksa apakah kadarnya sesuai dengan angka pada karung. Andaikan laporan laboratorium hanya berbunyi “sampel mengandung nitrogen”, apa yang masih perlu ia tanyakan?
 
-Dari rumus urea, CO(NH₂)₂, kita sudah tahu bahwa urea mengandung nitrogen. Yang ingin dipastikan petani ialah apakah setiap 100 g pupuk yang dibelinya mengandung 46 g nitrogen, seperti yang dijanjikan pada label. Untuk menjawabnya, laboratorium perlu mengukur kadar nitrogen dalam sampel pupuk.
+Dari rumus urea, CO(NH₂)₂, kita sudah tahu bahwa urea mengandung nitrogen. Yang ingin dipastikan petani adalah apakah setiap 100 g pupuk yang dibelinya mengandung 46 g nitrogen, seperti yang dijanjikan pada label. Untuk menjawabnya, laboratorium perlu mengukur kadar nitrogen dalam sampel pupuk.
 
 Dalam pemeriksaan lain, mengenali zat yang ada dalam sampel justru menjadi tujuan utama. Seorang peneliti, misalnya, ingin mengetahui apakah ekstrak daun mengandung senyawa yang sama dengan zat aktif dalam suatu obat. Bila senyawa itu ditemukan, barulah peneliti dapat menanyakan berapa kadarnya dalam ekstrak. Pertanyaan tentang identitas dan kadar zat ini memberi gambaran tentang ruang lingkup **kimia analitik**, cabang ilmu kimia yang mempelajari cara memperoleh, mengolah, dan menyampaikan informasi tentang komposisi dan struktur materi.
 
@@ -125,8 +125,8 @@ Ada kalanya kita sudah mengetahui unsur yang terdapat dalam sampel dan kadar tot
 
 Sekarang perhatikan sebotol air sungai yang dibawa ke laboratorium. Dari botol yang sama, seorang analis akan menentukan kadar bromida dan rekannya akan menentukan kadar klorida. Beberapa istilah berikut membantu kita membedakan bahan yang mereka periksa dari zat yang menjadi perhatian masing-masing.
 
-- **Sampel** ialah bagian bahan yang diambil untuk dianalisis. Dalam contoh ini, air di dalam botol merupakan sampel. Jika hasilnya hendak dipakai untuk menggambarkan keadaan sungai, kita perlu memastikan bahwa tempat dan waktu pengambilan air sesuai dengan bagian sungai dan periode yang kita teliti (Bab 3).
-- **Analit** ialah komponen yang hendak kita tentukan. Bagi analis pertama, analitnya adalah ion bromida. Bagi analis kedua, analitnya adalah ion klorida.
+- **Sampel** adalah bagian bahan yang diambil untuk dianalisis. Dalam contoh ini, air di dalam botol merupakan sampel. Jika hasilnya hendak dipakai untuk menggambarkan keadaan sungai, kita perlu memastikan bahwa tempat dan waktu pengambilan air sesuai dengan bagian sungai dan periode yang kita teliti (Bab 3).
+- **Analit** adalah komponen yang hendak kita tentukan. Bagi analis pertama, analitnya adalah ion bromida. Bagi analis kedua, analitnya adalah ion klorida.
 - **Matriks** mencakup semua komponen sampel selain analit. Saat kita menentukan bromida, air, ion klorida, dan zat terlarut lainnya termasuk dalam matriks. Saat kita beralih ke penentuan klorida, bromida menjadi bagian dari matriks.
 - **Gangguan** atau **interferensi** terjadi ketika komponen lain memengaruhi hasil penentuan analit. Misalnya, jika kita mengendapkan bromida dengan perak nitrat, klorida juga dapat membentuk endapan. Jika seluruh endapan kita anggap sebagai perak bromida, kadar bromida yang kita hitung akan terlalu tinggi. Dalam metode ini, klorida merupakan *pengganggu*.
 - **Penentuan** (*determination*) merujuk pada pekerjaan untuk memperoleh informasi tentang analit tertentu. Dalam laporan, kita dapat menulis “Kami *menganalisis* sampel air sungai untuk *menentukan* kadar bromida.” Kalimat ini menyebutkan sekaligus bahan yang diperiksa dan besaran yang diukur.
@@ -206,11 +206,11 @@ Seorang peneliti geokimia yang memeriksa sumur yang sama mungkin justru ingin me
 
 **3. Mengambil sampel.** Air yang semalaman berada dalam pipa besi dapat mengandung lebih banyak besi daripada air yang baru dipompa dari sumur. Keduanya layak dianalisis, tetapi mewakili keadaan yang berbeda. Jika kita hendak mengetahui kadar besi di sumur, mengambil air yang pertama keluar dari keran dapat menyebabkan galat yang lebih besar daripada galat pengukurannya sendiri (Bab 3).
 
-**4. Menyiapkan sampel.** Banyak metode mengharuskan analit berada dalam larutan. Dalam air sumur, sebagian besi mungkin sudah larut dan sebagian lagi terdapat dalam partikel. Jika yang diminta ialah kadar besi terlarut, kita perlu memisahkan partikel itu sebelum melakukan perlakuan yang dapat melarutkannya.
+**4. Menyiapkan sampel.** Banyak metode mengharuskan analit berada dalam larutan. Dalam air sumur, sebagian besi mungkin sudah larut dan sebagian lagi terdapat dalam partikel. Jika yang diminta adalah kadar besi terlarut, kita perlu memisahkan partikel itu sebelum melakukan perlakuan yang dapat melarutkannya.
 
 Untuk sampel padat, pekerjaan ini dapat meliputi pengeringan, penggerusan, penimbangan, dan pelarutan dengan air atau asam. Beberapa bahan memerlukan peleburan atau penguraian bahan organik melalui pengabuan basah atau kering. Selama pengolahan, analit dapat menguap atau tertinggal pada dinding wadah. Sebaliknya, pereaksi dan wadah juga dapat membawa masuk analit tambahan.
 
-**5. Menghilangkan gangguan.** Jika ion lain ikut bereaksi dengan pereaksi untuk besi, kita dapat memisahkannya melalui pengendapan, ekstraksi, atau kromatografi (Bab 14–18). Cara lain ialah mengikat ion pengganggu dengan pereaksi tambahan sehingga ion itu tetap berada dalam larutan tetapi tidak lagi mengganggu reaksi yang kita ukur. Cara ini disebut *penopengan* (Bab 11).
+**5. Menghilangkan gangguan.** Jika ion lain ikut bereaksi dengan pereaksi untuk besi, kita dapat memisahkannya melalui pengendapan, ekstraksi, atau kromatografi (Bab 14–18). Cara lain adalah mengikat ion pengganggu dengan pereaksi tambahan sehingga ion itu tetap berada dalam larutan tetapi tidak lagi mengganggu reaksi yang kita ukur. Cara ini disebut *penopengan* (Bab 11).
 
 **6. Kalibrasi dan pengukuran.** Larutan besi yang sudah direaksikan dengan 1,10-fenantrolin memberi warna yang dapat kita ukur sebagai serapan. Untuk mengetahui kadar besi yang sesuai dengan suatu nilai serapan, kita lebih dahulu mengukur sederet larutan dengan kadar besi yang diketahui. Larutan pembanding ini disebut *standar*. Proses menetapkan hubungan antara kadar dan sinyal yang terukur disebut **kalibrasi**. Kita kemudian mengukur sampel dalam kondisi yang sama.
 
@@ -369,7 +369,7 @@ Ada satu hal yang belum tampak dari kemiringan garis. Jika kita mengukur larutan
 
 Sekarang kita ingin memperkirakan kadar terendah yang menghasilkan sinyal yang dapat dibedakan dari blangko. Kadar ini disebut **batas deteksi** (BD). Untuk contoh di bab ini, kita memakai pendekatan sederhana dengan kurva kalibrasi yang linear di sekitar nol dan kemiringan positif. Kita ukur blangko berulang kali dan tentukan simpangan baku sinyalnya, $s_\text{bl}$.
 
-Sebagai perkiraan, kita mengambil ambang sinyal sebesar tiga simpangan baku di atas rata-rata blangko. Berarti tambahan sinyal yang kita cari adalah $3s_\text{bl}$. Dari persamaan garis tadi, tambahan sinyal akibat analit ialah $S-S_\text{bl}=mc$. Dengan menyamakan kedua besaran itu, kita memperoleh $m c_\text{BD}=3s_\text{bl}$. Membagi kedua ruas dengan *m* memberi kita konsentrasi yang sesuai dengan ambang tersebut.
+Sebagai perkiraan, kita mengambil ambang sinyal sebesar tiga simpangan baku di atas rata-rata blangko. Berarti tambahan sinyal yang kita cari adalah $3s_\text{bl}$. Dari persamaan garis tadi, tambahan sinyal akibat analit adalah $S-S_\text{bl}=mc$. Dengan menyamakan kedua besaran itu, kita memperoleh $m c_\text{BD}=3s_\text{bl}$. Membagi kedua ruas dengan *m* memberi kita konsentrasi yang sesuai dengan ambang tersebut.
 
 $$c_\text{BD} = \frac{3\,s_\text{bl}}{m} \qquad \text{(1.1)}$$
 
@@ -402,7 +402,7 @@ $$c_\text{BK} = \frac{10 \times 0{,}0012}{0{,}155\ \text{ppm}^{-1}} = 0{,}077\ \
 
 **Memahami hasil.** Batas deteksi 0,023 ppm berada dalam kisaran yang kita perkirakan. Batas kuantitasi sekitar 3,3 kali lebih tinggi, sesuai dengan perbandingan 10/3. Sekarang misalkan serapan sampel memberi taksiran kadar 0,05 ppm. Nilai itu berada di antara kedua batas. Dengan kriteria yang kita gunakan, kita dapat melaporkan “tembaga terdeteksi, kadarnya di bawah batas kuantitasi 0,077 ppm”.
 
-Jika tujuan analisis mengharuskan kita mengukur 0,05 ppm secara kuantitatif, kita perlu menurunkan BK. Dari persamaan untuk BK, kita dapat melihat dua cara untuk mencapainya. Kita dapat memperkecil sebaran serapan blangko atau memperbesar perubahan serapan untuk setiap kenaikan kadar. Misalnya, jika variasi blangko berasal dari kondisi kuvet yang tidak seragam, kita dapat memperbaiki cara membersihkan dan menempatkan kuvet. Pilihan lain ialah memperbesar kemiringan kurva dengan menggunakan kuvet yang lintasan cahayanya lebih panjang. Setelah mengubah kondisi pengukuran, kita perlu mengukur kembali blangko dan standar untuk melihat apakah BK benar-benar turun.
+Jika tujuan analisis mengharuskan kita mengukur 0,05 ppm secara kuantitatif, kita perlu menurunkan BK. Dari persamaan untuk BK, kita dapat melihat dua cara untuk mencapainya. Kita dapat memperkecil sebaran serapan blangko atau memperbesar perubahan serapan untuk setiap kenaikan kadar. Misalnya, jika variasi blangko berasal dari kondisi kuvet yang tidak seragam, kita dapat memperbaiki cara membersihkan dan menempatkan kuvet. Pilihan lain adalah memperbesar kemiringan kurva dengan menggunakan kuvet yang lintasan cahayanya lebih panjang. Setelah mengubah kondisi pengukuran, kita perlu mengukur kembali blangko dan standar untuk melihat apakah BK benar-benar turun.
 :::
 
 ::: {.contoh}
@@ -421,7 +421,7 @@ Pada kadar yang sama, nikel memberi serapan sebesar 4 % dari serapan tembaga. Un
 - Tembaga menyumbang serapan sebesar $0{,}155 \times 2{,}0 = 0{,}310$.
 - Nikel menyumbang serapan sebesar $0{,}0062 \times 10 = 0{,}062$.
 
-Alat membaca serapan gabungan sebesar 0,310 + 0,062 = 0,372 setelah koreksi blangko. Jika kita menggunakan kurva tembaga untuk seluruh serapan itu, kadar yang terbaca menjadi $0{,}372/0{,}155 = 2{,}4$ ppm. Selisihnya terhadap kadar tembaga yang sebenarnya ialah +0,4 ppm. Untuk menyatakan selisih ini sebagai persentase dari kadar sebenarnya, kita hitung galat relatifnya.
+Alat membaca serapan gabungan sebesar 0,310 + 0,062 = 0,372 setelah koreksi blangko. Jika kita menggunakan kurva tembaga untuk seluruh serapan itu, kadar yang terbaca menjadi $0{,}372/0{,}155 = 2{,}4$ ppm. Selisihnya terhadap kadar tembaga yang sebenarnya adalah +0,4 ppm. Untuk menyatakan selisih ini sebagai persentase dari kadar sebenarnya, kita hitung galat relatifnya.
 
 $$\text{Galat relatif} = \frac{2{,}4-2{,}0}{2{,}0}\times 100\,\% = +20\,\%.$$
 
@@ -433,7 +433,7 @@ $$\text{Galat relatif} = \frac{2{,}4-2{,}0}{2{,}0}\times 100\,\% = +20\,\%.$$
 
 Pada kalibrasi linear dengan kemiringan positif, kita memperkirakan batas deteksi dari $c_\text{BD} = 3s_\text{bl}/m$. Batas ini turun jika sebaran sinyal blangko mengecil pada kemiringan yang sama, atau jika kemiringan bertambah pada sebaran yang sama.
 
-Jika sinyal A dan B linear serta dapat dijumlahkan setelah koreksi blangko, perbandingan sinyal pengganggu terhadap sinyal analit ialah $k_\text{B,A} \times c_\text{B}/c_\text{A}$. Untuk menyatakannya sebagai persen galat akibat mengabaikan B, kalikan hasilnya dengan 100 %.
+Jika sinyal A dan B linear serta dapat dijumlahkan setelah koreksi blangko, perbandingan sinyal pengganggu terhadap sinyal analit adalah $k_\text{B,A} \times c_\text{B}/c_\text{A}$. Untuk menyatakannya sebagai persen galat akibat mengabaikan B, kalikan hasilnya dengan 100 %.
 :::
 
 ::: {.strategi}
@@ -449,5 +449,5 @@ Jika sinyal A dan B linear serta dapat dijumlahkan setelah koreksi blangko, perb
 ::: {.kuis}
 **Kuis cepat 1.6**
 
-Kita perlu menentukan kadar NaCl dalam ikan asin dengan galat relatif sekitar 2 % atau lebih kecil. Perkiraan kadar NaCl ialah 15 % massa. Dalam pekerjaan lain, kita perlu mengukur kadar timbal dalam darah yang diperkirakan sekitar 30 µg/L. Untuk setiap sampel, pilih antara titrasi klorida dengan perak nitrat dan spektrometri serapan atom tungku grafit. Jelaskan pilihanmu berdasarkan zat yang dapat diukur dan kadar yang diharapkan.
+Kita perlu menentukan kadar NaCl dalam ikan asin dengan galat relatif sekitar 2 % atau lebih kecil. Perkiraan kadar NaCl adalah 15 % massa. Dalam pekerjaan lain, kita perlu mengukur kadar timbal dalam darah yang diperkirakan sekitar 30 µg/L. Untuk setiap sampel, pilih antara titrasi klorida dengan perak nitrat dan spektrometri serapan atom tungku grafit. Jelaskan pilihanmu berdasarkan zat yang dapat diukur dan kadar yang diharapkan.
 :::

@@ -285,7 +285,7 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 
 **69.** Gunakan kadar formal setelah pencampuran. Hitung pH campuran HOAc 0,020 M dan NH₃ 0,010 M dengan persamaan induk dan bandingkan dengan Henderson–Hasselbalch.
 
-**70.** [P] Kadar formal setelah pencampuran ialah Na₂CO₃ 0,010 M dan HCl 0,0050 M dalam sistem tertutup. (a) Hitung pH dengan Henderson–Hasselbalch. (b) Tulis persamaan induk dan selesaikan. (c) Jelaskan selisihnya.
+**70.** [P] Kadar formal setelah pencampuran adalah Na₂CO₃ 0,010 M dan HCl 0,0050 M dalam sistem tertutup. (a) Hitung pH dengan Henderson–Hasselbalch. (b) Tulis persamaan induk dan selesaikan. (c) Jelaskan selisihnya.
 
 **71.** Jelaskan bagaimana program dapat memperhitungkan aktivitas dengan iterasi.
 

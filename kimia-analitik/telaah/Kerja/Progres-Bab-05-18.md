@@ -94,6 +94,14 @@
 - Kalimat dipoles: `a-dasar.md` (36 pasang), `b-kelarutan.md` (18), `c-asambasa.md` (27), `d-kompleks-aktivitas.md` (27). Kalimat berputar dipersingkat, pertanyaan ditempatkan sebelum jawaban, akibat praktis ditambahkan. "Inti bab" dikembalikan ke bentuk daftar bernomor seperti bab lain.
 - Uji: periksa.py, cocokkan_soal.py 1202 cocok, periksa_proyek.py --ulang lolos.
 
+## Poles akhir seluruh buku (22 Desember 2026)
+- Akhir bab: ringkasan, jawaban kuis, dan pembahasan soal di `_akhir.md` Bab 5–18 dipoles. Bagian "Cara berpikir" kini menjelaskan mengapa hasilnya masuk akal dan kesalahan apa yang sering terjadi. Pada Bab 1–3 hanya beberapa bagian yang perlu diubah.
+- Materi Bab 1–3 dibaca ulang seluruhnya. Bab 1 sudah lancar, sehingga hanya istilah yang disamakan. Di Bab 2 dan 3, kotak Jejak ilmuwan, daftar asam, pengawetan sampel, blangko, baku primer, dan validasi ditulis ulang menjadi kalimat penuh.
+- Bab 4–18 dipindai untuk mencari daftar telegrafis yang tersisa ("istilah: potongan kalimat") dan prasyarat yang hanya berupa deretan titik koma. Semua yang ditemukan ditulis ulang.
+- Istilah disamakan: "adalah" (bukan "ialah"), "renik" (bukan "kelumit"), "dibandingkan dengan". Pada 18 soal, kata yang sama juga diganti di berkas audit. Angka dan makna soal tidak berubah.
+- Koreksi tata letak rumus: *n*(CaCO₃) pada Contoh 2.11 semula memakai subskrip ganda.
+- Uji: periksa.py, cocokkan_soal.py 1202 cocok, periksa_proyek.py --ulang lolos.
+
 ## Tindakan berikutnya
 - Tinjau usul 04-A sampai 04-C di `Lintas.md`.
 - Cek sumber primer yang tertunda, lampiran A–F, dan indeks sebelum label "cetak coba" dilepas.

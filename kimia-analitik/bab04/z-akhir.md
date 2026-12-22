@@ -192,7 +192,7 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 
 **30.** Hitung [H⁺] dan [OH⁻] larutan dengan pH 9,75.
 
-**31.** Berapa kali [H⁺] larutan pH 2,0 dibandingkan larutan pH 5,0?
+**31.** Berapa kali [H⁺] larutan pH 2,0 dibandingkan dengan larutan pH 5,0?
 
 **32.** Pada 50 °C, p*K*w = 13,28. Berapa pH air netral? Larutan dengan pH 6,8 pada 50 °C: asam, netral, atau basa?
 

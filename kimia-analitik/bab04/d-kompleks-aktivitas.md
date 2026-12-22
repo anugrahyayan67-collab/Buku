@@ -49,7 +49,7 @@ Konsentrasi total tembaga(II) terlarut 1,0 × 10⁻³ M. Konsentrasi NH₃ bebas
 
 **Perkiraan.** Pada [NH₃] = 0,10 M, perbandingan konsentrasi kompleks keempat terhadap kompleks ketiga adalah $K_4[\mathrm{NH_3}]=10^{1{,}48}\times0{,}10\approx3$. Kita mengharapkan kompleks keempat sekitar tiga kali lebih banyak daripada kompleks ketiga. Untuk menilai kemungkinan pengendapan, kita masih perlu memperhitungkan kadar OH⁻.
 
-**Penyelesaian.** (a) Gunakan Cu²⁺ bebas sebagai pembanding. Untuk setiap bentuk, hitung berapa kali konsentrasinya dibandingkan konsentrasi Cu²⁺ bebas. Sebagai contoh, bentuk dengan dua NH₃ memiliki log β₂ = 4,04 + 3,43 = 7,47. Karena diperlukan dua molekul ligan, bobot relatifnya $10^{7{,}47}(0{,}10)^2$. Lakukan hal yang sama untuk semua bentuk. Jumlah bobot ini menjadi penyebut persamaan (4.16).
+**Penyelesaian.** (a) Gunakan Cu²⁺ bebas sebagai pembanding. Untuk setiap bentuk, hitung berapa kali konsentrasinya dibandingkan dengan konsentrasi Cu²⁺ bebas. Sebagai contoh, bentuk dengan dua NH₃ memiliki log β₂ = 4,04 + 3,43 = 7,47. Karena diperlukan dua molekul ligan, bobot relatifnya $10^{7{,}47}(0{,}10)^2$. Lakukan hal yang sama untuk semua bentuk. Jumlah bobot ini menjadi penyebut persamaan (4.16).
 
 | Bentuk terlarut | Bobot relatif | Fraksi tembaga |
 |---|---:|---:|

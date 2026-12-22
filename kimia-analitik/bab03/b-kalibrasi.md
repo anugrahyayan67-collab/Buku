@@ -56,7 +56,7 @@ Dari persamaan pertama kita peroleh $\sum y_i = m\sum x_i + nb$. Jika semua suku
 $$\sum x_i(y_i - \bar{y}) = m\sum x_i(x_i - \bar{x})$$
 Jumlah simpangan terhadap rerata selalu nol. Mengalikan semua simpangan dengan bilangan tetap seperti rerata konsentrasi tidak mengubah hasil ini. Karena $\sum \bar{x}(y_i - \bar{y}) = 0$ dan $\sum \bar{x}(x_i - \bar{x}) = 0$, kita dapat mengganti faktor pertama pada setiap hasil kali dengan $(x_i - \bar{x})$. Membagi kedua ruas dengan jumlah kuadrat simpangan konsentrasi memberi persamaan (3.5).
 
-Mengapa hasil itu benar-benar minimum? Pada kemiringan tetap, *S* merupakan fungsi kuadrat dari *b* dengan koefisien kuadrat positif sebesar *n*. Sesudah kita memasukkan intersep terbaik untuk tiap kemiringan, *S* menjadi fungsi kuadrat dari *m*. Koefisien kuadratnya ialah jumlah kuadrat simpangan konsentrasi, yang positif selama ada sedikitnya dua konsentrasi berbeda. Jadi, kedua tahap itu masing-masing memberi nilai minimum.
+Mengapa hasil itu benar-benar minimum? Pada kemiringan tetap, *S* merupakan fungsi kuadrat dari *b* dengan koefisien kuadrat positif sebesar *n*. Sesudah kita memasukkan intersep terbaik untuk tiap kemiringan, *S* menjadi fungsi kuadrat dari *m*. Koefisien kuadratnya adalah jumlah kuadrat simpangan konsentrasi, yang positif selama ada sedikitnya dua konsentrasi berbeda. Jadi, kedua tahap itu masing-masing memberi nilai minimum.
 
 Perhitungan tanpa pembobotan ini sesuai bila ketidakpastian *x* dapat diabaikan dan variansi galat *y* hampir sama di seluruh rentang. Jika sinyal pada konsentrasi tinggi jauh lebih bervariasi, residu di ujung atas dapat mendominasi jumlah kuadrat. Dalam **kuadrat terkecil berbobot**, kita dapat memberi bobot lebih kecil kepada titik yang variansinya lebih besar. Jika kedua sumbu sama-sama mengandung galat yang berarti, seperti pada perbandingan dua metode, kita perlu memakai regresi yang memperhitungkan keduanya.
 :::
@@ -90,7 +90,7 @@ Ikuti baris pertama tabel. Konsentrasi nol berada 2,5 mg/L di bawah rerata, sehi
 
 $$m = \frac{3{,}4745}{17{,}50} = 0{,}198\,54\ \text{L/mg} \qquad b = 0{,}4992 - 0{,}198\,54 \times 2{,}500 = 0{,}0028$$
 
-Sebagai pemeriksaan, masukkan 4,00 mg/L ke persamaan garis. Absorbansi yang diperkirakan sekitar 0,7970. Pengamatan 0,792 memberi residu −0,0050. Dengan urutan konsentrasi seperti pada tabel, keenam residunya ialah +0,0012, −0,0004, −0,0029, +0,0046, −0,0050, dan +0,0025. Jumlah kuadrat residu sebelum pembulatan sekitar 6,17 × 10⁻⁵. Untuk persamaan (3.9), jumlah konsentrasi adalah 15 dan jumlah kuadratnya 55 bila dinyatakan dalam satuan tabel.
+Sebagai pemeriksaan, masukkan 4,00 mg/L ke persamaan garis. Absorbansi yang diperkirakan sekitar 0,7970. Pengamatan 0,792 memberi residu −0,0050. Dengan urutan konsentrasi seperti pada tabel, keenam residunya adalah +0,0012, −0,0004, −0,0029, +0,0046, −0,0050, dan +0,0025. Jumlah kuadrat residu sebelum pembulatan sekitar 6,17 × 10⁻⁵. Untuk persamaan (3.9), jumlah konsentrasi adalah 15 dan jumlah kuadratnya 55 bila dinyatakan dalam satuan tabel.
 $$s_y=\sqrt{\frac{6{,}17\times10^{-5}}{6-2}}\approx0{,}00393$$
 
 $$s_m=\frac{0{,}00393}{\sqrt{17{,}50}}\approx0{,}00094\ \text{L/mg}$$
@@ -117,19 +117,19 @@ Untuk melihat penyimpangan itu dengan lebih jelas, **periksa residunya**. Jika r
 ::: {.awas}
 **Awas: empat data, satu persamaan garis**
 
-Pada tahun 1973, ahli statistik F. J. Anscombe membuat empat himpunan data yang mempunyai rerata, variansi, garis regresi, dan koefisien korelasi yang praktis sama, padahal bila digambar bentuknya sangat berbeda: satu tersebar acak di sekitar garis, satu melengkung jelas, satu lurus sempurna dengan satu pencilan, dan satu berupa kumpulan titik pada satu nilai *x* ditambah satu titik jauh. Pelajarannya sederhana: **gambar dulu datamu**. Jangan menerima persamaan garis dan *r* dari perangkat lunak tanpa melihat grafiknya dan grafik residunya.
+Pada tahun 1973, ahli statistik F. J. Anscombe membuat empat himpunan data yang rerata, variansi, garis regresi, dan koefisien korelasinya praktis sama. Setelah digambar, bentuknya ternyata sangat berbeda. Himpunan pertama tersebar acak di sekitar garis dan yang kedua jelas melengkung. Himpunan ketiga lurus sempurna kecuali satu pencilan. Pada himpunan keempat, hampir semua titik berada pada satu nilai *x* dan garisnya ditentukan oleh satu titik yang letaknya jauh. Pelajarannya sederhana: **gambar dahulu datamu**. Jangan menerima persamaan garis dan *r* dari perangkat lunak tanpa melihat grafiknya dan grafik residunya.
 :::
 
 ::: {.ilmuwan}
 **Jejak ilmuwan · Gauss, Legendre, dan planet yang hilang, 1801**
 
-Pada 1 Januari 1801, astronom Giuseppe Piazzi di Palermo menemukan sebuah benda langit kecil yang bergerak di antara bintang-bintang. Ia mengamatinya selama beberapa minggu sebelum benda itu menghilang di dekat cahaya Matahari. Benda yang kelak dinamai Ceres itu hanya teramati pada busur yang sangat pendek, dan para astronom tidak tahu harus mencari ke mana ketika ia muncul kembali.
+Pada 1 Januari 1801, astronom Giuseppe Piazzi di Palermo menemukan sebuah benda langit kecil yang bergerak di antara bintang-bintang. Benda itu kelak dinamai Ceres. Piazzi mengamatinya selama beberapa minggu sebelum Ceres menghilang di dekat cahaya Matahari. Karena lintasan yang teramati sangat pendek, para astronom tidak tahu harus mencari ke mana ketika benda itu muncul kembali.
 
-Carl Friedrich Gauss, saat itu berusia 24 tahun, menghitung orbitnya dari pengamatan yang sedikit dan tidak teliti itu. Pada akhir Desember 1801, Franz Xaver von Zach menemukan Ceres kembali sangat dekat dengan posisi yang diramalkan Gauss. Gauss belakangan menyatakan bahwa ia memakai metode yang meminimalkan jumlah kuadrat selisih antara pengamatan dan perhitungan, dan bahwa ia sudah memakainya sejak 1795.
+Carl Friedrich Gauss, saat itu berusia 24 tahun, menghitung orbitnya dari pengamatan yang sedikit dan tidak teliti itu. Pada akhir Desember 1801, Franz Xaver von Zach menemukan Ceres kembali sangat dekat dengan posisi yang diramalkan Gauss. Belakangan Gauss menjelaskan bahwa ia meminimalkan jumlah kuadrat selisih antara pengamatan dan perhitungan. Menurut pengakuannya, metode itu sudah ia pakai sejak 1795.
 
-Namun yang pertama kali **menerbitkan** metode kuadrat terkecil adalah Adrien-Marie Legendre, pada 1805, dalam lampiran karyanya tentang orbit komet. Ia menyajikannya sebagai cara yang praktis dan adil untuk menyelesaikan persamaan yang jumlahnya lebih banyak daripada yang tidak diketahui. Gauss menerbitkannya pada 1809 dalam *Theoria Motus*, dengan sesuatu yang tidak ada pada Legendre: pembenaran dari teori peluang. Bila galat pengamatan tersebar menurut kurva lonceng, yang kini kita sebut sebaran normal atau Gauss, garis kuadrat terkecil adalah garis yang paling mungkin. Perselisihan tentang siapa yang lebih dulu tidak pernah selesai.
+Namun, yang pertama kali **menerbitkan** metode kuadrat terkecil adalah Adrien-Marie Legendre, pada 1805, dalam lampiran karyanya tentang orbit komet. Ia menyajikannya sebagai cara yang praktis dan adil untuk menyelesaikan persamaan yang jumlahnya lebih banyak daripada besaran yang dicari. Gauss menerbitkannya pada 1809 dalam *Theoria Motus* dengan tambahan yang penting, yaitu pembenaran dari teori peluang. Bila galat pengamatan tersebar menurut kurva lonceng, yang kini kita sebut sebaran normal atau Gauss, garis kuadrat terkecil adalah garis yang paling mungkin. Perselisihan tentang siapa yang lebih dahulu menemukannya tidak pernah benar-benar selesai.
 
-*Pelajaran untuk kita:* pada pengamatan Ceres, yang perlu diramalkan ialah posisi benda langit dari beberapa posisi yang sudah tercatat. Pada kalibrasi, kita ingin meramalkan sinyal pada konsentrasi yang belum kita ukur. Dalam kedua persoalan ini, cara menyesuaikan model dengan data perlu disertai penjelasan tentang sifat galat pengamatannya.
+*Pelajaran untuk kita.* Dari beberapa posisi yang sudah tercatat, Gauss meramalkan posisi Ceres yang belum teramati. Dari beberapa standar, kita meramalkan sinyal pada konsentrasi yang belum kita ukur. Dalam kedua persoalan itu, garis atau orbit terbaik baru dapat dipercaya bila kita juga memahami sifat galat pengamatannya.
 :::
 
 ::: {.kuis}
@@ -150,7 +150,7 @@ Persamaan berikut menaksir simpangan baku konsentrasi dengan memperhitungkan hub
 
 $$s_x = \frac{s_y}{\lvert m\rvert}\sqrt{\frac{1}{k} + \frac{1}{n} + \frac{(\bar{y}_\text{s} - \bar{y})^2}{m^2 S_{xx}}} \qquad \text{(3.10)}$$
 
-Di sini *n* menyatakan banyaknya pengamatan kalibrasi dan $\bar{y}$ rerata sinyal standar. Faktor $s_y/|m|$ mengubah sebaran sinyal menjadi sebaran konsentrasi. Semua suku di bawah akar tak berdimensi. Untuk galat normal, selang kepercayaan pendekatan ialah $x\pm t s_x$. Kita menggunakan *n* − 2 derajat kebebasan karena $s_y$ ditaksir dari garis kalibrasi.
+Di sini *n* menyatakan banyaknya pengamatan kalibrasi dan $\bar{y}$ rerata sinyal standar. Faktor $s_y/|m|$ mengubah sebaran sinyal menjadi sebaran konsentrasi. Semua suku di bawah akar tak berdimensi. Untuk galat normal, selang kepercayaan pendekatan adalah $x\pm t s_x$. Kita menggunakan *n* − 2 derajat kebebasan karena $s_y$ ditaksir dari garis kalibrasi.
 
 Perhatikan bagaimana masing-masing suku di bawah akar berubah jika kita mengulang sebagian pekerjaan di laboratorium.
 
@@ -165,7 +165,7 @@ Sampel air sumur yang diperlakukan sama dengan standar Contoh 3.8 diukur tiga ka
 
 **Perkiraan.** Ketiga pembacaan absorbansi mendekati 0,45. Karena setiap kenaikan kadar besi satu miligram per liter menambah absorbansi sekitar 0,2, dengan mengabaikan intersep yang kecil kita perkirakan kadar besi sekitar 0,45/0,2 ≈ 2,2 mg/L. Kadar ini dekat dengan pusat deret standar, tempat ketidakpastian akibat kalibrasi paling kecil. Dengan merata-ratakan tiga pembacaan, kita juga memperkecil pengaruh variasi acak sinyal sampel.
 
-**Penyelesaian.** Rerata tiga pembacaan ialah (0,452 + 0,447 + 0,455)/3 = 0,45133. Nilai ini berada di antara absorbansi standar 2 dan 3 mg/L. Pada garis kalibrasi, intersep menyatakan absorbansi yang diperkirakan saat kadar besi nol. Kita kurangkan dahulu intersep dari rerata pembacaan agar yang tersisa hanya kenaikan absorbansi yang kita kaitkan dengan besi. Karena kemiringan menyatakan kenaikan absorbansi per satuan kadar, kita bagi selisih tadi dengan kemiringan dari Contoh 3.8.
+**Penyelesaian.** Rerata tiga pembacaan adalah (0,452 + 0,447 + 0,455)/3 = 0,45133. Nilai ini berada di antara absorbansi standar 2 dan 3 mg/L. Pada garis kalibrasi, intersep menyatakan absorbansi yang diperkirakan saat kadar besi nol. Kita kurangkan dahulu intersep dari rerata pembacaan agar yang tersisa hanya kenaikan absorbansi yang kita kaitkan dengan besi. Karena kemiringan menyatakan kenaikan absorbansi per satuan kadar, kita bagi selisih tadi dengan kemiringan dari Contoh 3.8.
 $$x = \frac{0{,}4513 - 0{,}0028}{0{,}198\,54} = 2{,}259\ \text{mg/L}$$
 
 Ada tiga pembacaan sampel (*k* = 3) dan enam titik kalibrasi (*n* = 6). Perhatikan bahwa 0,4513 adalah rerata sampel, sedangkan 0,4992 adalah rerata standar. Selisih kedua angka inilah yang masuk ke suku terakhir persamaan (3.10).
@@ -179,7 +179,7 @@ Setelah pembulatan, kita laporkan **Fe = 2,26 ± 0,04 mg/L** (95 %).
 
 Untuk membandingkan pengaruh jumlah ulangan saja, pertahankan sinyal di sekitar 0,4513 dan ganti 1/3 dengan 1 di bawah akar. Kini $s_x$ menjadi 0,0214 mg/L, sekitar 50 % lebih besar. Dua suku lain tetap sama karena deret standar yang kita pakai tetap sama.
 
-**Memahami hasil.** Sampel jatuh dekat pusat kurva, sehingga suku ketiga hanya 0,0033, sangat kecil dibandingkan 1/*k* + 1/*n* = 0,500. Ketidakpastian didominasi oleh sinyal sampel dan oleh jumlah standar. Seandainya sampel memberi *A* = 0,95, di dekat ujung atas, $s_x$ akan menjadi 0,0176 mg/L, sekitar 25 % lebih besar. 
+**Memahami hasil.** Sinyal sampel berada dekat pusat kurva, sehingga suku ketiga hanya 0,0033, sangat kecil dibandingkan dengan 1/*k* + 1/*n* = 0,500. Jadi, ketidakpastiannya terutama ditentukan oleh banyaknya pembacaan sampel dan banyaknya standar. Seandainya sampel memberi *A* = 0,95, di dekat ujung atas, $s_x$ akan menjadi 0,0176 mg/L, sekitar 25 % lebih besar.
 
 Pada Gambar 3.5, temukan titik gelap di panel kanan. Ikuti kurvanya ke kedua ujung rentang standar. Kenaikan kurva menunjukkan bagaimana ketidakpastian bertambah ketika hasil makin jauh dari pusat. Panel kiri memperlihatkan gejala serupa untuk rerata respons, tetapi lebar pita di sana sengaja diperbesar.
 
@@ -283,7 +283,7 @@ Bayangkan kita menyuntikkan larutan yang sama dua kali ke dalam kromatograf gas.
 
 Kita dapat memeriksa dugaan itu dengan mengikuti puncak zat lain yang ikut masuk dalam suntikan yang sama. Jika perubahan volume merupakan satu-satunya penyebab dan respons alat linear, luas kedua puncak akan berkurang dalam proporsi yang sama.
 
-**Standar internal** ialah zat pembanding yang kita gunakan untuk tujuan ini. Kita pilih senyawa S yang tidak ada dalam sampel dan berperilaku mirip dengan analit X, lalu menambahkannya pada kadar yang sama ke dalam setiap larutan standar dan sampel yang akan diukur. Sekarang kita dapat mengikuti **perbandingan** sinyal analit terhadap sinyal standar internal. Bila volume suntikan 5 % terlalu kecil dan kedua sinyal turun 5 %, perbandingannya tetap.
+**Standar internal** adalah zat pembanding yang kita gunakan untuk tujuan ini. Kita pilih senyawa S yang tidak ada dalam sampel dan berperilaku mirip dengan analit X, lalu menambahkannya pada kadar yang sama ke dalam setiap larutan standar dan sampel yang akan diukur. Sekarang kita dapat mengikuti **perbandingan** sinyal analit terhadap sinyal standar internal. Bila volume suntikan 5 % terlalu kecil dan kedua sinyal turun 5 %, perbandingannya tetap.
 
 Prinsip yang sama dapat membantu ketika laju aspirasi nebulizer berubah, suhu plasma bergeser, atau sebagian zat hilang selama ekstraksi. Dalam setiap kasus, kita perlu memastikan bahwa perubahan tersebut memengaruhi kedua sinyal secara sebanding. Untuk mengikuti kehilangan selama ekstraksi, misalnya, standar internal harus sudah ada sebelum ekstraksi dimulai. Untuk melihat bagaimana pengaruh volume suntikan dapat dikoreksi, perhatikan Gambar 3.7.
 
@@ -305,19 +305,19 @@ Kadar etanol dalam gel pembersih tangan ditentukan dengan kromatografi gas memak
 **Penyelesaian.** (a) Dalam campuran standar, kadar etanol dan propanol berbeda. Jika kita langsung membandingkan luas puncaknya, kita belum tahu seberapa besar perbedaan itu berasal dari respons alat terhadap masing-masing zat. Karena itu, kita bagi dahulu luas setiap puncak dengan kadar zat yang menghasilkannya. Perbandingan kedua respons per satuan kadar ini tidak berdimensi karena kita menggunakan satuan yang sama untuk kedua zat.
 $$F = \frac{A_\text{X}/[\text{X}]}{A_\text{S}/[\text{S}]} = \frac{41\,250/5{,}00}{18\,910/2{,}00} = \frac{8250}{9455} = 0{,}8726$$
 
-(b) Pada larutan ukur, rasio luas puncak etanol terhadap propanol ialah 58 900/19 475 ≈ 3,024. Menurut persamaan (3.14), rasio ini sama dengan *F* dikalikan rasio konsentrasi. Untuk mendapatkan konsentrasi etanol, kita kalikan rasio luas dengan kadar propanol lalu membaginya dengan *F*.
+(b) Pada larutan ukur, rasio luas puncak etanol terhadap propanol adalah 58 900/19 475 ≈ 3,024. Menurut persamaan (3.14), rasio ini sama dengan *F* dikalikan rasio konsentrasi. Untuk mendapatkan konsentrasi etanol, kita kalikan rasio luas dengan kadar propanol lalu membaginya dengan *F*.
 $$[\text{X}] = \frac{A_\text{X}}{A_\text{S}} \times \frac{[\text{S}]}{F} = \frac{58\,900}{19\,475} \times \frac{2{,}00}{0{,}8726} = 6{,}93\,\%\ \text{v/v}$$
 
 Sampel diencerkan 10 kali, jadi kadar etanol dalam pembersih tangan **69,3 % v/v**.
 
-**Memahami hasil.** Hasil 69,3 % v/v sesuai dengan perkiraan awal. Coba periksa arah koreksinya. Nilai *F* lebih kecil dari satu, sehingga pada kadar yang sama etanol memberi luas puncak lebih kecil daripada propanol. Rasio konsentrasi etanol terhadap propanol seharusnya lebih besar daripada rasio luas puncaknya. Hasil 6,93/2,00 ≈ 3,47 memang lebih besar daripada 3,024. Pemeriksaan ini membantu kita mengenali kekeliruan bila *F* tanpa sengaja dikalikan.
+**Memahami hasil.** Hasil 69,3 % v/v sesuai dengan perkiraan awal. Coba periksa arah koreksinya. Nilai *F* lebih kecil daripada satu, sehingga pada kadar yang sama etanol memberi luas puncak lebih kecil daripada propanol. Rasio konsentrasi etanol terhadap propanol seharusnya lebih besar daripada rasio luas puncaknya. Hasil 6,93/2,00 ≈ 3,47 memang lebih besar daripada 3,024. Pemeriksaan ini membantu kita mengenali kekeliruan bila *F* tanpa sengaja dikalikan.
 :::
 
 ### Memilih standar internal
 
 Kita menginginkan zat yang mengalami perubahan serupa dengan analit selama penyiapan dan pengukuran, tetapi sinyal keduanya harus dapat dibedakan. Pada kromatografi, kita dapat memilih homolog atau isomer analit yang tidak ada dalam sampel dan menghasilkan puncak terpisah. Pada ICP, kita dapat memilih unsur yang tidak ada dalam sampel dan mempunyai energi ionisasi yang mirip dengan analit, misalnya Y, In, atau Rh.
 
-Dalam spektrometri massa, perbedaan massa dapat membantu kita membedakan dua zat yang sifat kimianya hampir sama. Salah satu pilihan ialah **analit yang dilabel isotop**, misalnya dengan mengganti beberapa atom H dengan deuterium atau ¹²C dengan ¹³C. Jika kita menambahkan pembanding ini sebelum ekstraksi dan pemurnian, kehilangan yang sebanding pada kedua bentuk analit tidak mengubah rasionya. Prinsip ini mendasari pengenceran isotop, yang dapat memberikan hasil sangat akurat bila kedua bentuk sudah tercampur merata dan berperilaku sama selama analisis.
+Dalam spektrometri massa, perbedaan massa dapat membantu kita membedakan dua zat yang sifat kimianya hampir sama. Salah satu pilihan adalah **analit yang dilabel isotop**, misalnya dengan mengganti beberapa atom H dengan deuterium atau ¹²C dengan ¹³C. Jika kita menambahkan pembanding ini sebelum ekstraksi dan pemurnian, kehilangan yang sebanding pada kedua bentuk analit tidak mengubah rasionya. Prinsip ini mendasari pengenceran isotop, yang dapat memberikan hasil sangat akurat bila kedua bentuk sudah tercampur merata dan berperilaku sama selama analisis.
 
 ::: {.strategi}
 **Strategi: memilih cara kalibrasi**

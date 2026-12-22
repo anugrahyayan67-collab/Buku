@@ -4,7 +4,7 @@
 
 Bedakan ligan monodentat dan multidentat, dan berikan dua contoh masing-masing. ||| monodentat: satu atom donor (NH₃, CN⁻, Cl⁻, H₂O); multidentat: beberapa atom donor yang dapat mengikat pusat yang sama (etilendiamina, EDTA, oksalat, trietilentetramina)
 Reaksi Ni²⁺ dengan enam NH₃ mempunyai log β₆ = 8,37, sedangkan dengan tiga etilendiamina log β₃ sekitar 18,3. Hitung selisih Δ*G*° pada 25 °C dan jelaskan mengapa keduanya membentuk enam ikatan Ni–N tetapi kestabilannya sangat berbeda. ||| ΔΔ*G*° = −2,479 × 2,303 × (18,3 − 8,37) = −56,7 kJ/mol; efek kelat. Lebih sedikit partikel bergabung dengan en, yang dapat menguntungkan entropi. Besar kontribusinya memerlukan data ΔH
-@kelat [P] Dengan tetapan soal sebelumnya (gunakan konsentrasi ligan bebas dan abaikan spesies antara), hitung fraksi Ni²⁺ bebas dalam NH₃ 0,20 M dibandingkan en 0,10 M, lalu dalam NH₃ 0,0020 M dibandingkan en 0,0010 M. ||| pasangan pertama: NH₃ 6,7 × 10⁻⁵, en 5,0 × 10⁻¹⁶; pasangan kedua: NH₃ 1,00, en 5,0 × 10⁻¹⁰
+@kelat [P] Dengan tetapan soal sebelumnya (gunakan konsentrasi ligan bebas dan abaikan spesies antara), hitung fraksi Ni²⁺ bebas dalam NH₃ 0,20 M dibandingkan dengan en 0,10 M, lalu dalam NH₃ 0,0020 M dibandingkan dengan en 0,0010 M. ||| pasangan pertama: NH₃ 6,7 × 10⁻⁵, en 5,0 × 10⁻¹⁶; pasangan kedua: NH₃ 1,00, en 5,0 × 10⁻¹⁰
 Dalam larutan dengan NH₃ bebas 0,0100 M, hitung fraksi Cu²⁺, Cu(NH₃)²⁺, …, Cu(NH₃)₄²⁺ (log *K*₁…*K*₄ = 4,04; 3,43; 2,80; 1,48). Apa artinya bagi titrasi Cu²⁺ dengan amonia? ||| 3,66 × 10⁻⁵, 0,00402, 0,108, 0,682, 0,206. CuL₃ dominan, tetapi spesies lain masih cukup banyak, sehingga tidak ada lompatan pCu yang tajam
 
 ## Subbab 11.2: Titrasi dengan ligan anorganik (metode Liebig)

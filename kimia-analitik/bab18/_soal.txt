@@ -40,7 +40,7 @@ Sebutkan tiga cara mengurangi ekor puncak basa pada KCKT fase terbalik dan jelas
 Dari tiga data (*u*, *H*) = (1,0; 0,355), (4,0; 0,1825), (10; 0,175) dalam cm/s dan cm, tentukan *A*, *B*, dan *C*. ||| *A* = 0,10 cm; *B* = 0,25 cm² s⁻¹; *C* = 0,0050 s (menyelesaikan tiga persamaan linear)
 Mengapa kolom kapiler terbuka pada KG tidak memiliki suku *A*? ||| tidak ada butiran yang menciptakan lintasan berbeda; semua molekul mengalir melalui satu saluran terbuka
 Mengapa hidrogen sering memungkinkan kecepatan kerja lebih tinggi daripada nitrogen dalam KG kapiler? ||| difusi dalam H₂ lebih cepat. Walau *B* naik, hambatan perpindahan massa di fase gas menurun dan minimum dapat bergeser ke kecepatan lebih tinggi.
-@butir [P] Kolom 100 mm berbutiran 3,0 µm dibandingkan kolom 150 mm berbutiran 5,0 µm (keduanya *h* = 2, ν = 3, *D*m = 1,0 × 10⁻⁵ cm²/s). Hitung *N* masing-masing dan perbandingan *t*M serta tekanan (kolom 3 µm terhadap 5 µm) pada *u*opt. Anggap viskositas dan porositas sama. ||| *N* = 16 667 dan 15 000; *t*M berbanding 0,40; tekanan berbanding 3,09
+@butir [P] Kolom 100 mm berbutiran 3,0 µm dibandingkan dengan kolom 150 mm berbutiran 5,0 µm (keduanya *h* = 2, ν = 3, *D*m = 1,0 × 10⁻⁵ cm²/s). Hitung *N* masing-masing dan perbandingan *t*M serta tekanan (kolom 3 µm terhadap 5 µm) pada *u*opt. Anggap viskositas dan porositas sama. ||| *N* = 16 667 dan 15 000; *t*M berbanding 0,40; tekanan berbanding 3,09
 Mengapa pipa lebar lebih mengganggu hasil kolom pendek berbutir 1,7 µm yang menghasilkan puncak sempit daripada kolom dengan puncak lebar? ||| varians luar kolom yang sama menjadi bagian lebih besar dari varians total bila puncak asal sempit
 
 ## Subbab 18.6: Resolusi dan cara memperbaikinya

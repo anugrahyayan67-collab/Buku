@@ -3,7 +3,7 @@
 | Gagasan | Isi pokok | Subbab |
 |---|---|---|
 | Mengapa memisahkan | Pengganggu yang sedikit ditanggapi alat tetap dapat memberi sinyal besar jika kadarnya tinggi. Untuk sinyal aditif, periksa *k*I × (*C*I/*C*A). Jika kepekaan berubah, periksa kemiringan kalibrasi. Pilih metode yang lebih selektif, penopengan, atau pemisahan sesuai jenis gangguan. | 14.1 |
-| Perolehan kembali dan pemisahan | *R*A = *Q*A/*Q*A° (14.1) mengukur bagian A yang sampai ke wadah ukur. *S*I,A = *R*I/*R*A (14.2) mengukur perubahan nisbah I/A. Galat tanpa koreksi (14.3) ialah *R*A − 1 + *k*I × *R*I × (*Q*I°/*Q*A°). Kalikan perolehan kembali untuk tahap berurutan. Laporkan setiap koreksi dan dasarnya. | 14.2 |
+| Perolehan kembali dan pemisahan | *R*A = *Q*A/*Q*A° (14.1) mengukur bagian A yang sampai ke wadah ukur. *S*I,A = *R*I/*R*A (14.2) mengukur perubahan nisbah I/A. Galat tanpa koreksi (14.3) adalah *R*A − 1 + *k*I × *R*I × (*Q*I°/*Q*A°). Kalikan perolehan kembali untuk tahap berurutan. Laporkan setiap koreksi dan dasarnya. | 14.2 |
 | Memilih sifat | Ukuran, kerapatan, kelarutan, keatsirian, distribusi dan muatan dapat membedakan komponen. Ekstraksi memanfaatkan pembagian pada kesetimbangan, sedangkan sentrifugasi dapat memanfaatkan perbedaan laju. Kromatografi mempertemukan keduanya. | 14.3 |
 | Pemisahan mekanis | Pilih kertas, krus atau membran menurut ukuran dan perlakuan padatan. Pada penyaringan air, 0,45 μm adalah batas operasional. Kecepatan Stokes sebanding dengan *a*² (14.4), RCF dengan *rN*² (14.5). Bandingkan tinggi skala *H* (14.6) dengan tinggi cairan. Setiap pencucian ideal menyisakan fraksi *V*r/(*V*r + *V*c) dari pengotor terlarut sebelumnya. | 14.4 |
 | Hidroksida | Untuk ion awal 0,010 M, Fe³⁺ mencapai 10⁻⁶ M sekitar pH 3,10 dan Mg(OH)₂ mulai jenuh sekitar pH 9,43. Pilih bufer di antara kedua batas. Periksa pengikatan oleh ligan dan kopresipitasi. Untuk Al, suku aluminat dalam (14.7) menyebabkan kelarutan naik lagi sesudah minimum sekitar pH 5,9 dalam model. | 14.5 |
@@ -118,27 +118,27 @@
 
 Karena setiap mg I terbaca sebagai 0,010 mg A, alat akan melaporkan 9,85 + 0,010 × 0,40 = 9,854 mg ekuivalen A. Dibandingkan dengan 10,00 mg, galatnya (9,854 − 10,00)/10,00 × 100 % = **−1,46 %**.
 
-*Cara berpikir:* Gunakan jumlah awal sebagai penyebut bagi kedua sumber galat. Kehilangan 0,15 mg menyumbang −1,50 % dan tambahan semu 0,004 mg menyumbang +0,04 %. Memperbaiki perolehan kembali A lebih menjanjikan daripada sekadar menyingkirkan sisa I.
+*Cara berpikir:* galat ini berasal dari dua sumber yang berlawanan arah. Terhadap jumlah awal 10,00 mg, kehilangan 0,15 mg menyumbang −1,50 %, sedangkan tambahan semu 0,004 mg hanya +0,04 %. Jadi, yang perlu diperbaiki adalah perolehan kembali A. Menyingkirkan sisa I hampir tidak akan mengubah hasil.
 
-**Soal {{spike}}.** Dari 10,0 mg/kg yang ditambahkan, hasil naik 13,52 − 4,10 = 9,42 mg/kg. Jadi, perolehan kembali tambahan ialah 9,42/10,0 = **94,2 %**. Jika nilai ini mewakili Pb asli, kadar terkoreksi ialah 4,10/0,942 = **4,35 mg/kg**. Satu uji ini saja belum cukup untuk memutuskan koreksi. Laporkan hasil bersama perolehan kembali dan ikuti ketentuan metode.
+**Soal {{spike}}.** Dari 10,0 mg/kg yang ditambahkan, hasil naik 13,52 − 4,10 = 9,42 mg/kg. Jadi, perolehan kembali tambahan adalah 9,42/10,0 = **94,2 %**. Jika nilai ini mewakili Pb asli, kadar terkoreksi adalah 4,10/0,942 = **4,35 mg/kg**. Satu uji ini saja belum cukup untuk memutuskan koreksi. Laporkan hasil bersama perolehan kembali dan ikuti ketentuan metode.
 
 *Cara berpikir:* uji penambahan mengukur kehilangan analit yang *ditambahkan*. Pb asli yang terkunci di dalam kisi mineral mungkin lebih sulit diekstraksi daripada Pb tambahan yang hanya menempel di permukaan, sehingga perolehan kembali asli bisa lebih rendah. Karena itu bahan acuan bersertifikat dengan matriks serupa tetap menjadi pembanding yang lebih sesuai untuk menilai ketepatan seluruh prosedur.
 
 **Soal {{bertahap}}.** Ikuti 100 satuan A melalui tiga tahap. Dari 96 satuan yang lolos tahap pertama, tahap kedua meneruskan 0,95 × 96 = 91,2 satuan. Tahap terakhir menyisakan 0,99 × 91,2 = 90,288 satuan. Jadi, *R*A = 0,90288. Dengan cara yang sama *R*I = 0,05 × 0,10 × 0,20 = 0,001 dan *S*I,A = 0,001/0,90288 ≈ 0,001108. Sinyal I mula-mula 50 kali sinyal A awal. Setelah pemisahan, sumbangannya tinggal 0,001 × 50 = 0,05 kali sinyal A awal. Hasil yang terbaca setara dengan 90,288 + 5,000 = 95,288 satuan A. Galatnya **−4,712 %** atau sekitar **−4,7 %**.
 
-*Cara berpikir:* Kehilangan A sebesar 9,712 % tertutup sebagian oleh tambahan sinyal sebesar 5,000 % dari sinyal A awal. Jika kita memakai *S*I,A × 50, angka 5,54 % yang diperoleh memakai A yang tersisa sebagai pembanding. Agar dapat dijumlahkan dengan −9,712 %, kalikan dulu 5,54 % itu dengan *R*A. Persamaan (14.3) langsung memakai *R*I agar penyebutnya sama.
+*Cara berpikir:* kehilangan A sebesar 9,712 % tertutup sebagian oleh sinyal pengganggu sebesar 5,000 %, sehingga galat akhirnya tampak lebih kecil daripada masalah yang sebenarnya. Perhatikan pula penyebutnya. *S*I,A × 50 memberi 5,54 %, tetapi angka itu dihitung terhadap A yang tersisa. Agar dapat dijumlahkan dengan −9,712 %, kalikan dahulu dengan *R*A. Persamaan (14.3) memakai *R*I sehingga penyebutnya sudah sama.
 
-**Soal {{rcf}}.** Pada rotor pertama, RCF = 1,118 × 10⁻⁵ × 15,0 × 4000² ≈ **2683**. Pada rotor kedua, yang diketahui ialah percepatan relatifnya. Setelah membagi 5000 dengan 1,118 × 10⁻⁵ × 12,0, kita memperoleh kuadrat kecepatan putar. Akar positifnya memberi $N=\sqrt{5000/(1{,}118\times10^{-5}\times12{,}0)}$ ≈ **6105 rpm**.
+**Soal {{rcf}}.** Pada rotor pertama, RCF = 1,118 × 10⁻⁵ × 15,0 × 4000² ≈ **2683**. Pada rotor kedua, yang diketahui adalah percepatan relatifnya. Setelah membagi 5000 dengan 1,118 × 10⁻⁵ × 12,0, kita memperoleh kuadrat kecepatan putar. Akar positifnya memberi $N=\sqrt{5000/(1{,}118\times10^{-5}\times12{,}0)}$ ≈ **6105 rpm**.
 
-*Cara berpikir:* Rotor kedua lebih kecil, tetapi kita menginginkan percepatan lebih besar. Kedua perubahan ini sama-sama menuntut putaran lebih cepat. Itulah sebabnya kita perlu mencatat RCF dan posisi acuan jika suatu prosedur hendak dipakai pada rotor berbeda.
+*Cara berpikir:* rotor kedua lebih kecil, padahal percepatan yang diinginkan lebih besar. Keduanya menuntut putaran lebih cepat. Karena itu, prosedur sebaiknya mencantumkan RCF dan posisi acuannya, bukan hanya rpm, agar dapat dikerjakan dengan rotor lain.
 
-**Soal {{stokes}}.** Diameter 2,0 μm memberi jari-jari 1,0 × 10⁻⁶ m. Selisih kerapatan AgCl dan air ialah 5560 − 997 = 4563 kg/m³. Setelah η diubah menjadi 0,89 × 10⁻³ Pa·s, persamaan (14.4) memberi *v* = 2 × (1,0 × 10⁻⁶)² × 4563 × 9,81/(9 × 0,89 × 10⁻³) ≈ **1,1 × 10⁻⁵ m/s**. Dengan angka penjaga, waktu untuk menempuh 0,040 m ialah 0,040/(1,118 × 10⁻⁵) ≈ 3579 s atau sekitar **60 menit**. Pada RCF 2000 taksirannya turun menjadi 3579/2000 ≈ **1,8 s**.
+**Soal {{stokes}}.** Diameter 2,0 μm memberi jari-jari 1,0 × 10⁻⁶ m. Selisih kerapatan AgCl dan air adalah 5560 − 997 = 4563 kg/m³. Setelah η diubah menjadi 0,89 × 10⁻³ Pa·s, persamaan (14.4) memberi *v* = 2 × (1,0 × 10⁻⁶)² × 4563 × 9,81/(9 × 0,89 × 10⁻³) ≈ **1,1 × 10⁻⁵ m/s**. Dengan angka penjaga, waktu untuk menempuh 0,040 m adalah 0,040/(1,118 × 10⁻⁵) ≈ 3579 s atau sekitar **60 menit**. Pada RCF 2000 taksirannya turun menjadi 3579/2000 ≈ **1,8 s**.
 
 *Cara berpikir:* Kecepatan sekitar 11 μm/s berarti partikel perlu beberapa ribu detik untuk menempuh 40 000 μm. Waktu 1,8 s hanya berlaku untuk perjalanan pada kecepatan putar yang sudah tercapai. Waktu mempercepat dan menghentikan rotor belum termasuk.
 
-**Soal {{cuci}}.** Sekali tuang, pengotor tersebar dalam 0,50 + 20 = 20,50 mL. Karena 0,50 mL kembali tertahan, fraksi sisa ialah 0,50/20,50 ≈ **2,4 × 10⁻²**. Dengan porsi 5 mL, setiap pencucian menyisakan 0,50/5,50 = 1/11 bagian. Setelah empat kali, sisanya (1/11)⁴ ≈ **6,8 × 10⁻⁵**. Jadi, sekali tuang meninggalkan sekitar 357 kali lebih banyak pengotor terlarut.
+**Soal {{cuci}}.** Sekali tuang, pengotor tersebar dalam 0,50 + 20 = 20,50 mL. Karena 0,50 mL kembali tertahan, fraksi sisa adalah 0,50/20,50 ≈ **2,4 × 10⁻²**. Dengan porsi 5 mL, setiap pencucian menyisakan 0,50/5,50 = 1/11 bagian. Setelah empat kali, sisanya (1/11)⁴ ≈ **6,8 × 10⁻⁵**. Jadi, sekali tuang meninggalkan sekitar 357 kali lebih banyak pengotor terlarut.
 
-*Cara berpikir:* Persamaan (14.9) memberi bentuk yang sama jika *D* = 1 dan volume yang tertahan dianggap sebagai *V*₁. Bahkan dalam batas porsi sangat kecil, fraksi sisa mendekati exp(−20/0,50) = exp(−40). Model ini hanya mengikuti pengotor yang berhubungan dengan pencuci. Ion yang terkurung dalam kisi tidak termasuk dalam perhitungan.
+*Cara berpikir:* dengan volume pencuci yang sama, membaginya menjadi empat porsi mengurangi sisa pengotor lebih dari tiga ratus kali. Bentuk rumusnya sama dengan (14.9) bila *D* = 1 dan volume yang tertahan dianggap *V*₁. Bila porsinya dibuat makin kecil, sisa itu mendekati exp(−20/0,50) = exp(−40). Namun, model ini hanya berlaku untuk pengotor yang terjangkau cairan pencuci. Ion yang terkurung di dalam kristal tidak ikut tercuci.
 
 **Soal {{koloid}}.** (a) Hukum Stokes memakai jari-jari partikel. Untuk diameter 0,20 μm, kita gunakan *a* = 1,0 × 10⁻⁷ m. Selisih kerapatan AgCl dan air sebesar 4563 kg/m³ memberi kecepatan pengendapan *v* = 2(1,0 × 10⁻⁷)² × 4563 × 9,81/(9 × 0,89 × 10⁻³) = 1,12 × 10⁻⁷ m/s.
 
@@ -152,45 +152,47 @@ Diameter partikel 20 nm hanya sepersepuluh diameter partikel pertama. Karena vol
 
 *Cara berpikir:* kecepatan Stokes menjelaskan waktu tempuh, sedangkan *H* menjelaskan sebaran akhir. Jika jari-jari naik sepuluh kali pada kerapatan tetap, kecepatan naik seratus kali dan tinggi skala turun seribu kali.
 
-**Soal {{hidroksida}}.** Fe tuntas: [OH⁻] = $\sqrt[3]{2\times10^{-39}/10^{-6}}$ = 1,26 × 10⁻¹¹ M, pH = 3,10. Ni mulai: [OH⁻] = $\sqrt{(6\times10^{-16})/0{,}010}$ = 2,45 × 10⁻⁷ M, pH = 7,39. Pilih pH di antara kedua batas ini, cukup jauh dari kedua ujungnya.
+**Soal {{hidroksida}}.** Kita memerlukan dua batas. Besi dianggap tuntas mengendap bila tersisa 10⁻⁶ M, sehingga [OH⁻] = $\sqrt[3]{2\times10^{-39}/10^{-6}}$ = 1,26 × 10⁻¹¹ M atau pH 3,10. Nikel 0,010 M mulai mengendap pada [OH⁻] = $\sqrt{(6\times10^{-16})/0{,}010}$ = 2,45 × 10⁻⁷ M atau pH 7,39. Jadi, pilihlah pH di antara 3,10 dan 7,39, cukup jauh dari kedua ujungnya.
 
-*Cara berpikir:* untuk memisahkan, yang dibandingkan adalah pH *tuntas* zat yang diendapkan dengan pH *mulai* zat yang ditinggalkan. Jendela yang lebar memberi ruang aman; bufer asetat (pH ≈ 5) berada di tengahnya. Ingat bahwa Fe(OH)₃ yang bergelatin tetap dapat menjerap sedikit Ni²⁺, sehingga pengendapan ulang sering diperlukan.
+*Cara berpikir:* yang dibandingkan adalah pH **tuntas** ion yang diendapkan dengan pH **mulai** ion yang ditinggalkan. Jendela yang lebar memberi ruang aman, dan bufer asetat (pH ≈ 5) berada kira-kira di tengahnya. Walaupun hitungannya meyakinkan, Fe(OH)₃ berbentuk gelatin dan dapat menjerap sedikit Ni²⁺, sehingga pengendapan ulang sering tetap diperlukan.
 
-**Soal {{amfoter}}.** *K*₄ = 3 × 10⁻³⁴ × 10³³ = 0,3. 99,9 % mengendap berarti *S* ≤ 5,0 × 10⁻⁶ M. Batas bawah: [OH⁻] = $\sqrt[3]{(3\times10^{-34})/(5{,}0\times10^{-6})}$ = 3,9 × 10⁻¹⁰ M, pH 4,59. Batas atas: [OH⁻] = 5,0 × 10⁻⁶/0,3 = 1,7 × 10⁻⁵ M, pH 9,22. (b) 0,3[OH⁻] = 0,0050, [OH⁻] = 0,017 M, pH 12,22. (c) Pada pH 10,0, suku pertama 3 × 10⁻²² M dapat diabaikan; suku kedua 0,3 × 10⁻⁴ = 3,0 × 10⁻⁵ M, yaitu 0,6 % dari 0,0050 M.
+**Soal {{amfoter}}.** (a) Aluminium dapat larut dari dua arah. Dalam suasana asam ia larut sebagai Al³⁺, dan dalam suasana basa sebagai Al(OH)₄⁻ dengan *K*₄ = 3 × 10⁻³⁴ × 10³³ = 0,3. Agar 99,9 % mengendap, kelarutannya harus *S* ≤ 5,0 × 10⁻⁶ M. Batas bawahnya ditentukan oleh Al³⁺: [OH⁻] = $\sqrt[3]{(3\times10^{-34})/(5{,}0\times10^{-6})}$ = 3,9 × 10⁻¹⁰ M, pH 4,59. Batas atasnya ditentukan oleh Al(OH)₄⁻: [OH⁻] = 5,0 × 10⁻⁶/0,3 = 1,7 × 10⁻⁵ M, pH 9,22.
 
-*Cara berpikir:* jendela atas ditentukan oleh suku anion hidrokso, yang **tidak bergantung pada konsentrasi Al awal** dalam bentuk mutlak (*S* = *K*₄[OH⁻]), tetapi fraksi yang hilang bergantung padanya. Makin encer Al, makin sempit jendela 99,9 %.
+(b) Semua aluminium larut kembali bila 0,3[OH⁻] = 0,0050 M, yaitu pada [OH⁻] = 0,017 M atau pH 12,22. (c) Pada pH 10,0, suku Al³⁺ hanya 3 × 10⁻²² M dan dapat diabaikan. Suku kedua 0,3 × 10⁻⁴ = 3,0 × 10⁻⁵ M, yaitu 0,6 % dari 0,0050 M.
 
-**Soal {{sulfida}}.** [H⁺] = $10^{-0{,}30}$ = 0,501 M; [S²⁻] = 1,24 × 10⁻²¹ × 0,10/0,501² = 4,9 × 10⁻²² M. [Pb²⁺] sisa = (8,0 × 10⁻²⁸)/(4,9 × 10⁻²²) = 1,6 × 10⁻⁶ M, yaitu 0,016 % dari 0,010 M. Untuk NiS: *Q* = 0,010 × 4,9 × 10⁻²² = 4,9 × 10⁻²⁴, *Q*/*K*sp = 1,5 × 10⁻⁵ < 1.
+*Cara berpikir:* di sisi basa, jumlah aluminium yang larut *S* = *K*₄[OH⁻] tidak bergantung pada kadar Al awal. Akan tetapi, **bagian** yang hilang bergantung padanya. Makin encer Al, makin besar bagian yang hilang pada pH yang sama, dan makin sempit jendela untuk mengendapkan 99,9 %.
 
-*Cara berpikir:* hasil kali ion NiS jauh di bawah *K*sp, tetapi Pb²⁺ masih sedikit di atas sasaran 10⁻⁶ M. Jika kita menaikkan pH dari 0,30 menjadi 0,50, kadar S²⁻ bertambah sekitar 2,51 kali. Sisa Pb²⁺ turun menjadi sekitar 6,5 × 10⁻⁷ M sementara NiS masih jauh dari jenuh.
+**Soal {{sulfida}}.** pH menentukan [S²⁻]. Pada pH 0,30, [H⁺] = $10^{-0{,}30}$ = 0,501 M dan [S²⁻] = 1,24 × 10⁻²¹ × 0,10/0,501² = 4,9 × 10⁻²² M. Timbal yang tersisa (8,0 × 10⁻²⁸)/(4,9 × 10⁻²²) = 1,6 × 10⁻⁶ M, yaitu 0,016 % dari 0,010 M. Untuk NiS, *Q* = 0,010 × 4,9 × 10⁻²² = 4,9 × 10⁻²⁴, sehingga *Q*/*K*sp hanya 1,5 × 10⁻⁵ dan nikel tetap larut.
 
-**Soal {{silika}}.** Residu awal = 21,3374 − 20,8650 = 0,4724 g; sisa setelah HF = 20,8771 − 20,8650 = 0,0121 g. SiO₂ = 0,4724 − 0,0121 = 0,4603 g; (0,4603/0,7500) × 100 % = 61,37 %.
+*Cara berpikir:* syarat untuk nikel terpenuhi dengan cadangan yang sangat besar, sedangkan Pb²⁺ masih sedikit di atas sasaran 10⁻⁶ M. Jadi, sebagian cadangan itu dapat kita pakai. Jika pH dinaikkan dari 0,30 menjadi 0,50, [S²⁻] bertambah sekitar 2,51 kali dan sisa Pb²⁺ turun menjadi sekitar 6,5 × 10⁻⁷ M, sementara NiS masih jauh dari jenuh.
 
-*Cara berpikir:* silika tidak ditimbang langsung, melainkan dihitung dari massa yang hilang sebagai SiF₄. Oksida pengotor (Fe₂O₃, Al₂O₃, TiO₂) tetap tertinggal; H₂SO₄ ditambahkan untuk membatasi kehilangan pengotor sebagai fluorida. Sesudah pemijaran, bentuk timbang pengotor harus sama seperti semula.
+**Soal {{silika}}.** Residu setelah pemijaran pertama bermassa 21,3374 − 20,8650 = 0,4724 g. Setelah HF mengusir silika sebagai SiF₄, tersisa 20,8771 − 20,8650 = 0,0121 g oksida pengotor. Selisihnya adalah SiO₂, 0,4724 − 0,0121 = 0,4603 g, sehingga kadarnya (0,4603/0,7500) × 100 % = 61,37 %.
 
-**Soal {{lucut}}.** Agar 99 % terambil, fraksi yang tertinggal harus 0,01. Dari persamaan (14.8), ln 0,01 = −0,27*V*g/25,0. Karena −ln 0,01 = ln 100, volume gas yang diperlukan ialah 25,0 × ln 100/0,27 ≈ **426 mL**. Pada laju 40 mL/menit, waktu yang diperlukan sekitar **10,7 menit**. Untuk 5,0 mL air, volume gas turun menjadi sekitar 85 mL sehingga waktunya **2,1 menit**.
+*Cara berpikir:* silika tidak ditimbang langsung, tetapi dihitung dari massa yang hilang. Cara ini hanya benar bila yang hilang memang SiO₂ saja. Karena itu ditambahkan H₂SO₄, yang mencegah Fe₂O₃, Al₂O₃, dan TiO₂ ikut hilang sebagai fluorida, dan sisa akhirnya dipijarkan agar kembali ke bentuk oksida yang sama seperti semula.
+
+**Soal {{lucut}}.** Agar 99 % terambil, fraksi yang tertinggal harus 0,01. Dari persamaan (14.8), ln 0,01 = −0,27*V*g/25,0. Karena −ln 0,01 = ln 100, volume gas yang diperlukan adalah 25,0 × ln 100/0,27 ≈ **426 mL**. Pada laju 40 mL/menit, waktu yang diperlukan sekitar **10,7 menit**. Untuk 5,0 mL air, volume gas turun menjadi sekitar 85 mL sehingga waktunya **2,1 menit**.
 
 *Cara berpikir:* Pada suhu dan sasaran yang sama, nisbah volume gas terhadap air tetap. Mengecilkan sampel menjadi seperlima volume semula mengurangi waktu menjadi seperlimanya. Namun, pada kadar yang sama jumlah toluena yang tersedia untuk ditangkap pun menjadi seperlima.
 
-**Soal {{pekat}}.** Perbandingan volume awal dan akhir ialah 500,0/5,00 = 100. Dari setiap 100 bagian Cd, hanya 92 bagian masuk ke larutan akhir. Jadi, *F* = 0,92 × 100 = **92**. Batas deteksi alat setara dengan 0,20/92 ≈ **0,0022 μg/L** atau **2,2 ng/L** dalam sampel awal.
+**Soal {{pekat}}.** Perbandingan volume awal dan akhir adalah 500,0/5,00 = 100. Dari setiap 100 bagian Cd, hanya 92 bagian masuk ke larutan akhir. Jadi, *F* = 0,92 × 100 = **92**. Batas deteksi alat setara dengan 0,20/92 ≈ **0,0022 μg/L** atau **2,2 ng/L** dalam sampel awal.
 
 *Cara berpikir:* Kalikan kembali 0,0022 μg/L dengan 92. Hasilnya mendekati batas deteksi alat 0,20 μg/L. Untuk menilai kemampuan seluruh metode, periksa juga variasi blangko seperti pada Soal {{blanko}}.
 
 **Soal {{blanko}}.** Pada skala larutan ukur, tiga simpangan baku blangko setara dengan 3 × 1,2 = 3,6 μg/L. Dengan *F* = 92, konsentrasi ini setara dengan 3,6/92 ≈ **0,039 μg/L** pada sampel awal. Jika hanya memperhitungkan alat, taksirannya 2,0/92 ≈ **0,022 μg/L**.
 
-*Cara berpikir:* Sebaran blangko prosedur memberi taksiran 1,8 kali lebih tinggi. Karena pengukuran blangko itu sudah melibatkan alat, kita tidak dapat begitu saja menjumlahkan kedua angka. Untuk mengetahui sumber variasi, bandingkan pengulangan preparasi dengan pengulangan pembacaan larutan yang sama.
+*Cara berpikir:* batas dari blangko prosedur 1,8 kali lebih tinggi daripada batas dari alat, jadi yang membatasi metode ini adalah preparasinya. Kedua angka tidak perlu dijumlahkan, sebab pengukuran blangko sudah melibatkan alat. Untuk mencari asal variasinya, bandingkan pengulangan preparasi dengan pengulangan pembacaan larutan yang sama.
 
 **Soal {{distribusi}}.** Setiap porsi pelarut baru menyisakan *q* = 50,0/(50,0 + 5,0 × 25,0) = 2/7 ≈ **0,2857**. Kita ingin (2/7)ⁿ < 0,001. Setelah lima kali, sisanya 1,90 × 10⁻³ atau 0,19 %. Setelah enam kali, sisanya 5,44 × 10⁻⁴ atau 0,054 %. Jadi, diperlukan sedikitnya **enam ekstraksi**.
 
-*Cara berpikir:* Satu ekstraksi memindahkan sekitar 71 % dari jumlah yang masuk ke tahap itu. Karena jumlah yang masuk terus berkurang, kita memeriksa pangkat berurutan di kedua sisi sasaran. Membandingkan hanya hasil tahap keenam belum membuktikan bahwa enam adalah jumlah minimum.
+*Cara berpikir:* setiap ekstraksi memindahkan sekitar 71 % dari zat yang masuk ke tahap itu, tetapi jumlah yang masuk terus berkurang. Untuk membuktikan bahwa enam adalah jumlah minimum, periksa kedua sisinya: lima tahap belum cukup dan enam tahap sudah cukup.
 
 **Soal {{tahap}}.** Untuk memperoleh pengayaan paling sedikit 10⁴, syaratnya αⁿ ≥ 10⁴. Dengan α = 1,05 kita memperoleh *n* ≥ 4/log(1,05) ≈ 188,77 sehingga perlu **189 tahap**. Dengan α = 1,20, *n* ≥ 4/log(1,20) ≈ 50,52 sehingga perlu **51 tahap**.
 
-*Cara berpikir:* Periksa satu tahap sebelum dan sesudah batas. Nilai 1,20⁵⁰ sekitar 9100, sedangkan 1,20⁵¹ sekitar 10 920. Untuk α dekat satu, log α ≈ 0,434(α − 1). Karena log α menjadi penyebut, mengecilkan selisih α dari satu menjadi seperempatnya membuat jumlah tahap mendekati empat kali lipat.
+*Cara berpikir:* periksa satu tahap sebelum dan sesudah batas. Nilai 1,20⁵⁰ sekitar 9100, sedangkan 1,20⁵¹ sekitar 10 920. Perhatikan pula betapa mahalnya α yang mendekati satu. Karena log α ≈ 0,434(α − 1), mengecilkan selisih α dari satu menjadi seperempatnya, dari 0,20 ke 0,05, membuat jumlah tahap hampir empat kali lipat.
 
-**Soal {{doerner}}.** (a) (1 − *f*)³ = 0,01, 1 − *f* = 0,215, *f* = 78,5 %. (b) Renik terkumpul 99 % berarti jumlah renik di kristal dibagi jumlahnya di larutan = 99 = 3*f*/(1 − *f*), sehingga *f* = 99/102 = 97,1 %.
+**Soal {{doerner}}.** (a) Pada distribusi logaritmik, sisa unsur renik adalah pangkat tiga dari sisa pembawa. Agar tersisa 1 %, (1 − *f*)³ = 0,01, sehingga 1 − *f* = 0,215 dan *f* = 78,5 %. (b) Pada distribusi homogen, renik yang terkumpul 99 % berarti jumlahnya di kristal 99 kali jumlahnya di larutan. Dari 99 = 3*f*/(1 − *f*), *f* = 99/102 = 97,1 %.
 
-*Cara berpikir:* pada model logaritmik, lapisan awal yang kaya unsur renik tetap mempertahankan komposisinya. Dengan demikian, cukup 78,5 % pembawa yang mengendap untuk mencapai sasaran yang sama. Untuk mendekati keadaan ini, usahakan pertumbuhan lapisan dengan pertukaran terbatas di dalam kristal. Uji pengaruh lama pencernaan dengan mengukur sisa analit dan pembawa dalam larutan induk. Pembentukan pereaksi perlahan saja belum menjamin distribusi logaritmik.
+*Cara berpikir:* pada model logaritmik, lapisan pertama yang kaya unsur renik terkubur dan tidak melepaskannya kembali. Karena itu cukup 78,5 % pembawa yang mengendap untuk mencapai sasaran yang sama. Pengendapan yang perlahan saja belum menjamin keadaan ini. Kristal harus tumbuh dengan sedikit pertukaran di dalamnya, sehingga pencernaan yang terlalu lama justru merugikan. Ujilah pengaruhnya dengan mengukur sisa analit dan pembawa dalam larutan induk.
 
 # Bacaan lanjut
 

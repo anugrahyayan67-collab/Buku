@@ -131,8 +131,8 @@ $$\text{elektrode pembanding}\,\|\,\text{larutan analit}\,|\,\text{elektrode ind
 
 **Elektrode pembanding.** SHE tidak praktis untuk pekerjaan sehari-hari karena memerlukan gas hidrogen, platina berlapis hitam platina yang bersih, dan larutan H⁺ beraktivitas satu. Dalam praktik, dua elektrode jenis kedua menggantikannya:
 
-- **Elektrode kalomel jenuh (SCE)**: Hg | Hg₂Cl₂(s) | KCl jenuh, *E* = 0,241 V terhadap SHE pada 25 °C. Karena mengandung merkuri, penggunaannya kini dikurangi.
-- **Elektrode perak–perak klorida**: Ag | AgCl(s) | KCl jenuh (*E* = 0,197 V) atau KCl 3 M (0,210 V). Ini elektrode pembanding yang paling banyak dipakai sekarang, termasuk di dalam elektrode pH kombinasi.
+- **Elektrode kalomel jenuh (SCE)** tersusun atas Hg | Hg₂Cl₂(s) | KCl jenuh dan mempunyai *E* = 0,241 V terhadap SHE pada 25 °C. Karena mengandung merkuri, penggunaannya kini dikurangi.
+- **Elektrode perak–perak klorida** tersusun atas Ag | AgCl(s) | KCl. Potensialnya 0,197 V dengan KCl jenuh dan 0,210 V dengan KCl 3 M. Elektrode pembanding ini paling banyak dipakai sekarang, termasuk di dalam elektrode pH kombinasi.
 
 Kedua pembanding ini stabil karena KCl di dalamnya menjaga aktivitas Cl⁻ tetap pada suhu tetap, sehingga potensialnya pun tetap (Contoh 12.10). Elektrolitnya merembes perlahan ke larutan sampel melalui **sambungan cair** berupa keramik berpori atau serat, yang sekaligus berfungsi sebagai jembatan garam.
 
@@ -185,9 +185,9 @@ $$\begin{aligned}
 
 **Elektrode indikator logam.**
 
-- **Jenis pertama**: logam dalam larutan ionnya sendiri, misalnya kawat perak untuk Ag⁺ (*E* = 0,7996 − 0,05916 pAg). Hanya sedikit logam yang berperilaku baik (Ag, Cu, Hg, Pb, Cd); banyak logam lain terlapisi oksida atau bereaksi dengan asam.
-- **Jenis kedua**: logam yang dilapisi garamnya yang sukar larut, sehingga merespons anion garam itu, misalnya Ag/AgCl untuk Cl⁻ (Contoh 12.10).
-- **Elektrode inert** (redoks): platina atau emas yang tidak ikut bereaksi dan hanya menjadi tempat serah-terima elektron. Potensialnya ditentukan oleh perbandingan bentuk teroksidasi dan tereduksi dalam larutan, misalnya Fe³⁺/Fe²⁺ atau Ce⁴⁺/Ce³⁺. Inilah elektrode untuk titrasi redoks potensiometri di Bab 13.
+- **Elektrode jenis pertama** berupa logam dalam larutan ionnya sendiri, misalnya kawat perak untuk Ag⁺ (*E* = 0,7996 − 0,05916 pAg). Hanya sedikit logam yang berperilaku baik, yaitu Ag, Cu, Hg, Pb, dan Cd. Banyak logam lain terlapisi oksida atau bereaksi dengan asam.
+- **Elektrode jenis kedua** berupa logam yang dilapisi garamnya yang sukar larut. Karena itu elektrode ini merespons anion garam tersebut, misalnya Ag/AgCl untuk Cl⁻ (Contoh 12.10).
+- **Elektrode inert** (redoks), misalnya platina atau emas, tidak ikut bereaksi dan hanya menjadi tempat serah-terima elektron. Potensialnya ditentukan oleh perbandingan bentuk teroksidasi dan tereduksi dalam larutan, misalnya Fe³⁺/Fe²⁺ atau Ce⁴⁺/Ce³⁺. Inilah elektrode untuk titrasi redoks potensiometri di Bab 13.
 
 ::: {.contoh}
 **Contoh 12.15 · Melihat kurva titrasi Bab 10 dengan voltmeter**
@@ -261,10 +261,10 @@ Dari bufer kedua ke sampel, perubahan potensialnya −112,3 − 9,4 = −121,7 m
 
 **Sumber galat pengukuran pH.**
 
-- **Galat alkali (galat natrium)**: pada pH sangat tinggi, [H⁺] begitu kecil sehingga Na⁺ (dan Li⁺, K⁺) ikut "terbaca" sebagai H⁺, akibatnya pH yang terbaca terlalu **rendah** (Contoh 12.17).
-- **Galat asam**: dalam asam sangat kuat (pH < 0,5), pH yang terbaca terlalu **tinggi**.
-- **Potensial sambungan cair**: berbeda antara bufer kalibrasi dan sampel (terutama untuk sampel dengan kekuatan ion sangat berbeda, suspensi, atau pelarut bukan air), dengan galat sekitar 0,01–0,02 satuan pH atau lebih.
-- **Suhu**: kemiringan 54,2 mV/pH pada 0 °C dan 61,5 mV/pH pada 37 °C; pH bufer dan sampel juga berubah dengan suhu. pH meter hanya mengoreksi kemiringan, bukan pH sampel.
+- **Galat alkali (galat natrium)** muncul pada pH sangat tinggi. [H⁺] begitu kecil sehingga Na⁺ (dan Li⁺, K⁺) ikut "terbaca" sebagai H⁺, dan pH yang terbaca terlalu **rendah** (Contoh 12.17).
+- **Galat asam** muncul dalam asam sangat kuat (pH < 0,5). pH yang terbaca terlalu **tinggi**.
+- **Potensial sambungan cair** dapat berbeda antara bufer kalibrasi dan sampel, terutama bila kekuatan ion sampel sangat berbeda, sampelnya suspensi, atau pelarutnya bukan air. Galatnya sekitar 0,01–0,02 satuan pH atau lebih.
+- **Suhu** mengubah kemiringan, dari 54,2 mV/pH pada 0 °C menjadi 61,5 mV/pH pada 37 °C. pH bufer dan pH sampel juga berubah dengan suhu. pH meter hanya mengoreksi kemiringan dan tidak mengoreksi perubahan pH sampel.
 - **Bufer kalibrasi yang tercemar** atau kedaluwarsa (bufer basa menyerap CO₂), dan **waktu kesetimbangan** yang terlalu pendek pada sampel encer atau tidak berbufer.
 
 ::: {.contoh}

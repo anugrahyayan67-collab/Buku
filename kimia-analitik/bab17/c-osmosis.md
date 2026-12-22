@@ -182,7 +182,7 @@ Di dalam sel klor-alkali, perpindahan Na⁺ mengubah komposisi larutan yang kita
 - **Elektrode difusi gas** memanfaatkan perpindahan molekul netral seperti NH₃ dan CO₂ melalui membran hidrofobik. Pada pengukuran amonia, pembasaan memperbesar bagian amonia yang berupa NH₃. Setelah mencapai larutan di balik membran, NH₃ mengubah pH larutan itu sehingga timbul respons elektrode.
 - **Supresor kromatografi ion** ditempatkan sesudah kolom pemisah dan sebelum detektor konduktivitas. Anion yang sudah terpisah masih berada dalam eluen yang juga menghantarkan listrik. Supresor mengganti ion lawan agar daya hantar eluen turun dan perubahan akibat lewatnya analit lebih mudah terbaca.
 - **Hemodialisis** mempertemukan darah dan dialisat pada sisi berbeda dari membran serat berongga. Urea dan zat terlarut kecil lain dapat berpindah mengikuti perbedaan potensial kimianya. Komposisi dialisat memengaruhi arah dan besarnya perpindahan elektrolit, sedangkan beda tekanan membantu mengeluarkan kelebihan air. Membran ini menggantikan sebagian fungsi penyaringan ginjal, termasuk pembuangan zat sisa, tetapi tidak mengambil alih fungsi hormonalnya.
-- **Pengolahan sampel**: penyaringan membran 0,45 µm untuk analisis air, ultrafiltrasi untuk membuang protein sebelum analisis obat dalam plasma, dan dialisis mikro untuk mengambil sampel cairan antarsel dari jaringan hidup.
+- **Pengolahan sampel** juga banyak memakai membran. Penyaringan 0,45 µm dipakai dalam analisis air, dan ultrafiltrasi membuang protein sebelum analisis obat dalam plasma. Dengan dialisis mikro, cairan antarsel dapat diambil dari jaringan hidup.
 
 ::: {.contoh}
 **Contoh 17.20 · Mengapa kromatografi ion perlu supresor?**

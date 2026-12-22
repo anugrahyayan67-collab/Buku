@@ -24,8 +24,8 @@ Setelah Austria dicaplok Jerman pada 1938, Feigl, yang berdarah Yahudi, kehilang
 
 Feigl juga membakukan cara melaporkan **kepekaan** uji. Dua besaran dipakai bersama:
 
-- **Batas identifikasi** (*limit of identification*): massa terkecil zat yang masih memberi hasil positif yang jelas, biasanya dalam mikrogram (µg).
-- **Batas pengenceran**: pengenceran terbesar yang masih memberi respons pada volume uji tertentu, ditulis 1 : *G*, yang berarti 1 g analit dalam *G* mL larutan. Angka yang besar itu diringkas sebagai p*D* = log *G*, dan karena konsentrasi batas dalam g/mL adalah 1/*G*,
+- **Batas identifikasi** (*limit of identification*) adalah massa terkecil zat yang masih memberi hasil positif yang jelas, biasanya dalam mikrogram (µg).
+- **Batas pengenceran** adalah pengenceran terbesar yang masih memberi respons pada volume uji tertentu. Batas ini ditulis 1 : *G*, yang berarti 1 g analit dalam *G* mL larutan. Angka yang besar itu diringkas sebagai p*D* = log *G*, dan karena konsentrasi batas dalam g/mL adalah 1/*G*,
 
 $$\text{p}D = -\log c \qquad (c \text{ dalam g/mL}) \qquad \text{(6.5)}$$
 
@@ -73,8 +73,8 @@ Kit lapangan memakai 50 mL sampel air. (a) Berapa mikrogram arsen yang terkandun
 
 Setiap uji kualitatif dapat salah dengan dua cara:
 
-- **Positif palsu**: uji positif padahal ion yang dicari tidak ada (di atas batas). Penyebabnya antara lain pereaksi tercemar, ion lain yang bereaksi serupa, atau "positif" yang sebenarnya berasal dari blanko (natrium dalam uji nyala adalah contoh klasik).
-- **Negatif palsu**: uji negatif padahal ionnya ada. Penyebabnya antara lain kadar di bawah batas deteksi, kondisi yang salah (pH, suhu), ion lain yang menopengi, pereaksi rusak, atau ion yang "hilang" ke golongan lain (timbal di golongan I, magnesium di golongan IV).
+- Hasil **positif palsu** muncul bila uji positif padahal ion yang dicari tidak ada pada kadar di atas batas. Penyebabnya antara lain pereaksi tercemar, ion lain yang bereaksi serupa, atau "positif" yang sebenarnya berasal dari blangko (natrium dalam uji nyala adalah contoh klasik).
+- Hasil **negatif palsu** muncul bila uji negatif padahal ionnya ada. Penyebabnya antara lain kadar di bawah batas deteksi, kondisi yang salah (pH, suhu), ion lain yang menopengi, pereaksi rusak, atau ion yang "hilang" ke golongan lain (timbal di golongan I, magnesium di golongan IV).
 
 Blanko menangkap positif palsu dari sinyal latar, dan kontrol positif menangkap negatif palsu karena uji yang tidak bekerja. Untuk memperkuat identifikasi, pilih pengukuran kedua yang gangguannya berbeda. Dugaan nikel dari endapan merah dengan dimetilglioksim, misalnya, dapat diperiksa dengan spektrometri serapan atom pada garis nikel, memakai blanko dan standar yang sesuai. Bila kedua hasil berbeda, telusuri dahulu apakah keduanya berasal dari bagian sampel yang sebanding.
 

@@ -47,7 +47,7 @@ Mengapa endapan belum tentu terbentuk meskipun *Q* > *K*sp? ||| Pembentukan inti
 
 Hitung pOH dan [OH⁻] untuk larutan dengan pH 3,20. ||| pOH 10,80; 1,6 × 10⁻¹¹ M
 Hitung [H⁺] dan [OH⁻] larutan dengan pH 9,75. ||| 1,8 × 10⁻¹⁰ M; 5,6 × 10⁻⁵ M
-Berapa kali [H⁺] larutan pH 2,0 dibandingkan larutan pH 5,0? ||| Rasio $10^{5{,}0-2{,}0}$ = 1.000. Rasio aktivitas ini juga menjadi rasio konsentrasi dalam model ideal. Jika koefisien aktivitas berbeda, kalikan rasio aktivitas dengan γ H⁺ larutan pH 5,0 dibagi γ H⁺ larutan pH 2,0 pada skala konsentrasi yang sama.
+Berapa kali [H⁺] larutan pH 2,0 dibandingkan dengan larutan pH 5,0? ||| Rasio $10^{5{,}0-2{,}0}$ = 1.000. Rasio aktivitas ini juga menjadi rasio konsentrasi dalam model ideal. Jika koefisien aktivitas berbeda, kalikan rasio aktivitas dengan γ H⁺ larutan pH 5,0 dibagi γ H⁺ larutan pH 2,0 pada skala konsentrasi yang sama.
 Pada 50 °C, p*K*w = 13,28. Berapa pH air netral? Larutan dengan pH 6,8 pada 50 °C: asam, netral, atau basa? ||| pH netral = 13,28/2 = 6,64. Larutan dengan pH 6,8 pada suhu ini sedikit basa.
 Mengapa pH meter harus dikalibrasi dan dipakai pada suhu yang diketahui? ||| Kalibrasi menghubungkan tegangan dengan pH melalui penyangga acuan. Nilai pH penyangga dan kemiringan respons elektrode bergantung pada suhu. Suhu juga memengaruhi kesetimbangan sampel.
 
