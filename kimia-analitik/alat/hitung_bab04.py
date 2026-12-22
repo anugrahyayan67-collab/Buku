@@ -22,7 +22,7 @@ p(' AgCl in 0.010 NaCl',1.8e-10/0.010,'ratio',np.sqrt(1.8e-10)/(1.8e-10/0.010))
 p(' Ag2CrO4 in 0,010 K2CrO4',0.5*np.sqrt(1.2e-12/0.010),' in 0,010 AgNO3',1.2e-12/0.010**2)
 p(' CaF2 s',(3.9e-11/4)**(1/3))
 # kehilangan pada pencucian AgCl: 200 mL air -> massa
-p(' cuci 200 mL air AgCl mg',np.sqrt(1.8e-10)*0.200*143.32e3,' dgn HNO3 + 0,01 M? ')
+p(' cuci 200 mL air AgCl mg',np.sqrt(1.8e-10)*0.200*143.32e3)
 # 4.5
 p('4.5 BaSO4 campur Q',(5e-4)**2,'>',1.1e-10)
 p(' mulai AgI [Ag]',8.3e-17/0.010,'AgCl',1.8e-10/0.010,'[I-] saat AgCl mulai',8.3e-17/1.8e-8,'frac',8.3e-17/1.8e-8/0.010)
@@ -32,9 +32,9 @@ oh=np.sqrt(7.1e-12/0.010); p(' Mg(OH)2 OH',oh,'pH',14+L(oh))
 oh=(2e-39/0.010)**(1/3); p(' Fe(OH)3 OH',oh,'pH',14+L(oh))
 oh=(2e-39/1e-6)**(1/3); p(' Fe(OH)3 sisa 1e-6 pH',14+L(oh))
 # 4.6
-pKw={0:14.938,5:14.727,10:14.528,15:14.340,20:14.163,25:13.995,30:13.836,35:13.685,40:13.542,45:13.405,50:13.275,100:12.265}
+pKw={0:14.938,5:14.727,10:14.528,15:14.340,20:14.163,25:13.995,30:13.836,35:13.685,37:13.62,40:13.542,45:13.405,50:13.275,100:12.265}
 p('4.6 pH netral', {t:round(v/2,2) for t,v in pKw.items()})
-p(' 37C ~', np.interp(37,[35,40],[13.685,13.542])/2)
+p(' 37C, data soal', pKw[37]/2)
 # 4.7
 for c in (1e-1,1e-4,1e-6,1e-7,1e-8,1e-10):
     h=(c+np.sqrt(c*c+4*Kw))/2; p('4.7 HCl',c,'pH',-L(h),'approx',-L(c))
@@ -60,13 +60,21 @@ Kb=Kw/6.2e-10; oh=wa(0.050,Kb); p(' NaCN 0,050 Kb',Kb,'OH',oh,'pH',-L(Kw/oh),'fr
 lk=[4.04,3.43,2.80,1.48]; lb=np.cumsum(lk); p('4.10 log beta Cu',lb)
 def alf(N,lb):
     t=np.concatenate([[1],10**lb*N**np.arange(1,len(lb)+1)]); return t/t.sum()
-for N in (1e-4,1e-3,1e-2,0.1,1.0): p('  [NH3]',N,np.round(alf(N,lb),4))
-# AgCl dalam NH3 1,0 M (bebas)
+for N in (1e-4,1e-3,1e-2,0.1,1.0): p('  [NH3]',N,alf(N,lb))
+cu=alf(0.1,lb)[0]*1e-3
+p('4.17 Cu bebas, pH jenuh',cu,14+L(np.sqrt(4.8e-20/cu)))
+fe=wa(0.010,6.46e-3)
+p('4.16 Qsp Fe(OH)3 dan Qsp/Ksp',(.010-fe)*(Kw/fe)**3,(.010-fe)*(Kw/fe)**3/2e-39)
+# AgCl dalam NH3 1,0 M (analitis)
 K=1.8e-10*10**7.22; s=np.sqrt(K)/(1+2*np.sqrt(K)); p(' AgCl dlm NH3 1,0 M s',s,'xbanding air',s/np.sqrt(1.8e-10),'sqrtK',np.sqrt(K))
 K2=8.3e-17*10**7.22; s2=np.sqrt(K2)/(1+2*np.sqrt(K2)); p(' AgI dlm NH3 1,0 M s',s2,'mg/L',s2*234.77e3)
-K3=5.0e-13*10**7.22; s3=np.sqrt(K3); p(' AgBr dlm 1 M NH3 s',s3)
+K3=5.0e-13*10**7.22; s3=np.sqrt(K3)/(1+2*np.sqrt(K3)); p(' AgBr dlm 1 M NH3 s',s3)
 # 4.11 tangga
-p('4.11 HOAc + HPO4 K',10**(7.199-4.756),7.199-4.756)
+u=10**((7.20-4.76)/2)
+p('4.19 nilai diagram K, fraksi, pH dua cara',u*u,u/(1+u),4.76+L(u),7.20-L(u))
+v=10**(3.31-3.61)
+p('4.11 Ag, rasio dan fraksi monoligan',v,v/(2+v))
+p('4.12 aktivitas Ca, pergeseran tangga',.010*.80*.50,L(.8))
 # 4.12
 p('4.12 mu Na2SO4 0,010',0.5*(0.020*1+0.010*4),'MgCl2 0,10',0.5*(0.1*4+0.2),'campuran 0,010 KNO3+0,020 Na2SO4',0.5*(0.01+0.01+0.04+0.02*4))
 p(' Al2(SO4)3 0,020', 0.5*(0.040*9+0.060*4))
@@ -86,11 +94,20 @@ gH=g(1,900,0.010); p(' gH 0,010',gH,'pH',-L(gH*0.010))
 gH=g(1,900,0.10); gO=g(1,450,0.10); Kc=1.75e-5/(gH*gO); p(' HOAc Kc 0,10 M',Kc,'pKc',-L(Kc))
 # CaF2? Kelarutan AgCl di 0,10 M KNO3
 gA=g(1,250,0.10); gC=g(1,300,0.10); p(' AgCl 0,10 KNO3 s',np.sqrt(1.8e-10/(gA*gC)), 'ratio', 1/np.sqrt(gA*gC))
-# pembuka: batu ginjal (perkiraan kasar)
-Ca,Ox=3e-3,0.25e-3; Q=Ca*Ox; p('hook Q',Q,'Q/Ksp',Q/1.7e-9,'s CaOx',np.sqrt(1.7e-9))
-gC=g(2,600,0.2); gO=g(2,450,0.2); p(' g 0,2',gC,gO,gC*gO,'aktivitas Q',Q*gC*gO,'ratio',Q*gC*gO/1.7e-9)
+# Rasio pembuka dari kadar total dan dua faktor gabungan ilustratif.
+rasio=3e-3*.25e-3/1.7e-9
+p('Pembuka, penutup',rasio,rasio*.01,rasio*.001)
 # HCN 1e-4
 h=np.sqrt(6.2e-10*1e-4+Kw); p('HCN 1e-4 H',h,'pH',-L(h),'tanpa Kw',-L(np.sqrt(6.2e-14)))
-# Ksp dari kelarutan: PbI2 0,59 g/L? cek: s from Ksp 7.9e-9
+p('4.6 PbI2 dari kadar 0,58 g/L, Ksp',4*(.58/461.0)**3)
+# Cek balik dengan Ksp Lampiran B
 s=(7.9e-9/4)**(1/3); p('PbI2 s',s,'g/L',s*461.0)
-# Kw tergantung suhu -> Ksp AgCl 50 2.8x
+# Dari 25 ke 50 °C, kelarutan AgCl naik sekitar 2,8 kali dalam model ideal.
+
+# Contoh 4.21, periksa iterasi bila BaSO4 sendiri menyumbang 4s
+for latar in (0.0,0.050):
+    s=0.0
+    for langkah in range(8):
+        mu=latar+4*s
+        s=np.sqrt(1.1e-10/(g(2,500,mu)*g(2,400,mu)))
+        if langkah in (0,1,7): p('4.21 latar, iterasi, mu, s',latar,langkah,mu,s)

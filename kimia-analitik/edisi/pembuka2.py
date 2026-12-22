@@ -161,13 +161,12 @@ ax.add_patch(Rectangle((gx + 0.03, 0.64), gw - 0.06, 2.3, fc=MU, ec='none', alph
 ax.plot([gx + 0.03, gx + gw - 0.03], [2.94, 2.94], color=UT, lw=1)
 ax.add_patch(Ellipse((gx + gw / 2, 0.78), 1.6, 0.28, fc='white', ec=TUA, lw=1, zorder=4))
 for i in range(9): ax.add_patch(Circle((gx + 0.45 + 0.15 * i, 0.82 + 0.05 * (i % 2)), 0.06, fc='#e8e8e8', ec=TUA, lw=0.5, zorder=5))
-rng = np.random.default_rng(7)
-for x, y in zip(rng.uniform(gx + 0.25, gx + gw - 0.25, 7), rng.uniform(1.2, 2.75, 7)):
+for x,y in [(1.04,2.58),(1.87,2.64),(2.46,2.21),(1.41,2.13),(1.03,1.66),(2.16,1.79),(2.51,1.29)]:
     ax.add_patch(Circle((x, y), 0.11, fc=EM, ec=TUA, lw=0.8, zorder=5)); ax.text(x, y, '+', ha='center', va='center', fontsize=8, color=TUA, zorder=6)
-for x, y in zip(rng.uniform(gx + 0.25, gx + gw - 0.25, 7), rng.uniform(1.2, 2.75, 7)):
+for x,y in [(1.44,2.66),(2.36,2.67),(1.98,2.22),(1.03,2.11),(1.67,1.79),(1.06,1.27),(2.56,1.74)]:
     ax.add_patch(Circle((x, y), 0.11, fc=UT, ec=TUA, lw=0.8, zorder=5)); ax.text(x, y, '−', ha='center', va='center', fontsize=8, color='white', zorder=6)
-ax.add_patch(FancyArrowPatch((gx + gw / 2 - 0.25, 1.0), (gx + gw / 2 - 0.25, 1.45), arrowstyle='-|>', mutation_scale=10, color=TUA, lw=1))
-ax.add_patch(FancyArrowPatch((gx + gw / 2 + 0.25, 1.45), (gx + gw / 2 + 0.25, 1.0), arrowstyle='-|>', mutation_scale=10, color=TUA, lw=1))
+ax.add_patch(FancyArrowPatch((gx + gw / 2 - 0.25, 1.0), (gx + gw / 2 - 0.25, 1.45), arrowstyle='-|>', mutation_scale=10, color=TUA, lw=1, zorder=7))
+ax.add_patch(FancyArrowPatch((gx + gw / 2 + 0.25, 1.45), (gx + gw / 2 + 0.25, 1.0), arrowstyle='-|>', mutation_scale=10, color=TUA, lw=1, zorder=7))
 ax.text(gx + gw / 2, 3.85, 'larut dan mengendap', ha='center', fontsize=11, **F)
 # tengah: jungkat-jungkit Q dan K
 cx = 4.3
@@ -180,8 +179,8 @@ ax.text(xa, ya + 0.27, 'Q', ha='center', va='center', fontsize=15, fontstyle='it
 kotak(ax, xb - 0.3, yb + 0.02, 0.6, 0.5, '#e6f4f6', ec=UT, lw=1.4, r=0.06, z=5)
 ax.text(xb, yb + 0.27, 'K', ha='center', va='center', fontsize=15, fontstyle='italic', family='Liberation Sans', color=TUA, zorder=6)
 ax.text(cx, 3.1, 'Q > K', ha='center', fontsize=13, fontstyle='italic', family='Liberation Sans', color=TUA)
-ax.text(cx, 2.7, 'reaksi berbalik:\nendapan terbentuk', ha='center', va='top', fontsize=9, **F)
-ax.text(cx, 3.85, 'arah reaksi', ha='center', fontsize=11, **F)
+ax.text(cx, 2.7, 'larutan lewat jenuh\npengendapan diunggulkan', ha='center', va='top', fontsize=9, **F)
+ax.text(cx, 3.85, 'reaksi pelarutan', ha='center', fontsize=11, **F)
 # kanan: skala pH
 x0, x1, yy = 5.95, 7.95, 1.9
 cm = matplotlib.colormaps['RdYlBu'] if hasattr(matplotlib, 'colormaps') else plt.get_cmap('RdYlBu')
@@ -193,7 +192,7 @@ ax.text(x0 - 0.08, yy + 0.2, 'asam', ha='right', fontsize=9, **F); ax.text(x1 - 
 xm = x0 + 2.88 * (x1 - x0) / 14
 ax.add_patch(FancyArrowPatch((xm, yy + 1.2), (xm, yy + 0.5), arrowstyle='-|>', mutation_scale=12, color=TUA, lw=1.3))
 ax.text(xm, yy + 1.28, 'cuka encer', ha='center', fontsize=8.5, **F)
-ax.text((x0 + x1) / 2, 3.85, 'skala pH', ha='center', fontsize=11, **F)
+ax.text((x0 + x1) / 2, 3.85, 'pH pada 25 °C', ha='center', fontsize=11, **F)
 ax.text((x0 + x1) / 2, 1.05, 'pH = −log a(H$^{+}$)', ha='center', fontsize=10, **F)
-simpan(4, f, 'Satu gelas larutan menyimpan banyak kesetimbangan sekaligus: endapan yang larut dan terbentuk kembali, arah reaksi yang ditentukan perbandingan Q dan K, serta keasaman yang dinyatakan dengan skala pH.')
+simpan(4, f, 'Ion dapat berpindah antara kristal dan larutan dalam kedua arah. Jika Q pelarutan melebihi K, pertumbuhan kristal diunggulkan. Skala pH menunjukkan bagaimana kita menyatakan aktivitas H⁺.')
 print('ok4')

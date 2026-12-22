@@ -89,5 +89,11 @@
 - Angka dihitung ulang: Contoh 18.1–18.25.
 - Uji: periksa.py (Bab 18: 17056 kata, 25 contoh, 67 soal), cocokkan_soal.py 1202 cocok, periksa_proyek.py --ulang lolos.
 
+## Bab 4 — telaah ChatGPT digabung, lalu dipoles
+- Dasar: paket ChatGPT KA1-04-08-r01 (Induk 02). Isi, soal, gambar 4.1–4.10, gambar pembuka, skrip hitung, dan berkas bukti diambil; Bab 5–8 di paket itu belum diubah sehingga tidak diambil.
+- Kalimat dipoles: `a-dasar.md` (36 pasang), `b-kelarutan.md` (18), `c-asambasa.md` (27), `d-kompleks-aktivitas.md` (27). Kalimat berputar dipersingkat, pertanyaan ditempatkan sebelum jawaban, akibat praktis ditambahkan. "Inti bab" dikembalikan ke bentuk daftar bernomor seperti bab lain.
+- Uji: periksa.py, cocokkan_soal.py 1202 cocok, periksa_proyek.py --ulang lolos.
+
 ## Tindakan berikutnya
-- Bab 4: gabungkan hasil ChatGPT (Induk 02, KA1-04-08-r01), lalu poles kalimatnya.
+- Tinjau usul 04-A sampai 04-C di `Lintas.md`.
+- Cek sumber primer yang tertunda, lampiran A–F, dan indeks sebelum label "cetak coba" dilepas.

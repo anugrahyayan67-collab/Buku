@@ -1,0 +1,3 @@
+# KL-T03-R1 · 04–08 r01 · sebelum penyatuan
+
+Dari kadar total Ca dan oksalat menuju kejenuhan (rasio awal ilustratif 440). AgCl menghubungkan jumlah terlarut, Ag⁺ bebas dan aktivitas. Ikuti kartu Kontrol/Bab-04.md termasuk semua nomor dan batas. Kelompok 01–05 dan 07 masing-masing satu pelaksana, 06 dan seluruh komponen bersama oleh koordinator. Pertahankan ID, 21 contoh, 13 kuis, 26 pertanyaan, 67 soal, 8 pembahasan, 10 grafik dan pembuka. Model ideal kecuali disebut lain, suhu 25 °C, angka konsentrasi dalam M relatif terhadap 1 M untuk tetapan, log basis sepuluh, K_w 10⁻¹⁴, K_sp AgCl 1,8 × 10⁻¹⁰ (1,77 dari energi), angka penjaga sampai akhir. Gunakan istilah konsentrasi analitis, ion bebas, aktivitas, ambang kejenuhan. Bedakan ramalan termodinamik dan pengamatan.
