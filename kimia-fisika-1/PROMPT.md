@@ -1,19 +1,24 @@
-# Prompt siap tempel (ganti NN dan X)
+# Prompt siap tempel
 
-## Chat 1: materi
-> Buka ZIP ini. Baca BACA-DULU.md, KESEPAKATAN.md, CONTOH-GAYA.md, kartu/babNN.md, dan bahan/babNN saja. Ini pekerjaan menyusun ulang naskah Edisi Pertama: pindahkan dan sambungkan bahan lama, dan tulis baru hanya untuk celah yang disebut di kartu. Kerjakan bagian "Chat 1: materi" untuk Bab NN sampai selesai. Jangan memakai subagen dan jangan meminta persetujuan rencana. Kirim KF1-Akun-X-Bab-NN.zip berisi berkas baru dan LAPORAN.md.
+Tidak ada yang perlu diisi. Unggah ZIP Induk terbaru, lalu tempel sesuai akunnya.
 
-## Chat 2: akhir bab dan uji ulang (chat baru; unggah paket akun dan hasil Chat 1)
-> Terapkan KF1-Akun-X-Bab-NN.zip di atas paket ini. Baca BACA-DULU.md, KESEPAKATAN.md, kartu/babNN.md, dan bab NN yang baru. Kerjakan bagian "Chat 2: akhir bab dan uji ulang". Kamu pemeriksa baru: hitung ulang setiap contoh dari data awal sebelum melihat jawabannya. Kirim ZIP akhir Bab NN lengkap dengan LAPORAN.md.
+## Akun 1 sekarang: menuntaskan Bab 1
+> Buka ZIP proyek ini. Baca LANJUT.md dan ATURAN.md, lalu semua berkas pada daftar "Yang dibaca sebelum menulis" untuk Bab 1. Materi Bab 1 sudah ada, tetapi belum lengkap. Kerjakan dahulu semua catatan di laporan/bab01-telaah.md, lalu selesaikan Langkah 2 sampai `gerbang.py 1` lolos. Jangan meringkas dan jangan mengerjakan bab lain. Kirim KF1-Bab-01-selesai.zip berisi proyek lengkap.
+
+## Akun 2 sekarang: Lampiran C
+> Buka ZIP proyek ini. Baca LANJUT.md, ATURAN.md, KESEPAKATAN.md, standar/audit.md, dan lampiran-lama/b-data.md. Susun Lampiran C. Cek setiap nilai ke sumber yang benar-benar kamu buka (NIST Chemistry WebBook, tabel NBS, CODATA). Catat zat, fase, suhu, tekanan standar, satuan, nilai buku, nilai sumber, dan tautannya. Jangan mengubah angka lama. Tandai yang selisihnya melebihi pembulatan. Tulis lampiran/c-data.md, sumber/lampiran-c.md, dan laporan/lampiran-c.md. Sebutkan jumlah nilai yang sudah dan belum dicek. Kirim KF1-Lampiran-C.zip berisi proyek lengkap.
+
+## Akun 3 sekarang: Lampiran A
+> Buka ZIP proyek ini. Baca LANJUT.md, ATURAN.md, dan semua berkas pada butir 1 dan 2 daftar bacanya, lalu standar/visual.md. Tulis Lampiran A Alat Matematika untuk mahasiswa tahun pertama: pangkat dan logaritma rasio tanpa dimensi, gradien, luas bertanda, turunan parsial, aturan rantai, diferensial total, deret geometri, dan pendekatan Stirling. Mulai setiap teknik dari persoalan kimia, jelaskan setiap langkah, lalu beri satu contoh lengkap dan sedikitnya dua soal berkunci yang menunjuk subbab pemakainya. Simpan hitungannya di alat/gambar/lampiran-a.py atau laporan. Tulis lampiran/a-matematika.md dan laporan/lampiran-a.md. Kirim KF1-Lampiran-A.zip berisi proyek lengkap.
+
+## Bab berikutnya, materi (ganti angka 2 dengan nomor babnya)
+> Buka ZIP proyek ini. Kerjakan Bab 2. Baca LANJUT.md dan ATURAN.md, lalu semua berkas pada daftar "Yang dibaca sebelum menulis". Jalankan Langkah 1 sampai `gerbang.py 2 materi` lolos. Pertahankan seluruh kedalaman bahan lama, isi celahnya, dan jangan meringkas. Kirim proyek lengkap sebagai ZIP.
+
+## Bab berikutnya, akhir bab (chat baru, unggah ZIP hasil materi)
+> Buka ZIP proyek ini. Lanjutkan Bab 2. Baca LANJUT.md, ATURAN.md, dan daftar bacanya. Kamu pemeriksa baru: jalankan Langkah 2 sampai `gerbang.py 2` lolos, dan hitung ulang setiap contoh sebelum melihat jawabannya. Kirim proyek lengkap sebagai ZIP.
 
 ## Bila berhenti di tengah
-> Lanjutkan Bab NN dari "lanjut dari sini" di LAPORAN.md sampai selesai, lalu kirim ZIP gabungannya.
-
-## Putaran 1, Akun 2: Lampiran C
-> Buka ZIP ini. Baca BACA-DULU.md, KESEPAKATAN.md, dan lampiran-lama/b-data.md. Cek setiap nilai ke sumber yang bisa dibuka (NIST Chemistry WebBook, tabel NBS, CODATA). Catat zat, fase, suhu, tekanan standar, satuan, nilai buku, nilai sumber, dan tautannya. Jangan mengubah angka lama; tandai yang selisihnya melebihi pembulatan. Kirim KF1-Akun-2-Lampiran-C.zip berisi lampiran/c-data.md dengan tabel yang rapi dan rujukannya, serta LAPORAN.md.
-
-## Putaran 1, Akun 3: Lampiran A
-> Buka ZIP ini. Baca BACA-DULU.md, KESEPAKATAN.md, dan CONTOH-GAYA.md. Tulis Lampiran A Alat Matematika untuk mahasiswa tahun pertama: pangkat dan logaritma rasio tanpa dimensi, gradien, luas bertanda, turunan parsial, aturan rantai, diferensial total, deret geometri, dan pendekatan Stirling. Setiap teknik dijelaskan dari persoalan kimia, diberi satu contoh dan satu soal dengan kunci yang merujuk subbab tempat teknik itu dipakai. Kirim KF1-Akun-3-Lampiran-A.zip berisi lampiran/a-matematika.md, gambar dan skripnya bila ada, serta LAPORAN.md.
+> Lanjutkan dari "Lanjut dari sini" di laporan bab yang sedang dikerjakan. Jangan memendekkan sisanya. Kirim proyek lengkap sebagai ZIP.
 
 ## Menyerahkan ke Claude
-> Ini hasil Akun X Bab NN untuk Kimia Fisika 1. Periksa dan gabungkan.
+> Ini hasil terbaru Kimia Fisika 1. Periksa dan gabungkan.

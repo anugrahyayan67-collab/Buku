@@ -1,0 +1,14 @@
+KIMIA FISIKA 1  /  INDUK 01  /  EDISI PERTAMA, SUSUN ULANG
+
+Proyek ini sama untuk semua akun. Baca LANJUT.md (keadaan terakhir) lalu ATURAN.md (cara kerja).
+Kerjakan hanya bab yang diminta di chat, sampai lolos alat/gerbang.py.
+
+ATURAN.md, KESEPAKATAN.md   aturan aktif, simbol, istilah
+RANCANGAN-Rev04.txt         rancangan utuh dari Septian
+standar/                    gaya bahasa, narasi, cara mengajar, visual, audit, panduan seri
+kartu/  bahan/  kerja/      tugas, naskah lama, dan daftar butir tiap bab
+babNN/  lampiran/           naskah baru
+sumber/  laporan/           bukti dan catatan
+lama/  lampiran-lama/       skrip gambar dan lampiran lama
+
+Selalu kembalikan satu ZIP proyek lengkap. Akun tidak tersinkron otomatis. Claude yang menggabungkan.

@@ -50,7 +50,7 @@ for n in BAB:
         a, b = m.group(0).split('.')
         if (int(a),int(b)) in ada['subbab'] or (int(a),int(b)) in ada['Contoh']: continue   # hampir pasti nomor subbab/persamaan
         print('  kemungkinan desimal bertitik:', m.group(0))
-    so = open(f'{R}/bab{n:02d}/_soal.txt').read()
+    ps = f'{R}/bab{n:02d}/_soal.txt'; so = open(ps).read() if os.path.exists(ps) else ''
     tk = [len(re.findall(rf'^\*\*{k}', so, re.M)) for k in ('Dasar', 'Menengah', 'Tantangan')]
     w = len(re.sub(r'\$\$.*?\$\$|\$[^$]*\$', '', isi, flags=re.S).split())
     print(f'  statistik: {w} kata, {isi.count("**Contoh ")} contoh, {so.count("|||")} soal ({sum("[P]" in row and "|||" in row for row in so.splitlines())} dibahas), '

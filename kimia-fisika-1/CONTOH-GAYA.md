@@ -1,6 +1,6 @@
 # Contoh gaya dari rancangan (Bab 1 dan Bab 9)
 
-Tiru cara membangun penalarannya. Tata letak kotak mengikuti BACA-DULU.md.
+Tiru cara membangun penalarannya. Tata letak kotak mengikuti ATURAN.md.
 
 
 Bab 1 / Membaca sebuah pengukuran
