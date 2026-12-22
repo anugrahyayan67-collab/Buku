@@ -2,35 +2,35 @@
 
 | Gagasan | Isi pokok | Subbab |
 |---|---|---|
-| Kesetimbangan ganda | bila beberapa reaksi berbagi spesies, satu persamaan dapat meleset jauh; uji dengan membandingkan tetapan reaksi samping dengan konsentrasi spesies ($K_\text{b}/F$) | 5.1 |
-| Neraca | neraca massa: total yang dimasukkan = jumlah semua bentuk (perhatikan stoikiometri); neraca muatan: $\sum z[\text{kation}] = \sum \lvert z\rvert[\text{anion}]$, termasuk H⁺, OH⁻, dan ion penonton; galat neraca ion untuk memeriksa data | 5.2 |
-| Metode sistematis | reaksi → tetapan → neraca massa → neraca muatan → hitung persamaan = tak diketahui → selesaikan (pendekatan diuji atau komputer); tanyakan dulu: sistem tertutup atau terbuka? | 5.3 |
+| Kesetimbangan ganda | Bila beberapa reaksi berbagi spesies, menghitung dengan satu persamaan saja dapat meleset jauh. Cara mengujinya: bandingkan tetapan reaksi samping dengan konsentrasi spesiesnya ($K_\text{b}/F$). | 5.1 |
+| Neraca | Neraca massa menyamakan jumlah yang dimasukkan dengan jumlah semua bentuknya; perhatikan stoikiometrinya. Neraca muatan, $\sum z[\text{kation}] = \sum \lvert z\rvert[\text{anion}]$, mencakup semua ion, termasuk H⁺, OH⁻, dan ion penonton. Galat neraca ion dipakai untuk memeriksa data. | 5.2 |
+| Metode sistematis | Tulis reaksi, tetapan, neraca massa, dan neraca muatan. Pastikan jumlah persamaan sama dengan jumlah yang tidak diketahui, lalu selesaikan dengan pendekatan yang diuji atau dengan komputer. Tanyakan lebih dahulu apakah sistemnya tertutup atau terbuka. | 5.3 |
 | Kelarutan dan pH | Tanpa ion senama, $s=\sqrt{K_\mathrm{sp}/\alpha}$ untuk MA dan $s=(K_\mathrm{sp}/(4\alpha^2))^{1/3}$ untuk MA₂. Pada pH tetap, bagi *K*sp dengan α untuk MA atau α² untuk MA₂ saat memakai kadar anion total. | 5.4 |
-| Kelarutan dan kompleks | $\alpha_\text{M} = 1/(1 + \sum\beta_n[\text{L}]^n)$, $s = \sqrt{K_\text{sp}/\alpha_\text{M}}$; penyangga amonia memisahkan Fe, Al (mengendap) dari Zn, Cu (kompleks amina); hidroksida amfoter larut dalam OH⁻ berlebih; ligan yang juga basa: [L] bebas = α_L × kadar ligan yang belum terikat, sehingga kekuatan pengompleks bergantung pada pH (AgCl larut dalam amonia dan mengendap lagi bila diasamkan) | 5.5 |
-| Henderson–Hasselbalch | $\text{pH} = \text{p}K_\text{a} + \log([\text{A}^-]/[\text{HA}])$; dengan *F*ᵦ/*F*ₐ sah bila [H⁺], [OH⁻] ≪ *F*; gagal untuk larutan encer atau p*K*a ekstrem, pakai $[\text{HA}] = F_\text{a} - [\text{H}^+] + [\text{OH}^-]$; aktivitas menggeser pH terukur | 5.6 |
-| Kapasitas penyangga | $\beta = dc_\text{b}/d\text{pH}$, maksimum $0{,}576C$ pada pH = p*K*a; efektif dalam p*K*a ± 1; sebanding dengan konsentrasi total; membuat penyangga: pilih p*K*a, konsentrasi, hitung perbandingan, ukur dan sesuaikan; penyangga campuran (universal): β = jumlah sumbangan semua pasangan; lebar tetapi lebih rendah | 5.7 |
-| Asam poliprotik | *K*a bertahap menurun; pH asam ≈ monoprotik dengan *K*a₁ (diuji); [A²⁻] ≈ *K*a₂; basa penuh ≈ monoprotik dengan *K*b₁ = *K*w/*K*a terakhir | 5.8 |
-| Spesies amfoter | kondisi proton $[\text{H}^+] + [\text{H}_2\text{A}] = [\text{A}^{2-}] + [\text{OH}^-]$; $[\text{H}^+] = \sqrt{(K_1K_2F + K_1K_\text{w})/(K_1 + F)}$; pH ≈ ½(p*K*₁ + p*K*₂) bila *F* ≫ *K*₁ | 5.9 |
-| Fraksi α | $\alpha$ = suku/*D*, $D = [\text{H}^+]^n + K_1[\text{H}^+]^{n-1} + \cdots$; bergantung pada pH untuk tetapan yang sama; kurva bertetangga berpotongan di p*K*a; jumlah proton rata-rata *n̄* = Σ*j*α*j*; β = 2,303([OH⁻] + [H⁺] + *C*·ragam jumlah proton); spesies amfoter murni berada di lembah β | 5.10 |
-| Diagram log | garis datar di daerah dominan, kemiringan ±1, ±2 di luar; titik sistem (p*K*a, log *F*); pH dari perpotongan kondisi proton; asam diprotik: dua titik sistem; satu diagram memberi pH H₂A, NaHA, dan Na₂A | 5.11 |
-| Asam amino | zwiter ion = bentuk amfoter; pI = ½(p*K* di kedua sisi bentuk netral); histidina dan protein sebagai penyangga; penyangga Good (MES, MOPS, HEPES); Tris peka suhu | 5.12 |
-| Komputer | persamaan induk dari neraca muatan dengan satu peubah [H⁺]; bisection atau Goal Seek; iterasi aktivitas; komputer tidak memilih reaksi | 5.13 |
+| Kelarutan dan kompleks | $\alpha_\text{M} = 1/(1 + \sum\beta_n[\text{L}]^n)$ dan $s = \sqrt{K_\text{sp}/\alpha_\text{M}}$. Penyangga amonia mengendapkan Fe dan Al, sedangkan Zn dan Cu tetap larut sebagai kompleks amina. Hidroksida amfoter larut dalam OH⁻ berlebih. Bila ligannya juga basa, [L] bebas = α_L × kadar ligan yang belum terikat, sehingga daya ikatnya bergantung pada pH. Itulah sebabnya AgCl yang larut dalam amonia mengendap lagi bila diasamkan. | 5.5 |
+| Henderson–Hasselbalch | $\text{pH} = \text{p}K_\text{a} + \log([\text{A}^-]/[\text{HA}])$. Perbandingan *F*ᵦ/*F*ₐ boleh dipakai bila [H⁺] dan [OH⁻] ≪ *F*. Untuk larutan encer atau p*K*a yang ekstrem, pakai $[\text{HA}] = F_\text{a} - [\text{H}^+] + [\text{OH}^-]$. Aktivitas ikut menggeser pH yang terukur. | 5.6 |
+| Kapasitas penyangga | $\beta = dc_\text{b}/d\text{pH}$ mencapai maksimum $0{,}576C$ pada pH = p*K*a, sebanding dengan konsentrasi total, dan masih efektif dalam rentang p*K*a ± 1. Untuk membuat penyangga, pilih p*K*a dan konsentrasinya, hitung perbandingannya, lalu ukur dan sesuaikan pH-nya. Pada penyangga campuran, β adalah jumlah sumbangan semua pasangan; rentangnya lebar, tetapi kapasitasnya lebih rendah. | 5.7 |
+| Asam poliprotik | Nilai *K*a bertahap menurun. pH larutan asamnya dapat dihitung seperti asam monoprotik dengan *K*a₁, asalkan diuji, dan [A²⁻] ≈ *K*a₂. Larutan basa penuhnya diperlakukan seperti basa monoprotik dengan *K*b₁ = *K*w/*K*a terakhir. | 5.8 |
+| Spesies amfoter | Kondisi proton $[\text{H}^+] + [\text{H}_2\text{A}] = [\text{A}^{2-}] + [\text{OH}^-]$ memberi $[\text{H}^+] = \sqrt{(K_1K_2F + K_1K_\text{w})/(K_1 + F)}$. Bila *F* ≫ *K*₁, pH mendekati ½(p*K*₁ + p*K*₂). | 5.9 |
+| Fraksi α | $\alpha$ = suku/*D* dengan $D = [\text{H}^+]^n + K_1[\text{H}^+]^{n-1} + \cdots$. Untuk tetapan yang sama, α hanya bergantung pada pH, dan dua kurva bertetangga berpotongan di p*K*a. Jumlah proton rata-rata *n̄* = Σ*j*α*j*. Kapasitasnya β = 2,303([OH⁻] + [H⁺] + *C*·ragam jumlah proton), sehingga larutan spesies amfoter murni berada di lembah β. | 5.10 |
+| Diagram log | Garis suatu spesies datar di daerah dominannya dan berkemiringan ±1 atau ±2 di luarnya. Titik sistemnya terletak di (p*K*a, log *F*), dan asam diprotik mempunyai dua titik sistem. pH dibaca dari perpotongan yang memenuhi kondisi proton, sehingga satu diagram cukup untuk larutan H₂A, NaHA, dan Na₂A. | 5.11 |
+| Asam amino | Zwiter ion adalah bentuk amfoternya, dan pI = ½(p*K* di kedua sisi bentuk netral). Histidina dan protein bekerja sebagai penyangga di dalam tubuh. Untuk kerja biologis tersedia penyangga Good (MES, MOPS, HEPES). Tris peka terhadap suhu. | 5.12 |
+| Komputer | Persamaan induk diperoleh dari neraca muatan dengan satu peubah, [H⁺], lalu diselesaikan dengan bisection atau Goal Seek. Koreksi aktivitas dilakukan dengan iterasi. Komputer hanya menyelesaikan persamaan; memilih reaksinya tetap tugas kita. | 5.13 |
 
 **Jawaban kuis cepat.**
 
-**5.1** (a) Memadai: protonasi Cl⁻ dapat diabaikan. (b) Tidak: hidrolisis CO₃²⁻ berarti karena *K*b₁ lebih besar dari [CO₃²⁻]. (c) Memadai: SO₄²⁻ basa sangat lemah. (d) Tidak: PO₄³⁻ mengalami hidrolisis cukup besar (*K*b₁ = 0,022).
+**5.1** (a) Memadai, karena protonasi Cl⁻ dapat diabaikan. (b) Tidak memadai. CO₃²⁻ mengalami hidrolisis yang berarti karena *K*b₁ lebih besar daripada [CO₃²⁻]. (c) Memadai, karena SO₄²⁻ basa yang sangat lemah. (d) Tidak memadai, karena hidrolisis PO₄³⁻ cukup besar (*K*b₁ = 0,022).
 
 **5.2** (a) 0,050 = [NH₄⁺] + [NH₃]; [NH₄⁺] + [H⁺] = [Cl⁻] + [OH⁻] dengan [Cl⁻] = 0,050 M. (b) [Ag⁺] = 2([CO₃²⁻] + [HCO₃⁻] + [H₂CO₃]); [Ag⁺] + [H⁺] = 2[CO₃²⁻] + [HCO₃⁻] + [OH⁻].
 
 **5.3** (a) CaF₂(s) ⇌ Ca²⁺ + 2F⁻; F⁻ + H₂O ⇌ HF + OH⁻; H₂O ⇌ H⁺ + OH⁻. (b) Tak diketahui lima ([Ca²⁺], [F⁻], [HF], [H⁺], [OH⁻]); persamaan lima (*K*sp, *K*b, *K*w, neraca massa 2[Ca²⁺] = [F⁻] + [HF], neraca muatan 2[Ca²⁺] + [H⁺] = [F⁻] + [OH⁻]). (c) *K*b = 1,5 × 10⁻¹¹, [F⁻] ≈ 4,3 × 10⁻⁴ M, *K*b/*F* = 3,5 × 10⁻⁸: protonasi dapat diabaikan.
 
-**5.4** (a) Cl⁻ berasal dari asam kuat sehingga tidak menarik proton; CO₃²⁻ basa yang diprotonasi asam. (b) 6,96 × 10⁻⁵ M pada pH 4 dan 4,13 × 10⁻⁵ M pada pH 7, perbandingan 1,7.
+**5.4** (a) Cl⁻ adalah basa konjugat asam kuat sehingga praktis tidak menarik proton. CO₃²⁻ adalah basa yang mudah diprotonasi oleh asam. (b) 6,96 × 10⁻⁵ M pada pH 4 dan 4,13 × 10⁻⁵ M pada pH 7. Perbandingannya 1,7.
 
 **5.5** (a) 2,9 × 10⁻³ M. (b) Sekitar 2 kali, karena *s* ≈ $\sqrt{K_\text{sp}\beta_2}$[NH₃] sebanding dengan [NH₃].
 
 **5.6** (a) NH₃ 10,0 mmol, NH₄⁺ 15,0 mmol: pH = 9,244 + log(10/15) = 9,07. (b) NH₃ 11,0, NH₄⁺ 14,0 mmol: pH 9,14.
 
-**5.7** (a) Amonia (p*K*a 9,24, dalam ± 0,3 dari 9,5). (b) β = 0,106 M per satuan pH.
+**5.7** (a) Amonia, karena p*K*a-nya 9,24 hanya berselisih ± 0,3 dari pH 9,5. (b) β = 0,106 M per satuan pH.
 
 **5.8** pH 4,18 (tahap pertama saja); [CO₃²⁻] ≈ *K*a₂ = 4,7 × 10⁻¹¹ M.
 
@@ -338,23 +338,23 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 
 **Soal 8.** (a) Air sumur secara keseluruhan netral. Untuk mencari berapa banyak Na⁺ yang belum terhitung, kita perlu membandingkan muatan positif dan negatif dalam satu liter air. Membagi kadar dalam mg/L dengan massa molar dalam mg/mmol memberi mmol ion per liter. Setiap mmol Ca²⁺ menyumbang dua kali muatan satu mmol K⁺, sehingga hasil untuk Ca²⁺ masih harus kita kalikan dua untuk memperoleh meq/L.
 
-Untuk Ca²⁺ kita peroleh 60,1/40,078 × 2 = 2,999 meq/L. Dengan cara yang sama, Mg²⁺ menyumbang 9,7/24,305 × 2 = 0,798 meq/L dan K⁺ menyumbang 2,0/39,098 = 0,051 meq/L. Jumlah muatan positif yang sudah terhitung ialah 3,848 meq/L.
+Untuk Ca²⁺ kita peroleh 60,1/40,078 × 2 = 2,999 meq/L. Dengan cara yang sama, Mg²⁺ menyumbang 9,7/24,305 × 2 = 0,798 meq/L dan K⁺ menyumbang 2,0/39,098 = 0,051 meq/L. Jumlah muatan positif yang sudah terhitung adalah 3,848 meq/L.
 
-Di antara anion, hanya SO₄²⁻ yang bermuatan rangkap. Besar sumbangan HCO₃⁻ ialah 244/61,017 = 3,999 meq/L, Cl⁻ sebesar 35,5/35,45 = 1,001 meq/L, dan SO₄²⁻ sebesar 48,0/96,06 × 2 = 0,999 meq/L. Jumlahnya 5,999 meq/L.
+Di antara anion, hanya SO₄²⁻ yang bermuatan rangkap. Besar sumbangan HCO₃⁻ adalah 244/61,017 = 3,999 meq/L, Cl⁻ sebesar 35,5/35,45 = 1,001 meq/L, dan SO₄²⁻ sebesar 48,0/96,06 × 2 = 0,999 meq/L. Jumlahnya 5,999 meq/L.
 
-Jika seluruh kekurangan muatan positif berasal dari Na⁺, sumbangannya harus sebesar 5,999 − 3,848 = 2,151 meq/L. Karena Na⁺ bermuatan satu, jumlah itu setara dengan 2,151 mmol/L. Kadar natrium yang kita perkirakan ialah 2,151 × 22,990 = 49,5 mg/L.
+Jika seluruh kekurangan muatan positif berasal dari Na⁺, sumbangannya harus sebesar 5,999 − 3,848 = 2,151 meq/L. Karena Na⁺ bermuatan satu, jumlah itu setara dengan 2,151 mmol/L. Kadar natrium yang kita perkirakan adalah 2,151 × 22,990 = 49,5 mg/L.
 
 (b) Hasil pengukuran Na⁺ sebesar 46,0 mg/L setara dengan 2,001 meq/L. Dengan memasukkan hasil ini, kita memperoleh jumlah muatan positif 5,849 meq/L. Nilai ini sedikit lebih kecil daripada besar muatan negatif, sehingga tanda galat neraca ion seharusnya negatif. Hasilnya (5,849 − 5,999)/(5,849 + 5,999) × 100 % = −1,3 %. Data dapat diterima karena galatnya masih dalam batas ± 2 %.
 
-*Cara berpikir:* neraca muatan dapat dipakai dua arah: menghitung ion yang tidak diukur (dulu natrium sering "dihitung dari selisih"), atau memeriksa data bila semua ion diukur. Cara pertama berbahaya karena semua galat pengukuran lain bertumpuk pada angka natrium; cara kedua memberi pengujian yang independen. Galat −1,3 % juga mengingatkan bahwa ion minor (NO₃⁻, F⁻, Fe, Mn) dan galat pengukuran masing-masing beberapa persen selalu membuat neraca tidak tepat nol.
+*Cara berpikir:* neraca muatan dapat dipakai untuk dua tujuan. Kita dapat menghitung ion yang tidak diukur, seperti natrium pada bagian (a), atau memeriksa data bila semua ion sudah diukur, seperti pada bagian (b). Tujuan pertama berisiko karena galat semua pengukuran lain menumpuk pada angka natrium. Tujuan kedua memberi pemeriksaan yang independen. Galat −1,3 % di sini wajar. Ion minor (NO₃⁻, F⁻, Fe, Mn) tidak ikut diukur, dan setiap pengukuran memiliki galat beberapa persen, sehingga neraca jarang tepat nol.
 
 **Soal 17.** Mulailah dari bagian yang boleh tertinggal. Dari 0,010 M kalsium, hanya 0,1 % yang boleh tetap larut, yaitu 1,0 × 10⁻⁵ M. Berarti 0,00999 mol CaC₂O₄ harus mengendap per liter. Setiap mol padatan membawa satu mol oksalat. Jadi kadar oksalat yang masih terlarut, jika semua bentuknya dijumlahkan, adalah 0,050 − 0,00999 = 0,04001 M.
 
 $$[\mathrm{Ca}^{2+}]=\frac{K_\mathrm{sp}}{\alpha(0{,}04001)}\le 10^{-5}\quad\Longrightarrow\quad \alpha\ge\frac{1{,}7\times10^{-9}}{10^{-5}(0{,}04001)}.$$
 
-Dari persamaan (5.9), $\alpha=1/(1+h/K_2+h^2/(K_1K_2))$. Pada batas itu, dengan *K*₁ = 10⁻¹·²⁵⁰ dan *K*₂ = 10⁻⁴·²⁶⁶, kita mendapat *h* ≈ 0,01068 M atau pH 1,9716. Angka 1,97 sedikit di bawah ambang. Jika hanya tersedia langkah 0,01, pilih **1,98** agar syarat terpenuhi dalam model ideal. Ketelitian angka ini menjelaskan cara memilih batas dalam soal. Dalam eksperimen, ketidakpastian tetapan dan pengukuran pH juga perlu diperhitungkan.
+Fraksi yang diperlukan sekarang diubah menjadi pH. Dari persamaan (5.9), $\alpha=1/(1+h/K_2+h^2/(K_1K_2))$ dengan *K*₁ = 10⁻¹·²⁵⁰ dan *K*₂ = 10⁻⁴·²⁶⁶. Pada batas itu *h* ≈ 0,01068 M atau pH 1,9716. Karena pH harus sekurang-kurangnya sebesar itu, angka 1,97 sedikit terlalu rendah. Dengan ketelitian dua desimal, pilih **1,98**. Dua desimal ini hanya bermakna dalam model ideal. Dalam percobaan, ketidakpastian tetapan dan pengukuran pH jauh lebih besar daripada 0,01.
 
-*Cara berpikir:* pertanyaan "pH berapa?" dibalik menjadi "fraksi berapa?", lalu fraksi diubah ke pH. Hasil pH 2 tampak mengejutkan rendah: oksalat berlebih menutupi sebagian besar kerugian akibat protonasi. Namun di dekat batas, kesempurnaan pengendapan sangat peka terhadap pH dan kelebihan pereaksi, dan pada pH rendah kristal tumbuh lambat. Karena itu prosedur gravimetri memulai pengendapan dalam suasana asam (agar kristal besar) lalu menaikkan pH perlahan sampai sekitar 4 atau lebih (agar sempurna). Perhitungan memberi batas; prosedur memberi cadangan aman.
+*Cara berpikir:* pertanyaan "pH berapa?" kita ubah dahulu menjadi "fraksi C₂O₄²⁻ berapa?", baru kemudian fraksi itu diterjemahkan ke pH. Hasil sekitar pH 2 mengejutkan rendahnya. Penyebabnya, oksalat berlebih menutupi sebagian besar kerugian akibat protonasi. Namun, di dekat batas ini kesempurnaan pengendapan sangat peka terhadap pH dan jumlah pereaksi, dan kristal tumbuh lambat. Karena itu, prosedur gravimetri memulai pengendapan dalam suasana asam agar kristalnya besar, lalu menaikkan pH perlahan sampai sekitar 4 atau lebih agar pengendapannya sempurna. Perhitungan memberi batas, sedangkan prosedur menambahkan cadangan aman.
 
 **Soal 23.** Pada pH 9,24, [OH⁻] = 10⁻⁴·⁷⁶ M. Jadi batas [Cu²⁺] bebas sebelum jenuh adalah (4,8 × 10⁻²⁰)/(10⁻⁴·⁷⁶)² = 1,59 × 10⁻¹⁰ M. Kita perlu mengubah tembaga total menjadi ion bebas untuk membandingkan keduanya.
 
@@ -364,41 +364,43 @@ Dari persamaan (5.9), $\alpha=1/(1+h/K_2+h^2/(K_1K_2))$. Pada batas itu, dengan 
 
 (c) Untuk Fe(OH)₃, gunakan pangkat tiga pada [OH⁻]. Batas [Fe³⁺] = (2 × 10⁻³⁹)/(10⁻⁴·⁷⁶)³ = 3,81 × 10⁻²⁵ M. Fe(OH)₃ mengendap dalam model ini.
 
-*Cara berpikir:* pada pH yang sama, yang berubah hanya [NH₃] bebas, tetapi karena kompleks Cu(NH₃)₄²⁺ memuat empat ligan, menurunkan [NH₃] sepuluh kali menurunkan 1/α hampir 10⁴ kali. Inilah sebabnya analisis kualitatif menyuruh "tambahkan amonia **berlebih**": sedikit amonia mula-mula mengendapkan Cu(OH)₂ biru pucat, dan baru amonia berlebih melarutkannya menjadi larutan biru tua. Satu pengamatan di laboratorium (endapan yang muncul lalu hilang) adalah kurva α yang dilihat langsung.
+*Cara berpikir:* antara (a) dan (b), pH-nya sama dan yang berubah hanya [NH₃] bebas. Pengaruhnya besar sekali karena kompleks Cu(NH₃)₄²⁺ memuat empat ligan. Menurunkan [NH₃] sepuluh kali menurunkan 1/α hampir 10⁴ kali. Inilah sebabnya prosedur analisis kualitatif meminta amonia **berlebih**. Sedikit amonia mula-mula mengendapkan Cu(OH)₂ biru pucat, dan baru amonia berlebih yang melarutkannya menjadi larutan biru tua. Endapan yang muncul lalu hilang itu memperlihatkan kurva α secara langsung.
 
-**Soal 30.** Henderson–Hasselbalch memberi pH = p*K*a = 2,87 untuk keduanya. Dengan persamaan (5.6), [OH⁻] diabaikan:
+**Soal 30.** Kedua larutan mengandung asam dan basanya dalam jumlah sama, sehingga Henderson–Hasselbalch memberi pH = p*K*a = 2,87 untuk keduanya. Hasil ini belum memperhitungkan bahwa asamnya cukup kuat untuk terurai sendiri dan mengubah perbandingan itu. Dengan persamaan (5.6) dan [OH⁻] diabaikan, kita peroleh
 
 $$K_\text{a} = \frac{[\text{H}^+](F + [\text{H}^+])}{F - [\text{H}^+]}, \quad K_\text{a} = 1{,}36 \times 10^{-3}$$
 
-(a) *F* = 0,10: [H⁺] = 1,33 × 10⁻³ M, pH 2,88. (b) *F* = 0,010: [H⁺] = 1,10 × 10⁻³ M, pH 2,96, dengan [HA] = 0,0089 M dan [A⁻] = 0,0111 M.
+Selesaikan untuk [H⁺] pada setiap *F*. (a) Pada *F* = 0,10 M, [H⁺] = 1,33 × 10⁻³ M dan pH 2,88, hampir sama dengan perkiraan sederhana. (b) Pada *F* = 0,010 M, [H⁺] = 1,10 × 10⁻³ M dan pH 2,96. Konsentrasi asamnya tinggal [HA] = 0,0089 M, sedangkan [A⁻] naik menjadi 0,0111 M.
 
-*Cara berpikir:* pada (b), [H⁺] dari HH (1,36 × 10⁻³ M) adalah 14 % dari *F*, jauh di atas batas 5 %. Penguraian asam memindahkan 1,1 mM dari kolom HA ke kolom A⁻, mengubah perbandingan dari 1,00 menjadi 1,25. Ujinya sederhana dan selalu sama: hitung dulu dengan HH, lalu bandingkan [H⁺] yang diperoleh dengan *F*. Untuk asam dengan p*K*a di bawah sekitar 3, hampir selalu diperlukan persamaan lengkap, kecuali penyangganya pekat.
+*Cara berpikir:* pada (b), [H⁺] menurut Henderson–Hasselbalch (1,36 × 10⁻³ M) sudah 14 % dari *F*, jauh di atas batas 5 %. Penguraian asam mengubah 1,1 mmol HA per liter menjadi A⁻, sehingga perbandingan basa terhadap asam bergeser dari 1,00 menjadi 1,25. Cara mengujinya selalu sama. Hitung dahulu dengan Henderson–Hasselbalch, lalu bandingkan [H⁺] yang diperoleh dengan *F*. Untuk asam dengan p*K*a di bawah sekitar 3, persamaan lengkap hampir selalu diperlukan, kecuali bila penyangganya pekat.
 
-**Soal 36.** (a) Mula-mula HOAc 5,00 mmol dan OAc⁻ 5,00 mmol (pH 4,756). Untuk pH 3,756 perbandingan basa/asam harus 0,100: (5,00 − *x*)/(5,00 + *x*) = 0,100, *x* = 4,09 mmol. (b) Konsentrasi total *C* = 0,200 M, jadi β pada p*K*a = 0,576 × 0,200 = 0,115 M per satuan pH; untuk 0,0500 L dan ΔpH = 1, ramalan β × *V* × ΔpH = 5,8 mmol.
+**Soal 36.** (a) Mula-mula larutan mengandung 5,00 mmol HOAc dan 5,00 mmol OAc⁻, sehingga pH-nya 4,756. Agar pH turun menjadi 3,756, perbandingan basa terhadap asam harus menjadi 0,100. Setiap mmol asam kuat mengubah satu mmol OAc⁻ menjadi HOAc. Bila yang ditambahkan *x* mmol, (5,00 − *x*)/(5,00 + *x*) = 0,100 sehingga *x* = 4,09 mmol.
 
-*Cara berpikir:* β adalah kemiringan sesaat, seperti kecepatan pada satu titik. Ia meramalkan dengan baik perubahan kecil (misalnya 0,1 satuan pH: 0,58 mmol, sangat dekat dengan hitungan tepat 0,57 mmol), tetapi untuk perubahan besar kita harus "menjumlahkan" kemiringan yang terus mengecil, dan karena β turun saat pH menjauh dari p*K*a, ramalan linear terlalu besar. Dalam praktik, ingat dua angka: penyangga 1:1 dapat menyerap asam kuat sekitar 80 % dari mol basanya sebelum pH turun satu satuan (4,09 dari 5,00), dan setelah itu pertahanannya runtuh cepat.
+(b) Konsentrasi total penyangga *C* = 0,200 M, jadi pada pH = p*K*a nilai β = 0,576 × 0,200 = 0,115 M per satuan pH. Untuk 0,0500 L larutan dan ΔpH = 1, ramalannya β × *V* × ΔpH = 5,8 mmol. Angka ini lebih besar daripada hasil tepat pada bagian (a).
 
-**Soal 45.** [CO₂(aq)] = 0,034 × 4,2 × 10⁻⁴ = 1,43 × 10⁻⁵ M, tetap (sistem terbuka). Kondisi proton (bahan awal CO₂ + H₂O): [H⁺] = [HCO₃⁻] + 2[CO₃²⁻] + [OH⁻]. Dengan [HCO₃⁻] = *K*a₁[CO₂]/[H⁺] dan [CO₃²⁻] serta [OH⁻] diabaikan:
+*Cara berpikir:* mengapa ramalan (b) terlalu besar? β adalah kemiringan sesaat, seperti kecepatan pada satu titik. Untuk perubahan kecil, ramalannya baik. Pada perubahan 0,1 satuan pH, misalnya, ramalannya 0,58 mmol dan hitungan tepatnya 0,57 mmol. Untuk perubahan besar, β terus mengecil saat pH menjauh dari p*K*a, sehingga memakai nilai awalnya sepanjang jalan memberi hasil yang terlalu besar. Dalam praktik, ingatlah satu patokan. Penyangga 1:1 dapat menyerap asam kuat sekitar 80 % dari mol basanya sebelum pH turun satu satuan (4,09 dari 5,00). Sesudah itu, pH turun dengan cepat.
+
+**Soal 45.** Air hujan bersentuhan terus dengan udara, jadi sistemnya terbuka. Kadar CO₂ terlarut ditetapkan oleh udara, yaitu [CO₂(aq)] = 0,034 × 4,2 × 10⁻⁴ = 1,43 × 10⁻⁵ M, berapa pun yang kemudian bereaksi. Semua ion lain berasal dari CO₂ dan air, sehingga kondisi protonnya [H⁺] = [HCO₃⁻] + 2[CO₃²⁻] + [OH⁻]. Dalam larutan yang sedikit asam, dua suku terakhir kita duga kecil dan kita abaikan dahulu. Dengan [HCO₃⁻] = *K*a₁[CO₂]/[H⁺], diperoleh
 
 $$[\text{H}^+]^2 = K_\text{a1}[\text{CO}_2] = 4{,}46 \times 10^{-7} \times 1{,}43 \times 10^{-5} \quad\Rightarrow\quad [\text{H}^+] = 2{,}52 \times 10^{-6}\ \text{M}$$
 
-pH 5,60. [HCO₃⁻] = 2,5 × 10⁻⁶ M; [CO₃²⁻] = *K*a₂ = 4,7 × 10⁻¹¹ M. Uji: [OH⁻] = 4 × 10⁻⁹ M dan 2[CO₃²⁻] jauh lebih kecil daripada [HCO₃⁻]: pendekatan sah.
+Jadi pH-nya 5,60, dengan [HCO₃⁻] = 2,5 × 10⁻⁶ M dan [CO₃²⁻] = *K*a₂ = 4,7 × 10⁻¹¹ M. Sekarang periksa dugaan tadi. [OH⁻] hanya 4 × 10⁻⁹ M, dan 2[CO₃²⁻] lebih kecil lagi. Keduanya jauh di bawah [HCO₃⁻], sehingga pendekatannya sah.
 
-*Cara berpikir:* air hujan yang benar-benar bersih sudah bersifat asam, pH 5,6, hanya karena CO₂ udara. Karena itu "hujan asam" didefinisikan sebagai hujan dengan pH **di bawah 5,6**, bukan di bawah 7: asam tambahan itu berasal dari SO₂ dan NOₓ. Angka 5,6 pun tidak tetap: kadar CO₂ udara terus naik, dan karena [H⁺] ∝ √*P*CO₂, kenaikan CO₂ sebesar 20 % menurunkan pH hujan "bersih" sekitar 0,04 satuan.
+*Cara berpikir:* air hujan yang benar-benar bersih pun sudah asam, dengan pH 5,6, hanya karena CO₂ di udara. Karena itu, hujan asam didefinisikan sebagai hujan dengan pH **di bawah 5,6**, bukan di bawah 7. Asam tambahannya berasal dari SO₂ dan NOₓ. Angka 5,6 itu sendiri tidak tetap. Karena [H⁺] ∝ √*P*CO₂, kenaikan CO₂ udara sebesar 20 % menurunkan pH hujan bersih sekitar 0,04 satuan.
 
-**Soal 50.** Dengan *K*₁ = 7,11 × 10⁻³, *K*₂ = 6,32 × 10⁻⁸ dalam persamaan (5.8): untuk *F* = 1,0 × 10⁻³ M, pH 5,13; untuk 1,0 × 10⁻⁴ M, pH 5,60 (penyelesaian lengkap 5,61).
+**Soal 50.** Ion H₂PO₄⁻ bersifat amfoter, jadi masukkan *K*₁ = 7,11 × 10⁻³ dan *K*₂ = 6,32 × 10⁻⁸ ke persamaan (5.8). Hasilnya pH 5,13 untuk *F* = 1,0 × 10⁻³ M dan pH 5,60 untuk 1,0 × 10⁻⁴ M. Penyelesaian lengkap untuk larutan kedua memberi 5,61, hampir sama.
 
-*Cara berpikir:* rumus sederhana ½(p*K*₁ + p*K*₂) lahir dari anggapan *K*₁ + *F* ≈ *F*. Untuk dihidrogen fosfat, *K*₁ sebesar 7 × 10⁻³ sudah tujuh kali *F* = 10⁻³; penyebut didominasi *K*₁, dan [H⁺]² ≈ *K*₂*F* + *K*w, seperti asam lemah H₂PO₄⁻ biasa. Secara kimia: dalam larutan encer, reaksi H₂PO₄⁻ sebagai basa (membentuk H₃PO₄) tidak lagi dapat "menangkap" proton yang dilepas reaksinya sebagai asam, karena H₃PO₄ sendiri cukup kuat untuk terurai kembali. Selalu periksa perbandingan *K*₁/*F* sebelum memakai rata-rata p*K*a.
+*Cara berpikir:* mengapa hasilnya jauh dari rata-rata p*K*a? Rumus ½(p*K*₁ + p*K*₂) lahir dari anggapan *K*₁ + *F* ≈ *F*. Di sini *K*₁ sebesar 7 × 10⁻³ sudah tujuh kali *F* = 10⁻³. Penyebutnya didominasi *K*₁, sehingga [H⁺]² ≈ *K*₂*F* + *K*w, persis seperti H₂PO₄⁻ yang bekerja sebagai asam lemah biasa. Secara kimia, H₃PO₄ terlalu kuat untuk bertahan dalam larutan encer. Proton yang dilepas H₂PO₄⁻ tidak lagi tertangkap oleh H₂PO₄⁻ lain. Karena itu, periksa selalu perbandingan *K*₁/*F* sebelum memakai rata-rata p*K*a.
 
-**Soal 66.** (a) p*K*a(37 °C) = 8,07 − 0,028 × 12 = 7,73. (b) Pada 37 °C diperlukan [Tris]/[Tris-H⁺] = 10^(7,40 − 7,734) = 0,463. Perbandingan ini tidak berubah ketika larutan didinginkan ke 25 °C (jumlah HCl yang ditambahkan tetap), tetapi pH yang terbaca pada 25 °C adalah 8,07 + log 0,463 = 7,74. Jadi penyangga dititrasi dengan HCl sampai pH meter menunjukkan 7,74 pada 25 °C.
+**Soal 66.** (a) p*K*a Tris turun 0,028 untuk setiap kenaikan satu derajat. Pada 37 °C nilainya 8,07 − 0,028 × 12 = 7,73. (b) Agar pH-nya 7,40 pada 37 °C, diperlukan [Tris]/[Tris-H⁺] = 10^(7,40 − 7,734) = 0,463. Perbandingan ini ditetapkan oleh jumlah HCl yang ditambahkan, jadi tidak berubah ketika larutan berada pada 25 °C. Yang berubah adalah p*K*a-nya. Pada 25 °C, larutan yang sama akan terbaca 8,07 + log 0,463 = 7,74. Jadi, tambahkan HCl sampai pH meter menunjukkan 7,74 pada 25 °C.
 
-*Cara berpikir:* yang ditetapkan saat membuat penyangga adalah **perbandingan mol** (berapa HCl yang ditambahkan); pH adalah akibatnya dan bergantung pada suhu lewat p*K*a. Untuk penyangga yang p*K*a-nya peka suhu (Tris, amina lain), tentukan perbandingan pada suhu pemakaian, lalu terjemahkan ke pH yang terbaca pada suhu pembuatan. Penyangga karboksilat dan fosfat jauh kurang peka suhu, salah satu alasan Good mencantumkan "pengaruh suhu kecil" dalam kriterianya.
+*Cara berpikir:* saat membuat penyangga, yang kita tetapkan sebenarnya adalah **perbandingan mol**. pH hanyalah akibatnya, dan bergantung pada suhu lewat p*K*a. Untuk penyangga yang peka suhu seperti Tris dan amina lain, tentukan dahulu perbandingan pada suhu pemakaian, lalu hitung pH yang seharusnya terbaca pada suhu pembuatan. Penyangga karboksilat dan fosfat jauh kurang peka terhadap suhu. Pengaruh suhu yang kecil memang salah satu kriteria yang diajukan Good.
 
-**Soal 70.** (a) 0,010 M CO₃²⁻ dan 0,0050 M H⁺: setengah karbonat diubah menjadi HCO₃⁻, sehingga HH memberi pH = p*K*a₂ = 10,33. (b) Persamaan induk: Na⁺ = 0,020, Cl⁻ = 0,0050,
+**Soal 70.** (a) Campuran mengandung 0,010 M CO₃²⁻ dan 0,0050 M H⁺. Setengah karbonat berubah menjadi HCO₃⁻, sehingga Henderson–Hasselbalch memberi pH = p*K*a₂ = 10,33. (b) Untuk menguji hasil itu, tulis neraca muatan lengkap dengan Na⁺ = 0,020 M dan Cl⁻ = 0,0050 M.
 
 $$0{,}020 + [\text{H}^+] = 0{,}0050 + \frac{K_\text{w}}{[\text{H}^+]} + 0{,}010(\alpha_{\text{HCO}_3^-} + 2\alpha_{\text{CO}_3^{2-}})$$
 
-diselesaikan dengan bisection: pH 10,29. (c) Pada pH 10,3, [OH⁻] ≈ 2 × 10⁻⁴ M, yaitu 4 % dari [CO₃²⁻] = 0,005 M. Reaksi CO₃²⁻ + H₂O → HCO₃⁻ + OH⁻ mengubah perbandingan dari 1:1 menjadi sekitar 0,0048:0,0052, dan pH turun 0,04.
+Satu-satunya peubah di sini adalah [H⁺]. Bisection memberi pH 10,29. (c) Selisihnya berasal dari hidrolisis. Pada pH 10,3, [OH⁻] ≈ 2 × 10⁻⁴ M, yaitu 4 % dari [CO₃²⁻] = 0,005 M. Reaksi CO₃²⁻ + H₂O → HCO₃⁻ + OH⁻ mengubah perbandingan karbonat terhadap bikarbonat dari 1:1 menjadi sekitar 0,0048:0,0052, dan pH turun 0,04.
 
 *Cara berpikir.* Pada pH 10,3, pembentukan OH⁻ sekitar 0,2 mmol/L cukup untuk mengubah perbandingan dua komponen yang masing-masing hanya 5 mmol/L. Apakah pergeseran 0,04 penting bergantung pada ketelitian yang diminta. Persamaan induk membantu mengukur pengaruh suku yang kita abaikan.
 
@@ -410,17 +412,17 @@ Ketika asam ditambahkan, protonasi NH₃ mengurangi ligan bebas. Ag⁺ yang terl
 
 *Cara berpikir:* pisahkan dua pertanyaan. "Seberapa kuat Ag⁺ mengikat NH₃?" dijawab β, yang tetap. "Berapa NH₃ yang tersedia?" dijawab pH. Hampir semua pengaruh pH pada kompleks berjalan lewat pertanyaan kedua.
 
-**Soal 39.** Dengan persamaan (5.7) untuk dua pasangan: pada pH 4,756, suku asetat 0,576 × 0,050 = 0,0288, suku borat dapat diabaikan; pada pH 9,24 sebaliknya; pada pH 7,0, asetat menyumbang 2,303 × 0,050 × *K*a[H⁺]/(*K*a + [H⁺])² = 6,4 × 10⁻⁴ dan borat 6,6 × 10⁻⁴, jumlahnya 0,0013 M, dua puluh kali lebih kecil dari puncaknya.
+**Soal 39.** Kapasitas total adalah jumlah sumbangan asetat dan borat menurut persamaan (5.7). Pada pH 4,756 asetat berada di puncaknya, 0,576 × 0,050 = 0,0288 M, sedangkan sumbangan borat dapat diabaikan. Pada pH 9,24 keadaannya terbalik. Pada pH 7,0 keduanya jauh dari p*K*a masing-masing. Asetat menyumbang 2,303 × 0,050 × *K*a[H⁺]/(*K*a + [H⁺])² = 6,4 × 10⁻⁴ M dan borat 6,6 × 10⁻⁴ M. Jumlahnya hanya 0,0013 M, lebih dari dua puluh kali lebih kecil daripada puncaknya.
 
 *Cara berpikir:* p*K*a yang berjarak 4,5 satuan meninggalkan lembah yang dalam di tengahnya. Penyangga universal yang baik memerlukan p*K*a yang tersebar kira-kira setiap 2 satuan.
 
-**Soal 56.** Pada pH 1,25 dan 4,27 dua spesies bertetangga sama banyak, sehingga *n̄* = 1,50 dan 0,50 dengan β = 0,0289 M. Pada pH 2,76 (rata-rata p*K*), *n̄* = 1,00, tetapi H₂C₂O₄ dan C₂O₄²⁻ masing-masing masih sekitar 3 % dari total, sehingga ragam jumlah proton 0,058 dan β = 2,303 × 0,050 × 0,058 = 0,0067 M.
+**Soal 56.** Pada pH 1,25 dan 4,27, yaitu di kedua p*K*a, dua spesies bertetangga sama banyak. Karena itu *n̄* = 1,50 dan 0,50, dan di kedua titik itu β = 0,0289 M. Pada pH 2,76, tepat di tengah kedua p*K*, HC₂O₄⁻ dominan dan *n̄* = 1,00. H₂C₂O₄ dan C₂O₄²⁻ masing-masing masih sekitar 3 % dari total, sehingga ragam jumlah protonnya 0,058 dan β = 2,303 × 0,050 × 0,058 = 0,0067 M.
 
-*Cara berpikir:* ragam jumlah proton pada titik amfoter kira-kira 2 × 10^(−ΔpK/2) bila ΔpK besar. Untuk oksalat (ΔpK = 3) itu 0,06; untuk fosfat (ΔpK = 5) hanya 0,006.
+*Cara berpikir:* kapasitas penyangga ada selama jumlah proton masih beragam. Bila semua molekul berada dalam satu bentuk, tidak ada pasangan yang dapat menyerap asam atau basa. Pada titik amfoter, ragam itu kira-kira 2 × 10^(−ΔpK/2) bila ΔpK besar. Untuk oksalat (ΔpK = 3) nilainya sekitar 0,06, sedangkan untuk fosfat (ΔpK = 5) hanya 0,006.
 
-**Soal 61.** Garis H₃PO₄ di kanan p*K*₁: log = −2 + 2,148 − pH; garis HPO₄²⁻ di kiri p*K*₂: log = −2 − 7,199 + pH. Keduanya bertemu di pH 4,67 pada log *C* = −4,53. Garis H⁺ di pH itu −4,67, hanya 0,14 di bawahnya, sehingga [H⁺] tidak dapat diabaikan terhadap [H₃PO₄]. Kondisi proton lengkap memberi pH 4,79.
+**Soal 61.** Mulailah dari dua garis yang akan dipotongkan. Di kanan p*K*₁, garis H₃PO₄ mengikuti log *C* = −2 + 2,148 − pH. Di kiri p*K*₂, garis HPO₄²⁻ mengikuti log *C* = −2 − 7,199 + pH. Keduanya bertemu di pH 4,67 pada log *C* = −4,53. Sekarang lihat garis H⁺. Pada pH itu letaknya di −4,67, hanya 0,14 di bawah titik potong, sehingga [H⁺] tidak dapat diabaikan terhadap [H₃PO₄]. Kondisi proton lengkap memberi pH 4,79.
 
-*Cara berpikir:* diagram tidak hanya memberi jawaban, tetapi juga memberi tahu kapan rumus sederhana pH = ½(p*K*₁ + p*K*₂) gagal: bila garis H⁺ (atau OH⁻) lewat dekat titik potong, rumus itu meleset. Itulah pesan persamaan (5.8) yang terbaca tanpa aljabar.
+*Cara berpikir:* diagram memberi jawaban sekaligus peringatan. Bila garis H⁺ atau OH⁻ lewat dekat titik potong, rumus sederhana pH = ½(p*K*₁ + p*K*₂) akan meleset. Itulah isi persamaan (5.8), terbaca tanpa aljabar.
 
 # Bacaan lanjut
 
