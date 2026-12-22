@@ -1,0 +1,138 @@
+## 4.6 Titik kritis dan hukum keadaan sehubungan
+
+Kembali ke isoterm CO₂. Makin tinggi suhunya, makin pendek garis mendatar pada isoterm. Pada 31,0 °C, garis itu menyusut menjadi satu titik saja. Di atas suhu itu, garis mendatar lenyap: pemampatan isotermal tidak lagi menghasilkan batas cair–uap. Suhu khusus ini disebut **suhu kritis** $T_\text{c}$, dan titik tempat garis mendatar lenyap disebut **titik kritis**, dengan tekanan kritis $p_\text{c}$ dan volume molar kritis $V_\text{c}$.
+
+Pada 25 °C suhu CO₂ masih di bawah suhu kritisnya, 304,1 K. Dalam tabung berisi cukup banyak CO₂ dapat terbentuk cairan yang setimbang dengan uapnya. Pada suhu yang sama, oksigen sudah jauh di atas suhu kritisnya, 154,6 K. Untuk mengembunkannya kita perlu menurunkan suhunya terlebih dahulu.
+
+Dapatkah persamaan van der Waals meramalkan titik kritis? Pada Gambar 4.3, isoterm kritis adalah isoterm tempat lengkungan baru saja mendatar menjadi satu titik belok yang landai. Di titik itu, kemiringan dan kelengkungan isoterm sama-sama nol:
+
+$$
+\left(\frac{\partial p}{\partial V_\text{m}}\right)_T = 0 , \qquad \left(\frac{\partial^2 p}{\partial V_\text{m}^2}\right)_T = 0 . \qquad \text{(4.4)}
+$$
+
+Menyelesaikan kedua syarat ini bersama persamaan (4.3) menghasilkan
+
+::: {.inti}
+$$
+V_\text{c} = 3b , \qquad T_\text{c} = \frac{8a}{27Rb} , \qquad p_\text{c} = \frac{a}{27b^2} \qquad \text{(4.5)}
+$$
+:::
+
+::: {.dalam}
+**Lebih dalam: menurunkan tetapan kritis.** Dari (4.3), $p = RT/(V_\text{m} - b) - a/V_\text{m}^2$. Kedua turunannya:
+$$
+\frac{\partial p}{\partial V_\text{m}} = -\frac{RT}{(V_\text{m} - b)^2} + \frac{2a}{V_\text{m}^3} = 0 , \qquad \frac{\partial^2 p}{\partial V_\text{m}^2} = \frac{2RT}{(V_\text{m} - b)^3} - \frac{6a}{V_\text{m}^4} = 0 .
+$$
+Dari persamaan pertama, $RT = 2a(V_\text{m} - b)^2/V_\text{m}^3$. Memasukkannya ke persamaan kedua: $4a/[V_\text{m}^3(V_\text{m} - b)] = 6a/V_\text{m}^4$, sehingga $4V_\text{m} = 6(V_\text{m} - b)$, atau $V_\text{c} = 3b$. Lalu $RT_\text{c} = 2a(2b)^2/(3b)^3 = 8a/27b$. Akhirnya $p_\text{c} = RT_\text{c}/(2b) - a/(9b^2) = 4a/27b^2 - 3a/27b^2 = a/27b^2$.
+:::
+
+Persamaan (4.5) bekerja ke dua arah. Dari *a* dan *b* kita dapat meramalkan titik kritis; sebaliknya, dari $T_\text{c}$ dan $p_\text{c}$ yang terukur kita dapat menghitung *a* dan *b*. Cara kedua inilah yang biasanya dipakai untuk menyusun tabel tetapan van der Waals:
+
+$$
+a = \frac{27R^2T_\text{c}^2}{64p_\text{c}} , \qquad b = \frac{RT_\text{c}}{8p_\text{c}} . \qquad \text{(4.6)}
+$$
+
+| Gas | $T_\text{c}$ (K) | $p_\text{c}$ (bar) | $V_\text{c}$ (cm³ mol⁻¹) |
+|---|---|---|---|
+| He | 5,2 | 2,3 | 58 |
+| N₂ | 126,2 | 34,0 | 89 |
+| O₂ | 154,6 | 50,5 | 75 |
+| Ar | 150,7 | 48,6 | 75 |
+| CO₂ | 304,1 | 73,8 | 94 |
+| H₂O | 647,1 | 220,6 | 56 |
+
+Tabel 4.2 Tetapan kritis untuk perhitungan. Suhu dan tekanan dibulatkan dari persamaan acuan. Volume molar dalam tabel dibulatkan ke cm³ mol⁻¹ terdekat.
+
+::: {.contoh}
+**Contoh 4.7 · Meramalkan titik kritis CO₂**
+
+Dari tetapan van der Waals CO₂ ($a = 3{,}640$ L² bar mol⁻², $b = 0{,}042\,67$ L mol⁻¹), hitung $T_\text{c}$, $p_\text{c}$, dan $V_\text{c}$, lalu bandingkan dengan Tabel 4.2.
+
+**Perkiraan.** Volume kritis model adalah tiga kali *b*. Tiga kali 43 cm³ mol⁻¹ hampir 130 cm³ mol⁻¹. Dibandingkan dengan angka 94 cm³ mol⁻¹ di tabel, kita sudah menduga selisihnya akan lebih dari sepertiga.
+
+**Penyelesaian.**
+$$
+\begin{aligned}
+T_\mathrm{c}&=\frac{8(3{,}640\ \mathrm{L^2\,bar\,mol^{-2}})}{27(0{,}08314\ \mathrm{L\,bar\,K^{-1}\,mol^{-1}})(0{,}04267\ \mathrm{L\,mol^{-1}})}\approx304\ \mathrm K,\\
+p_\mathrm{c}&=\frac{3{,}640\ \mathrm{L^2\,bar\,mol^{-2}}}{27(0{,}04267\ \mathrm{L\,mol^{-1}})^2}\approx74{,}0\ \mathrm{bar},
+\end{aligned}
+$$
+dan $V_\text{c} = 3b = 0{,}128$ L mol⁻¹ $= 128$ cm³ mol⁻¹.
+
+**Memahami hasil.** Jika *a* dan *b* diperoleh dari suhu dan tekanan kritis melalui (4.6), memasukkan keduanya kembali ke (4.5) hanya mengembalikan data awal, sampai batas pembulatan. Volume kritis memberi uji tersendiri. Ramalan 128 cm³ mol⁻¹ melampaui 94 cm³ mol⁻¹ sekitar 36%. Dibandingkan dengan angka tabel, suhu kritis meleset sekitar 0,03% dan tekanan kritis 0,33%.
+:::
+
+::: {.terapan}
+**Mengapa elpiji ditimbang?** Pada suhu kamar, propana dan butana dapat disimpan sebagai cairan bersama uapnya. Selama kedua fase zat murni masih ada, pengambilan sebagian uap pada suhu tetap diikuti penguapan sebagian cairan. Tekanan kembali ke tekanan uapnya.
+
+Pada 30 °C, tekanan uap propana murni sekitar 10,8 bar dan *n*-butana murni sekitar 2,83 bar. Elpiji adalah campuran. Komposisinya dapat berubah saat uap diambil, sehingga tekanannya pun dapat berubah. Tekanan saja tidak cukup untuk menentukan sisa massa. Kita dapat menimbang tabung dan mengurangi hasilnya dengan massa tabung kosong. Penguapan juga menyerap kalor sehingga dinding tabung bisa terasa dingin. Kita akan menghitung kalor ini di subbab 6.4.
+
+Untuk membayangkan selisih volumenya, misalkan massa molar rata-rata elpiji 50 g mol⁻¹. Tiga kilogram berarti $(3\,000\ \mathrm g)/(50\ \mathrm{g\,mol^{-1}})=60$ mol. Jika seluruhnya berupa gas ideal pada 1 bar dan 25 °C, volumenya sekitar $(60\ \mathrm{mol})(24{,}79\ \mathrm{L\,mol^{-1}})\approx1\,487\ \mathrm L\approx1{,}49\ \mathrm{m^3}$. Angka ini memberi skala volume gas setelah keluar dari tabung. Di dalam tabung, ruang di atas cairan memungkinkan pemuaian cairan saat suhu naik.
+:::
+
+::: {.kuis}
+**Kuis cepat 4.6** Suhu kritis NH₃ adalah 405,6 K. Dapatkah amonia dicairkan pada suhu kamar hanya dengan menekannya? Bagaimana dengan metana ($T_\text{c} = 190{,}6$ K)?
+:::
+
+### Membandingkan gas pada skala masing-masing
+
+Tetapan kritis memberi setiap gas "skala" alaminya sendiri. Nitrogen pada 300 K jauh di atas suhu kritisnya (2,4 kali), sedangkan CO₂ pada 300 K hampir tepat di suhu kritisnya. Tidak heran keduanya berperilaku sangat berbeda pada suhu yang sama. Bagaimana jika kita membandingkan gas-gas itu bukan pada suhu dan tekanan yang sama, tetapi pada **pecahan** yang sama dari nilai kritisnya masing-masing?
+
+Gagasan itu dirumuskan dengan **variabel tereduksi**:
+
+$$
+T_\text{r} = \frac{T}{T_\text{c}} , \qquad p_\text{r} = \frac{p}{p_\text{c}} , \qquad V_\text{r} = \frac{V_\text{m}}{V_\text{c}} . \qquad \text{(4.7)}
+$$
+
+Dalam ketiga pecahan itu pembilang dan penyebut mempunyai satuan yang sama. Misalnya, $T_\mathrm{r}=2$ berarti suhu mutlak gas dua kali suhu kritisnya. Gunakan kelvin agar titik nol kedua suhu mempunyai makna yang sama.
+
+Bila kita masukkan (4.5) ke persamaan van der Waals lalu memakai ketiga rasio ini, semua tetapan khas gas lenyap. Untuk melihat pembatalannya, tulis $p=p_\mathrm{r}a/(27b^2)$, $V_\mathrm{m}=3bV_\mathrm{r}$ dan $RT=8aT_\mathrm{r}/(27b)$. Suku tekanan lalu mempunyai faktor bersama $a/(27b^2)$, sedangkan selisih volume mempunyai faktor *b*. Setelah kedua ruas dibagi dengan $a/(27b)$, hasilnya adalah
+
+$$
+\left(p_\text{r} + \frac{3}{V_\text{r}^2}\right)(3V_\text{r} - 1) = 8T_\text{r} . \qquad \text{(4.8)}
+$$
+
+Persamaan (4.8) memperlihatkan **hukum keadaan sehubungan**. Untuk cabang fase yang sama, dua gas van der Waals pada suhu dan tekanan tereduksi yang sama mempunyai volume tereduksi dan faktor kompresi yang sama. Bagi gas nyata, kesamaan ini merupakan pendekatan yang paling berguna untuk molekul sederhana yang hampir bulat dan nonpolar.
+
+Mari kita uji di titik kritis. Jika kita masukkan (4.5) ke $Z_\mathrm{c}=p_\mathrm{c}V_\mathrm{c}/(RT_\mathrm{c})$, hasilnya $3/8=0{,}375$ untuk semua gas van der Waals. Untuk CO₂, data Tabel 4.2 memberi $(73{,}8\ \mathrm{bar})(0{,}094\ \mathrm{L\,mol^{-1}})/(25{,}28\ \mathrm{L\,bar\,mol^{-1}})\approx0{,}274$. Selisih ini mencerminkan keterbatasan yang kita temukan pada Contoh 4.7.
+
+Pada **diagram faktor kompresi umum**, setiap kurva menunjukkan perubahan $Z$ terhadap tekanan tereduksi pada satu suhu tereduksi. Untuk membaca Gambar 4.4, pilih suhu tereduksi lebih dahulu. Dari angka tekanan tereduksi pada sumbu mendatar, bergeraklah ke atas sampai bertemu kurva yang dipilih, lalu baca $Z$ pada sumbu tegak.
+
+![Gambar 4.4 Hasil hitungan van der Waals tereduksi. Pada tekanan tereduksi dua, bandingkan kurva untuk suhu tereduksi 1,2 dan 1,5. Titik di antaranya menunjukkan keadaan metana pada Contoh 4.8.](fig/zumum.png)
+
+::: {.contoh}
+**Contoh 4.8 · Metana di tabung bertekanan, dibaca dari diagram umum**
+
+Tabung 50,0 L berisi metana ($T_\text{c}$ = 190,6 K, $p_\text{c}$ = 46,0 bar) pada 92,0 bar dan 250 K. Berapa kilogram metana di dalamnya menurut persamaan gas ideal dan menurut diagram faktor kompresi umum?
+
+**Perkiraan.** Pada tekanan tereduksi dua, kurva yang mengapit suhu metana berada di bawah satu. Kita menduga isi tabung lebih besar daripada taksiran ideal, seperti pada Contoh 4.5.
+
+**Rencana.** Hitung variabel tereduksi, baca *Z*, lalu pakai $n = pV/(ZRT)$.
+
+**Penyelesaian.** $T_\mathrm{r}=(250\ \mathrm K)/(190{,}6\ \mathrm K)=1{,}31$ dan $p_\mathrm{r}=(92{,}0\ \mathrm{bar})/(46{,}0\ \mathrm{bar})=2{,}00$. Pada Gambar 4.4, ikuti garis tegak di 2,00 sampai daerah antara kurva 1,2 dan 1,5. Untuk memperoleh angka yang lebih teliti, selesaikan (4.8) dengan rasio sebelum pembulatan. Hasilnya $V_\mathrm{r}=1{,}161$ dan $Z=(3/8)p_\mathrm{r}V_\mathrm{r}/T_\mathrm{r}=0{,}664$. Menurut gas ideal,
+$$
+n_\text{ideal} = \frac{pV}{RT} = \frac{(92{,}0\ \text{bar})(50{,}0\ \text{L})}{(0{,}083\,14\ \text{L bar K}^{-1}\,\text{mol}^{-1})(250\ \text{K})} = 221\ \text{mol} \quad (3{,}55\ \text{kg}),
+$$
+sedangkan model van der Waals memberi $n = n_\text{ideal}/Z = 333$ mol, yaitu 5,35 kg.
+
+**Memahami hasil.** Pada suhu dan tekanan yang sama, jumlah mol dalam tabung berbanding terbalik dengan $Z$. Membagi dengan 0,664 menaikkan taksiran massa sekitar 51%. Hitungan acuan memberi 5,03 kg. Taksiran dari diagram terlalu tinggi 6,3%, sementara hasil ideal terlalu rendah 29,4%.
+:::
+
+::: {.contoh}
+**Contoh 4.9 · Dua gas dalam keadaan yang "sama"**
+
+(a) Pada suhu dan tekanan berapa N₂ dan CO₂ masing-masing berada pada $T_\text{r} = 2{,}0$ dan $p_\text{r} = 2{,}0$? (b) Hitung *Z* keduanya dari persamaan (4.8).
+
+**Perkiraan.** Suhu dan tekanan kritis CO₂ masing-masing lebih dari dua kali nilai untuk nitrogen. Untuk menyamakan kedua rasio, suhu dan tekanan CO₂ juga harus lebih dari dua kali nilai nitrogen. Pada diagram umum, kedua keadaan seharusnya jatuh di satu titik.
+
+**Penyelesaian.** (a) N₂: $T = 2{,}0 \times 126{,}2 = 252{,}4$ K, $p = 2{,}0 \times 34{,}0 = 68$ bar. CO₂: $T = 608{,}2$ K, $p = 147{,}6$ bar.
+
+(b) Persamaan (4.8) dengan $T_\text{r} = p_\text{r} = 2{,}0$ diselesaikan untuk $V_\text{r}$, memberi $V_\text{r} = 2{,}48$. Faktor kompresinya diperoleh dengan mengganti setiap variabel dengan variabel tereduksinya: $Z = pV_\text{m}/RT = (p_\text{r}p_\text{c})(V_\text{r}V_\text{c})/(RT_\text{r}T_\text{c}) = Z_\text{c}\,p_\text{r}V_\text{r}/T_\text{r}$. Dengan $Z_\text{c} = 3/8$ menurut van der Waals, $Z = (2{,}0)(2{,}48)(0{,}375)/2{,}0 = 0{,}93$, sama untuk kedua gas.
+
+**Memahami hasil.** Meskipun suhunya berbeda ratusan kelvin, kedua gas dalam model memberikan rasio volume terhadap volume ideal yang sama. Pada kedua keadaan itu persamaan ideal memberi volume sekitar 7,7% lebih tinggi daripada ramalan tereduksi. Data pengukuran dapat menguji seberapa dekat dua gas nyata mengikuti pola ini.
+:::
+
+::: {.kuis}
+**Latihan lanjutan.** Gas A mempunyai suhu kritis 150 K dan gas B 300 K. Pada 300 K dan tekanan tereduksi satu, gas mana yang tepat berada di titik kritis? Gunakan Gambar 4.4 untuk memperkirakan gas mana yang lebih mendekati perilaku ideal.
+:::
+

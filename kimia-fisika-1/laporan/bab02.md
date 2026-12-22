@@ -1,0 +1,22 @@
+# Bab 2 · Gas ideal sebagai model yang dapat diuji
+
+Akun 1, tahap materi. Dilanjutkan atas arahan penyusun dari KF1-Bab-01-selesai.zip. Status pemeriksaan independen Bab 1 dan LANJUT.md tidak diubah.
+
+| Bahan lama | Tujuan dan hasil |
+|---|---|
+| 1.4 | 2.1–2.3. Contoh 1.4 dipisah menjadi 2.1 dan 2.2. Contoh 2.3 membedakan volume total dari pertambahannya. Gambar lama dihitung ulang sebagai 2.2 dan 2.3. Grafik baru 2.1 menguji satu titik lewat dua sumbu dan dua selang. |
+| 1.5 | 2.4–2.5. Contoh 1.5–1.8 menjadi 2.4, 2.7, 2.5 dan 2.6. Kuis dua labu ke 2.3. Penurunan bertahap, tabel konversi R, pengujian He dan Ar, serta galat akibat sisa gas melengkapi alasan penggunaan model. |
+| 1.6 | 2.6–2.7. Contoh 1.9–1.11 menjadi 2.8–2.10. Koreksi kolom cairan dibedakan dari koreksi tekanan uap. |
+
+**Ilmu dan angka.** Sebanyak 46 butir materi dilacak. Semua contoh lama dipertahankan. Tabung oksigen memberi 0,817455 mol dengan R dalam L atm dan 0,817526 mol dengan R SI yang dibulatkan. Selisih 0,009% dijelaskan. Sebanyak 65,0 g NaN₃ setara dengan 0,999846 mol sebelum pembulatan. Perhitungan akhir tetap 36,7 L. Untuk gas basah, 731,24 mmHg memberi 0,314636 g O₂. Mengabaikan uap menaikkan hasil 3,25%. Nilai 57 m di Contoh 2.9 adalah hasil model tekanan, tanpa klaim aman.
+
+**Baca ulang.** Di 2.1–2.2 pembaca menilai ketidakpastian acuan dan membedakan garis model dari data. Di 2.3–2.4 pembaca memeriksa letak faktor suhu, jumlah zat dan tekanan. Di 2.5–2.7 identitas gas, komposisi, serta massa yang benar-benar tertampung dibedakan. Riwayat Dalton 1801, generalisasi galat gas, data kantong udara dan ketinggian yang belum terverifikasi dirinci di sumber/bab02.md dan tidak dijadikan fakta. Usul untuk 3.2 adalah meninjau kembali frekuensi tumbukan pada setengah volume.
+
+**Lanjut dari sini.** Langkah 2 di chat baru. Hitung ulang sepuluh contoh dari data awal. Pindahkan tujuh pertanyaan, 28 soal dan tiga pembahasan yang masih bertanda BELUM. Periksa khusus S12 (identitas gas), S14 (gas sisa dan tekanan tinggi), S15 (bedakan gaya dan massa), S23 (uap pada 20 °C) dan S26–S27 (batas penafsiran). Lengkapi soal per subbab, kunci, skrip hitung soal, berkas akhir dan pemeriksaan penuh.
+
+**Keluaran gerbang tahap materi**
+
+```text
+Bab 2: 7/7 subbab, 6385 kata (lama 2016), 10 contoh, 3 gambar, 0 soal
+LOLOS
+```

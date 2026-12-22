@@ -140,10 +140,10 @@ Dengan letak titik tripel dan titik kritis saja, kita sudah dapat menduga banyak
 
 | Zat | Titik tripel (K) | Tekanan tripel (bar) | Titik kritis (K) | Tekanan kritis (bar) |
 |---|---:|---:|---:|---:|
-| oksigen | 54,4 | 0,0015 | 154,6 | 50,4 |
+| oksigen | 54,4 | 0,0015 | 154,6 | 50,5 |
 | nitrogen | 63,2 | 0,125 | 126,2 | 34 |
 | argon | 83,8 | 0,689 | 150,7 | 48,6 |
-| amonia | 195,5 | 0,061 | 405,4 | 113 |
+| amonia | 195,5 | 0,061 | 405,6 | 113 |
 | karbon dioksida | 216,6 | 5,18 | 304,1 | 73,8 |
 | air | 273,16 | 0,00612 | 647,1 | 220,6 |
 

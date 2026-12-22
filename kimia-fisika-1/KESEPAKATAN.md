@@ -20,6 +20,8 @@ Berlaku untuk semua akun. Jangan diubah sendiri. Tulis usul perubahan di laporan
 
 Suhu mutlak *T* dalam kelvin, suhu Celsius θ. Data standar pada 298,15 K diambil dari Lampiran C. Logaritma selalu dari besaran tanpa satuan.
 
+Tetapan kritis mengikuti Tabel 4.2 (nilai persamaan acuan). Bab lain memakai angka yang sama.
+
 ## Di mana sebuah gagasan pertama kali dijelaskan
 Bab lain cukup mengingatkan dalam satu atau dua kalimat dan merujuk subbabnya.
 

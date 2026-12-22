@@ -1,50 +1,50 @@
 ﻿jenis;nomor lama;isi lama;status;lokasi baru;catatan
-Subbab;1.4;Hukum-hukum gas: Boyle, Charles, Avogadro;BELUM;;
-Gagasan;1.4;Hukum Boyle (1662).;BELUM;;
-Gagasan;1.4;isoterm;BELUM;;
-Gagasan;1.4;Hukum Charles (1787) dan Gay-Lussac (1802).;BELUM;;
-Gagasan;1.4;isobar;BELUM;;
-Gagasan;1.4;Asas Avogadro (1811).;BELUM;;
-Gagasan;1.4;kelvin;BELUM;;
-Gagasan;1.4;Selalu pakai kelvin.;BELUM;;
-Persamaan;1.5;di subbab 1.4;BELUM;;
-Persamaan;1.6;di subbab 1.4;BELUM;;
-Persamaan;1.7;di subbab 1.4;BELUM;;
-Contoh;1.4;Boyle dan Charles dalam praktik;BELUM;;
-Kuis cepat;1.4;Gelembung udara naik dari dasar danau sedalam 20 m ke permukaan. Kira-kira berapa kali volumenya bertambah bila suhunya tidak berubah? (Petu;BELUM;;
-Gambar;1.2;Isoterm Boyle untuk satu mol gas ideal pada tiga suhu. Kiri: *p* terhadap *V* berupa hiperbola. Kanan: *p* terhadap 1/*V* berupa garis lurus;BELUM;;
-Gambar;1.3;"Volume gas pada 1 bar terhadap suhu Celsius untuk tiga jumlah gas. Data hanya dapat diukur selama gas belum mencair (garis padat); perpanjan";BELUM;;
-Kotak awas;1.4;**Selalu pakai kelvin.** Kesalahan paling sering dalam soal gas adalah memasukkan suhu Celsius ke dalam perbandingan. Pemanasan dari 10 °C k;BELUM;;
-Subbab;1.5;Persamaan gas ideal dan pemakaiannya;BELUM;;
-Gagasan;1.5;Persamaan gas ideal.;BELUM;;
-Gagasan;1.5;tetapan gas;BELUM;;
-Gagasan;1.5;gas ideal;BELUM;;
-Gagasan;1.5;volume molar;BELUM;;
-Gagasan;1.5;massa molar;BELUM;;
-Gagasan;1.5;tekanan lebih;BELUM;;
-Gagasan;1.5;mutlak;BELUM;;
-Persamaan;1.8;di subbab 1.5;BELUM;;
-Persamaan;1.9;di subbab 1.5;BELUM;;
-Persamaan;1.10;di subbab 1.5;BELUM;;
-Contoh;1.5;Berapa mol gas di dalam tabung?;BELUM;;
-Contoh;1.6;Mengenali gas dari massa jenisnya;BELUM;;
-Contoh;1.7;Kantong udara mobil;BELUM;;
-Contoh;1.8;Tekanan ban setelah perjalanan;BELUM;;
-Kuis cepat;1.5;Dua labu bervolume sama pada suhu dan tekanan sama berisi H₂ dan CO₂. Labu mana yang mengandung lebih banyak molekul? Labu mana yang lebih b;BELUM;;
-Kotak inti;1.5;$$;BELUM;;
-Tabel;1.5;| Kondisi | *T* | *p* | $V_\text{m}$ |;BELUM;;
-Subbab;1.6;Campuran gas: hukum Dalton dan fraksi mol;BELUM;;
-Gagasan;1.6;tekanan parsial;BELUM;;
-Gagasan;1.6;hukum Dalton;BELUM;;
-Gagasan;1.6;fraksi molnya;BELUM;;
-Persamaan;1.11;di subbab 1.6;BELUM;;
-Persamaan;1.12;di subbab 1.6;BELUM;;
-Persamaan;1.13;di subbab 1.6;BELUM;;
-Contoh;1.9;Tekanan parsial udara;BELUM;;
-Contoh;1.10;Penyelam dan keracunan oksigen;BELUM;;
-Contoh;1.11;Gas yang ditampung di atas air;BELUM;;
-Kuis cepat;1.6;Sebuah wadah berisi 2,0 g H₂ dan 32 g O₂ dengan tekanan total 3,0 atm. Berapa tekanan parsial masing-masing gas?;BELUM;;
-Kotak inti;1.6;$$;BELUM;;
+Subbab;1.4;Hukum-hukum gas: Boyle, Charles, Avogadro;DIPERBAIKI;2.1–2.3;Pisahkan menurut besaran yang dijaga tetap.
+Gagasan;1.4;Hukum Boyle (1662).;DIPERBAIKI;2.1 Jejak ilmuwan;Kaitkan beda tinggi dengan tekanan absolut.
+Gagasan;1.4;isoterm;DIPINDAH;2.1;Penomoran dan istilah mengikuti susunan baru.
+Gagasan;1.4;Hukum Charles (1787) dan Gay-Lussac (1802).;DIPERBAIKI;2.2;Tahun ditelusuri pada bahan kuliah Michigan.
+Gagasan;1.4;isobar;DIPINDAH;2.2;Penomoran dan istilah mengikuti susunan baru.
+Gagasan;1.4;Asas Avogadro (1811).;DIPERBAIKI;2.3;Bedakan partikel berupa atom dan molekul.
+Gagasan;1.4;kelvin;DIPINDAH;2.2;Penomoran dan istilah mengikuti susunan baru.
+Gagasan;1.4;Selalu pakai kelvin.;DIPINDAH;2.2 Awas;Penomoran dan istilah mengikuti susunan baru.
+Persamaan;1.5;di subbab 1.4;DIPINDAH;Persamaan 2.1;Penomoran dan istilah mengikuti susunan baru.
+Persamaan;1.6;di subbab 1.4;DIPINDAH;Persamaan 2.2;Penomoran dan istilah mengikuti susunan baru.
+Persamaan;1.7;di subbab 1.4;DIPINDAH;Persamaan 2.3;Penomoran dan istilah mengikuti susunan baru.
+Contoh;1.4;Boyle dan Charles dalam praktik;DIPERBAIKI;Contoh 2.1 dan 2.2;Dua bagian dipisah sesuai hukum yang dipakai.
+Kuis cepat;1.4;Gelembung udara naik dari dasar danau sedalam 20 m ke permukaan. Kira-kira berapa kali volumenya bertambah bila suhunya tidak berubah? (Petu;DIPERBAIKI;Kuis cepat 2.1;Acuan permukaan dan batas asumsi ditambahkan.
+Gambar;1.2;Isoterm Boyle untuk satu mol gas ideal pada tiga suhu. Kiri: *p* terhadap *V* berupa hiperbola. Kanan: *p* terhadap 1/*V* berupa garis lurus;DIPERBAIKI;Gambar 2.3;Dihitung ulang dan dilengkapi grafik uji 2.1.
+Gambar;1.3;"Volume gas pada 1 bar terhadap suhu Celsius untuk tiga jumlah gas. Data hanya dapat diukur selama gas belum mencair (garis padat); perpanjan";DIPERBAIKI;Gambar 2.2;Rentang model dipisahkan dari ekstrapolasi, bukan data ukur.
+Kotak awas;1.4;**Selalu pakai kelvin.** Kesalahan paling sering dalam soal gas adalah memasukkan suhu Celsius ke dalam perbandingan. Pemanasan dari 10 °C k;DIPINDAH;2.2 Awas;Penomoran dan istilah mengikuti susunan baru.
+Subbab;1.5;Persamaan gas ideal dan pemakaiannya;DIPERBAIKI;2.4–2.5;Penentuan massa molar mendapat subbab tersendiri.
+Gagasan;1.5;Persamaan gas ideal.;DIPINDAH;2.4 Inti;Penomoran dan istilah mengikuti susunan baru.
+Gagasan;1.5;tetapan gas;DIPERBAIKI;2.4 Tabel satuan;Konversi J ke L bar dan L atm.
+Gagasan;1.5;gas ideal;DIPERBAIKI;2.4;Uji helium dan argon menggantikan generalisasi galat.
+Gagasan;1.5;volume molar;DIPINDAH;2.4 Tabel kondisi;Penomoran dan istilah mengikuti susunan baru.
+Gagasan;1.5;massa molar;DIPINDAH;2.5;Penomoran dan istilah mengikuti susunan baru.
+Gagasan;1.5;tekanan lebih;DIPERBAIKI;2.4 Contoh 2.6;Istilah tekanan ukur sesuai Bab 1.
+Gagasan;1.5;mutlak;DIPINDAH;2.4 Contoh 2.6;Penomoran dan istilah mengikuti susunan baru.
+Persamaan;1.8;di subbab 1.5;DIPINDAH;Persamaan 2.4;Penomoran dan istilah mengikuti susunan baru.
+Persamaan;1.9;di subbab 1.5;DIPINDAH;Persamaan 2.5;Penomoran dan istilah mengikuti susunan baru.
+Persamaan;1.10;di subbab 1.5;DIPINDAH;Persamaan 2.6;Penomoran dan istilah mengikuti susunan baru.
+Contoh;1.5;Berapa mol gas di dalam tabung?;DIPERBAIKI;Contoh 2.4;Dua pembulatan R dapat mengubah digit terakhir.
+Contoh;1.6;Mengenali gas dari massa jenisnya;DIPERBAIKI;Contoh 2.7;Identitas tidak unik, perlu pengukuran pendukung.
+Contoh;1.7;Kantong udara mobil;DIPERBAIKI;Contoh 2.5;Model stoikiometri dengan kondisi akhir, tanpa klaim waktu.
+Contoh;1.8;Tekanan ban setelah perjalanan;DIPERBAIKI;Contoh 2.6;Uji pengaruh pemuaian ban.
+Kuis cepat;1.5;Dua labu bervolume sama pada suhu dan tekanan sama berisi H₂ dan CO₂. Labu mana yang mengandung lebih banyak molekul? Labu mana yang lebih b;DIPERBAIKI;Kuis cepat 2.3;Asas Avogadro langsung diterapkan.
+Kotak inti;1.5;$$;DIPINDAH;2.4 Inti;Penomoran dan istilah mengikuti susunan baru.
+Tabel;1.5;| Kondisi | *T* | *p* | $V_\text{m}$ |;DIPERBAIKI;2.4 Tabel kondisi;Tambah 273,15 K pada 1 bar dan jelaskan presisi.
+Subbab;1.6;Campuran gas: hukum Dalton dan fraksi mol;DIPERBAIKI;2.6–2.7;Penampungan gas basah dipisahkan.
+Gagasan;1.6;tekanan parsial;DIPINDAH;2.6;Penomoran dan istilah mengikuti susunan baru.
+Gagasan;1.6;hukum Dalton;DIPINDAH;2.6;Penomoran dan istilah mengikuti susunan baru.
+Gagasan;1.6;fraksi molnya;DIPINDAH;2.6 Inti;Penomoran dan istilah mengikuti susunan baru.
+Persamaan;1.11;di subbab 1.6;DIPINDAH;Persamaan 2.7;Penomoran dan istilah mengikuti susunan baru.
+Persamaan;1.12;di subbab 1.6;DIPINDAH;Persamaan 2.8;Penomoran dan istilah mengikuti susunan baru.
+Persamaan;1.13;di subbab 1.6;DIPINDAH;Persamaan 2.9;Penomoran dan istilah mengikuti susunan baru.
+Contoh;1.9;Tekanan parsial udara;DIPERBAIKI;Contoh 2.8;Sisa komponen dihitung dan data udara ditandai ilustratif.
+Contoh;1.10;Penyelam dan keracunan oksigen;DIPERBAIKI;Contoh 2.9;Tekanan pembanding bukan ambang aman.
+Contoh;1.11;Gas yang ditampung di atas air;DIPERBAIKI;Contoh 2.10;Periksa tinggi permukaan, kejenuhan, galat dan gas sisa.
+Kuis cepat;1.6;Sebuah wadah berisi 2,0 g H₂ dan 32 g O₂ dengan tekanan total 3,0 atm. Berapa tekanan parsial masing-masing gas?;DIPERBAIKI;Kuis cepat 2.6;Syarat tidak bereaksi dinyatakan.
+Kotak inti;1.6;$$;DIPINDAH;2.6 Inti;Penomoran dan istilah mengikuti susunan baru.
 Pertanyaan;5;Mengapa kurva *V* terhadap *T* pada tekanan tetap untuk semua gas memotong volume nol pada suhu yang sama?;BELUM;;
 Pertanyaan;6;Jelaskan dengan gambaran molekul mengapa tekanan gas naik bila (a) volumenya dikecilkan, (b) suhunya dinaikkan.;BELUM;;
 Pertanyaan;7;Dalam kondisi apa gas nyata paling mendekati gas ideal, dan mengapa?;BELUM;;

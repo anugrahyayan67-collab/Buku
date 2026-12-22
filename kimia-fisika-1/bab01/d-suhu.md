@@ -22,7 +22,7 @@ Di sini $T/\mathrm{K}$ berarti angka yang kita peroleh jika suhu dinyatakan dala
 
 ### Bagaimana tekanan gas memberi tahu kita suhu?
 
-Pada termometer gas, kita menjaga jumlah gas dan volume wadah tetap selama membandingkan dua suhu. Saat gas dipanaskan, tekanannya naik. Kita membaca tekanan terhadap vakum, yaitu **tekanan absolut**. Pada gas yang cukup renggang, perbandingan dua tekanan absolut mendekati perbandingan suhu kelvinnya.
+Pada termometer gas, kita menjaga jumlah gas dan volume wadah tetap selama membandingkan dua suhu. Saat gas dipanaskan, tekanannya naik. Kita membaca tekanan terhadap ruang hampa (vakum), yaitu **tekanan absolut**. Pada gas yang cukup renggang, perbandingan dua tekanan absolut mendekati perbandingan suhu kelvinnya.
 
 Sebagai acuan, gunakan sel **titik tripel air**, tempat es, air cair, dan uap air berada bersama dalam kesetimbangan. Pada ketelitian yang kita perlukan, suhunya $T_3\approx273{,}16\ \mathrm{K}$. Jika tekanan gas dalam termometer pada suhu itu adalah $p_3$ dan pada suhu yang dicari adalah $p$, maka
 
@@ -35,7 +35,7 @@ Angka 273,16 K menyatakan suhu acuan percobaan ini. Angka 273,15 pada persamaan 
 ::: {.contoh}
 **Contoh 1.4 · Termometer gas bervolume tetap**
 
-Dalam percobaan ilustratif, termometer gas menunjukkan 26,66 kPa dalam sel titik tripel air dan 36,17 kPa dalam air yang mendidih. Kedua tekanan dinyatakan dalam kilopascal (kPa). Berapa suhu air mendidih menurut termometer ini?
+Dalam percobaan ilustratif, termometer gas menunjukkan 26,66 kPa dalam sel titik tripel air dan 36,17 kPa dalam air yang mendidih. Kedua tekanan adalah tekanan absolut dalam kilopascal (kPa). Berapa suhu air mendidih menurut termometer ini?
 
 **Perkiraan.** Tekanan naik sedikit lebih dari sepertiga nilai awal. Suhu kelvin seharusnya juga naik sedikit lebih dari sepertiganya.
 
@@ -55,8 +55,32 @@ $$
 **Memahami hasil.** Air dapat mendidih di bawah 100 °C bila tekanan di atas permukaannya cukup rendah. Angka 36,17 kPa adalah tekanan gas di dalam termometer. Untuk mengetahui tekanan di atas air, kita memerlukan pengukuran lain.
 :::
 
+::: {.terapan}
+**Terapan · Air mendidih di dua laboratorium**
+
+Di laboratorium pegunungan, berat udara di atas setiap meter persegi umumnya lebih kecil daripada di dekat pantai. Akibatnya, tekanan pada permukaan air dalam gelas terbuka lebih rendah. Saat dipanaskan, air menghasilkan uap yang tekanannya makin tinggi. Air mendidih ketika tekanan uap setimbangnya menyamai tekanan di atas permukaan, jika pengaruh kedalaman dan kelengkungan gelembung kita abaikan. Di pegunungan, syarat itu tercapai pada suhu lebih rendah.
+
+Jika kamu memakai air mendidih untuk memeriksa termometer, catat juga tekanan udara setempat. Menyetel alat agar selalu menunjukkan 100 °C saat air mendidih dapat menggeser semua bacaan berikutnya. Angka 97,5 °C pada contoh adalah hasil latihan dan tidak menetapkan titik didih untuk kota tertentu.
+:::
+
 Untuk menguji pendekatan (1.4), kita dapat mengulang percobaan dengan isian gas yang makin sedikit. Dalam setiap pasangan pengukuran, jumlah gas dan volumenya dijaga tetap. Kita lalu memperkirakan nilai yang didekati rasio $p/p_3$ ketika $p_3$ mendekati nol. Cara ini disebut **ekstrapolasi**. Kita tidak mengosongkan termometer lalu membagi dua tekanan nol. Dalam batas gas renggang, pengaruh jenis gas terhadap rasio itu makin kecil.
+
+Misalkan pengukuran pembanding dalam latihan ini memberi suhu acuan 370,50 K. Untuk menilai selisihnya terhadap ukuran besaran yang diukur, kita bagi besar selisih dengan nilai acuan. **Galat relatif** dalam persen menjadi
+
+$$
+\frac{|370{,}600045\ \mathrm{K}-370{,}50\ \mathrm{K}|}{370{,}50\ \mathrm{K}}\times100\%
+\approx0{,}027\%.
+$$
+
+Nilai ini menguji hasil pada data ilustrasi tersebut. Tanpa pemeriksaan alat dan pengulangan dengan isian berbeda, kita belum dapat memisahkan penyimpangan perilaku gas dari kesalahan pembacaan.
+
+### Di mana garis tekanan mencapai nol?
+
+Bayangkan suhu Celsius pada sumbu mendatar dan tekanan absolut pada sumbu tegak. Untuk satu isian gas renggang pada volume tetap, setiap penurunan suhu sebesar satu kelvin menurunkan tekanan hampir sama banyaknya. Jika garis lurus itu kita perpanjang ke kiri, tekanannya mencapai nol di sekitar −273,15 °C. Itulah letak 0 K. Memperpanjang garis lebih jauh akan menuntut tekanan absolut negatif, padahal tumbukan molekul gas pada dinding hanya dapat mendorong dinding ke luar.
+
+Garis ini membantu kita memahami asal titik nol skala mutlak. Gas nyata dapat mengembun jauh sebelum mencapai titik itu, sehingga kita tidak dapat mengikuti garis sampai ujungnya dengan mendinginkan satu tabung. Perhatikan pula perbedaannya dengan percobaan sebelumnya. Di sana kita mengurangi isian gas pada suhu acuan tetap. Di sini kita membayangkan pendinginan pada jumlah gas tetap.
 
 ::: {.kuis}
 **Kuis cepat 1.4** Suhu sebuah ruangan naik dari 20 °C menjadi 30 °C. Apakah suhu termodinamikanya naik 50%? Berapa kenaikan relatifnya dalam kelvin?
 :::
+

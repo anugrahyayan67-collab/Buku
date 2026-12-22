@@ -1,80 +1,80 @@
 ﻿jenis;nomor lama;isi lama;status;lokasi baru;catatan
-Pembuka;P;paragraf pembuka, pertanyaan pembuka, dan tujuan belajar bab lama;BELUM;;
-Subbab;1.1;Sistem, lingkungan, dan variabel keadaan;BELUM;;
-Gagasan;1.1;sistem;BELUM;;
-Gagasan;1.1;lingkungan;BELUM;;
-Gagasan;1.1;materi;BELUM;;
-Gagasan;1.1;energi;BELUM;;
-Gagasan;1.1;Sistem terbuka;BELUM;;
-Gagasan;1.1;Sistem tertutup;BELUM;;
-Gagasan;1.1;Sistem terisolasi;BELUM;;
-Gagasan;1.1;keadaannya;BELUM;;
-Gagasan;1.1;variabel keadaan;BELUM;;
-Gagasan;1.1;ekstensif;BELUM;;
-Gagasan;1.1;intensif;BELUM;;
-Gagasan;1.1;volume molar;BELUM;;
-Gagasan;1.1;arah;BELUM;;
-Gagasan;1.1;berapa banyak;BELUM;;
-Contoh;1.1;Mengenali jenis sistem dan variabel;BELUM;;
-Kuis cepat;1.1;Sebuah balon karet berisi helium dibiarkan di bawah terik matahari. Apakah balon itu sistem terbuka, tertutup, atau terisolasi bila kita men;BELUM;;
-Subbab;1.2;Kesetimbangan termal, hukum ke-nol, dan suhu;BELUM;;
-Gagasan;1.2;kesetimbangan termal;BELUM;;
-Gagasan;1.2;Hukum ke-nol termodinamika.;BELUM;;
-Gagasan;1.2;suhu;BELUM;;
-Gagasan;1.2;mendefinisikan;BELUM;;
-Gagasan;1.2;titik tripelnya;BELUM;;
-Gagasan;1.2;kelvin;BELUM;;
-Gagasan;1.2;nol mutlak;BELUM;;
-Persamaan;1.1;di subbab 1.2;BELUM;;
-Persamaan;1.2;di subbab 1.2;BELUM;;
-Contoh;1.2;Termometer gas bervolume tetap;BELUM;;
-Kuis cepat;1.2;"Suhu sebuah ruangan naik dari 20 °C menjadi 30 °C. Apakah suhunya naik ""50%""? Berapa kenaikan relatifnya dalam kelvin?";BELUM;;
-Kotak inti;1.2;**Hukum ke-nol termodinamika.** Jika benda A berada dalam kesetimbangan termal dengan benda B, dan B berada dalam kesetimbangan termal denga;BELUM;;
-Subbab;1.3;Tekanan dan cara mengukurnya;BELUM;;
-Gagasan;1.3;pascal;BELUM;;
-Gagasan;1.3;tekanan standar;BELUM;;
-Gagasan;1.3;barometer;BELUM;;
-Gagasan;1.3;manometer;BELUM;;
-Gagasan;1.3;mutlak;BELUM;;
-Gagasan;1.3;selisih;BELUM;;
-Gagasan;1.3;lebih kuat;BELUM;;
-Gagasan;1.3;rendah;BELUM;;
-Gagasan;1.3;Tekanan, bukan gaya.;BELUM;;
-Persamaan;1.3;di subbab 1.3;BELUM;;
-Persamaan;1.4;di subbab 1.3;BELUM;;
-Contoh;1.3;Manometer ujung terbuka;BELUM;;
-Kuis cepat;1.3;Mengapa tekanan udara di puncak gunung lebih rendah daripada di pantai? Pakai gagasan persamaan (1.4).;BELUM;;
-Gambar;1.1;Barometer (kiri) dan manometer ujung terbuka (kanan). Pada barometer, berat kolom raksa setinggi *h* diimbangi tekanan udara pada permukaan ;BELUM;;
-Kotak awas;1.3;**Tekanan, bukan gaya.** Gas dalam labu kecil dan gas dalam tangki besar dapat bertekanan sama, walaupun gaya total pada dinding tangki jauh;BELUM;;
-Tabel;1.3;| Satuan | Nilai dalam Pa | Keterangan |;BELUM;;
-Pertanyaan;1;Mengapa termodinamika dapat bekerja dengan sistem tanpa mengetahui susunan molekulnya, padahal setiap besaran makroskopik berasal dari molek;BELUM;;
-Pertanyaan;2;Mengapa suhu tidak dapat didefinisikan tanpa hukum ke-nol?;BELUM;;
-Pertanyaan;3;Apa keuntungan termometer gas dibanding termometer raksa untuk mendefinisikan skala suhu?;BELUM;;
-Pertanyaan;4;Mengapa IUPAC memilih 1 bar, bukan 1 atm, sebagai tekanan standar?;BELUM;;
-Soal;S1;Air panas di dalam termos yang tertutup rapat dan berdinding hampa sempurna termasuk sistem apa?;BELUM;;
-Soal;S2;Manakah besaran intensif: tekanan, volume, energi dalam, massa jenis, fraksi mol, jumlah zat?;BELUM;;
-Soal;S3;Massa jenis air cair pada 25 °C adalah 0,997 g cm⁻³. Berapa volume molarnya?;BELUM;;
-Soal;S4;Jelaskan mengapa konsentrasi molar (mol L⁻¹) adalah besaran intensif walaupun dihitung dari dua besaran ekstensif.;BELUM;;
-Soal;S5;Sebuah sel bahan bakar menerima H₂ dan O₂ dari tabung, mengeluarkan uap air, dan menghasilkan listrik. Termasuk sistem apa, dan apa saja yan;BELUM;;
-Soal;S6;Berapa mol air terdapat dalam 1,00 m³ air cair (ρ = 0,997 g cm⁻³)? Apakah jumlah zat besaran intensif atau ekstensif?;BELUM;;
-Soal;S7;Sebutkan dua variabel keadaan yang cukup untuk menentukan keadaan 1 mol gas murni, dan jelaskan mengapa variabel ketiga tidak bebas.;BELUM;;
-Soal;S8;Kopi panas dalam cangkir terbuka: sistem apa, dan apa yang melintasi batasnya?;BELUM;;
-Soal;S9;Nyatakan 37,0 °C dalam kelvin dan 77 K dalam derajat Celsius.;BELUM;;
-Soal;S10;Termometer gas bervolume tetap menunjukkan 6,69 kPa pada titik tripel air dan 9,02 kPa di dalam suatu cairan. Berapa suhu cairan itu?;BELUM;;
-Soal;S11;Termometer gas yang sama menunjukkan $p_3$ pada titik tripel air. Berapa tekanannya pada 0 °C, dinyatakan sebagai pecahan $p_3$?;BELUM;;
-Soal;S12;Suhu naik dari 20 °C menjadi 30 °C. Berapa persen kenaikan suhu termodinamikanya?;BELUM;;
-Soal;S13;Dua benda A dan C tidak pernah bersentuhan, tetapi termometer yang sama menunjukkan bacaan yang sama pada keduanya. Hukum apa yang menjamin ;BELUM;;
-Soal;S14;Mengapa dua termometer gas yang diisi gas berbeda (misalnya He dan CO₂) dapat memberi bacaan yang sedikit berbeda untuk benda yang sama, dan;BELUM;;
-Soal;S15;Pada suhu berapa skala Celsius dan Fahrenheit menunjukkan angka yang sama? Nyatakan juga 310,15 K dalam °F.;BELUM;;
-Soal;S16;Termometer gas bervolume tetap menunjukkan 0,0500 bar di titik tripel air dan 0,0683 bar di dalam air mendidih. Berapa suhu air mendidih men;BELUM;;
-Soal;S17;Mengapa skala kelvin tidak memakai tanda derajat, dan mengapa selisih 1 K sama dengan selisih 1 °C?;BELUM;;
-Soal;S18;Nyatakan 1,00 atm dalam kPa, bar, dan torr.;BELUM;;
-Soal;S19;Barometer menunjukkan 755 mmHg. Berapa tekanannya dalam kPa?;BELUM;;
-Soal;S20;Berapa tinggi kolom etanol ($\rho = 789$ kg m⁻³) yang ditopang tekanan 1,00 atm?;BELUM;;
-Soal;S21;@mano [P] Gas di dalam labu disambungkan ke manometer raksa ujung terbuka. Raksa di kaki yang tersambung ke labu 42 mm **lebih tinggi** dari;BELUM;;
-Soal;S22;Berapa tekanan total yang dialami penyelam pada kedalaman 50 m di laut ($\rho = 1025$ kg m⁻³)?;BELUM;;
-Soal;S23;Berapa gaya total udara pada satu sisi kaca jendela seluas 1,00 m² pada tekanan 1,00 atm? Mengapa kaca itu tidak pecah?;BELUM;;
-Soal;S24;Berapa tinggi kolom air (ρ = 997 kg m⁻³) yang setara dengan 1,00 atm? Mengapa barometer air tidak praktis?;BELUM;;
-Soal;S25;Ban sepeda dipompa sampai pengukur menunjukkan 32 psi (1 psi = 6,895 kPa). Berapa tekanan mutlak di dalam ban dalam kPa?;BELUM;;
-Soal;S26;Manometer berisi minyak (ρ = 850 kg m⁻³) menunjukkan selisih tinggi 18,0 cm. Berapa selisih tekanannya dalam Pa dan dalam mmHg?;BELUM;;
-Pembahasan;mano;;BELUM;;
+Pembuka;P;paragraf pembuka, pertanyaan pembuka, dan tujuan belajar bab lama;DIPERBAIKI;Pembuka Bab 1;Dua acuan menggantikan parfum. Pertanyaan hukum gas dan teori kinetik terkait Bab 2–3. Klaim difusi tanpa angin dibuang karena keliru.
+Subbab;1.1;Sistem, lingkungan, dan variabel keadaan;DIPERBAIKI;1.1, 1.3, 1.6;Dipisah agar pembagian sampel mendahului lintasan.
+Gagasan;1.1;sistem;DIPINDAH;1.1;Urutan mengikuti kartu Bab 1.
+Gagasan;1.1;lingkungan;DIPINDAH;1.1;Urutan mengikuti kartu Bab 1.
+Gagasan;1.1;materi;DIPINDAH;1.1;Urutan mengikuti kartu Bab 1.
+Gagasan;1.1;energi;DIPINDAH;1.1;Urutan mengikuti kartu Bab 1.
+Gagasan;1.1;Sistem terbuka;DIPINDAH;1.1;Urutan mengikuti kartu Bab 1.
+Gagasan;1.1;Sistem tertutup;DIPINDAH;1.1;Urutan mengikuti kartu Bab 1.
+Gagasan;1.1;Sistem terisolasi;DIPINDAH;1.1;Urutan mengikuti kartu Bab 1.
+Gagasan;1.1;keadaannya;DIPINDAH;1.6;Urutan mengikuti kartu Bab 1.
+Gagasan;1.1;variabel keadaan;DIPINDAH;1.6;Urutan mengikuti kartu Bab 1.
+Gagasan;1.1;ekstensif;DIPERBAIKI;1.3;Sampel seragam, arah bergantung pada batas yang memungkinkan perpindahan.
+Gagasan;1.1;intensif;DIPERBAIKI;1.3;Sampel seragam, arah bergantung pada batas yang memungkinkan perpindahan.
+Gagasan;1.1;volume molar;DIPERBAIKI;1.3;Sampel seragam, arah bergantung pada batas yang memungkinkan perpindahan.
+Gagasan;1.1;arah;DIPERBAIKI;1.3;Sampel seragam, arah bergantung pada batas yang memungkinkan perpindahan.
+Gagasan;1.1;berapa banyak;DIPERBAIKI;1.3;Sampel seragam, arah bergantung pada batas yang memungkinkan perpindahan.
+Contoh;1.1;Mengenali jenis sistem dan variabel;DIPERBAIKI;Contoh 1.1 dan 1.3;Batas dan syarat diperjelas. Data contoh ilustratif.
+Kuis cepat;1.1;Sebuah balon karet berisi helium dibiarkan di bawah terik matahari. Apakah balon itu sistem terbuka, tertutup, atau terisolasi bila kita men;DIPERBAIKI;Kuis cepat 1.1;Urutan mengikuti kartu Bab 1.
+Subbab;1.2;Kesetimbangan termal, hukum ke-nol, dan suhu;DIPINDAH;1.4;Urutan mengikuti kartu Bab 1.
+Gagasan;1.2;kesetimbangan termal;DIPINDAH;1.4;Urutan mengikuti kartu Bab 1.
+Gagasan;1.2;Hukum ke-nol termodinamika.;DIPINDAH;1.4;Urutan mengikuti kartu Bab 1.
+Gagasan;1.2;suhu;DIPINDAH;1.4;Urutan mengikuti kartu Bab 1.
+Gagasan;1.2;mendefinisikan;DIPERBAIKI;1.4;Kelvin didefinisikan lewat tetapan Boltzmann. Rasio tekanan berlaku sebagai pendekatan.
+Gagasan;1.2;titik tripelnya;DIPINDAH;1.4;Urutan mengikuti kartu Bab 1.
+Gagasan;1.2;kelvin;DIPINDAH;1.4;Urutan mengikuti kartu Bab 1.
+Gagasan;1.2;nol mutlak;DIPINDAH;1.4;Urutan mengikuti kartu Bab 1.
+Persamaan;1.1;di subbab 1.2;DIPERBAIKI;Persamaan 1.4;Urutan mengikuti kartu Bab 1.
+Persamaan;1.2;di subbab 1.2;DIPERBAIKI;Persamaan 1.3;Urutan mengikuti kartu Bab 1.
+Contoh;1.2;Termometer gas bervolume tetap;DIPERBAIKI;Contoh 1.4;Batas dan syarat diperjelas. Data contoh ilustratif.
+Kuis cepat;1.2;"Suhu sebuah ruangan naik dari 20 °C menjadi 30 °C. Apakah suhunya naik ""50%""? Berapa kenaikan relatifnya dalam kelvin?";DIPERBAIKI;Kuis cepat 1.4;Urutan mengikuti kartu Bab 1.
+Kotak inti;1.2;**Hukum ke-nol termodinamika.** Jika benda A berada dalam kesetimbangan termal dengan benda B, dan B berada dalam kesetimbangan termal denga;DIPINDAH;1.4;Urutan mengikuti kartu Bab 1.
+Subbab;1.3;Tekanan dan cara mengukurnya;DIPINDAH;1.5;Urutan mengikuti kartu Bab 1.
+Gagasan;1.3;pascal;DIPINDAH;1.5;Urutan mengikuti kartu Bab 1.
+Gagasan;1.3;tekanan standar;DIPINDAH;1.5;Urutan mengikuti kartu Bab 1.
+Gagasan;1.3;barometer;DIPINDAH;1.5;Urutan mengikuti kartu Bab 1.
+Gagasan;1.3;manometer;DIPINDAH;1.5;Urutan mengikuti kartu Bab 1.
+Gagasan;1.3;mutlak;DIPINDAH;1.5;Urutan mengikuti kartu Bab 1.
+Gagasan;1.3;selisih;DIPINDAH;1.5;Urutan mengikuti kartu Bab 1.
+Gagasan;1.3;lebih kuat;DIPINDAH;1.5;Urutan mengikuti kartu Bab 1.
+Gagasan;1.3;rendah;DIPINDAH;1.5;Urutan mengikuti kartu Bab 1.
+Gagasan;1.3;Tekanan, bukan gaya.;DIPINDAH;1.5;Urutan mengikuti kartu Bab 1.
+Persamaan;1.3;di subbab 1.3;DIPERBAIKI;Persamaan 1.5;Urutan mengikuti kartu Bab 1.
+Persamaan;1.4;di subbab 1.3;DIPERBAIKI;Persamaan 1.7;Selisih tekanan, sehingga tekanan di permukaan ikut diperhitungkan.
+Contoh;1.3;Manometer ujung terbuka;DIPERBAIKI;Contoh 1.6;Batas dan syarat diperjelas. Data contoh ilustratif.
+Kuis cepat;1.3;Mengapa tekanan udara di puncak gunung lebih rendah daripada di pantai? Pakai gagasan persamaan (1.4).;DIPERBAIKI;Kuis cepat 1.5;Urutan mengikuti kartu Bab 1.
+Gambar;1.1;Barometer (kiri) dan manometer ujung terbuka (kanan). Pada barometer, berat kolom raksa setinggi *h* diimbangi tekanan udara pada permukaan ;DIPERBAIKI;Gambar 1.2;Ujung tabung ke bak dibuka pada sketsa baru.
+Kotak awas;1.3;**Tekanan, bukan gaya.** Gas dalam labu kecil dan gas dalam tangki besar dapat bertekanan sama, walaupun gaya total pada dinding tangki jauh;DIPERBAIKI;1.5;Urutan mengikuti kartu Bab 1.
+Tabel;1.3;| Satuan | Nilai dalam Pa | Keterangan |;DIPINDAH;1.5 Satuan tekanan;Urutan mengikuti kartu Bab 1.
+Pertanyaan;1;Mengapa termodinamika dapat bekerja dengan sistem tanpa mengetahui susunan molekulnya, padahal setiap besaran makroskopik berasal dari molek;DIPERBAIKI;Pertanyaan 1;Batas makroskopik
+Pertanyaan;2;Mengapa suhu tidak dapat didefinisikan tanpa hukum ke-nol?;DIPERBAIKI;Pertanyaan 7;Peran termometer
+Pertanyaan;3;Apa keuntungan termometer gas dibanding termometer raksa untuk mendefinisikan skala suhu?;DIPERBAIKI;Pertanyaan 8;Ekstrapolasi gas
+Pertanyaan;4;Mengapa IUPAC memilih 1 bar, bukan 1 atm, sebagai tekanan standar?;DIPERBAIKI;Pertanyaan 10;Perbandingan acuan menggantikan dugaan motif IUPAC
+Soal;S1;Air panas di dalam termos yang tertutup rapat dan berdinding hampa sempurna termasuk sistem apa?;DIPERBAIKI;Soal 1;Isolasi mencakup energi seluruh selubung.
+Soal;S2;Manakah besaran intensif: tekanan, volume, energi dalam, massa jenis, fraksi mol, jumlah zat?;DIPERBAIKI;Soal 17;Bagian mol dijelaskan tanpa mendahului 2.6.
+Soal;S3;Massa jenis air cair pada 25 °C adalah 0,997 g cm⁻³. Berapa volume molarnya?;DIPERBAIKI;Soal 18;Massa molar ditambahkan, ketelitian mengikuti massa jenis.
+Soal;S4;Jelaskan mengapa konsentrasi molar (mol L⁻¹) adalah besaran intensif walaupun dihitung dari dua besaran ekstensif.;DIPERBAIKI;Soal 19;Definisi konsentrasi dalam soal.
+Soal;S5;Sebuah sel bahan bakar menerima H₂ dan O₂ dari tabung, mengeluarkan uap air, dan menghasilkan listrik. Termasuk sistem apa, dan apa saja yan;DIPERBAIKI;Soal 3;Aliran kalor dinyatakan eksplisit.
+Soal;S6;Berapa mol air terdapat dalam 1,00 m³ air cair (ρ = 0,997 g cm⁻³)? Apakah jumlah zat besaran intensif atau ekstensif?;DIPERBAIKI;Soal 14;Tambahan konversi volume.
+Soal;S7;Sebutkan dua variabel keadaan yang cukup untuk menentukan keadaan 1 mol gas murni, dan jelaskan mengapa variabel ketiga tidak bebas.;DIPERBAIKI;Soal 43;Satu fase dan solusi tunggal.
+Soal;S8;Kopi panas dalam cangkir terbuka: sistem apa, dan apa yang melintasi batasnya?;DIPINDAH;Soal 2;Tujuan asli dipertahankan.
+Soal;S9;Nyatakan 37,0 °C dalam kelvin dan 77 K dalam derajat Celsius.;DIPERBAIKI;Soal 25;Ketelitian satu desimal untuk 37,0 °C.
+Soal;S10;Termometer gas bervolume tetap menunjukkan 6,69 kPa pada titik tripel air dan 9,02 kPa di dalam suatu cairan. Berapa suhu cairan itu?;DIPERBAIKI;Soal 26;Pembulatan satuan setelah konversi.
+Soal;S11;Termometer gas yang sama menunjukkan $p_3$ pada titik tripel air. Berapa tekanannya pada 0 °C, dinyatakan sebagai pecahan $p_3$?;DIPERBAIKI;Soal 27;Ketelitian rasio dinyatakan.
+Soal;S12;Suhu naik dari 20 °C menjadi 30 °C. Berapa persen kenaikan suhu termodinamikanya?;DIPINDAH;Soal 28;Tujuan asli dipertahankan.
+Soal;S13;Dua benda A dan C tidak pernah bersentuhan, tetapi termometer yang sama menunjukkan bacaan yang sama pada keduanya. Hukum apa yang menjamin ;DIPINDAH;Soal 29;Tujuan asli dipertahankan.
+Soal;S14;Mengapa dua termometer gas yang diisi gas berbeda (misalnya He dan CO₂) dapat memberi bacaan yang sedikit berbeda untuk benda yang sama, dan;DIPINDAH;Soal 30;Tujuan asli dipertahankan.
+Soal;S15;Pada suhu berapa skala Celsius dan Fahrenheit menunjukkan angka yang sama? Nyatakan juga 310,15 K dalam °F.;DIPERBAIKI;Soal 31;Hubungan skala disediakan.
+Soal;S16;Termometer gas bervolume tetap menunjukkan 0,0500 bar di titik tripel air dan 0,0683 bar di dalam air mendidih. Berapa suhu air mendidih men;DIPERBAIKI;Soal 32;Tiga angka penting.
+Soal;S17;Mengapa skala kelvin tidak memakai tanda derajat, dan mengapa selisih 1 K sama dengan selisih 1 °C?;DIPINDAH;Soal 33;Tujuan asli dipertahankan.
+Soal;S18;Nyatakan 1,00 atm dalam kPa, bar, dan torr.;DIPERBAIKI;Soal 34;Tiga angka penting.
+Soal;S19;Barometer menunjukkan 755 mmHg. Berapa tekanannya dalam kPa?;DIPERBAIKI;Soal 35;Tempat desimal diminta.
+Soal;S20;Berapa tinggi kolom etanol ($\rho = 789$ kg m⁻³) yang ditopang tekanan 1,00 atm?;DIPERBAIKI;Soal 36;Anggapan tekanan uap dinyatakan.
+Soal;S21;@mano [P] Gas di dalam labu disambungkan ke manometer raksa ujung terbuka. Raksa di kaki yang tersambung ke labu 42 mm **lebih tinggi** dari;DIPERBAIKI;Soal 37;Pembahasan diperluas.
+Soal;S22;Berapa tekanan total yang dialami penyelam pada kedalaman 50 m di laut ($\rho = 1025$ kg m⁻³)?;DIPERBAIKI;Soal 38;50,0 m dan tekanan permukaan diberikan.
+Soal;S23;Berapa gaya total udara pada satu sisi kaca jendela seluas 1,00 m² pada tekanan 1,00 atm? Mengapa kaca itu tidak pecah?;DIPERBAIKI;Soal 39;Tekanan di sisi lain dinyatakan.
+Soal;S24;Berapa tinggi kolom air (ρ = 997 kg m⁻³) yang setara dengan 1,00 atm? Mengapa barometer air tidak praktis?;DIPERBAIKI;Soal 40;Dibedakan dari pembulatan massa jenis di 1.5.
+Soal;S25;Ban sepeda dipompa sampai pengukur menunjukkan 32 psi (1 psi = 6,895 kPa). Berapa tekanan mutlak di dalam ban dalam kPa?;DIPERBAIKI;Soal 41;Acuan udara dan pembulatan diberikan.
+Soal;S26;Manometer berisi minyak (ρ = 850 kg m⁻³) menunjukkan selisih tinggi 18,0 cm. Berapa selisih tekanannya dalam Pa dan dalam mmHg?;DIPERBAIKI;Soal 42;Tiga angka penting pada massa jenis.
+Pembahasan;mano;;DIPERBAIKI;Pembahasan soal 37;Tanda dibuktikan pada satu ketinggian.

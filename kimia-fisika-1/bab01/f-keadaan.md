@@ -19,7 +19,9 @@ Urutan perubahan yang membawa sistem dari keadaan awal ke keadaan akhir disebut 
 
 Sampel gas murni dalam tabung kaku tertutup mula-mula setimbang pada 20,0 °C. Pada percobaan A kita memanaskannya langsung sampai 25,0 °C. Setelah mengembalikan sampel ke keadaan awal, pada percobaan B kita memanaskannya sampai 40,0 °C lalu mendinginkannya sampai 25,0 °C. Gas tetap dalam satu fase dan tidak bereaksi. Bandingkan perubahan suhu dan suhu tertinggi pada kedua lintasan. Anggap suhu merata sepanjang percobaan.
 
-**Penyelesaian.** Pada lintasan A perubahan suhu adalah $25{,}0\,{}^\circ\mathrm{C}-20{,}0\,{}^\circ\mathrm{C}=5{,}0\ \mathrm{K}$. Pada lintasan B, kita jumlahkan perubahan bertanda pada kedua tahap,
+**Perkiraan.** Kedua percobaan memiliki suhu awal yang sama dan suhu akhir yang sama. Kenaikan tambahan pada lintasan B akan diimbangi oleh penurunan selama pendinginan, tetapi suhu tertingginya pasti lebih besar.
+
+**Penyelesaian.** Pada lintasan A perubahan suhu adalah $25{,}0\,{}^\circ\mathrm{C}-20{,}0\,{}^\circ\mathrm{C}=5{,}0\ \mathrm{K}$. Pada lintasan B, kita jumlahkan perubahan bertanda pada kedua tahap. Lambang $\Delta$ menyatakan nilai akhir dikurangi nilai awal, sehingga pendinginan memberi sumbangan negatif.
 
 $$
 \Delta T_\mathrm{B}=20{,}0\ \mathrm{K}-15{,}0\ \mathrm{K}=5{,}0\ \mathrm{K}.
@@ -33,3 +35,4 @@ Suhu tertinggi pada A adalah 25,0 °C dan pada B adalah 40,0 °C.
 ::: {.kuis}
 **Kuis cepat 1.6** Seorang mahasiswa hanya menyimpan suhu awal dan akhir kedua percobaan. Dapatkah ia menghitung perubahan suhu total? Dapatkah ia menentukan berapa kali arah perubahan suhu berbalik? Jelaskan.
 :::
+

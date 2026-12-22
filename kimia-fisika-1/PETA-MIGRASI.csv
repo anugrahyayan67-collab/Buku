@@ -1,23 +1,23 @@
 subbab lama,judul lama,bab baru,judul bab baru,status,lokasi akhir
-1.1,"Sistem, lingkungan, dan variabel keadaan",1,"Sistem, pengukuran, dan keadaan",BELUM,
-1.2,"Kesetimbangan termal, hukum ke-nol, dan suhu",1,"Sistem, pengukuran, dan keadaan",BELUM,
-1.3,Tekanan dan cara mengukurnya,1,"Sistem, pengukuran, dan keadaan",BELUM,
-1.4,"Hukum-hukum gas: Boyle, Charles, Avogadro",2,Gas ideal sebagai model yang dapat diuji,BELUM,
-1.5,Persamaan gas ideal dan pemakaiannya,2,Gas ideal sebagai model yang dapat diuji,BELUM,
-1.6,Campuran gas: hukum Dalton dan fraksi mol,2,Gas ideal sebagai model yang dapat diuji,BELUM,
+1.1,"Sistem, lingkungan, dan variabel keadaan",1,"Sistem, pengukuran, dan keadaan","SELESAI, menunggu dibaca","1.1, 1.3, 1.6"
+1.2,"Kesetimbangan termal, hukum ke-nol, dan suhu",1,"Sistem, pengukuran, dan keadaan","SELESAI, menunggu dibaca",1.4
+1.3,Tekanan dan cara mengukurnya,1,"Sistem, pengukuran, dan keadaan","SELESAI, menunggu dibaca",1.5
+1.4,"Hukum-hukum gas: Boyle, Charles, Avogadro",2,Gas ideal sebagai model yang dapat diuji,MATERI SAJA,2.1–2.3
+1.5,Persamaan gas ideal dan pemakaiannya,2,Gas ideal sebagai model yang dapat diuji,MATERI SAJA,2.4–2.5
+1.6,Campuran gas: hukum Dalton dan fraksi mol,2,Gas ideal sebagai model yang dapat diuji,MATERI SAJA,2.6–2.7
 1.7,Teori kinetik: dari tumbukan molekul ke tekanan,3,Gerak molekul dan perpindahan gas,BELUM,
 1.8,Kelajuan molekul dan sebaran Maxwell–Boltzmann,3,Gerak molekul dan perpindahan gas,BELUM,
 1.9,Efusi dan difusi: hukum Graham,3,Gerak molekul dan perpindahan gas,BELUM,
 1.10,Tumbukan antarmolekul dan jalan bebas rata-rata,3,Gerak molekul dan perpindahan gas,BELUM,
-2.1,Penyimpangan dari gas ideal: faktor kompresi,4,Gas nyata dan batas model ideal,BELUM,
-2.2,Gaya antarmolekul dan potensial Lennard-Jones,4,Gas nyata dan batas model ideal,BELUM,
-2.3,Persamaan van der Waals,4,Gas nyata dan batas model ideal,BELUM,
-2.4,Isoterm gas nyata dan pencairan gas,4,Gas nyata dan batas model ideal,BELUM,
-2.5,Titik kritis dan tetapan kritis,4,Gas nyata dan batas model ideal,BELUM,
-2.6,Hukum keadaan sehubungan,4,Gas nyata dan batas model ideal,BELUM,
-2.7,Persamaan virial dan suhu Boyle,4,Gas nyata dan batas model ideal,BELUM,
-2.8,Persamaan keadaan lain,4,Gas nyata dan batas model ideal,BELUM,
-2.10,Fluida superkritis,4,Gas nyata dan batas model ideal,BELUM,
+2.1,Penyimpangan dari gas ideal: faktor kompresi,4,Gas nyata dan batas model ideal,"SELESAI, menunggu dibaca",4.1
+2.2,Gaya antarmolekul dan potensial Lennard-Jones,4,Gas nyata dan batas model ideal,"SELESAI, menunggu dibaca",4.2–4.3
+2.3,Persamaan van der Waals,4,Gas nyata dan batas model ideal,"SELESAI, menunggu dibaca",4.4
+2.4,Isoterm gas nyata dan pencairan gas,4,Gas nyata dan batas model ideal,"SELESAI, menunggu dibaca",4.5
+2.5,Titik kritis dan tetapan kritis,4,Gas nyata dan batas model ideal,"SELESAI, menunggu dibaca",4.6
+2.6,Hukum keadaan sehubungan,4,Gas nyata dan batas model ideal,"SELESAI, menunggu dibaca",4.6
+2.7,Persamaan virial dan suhu Boyle,4,Gas nyata dan batas model ideal,"SELESAI, menunggu dibaca",4.7
+2.8,Persamaan keadaan lain,4,Gas nyata dan batas model ideal,"SELESAI, menunggu dibaca",4.8
+2.10,Fluida superkritis,4,Gas nyata dan batas model ideal,"SELESAI, menunggu dibaca",4.9
 3.1,Energi dalam dan fungsi keadaan,5,"Energi, kalor, dan kerja",BELUM,
 3.2,Kerja ekspansi,5,"Energi, kalor, dan kerja",BELUM,
 3.3,Proses reversibel dan tak reversibel,5,"Energi, kalor, dan kerja",BELUM,

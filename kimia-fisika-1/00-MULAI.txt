@@ -1,8 +1,10 @@
-KIMIA FISIKA 1  /  INDUK 01  /  EDISI PERTAMA, SUSUN ULANG
+KIMIA FISIKA 1  /  INDUK 02  /  EDISI PERTAMA, SUSUN ULANG
 
-Proyek ini sama untuk semua akun. Baca LANJUT.md (keadaan terakhir) lalu ATURAN.md (cara kerja).
+Proyek ini sama untuk semua akun. Baca LANJUT.md (keadaan terakhir), standar/PANDUAN-SEPTIAN.md sampai penanda
+akhirnya (pedoman utama), lalu ATURAN.md (cara kerja).
 Kerjakan hanya bab yang diminta di chat, sampai lolos alat/gerbang.py.
 
+PROMPT.md                   prompt siap tempel
 ATURAN.md, KESEPAKATAN.md   aturan aktif, simbol, istilah
 RANCANGAN-Rev04.txt         rancangan utuh dari Septian
 standar/                    gaya bahasa, narasi, cara mengajar, visual, audit, panduan seri

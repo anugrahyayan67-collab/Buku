@@ -6,6 +6,8 @@ Dalam 2,00 bar terdapat tiga **angka penting**. Kedua nol di belakang koma membe
 
 Pedoman itu belum memberi tahu kita seberapa dekat bacaan dengan nilai yang hendak diukur. Sebuah alat dapat menampilkan angka sampai 0,01 bar dan tetap menyimpang 0,05 bar jika titik nolnya bergeser. Selang terkecil yang dapat dibedakan alat disebut **resolusi**. Untuk menilai **ketidakpastian pengukuran**, kita juga perlu memperhatikan penyebaran bacaan berulang, hasil kalibrasi, dan kondisi pengukuran.
 
+Pengulangan pada keadaan tetap membantu kita menilai sebaran acak. Jika titik nol bergeser, semua bacaan dapat bergeser searah. Merata-ratakan banyak bacaan tidak menghilangkan galat sistematik semacam itu. Periksa alat terhadap acuan yang diketahui sebelum menambah banyaknya pengulangan.
+
 Dalam contoh berikut, tanda $\pm$ menyatakan batas simpangan yang kita andaikan untuk latihan. Jadi $(2{,}00\pm0{,}02)\ \mathrm{bar}$ mengizinkan nilai dari 1,98 bar sampai 2,02 bar. Jika sebuah laporan menyajikan ketidakpastian statistik, kita perlu membaca keterangan tentang arti selangnya sebelum menafsirkannya sebagai batas.
 
 ::: {.contoh}
@@ -14,6 +16,8 @@ Dalam contoh berikut, tanda $\pm$ menyatakan batas simpangan yang kita andaikan 
 Pada satu saat alat pertama membaca $(2{,}00\pm0{,}02)\ \mathrm{bar}$ dan barometer membaca $(1{,}00\pm0{,}01)\ \mathrm{bar}$. Alat kedua membaca $(3{,}02\pm0{,}01)\ \mathrm{bar}$. Apakah kita perlu menyimpulkan bahwa salah satu alat rusak?
 
 **Perkiraan.** Selisih antara bacaan alat kedua dan hasil penjumlahan hanya 0,02 bar. Simpangan sebesar itu masih diizinkan pada alat pertama saja.
+
+**Rencana.** Kita akan mencari apakah ada satu nilai tekanan yang diizinkan oleh kedua cara pengukuran. Karena soal memberi batas, kita periksa kombinasi yang menghasilkan jumlah terkecil dan terbesar.
 
 **Penyelesaian.** Untuk mencari tekanan absolut terkecil yang diizinkan oleh pasangan alat pertama dan barometer, jumlahkan kedua batas bawah. Lakukan hal yang sama untuk batas atas.
 
@@ -42,10 +46,16 @@ Kini kita ingin mengetahui apakah bacaan alat pertama mengikuti perubahan tekana
 ::: {.otak}
 **Otak-atik · Dua garis dari satu tabung**
 
+Naikkan tekanan luar dari 1,00 bar menjadi 1,02 bar tanpa mengubah keadaan gas. Tutup dahulu baris terakhir tabel. Garis mana yang akan turun? Perkirakan seberapa jauh titiknya bergeser.
+
 Pada kertas berpetak, tempatkan tekanan luar pada sumbu mendatar dan bacaan alat pada sumbu tegak, keduanya dalam bar. Gunakan rentang 0,97 hingga 1,03 bar pada sumbu mendatar dan 1,90 hingga 3,10 bar pada sumbu tegak. Untuk setiap tekanan luar, tandai bacaan alat pertama dengan lingkaran dan bacaan alat kedua dengan segitiga. Tarik garis lurus melalui tiap kelompok titik. Ikuti kedua garis dari kiri ke kanan.
+
+Periksa titik terakhir. Tekanan ukur menjadi $3{,}00\ \mathrm{bar}-1{,}02\ \mathrm{bar}=1{,}98\ \mathrm{bar}$, turun 0,02 bar. Tekanan absolut tetap 3,00 bar. Jika garis kedua ikut turun, periksa apakah kamu mengurangkan tekanan luar dua kali.
 :::
 
-Garis segitiga mendatar. Garis lingkaran turun, meskipun pada skala ini penurunannya tampak kecil. Untuk membaca **gradien** atau kemiringan, bagi perubahan nilai pada sumbu tegak dengan perubahan nilai pada sumbu mendatar. Gunakan urutan titik yang sama pada kedua sumbu. Dari titik pertama ke titik terakhir untuk alat pertama,
+![Gambar 1.3 Hasil hitungan untuk gas bertekanan absolut tetap 3,00 bar. Di kiri, segitiga dan lingkaran menunjukkan prediksi bagi kedua alat. Di kanan, skala vertikal diperbesar di sekitar garis tekanan ukur. Persegi beserta ruas tegak adalah satu hasil uji ilustratif, terpisah dari titik hitungan.](fig/grafik-tekanan.png){width=100%}
+
+Garis segitiga mendatar. Garis lingkaran turun, meskipun pada skala ini penurunannya tampak kecil. Untuk membaca **gradien** atau kemiringan, bagi perubahan nilai pada sumbu tegak dengan perubahan nilai pada sumbu mendatar. Gunakan urutan titik yang sama pada kedua sumbu. Untuk alat pertama, kita kurangi nilai pada titik terakhir dengan nilai pada titik pertama pada masing-masing sumbu.
 
 $$
 \frac{\Delta p_\text{ukur}}{\Delta p_\text{luar}}
@@ -54,6 +64,8 @@ $$
 $$
 
 Satuan bar saling menghapus. Setiap kenaikan tekanan luar sebesar 0,01 bar menurunkan tekanan ukur sebesar 0,01 bar selama tekanan absolut tetap. Jika kamu memperbesar skala tegak, garis itu tampak lebih curam, tetapi gradien yang dihitung dari angka pada sumbu tetap sama.
+
+Kedua panel memakai skala linear. Selang angka yang sama pada satu sumbu menempati jarak yang sama di sepanjang sumbu itu. Pada panel kanan Gambar 1.3, ikuti garis tegak khayal dari angka 1,02 bar pada sumbu mendatar. Kamu akan menjumpai lingkaran, lalu ujung bawah ruas uji, dan akhirnya persegi. Kita membandingkan ketinggian titik-titik pada tekanan luar yang sama. Jarak mendatar ke titik lain tidak ikut dihitung.
 
 Untuk menguji prediksi, tambahkan bacaan percobaan pada grafik dengan lambang berbeda. Jika tekanan luar diketahui cukup teliti, gambarkan selang ketidakpastian bacaan sebagai ruas tegak melalui setiap titik. Perhatikan apakah garis prediksi melewati ruas-ruas itu. Bila seluruh titik terletak di atas garis dan selangnya pun tidak mencapai garis, kita perlu memeriksa titik nol alat dan memastikan keadaan gas benar-benar tetap.
 
@@ -65,4 +77,7 @@ Untuk menguji prediksi, tambahkan bacaan percobaan pada grafik dengan lambang be
 
 Pada tabung yang sama, 2,00 bar memberi tahu kita seberapa besar tekanan gas melebihi tekanan udara, sedangkan 3,00 bar memberi tahu kita tekanan gas terhadap vakum. Bahkan ketika kedua sisi selaput pertama saling mengimbangi dan jarumnya menunjuk nol, alat kedua masih dapat menunjukkan tekanan gas.
 
-Sekarang bayangkan tabung itu dilengkapi piston yang dapat digeser. Kita menutup katup, memperkecil volume gas, lalu menunggu sampai suhunya kembali seperti semula. Jika volumenya tinggal separuh, bacaan alat manakah yang kita perkirakan menjadi dua kali lipat? Di Bab 2 kita akan menyelidikinya dengan membandingkan tekanan dan volume untuk jumlah gas dan suhu yang dijaga tetap.
+Batas sampel mengikuti saluran sampai ke kedua selaput. Jika kita membagi gas yang sudah seragam, jumlah zat dan volume terbagi, sedangkan suhu dan tekanan tetap. Kita menunggu hingga suhu merata sebelum mengandalkan satu termometer. Untuk membandingkan kedua alat, kita menyamakan acuan dan memeriksa apakah selang hasilnya beririsan. Seberapa besar selisih yang masih dapat diterima bergantung pada batas ketidakpastian masing-masing alat.
+
+Sekarang bayangkan tabung itu dilengkapi piston yang dapat digeser. Kita menutup katup, memperkecil volume gas, lalu menunggu sampai suhunya kembali seperti semula. Jika volumenya tinggal separuh, bacaan alat manakah yang kita perkirakan menjadi dua kali lipat? Di subbab 2.1 kita akan menyelidikinya dengan membandingkan tekanan dan volume untuk jumlah gas dan suhu yang dijaga tetap.
+

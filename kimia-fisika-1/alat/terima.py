@@ -2,9 +2,9 @@
 import difflib, json, os, re, sys, zipfile
 import hashlib
 D = os.path.dirname(os.path.abspath(__file__)); R = os.path.normpath(f'{D}/..'); sidik = lambda b: hashlib.sha256(b).hexdigest()
-AKUN = {1: range(1, 7), 2: range(7, 10), 3: range(13, 19)}; LAMP = {1: 'x', 2: 'c', 3: 'a'}; a = int(sys.argv[1]); dasar = json.load(open(f'{R}/DASAR.json'))
+AKUN = {1: range(1, 7), 2: range(7, 10), 3: range(13, 19)}; LAMP = {1: 'x', 2: 'c', 3: 'a'}; a = int(sys.argv[1]); dasar = json.load(open(f'{R}/DASAR.json')); lampau = [json.load(open(f'{R}/riwayat/{f}')) for f in sorted(os.listdir(f'{R}/riwayat')) if f.startswith('DASAR')]; kenal = lambda p, h: any(d.get(p) == h for d in [dasar, *lampau])
 bab = '|'.join(f'{n:02d}' for n in AKUN[a]); L = LAMP[a]
-BOLEH = re.compile(rf'^(bab({bab})/(_?[a-z0-9-]+\.(md|txt)|fig/[A-Za-z0-9-]+\.png)|alat/gambar/(bab({bab})|lampiran-{L})\.py|alat/hitung_(bab|soal)({bab})\.py|kerja/bab({bab})\.csv|(sumber|laporan)/(bab({bab})|lampiran-{L})\.md|lampiran/({L}-[a-z-]+\.md|fig/{L}-[a-z0-9-]+\.png))$')
+BOLEH = re.compile(rf'^(bab({bab})/(_?[a-z0-9-]+\.(md|txt)|fig/[A-Za-z0-9-]+\.png)|alat/gambar/(bab({bab})|lampiran-{L})\.py|alat/hitung_(bab|soal)({bab})\.py|kerja/bab({bab})\.csv|laporan/bab\d\d-telaah\.md|(sumber|laporan)/(bab({bab})|lampiran-{L})\.md|lampiran/({L}-[a-z-]+\.md|fig/{L}-[a-z0-9-]+\.png))$')
 tolak, ubah, laporan = [], [], ''
 with zipfile.ZipFile(sys.argv[2]) as z:
     isi = [n for n in z.namelist() if not n.endswith('/')]
@@ -13,11 +13,11 @@ with zipfile.ZipFile(sys.argv[2]) as z:
     for n in isi:
         p, b = n[buang:], z.read(n)
         if p.startswith('laporan/') and dasar.get(p) != sidik(b): laporan += b.decode('utf-8', 'replace')
-        if p in ('DASAR.json', 'LANJUT.md') or dasar.get(p) == sidik(b) or '__pycache__' in p: continue
+        if p in ('DASAR.json', 'LANJUT.md') or kenal(p, sidik(b)) or '__pycache__' in p: continue
         if not BOLEH.match(p): tolak.append((p, 'di luar wilayah')); continue
         t = f'{R}/{p}'; lama = open(t, 'rb').read() if os.path.exists(t) else None
         if lama is not None and sidik(lama) == sidik(b): continue
-        if lama is not None and sidik(lama) != dasar.get(p): tolak.append((p, 'naskah sudah berubah sejak paket dibuat; gabungkan dengan tangan')); continue
+        if lama is not None and not kenal(p, sidik(lama)): tolak.append((p, 'naskah sudah berubah sejak paket dibuat; gabungkan dengan tangan')); continue
         ubah.append((p, lama, b))
 hilang = [p for p in dasar if BOLEH.match(p) and p not in {n[buang:] for n in isi}]
 if hilang: print('HILANG dari ZIP (tidak dihapus di sini):', hilang)
