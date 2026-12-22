@@ -171,7 +171,7 @@ Suatu asam karboksilat baru dibagi di antara oktanol dan bufer (volume sama). Pa
 
 **Perkiraan.** Penurunan *D* dari 120 ke 7,12 menunjukkan bahwa pada pH 6 hanya sekitar 1/17 analit di air yang masih netral. Jadi, [A⁻]/[HA] kira-kira 16. Karena log 16 ≈ 1,2, p*K*a kita perkirakan sekitar 6 − 1,2 = 4,8.
 
-**Penyelesaian.** Bila pada pH 1,0 hampir semua asam di air berupa HA, *K*D ≈ 120. Dari persamaan (16.3) kita peroleh *K*a = [H⁺](*K*D/*D* − 1). Pada pH 6,0 hasilnya 10⁻⁶ × (120/7,12 − 1) ≈ 1,59 × 10⁻⁵ sehingga p*K*a ≈ **4,80**.
+**Penyelesaian.** Bila pada pH 1,0 hampir semua asam di air berupa HA, *K*D ≈ 120. Dari persamaan (16.3) kita peroleh *K*a = [H⁺] × (*K*D/*D* − 1). Pada pH 6,0 hasilnya 10⁻⁶ × (120/7,12 − 1) ≈ 1,59 × 10⁻⁵ sehingga p*K*a ≈ **4,80**.
 
 Sekarang kembali ke pH 1,0. Nisbah [A⁻]/[HA] di sana hanya $10^{1{,}0-4{,}80}$ ≈ 0,000158. Dengan memasukkan bagian kecil ini kita memperoleh *K*D ≈ 120(1 + 0,000158) = 120,019. Pada ketelitian data yang diberikan kita tetap melaporkan **120**.
 
@@ -198,7 +198,7 @@ Misalkan satu kali ekstraksi menyisakan seperempat analit. Ekstraksi kedua menyi
 
 $$q_n = \left(\frac{V_\text{aq}}{V_\text{aq} + D V_\text{org}}\right)^n \qquad \text{(16.5)}$$
 
-Di sini *V*org adalah volume **satu porsi**. Jika persediaan seluruhnya *V*total, setiap porsi berisi *V*total/*n*. Dengan menulis *a* = *D V*total/*V*aq, kita memperoleh *q*ₙ = (1 + *a*/*n*)⁻ⁿ. Untuk dua porsi, penyebutnya (1 + *a*/2)² = 1 + *a* + *a*²/4. Suku terakhir itulah yang membuat sisa lebih kecil daripada pada satu porsi dengan penyebut 1 + *a*.
+Di sini *V*org adalah volume **satu porsi**. Jika persediaan seluruhnya *V*total, setiap porsi berisi *V*total/*n*. Dengan menulis *a* = *D* *V*total/*V*aq, kita memperoleh *q*ₙ = (1 + *a*/*n*)⁻ⁿ. Untuk dua porsi, penyebutnya (1 + *a*/2)² = 1 + *a* + *a*²/4. Suku terakhir itulah yang membuat sisa lebih kecil daripada pada satu porsi dengan penyebut 1 + *a*.
 
 Ketika jumlah porsi diperbesar terus, *q*ₙ mendekati exp(−*a*). Jadi, sekalipun kita dapat memisahkan tetes demi tetes tanpa kehilangan sedikit pun, masih ada batas perolehan, yaitu 1 − exp(−*a*). Jika pH atau volume berubah di tengah jalan, hitung *q* setiap tahap dengan kondisi tahap itu lalu kalikan semua fraksi sisa. Batas ini menjelaskan mengapa analit dengan *D* kecil lebih baik ditolong dengan menaikkan *D* (pH, garam, pelarut lain) daripada dengan memperbanyak pengulangan.
 
