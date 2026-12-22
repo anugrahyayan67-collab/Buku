@@ -1,14 +1,14 @@
 ## 17.5 Pemisahan berdasarkan ukuran: dialisis dan eksklusi ukuran
 
-Misalkan kita perlu membuang NaCl dari larutan protein. Dari subbab sebelumnya, kita mungkin terpikir untuk melewatkan larutan itu melalui unggun campuran. Namun, protein juga mempunyai gugus yang dapat bermuatan. Kalau protein ikut terikat, kita justru kehilangan zat yang hendak kita pelajari. Untunglah, ada perbedaan lain yang jauh lebih mudah kita manfaatkan. Dibandingkan dengan ion Na⁺ dan Cl⁻, molekul protein umumnya jauh lebih besar.
+Misalkan kita perlu membuang NaCl dari larutan protein. Dari subbab sebelumnya, kita mungkin terpikir untuk melewatkan larutan itu melalui unggun campuran. Namun, protein juga mempunyai gugus yang dapat bermuatan. Kalau protein ikut terikat, kita justru kehilangan zat yang hendak kita pelajari. Untunglah, ada perbedaan lain yang jauh lebih mudah kita manfaatkan. Dibandingkan dengan ion Na⁺ dan Cl⁻, molekul protein umumnya jauh lebih besar. Jika muatan tidak dapat diandalkan, ukuranlah yang kita pakai sebagai pembeda.
 
 Pada **dialisis**, larutan protein dimasukkan ke dalam kantong bermembran semipermeabel, misalnya dari selulosa terregenerasi. Kantong itu direndam dalam penyangga yang mula-mula bebas NaCl. Melalui pori membran, ion garam dapat berpindah ke penyangga di luar kantong, sedangkan protein yang cukup besar tetap di dalam. Gula sederhana dan urea juga dapat melintasi banyak membran dialisis.
 
-Untuk memilih membran kita sering melihat angka seperti 10 kDa pada kemasannya. Angka itu menyatakan **batas massa molekul nominal** (*molecular weight cut-off*, MWCO) yang ditetapkan dengan zat uji dan kondisi tertentu. Pada salah satu cara penetapannya, sekitar 90 % zat uji dengan massa tersebut tertahan. Molekul lain yang massanya sama tetapi bentuknya lebih memanjang belum tentu menunjukkan penahanan yang sama. Karena itu, kita perlu memeriksa cara produsen menetapkan MWCO dan menguji perolehan protein yang kita minati.
+Untuk memilih membran kita sering melihat angka seperti 10 kDa pada kemasannya. Angka itu menyatakan **batas massa molekul nominal** (*molecular weight cut-off*, MWCO) yang ditetapkan dengan zat uji dan kondisi tertentu. Pada salah satu cara penetapannya, sekitar 90 % zat uji dengan massa tersebut tertahan. Molekul lain yang massanya sama tetapi bentuknya lebih memanjang belum tentu menunjukkan penahanan yang sama. Karena itu, kita perlu memeriksa cara produsen menetapkan MWCO dan menguji perolehan protein yang kita minati. Sebagai patokan awal, banyak analis memilih MWCO yang jauh di bawah massa protein yang hendak ditahan.
 
-Pada awal dialisis, garam berdifusi keluar dengan cepat karena perbedaan konsentrasinya besar. Semakin banyak garam terkumpul di luar, semakin kecil perpindahan bersihnya. Dalam model paling sederhana, volume tetap, garam tidak terikat, dan pengaruh muatan protein dapat diabaikan. Pada kesetimbangan, garam terbagi merata dalam gabungan volume di dalam dan di luar kantong.
+Pada awal dialisis, garam berdifusi keluar dengan cepat karena perbedaan konsentrasinya besar. Semakin banyak garam terkumpul di luar, semakin kecil perpindahan bersihnya karena sebagian garam juga berdifusi kembali ke dalam kantong. Dalam model paling sederhana, volume tetap, garam tidak terikat, dan pengaruh muatan protein dapat diabaikan. Pada kesetimbangan, garam terbagi merata dalam gabungan volume di dalam dan di luar kantong.
 
-Misalkan volume sampel *V*s dan volume penyangga di luar *V*d. Sebelum dialisis, jumlah garam ialah *c*₀*V*s. Sesudah setimbang, jumlah yang sama tersebar dalam volume *V*s + *V*d. Maka konsentrasi dalam kantong tinggal *c*₀*V*s/(*V*s + *V*d). Ketika penyangga luar kita buang, garam yang sudah keluar ikut terbuang. Penyangga segar kemudian mengurangi konsentrasi yang tersisa dengan faktor yang sama. Seperti pada ekstraksi berulang di Bab 16, setiap tahap dimulai dengan zat yang tersisa dari tahap sebelumnya.
+Misalkan volume sampel *V*s dan volume penyangga di luar *V*d. Sebelum dialisis, jumlah garam ialah *c*₀*V*s. Sesudah setimbang, jumlah yang sama tersebar dalam volume *V*s + *V*d. Maka konsentrasi dalam kantong tinggal *c*₀*V*s/(*V*s + *V*d). Ketika penyangga luar kita buang, garam yang sudah keluar ikut terbuang. Penyangga segar kemudian mengurangi konsentrasi yang tersisa dengan faktor yang sama. Seperti pada ekstraksi berulang di Bab 16, setiap tahap dimulai dengan zat yang tersisa dari tahap sebelumnya, sehingga fraksi sisa setiap tahap dikalikan.
 
 Kita juga dapat memisahkan protein dari garam tanpa menunggu keduanya setimbang di dalam dan di luar kantong. Pada **kromatografi eksklusi ukuran** (*size-exclusion chromatography*, SEC), yang juga dikenal sebagai filtrasi gel atau permeasi gel, sampel mengalir di antara butiran berpori. Perhatikan dua lintasan pada Gambar 17.3. Molekul besar yang tidak dapat memasuki pori hanya menjelajahi cairan di antara butiran. Volume cairan ini kita sebut *V*₀. Sementara itu, molekul kecil dapat berdifusi masuk dan keluar dari pori sehingga menjelajahi volume cairan tambahan, paling banyak sebesar *V*i.
 
@@ -16,11 +16,11 @@ Jika molekul hanya dapat menjangkau separuh volume cairan pori, tambahan itu men
 
 $$V_\text{e} = V_0 + K_\text{SEC}\,V_\text{i}, \qquad 0 \le K_\text{SEC} \le 1 \qquad \text{(17.5)}$$
 
-Ketika *K*SEC = 0, puncak muncul pada *V*₀. Ketika *K*SEC = 1, puncak muncul pada *V*₀ + *V*i. Dengan demikian, justru molekul yang paling besar dapat keluar lebih dahulu. Molekul itu tidak perlu bergerak lebih cepat di dalam cairan. Volume cairan yang sempat dijelajahinya lebih kecil.
+Ketika *K*SEC = 0, puncak muncul pada *V*₀. Ketika *K*SEC = 1, puncak muncul pada *V*₀ + *V*i. Dengan demikian, justru molekul yang paling besar dapat keluar lebih dahulu. Molekul itu tidak perlu bergerak lebih cepat di dalam cairan. Volume cairan yang sempat dijelajahinya lebih kecil. Molekul kecil seolah-olah mengambil jalan memutar melalui setiap pori yang dilewatinya, sedangkan molekul besar terpaksa mengambil jalan pintas di antara butiran.
 
 ![Gambar 17.3 Molekul besar yang sepenuhnya tertolak dari pori keluar lebih awal. Molekul kecil yang menjangkau seluruh cairan pori keluar mendekati V₀ + Vᵢ. Kromatogram skematis ini mengandaikan tidak ada adsorpsi.](fig/eksklusi.png)
 
-Kedua batas ini juga membantu kita membaca kromatogram yang tidak sesuai dugaan. Bila pusat pita keluar setelah *V*₀ + *V*i, penjelasan bahwa molekulnya sangat kecil sudah tidak memadai. Sekecil apa pun molekul itu, ia tidak dapat memasuki lebih dari seluruh volume pori. Kita perlu memeriksa penaksiran volume kolom dan kemungkinan adanya tarikan elektrostatik atau adsorpsi pada bahan pengisi.
+Kedua batas ini juga membantu kita membaca kromatogram yang tidak sesuai dugaan. Bila pusat pita keluar setelah *V*₀ + *V*i, penjelasan bahwa molekulnya sangat kecil sudah tidak memadai. Sekecil apa pun molekul itu, molekul tersebut tidak dapat memasuki lebih dari seluruh volume pori. Kita perlu memeriksa penaksiran volume kolom dan kemungkinan adanya tarikan elektrostatik atau adsorpsi pada bahan pengisi. Keterlambatan seperti itu menandakan bahwa kolom tidak lagi memilah berdasarkan ukuran saja.
 
 ::: {.contoh}
 **Contoh 17.10 · Membuang garam dari larutan protein**
@@ -37,20 +37,22 @@ Jika seluruh 1.500 mL dipakai sekaligus, konsentrasi akhirnya 0,50 × 5,0/1.505 
 
 (b) Protein tidak memasuki pori sehingga pusat pitanya keluar pada **8,0 mL**. Garam menjangkau seluruh cairan pori sehingga pusat pitanya keluar pada 8,0 + 12,0 = **20,0 mL**.
 
-**Memahami hasil.** Kedua cara dialisis menghabiskan volume penyangga yang sama. Keuntungan membagi penyangga muncul saat kita membuang bagian pertama. Pada saat itu 100 dari setiap 101 bagian garam sudah ikut terbuang, sehingga penyangga berikutnya hanya perlu menerima sebagian dari sisa yang sangat kecil. Setiap kali penyangga diganti, perbedaan konsentrasi garam di kedua sisi membran kembali membesar sehingga garam kembali berdifusi keluar. Keuntungan ini perlu kita timbang dengan waktu yang diperlukan untuk mencapai kesetimbangan tiga kali.
+**Memahami hasil.** Kedua cara dialisis menghabiskan volume penyangga yang sama. Keuntungan membagi penyangga muncul saat kita membuang bagian pertama. Pada saat itu 100 dari setiap 101 bagian garam sudah ikut terbuang, sehingga penyangga berikutnya hanya perlu menerima sebagian dari sisa yang sangat kecil. Setiap kali penyangga diganti, perbedaan konsentrasi garam di kedua sisi membran kembali membesar sehingga garam kembali berdifusi keluar. Keuntungan ini perlu kita timbang dengan waktu yang diperlukan untuk mencapai kesetimbangan tiga kali. Prinsipnya sama dengan ekstraksi berulang: beberapa porsi kecil lebih efektif daripada satu porsi besar dengan volume total yang sama.
 
-Pada SEC, kita dapat segera menampung fraksi di sekitar 8 mL. Berapa banyak yang boleh kita tampung sebelum garam ikut masuk bergantung pada lebar kedua pita. Fraksi yang lebih lebar dapat meningkatkan perolehan protein, tetapi juga memperbesar volume sampel dan mungkin membawa sebagian garam.
+Pada SEC, kita dapat segera menampung fraksi di sekitar 8 mL. Pemisahan selesai dalam satu kali aliran, tanpa menunggu kesetimbangan berulang. Berapa banyak yang boleh kita tampung sebelum garam ikut masuk bergantung pada lebar kedua pita. Fraksi yang lebih lebar dapat meningkatkan perolehan protein, tetapi juga memperbesar volume sampel dan mungkin membawa sebagian garam.
 :::
 
-Bila hasil dialisis berbeda dari hitungan, pertama-tama periksa apakah setiap tahap sudah cukup lama. Pada volume tetap, kantong yang pipih memberi luas perpindahan lebih besar daripada kantong yang menggembung. Pengadukan di luar kantong juga membantu membawa garam menjauhi permukaan. Dalam model dua ruang yang tercampur baik, selisih konsentrasi berkurang secara eksponensial. Karena itu, bagian akhir pendekatan ke kesetimbangan terasa jauh lebih lambat daripada bagian awal.
+Bila hasil dialisis berbeda dari hitungan, pertama-tama periksa apakah setiap tahap sudah cukup lama. Pada volume tetap, kantong yang pipih memberi luas perpindahan lebih besar daripada kantong yang menggembung. Pengadukan di luar kantong juga membantu membawa garam menjauhi permukaan. Dalam model dua ruang yang tercampur baik, selisih konsentrasi berkurang secara eksponensial. Karena itu, bagian akhir pendekatan ke kesetimbangan terasa jauh lebih lambat daripada bagian awal. Waktu untuk menutup separuh selisih yang tersisa selalu sama, sehingga menutup selisih terakhir yang kecil tetap memerlukan waktu yang panjang.
 
-Bahkan sesudah setimbang, konsentrasi setiap ion belum tentu sama di kedua sisi. Jika protein bermuatan negatif tertahan di dalam kantong, cairan di sana memerlukan kelebihan kation agar tetap netral. Akibatnya, pada larutan NaCl sederhana, konsentrasi Na⁺ di dalam lebih tinggi dan konsentrasi Cl⁻ lebih rendah daripada di luar. Perbedaan ini disebut **efek Donnan**. Ketika kadar garam luar sangat rendah, muatan protein menjadi penting dibandingkan dengan muatan ion yang bergerak. Pada keadaan itu pH, kekuatan ion, bahkan volume cairan dalam kantong dapat berubah. Kita akan menghitung pembagian ion seperti ini di subbab 17.9.
+Bahkan sesudah setimbang, konsentrasi setiap ion belum tentu sama di kedua sisi. Jika protein bermuatan negatif tertahan di dalam kantong, cairan di sana memerlukan kelebihan kation agar tetap netral. Akibatnya, pada larutan NaCl sederhana, konsentrasi Na⁺ di dalam lebih tinggi dan konsentrasi Cl⁻ lebih rendah daripada di luar. Membran tidak menahan Na⁺ maupun Cl⁻, tetapi protein yang tertahan memaksa kedua ion terbagi tidak merata. Perbedaan ini disebut **efek Donnan**. Ketika kadar garam luar sangat rendah, muatan protein menjadi penting dibandingkan dengan muatan ion yang bergerak. Pada keadaan itu pH, kekuatan ion, bahkan volume cairan dalam kantong dapat berubah. Kita akan menghitung pembagian ion seperti ini di subbab 17.9.
 
 Mari kembali ke kolom SEC. Untuk membuang garam, kita sengaja memilih pori yang sama sekali tidak dapat dimasuki protein. Jika dua protein hendak dibedakan, pilihan itu justru membuat keduanya keluar bersama pada *V*₀. Kita perlu memilih gel yang sebagian porinya dapat dimasuki salah satu protein lebih leluasa daripada protein lainnya. Di dalam rentang pemisahan seperti ini, grafik logaritma desimal massa molar terhadap *K*SEC sering mendekati garis lurus. Dengan *M* menyatakan nilai numerik massa molar dalam g/mol, intersep *a*, dan kemiringan −*b*, kita tulis
 
 $$\log M = a - b\,K_\text{SEC} \qquad \text{(17.6)}$$
 
-Tetapan *a* dan *b* ditentukan dari baku. Satu hal harus diingat: yang sebenarnya dipilah kolom adalah **ukuran** molekul dalam larutan (volume hidrodinamik), bukan massanya. Protein globular yang padat dan protein yang memanjang dengan massa sama keluar pada volume berbeda; polistirena dan polimer lain dengan massa sama pun begitu. Karena itu massa molar dari SEC hanya tepercaya bila bakunya berbentuk sama dengan sampel. Pengamatan Benoit dan rekan-rekannya pada 1967 bahwa banyak polimer berbeda jatuh pada satu kurva bila yang digambarkan adalah log([η]*M*), hasil kali viskositas intrinsik dan massa molar yang sebanding dengan volume hidrodinamik, melahirkan **kalibrasi universal**: kolom dikalibrasi dengan satu jenis baku, lalu dipakai untuk polimer lain yang viskositasnya diukur.
+Tetapan *a* dan *b* ditentukan dari baku. Satu hal harus diingat: yang sebenarnya dipilah kolom adalah **ukuran** molekul dalam larutan (volume hidrodinamik), bukan massanya. Protein globular yang padat dan protein yang memanjang dengan massa sama keluar pada volume berbeda; polistirena dan polimer lain dengan massa sama pun begitu. Karena itu, massa molar dari SEC hanya tepercaya bila bakunya berbentuk sama dengan sampel.
+
+Pada 1967, Benoit dan rekan-rekannya mengamati bahwa banyak polimer berbeda jatuh pada satu kurva bila yang digambarkan adalah log([η]*M*). Hasil kali viskositas intrinsik dan massa molar ini sebanding dengan volume hidrodinamik. Pengamatan itu melahirkan **kalibrasi universal**: kolom dikalibrasi dengan satu jenis baku, lalu dipakai untuk polimer lain yang viskositasnya diukur.
 
 ::: {.contoh}
 **Contoh 17.11 · Menaksir massa molar protein dengan SEC**
@@ -59,7 +61,7 @@ Kolom SEC dengan *V*₀ = 8,0 mL dan *V*i = 12,0 mL dikalibrasi dengan dua baku 
 
 **Rencana.** Dengan persamaan (17.5) kita hitung bagian volume pori yang dapat dimasuki masing-masing baku. Dari kedua titik ini kita tentukan garis kalibrasi pada persamaan (17.6). Kita kemudian gunakan letak puncak sampel untuk membaca massa molarnya pada garis tersebut.
 
-**Perkiraan.** 13,4 mL terletak tepat di tengah 11,0 dan 15,8 mL. Karena kalibrasinya logaritmik, *M* sampel kira-kira rata-rata geometrik kedua baku: √(150 × 13,7) ≈ 45 kDa.
+**Perkiraan.** Volume 13,4 mL terletak tepat di tengah 11,0 dan 15,8 mL. Karena kalibrasinya logaritmik, *M* sampel kira-kira rata-rata geometrik kedua baku: √(150 × 13,7) ≈ 45 kDa.
 
 **Penyelesaian.** Untuk imunoglobulin G, *K*SEC = (11,0 − 8,0)/12,0 = 0,25. Untuk ribonuklease A kita peroleh (15,8 − 8,0)/12,0 = 0,65. Jadi, *b* = (log 150 000 − log 13 700)/(0,65 − 0,25) ≈ 2,598 dan *a* ≈ 5,826. Tanda kemiringan garisnya negatif karena protein yang lebih kecil memasuki lebih banyak pori.
 
@@ -67,7 +69,7 @@ Untuk sampel, *K*SEC = (13,4 − 8,0)/12,0 = 0,45. Dengan menyimpan angka sebelu
 
 **Memahami hasil.** Karena 0,45 tepat di tengah kedua nilai baku, log *M* sampel juga tepat di tengah kedua logaritma. Kita dapat memeriksanya tanpa menyusun persamaan garis. Akar dari 150 × 13,7 ialah 45,3, sesuai dengan taksiran dalam kDa. Rata-rata aritmetika 81,85 kDa akan menempatkan sampel terlalu dekat dengan baku besar pada skala logaritmik.
 
-Ketelitian membaca volume pun berpengaruh. Pergeseran 0,1 mL mengubah *K*SEC sebesar 0,1/12,0 ≈ 0,0083 dan log *M* sebesar 2,598 × 0,0083 ≈ 0,022. Faktor 10⁰·⁰²² ≈ 1,05 berarti pergeseran massa sekitar 5 %. Kesalahan bentuk baku dapat lebih besar lagi. Protein memanjang dapat tampak terlalu berat pada kalibrasi protein globular. Untuk membedakan pengaruh bentuk dari penggabungan beberapa molekul, kita dapat membandingkan SEC dengan spektrometri massa atau dengan taksiran massa subunit dari elektroforesis SDS.
+Ketelitian membaca volume pun berpengaruh. Pergeseran 0,1 mL mengubah *K*SEC sebesar 0,1/12,0 ≈ 0,0083 dan log *M* sebesar 2,598 × 0,0083 ≈ 0,022. Faktor 10⁰·⁰²² ≈ 1,05 berarti pergeseran massa sekitar 5 %. Kesalahan karena bentuk baku yang tidak sesuai dapat lebih besar lagi. Protein memanjang dapat tampak terlalu berat pada kalibrasi protein globular. Untuk membedakan pengaruh bentuk dari penggabungan beberapa molekul, kita dapat membandingkan SEC dengan spektrometri massa atau dengan taksiran massa subunit dari elektroforesis SDS.
 :::
 
 ::: {.kuis}
@@ -78,7 +80,7 @@ Ketelitian membaca volume pun berpengaruh. Pergeseran 0,1 mL mengubah *K*SEC seb
 
 ## 17.6 Membran: jenis dan gaya dorong
 
-Pada dialisis, kita mengikuti perjalanan garam menembus membran. Dalam penyaringan dengan tekanan, yang paling mudah kita ukur justru volume cairan yang menetes di sisi seberang. Cairan yang datang kita sebut **umpan**, yang menembus membran disebut **permeat**, dan yang tertinggal di sisi umpan disebut **retentat**. Jika zat terlarut tertahan, retentat makin pekat sehingga sering disebut konsentrat.
+Pada dialisis, kita mengikuti perjalanan garam menembus membran. Dalam penyaringan dengan tekanan, yang paling mudah kita ukur justru volume cairan yang menetes di sisi seberang. Cairan yang datang kita sebut **umpan**, yang menembus membran disebut **permeat**, dan yang tertinggal di sisi umpan disebut **retentat**. Jika zat terlarut tertahan, retentat makin pekat sehingga sering disebut konsentrat. Bergantung pada tujuan, yang kita simpan dapat berupa permeat (air bersih) atau retentat (protein yang dipekatkan).
 
 Sebelum membandingkan membran, perhatikan apa yang mendorong perpindahan dan apa yang menghambat zat tertentu. Pada tabel berikut, kisaran tekanan dan ukuran hanya memberi gambaran umum. Batas antarmetode dapat bertumpang tindih, dan beberapa jenis membran lebih tepat dijelaskan melalui muatan atau kelarutan zat di dalamnya.
 
@@ -92,15 +94,15 @@ Sebelum membandingkan membran, perhatikan apa yang mendorong perpindahan dan apa
 | Elektrodialisis | beda potensial listrik | ion yang tandanya sama dengan muatan tetap membran | membran penukar ion |
 | Pemisahan gas | perbedaan tekanan parsial | gas yang larut dan berdifusi lambat | tanpa pori tetap |
 
-Membran dapat bersifat **simetris** (struktur sama di seluruh tebal) atau **asimetris**: lapisan tipis yang selektif setebal 0,1–1 µm di atas lapisan penyangga berpori yang tebal. Lapisan tipis itulah yang memisahkan; lapisan penyangga hanya memberi kekuatan. Membran osmosis balik modern adalah **komposit film tipis**: lapisan poliamida setebal sekitar 0,2 µm di atas polisulfon berpori.
+Membran dapat bersifat **simetris** (struktur sama di seluruh tebal) atau **asimetris**: lapisan tipis yang selektif setebal 0,1–1 µm di atas lapisan penyangga berpori yang tebal. Lapisan tipis itulah yang memisahkan; lapisan penyangga hanya memberi kekuatan mekanis agar lapisan tipis itu tidak robek oleh tekanan. Membran osmosis balik modern adalah **komposit film tipis**: lapisan poliamida setebal sekitar 0,2 µm di atas polisulfon berpori.
 
 Agar dua membran yang luasnya berbeda dapat dibandingkan, volume permeat kita bagi dengan luas aktif dan waktu pengumpulan. Hasilnya disebut **fluks** *J*, lazim dinyatakan dalam liter per meter persegi per jam (L m⁻² h⁻¹ atau LMH). Jika selisih tekanan hidraulik antara sisi umpan dan permeat ialah Δ*P*, sebagian dorongan itu harus mengimbangi kecenderungan air bergerak ke sisi yang lebih pekat. Kita nyatakan hambatan osmotik efektif tersebut sebagai Δπ. Dengan *L*p menyatakan permeansi hidraulik membran dalam LMH per bar, bentuk linear hubungan ini ialah
 
 $$J = L_\text{p}\,(\Delta P - \Delta\pi) \qquad \text{(17.7)}$$
 
-Untuk membran yang hampir sepenuhnya menahan garam, Δπ dapat didekati dengan selisih tekanan osmotik kedua larutan. Jika suatu garam mudah lewat, sumbangan efektifnya lebih kecil. Itu sebabnya garam terlarut yang mudah melewati mikrofilter hanya sedikit menghambat aliran air. Pada ultrafiltrasi larutan protein encer kita juga sering mengabaikan Δπ, tetapi pendekatan ini perlu ditinjau kembali setelah protein terkumpul di permukaan.
+Untuk membran yang hampir sepenuhnya menahan garam, Δπ dapat didekati dengan selisih tekanan osmotik kedua larutan. Jika suatu garam mudah lewat, sumbangan efektifnya lebih kecil. Itu sebabnya garam terlarut yang mudah melewati mikrofilter hanya sedikit menghambat aliran air. Hanya zat yang benar-benar ditahan membran yang menimbulkan perbedaan tekanan osmotik di kedua sisi. Pada ultrafiltrasi larutan protein encer kita juga sering mengabaikan Δπ, tetapi pendekatan ini perlu ditinjau kembali setelah protein terkumpul di permukaan.
 
-Fluks memberi tahu kita seberapa cepat gelas penampung terisi. Untuk mengetahui apakah cairan yang tertampung memenuhi tujuan pemisahan, kita perlu mengukur kadar zat di dalamnya. Jika konsentrasi zat dalam permeat *c*p dan dalam umpan *c*f, nisbah *c*p/*c*f menyatakan konsentrasi relatif yang lolos. Selisihnya dari satu disebut **rejeksi** terhadap zat itu.
+Fluks memberi tahu kita seberapa cepat gelas penampung terisi. Untuk mengetahui apakah cairan yang tertampung memenuhi tujuan pemisahan, kita perlu mengukur kadar zat di dalamnya. Jika konsentrasi zat dalam permeat *c*p dan dalam umpan *c*f, nisbah *c*p/*c*f menyatakan konsentrasi relatif yang lolos. Selisihnya dari satu disebut **rejeksi** terhadap zat itu. Rejeksi 1 berarti zat tertahan seluruhnya, sedangkan rejeksi 0 berarti zat lewat bebas seperti pelarutnya.
 
 $$R = 1 - \frac{c_\text{p}}{c_\text{f}}$$
 
@@ -117,12 +119,12 @@ Dalam uji laboratorium, membran nanofiltrasi seluas 50 cm² menghasilkan 120 mL 
 
 **Penyelesaian.** *J* = 0,120 L/(0,0050 m² × 0,50 h) = **48 L m⁻² h⁻¹**. *R* = 1 − 12/200 = **0,94** (94 %).
 
-**Memahami hasil.** Setiap liter permeat mengandung 6 % dari banyaknya sulfat dalam satu liter umpan. Dalam 120 mL yang benar-benar kita tampung ada 12 mg/L × 0,120 L = 1,44 mg sulfat. Kita belum dapat menyatakan berapa persen dari seluruh massa sulfat awal yang lolos karena volume awal tidak diberikan.
+**Memahami hasil.** Setiap liter permeat mengandung 6 % dari banyaknya sulfat dalam satu liter umpan. Dalam 120 mL yang benar-benar kita tampung ada 12 mg/L × 0,120 L = 1,44 mg sulfat. Kita belum dapat menyatakan berapa persen dari seluruh massa sulfat awal yang lolos karena volume awal tidak diberikan. Rejeksi adalah nisbah konsentrasi, bukan nisbah massa.
 
-Angka 94 % tadi diperoleh dengan mengambil sampel dari bagian umpan yang tercampur baik. Kita menyebutnya **rejeksi semu** atau rejeksi teramati. Untuk mengetahui **rejeksi sejati** pada antarmuka, kita perlu membandingkan kadar permeat dengan kadar larutan tepat di permukaan membran.
+Angka 94 % tadi diperoleh dengan mengambil sampel dari bagian umpan yang tercampur baik. Kita menyebutnya **rejeksi semu** atau rejeksi teramati. Untuk mengetahui **rejeksi sejati** pada antarmuka, kita perlu membandingkan kadar permeat dengan kadar larutan tepat di permukaan membran. Kedua kadar itu tidak selalu sama, seperti yang akan kita lihat berikut ini.
 :::
 
-Selama air mengalir ke arah membran, air membawa serta sulfat. Karena hanya sebagian kecil sulfat yang menembus membran, konsentrasinya di dekat permukaan meningkat. Perbedaan konsentrasi ini mendorong sulfat berdifusi kembali ke bagian umpan yang lebih encer. Terbentuklah lapisan dengan konsentrasi yang berubah sepanjang jaraknya dari permukaan. Gejala ini disebut **polarisasi konsentrasi**.
+Selama air mengalir ke arah membran, air membawa serta sulfat. Karena hanya sebagian kecil sulfat yang menembus membran, konsentrasinya di dekat permukaan meningkat. Perbedaan konsentrasi ini mendorong sulfat berdifusi kembali ke bagian umpan yang lebih encer. Terbentuklah lapisan dengan konsentrasi yang berubah sepanjang jaraknya dari permukaan. Gejala ini disebut **polarisasi konsentrasi**. Membran sebenarnya "melihat" larutan yang lebih pekat daripada larutan yang kita ambil dari tangki.
 
 Dalam **model film**, kita anggap lapisan itu setebal δ dengan koefisien difusi *D* tetap. Ambil koordinat *s* dari larutan yang tercampur baik menuju permukaan. Di setiap bidang dalam lapisan, aliran membawa zat sebesar *Jc* per satuan luas per waktu, sementara difusi mengembalikan sebesar $D\,dc/ds$. Pada keadaan tunak selisih keduanya harus sama dengan laju zat yang keluar bersama permeat, yaitu *Jc*p. Hanya bila *c*p = 0 kedua laju itu tepat berimbang.
 
@@ -130,7 +132,7 @@ Dengan memindahkan suku *Jc*p ke kiri, kita peroleh $dc/(c-c_\mathrm p)=(J/D)\,d
 
 $$\frac{c_\text{m} - c_\text{p}}{c_\text{b} - c_\text{p}} = \exp\!\left(\frac{J}{k}\right) \qquad \text{(17.8)}$$
 
-Karena *J* dibagi *k* di dalam eksponen, keduanya harus dinyatakan dalam satuan kecepatan yang sama. Misalnya, 1 L yang tersebar pada 1 m² membentuk lapisan setebal 0,001 m. Jadi, untuk mengubah LMH menjadi m/s, kita kalikan dengan 0,001 lalu kita bagi dengan 3.600. Pada *k* tetap, menggandakan fluks menguadratkan faktor pada ruas kanan. Sebaliknya, aliran silang yang lebih deras dapat menipiskan lapisan batas sehingga *k* naik dan faktor itu mendekati satu.
+Karena *J* dibagi *k* di dalam eksponen, keduanya harus dinyatakan dalam satuan kecepatan yang sama. Misalnya, 1 L yang tersebar pada 1 m² membentuk lapisan setebal 0,001 m. Jadi, untuk mengubah LMH menjadi m/s, kita kalikan dengan 0,001 lalu kita bagi dengan 3.600. Pada *k* tetap, menggandakan fluks menguadratkan faktor pada ruas kanan. Sebaliknya, aliran silang yang lebih deras dapat menipiskan lapisan batas sehingga *k* naik dan faktor itu mendekati satu. Itulah sebabnya alat membran industri hampir selalu mengalirkan umpan sejajar permukaan, bukan tegak lurus seperti pada penyaringan biasa.
 
 ::: {.contoh}
 **Contoh 17.13 · Rejeksi sejati di balik rejeksi semu**
@@ -139,7 +141,7 @@ Pada uji Contoh 17.12 (fluks 48 LMH, sulfat 200 mg/L di umpan dan 12 mg/L di per
 
 **Rencana.** Ubah fluks ke m/s agar satuannya sama dengan *k*, hitung faktor eksponensial, lalu selesaikan persamaan (17.8) untuk *c*m.
 
-**Perkiraan.** 48 L m⁻² h⁻¹ = 0,048 m/h ≈ 1,3 × 10⁻⁵ m/s; *J*/*k* ≈ 0,67; e⁰·⁶⁷ ≈ 2. Kadar di permukaan diperkirakan hampir dua kali kadar dalam umpan.
+**Perkiraan.** Fluks 48 L m⁻² h⁻¹ sama dengan 0,048 m/h atau sekitar 1,3 × 10⁻⁵ m/s. Jadi, *J*/*k* ≈ 0,67 dan e⁰·⁶⁷ ≈ 2. Kadar di permukaan diperkirakan hampir dua kali kadar dalam umpan.
 
 **Penyelesaian.** Fluks 48 LMH setara dengan 0,048/3.600 = 1,333 × 10⁻⁵ m/s. Ketika nilai ini kita bagi dengan *k* = 2,0 × 10⁻⁵ m/s, kita peroleh *J*/*k* = 0,6667. Faktor polarisasinya exp(0,6667) ≈ 1,948.
 
@@ -162,7 +164,7 @@ Untuk memperkirakan kemungkinan terbentuknya kerak, justru kadar setempat yang k
 
 Kalau yang perlu kita pisahkan dari garam ialah makromolekul yang masih lolos mikrofilter, kita beralih ke **ultrafiltrasi** (UF). Pada pemekatan protein, pelarut bersama sebagian besar garam sederhana keluar sebagai permeat. Protein yang tertinggal menempati volume yang makin kecil. Di laboratorium, perubahan volume ini mudah diikuti pada tabung ultrafiltrasi. Dalam skala lebih besar, prinsip serupa dipakai untuk memekatkan protein whey dan menjernihkan sari buah.
 
-Misalkan kita memekatkan satu sampel dari volume *V*₀ menjadi *V* tanpa menambah pelarut. Konsentrasi awalnya *c*₀. Retentat selalu tercampur baik sehingga pada setiap saat konsentrasinya *c* menjadi pembanding untuk menghitung rejeksi. Jika *R* tetap, konsentrasi dalam tetes permeat yang keluar saat itu ialah (1 − *R*)*c*. Meskipun *R* tetap, tetes terakhir bisa membawa lebih banyak protein daripada tetes pertama karena *c* terus naik.
+Misalkan kita memekatkan satu sampel dari volume *V*₀ menjadi *V* tanpa menambah pelarut. Konsentrasi awalnya *c*₀. Retentat selalu tercampur baik sehingga pada setiap saat konsentrasinya *c* menjadi pembanding untuk menghitung rejeksi. Jika *R* tetap, konsentrasi dalam tetes permeat yang keluar saat itu adalah (1 − *R*)*c*. Rejeksi kita kaitkan dengan konsentrasi saat itu, bukan dengan konsentrasi awal. Meskipun *R* tetap, tetes terakhir bisa membawa lebih banyak protein daripada tetes pertama karena *c* terus naik.
 
 Ketika volume retentat berubah sebesar *dV* yang bernilai negatif, volume permeat yang terkumpul ialah −*dV*. Perubahan massa zat dalam retentat sama dengan negatif massa yang terbawa tetesan itu. Dengan mengabaikan adsorpsi dan penguraian, neraca kita menjadi
 
@@ -172,11 +174,11 @@ Sesudah mengurangi kedua ruas dengan *c dV*, kita mendapatkan $dc/c=-R\,dV/V$. I
 
 $$c_\text{r} = c_0\left(\frac{V_0}{V}\right)^R \qquad \text{dan perolehan} = \left(\frac{V}{V_0}\right)^{1-R} \qquad \text{(17.9)}$$
 
-Ujilah kedua batasnya. Jika *R* = 1, seluruh zat tertahan dan konsentrasinya naik sebesar faktor pemekatan volume. Jika *R* = 0, kadar dalam setiap tetes yang keluar sama dengan kadar di dalam tabung. Konsentrasi yang tertinggal tidak berubah, tetapi massanya turun sebanding dengan volumenya.
+Ujilah kedua batasnya. Jika *R* = 1, seluruh zat tertahan dan konsentrasinya naik sebesar faktor pemekatan volume. Jika *R* = 0, kadar dalam setiap tetes yang keluar sama dengan kadar di dalam tabung. Konsentrasi yang tertinggal tidak berubah, tetapi massanya turun sebanding dengan volumenya. Kedua batas ini sesuai dengan akal sehat, sehingga kita lebih percaya pada bentuk umum persamaan (17.9).
 
-Untuk memisahkan garam satu dari yang lain, kita dapat memakai **nanofiltrasi** (NF). Pada banyak membran NF, garam seperti MgSO₄ lebih kuat tertahan daripada NaCl. Selain ukuran ion terhidrasi, muatan lapisan pemisah ikut berperan. Contohnya, permukaan negatif cenderung menolak SO₄²⁻ lebih kuat daripada Cl⁻. Karena permeat tetap harus hampir netral secara listrik, penolakan anion sekaligus membatasi perpindahan kation pasangannya. Itulah sebabnya rejeksi Ca²⁺ dalam larutan CaCl₂ belum tentu sama dengan rejeksinya dalam campuran yang kaya sulfat. Pemilihan membran untuk pelunakan perlu mempertimbangkan seluruh komposisi air.
+Untuk memisahkan garam satu dari yang lain, kita dapat memakai **nanofiltrasi** (NF). Pada banyak membran NF, garam seperti MgSO₄ lebih kuat tertahan daripada NaCl. Selain ukuran ion terhidrasi, muatan lapisan pemisah ikut berperan. Contohnya, permukaan negatif cenderung menolak SO₄²⁻ lebih kuat daripada Cl⁻. Karena permeat tetap harus hampir netral secara listrik, penolakan anion sekaligus membatasi perpindahan kation pasangannya. Itulah sebabnya rejeksi Ca²⁺ dalam larutan CaCl₂ belum tentu sama dengan rejeksinya dalam campuran yang kaya sulfat. Pemilihan membran untuk pelunakan perlu mempertimbangkan seluruh komposisi air. Rejeksi suatu ion bukan sifat membran semata, melainkan sifat pasangan membran dan larutan.
 
-Selama penyaringan, fluks yang semula tinggi dapat berangsur turun. Bila penyebabnya penumpukan zat terlarut di lapisan batas, mempercepat aliran sejajar permukaan dapat mengurangi polarisasi. Bila protein sudah menempel, partikel menyumbat pori, atau kristal mengendap, penurunan fluks dapat bertahan meskipun larutan pekat sudah diganti. Keadaan kedua ini disebut **pengotoran membran** (*fouling*). Membandingkan fluks air bersih pada tekanan dan suhu yang sama sebelum dan sesudah pemakaian membantu kita menilai apakah masih ada hambatan tambahan.
+Selama penyaringan, fluks yang semula tinggi dapat berangsur turun. Bila penyebabnya penumpukan zat terlarut di lapisan batas, mempercepat aliran sejajar permukaan dapat mengurangi polarisasi. Bila protein sudah menempel, partikel menyumbat pori, atau kristal mengendap, penurunan fluks dapat bertahan meskipun larutan pekat sudah diganti. Keadaan kedua ini disebut **pengotoran membran** (*fouling*). Membandingkan fluks air bersih pada tekanan dan suhu yang sama sebelum dan sesudah pemakaian membantu kita menilai apakah masih ada hambatan tambahan. Polarisasi hilang begitu umpan diganti, sedangkan pengotoran tetap tertinggal dan perlu dibersihkan.
 
 ::: {.contoh}
 **Contoh 17.14 · Memekatkan protein dengan ultrafiltrasi**
@@ -189,16 +191,16 @@ Sebanyak 100 mL larutan enzim 0,50 mg/mL dipekatkan dengan tabung ultrafiltrasi 
 
 **Penyelesaian.** (a) Dengan persamaan (17.9): *c*r = 0,50 × 20⁰·⁹⁸ = **9,4 mg/mL**; perolehan = (1/20)⁰·⁰² = **0,942** (94,2 %). (b) *c*r = 0,50 × 20⁰·⁹⁰ = **7,4 mg/mL**; perolehan = (1/20)⁰·¹⁰ = **0,741** (74,1 %).
 
-**Memahami hasil.** Pada membran pertama, dari 50 mg semula kita memperoleh kembali sekitar 47 mg. Pada membran kedua tinggal 37 mg. Selisih 10 mg ini mudah terlewat kalau kita hanya membandingkan angka rejeksi 98 % dan 90 %. Selama penyaringan, enzim yang tertahan makin pekat karena volume larutan terus menyusut. Pada rejeksi yang tetap, kadar enzim dalam permeat pun ikut naik. Dari 95 mL permeat yang kita tampung, mililiter terakhir membawa lebih banyak enzim daripada mililiter pertama. Karena itu, untuk pemekatan yang besar, kita biasanya mulai menguji membran dengan MWCO cukup jauh di bawah massa molekul protein. Pilihan akhirnya perlu mempertimbangkan perolehan yang terukur dan waktu penyaringan.
+**Memahami hasil.** Pada membran pertama, dari 50 mg semula kita memperoleh kembali sekitar 47 mg. Pada membran kedua tinggal 37 mg. Selisih 10 mg ini mudah terlewat kalau kita hanya membandingkan angka rejeksi 98 % dan 90 %. Perbedaan delapan poin rejeksi berubah menjadi perbedaan dua puluh poin perolehan karena kehilangan menumpuk sepanjang pemekatan. Selama penyaringan, enzim yang tertahan makin pekat karena volume larutan terus menyusut. Pada rejeksi yang tetap, kadar enzim dalam permeat pun ikut naik. Dari 95 mL permeat yang kita tampung, mililiter terakhir membawa lebih banyak enzim daripada mililiter pertama. Karena itu, untuk pemekatan yang besar, kita biasanya mulai menguji membran dengan MWCO cukup jauh di bawah massa molekul protein. Pilihan akhirnya perlu mempertimbangkan perolehan yang terukur dan waktu penyaringan.
 :::
 
-Sekarang bayangkan volume protein yang kita inginkan sudah tercapai, tetapi kadar garamnya masih terlalu tinggi. Jika garam lolos bebas, meneruskan pemekatan tidak akan menurunkan kadarnya. Kita dapat melihat alasannya dari batas *R* = 0 pada persamaan (17.9). Agar kadar garam turun, setiap mililiter permeat yang keluar perlu kita ganti dengan satu mililiter penyangga bebas garam yang hendak dibuang. Proses ini disebut **diafiltrasi pada volume tetap**.
+Sekarang bayangkan volume protein yang kita inginkan sudah tercapai, tetapi kadar garamnya masih terlalu tinggi. Jika garam lolos bebas, meneruskan pemekatan tidak akan menurunkan kadarnya. Kita dapat melihat alasannya dari batas *R* = 0 pada persamaan (17.9). Garam keluar bersama permeat, tetapi kadarnya di retentat sama dengan kadar di permeat sehingga perbandingannya tidak berubah. Agar kadar garam turun, setiap mililiter permeat yang keluar perlu kita ganti dengan satu mililiter penyangga bebas garam yang hendak dibuang. Proses ini disebut **diafiltrasi pada volume tetap**.
 
 Untuk retentat bervolume *V*, satu **diavolume** berarti kita sudah menambahkan penyangga sebanyak *V*. Jika total volume penyangga yang masuk *V*d, banyaknya diavolume ialah *N* = *V*d/*V*. Selama retentat tercampur baik, penambahan kecil *dV*d disertai keluarnya massa zat sebesar (1 − *R*)*c dV*d. Karena *V* tetap, perubahan massa di dalam tabung ialah $V\,dc=-(1-R)c\,dV_\mathrm d$. Setelah kedua ruas dibagi dengan *Vc*, kita peroleh $dc/c=-(1-R)\,dN$. Untuk *R* tetap, integrasinya memberi
 
 $$\frac{c}{c_0} = \exp\left[-N(1 - R)\right] \qquad \text{(17.10)}$$
 
-Untuk garam (*R* ≈ 0), konsentrasinya turun dengan faktor e setiap satu diavolume. Untuk protein (*R* mendekati 1), eksponennya hampir nol dan protein hampir tidak berkurang.
+Untuk garam (*R* ≈ 0), konsentrasinya turun dengan faktor e setiap satu diavolume. Untuk protein (*R* mendekati 1), eksponennya hampir nol dan protein hampir tidak berkurang. Perbedaan rejeksi inilah yang membuat garam dapat dicuci keluar sementara protein tetap tinggal.
 
 ::: {.contoh}
 **Contoh 17.15 · Berapa diavolume untuk mengganti penyangga?**
@@ -218,7 +220,7 @@ Larutan protein 50 mL dalam penyangga fosfat berisi NaCl 0,50 M harus dipindahka
 
 **Memahami hasil.** Misalkan tahap analisis berikutnya mensyaratkan NaCl kurang dari 1 mM. Lima diavolume masih menyisakan 3,4 mM. Pada tujuh diavolume, kadarnya tinggal 0,46 mM dan kita memperoleh kembali 93,2 % protein. Jika 5 mM sudah dapat diterima, kita dapat berhenti pada lima diavolume. Dengan begitu kita menghemat 100 mL penyangga sekaligus mempertahankan hampir dua persen tambahan dari massa protein awal.
 
-Pada dialisis di Contoh 17.10, garam bergerak karena perbedaan konsentrasi. Di sini garam ikut terbawa oleh aliran pelarut yang kita ganti terus-menerus. Perbedaan ini penting bagi zat yang mudah teradsorpsi atau sukar melewati membran. Untuk memilih metode, bandingkan waktu, volume penyangga, dan perolehan pada kadar garam akhir yang sama.
+Pada dialisis di Contoh 17.10, garam bergerak karena perbedaan konsentrasi. Di sini garam ikut terbawa oleh aliran pelarut yang kita ganti terus-menerus. Perbedaan ini penting bagi zat yang mudah teradsorpsi atau sukar melewati membran. Untuk memilih metode, bandingkan waktu, volume penyangga, dan perolehan pada kadar garam akhir yang sama. Diafiltrasi umumnya lebih cepat karena tidak menunggu difusi, sedangkan dialisis lebih sederhana dan hampir tanpa peralatan.
 :::
 
 ::: {.kuis}
