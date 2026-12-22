@@ -1,4 +1,6 @@
-# Kimia Analitik 1   /   Induk 03
+# Kimia Analitik 1   /   Induk 04
+
+**Mulai dari sini (22 Desember 2026).** Pekerjaan berikutnya adalah pendalaman Bab 5–18 dengan tiga akun ChatGPT. Pembagian, urutan, dan aturannya ada di `telaah/Tiga-Akun/RANCANGAN.md`. Aturan itu menggantikan pola lama yang meminta setiap akun mengirim proyek lengkap. Paragraf di bawah ini adalah riwayat.
 
 Naskah dasar KL-T03-R1 sama dengan Induk 02. Revisi paket ini hanya mengatur pengerjaan. Lihat Bukti/HASIL.md untuk telaah Bab 1–3 dan dua koreksi Bab 3. Audit primer keseluruhan serta pemeriksaan cetak masih terbuka. Bab 4–18 sudah memuat naskah. Pekerjaan berikutnya adalah telaah mendalam, bukan menulis dari nol.
 
