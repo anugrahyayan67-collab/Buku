@@ -1,12 +1,12 @@
 # Bab 18 Dasar Kromatografi
 
-Dua bercak pada pelat silika itu tampak persis sejajar. Yang satu berasal dari larutan baku obat pereda nyeri. Yang lain muncul di antara beberapa bercak dari ekstrak jamu pegal linu. Kalau kita hanya melihat kedua bercak itu, mudah sekali membayangkan bahwa kita sudah menemukan obat yang dicari.
+Dua bercak pada pelat silika itu tampak persis sejajar. Yang satu berasal dari larutan baku obat pereda nyeri, sedangkan yang lain muncul di antara beberapa bercak dari ekstrak jamu pegal linu. Kalau kita hanya melihat kedua bercak itu, mudah sekali menyimpulkan bahwa obat yang dicari sudah ditemukan.
 
 Coba kita ikuti dahulu bagaimana keduanya sampai di sana. Seorang analis hendak memeriksa dugaan penambahan **bahan kimia obat** ke dalam jamu. Ketika ia mengekstraksi serbuk jamu dengan metanol, berbagai senyawa tumbuhan ikut larut. Akibatnya, sekalipun obat itu ada dan ikut terekstraksi, ia masih bercampur dengan banyak zat lain dalam satu larutan.
 
 Untuk memisahkan isi larutan itu, analis menotolkan sedikit ekstrak pada garis pensil dekat tepi bawah pelat. Di sebelahnya, pada garis yang sama, ia menotolkan larutan baku. Ia lalu menegakkan pelat dalam bejana tertutup berisi sedikit pelarut. Permukaan cairan mula-mula berada di bawah garis pensil. Dari situ pelarut merambat naik melalui lapisan silika dan membawa serta zat-zat yang ditemuinya.
 
-Saat pelarut sudah menempuh 8,0 cm dari garis pensil, analis mengangkat pelat dan segera menandai batas yang dicapai pelarut. Pada pelat kering yang diamati di bawah sinar ultraviolet, pusat bercak baku dan salah satu bercak sampel sama-sama berada 3,2 cm dari garis awal. Rupanya kedua zat menempuh bagian yang sama dari perjalanan pelarut. Angka 3,2 cm itu menyisakan satu pertanyaan penting. Mungkinkah senyawa lain dalam jamu menempuh jarak yang sama dengan obat tersebut?
+Saat pelarut sudah menempuh 8,0 cm dari garis pensil, analis mengangkat pelat dan segera menandai batas yang dicapai pelarut. Pada pelat kering yang diamati di bawah sinar ultraviolet, pusat bercak baku dan salah satu bercak sampel sama-sama berada 3,2 cm dari garis awal. Rupanya kedua zat menempuh bagian yang sama dari perjalanan pelarut. Namun, angka 3,2 cm itu menyisakan satu pertanyaan penting. Mungkinkah senyawa lain dalam jamu kebetulan menempuh jarak yang sama dengan obat tersebut?
 
 Untuk menilainya, kita perlu memahami lebih dahulu mengapa sebagian zat tertinggal jauh di belakang pelarut. Ingat kembali tabung-tabung Craig di Bab 16. Setiap kali satu fase dipindahkan, zat terlarut mendapat kesempatan baru untuk membagi diri di antara dua fase. Pada pelat tadi, pelarut yang terus merambat menyediakan kesempatan serupa di sepanjang perjalanannya. Pemisahan yang berlangsung dengan cara inilah yang kita kenal sebagai **kromatografi**.
 
@@ -54,12 +54,12 @@ Dua puncak pada kromatogram dapat bertumpang tindih meskipun pusatnya berada pad
 
 ## 18.1 Dari pita warna Tswett ke kromatografi modern
 
-Pada pelat jamu, kita perlu bantuan lampu untuk melihat bercak. Pigmen daun memberi kita kesempatan untuk menyaksikan pemisahan selagi berlangsung. Bayangkan sedikit ekstrak daun berwarna hijau kecokelatan dituangkan di atas serbuk kalsium karbonat yang dipadatkan merata dalam tabung kaca. Sewaktu petroleum eter dialirkan dari atas, lapisan hijau itu turun dan perlahan terurai menjadi pita-pita kuning, hijau kekuningan, dan hijau kebiruan. Warna yang semula bercampur dalam satu tetes kini dapat kita ikuti satu per satu.
+Pada pelat jamu, kita perlu bantuan lampu untuk melihat bercak. Pigmen daun sudah berwarna sehingga pemisahannya dapat kita saksikan selagi berlangsung. Bayangkan sedikit ekstrak daun berwarna hijau kecokelatan dituangkan di atas serbuk kalsium karbonat yang dipadatkan merata dalam tabung kaca. Sewaktu petroleum eter dialirkan dari atas, lapisan hijau itu turun dan perlahan terurai menjadi pita-pita kuning, hijau kekuningan, dan hijau kebiruan. Warna yang semula bercampur dalam satu tetes kini dapat kita ikuti satu per satu.
 
 ::: {.ilmuwan}
 **Jejak ilmuwan · Mikhail Tswett dan pita-pita pigmen daun**
 
-Mikhail Tswett (1872–1919) lahir di Asti, Italia, dan belajar di Jenewa sebelum bekerja di Rusia. Sebagai ahli botani, ia ingin mengetahui pigmen apa saja yang menyusun warna hijau daun. Ada kesulitan yang mudah terlewat. Jika serbuk di dalam tabung mengubah pigmen selama pemisahan, warna baru yang muncul mungkin berasal dari hasil reaksi di dalam tabung. Karena itu, dalam memilih penjerap ia perlu mempertimbangkan pula apakah pigmennya tetap utuh dan bisa dilepaskan kembali.
+Mikhail Tswett (1872–1919) lahir di Asti, Italia, dan belajar di Jenewa sebelum bekerja di Rusia. Sebagai ahli botani, ia ingin mengetahui pigmen apa saja yang menyusun warna hijau daun. Dalam percobaan seperti ini ada satu kesulitan yang mudah terlewat. Jika serbuk di dalam tabung mengubah pigmen selama pemisahan, warna baru yang muncul mungkin berasal dari hasil reaksi di dalam tabung. Karena itu, dalam memilih penjerap ia perlu mempertimbangkan pula apakah pigmennya tetap utuh dan bisa dilepaskan kembali.
 
 Tswett mengemukakan hasil penelitiannya di Warsawa pada 1903. Dalam dua tulisan pada 1906 ia menguraikan pemisahan dengan penjerapan dan memperkenalkan istilah kromatografi, yang secara harfiah berarti “menulis dengan warna”. Di antara pigmen yang dapat dibedakan dengan cara ini terdapat dua klorofil yang kini kita sebut klorofil *a* dan *b*, beserta beberapa karotenoid.
 
@@ -68,7 +68,7 @@ Pemisahan karotenoid kembali menarik perhatian luas sekitar 1931 melalui pekerja
 *Pelajaran untuk kita.* Munculnya beberapa pita dari satu ekstrak hijau mengingatkan kita bahwa mata mudah terkecoh oleh campuran. Sebaliknya, jika suatu pita masih tampak seragam, kita baru tahu bahwa komponen di dalamnya belum dapat kita bedakan dengan percobaan itu.
 :::
 
-Perhatikan pita kuning pada Gambar 18.1. Di antara semua pita, pita itulah yang paling jauh mengikuti aliran pelarut. Kalsium karbonat yang tetap di tempat merupakan **fase diam**, sedangkan pelarut yang mengalir merupakan **fase gerak**. Selama suatu molekul ikut dalam aliran, aliran membawanya turun. Ketika molekul itu terjerap, gerak majunya bersama aliran terhenti sampai ia lepas kembali. Pergantian ini berlangsung berkali-kali. Selisih kecil dalam bagian waktu yang dihabiskan bersama pelarut pun akhirnya tampak sebagai jarak yang cukup besar di antara pusat dua pita.
+Perhatikan pita kuning pada Gambar 18.1. Di antara semua pita, pita itulah yang paling jauh mengikuti aliran pelarut. Untuk menjelaskannya kita memerlukan dua istilah. Kalsium karbonat yang tetap di tempat merupakan **fase diam**, sedangkan pelarut yang mengalir merupakan **fase gerak**. Selama suatu molekul berada di fase gerak, aliran membawanya turun. Ketika molekul itu terjerap, gerak majunya bersama aliran terhenti sampai ia lepas kembali. Pergantian ini berlangsung berkali-kali. Selisih kecil dalam bagian waktu yang dihabiskan bersama pelarut pun akhirnya tampak sebagai jarak yang cukup besar di antara pusat dua pita.
 
 Untuk zat tak berwarna, kita dapat memasang detektor di ujung kolom. Ketika sebuah pita melintas, sinyal naik, mencapai maksimum, lalu turun kembali. Rekaman sinyal terhadap waktu disebut **kromatogram**. Dalam contoh pertama ini, kita anggap pita simetris sehingga waktu di puncak maksimum mewakili waktu tempuh rata-rata.
 
@@ -81,24 +81,24 @@ Suatu zat keluar dari kolom setelah 5,40 menit, sedangkan zat yang sama sekali t
 
 **Rencana.** Gunakan zat yang tidak tertahan sebagai penanda perjalanan fase gerak. Jika kedua zat menempuh lintasan efektif yang sama dan bergerak sama cepat selama terbawa aliran, selisih waktu tempuhnya berasal dari waktu yang dihabiskan di fase diam.
 
-**Perkiraan.** Selama satu perjalanan analit, penanda sempat menempuh jarak yang sama empat sampai lima kali. Jadi analit mungkin hanya menghabiskan sekitar seperlima waktunya bersama aliran.
+**Perkiraan.** Dalam waktu yang diperlukan analit untuk satu kali perjalanan, penanda dapat menempuh jarak yang sama empat sampai lima kali. Jadi analit hanya menghabiskan sekitar seperlima waktunya bersama aliran.
 
 **Penyelesaian.** Dalam perjalanan selama 5,40 menit, waktu rata-rata yang diperlukan untuk menempuh kolom bersama fase gerak tetap 1,20 menit. Sisanya, 5,40 − 1,20 = 4,20 menit, merupakan jumlah dari banyak selang singkat di fase diam. Jadi bagian waktu di fase gerak adalah 1,20/5,40 = **0,222** dan di fase diam 4,20/5,40 = **0,778**.
 
 **Memahami hasil.** Kedua bagian itu berjumlah satu. Jika kita dapat mengamati banyak molekul sekaligus sewaktu pita masih di tengah kolom, dalam keadaan setimbang kita berharap menemukan kira-kira 22 dari setiap 100 molekul di fase gerak. Jika kita mengamati pita itu lagi sesaat kemudian, proporsinya kurang lebih tetap, tetapi molekul yang berada di fase gerak sudah berganti. Setiap molekul ikut maju selama berada di fase gerak dan berhenti sementara ketika berada di fase diam.
 :::
 
-Kita dapat menyatakan hasil tadi sebagai perbandingan waktu di fase diam terhadap waktu di fase gerak. Perbandingan ini disebut **faktor retensi** *k*. Pada Contoh 18.1 nilainya 4,20/1,20 = 3,50. Jadi, untuk setiap satu satuan waktu bersama aliran, zat menghabiskan rata-rata 3,50 satuan waktu di fase diam.
+Kita dapat menyatakan hasil tadi sebagai perbandingan waktu di fase diam terhadap waktu di fase gerak. Perbandingan ini disebut **faktor retensi** *k*. Pada Contoh 18.1 nilainya 4,20/1,20 = 3,50. Artinya, untuk setiap satu menit bersama aliran, zat menghabiskan rata-rata 3,50 menit di fase diam.
 
-Jika panjang kolom *L* dan kecepatan linear rata-rata fase gerak *u*, waktu lintas penanda ialah *L*/*u*. Waktu lintas analit menjadi (1 + *k*) kali waktu itu. Dengan membagi *L* dengan waktu lintas analit, kita memperoleh kecepatan pusat pita, dalam satuan yang sama dengan *u*.
+Jika panjang kolom *L* dan kecepatan linear rata-rata fase gerak *u*, waktu lintas penanda adalah *L*/*u*. Waktu lintas analit menjadi (1 + *k*) kali waktu itu. Dengan membagi *L* dengan waktu lintas analit, kita memperoleh kecepatan pusat pita, dalam satuan yang sama dengan *u*.
 
 $$v_\text{zona} = \frac{u}{1 + k} \qquad \text{(18.1)}$$
 
 Untuk *k* = 0, pusat pita bergerak bersama penanda. Begitu *k* naik menjadi 0,5, kecepatannya tinggal 1/1,5 atau dua pertiga kecepatan penanda. Pada Contoh 18.1, nilainya tinggal 1/4,5 atau 22,2 % dari *u*, tepat seperti bagian waktu yang kita hitung tadi.
 
-Proses membawa zat menyusuri kolom dengan mengalirkan pelarut disebut **elusi**. Pelarut yang masuk disebut **eluen**, sedangkan cairan yang keluar bersama zat yang dibawanya disebut **eluat**. Pada pompa kromatografi cair, angka yang kita atur biasanya menyatakan volume per menit. Agar dapat mengubah laju alir volume *F* itu menjadi kecepatan linear, kita perlu mengetahui volume fase gerak yang dapat dimasuki penanda. Dalam kolom berjari-jari dalam *r*, hanya sebagian volume silinder π*r*²*L* yang terisi cairan. Jika fraksi itu ε, termasuk ruang antarbutir dan pori yang terjangkau, volume fase geraknya *V*M = επ*r*²*L*.
+Proses membawa zat menyusuri kolom dengan mengalirkan pelarut disebut **elusi**. Pelarut yang masuk disebut **eluen**, sedangkan cairan yang keluar bersama zat yang dibawanya disebut **eluat**. Pada pompa kromatografi cair, yang kita atur biasanya volume per menit, bukan kecepatan. Untuk mengubah laju alir volume *F* itu menjadi kecepatan linear, kita perlu mengetahui volume fase gerak yang dapat dimasuki penanda. Dalam kolom berjari-jari dalam *r*, hanya sebagian volume silinder π*r*²*L* yang terisi cairan. Jika fraksi itu ε, termasuk ruang antarbutir dan pori yang terjangkau, volume fase geraknya *V*M = επ*r*²*L*.
 
-Pada aliran cairan yang mantap, waktu untuk mengalirkan sebanyak satu *V*M ialah **waktu mati** *t*M = *V*M/*F*. Dari waktu itulah kita menghitung *u* = *L*/*t*M. Kecepatan ini dirata-ratakan sepanjang kolom. Di celah sempit antarbutir, kecepatan setempat bisa sangat berbeda.
+Pada aliran cairan yang mantap, waktu untuk mengalirkan sebanyak satu *V*M adalah **waktu mati** *t*M = *V*M/*F*. Dari waktu itulah kita menghitung *u* = *L*/*t*M. Kecepatan ini dirata-ratakan sepanjang kolom. Di celah sempit antarbutir, kecepatan setempat bisa sangat berbeda.
 
 ::: {.contoh}
 **Contoh 18.2 · Waktu mati dari ukuran kolom**
@@ -113,7 +113,7 @@ Kolom kromatografi cair kinerja tinggi (KCKT) berukuran 150 mm × 4,6 mm (diamet
 
 Selama 97,2 s itu penanda menempuh 150 mm, sehingga *u* = 150/97,2 = **1,54 mm/s**. Pusat pita analit bergerak dengan kecepatan 1,54/4,5 = **0,343 mm/s** bila angka sebelum pembulatan dipakai.
 
-**Memahami hasil.** Sekarang kita punya perkiraan untuk memeriksa waktu yang diukur dengan penanda. Gangguan pertama pada garis dasar belum tentu berasal dari penanda. Jika hasilnya jauh dari perkiraan, periksa pula volume pipa penghubung, akses penanda ke pori dan laju alir yang sesungguhnya.
+**Memahami hasil.** Perkiraan ini berguna untuk memeriksa waktu mati yang diukur dengan penanda, karena gangguan pertama pada garis dasar belum tentu berasal dari penanda. Jika waktu terukur jauh dari 1,62 menit, periksa volume pipa penghubung, akses penanda ke pori, dan laju alir yang sesungguhnya.
 
 Perhitungan ini juga membantu ketika kita pindah ke kolom yang lebih ramping. Pada porositas yang sama, untuk menjaga *u* tetap, laju alir harus berubah sebanding dengan luas penampang. Jadi kolom berdiameter 2,1 mm cukup dialiri 1,0 × (2,1/4,6)² ≈ **0,21 mL/menit**. Nanti kita akan melihat mengapa menjaga *u* sangat penting bagi lebar pita.
 :::
@@ -126,7 +126,7 @@ Perhitungan ini juga membantu ketika kita pindah ke kolom yang lebih ramping. Pa
 
 ## 18.2 Menggolongkan kromatografi
 
-Kolom Tswett dapat kita sebut kromatografi cair, kromatografi kolom, sekaligus kromatografi adsorpsi. Ketiga nama itu menerangkan segi yang berbeda dari percobaan yang sama.
+Kolom Tswett dapat kita sebut kromatografi cair, kromatografi kolom, sekaligus kromatografi adsorpsi. Ketiga nama itu tidak bertentangan. Masing-masing menerangkan segi yang berbeda dari percobaan yang sama, yaitu apa yang mengalir, di mana pemisahan berlangsung, dan apa yang menahan zat.
 
 **Fase yang mengalir.** Pada kromatografi cair, pelarut cair membawa analit. Bila pembawanya gas, kita menyebutnya kromatografi gas (KG). Ada pula kromatografi fluida superkritis, misalnya dengan karbon dioksida pada suhu dan tekanan di atas titik kritisnya.
 
@@ -142,7 +142,7 @@ Kolom Tswett dapat kita sebut kromatografi cair, kromatografi kolom, sekaligus k
 | Eksklusi ukuran | butiran berpori | ukuran molekul (subbab 17.5) | penentuan massa molar polimer, desalinasi protein |
 | Afinitas | ligan khusus yang terikat | pengenalan biologis (antibodi–antigen, enzim–substrat) | pemurnian protein |
 
-Pada **fase normal**, silika yang polar berhadapan dengan pelarut yang relatif kurang polar. Zat yang berinteraksi kuat dengan permukaan silika cenderung tertinggal. Kalau permukaan silika kita tutupi dengan rantai hidrokarbon berisi 18 atom karbon (C18) dan kita alirkan campuran air dan metanol, urutan kepolaran kedua fase berbalik. Pada **fase terbalik** ini, zat netral yang sukar berinteraksi dengan air sering lebih lama tertahan.
+Pada **fase normal**, silika yang polar berhadapan dengan pelarut yang relatif kurang polar. Zat yang berinteraksi kuat dengan permukaan silika cenderung tertinggal, sehingga zat polar umumnya keluar belakangan. Kalau permukaan silika kita tutupi dengan rantai hidrokarbon berisi 18 atom karbon (C18) dan kita alirkan campuran air dan metanol, urutan kepolaran kedua fase berbalik. Pada **fase terbalik** ini, zat netral yang sukar berinteraksi dengan air sering lebih lama tertahan.
 
 Kata “terbalik” mudah menimbulkan kesan bahwa kita tinggal membalik seluruh urutan bercak. Untuk melihat apa yang sebenarnya dapat kita ramalkan, mari kita ikuti tiga zat yang sama pada dua sistem.
 
@@ -155,18 +155,18 @@ Naftalena, fenol, dan asam benzoat memberikan data ilustratif berikut dalam urut
 
 **Perkiraan.** Naftalena tidak memiliki gugus yang mudah membentuk ikatan hidrogen dengan silika. Karena itu kita menduga naftalena akan bergerak jauh bersama eluen yang kaya heksana dan tertahan cukup lama pada C18.
 
-**Penyelesaian.** Pada pelat, 78 % > 41 % > 15 %, sehingga dari atas ke bawah kita menemukan **naftalena, fenol, lalu asam benzoat**. Di kolom, nilai *k* terkecil memberi kecepatan terbesar. Urutan elusinya ialah **fenol, asam benzoat, lalu naftalena**. Sebagai cek, fenol memerlukan 2,5 kali waktu penanda, sedangkan asam benzoat memerlukan 3,8 kali waktu penanda.
+**Penyelesaian.** Pada pelat, 78 % > 41 % > 15 %, sehingga dari atas ke bawah kita menemukan **naftalena, fenol, lalu asam benzoat**. Di kolom, nilai *k* terkecil memberi kecepatan terbesar. Urutan elusinya adalah **fenol, asam benzoat, lalu naftalena**. Sebagai cek, fenol memerlukan 2,5 kali waktu penanda, sedangkan asam benzoat memerlukan 3,8 kali waktu penanda.
 
-**Memahami hasil.** Naftalena memang berpindah dari urutan pertama ke urutan terakhir. Namun, fenol tetap mendahului asam benzoat. Untuk kedua zat ini, kemampuan berikatan hidrogen dengan silika saja tidak cukup untuk meramalkan distribusinya antara campuran metanol–air dan lapisan C18.
+**Memahami hasil.** Naftalena memang berpindah dari urutan pertama ke urutan terakhir. Namun, fenol tetap mendahului asam benzoat. Jadi, urutan pada fase terbalik bukan sekadar kebalikan urutan pada fase normal. Kekuatan ikatan hidrogen dengan silika saja tidak cukup untuk meramalkan bagaimana kedua zat ini terbagi antara campuran metanol–air dan lapisan C18.
 
 Jika pH dinaikkan sehingga asam benzoat banyak berubah menjadi benzoat, interaksinya dengan fase gerak berair biasanya makin menguntungkan. Puncaknya dapat mendahului fenol yang masih netral. Kita akan menghitung pergeseran satu puncak asam ini pada Contoh 18.20.
 :::
 
-Sifat yang menyulitkan pada satu kolom dapat kita manfaatkan pada kolom lain. Gula, misalnya, sering keluar terlalu dekat dengan penanda pada C18. Dalam **kromatografi interaksi hidrofilik** (HILIC), fase gerak kaya asetonitril melewati permukaan polar seperti silika atau amida. Di dekat permukaan terbentuk lapisan yang lebih kaya air daripada cairan yang mengalir. Gula dapat berpartisi ke lapisan ini sehingga tertahan. Untuk analit bermuatan, interaksi listrik dengan permukaan juga dapat berperan.
+Sifat yang menyulitkan pada satu kolom dapat kita manfaatkan pada kolom lain. Gula, misalnya, sangat suka air sehingga pada C18 sering keluar terlalu dekat dengan penanda. Dalam **kromatografi interaksi hidrofilik** (HILIC), fase gerak kaya asetonitril melewati permukaan polar seperti silika atau amida. Di dekat permukaan terbentuk lapisan yang lebih kaya air daripada cairan yang mengalir. Gula dapat berpartisi ke lapisan ini sehingga tertahan. Untuk analit bermuatan, interaksi listrik dengan permukaan juga dapat berperan.
 
-Jika kita tetap memakai C18 untuk anion, salah satu pilihan ialah menambahkan kation amfifilik seperti tetrabutilamonium. Dalam **kromatografi pasangan ion**, anion dapat berasosiasi dengan kation itu di larutan, seperti pada ekstraksi pasangan ion di Bab 16. Kation yang tertahan pada permukaan juga dapat menyediakan tempat bermuatan positif bagi anion.
+Jika kita tetap memakai C18 untuk anion, salah satu pilihan adalah menambahkan kation amfifilik seperti tetrabutilamonium. Dalam **kromatografi pasangan ion**, anion dapat berasosiasi dengan kation itu di larutan, seperti pada ekstraksi pasangan ion di Bab 16. Kation yang tertahan pada permukaan juga dapat menyediakan tempat bermuatan positif bagi anion.
 
-Kesulitan lain muncul bila dua molekul merupakan bayangan cermin satu sama lain. Dalam lingkungan akiral kedua enansiomer mengalami interaksi yang setara. Pada **kromatografi kiral**, penyeleksi seperti turunan selulosa atau siklodekstrin memberi lingkungan tiga dimensi yang berbeda bagi keduanya. Jika salah satu membentuk kompleks sementara yang lebih stabil, waktu tinggal rata-ratanya pun lebih panjang.
+Kesulitan lain muncul bila dua molekul merupakan bayangan cermin satu sama lain. Dalam lingkungan akiral kedua enansiomer mengalami interaksi yang setara sehingga waktu keluarnya sama. Pada **kromatografi kiral**, penyeleksi seperti turunan selulosa atau siklodekstrin memberi lingkungan tiga dimensi yang berbeda bagi keduanya. Jika salah satu membentuk kompleks sementara yang lebih stabil, waktu tinggal rata-ratanya pun lebih panjang.
 
 ::: {.contoh}
 **Contoh 18.4 · Memilih jenis kromatografi**
@@ -187,7 +187,7 @@ Pilih sistem kromatografi yang masuk akal untuk setiap tugas, dan sebutkan alasa
 
 (e) Untuk ibuprofen, uji **kolom kiral** dengan campuran kedua enansiomer. Gunakan baku enansiomer yang diketahui untuk menetapkan urutan puncak.
 
-**Memahami hasil.** Perhatikan perbedaan tugas pada (d) dan (e). Pada (d) kita justru memanfaatkan perbedaan ukuran. Pada (e) kedua molekul memiliki massa dan ukuran yang sama dalam lingkungan akiral, sehingga keduanya dapat memasuki pori yang sama. Mengganti rentang ukuran pori saja tetap membuat keduanya menempuh lintasan yang serupa. Untuk memisahkannya, kita perlu menyediakan lingkungan kiral tempat kedua molekul dapat berinteraksi dengan kekuatan yang berbeda.
+**Memahami hasil.** Perhatikan perbedaan tugas pada (d) dan (e). Pada (d) kita justru memanfaatkan perbedaan ukuran. Pada (e) kedua molekul memiliki massa dan ukuran yang sama dalam lingkungan akiral, sehingga keduanya dapat memasuki pori yang sama. Karena itu, mengganti ukuran pori tidak akan membantu. Yang diperlukan adalah lingkungan kiral, tempat kedua molekul berinteraksi dengan kekuatan yang berbeda.
 :::
 
 ::: {.kuis}
@@ -198,9 +198,9 @@ Pilih sistem kromatografi yang masuk akal untuk setiap tugas, dan sebutkan alasa
 
 ## 18.3 Retensi: faktor retensi dan selektivitas
 
-Dalam Contoh 18.1, zat pertama memerlukan 5,40 menit untuk mencapai detektor. Waktu sejak penyuntikan sampai maksimum puncak ini disebut **waktu retensi** *t*R. Sebanyak 1,20 menit dari waktu itu juga diperlukan oleh penanda yang tidak tertahan. Jika kita kurangkan waktu penanda, tersisa **waktu retensi terkoreksi** *t*′R = *t*R − *t*M. Kedua waktu diukur dengan titik awal yang sama. Dalam pembahasan sifat kolom, kita anggap waktu tempuh di luar kolom sudah dikoreksi atau dapat diabaikan.
+Dalam Contoh 18.1, zat pertama memerlukan 5,40 menit untuk mencapai detektor. Waktu sejak penyuntikan sampai maksimum puncak ini disebut **waktu retensi** *t*R. Dari waktu itu, 1,20 menit dihabiskan sekadar untuk melintasi kolom, sama seperti penanda yang tidak tertahan. Jika waktu penanda kita kurangkan, tersisa **waktu retensi terkoreksi** *t*′R = *t*R − *t*M. Kedua waktu diukur dengan titik awal yang sama. Dalam pembahasan sifat kolom, kita anggap waktu tempuh di luar kolom sudah dikoreksi atau dapat diabaikan.
 
-Waktu tambahan 4,20 menit akan terasa sangat panjang pada kolom yang dapat dilintasi dalam satu menit, tetapi terasa singkat pada kolom yang memerlukan dua puluh menit. Agar dapat membandingkannya, kita nyatakan waktu tambahan itu dalam satuan waktu lintas penanda. Kita pun memperoleh kembali *k* dari dua besaran yang langsung dapat dibaca pada kromatogram.
+Waktu tambahan 4,20 menit akan terasa sangat panjang pada kolom yang dapat dilintasi dalam satu menit, tetapi terasa singkat pada kolom yang memerlukan dua puluh menit. Agar dapat dibandingkan, waktu tambahan itu kita nyatakan sebagai kelipatan waktu lintas penanda. Hasilnya tidak lain adalah *k*, yang kini dapat dihitung dari dua waktu yang langsung terbaca pada kromatogram.
 
 $$k = \frac{t_\text{R} - t_\text{M}}{t_\text{M}} \qquad \text{(18.2)}$$
 
@@ -210,13 +210,13 @@ $$k = \frac{\text{mol di fase diam}}{\text{mol di fase gerak}} = K\,\frac{V_\tex
 
 Di sini *V*S menyatakan volume fase diam dan *V*M volume fase gerak yang tersedia. Hubungan ini paling mudah dibayangkan untuk partisi antara dua cairan. Pada lapisan terikat, batas fase diam tidak selalu mudah ditetapkan. Kita tetap dapat mengukur *k* meskipun belum dapat memberikan nilai *K* yang unik.
 
-Untuk menilai dua puncak, kita perlu membedakan retensi yang terlalu kecil dari retensi yang terlalu mirip. Dua zat dengan *k* masing-masing 5,00 sama-sama lama tertahan, tetapi pusat pitanya tetap berimpit.
+Nilai *k* yang besar belum menjamin pemisahan. Dua zat dengan *k* masing-masing 5,00 sama-sama lama tertahan, tetapi pusat pitanya tetap berimpit. Jadi, selain besarnya retensi, kita perlu ukuran untuk perbedaan retensi.
 
-Karena itu, kita urutkan dua zat yang tertahan sehingga *k*₂ ≥ *k*₁ > 0 dan kita sebut nisbah keduanya **faktor selektivitas** α. Bila keduanya mengalami perbandingan volume fase yang sama, faktor volume saling menghapus.
+Kita urutkan dua zat yang tertahan sehingga *k*₂ ≥ *k*₁ > 0 dan kita sebut nisbah keduanya **faktor selektivitas** α. Bila keduanya mengalami perbandingan volume fase yang sama, faktor volume saling menghapus.
 
 $$\alpha = \frac{k_2}{k_1} = \frac{K_2}{K_1} \qquad \text{(18.3)}$$
 
-Nilai α = 1 berarti tidak ada selisih retensi. Untuk memperbesar selisih itu kita dapat mengubah pelarut, fase diam, suhu atau pH agar pengaruhnya berbeda bagi kedua zat. Memperpanjang kolom yang sama pada kondisi tetap tidak mengubah α. Meski demikian, panjang kolom dapat membantu kita melihat dua puncak yang pusatnya sudah berbeda sedikit.
+Nilai α = 1 berarti tidak ada selisih retensi. Untuk memperbesar selisih itu kita dapat mengubah pelarut, fase diam, suhu atau pH agar pengaruhnya berbeda bagi kedua zat. Memperpanjang kolom yang sama pada kondisi tetap tidak mengubah α. Meski demikian, kolom yang lebih panjang dapat memperjelas pemisahan dua puncak yang pusatnya memang sudah berbeda, seperti akan kita hitung di subbab 18.6.
 
 Dalam elusi **isokratik**, komposisi fase gerak dipertahankan sepanjang analisis. Sebagai langkah awal pengembangan metode isokratik, kita sering mencoba *k* sekitar 2–10. Di dekat nol, puncak mudah bercampur dengan komponen tak tertahan. Terlalu jauh di atas rentang itu, tambahan waktu tunggu sering tidak sebanding dengan perbaikan pemisahan. Kita akan menghitung pertukaran ini di subbab 18.6.
 
@@ -229,11 +229,11 @@ Pada suatu kolom KCKT, *t*M = 1,20 menit; dua zat keluar pada 5,40 dan 6,00 meni
 
 **Perkiraan.** Zat pertama keluar setelah 5,40 menit, sedangkan fase gerak hanya memerlukan 1,20 menit untuk melewati kolom. Selisih 4,20 menit itu setara dengan 3,5 kali waktu tempuh fase gerak, sehingga *k*₁ sekitar 3,5. Untuk zat kedua kita memperoleh *k*₂ sekitar 4, jadi rasio keduanya sedikit di atas 1,1.
 
-**Penyelesaian.** Untuk zat pertama, *k*₁ = (5,40 − 1,20)/1,20 = **3,50**. Untuk zat kedua, *k*₂ = (6,00 − 1,20)/1,20 = **4,00**. Jadi α = 4,00/3,50 = **1,143**. Bila kita langsung membagi waktu retensi, hasilnya 6,00/5,40 = 1,111 karena kedua waktu masih memuat perjalanan bersama aliran.
+**Penyelesaian.** Untuk zat pertama, *k*₁ = (5,40 − 1,20)/1,20 = **3,50**. Untuk zat kedua, *k*₂ = (6,00 − 1,20)/1,20 = **4,00**. Jadi α = 4,00/3,50 = **1,143**. Membagi waktu retensi begitu saja, 6,00/5,40 = 1,111, memberi nilai yang terlalu kecil karena kedua waktu masih memuat waktu mati yang sama.
 
 Dari hubungan jumlah mol tadi, *K* = *k* × (*V*M/*V*S). Kita memperoleh *K*₁ = 3,50 × 8 = **28** dan *K*₂ = 4,00 × 8 = **32**. Sebagai cek, 32/28 juga memberi 1,143.
 
-**Memahami hasil.** Bayangkan kedua fase itu berupa cairan yang dapat kita pisahkan di corong pisah dengan volume sama. Dalam satu ekstraksi, fraksi yang berpindah ke cairan pengekstrak masing-masing 28/29 = 96,6 % dan 32/33 = 97,0 %. Kita akan memperoleh hampir seluruh kedua zat sekaligus. Di kolom, perbedaan kecenderungan yang kecil itu bekerja berulang kali sampai pusat kedua pita berselisih 0,60 menit. Untuk mengetahui apakah selisih itu sudah cukup, kita masih perlu mengukur lebar kedua pita.
+**Memahami hasil.** Bayangkan kedua fase itu berupa cairan yang dapat kita pisahkan di corong pisah dengan volume sama. Dalam satu ekstraksi, fraksi yang berpindah ke cairan pengekstrak masing-masing 28/29 = 96,6 % dan 32/33 = 97,0 %. Kita akan memperoleh hampir seluruh kedua zat sekaligus, jadi corong pisah praktis tidak memisahkannya. Di kolom, perbedaan kecenderungan yang kecil itu bekerja berulang kali sampai pusat kedua pita berselisih 0,60 menit. Untuk mengetahui apakah selisih itu sudah cukup, kita masih perlu mengukur lebar kedua pita.
 :::
 
 Sebelum mengukur lebar pita, ada satu keadaan yang perlu kita jaga agar pusat pita tidak bergeser selama percobaan. Karena distribusi merupakan proses kesetimbangan, perubahan suhu dapat mengubah *K*. Untuk model partisi dengan keadaan standar yang sesuai, kita gunakan Δ*G*° = −*RT* ln *K* dan Δ*G*° = Δ*H*° − *T*Δ*S*°. Dengan memasukkan ln *K* ke dalam ln *k* = ln *K* + ln(*V*S/*V*M), kita memperoleh bentuk van ’t Hoff untuk retensi.
@@ -251,11 +251,11 @@ Suatu zat memiliki *k* = 6,0 pada 30 °C dan *k* = 3,8 pada 50 °C di kolom KCKT
 
 **Perkiraan.** Karena *k* turun saat suhu naik, perpindahan ke fase diam tampaknya eksotermik. Pada 40 °C, 1/*T* hampir di tengah kedua nilai 1/*T* ujung, sehingga *k* seharusnya dekat rata-rata geometrik √(6,0 × 3,8) ≈ 4,8.
 
-**Penyelesaian.** Selisih koordinat mendatarnya 1/323,15 − 1/303,15 = −2,04 × 10⁻⁴ K⁻¹. Selisih koordinat tegaknya ln(3,8/6,0) = −0,457. Kedua selisih negatif, jadi kemiringan garis positif, sekitar 2230 K. Mengalikannya dengan −*R* memberi Δ*H*° ≈ **−18,6 kJ/mol**.
+**Penyelesaian.** Selisih koordinat mendatarnya 1/323,15 − 1/303,15 = −2,04 × 10⁻⁴ K⁻¹. Selisih koordinat tegaknya ln(3,8/6,0) = −0,457. Kedua selisih negatif, jadi kemiringan garis positif, sekitar 2240 K. Mengalikannya dengan −*R* memberi Δ*H*° ≈ **−18,6 kJ/mol**.
 
-Dari 30 ke 40 °C perubahan ln *k* adalah 2230 × (1/313,15 − 1/303,15) ≈ −0,235. Dengan demikian *k* = 6,0 × exp(−0,235) ≈ **4,7**.
+Dari 30 ke 40 °C perubahan ln *k* adalah 2240 × (1/313,15 − 1/303,15) ≈ −0,236. Dengan demikian *k* = 6,0 × exp(−0,236) ≈ **4,7**.
 
-**Memahami hasil.** Nilai 4,7 berada di antara kedua pengukuran. Bahkan kenaikan dari 30 ke 35 °C saja menurut model ini menurunkan *k* sekitar 11 %. Itulah sebabnya kita mengatur suhu kolom meskipun bekerja dekat suhu kamar. Melalui dua titik pengukuran kita selalu dapat menarik garis lurus. Untuk menguji apakah hubungan itu memang mendekati garis lurus, kita dapat memperkirakan *k* pada 40 °C dari garis tadi, lalu membandingkannya dengan hasil pengukuran pada suhu tersebut.
+**Memahami hasil.** Nilai 4,7 berada di antara kedua pengukuran dan sesuai dengan perkiraan awal. Menurut model ini, kenaikan dari 30 ke 35 °C saja sudah menurunkan *k* sekitar 11 %. Itulah sebabnya suhu kolom perlu diatur meskipun kita bekerja dekat suhu kamar. Perlu diingat, melalui dua titik kita selalu dapat menarik garis lurus. Untuk menguji apakah hubungannya memang lurus, ukur *k* pada 40 °C, lalu bandingkan hasilnya dengan 4,7.
 :::
 
 ::: {.kuis}
@@ -268,13 +268,13 @@ Dari 30 ke 40 °C perubahan ln *k* adalah 2230 × (1/313,15 − 1/303,15) ≈ �
 
 Seandainya semua molekul suatu zat tiba tepat bersamaan, selisih 0,60 menit pada Contoh 18.5 tentu mudah kita lihat. Kenyataannya, meski berangkat bersama, sebagian molekul lebih sering tertahan atau menempuh lintasan lebih panjang. Detektor mulai memberi respons ketika rombongan pertama tiba dan masih memberi respons sesudah sebagian besar molekul lewat.
 
-Untuk menggambarkan sebaran waktu kedatangan itu, kita mulai dengan puncak berbentuk lonceng simetris, yaitu puncak Gauss. Pusatnya berada di *t*R dan simpangan baku waktunya kita tulis σ. Puncak dengan σ = 0,10 menit terasa lebar bila analit keluar dalam satu menit, tetapi relatif sempit bila analit keluar dalam sepuluh menit. Jadi yang kita perlukan ialah lebar relatif σ/*t*R.
+Untuk menggambarkan sebaran waktu kedatangan itu, kita mulai dengan puncak berbentuk lonceng simetris, yaitu puncak Gauss. Pusatnya berada di *t*R dan simpangan baku waktunya kita tulis σ. Puncak dengan σ = 0,10 menit terasa lebar bila analit keluar dalam satu menit, tetapi relatif sempit bila analit keluar dalam sepuluh menit. Jadi yang kita perlukan adalah lebar relatif σ/*t*R.
 
-Bayangkan kolom terdiri atas *N* tahap setara yang saling bebas seperti pelat teoretis di Bab 15. Dalam model sederhana dengan rata-rata waktu per tahap τ dan varians per tahap τ², waktu rata-rata total *N*τ, sedangkan simpangan bakunya √*N* × τ. Dengan membagi keduanya kita memperoleh σ/*t*R = 1/√*N*. Hubungan inilah yang kita gunakan untuk menyatakan efisiensi sebagai **jumlah pelat teoretis** *N* = (*t*R/σ)². Kita tidak perlu menemukan sekat fisik di dalam kolom untuk mengukurnya.
+Bayangkan kolom terdiri atas *N* tahap setara yang saling bebas seperti pelat teoretis di Bab 15. Dalam model sederhana dengan rata-rata waktu per tahap τ dan varians per tahap τ², waktu rata-rata total *N*τ, sedangkan simpangan bakunya √*N* × τ. Dengan membagi keduanya kita memperoleh σ/*t*R = 1/√*N*. Hubungan inilah yang kita gunakan untuk menyatakan efisiensi sebagai **jumlah pelat teoretis** *N* = (*t*R/σ)². Pelat ini hanya ukuran ketajaman pita. Di dalam kolom tidak ada sekat fisik yang dapat dihitung.
 
-Untuk membaca σ dari Gambar 18.2, perhatikan dua garis singgung di titik belok puncak. Keduanya memotong garis dasar pada *t*R − 2σ dan *t*R + 2σ. Jarak antara titik potong itu memberi **lebar alas** *W* = 4σ. Ujung ekor Gauss sendiri hanya mendekati garis dasar, sehingga menaksir lebar dari tempat ekor seolah-olah habis mudah menimbulkan perbedaan antarpembaca.
+Untuk membaca σ dari Gambar 18.2, perhatikan dua garis singgung di titik belok puncak. Keduanya memotong garis dasar pada *t*R − 2σ dan *t*R + 2σ. Jarak antara titik potong itu memberi **lebar alas** *W* = 4σ. Kita memakai garis singgung karena ekor puncak Gauss hanya mendekati garis dasar dan tidak pernah benar-benar menyentuhnya. Jika lebar ditaksir dari tempat ekor tampak habis, dua orang dapat memperoleh angka yang berbeda.
 
-Cara kedua ialah menarik garis mendatar pada separuh tinggi di atas garis dasar. Pada jarak waktu Δ*t* dari pusat, tinggi relatif puncak Gauss adalah exp[−(Δ*t*)²/(2σ²)]. Jika tinggi relatifnya ½, jarak ke masing-masing sisi ialah σ√(2 ln 2). Jadi **lebar pada setengah tinggi** *W*½ = 2σ√(2 ln 2) ≈ 2,355σ. Masukkan kedua cara menyatakan σ itu ke dalam rumus *N* dengan semua waktu dalam satuan yang sama.
+Cara kedua adalah menarik garis mendatar pada separuh tinggi di atas garis dasar. Pada jarak waktu Δ*t* dari pusat, tinggi relatif puncak Gauss adalah exp[−(Δ*t*)²/(2σ²)]. Jika tinggi relatifnya ½, jarak ke masing-masing sisi adalah σ√(2 ln 2). Jadi **lebar pada setengah tinggi** *W*½ = 2σ√(2 ln 2) ≈ 2,355σ. Masukkan kedua cara menyatakan σ itu ke dalam rumus *N* dengan semua waktu dalam satuan yang sama.
 
 ![Gambar 18.2 Penanda lewat pada 1,20 menit. Puncak analit berpusat pada 6,00 menit dengan simpangan baku 1,00 menit agar kedua garis singgung terlihat jelas. Lebar alasnya 4,00 menit dan lebar pada setengah tinggi 2,355 menit. Puncak ilustratif ini sengaja lebih lebar daripada puncak pada Contoh 18.7.](fig/gauss.png)
 
@@ -284,7 +284,7 @@ $$N = 5{,}54\left(\frac{t_\text{R}}{W_{1/2}}\right)^2 \qquad \text{(18.6)}$$
 
 Angka 16 berasal dari 4², sedangkan 5,54 adalah koefisien praktis yang lazim dipakai untuk 8 ln 2 ≈ 5,545. Kita akan memakai 5,54 secara konsisten. Perhatikan bahwa *W*½ diukur dari sisi kiri sampai sisi kanan, sehingga nilainya sekitar 0,589*W*, bukan separuh *W*.
 
-Pada kolom yang lebih panjang kita dapat memperoleh lebih banyak pelat walaupun mutu pengemasannya sama. Untuk membandingkan efisiensi per satuan panjang, kita hitung panjang yang diperlukan bagi satu pelat. Besaran ini disebut **tinggi pelat** *H*.
+Kolom yang lebih panjang memberi lebih banyak pelat walaupun mutu pengemasannya sama. Agar mutu dua kolom dapat dibandingkan secara adil, kita hitung panjang yang diperlukan untuk satu pelat. Besaran ini disebut **tinggi pelat** *H*.
 
 $$H = \frac{L}{N} \qquad \text{(18.7)}$$
 
@@ -301,18 +301,18 @@ Pada kolom sepanjang 15 cm, puncak zat 2 dari Contoh 18.5 (*t*R = 6,00 menit) me
 
 **Penyelesaian.** Dengan persamaan (18.6): *N* = 5,54 × (6,00/0,120)² = 5,54 × 2500 = **13 850**. Dengan persamaan (18.7): *H* = 150 mm/13 850 = 0,0108 mm = **10,8 µm**. Lebar alas: σ = *t*R/√*N* = 6,00/117,7 = 0,0510 menit, sehingga *W* = 4σ = **0,204 menit**.
 
-**Memahami hasil.** Sebagai cek, 0,120/0,204 = 0,588, sesuai dengan bentuk Gauss. Sekarang kita dapat membayangkan skala kromatogram Contoh 18.5. Selisih waktu kedua puncak, 0,60 menit, hampir tiga kali lebar alas puncak kedua. Kita masih perlu memastikan bahwa puncak pertama juga cukup sempit dan tidak memiliki ekor panjang.
+**Memahami hasil.** Sebagai cek, 0,120/0,204 = 0,588, sesuai dengan bentuk Gauss. Sekarang kita dapat menjawab pertanyaan yang tersisa dari Contoh 18.5. Selisih waktu kedua puncak, 0,60 menit, hampir tiga kali lebar alas puncak kedua, jadi keduanya terpisah dengan baik asalkan puncak pertama juga cukup sempit dan tidak berekor panjang.
 :::
 
 Ekor panjang mudah luput ketika kita hanya mengukur lebar pada separuh tinggi. Misalnya, pada kolom C18, sebagian molekul basa terprotonasi dapat tertahan lebih lama oleh gugus silanol bermuatan negatif yang masih dapat dijangkau pada silika. Sementara sebagian besar molekul sudah lewat, sisanya terus memberi sinyal kecil di sisi belakang puncak. Rongga pada sambungan atau beban sampel yang terlalu besar juga dapat mengubah bentuk puncak. Untuk menelusuri penyebabnya kita perlu percobaan pembanding.
 
-Tarik garis vertikal melalui maksimum, lalu ukur jarak mendatar dari garis itu ke sisi depan (*a*) dan belakang (*b*) pada 10 % tinggi. **Faktor asimetri** *A*s = *b*/*a* bernilai satu untuk puncak simetris dan melebihi satu bila sisi belakang lebih panjang. Ukuran lain yang sering dijumpai pada metode farmakope ialah faktor ekor pada 5 % tinggi, yaitu lebar penuh pada 5 % dibagi dua kali jarak ke sisi depan pada tinggi yang sama. Data pada 10 % tidak cukup untuk menghitung ukuran pada 5 %.
+Tarik garis vertikal melalui maksimum, lalu ukur jarak mendatar dari garis itu ke sisi depan (*a*) dan belakang (*b*) pada 10 % tinggi. **Faktor asimetri** *A*s = *b*/*a* bernilai satu untuk puncak simetris dan melebihi satu bila sisi belakang lebih panjang. Ukuran lain yang sering dijumpai pada metode farmakope adalah faktor ekor pada 5 % tinggi, yaitu lebar penuh pada 5 % dibagi dua kali jarak ke sisi depan pada tinggi yang sama. Data pada 10 % tidak cukup untuk menghitung ukuran pada 5 %.
 
 Untuk menaksir efisiensi dari puncak yang berekor, Foley dan Dorsey mengusulkan hubungan empiris berikut.
 
 $$N \approx \frac{41{,}7\,(t_\text{R}/W_{0,1})^2}{A_\text{s} + 1{,}25}$$
 
-Di sini *W*₀,₁ = *a* + *b*. Baik pembilang maupun penyebut kini memuat informasi dari bagian puncak yang lebih dekat ke garis dasar. Untuk menguji kesesuaian sistem, kita tetap mengikuti definisi yang ditetapkan dalam metode.
+Di sini *W*₀,₁ = *a* + *b*. Karena lebar dan asimetrinya diukur pada 10 % tinggi, ekor puncak kini ikut diperhitungkan dan nilai *N* yang diperoleh lebih rendah. Untuk menguji kesesuaian sistem, kita tetap mengikuti definisi yang ditetapkan dalam metode.
 
 ::: {.contoh}
 **Contoh 18.8 · Uji kesesuaian sistem**
@@ -327,7 +327,7 @@ Sebelum analisis rutin sebuah obat, laboratorium menyuntikkan larutan baku. Punc
 
 Untuk perhitungan pembanding, *W*₀,₁ = 0,115 + 0,184 = 0,299 menit. Kita memperoleh *N* ≈ 41,7 × (7,50/0,299)²/(1,60 + 1,25) ≈ **9200**.
 
-**Memahami hasil.** Selisih sekitar seperlima dari taksiran pertama cukup besar untuk diperhatikan. Bayangkan kita menarik garis mendatar pada separuh tinggi puncak. Jika pelebaran terutama terjadi di dekat alas, jarak antara kedua titik potong garis itu dengan sisi puncak hanya sedikit berubah. Itulah sebabnya lebar pada separuh tinggi kurang peka terhadap pelebaran ini. Ketika membandingkan kinerja kolom dari hari ke hari, gunakan cara ukur yang sama. Jika bentuk puncaknya berubah, periksa kromatogramnya kembali sekalipun nilai *N* masih memenuhi syarat.
+**Memahami hasil.** Selisih sekitar seperlima dari taksiran pertama cukup besar untuk diperhatikan. Ekor terutama melebarkan puncak di dekat alas, sedangkan lebar pada separuh tinggi hanya sedikit berubah. Itulah sebabnya persamaan (18.6) cenderung menilai puncak yang berekor terlalu baik. Ketika membandingkan kinerja kolom dari hari ke hari, gunakan cara ukur yang sama. Jika bentuk puncaknya berubah, periksa kromatogramnya kembali sekalipun nilai *N* masih memenuhi syarat.
 :::
 
 ::: {.kuis}

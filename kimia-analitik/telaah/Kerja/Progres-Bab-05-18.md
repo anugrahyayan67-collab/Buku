@@ -83,5 +83,11 @@
 - Angka dihitung ulang: Contoh 17.1–17.21, eksklusi Donnan (200/20/4,2), pH air setimbang CO₂, TDS.
 - Uji: periksa.py (Bab 17: 18236 kata, 21 contoh, 59 soal), cocokkan_soal.py 1202 cocok, periksa_proyek.py --ulang lolos.
 
+## Bab 18 — selesai dipoles
+- Berkas berubah: `bab18/a-retensi.md` (31 pasang), `b-resolusi.md` (34), `c-teknik.md` (30).
+- Koreksi isi: kemiringan van ’t Hoff pada Contoh 18.6 dibetulkan dari 2230 K menjadi 2240 K (hasil akhir −18,6 kJ/mol dan *k* = 4,7 tetap); *H* pada 0,3 mm/s "hampir 1,6 kali" menjadi "sekitar 1,6 kali" *H*min (1,61). Ditambahkan penjelasan makna: difusi dan perpindahan massa menuntut kecepatan berlawanan, jarak pita tumbuh lebih cepat daripada lebar, resolusi 1,5 hanya patokan untuk puncak sebanding, indeks 846 menyatakan letak dan bukan susunan, *split* membuang 98 % analit renik, yang dikurangkan mobilitas dan bukan waktu migrasi, 6,04 vs 6,36 µg/mL bila respons dianggap setara.
+- Angka dihitung ulang: Contoh 18.1–18.25.
+- Uji: periksa.py (Bab 18: 17056 kata, 25 contoh, 67 soal), cocokkan_soal.py 1202 cocok, periksa_proyek.py --ulang lolos.
+
 ## Tindakan berikutnya
-- Bab 18 dengan cara yang sama, lalu Bab 4 (hasil ChatGPT, Induk 02 r01).
+- Bab 4: gabungkan hasil ChatGPT (Induk 02, KA1-04-08-r01), lalu poles kalimatnya.
