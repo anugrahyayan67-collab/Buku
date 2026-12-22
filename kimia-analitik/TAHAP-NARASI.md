@@ -1,6 +1,8 @@
 # Penyelarasan narasi Bab 1–18 dan Lampiran A–F
 
-**Tahap terbaru · Bab 1–3.** Lihat [laporan telaah lengkap](Telaah-Bab-01-03.md) untuk hasil dan catatan per subbab. Informasi di bawah ini mencatat putaran sebelumnya.
+**Tahap terbaru · Bab 4–18 (22 Desember 2026).** Kalimat dipoles dan angka contoh dihitung ulang. Lihat [catatan per bab](telaah/Kerja/Progres-Bab-05-18.md).
+
+**Bab 1–3.** Lihat [laporan telaah lengkap](Telaah-Bab-01-03.md) untuk hasil dan catatan per subbab. Informasi di bawah ini mencatat putaran sebelumnya.
 
 Edisi Pertama · Cetak coba · 19 Desember 2026
 

@@ -57,7 +57,7 @@ Cara kerja:
 | Kimia Fisika 1: Termodinamika Kimia | `termodinamika-kimia/` | Edisi 1.2: 15 bab selesai; sisa soal Bab 3, 6, 7, 8, baca ulang, dan cetak akhir |
 | Kimia Organik 1: Senyawa Monofungsi | `kimia-organik/` | 16 bab selesai; PDF digital di `pdf/` |
 | Kimia Anorganik 1: Teori Dasar | `kimia-anorganik/` | 13 bab selesai (26-11-2026) |
-| Kimia Analitik 1: Dasar Analisis dan Pemisahan | `kimia-analitik/` | **sedang ditulis**: Bab 1–6 selesai dari 18 (12-12-2026; gambar dan pembuka Bab 5–6 belum); draf PDF di `pdf/`; pedoman khusus (cara mengajar seperti ilmuwan, kotak Jejak ilmuwan dan Otak-atik, langkah Perkiraan) di `kimia-analitik/PEDOMAN.md` |
+| Kimia Analitik 1: Dasar Analisis dan Pemisahan | `kimia-analitik/` | **Edisi Pertama (cetak coba)**, 18 bab + lampiran; PDF di `pdf/`; pedoman di `kimia-analitik/PEDOMAN.md` |
 | Persiapan TEP | `persiapan-tep/` | rancangan dan pedoman ada, bab belum |
 | Buku lain di `RENCANA-SERI.md` | belum ada | belum |
 
@@ -78,7 +78,7 @@ Cara kerja:
 
 Daftar pekerjaan yang belum selesai, **berurutan**. Bila tidak ada perintah khusus, kerjakan butir ☐ pertama. Setelah selesai, ubah menjadi ☑ (dengan tanggal) di daftar ini juga.
 
-1. ◐ **Kimia Analitik 1** (`kimia-analitik/`, prioritas saat ini atas permintaan penyusun 12-12-2026): Bab 1–18 ☑ (isi selesai; gambar Bab 5–18 berupa penanda `<!-- GAMBAR NANTI: … -->` dan pembuka `edisi/_kerja/pembuka/b05.txt` sampai `b18.txt` belum dibuat; Bab 1 dan 2 mendapat contoh baru sehingga PDF perlu dicetak ulang). Isi semua bab selesai; berikutnya gambar Bab 5–18, gambar pembuka, lampiran yang tersisa, lalu cetak ulang buku utuh. Ikuti `kimia-analitik/PEDOMAN.md` (termasuk "Pelajaran dari Bab 1–4"): setiap subbab minimal satu contoh, contoh hitungan diberi **Perkiraan.**, 2 kotak Otak-atik dan 1–3 Jejak ilmuwan per bab (fakta dicek dan dicatat di `kimia-analitik/SUMBER.md`), angka dari `alat/hitung_babNN.py` dan `alat/hitung_soal0N.py`, tetapan dari Lampiran B–D. Setiap bab: gambar pembuka di `edisi/pembuka2.py`, istilah di `edisi/indeks_tambah.txt`, cetak digital dan `--cetak`, salin ke `pdf/`, kirim PDF.
+1. ◐ **Kimia Analitik 1** (`kimia-analitik/`): isi, gambar, dan pembuka Bab 1–18 ☑; kalimat Bab 4–18 dipoles dan angka contoh dihitung ulang ☑ (22-12-2026). Tersisa: usul 04-A sampai 04-C di `kimia-analitik/telaah/Kerja/Lintas.md`, cek sumber primer, pemeriksaan lintas bab, Lampiran A–F, dan indeks. Label "Edisi Pertama (cetak coba)" dilepas sesudah itu. Mulai dari `kimia-analitik/telaah/LANJUT.md`.
 2. ☑ (21-11-2026) **Kimia Fisika 1, Bab 15 Termodinamika Permukaan** (`termodinamika-kimia/`). Lihat catatan status di `termodinamika-kimia/RENCANA.md`; bila sudah ☑ di sana, lewati. Subbab: tegangan permukaan dan energi permukaan · persamaan Young–Laplace · kapilaritas dan sudut kontak · persamaan Kelvin dan nukleasi · persamaan adsorpsi Gibbs · surfaktan dan misel · isoterm adsorpsi (Langmuir, BET). Setelah selesai, "Penutup" buku ada di akhir Bab 15 (bukan Bab 14).
 3. ☐ **Kimia Fisika 1: soal Bab 3, 6, 7, 8 dilengkapi sampai ± 80** (pakai `alat/tebal.py`).
 4. ☐ **Kimia Fisika 1: baca ulang kejelasan Bab 1–15**, satu bab per putaran; catat temuan dan perbaikan di `termodinamika-kimia/REVISI.md`.
