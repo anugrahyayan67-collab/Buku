@@ -95,7 +95,7 @@ Untuk timah putih → timah abu-abu, $\Delta_\text{trs}H = -2{,}09$ kJ mol⁻¹ 
 
 Gambar 8.1 meringkas gagasan ini untuk satu zat. Potensial kimia setiap fasa turun ketika suhu naik, dengan kemiringan −$S_\text{m}$, sehingga garis gas paling curam, lalu cair, lalu padat. Pada setiap suhu, fasa yang stabil adalah fasa dengan garis **paling bawah**. Titik potong garis padat dan cair adalah titik leleh; titik potong garis cair dan gas adalah titik didih. Bila tekanan dinaikkan, garis gas naik paling banyak (subbab 7.8), sehingga titik potongnya dengan garis cair bergeser ke kanan: titik didih naik bersama tekanan.
 
-![Gambar 8.1 Potensial kimia padat, cair, dan gas terhadap suhu pada tekanan tetap (skematis). Fasa yang stabil adalah yang potensial kimianya paling rendah. Garis putus-putus: potensial kimia gas pada tekanan lebih tinggi, yang memotong garis cair pada suhu lebih tinggi, $T_\text{b}'$.](fig/muT.png){width=78%}
+![Gambar 8.1 Potensial kimia padat, cair, dan gas terhadap suhu pada tekanan tetap (skematis). Fasa yang stabil adalah yang potensial kimianya paling rendah. Garis putus-putus: potensial kimia gas pada tekanan lebih tinggi, yang memotong garis cair pada suhu lebih tinggi, $T_\text{b}'$.](fig/b08-muT.png){width=78%}
 
 ::: {.kuis}
 **Kuis cepat 8.1** Bila air dingin-lewat pada −10 °C tiba-tiba membeku di dalam wadah yang terisolasi, apakah suhunya tetap −10 °C? Ke mana kalor peleburan yang dilepaskan?
@@ -127,7 +127,7 @@ Persamaan (8.2) adalah satu persamaan dengan dua variabel, *T* dan *p*. Persamaa
 
 Karena energi Gibbs molar setiap fasa bergantung pada tekanan dengan kemiringan $V_\text{m}$ (subbab 7.8), tekanan dapat membalik urutan kestabilan dua fasa. Gambar 8.2 memperlihatkan es dan air pada −1 °C. Pada 1 bar, potensial kimia air 22 J mol⁻¹ lebih tinggi daripada es, sehingga es yang stabil. Tetapi es mempunyai volume molar lebih besar, sehingga potensial kimianya naik lebih cepat ketika ditekan, dan di atas sekitar 136 bar air menjadi fasa yang stabil: es mencair karena ditekan. Angka ini sesuai dengan kemiringan garis padat–cair air, sekitar −135 bar per kelvin, yang akan kita hitung dengan persamaan Clapeyron di subbab 8.3.
 
-![Gambar 8.2 Selisih potensial kimia air dan es pada −1 °C terhadap tekanan. Kemiringannya adalah selisih volume molar, −1,63 cm³ mol⁻¹. Di bawah 136 bar es stabil; di atasnya air stabil.](fig/mup.png){width=80%}
+![Gambar 8.2 Selisih potensial kimia air dan es pada −1 °C terhadap tekanan. Kemiringannya adalah selisih volume molar, −1,63 cm³ mol⁻¹. Di bawah 136 bar es stabil; di atasnya air stabil.](fig/b08-mup.png){width=80%}
 
 ::: {.contoh}
 **Contoh 8.4 · Air atau uap pada 25 °C**
@@ -283,7 +283,7 @@ $$
 
 Bentuk (8.6) memberi cara mengukur entalpi penguapan tanpa kalorimeter: ukur tekanan uap pada beberapa suhu, gambarkan ln *p* terhadap 1/*T*, dan hasilnya garis lurus dengan kemiringan $-\Delta_\text{vap}H/R$.
 
-![Gambar 8.3 Plot Clausius–Clapeyron untuk air, dari tekanan uap terukur pada 20, 40, 60, 80, dan 100 °C. Titik-titik jatuh hampir tepat pada satu garis lurus. Kemiringannya, −5155 K, sama dengan $-\Delta_\text{vap}H/R$.](fig/cc.png){width=68%}
+![Gambar 8.3 Plot Clausius–Clapeyron untuk air, dari tekanan uap terukur pada 20, 40, 60, 80, dan 100 °C. Titik-titik jatuh hampir tepat pada satu garis lurus. Kemiringannya, −5155 K, sama dengan $-\Delta_\text{vap}H/R$.](fig/b08-cc.png){width=68%}
 
 ::: {.contoh}
 **Contoh 8.9 · Entalpi penguapan air dari tekanan uapnya**
@@ -391,7 +391,7 @@ $$
 
 Bentuk eksponensial persamaan Clausius–Clapeyron terlihat jelas bila tekanan uap beberapa cairan digambar terhadap suhu (Gambar 8.4). Setiap kurva naik makin curam, dan titik didih normal adalah suhu tempat kurva memotong 1 atm. Cairan yang gaya antarmolekulnya lemah (eter) mempunyai tekanan uap tinggi dan titik didih rendah; air, dengan ikatan hidrogen yang kuat, berada paling kanan.
 
-![Gambar 8.4 Tekanan uap empat cairan terhadap suhu, dihitung dengan persamaan Clausius–Clapeyron dari titik didih normal dan entalpi penguapannya. Titik menandai titik didih normal.](fig/uap.png){width=76%}
+![Gambar 8.4 Tekanan uap empat cairan terhadap suhu, dihitung dengan persamaan Clausius–Clapeyron dari titik didih normal dan entalpi penguapannya. Titik menandai titik didih normal.](fig/b08-uap.png){width=76%}
 
 ::: {.kuis}
 **Kuis cepat 8.4** Dua cairan mempunyai titik didih normal yang sama, tetapi Δ*H* penguapan cairan A dua kali cairan B. Pada suhu 30 °C di bawah titik didihnya, cairan mana yang tekanan uapnya lebih tinggi?
@@ -402,7 +402,7 @@ Bentuk eksponensial persamaan Clausius–Clapeyron terlihat jelas bila tekanan u
 
 Kini kita dapat menggambar peta lengkapnya. Setiap garis batas fasa berawal atau berakhir di titik istimewa, dan kemiringannya diberikan oleh persamaan Clapeyron. Gambar 8.5 memperlihatkan hasilnya untuk air. Sumbu tekanan dibuat logaritmik supaya rentang dari seperseratus ribu bar sampai ribuan bar dapat terlihat dalam satu gambar.
 
-![Gambar 8.5 Diagram fasa air (sumbu tekanan logaritmik). Ketiga garis bertemu di titik tripel; garis cair–gas berakhir di titik kritis. Garis padat–cair miring sedikit ke kiri karena es kurang rapat daripada air cair; pada skala logaritmik ia tampak hampir tegak sampai ratusan bar. Garis titik-titik menandai 1 atm.](fig/air.png){width=80%}
+![Gambar 8.5 Diagram fasa air (sumbu tekanan logaritmik). Ketiga garis bertemu di titik tripel; garis cair–gas berakhir di titik kritis. Garis padat–cair miring sedikit ke kiri karena es kurang rapat daripada air cair; pada skala logaritmik ia tampak hampir tegak sampai ratusan bar. Garis titik-titik menandai 1 atm.](fig/b08-air.png){width=80%}
 
 Cara membaca diagram ini sederhana. Setiap titik (*T*, *p*) menyatakan satu keadaan. Bila titik itu jatuh di dalam salah satu daerah, fasa yang tertulis di sana adalah satu-satunya fasa stabil. Bila jatuh tepat pada garis, dua fasa setimbang. Perjalanan sepanjang garis mendatar adalah pemanasan atau pendinginan pada tekanan tetap; perjalanan sepanjang garis tegak adalah pemampatan atau pengembangan pada suhu tetap. Setiap kali perjalanan memotong garis, terjadi transisi fasa.
 
@@ -455,7 +455,7 @@ Diagram pada Gambar 8.5 hanya menunjukkan es biasa, yang disebut es Ih. Di atas 
 
 Diagram fasa karbon dioksida (Gambar 8.6) tampak serupa dengan air, tetapi dua perbedaan kecil menimbulkan akibat besar.
 
-![Gambar 8.6 Diagram fasa CO₂ (sumbu tekanan logaritmik). Titik tripelnya terletak di atas 1 atm, sehingga pada tekanan udara biasa CO₂ padat menyublim pada 194,7 K tanpa meleleh. Pada 25 °C, CO₂ cair dan gas setimbang pada 64 bar, tekanan di dalam tabung pemadam api. Garis padat–cair miring ke kanan karena CO₂ padat lebih rapat daripada cairannya.](fig/co2.png){width=80%}
+![Gambar 8.6 Diagram fasa CO₂ (sumbu tekanan logaritmik). Titik tripelnya terletak di atas 1 atm, sehingga pada tekanan udara biasa CO₂ padat menyublim pada 194,7 K tanpa meleleh. Pada 25 °C, CO₂ cair dan gas setimbang pada 64 bar, tekanan di dalam tabung pemadam api. Garis padat–cair miring ke kanan karena CO₂ padat lebih rapat daripada cairannya.](fig/b08-co2.png){width=80%}
 
 Perbedaan pertama: **titik tripel CO₂ terletak pada 5,18 bar**, jauh di atas tekanan udara. Garis 1 atm karenanya melewati diagram di bawah titik tripel, tidak pernah menyentuh daerah cair, dan hanya memotong garis padat–gas pada −78,5 °C (194,7 K). Inilah sebabnya es kering menyublim. CO₂ cair hanya ada di atas 5,18 bar.
 
@@ -516,7 +516,7 @@ Bayangkan memanaskan air di dalam tabung kaca tebal yang tertutup, sehingga cair
 
 Di atas titik kritis hanya ada satu fasa fluida. Karena garis cair–gas berakhir, kita dapat mengubah cairan menjadi gas **tanpa pernah mendidih**: panaskan cairan pada tekanan tinggi sampai di atas suhu kritis, turunkan tekanan, lalu dinginkan. Perjalanan memutari titik kritis ini tidak pernah memotong garis fasa, sehingga tidak ada saat ketika dua fasa terlihat bersama. Cairan dan gas, ternyata, bukan dua jenis keadaan yang secara mendasar berbeda; keduanya adalah dua ujung satu keadaan fluida yang sinambung.
 
-![Gambar 8.7 Rapatan air cair dan uap air yang saling setimbang terhadap suhu (data IAPWS, dibulatkan; garis putus: perkiraan bentuk di dekat titik kritis). Kedua rapatan bertemu di titik kritis, 374 °C dan 322 kg m⁻³, tempat perbedaan cairan dan gas lenyap.](fig/kritis.png){width=80%}
+![Gambar 8.7 Rapatan air cair dan uap air yang saling setimbang terhadap suhu (data IAPWS, dibulatkan; garis putus: perkiraan bentuk di dekat titik kritis). Kedua rapatan bertemu di titik kritis, 374 °C dan 322 kg m⁻³, tempat perbedaan cairan dan gas lenyap.](fig/b08-kritis.png){width=80%}
 
 ::: {.dalam}
 **Lebih dalam: mengapa garis padat–cair tidak berakhir.** Garis cair–gas berakhir di titik kritis karena cairan dan gas berbeda hanya secara **kuantitatif**: keduanya tidak teratur, hanya rapatannya yang berbeda, dan perbedaan itu dapat dibuat menjadi nol secara bertahap. Padatan kristal dan cairan berbeda secara **kualitatif**: padatan mempunyai susunan berulang dengan simetri tertentu, sedangkan cairan tidak. Simetri tidak dapat berubah sedikit demi sedikit; ia ada atau tidak ada. Karena itu tidak ada jalan sinambung dari kristal ke cairan, dan garis padat–cair (sejauh yang diketahui) tidak mempunyai titik kritis. Argumen ini, yang dikemukakan Lev Landau, menghubungkan termodinamika dengan simetri dan menjadi dasar teori modern transisi fasa.
@@ -608,7 +608,7 @@ Paul Ehrenfest (1933) menggolongkan transisi menurut turunan **pertama** yang me
 
 Gambar 8.8 memperlihatkan perbedaan itu. Pada transisi orde pertama, kurva *G* patah: kemiringannya berubah mendadak. Akibatnya *S* melompat, dan kapasitas kalor pada suhu transisi tak hingga, karena kalor dapat masuk tanpa menaikkan suhu sampai seluruh zat berubah fasa. Pada transisi orde kedua, kurva *G* tetap mulus dan hanya kelengkungannya yang berubah; *S* hanya menekuk, dan *C*$_p$ yang melompat.
 
-![Gambar 8.8 Klasifikasi Ehrenfest (skematis). Atas: transisi orde pertama; *G* patah, *S* melompat (kalor laten), *C*$_p$ tak hingga di suhu transisi. Bawah: transisi orde kedua; *G* dan *S* kontinu, *C*$_p$ melompat.](fig/orde.png){width=86%}
+![Gambar 8.8 Klasifikasi Ehrenfest (skematis). Atas: transisi orde pertama; *G* patah, *S* melompat (kalor laten), *C*$_p$ tak hingga di suhu transisi. Bawah: transisi orde kedua; *G* dan *S* kontinu, *C*$_p$ melompat.](fig/b08-orde.png){width=86%}
 
 Mengapa persamaan Clapeyron tidak berlaku untuk transisi orde kedua? Persamaan (8.4) adalah $dp/dT = \Delta_\text{trs}S/\Delta_\text{trs}V$. Pada transisi orde kedua, pembilang dan penyebutnya sama-sama nol, sehingga persamaan itu tidak memberi informasi. Ehrenfest menurunkan pengganti yang memakai lompatan turunan kedua, $dp/dT = \Delta C_p/(TV\Delta\alpha)$, tetapi bentuk ini jarang dipakai, karena transisi orde kedua yang "bersih" hampir tidak ada di alam.
 

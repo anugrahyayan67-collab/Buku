@@ -143,7 +143,7 @@ Persamaan inilah yang nanti, di Bab 9 dan 12, membuat potensial kimia dan tetapa
 
 Gambar 6.1 membandingkan kedua cara mengubah entropi gas ideal. Pemanasan dari 298 K ke 1000 K menaikkan entropi gas monoatomik 15,1 J K⁻¹ mol⁻¹ pada volume tetap tetapi 25,2 J K⁻¹ mol⁻¹ pada tekanan tetap, karena pada tekanan tetap gas juga memuai. Kenaikan entropi karena pemuaian isotermal hanya bergantung pada perbandingan volume: setiap pelipatduaan menambah $R\ln2 = 5{,}76$ J K⁻¹ mol⁻¹, berapa pun volume awalnya.
 
-![Gambar 6.1 Kiri: kenaikan entropi molar gas ideal yang dipanaskan dari 298 K, pada volume tetap dan pada tekanan tetap. Kanan: perubahan entropi molar pada perubahan volume isotermal (sumbu mendatar logaritmik); pemampatan memberi Δ*S* negatif.](fig/STV.png){width=94%}
+![Gambar 6.1 Kiri: kenaikan entropi molar gas ideal yang dipanaskan dari 298 K, pada volume tetap dan pada tekanan tetap. Kanan: perubahan entropi molar pada perubahan volume isotermal (sumbu mendatar logaritmik); pemampatan memberi Δ*S* negatif.](fig/b06-STV.png){width=94%}
 
 Untuk **cairan dan padatan**, volume hampir tidak berubah dengan tekanan maupun suhu, sehingga suku tekanan dapat diabaikan, dan $C_p \approx C_V$. Perubahan entropinya praktis hanya karena suhu: $\Delta S \approx C_p\ln(T_2/T_1)$.
 
@@ -206,7 +206,7 @@ $$
 
 Untuk campuran dua komponen, entropi pencampuran per mol campuran paling besar pada $x_A = x_B = \tfrac12$, yaitu $R\ln2 = 5{,}76$ J K⁻¹ mol⁻¹ (Gambar 6.2). Rumus ini sama dengan yang kita peroleh dari hitungan susunan molekul di subbab 5.8.
 
-![Gambar 6.2 Entropi pencampuran gas ideal per mol campuran untuk dua komponen. Kurvanya simetris, paling tinggi di tengah, dan sangat curam di kedua ujung: menambahkan sedikit zat lain ke zat murni selalu menaikkan entropi dengan tajam.](fig/campurS.png){width=62%}
+![Gambar 6.2 Entropi pencampuran gas ideal per mol campuran untuk dua komponen. Kurvanya simetris, paling tinggi di tengah, dan sangat curam di kedua ujung: menambahkan sedikit zat lain ke zat murni selalu menaikkan entropi dengan tajam.](fig/b06-campurS.png){width=62%}
 
 Ada satu kehalusan yang terkenal dengan nama **paradoks Gibbs**. Bila kedua bagian berisi gas yang **sama**, misalnya nitrogen di kedua sisi sekat, membuka sekat tidak mengubah apa pun yang dapat diukur, sehingga Δ*S* harus nol. Tetapi rumus (6.4) seolah-olah memberi nilai positif. Penyelesaiannya: molekul-molekul yang identik tidak dapat dibedakan, sehingga menukar posisi dua molekul nitrogen tidak menghasilkan susunan baru. Rumus (6.4) hanya berlaku untuk gas yang benar-benar berbeda. Perbedaan sekecil apa pun, misalnya ¹⁴N₂ dan ¹⁵N₂, sudah cukup untuk membuat pencampurannya menaikkan entropi sebesar penuh.
 
@@ -278,7 +278,7 @@ Hitung entropi penguapan air pada 25 °C dengan jalan melalui titik didih normal
 
 Gambar 6.3 memperlihatkan seberapa baik aturan Trouton bekerja. Untuk cairan yang molekulnya tidak saling terikat secara khusus (CCl₄, benzena, sikloheksana, H₂S), entropi penguapan berkumpul di sekitar 85 J K⁻¹ mol⁻¹. Cairan berikatan hidrogen (NH₃, etanol, air) menyimpang ke atas: molekulnya tersusun lebih teratur di dalam cairan, sehingga keteraturan yang "hilang" saat menguap lebih besar. Metana menyimpang ke bawah karena titik didihnya sangat rendah, sehingga gas yang terbentuk masih relatif rapat dan entropi gasnya lebih kecil.
 
-![Gambar 6.3 Entropi penguapan pada titik didih normal, $\Delta_\text{vap}H/T_\text{b}$, untuk delapan cairan. Cairan tanpa ikatan hidrogen mengikuti aturan Trouton; cairan berikatan hidrogen (jingga) lebih besar.](fig/trouton.png){width=80%}
+![Gambar 6.3 Entropi penguapan pada titik didih normal, $\Delta_\text{vap}H/T_\text{b}$, untuk delapan cairan. Cairan tanpa ikatan hidrogen mengikuti aturan Trouton; cairan berikatan hidrogen (jingga) lebih besar.](fig/b06-trouton.png){width=80%}
 
 ::: {.kuis}
 **Kuis cepat 6.4** Pada 0 °C, mengapa $\Delta S_\text{total}$ untuk pembekuan air sama dengan nol? Apa artinya bagi es dan air pada suhu itu?
@@ -336,7 +336,7 @@ Hitung perubahan entropi satu mol H₂O dari es pada −20 °C sampai uap pada 1
 
 Menggabungkan pemanasan dan perubahan fasa memberi kurva entropi zat terhadap suhu (Gambar 6.4). Dalam setiap fasa, entropi naik perlahan, sebanding dengan $C_p\ln T$; pada setiap perubahan fasa ia melompat sebesar $\Delta_\text{trs}H/T_\text{trs}$. Lompatan penguapan air lima kali lebih besar daripada lompatan pelelehannya, karena perbedaan keteraturan antara cair dan gas jauh lebih besar daripada antara padat dan cair.
 
-![Gambar 6.4 Entropi molar air dari es pada 230 K sampai uap pada 420 K, pada 1 bar, dihitung dari $S_\text{m}^\circ$(l, 298 K) = 69,91 J K⁻¹ mol⁻¹, kapasitas kalor setiap fasa, dan entalpi perubahan fasa. Lompatan pada titik leleh dan titik didih adalah $\Delta_\text{trs}H/T_\text{trs}$.](fig/pemanasan.png){width=78%}
+![Gambar 6.4 Entropi molar air dari es pada 230 K sampai uap pada 420 K, pada 1 bar, dihitung dari $S_\text{m}^\circ$(l, 298 K) = 69,91 J K⁻¹ mol⁻¹, kapasitas kalor setiap fasa, dan entalpi perubahan fasa. Lompatan pada titik leleh dan titik didih adalah $\Delta_\text{trs}H/T_\text{trs}$.](fig/b06-pemanasan.png){width=78%}
 
 ::: {.kuis}
 **Kuis cepat 6.5** Mengapa Δ*S* pemanasan dari 10 K ke 20 K dapat sebanding dengan Δ*S* pemanasan dari 100 K ke 200 K, walaupun selisih suhunya jauh lebih kecil?
@@ -369,7 +369,7 @@ $$
 
 Memasukkannya ke (6.5) dengan batas bawah 0 memberi hasil yang sangat praktis: $S(T) = \int_0^T aT^2\,dT = aT^3/3 = C_p(T)/3$. Jadi entropi pada suhu terendah yang diukur cukup ditaksir sebagai sepertiga kapasitas kalor pada suhu itu.
 
-![Gambar 6.5 Entropi molar argon dari 0 K sampai 300 K, dihitung dari model Debye untuk padatan dan data peleburan, cairan, penguapan, serta gas. Lompatan terbesar terjadi pada penguapan (87,3 K).](fig/entropiT.png){width=72%}
+![Gambar 6.5 Entropi molar argon dari 0 K sampai 300 K, dihitung dari model Debye untuk padatan dan data peleburan, cairan, penguapan, serta gas. Lompatan terbesar terjadi pada penguapan (87,3 K).](fig/b06-entropiT.png){width=72%}
 
 ::: {.contoh}
 **Contoh 6.13 · Entropi mutlak argon dari kalorimetri**
@@ -433,7 +433,7 @@ Hukum ketiga memberi kita **entropi molar standar** $S_\text{m}^\circ$ setiap za
 
 Tabel 6.1 Entropi molar standar pada 298,15 K.
 
-![Gambar 6.6 Entropi molar standar zat dalam Tabel 6.1, dikelompokkan menurut wujud. Gas jauh di atas cairan dan padatan; di dalam setiap kelompok, atom yang lebih berat dan molekul yang lebih rumit mempunyai entropi lebih besar.](fig/Spola.png){width=86%}
+![Gambar 6.6 Entropi molar standar zat dalam Tabel 6.1, dikelompokkan menurut wujud. Gas jauh di atas cairan dan padatan; di dalam setiap kelompok, atom yang lebih berat dan molekul yang lebih rumit mempunyai entropi lebih besar.](fig/b06-Spola.png){width=86%}
 
 Tabel ini menyimpan banyak kimia, dan polanya dapat dipahami dari gambaran "banyaknya cara" Boltzmann:
 
@@ -548,7 +548,7 @@ Untuk $\text{H}_2\text{O}(l) \to \text{H}_2\text{O}(g)$ pada 298 K, $\Delta_\tex
 
 Gambar 6.7 memperlihatkan perhitungan ini untuk pembekuan air pada berbagai suhu, dengan anggapan Δ$_\text{fus}$*H* dan Δ$_\text{fus}$*S* tidak berubah. Entropi sistem selalu turun sekitar 22 J K⁻¹ mol⁻¹ saat air membeku. Entropi lingkungan naik sebesar $\Delta_\text{fus}H/T$, lebih banyak bila lingkungan dingin. Kedua garis berpotongan tepat di 273 K. Di bawahnya, kenaikan entropi lingkungan menang dan air membeku spontan; di atasnya, es mencair. Titik leleh adalah suhu tempat kedua sumbangan seimbang, suatu gagasan yang di Bab 7 akan diringkas menjadi Δ*G* = 0.
 
-![Gambar 6.7 Pembekuan air pada 1 bar. Kiri: perubahan entropi sistem dan lingkungan. Kanan: jumlahnya, yaitu entropi total, positif di bawah 273 K (pembekuan spontan) dan negatif di atasnya.](fig/beku.png){width=86%}
+![Gambar 6.7 Pembekuan air pada 1 bar. Kiri: perubahan entropi sistem dan lingkungan. Kanan: jumlahnya, yaitu entropi total, positif di bawah 273 K (pembekuan spontan) dan negatif di atasnya.](fig/b06-beku.png){width=86%}
 
 ::: {.kuis}
 **Kuis cepat 6.8** Suatu reaksi eksoterm mengurangi jumlah mol gas. Apakah ia lebih mungkin spontan pada suhu rendah atau tinggi?

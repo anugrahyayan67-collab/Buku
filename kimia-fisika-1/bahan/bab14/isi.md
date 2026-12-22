@@ -106,7 +106,7 @@ $$
 
 kurva yang melengkung di bawah garis cair (lihat Pembahasan soal terpilih di akhir bab). Gambar 11.1 memperlihatkan kedua garis itu sekaligus.
 
-![Gambar 11.1 Diagram tekanan–komposisi benzena–toluena pada 25 °C. Di atas garis cair hanya ada cairan; di bawah garis uap hanya ada uap. Di antara keduanya, sistem terpisah menjadi cairan dan uap. Garis datar melalui titik a (garis hubung) menghubungkan komposisi cairan $x_\text{B}$ dan uap $y_\text{B}$ yang setimbang.](fig/pxy.png){width=72%}
+![Gambar 11.1 Diagram tekanan–komposisi benzena–toluena pada 25 °C. Di atas garis cair hanya ada cairan; di bawah garis uap hanya ada uap. Di antara keduanya, sistem terpisah menjadi cairan dan uap. Garis datar melalui titik a (garis hubung) menghubungkan komposisi cairan $x_\text{B}$ dan uap $y_\text{B}$ yang setimbang.](fig/b11-pxy.png){width=72%}
 
 Diagram ini dibaca dengan memakai **komposisi keseluruhan** *z*, yaitu fraksi mol benzena dalam seluruh sistem (cairan dan uap bersama), sebagai sumbu mendatar. Pada tekanan tinggi, semua zat berada dalam cairan. Pada tekanan rendah, semua menguap. Di antara keduanya, titik (*z*, *p*) jatuh di daerah dua fasa, dan sistem terpisah menjadi cairan dengan komposisi $x_\text{B}$ (dibaca pada garis cair) dan uap dengan komposisi $y_\text{B}$ (dibaca pada garis uap), keduanya pada tekanan yang sama. Garis mendatar yang menghubungkan keduanya disebut **garis hubung**.
 
@@ -162,7 +162,7 @@ Di laboratorium dan industri, distilasi biasanya dilakukan pada tekanan tetap. D
 
 Garis-garisnya dihitung dengan cara yang sama, tetapi kini tekanan uap murni setiap komponen bergantung pada suhu (Bab 8), sehingga setiap titik memerlukan penyelesaian numerik: cari suhu *T* tempat $x_\text{A}p_\text{A}^*(T) + x_\text{B}p_\text{B}^*(T) = 101{,}3$ kPa. Gambar 11.2 dibuat dengan cara ini dari data tekanan uap benzena dan toluena.
 
-![Gambar 11.2 Diagram suhu–komposisi benzena–toluena pada 1 atm. Garis bawah (titik gelembung) adalah suhu mulai mendidih; garis atas (titik embun) adalah suhu mulai mengembun. Tangga menunjukkan lima langkah penguapan–pengembunan yang memperkaya benzena dari 20% menjadi lebih dari 95%.](fig/txy.png){width=72%}
+![Gambar 11.2 Diagram suhu–komposisi benzena–toluena pada 1 atm. Garis bawah (titik gelembung) adalah suhu mulai mendidih; garis atas (titik embun) adalah suhu mulai mengembun. Tangga menunjukkan lima langkah penguapan–pengembunan yang memperkaya benzena dari 20% menjadi lebih dari 95%.](fig/b11-txy.png){width=72%}
 
 ::: {.contoh}
 **Contoh 11.5 · Titik gelembung dan titik embun**
@@ -205,7 +205,7 @@ Benzena dan toluena hampir ideal, sehingga kedua garis pada Gambar 11.2 hanya be
 
 Pada **penyimpangan positif** yang cukup besar, tekanan uap total campuran dapat melampaui tekanan uap kedua komponen murni pada suatu komposisi. Kurva tekanan uap mempunyai **maksimum**, dan karena tekanan uap tinggi berarti titik didih rendah, kurva titik didih mempunyai **minimum**. Pada komposisi itu, garis titik gelembung dan garis titik embun bersentuhan: cairan dan uapnya mempunyai komposisi yang **sama**. Campuran seperti itu disebut **azeotrop** (dari bahasa Yunani: "mendidih tanpa berubah"). Gambar 11.3 memperlihatkan contoh paling terkenal, etanol–air.
 
-![Gambar 11.3 Diagram suhu–komposisi etanol–air pada 1 atm, dihitung dari tekanan uap kedua zat dan koefisien aktivitas model van Laar. Kedua garis bersentuhan di azeotrop bertitik didih minimum, sekitar 78,2 °C. Distilasi dari sisi kiri (larutan encer) hanya dapat mencapai azeotrop, tidak melewatinya.](fig/azeotrop.png){width=72%}
+![Gambar 11.3 Diagram suhu–komposisi etanol–air pada 1 atm, dihitung dari tekanan uap kedua zat dan koefisien aktivitas model van Laar. Kedua garis bersentuhan di azeotrop bertitik didih minimum, sekitar 78,2 °C. Distilasi dari sisi kiri (larutan encer) hanya dapat mencapai azeotrop, tidak melewatinya.](fig/b11-azeotrop.png){width=72%}
 
 Mengapa azeotrop membatasi distilasi? Ikuti tangga distilasi seperti Gambar 11.2, mulai dari larutan etanol encer di sisi kiri. Setiap langkah memperkaya etanol, tetapi langkah-langkahnya makin kecil ketika mendekati azeotrop, dan berhenti di sana, karena di titik itu uap tidak lagi berbeda dari cairan. Tidak ada jumlah pelat yang dapat membawa komposisi melewati azeotrop. Yang keluar dari puncak kolom adalah azeotrop, dan yang tertinggal di dasar adalah air.
 
@@ -279,7 +279,7 @@ $$
 
 Menyelesaikan (11.6) untuk berbagai β memberi **kurva kelarutan** pada Gambar 11.4.
 
-![Gambar 11.4 Kurva kelarutan menurut model larutan reguler, dengan suhu dinyatakan relatif terhadap suhu kritis kelarutan. Di bawah kurva, campuran terpisah menjadi dua fasa cair; garis hubung menghubungkan komposisi kedua lapisan. Di puncak kurva, $T = T_\text{c}$, kedua lapisan menjadi sama.](fig/larut.png){width=70%}
+![Gambar 11.4 Kurva kelarutan menurut model larutan reguler, dengan suhu dinyatakan relatif terhadap suhu kritis kelarutan. Di bawah kurva, campuran terpisah menjadi dua fasa cair; garis hubung menghubungkan komposisi kedua lapisan. Di puncak kurva, $T = T_\text{c}$, kedua lapisan menjadi sama.](fig/b11-larut.png){width=70%}
 
 ::: {.contoh}
 **Contoh 11.9 · Dua lapisan dari model reguler**
@@ -379,7 +379,7 @@ $$
 
 Bila kedua komponen dapat membeku, dan padatannya tidak saling melarutkan, diagram suhu–komposisinya mempunyai dua garis: garis tempat A mulai membeku (dari sisi kaya A) dan garis tempat B mulai membeku (dari sisi kaya B). Keduanya turun dari titik leleh murni masing-masing dan bertemu di satu titik: **titik eutektik** (dari bahasa Yunani: "mudah meleleh"). Gambar 11.5 memperlihatkan diagram seperti itu untuk benzena dan naftalena, dihitung seluruhnya dari (11.8).
 
-![Gambar 11.5 Diagram fasa padat–cair benzena–naftalena, dihitung dengan persamaan kelarutan ideal (11.8). Garis kiri: benzena mulai membeku; garis kanan: naftalena mulai membeku. Keduanya bertemu di titik eutektik. Di bawah garis eutektik, campuran berupa dua padatan.](fig/eutektik.png){width=72%}
+![Gambar 11.5 Diagram fasa padat–cair benzena–naftalena, dihitung dengan persamaan kelarutan ideal (11.8). Garis kiri: benzena mulai membeku; garis kanan: naftalena mulai membeku. Keduanya bertemu di titik eutektik. Di bawah garis eutektik, campuran berupa dua padatan.](fig/b11-eutektik.png){width=72%}
 
 ::: {.contoh}
 **Contoh 11.13 · Titik eutektik benzena–naftalena**
@@ -438,7 +438,7 @@ Untuk tiga komponen, aturan fasa memberi $F = 5 - P$. Pada suhu dan tekanan teta
 
 Setiap sudut segitiga menyatakan satu komponen murni. Setiap sisi menyatakan campuran dua komponen yang berada di kedua ujungnya. Setiap titik di dalam segitiga menyatakan campuran ketiganya, dan fraksi setiap komponen dibaca sebagai jarak titik itu dari sisi di **seberang** sudut komponen tersebut: di sudut, fraksinya 1; di sisi seberangnya, 0. Garis-garis yang sejajar dengan satu sisi adalah garis dengan fraksi tetap untuk komponen di sudut seberangnya. Sifat geometris segitiga sama sisi menjamin bahwa ketiga fraksi selalu berjumlah satu.
 
-![Gambar 11.6 Diagram segitiga air–kloroform–asam asetat pada suhu dan tekanan tetap (skematis). Air dan kloroform hampir tidak bercampur (sisi bawah), tetapi asam asetat larut dalam keduanya. Di bawah kurva, campuran terpisah menjadi dua lapisan; garis hubung menghubungkan komposisi lapisan yang setimbang. Titik P berisi 20% air, 30% kloroform, dan 50% asam asetat.](fig/segitiga.png){width=66%}
+![Gambar 11.6 Diagram segitiga air–kloroform–asam asetat pada suhu dan tekanan tetap (skematis). Air dan kloroform hampir tidak bercampur (sisi bawah), tetapi asam asetat larut dalam keduanya. Di bawah kurva, campuran terpisah menjadi dua lapisan; garis hubung menghubungkan komposisi lapisan yang setimbang. Titik P berisi 20% air, 30% kloroform, dan 50% asam asetat.](fig/b11-segitiga.png){width=66%}
 
 Gambar 11.6 memperlihatkan sistem yang khas untuk ekstraksi. Air dan kloroform hampir tidak saling melarutkan, sehingga hampir seluruh sisi bawah adalah daerah dua fasa. Asam asetat larut dalam keduanya. Ketika asam asetat ditambahkan, kedua lapisan saling melarutkan makin banyak, daerah dua fasa menyempit, dan akhirnya, di atas kurva, ketiganya bercampur menjadi satu fasa. Garis hubung di daerah dua fasa miring: asam asetat tidak terbagi sama rata di antara kedua lapisan.
 
@@ -519,7 +519,7 @@ $$
 $$
 Pada suhu tertentu, $K_\text{Cu}$ dan $K_\text{Ni}$ dapat dihitung, dan dua persamaan $x_\text{Cu}^\text{padat} + x_\text{Ni}^\text{padat} = 1$ serta $K_\text{Cu}x_\text{Cu}^\text{padat} + K_\text{Ni}x_\text{Ni}^\text{padat} = 1$ menentukan komposisi kedua fasa. Hasilnya, untuk setiap suhu antara titik leleh kedua logam, adalah dua titik: komposisi cairan (pada **likuidus**) dan komposisi padatan (pada **solidus**) yang setimbang. Kedua kurva membentuk diagram berbentuk lensa (Gambar 11.7).
 
-![Gambar 11.7 Diagram fasa Cu–Ni yang dihitung dari model larutan ideal untuk fasa cair dan padat, dengan titik leleh dan entalpi peleburan kedua logam murni. Di antara likuidus dan solidus, cairan dan larutan padat berada bersama; garis mendatar pada 1500 K menghubungkan komposisi kedua fasa itu.](fig/lensa.png){width=72%}
+![Gambar 11.7 Diagram fasa Cu–Ni yang dihitung dari model larutan ideal untuk fasa cair dan padat, dengan titik leleh dan entalpi peleburan kedua logam murni. Di antara likuidus dan solidus, cairan dan larutan padat berada bersama; garis mendatar pada 1500 K menghubungkan komposisi kedua fasa itu.](fig/b11-lensa.png){width=72%}
 
 Bentuk ini sama dengan diagram suhu–komposisi untuk distilasi campuran ideal (subbab 11.3), dan itu bukan kebetulan: matematikanya sama, hanya peran "cair dan uap" diganti "padat dan cair". Padatan yang membeku selalu lebih kaya akan komponen dengan titik leleh lebih tinggi, sebagaimana uap selalu lebih kaya akan komponen yang lebih mudah menguap. Aturan tuas (subbab 11.2) berlaku tanpa perubahan untuk menghitung banyaknya kedua fasa.
 
@@ -559,7 +559,7 @@ $$
 $$
 dengan $C_0$ kadar awal yang seragam. Kotoran menumpuk di ujung akhir batang, yang kemudian dipotong dan dibuang.
 
-![Gambar 11.8 Kadar kotoran sepanjang batang setelah satu lintasan pemurnian zona, menurut (11.12). Makin kecil koefisien distribusi *k*, makin bersih bagian awal batang. Lintasan berulang menurunkan kadar lebih jauh.](fig/zona.png){width=76%}
+![Gambar 11.8 Kadar kotoran sepanjang batang setelah satu lintasan pemurnian zona, menurut (11.12). Makin kecil koefisien distribusi *k*, makin bersih bagian awal batang. Lintasan berulang menurunkan kadar lebih jauh.](fig/b11-zona.png){width=76%}
 
 ::: {.contoh}
 **Contoh 11.19 · Satu lintasan pemurnian zona**

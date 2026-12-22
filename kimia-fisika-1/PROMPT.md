@@ -1,30 +1,35 @@
-# Prompt siap tempel
+# Perintah siap salin
 
-Tidak ada yang perlu diisi. Unggah ZIP Induk terbaru, lalu tempel sesuai akunnya.
+Kirim satu ZIP utuh ke akun penerima. Pilih satu blok. Ganti bagian dalam kurung siku bila ada. Aturan rinci sudah berada di dalam proyek.
 
-## Memeriksa proyek (akun mana pun)
-> Buka ZIP proyek ini. Baca LANJUT.md, standar/PANDUAN-SEPTIAN.md sampai penanda akhirnya, ATURAN.md, KESEPAKATAN.md, dan RANCANGAN-Rev04.txt. Periksa Bab 1, 4, dan 10 satu per satu sebagai penelaah independen, mulai dari Bab 1. Untuk setiap bab, baca naskahnya dari pembuka sampai bacaan lanjut, hitung ulang contoh dan kunci dari data awal sebelum melihat jawabannya, lihat setiap gambar, dan telusuri klaim ke sumber yang benar-benar kamu buka. Cari tempat pembaca tahun pertama harus menyambung sendiri alasannya. Jangan mengubah naskah dahulu. Tulis temuan di laporan/babNN-telaah.md dengan lokasi, bukti, dampak, dan usul perbaikan, dan pisahkan kesalahan ilmiah dari usul bahasa. Sebutkan bagian yang belum sempat diperiksa. Bila satu chat tidak cukup, selesaikan satu bab dahulu. Kirim proyek lengkap sebagai ZIP.
+## Akun baru yang akan menulis atau menyunting
 
-## Setelah aku menyetujui temuannya
-> Terapkan perbaikan yang kusetujui untuk Bab [nomor]. Pertahankan kedalaman, gambar, dan bagian yang sudah jelas. Jalankan gerbang.py, periksa.py, dan soal.py. Catat perubahannya di laporan bab. Kirim proyek lengkap sebagai ZIP.
+~~~text
+Ini proyek lengkap Kimia Fisika 1 • Termodinamika Kimia, Edisi Pertama. Ekstrak seluruh ZIP. Mulai dari 00-MULAI.txt dan ikuti urutan baca sampai tuntas, termasuk arahan Septian beserta dua lampiran, tiga versi 4.12, pedoman Astra 06, rancangan lengkap, Bab 1 sebagai contoh, dan seluruh bahan bab tujuan. Kerjakan Bab [nomor]. Bila draf sudah ada, baca dulu dan pertahankan yang baik. Rancangan adalah batas minimal.
 
-## Akun 1: akhir Bab 2 (chat baru)
-> Buka ZIP proyek ini. Lanjutkan Bab 2. Baca LANJUT.md, standar/PANDUAN-SEPTIAN.md sampai penanda akhirnya, ATURAN.md, dan daftar bacanya. Kamu pemeriksa baru: hitung ulang sepuluh contohnya sebelum melihat jawaban, lalu jalankan Langkah 2 menurut "Lanjut dari sini" di laporan/bab02.md sampai `gerbang.py 2` lolos. Kirim proyek lengkap sebagai ZIP.
+Bantu mahasiswa tahun pertama mengikuti cara seorang ilmuwan memahami bukti. Bangun jalan dari pengamatan ke alasan, konsep, rumus, gambar dan pengujian. Pelankan bagian yang mudah disalahpahami. Periksa sumber, hitungan, soal, kunci, dan sambungan. Jangan memendekkan sisa bab karena batas sesi. Catat apa yang belum teruji dan titik lanjut yang persis. Simpan semua revisi di proyek dan kembalikan satu ZIP utuh dengan nama baru. Jangan membuat PDF atau mengirim berkas keluar. Kerjakan sendiri kecuali aku meminta subagen.
+~~~
 
-## Akun 2 sekarang: Lampiran C
-> Buka ZIP proyek ini. Baca LANJUT.md, standar/PANDUAN-SEPTIAN.md sampai penanda akhirnya, ATURAN.md, KESEPAKATAN.md, standar/audit.md, dan lampiran-lama/b-data.md. Susun Lampiran C. Cek setiap nilai ke sumber yang benar-benar kamu buka (NIST Chemistry WebBook, tabel NBS, CODATA). Catat zat, fase, suhu, tekanan standar, satuan, nilai buku, nilai sumber, dan tautannya. Jangan mengubah angka lama. Tandai yang selisihnya melebihi pembulatan. Tulis lampiran/c-data.md, sumber/lampiran-c.md, dan laporan/lampiran-c.md. Sebutkan jumlah nilai yang sudah dan belum dicek. Kirim KF1-Lampiran-C.zip berisi proyek lengkap.
+## Melanjutkan versi yang sudah dikerjakan AI lain
 
-## Akun 3 sekarang: Lampiran A
-> Buka ZIP proyek ini. Baca LANJUT.md, standar/PANDUAN-SEPTIAN.md sampai penanda akhirnya, ATURAN.md, dan semua berkas pada butir 1 dan 2 daftar bacanya, lalu standar/visual.md. Tulis Lampiran A Alat Matematika untuk mahasiswa tahun pertama: pangkat dan logaritma rasio tanpa dimensi, gradien, luas bertanda, turunan parsial, aturan rantai, diferensial total, deret geometri, dan pendekatan Stirling. Mulai setiap teknik dari persoalan kimia, jelaskan setiap langkah, lalu beri satu contoh lengkap dan sedikitnya dua soal berkunci yang menunjuk subbab pemakainya. Simpan hitungannya di alat/gambar/lampiran-a.py atau laporan. Tulis lampiran/a-matematika.md dan laporan/lampiran-a.md. Kirim KF1-Lampiran-A.zip berisi proyek lengkap.
+~~~text
+Ekstrak ZIP dan ikuti 00-MULAI.txt. Lanjutkan Bab [nomor] dari catatan serah dan naskah terbarunya. Pertahankan hasil yang sudah benar. Cek bagian sebelum dan sesudah titik lanjut agar sambungannya mulus. Kerjakan sampai tuntas sejauh memungkinkan, lalu perbarui bukti dan catatan serah. Kembalikan seluruh proyek dalam satu ZIP baru.
+~~~
 
-## Bab berikutnya, materi (ganti angka 3 dengan nomor babnya)
-> Buka ZIP proyek ini. Kerjakan Bab 3. Baca LANJUT.md, standar/PANDUAN-SEPTIAN.md sampai penanda akhirnya, dan ATURAN.md, lalu semua berkas pada daftar "Yang dibaca sebelum menulis". Jalankan Langkah 1 sampai `gerbang.py 3 materi` lolos. Pertahankan seluruh kedalaman bahan lama, isi celahnya, dan jangan meringkas. Kirim proyek lengkap sebagai ZIP.
+## Menelaah tanpa menulis bab baru
 
-## Bab berikutnya, akhir bab (chat baru, unggah ZIP hasil materi)
-> Buka ZIP proyek ini. Lanjutkan Bab 3. Baca LANJUT.md, standar/PANDUAN-SEPTIAN.md sampai penanda akhirnya, ATURAN.md, dan daftar bacanya. Kamu pemeriksa baru: jalankan Langkah 2 sampai `gerbang.py 3` lolos, dan hitung ulang setiap contoh sebelum melihat jawabannya. Kirim proyek lengkap sebagai ZIP.
+~~~text
+Ikuti 00-MULAI.txt. Telaah Bab [nomor] secara independen. Baca versi gabungannya seperti mahasiswa baru, selesaikan contoh dan soal dari data awal sebelum mencocokkan kunci, buka sumber yang relevan, dan periksa gambar beserta kesimpulannya. Untuk tiap masalah sebutkan lokasi, apa yang dapat disalahpahami, usul pengganti yang utuh dan cara mengujinya. Simpan telaah di laporan/babNN-telaah.md tanpa menghapus ulasan lama. Pertahankan naskah pemegang bab. Kirim satu ZIP lengkap.
+~~~
 
-## Bila berhenti di tengah
-> Lanjutkan dari "Lanjut dari sini" di laporan bab yang sedang dikerjakan. Jangan memendekkan sisanya. Kirim proyek lengkap sebagai ZIP.
+## Menggabungkan dua hasil
 
-## Menyerahkan ke Claude
-> Ini hasil terbaru Kimia Fisika 1. Periksa dan gabungkan.
+~~~text
+Buka 00-MULAI.txt dan PEMBAGIAN.md pada proyek utama. Bandingkan kedua ZIP dengan dasar bersama. Pertahankan pekerjaan unik setiap akun, telaah perubahan yang bertabrakan sebelum menggabungkannya, dan jangan menimpa seluruh folder dengan ZIP terakhir. Jalankan ulang pemeriksaan bab yang berubah, periksa sambungan antarbagian dan perbarui LANJUT.md, peta migrasi serta catatan serah. Kembalikan satu ZIP induk lengkap. Sebutkan konflik yang belum dapat diputuskan.
+~~~
+
+## Tambahan opsional bila menghendaki subagen
+
+~~~text
+Untuk bab ini gunakan pembagian hemat di PEMBAGIAN.md. Bagikan kelompok subbab yang berdekatan. Setiap penulis bertanggung jawab penuh atas isi, bahasa, angka, gambar, latihan dan sumber pada bagiannya. AI utama menulis bagiannya, menyatukan hasil, memeriksa sambungan dan membaca bab akhir secara utuh.
+~~~

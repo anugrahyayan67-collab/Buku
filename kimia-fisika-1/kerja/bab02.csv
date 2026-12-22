@@ -45,41 +45,41 @@ Contoh;1.10;Penyelam dan keracunan oksigen;DIPERBAIKI;Contoh 2.9;Tekanan pemband
 Contoh;1.11;Gas yang ditampung di atas air;DIPERBAIKI;Contoh 2.10;Periksa tinggi permukaan, kejenuhan, galat dan gas sisa.
 Kuis cepat;1.6;Sebuah wadah berisi 2,0 g H₂ dan 32 g O₂ dengan tekanan total 3,0 atm. Berapa tekanan parsial masing-masing gas?;DIPERBAIKI;Kuis cepat 2.6;Syarat tidak bereaksi dinyatakan.
 Kotak inti;1.6;$$;DIPINDAH;2.6 Inti;Penomoran dan istilah mengikuti susunan baru.
-Pertanyaan;5;Mengapa kurva *V* terhadap *T* pada tekanan tetap untuk semua gas memotong volume nol pada suhu yang sama?;BELUM;;
-Pertanyaan;6;Jelaskan dengan gambaran molekul mengapa tekanan gas naik bila (a) volumenya dikecilkan, (b) suhunya dinaikkan.;BELUM;;
-Pertanyaan;7;Dalam kondisi apa gas nyata paling mendekati gas ideal, dan mengapa?;BELUM;;
-Pertanyaan;8;Mengapa satu mol gas apa pun menempati volume yang hampir sama pada suhu dan tekanan yang sama, padahal ukuran molekulnya berbeda-beda?;BELUM;;
-Pertanyaan;9;Persamaan gas ideal memuat empat variabel. Mengapa dalam soal perubahan keadaan cukup menulis $p_1V_1/n_1T_1 = p_2V_2/n_2T_2$ tanpa nilai *R;BELUM;;
-Pertanyaan;10;Mengapa hukum Dalton hanya berlaku persis untuk gas ideal?;BELUM;;
-Pertanyaan;11;Mengapa tekanan parsial suatu gas dalam campuran ideal tidak bergantung pada gas lain yang ada di wadah yang sama?;BELUM;;
-Soal;S1;Udara 500 mL pada 1,0 atm dimampatkan pada suhu tetap sampai 3,0 atm. Berapa volumenya?;BELUM;;
-Soal;S2;Gas 2,00 L pada 27 °C dipanaskan pada tekanan tetap sampai 127 °C. Berapa volumenya?;BELUM;;
-Soal;S3;Kaleng semprot bertekanan 2,0 atm pada 25 °C terlempar ke api unggun dan mencapai 400 °C. Berapa tekanannya bila volume tetap?;BELUM;;
-Soal;S4;Berapa liter O₂ yang diperlukan untuk membakar sempurna 5,0 L CH₄, dan berapa liter CO₂ yang dihasilkan, semuanya pada suhu dan tekanan yang;BELUM;;
-Soal;S5;Gelembung udara naik dari dasar danau sedalam 20 m ke permukaan pada suhu tetap. Berapa kali volumenya bertambah?;BELUM;;
-Soal;S6;Ban mobil diisi sampai pengukur menunjukkan 2,20 bar pada 15 °C. Setelah perjalanan jauh suhunya 45 °C. Berapa bacaan pengukur sekarang bila;BELUM;;
-Soal;S7;Balon cuaca berisi 3,00 L gas pada 1,00 atm dan 25 °C naik ke ketinggian dengan tekanan 0,500 atm dan suhu −20 °C. Berapa volumenya?;BELUM;;
-Soal;S8;Mengapa hukum Charles hanya berlaku bila suhu dinyatakan dalam kelvin, tidak dalam °C?;BELUM;;
-Soal;S9;Berapa mol CO₂ yang ada dalam 5,00 L pada 1,00 bar dan 25 °C?;BELUM;;
-Soal;S10;Berapa volume 1,00 mol gas ideal pada 100 °C dan 1,00 atm?;BELUM;;
-Soal;S11;Hitung massa jenis CO₂ pada SATP.;BELUM;;
-Soal;S12;@mol [P] Sebanyak 0,456 g suatu gas menempati 250 mL pada 25 °C dan 98,0 kPa. Berapa massa molarnya, dan gas apa yang mungkin?;BELUM;;
-Soal;S13;Pita magnesium 0,243 g direaksikan dengan HCl berlebih. Berapa volume H₂ yang dihasilkan pada 25 °C dan 1,00 atm?;BELUM;;
-Soal;S14;Tabung helium 50,0 L bertekanan 150 atm dipakai mengisi balon 5,00 L sampai 1,00 atm pada suhu tetap. Berapa balon yang dapat diisi?;BELUM;;
-Soal;S15;Udara ($M = 28{,}97$ g mol⁻¹) pada 1,00 atm. Hitung massa jenisnya pada 25 °C dan 100 °C, lalu gaya angkat (dalam kg) per m³ udara panas 100;BELUM;;
-Soal;S16;Hitung volume molar gas ideal pada 0 °C dan 1 bar, lalu pada 0 °C dan 1 atm.;BELUM;;
-Soal;S17;Ruang kuliah berukuran 4,0 m × 5,0 m × 3,0 m berisi udara pada 1,00 atm dan 25 °C. Berapa mol dan berapa kilogram udara di dalamnya ($M$ = 2;BELUM;;
-Soal;S18;Suatu gas mempunyai massa jenis 1,25 g L⁻¹ pada 0 °C dan 1,00 atm. Berapa massa molarnya, dan gas apa yang mungkin?;BELUM;;
-Soal;S19;@airbag [P] Kantong udara mobil mengembang karena reaksi $2\,\text{NaN}_3(s) \to 2\,\text{Na}(s) + 3\,\text{N}_2(g)$. Berapa gram NaN₃ yang ;BELUM;;
-Soal;S20;Wadah 10,0 L pada 25 °C berisi 4,00 g He dan 4,00 g H₂. Hitung tekanan parsial masing-masing dan tekanan total.;BELUM;;
-Soal;S21;Dalam campuran bertekanan total 1,50 atm, tekanan parsial O₂ 0,30 atm. Berapa fraksi mol O₂?;BELUM;;
-Soal;S22;Wadah berisi 2,0 g H₂ dan 32 g O₂ dengan tekanan total 3,0 atm. Berapa tekanan parsial masing-masing?;BELUM;;
-Soal;S23;Hidrogen ditampung di atas air pada 20 °C (tekanan uap air 17,54 mmHg). Volumenya 180 mL dan tekanan total 750 mmHg. Berapa mol H₂?;BELUM;;
-Soal;S24;@campur [P] Labu 1,00 L berisi N₂ pada 2,00 atm dihubungkan dengan labu 3,00 L berisi O₂ pada 1,00 atm, pada suhu tetap. Berapa tekanan tota;BELUM;;
-Soal;S25;Udara kering terdiri atas N₂ 78,08%, O₂ 20,95%, Ar 0,93%, dan CO₂ 0,04% (fraksi mol). Hitung massa molar rata-ratanya.;BELUM;;
-Soal;S26;Di ketinggian 5500 m tekanan udara sekitar 0,50 atm. Berapa tekanan parsial O₂, dan mengapa pendaki merasa sesak napas?;BELUM;;
-Soal;S27;Penyelam dalam memakai campuran helium–oksigen. Bila tekanan total di kedalaman 10 atm dan tekanan parsial O₂ harus 0,21 atm, berapa fraksi ;BELUM;;
-Soal;S28;Campuran 50% massa He dan 50% massa O₂. Berapa fraksi mol He?;BELUM;;
-Pembahasan;mol;;BELUM;;
-Pembahasan;campur;;BELUM;;
-Pembahasan;airbag;;BELUM;;
+Pertanyaan;5;Mengapa kurva *V* terhadap *T* pada tekanan tetap untuk semua gas memotong volume nol pada suhu yang sama?;DIPERBAIKI;Pertanyaan 3;Edisi kerja Astra. Periksa pada z-akhir.md.
+Pertanyaan;6;Jelaskan dengan gambaran molekul mengapa tekanan gas naik bila (a) volumenya dikecilkan, (b) suhunya dinaikkan.;DIPERBAIKI;Pertanyaan 1;Edisi kerja Astra. Periksa pada z-akhir.md.
+Pertanyaan;7;Dalam kondisi apa gas nyata paling mendekati gas ideal, dan mengapa?;DIPERBAIKI;Pertanyaan 8;Edisi kerja Astra. Periksa pada z-akhir.md.
+Pertanyaan;8;Mengapa satu mol gas apa pun menempati volume yang hampir sama pada suhu dan tekanan yang sama, padahal ukuran molekulnya berbeda-beda?;DIPERBAIKI;Pertanyaan 5;Edisi kerja Astra. Periksa pada z-akhir.md.
+Pertanyaan;9;Persamaan gas ideal memuat empat variabel. Mengapa dalam soal perubahan keadaan cukup menulis $p_1V_1/n_1T_1 = p_2V_2/n_2T_2$ tanpa nilai *R;DIPERBAIKI;Pertanyaan 7;Edisi kerja Astra. Periksa pada z-akhir.md.
+Pertanyaan;10;Mengapa hukum Dalton hanya berlaku persis untuk gas ideal?;DIPERBAIKI;Pertanyaan 11;Edisi kerja Astra. Periksa pada z-akhir.md.
+Pertanyaan;11;Mengapa tekanan parsial suatu gas dalam campuran ideal tidak bergantung pada gas lain yang ada di wadah yang sama?;DIPERBAIKI;Pertanyaan 12;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S1;Udara 500 mL pada 1,0 atm dimampatkan pada suhu tetap sampai 3,0 atm. Berapa volumenya?;DIPERBAIKI;Soal 1;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S2;Gas 2,00 L pada 27 °C dipanaskan pada tekanan tetap sampai 127 °C. Berapa volumenya?;DIPERBAIKI;Soal 7;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S3;Kaleng semprot bertekanan 2,0 atm pada 25 °C terlempar ke api unggun dan mencapai 400 °C. Berapa tekanannya bila volume tetap?;DIPERBAIKI;Soal 8;Edisi kerja Astra. Wadah model.
+Soal;S4;Berapa liter O₂ yang diperlukan untuk membakar sempurna 5,0 L CH₄, dan berapa liter CO₂ yang dihasilkan, semuanya pada suhu dan tekanan yang;DIPERBAIKI;Soal 13;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S5;Gelembung udara naik dari dasar danau sedalam 20 m ke permukaan pada suhu tetap. Berapa kali volumenya bertambah?;DIPERBAIKI;Soal 2;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S6;Ban mobil diisi sampai pengukur menunjukkan 2,20 bar pada 15 °C. Setelah perjalanan jauh suhunya 45 °C. Berapa bacaan pengukur sekarang bila;DIPERBAIKI;Soal 9;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S7;Balon cuaca berisi 3,00 L gas pada 1,00 atm dan 25 °C naik ke ketinggian dengan tekanan 0,500 atm dan suhu −20 °C. Berapa volumenya?;DIPERBAIKI;Soal 18;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S8;Mengapa hukum Charles hanya berlaku bila suhu dinyatakan dalam kelvin, tidak dalam °C?;DIPERBAIKI;Soal 10;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S9;Berapa mol CO₂ yang ada dalam 5,00 L pada 1,00 bar dan 25 °C?;DIPERBAIKI;Soal 19;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S10;Berapa volume 1,00 mol gas ideal pada 100 °C dan 1,00 atm?;DIPERBAIKI;Soal 20;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S11;Hitung massa jenis CO₂ pada SATP.;DIPERBAIKI;Soal 26;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S12;@mol [P] Sebanyak 0,456 g suatu gas menempati 250 mL pada 25 °C dan 98,0 kPa. Berapa massa molarnya, dan gas apa yang mungkin?;DIPERBAIKI;Soal 27;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S13;Pita magnesium 0,243 g direaksikan dengan HCl berlebih. Berapa volume H₂ yang dihasilkan pada 25 °C dan 1,00 atm?;DIPERBAIKI;Soal 21;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S14;Tabung helium 50,0 L bertekanan 150 atm dipakai mengisi balon 5,00 L sampai 1,00 atm pada suhu tetap. Berapa balon yang dapat diisi?;DIPERBAIKI;Soal 22;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S15;Udara ($M = 28{,}97$ g mol⁻¹) pada 1,00 atm. Hitung massa jenisnya pada 25 °C dan 100 °C, lalu gaya angkat (dalam kg) per m³ udara panas 100;DIPERBAIKI;Soal 28;Edisi kerja Astra. Pisahkan massa dan berat.
+Soal;S16;Hitung volume molar gas ideal pada 0 °C dan 1 bar, lalu pada 0 °C dan 1 atm.;DIPERBAIKI;Soal 23;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S17;Ruang kuliah berukuran 4,0 m × 5,0 m × 3,0 m berisi udara pada 1,00 atm dan 25 °C. Berapa mol dan berapa kilogram udara di dalamnya ($M$ = 2;DIPERBAIKI;Soal 24;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S18;Suatu gas mempunyai massa jenis 1,25 g L⁻¹ pada 0 °C dan 1,00 atm. Berapa massa molarnya, dan gas apa yang mungkin?;DIPERBAIKI;Soal 29;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S19;@airbag [P] Kantong udara mobil mengembang karena reaksi $2\,\text{NaN}_3(s) \to 2\,\text{Na}(s) + 3\,\text{N}_2(g)$. Berapa gram NaN₃ yang ;DIPERBAIKI;Soal 25;Edisi kerja Astra. Stoikiometri dipertahankan dengan zat A.
+Soal;S20;Wadah 10,0 L pada 25 °C berisi 4,00 g He dan 4,00 g H₂. Hitung tekanan parsial masing-masing dan tekanan total.;DIPERBAIKI;Soal 32;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S21;Dalam campuran bertekanan total 1,50 atm, tekanan parsial O₂ 0,30 atm. Berapa fraksi mol O₂?;DIPERBAIKI;Soal 33;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S22;Wadah berisi 2,0 g H₂ dan 32 g O₂ dengan tekanan total 3,0 atm. Berapa tekanan parsial masing-masing?;DIPERBAIKI;Soal 34;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S23;Hidrogen ditampung di atas air pada 20 °C (tekanan uap air 17,54 mmHg). Volumenya 180 mL dan tekanan total 750 mmHg. Berapa mol H₂?;DIPERBAIKI;Soal 40;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S24;@campur [P] Labu 1,00 L berisi N₂ pada 2,00 atm dihubungkan dengan labu 3,00 L berisi O₂ pada 1,00 atm, pada suhu tetap. Berapa tekanan tota;DIPERBAIKI;Soal 35;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S25;Udara kering terdiri atas N₂ 78,08%, O₂ 20,95%, Ar 0,93%, dan CO₂ 0,04% (fraksi mol). Hitung massa molar rata-ratanya.;DIPERBAIKI;Soal 36;Edisi kerja Astra. Periksa pada z-akhir.md.
+Soal;S26;Di ketinggian 5500 m tekanan udara sekitar 0,50 atm. Berapa tekanan parsial O₂, dan mengapa pendaki merasa sesak napas?;DIPERBAIKI;Soal 37;Edisi kerja Astra. Bandingkan jumlah molekul tanpa kesimpulan medis.
+Soal;S27;Penyelam dalam memakai campuran helium–oksigen. Bila tekanan total di kedalaman 10 atm dan tekanan parsial O₂ harus 0,21 atm, berapa fraksi ;DIPERBAIKI;Soal 38;Edisi kerja Astra. Model campuran, tanpa anjuran penggunaan.
+Soal;S28;Campuran 50% massa He dan 50% massa O₂. Berapa fraksi mol He?;DIPERBAIKI;Soal 39;Edisi kerja Astra. Periksa pada z-akhir.md.
+Pembahasan;mol;;DIPERBAIKI;Pembahasan soal 27;Edisi kerja Astra. Periksa pada z-akhir.md.
+Pembahasan;campur;;DIPERBAIKI;Pembahasan soal 35;Edisi kerja Astra. Periksa pada z-akhir.md.
+Pembahasan;airbag;;DIPERBAIKI;Pembahasan soal 25;Edisi kerja Astra. Periksa pada z-akhir.md.

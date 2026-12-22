@@ -1,9 +1,9 @@
-"""PDF baca satu bab dengan gaya buku lama. Pakai (di repo): python3 alat/pratinjau.py N <keluaran.pdf>"""
+"""PDF baca satu bab dengan gaya buku lama. Pakai (di repo): python3 alat-kf1/pratinjau.py N <keluaran.pdf>"""
 import glob, json, os, re, subprocess, sys, tempfile
 from pypdf import PdfReader, PdfWriter
 from reportlab.pdfgen import canvas
 import io
-R = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); T = os.path.normpath(f'{R}/../termodinamika-kimia')
+R = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../kimia-fisika-1')); T = os.path.normpath(f'{R}/../termodinamika-kimia')
 n, keluar = int(sys.argv[1]), os.path.abspath(sys.argv[2]); B = f'{R}/bab{n:02d}'
 kode = open(f'{T}/edisi/cetak.py').read(); ns = {'re': re, 'subprocess': subprocess, 'os': os, 'R': T}
 exec(kode[kode.index('def koma'):kode.index('def pembuka')], ns)             # koma() dan md2html() yang sama dengan cetakan buku

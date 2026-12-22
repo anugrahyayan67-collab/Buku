@@ -92,7 +92,7 @@ $$
 dw = -p_\text{ex}\,dV . \qquad \text{(3.2)}
 $$
 
-![Gambar 3.1 Kerja ekspansi. Gas mendorong piston seluas *A* sejauh Δ*h* melawan tekanan luar, sehingga volumenya bertambah Δ*V* = *A*Δ*h*. Energi yang dikeluarkan gas untuk mendorong lingkungan adalah $p_\text{ex}\Delta V$; karena energi itu keluar dari sistem, $w = -p_\text{ex}\Delta V$.](fig/piston.png){width=80%}
+![Gambar 3.1 Kerja ekspansi. Gas mendorong piston seluas *A* sejauh Δ*h* melawan tekanan luar, sehingga volumenya bertambah Δ*V* = *A*Δ*h*. Energi yang dikeluarkan gas untuk mendorong lingkungan adalah $p_\text{ex}\Delta V$; karena energi itu keluar dari sistem, $w = -p_\text{ex}\Delta V$.](fig/b03-piston.png){width=80%}
 
 Perhatikan bahwa yang muncul di sini adalah tekanan **luar**, bukan tekanan gas. Tekanan gas menentukan apakah piston bergerak; tekanan luar menentukan berapa banyak kerja yang dilakukan untuk menggerakkannya. Dua kasus sederhana langsung mengikuti.
 
@@ -132,7 +132,7 @@ Sekarang kita sampai pada salah satu gagasan terpenting termodinamika. Satu mol 
 
 Jawabannya: bergantung pada caranya. Mula-mula tekanan gas 2,48 bar (dari $p = nRT/V$ pada 10,0 L). Bila tekanan luar langsung diturunkan ke tekanan akhir gas, 1,24 bar (tekanan gas pada 20,0 L), gas memuai dalam satu langkah melawan tekanan itu dan melakukan kerja $|w| = (1{,}24 \times 10^5\ \text{Pa})(0{,}0100\ \text{m}^3) = 1239$ J. Bila ekspansi dilakukan dalam dua tahap, mula-mula melawan 1,65 bar (tekanan gas pada 15,0 L) sampai 15,0 L, lalu melawan 1,24 bar sampai 20,0 L, kerjanya 1446 J. Makin banyak tahapnya, makin besar kerjanya (Gambar 3.2).
 
-![Gambar 3.2 Kerja ekspansi isotermal 1 mol gas ideal pada 298 K dari 10 L ke 20 L, digambarkan sebagai luas di bawah tekanan luar. Garis gelap adalah tekanan gas. Makin dekat tekanan luar mengikuti tekanan gas, makin besar kerja yang dilakukan; batasnya adalah ekspansi reversibel.](fig/kerja.png){width=96%}
+![Gambar 3.2 Kerja ekspansi isotermal 1 mol gas ideal pada 298 K dari 10 L ke 20 L, digambarkan sebagai luas di bawah tekanan luar. Garis gelap adalah tekanan gas. Makin dekat tekanan luar mengikuti tekanan gas, makin besar kerja yang dilakukan; batasnya adalah ekspansi reversibel.](fig/b03-kerja.png){width=96%}
 
 Ke mana batasnya? Bayangkan ekspansi dilakukan dalam tahap yang tak terhingga banyaknya, dengan tekanan luar setiap saat hanya sedikit sekali lebih kecil daripada tekanan gas. Gas memuai sangat perlahan, selalu hampir setimbang dengan lingkungannya. Proses seperti ini disebut **proses reversibel**: perubahan sekecil apa pun pada tekanan luar, ke arah sebaliknya, cukup untuk membalik arah proses. Pada setiap langkahnya $p_\text{ex} = p$, sehingga untuk gas ideal
 
@@ -144,7 +144,7 @@ Untuk contoh kita: $|w| = (8{,}314)(298{,}15)\ln 2 = 1718$ J, lebih besar daripa
 
 Bagaimana proses seperti itu dapat dibayangkan? Tahan piston dengan tumpukan butir pasir yang beratnya tepat mengimbangi tekanan gas, lalu ambil pasir itu **satu butir demi satu butir** (Gambar 3.3). Setiap butir yang diambil hanya mengurangi tekanan luar sedikit sekali, gas memuai sedikit sampai tekanannya kembali seimbang, dan seterusnya. Mengembalikan satu butir saja sudah cukup untuk membalik arah gerak piston. Itulah arti "reversibel": proses yang dapat dibalik oleh perubahan yang sangat kecil.
 
-![Gambar 3.3 Ekspansi yang mendekati reversibel. Butir-butir pasir yang menahan piston diambil satu per satu, sehingga tekanan luar setiap saat hanya sedikit lebih kecil daripada tekanan gas.](fig/pasir.png){width=88%}
+![Gambar 3.3 Ekspansi yang mendekati reversibel. Butir-butir pasir yang menahan piston diambil satu per satu, sehingga tekanan luar setiap saat hanya sedikit lebih kecil daripada tekanan gas.](fig/b03-pasir.png){width=88%}
 
 ::: {.inti}
 **Proses reversibel memberikan kerja maksimum.** Pada ekspansi, gas tidak pernah dapat mendorong lebih kuat daripada tekanannya sendiri. Karena itu kerja terbesar diperoleh bila tekanan luar setiap saat dibuat sama dengan tekanan gas. Setiap proses nyata, yang berlangsung dengan kecepatan tertentu, memberikan kerja yang lebih kecil.
@@ -231,7 +231,7 @@ $$
 
 Tanda dalam (3.7) mudah tertukar, karena buku fisika lama memakai konvensi lain (kerja yang dilakukan **oleh** sistem bertanda positif). Gambar 3.4 merangkum konvensi IUPAC yang dipakai di seluruh buku ini dengan satu aturan: lihat dari sudut sistem. Energi yang masuk, sebagai kalor atau kerja, menambah *U* dan bertanda positif; energi yang keluar bertanda negatif.
 
-![Gambar 3.4 Konvensi tanda IUPAC. Kalor yang diterima sistem dan kerja yang dilakukan lingkungan **pada** sistem (pemampatan) bertanda positif; kalor yang dilepas dan kerja yang dilakukan sistem (pemuaian) bertanda negatif.](fig/tanda.png){width=82%}
+![Gambar 3.4 Konvensi tanda IUPAC. Kalor yang diterima sistem dan kerja yang dilakukan lingkungan **pada** sistem (pemampatan) bertanda positif; kalor yang dilepas dan kerja yang dilakukan sistem (pemuaian) bertanda negatif.](fig/b03-tanda.png){width=82%}
 
 Bagaimana kita tahu hukum ini benar? Tidak ada penurunan matematisnya; hukum pertama adalah ringkasan dari pengalaman yang tidak pernah dilanggar. Bukti yang paling meyakinkan datang dari percobaan James Joule pada 1840-an. Joule menjatuhkan beban yang memutar kincir di dalam air yang terisolasi. Kincir mengaduk air, dan air menjadi hangat, persis seperti bila air itu dipanaskan dengan api. Kerja mekanis dan kalor menghasilkan efek yang sama, dan jumlah kerja yang diperlukan untuk menaikkan suhu satu gram air satu derajat selalu sama. Kalor bukan zat khusus, seperti yang diyakini sebelumnya, melainkan energi.
 
@@ -297,7 +297,7 @@ Contoh berikut memperlihatkan perbedaan itu dengan angka.
 
 Gambar 3.5 memperlihatkan gagasan ini pada bidang *p*–*V*. Ketiga jalur menghubungkan keadaan 1 dan 2 yang sama untuk satu mol gas ideal. Kerja yang dilakukan gas sama dengan luas di bawah jalurnya, dan luas itu jelas berbeda: paling kecil untuk jalur A, paling besar untuk jalur B. Karena kedua keadaan ujungnya bersuhu sama (300 K), Δ*U* = 0 untuk ketiga jalur, sehingga *q* = −*w* juga berbeda untuk setiap jalur. Yang tetap hanya fungsi keadaan.
 
-![Gambar 3.5 Tiga jalur dari keadaan 1 ke keadaan 2 untuk satu mol gas ideal (keduanya pada 300 K). Kerja gas sama dengan luas di bawah jalur (arsiran untuk jalur A), sehingga berbeda untuk setiap jalur; Δ*U* sama untuk ketiganya.](fig/jalur.png){width=74%}
+![Gambar 3.5 Tiga jalur dari keadaan 1 ke keadaan 2 untuk satu mol gas ideal (keduanya pada 300 K). Kerja gas sama dengan luas di bawah jalur (arsiran untuk jalur A), sehingga berbeda untuk setiap jalur; Δ*U* sama untuk ketiganya.](fig/b03-jalur.png){width=74%}
 
 ::: {.contoh}
 **Contoh 3.8 · Dua jalan, satu Δ*U***
@@ -409,7 +409,7 @@ $$
 
 Karena $\gamma > 1$, adiabat pada diagram *p*–*V* lebih curam daripada isoterm (Gambar 3.6). Pada ekspansi isotermal, kalor yang masuk menjaga suhu tetap, sehingga tekanan turun hanya karena volume bertambah. Pada ekspansi adiabatik, suhu juga turun, sehingga tekanan turun lebih cepat.
 
-![Gambar 3.6 Isoterm dan adiabat reversibel gas ideal yang berawal dari keadaan yang sama. Adiabat lebih curam karena suhu gas turun selama ekspansi; makin besar γ, makin curam adiabatnya.](fig/adiabat.png){width=66%}
+![Gambar 3.6 Isoterm dan adiabat reversibel gas ideal yang berawal dari keadaan yang sama. Adiabat lebih curam karena suhu gas turun selama ekspansi; makin besar γ, makin curam adiabatnya.](fig/b03-adiabat.png){width=66%}
 
 ::: {.contoh}
 **Contoh 3.11 · Pompa sepeda**
@@ -482,7 +482,7 @@ Tabel 3.1 Kapasitas kalor molar pada volume tetap beberapa gas.
 
 Untuk gas monoatomik dan N₂, ramalan ekuipartisi tepat sekali, **asalkan getaran diabaikan**. Bila getaran ikut dihitung, N₂ seharusnya mempunyai $\tfrac72R = 29{,}1$ J K⁻¹ mol⁻¹, jauh di atas nilai terukur. Mengapa getaran tidak ikut menyerap energi?
 
-![Gambar 3.7 Kapasitas kalor molar hidrogen terhadap suhu (skematis). Pada suhu sangat rendah hanya translasi yang aktif ($\tfrac32 R$). Rotasi "bangun" di sekitar 100 K, sehingga pada suhu kamar $C_{V,\text{m}} \approx \tfrac52 R$. Getaran baru menyumbang di atas sekitar 1000 K.](fig/cv.png){width=78%}
+![Gambar 3.7 Kapasitas kalor molar hidrogen terhadap suhu (skematis). Pada suhu sangat rendah hanya translasi yang aktif ($\tfrac32 R$). Rotasi "bangun" di sekitar 100 K, sehingga pada suhu kamar $C_{V,\text{m}} \approx \tfrac52 R$. Getaran baru menyumbang di atas sekitar 1000 K.](fig/b03-cv.png){width=78%}
 
 Jawabannya datang dari mekanika kuantum (*Kimia Kuantum* Bab 5). Energi getaran terkuantisasi: molekul hanya dapat menyerap energi getaran dalam paket sebesar *hν*. Bila *kT* jauh lebih kecil daripada *hν*, hampir tidak ada tumbukan yang cukup kuat untuk mengeksitasi getaran, dan mode itu praktis "membeku". Untuk N₂, *hν/k* sekitar 3400 K, sebelas kali suhu kamar. Untuk Cl₂, yang ikatannya lebih lemah dan atomnya lebih berat, *hν/k* hanya sekitar 800 K, sehingga getarannya sudah sebagian aktif pada suhu kamar. Untuk CO₂, dua mode tekuknya yang berfrekuensi rendah juga sebagian aktif. Inilah sebabnya Cl₂ dan CO₂ mempunyai kapasitas kalor di atas ramalan ekuipartisi tanpa getaran.
 

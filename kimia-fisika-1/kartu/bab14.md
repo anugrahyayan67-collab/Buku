@@ -16,8 +16,16 @@ Gunakan satu campuran dalam bejana tertutup sebagai benang merah. Pisahkan kompo
 - 14.8 Diagram tiga komponen
 - 14.9 Ekstraksi dan pemurnian zona
 
-## Cara mengajar (Rev04, yang didahulukan bila berbeda)
-Tarik satu garis ikat. Baca komposisi kedua fase di ujungnya dahulu, kemudian pakai letak komposisi keseluruhan untuk menentukan proporsi fase. Topik mengikuti rancangan Induk 03. Paragraf di bawah tiap daftar memperbarui cara mengajarkan bagian yang sulit. Jika urutan penjelasan berbeda, ikuti revisi ini.
+## Titik berangkat dari Rev04
+Tarik satu garis ikat. Baca komposisi kedua fase di ujungnya dahulu, kemudian pakai letak komposisi keseluruhan untuk menentukan proporsi fase.
 
 ## Gambar dan latihan
 Sandingkan bejana dan titik pada diagram. Pembaca menguji hasil aturan tuas dengan menyusun ulang neraca kedua komponen, lalu memeriksa batas saat satu fase menghilang.
+
+## Astra 06 · Komposisi dan banyaknya fase
+
+Tarik satu garis ikat melalui wilayah dua fase. Baca fraksi mol komponen yang sama di kedua ujung, lalu tulis neraca mol untuk seluruh sampel. Baru setelahnya kaitkan dengan panjang lengan pengungkit. Gunakan basis massa bila sumbunya fraksi massa.
+
+**Uji setelah contoh.** Jika kedua ujungnya 0,20 dan 0,80 sedangkan fraksi mol total 0,35, seperempat jumlah mol berada pada fase berkomposisi 0,80. Periksa dengan 0,75 × 0,20 + 0,25 × 0,80 = 0,35. Menggeser komposisi total ke kiri mendekatkan jumlah fase kanan ke nol.
+
+Gunakan kasus ini untuk menilai penalaran. Jika sudah terwakili, periksa pembahasannya dan hindari latihan ganda. Angka pada kartu berfungsi sebagai ilustrasi.

@@ -65,7 +65,7 @@ Catatan suhu awal dan akhir sama-sama 25,0 °C. Berikan dua lintasan berbeda den
 Gas dalam wadah kaku tertutup telah seragam suhunya. Komposisi masih berubah akibat reaksi. Apakah kesetimbangan termodinamika sudah tercapai? ||| Belum, komposisi masih berubah.
 
 ## Subbab 1.7: Angka penting, ketidakpastian, dan grafik
-> Tafsirkan tanda ± sebagai batas simpangan dalam latihan ini. Gunakan Gambar 1.3 untuk tiga soal pertama.
+> Tafsirkan tanda ± sebagai batas simpangan dalam latihan ini. Gunakan Gambar 1.4 untuk tiga soal pertama.
 Berapa bacaan prediksi kedua alat saat tekanan luar 0,98 bar? Sebutkan juga bentuk penandanya. ||| Lingkaran 2,02 bar dan segitiga 3,00 bar.
 Hitung gradien garis yang ditandai segitiga dari dua titik terluar. Apa arti fisiknya? ||| Nol. Tekanan absolut tetap.
 @grafik [P] Pada tekanan luar 1,02 bar, berapa batas simpangan simetris terkecil untuk titik uji berpusat di 2,01 bar agar ruasnya mencapai prediksi? Anggap tekanan luar dan garis prediksi diketahui tepat. ||| ±0,03 bar.

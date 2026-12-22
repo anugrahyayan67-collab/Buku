@@ -132,7 +132,7 @@ Pada beberapa garam, elektrostriksi begitu kuat sehingga volume molar parsial za
 
 Cara kedua, yang lebih praktis untuk campuran dua cairan dengan rentang komposisi lebar, adalah **metode titik potong**. Gambarkan volume molar campuran $V_\text{m} = V/(n_\text{A} + n_\text{B})$, atau lebih baik volume pencampuran per mol $\Delta_\text{mix}V_\text{m} = V_\text{m} - x_\text{A}V^*_\text{m,A} - x_\text{B}V^*_\text{m,B}$, terhadap fraksi mol. Tarik garis singgung pada kurva di komposisi yang diinginkan. Titik potong garis singgung itu dengan sumbu tegak di $x_\text{B} = 0$ dan $x_\text{B} = 1$ memberi volume molar parsial A dan B (atau, untuk $\Delta_\text{mix}V_\text{m}$, selisihnya terhadap zat murni). Gambar 9.1 memperlihatkan cara ini untuk campuran etanol–air.
 
-![Gambar 9.1 Perubahan volume pada pencampuran etanol dan air pada 25 °C, per mol campuran (kurva pendekatan yang dihaluskan dari data terukur). Garis singgung di $x_\text{etanol} = 0{,}30$ memotong sumbu kiri dan kanan pada selisih volume molar parsial air dan etanol terhadap volume molar zat murninya.](fig/vmix.png){width=72%}
+![Gambar 9.1 Perubahan volume pada pencampuran etanol dan air pada 25 °C, per mol campuran (kurva pendekatan yang dihaluskan dari data terukur). Garis singgung di $x_\text{etanol} = 0{,}30$ memotong sumbu kiri dan kanan pada selisih volume molar parsial air dan etanol terhadap volume molar zat murninya.](fig/b09-vmix.png){width=72%}
 
 Mengapa titik potong itu memberi volume molar parsial? Tuliskan $V_\text{m} = x_\text{A}V_\text{A} + x_\text{B}V_\text{B}$ (bagi (9.2) dengan *n* total). Dapat ditunjukkan (lihat Pembahasan soal terpilih di akhir bab) bahwa garis singgung pada kurva $V_\text{m}(x_\text{B})$ di suatu titik adalah garis lurus $x_\text{A}V_\text{A} + x_\text{B}V_\text{B}$, dengan $V_\text{A}$ dan $V_\text{B}$ dihitung di titik itu dan dipandang tetap. Di $x_\text{B} = 0$ garis itu bernilai $V_\text{A}$; di $x_\text{B} = 1$ bernilai $V_\text{B}$.
 
@@ -150,7 +150,7 @@ Pemeriksaan: $V_\text{m} = (0{,}70)(17{,}75) + (0{,}30)(56{,}68) = 12{,}43 + 17{
 
 Dengan cara ini volume molar parsial dapat diperoleh pada setiap komposisi. Gambar 9.2 memperlihatkan hasilnya untuk seluruh rentang. Perhatikan pola yang mencolok: ketika volume molar parsial etanol naik, volume molar parsial air turun, dan sebaliknya. Keduanya tidak bebas. Subbab 9.4 akan menunjukkan bahwa pola cermin ini adalah keharusan termodinamika.
 
-![Gambar 9.2 Volume molar parsial etanol (sumbu kiri) dan air (sumbu kanan) dalam campuran etanol–air pada 25 °C (dari kurva pendekatan pada Gambar 9.1). Ketika yang satu naik, yang lain turun.](fig/vparsial.png){width=72%}
+![Gambar 9.2 Volume molar parsial etanol (sumbu kiri) dan air (sumbu kanan) dalam campuran etanol–air pada 25 °C (dari kurva pendekatan pada Gambar 9.1). Ketika yang satu naik, yang lain turun.](fig/b09-vparsial.png){width=72%}
 
 ::: {.contoh}
 **Contoh 9.4 · Meracik satu liter campuran**
@@ -273,7 +273,7 @@ $$
 
 Gambar 9.3 memperlihatkan bentuk hubungan $\mu_\text{A} = \mu_\text{A}^* + RT\ln x_\text{A}$ untuk campuran ideal. Potensial kimia zat selalu lebih rendah di dalam campuran daripada dalam keadaan murni, karena ln *x* negatif untuk *x* < 1. Penurunannya kecil selama A masih dominan, tetapi menjadi sangat besar ketika A encer: pada $x_\text{A}$ = 0,01, μ sudah 11,4 kJ mol⁻¹ di bawah nilai murninya pada 25 °C. Itulah sebabnya pemurnian tahap terakhir selalu paling sulit: mengeluarkan sisa kotoran yang tinggal sedikit berarti melawan potensial kimia yang sangat rendah.
 
-![Gambar 9.3 Potensial kimia komponen A dalam campuran ideal, relatif terhadap zat murni, pada dua suhu. Kurva turun perlahan dekat $x_\text{A}$ = 1 dan menukik tajam ketika A sangat encer; pada suhu lebih tinggi penurunannya lebih besar karena sebanding dengan *RT*.](fig/mux.png){width=76%}
+![Gambar 9.3 Potensial kimia komponen A dalam campuran ideal, relatif terhadap zat murni, pada dua suhu. Kurva turun perlahan dekat $x_\text{A}$ = 1 dan menukik tajam ketika A sangat encer; pada suhu lebih tinggi penurunannya lebih besar karena sebanding dengan *RT*.](fig/b09-mux.png){width=76%}
 
 ::: {.kuis}
 **Kuis cepat 9.3** Dalam campuran gas, oksigen mempunyai potensial kimia lebih tinggi di tabung A daripada di tabung B, sedangkan nitrogen sebaliknya. Bila kedua tabung dihubungkan, bagaimana arah aliran masing-masing gas?
@@ -494,7 +494,7 @@ Selisih potensial kimia: $\mu_\text{nyata} - \mu_\text{ideal} = RT\ln\varphi = B
 
 Pada tekanan tinggi, persamaan virial dua suku tidak cukup, dan (9.14) harus diintegralkan dengan persamaan keadaan yang lebih lengkap. Gambar 9.4 memperlihatkan hasilnya untuk tiga gas menurut persamaan van der Waals.
 
-![Gambar 9.4 Koefisien fugasitas H₂, N₂, dan CH₄ pada 25 °C menurut persamaan van der Waals. Pada tekanan sedang, tarikan antarmolekul membuat φ < 1; pada tekanan sangat tinggi, tolakan (ukuran molekul) membuat φ naik melewati 1. Hidrogen berada di atas suhu Boyle-nya, sehingga φ > 1 pada semua tekanan.](fig/phi.png){width=72%}
+![Gambar 9.4 Koefisien fugasitas H₂, N₂, dan CH₄ pada 25 °C menurut persamaan van der Waals. Pada tekanan sedang, tarikan antarmolekul membuat φ < 1; pada tekanan sangat tinggi, tolakan (ukuran molekul) membuat φ naik melewati 1. Hidrogen berada di atas suhu Boyle-nya, sehingga φ > 1 pada semua tekanan.](fig/b09-phi.png){width=72%}
 
 Bentuk kurva-kurva itu adalah cerminan langsung dari Gambar 2.1 tentang faktor kompresi. Metana, yang tarikannya paling kuat, menyimpang paling jauh ke bawah. Hidrogen, yang tarikannya sangat lemah, didominasi tolakan sejak awal; menurut van der Waals, suhu Boyle-nya, $a/Rb = 112$ K, jauh di bawah suhu kamar.
 
@@ -525,7 +525,7 @@ Maka φ = 0,680 dan *f* = (0,680)(300) = 204 bar.
 
 Gambar 9.5 memperlihatkan arti fugasitas pada satu contoh, CO₂ pada 300 K menurut persamaan van der Waals. Pada tekanan rendah, kurva gas nyata berimpit dengan kurva gas ideal. Ketika tekanan naik, tarikan antarmolekul membuat molekul CO₂ "lebih nyaman" daripada molekul gas ideal, sehingga potensial kimianya lebih rendah; selisihnya adalah $RT\ln\varphi$. Pada 45 bar, φ ≈ 0,81, sehingga CO₂ berperilaku seolah-olah tekanannya hanya 37 bar.
 
-![Gambar 9.5 Potensial kimia CO₂ pada 300 K terhadap tekanan, untuk gas ideal (garis putus) dan menurut persamaan van der Waals (garis padat). Fugasitas *f* adalah "tekanan efektif" yang membuat rumus gas ideal tetap berlaku; jarak antara kedua kurva adalah $RT\ln\varphi$.](fig/mufug.png){width=76%}
+![Gambar 9.5 Potensial kimia CO₂ pada 300 K terhadap tekanan, untuk gas ideal (garis putus) dan menurut persamaan van der Waals (garis padat). Fugasitas *f* adalah "tekanan efektif" yang membuat rumus gas ideal tetap berlaku; jarak antara kedua kurva adalah $RT\ln\varphi$.](fig/b09-mufug.png){width=76%}
 
 ::: {.kuis}
 **Kuis cepat 9.5** Mengapa koefisien fugasitas semua gas mendekati 1 pada tekanan rendah? Untuk gas pada suhu di bawah suhu Boyle-nya, apakah φ pada tekanan sedang lebih besar atau lebih kecil dari 1?
@@ -558,7 +558,7 @@ $$
 H_\text{A} - H^*_\text{A} = w\,x_\text{B}^2 , \qquad H_\text{B} - H^*_\text{B} = w\,x_\text{A}^2 . \qquad \text{(9.18)}
 $$
 
-![Gambar 9.6 Entalpi pencampuran per mol campuran A–B dengan *w* = −6,0 kJ mol⁻¹ (model larutan reguler), dan garis singgungnya di $x_\text{B}$ = 0,25. Perpotongan garis singgung dengan sumbu kiri dan kanan memberi entalpi molar parsial A dan B relatif terhadap zat murni (Contoh 9.16).](fig/Hparsial.png){width=80%}
+![Gambar 9.6 Entalpi pencampuran per mol campuran A–B dengan *w* = −6,0 kJ mol⁻¹ (model larutan reguler), dan garis singgungnya di $x_\text{B}$ = 0,25. Perpotongan garis singgung dengan sumbu kiri dan kanan memberi entalpi molar parsial A dan B relatif terhadap zat murni (Contoh 9.16).](fig/b09-Hparsial.png){width=80%}
 
 ::: {.contoh}
 **Contoh 9.16 · Kalor ketika dua cairan bercampur**
@@ -615,7 +615,7 @@ $$
 Persamaan ini dipakai untuk menentukan massa molar protein dan polimer tanpa perlu mengetahui bentuk molekulnya.
 :::
 
-![Gambar 9.7 Sebaran konsentrasi tiga protein dalam sel ultrasentrifus pada kesetimbangan sedimentasi (8000 putaran per menit, 20 °C), dihitung dengan persamaan (9.19). Pada skala logaritmik, makin berat molekulnya, makin curam kenaikan konsentrasinya ke arah dasar sel.](fig/sentrifus.png){width=80%}
+![Gambar 9.7 Sebaran konsentrasi tiga protein dalam sel ultrasentrifus pada kesetimbangan sedimentasi (8000 putaran per menit, 20 °C), dihitung dengan persamaan (9.19). Pada skala logaritmik, makin berat molekulnya, makin curam kenaikan konsentrasinya ke arah dasar sel.](fig/b09-sentrifus.png){width=80%}
 
 ::: {.contoh}
 **Contoh 9.18 · Massa molar protein dari ultrasentrifus**

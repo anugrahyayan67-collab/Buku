@@ -17,7 +17,7 @@ Awali dengan tegangan yang terbaca ketika arus sangat kecil. Bangun makna kerja 
 - 16.9 Baterai, sel bahan bakar dan korosi
 - 16.10 Diagram Pourbaix
 
-## Cara mengajar (Rev04, yang didahulukan bila berbeda)
+## Titik berangkat dari Rev04
 Pisahkan pembacaan saat arus nyaris nol dari kesetimbangan reaksi sel. Uji penjelasan dengan menelusuri perubahan tegangan reversibel ketika Q mendekati K.
 
 ## Gambar dan latihan
@@ -25,3 +25,11 @@ Bandingkan rangkaian terbuka dan sel berbeban pada gambar yang sama. Uji apa yan
 
 ## Perbaikan khusus
 Kenalkan volt sebagai joule per coulomb lewat pemindahan muatan. Latih penyetaraan satu reaksi redoks sebelum menghitung elektron.
+
+## Astra 06 · Mengapa sel terbuka masih memiliki tegangan
+
+Tunjukkan lebih dahulu apa yang dihalangi oleh rangkaian terbuka. Arus luar yang dapat diabaikan belum menjamin reaksi keseluruhan mencapai kesetimbangan. Pisahkan kesetimbangan lokal antarmuka yang diasumsikan dari kesetimbangan reaksi sel. Hubungkan volt dengan joule per coulomb.
+
+**Uji setelah contoh.** Kalikan persamaan reaksi sel reversibel dengan dua. Besar perubahan energi Gibbs reaksi dan jumlah elektron per reaksi ikut berlipat. Nilai E tetap. Jika reaksi sel benar-benar setimbang, Q = K dan E reversibel untuk reaksi itu nol.
+
+Gunakan kasus ini untuk menilai penalaran. Jika sudah terwakili, periksa pembahasannya dan hindari latihan ganda. Angka pada kartu berfungsi sebagai ilustrasi.

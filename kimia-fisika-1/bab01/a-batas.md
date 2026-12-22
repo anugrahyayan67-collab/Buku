@@ -1,17 +1,23 @@
 # Bab 1 Sistem, pengukuran, dan keadaan
 
-Pada sebuah tabung gas terpasang dua alat pengukur tekanan. Selama beberapa menit, angka pada keduanya tidak berubah. Alat pertama menunjukkan 2,00 bar, sedangkan alat kedua menunjukkan 3,00 bar. Seorang mahasiswa mencatat kedua angka itu di buku kerjanya, lalu menambahkan satu keterangan yang kelak menentukan seluruh perhitungannya. Bagian belakang selaput alat pertama terbuka ke udara luar.
+Di buku catatan praktikum ada dua angka untuk tabung gas yang sama. Alat di sebelah kiri menunjukkan 2,00 bar, sedangkan alat di sebelah kanan menunjukkan 3,00 bar. Seorang mahasiswa menunggu beberapa menit sebelum membaca ulang kedua alat. Tak satu pun angkanya berubah. Di kolom “tekanan gas” hanya tersedia satu tempat.
 
-![Gambar 1.1 Dua alat pada satu tabung. Ikuti saluran dari tabung ke sisi bawah setiap selaput, lalu bandingkan apa yang ada di sisi atasnya. Sketsa dengan angka ilustratif.](fig/dua-acuan.png){width=95%}
+Mungkin kita tergoda menuliskan rata-ratanya, 2,50 bar. Sebelum mengambil keputusan itu, ikuti saluran gas pada Gambar 1.1. Dari dalam tabung, gas dapat mencapai bagian bawah kedua selaput. Perbedaan yang kita cari justru tampak di sisi yang lain. Di sebelah kiri, udara ruangan menekan balik selaput, sedangkan di sebelah kanan ruang di balik selaput dibuat hampir hampa.
 
-Udara ruangan ikut menentukan bacaan alat pertama meskipun tak ada udara yang masuk ke tabung. Untuk memahami peran udara itu, kita perlu membedakan gas yang sedang kita pelajari dari segala sesuatu yang berinteraksi dengannya.
+![Gambar 1.1 Dua alat mengukur gas yang sama. Panah pada selaput menunjukkan arah dorongan. Di bawah tabung, kedua ruas berakhir pada tekanan gas yang sama, tetapi berawal di tempat berbeda. Angka ilustratif.](fig/dua-acuan.png){width=95%}
+
+Pada skala di bawah gambar, tutupi sebentar ruas dari vakum sampai tekanan udara. Yang tersisa sepanjang 2,00 bar. Begitu ruas itu kita sertakan kembali, panjang seluruhnya menjadi 3,00 bar. Jadi ada cara untuk menjelaskan kedua bacaan tanpa menganggap salah satu alat rusak. Kita bahkan bisa mengujinya. Jika penjelasan ini benar, alat lain yang khusus mengukur tekanan udara di ruangan seharusnya menunjukkan selisih kedua bacaan tadi.
+
+Ada sesuatu yang menarik di sini. Udara ruangan ikut menentukan hasil pengukuran, padahal tak satu pun molekul udara perlu masuk ke tabung. Untuk menyelidiki bagaimana pengaruh itu sampai ke alat, kita mulai dengan menelusuri sejauh mana gas dalam tabung dapat bergerak.
 
 ::: {.kuis}
 **Pertanyaan pembuka**
 
+Simpan pertanyaan ini sebagai penunjuk selama membaca. Kita akan kembali ke tabung yang sama setelah mengenal cara kerja masing-masing alat.
+
 1. Jika kita memilih gas dalam tabung sebagai sistem, di manakah batasnya pada kedua alat?
-2. Mungkinkah kedua bacaan itu benar? Pengukuran apa yang dapat kita lakukan untuk memeriksanya?
-3. Jika alat pertama menunjuk nol, apakah gas masih menekan dinding tabung? Jelaskan apa yang terjadi pada kedua sisi selaput.
+2. Pengukuran apa yang dapat menguji dugaan bahwa selisih kedua bacaan berasal dari udara ruangan?
+3. Ketika alat pertama menunjuk nol, apa yang sedang terjadi pada kedua sisi selaputnya?
 4. Jika kita bagi gas yang seragam menjadi dua bagian sama besar, besaran apa saja yang ikut menjadi separuh?
 5. Setelah pengisian, kapan satu bacaan suhu dapat mewakili seluruh isi tabung?
 6. Seberapa besar selisih antara dua hasil pengukuran yang masih dapat dijelaskan oleh ketidakpastian alat?
@@ -41,24 +47,30 @@ Kamu perlu dapat menghitung perbandingan dan mengubah satuan, misalnya dari gram
 ::: {.strategi}
 **Jalur baca**
 
-Untuk memahami dua bacaan tadi, telusuri batas gas di subbab 1.1, bandingkan acuan alat di subbab 1.5, lalu uji kecocokan bacaannya di subbab 1.7. Jika kamu sedang menyiapkan percobaan, ikuti juga penimbangan dan pembagian sampel di subbab 1.2–1.3. Gunakan pembahasan suhu di subbab 1.4 untuk menilai kapan keadaan gas di subbab 1.6 sudah dapat dicatat.
+**Saat pertama membaca**, ikuti urutan 1.1–1.7. Setiap kali berpindah alat, perhatikan apa yang benar-benar disentuh atau ditimbang oleh alat itu.
+
+**Untuk mendalami cara pengukuran**, telusuri cara menetapkan sampel dan menimbang isinya di 1.1–1.3. Lalu gunakan 1.4 dan 1.6 untuk memutuskan kapan satu bacaan sudah dapat mewakili seluruh sampel.
+
+**Untuk memeriksa dua angka tekanan**, ikuti saluran pada Gambar 1.1, baca 1.5, lalu bandingkan selang hasil ukur di 1.7. Saat pertama membaca, kamu boleh melewati kotak *Lebih dalam* tentang uap di atas kolom cairan dan kembali ke sana saat perlu menilai ketelitian barometer.
 
 **Cek setelah contoh.** Setelah Contoh 1.5, kurangi bacaan alat kedua dengan bacaan alat pertama. Selisihnya seharusnya cocok dengan bacaan barometer. Jika tidak, periksa dahulu satuan dan waktu pembacaan. Gunakan Contoh 1.8 sebelum memutuskan apakah selisih yang tersisa perlu diselidiki.
 :::
 
 ## 1.1 Batas sistem dan pertukaran materi
 
-Bagian alam yang sedang kita pelajari disebut **sistem**. Isinya bisa berupa gas di dalam silinder, larutan di dalam gelas kimia, atau sel hidup. Segala sesuatu di luar sistem merupakan **lingkungan**. Batas di antara keduanya bisa nyata, seperti dinding labu, atau hanya bayangan, seperti permukaan khayal yang mengurung suatu daerah di udara.
+Mulailah dari sebuah molekul di tengah tabung. Selama katup tertutup, molekul itu dapat bergerak ke mulut saluran, masuk ke salah satu cabangnya, lalu kembali ke tabung. Di ujung cabang, selaput menahan gas. Jika kita ingin menghitung seluruh gas yang saling terhubung, kita perlu menyertakan gas di kedua saluran sampai ke permukaan selaput. Menarik garis tepat di leher tabung akan meninggalkan sebagian gas yang ingin kita hitung.
 
-Pada Gambar 1.1 kita memilih seluruh gas yang terhubung dengan bagian dalam tabung. Susuri dinding sebelah dalam sampai ke percabangan saluran. Di sana batas sistem mengikuti kedua saluran hingga permukaan selaput yang bersentuhan dengan gas. Selaput dan udara di baliknya termasuk lingkungan.
+Bagian yang kita pilih untuk dipelajari disebut **sistem**. Permukaan yang memisahkannya dari **lingkungan** disebut **batas sistem**. Pada pilihan tadi, selaput termasuk lingkungan, walaupun salah satu permukaannya menjadi batas gas. Jika yang hendak kita pelajari justru kelenturan selaput, kita dapat memilih selaput sebagai sistem. Gas dan udara kini sama-sama berada di luarnya.
 
-Sekarang bayangkan tabung itu menghangat di bawah sinar matahari. Energi masuk meskipun semua sambungan rapat. Jika kita membuka katup dan membiarkan gas keluar, materi pun melintasi batas. Kita menggolongkan sistem berdasarkan apa yang dapat melintasi batas selama pengamatan, meskipun pada suatu saat tidak ada perpindahan bersih. Dua kemungkinan pertukaran ini membedakan tiga jenis sistem.
+Pilihan itu juga menjelaskan kapan kita boleh menarik garis di leher tabung. Untuk mengukur laju pengisian, kita bisa memilih hanya ruang di dalam badan tabung dan membayangkan sebuah bidang melintang di mulutnya. Setiap molekul yang masuk melewati bidang itu menambah isi yang kita hitung. Batas semacam ini tetap berguna meskipun di sana tidak ada dinding.
+
+Sekarang kembalilah ke gas dalam tabung beserta salurannya. Dinding yang hangat dapat memanaskan gas meskipun semua sambungan rapat. Membuka katup memberi lingkungan cara lain untuk berinteraksi dengan gas, sebab materi pun dapat melintasi batas. Dari dua kemungkinan pertukaran ini kita dapat membedakan tiga jenis sistem. Yang kita periksa adalah apa yang dapat melintasi batas selama pengamatan. Sesaat setelah katup dibuka, misalnya, aliran bersih bisa saja nol karena tekanan di kedua sisi kebetulan sama.
 
 * **Sistem terbuka** dapat bertukar materi dan energi dengan lingkungan. Pada air yang mendidih di panci tanpa tutup, uap keluar dan energi masuk dari kompor.
 * **Sistem tertutup** dapat bertukar energi tetapi tidak bertukar materi. Dinding ampul kaca yang tersegel dapat menghantarkan energi ke luar walaupun tidak ada molekul yang lolos.
 * **Sistem terisolasi** tidak bertukar materi ataupun energi. Kita dapat mendekati keadaan ini dengan termos tertutup selama selang waktu ketika kebocoran energi dapat diabaikan.
 
-Energi yang berpindah karena perbedaan suhu disebut **kalor**. Pada tabung yang dindingnya lebih hangat daripada gas, kalor mengalir dari dinding ke gas.
+Energi yang melintasi batas karena perbedaan suhu disebut **kalor**. Ada pula cara lain untuk memindahkan energi. Jika salah satu dinding berupa piston, kita dapat mendorongnya ke dalam sambil menahan agar gas tidak bocor. Gaya tangan kita memindahkan piston, dan piston melakukan **kerja** pada gas. Dengan demikian, menutup katup memberi tahu kita apa yang terjadi pada jumlah materi, tetapi kita masih perlu memeriksa dinding dan piston untuk mengetahui bagaimana energi berpindah.
 
 ::: {.contoh}
 **Contoh 1.1 · Di mana kita menarik batas?**
@@ -69,7 +81,7 @@ Tentukan jenis sistem untuk kopi panas dalam cangkir terbuka, cairan dalam kanto
 
 **Penyelesaian.** Kopi merupakan sistem terbuka karena uap air keluar dan kalor mengalir ke udara. Cairan infus merupakan sistem tertutup karena dapat menerima kalor melalui kantong sementara cairannya tetap di dalam. Kalorimeter beserta isinya merupakan sistem terisolasi menurut anggapan soal.
 
-**Memahami hasil.** Di dalam kalorimeter, sebuah ampul tersegel yang hangat masih dapat memanaskan air di sekitarnya. Jika kita memilih isi ampul saja, kalor melintasi batas sistem tertutup itu. Jika kita memilih seluruh kalorimeter, perpindahan yang sama berlangsung di dalam sistem.
+**Memahami hasil.** Bayangkan sebuah ampul hangat yang tersegel terendam dalam air di dalam kalorimeter tadi. Air dapat menghangat meskipun tidak ada energi yang masuk dari luar kalorimeter. Ikuti saja kalor dari isi ampul ke air. Energi yang keluar melalui kaca ampul diterima oleh air. Selama perpindahan itu, tidak ada energi yang perlu melintasi dinding luar kalorimeter. Selama kita mengikuti isi ampul, kita mencatat energi yang keluar. Ketika kita mengikuti seluruh kalorimeter, energi yang sama hanya berpindah tempat di dalam sistem.
 :::
 
 ::: {.kuis}

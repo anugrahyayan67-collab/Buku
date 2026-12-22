@@ -16,8 +16,16 @@ Dua benda yang berbeda suhu memperlihatkan bahwa kekekalan energi saja masih men
 - 7.8 Produksi entropi
 - 7.9 Peluang dan keadaan mikro
 
-## Cara mengajar (Rev04, yang didahulukan bila berbeda)
-Ikuti kalor dari benda panas ke benda dingin. Catat perubahan entropi tiap benda secara terpisah, lalu jelaskan apa yang baru terlihat ketika keduanya dijumlahkan. Topik mengikuti rancangan Induk 03. Paragraf di bawah tiap daftar memperbarui cara mengajarkan bagian yang sulit. Jika urutan penjelasan berbeda, ikuti revisi ini.
+## Titik berangkat dari Rev04
+Ikuti kalor dari benda panas ke benda dingin. Catat perubahan entropi tiap benda secara terpisah, lalu jelaskan apa yang baru terlihat ketika keduanya dijumlahkan.
 
 ## Gambar dan latihan
 Gunakan diagram aliran energi yang sama untuk mesin dan pendingin. Uji satu usulan mesin yang lolos neraca energi tetapi melanggar hukum kedua.
+
+## Astra 06 · Dari arah kalor ke arah proses
+
+Ikuti energi yang sama keluar dari benda panas dan masuk ke benda dingin. Gambar dua tanda sebelum menjumlahkan. Jelaskan mengapa pembagian dengan suhu berbeda mengubah informasi yang dibawa oleh neraca energi.
+
+**Uji setelah contoh.** Untuk perpindahan 100 J dari reservoir 400 K ke 300 K, perubahan entropinya −0,250 dan sekitar +0,333 J K⁻¹. Jumlahnya positif meskipun perubahan energi kedua reservoir saling menghapus. Balik arah tanpa bantuan apa pun untuk menguji batas kesimpulan.
+
+Gunakan kasus ini untuk menilai penalaran. Jika sudah terwakili, periksa pembahasannya dan hindari latihan ganda. Angka pada kartu berfungsi sebagai ilustrasi.

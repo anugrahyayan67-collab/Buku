@@ -68,7 +68,9 @@ Titik tripel CO₂ terletak pada 216,6 K dan **5,18 bar**, lebih tinggi daripada
 
 Garis padat–cair CO₂ miring ke kanan, seperti pada kebanyakan zat. Padatannya lebih rapat daripada cairannya dan akan tenggelam di dalamnya.
 
-Titik kritisnya, 31 °C dan 73,8 bar, dekat dengan suhu kamar. Pada 25 °C, CO₂ dalam tabung pemadam api berupa cairan yang setimbang dengan uapnya pada 64 bar. Selama masih ada cairan, tekanan itu tidak berubah walaupun sebagian isinya sudah dipakai. Manometer tidak dapat memberi tahu kita berapa yang tersisa, sehingga tabung CO₂ perlu ditimbang.
+Pada 25 °C, suhu CO₂ masih di bawah suhu kritisnya, sekitar 31 °C. Di Bab 4 kita mengikuti pemampatan pada suhu tetap. Selama uap berangsur menjadi cairan, volume berubah jauh meskipun tekanan bertahan di sekitar 64 bar. Sekarang telusuri proses itu pada diagram tekanan–suhu. Karena kedua koordinatnya tetap, seluruh ruas mendatar pada diagram tekanan–volume tadi diwakili oleh satu titik saja.
+
+Kita kehilangan satu informasi ketika berganti diagram. Dua wadah dengan volume sama dapat memiliki suhu dan tekanan yang sama, tetapi mengandung massa CO₂ berbeda. Untuk mengetahui apakah di dalamnya masih ada dua fase dan berapa banyak masing-masing fase, kita perlu mengetahui juga massa total atau besaran lain yang setara.
 
 ::: {.contoh}
 **Contoh 10.19 · Tiga entalpi dari tiga titik**
@@ -121,7 +123,7 @@ $$
 
 atau sekitar 27,5 °C.
 
-**Memahami hasil.** Wadah yang sama dengan isi 1,00 kg juga menunjukkan 64 bar pada 25 °C, padahal bagian cairnya jauh lebih kecil. Tekanan hanya memberi tahu kita bahwa cairan dan uap ada bersama. Untuk mengetahui isinya, kita perlu menimbang.
+**Memahami hasil.** Wadah yang sama dengan isi 1,00 kg juga menunjukkan 64 bar pada 25 °C, padahal bagian cairnya jauh lebih kecil. Bahkan pada kedua ujung ruas mendatar, saat hanya tersisa cairan jenuh atau hanya uap jenuh, tekanannya sama. Dengan menimbang isi dan membaginya dengan volume wadah, kita dapat menempatkan sampel di antara kedua batas massa jenis tadi.
 
 Sesudah 300,6 K keadaannya berbeda sama sekali. Isi wadah tinggal satu fase, sehingga titiknya meninggalkan garis cair–gas dan tekanannya tidak lagi mengikuti kurva tekanan uap. Cairan jauh lebih sukar dimampatkan daripada uap, jadi pemanasan pada volume tetap menaikkan tekanan dengan cepat. Hitungan ini memakai wadah ideal dan data zat murni untuk melatih pembacaan massa jenis. Hasilnya tidak boleh dipakai untuk menentukan pengisian tabung yang sebenarnya, karena hal itu diatur oleh standar yang memperhitungkan suhu tertinggi, kekuatan tabung, dan alat pengamannya.
 :::

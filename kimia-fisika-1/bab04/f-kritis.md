@@ -4,13 +4,17 @@ Kembali ke isoterm CO₂. Makin tinggi suhunya, makin pendek garis mendatar pada
 
 Pada 25 °C suhu CO₂ masih di bawah suhu kritisnya, 304,1 K. Dalam tabung berisi cukup banyak CO₂ dapat terbentuk cairan yang setimbang dengan uapnya. Pada suhu yang sama, oksigen sudah jauh di atas suhu kritisnya, 154,6 K. Untuk mengembunkannya kita perlu menurunkan suhunya terlebih dahulu.
 
-Dapatkah persamaan van der Waals meramalkan titik kritis? Pada Gambar 4.3, isoterm kritis adalah isoterm tempat lengkungan baru saja mendatar menjadi satu titik belok yang landai. Di titik itu, kemiringan dan kelengkungan isoterm sama-sama nol:
+Pada Gambar 4.3, ikuti dahulu kurva van der Waals di bawah suhu kritis. Gunakan lengkungan model sebelum bagian itu diganti oleh garis kesetimbangan dua fase. Di satu tempat kurva berhenti menurun dan mulai mendaki. Sedikit lebih ke kanan, kurva berhenti mendaki dan kembali menurun. Pada kedua tempat itu garis singgungnya mendatar. Itulah sebabnya mencari satu titik dengan kemiringan nol saja belum cukup untuk menemukan titik kritis.
+
+Ketika suhu dinaikkan, kedua titik itu mendekat. Pada isoterm kritis keduanya berimpit. Kurva mendatar sesaat, tetapi tekanan tetap menurun dari kiri ke kanan. Di sekitar titik itu kemiringan yang semula negatif naik hingga nol lalu menjadi negatif lagi. Artinya, kemiringan sendiri mencapai maksimum. Laju perubahan kemiringan terhadap volume molar, yang kita tulis sebagai turunan kedua, juga nol di titik tersebut.
+
+Selama menelusuri satu kurva, kita menjaga suhu tetap. Itulah arti huruf $T$ kecil di luar tanda kurung pada kedua syarat berikut.
 
 $$
 \left(\frac{\partial p}{\partial V_\text{m}}\right)_T = 0 , \qquad \left(\frac{\partial^2 p}{\partial V_\text{m}^2}\right)_T = 0 . \qquad \text{(4.4)}
 $$
 
-Menyelesaikan kedua syarat ini bersama persamaan (4.3) menghasilkan
+Untuk model van der Waals, kedua syarat itu menentukan volume molar dan suhu pada titik pertemuan tadi. Tekanannya kemudian kita peroleh dari persamaan keadaan.
 
 ::: {.inti}
 $$
@@ -19,11 +23,37 @@ $$
 :::
 
 ::: {.dalam}
-**Lebih dalam: menurunkan tetapan kritis.** Dari (4.3), $p = RT/(V_\text{m} - b) - a/V_\text{m}^2$. Kedua turunannya:
+**Lebih dalam · Mengapa volume molar kritis sama dengan tiga kali b?**
+
+Agar aljabarnya mudah diikuti, tulis $v=V_\text{m}$. Dari persamaan (4.3), $p=RT/(v-b)-a/v^2$. Sepanjang isoterm, $RT$ tetap. Karena itu, turunan pertama suku pertama bertanda negatif, sedangkan turunan suku tarikan bertanda positif. Di titik kritis keduanya tepat mengimbangi satu sama lain. Setelah suku negatif dipindahkan ke kanan, kedua syarat (4.4) menjadi
+
 $$
-\frac{\partial p}{\partial V_\text{m}} = -\frac{RT}{(V_\text{m} - b)^2} + \frac{2a}{V_\text{m}^3} = 0 , \qquad \frac{\partial^2 p}{\partial V_\text{m}^2} = \frac{2RT}{(V_\text{m} - b)^3} - \frac{6a}{V_\text{m}^4} = 0 .
+\frac{RT}{(v-b)^2}=\frac{2a}{v^3},\qquad
+\frac{2RT}{(v-b)^3}=\frac{6a}{v^4}.
 $$
-Dari persamaan pertama, $RT = 2a(V_\text{m} - b)^2/V_\text{m}^3$. Memasukkannya ke persamaan kedua: $4a/[V_\text{m}^3(V_\text{m} - b)] = 6a/V_\text{m}^4$, sehingga $4V_\text{m} = 6(V_\text{m} - b)$, atau $V_\text{c} = 3b$. Lalu $RT_\text{c} = 2a(2b)^2/(3b)^3 = 8a/27b$. Akhirnya $p_\text{c} = RT_\text{c}/(2b) - a/(9b^2) = 4a/27b^2 - 3a/27b^2 = a/27b^2$.
+
+Kedua persamaan memuat suhu yang sama. Bagilah persamaan kedua dengan yang pertama, ruas kiri dengan ruas kiri dan ruas kanan dengan ruas kanan. Faktor $RT$ dan $a$ hilang, sehingga hanya tersisa satu besaran yang belum diketahui.
+
+$$
+\frac{2}{v-b}=\frac{3}{v}
+\quad\Longrightarrow\quad 2v=3(v-b)
+\quad\Longrightarrow\quad v=3b.
+$$
+
+Nilai itu memenuhi syarat $v>b$. Kembali ke persamaan turunan pertama dengan $v-b=2b$. Kita memperoleh
+
+$$
+RT_\text{c}=\frac{2a(2b)^2}{(3b)^3}=\frac{8a}{27b}.
+$$
+
+Terakhir, masukkan suhu dan volume ini ke persamaan tekanan. Kedua suku kini dapat dibandingkan dengan penyebut yang sama.
+
+$$
+p_\text{c}=\frac{8a}{27b(2b)}-\frac{a}{(3b)^2}
+=\frac{4a-3a}{27b^2}=\frac{a}{27b^2}.
+$$
+
+Sebagai uji, bentuklah rasio $p_\text{c}V_\text{c}/(RT_\text{c})$. Semua satuan dan kedua parameter hilang, menyisakan $3/8$. Jadi model ini membuat ramalan yang bisa diuji bahkan tanpa mengetahui nilai $a$ dan $b$.
 :::
 
 Persamaan (4.5) bekerja ke dua arah. Dari *a* dan *b* kita dapat meramalkan titik kritis; sebaliknya, dari $T_\text{c}$ dan $p_\text{c}$ yang terukur kita dapat menghitung *a* dan *b*. Cara kedua inilah yang biasanya dipakai untuk menyusun tabel tetapan van der Waals:

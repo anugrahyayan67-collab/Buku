@@ -1,0 +1,135 @@
+﻿Subbab lama;Judul lama;Halaman cetak;Halaman PDF;Bab tujuan;Judul baru;Tindakan awal
+§ 1.1;Sistem, lingkungan, dan variabel keadaan;2;14;1;Sistem, pengukuran, dan keadaan;Pertahankan cakupan dan audit isi
+§ 1.2;Kesetimbangan termal, hukum ke-nol, dan suhu;3;15;1;Sistem, pengukuran, dan keadaan;Pertahankan cakupan dan audit isi
+§ 1.3;Tekanan dan cara mengukurnya;5;17;1;Sistem, pengukuran, dan keadaan;Pertahankan cakupan dan audit isi
+§ 1.4;Hukum-hukum gas: Boyle, Charles, Avogadro;6;18;2;Gas ideal sebagai model yang dapat diuji;Pertahankan cakupan dan audit isi
+§ 1.5;Persamaan gas ideal dan pemakaiannya;8;20;2;Gas ideal sebagai model yang dapat diuji;Pertahankan cakupan dan audit isi
+§ 1.6;Campuran gas: hukum Dalton dan fraksi mol;10;22;2;Gas ideal sebagai model yang dapat diuji;Pertahankan cakupan dan audit isi
+§ 1.7;Teori kinetik: dari tumbukan molekul ke tekanan;12;24;3;Gerak molekul dan perpindahan gas;Pertahankan cakupan dan audit isi
+§ 1.8;Kelajuan molekul dan sebaran Maxwell–Boltzmann;14;26;3;Gerak molekul dan perpindahan gas;Pertahankan cakupan dan audit isi
+§ 1.9;Efusi dan difusi: hukum Graham;16;28;3;Gerak molekul dan perpindahan gas;Bedakan efusi, difusi dan aliran udara
+§ 1.10;Tumbukan antarmolekul dan jalan bebas rata-rata;17;29;3;Gerak molekul dan perpindahan gas;Pertahankan cakupan dan audit isi
+§ 2.1;Penyimpangan dari gas ideal: faktor kompresi;32;44;4;Gas nyata dan batas model ideal;Pertahankan cakupan dan audit isi
+§ 2.2;Gaya antarmolekul dan potensial Lennard-Jones;33;45;4;Gas nyata dan batas model ideal;Pertahankan cakupan dan audit isi
+§ 2.3;Persamaan van der Waals;35;47;4;Gas nyata dan batas model ideal;Pertahankan cakupan dan audit isi
+§ 2.4;Isoterm gas nyata dan pencairan gas;36;48;4;Gas nyata dan batas model ideal;Pertahankan cakupan dan audit isi
+§ 2.5;Titik kritis dan tetapan kritis;38;50;4;Gas nyata dan batas model ideal;Pertahankan cakupan dan audit isi
+§ 2.6;Hukum keadaan sehubungan;40;52;4;Gas nyata dan batas model ideal;Pertahankan cakupan dan audit isi
+§ 2.7;Persamaan virial dan suhu Boyle;42;54;4;Gas nyata dan batas model ideal;Pertahankan cakupan dan audit isi
+§ 2.8;Persamaan keadaan lain;44;56;4;Gas nyata dan batas model ideal;Pertahankan cakupan dan audit isi
+§ 2.9;Efek Joule–Thomson dan pencairan gas;45;57;6;Entalpi, kalorimetri, dan termokimia;Pindah setelah entalpi dan neraca aliran
+§ 2.10;Fluida superkritis;47;59;4;Gas nyata dan batas model ideal;Pertahankan cakupan dan audit isi
+§ 3.1;Energi dalam dan fungsi keadaan;60;72;5;Energi, kalor, dan kerja;Pertahankan cakupan dan audit isi
+§ 3.2;Kerja ekspansi;62;74;5;Energi, kalor, dan kerja;Pertahankan cakupan dan audit isi
+§ 3.3;Proses reversibel dan tak reversibel;63;75;5;Energi, kalor, dan kerja;Pertahankan cakupan dan audit isi
+§ 3.4;Kalor dan kapasitas kalor;65;77;5;Energi, kalor, dan kerja;Pertahankan cakupan dan audit isi
+§ 3.5;Hukum pertama termodinamika;66;78;5;Energi, kalor, dan kerja;Pertahankan cakupan dan audit isi
+§ 3.6;Diferensial eksak dan tak eksak;67;79;5;Energi, kalor, dan kerja;Pertahankan cakupan dan audit isi
+§ 3.7;Proses isotermal gas ideal;69;81;5;Energi, kalor, dan kerja;Pertahankan cakupan dan audit isi
+§ 3.8;Proses adiabatik gas ideal;70;82;5;Energi, kalor, dan kerja;Pertahankan cakupan dan audit isi
+§ 3.9;Energi dalam dari sudut molekul: ekuipartisi;72;84;5;Energi, kalor, dan kerja;Pertahankan cakupan dan audit isi
+§ 4.1;Entalpi;87;99;6;Entalpi, kalorimetri, dan termokimia;Pertahankan cakupan dan audit isi
+§ 4.2;Cp, Cv, dan hubungan keduanya;88;100;6;Entalpi, kalorimetri, dan termokimia;Pertahankan cakupan dan audit isi
+§ 4.3;Kalorimetri: bom dan tekanan tetap;89;101;6;Entalpi, kalorimetri, dan termokimia;Pertahankan cakupan dan audit isi
+§ 4.4;Entalpi perubahan fisika;90;102;6;Entalpi, kalorimetri, dan termokimia;Pertahankan cakupan dan audit isi
+§ 4.5;Persamaan termokimia dan keadaan standar;91;103;6;Entalpi, kalorimetri, dan termokimia;Pertahankan cakupan dan audit isi
+§ 4.6;Hukum Hess;92;104;6;Entalpi, kalorimetri, dan termokimia;Pertahankan cakupan dan audit isi
+§ 4.7;Entalpi pembentukan standar;93;105;6;Entalpi, kalorimetri, dan termokimia;Pertahankan cakupan dan audit isi
+§ 4.8;Entalpi ikatan;95;107;6;Entalpi, kalorimetri, dan termokimia;Pertahankan cakupan dan audit isi
+§ 4.9;Ketergantungan entalpi reaksi pada suhu: hukum Kirchhoff;98;110;6;Entalpi, kalorimetri, dan termokimia;Pertahankan cakupan dan audit isi
+§ 4.10;Termokimia pembakaran dan bahan bakar;99;111;6;Entalpi, kalorimetri, dan termokimia;Pertahankan cakupan dan audit isi
+§ 4.11;Entalpi pelarutan dan hidrasi ion;100;112;6;Entalpi, kalorimetri, dan termokimia;Pertahankan cakupan dan audit isi
+§ 5.1;Proses spontan dan arah perubahan;115;127;7;Arah proses dan entropi;Pertahankan cakupan dan audit isi
+§ 5.2;Mesin kalor dan pernyataan hukum kedua;116;128;7;Arah proses dan entropi;Pertahankan cakupan dan audit isi
+§ 5.3;Siklus Carnot tahap demi tahap;117;129;7;Arah proses dan entropi;Pertahankan cakupan dan audit isi
+§ 5.4;Efisiensi mesin Carnot;119;131;7;Arah proses dan entropi;Pertahankan cakupan dan audit isi
+§ 5.5;Mesin pendingin dan pompa kalor;122;134;7;Arah proses dan entropi;Pertahankan cakupan dan audit isi
+§ 5.6;Entropi sebagai fungsi keadaan;123;135;7;Arah proses dan entropi;Pertahankan cakupan dan audit isi
+§ 5.7;Ketaksamaan Clausius;126;138;7;Arah proses dan entropi;Pertahankan cakupan dan audit isi
+§ 5.8;Entropi dan peluang: rumus Boltzmann;128;140;7;Arah proses dan entropi;Pertahankan cakupan dan audit isi
+§ 6.1;Entropi sebagai fungsi T dan V;141;153;8;Menghitung entropi dan membaca data;Pertahankan cakupan dan audit isi
+§ 6.2;Entropi sebagai fungsi T dan P;143;155;8;Menghitung entropi dan membaca data;Pertahankan cakupan dan audit isi
+§ 6.3;Entropi pemuaian dan pencampuran gas ideal;145;157;8;Menghitung entropi dan membaca data;Pertahankan cakupan dan audit isi
+§ 6.4;Entropi perubahan fasa dan aturan Trouton;147;159;8;Menghitung entropi dan membaca data;Pertahankan cakupan dan audit isi
+§ 6.5;Entropi pemanasan;148;160;8;Menghitung entropi dan membaca data;Pertahankan cakupan dan audit isi
+§ 6.6;Hukum ketiga dan entropi mutlak;150;162;8;Menghitung entropi dan membaca data;Pertahankan cakupan dan audit isi
+§ 6.7;Entropi reaksi standar;152;164;8;Menghitung entropi dan membaca data;Pertahankan cakupan dan audit isi
+§ 6.8;Entropi lingkungan dan entropi total;154;166;8;Menghitung entropi dan membaca data;Pertahankan cakupan dan audit isi
+§ 7.1;Mengapa perlu energi bebas;169;181;9;Energi bebas dan hubungan Maxwell;Pertahankan cakupan dan audit isi
+§ 7.2;Energi bebas Helmholtz;169;181;9;Energi bebas dan hubungan Maxwell;Pertahankan cakupan dan audit isi
+§ 7.3;Energi bebas Gibbs;171;183;9;Energi bebas dan hubungan Maxwell;Pertahankan cakupan dan audit isi
+§ 7.4;Kerja maksimum dan kerja bukan-ekspansi;173;185;9;Energi bebas dan hubungan Maxwell;Pertahankan cakupan dan audit isi
+§ 7.5;Persamaan fundamental;175;187;9;Energi bebas dan hubungan Maxwell;Hubungkan kemiringan dengan kestabilan fase
+§ 7.6;Hubungan Maxwell;176;188;9;Energi bebas dan hubungan Maxwell;Pertahankan cakupan dan audit isi
+§ 7.7;Ketergantungan G pada suhu: persamaan Gibbs–Helmholtz;179;191;9;Energi bebas dan hubungan Maxwell;Pertahankan cakupan dan audit isi
+§ 7.8;Ketergantungan G pada tekanan;180;192;9;Energi bebas dan hubungan Maxwell;Pertahankan cakupan dan audit isi
+§ 7.9;Energi bebas Gibbs reaksi standar;183;195;9;Energi bebas dan hubungan Maxwell;Pertahankan cakupan dan audit isi
+§ 8.1;Fasa, transisi fasa, dan kestabilan;197;209;10;Fase zat murni;Pertahankan cakupan dan audit isi
+§ 8.2;Syarat kesetimbangan fasa;200;212;10;Fase zat murni;Pertahankan cakupan dan audit isi
+§ 8.3;Persamaan Clapeyron;202;214;10;Fase zat murni;Pertahankan cakupan dan audit isi
+§ 8.4;Persamaan Clausius–Clapeyron;204;216;10;Fase zat murni;Pertahankan cakupan dan audit isi
+§ 8.5;Diagram fasa air;208;220;10;Fase zat murni;Pertahankan cakupan dan audit isi
+§ 8.6;Diagram fasa CO₂;210;222;10;Fase zat murni;Pertahankan cakupan dan audit isi
+§ 8.7;Titik tripel dan titik kritis;211;223;10;Fase zat murni;Pertahankan cakupan dan audit isi
+§ 8.8;Aturan fasa Gibbs untuk satu komponen;213;225;10;Fase zat murni;Pertahankan cakupan dan audit isi
+§ 8.9;Klasifikasi transisi fasa;214;226;10;Fase zat murni;Pertahankan cakupan dan audit isi
+§ 9.1;Besaran molar parsial;229;241;11;Potensial kimia dan komposisi;Pertahankan cakupan dan audit isi
+§ 9.2;Volume molar parsial;230;242;11;Potensial kimia dan komposisi;Pertahankan cakupan dan audit isi
+§ 9.3;Potensial kimia;233;245;11;Potensial kimia dan komposisi;Pertahankan cakupan dan audit isi
+§ 9.4;Persamaan Gibbs–Duhem;236;248;11;Potensial kimia dan komposisi;Pertahankan cakupan dan audit isi
+§ 9.5;Potensial kimia gas ideal dan gas nyata;238;250;11;Potensial kimia dan komposisi;Pertahankan cakupan dan audit isi
+§ 9.6;Entalpi molar parsial dan kalor pelarutan;243;255;11;Potensial kimia dan komposisi;Pertahankan cakupan dan audit isi
+§ 9.7;Potensial kimia dalam medan gravitasi dan medan listrik;245;257;11;Potensial kimia dan komposisi;Pertahankan cakupan dan audit isi
+§ 10.1;Termodinamika pencampuran;259;271;12;Larutan ideal dan sifat koligatif;Pertahankan cakupan dan audit isi
+§ 10.2;Hukum Raoult dan larutan ideal;261;273;12;Larutan ideal dan sifat koligatif;Pertahankan cakupan dan audit isi
+§ 10.3;Hukum Henry dan larutan encer ideal;263;275;12;Larutan ideal dan sifat koligatif;Pertahankan cakupan dan audit isi
+§ 10.4;Penurunan tekanan uap;265;277;12;Larutan ideal dan sifat koligatif;Pertahankan cakupan dan audit isi
+§ 10.5;Kenaikan titik didih dan penurunan titik beku;267;279;12;Larutan ideal dan sifat koligatif;Pertahankan cakupan dan audit isi
+§ 10.6;Tekanan osmotik;270;282;12;Larutan ideal dan sifat koligatif;Pertahankan cakupan dan audit isi
+§ 10.7;Larutan nyata dan aktivitas;272;284;13;Larutan nyata, aktivitas, dan elektrolit;Pertahankan cakupan dan audit isi
+§ 10.8;Larutan elektrolit;275;287;13;Larutan nyata, aktivitas, dan elektrolit;Tambah perbandingan terkontrol
+§ 11.1;Aturan fasa Gibbs;290;302;14;Diagram fase campuran;Pertahankan cakupan dan audit isi
+§ 11.2;Diagram tekanan uap–komposisi;291;303;14;Diagram fase campuran;Pertahankan cakupan dan audit isi
+§ 11.3;Diagram suhu–komposisi dan distilasi;293;305;14;Diagram fase campuran;Pertahankan cakupan dan audit isi
+§ 11.4;Azeotrop;294;306;14;Diagram fase campuran;Pertahankan cakupan dan audit isi
+§ 11.5;Cairan yang tidak bercampur sempurna;296;308;14;Diagram fase campuran;Pertahankan cakupan dan audit isi
+§ 11.6;Kesetimbangan cair–padat dan eutektik;299;311;14;Diagram fase campuran;Pertahankan cakupan dan audit isi
+§ 11.7;Diagram segitiga tiga komponen;302;314;14;Diagram fase campuran;Pertahankan cakupan dan audit isi
+§ 11.8;Ekstraksi dan sistem tiga komponen dalam praktik;304;316;14;Diagram fase campuran;Pertahankan cakupan dan audit isi
+§ 11.9;Larutan padat dan pemurnian zona;305;317;14;Diagram fase campuran;Pertahankan cakupan dan audit isi
+§ 12.1;Energi Gibbs reaksi dan kemajuan reaksi;320;332;15;Kesetimbangan kimia;Pertahankan cakupan dan audit isi
+§ 12.2;Energi Gibbs standar reaksi dan tetapan kesetimbangan;321;333;15;Kesetimbangan kimia;Pertahankan cakupan dan audit isi
+§ 12.3;K, K_c, dan K_x;324;336;15;Kesetimbangan kimia;Pertahankan cakupan dan audit isi
+§ 12.4;Menghitung komposisi kesetimbangan;325;337;15;Kesetimbangan kimia;Pertahankan cakupan dan audit isi
+§ 12.5;Pengaruh tekanan dan gas lembam;326;338;15;Kesetimbangan kimia;Pertahankan cakupan dan audit isi
+§ 12.6;Pengaruh suhu: persamaan van 't Hoff;328;340;15;Kesetimbangan kimia;Pertahankan cakupan dan audit isi
+§ 12.7;Asas Le Chatelier secara termodinamika;330;342;15;Kesetimbangan kimia;Pertahankan cakupan dan audit isi
+§ 12.8;Kesetimbangan dalam industri dan biokimia;331;343;15;Kesetimbangan kimia;Pertahankan cakupan dan audit isi
+§ 12.9;Kesetimbangan dalam larutan;334;346;15;Kesetimbangan kimia;Pertahankan cakupan dan audit isi
+§ 13.1;Sel elektrokimia dan reaksi setengah sel;350;362;16;Kerja listrik dan kesetimbangan sel;Pertahankan cakupan dan audit isi
+§ 13.2;Kerja listrik dan ΔG = −nFE;351;363;16;Kerja listrik dan kesetimbangan sel;Pertahankan cakupan dan audit isi
+§ 13.3;Potensial elektrode standar;352;364;16;Kerja listrik dan kesetimbangan sel;Pertahankan cakupan dan audit isi
+§ 13.4;Persamaan Nernst;354;366;16;Kerja listrik dan kesetimbangan sel;Pertahankan cakupan dan audit isi
+§ 13.5;Potensial standar dan tetapan kesetimbangan;357;369;16;Kerja listrik dan kesetimbangan sel;Pertahankan cakupan dan audit isi
+§ 13.6;Ketergantungan E pada suhu: ΔS dan ΔH dari pengukuran sel;358;370;16;Kerja listrik dan kesetimbangan sel;Pertahankan cakupan dan audit isi
+§ 13.7;Sel konsentrasi dan pengukuran pH;360;372;16;Kerja listrik dan kesetimbangan sel;Pertahankan cakupan dan audit isi
+§ 13.8;Baterai dan sel bahan bakar;362;374;16;Kerja listrik dan kesetimbangan sel;Pertahankan cakupan dan audit isi
+§ 13.9;Diagram Pourbaix dan korosi;363;375;16;Kerja listrik dan kesetimbangan sel;Pertahankan cakupan dan audit isi
+§ 14.1;Keadaan mikro dan konfigurasi dominan;378;390;17;Dari tingkat energi ke termodinamika statistik;Pertahankan cakupan dan audit isi
+§ 14.2;Sebaran Boltzmann;381;393;17;Dari tingkat energi ke termodinamika statistik;Pertahankan cakupan dan audit isi
+§ 14.3;Fungsi partisi molekul;383;395;17;Dari tingkat energi ke termodinamika statistik;Pertahankan cakupan dan audit isi
+§ 14.4;Fungsi partisi translasi;385;397;17;Dari tingkat energi ke termodinamika statistik;Bangun model partikel dalam kotak
+§ 14.5;Fungsi partisi rotasi, getaran, dan elektronik;386;398;17;Dari tingkat energi ke termodinamika statistik;Bangun model rotor dan getaran
+§ 14.6;Energi dalam dan kapasitas kalor;389;401;17;Dari tingkat energi ke termodinamika statistik;Pertahankan cakupan dan audit isi
+§ 14.7;Entropi statistik;391;403;17;Dari tingkat energi ke termodinamika statistik;Pertahankan cakupan dan audit isi
+§ 14.8;Energi Gibbs dan tetapan kesetimbangan;394;406;17;Dari tingkat energi ke termodinamika statistik;Pertahankan cakupan dan audit isi
+§ 14.9;Faktor Boltzmann dalam kimia;396;408;17;Dari tingkat energi ke termodinamika statistik;Pertahankan cakupan dan audit isi
+§ 15.1;Tegangan permukaan dan energi permukaan;411;423;18;Permukaan dan antarmuka;Pertahankan cakupan dan audit isi
+§ 15.2;Persamaan Young–Laplace;413;425;18;Permukaan dan antarmuka;Pertahankan cakupan dan audit isi
+§ 15.3;Kapilaritas dan sudut kontak;415;427;18;Permukaan dan antarmuka;Pertahankan cakupan dan audit isi
+§ 15.4;Persamaan Kelvin;417;429;18;Permukaan dan antarmuka;Pertahankan cakupan dan audit isi
+§ 15.5;Nukleasi;418;430;18;Permukaan dan antarmuka;Pertahankan cakupan dan audit isi
+§ 15.6;Persamaan adsorpsi Gibbs;420;432;18;Permukaan dan antarmuka;Pertahankan cakupan dan audit isi
+§ 15.7;Surfaktan dan misel;422;434;18;Permukaan dan antarmuka;Pertahankan cakupan dan audit isi
+§ 15.8;Adsorpsi gas pada padatan: isoterm Langmuir;423;435;18;Permukaan dan antarmuka;Pertahankan cakupan dan audit isi
+§ 15.9;Adsorpsi banyak lapisan dan luas permukaan: isoterm BET;425;437;18;Permukaan dan antarmuka;Pertahankan cakupan dan audit isi

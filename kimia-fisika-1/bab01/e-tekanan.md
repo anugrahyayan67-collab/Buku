@@ -1,20 +1,22 @@
 ## 1.5 Tekanan absolut dan tekanan ukur
 
-Kembali ke Gambar 1.1. Bayangkan tekanan gas di dalam tabung tepat sama dengan tekanan udara di ruangan. Gas mendorong selaput alat pertama ke atas. Pada luas yang sama, udara ruangan mendorongnya ke bawah dengan gaya yang sama besar. Kedua gaya itu saling mengimbangi. Alat pertama menunjuk nol meskipun gas tetap menekan selaput dan dinding tabung.
+Kita sudah memakai tekanan terhadap vakum untuk membaca suhu. Kini kembali ke alat di sebelah kiri Gambar 1.1 dan bayangkan tekanan gas kita turunkan perlahan sampai sama dengan tekanan udara di ruangan. Jarum alat itu menunjuk nol. Jika kita bisa meniadakan udara di atas selaput tanpa mengubah keadaan gas di bawahnya, jarum akan bergerak lagi. Dorongan gas yang sejak tadi ada di bawah selaput kini tidak lagi diimbangi oleh dorongan udara dari atas.
 
-Untuk permukaan datar yang ditekan merata, **tekanan** $p$ menyatakan besar gaya tegak lurus $F$ per satuan luas $A$,
+Untuk menghitung pengaruh kedua dorongan itu, bayangkan kita membandingkan dua selaput datar yang satu di antaranya dua kali lebih luas. Pada tekanan yang sama, selaput yang luas menerima gaya dua kali lebih besar. Agar kita dapat membandingkan keadaan gas tanpa bergantung pada ukuran selaput, kita membagi besar gaya tegak lurus $F$ dengan luas $A$ yang menerimanya. Untuk gaya yang tersebar merata, hasil bagi ini adalah **tekanan** $p$.
 
 $$
 p=\frac{F}{A}. \qquad \text{(1.5)}
 $$
 
-Pada selaput datar seluas $A$, gaya ke atas sebesar $pA$ dan gaya ke bawah akibat udara sebesar $p_\text{luar}A$. Selisih gaya per satuan luas memberi **tekanan ukur** $p_\text{ukur}$. Alat kedua memakai vakum sebagai acuan sehingga membaca **tekanan absolut** $p$. Kita menyatakan tekanan gas dan tekanan udara luar terhadap vakum sebelum mengambil selisihnya. Hasilnya adalah
+Pada sisi bawah selaput pertama, gas memberikan gaya $pA$ ke atas. Pada sisi atas, udara memberikan gaya $p_\text{luar}A$ ke bawah. Kita kurangkan kedua gaya karena arahnya berlawanan. Ketika selisih itu dibagi dengan luas selaput, faktor $A$ hilang dari kedua suku. Inilah besaran yang dilaporkan alat pertama sebagai **tekanan ukur** $p_\text{ukur}$. Baik $p$ maupun $p_\text{luar}$ diukur terhadap vakum.
 
 $$
 p_\text{ukur}=p-p_\text{luar}. \qquad \text{(1.6)}
 $$
 
-Jika tekanan gas lebih rendah daripada tekanan udara, tekanan ukur bernilai negatif. Dalam buku ini lambang $p$ tanpa keterangan menyatakan tekanan absolut.
+Di alat kedua, tekanan di balik selaput begitu kecil sehingga dapat kita abaikan. Selisih yang dibaca alat ini praktis sama dengan **tekanan absolut** gas. Dalam buku ini lambang $p$ tanpa keterangan menyatakan tekanan absolut.
+
+Lihat lagi kedua ruas pada Gambar 1.1. Ujung kanannya sama karena gas yang kita ukur sama. Menggeser titik awal dari vakum ke tekanan udara memendekkan ruas sebesar $p_\text{luar}$. Jika tekanan gas turun hingga lebih kecil daripada tekanan udara, arah selisih berbalik dan tekanan ukur menjadi negatif. Tanda itu memberi tahu sisi mana yang menekan lebih kuat.
 
 ::: {.contoh}
 **Contoh 1.5 · Dua angka untuk satu keadaan**
@@ -30,10 +32,10 @@ p=p_\text{ukur}+p_\text{luar}
 =2{,}00\ \mathrm{bar}+1{,}00\ \mathrm{bar}=3{,}00\ \mathrm{bar}.
 $$
 
-**Memahami hasil.** Kedua pengukuran konsisten. Ketika kita kelak menghitung jumlah gas dari tekanan, volume, dan suhu, nilai yang kita perlukan adalah 3,00 bar. Jika kita memakai 2,00 bar, pergantian cuaca di luar tabung seolah-olah dapat mengubah jumlah gas dalam tabung kaku yang tertutup rapat dan bersuhu tetap.
+**Memahami hasil.** Barometer memberi tepat selisih yang kita perkirakan di awal bab. Kita sekarang tahu apa yang harus ditulis di kolom tekanan gas, yaitu 3,00 bar absolut. Rata-rata 2,50 bar tidak mewakili salah satu acuan yang kita gunakan. Jika kita hendak mempertahankan catatan asli alat pertama, kita dapat menulis “2,00 bar di atas tekanan udara 1,00 bar”. Keterangan sesingkat itu memungkinkan orang lain memperoleh kembali tekanan absolut tanpa harus berada di ruangan yang sama.
 :::
 
-Jika tekanan udara turun menjadi 0,98 bar dan keadaan gas tetap, alat pertama membaca $3{,}00\ \mathrm{bar}-0{,}98\ \mathrm{bar}=2{,}02\ \mathrm{bar}$. Kenaikan 0,02 bar itu berasal dari berkurangnya tekanan di sisi luar selaput. Alat kedua tetap membaca 3,00 bar.
+Untuk menguji penjelasan ini, bayangkan tekanan udara turun menjadi 0,98 bar sementara tabung tetap kaku, rapat, dan bersuhu tetap. Alat pertama akan membaca $3{,}00\ \mathrm{bar}-0{,}98\ \mathrm{bar}=2{,}02\ \mathrm{bar}$. Kini kenaikan bacaan alat pertama justru memberi tahu kita bahwa dorongan udara dari atas berkurang. Alat kedua tetap membaca 3,00 bar. Di subbab 1.7 kita akan mencoba mengenali perubahan seperti ini dari data yang mengandung ketidakpastian.
 
 ### Satuan tekanan
 
@@ -52,7 +54,15 @@ Satu atmosfer standar sekitar 1,3% lebih besar daripada satu bar. Keduanya mempu
 
 ### Membaca tinggi kolom cairan
 
-Bayangkan sebuah kolom cairan diam setinggi $h$ dengan luas alas $A$ dan massa jenis seragam $\rho$. Volumenya $Ah$, sehingga beratnya $\rho Ahg$, dengan $g$ percepatan gravitasi. Tekanan di dasar harus mengimbangi tekanan di bagian atas serta berat cairan per satuan luas. Karena itu,
+Pada alat yang baru kita bahas, dua tekanan bekerja pada sisi-sisi selaput. Kita bisa mengganti selaput itu dengan cairan dan membaca beda tekanannya dari ketinggian permukaan. Untuk memahami caranya, pilih sepotong kolom cairan yang diam, setinggi $h$ dengan luas penampang $A$. Tekanan di dasar mendorong kolom ke atas, sedangkan tekanan di bagian atas dan berat cairan sama-sama bekerja ke bawah.
+
+Jika massa jenis cairan seragam dan bernilai $\rho$, massa kolom sama dengan $\rho$ dikali volumenya, $Ah$. Dengan $g$ sebagai percepatan gravitasi, keseimbangan gaya pada kolom itu memberi
+
+$$
+p_\text{dasar}A=p_\text{atas}A+\rho Ahg.
+$$
+
+Kolom yang lebih lebar memang lebih berat, tetapi dorongan akibat tiap tekanan juga bekerja pada bidang yang lebih luas. Kita dapat membagi semua suku dengan $A$. Setelah mengurangkan tekanan di bagian atas, kita memperoleh selisih tekanan dalam pascal bila $\rho$, $g$, dan $h$ dinyatakan dalam kg m⁻³, m s⁻², dan m.
 
 $$
 p_\text{dasar}-p_\text{atas}=\frac{\rho Ahg}{A}=\rho gh. \qquad \text{(1.7)}
@@ -78,7 +88,7 @@ Jadi kolom setinggi sekitar 760 mm sudah cukup. Jika kita mengalikan kembali $13
 
 Dalam surat kepada Michelangelo Ricci bertanggal 11 Juni 1644, Torricelli menceritakan apa yang terjadi ketika ia membalik tabung berisi raksa dengan ujung terbukanya terendam di dalam bak raksa. Sebagian raksa turun, lalu berhenti. Mengapa sisa raksa tidak ikut turun padahal bagian atas tabung tampak kosong?
 
-Torricelli mengarahkan perhatian pada permukaan raksa di bak. Udara menekan permukaan itu. Tekanan yang diteruskan melalui raksa dapat menahan berat kolom di dalam tabung. Kita dapat mengikuti penalaran ini pada sisi kiri Gambar 1.2 dengan membandingkan dua tempat yang sama tinggi di dalam dan di luar tabung.
+Torricelli mengarahkan perhatian pada permukaan raksa di bak. Udara menekan permukaan itu. Tekanan yang diteruskan melalui raksa dapat menahan berat kolom di dalam tabung. Kita dapat mengikuti penalaran ini pada sisi kiri Gambar 1.3 dengan membandingkan dua tempat yang sama tinggi di dalam dan di luar tabung.
 
 *Pelajaran untuk kita:* Ketika sebuah kolom cairan berhenti bergerak, telusuri kedua permukaan yang terhubung. Tekanan yang mengimbangi berat kolom dapat bekerja jauh dari bagian yang menarik perhatian kita.
 :::
@@ -95,9 +105,11 @@ $$
 Jika kita mengabaikan uap dan hanya melaporkan $\rho gh$, tekanan yang dilaporkan terlalu rendah sebesar $p_\text{uap}$. Misalkan dalam suatu barometer cairan, tekanan luar 100,0 kPa dan tekanan uap 2,0 kPa. Kolom hanya menyumbang $100{,}0\ \mathrm{kPa}-2{,}0\ \mathrm{kPa}=98{,}0\ \mathrm{kPa}$. Galatnya sebesar $(2{,}0\ \mathrm{kPa}/100{,}0\ \mathrm{kPa})\times100\%=2{,}0\%$. Ketika tekanan uap mendekati nol, kita memperoleh kembali rumus barometer sederhana. Angka ini ilustrasi untuk cairan hipotetis.
 :::
 
-Pada **manometer** ujung terbuka, satu kaki tabung U tersambung ke gas dan kaki lainnya terbuka ke udara. Selisih tinggi kedua permukaan kita tulis $\Delta h$, dengan nilai positif untuk besar beda tinggi. Perhatikan garis mendatar bertitik pada bagian kanan Gambar 1.2. Pada ketinggian itu tekanan dalam cairan yang sama dan saling terhubung harus sama selama cairan diam. Di kiri, gas langsung menekan permukaan raksa. Di kanan, udara dan kolom raksa tambahan bersama-sama mengimbanginya.
+Pada **manometer** ujung terbuka, satu kaki tabung U tersambung ke gas dan kaki lainnya terbuka ke udara. Ada cara membaca gambar ini tanpa menghafal kapan harus menambah atau mengurangi. Mulailah dari permukaan raksa yang lebih rendah, lalu tarik garis mendatar ke kaki yang lain seperti pada Gambar 1.3. Sepanjang garis itu, tekanan dalam cairan diam yang sama dan saling terhubung harus sama. Seandainya berbeda, selisih tekanan akan menggerakkan cairan.
 
-![Gambar 1.2 Sketsa barometer dan manometer ujung terbuka. Pada barometer, ruang di atas raksa dianggap hampa. Pada manometer, kaki terbuka lebih tinggi karena tekanan gas lebih besar daripada tekanan udara.](fig/manometer.png){width=92%}
+Di sebelah kiri garis, gas langsung menekan permukaan raksa. Di sebelah kanan, agar sampai ke garis tadi dari permukaan terbuka, kita harus turun sejauh $\Delta h$. Karena tekanan bertambah saat kita turun dalam cairan, tekanan di kanan sama dengan tekanan udara ditambah $\rho g\Delta h$. Kedua sisi garis harus memberi angka yang sama. Dengan demikian kita sudah tahu sisi mana yang bertekanan lebih tinggi sebelum memasukkan angka.
+
+![Gambar 1.3 Sketsa barometer dan manometer ujung terbuka. Pada barometer, ruang di atas raksa dianggap hampa. Pada manometer, kaki terbuka lebih tinggi karena tekanan gas lebih besar daripada tekanan udara.](fig/manometer.png){width=92%}
 
 ::: {.contoh}
 **Contoh 1.6 · Manometer ujung terbuka**
@@ -118,11 +130,13 @@ p&\approx880\ \mathrm{mmHg}\times\frac{0{,}1333224\ \mathrm{kPa}}{1\ \mathrm{mmH
 \end{aligned}
 $$
 
-**Memahami hasil.** Bila kaki yang tersambung ke labu justru lebih tinggi, tekanan gas lebih rendah daripada tekanan atmosfer dan selisih itu dikurangkan. Untuk menentukan tanda, lihat sisi mana yang permukaan raksanya lebih rendah. Sisi itulah yang menerima tekanan lebih besar.
+**Memahami hasil.** Balik kedudukan kedua permukaan raksa sambil mempertahankan beda tinggi 125 mm dan tekanan udara 755 mmHg. Kali ini garis mendatar berawal di permukaan sebelah udara. Di sisi labu, kita harus turun melewati kolom raksa agar sampai ke garis itu. Jadi tekanan gas bersama tambahan 125 mmHg harus menghasilkan 755 mmHg. Tekanan gasnya $755-125=630$ mmHg. Pada kedua susunan, permukaan yang lebih rendah selalu berada di sisi yang menerima tekanan lebih besar.
 :::
 
 ::: {.awas}
-**Luas permukaan ikut menentukan gaya.** Pada tekanan yang sama, gas memberikan gaya dua kali lebih besar pada bidang datar yang luasnya dua kali lipat. Pada dinding melengkung, arah gaya berubah dari titik ke titik. Untuk mencari resultan gaya, kita perlu memperhitungkan arah itu.
+**Luas permukaan ikut menentukan gaya.** Kita bisa memeriksa kembali Gambar 1.1 dengan menghitung gaya pada selaput datar seluas 1,00 cm². Karena 1 cm = 0,01 m, luas itu sama dengan $1{,}00\times10^{-4}\ \mathrm{m^2}$. Dengan $F=pA$, pascal dikali meter persegi menghasilkan newton. Tekanan gas 3,00 bar memberi dorongan 30,0 N ke atas, sedangkan udara 1,00 bar memberi dorongan 10,0 N ke bawah. Selisih 20,0 N itu diimbangi gaya pemulih mekanisme alat ketika selaput sudah diam.
+
+Pada dinding yang melengkung, arah gaya berubah dari titik ke titik. Untuk menghitung resultan gaya pada seluruh dinding, kita harus ikut memperhitungkan arah itu.
 :::
 
 ::: {.kuis}

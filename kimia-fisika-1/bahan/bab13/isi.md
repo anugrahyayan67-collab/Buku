@@ -120,7 +120,7 @@ Jawabannya terletak pada jangkauan gaya listrik. Gaya antara dua molekul netral,
 
 Akibatnya, ion-ion tidak tersebar acak sempurna. Di sekitar setiap kation, anion sedikit lebih sering ditemukan daripada kation, dan sebaliknya. Debye dan Hückel (1923) menyebut awan bermuatan berlawanan ini **atmosfer ion** (Gambar 10.7). Atmosfer itu menurunkan energi ion pusat, karena ion dikelilingi muatan yang menariknya. Energi yang lebih rendah berarti potensial kimia yang lebih rendah, dan itulah arti $\gamma_\pm < 1$: ion "lebih stabil" di dalam larutan nyata daripada di larutan ideal yang ionnya tidak saling merasakan.
 
-![Gambar 10.7 Atmosfer ion (skematis). Di sekitar kation pusat, anion sedikit lebih banyak daripada kation. Tebal atmosfer adalah panjang Debye $\kappa^{-1}$, yang mengecil bila kekuatan ion naik.](fig/atmosfer.png){width=58%}
+![Gambar 10.7 Atmosfer ion (skematis). Di sekitar kation pusat, anion sedikit lebih banyak daripada kation. Tebal atmosfer adalah panjang Debye $\kappa^{-1}$, yang mengecil bila kekuatan ion naik.](fig/b10-atmosfer.png){width=58%}
 
 Seberapa tebal atmosfer itu? Teori Debye–Hückel memberi ketebalan khasnya, yang disebut **panjang Debye** $\kappa^{-1}$. Untuk larutan dalam air pada 25 °C,
 $$
@@ -152,7 +152,7 @@ Suku positif $0{,}30\,I$ mencerminkan dua hal yang diabaikan Debye–Hückel: se
 
 Gambar 10.8 membandingkan ketiga rumus dengan data NaCl. Hukum pembatas tepat sampai sekitar 0,005 mol kg⁻¹, lalu meleset makin jauh. Bentuk diperluas bertahan sampai sekitar 0,1 mol kg⁻¹, dan persamaan Davies sampai sekitar 0,2–0,5 mol kg⁻¹. Di atas itu, termasuk air laut (*I* ≈ 0,7), tidak ada rumus sederhana yang memadai, dan kimiawan memakai data terukur atau model yang lebih rumit (misalnya persamaan Pitzer).
 
-![Gambar 10.8 Koefisien aktivitas ion rata-rata NaCl dalam air pada 25 °C: data terukur dibandingkan dengan hukum pembatas Debye–Hückel, bentuk diperluas, dan persamaan Davies. Setiap perbaikan memperpanjang rentang berlakunya, tetapi tidak ada yang tepat sampai 1 mol kg⁻¹.](fig/gamma.png){width=78%}
+![Gambar 10.8 Koefisien aktivitas ion rata-rata NaCl dalam air pada 25 °C: data terukur dibandingkan dengan hukum pembatas Debye–Hückel, bentuk diperluas, dan persamaan Davies. Setiap perbaikan memperpanjang rentang berlakunya, tetapi tidak ada yang tepat sampai 1 mol kg⁻¹.](fig/b10-gamma.png){width=78%}
 
 ::: {.strategi}
 **Strategi: memilih rumus koefisien aktivitas ion.**

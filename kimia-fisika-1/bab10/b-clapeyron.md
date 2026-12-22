@@ -1,8 +1,12 @@
 ## 10.3 Garis batas dan persamaan Clapeyron
 
-Gambar 10.4 menunjukkan bahwa es dan air yang setimbang pada 0 °C dan 1 atm dapat setimbang juga pada −1 °C, asalkan ditekan sampai lebih dari seratus bar. Kita telah berpindah dari satu titik ke titik lain pada garis batas yang sama. Seberapa besar tekanan harus berubah untuk setiap derajat perubahan suhu? Pertanyaan itu menanyakan kemiringan garis batas, $dp/dT$.
+Pada Gambar 10.4 suhu dijaga tetap pada −1 °C. Garis yang kita baca menunjukkan selisih potensial kimia, dan perpotongannya dengan sumbu mendatar memberi satu tekanan lebur. Sekarang bayangkan kita mengulangi pengukuran itu pada beberapa suhu yang berdekatan. Jika setiap tekanan lebur kita pasangkan dengan suhunya, titik-titik yang terkumpul akan membentuk garis batas es dan air pada diagram fase.
 
-Kita mulai dengan angka dan mengacu pada satu mol zat dalam setiap fase. Pada 0 °C dan 1 bar, es dan air setimbang, sehingga potensial kimianya sama. Sekarang turunkan suhunya 1 K tanpa mengubah tekanan. Entropi molar es sekitar 41 J K⁻¹ mol⁻¹, sedangkan entropi molar air sekitar 63 J K⁻¹ mol⁻¹. Karena kemiringannya $-S_\text{m}$, penurunan suhu menaikkan kedua potensial kimia, yaitu 41 J mol⁻¹ untuk es dan 63 J mol⁻¹ untuk air. Air kini berada 22 J mol⁻¹ di atas es. Pada diagram fase, kita telah bergeser ke kiri dari garis batas dan masuk ke daerah es.
+Kedua grafik itu sama-sama memakai tekanan, tetapi kemiringannya menjawab dua pertanyaan berbeda. Pada grafik pertama kita melihat seberapa cepat selisih potensial kimia berkurang ketika tekanan dinaikkan. Pada diagram fase kita mencari seberapa besar tekanan harus berubah agar es dan air tetap setimbang ketika suhu berubah. Kemiringan kedua inilah yang kita tulis sebagai $dp/dT$.
+
+Kita mulai dengan angka dan mengacu pada satu mol zat dalam setiap fase. Pada ketelitian hitungan ini kita ambil titik lebur pada 1 bar sebesar 0 °C. Di titik acuan itu es dan air setimbang, sehingga potensial kimianya sama. Sekarang turunkan suhunya 1 K tanpa mengubah tekanan. Entropi molar es sekitar 41 J K⁻¹ mol⁻¹, sedangkan entropi molar air sekitar 63 J K⁻¹ mol⁻¹. Ikuti kedua kurva potensial kimia terhadap suhu. Pada tekanan tetap, kemiringan masing-masing kurva adalah $-S_\text{m}$. Tanda negatif berarti kurva menurun ke kanan. Ketika kita mendinginkan sampel, kita justru membacanya ke kiri. Kedua potensial kimia karena itu naik, dan kurva air yang lebih curam memberi kenaikan lebih besar.
+
+Untuk selang pendek ini, anggap kedua kemiringan tetap. Bagi air, hasil kali $(-63\ \mathrm{J\,K^{-1}\,mol^{-1}})(-1\ \mathrm{K})$ memberi kenaikan 63 J mol⁻¹. Untuk es kenaikannya hanya 41 J mol⁻¹. Air kini berada 22 J mol⁻¹ di atas es. Pada diagram fase, kita telah bergeser ke kiri dari garis batas dan masuk ke daerah es.
 
 Supaya kembali ke garis itu, kita harus menghapus selisih 22 J mol⁻¹ dengan cara lain, dan yang tersisa adalah tekanan. Naiknya potensial kimia ketika ditekan sebanding dengan volume molar. Untuk tambahan 1 bar atau $10^5$ Pa,
 
@@ -13,13 +17,13 @@ $$
 \end{aligned}
 $$
 
-Keduanya naik, tetapi es naik lebih banyak karena satu mol es menempati ruang yang lebih besar. Untuk setiap bar, es mengejar air sebesar 0,163 J mol⁻¹. Tekanan yang diperlukan adalah
+Kedua potensial kimia naik, tetapi kenaikan untuk es lebih besar karena volume molarnya lebih besar. Untuk memulihkan kesetimbangan, yang perlu kita ikuti adalah selisih kedua kenaikan itu. Setiap tambahan satu bar memperkecil jarak semula sebesar 0,163 J mol⁻¹. Dengan menganggap volume molar tetap sepanjang selang ini, kita peroleh tambahan tekanan sebesar
 
 $$
 \frac{22\ \text{J mol}^{-1}}{0{,}163\ \text{J mol}^{-1}\,\text{bar}^{-1}} \approx 135\ \text{bar} .
 $$
 
-Periksa hasil itu pada Gambar 10.4. Garisnya mulai dari 22 J mol⁻¹ dan memotong nol di sekitar 136 bar, karena tekanan awalnya 1 bar. Jadi untuk setiap penurunan suhu 1 K, tekanannya harus naik sekitar 135 bar, dan kemiringan garis batasnya sekitar −135 bar K⁻¹.
+Periksa hasil itu pada Gambar 10.4. Garisnya mulai dari 22 J mol⁻¹ dan memotong nol di sekitar 136 bar, karena tekanan awalnya 1 bar. Jadi di sekitar titik lebur normal, untuk penurunan suhu 1 K, tekanannya harus naik sekitar 135 bar, dan kemiringan garis batasnya sekitar −135 bar K⁻¹.
 
 Arahnya bergantung pada fase mana yang volume molarnya lebih besar. Seandainya padatannya lebih rapat, menaikkan tekanan justru akan memperbesar selisih yang ditimbulkan oleh penurunan suhu. Untuk kembali ke garis, tekanan harus diturunkan, sehingga kemiringannya positif. Hitungan ini baru berlaku di dekat 0 °C dan untuk satu zat. Sekarang kita tuliskan kedua langkahnya, geser suhu lalu geser tekanan, dalam bentuk yang berlaku untuk dua fase zat apa pun.
 

@@ -1,3 +1,33 @@
+# Bab 1 · Revisi Astra 06 · TINJAU
+
+**Lingkup.** Tujuh berkas materi, gambar, pertanyaan, latihan dan pembahasan Bab 1 ditinjau dalam konteks. Bekal yang diterapkan mencakup arahan Septian dan contoh 4.12, rancangan Rev04 dan Astra 05, laporan telaah Bab 1, kesepakatan simbol serta catatan sumber yang relevan. Data pembanding eksternal digunakan secara terarah sesuai sumber/bab01.md. Naskah PDF lama dan bab di luar lingkup ini belum ditelaah ulang halaman demi halaman.
+
+**Dari rancangan penuh.** Di 1.7 pembaca sekarang menerima tiga bacaan tanpa nama. Pertukaran dua suku tidak mengubah penjumlahan. Catatan kedua baru memisahkan identitas A dan B. Sebuah kalimat hasil ukur memperagakan cara orang lain memeriksa penalarannya.
+
+**Dari tiga gaya 4.12.** Alasan stoikiometri berlaku di setiap gelas, sedangkan kesamaan jumlah antargelas belum mengikuti. Pada 1.4, kesetimbangan termal juga hanya membenarkan kesimpulan tentang suhu. Dinding kaku termometer membuat pembaca dapat melihat alasan tekanan di dalam dan di luar bola masih berbeda.
+
+| Lokasi | Kesulitan yang ditangani | Bukti yang kini tersedia |
+|---|---|---|
+| 1.1 | Menganggap kedua angka harus dirata-ratakan | Selaput, dua ruas dan perubahan acuan. Batas alternatif melalui leher tabung. |
+| 1.2 | Menganggap perkalian balik menemukan semua jenis kesalahan | Dua penimbangan asli, massa tabung, rasio molekul 8 terhadap 7 dan dua penyebut persen. |
+| 1.3 | Menyamakan memilih separuh sampel dengan memampatkan semua gas | Tabel dan gambar dengan jumlah titik yang berbeda pada volume sama. |
+| 1.4 | Membandingkan rasio Celsius dan membatalkan faktor yang berubah | Contoh 10–20 °C dan langkah pembagian dua tekanan pada isian yang sama. |
+| 1.5 | Menghafal tanda manometer | Neraca gaya, garis pada ketinggian sama, pembalikan permukaan, dan gaya pada selaput. |
+| 1.6 | Menyamakan bacaan tetap dengan setimbang atau riwayat yang sama | Dua titik pengukuran, gas mengalir dan label suhu maksimum. |
+| 1.7 | Menganggap kesesuaian dua alat menjamin keduanya benar | Pergeseran bersama 0,05 bar dan pengukuran pembeda. |
+
+**Uji mandiri.** Struktur lolos untuk tujuh subbab, delapan contoh, empat gambar dan 58 soal. Ada tujuh pembahasan soal terpilih. Untuk 16 pertanyaan konseptual tersedia alasan tersendiri. Empat gambar ditinjau dalam warna dan abu-abu. Log di cek-06. Pada skrip soal, 34 kunci diuji secara numerik dan 24 melalui penanda kunci konsep. Uji penanda tidak membuktikan kebenaran alasan.
+
+**Lanjut dari sini.** Lihat serah/bab01.md. Coba bagian tersulit dengan pembaca baru. Telaah ulang bagian yang berubah, khususnya penjelasan konsep dan perpindahan nomor gambar. Catatan yang lebih tua di bawah ini tidak menentukan status sekarang.
+
+---
+
+**Perkembangan Astra 05** — Lihat laporan/ASTRA-05.md dan cek-astra/struktur.txt. Status TINJAU. 
+
+---
+
+## Riwayat Induk 02
+
 # Bab 1 · Sistem, pengukuran, dan keadaan
 
 Induk 01, Akun 1, 22 Desember 2026. Uji ulang mandiri selesai. Pembuka dua alat dan Gambar 1.1 dipertahankan. Tabel kerja memetakan 79 butir, termasuk 26 soal lama. Tidak ada soal lama yang dibuang.

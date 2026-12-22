@@ -6,11 +6,11 @@ Berlaku untuk semua akun. Jangan diubah sendiri. Tulis usul perubahan di laporan
 | Besaran | Lambang | Catatan |
 |---|---|---|
 | tekanan, tekanan luar, tekanan standar | *p*, *p*_luar, *p*° = 1 bar | bukan *P*; 1 atm = 1,01325 bar |
-| tetapan gas | *R* = 8,314 J K⁻¹ mol⁻¹ = 0,08314 L bar K⁻¹ mol⁻¹ = 0,08206 L atm K⁻¹ mol⁻¹ | sebutkan bentuk yang dipakai |
+| tetapan gas | *R* ≈ 8,314 J K⁻¹ mol⁻¹ ≈ 0,08314 L bar K⁻¹ mol⁻¹ ≈ 0,08206 L atm K⁻¹ mol⁻¹ | sebutkan bentuk yang dipakai |
 | kalor dan kerja | *q*, *w* | positif bila masuk ke sistem, Δ*U* = *q* + *w* |
 | besaran molar | *V*_m, *S*_m, *G*_m | |
 | besaran reaksi, pembentukan | Δ_r, Δ_f, tanda ° untuk standar | kJ mol⁻¹ menurut persamaan reaksi yang ditulis |
-| potensial kimia, aktivitas | μ, *a* (tanpa satuan) | |
+| potensial kimia, aktivitas | μ, *a* | μ dinyatakan dalam J mol⁻¹. Aktivitas *a* tak berdimensi. |
 | koefisien aktivitas | γ | di Bab 18, γ berarti tegangan permukaan; ingatkan pembaca di sana |
 | molalitas, konsentrasi | *b*, *c* | *b*° = 1 mol/kg, *c*° = 1 mol/L |
 | kemajuan reaksi, bilangan stoikiometri | ξ, ν (negatif untuk pereaksi) | |
@@ -18,7 +18,7 @@ Berlaku untuk semua akun. Jangan diubah sendiri. Tulis usul perubahan di laporan
 | fungsi partisi molekul, sistem | *q*, *Q* | hanya di Bab 17; ingatkan bahwa lambang ini dulu berarti kalor dan hasil bagi reaksi |
 | tetapan Boltzmann, energi tingkat, degenerasi | *k*_B, ε, *g* | |
 
-Suhu mutlak *T* dalam kelvin, suhu Celsius θ. Data standar pada 298,15 K diambil dari Lampiran C. Logaritma selalu dari besaran tanpa satuan.
+Suhu mutlak *T* dalam kelvin, suhu Celsius θ. Data standar pada 298,15 K akan dihimpun di Lampiran C. Selama lampiran baru belum tersedia, gunakan sumber yang sudah diperiksa dan catat kondisi acuannya. Logaritma selalu dari besaran tanpa satuan.
 
 Tetapan kritis mengikuti Tabel 4.2 (nilai persamaan acuan). Bab lain memakai angka yang sama.
 
@@ -28,7 +28,7 @@ Bab lain cukup mengingatkan dalam satu atau dua kalimat dan merujuk subbabnya.
 | Gagasan | Tempat |
 |---|---|
 | sistem, tekanan absolut dan ukur, ketidakpastian, membaca grafik | 1.1, 1.5, 1.7 |
-| persamaan gas ideal, fraksi mol | 2.4, 2.6 |
+| persamaan gas ideal, fraksi mol | 2.4, 2.6. Perbandingan jumlah molekul sudah dibangun secara konkret di 1.2. |
 | suhu sebagai ukuran energi kinetik, luas di bawah kurva sebaran | 3.3, 3.4 |
 | gaya antarmolekul, faktor kompresi | 4.1, 4.2 |
 | tanda kerja, luas sebagai kerja, diferensial eksak | 5.3, 5.4, 5.7 |

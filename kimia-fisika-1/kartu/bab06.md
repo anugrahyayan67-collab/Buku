@@ -16,7 +16,7 @@ Bandingkan pengukuran kalor reaksi di wadah kaku dan di bawah piston. Setelah as
 - 6.8 Pembakaran, pelarutan dan hidrasi
 - 6.9 Neraca aliran tunak dan Joule–Thomson
 
-## Cara mengajar (Rev04, yang didahulukan bila berbeda)
+## Titik berangkat dari Rev04
 Mulai dengan kalor yang diserap alat. Tetapkan batas sistem dan asumsi kehilangan kalor sebelum menarik kesimpulan tentang tanda kalor reaksi.
 
 ## Gambar dan latihan
@@ -24,3 +24,11 @@ Tunjukkan batas sistem pada bom kalorimeter, piston dan katup. Pembaca memilih n
 
 ## Perbaikan khusus
 Pecahkan teka-teki katup dari Bab 4 dengan neraca energi aliran. Baru sesudah itu perkenalkan koefisien Joule–Thomson.
+
+## Astra 06 · Siapa yang ikut menyerap energi
+
+Gambar batas reaksi, larutan dan alat. Bedakan tanda yang dibaca sebagai kenaikan suhu larutan dari tanda kalor yang dilepas reaksi. Terangkan syarat saat kalor pada tekanan tetap menyatakan perubahan entalpi.
+
+**Uji setelah contoh.** Jika kalorimeter turut menghangat tetapi kapasitas kalornya diabaikan, energi yang diterima lingkungan reaksi terhitung terlalu kecil. Pada reaksi eksotermik dalam model terisolasi itu, entalpi reaksi yang disimpulkan menjadi kurang negatif.
+
+Gunakan kasus ini untuk menilai penalaran. Jika sudah terwakili, periksa pembahasannya dan hindari latihan ganda. Angka pada kartu berfungsi sebagai ilustrasi.

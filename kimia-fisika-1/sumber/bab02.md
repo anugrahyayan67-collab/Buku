@@ -27,3 +27,7 @@ Sumber angka adalah alat/hitung_bab02.py. Skrip alat/gambar/bab02.py menghasilka
 | KF1-B02-S01-G01 | 2.1, perhatikan persegi di dua panel | Lima pasangan angka di tabel naskah. Titik pada 1,50 L di 4,20 bar berada 0,20 bar di atas garis hitungan. Batas ±0,03 bar pada bacaan. Prediksi 6,00 L bar dibagi V. |
 | KF1-B02-S02-G01 | 2.2, ikuti garis ke titik potong, pengganti b01-charles | Pada 1 bar, V = nR(θ + 273,15) jika θ dinyatakan sebagai angka Celsius. Untuk n sebesar 0,04, 0,08 dan 0,12 mol, semua garis mencapai nol di −273,15 °C. Tanda pada 0, 75, 150, 225 dan 300 °C adalah hasil hitungan. |
 | KF1-B02-S04-G01 | 2.4, bandingkan pada volume sama, pengganti b01-boyle | Untuk 1 mol pada 273, 373 dan 473 K, kurva tekanan beralih menjadi garis lurus ketika absis diganti dengan 1/V. Gradien 22,69722, 31,01122 dan 39,32522 L bar. |
+
+## Tambahan Astra · perangkat latihan
+
+Latihan disusun dari 28 butir bahan lama dan 17 butir tambahan. Angka merupakan masukan latihan. Tekanan uap 17,54 mmHg diwarisi dari S23 sebagai data soal, bukan hasil pengukuran baru. Rujukan untuk bacaan stoikiometri gas dan campuran https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions . Gambar 2.4 adalah sketsa asli dalam alat/gambar/gas_basah.py. Tekanan pada gambar menggunakan acuan absolut. Garis setinggi permukaan cairan mengandaikan air diam dan terhubung.

@@ -1,3 +1,7 @@
+**Telaah historis sebelum Astra 06.** Dokumen di bawah merekam temuan pada versi lama. Bagian grafik, barometer dan pengantar sudah berubah. Untuk penerapan terbaru lihat bab01.md. Pertahankan catatan ini sebagai pembanding.
+
+---
+
 # Telaah Bab 1, tahap materi
 
 Ditulis Claude sesudah membaca ketujuh berkas dan kedua gambar, serta menghitung ulang angka contoh. Belum ada kesalahan hitung yang ditemukan. Alur tabung dengan dua alat, bahasa yang mengalir, dan Gambar 1.1 sudah sesuai arah buku. **Pertahankan.** Yang di bawah ini belum ada atau masih tipis.

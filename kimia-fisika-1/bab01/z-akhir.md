@@ -64,7 +64,7 @@
 
 ## Subbab 1.7: Pengukuran
 
-15. Mengapa garis tekanan ukur pada kedua panel Gambar 1.3 tampak berbeda kemiringannya meskipun mempunyai gradien yang sama?
+15. Mengapa garis tekanan ukur pada kedua panel Gambar 1.4 tampak berbeda kemiringannya meskipun mempunyai gradien yang sama?
 16. Jika dua selang hasil pengukuran beririsan, mengapa kita masih perlu memeriksa apakah kedua alat dikalibrasi dengan acuan yang benar?
 
 # Soal
@@ -191,7 +191,7 @@ Gunakan $g=9{,}807\ \mathrm{m\,s^{-2}}$, 1 atm = 101,325 kPa dan 1 mmHg ≈ 133,
 
 ## Subbab 1.7: Angka penting, ketidakpastian, dan grafik
 
-Tafsirkan tanda ± sebagai batas simpangan dalam latihan ini. Gunakan Gambar 1.3 untuk tiga soal pertama.
+Tafsirkan tanda ± sebagai batas simpangan dalam latihan ini. Gunakan Gambar 1.4 untuk tiga soal pertama.
 
 **51.** Berapa bacaan prediksi kedua alat saat tekanan luar 0,98 bar? Sebutkan juga bentuk penandanya.
 
@@ -247,6 +247,42 @@ Tafsirkan tanda ± sebagai batas simpangan dalam latihan ini. Gunakan Gambar 1.3
 :::
 
 
+## Menilai alasan untuk pertanyaan konsep
+
+Gunakan nomor pada bagian **Pertanyaan**. Cobalah menjelaskan kembali tiap jawaban dengan menunjuk pengamatan atau syarat yang mendukungnya. Dua jawaban yang memakai kata berbeda bisa sama kuatnya jika keduanya menjelaskan mengapa kesimpulannya mengikuti bukti.
+
+**1.** Kita hanya perlu mencatat apa yang melintasi batas selama selang pengamatan. Sebagai contoh, selisih massa tabung sebelum dan sesudah pengisian dapat memberi massa bersih gas yang masuk. Jika ada jalan keluar lain, selisih itu saja tidak lagi memberi massa yang melewati katup masuk.
+
+**2.** Udara mendorong sisi belakang selaput. Mengubah tekanan udara mengubah selisih gaya yang bekerja pada selaput, sekalipun tak ada udara yang menembusnya.
+
+**3.** Untuk dua sampel murni yang tersusun atas molekul, kita perlu mengetahui massa molar masing-masing. Pada massa yang sama, pembagian dengan massa molar yang lebih kecil menghasilkan lebih banyak mol molekul. Untuk campuran, kita juga perlu mengetahui komposisinya.
+
+**4.** Satu molekul oksigen memuat dua atom O. Jadi satu mol molekul $\mathrm{O_2}$ memuat dua mol atom O. Jika yang diminta satu mol atom O dalam bentuk gas $\mathrm{O_2}$, cukup siapkan setengah mol molekulnya.
+
+**5.** Massa yang ada di sebelah kanan sekat belum terhitung ketika kita menimbang bagian kiri. Sebaliknya, jika kedua bagian sudah setimbang termal pada 300 K, satu termometer sudah mewakili suhu keduanya. Melepas sekat tanpa gangguan tidak menaikkan suhu menjadi 600 K.
+
+**6.** Kita menguji sifat intensif dengan memilih sampel yang lebih besar atau lebih kecil pada keadaan dan komposisi yang sama. Pemanasan dapat mengubah keadaan itu. Pada tekanan tetap, misalnya, gas dapat memuai sehingga setiap mol menempati volume yang lebih besar.
+
+**7.** Kita mengamati kesetimbangan A dengan termometer dan C dengan termometer secara terpisah. Hukum ke-nol memberi alasan untuk menyimpulkan bahwa A dan C juga akan setimbang termal satu sama lain jika keduanya bersentuhan, selama keadaan masing-masing tetap terjaga.
+
+**8.** Beberapa isian memungkinkan kita mengikuti bagaimana perbandingan dua tekanan berubah saat gas makin renggang. Kita dapat memperkirakan batas yang makin sedikit bergantung pada jenis gas. Kalibrasi satu termometer raksa saja tidak menguji seberapa jauh skala di antara titik-titik acuannya dipengaruhi sifat pemuaian raksa.
+
+**9.** Pada percobaan pertama, tiap pasangan suhu dipertahankan sementara jumlah gas dikurangi dari satu percobaan ke percobaan berikutnya. Pada percobaan kedua, jumlah gas tetap dan suhunya yang diturunkan. Tekanan dapat turun pada keduanya, tetapi hanya pada percobaan kedua kita menelusuri hubungan tekanan dengan suhu untuk satu isian tetap.
+
+**10.** Satu atmosfer sama dengan 101 325 Pa, sedangkan satu bar sama dengan 100 000 Pa. Menyamakan keduanya mengabaikan selisih 1 325 Pa pada kondisi acuan. Besar pengaruhnya pada sifat yang ditabelkan bergantung pada bagaimana sifat itu berubah terhadap tekanan. Selisih relatif tekanan tidak langsung menjadi galat relatif semua sifat.
+
+**11.** Jika raksa diam, kedua permukaan sama tinggi dan pengaruh kapiler dapat diabaikan, tekanan gas sama dengan tekanan udara setempat. Kita masih perlu membaca barometer agar dapat menyebutkan tekanan absolut dalam satuan tekanan.
+
+**12.** Kolom yang lebih ringan per satuan volume harus lebih tinggi supaya berat per satuan luasnya sama. Pada percepatan gravitasi yang sama dan selisih tekanan tetap, cairan dengan setengah massa jenis memerlukan dua kali beda tinggi.
+
+**13.** Periksa dahulu bahwa kedua sampel setimbang. Untuk gas murni yang sama dalam satu fase, jumlah zat dan volume yang sama pada suhu yang sama sudah menentukan tekanan kesetimbangannya. Pada campuran, periksa juga komposisinya. Jika terdapat beberapa fase, jumlah masing-masing fase dapat ikut diperlukan untuk menyatakan keadaan seluruh sampel.
+
+**14.** Ukur tekanan di dua tempat dan amati apakah materi terus melintasi penampang pipa dalam satu arah secara bersih. Aliran bersih yang menetap menunjukkan bahwa gas belum setimbang walaupun satu pengukur selalu memberi angka yang sama.
+
+**15.** Mengubah rentang sumbu tegak mengubah panjang yang mewakili 0,01 bar di kertas. Untuk memeriksa gradien, pilih dua titik yang sama pada kedua panel dan bagi perubahan nilai tekanan ukur dengan perubahan nilai tekanan luar. Hasilnya tetap −1.
+
+**16.** Dua alat yang dikalibrasi dengan acuan keliru dapat memberi hasil yang berdekatan karena kesalahan keduanya searah. Bandingkan dengan acuan lain yang independen. Irisan selang tadi hanya menunjukkan adanya nilai yang cocok dengan kedua laporan menurut batas yang diasumsikan.
+
 # Pembahasan soal terpilih
 
 **Soal 3.** Tarik batas mengelilingi sel saja. Tabung pemasok dan lampu berada di luar batas. Hidrogen dan oksigen menyeberang masuk, sedangkan air hasil reaksi menyeberang keluar. Satu aliran materi saja sudah cukup untuk menggolongkan sel sebagai sistem terbuka.
@@ -282,7 +318,7 @@ Sebelum pembulatan hasilnya 18,0692 cm³ mol⁻¹. Jika dikalikan kembali dengan
 
 *Cara berpikir:* Bayangkan menimbang satu mol lebih dahulu. Satuan gram harus hilang pada pembagian agar yang tersisa adalah volume per mol.
 
-**Soal 26.** Tekanan pada cairan lebih tinggi daripada pada titik tripel. Suhu yang dicari harus lebih tinggi daripada 273,16 K. Karena kita mencari suhu cairan, letakkan tekanan pada cairan di pembilang.
+**Soal 26.** Gas di dalam termometer memberikan tekanan lebih tinggi saat bola termometer dicelupkan ke cairan uji daripada saat berada di sel titik tripel air. Pada volume dan jumlah gas yang sama, kita memperkirakan suhu cairan lebih tinggi daripada 273,16 K. Karena suhu yang dicari harus melebihi suhu acuan, faktor pengalinya harus lebih besar daripada satu. Kita dapat memeriksa urutan pembagian sebelum menghitung dengan memastikan tekanan gas saat mengukur cairan uji berada di pembilang.
 
 $$
 T\approx273{,}16\ \mathrm{K}\times\frac{9{,}02\ \mathrm{kPa}}{6{,}69\ \mathrm{kPa}}

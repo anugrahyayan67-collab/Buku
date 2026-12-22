@@ -44,7 +44,7 @@ Dari Bab 7: energi Gibbs, kerja bukan-ekspansi, dan $(\partial G/\partial p)_T =
 
 Gambar 15.1 memperlihatkan sumber semua gejala permukaan. Molekul di dalam cairan dikelilingi tetangga di segala arah, sehingga tarikan dari semua arah saling meniadakan. Molekul di permukaan kehilangan tetangga di sisi atas; tarikan bersihnya mengarah ke dalam, dan energinya lebih tinggi daripada molekul di dalam karena sebagian ikatannya hilang. Untuk memindahkan molekul dari dalam ke permukaan, yaitu untuk memperluas permukaan, kita harus melakukan kerja.
 
-![Gambar 15.1 Molekul di dalam cairan ditarik sama kuat ke segala arah; molekul di permukaan kehilangan tetangga di sisi atas, sehingga tarikan bersihnya mengarah ke dalam dan energinya lebih tinggi.](fig/molekul.png){width=70%}
+![Gambar 15.1 Molekul di dalam cairan ditarik sama kuat ke segala arah; molekul di permukaan kehilangan tetangga di sisi atas, sehingga tarikan bersihnya mengarah ke dalam dan energinya lebih tinggi.](fig/b15-molekul.png){width=70%}
 
 ### Definisi termodinamika
 
@@ -62,7 +62,7 @@ Karena γ positif, energi Gibbs turun bila luas permukaan berkurang, dan setiap 
 
 Satuan N m⁻¹ memberi tafsiran kedua: γ adalah **gaya per satuan panjang** yang bekerja sepanjang tepi permukaan, seolah-olah permukaan adalah selaput tegang. Kedua tafsiran setara, karena menarik tepi sepanjang *l* sejauh *dx* memperluas permukaan sebesar *l dx* dan memerlukan kerja *γl dx*.
 
-![Gambar 15.2 Kiri: tegangan permukaan air terhadap suhu; γ turun hampir lurus, dengan kemiringan sekitar −0,17 mN m⁻¹ K⁻¹. Kanan: tegangan permukaan beberapa cairan. Air dan gliserol, dengan ikatan hidrogen yang kuat, mempunyai γ besar; hidrokarbon kecil; raksa, dengan ikatan logam, jauh lebih besar lagi.](fig/gamma.png){width=94%}
+![Gambar 15.2 Kiri: tegangan permukaan air terhadap suhu; γ turun hampir lurus, dengan kemiringan sekitar −0,17 mN m⁻¹ K⁻¹. Kanan: tegangan permukaan beberapa cairan. Air dan gliserol, dengan ikatan hidrogen yang kuat, mempunyai γ besar; hidrokarbon kecil; raksa, dengan ikatan logam, jauh lebih besar lagi.](fig/b15-gamma.png){width=94%}
 
 Gambar 15.2 memperlihatkan bahwa γ mencerminkan kekuatan gaya antarmolekul. Heksana, yang molekulnya hanya terikat oleh gaya London, mempunyai γ = 17,9 mN m⁻¹; air, dengan jaringan ikatan hidrogen, 72,0 mN m⁻¹; raksa, dengan ikatan logam, 485 mN m⁻¹. Tegangan permukaan selalu turun bila suhu naik, dan menjadi nol di titik kritis, tempat cairan dan uap tidak dapat dibedakan lagi (subbab 8.7).
 
@@ -127,7 +127,7 @@ Gelembung sabun mempunyai **dua** permukaan, sisi dalam dan sisi luar selaput, s
 
 Persamaan (15.3) memuat akibat yang mengejutkan: **makin kecil gelembung, makin besar tekanan di dalamnya**. Bila dua gelembung sabun berbeda ukuran dihubungkan dengan pipa, udara mengalir dari gelembung kecil ke gelembung besar, dan yang kecil mengempis. Gambar 15.3 menunjukkan seberapa cepat Δ*p* naik ketika jari-jari mengecil.
 
-![Gambar 15.3 Beda tekanan di dalam tetes air dan gelembung sabun terhadap jari-jarinya (skala logaritmik ganda). Tetes berjari-jari 1 µm mempunyai tekanan dalam 1,44 bar di atas tekanan luar; pada 10 nm, lebih dari 140 bar.](fig/laplace.png){width=80%}
+![Gambar 15.3 Beda tekanan di dalam tetes air dan gelembung sabun terhadap jari-jarinya (skala logaritmik ganda). Tetes berjari-jari 1 µm mempunyai tekanan dalam 1,44 bar di atas tekanan luar; pada 10 nm, lebih dari 140 bar.](fig/b15-laplace.png){width=80%}
 
 ::: {.contoh}
 **Contoh 15.3 · Tetes kabut, gelembung sabun, dan paru-paru**
@@ -172,7 +172,7 @@ $$
 **Persamaan Young.** θ < 90°: cairan membasahi padatan; θ > 90°: tidak membasahi; θ = 0: membasahi sempurna, cairan melebar menjadi lapisan.
 :::
 
-![Gambar 15.4 Tetes di atas padatan dengan tiga sudut kontak. Sudut diukur di garis kontak, menembus cairan, antara permukaan padatan dan garis singgung permukaan cairan.](fig/kontak.png){width=92%}
+![Gambar 15.4 Tetes di atas padatan dengan tiga sudut kontak. Sudut diukur di garis kontak, menembus cairan, antara permukaan padatan dan garis singgung permukaan cairan.](fig/b15-kontak.png){width=92%}
 
 Persamaan Young memuat dua tegangan antarmuka padatan yang sukar diukur, tetapi selisihnya dapat diukur lewat θ. Besaran yang berguna adalah **kerja adhesi**, kerja untuk memisahkan satu satuan luas antarmuka padat–cair menjadi permukaan padat dan permukaan cair: $W_\text{adh} = \gamma_\text{sv} + \gamma_\text{lv} - \gamma_\text{sl} = \gamma_\text{lv}(1 + \cos\theta)$. Bandingkan dengan **kerja kohesi** cairan, $W_\text{koh} = 2\gamma_\text{lv}$: cairan membasahi sempurna bila adhesinya ke padatan sekuat atau lebih kuat daripada kohesinya sendiri.
 
@@ -190,7 +190,7 @@ $$
 Kenaikan kapiler berbanding terbalik dengan jari-jari pipa. Bila θ > 90°, cos θ negatif dan cairan turun di dalam pipa.
 :::
 
-![Gambar 15.5 Kenaikan kapiler air di dalam pipa kaca (kiri) dan penurunan raksa (kanan). Air membasahi kaca dan membentuk meniskus cekung; raksa tidak membasahi kaca dan membentuk meniskus cembung. Pada pipa yang lebih sempit, efeknya lebih besar.](fig/kapiler.png){width=86%}
+![Gambar 15.5 Kenaikan kapiler air di dalam pipa kaca (kiri) dan penurunan raksa (kanan). Air membasahi kaca dan membentuk meniskus cekung; raksa tidak membasahi kaca dan membentuk meniskus cembung. Pada pipa yang lebih sempit, efeknya lebih besar.](fig/b15-kapiler.png){width=86%}
 
 ::: {.contoh}
 **Contoh 15.5 · Air di pipa kapiler dan di batang pohon**
@@ -241,7 +241,7 @@ $$
 
 Gambar 15.6 memperlihatkan bahwa efek ini baru berarti untuk jari-jari di bawah sekitar 100 nm. Untuk tetes air berjari-jari 1 µm, tekanan uapnya hanya 0,1 persen di atas nilai normal; untuk 10 nm, 11 persen; untuk 1 nm (sekitar 140 molekul), hampir tiga kali lipat.
 
-![Gambar 15.6 Perbandingan tekanan uap air pada 25 °C di atas permukaan melengkung terhadap permukaan datar, menurut persamaan Kelvin. Di atas tetes (cembung) tekanan uap naik; di dalam pori (cekung) tekanan uap turun, sehingga uap mengembun di pori sebelum udara jenuh.](fig/kelvin.png){width=80%}
+![Gambar 15.6 Perbandingan tekanan uap air pada 25 °C di atas permukaan melengkung terhadap permukaan datar, menurut persamaan Kelvin. Di atas tetes (cembung) tekanan uap naik; di dalam pori (cekung) tekanan uap turun, sehingga uap mengembun di pori sebelum udara jenuh.](fig/b15-kelvin.png){width=80%}
 
 ::: {.contoh}
 **Contoh 15.7 · Tetes kabut dan pori silika gel**
@@ -296,7 +296,7 @@ $$
 Gugus yang lebih kecil dari **jari-jari kritis** $r^*$ cenderung menguap kembali; gugus yang lebih besar cenderung tumbuh. $\Delta G^*$ adalah **penghalang nukleasi**. Jari-jari kritis tidak lain adalah jari-jari tetes yang setimbang dengan uap ber-*S* itu menurut persamaan Kelvin.
 :::
 
-![Gambar 15.7 Energi Gibbs pembentukan tetes air dari uap lewat jenuh pada 20 °C, dalam satuan *kT*, untuk tiga perbandingan lewat jenuh *S*. Titik menandai inti kritis. Makin besar *S*, makin kecil inti kritis dan makin rendah penghalangnya.](fig/nukleasi.png){width=80%}
+![Gambar 15.7 Energi Gibbs pembentukan tetes air dari uap lewat jenuh pada 20 °C, dalam satuan *kT*, untuk tiga perbandingan lewat jenuh *S*. Titik menandai inti kritis. Makin besar *S*, makin kecil inti kritis dan makin rendah penghalangnya.](fig/b15-nukleasi.png){width=80%}
 
 Gugus-gugus kecil terus terbentuk dan pecah karena fluktuasi termal. Menurut sebaran Boltzmann (subbab 14.9), fraksi gugus yang berhasil mencapai puncak sebanding dengan $e^{-\Delta G^*/kT}$, sehingga laju nukleasi $J = J_0\,e^{-\Delta G^*/kT}$, dengan $J_0$ dalam orde $10^{30}$–$10^{35}$ inti per m³ per detik. Nukleasi menjadi teramati ketika $\Delta G^*$ turun ke sekitar 50–75 *kT*. Karena $\Delta G^* \propto 1/(\ln S)^2$, laju nukleasi berubah sangat tajam dengan *S*: di bawah suatu batas praktis tidak ada nukleasi, di atasnya nukleasi terjadi hampir seketika.
 
@@ -390,7 +390,7 @@ Tegangan permukaan larutan encer suatu surfaktan nonionik pada 25 °C mengikuti 
 
 Ketika surfaktan dilarutkan, molekulnya mula-mula berkumpul di permukaan, dengan ekor menghadap udara, dan tegangan permukaan turun tajam (Gambar 15.8, kiri). Tetapi permukaan hanya dapat menampung satu lapisan. Di atas suatu konsentrasi tertentu, **konsentrasi misel kritis** (CMC), molekul surfaktan berkumpul di dalam larutan membentuk **misel**: gugus berisi 50–100 molekul, dengan ekor di dalam yang terlindung dari air dan kepala di luar yang menghadap air. Penambahan surfaktan lebih lanjut hanya menambah banyaknya misel, sehingga konsentrasi molekul bebas, dan karena itu tegangan permukaan, hampir tidak berubah lagi.
 
-![Gambar 15.8 Kiri: tegangan permukaan larutan SDS terhadap logaritma konsentrasi (model yang disesuaikan dengan data). Di bawah CMC, permukaan makin terisi dan γ turun; di atas CMC, molekul tambahan membentuk misel dan γ hampir tetap. Kanan: misel bola skematis.](fig/misel.png){width=94%}
+![Gambar 15.8 Kiri: tegangan permukaan larutan SDS terhadap logaritma konsentrasi (model yang disesuaikan dengan data). Di bawah CMC, permukaan makin terisi dan γ turun; di atas CMC, molekul tambahan membentuk misel dan γ hampir tetap. Kanan: misel bola skematis.](fig/b15-misel.png){width=94%}
 
 ### Termodinamika misellisasi
 
@@ -458,7 +458,7 @@ $$
 
 *K* adalah tetapan kesetimbangan adsorpsi, dan seperti tetapan kesetimbangan lain ia mengikuti persamaan van 't Hoff (subbab 12.6): $d\ln K/d(1/T) = -\Delta_\text{ads}H/R$. Entalpi yang diperoleh dengan cara ini disebut **entalpi adsorpsi isosterik**.
 
-![Gambar 15.9 Kiri: isoterm Langmuir untuk tiga nilai *K*; titik adalah data Contoh 15.15. Kanan: isoterm BET (*c* = 100), yang terus naik melewati satu lapisan karena molekul menumpuk; titik adalah data Contoh 15.17.](fig/isoterm.png){width=94%}
+![Gambar 15.9 Kiri: isoterm Langmuir untuk tiga nilai *K*; titik adalah data Contoh 15.15. Kanan: isoterm BET (*c* = 100), yang terus naik melewati satu lapisan karena molekul menumpuk; titik adalah data Contoh 15.17.](fig/b15-isoterm.png){width=94%}
 
 ::: {.contoh}
 **Contoh 15.15 · Menganalisis data adsorpsi**

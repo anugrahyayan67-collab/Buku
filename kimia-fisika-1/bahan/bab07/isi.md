@@ -77,7 +77,7 @@ Hukum kedua termodinamika lahir bukan dari laboratorium kimia, melainkan dari ru
 
 Setiap **mesin kalor** bekerja dalam **siklus**: ia menerima kalor $q_\text{h}$ dari sumber panas bersuhu $T_\text{h}$ (misalnya ketel uap), melakukan kerja, membuang sebagian kalor $q_\text{c}$ ke penampung dingin bersuhu $T_\text{c}$ (misalnya sungai atau udara), lalu kembali ke keadaan awalnya untuk memulai siklus berikutnya. Karena keadaan awal dan akhir siklus sama, $\Delta U = 0$ untuk satu siklus penuh, dan hukum pertama memberi
 
-![Gambar 5.1 Kiri: mesin kalor mengambil kalor dari reservoir panas, mengubah sebagian menjadi kerja, dan membuang sisanya ke reservoir dingin. Kanan: mesin pendingin atau pompa kalor menjalankan siklus terbalik; dengan kerja dari luar, kalor dipindahkan dari reservoir dingin ke reservoir panas (subbab 5.5).](fig/mesin.png){width=86%}
+![Gambar 5.1 Kiri: mesin kalor mengambil kalor dari reservoir panas, mengubah sebagian menjadi kerja, dan membuang sisanya ke reservoir dingin. Kanan: mesin pendingin atau pompa kalor menjalankan siklus terbalik; dengan kerja dari luar, kalor dipindahkan dari reservoir dingin ke reservoir panas (subbab 5.5).](fig/b05-mesin.png){width=86%}
 
 $$
 |w| = q_\text{h} - |q_\text{c}| .
@@ -147,7 +147,7 @@ Siklus Carnot terdiri atas empat tahap reversibel (Gambar 5.2):
 3. **Kompresi isotermal pada $T_\text{c}$** (C → D). Gas bersentuhan dengan penampung dingin, dimampatkan perlahan, dan melepaskan kalor $q_\text{c}$.
 4. **Kompresi adiabatik** (D → A). Gas diisolasi lagi dan dimampatkan sampai suhunya naik kembali ke $T_\text{h}$.
 
-![Gambar 5.2 Siklus Carnot untuk 1 mol gas ideal monoatomik antara 500 K dan 300 K. Luas daerah yang dikurung siklus sama dengan kerja bersih yang dilakukan gas dalam satu siklus.](fig/carnot.png){width=74%}
+![Gambar 5.2 Siklus Carnot untuk 1 mol gas ideal monoatomik antara 500 K dan 300 K. Luas daerah yang dikurung siklus sama dengan kerja bersih yang dilakukan gas dalam satu siklus.](fig/b05-carnot.png){width=74%}
 
 Mengapa siklus ini harus terdiri atas dua isoterm dan dua adiabat? Karena hanya dua jenis proses itu yang reversibel ketika mesin bekerja di antara dua suhu saja. Pertukaran kalor hanya reversibel bila suhu gas sama dengan suhu sumber, jadi harus terjadi secara isotermal. Peralihan dari satu suhu ke suhu lain harus terjadi tanpa pertukaran kalor sama sekali, jadi harus adiabatik.
 
@@ -266,7 +266,7 @@ $$
 
 Gambar 5.3 memperlihatkan apa arti (5.4) dalam praktik. Efisiensi Carnot naik cepat ketika suhu sumber panas naik dari suhu kamar, lalu mendatar. Mesin uap yang bekerja dengan air mendidih pada 100 °C paling banter mengubah seperlima kalornya menjadi kerja. Turbin uap modern (sekitar 550 °C) dan turbin gas (di atas 1100 °C) jauh lebih baik, dan itulah sebabnya pembangkit listrik terus berusaha menaikkan suhu kerjanya. Batasnya adalah bahan: baja dan sudu turbin harus tahan suhu itu. Menurunkan $T_\text{c}$ juga menolong, tetapi kita tidak dapat memilih suhu lingkungan.
 
-![Gambar 5.3 Efisiensi Carnot $1 - T_\text{c}/T_\text{h}$ terhadap suhu reservoir panas untuk tiga suhu reservoir dingin. Titik hijau menandai batas teoretis tiga jenis mesin dengan $T_\text{c}$ = 300 K; mesin nyata mencapai sekitar 60–70% dari batas ini.](fig/efisiensi.png){width=78%}
+![Gambar 5.3 Efisiensi Carnot $1 - T_\text{c}/T_\text{h}$ terhadap suhu reservoir panas untuk tiga suhu reservoir dingin. Titik hijau menandai batas teoretis tiga jenis mesin dengan $T_\text{c}$ = 300 K; mesin nyata mencapai sekitar 60–70% dari batas ini.](fig/b05-efisiensi.png){width=78%}
 
 ::: {.kuis}
 **Kuis cepat 5.4** Mana yang lebih efektif menaikkan efisiensi Carnot: menaikkan $T_\text{h}$ sebesar 10 K atau menurunkan $T_\text{c}$ sebesar 10 K? (Petunjuk: bandingkan untuk $T_\text{h} = 600$ K dan $T_\text{c} = 300$ K.)
@@ -315,7 +315,7 @@ Sebuah ruangan memerlukan 10 kWh kalor per hari. Bandingkan listrik yang diperlu
 
 Kedua koefisien kinerja membesar tanpa batas ketika beda suhu mengecil (Gambar 5.4). Inilah alasan praktis mengapa pompa kalor paling hemat di daerah beriklim sedang dan lemari es bekerja lebih ringan bila tidak diletakkan di dekat kompor: setiap kelvin beda suhu yang dihemat menurunkan kerja yang diperlukan.
 
-![Gambar 5.4 Koefisien kinerja maksimum (Carnot) mesin pendingin dan pompa kalor terhadap beda suhu antara kedua reservoir. Makin kecil beda suhu, makin sedikit kerja yang diperlukan untuk memindahkan satu joule kalor.](fig/cop.png){width=76%}
+![Gambar 5.4 Koefisien kinerja maksimum (Carnot) mesin pendingin dan pompa kalor terhadap beda suhu antara kedua reservoir. Makin kecil beda suhu, makin sedikit kerja yang diperlukan untuk memindahkan satu joule kalor.](fig/b05-cop.png){width=76%}
 
 ::: {.kuis}
 **Kuis cepat 5.5** Dapatkah dapur didinginkan dengan membiarkan pintu kulkas terbuka? Jelaskan dengan hukum pertama.
@@ -334,7 +334,7 @@ Apa artinya? Besaran yang jumlahnya nol untuk setiap siklus adalah ciri khas fun
 
 Clausius menunjukkan bahwa hasil ini berlaku untuk **sembarang** siklus reversibel, bukan hanya siklus Carnot. Gagasannya: setiap siklus reversibel pada diagram *p*–*V* dapat didekati dengan banyak sekali siklus Carnot kecil yang berdampingan. Isoterm dan adiabat yang dipakai bersama oleh dua siklus kecil yang bertetangga dijalani dua kali dalam arah berlawanan, sehingga sumbangannya saling menghapus, dan yang tersisa hanyalah batas luar, yaitu siklus aslinya (Gambar 5.5). Karena setiap siklus kecil memenuhi (5.6), jumlah seluruhnya juga nol:
 
-![Gambar 5.5 Siklus reversibel sembarang (kurva tebal) dipetak oleh isoterm (jingga) dan adiabat (biru). Setiap petak kecil adalah satu siklus Carnot; makin rapat petaknya, makin tepat gabungan petak-petak itu mengikuti siklus aslinya.](fig/clausius.png){width=62%}
+![Gambar 5.5 Siklus reversibel sembarang (kurva tebal) dipetak oleh isoterm (jingga) dan adiabat (biru). Setiap petak kecil adalah satu siklus Carnot; makin rapat petaknya, makin tepat gabungan petak-petak itu mengikuti siklus aslinya.](fig/b05-clausius.png){width=62%}
 
 $$
 \oint\frac{dq_\text{rev}}{T} = 0 .
@@ -395,7 +395,7 @@ Hitung entropi penguapan pada titik didih normal untuk benzena (30,8 kJ mol⁻¹
 
 Dengan entropi sebagai sumbu, siklus Carnot berubah menjadi bentuk yang sangat sederhana. Pada diagram *T*–*S* (Gambar 5.6), kedua tahap isotermal adalah garis mendatar dan kedua tahap adiabatik reversibel adalah garis tegak, karena entropinya tidak berubah. Siklusnya menjadi persegi panjang. Karena $dq_\text{rev} = T\,dS$, luas di bawah setiap jalur sama dengan kalor yang dipertukarkan, dan luas di dalam persegi panjang sama dengan kerja bersih. Efisiensi Carnot terbaca langsung dari gambar: perbandingan luas hijau terhadap seluruh luas di bawah garis atas, yaitu $(T_\text{h} - T_\text{c})/T_\text{h}$.
 
-![Gambar 5.6 Siklus Carnot pada diagram suhu–entropi. Tahap isotermal mendatar, tahap adiabatik tegak. Luas di bawah garis atas adalah kalor yang diserap, luas di bawah garis bawah adalah kalor yang dibuang, dan selisihnya (luas hijau) adalah kerja.](fig/ts.png){width=72%}
+![Gambar 5.6 Siklus Carnot pada diagram suhu–entropi. Tahap isotermal mendatar, tahap adiabatik tegak. Luas di bawah garis atas adalah kalor yang diserap, luas di bawah garis bawah adalah kalor yang dibuang, dan selisihnya (luas hijau) adalah kerja.](fig/b05-ts.png){width=72%}
 
 ::: {.kuis}
 **Kuis cepat 5.6** Gas ideal memuai secara isotermal sampai volumenya tiga kali. Bila prosesnya dilakukan secara tak reversibel, apakah Δ*S* gas lebih besar, lebih kecil, atau sama dengan bila dilakukan secara reversibel?
@@ -518,7 +518,7 @@ Keadaan "dua di kiri, dua di kanan" dapat dicapai dengan enam cara, sedangkan "s
 
 Dengan empat molekul, peluang menemukan semuanya di kiri masih 1/16, tidak terlalu kecil. Tetapi peluang itu turun sangat cepat dengan banyaknya molekul: untuk 100 molekul, $2^{-100} \approx 8 \times 10^{-31}$; untuk satu mol, $2^{-6 \times 10^{23}}$, angka yang begitu kecil sehingga tidak ada artinya. Gambar 5.7 memperlihatkan bagaimana sebaran peluang menyempit menjadi puncak tajam di tengah ketika banyaknya molekul bertambah.
 
-![Gambar 5.7 Peluang relatif menemukan suatu fraksi molekul di separuh kiri wadah, untuk 10, 100, dan 1000 molekul. Makin banyak molekul, makin tajam puncaknya di 0,5. Untuk satu mol molekul, penyimpangan dari sebaran merata praktis tidak pernah teramati.](fig/binomial.png){width=72%}
+![Gambar 5.7 Peluang relatif menemukan suatu fraksi molekul di separuh kiri wadah, untuk 10, 100, dan 1000 molekul. Makin banyak molekul, makin tajam puncaknya di 0,5. Untuk satu mol molekul, penyimpangan dari sebaran merata praktis tidak pernah teramati.](fig/b05-binomial.png){width=72%}
 
 Inilah makna statistik hukum kedua. Gas tidak memuai karena ada gaya yang mendorongnya, melainkan karena keadaan "tersebar merata" dapat dicapai dengan jumlah cara yang luar biasa lebih banyak daripada keadaan "terkumpul". Molekul yang bergerak acak hampir pasti berakhir dalam keadaan yang paling banyak caranya. Proses kebalikannya tidak mustahil secara mutlak, tetapi peluangnya begitu kecil sehingga tidak akan pernah teramati selama umur semesta.
 

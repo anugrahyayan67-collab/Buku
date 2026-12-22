@@ -16,11 +16,19 @@ Bandingkan dua gas pada suhu dan tekanan sama. Jadikan penyimpangan dari model i
 - 4.8 Persamaan teknik
 - 4.9 Fluida superkritis
 
-## Cara mengajar (Rev04, yang didahulukan bila berbeda)
-Tandai satu titik tempat Z mendekati satu. Uji titik di kiri dan kanannya sebelum memutuskan seberapa luas model ideal layak dipakai. Topik mengikuti rancangan Induk 03. Paragraf di bawah tiap daftar memperbarui cara mengajarkan bagian yang sulit. Jika urutan penjelasan berbeda, ikuti revisi ini.
+## Titik berangkat dari Rev04
+Tandai satu titik tempat Z mendekati satu. Uji titik di kiri dan kanannya sebelum memutuskan seberapa luas model ideal layak dipakai.
 
 ## Gambar dan latihan
 Gambarkan Z terhadap p dengan garis acuan satu. Minta pembaca menemukan daerah tempat dua pengaruh dapat saling mengimbangi. Simpan penjelasan katup gas untuk Bab 6.
 
 ## Perbaikan khusus
 Dari subbab 2.9 lama, sisakan hanya pengamatan bahwa gas mendingin setelah melewati katup. Penjelasannya di Bab 6. Jangan memakai entalpi di bab ini.
+
+## Astra 06 · Satu titik yang tampak ideal
+
+Pilih satu baris data yang nilai Z-nya mendekati satu. Perlihatkan bentuk grafik di kedua sisi sebelum membicarakan gaya tarik atau volume yang tak dapat ditempati. Hitung konsekuensinya pada besaran yang benar-benar akan diprediksi.
+
+**Uji setelah contoh.** Jika Z sama dengan satu pada satu tekanan, volume molar di titik itu cocok dengan prediksi ideal. Data tersebut belum menentukan kemiringan kurva atau besarnya penyimpangan pada tekanan lain. Minta satu pengukuran di masing-masing sisi.
+
+Gunakan kasus ini untuk menilai penalaran. Jika sudah terwakili, periksa pembahasannya dan hindari latihan ganda. Angka pada kartu berfungsi sebagai ilustrasi.

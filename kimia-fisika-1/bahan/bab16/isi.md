@@ -45,7 +45,7 @@ Dari Bab 7: kerja bukan-ekspansi maksimum $-\Delta G$ dan $(\partial G/\partial 
 
 Setiap reaksi redoks dapat dipecah menjadi dua **reaksi setengah sel**: oksidasi, yang melepaskan elektron, dan reduksi, yang menerimanya. Dalam sel elektrokimia, keduanya berlangsung di tempat terpisah, pada dua **elektrode**. Elektrode tempat oksidasi terjadi disebut **anode**; tempat reduksi, **katode**. Elektron mengalir lewat kawat di luar dari anode ke katode, dan muatan di dalam larutan dibawa oleh ion lewat **jembatan garam** (biasanya gel berisi KCl atau KNO₃), yang menjaga kedua larutan tetap netral tanpa membiarkan keduanya bercampur.
 
-![Gambar 13.1 Sel Daniell. Seng teroksidasi di anode (kiri) dan ion tembaga tereduksi di katode (kanan). Elektron mengalir lewat kawat luar; jembatan garam menutup rangkaian di dalam.](fig/daniell.png){width=76%}
+![Gambar 13.1 Sel Daniell. Seng teroksidasi di anode (kiri) dan ion tembaga tereduksi di katode (kanan). Elektron mengalir lewat kawat luar; jembatan garam menutup rangkaian di dalam.](fig/b13-daniell.png){width=76%}
 
 Sel ditulis dengan **diagram sel**, notasi singkat yang disepakati IUPAC. Anode ditulis di kiri, katode di kanan; garis tegak tunggal | menandai batas fasa, dan garis ganda ‖ menandai jembatan garam. Sel Daniell pada Gambar 13.1 ditulis
 
@@ -151,7 +151,7 @@ Tabel ini adalah deret volta Kimia Dasar yang diberi angka. Zat di bagian atas k
 
 Gambar 13.2 menyusun tabel yang sama sebagai tangga. Potensial sel standar dari dua pasangan mana pun adalah jarak tegak di antara kedua anak tangga, dengan pasangan yang lebih tinggi sebagai katode. Tangga ini juga memperlihatkan betapa jauhnya litium dan natrium dari pasangan lain: lebih dari 2 V di bawah hidrogen, alasan logam-logam ini bereaksi hebat dengan air dan alasan litium dipilih untuk baterai bertegangan tinggi (subbab 13.8).
 
-![Gambar 13.2 Tangga potensial elektrode standar dari Tabel 13.1. Makin tinggi letak pasangan, makin kuat bentuk teroksidasinya sebagai pengoksidasi; makin rendah, makin kuat bentuk tereduksinya sebagai pereduksi. Potensial sel adalah jarak antara dua anak tangga, misalnya 1,102 V untuk sel Daniell.](fig/tangga.png){width=86%}
+![Gambar 13.2 Tangga potensial elektrode standar dari Tabel 13.1. Makin tinggi letak pasangan, makin kuat bentuk teroksidasinya sebagai pengoksidasi; makin rendah, makin kuat bentuk tereduksinya sebagai pereduksi. Potensial sel adalah jarak antara dua anak tangga, misalnya 1,102 V untuk sel Daniell.](fig/b13-tangga.png){width=86%}
 
 ::: {.contoh}
 **Contoh 13.3 · Logam mana yang larut dalam asam?**
@@ -220,7 +220,7 @@ $$
 
 Gambar 13.3 memperlihatkan seluruh riwayat pengosongan sel Daniell yang dimulai dari [Zn²⁺] = [Cu²⁺] = 1 mol L⁻¹. Karena *E* bergantung pada **logaritma** *Q*, tegangan hampir datar selama sebagian besar umur sel: setelah separuh Cu²⁺ bereaksi tegangan baru turun 14 mV, setelah 99 persen turun 68 mV. Penurunan tajam hanya terjadi pada persen-persen terakhir, ketika [Cu²⁺] mendekati nol dan logaritmanya menuju minus tak hingga.
 
-![Gambar 13.3 Potensial sel Daniell selama pengosongan, dihitung dengan persamaan Nernst. Tegangan hampir tetap sampai pereaksi hampir habis, lalu jatuh tajam.](fig/pengosongan.png){width=80%}
+![Gambar 13.3 Potensial sel Daniell selama pengosongan, dihitung dengan persamaan Nernst. Tegangan hampir tetap sampai pereaksi hampir habis, lalu jatuh tajam.](fig/b13-pengosongan.png){width=80%}
 
 Persamaan Nernst juga berlaku untuk setiap setengah sel terhadap SHE. Untuk setengah reaksi $\text{Ox} + n\text{e}^- \rightarrow \text{Red}$:
 
@@ -230,7 +230,7 @@ $$
 
 Bentuk ini paling berguna untuk setengah reaksi yang melibatkan H⁺, karena potensialnya bergantung pada pH. Untuk elektrode hidrogen pada tekanan H₂ 1 bar, $E = -(RT/F)\ln(1/a_{\text{H}^+}) = -0{,}059\,16\ \text{pH}$. Untuk elektrode oksigen, $E = 1{,}229 - 0{,}059\,16\ \text{pH}$. Kedua garis sejajar dan berjarak 1,229 V pada setiap pH. Gambar 13.4 memperlihatkan maknanya.
 
-![Gambar 13.4 Jendela kestabilan air pada 25 °C dan tekanan gas 1 bar. Di atas garis atas, air dioksidasi menjadi O₂; di bawah garis bawah, air direduksi menjadi H₂. Pengoksidasi yang potensialnya di atas jendela atau pereduksi yang potensialnya di bawahnya secara termodinamika tidak stabil dalam air.](fig/airstabil.png){width=72%}
+![Gambar 13.4 Jendela kestabilan air pada 25 °C dan tekanan gas 1 bar. Di atas garis atas, air dioksidasi menjadi O₂; di bawah garis bawah, air direduksi menjadi H₂. Pengoksidasi yang potensialnya di atas jendela atau pereduksi yang potensialnya di bawahnya secara termodinamika tidak stabil dalam air.](fig/b13-airstabil.png){width=72%}
 
 ::: {.contoh}
 **Contoh 13.6 · Permanganat pada pH berbeda**
@@ -323,7 +323,7 @@ Dalam titrasi Fe²⁺ dengan Ce⁴⁺ dalam asam sulfat, $E^\circ(\text{Ce}^{4+}
 **Memahami hasil.** Pada titik ekivalen, perbandingan [Fe²⁺]/[Fe³⁺] sekitar $1/\sqrt{K} \approx 10^{-7}$: reaksi tuntas sampai sepersepuluh juta. Potensial larutan melompat hampir 0,8 V di sekitar titik ekivalen (Gambar 13.5), karena yang menentukan potensial berpindah dari pasangan besi ke pasangan cerium. Lompatan inilah yang dideteksi oleh indikator redoks atau elektrode platina. Reaksi titrasi yang baik memerlukan selisih *E*° paling sedikit sekitar 0,3–0,4 V.
 :::
 
-![Gambar 13.5 Kurva titrasi Fe²⁺ dengan Ce⁴⁺, dihitung dengan persamaan Nernst. Sebelum titik ekivalen, potensial ditentukan oleh pasangan Fe³⁺/Fe²⁺; sesudahnya oleh Ce⁴⁺/Ce³⁺. Di titik ekivalen, potensial adalah rata-rata kedua *E*°, 1,19 V, dan antara 99,9 dan 100,1 persen potensial melompat dari 0,95 V ke 1,43 V.](fig/titrasi.png){width=80%}
+![Gambar 13.5 Kurva titrasi Fe²⁺ dengan Ce⁴⁺, dihitung dengan persamaan Nernst. Sebelum titik ekivalen, potensial ditentukan oleh pasangan Fe³⁺/Fe²⁺; sesudahnya oleh Ce⁴⁺/Ce³⁺. Di titik ekivalen, potensial adalah rata-rata kedua *E*°, 1,19 V, dan antara 99,9 dan 100,1 persen potensial melompat dari 0,95 V ke 1,43 V.](fig/b13-titrasi.png){width=80%}
 
 ::: {.kuis}
 **Kuis cepat 13.5** Suatu reaksi sel mempunyai *E*° = 0 V. Berapa tetapan kesetimbangannya? Apakah sel ini dapat menghasilkan listrik?
@@ -343,7 +343,7 @@ $$
 
 Ini cara yang sangat elegan: tiga besaran termodinamika utama sebuah reaksi, $\Delta_\text{r}G$, $\Delta_\text{r}S$, dan $\Delta_\text{r}H$, diperoleh dari voltmeter dan termometer saja, tanpa kalorimeter. Dan karena tegangan dapat diukur sangat teliti, hasilnya sering lebih baik daripada pengukuran kalorimetri langsung.
 
-![Gambar 13.6 Potensial standar sel Pt|H₂|HCl|AgCl|Ag terhadap suhu (titik: pengukuran klasik Bates dan Bower; kurva: polinom kuadrat). Garis putus-putus adalah garis singgung di 25 °C, yang kemiringannya memberi $\Delta_\text{r}S^\circ$.](fig/ET.png){width=70%}
+![Gambar 13.6 Potensial standar sel Pt|H₂|HCl|AgCl|Ag terhadap suhu (titik: pengukuran klasik Bates dan Bower; kurva: polinom kuadrat). Garis putus-putus adalah garis singgung di 25 °C, yang kemiringannya memberi $\Delta_\text{r}S^\circ$.](fig/b13-ET.png){width=70%}
 
 ::: {.contoh}
 **Contoh 13.11 · Termodinamika lengkap dari satu sel**
@@ -438,7 +438,7 @@ Pada 25 °C, sebuah pH meter menunjukkan 0,4120 V dalam penyangga pH 7,00. Dalam
 **Memahami hasil.** Satu satuan pH setara 59 mV. Untuk mengukur pH sampai 0,01, tegangan harus diukur sampai 0,6 mV, dan suhu harus diperhatikan, karena kemiringan $RT\ln10/F$ berubah 0,2 mV per derajat per satuan pH. pH meter yang baik menyertakan sensor suhu untuk mengoreksinya secara otomatis (Gambar 13.7).
 :::
 
-![Gambar 13.7 Garis kalibrasi pH meter: potensial sel elektrode kaca terhadap pH, dengan titik kalibrasi pH 7,00 pada 0,4120 V. Kemiringan $RT\ln10/F$ bergantung pada suhu, sehingga garis 25 °C dan 40 °C berpotongan di titik kalibrasi tetapi menyimpang makin jauh darinya.](fig/phmeter.png){width=80%}
+![Gambar 13.7 Garis kalibrasi pH meter: potensial sel elektrode kaca terhadap pH, dengan titik kalibrasi pH 7,00 pada 0,4120 V. Kemiringan $RT\ln10/F$ bergantung pada suhu, sehingga garis 25 °C dan 40 °C berpotongan di titik kalibrasi tetapi menyimpang makin jauh darinya.](fig/b13-phmeter.png){width=80%}
 
 ::: {.kuis}
 **Kuis cepat 13.7** Mengapa pH meter yang dikalibrasi pada 25 °C memberi pembacaan yang salah bila sampelnya pada 40 °C, walaupun tetapannya tidak berubah?
@@ -520,7 +520,7 @@ Bila semua garis digambar, peta besi terbagi menjadi tiga jenis daerah (Gambar 1
 * **korosi**: daerah Fe²⁺ dan Fe³⁺ terlarut, tempat besi larut terus-menerus;
 * **pasivasi**: daerah Fe(OH)₃ (yang mengering menjadi Fe₂O₃) dan Fe(OH)₂. Di sini besi tetap teroksidasi, tetapi hasilnya padatan yang dapat menutup permukaan.
 
-![Gambar 13.8 Diagram Pourbaix besi yang disederhanakan pada 25 °C, dengan aktivitas ion terlarut 10⁻⁶ (hanya Fe, Fe²⁺, Fe³⁺, Fe(OH)₂, dan Fe(OH)₃). Garis putus-putus adalah batas kestabilan air (Gambar 13.4). Titik pada pH 7 menandai potensial O₂/H₂O di air netral yang jenuh udara.](fig/pourbaix.png){width=82%}
+![Gambar 13.8 Diagram Pourbaix besi yang disederhanakan pada 25 °C, dengan aktivitas ion terlarut 10⁻⁶ (hanya Fe, Fe²⁺, Fe³⁺, Fe(OH)₂, dan Fe(OH)₃). Garis putus-putus adalah batas kestabilan air (Gambar 13.4). Titik pada pH 7 menandai potensial O₂/H₂O di air netral yang jenuh udara.](fig/b13-pourbaix.png){width=82%}
 
 ### Membaca peta: mengapa besi berkarat, dan bagaimana mencegahnya
 

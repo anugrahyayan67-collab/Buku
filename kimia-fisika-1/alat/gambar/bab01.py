@@ -1,4 +1,4 @@
-"""Gambar 1.1 dan 1.2. Jalankan dari paket hasil dengan Python dan matplotlib."""
+"""Gambar 1.1 sampai 1.4. Jalankan dari paket hasil dengan Python dan matplotlib."""
 from pathlib import Path
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch,Rectangle
@@ -38,8 +38,70 @@ for x,t,v in [(2.4,'Tekanan ukur','2,00 bar'),(7.6,'Tekanan absolut','3,00 bar')
     line([x-1.3,x+1.3],[2.73]*2,r,w=3)
 label(5,2.94,'Selaput',11)
 line([3.75,6.25],[2.73]*2,ink,':',1)
+# Dua jarak pada satu skala, titik akhir p yang sama.
+f.set_size_inches(7.4,5.47)
+a.set_ylim(-2.48,5)
+a.add_patch(FancyBboxPatch((.29,-2.33),9.42,2.31,boxstyle='round,pad=0,rounding_size=.12',fc='#fff8ee',ec='none',zorder=-3))
+for j,t in enumerate(('0','1,00','2,00','3,00')):
+    x=1+2.66*j
+    if j!=2: line([x,x],[-2.04,-.81],c='#a79687',ls=':',w=1.15)
+    label(x,-.64,t,11,True)
+    line([x,x],[-.77,-.93],w=1.1)
+for x,t in ((1,'Vakum'),(3.66,'Udara'),(8.98,'Gas')):
+    label(x,-.27,t,11)
+line([1,8.98],[-.85]*2,w=1.3)
+for x,h,txt,c in ((3.66,-1.30,'Tekanan ukur  2,00 bar',r),(1,-2.00,'Tekanan absolut  3,00 bar',ink)):
+    a.annotate('',(8.98,h),(x,h),arrowprops=dict(arrowstyle='|-|',color=c,lw=1.9,shrinkA=0,shrinkB=0))
+    a.text((8.98+x)/2,h,txt,ha='center',va='center',fontsize=11,weight='bold',color=c,bbox=dict(edgecolor='none',facecolor='#fff8ee',pad=3))
 save('dua-acuan.png')
-# Gambar lama digambar ulang agar kaki bawah barometer terbuka ke bak.
+# Gambar 1.2. Simbol mewakili jumlah zat, bukan jalur atau cuplikan dinamika.
+start()
+f.set_size_inches(7.4,4.24)
+a.set_ylim(-.18,5.58)
+x0=2.44
+length=5
+h=1.11
+x1=x0+length
+xm=(x0+x1)*.5
+a.text(.08,5.27,'Pilihan sampel',weight='bold',fontsize=11.3,va='center')
+label((x0+x1)/2,5.27,'Daerah yang diamati',11.4,True)
+label(8.76,5.27,'Volume per mol',11.3,True)
+line([.07,9.95],[5.02,5.02],w=.9)
+groups=(
+    (3.69,'Semula','4,80 L','0,200 mol','24,0 L/mol'),
+    (2.04,'Ada sekat','2,40 L','0,100 mol','24,0 L/mol'),
+    (.39,'Ada piston','2,40 L','0,200 mol','12,0 L/mol'))
+# Titik di bagian kiri dan kanan sengaja tidak membentuk kisi kristal.
+near=[(.11,.23),(.09,.74),(.28,.47),(.35,.81),(.50,.20),(.56,.61),(.68,.79),(.78,.30),(.90,.63),(.95,.18)]
+far=[(.08,.44),(.15,.8),(.23,.19),(.38,.76),(.43,.4),(.57,.18),(.66,.62),(.79,.84),(.83,.32),(.94,.67)]
+dense=[(.08,.18),(.09,.79),(.13,.46),(.23,.69),(.25,.25),(.33,.88),(.36,.46),(.43,.14),(.47,.67),(.53,.4),(.57,.86),(.61,.14),(.66,.57),(.71,.82),(.73,.31),(.81,.55),(.83,.18),(.92,.83),(.96,.40),(.48,.91)]
+for j,(low,title,vol,amount,ratio) in enumerate(groups):
+    a.text(.1,low+.88,title,fontsize=12,weight='bold',va='center')
+    a.text(.1,low+.52,vol,fontsize=11,va='center')
+    a.text(.1,low+.18,amount,fontsize=11,va='center')
+    a.add_patch(Rectangle((x0,low),length if j==0 else length/2,h,facecolor='#fff1d6',edgecolor=ink,linewidth=1.3))
+    if j:
+        a.add_patch(Rectangle((xm,low),length/2,h,facecolor='white',edgecolor=ink,linewidth=1.3))
+    if j==2:
+        a.add_patch(Rectangle((xm,low),.13,h,facecolor=ink,edgecolor=ink))
+        line([xm+.13,x1+.1],[low+.5*h]*2,c='#7b6b66',w=4)
+        a.annotate('',xy=(xm+.45,low+.79*h),xytext=(x1-.47,low+.79*h),arrowprops=dict(arrowstyle='-|>',lw=1.45,color=ink))
+    if j==1:
+        line([xm,xm],[low-.12,low+h+.12],w=2.6)
+    for x,y0 in (dense if j==2 else near):
+        a.scatter(x0+length*x/2,low+y0*h,s=33,c=r,edgecolors=ink,lw=.45,zorder=4)
+    if j<2:
+        for x,y0 in far:
+            a.scatter(xm+length*x/2,low+y0*h,s=33,c='white' if j==1 else r,edgecolors='#837878' if j==1 else ink,lw=.80 if j==1 else .45,zorder=4)
+    label(8.76,low+.53*h,ratio,12.5,True)
+    if j<2: line([.1,9.95],[low-.26]*2,c='#dfcabc',w=.65)
+a.scatter(1.09,-.012,s=30,c=r,edgecolors=ink,lw=.4)
+a.text(1.28,-.012,'0,010 mol ikut dihitung',va='center',fontsize=10)
+a.scatter(5.24,-.012,s=30,facecolors='white',edgecolors='#837878',lw=.8)
+a.text(5.42,-.012,'0,010 mol di luar bagian yang diamati',va='center',fontsize=10)
+save('sekat-piston.png')
+
+# Gambar 1.3. Gambar lama digambar ulang agar kaki bawah barometer terbuka ke bak.
 start()
 label(2.2,4.73,'Barometer',14,True)
 label(7.3,4.73,'Manometer ujung terbuka',14,True)
@@ -74,7 +136,7 @@ label(7.8,2.63,'Δh')
 label(7.3,.23,'p gas = p udara + ρgΔh',11)
 save('manometer.png')
 
-# Gambar 1.3. Prediksi pada p absolut tetap dan satu bacaan rekaan.
+# Gambar 1.4. Prediksi pada p absolut tetap dan satu bacaan rekaan.
 from matplotlib.ticker import FuncFormatter
 import numpy as np
 x=np.array([.98,1,1.02])

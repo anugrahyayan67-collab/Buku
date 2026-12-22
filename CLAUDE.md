@@ -16,6 +16,11 @@ Repo ini berisi naskah buku sains berbahasa Indonesia untuk mahasiswa kimia, dib
 ## Pedoman utama penyusun (wajib dibaca utuh)
 **`PANDUAN-SEPTIAN.md`** adalah arahan Septian untuk seluruh seri kimia. Sebelum menulis atau menyunting bab mana pun, baca sampai penanda "Akhir arahan Septian", termasuk kedua lampirannya. Jangan diubah atau diringkas; berkas itu salinan persis dari Septian. Untuk mutu isi dan cara mengajar, panduan ini mendahului `PANDUAN-BUKU.md` dan `PROMPT-BUKU.md`. Perintah terbaru Septian di chat tetap di atas semuanya. Sebelum menulis prosa, catat hasil membaca di laporan bab (judul sumber, bagian yang benar-benar dibaca, keputusan, lokasi penerapannya).
 
+**Astra 06** (dikirim Septian 22-12-2026) menjabarkan panduan itu untuk semua buku kimia: `panduan-astra-06/` (mulai dari `00-MULAI.txt`, lalu `ATURAN.md` dan `standar/ASTRA-06.md`). Nomor bab, palet, dan syarat kotak tetap mengikuti buku masing-masing.
+
+## Kimia Fisika 1 (susun ulang, Edisi Pertama)
+Folder `kimia-fisika-1/`, versi Astra 06. Mulai dari `00-MULAI.txt`, `LANJUT.md`, dan `serah/babNN.md`; bab Claude 10–12. Kemas ZIP: `cd kimia-fisika-1 && python3 -B alat/oper.py --kemas <ZIP baru di luar folder>`; bandingkan hasil akun lain dengan `--banding`. Alat khusus repo (pratinjau, alat Induk lama) di `alat-kf1/`. Per bab cukup simpan kemajuan; PDF buku dibuat sekali di akhir.
+
 ## Awal setiap sesi
 Jalankan `python3 status.py`, lalu baca `PROMPT-AKUN-LAIN.md` (prompt induk: konteks, daftar pekerjaan berikutnya, cara mengambil keputusan, alat, plugin). Bila penyusun hanya bilang "lanjut" atau tidak memberi perintah khusus, kerjakan butir ☐ pertama di bagian 3 berkas itu sampai tuntas, centang, commit, lalu lanjut.
 

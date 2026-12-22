@@ -55,7 +55,7 @@ dengan $V_\text{m}^\circ = RT/p$ volume molar gas ideal. Untuk gas ideal, $Z = 1
 
 Gambar 2.1 menunjukkan bagaimana *Z* berubah dengan tekanan untuk beberapa gas. Pada tekanan mendekati nol, semua kurva berawal di $Z = 1$: molekul-molekul sangat berjauhan sehingga tidak saling memengaruhi, dan semua gas berperilaku ideal. Dengan bertambahnya tekanan, gas-gas mulai berbeda. Helium dan hidrogen langsung naik di atas 1. Nitrogen turun sedikit, lalu naik. Metana dan terutama CO₂ turun jauh di bawah 1 sebelum akhirnya naik juga. Pada tekanan yang sangat tinggi, **semua** gas berakhir dengan $Z > 1$.
 
-![Gambar 2.1 Faktor kompresi beberapa gas sebagai fungsi tekanan pada 350 K, dihitung dengan persamaan van der Waals (subbab 2.3). Semua gas berperilaku ideal pada tekanan rendah. Gas yang molekulnya saling menarik kuat (CO₂, CH₄) mula-mula lebih mudah dimampatkan; pada tekanan tinggi semua gas lebih sukar dimampatkan daripada gas ideal.](fig/kompresi.png){width=76%}
+![Gambar 2.1 Faktor kompresi beberapa gas sebagai fungsi tekanan pada 350 K, dihitung dengan persamaan van der Waals (subbab 2.3). Semua gas berperilaku ideal pada tekanan rendah. Gas yang molekulnya saling menarik kuat (CO₂, CH₄) mula-mula lebih mudah dimampatkan; pada tekanan tinggi semua gas lebih sukar dimampatkan daripada gas ideal.](fig/b02-kompresi.png){width=76%}
 
 Pola ini menunjukkan bahwa ada **dua** pengaruh yang bekerja berlawanan. Pengaruh pertama menurunkan *Z* dan paling terasa pada tekanan sedang. Pengaruh kedua menaikkan *Z* dan selalu menang pada tekanan tinggi. Mencari tahu kedua pengaruh itu adalah pokok subbab berikutnya.
 
@@ -92,7 +92,7 @@ $$
 
 Suku $r^{-6}$ bertanda negatif adalah tarikan dispersi, yang melemah perlahan dengan jarak. Suku $r^{-12}$ adalah tolakan, yang lemah pada jarak jauh tetapi naik sangat curam pada jarak dekat. Dua parameter menentukan seluruh kurva: σ adalah jarak tempat energi potensial nol, kira-kira diameter molekul, dan ε adalah kedalaman sumur, ukuran kekuatan tarikan (Gambar 2.2).
 
-![Gambar 2.2 Potensial Lennard-Jones untuk sepasang atom argon (σ = 0,3405 nm, ε = 1,00 kJ mol⁻¹). Pada jarak jauh atom-atom saling menarik; pada jarak lebih kecil dari σ mereka saling menolak dengan kuat. Energi terendah tercapai pada $r = 2^{1/6}\sigma$.](fig/lj.png){width=68%}
+![Gambar 2.2 Potensial Lennard-Jones untuk sepasang atom argon (σ = 0,3405 nm, ε = 1,00 kJ mol⁻¹). Pada jarak jauh atom-atom saling menarik; pada jarak lebih kecil dari σ mereka saling menolak dengan kuat. Energi terendah tercapai pada $r = 2^{1/6}\sigma$.](fig/b02-lj.png){width=68%}
 
 Sekarang pola Gambar 2.1 dapat dipahami. Pada tekanan sedang, molekul-molekul rata-rata berada di daerah tarikan, cukup dekat untuk saling merasakan, tetapi jarang sampai bertabrakan keras. Tarikan membuat gas lebih mudah dimampatkan, dan $Z < 1$. Pada tekanan tinggi, molekul-molekul terdesak sampai ke daerah tolakan, sehingga ukuran molekul yang terbatas menjadi penentu, dan $Z > 1$. Gas yang tarikannya kuat (ε besar), seperti CO₂, menunjukkan cekungan yang dalam. Gas yang tarikannya sangat lemah, seperti helium, praktis hanya merasakan tolakan, sehingga *Z* langsung naik.
 
@@ -206,7 +206,7 @@ Pada suhu tinggi, misalnya 50 °C, isoterm CO₂ mirip hiperbola Boyle, hanya se
 
 Apa yang diramalkan persamaan van der Waals untuk keadaan ini? Gambar 2.3 menunjukkan isoterm van der Waals pada beberapa suhu. Pada suhu tinggi, kurvanya mirip isoterm Andrews. Pada suhu rendah, kurvanya membentuk **lengkungan** naik-turun, sesuatu yang tidak pernah teramati pada gas yang setimbang: di bagian tengah lengkungan, tekanan naik bila volume diperbesar, dan zat yang seperti itu akan langsung runtuh.
 
-![Gambar 2.3 Isoterm van der Waals dalam variabel tereduksi (subbab 2.6). Di atas suhu kritis isotermnya mirip isoterm gas ideal. Di bawahnya muncul lengkungan; pada zat nyata, lengkungan itu diganti oleh garis mendatar pada tekanan uap, tempat gas dan cairan hidup berdampingan. Pada isoterm 0,85, garis putus-putus adalah konstruksi Maxwell: kedua luas berarsir sama besar, dan kedua ujung garis memberi volume molar cairan dan gas.](fig/isoterm.png){width=76%}
+![Gambar 2.3 Isoterm van der Waals dalam variabel tereduksi (subbab 2.6). Di atas suhu kritis isotermnya mirip isoterm gas ideal. Di bawahnya muncul lengkungan; pada zat nyata, lengkungan itu diganti oleh garis mendatar pada tekanan uap, tempat gas dan cairan hidup berdampingan. Pada isoterm 0,85, garis putus-putus adalah konstruksi Maxwell: kedua luas berarsir sama besar, dan kedua ujung garis memberi volume molar cairan dan gas.](fig/b02-isoterm.png){width=76%}
 
 Lengkungan itu bukan kegagalan persamaan, melainkan petunjuk. Maxwell menunjukkan cara mengganti lengkungan dengan garis mendatar yang sebenarnya. Garis itu ditarik pada tekanan yang membuat luas yang terpotong di atas garis sama dengan luas di bawahnya (**konstruksi Maxwell**; lihat isoterm 0,85 pada Gambar 2.3). Ujung kiri garis itu adalah volume molar cairan, ujung kanannya volume molar gas, dan tingginya adalah tekanan uap yang diramalkan persamaan van der Waals. Pada $T_\text{r} = 0{,}85$, tekanan uap itu $0{,}50\,p_\text{c}$.
 
@@ -323,7 +323,7 @@ Ada satu ujian sederhana. Pada titik kritis, faktor kompresi $Z_\text{c} = p_\te
 
 Hukum keadaan sehubungan paling berguna dalam bentuk grafik. Bila *Z* digambar terhadap $p_r$ untuk beberapa nilai $T_r$, kita memperoleh **diagram faktor kompresi umum** (Gambar 2.4): satu lembar grafik yang berlaku, secara pendekatan, untuk semua gas. Gambar ini dihitung dari persamaan van der Waals tereduksi; diagram yang dipakai di industri dibuat dari data terukur banyak gas, tetapi bentuknya sama. Tiga hal tampak sekaligus. Dekat suhu kritis ($T_r \approx 1$), *Z* turun tajam karena tarikan mendominasi. Pada $T_r$ yang tinggi, kurvanya hampir datar di sekitar 1. Pada tekanan sangat tinggi semua kurva naik di atas 1, karena volume molekul sendiri mulai menentukan.
 
-![Gambar 2.4 Diagram faktor kompresi umum menurut persamaan van der Waals tereduksi. Setiap kurva berlaku untuk semua gas pada suhu tereduksi yang sama. Di dekat titik kritis ($T_r$ = 1) penyimpangan paling besar; makin tinggi $T_r$, makin dekat gas ke perilaku ideal.](fig/zumum.png){width=80%}
+![Gambar 2.4 Diagram faktor kompresi umum menurut persamaan van der Waals tereduksi. Setiap kurva berlaku untuk semua gas pada suhu tereduksi yang sama. Di dekat titik kritis ($T_r$ = 1) penyimpangan paling besar; makin tinggi $T_r$, makin dekat gas ke perilaku ideal.](fig/b02-zumum.png){width=80%}
 
 ::: {.contoh}
 **Contoh 2.7 · Metana di tabung bertekanan, dibaca dari diagram umum**
@@ -394,7 +394,7 @@ Tabel 2.3 Koefisien virial kedua dan suhu Boyle.
 
 Gambar 2.5 memperlihatkan bentuk khas *B*(*T*) yang dicocokkan pada data Tabel 2.3. Semua gas mengikuti pola yang sama: sangat negatif pada suhu rendah, naik melewati nol di suhu Boyle, lalu mendatar pada nilai positif kecil yang mencerminkan volume molekul. Yang membedakan gas hanyalah **letak** kurvanya. CO₂, yang tarikannya kuat, baru mencapai *B* = 0 di atas 700 K; helium, yang hampir tanpa tarikan, sudah positif bahkan di 273 K.
 
-![Gambar 2.5 Koefisien virial kedua terhadap suhu, dari rumus $B = b' - a'/T$ yang dicocokkan pada nilai *B* di 273 K dan suhu Boyle terukur (Tabel 2.3). Titik menandai suhu Boyle.](fig/virialB.png){width=80%}
+![Gambar 2.5 Koefisien virial kedua terhadap suhu, dari rumus $B = b' - a'/T$ yang dicocokkan pada nilai *B* di 273 K dan suhu Boyle terukur (Tabel 2.3). Titik menandai suhu Boyle.](fig/b02-virialB.png){width=80%}
 
 ::: {.contoh}
 **Contoh 2.9 · Seberapa salah gas ideal untuk nitrogen di laboratorium?**
@@ -493,7 +493,7 @@ Karena menggantikan pelarut organik yang mencemari, CO₂ superkritis menjadi sa
 
 Gambar 2.7 memperlihatkan di mana daerah superkritis CO₂ berada pada diagram fasa. Garis uap–cair berhenti di titik kritis; di atas suhu dan tekanan kritis tidak ada lagi batas antara "cair" dan "gas". Sedikit di atas titik kritis, perubahan kecil tekanan atau suhu mengubah massa jenis fluida secara besar, dan itulah yang membuat daya larutnya dapat "disetel".
 
-![Gambar 2.7 Diagram fasa CO₂ (skala tekanan logaritmik). Garis padat–gas dan cair–gas dihitung dari persamaan Clausius–Clapeyron (Bab 8) dengan titik tripel dan titik kritis terukur. Daerah jingga adalah fluida superkritis. Pada 1 atm, CO₂ padat langsung menyublim; cair hanya ada di atas 5,2 bar.](fig/co2.png){width=76%}
+![Gambar 2.7 Diagram fasa CO₂ (skala tekanan logaritmik). Garis padat–gas dan cair–gas dihitung dari persamaan Clausius–Clapeyron (Bab 8) dengan titik tripel dan titik kritis terukur. Daerah jingga adalah fluida superkritis. Pada 1 atm, CO₂ padat langsung menyublim; cair hanya ada di atas 5,2 bar.](fig/b02-co2.png){width=76%}
 
 ::: {.contoh}
 **Contoh 2.15 · Massa jenis CO₂ superkritis**

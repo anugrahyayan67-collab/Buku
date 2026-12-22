@@ -16,7 +16,7 @@ Kembangkan dua subbab lama menjadi satu penyelidikan tentang selisih hasil model
 - 13.8 Hukum pembatas Debye–Hückel
 - 13.9 Pengujian model
 
-## Cara mengajar (Rev04, yang didahulukan bila berbeda)
+## Titik berangkat dari Rev04
 Tulis keadaan standar di samping setiap nilai aktivitas. Minta pembaca memeriksa apakah perbedaan dua nilai berasal dari perubahan larutan atau perubahan acuan.
 
 ## Gambar dan latihan
@@ -24,3 +24,11 @@ Bandingkan NaCl dan CaCl₂ pada molalitas sama, lalu pada kekuatan ion sama. Mi
 
 ## Perbaikan khusus
 Contoh 10.16 lama membandingkan NaCl 0,0010 mol/kg dengan CaCl₂ 0,010 mol/kg, jadi dua variabel berubah sekaligus. Tambahkan pembanding terkendali: molalitas sama, lalu kekuatan ion sama. Nilai "terukur" harus bersumber, dengan suhu dan skalanya. Bahan lama hanya dua subbab, jadi subbab yang belum punya bahan perlu diisi.
+
+## Astra 06 · Jumlah ion dan keadaan lingkungannya
+
+Pindahkan pelajaran dua gelas 4.12 ke larutan elektrolit. Pilih skala konsentrasi, tulis semua ion beserta muatannya sebelum menjumlahkan, lalu jelaskan peran keadaan standar terhadap aktivitas. Bedakan koefisien rata-rata ion dari aktivitas ion tunggal.
+
+**Uji setelah contoh.** Bandingkan NaCl dan CaCl₂ dengan molalitas analitis b yang sama dan anggap terdisosiasi lengkap. Dengan definisi kekuatan ion molal berdimensi, hasilnya b dan 3b. Faktor tiga muncul dari setengah kali (4b + 2b). Jika memakai bentuk tak berdimensi, bagi masing-masing dengan molalitas standar.
+
+Gunakan kasus ini untuk menilai penalaran. Jika sudah terwakili, periksa pembahasannya dan hindari latihan ganda. Angka pada kartu berfungsi sebagai ilustrasi.

@@ -15,7 +15,7 @@ Kembali ke aroma parfum dari pembuka lama. Pisahkan kelajuan sepanjang lintasan,
 - 3.7 Difusi dan aliran
 - 3.8 Efusi dan hukum Graham
 
-## Cara mengajar (Rev04, yang didahulukan bila berbeda)
+## Titik berangkat dari Rev04
 Arsir selang kelajuan yang sama lebarnya pada dua kurva. Bandingkan luasnya sebelum memperkenalkan integral agar tinggi kurva tidak dibaca sebagai jumlah molekul.
 
 ## Gambar dan latihan
@@ -23,3 +23,11 @@ Tampilkan jejak satu molekul dan sebaran banyak molekul pada skala berbeda. Pemb
 
 ## Perbaikan khusus
 Pembuka parfum lama dipertahankan sebagai teka-teki, tetapi hapus anggapan bahwa semua molekul pewangi berkelajuan serupa dengan nitrogen dan bahwa aroma tidak pernah mencapai seberang ruangan tanpa angin. Bedakan jarak tempuh, perpindahan acak, dan pengangkutan oleh arus udara. Waktu tercium juga bergantung pada ambang deteksi.
+
+## Astra 06 · Satu tumbukan, banyak lintasan
+
+Gunakan bagian 3 pedoman Astra 06 untuk 3.1–3.2. Gambar kaki perjalanan ke dinding seberang dan kembali. Saat membahas aroma, bedakan perubahan arah tumbukan, jarak tempuh dan perpindahan bersih. Kelajuan besar tidak menentukan waktu tiba di ujung ruangan.
+
+**Uji setelah contoh.** Jika hanya jarak antardinding dibagi dua pada model lenting dengan komponen kecepatan sama, impuls tiap tumbukan tetap dan waktu antarkunjungan menjadi separuh. Gaya rata-rata pada dinding menjadi dua kali. Untuk banyak molekul, sebut apa yang dibandingkan pada suhu sama.
+
+Gunakan kasus ini untuk menilai penalaran. Jika sudah terwakili, periksa pembahasannya dan hindari latihan ganda. Angka pada kartu berfungsi sebagai ilustrasi.

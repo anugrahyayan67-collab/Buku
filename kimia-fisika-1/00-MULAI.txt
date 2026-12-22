@@ -1,16 +1,21 @@
-KIMIA FISIKA 1  /  INDUK 02  /  EDISI PERTAMA, SUSUN ULANG
+KIMIA FISIKA 1  •  TERMODINAMIKA KIMIA
+Edisi Pertama  /  Astra 06  /  Proyek lengkap untuk diteruskan
+22 Desember 2026
 
-Proyek ini sama untuk semua akun. Baca LANJUT.md (keadaan terakhir), standar/PANDUAN-SEPTIAN.md sampai penanda
-akhirnya (pedoman utama), lalu ATURAN.md (cara kerja).
-Kerjakan hanya bab yang diminta di chat, sampai lolos alat/gerbang.py.
+UNTUK AI YANG MENERIMA ZIP INI
 
-PROMPT.md                   prompt siap tempel
-ATURAN.md, KESEPAKATAN.md   aturan aktif, simbol, istilah
-RANCANGAN-Rev04.txt         rancangan utuh dari Septian
-standar/                    gaya bahasa, narasi, cara mengajar, visual, audit, panduan seri
-kartu/  bahan/  kerja/      tugas, naskah lama, dan daftar butir tiap bab
-babNN/  lampiran/           naskah baru
-sumber/  laporan/           bukti dan catatan
-lama/  lampiran-lama/       skrip gambar dan lampiran lama
+Baca instruksi terbaru Septian di chat. Jika baru menerima proyek, jelaskan singkat di mana posisi pekerjaan dan tunggu penugasan. Jika tugasnya sudah jelas, langsung kerjakan. Untuk menyalin perintah singkat, buka PROMPT.md.
 
-Selalu kembalikan satu ZIP proyek lengkap. Akun tidak tersinkron otomatis. Claude yang menggabungkan.
+Tujuan buku ini adalah membantu mahasiswa kimia yang belajar sendiri mengikuti alasan seorang ilmuwan. Mulailah dari hal yang bisa diamati. Tahan sebentar di tempat pembaca mungkin salah menyimpulkan. Perlihatkan bukti atau langkah yang kurang sebelum beralih ke konsep berikutnya. Sediakan jalan untuk menguji kesimpulan itu. Kedalaman, alur, gambar, dan ketepatan ilmiah sama pentingnya.
+
+URUTAN KERJA
+
+1. Buka LANJUT.md dan catatan terbaru serah/babNN.md bila ada. Ganti NN dengan dua digit nomor bab, misalnya 03. Periksa laporan dan naskah yang benar-benar ada. Jangan menimpa naskah baru dengan PDF lama.
+2. Baca standar/PANDUAN-SEPTIAN.md sampai akhir, termasuk dua lampiran dan ketiga versi 4.12. Lalu baca standar/ASTRA-06.md. Di sana ada contoh kalimat sebelum dan sesudah disunting serta alasan perubahannya.
+3. Buka ATURAN.md dan ikuti daftar bacaan di sana. PETA-ATURAN.md menjelaskan fungsi setiap panduan. Baca rancangan utuh sebelum memakai kartu. Rancangan dan kartu adalah batas minimal cakupan.
+4. Untuk contoh yang sudah diterapkan, baca bab01/a-batas.md sampai g-pengukuran.md, lalu z-akhir.md. Amati khususnya perbandingan di 1.3, alasan pengukuran di 1.4 dan cara menilai bukti di 1.7. Jangan meniru pola kalimatnya secara mekanis.
+5. Kerjakan bagian yang ditugaskan secara utuh. Perbarui sumber, catatan pemeriksaan dan titik lanjut. Kembalikan satu ZIP seluruh proyek, termasuk berkas yang tidak berubah. Lihat PEMBAGIAN.md untuk alih tugas dan perbandingan antarakun. Jangan membuat PDF bab kecuali diminta.
+
+Pada dasar Astra 06, Bab 1, 2, 4 dan 10 sudah berupa draf baru. Bab lain memiliki rancangan dan bahan. Status terkini mengikuti catatan pekerjaan setelah paket ini diterima. Belum ada persetujuan cetak. Folder arsip berisi naskah dan arahan terdahulu untuk pembanding.
+
+Kalau hanya ingin membaca hasil di ponsel, mulai dari bab01/a-batas.md. Kalau ingin mengoper, kirim ZIP ini utuh bersama satu perintah dari PROMPT.md. Tidak dibutuhkan tautan repo atau chat sebelumnya.

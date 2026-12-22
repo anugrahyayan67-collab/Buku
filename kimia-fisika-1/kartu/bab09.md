@@ -16,7 +16,7 @@ Mulai dari biaya menghitung perubahan entropi seluruh lingkungan untuk setiap pe
 - 9.8 Gibbs–Helmholtz
 - 9.9 Pengaruh tekanan dan Gibbs reaksi standar
 
-## Cara mengajar (Rev04, yang didahulukan bila berbeda)
+## Titik berangkat dari Rev04
 Dahulukan kemiringan pada tekanan tetap sebelum diferensial total. Tunjukkan satu irisan permukaan Gibbs dan beri label pada variabel yang ditahan tetap.
 
 ## Gambar dan latihan
@@ -24,3 +24,11 @@ Baca satu kurva energi Gibbs molar pada tekanan tetap sebelum membahas empat pot
 
 ## Perbaikan khusus
 Tunjukkan kembali arti koefisien Joule–Thomson lewat hubungan sifat termodinamika. Contoh pembacaan kurva Gibbs ada di RANCANGAN halaman 12–13.
+
+## Astra 06 · Dua cara mengubah energi Gibbs
+
+Gambarkan kurva energi Gibbs molar terhadap suhu pada tekanan tetap. Lalu ganti sumbu mendatar menjadi tekanan pada suhu tetap. Kaitkan masing-masing kemiringan dengan −Sₘ dan Vₘ untuk satu fase dengan komposisi tetap. Bawa keduanya ke batas fase di 10.3.
+
+**Uji setelah contoh.** Pada suhu tetap, kenaikan tekanan kecil menambah Gₘ fase bervolume molar besar lebih banyak. Jika kedua fase semula setimbang, fase dengan Vₘ lebih kecil kini lebih stabil di antara keduanya. Jika suhu turut berubah, pertimbangkan pula suku entropi.
+
+Gunakan kasus ini untuk menilai penalaran. Jika sudah terwakili, periksa pembahasannya dan hindari latihan ganda. Angka pada kartu berfungsi sebagai ilustrasi.

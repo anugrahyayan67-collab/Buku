@@ -31,7 +31,7 @@ Tabel 2.4 Koefisien Joule–Thomson pada 1 atm dan suhu inversi.
 
 Persamaan van der Waals juga meramalkan di mana μ$_\text{JT}$ berganti tanda. Kumpulan titik dengan μ$_\text{JT}$ = 0 membentuk **kurva inversi** (Gambar 2.6). Di dalam kurva, gas mendingin saat memuai melalui katup; di luarnya, gas memanas. Pada tekanan rendah, kurva memotong sumbu suhu di dua titik: suhu inversi atas $T_\text{inv} = 2a/Rb$ (yaitu dua kali suhu Boyle van der Waals) dan suhu inversi bawah yang jauh lebih rendah.
 
-![Gambar 2.6 Kurva inversi Joule–Thomson menurut persamaan van der Waals dalam variabel tereduksi. Di daerah biru μ$_\text{JT}$ > 0, sehingga pemuaian melalui katup mendinginkan gas; inilah daerah kerja mesin pencair gas. Di luarnya gas memanas.](fig/inversi.png){width=74%}
+![Gambar 2.6 Kurva inversi Joule–Thomson menurut persamaan van der Waals dalam variabel tereduksi. Di daerah biru μ$_\text{JT}$ > 0, sehingga pemuaian melalui katup mendinginkan gas; inilah daerah kerja mesin pencair gas. Di luarnya gas memanas.](fig/b02-inversi.png){width=74%}
 
 ::: {.contoh}
 **Contoh 2.13 · Suhu inversi nitrogen dan pendinginan sekali tahap**
@@ -215,7 +215,7 @@ Bagaimana kalor reaksi diukur? Ada dua jenis kalorimeter utama, dan perbedaannya
 
 **Bom kalorimeter** adalah wadah baja tebal bervolume tetap, diisi zat yang akan dibakar dan oksigen bertekanan tinggi, lalu direndam dalam air di dalam bejana terisolasi (Gambar 4.1). Zat dinyalakan dengan kawat listrik, dan kenaikan suhu air diukur. Karena volume tetap, tidak ada kerja ekspansi, dan kalor yang diukur sama dengan **Δ*U***. Bom kalorimeter dipakai untuk reaksi pembakaran, termasuk untuk mengukur kandungan energi makanan dan bahan bakar. Δ*H* kemudian dihitung dengan (4.3).
 
-![Gambar 4.1 Skema bom kalorimeter. Sampel dibakar dalam oksigen di dalam bom baja bervolume tetap; kalor yang dilepaskan diserap air dan bom, dan kenaikan suhunya diukur dengan termometer. Karena volume tetap, kalor yang terukur sama dengan Δ*U*.](fig/bom.png){width=60%}
+![Gambar 4.1 Skema bom kalorimeter. Sampel dibakar dalam oksigen di dalam bom baja bervolume tetap; kalor yang dilepaskan diserap air dan bom, dan kenaikan suhunya diukur dengan termometer. Karena volume tetap, kalor yang terukur sama dengan Δ*U*.](fig/b04-bom.png){width=60%}
 
 **Kalorimeter tekanan tetap**, dalam bentuk paling sederhana berupa dua gelas plastik busa bertumpuk dengan tutup dan termometer, dipakai untuk reaksi dalam larutan: penetralan, pelarutan, pengendapan. Karena terbuka ke atmosfer, kalor yang diukur sama dengan **Δ*H***.
 
@@ -335,7 +335,7 @@ Jawabannya datang dari sifat fungsi keadaan. Karena Δ*H* hanya bergantung pada 
 
 Cara memakainya: susun reaksi-reaksi yang diketahui, balik atau kalikan bila perlu, sampai jumlahnya sama dengan reaksi yang dicari, lalu jumlahkan Δ*H*-nya dengan perlakuan yang sama.
 
-![Gambar 4.2 Diagram entalpi untuk pembakaran karbon. Pembakaran grafit langsung menjadi CO₂ dan pembakaran dua langkah melalui CO harus menghasilkan perubahan entalpi total yang sama, sehingga Δ*H* langkah pertama dapat dihitung.](fig/hess.png){width=70%}
+![Gambar 4.2 Diagram entalpi untuk pembakaran karbon. Pembakaran grafit langsung menjadi CO₂ dan pembakaran dua langkah melalui CO harus menghasilkan perubahan entalpi total yang sama, sehingga Δ*H* langkah pertama dapat dihitung.](fig/b04-hess.png){width=70%}
 
 ::: {.contoh}
 **Contoh 4.9 · Entalpi pembentukan CO yang tidak dapat diukur langsung**
@@ -403,7 +403,7 @@ Tanda $\Delta_\text{f}H^\circ$ memberi informasi kimia yang berharga. Zat dengan
 
 Gambar 4.3 memperlihatkan arti (4.7) sebagai tangga entalpi. Unsur dalam keadaan acuan menjadi "permukaan laut" yang tingginya nol. Pereaksi dan hasil masing-masing berada pada ketinggian yang sama dengan jumlah entalpi pembentukannya. Entalpi reaksi hanyalah beda tinggi antara kedua tingkat itu: kita seolah-olah menguraikan pereaksi menjadi unsur, lalu menyusun hasil dari unsur yang sama.
 
-![Gambar 4.3 Entalpi reaksi dari entalpi pembentukan, dengan pembakaran etanol sebagai contoh. Semua tingkat diukur dari unsur dalam keadaan acuan; Δ$_\text{r}$H° adalah beda tinggi antara tingkat hasil dan tingkat pereaksi (Contoh 4.11).](fig/formasi.png){width=82%}
+![Gambar 4.3 Entalpi reaksi dari entalpi pembentukan, dengan pembakaran etanol sebagai contoh. Semua tingkat diukur dari unsur dalam keadaan acuan; Δ$_\text{r}$H° adalah beda tinggi antara tingkat hasil dan tingkat pereaksi (Contoh 4.11).](fig/b04-formasi.png){width=82%}
 
 ::: {.contoh}
 **Contoh 4.11 · Pembakaran etanol**
@@ -471,7 +471,7 @@ $$
 
 Reaksi eksoterm bila ikatan yang terbentuk lebih kuat daripada yang diputus. Itulah inti pembakaran: ikatan C=O dalam CO₂ dan O–H dalam air termasuk ikatan terkuat yang dapat dibentuk karbon, hidrogen, dan oksigen.
 
-![Gambar 4.4 Taksiran entalpi pembakaran metana dari entalpi ikatan. Semua ikatan pereaksi diputus (naik), lalu semua ikatan hasil dibentuk (turun). Beda kedua langkah memberi Δ$_\text{r}$H; karena dipakai entalpi ikatan rata-rata, hasilnya hanya taksiran (Contoh 4.14).](fig/ikatan.png){width=80%}
+![Gambar 4.4 Taksiran entalpi pembakaran metana dari entalpi ikatan. Semua ikatan pereaksi diputus (naik), lalu semua ikatan hasil dibentuk (turun). Beda kedua langkah memberi Δ$_\text{r}$H; karena dipakai entalpi ikatan rata-rata, hasilnya hanya taksiran (Contoh 4.14).](fig/b04-ikatan.png){width=80%}
 
 ::: {.contoh}
 **Contoh 4.14 · Menaksir pembakaran metana**
@@ -506,7 +506,7 @@ Taksir $\Delta_\text{r}H$ untuk klorinasi metana, $\text{CH}_4(g) + \text{Cl}_2(
 | Penangkapan elektron: Cl(g) + e⁻ → Cl⁻(g) | −348,6 |
 | Pembentukan: Na(s) + ½Cl₂(g) → NaCl(s) | −411,2 |
 
-![Gambar 4.5 Siklus Born–Haber untuk NaCl. Jalan bertangga (biru dan hijau) dan jalan langsung (pembentukan lalu memecah kisi) menghubungkan keadaan awal dan akhir yang sama, sehingga entalpi kisi dapat dihitung dari besaran yang terukur.](fig/bornhaber.png){width=90%}
+![Gambar 4.5 Siklus Born–Haber untuk NaCl. Jalan bertangga (biru dan hijau) dan jalan langsung (pembentukan lalu memecah kisi) menghubungkan keadaan awal dan akhir yang sama, sehingga entalpi kisi dapat dihitung dari besaran yang terukur.](fig/b04-bornhaber.png){width=90%}
 
 Jalan "unsur → ion gas" melalui empat langkah pertama dan jalan "unsur → NaCl(s) → ion gas" harus memberi Δ*H* total yang sama. Karena itu
 $$
@@ -548,7 +548,7 @@ $$
 **Memahami hasil.** Pada suhu reaktor, reaksi melepaskan sekitar 20% lebih banyak kalor. Taksiran ini kasar karena kapasitas kalor sebenarnya naik dengan suhu, tetapi arahnya benar. Kalor reaksi yang besar ini harus terus diambil dari reaktor agar suhunya tidak naik, karena seperti akan kita lihat di Bab 12, suhu yang terlalu tinggi mengurangi hasil amonia.
 :::
 
-![Gambar 4.6 Entalpi penguapan air dari 0 °C sampai 100 °C. Garis lurus adalah hukum Kirchhoff dengan Δ$C_p$ tetap, dihitung dari nilai di 100 °C; titik adalah data terukur. Pendekatan Δ$C_p$ tetap sudah sangat baik dalam rentang 100 K ini.](fig/kirchhoff.png){width=74%}
+![Gambar 4.6 Entalpi penguapan air dari 0 °C sampai 100 °C. Garis lurus adalah hukum Kirchhoff dengan Δ$C_p$ tetap, dihitung dari nilai di 100 °C; titik adalah data terukur. Pendekatan Δ$C_p$ tetap sudah sangat baik dalam rentang 100 K ini.](fig/b04-kirchhoff.png){width=74%}
 
 ::: {.contoh}
 **Contoh 4.17 · Mengapa air lebih sukar menguap pada suhu rendah**
@@ -569,7 +569,7 @@ $\Delta_\text{vap}H^\circ$ air pada 25 °C adalah 44,01 kJ mol⁻¹. Dengan $C_{
 
 Sekarang kita dapat menjawab pertanyaan pembuka tentang bahan bakar. Untuk membandingkan bahan bakar, yang penting bukan entalpi pembakaran per mol, melainkan **per gram** (untuk kendaraan yang harus mengangkat bahan bakarnya) atau **per liter** (untuk tangki yang ruangnya terbatas). Gambar 4.7 membandingkan beberapa bahan bakar per gram.
 
-![Gambar 4.7 Entalpi pembakaran spesifik beberapa bahan bakar (air sebagai cairan). Hidrogen paling unggul per gram; senyawa yang sudah mengandung oksigen, seperti etanol dan glukosa, melepaskan energi jauh lebih sedikit.](fig/bahanbakar.png){width=70%}
+![Gambar 4.7 Entalpi pembakaran spesifik beberapa bahan bakar (air sebagai cairan). Hidrogen paling unggul per gram; senyawa yang sudah mengandung oksigen, seperti etanol dan glukosa, melepaskan energi jauh lebih sedikit.](fig/b04-bahanbakar.png){width=70%}
 
 Dua pola terlihat jelas, dan keduanya dapat dipahami dari entalpi ikatan.
 
@@ -610,7 +610,7 @@ $$
 $$
 Untuk NaCl, Δ$_\text{L}$*H* = +787,4 kJ mol⁻¹ dan entalpi pelarutannya terukur +3,9 kJ mol⁻¹, sehingga entalpi hidrasi kedua ion bersama-sama adalah −783,5 kJ mol⁻¹. Dua angka sebesar hampir 800 kJ mol⁻¹ saling menghapus sampai tinggal 4 kJ mol⁻¹. Karena itu tanda entalpi pelarutan sangat peka: perubahan kecil ukuran atau muatan ion dapat membalik tandanya.
 
-![Gambar 4.8 Siklus pelarutan NaCl. Memecah kisi menyerap 787,4 kJ mol⁻¹; menghidrasi kedua ion melepas 783,5 kJ mol⁻¹. Selisih kecil keduanya adalah entalpi pelarutan.](fig/pelarutan.png){width=76%}
+![Gambar 4.8 Siklus pelarutan NaCl. Memecah kisi menyerap 787,4 kJ mol⁻¹; menghidrasi kedua ion melepas 783,5 kJ mol⁻¹. Selisih kecil keduanya adalah entalpi pelarutan.](fig/b04-pelarutan.png){width=76%}
 
 Apa yang menentukan besarnya entalpi hidrasi? Ion kecil dan bermuatan besar menarik dipol air paling kuat, karena medan listrik di permukaannya paling besar. Entalpi hidrasi Li⁺ jauh lebih negatif daripada Cs⁺, dan Mg²⁺ jauh lebih negatif daripada Na⁺. Itulah sebabnya garam litium dan magnesium cenderung melarut secara eksoterm, dan mengapa ion-ion itu dalam larutan selalu membawa selubung air yang terikat erat.
 

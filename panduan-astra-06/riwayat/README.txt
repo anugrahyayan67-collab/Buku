@@ -1,0 +1,1 @@
+Riwayat pembentukan pedoman. Untuk kerja saat ini baca 00-MULAI.txt dan ATURAN.md di tingkat utama. Bila memakai subagen, ikuti SUBAGEN.md di tingkat utama. Setiap penulis bertanggung jawab atas satu kelompok subbab lengkap.

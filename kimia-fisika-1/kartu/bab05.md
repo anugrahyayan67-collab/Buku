@@ -16,7 +16,7 @@ Ikuti dua lintasan yang menghubungkan keadaan awal dan akhir gas yang sama. Luas
 - 5.8 Isotermal, adiabatik dan ekspansi bebas
 - 5.9 Ekuipartisi dan batasnya
 
-## Cara mengajar (Rev04, yang didahulukan bila berbeda)
+## Titik berangkat dari Rev04
 Bandingkan dua ekspansi gas ideal dengan suhu awal dan akhir sama. Gambar tekanan luar sepanjang proses agar perbedaan kerja terlihat walaupun perubahan energi dalam sama.
 
 ## Gambar dan latihan
@@ -24,3 +24,11 @@ Arsir luas kerja memakai tekanan luar. Bandingkan pemuaian melawan beban dengan 
 
 ## Perbaikan khusus
 Bandingkan dua konvensi kerja dengan satu peristiwa. Bila gas melakukan kerja 40 J dan menyerap kalor 15 J, maka w = −40 J dan ΔU = −25 J.
+
+## Astra 06 · Dua lintasan dengan keadaan ujung sama
+
+Warnai daerah kerja pada diagram tekanan luar terhadap volume. Hubungkan gaya dengan perpindahan sebelum beralih ke luas, lalu tentukan arah energi melintasi batas gas. Kenali kapan tekanan gas dapat menggantikan tekanan luar.
+
+**Uji setelah contoh.** Gas ideal berekspansi bebas ke ruang hampa dalam bejana terisolasi. Tanpa cara kerja lain, q dan w sama-sama nol. Jika gas mengembang reversibel dan isotermal ke volume akhir yang sama, w negatif dan q positif dengan besar sama. Perubahan energi dalam keduanya tetap nol.
+
+Gunakan kasus ini untuk menilai penalaran. Jika sudah terwakili, periksa pembahasannya dan hindari latihan ganda. Angka pada kartu berfungsi sebagai ilustrasi.

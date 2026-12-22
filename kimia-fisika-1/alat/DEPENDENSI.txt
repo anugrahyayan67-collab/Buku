@@ -1,0 +1,10 @@
+Uji kemasan, pembandingan, pembacaan, soal.py, periksa.py dan gerbang.py
+Python 3.10 atau lebih baru dengan pustaka standar.
+
+Untuk mereproduksi perhitungan dan gambar lengkap empat bab
+NumPy, SciPy, CoolProp 8.1.0, Matplotlib dan font Liberation Sans.
+Versi yang diuji dicatat di laporan/cek-06/lingkungan.txt.
+Pada alat/hitung_bab04.py, opsi --acuan menjalankan bagian acuan tambahan.
+Gambar 2.4 juga memerlukan alat/gambar/gas_basah.py.
+Berkas historis laporan/rancang05.py hanya untuk membuat rancangan PDF 05.
+Pustaka ini tidak diperlukan untuk membaca naskah atau mengoper ZIP.

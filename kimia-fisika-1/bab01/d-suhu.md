@@ -1,14 +1,18 @@
 ## 1.4 Suhu dan hukum ke-nol termodinamika
 
-Saat ujung termometer yang dingin dicelupkan ke dalam air hangat, bacaannya mula-mula naik, lalu menetap. Bayangkan wadah terlindung dari pengaruh luar dan air diaduk perlahan agar suhunya merata. Pada mulanya kalor mengalir dari air ke termometer. Setelah keduanya mencapai **kesetimbangan termal**, tidak ada lagi aliran kalor bersih di antara keduanya.
+Kita baru saja memutuskan arah aliran kalor dengan menyebut sisi kiri lebih hangat. Di laboratorium, keputusan itu sering bertumpu pada ujung sebuah termometer. Begitu ujung yang dingin dicelupkan ke air hangat, bacaannya mulai naik. Selama angka itu masih berubah, termometer sendiri sedang menghangat karena menerima kalor dari air. Yang langsung terbaca pada skala adalah keadaan termometer.
 
-Kita sering membandingkan suhu dua sampel yang harus tetap terpisah. Bagaimana sebuah termometer dapat menggantikan kontak langsung antara kedua sampel itu?
+Anggap wadah terlindung dari pengaruh luar dan air diaduk perlahan agar suhunya merata. Setelah cukup lama, air dan ujung termometer mencapai **kesetimbangan termal**. Pada saat itu tidak ada lagi aliran kalor bersih di antara keduanya. Barulah kita mempunyai alasan untuk memakai bacaan termometer sebagai suhu air.
+
+Sekarang ada dua sampel yang harus tetap terpisah. Pada sampel pertama, termometer mencapai bacaan tetap 25,0 °C. Setelah dipindahkan ke sampel kedua dan dibiarkan sampai setimbang, termometer menunjukkan angka yang sama. Kita biasa menyimpulkan bahwa kedua sampel bersuhu sama, meskipun keduanya belum pernah saling bersentuhan. Kesimpulan sehari-hari ini mengandalkan suatu keteraturan yang sangat penting dalam pengukuran suhu.
 
 ::: {.inti}
 **Hukum ke-nol termodinamika.** Jika benda A berada dalam kesetimbangan termal dengan benda B, dan B berada dalam kesetimbangan termal dengan benda C, maka A juga berada dalam kesetimbangan termal dengan C.
 :::
 
-Besaran yang sama nilainya bagi benda-benda yang setimbang termal satu sama lain adalah **suhu**. Ambil termometer sebagai benda B. Jika termometer mencapai bacaan setimbang yang sama pada kedua sampel dan keadaan masing-masing sampel tetap terjaga, kita dapat menyimpulkan bahwa suhu keduanya sama. Dalam praktik, kita memilih termometer yang menyerap atau melepas cukup sedikit kalor sehingga perubahan suhu sampel dapat diabaikan.
+Dalam percobaan tadi, kedua sampel berperan sebagai A dan C, sedangkan termometer menjadi perantara B. Selama keadaan kedua sampel tetap terjaga dan bacaan itu mewakili keadaan termal B yang sama, kita dapat meramalkan apa yang akan terjadi jika kedua sampel diberi kesempatan bertukar kalor. Tidak akan ada aliran kalor bersih di antara keduanya. Besaran yang sama nilainya pada benda-benda yang setimbang termal satu sama lain itulah **suhu**.
+
+Ada satu hal kecil yang perlu diperhatikan saat mengukur setetes cairan. Termometer yang besar dan dingin mungkin menyerap cukup banyak kalor hingga suhu tetes itu turun. Keduanya tetap dapat mencapai kesetimbangan, tetapi angka yang terbaca sekarang mewakili suhu akhir bersama. Untuk mendekati suhu tetes sebelum disentuh, kita memilih sensor kecil yang hanya memerlukan sedikit kalor untuk menghangat.
 
 Panjang batang logam, volume cairan, dan hambatan kawat platina dapat berubah dengan suhu. Untuk mengubah sifat semacam itu menjadi bacaan suhu, kita perlu mengalibrasi alat. Dua jenis termometer yang sepakat di dua titik kalibrasi masih dapat berbeda di antaranya karena sifat yang kita ukur berubah dengan cara yang berbeda.
 
@@ -18,13 +22,33 @@ $$
 \frac{\theta}{{}^\circ\mathrm{C}}=\frac{T}{\mathrm{K}}-273{,}15. \qquad \text{(1.3)}
 $$
 
-Di sini $T/\mathrm{K}$ berarti angka yang kita peroleh jika suhu dinyatakan dalam kelvin. Kenaikan 1 °C sama besarnya dengan kenaikan 1 K. Untuk membandingkan suhu dengan pembagian, kita perlu memakai skala mutlak.
+Di sini $T/\mathrm{K}$ menyatakan angka suhu jika dilaporkan dalam kelvin. Perhatikan air yang menghangat dari 10 °C ke 20 °C. Pada skala kelvin, perubahan yang sama berlangsung dari 283,15 K ke 293,15 K. Selisihnya tetap sepuluh karena ketika kita mengurangkan dua suhu, pergeseran titik nol ikut terhapus.
+
+Pada pembagian, pergeseran itu masih ikut menentukan hasil. Membagi 20 dengan 10 memberi 2, sedangkan membagi 293,15 dengan 283,15 memberi kira-kira 1,035. Jadi suhu termodinamikanya naik sekitar 3,5%. Untuk mengatakan berapa kali suhu akhir dibandingkan dengan suhu awal, kita memerlukan skala yang titik nolnya mempunyai arti fisik. Itulah alasan kita memakai kelvin dalam perbandingan suhu berikut.
 
 ### Bagaimana tekanan gas memberi tahu kita suhu?
 
-Pada termometer gas, kita menjaga jumlah gas dan volume wadah tetap selama membandingkan dua suhu. Saat gas dipanaskan, tekanannya naik. Kita membaca tekanan terhadap ruang hampa (vakum), yaitu **tekanan absolut**. Pada gas yang cukup renggang, perbandingan dua tekanan absolut mendekati perbandingan suhu kelvinnya.
+Sekarang kita akan memanfaatkan tekanan untuk mengukur suhu. Bayangkan sebuah bola kecil berisi gas yang dihubungkan dengan pengukur tekanan. Saat bola dicelupkan ke air hangat, gas di dalamnya ikut menghangat. Jika banyaknya gas dan volume yang tersedia tetap, tekanannya naik. Tekanan yang kita baca di sini adalah tekanan gas di dalam bola terhadap vakum, yang disebut **tekanan absolut**. Tabel memakai kilopascal (kPa), satuan tekanan dengan 100 kPa sama dengan 1 bar.
 
-Sebagai acuan, gunakan sel **titik tripel air**, tempat es, air cair, dan uap air berada bersama dalam kesetimbangan. Pada ketelitian yang kita perlukan, suhunya $T_3\approx273{,}16\ \mathrm{K}$. Jika tekanan gas dalam termometer pada suhu itu adalah $p_3$ dan pada suhu yang dicari adalah $p$, maka
+Mengetahui bahwa angka pada alat naik sudah cukup untuk mengurutkan dua suhu. Untuk membaca berapa kelvin suhunya, kita perlu mengetahui seberapa besar kenaikan tekanan yang menyertai setiap kenaikan suhu. Kita uji dahulu dengan termometer pembanding. Misalkan hasilnya mengikuti data ilustratif berikut.
+
+| Suhu pembanding (K) | Tekanan absolut (kPa) | Tekanan per kelvin (kPa K⁻¹) |
+|---|---|---|
+| 250 | 25,0 | 0,100 |
+| 300 | 30,0 | 0,100 |
+| 350 | 35,0 | 0,100 |
+
+Dari baris pertama ke baris kedua, suhu naik seperlima dari nilai awalnya. Tekanan juga naik seperlima. Jika hanya mengetahui bahwa tekanan naik ketika gas dipanaskan, kita belum dapat meramalkan bacaan ketiga. Namun, bila perbandingan tekanan terhadap suhu tetap, pada 350 K kita mengharapkan 35,0 kPa. Baris terakhir memperlihatkan cara menguji dugaan itu.
+
+Nilai 0,100 kPa K⁻¹ hanya berlaku untuk isian dan volume pada tabel. Namun, kita bisa memanfaatkan sesuatu yang tetap berguna meskipun nilai itu berbeda pada termometer lain. Namakan tekanan per kelvin tadi $c$. Pada suhu acuan $T_3$, tekanan gas $p_3$ mendekati $cT_3$. Pada suhu $T$ yang ingin kita ketahui, tekanan $p$ dari isian gas yang sama mendekati $cT$. Dengan membagi kedua tekanan, kita memperoleh
+
+$$
+\frac{p}{p_3}\approx\frac{cT}{cT_3}=\frac{T}{T_3}.
+$$
+
+Di sinilah pentingnya menjaga isian dan volume tetap. Jika sebagian gas lolos di antara pembacaan, kedua faktor $c$ bisa berbeda dan kita kehilangan alasan untuk mencoretnya. Untuk gas yang cukup renggang, perbandingan ini dapat dipakai untuk menaksir suhu dari satu suhu acuan. Indeks 3 menandai acuan yang akan kita gunakan.
+
+Di dalam sel **titik tripel air**, es, air cair, dan uap air hadir bersama dalam kesetimbangan. Suhunya dapat direproduksi dengan teliti, sehingga kita bisa mencelupkan termometer ke lingkungan yang suhunya sudah diketahui, $T_3\approx273{,}16\ \mathrm{K}$. Sesudah mengukur $p_3$ di sana dan $p$ pada sampel, kita kalikan perbandingan tekanan yang tak bersatuan tadi dengan suhu acuan dalam kelvin.
 
 $$
 T\approx T_3\frac{p}{p_3}. \qquad \text{(1.4)}
@@ -52,7 +76,7 @@ $$
 \theta\approx(370{,}600045-273{,}15)\,{}^\circ\mathrm{C}\approx97{,}5\,{}^\circ\mathrm{C}.
 $$
 
-**Memahami hasil.** Air dapat mendidih di bawah 100 °C bila tekanan di atas permukaannya cukup rendah. Angka 36,17 kPa adalah tekanan gas di dalam termometer. Untuk mengetahui tekanan di atas air, kita memerlukan pengukuran lain.
+**Memahami hasil.** Gas di dalam termometer sudah mencapai suhu air, sehingga 97,5 °C juga merupakan taksiran suhu air mendidih. Perhatikan apa yang dapat kita simpulkan dari kesetimbangan termal itu. Dinding bola memungkinkan kalor berpindah, tetapi cukup kaku untuk menahan perbedaan tekanan. Karena itulah kita dapat memakai suhu gas sebagai suhu air, sementara angka 36,17 kPa tetap milik gas di dalam bola. Kita perlu alat lain untuk mengetahui tekanan udara di atas air.
 :::
 
 ::: {.terapan}
@@ -63,9 +87,11 @@ Di laboratorium pegunungan, berat udara di atas setiap meter persegi umumnya leb
 Jika kamu memakai air mendidih untuk memeriksa termometer, catat juga tekanan udara setempat. Menyetel alat agar selalu menunjukkan 100 °C saat air mendidih dapat menggeser semua bacaan berikutnya. Angka 97,5 °C pada contoh adalah hasil latihan dan tidak menetapkan titik didih untuk kota tertentu.
 :::
 
-Untuk menguji pendekatan (1.4), kita dapat mengulang percobaan dengan isian gas yang makin sedikit. Dalam setiap pasangan pengukuran, jumlah gas dan volumenya dijaga tetap. Kita lalu memperkirakan nilai yang didekati rasio $p/p_3$ ketika $p_3$ mendekati nol. Cara ini disebut **ekstrapolasi**. Kita tidak mengosongkan termometer lalu membagi dua tekanan nol. Dalam batas gas renggang, pengaruh jenis gas terhadap rasio itu makin kecil.
+Ada cara untuk memeriksa apakah jenis gas yang kita pilih masih banyak memengaruhi hasil. Ulangi pengukuran pada dua lingkungan bersuhu tetap yang sama, kali ini dengan isian gas yang lebih sedikit. Untuk setiap isian, catat sepasang tekanan dan hitung satu rasio $p/p_3$. Jumlah gas boleh berbeda **antarpercobaan**, tetapi harus tetap **di dalam setiap pasangan**.
 
-Misalkan pengukuran pembanding dalam latihan ini memberi suhu acuan 370,50 K. Untuk menilai selisihnya terhadap ukuran besaran yang diukur, kita bagi besar selisih dengan nilai acuan. **Galat relatif** dalam persen menjadi
+Jika kita menggambarkan rasio itu terhadap $p_3$, kita dapat memperkirakan nilai yang didekatinya ketika $p_3$ makin kecil. Memperpanjang pola data ke daerah di luar jangkauan pengukuran disebut **ekstrapolasi**. Meskipun kedua tekanan sama-sama mengecil, rasionya dapat mendekati nilai tertentu. Yang kita gunakan adalah kecenderungan rasio dari serangkaian isian, sebab mengosongkan bola sama sekali hanya akan memberi kita pembagian nol dengan nol. Dalam batas gas renggang, pengaruh jenis gas terhadap rasio itu makin kecil.
+
+Untuk melihat seberapa dekat perkiraan kita dengan hasil pembanding, misalkan pengukuran terpisah memberi suhu acuan 370,50 K. Selisihnya sekitar 0,10 K. Besar selisih yang sama akan jauh lebih berarti jika kita sedang mengukur suhu 1 K. Karena itu kita membandingkannya dengan nilai acuan yang tidak nol. Dengan memakai angka sebelum pembulatan, **besar galat relatif** dalam persen menjadi
 
 $$
 \frac{|370{,}600045\ \mathrm{K}-370{,}50\ \mathrm{K}|}{370{,}50\ \mathrm{K}}\times100\%

@@ -1,20 +1,20 @@
 ## 1.2 Mol, massa molar, dan komposisi
 
-Kita dapat mengetahui massa gas yang masuk ke tabung dengan menimbang tabung sebelum dan sesudah pengisian. Jika kita mengisikan massa yang sama dari dua gas berbeda, apakah kita juga memasukkan jumlah molekul yang sama? Bayangkan setiap molekul gas kedua dua kali lebih berat. Untuk mencapai massa yang sama kita hanya memerlukan separuh jumlah molekulnya.
+Pada saat pengisian, kita bisa melihat jarum neraca bergerak tanpa melihat satu pun molekul yang melewati katup. Misalkan tabung beserta alat yang menempel padanya mula-mula bermassa 125,40 g. Sesudah diisi, massanya 128,20 g. Selama hanya gas yang ditambahkan dan kondisi penimbangan sama, selisih 2,80 g itulah massa gas yang masuk.
 
-Neraca tidak membedakan satu molekul berat dari beberapa molekul ringan yang massa totalnya sama. Padahal saat menyiapkan campuran untuk reaksi, kita perlu mengetahui perbandingan banyaknya molekul. Menimbang satu molekul setiap kali jelas tidak praktis. Kita dapat menimbang seluruh sampel sekaligus jika kita tahu massa sekumpulan molekul yang banyaknya sudah ditetapkan.
+Andaikan pada pengisian lain kita juga menambahkan 2,80 g, tetapi setiap molekul gas yang baru dua kali lebih berat. Kita hanya perlu memasukkan separuh jumlah molekul untuk memperoleh kenaikan angka neraca yang sama. Bagi orang yang hendak mereaksikan kedua gas, perbedaan ini penting. Molekul bereaksi dalam perbandingan jumlah tertentu, sedangkan neraca memberi kita massa. Untuk menghubungkan keduanya, kita perlu mengetahui massa sekumpulan molekul yang banyaknya sudah ditetapkan.
 
 Besaran yang menyatakan banyaknya entitas tertentu disebut **jumlah zat**, dengan lambang $n$. Satu **mol** memuat tepat $6{,}022\,140\,76\times10^{23}$ entitas. Kita harus menyebutkan apa yang dihitung. Satu mol molekul $\mathrm{O_2}$ mengandung dua mol atom O karena setiap molekulnya terdiri atas dua atom.
 
-Jika $N$ adalah banyaknya entitas dan $N_\mathrm{A}$ adalah tetapan Avogadro, yaitu banyaknya entitas per mol, maka $n=N/N_\mathrm{A}$. Di laboratorium kita lebih sering berangkat dari massa $m$. Massa per mol disebut **massa molar** $M$. Jadi,
+Jika $N$ menyatakan banyaknya entitas dan $N_\mathrm{A}$ menyatakan banyaknya entitas per mol, maka $n=N/N_\mathrm{A}$. Besaran $N_\mathrm{A}$ disebut tetapan Avogadro. Di meja praktikum, kita mengetahui massa $m$ dan ingin mencari berapa mol yang terkandung di dalamnya. Keterangan pada tabel yang menjawab keperluan ini adalah **massa molar** $M$, yakni massa setiap mol zat. Membagi gram sampel dengan gram per mol menyisakan mol. Dengan demikian,
 
 $$
 M=\frac{m}{n},\qquad n=\frac{m}{M}. \qquad \text{(1.1)}
 $$
 
-Misalnya, jika setiap mol gas bermassa 28,0 g, maka sampel 2,80 g hanya memuat sepersepuluh mol. Pembagian ini memberi kita cara memeriksa hasil penimbangan dari arah sebaliknya. Kalikan jumlah mol yang diperoleh dengan massa per mol. Hasilnya harus mengembalikan massa gas yang masuk, sehingga massa tabung kosong tidak ikut terhitung.
+Untuk gas dengan massa molar 28,0 g mol⁻¹, tambahan 2,80 g berarti kita memasukkan sepersepuluh mol. Mengalikan hasilnya dengan massa molar mengembalikan 2,80 g. Pemeriksaan ini berguna untuk menemukan salah hitung, tetapi ada kekeliruan yang bisa lolos. Seandainya kita tadi membagi 128,20 g dengan massa molar, perkalian balik juga akan mengembalikan 128,20 g. Untuk mengetahui bahwa kita ikut menghitung tabung, kita harus melihat kembali dua angka asli di buku catatan.
 
-Untuk campuran, kita lakukan pembagian itu bagi setiap komponen dengan massa molarnya sendiri. Jumlah mol semua komponen memberi jumlah zat total. Untuk menyatakan **komposisi**, kita perlu menyimpan juga keterangan tentang berapa banyak masing-masing komponen.
+Saat tabung diisi bertahap, setiap selisih massa mengacu pada gas yang baru saja masuk. Kita dapat mengubah tiap selisih itu menjadi mol dengan memakai massa molar gas yang bersangkutan. Dengan menyimpan hasil setiap tahap, kita dapat menjelaskan **komposisi** campuran sekaligus menghitung jumlah zat totalnya.
 
 ::: {.contoh}
 **Contoh 1.2 · Dua kali penambahan massa yang sama**
@@ -47,7 +47,9 @@ $$
 \end{aligned}
 $$
 
-Hasil kedua lebih besar, sesuai dengan dugaan kita. Karena itu, ketika membaca keterangan komposisi pada tabung, perhatikan apakah perbandingannya berdasarkan massa atau jumlah zat.
+Kedua persentase itu bisa kita pahami bahkan tanpa kalkulator. Pada massa yang sama, perbandingan jumlah molekul nitrogen terhadap oksigen adalah $32:28$, atau $8:7$. Untuk melihat mengapa urutannya terbalik, perhatikan bahwa delapan kali 28 sama dengan tujuh kali 32. Molekul yang lebih ringan harus lebih banyak agar kedua kelompok sama berat. Jadi dari setiap 15 molekul dalam perbandingan tadi, 8 adalah molekul nitrogen. Bagian nitrogen sedikit lebih besar daripada separuh, tepat seperti hasil 53,3% yang kita peroleh.
+
+Jika pada label hanya tertulis “nitrogen 50,0%”, kita masih memerlukan satu keterangan sebelum dapat menyiapkan campuran yang sama. Kita perlu tahu apakah pembuat label membandingkan massa atau jumlah molekul.
 :::
 
 ::: {.otak}

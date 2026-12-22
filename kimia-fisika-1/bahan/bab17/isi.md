@@ -83,13 +83,13 @@ $$
 **Memahami hasil.** Konfigurasi yang "adil", (1, 1, 1, 1), justru paling jarang: hanya satu keadaan mikro. Rata-rata populasi turun dengan teratur ketika energi naik; perbandingan dua tingkat berurutan kira-kira tetap (0,67; 0,60; 0,50), ciri khas penurunan eksponensial. Dengan empat molekul polanya masih kasar. Gambar 14.1 (kanan) menunjukkan hasil hitungan yang sama untuk 20 molekul yang berbagi 20 kuantum: batang-batangnya sudah hampir tepat mengikuti kurva eksponensial.
 :::
 
-![Gambar 14.1 Kiri: tiga kuantum energi dibagi di antara tiga molekul. Konfigurasi (2, 1, 0) dapat diwujudkan dengan enam cara, (3, 0, 0) dengan tiga cara, dan (1, 1, 1) hanya satu cara. Kanan: peluang satu molekul memegang sejumlah kuantum, bila 20 molekul berbagi 20 kuantum, dihitung langsung dari bobot konfigurasi. Hasilnya sudah sangat dekat dengan kurva eksponensial.](fig/mikro.png){width=96%}
+![Gambar 14.1 Kiri: tiga kuantum energi dibagi di antara tiga molekul. Konfigurasi (2, 1, 0) dapat diwujudkan dengan enam cara, (3, 0, 0) dengan tiga cara, dan (1, 1, 1) hanya satu cara. Kanan: peluang satu molekul memegang sejumlah kuantum, bila 20 molekul berbagi 20 kuantum, dihitung langsung dari bobot konfigurasi. Hasilnya sudah sangat dekat dengan kurva eksponensial.](fig/b14-mikro.png){width=96%}
 
 ### Mengapa satu konfigurasi mendominasi
 
 Untuk empat molekul, beberapa konfigurasi bersaing. Untuk sistem makroskopik dengan $10^{23}$ molekul, persaingan itu lenyap: satu konfigurasi, dan konfigurasi-konfigurasi yang sangat mirip dengannya, mempunyai bobot yang jauh melampaui semua yang lain. Contoh paling sederhana adalah melempar koin. Untuk *N* koin, banyaknya cara memperoleh *n* kepala adalah $W = N!/[n!(N-n)!]$, dan Gambar 14.2 menunjukkan *W* sebagai fungsi fraksi kepala. Ketika *N* membesar, puncaknya makin runcing. Lebar relatif puncak sebanding dengan $1/\sqrt N$, sehingga untuk $N = 10^{24}$ lebarnya sekitar $10^{-12}$: fraksi kepala praktis selalu tepat 0,5.
 
-![Gambar 14.2 Bobot konfigurasi untuk *N* lemparan koin, dinormalkan terhadap puncaknya. Ketika *N* membesar, puncak makin runcing dengan lebar relatif sebanding dengan $1/\sqrt N$. Untuk sistem makroskopik, hanya konfigurasi di sekitar puncak yang pernah teramati.](fig/tajam.png){width=80%}
+![Gambar 14.2 Bobot konfigurasi untuk *N* lemparan koin, dinormalkan terhadap puncaknya. Ketika *N* membesar, puncak makin runcing dengan lebar relatif sebanding dengan $1/\sqrt N$. Untuk sistem makroskopik, hanya konfigurasi di sekitar puncak yang pernah teramati.](fig/b14-tajam.png){width=80%}
 
 ::: {.contoh}
 **Contoh 14.2 · Seberapa tajam puncaknya?**
@@ -174,7 +174,7 @@ $$
 
 Perbandingan populasi dua tingkat hanya memerlukan selisih energinya, tanpa perlu menghitung *q*. Bila energi dinyatakan per mol, $kT$ diganti $RT$.
 
-![Gambar 14.3 Sebaran Boltzmann pada tingkat-tingkat berjarak sama ε, pada tiga suhu. Pada suhu rendah hampir semua molekul di tingkat dasar; ketika suhu naik, populasi merambat ke tingkat yang lebih tinggi. Pada setiap suhu, tingkat yang lebih rendah selalu lebih padat.](fig/boltzmann.png){width=94%}
+![Gambar 14.3 Sebaran Boltzmann pada tingkat-tingkat berjarak sama ε, pada tiga suhu. Pada suhu rendah hampir semua molekul di tingkat dasar; ketika suhu naik, populasi merambat ke tingkat yang lebih tinggi. Pada setiap suhu, tingkat yang lebih rendah selalu lebih padat.](fig/b14-boltzmann.png){width=94%}
 
 Gambar 14.3 menunjukkan tiga ciri sebaran Boltzmann. Pertama, tingkat dasar selalu yang paling padat (untuk tingkat tanpa degenerasi), pada suhu berapa pun. Kedua, populasi turun eksponensial dengan energi, dan **skala** penurunannya adalah *kT*: tingkat yang berjarak jauh lebih kecil daripada *kT* hampir sama padatnya, sedangkan tingkat yang berjarak jauh lebih besar daripada *kT* hampir kosong. Ketiga, ketika $T \to \infty$, semua tingkat menjadi sama padat, tetapi tidak pernah terbalik; populasi terbalik (tingkat atas lebih padat) hanya dapat dibuat dengan cara bukan-termal, seperti dalam laser.
 
@@ -247,7 +247,7 @@ $$
 
 yang terus naik tanpa batas, dan untuk $kT \gg \varepsilon$ mendekati $kT/\varepsilon$: banyaknya anak tangga di bawah *kT*. Gambar 14.4 membandingkan keduanya.
 
-![Gambar 14.4 Fungsi partisi sistem dua tingkat (energi 0 dan ε) dan osilator harmonik (0, ε, 2ε, …) terhadap $kT/\varepsilon$. Pada suhu rendah keduanya 1. Sistem dua tingkat jenuh di 2; osilator terus naik dan mendekati garis klasik $kT/\varepsilon$.](fig/q.png){width=80%}
+![Gambar 14.4 Fungsi partisi sistem dua tingkat (energi 0 dan ε) dan osilator harmonik (0, ε, 2ε, …) terhadap $kT/\varepsilon$. Pada suhu rendah keduanya 1. Sistem dua tingkat jenuh di 2; osilator terus naik dan mendekati garis klasik $kT/\varepsilon$.](fig/b14-q.png){width=80%}
 
 ### Energi rata-rata dari *q*
 
@@ -378,7 +378,7 @@ $$
 
 dengan σ banyaknya rotasi yang menghasilkan susunan tak terbedakan: 2 untuk H₂O, 3 untuk NH₃, 12 untuk CH₄ dan benzena. Untuk H₂O pada 298 K ($A = 27{,}88$, $B = 14{,}51$, $C = 9{,}28$ cm⁻¹), $q^\text{R} = 43{,}1$.
 
-![Gambar 14.5 Sebaran populasi tingkat rotasi HCl pada 298,15 K dan 1000 K. Faktor degenerasi $2J + 1$ naik dengan *J*, sedangkan faktor Boltzmann turun; hasil kalinya memuncak di *J* = 3 pada suhu kamar dan bergeser ke *J* yang lebih tinggi ketika suhu naik.](fig/rotasi.png){width=82%}
+![Gambar 14.5 Sebaran populasi tingkat rotasi HCl pada 298,15 K dan 1000 K. Faktor degenerasi $2J + 1$ naik dengan *J*, sedangkan faktor Boltzmann turun; hasil kalinya memuncak di *J* = 3 pada suhu kamar dan bergeser ke *J* yang lebih tinggi ketika suhu naik.](fig/b14-rotasi.png){width=82%}
 
 ::: {.contoh}
 **Contoh 14.8 · Populasi rotasi HCl**
@@ -481,7 +481,7 @@ $$
 
 Bentuk terakhir disebut **fungsi Einstein**. Pada suhu tinggi ($T \gg \theta_\text{V}$) ia mendekati *R*, nilai ekuipartisi untuk satu mode getaran (energi kinetik ditambah energi potensial). Pada suhu rendah ia turun ke nol secara eksponensial. Gambar 14.6 menempatkan beberapa molekul pada kurva ini.
 
-![Gambar 14.6 Kapasitas kalor getaran (fungsi Einstein) terhadap $T/\theta_\text{V}$. Titik-titik menunjukkan letak beberapa molekul diatomik pada 298 K. Getaran H₂, N₂, dan O₂ masih "membeku"; getaran I₂ sudah hampir menyumbang penuh.](fig/einstein.png){width=82%}
+![Gambar 14.6 Kapasitas kalor getaran (fungsi Einstein) terhadap $T/\theta_\text{V}$. Titik-titik menunjukkan letak beberapa molekul diatomik pada 298 K. Getaran H₂, N₂, dan O₂ masih "membeku"; getaran I₂ sudah hampir menyumbang penuh.](fig/b14-einstein.png){width=82%}
 
 Kini Gambar 3.7 terjelaskan sepenuhnya. Ekuipartisi menganggap setiap derajat kebebasan menyumbang tanpa syarat, karena ia adalah batas klasik ketika jarak antartingkat jauh lebih kecil daripada *kT*. Mekanika kuantum menambahkan syaratnya: suatu gerak hanya menyumbang bila tingkat-tingkat energinya terjangkau. Rotasi H₂ "bangun" di sekitar $\theta_\text{R} = 88$ K, getaran di sekitar beberapa ribu kelvin. Kegagalan ekuipartisi untuk kapasitas kalor gas, yang membingungkan fisikawan akhir abad ke-19, adalah salah satu petunjuk pertama bahwa energi terkuantisasi.
 
@@ -590,7 +590,7 @@ $$
 S^\text{R}_\text{m} = R\left(\ln\frac{T}{\sigma\theta_\text{R}} + 1\right) , \qquad S^\text{V}_\text{m} = R\left[\frac{\theta_\text{V}/T}{e^{\theta_\text{V}/T} - 1} - \ln\left(1 - e^{-\theta_\text{V}/T}\right)\right] , \qquad S^\text{E}_\text{m} = R\ln g_0 . \qquad \text{(14.22)}
 $$
 
-![Gambar 14.7 Entropi molar standar He, Ar, dan N₂ pada 298,15 K yang dihitung dari fungsi partisi (batang), dibandingkan dengan nilai kalorimetri dari Tabel 6.1 (belah ketupat). Untuk N₂, sumbangan rotasi menambah 41 J K⁻¹ mol⁻¹; getaran praktis tidak menyumbang.](fig/entropi.png){width=78%}
+![Gambar 14.7 Entropi molar standar He, Ar, dan N₂ pada 298,15 K yang dihitung dari fungsi partisi (batang), dibandingkan dengan nilai kalorimetri dari Tabel 6.1 (belah ketupat). Untuk N₂, sumbangan rotasi menambah 41 J K⁻¹ mol⁻¹; getaran praktis tidak menyumbang.](fig/b14-entropi.png){width=78%}
 
 ::: {.contoh}
 **Contoh 14.13 · Entropi nitrogen dan oksigen dari spektroskopi**
@@ -651,7 +651,7 @@ $$
 
 Rumus ini memperlihatkan dengan sangat jelas dua kekuatan yang bersaing dalam setiap kesetimbangan. Faktor eksponensial menyukai zat dengan energi keadaan dasar lebih rendah: inilah sisi **energi** (entalpi). Perbandingan fungsi partisi menyukai zat yang mempunyai lebih banyak keadaan terjangkau: inilah sisi **entropi**. Gambar 14.8 memperagakannya dengan dua zat khayal. Zat A mempunyai tingkat dasar lebih rendah tetapi tingkat-tingkatnya renggang; zat B lebih tinggi tetapi tingkatnya rapat. Pada suhu rendah, hanya tingkat dasar yang penting, dan A menang. Pada suhu tinggi, molekul tersebar ke semua tingkat yang terjangkau, dan B, dengan tingkat jauh lebih banyak dalam rentang energi yang sama, menang. Kesetimbangan kimia tidak lain adalah sebaran Boltzmann atas **seluruh** tingkat energi pereaksi dan produk sekaligus.
 
-![Gambar 14.8 Kesetimbangan A ⇌ B dari sudut tingkat energi. Kiri: B mempunyai tingkat dasar lebih tinggi sebesar $\Delta E_0$, tetapi tingkat-tingkatnya jauh lebih rapat. Kanan: fraksi kesetimbangan terhadap suhu. Pada suhu rendah energi menentukan (A menang); pada suhu tinggi banyaknya keadaan menentukan (B menang).](fig/setimbang.png){width=94%}
+![Gambar 14.8 Kesetimbangan A ⇌ B dari sudut tingkat energi. Kiri: B mempunyai tingkat dasar lebih tinggi sebesar $\Delta E_0$, tetapi tingkat-tingkatnya jauh lebih rapat. Kanan: fraksi kesetimbangan terhadap suhu. Pada suhu rendah energi menentukan (A menang); pada suhu tinggi banyaknya keadaan menentukan (B menang).](fig/b14-setimbang.png){width=94%}
 
 ::: {.contoh}
 **Contoh 14.14 · Reaksi pertukaran isotop H₂ + D₂ ⇌ 2HD**
@@ -744,7 +744,7 @@ Pada spektrometer NMR 400 MHz, inti ¹H di dalam medan magnet mempunyai dua ting
 
 Reaksi kimia hanya terjadi bila molekul yang bertumbukan membawa energi paling sedikit sebesar energi aktivasi $E_\text{a}$. Sebaran Boltzmann memberi fraksi tumbukan semacam itu, yang untuk tumbukan dua molekul dalam gas sebanding dengan $e^{-E_\text{a}/RT}$. Faktor ini adalah inti persamaan Arrhenius, $k = Ae^{-E_\text{a}/RT}$, yang akan dibahas tuntas di *Kimia Fisika 2*.
 
-![Gambar 14.9 Fraksi molekul dengan energi melebihi $E_\text{a}$, $e^{-E_\text{a}/RT}$, terhadap suhu untuk tiga energi aktivasi (skala logaritmik). Fraksinya sangat kecil, tetapi naik tajam dengan suhu, dan makin tajam untuk $E_\text{a}$ yang lebih besar.](fig/arrhenius.png){width=80%}
+![Gambar 14.9 Fraksi molekul dengan energi melebihi $E_\text{a}$, $e^{-E_\text{a}/RT}$, terhadap suhu untuk tiga energi aktivasi (skala logaritmik). Fraksinya sangat kecil, tetapi naik tajam dengan suhu, dan makin tajam untuk $E_\text{a}$ yang lebih besar.](fig/b14-arrhenius.png){width=80%}
 
 ::: {.contoh}
 **Contoh 14.18 · Aturan "naik 10 derajat, laju berlipat dua"**

@@ -1,21 +1,27 @@
-# Aturan Kimia Analitik (Induk 03) dan tempatnya di sini
+# Peta berkas dan keputusan yang berlaku
 
-| Di Induk 03 | Di proyek ini |
+Astra 06 adalah versi panduan, contoh penerapan dan alih tugas. Susunan ilmiahnya tetap memakai rancangan Astra 05 beserta Rev04. Angka 05 pada nama rancangan memang dipertahankan agar asalnya dapat diperiksa. Buku ini tetap Edisi Pertama.
+
+## Jika dua arahan tampak berbeda
+
+Gunakan tugas terbaru Septian, kemudian tujuan dan ketentuan di standar/PANDUAN-SEPTIAN.md. Berkas standar/ASTRA-06.md menjabarkan cara menulis dan menguji pemahaman. ATURAN.md menjabarkan format dan pemeriksaan buku ini. KESEPAKATAN.md menetapkan notasi. Kartu memegang nomor subbab. Rancangan Astra 05 memperbarui cara mengajar dari Rev04. Tambahan Astra 06 di setiap kartu memberi kasus untuk menguji penalaran. Pertahankan isi ilmiah yang masih benar. Jika ada persoalan ilmiah, tinjau bukti dan tandai temuan sebelum memutuskan.
+
+| Keperluan | Berkas yang dipakai |
 |---|---|
-| 00-MULAI, LANJUT | berkas bernama sama |
-| Kontrol/ATURAN.md: baca bab utuh, telaah per bagian, gabung, simpan | ATURAN.md, Langkah 1 dan 2 |
-| Kontrol/standar-narasi, standar-audit, standar-visual | `standar/narasi.md`, `audit.md`, `visual.md` (disalin utuh) |
-| PROMPT-GAYA-GPT.md | `standar/gaya-bahasa.md` (disalin utuh) |
-| PEDOMAN.md: alur subbab, berpikir seperti ilmuwan, umpan balik, daftar periksa | `standar/cara-mengajar.md`, ditambah rubrik baca Kimia Fisika 1 |
-| PANDUAN-BUKU.md, PROMPT-BUKU.md | `standar/` (disalin utuh saat paket dibuat) |
-| Kartu Bab-NN dan inventaris butir | `kartu/babNN.md` dan `kerja/babNN.csv` |
-| Kerja/Bab-NN/Pemeriksaan.csv | `kerja/babNN.csv`, dengan isi butir dan lokasi barunya |
-| SUMBER.md | `sumber/babNN.md`, per bab supaya tiga akun tidak bentrok |
-| Bukti dan catatan rentang | `laporan/` |
-| DASAR.json, perubahan.py | `DASAR.json` dan `alat/terima.py` |
-| PEMBAGIAN-AI, SUBAGEN-OPSIONAL | `PEMBAGIAN.md` dan bagian Subagen di ATURAN.md |
-| hitung_babNN.py, hitung_soalNN.py | nama dan tempat yang sama |
+| Masuk, transfer, pembagian | 00-MULAI.txt, PROMPT.md, LANJUT.md, PEMBAGIAN.md, serah/ |
+| Alasan dan suara penulis | standar/PANDUAN-SEPTIAN.md, standar/ASTRA-06.md, standar/narasi.md, standar/gaya-bahasa.md, standar/cara-mengajar.md |
+| Dua lampiran asli | arsip/acuan/Standar-Narasi-Kimia-Analitik.docx dan arsip/acuan/Tiga-Gaya-Subbab-4-12.docx. Isi keduanya juga ada dalam panduan Septian. Baca isinya utuh sekali. Buka Word bila notasi perlu dibandingkan. |
+| Contoh nyata | bab01/ sebagai contoh aktif, standar/contoh-kedalaman.md untuk tiga variasi, CONTOH-GAYA.md untuk contoh rancangan awal |
+| Cakupan | RANCANGAN-Rev04.txt, RANCANGAN-ASTRA-05.md, Rancangan-Kimia-Fisika-1-Astra-05.pdf, kartu/babNN.md |
+| Gambar dan bukti | standar/visual.md, standar/audit.md, sumber/babNN.md, laporan/babNN.md, alat/gambar/ |
+| Aturan pendukung seri | standar/PANDUAN-BUKU.md dan standar/PROMPT-BUKU.md. Contoh Analitik dipakai untuk memahami gaya. Ikuti format, warna, tanda kerja dan lokasi Kimia Fisika 1. |
+| Sumber lama | bahan/babNN/isi.md, akhir.md, soal.txt dan fig bila ada. Lihat juga arsip/buku-lama, lampiran-lama dan lama/gambar. |
+| Pemetaan | PETA-MIGRASI.csv memetakan 134 subbab lama. kerja/babNN.csv merinci butir. Kedua daftar ini tidak menggantikan 156 subbab rancangan baru. |
+| Naskah aktif | babNN/ berisi materi menurut abjad, fig/ dan z-akhir.md. Sunting _akhir.md dan _soal.txt lalu bangkitkan ulang z-akhir.md lewat alat/soal.py. |
+| Alih tugas | serah/babNN.md, laporan, sumber dan satu ZIP proyek lengkap. DASAR.json menyimpan sidik berkas awal Astra 06. |
 
-Diganti dengan sengaja: palet warna, notasi, dan prasyarat memakai milik Kimia Fisika 1. Hasil termodinamika dijelaskan penuh di sini, sedangkan buku Analitik hanya memakainya. Audit 1202 soal, lampiran Ksp dan Ka, serta riwayat putaran Analitik tidak dibawa karena isinya khusus buku itu.
+## Membaca arahan dari versi lain
 
-Tambahan yang tidak ada di Induk 03: peta 134 subbab lama, tabel tempat pertama sebuah gagasan dijelaskan, dan `alat/gerbang.py` yang menolak bab yang belum lengkap.
+Penyebutan Naskah.md, Unit.csv, Cakupan.csv dan folder Kontrol di panduan lintas seri mengacu pada susunan paket terdahulu. Di sini fungsinya sudah diwakili naskah per bagian, kartu, tabel kerja, sumber, laporan dan catatan serah. Tidak perlu membuat susunan proyek paralel. Berkas di arsip, laporan putaran terdahulu dan contoh lintas buku tidak memberikan penugasan baru.
+
+Penjelasan dapat memakai beberapa kalimat yang saling bergantung. Isi lembar pemeriksaan di luar buku. Pertanyaan pembuka memberi orientasi dan tidak menuntut jawaban sebelum ada contoh. Bila panduan awal memakai judul atau nomor contoh berbeda, naskah aktif menjadi acuan untuk rujukan.

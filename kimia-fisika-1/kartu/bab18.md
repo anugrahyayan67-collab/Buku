@@ -16,8 +16,16 @@ Bandingkan satu tetes besar dan banyak tetes kecil dengan volume total sama. Per
 - 18.8 Langmuir
 - 18.9 BET dan luas permukaan
 
-## Cara mengajar (Rev04, yang didahulukan bila berbeda)
+## Titik berangkat dari Rev04
 Bedakan satu permukaan cairan dari dua sisi selaput sabun. Minta pembaca menandai luas yang bertambah sebelum menghitung kerja pembentukan permukaan.
 
 ## Gambar dan latihan
 Bedakan satu antarmuka tetes dengan dua antarmuka selaput. Akhiri dengan data adsorpsi yang sama untuk menilai kelayakan dua model pada rentang tekanan berbeda.
+
+## Astra 06 · Menghitung antarmuka yang benar-benar ada
+
+Gambar penampang tetes dan selaput gelembung tipis. Ikuti setiap batas cair–gas hanya sekali. Hubungkan pertambahan luas dengan kerja dan beda tekanan. Saat menafsirkan nukleasi, bedakan keuntungan energi di volume dari biaya menciptakan permukaan.
+
+**Uji setelah contoh.** Pada jari-jari sama dan tegangan permukaan seragam yang sama, satu antarmuka bola memberi beda tekanan 2γ/r. Selaput gelembung tipis dengan dua antarmuka berjari-jari hampir sama memberi kira-kira 4γ/r antara gas di dalam dan luar. Faktor dua tambahan berasal dari jumlah antarmuka.
+
+Gunakan kasus ini untuk menilai penalaran. Jika sudah terwakili, periksa pembahasannya dan hindari latihan ganda. Angka pada kartu berfungsi sebagai ilustrasi.

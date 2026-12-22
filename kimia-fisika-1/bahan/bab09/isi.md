@@ -158,7 +158,7 @@ Keempat kombinasi tanda Δ*H* dan Δ*S* dari subbab 6.8 kini terbaca langsung da
 
 Penting diingat bahwa Δ*G* < 0 hanya berarti proses **dapat** terjadi; termodinamika tidak berbicara tentang lajunya. Campuran H₂ dan O₂ pada suhu kamar mempunyai Δ*G* sangat negatif untuk membentuk air, tetapi dapat bertahan bertahun-tahun tanpa bereaksi sampai sebuah percikan memulainya.
 
-![Gambar 7.1 Energi Gibbs molar es, air, dan uap air terhadap suhu pada tekanan tetap (skematis). Kemiringan setiap garis sama dengan −*S*; karena gas mempunyai entropi terbesar, garisnya paling curam. Pada setiap suhu, fasa yang stabil adalah fasa dengan *G* terendah (pita jingga); titik leleh dan titik didih adalah titik potong garis-garisnya.](fig/gT.png){width=72%}
+![Gambar 7.1 Energi Gibbs molar es, air, dan uap air terhadap suhu pada tekanan tetap (skematis). Kemiringan setiap garis sama dengan −*S*; karena gas mempunyai entropi terbesar, garisnya paling curam. Pada setiap suhu, fasa yang stabil adalah fasa dengan *G* terendah (pita jingga); titik leleh dan titik didih adalah titik potong garis-garisnya.](fig/b07-gT.png){width=72%}
 
 ::: {.contoh}
 **Contoh 7.4 · Es pada tiga suhu**
@@ -196,7 +196,7 @@ Batasnya adalah suhu tempat Δ*G* = 0: $T = \Delta H/\Delta S = 25{,}7/0{,}1087 
 
 Karena Δ*G* = Δ*H* − *T*Δ*S*, tanda Δ*H* dan Δ*S* saja sudah memberi tahu kita banyak hal tentang suatu proses (Gambar 7.2). Bila kedua tanda "bekerja sama" (Δ*H* < 0 dan Δ*S* > 0), proses spontan pada suhu berapa pun; bila keduanya melawan, proses tidak pernah spontan. Dua kemungkinan sisanya adalah yang paling menarik secara kimia: di sana suhu menentukan pemenang, dan ada suhu peralihan $T = \Delta H/\Delta S$ tempat Δ*G* berganti tanda.
 
-![Gambar 7.2 Empat kemungkinan tanda Δ*H* dan Δ*S*. Pada kuadran kanan bawah proses selalu spontan, pada kuadran kiri atas tidak pernah; pada dua kuadran lainnya suhu menentukan arah, dengan suhu peralihan Δ*H*/Δ*S*.](fig/kuadran.png){width=74%}
+![Gambar 7.2 Empat kemungkinan tanda Δ*H* dan Δ*S*. Pada kuadran kanan bawah proses selalu spontan, pada kuadran kiri atas tidak pernah; pada dua kuadran lainnya suhu menentukan arah, dengan suhu peralihan Δ*H*/Δ*S*.](fig/b07-kuadran.png){width=74%}
 
 ::: {.kuis}
 **Kuis cepat 7.3** Pada titik didih normal air, berapa Δ*G* penguapan? Mengapa?
@@ -230,7 +230,7 @@ Untuk $\text{H}_2(g) + \tfrac12\text{O}_2(g) \to \text{H}_2\text{O}(l)$ pada 298
 **Memahami hasil.** Teka-teki pembuka terjawab. Sisa 48,7 kJ adalah $-T\Delta S = -(298)(-0{,}163)$ kJ: reaksi ini mengubah satu setengah mol gas menjadi cairan, menurunkan entropi sistem, dan penurunan itu **harus** diimbangi dengan membuang kalor ke lingkungan. Tidak ada sel bahan bakar yang dapat menghindarinya. Meski demikian, batas 83% jauh di atas efisiensi Carnot mesin kalor yang membakar hidrogen yang sama (sekitar 40–60%), karena sel bahan bakar tidak melewati tahap "kalor": ia mengubah energi kimia langsung menjadi kerja. Tegangan 1,23 V adalah tegangan teoretis setiap sel bahan bakar hidrogen–oksigen; sel nyata menghasilkan 0,6–0,8 V karena ketakreversibelan.
 :::
 
-![Gambar 7.3 Neraca energi pembentukan satu mol air cair dari hidrogen dan oksigen pada 298 K. Dari 285,83 kJ entalpi yang dilepaskan, paling banyak 237,13 kJ dapat menjadi kerja listrik; sisanya, $-T\Delta_\text{r}S^\circ$ = 48,7 kJ, harus keluar sebagai kalor karena entropi sistem berkurang.](fig/neraca.png){width=78%}
+![Gambar 7.3 Neraca energi pembentukan satu mol air cair dari hidrogen dan oksigen pada 298 K. Dari 285,83 kJ entalpi yang dilepaskan, paling banyak 237,13 kJ dapat menjadi kerja listrik; sisanya, $-T\Delta_\text{r}S^\circ$ = 48,7 kJ, harus keluar sebagai kalor karena entropi sistem berkurang.](fig/b07-neraca.png){width=78%}
 
 ::: {.contoh}
 **Contoh 7.8 · Kerja dari glukosa**
@@ -339,7 +339,7 @@ Dua yang terakhir paling berguna, karena ruas kanannya dapat diukur dengan mudah
 
 Keempat hubungan itu, beserta keempat persamaan fundamental, tidak perlu dihafal satu per satu. Gambar 7.4 memberi alat ingat yang disebut **kotak termodinamika**. Setiap fungsi energi (*U*, *H*, *A*, *G*) terletak di sisi kotak, diapit kedua variabel alaminya di sudut. Untuk menulis diferensialnya, ambil kedua variabel alami itu; koefisien setiap diferensial adalah variabel di ujung lain panah diagonal, bertanda plus bila panah menunjuk **dari** variabel alami ke koefisiennya, dan minus bila sebaliknya. Contohnya *U*, yang diapit *S* dan *V*: panah dari *S* ke *T* memberi $+T\,dS$, dan panah dari *p* ke *V* (menuju variabel alami) memberi $-p\,dV$, sehingga $dU = T\,dS - p\,dV$. Coba periksa sendiri bahwa cara yang sama memberi *dH*, *dA*, dan *dG* pada (7.8).
 
-![Gambar 7.4 Kotak termodinamika. Fungsi energi di sisi, variabel alaminya di kedua sudut yang mengapitnya. Koefisien diferensial dibaca di ujung lain panah diagonal: tanda plus bila panah menjauhi variabel alami, minus bila menuju ke sana.](fig/kotak.png){width=42%}
+![Gambar 7.4 Kotak termodinamika. Fungsi energi di sisi, variabel alaminya di kedua sudut yang mengapitnya. Koefisien diferensial dibaca di ujung lain panah diagonal: tanda plus bila panah menjauhi variabel alami, minus bila menuju ke sana.](fig/b07-kotak.png){width=42%}
 
 Untuk cairan dan padatan, ruas kanan hubungan terakhir dinyatakan dengan **koefisien muai volume** $\alpha = (1/V)(\partial V/\partial T)_p$, besaran yang ditabelkan untuk banyak zat. Maka $(\partial S/\partial p)_T = -\alpha V$.
 
@@ -458,7 +458,7 @@ sehingga $\Delta_\text{r}G^\circ(500\ \text{K}) = +7{,}3$ kJ mol⁻¹.
 
 Gambar 7.5 menampilkan hasil ini untuk seluruh rentang suhu. Karena $\Delta_\text{r}H^\circ$ dan $\Delta_\text{r}S^\circ$ hampir tetap, $\Delta_\text{r}G^\circ$ berubah hampir lurus dengan *T*, dengan kemiringan $-\Delta_\text{r}S^\circ$. Untuk reaksi yang mengurangi jumlah mol gas, $\Delta_\text{r}S^\circ < 0$, sehingga garisnya naik dan suatu saat melewati nol.
 
-![Gambar 7.5 Energi Gibbs standar sintesis amonia terhadap suhu, dengan $\Delta_\text{r}H^\circ$ dan $\Delta_\text{r}S^\circ$ dianggap tetap. Garis memotong nol di 464 K; kemiringannya adalah $-\Delta_\text{r}S^\circ$ = +0,199 kJ K⁻¹ mol⁻¹. Kotak: nilai pada 298 K dan 500 K (Contoh 7.14).](fig/GTamonia.png){width=80%}
+![Gambar 7.5 Energi Gibbs standar sintesis amonia terhadap suhu, dengan $\Delta_\text{r}H^\circ$ dan $\Delta_\text{r}S^\circ$ dianggap tetap. Garis memotong nol di 464 K; kemiringannya adalah $-\Delta_\text{r}S^\circ$ = +0,199 kJ K⁻¹ mol⁻¹. Kotak: nilai pada 298 K dan 500 K (Contoh 7.14).](fig/b07-GTamonia.png){width=80%}
 
 ::: {.kuis}
 **Kuis cepat 7.7** Untuk reaksi endoterm, apakah Δ*G*/*T* bertambah atau berkurang bila suhu dinaikkan?
@@ -519,7 +519,7 @@ $$
 **Memahami hasil.** Sekitar lima belas ribu atmosfer. Intan sintetis industri dibuat pada tekanan sekitar 50–60 kbar dan suhu 1500–2000 °C, jauh di atas batas termodinamika ini, karena pada suhu kamar perubahan grafit menjadi intan sangat lambat; suhu tinggi diperlukan untuk lajunya, dan suhu tinggi menggeser tekanan kesetimbangan ke atas. Di dalam Bumi, intan alam terbentuk pada kedalaman lebih dari 150 km, tempat tekanan dan suhu seperti itu terjadi secara alami.
 :::
 
-![Gambar 7.6 Energi Gibbs molar grafit dan intan terhadap tekanan pada 298 K. Kemiringan setiap garis adalah volume molarnya. Garis intan mulai 2,90 kJ mol⁻¹ lebih tinggi tetapi naik lebih lambat, dan kedua garis berpotongan di sekitar 15 kbar (Contoh 7.16).](fig/intan.png){width=80%}
+![Gambar 7.6 Energi Gibbs molar grafit dan intan terhadap tekanan pada 298 K. Kemiringan setiap garis adalah volume molarnya. Garis intan mulai 2,90 kJ mol⁻¹ lebih tinggi tetapi naik lebih lambat, dan kedua garis berpotongan di sekitar 15 kbar (Contoh 7.16).](fig/b07-intan.png){width=80%}
 
 ::: {.contoh}
 **Contoh 7.17 · Tekanan uap air dari tabel energi Gibbs**
@@ -536,7 +536,7 @@ $$
 
 Gambar 7.7 membandingkan kedua hasil ini. Untuk gas, energi Gibbs naik tajam ketika tekanan naik dari nilai kecil dan terus naik secara logaritmik; menurunkan tekanan gas sepuluh kali menurunkan $G_\text{m}$-nya sebesar *RT* ln 10 = 5,7 kJ mol⁻¹ pada 25 °C. Untuk cairan, garisnya hampir datar: menaikkan tekanan air dari 1 bar ke 10 bar hanya menaikkan $G_\text{m}$-nya sekitar 16 J mol⁻¹. Itulah sebabnya dalam perhitungan kesetimbangan, tekanan hampir selalu boleh diabaikan untuk zat padat dan cair, tetapi tidak pernah untuk gas.
 
-![Gambar 7.7 Perubahan energi Gibbs molar terhadap tekanan pada 298 K, relatif terhadap nilainya pada 1 bar. Gas ideal mengikuti *RT* ln(*p*/*p*°); air cair mengikuti $V_\text{m}(p - p^\circ)$, yang pada skala ini hampir tidak terlihat berubah.](fig/Gp.png){width=76%}
+![Gambar 7.7 Perubahan energi Gibbs molar terhadap tekanan pada 298 K, relatif terhadap nilainya pada 1 bar. Gas ideal mengikuti *RT* ln(*p*/*p*°); air cair mengikuti $V_\text{m}(p - p^\circ)$, yang pada skala ini hampir tidak terlihat berubah.](fig/b07-Gp.png){width=76%}
 
 ::: {.kuis}
 **Kuis cepat 7.8** Es kurang rapat daripada air cair. Bila tekanan dinaikkan pada 0 °C, fasa mana yang *G*-nya naik lebih banyak? Apa akibatnya bagi titik leleh es?
@@ -606,7 +606,7 @@ Untuk metana, $\Delta_\text{f}H^\circ = -74{,}81$ kJ mol⁻¹; entropi standar C
 ::: {.terapan}
 **Diagram Ellingham: mengapa kokas dapat melebur bijih besi.** Dalam metalurgi, Δ*G*° pembentukan oksida digambar terhadap suhu untuk satu mol O₂ (Gambar 7.8). Karena $\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ$ dan keduanya hampir tidak bergantung suhu, setiap reaksi menjadi garis lurus dengan kemiringan −Δ*S*°. Oksida logam padat mempunyai Δ*S*° negatif (gas O₂ hilang), sehingga garisnya naik. Pembentukan CO justru menghasilkan gas (2 mol CO dari 1 mol O₂), sehingga garisnya **turun**. Di atas titik potong kedua garis, karbon mengikat oksigen lebih kuat daripada besi, dan reaksi $\text{FeO} + \text{C} \to \text{Fe} + \text{CO}$ menjadi spontan. Aluminium oksida berada jauh di bawah semua garis karbon dalam rentang suhu tanur, sehingga aluminium tidak dapat dibuat dengan kokas dan harus dielektrolisis (proses Hall–Héroult).
 
-![Gambar 7.8 Diagram Ellingham sederhana, dihitung dari Δ*H*° dan *S*° pada 298 K yang dianggap tetap. Garis 2C + O₂ → 2CO turun karena reaksi menghasilkan gas; di atas sekitar 1000 K garis itu berada di bawah garis FeO, sehingga karbon dapat mereduksi bijih besi.](fig/ellingham.png){width=82%}
+![Gambar 7.8 Diagram Ellingham sederhana, dihitung dari Δ*H*° dan *S*° pada 298 K yang dianggap tetap. Garis 2C + O₂ → 2CO turun karena reaksi menghasilkan gas; di atas sekitar 1000 K garis itu berada di bawah garis FeO, sehingga karbon dapat mereduksi bijih besi.](fig/b07-ellingham.png){width=82%}
 :::
 
 ::: {.kuis}

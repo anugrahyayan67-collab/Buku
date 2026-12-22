@@ -14,17 +14,18 @@
 | Ekstrapolasi tekanan dan pengembunan | 1.4 | [OpenStax, Chemistry 2e §9.2](https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law) | dibuka |
 | Titik didih dan tekanan udara di ketinggian | 1.4 Terapan | [OpenStax, Chemistry 2e §10.3](https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions) | dibuka, tanpa atribusi angka ilustratif ke lokasi tertentu |
 
-## Catatan produksi Akun 1
+## Gambar dan kondisi percobaan · Astra 06
 
 Semua bacaan alat, nilai pembanding 370,50 K, batas simpangan, massa molar pembulatan dan kondisi latihan adalah masukan ilustratif. Konversi suhu termasuk Fahrenheit mengikuti NIST di atas. Uji ulang mandiri menggunakan alat/hitung_bab01.py dan alat/hitung_soal01.py.
 
 | Identitas | Penempatan dan petunjuk baca | Deskripsi dan dasar |
 |---|---|---|
-| KF1-B01-S01-G01 | Pembuka, ikuti saluran | Satu tabung ke dua selaput. Udara mengimbangi sebagian gaya hanya di kiri. Sketsa 2,00 dan 3,00 bar. |
-| KF1-B01-S05-G01 | 1.5, ikuti garis bertitik | Barometer hampir hampa di atas raksa. Di kanan, gas menekan permukaan lebih rendah. Sketsa pengganti b01-manometer. |
-| KF1-B01-S07-G01 | 1.7, ikuti vertikal 1,02 bar | Tabel sebelum grafik memberi tiga titik tiap garis. Persegi 2,01 ± 0,01 bar di atas prediksi 1,98 bar pada tekanan absolut tetap. Panel kanan memperbesar skala tegak. |
+| KF1-B01-S01-G01 | Pembuka, ikuti saluran | Gambar 1.1. Selaput dan skala bersama menunjukkan 2,00 bar di atas 1,00 bar udara serta 3,00 bar terhadap vakum. |
+| KF1-B01-S03-G01 | 1.3, bandingkan ruang 2,40 L | Gambar 1.2. Sepuluh tanda terisi untuk 0,100 mol dan dua puluh untuk 0,200 mol. Tanda mewakili 0,010 mol. Letaknya skematis. |
+| KF1-B01-S05-G01 | 1.5, ikuti garis bertitik | Gambar 1.3. Barometer hampir hampa di atas raksa. Di kanan, gas menekan permukaan lebih rendah. Sketsa pengganti b01-manometer. |
+| KF1-B01-S07-G01 | 1.7, ikuti vertikal 1,02 bar | Gambar 1.4. Tabel sebelum grafik memberi tiga titik tiap garis. Persegi 2,01 ± 0,01 bar di atas prediksi 1,98 bar pada tekanan absolut tetap. Panel kanan memperbesar skala tegak. |
 
-Ketiga PNG sekaligus pratinjau. Kode di alat/gambar/bab01.py. Diperiksa pada lebar 510 piksel dalam warna dan abu-abu.
+Keempat PNG memiliki kode di alat/gambar/bab01.py. Penomoran pada laporan lama mengikuti tiga gambar versi terdahulu. Periksa lagi keterbacaan saat masuk ukuran cetak.
 
 ## Pemeriksaan soal
 
@@ -39,3 +40,18 @@ Nomor lokal mengacu pada z-akhir.md. Untuk tiap nomor, data, asumsi dan kunci ad
 | 34–42 | Jaga angka penting, cek orde atmosfer, balik ρgh, cek tanda kolom, sertakan udara, periksa resultan, bandingkan kerapatan, tambahkan acuan, ubah cm ke m. |
 | 43–50 | Kendala persamaan, aliran meski tunak, tanda pendinginan, data kurang, gradien suhu, pengunci, lintasan alternatif, perubahan komposisi. Pada 46 terima pasangan variabel relevan lain. |
 | 51–58 | Kenali penanda, baca garis datar, jarak dari pusat, jumlah batas, selisih ujung terdekat, nol signifikan, galat sistematik, resolusi dan pembulatan. |
+
+## Catatan sumber untuk revisi Astra 06 · 22 Desember 2026
+
+Dua pembanding urutan dan cara menjelaskan dipakai secara terarah. Lingkupnya sebatas bagian relevan yang dapat diakses, tanpa klaim telah membaca seluruh edisi.
+
+| Sumber | Bagian yang dipakai dan keputusan |
+|---|---|
+| [Howard DeVoe, Thermodynamics and Chemistry, §2.1](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/DeVoes_Thermodynamics_and_Chemistry/02%3A_Systems_and_Their_Properties/2.01%3A_The_System_Surroundings_and_Boundary) | Pembagian sistem, lingkungan dan batas. Di 1.1, siswa dapat memilih gas atau selaput bergantung pada pertanyaan eksperimen. |
+| [Thomas Engel dan Philip Reid, Physical Chemistry, Thermodynamics, Statistical Thermodynamics, and Kinetics, edisi 4 global, pratinjau Bab 1](https://api.pageplace.de/preview/DT0400.9781292347714_A41441286/preview-9781292347714_A41441286.pdf#page=22) | Susunan awal penggunaan variabel makroskopik, definisi sistem dan kesetimbangan. Buku ini memulai dari satu pengamatan yang membawa alasan untuk mencatat variabel tersebut. |
+| [OpenStax, University Physics volume 1, Bab 14](https://openstax.org/books/university-physics-volume-1/pages/14-summary) | Hubungan antara tekanan absolut, ukur dan atmosfer serta manometer. Digunakan untuk memeriksa arah penjumlahan, bukan sebagai sumber data percobaan. |
+| [IUPAC Gold Book, standard pressure](https://goldbook.iupac.org/terms/view/S05921) | Pengecekan rekomendasi acuan lewat cuplikan entri. Acuan utama paket tetap Green Book pada tabel di atas. |
+
+Definisi mol ditinjau melalui BIPM, hubungan Celsius dengan kelvin dan konversi tekanan melalui NIST, serta identitas dan tanggal surat Torricelli melalui katalog Museo Galileo. Tautan ada di tabel pertama. Pemeriksaan ini tidak berlaku untuk semua data buku. Riwayat asal nama hukum ke-nol dan contoh suhu di kota tertentu tidak diperlukan untuk perhitungan latihan.
+
+**Data rancangan sendiri.** Timbangan 125,40 g dan 128,20 g, dua termometer 308 dan 300 K, indikator 35 °C, barometer yang berubah, galat bersama, luas selaput, serta angka alat A, B, C adalah ilustrasi. Sketsa 1.2 dibuat dari volume dan jumlah mol Contoh 1.3, dengan perbandingan simbol yang dihitung ulang di alat/hitung_bab01.py. Model gaya menggunakan bidang datar, tekanan merata dan arah normal. Nilai titik tripel 273,16 K dipakai sebagai acuan pendekatan, sedangkan pergeseran skala 273,15 tepat.

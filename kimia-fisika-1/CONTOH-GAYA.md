@@ -1,6 +1,6 @@
 # Contoh gaya dari rancangan (Bab 1 dan Bab 9)
 
-Tiru cara membangun penalarannya. Tata letak kotak mengikuti ATURAN.md.
+Fragmen ini menunjukkan tahap rancangan. Untuk naskah Bab 1 dan penomoran terbaru, lihat bab01/ dan standar/ASTRA-06.md. Nomor contoh serta gambar di fragmen Bab 9 masih sementara. Tata letak kotak mengikuti ATURAN.md.
 
 
 Bab 1 / Membaca sebuah pengukuran
@@ -13,7 +13,7 @@ Apa yang menekan selaput alat ukur
 
 Gas di dalam tabung menekan salah satu sisi selaput. Di sisi lain, udara ruangan juga memberikan tekanan, tetapi arahnya berlawanan. Seandainya tekanan gas di dalam tabung tepat sama dengan tekanan udara luar, kedua pengaruh itu akan saling mengimbangi. Jarum alat pertama akan menunjuk nol, meskipun di kedua sisi selaput masih ada gas. Ketika alat itu menunjukkan 2,00 bar, kita tahu seberapa besar tekanan gas melebihi tekanan udara luar. Selisih ini disebut tekanan ukur. Alat kedua menggunakan acuan vakum dan menyatakan tekanan absolut. Untuk membandingkan pembacaan kedua alat, kita perlu mengetahui tekanan udara di ruangan ketika pengukuran dilakukan.
 
-Contoh 1.1 / Dua angka untuk satu keadaan
+Contoh 1.5 / Dua angka untuk satu keadaan
 
 Barometer di ruangan menunjukkan 1,00 bar. Jika kedua alat bekerja dengan baik, kita mengharapkan angka pada alat pertama lebih kecil tepat sebesar tekanan udara yang ikut menekan sisi belakang selaputnya.
 

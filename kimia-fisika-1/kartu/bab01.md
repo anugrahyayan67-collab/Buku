@@ -14,11 +14,19 @@ Dua pembacaan tekanan yang berbeda pada tabung yang sama membuka persoalan perta
 - 1.6 Keadaan setimbang dan lintasan
 - 1.7 Angka penting, ketidakpastian dan grafik
 
-## Cara mengajar (Rev04, yang didahulukan bila berbeda)
+## Titik berangkat dari Rev04
 Gambarkan dua alat pada satu tabung. Jika tekanan ukur nol, tunjukkan dua tekanan yang saling mengimbangi sebelum menghitung tekanan absolut.
 
 ## Gambar dan latihan
 Gambar satu tabung dengan dua acuan tekanan. Minta pembaca menjelaskan mengapa pembacaan nol pada satu alat masih memungkinkan gas menekan dinding.
 
 ## Perbaikan khusus
-Bab 1 menetapkan pola untuk semua bab. Contoh naskah pembuka ada di RANCANGAN halaman 11.
+Bab 1 menetapkan pola untuk semua bab. Pembuka kerja ada di bab01/a-batas.md. Pertahankan pertanyaan tentang acuan sampai penutup.
+
+## Astra 06 · Satu angka, dua sebab
+
+Mulai dari dua ruas Gambar 1.1. Ketika alat pertama berubah, periksa dulu apakah titik awalnya bergeser. Jangan menyebut kedua angka berbeda terus mengambil rata-rata tanpa mengenali besaran yang diukur.
+
+**Uji setelah contoh.** Tekanan ukur naik dari 2,00 ke 2,02 bar. Bila tekanan udara turun dari 1,00 ke 0,98 bar, jumlah keduanya tetap 3,00 bar. Bila tekanan udara tetap, jumlahnya berubah. Catatan waktu dan ketidakpastian masih diperlukan sebelum menafsirkan perubahan kecil itu.
+
+Gunakan kasus ini untuk menilai penalaran. Jika sudah terwakili, periksa pembahasannya dan hindari latihan ganda. Angka pada kartu berfungsi sebagai ilustrasi.

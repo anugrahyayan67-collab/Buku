@@ -16,8 +16,16 @@ Gambarkan perubahan energi Gibbs total sepanjang kemajuan reaksi. Kaitkan arah k
 - 15.8 Le Chatelier
 - 15.9 Larutan, industri dan biokimia
 
-## Cara mengajar (Rev04, yang didahulukan bila berbeda)
+## Titik berangkat dari Rev04
 Gunakan satu campuran awal untuk menghitung Q dan meramalkan arah perubahan. Periksa apakah akar persamaan yang dipilih menghasilkan jumlah zat yang mungkin.
 
 ## Gambar dan latihan
 Tandai tiga posisi awal pada satu kurva. Bandingkan penambahan gas lembam pada volume tetap dan tekanan tetap. Tolak akar yang membuat jumlah zat negatif.
+
+## Astra 06 · Arah reaksi dan nilai tetapan
+
+Pilih arah persamaan reaksi dan satu keadaan campuran. Hitung hasil bagi reaksi dari aktivitas tak berdimensi, lalu jelaskan mengapa yang dibandingkan adalah keadaan kini dan keadaan setimbang pada suhu serta acuan yang sama.
+
+**Uji setelah contoh.** Jika Q < K, gerak ke arah maju menurunkan G pada suhu dan tekanan tetap. Balik persamaan. Q dan K menjadi kebalikannya sehingga ketaksamaan terbalik. Nama arah berubah, tetapi perubahan fisik yang diunggulkan tetap sama.
+
+Gunakan kasus ini untuk menilai penalaran. Jika sudah terwakili, periksa pembahasannya dan hindari latihan ganda. Angka pada kartu berfungsi sebagai ilustrasi.

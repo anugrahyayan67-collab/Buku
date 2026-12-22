@@ -16,7 +16,7 @@ $$
 F_1 = \frac{2mv_x}{2L/v_x} = \frac{mv_x^2}{L} .
 $$
 
-![Gambar 1.4 Satu molekul memantul pada dinding kanan kubus bersisi *L*. Setiap pantulan membalik komponen kecepatan $v_x$ dan memberi dinding momentum $2mv_x$; molekul kembali ke dinding yang sama setelah menempuh 2*L* dalam arah *x*.](fig/dinding.png){width=82%}
+![Gambar 1.4 Satu molekul memantul pada dinding kanan kubus bersisi *L*. Setiap pantulan membalik komponen kecepatan $v_x$ dan memberi dinding momentum $2mv_x$; molekul kembali ke dinding yang sama setelah menempuh 2*L* dalam arah *x*.](fig/b01-dinding.png){width=82%}
 
 Bagaimana dengan tumbukan antarmolekul di tengah jalan? Molekul yang kita ikuti memang dapat menumbuk molekul lain dan berbelok, tetapi tumbukan itu hanya **menukar** momentum di antara molekul-molekul; momentum total yang dibawa ke dinding per detik tidak berubah. Karena itu kita boleh menghitung seolah-olah setiap molekul bergerak bolak-balik tanpa terganggu.
 
@@ -91,11 +91,11 @@ Rumus ini tampak rumit, tetapi bentuknya dapat dipahami dari dua faktor yang sal
 
 Hasil kali keduanya nol pada $v = 0$, naik ke suatu puncak, lalu turun dengan cepat di kelajuan tinggi (Gambar 1.5).
 
-![Gambar 1.5 Sebaran kelajuan Maxwell–Boltzmann untuk N₂ pada tiga suhu. Garis titik-titik menandai kelajuan paling mungkin. Pada suhu lebih tinggi puncaknya bergeser ke kanan dan sebarannya melebar; luas di bawah setiap kurva tetap 1.](fig/maxwell.png){width=78%}
+![Gambar 1.5 Sebaran kelajuan Maxwell–Boltzmann untuk N₂ pada tiga suhu. Garis titik-titik menandai kelajuan paling mungkin. Pada suhu lebih tinggi puncaknya bergeser ke kanan dan sebarannya melebar; luas di bawah setiap kurva tetap 1.](fig/b01-maxwell.png){width=78%}
 
 Suhu bukan satu-satunya yang menggeser sebaran. Pada suhu yang sama, semua gas mempunyai energi kinetik rata-rata yang sama, sehingga molekul yang ringan harus bergerak lebih cepat. Gambar 1.6 membandingkan empat gas pada 298 K: puncak helium berada hampir tiga kali lebih jauh ke kanan daripada puncak CO₂, dan sebarannya jauh lebih lebar. Inilah dasar mikroskopik efusi dan difusi di subbab 1.9.
 
-![Gambar 1.6 Sebaran kelajuan empat gas pada 298 K. Makin kecil massa molar, makin ke kanan puncaknya (garis titik-titik) dan makin lebar sebarannya; luas di bawah setiap kurva tetap 1.](fig/massa.png){width=78%}
+![Gambar 1.6 Sebaran kelajuan empat gas pada 298 K. Makin kecil massa molar, makin ke kanan puncaknya (garis titik-titik) dan makin lebar sebarannya; luas di bawah setiap kurva tetap 1.](fig/b01-massa.png){width=78%}
 
 Dari sebaran ini kita dapat menghitung tiga kelajuan khas. Kelajuan **paling mungkin** $v_\text{mp}$ terletak di puncak kurva, tempat $df/dv = 0$. Kelajuan **rata-rata** $\bar v$ diperoleh dari $\int_0^\infty vf(v)\,dv$. Hasilnya, bersama $v_\text{rms}$ dari (1.16):
 
@@ -203,7 +203,7 @@ $$
 
 Gambar 1.7 merangkum gagasan silinder tumbukan. Molekul yang bergerak (jingga) dapat dibayangkan membawa "piringan" berjari-jari *d* di depannya. Setiap molekul yang pusatnya jatuh di dalam silinder yang disapu piringan itu akan tertabrak; molekul yang pusatnya di luar silinder hanya lewat.
 
-![Gambar 1.7 Silinder tumbukan. Molekul jingga menyapu silinder berpenampang σ = π*d*² dan panjang $\bar v_\text{rel}\Delta t$. Molekul yang pusatnya di dalam silinder (biru tua) tertabrak; banyaknya sebanding dengan volume silinder dan dengan *N*/*V*.](fig/silinder.png){width=86%}
+![Gambar 1.7 Silinder tumbukan. Molekul jingga menyapu silinder berpenampang σ = π*d*² dan panjang $\bar v_\text{rel}\Delta t$. Molekul yang pusatnya di dalam silinder (biru tua) tertabrak; banyaknya sebanding dengan volume silinder dan dengan *N*/*V*.](fig/b01-silinder.png){width=86%}
 
 Jarak rata-rata yang ditempuh molekul di antara dua tumbukan, **jalan bebas rata-rata** λ, sama dengan jarak yang ditempuh per detik dibagi banyaknya tumbukan per detik:
 

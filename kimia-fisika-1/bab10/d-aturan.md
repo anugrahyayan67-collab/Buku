@@ -35,6 +35,8 @@ Empat fase zat murni akan memberi *F* = −1. Artinya ada tiga persamaan untuk d
 
 Tentukan *F* dan jelaskan artinya untuk (a) uap air saja di dalam tabung; (b) air yang mendidih di dalam panci presto, tanpa udara; (c) es, air, dan uap dalam sel titik tripel; (d) es Ih, es III, dan air cair yang setimbang.
 
+**Perkiraan.** Pada peta tekanan–suhu, satu fase menempati daerah, dua fase bertemu sepanjang garis, dan tiga fase bertemu di satu titik. Perkirakan berapa arah bebas yang tersisa pada masing-masing tempat sebelum menghitungnya.
+
 **Penyelesaian.** (a) *P* = 1 dan *F* = 2. Suhu dan tekanan dapat diatur sendiri-sendiri selama keadaan tetap di daerah gas.
 
 (b) *P* = 2 dan *F* = 1. Katup panci menetapkan tekanan, dan tekanan itu sudah menentukan suhunya. Untuk 2,0 bar suhunya sekitar 120 °C.
@@ -120,6 +122,8 @@ Dalam bahasa sekarang, transisi tanpa kalor laten disebut transisi **sinambung**
 
 Golongkan transisi berikut. (a) Es → air pada 0 °C, ΔH = 6,01 kJ mol⁻¹. (b) Belerang rombik → monoklin pada 95,2 °C (368,3 K), ΔH = 0,40 kJ mol⁻¹. (c) Besi feromagnetik → paramagnetik pada 1043 K, tanpa kalor laten dan kapasitas kalornya memuncak. (d) Helium cair pada 2,17 K, tanpa kalor laten.
 
+**Perkiraan.** Jika sejumlah kalor diserap pada suhu transisi yang tetap, entropi kedua fase pasti berbeda. Cari lebih dahulu peristiwa yang memuat keterangan tentang kalor laten, lalu bedakan dari perubahan kapasitas kalor.
+
 **Penyelesaian.** Transisi (a) dan (b) mempunyai kalor laten, jadi entropinya melompat. Keduanya orde pertama. Untuk (b), lompatannya hanya $400/368{,}3 = 1{,}1$ J K⁻¹ mol⁻¹, tetapi tetap tidak nol. Transisi (c) dan (d) tidak mempunyai kalor laten dan kapasitas kalornya memuncak, sehingga termasuk transisi λ.
 
 **Memahami hasil.** Besar kecilnya kalor laten tidak menentukan golongannya. Yang diperiksa adalah ada atau tidaknya lompatan. Dalam kalorimeter pemindaian, transisi orde pertama tampak sebagai puncak yang luasnya sama dengan kalor laten. Transisi λ tampak sebagai kenaikan kapasitas kalor yang tersebar di sekitar suhu transisi. Pada percobaan nyata keduanya kadang sukar dibedakan, karena puncak yang tajam selalu dilebarkan oleh laju pemanasan alat.
@@ -129,6 +133,8 @@ Golongkan transisi berikut. (a) Es → air pada 0 °C, ΔH = 6,01 kJ mol⁻¹. (
 **Contoh 10.25 · Dua lompatan memberi satu kemiringan**
 
 Pada 0 °C dan 1 atm, lompatan volume molar saat es meleleh −1,634 cm³ mol⁻¹ dan entalpi peleburannya 6,01 kJ mol⁻¹. Hitung lompatan entropinya, lalu hubungkan kedua lompatan itu dengan garis fasenya. Apa yang akan terjadi pada persamaannya bila kedua lompatan mengecil sampai nol?
+
+**Perkiraan.** Peleburan menyerap kalor, jadi entropi bertambah. Sebaliknya, volume molar berkurang. Ketika perubahan entropi dibagi perubahan volume, kedua tanda yang berlawanan itu harus menghasilkan kemiringan negatif.
 
 **Penyelesaian.** Lompatan entropinya
 

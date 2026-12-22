@@ -45,7 +45,32 @@ for s in (-1,1):
     print('batas alat kedua bar',3.02+s*.01)
 x=[.98,1.,1.02]
 y=[3-v for v in x]
-print('Gambar 1.3',list(zip(x,y,[3]*3)))
+print('Gambar 1.4',list(zip(x,y,[3]*3)))
 uji('gradien',(y[-1]-y[0])/(x[-1]-x[0]),-1)
 uji('jarak kuis bar',2.01-.01-y[-1],.02)
 uji('tekanan ukur nol bar',.98-.98,0)
+
+# Pemeriksaan pengembangan Astra 06.
+uji("selisih penimbangan g",128.20-125.40,2.80)
+uji("perbandingan N2/O2",n/o,8/7)
+uji("persen dari rasio",100*8/15,100*n/(n+o))
+uji("volume molar sesudah pemampatan L/mol",2.40/.200,12.)
+uji("kenaikan suhu mutlak %",100*(293.15/283.15-1),3.5,.05)
+uji("gaya gas N",3e5*1e-4,30.)
+uji("gaya udara N",1e5*1e-4,10.)
+uji("selisih dorongan N",(3e5-1e5)*1e-4,20.)
+uji("manometer terbalik mmHg",755-125,630.)
+uji("dua lokasi K",(308+300)/2,304)
+uji("galat bersama bar",(3.02+.05)-(2+.05+1),.02)
+uji("penutup jika barometer turun",2.02+.98,3.)
+uji("penutup jika barometer tetap",2.02+1,3.02)
+uji("perbedaan acuan Pa",101325-100000,1325)
+
+uji("tiga alat awal bar",1.02+1.98,3)
+uji("tiga alat ulangan bar",1.04+1.96,3)
+uji("selisih berlawanan",1.04-1.02,1.98-1.96)
+uji("serah 1.3 sampel seperempat",1.2/.05,24.)
+uji("serah 1.3 piston seperempat",1.2/.2,6.)
+
+uji("Gambar 1.2 simbol terisi di kiri",.010*10,.1)
+uji("Gambar 1.2 simbol setelah dimampatkan",.010*20,.2)

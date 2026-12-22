@@ -1,3 +1,15 @@
+# Bab 2 · Revisi Astra 06 · TINJAU
+
+Pembuka kini dapat dibaca tanpa mengandaikan pembaca sedang melihat halaman Bab 1. Pengukuran ketiga pada 1,50 L masih disimpan ketika pembaca memprediksi 4,00 bar. Angka 4,20 bar baru muncul di data. Status di peta migrasi mengikuti akhir bab yang sudah ada. Isi lainnya diwarisi dari Astra 05. Catatan pemeriksaan dalam cek-06 dan titik lanjut di serah/bab02.md. Uji sumber dan kunci yang belum ditutup masih perlu dilakukan.
+
+---
+
+**Perkembangan Astra 05** — Lihat laporan/ASTRA-05.md dan cek-astra/struktur.txt. Status TINJAU. Bagian akhir sudah tersedia. Instruksi lama untuk membuat akhir bab telah dilaksanakan.
+
+---
+
+## Riwayat Induk 02
+
 # Bab 2 · Gas ideal sebagai model yang dapat diuji
 
 Akun 1, tahap materi. Dilanjutkan atas arahan penyusun dari KF1-Bab-01-selesai.zip. Status pemeriksaan independen Bab 1 dan LANJUT.md tidak diubah.

@@ -68,7 +68,7 @@ Perhatikan bahwa $\Delta_\text{r}G$ di sini **bukan** selisih energi Gibbs antar
 
 Mengapa *G* mempunyai minimum? Gambar 12.1 menjawabnya. Bila potensial kimia setiap zat tidak bergantung pada komposisi, *G* akan berubah lurus dari N₂O₄ murni ke NO₂ murni (garis putus-putus), dan reaksi akan berjalan tuntas ke arah ujung yang lebih rendah, atau tidak sama sekali. Tetapi begitu sedikit NO₂ terbentuk, kedua gas **bercampur**, dan pencampuran selalu menurunkan *G* (subbab 9.5). Suku pencampuran ini paling curam di dekat zat murni, sehingga kurva *G* selalu turun dulu, berapa pun posisi kedua ujungnya. Minimum kurva, tempat kemiringan $\Delta_\text{r}G$ nol, adalah kesetimbangan.
 
-![Gambar 12.1 Energi Gibbs campuran N₂O₄–NO₂ terhadap kemajuan reaksi pada 25 °C dan 1 bar, mulai dari 1 mol N₂O₄. Garis putus-putus: tanpa suku pencampuran. Kurva: dengan pencampuran. Walaupun NO₂ murni mempunyai *G* lebih tinggi daripada N₂O₄ murni, kurva mempunyai minimum pada ξ ≈ 0,19 mol, yaitu kesetimbangan.](fig/gxi.png){width=72%}
+![Gambar 12.1 Energi Gibbs campuran N₂O₄–NO₂ terhadap kemajuan reaksi pada 25 °C dan 1 bar, mulai dari 1 mol N₂O₄. Garis putus-putus: tanpa suku pencampuran. Kurva: dengan pencampuran. Walaupun NO₂ murni mempunyai *G* lebih tinggi daripada N₂O₄ murni, kurva mempunyai minimum pada ξ ≈ 0,19 mol, yaitu kesetimbangan.](fig/b12-gxi.png){width=72%}
 
 ::: {.contoh}
 **Contoh 12.1 · Ke mana reaksi berjalan?**
@@ -127,7 +127,7 @@ Reaksi dengan $\Delta_\text{r}G^\circ$ di bawah sekitar −50 kJ mol⁻¹ prakti
 
 Gambar 12.2 menampilkan hubungan yang sama sebagai garis lurus: log *K* berbanding lurus dengan $-\Delta_\text{r}G^\circ$, dengan kemiringan $1/(RT\ln10)$. Pada suhu yang lebih tinggi garisnya lebih landai, sehingga $\Delta_\text{r}G^\circ$ yang sama menghasilkan *K* yang lebih dekat ke 1: energi termal yang lebih besar membuat selisih energi Gibbs yang sama "kurang menentukan". Perlu diingat bahwa $\Delta_\text{r}G^\circ$ sendiri juga berubah dengan suhu (subbab 12.6); gambar ini hanya memperlihatkan peran *RT* di penyebut.
 
-![Gambar 12.2 Logaritma tetapan kesetimbangan terhadap $\Delta_\text{r}G^\circ$ pada 298,15 K dan 1000 K. Daerah hijau: reaksi praktis tuntas; daerah jingga: praktis tidak berjalan. Hanya reaksi di antara keduanya yang menghasilkan campuran pereaksi dan hasil dalam jumlah sebanding.](fig/logK.png){width=80%}
+![Gambar 12.2 Logaritma tetapan kesetimbangan terhadap $\Delta_\text{r}G^\circ$ pada 298,15 K dan 1000 K. Daerah hijau: reaksi praktis tuntas; daerah jingga: praktis tidak berjalan. Hanya reaksi di antara keduanya yang menghasilkan campuran pereaksi dan hasil dalam jumlah sebanding.](fig/b12-logK.png){width=80%}
 
 ::: {.contoh}
 **Contoh 12.2 · Tiga tetapan dari tabel**
@@ -298,7 +298,7 @@ Ulangi Contoh 12.6 pada tekanan total 0,100 bar dan 10,0 bar.
 
 Gambar 12.3 memperluas tabel itu ke rentang tekanan yang lebar. Derajat penguraian berubah paling cepat ketika $4p/p^\circ$ sebanding dengan *K*, yaitu di sekitar 0,04 bar; jauh di bawahnya N₂O₄ hampir seluruhnya terurai, dan jauh di atasnya α turun sebanding dengan $p^{-1/2}$.
 
-![Gambar 12.3 Derajat penguraian N₂O₄ dan fraksi mol NO₂ pada kesetimbangan terhadap tekanan total pada 25 °C (*K* = 0,148). Titik-titik adalah hasil Contoh 12.9.](fig/tekanan.png){width=80%}
+![Gambar 12.3 Derajat penguraian N₂O₄ dan fraksi mol NO₂ pada kesetimbangan terhadap tekanan total pada 25 °C (*K* = 0,148). Titik-titik adalah hasil Contoh 12.9.](fig/b12-tekanan.png){width=80%}
 
 Bagaimana bila gas lembam, seperti argon atau nitrogen yang tidak ikut bereaksi, ditambahkan? Jawabannya bergantung pada caranya.
 
@@ -346,7 +346,7 @@ $$
 
 Bentuknya identik dengan persamaan Clausius–Clapeyron (8.5), dan itu bukan kebetulan: penguapan adalah "reaksi" $\text{A}(l) \rightleftharpoons \text{A}(g)$ dengan $K = p/p^\circ$, sehingga Clausius–Clapeyron adalah kasus khusus van 't Hoff. Seperti pada Bab 8, plot ln *K* terhadap 1/*T* memberi garis (hampir) lurus dengan kemiringan $-\Delta_\text{r}H^\circ/R$ (Gambar 12.4). Cara inilah yang paling sering dipakai untuk mengukur entalpi reaksi yang sukar diukur dengan kalorimeter.
 
-![Gambar 12.4 Plot van 't Hoff untuk sintesis amonia (eksoterm, kemiringan positif) dan penguraian N₂O₄ (endoterm, kemiringan negatif), dihitung dari data tabel. Kurva amonia sedikit melengkung karena $\Delta_\text{r}H^\circ$-nya berubah dengan suhu.](fig/vanthoff.png){width=72%}
+![Gambar 12.4 Plot van 't Hoff untuk sintesis amonia (eksoterm, kemiringan positif) dan penguraian N₂O₄ (endoterm, kemiringan negatif), dihitung dari data tabel. Kurva amonia sedikit melengkung karena $\Delta_\text{r}H^\circ$-nya berubah dengan suhu.](fig/b12-vanthoff.png){width=72%}
 
 ::: {.contoh}
 **Contoh 12.11 · N₂O₄ pada hari panas**
@@ -443,7 +443,7 @@ $$
 
 Kini kita dapat menjawab pertanyaan pembuka bab. Sintesis amonia eksoterm ($\Delta_\text{r}H^\circ = -92$ kJ mol⁻¹) dan mengurangi jumlah mol gas (Δν = −2). Termodinamika menghendaki suhu rendah dan tekanan tinggi. Gambar 12.5 memperlihatkan fraksi mol amonia pada kesetimbangan untuk campuran N₂ dan H₂ dengan perbandingan 1 : 3.
 
-![Gambar 12.5 Fraksi mol amonia pada kesetimbangan dari campuran N₂ : H₂ = 1 : 3, dihitung dengan anggapan gas ideal dan *K* yang dikoreksi untuk kapasitas kalor. Hasil naik dengan tekanan dan turun dengan suhu. Pita jingga: rentang suhu pabrik, yang dipaksakan oleh laju reaksi, bukan oleh kesetimbangan.](fig/haber.png){width=72%}
+![Gambar 12.5 Fraksi mol amonia pada kesetimbangan dari campuran N₂ : H₂ = 1 : 3, dihitung dengan anggapan gas ideal dan *K* yang dikoreksi untuk kapasitas kalor. Hasil naik dengan tekanan dan turun dengan suhu. Pita jingga: rentang suhu pabrik, yang dipaksakan oleh laju reaksi, bukan oleh kesetimbangan.](fig/b12-haber.png){width=72%}
 
 ::: {.contoh}
 **Contoh 12.15 · Hasil amonia di pabrik**
@@ -525,7 +525,7 @@ $$
 
 Pasangan reaksi yang dibahas di Bab 7, seperti pembentukan glutamin, kini dapat dinyatakan dengan *K*. Fosforilasi glukosa, $\text{glukosa} + \text{P}_\text{i} \rightarrow \text{glukosa-6-fosfat}$, mempunyai $\Delta_\text{r}G^{\circ\prime} = +13{,}8$ kJ mol⁻¹ dan $K' = 0{,}0038$: praktis tidak berjalan. Dipasangkan dengan hidrolisis ATP oleh enzim heksokinase, reaksi bersihnya mempunyai $\Delta_\text{r}G^{\circ\prime} = -16{,}7$ kJ mol⁻¹ dan $K' = 840$ pada 25 °C. Memasangkan dengan ATP mengalikan tetapan kesetimbangan dengan sekitar $2 \times 10^5$, sebuah "pengungkit" yang dipakai sel untuk ribuan reaksi.
 
-![Gambar 12.6 Pasangan reaksi dalam sel: fosforilasi glukosa yang tidak menguntungkan (kiri) didorong oleh hidrolisis ATP (tengah). Energi Gibbs standar biokimia kedua reaksi dijumlahkan, sehingga tetapan kesetimbangannya dikalikan (kanan).](fig/atp.png){width=84%}
+![Gambar 12.6 Pasangan reaksi dalam sel: fosforilasi glukosa yang tidak menguntungkan (kiri) didorong oleh hidrolisis ATP (tengah). Energi Gibbs standar biokimia kedua reaksi dijumlahkan, sehingga tetapan kesetimbangannya dikalikan (kanan).](fig/b12-atp.png){width=84%}
 
 ::: {.kuis}
 **Kuis cepat 12.8** Mengapa $\Delta_\text{r}G^{\circ\prime}$ untuk reaksi yang tidak melibatkan H⁺ sama dengan $\Delta_\text{r}G^\circ$?
@@ -575,13 +575,13 @@ $$
 
 Begitu p*K*$_\text{a}$ diketahui, bentuk mana yang dominan pada pH tertentu langsung terbaca. Dari $K_\text{a} = [\text{H}^+][\text{A}^-]/[\text{HA}]$, perbandingan $[\text{A}^-]/[\text{HA}] = 10^{\text{pH} - \text{p}K_\text{a}}$: pada pH = p*K*$_\text{a}$ kedua bentuk sama banyak, dan setiap satuan pH menggeser perbandingannya sepuluh kali (Gambar 12.7). Di sekitar p*K*$_\text{a}$, campuran asam dan basa konjugatnya melawan perubahan pH; inilah larutan penyangga. Pada pH darah 7,4, asam asetat hampir seluruhnya berupa ion asetat, sedangkan amonia hampir seluruhnya berupa ion amonium, sebuah fakta yang penting bagi cara tubuh membuang nitrogen lewat ginjal.
 
-![Gambar 12.7 Fraksi bentuk asam (garis penuh) dan basa konjugat (garis putus) asam asetat dan ion amonium terhadap pH pada 25 °C, dihitung dari p*K*$_\text{a}$ Contoh 12.19. Kedua bentuk sama banyak pada pH = p*K*$_\text{a}$.](fig/spesiasi.png){width=80%}
+![Gambar 12.7 Fraksi bentuk asam (garis penuh) dan basa konjugat (garis putus) asam asetat dan ion amonium terhadap pH pada 25 °C, dihitung dari p*K*$_\text{a}$ Contoh 12.19. Kedua bentuk sama banyak pada pH = p*K*$_\text{a}$.](fig/b12-spesiasi.png){width=80%}
 
 ### Ionisasi air dan suhu
 
 Reaksi $\text{H}_2\text{O}(l) \rightleftharpoons \text{H}^+(aq) + \text{OH}^-(aq)$ mempunyai Δ$_\text{r}$*G*° = −157,24 − (−237,13) = +79,89 kJ mol⁻¹, sehingga *K*$_\text{w}$ = 1,01 × 10⁻¹⁴ pada 25 °C, yaitu p*K*$_\text{w}$ = 14,00. Reaksi ini sangat endoterm (Δ$_\text{r}$*H*° = +55,8 kJ mol⁻¹), karena ikatan O–H harus diputus dan ion yang terbentuk harus disusun ulang oleh air di sekitarnya. Menurut van 't Hoff (subbab 12.6), *K*$_\text{w}$ naik tajam dengan suhu (Gambar 12.8).
 
-![Gambar 12.8 p*K*$_\text{w}$ air terhadap suhu, dihitung dengan persamaan van 't Hoff dari nilai pada 25 °C dengan Δ$_\text{r}$*H*° tetap, dibandingkan dengan nilai terukur. Garis putus: pH larutan netral, p*K*$_\text{w}$/2.](fig/kw.png){width=76%}
+![Gambar 12.8 p*K*$_\text{w}$ air terhadap suhu, dihitung dengan persamaan van 't Hoff dari nilai pada 25 °C dengan Δ$_\text{r}$*H*° tetap, dibandingkan dengan nilai terukur. Garis putus: pH larutan netral, p*K*$_\text{w}$/2.](fig/b12-kw.png){width=76%}
 
 Akibat yang sering mengejutkan: **pH larutan netral bukan selalu 7**. Netral berarti [H⁺] = [OH⁻], sehingga pH netral = p*K*$_\text{w}$/2. Pada 37 °C, suhu tubuh, p*K*$_\text{w}$ ≈ 13,6, sehingga pH netral sekitar 6,8. Darah dengan pH 7,4 lebih basa daripada netral sebanyak 0,6 satuan, bukan 0,4. Pada 100 °C, air murni mempunyai pH sekitar 6,1 tetapi tetap netral.
 

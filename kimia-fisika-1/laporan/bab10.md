@@ -1,3 +1,15 @@
+# Bab 10 · Astra 06 · TINJAU
+
+Naskah dan soal versi Astra 05 dipertahankan. Kartu memperoleh contoh tambahan untuk menguji penalaran. Hasil pemeriksaan ulang otomatis berada di cek-06. Untuk bukti sumber dan telaah mandiri yang masih terbuka, gunakan serah/bab10.md dan sumber/bab10.md. Arahan di bawah merupakan riwayat pengerjaan.
+
+---
+
+**Perkembangan Astra 05** — Lihat laporan/ASTRA-05.md dan cek-astra/struktur.txt. Status TINJAU. 
+
+---
+
+## Riwayat Induk 02
+
 # Laporan Bab 10 (dikerjakan Claude)
 
 ## Hasil membaca (diperbarui 22 Desember 2026, putaran kedua)

@@ -16,8 +16,16 @@ Campuran dua cairan yang volumenya tidak aditif memberi alasan untuk membedakan 
 - 11.8 Kalor pelarutan
 - 11.9 Medan gravitasi dan listrik
 
-## Cara mengajar (Rev04, yang didahulukan bila berbeda)
-Kembali ke titik potong Bab 10. Dalam campuran, tambahkan sedikit satu komponen pada suhu, tekanan, dan jumlah komponen lain tetap. Bandingkan kemiringan Gibbs total dengan nilai rata-rata per mol. Topik mengikuti rancangan Induk 03. Paragraf di bawah tiap daftar memperbarui cara mengajarkan bagian yang sulit. Jika urutan penjelasan berbeda, ikuti revisi ini.
+## Titik berangkat dari Rev04
+Kembali ke titik potong Bab 10. Dalam campuran, tambahkan sedikit satu komponen pada suhu, tekanan, dan jumlah komponen lain tetap. Bandingkan kemiringan Gibbs total dengan nilai rata-rata per mol.
 
 ## Gambar dan latihan
 Buat garis singgung yang memotong kedua ujung sumbu komposisi. Minta pembaca menjelaskan apa yang dijaga tetap ketika sedikit pelarut ditambahkan.
+
+## Astra 06 · Rata-rata dan tambahan kecil
+
+Gambarkan volume total sebagai fungsi jumlah mol komponen yang ditambahkan pada suhu, tekanan dan jumlah komponen lain tetap. Pilih dua tambahan makin kecil. Setelah pembaca melihat kemiringannya, pindahkan cara baca yang sama ke energi Gibbs total.
+
+**Uji setelah contoh.** Menggandakan semua mol pada komposisi tetap menggandakan volume campuran homogen dalam batas termodinamika. Hanya menambah satu komponen mengubah komposisi. Perubahan volume per mol yang ditambahkan kemudian mengikuti kemiringan lokal, yang dapat berbeda dari volume molar campuran.
+
+Gunakan kasus ini untuk menilai penalaran. Jika sudah terwakili, periksa pembahasannya dan hindari latihan ganda. Angka pada kartu berfungsi sebagai ilustrasi.

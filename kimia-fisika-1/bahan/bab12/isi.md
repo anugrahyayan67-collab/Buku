@@ -64,7 +64,7 @@ Rumus-rumus ini identik dengan gas ideal, tetapi alasannya berbeda. Pada gas ide
 
 Gambar 10.1 (kiri) memperlihatkan fungsi-fungsi ini per mol dalam satuan *RT*. Energi Gibbs pencampuran selalu negatif dan paling negatif pada campuran setara, $-RT\ln2 = -1{,}72$ kJ mol⁻¹ pada 25 °C; kurvanya sangat curam di dekat zat murni, sehingga sedikit saja zat lain selalu larut. Bila pencampuran juga menyerap kalor (panel kanan, dengan $\Delta_\text{mix}H$ model larutan reguler yang akan dibahas di subbab 10.7), kurva itu terangkat di tengah, dan untuk β > 2 ia mempunyai dua minimum: campuran memisah menjadi dua lapisan (subbab 11.5).
 
-![Gambar 10.1 Kiri: energi Gibbs, entropi (sebagai $T\Delta_\text{mix}S$), dan entalpi pencampuran per mol larutan ideal, dalam satuan *RT*. Kanan: energi Gibbs pencampuran bila $\Delta_\text{mix}H = \beta RTx_\text{A}x_\text{B}$. Untuk β > 2 kurvanya mempunyai dua minimum, tanda campuran memisah menjadi dua lapisan.](fig/campur.png){width=94%}
+![Gambar 10.1 Kiri: energi Gibbs, entropi (sebagai $T\Delta_\text{mix}S$), dan entalpi pencampuran per mol larutan ideal, dalam satuan *RT*. Kanan: energi Gibbs pencampuran bila $\Delta_\text{mix}H = \beta RTx_\text{A}x_\text{B}$. Untuk β > 2 kurvanya mempunyai dua minimum, tanda campuran memisah menjadi dua lapisan.](fig/b10-campur.png){width=94%}
 
 ::: {.contoh}
 **Contoh 10.1 · Mencampur benzena dan toluena**
@@ -120,7 +120,7 @@ $$
 
 garis lurus dari $p_\text{B}^*$ ke $p_\text{A}^*$. Gambar 10.2 memperlihatkannya untuk benzena dan toluena.
 
-![Gambar 10.2 Tekanan uap campuran benzena–toluena pada 25 °C menurut hukum Raoult. Tekanan parsial setiap komponen (garis putus-putus) sebanding dengan fraksi molnya; tekanan total (garis tebal) adalah jumlahnya.](fig/raoult.png){width=72%}
+![Gambar 10.2 Tekanan uap campuran benzena–toluena pada 25 °C menurut hukum Raoult. Tekanan parsial setiap komponen (garis putus-putus) sebanding dengan fraksi molnya; tekanan total (garis tebal) adalah jumlahnya.](fig/b10-raoult.png){width=72%}
 
 ::: {.contoh}
 **Contoh 10.2 · Uap di atas campuran benzena–toluena**
@@ -177,7 +177,7 @@ Mengapa tetapannya berbeda? Dalam larutan encer, setiap molekul B dikelilingi ha
 
 Sementara itu, pelarut dalam larutan encer hampir murni: setiap molekul A dikelilingi oleh molekul A lain, kecuali sebagian kecil yang bertetangga dengan B. Pelarut karenanya mengikuti hukum Raoult. Larutan yang zat terlarutnya mengikuti hukum Henry dan pelarutnya mengikuti hukum Raoult disebut **larutan encer ideal**. Gambar 10.3 memperlihatkan kedua batas itu pada satu larutan nyata.
 
-![Gambar 10.3 Tekanan uap B dalam larutan nyata yang menyimpang positif dari hukum Raoult (skematis). Ketika B hampir murni ($x_\text{B} \to 1$), kurva menyinggung garis Raoult. Ketika B sangat encer ($x_\text{B} \to 0$), kurva menyinggung garis Henry dengan kemiringan $K_\text{B}$.](fig/henry.png){width=72%}
+![Gambar 10.3 Tekanan uap B dalam larutan nyata yang menyimpang positif dari hukum Raoult (skematis). Ketika B hampir murni ($x_\text{B} \to 1$), kurva menyinggung garis Raoult. Ketika B sangat encer ($x_\text{B} \to 0$), kurva menyinggung garis Henry dengan kemiringan $K_\text{B}$.](fig/b10-henry.png){width=72%}
 
 ::: {.contoh}
 **Contoh 10.4 · Oksigen untuk ikan**
@@ -253,7 +253,7 @@ $$
 
 Gambar 10.4 merangkum akibat penurunan ini pada diagram fasa air. Kurva tekanan uap larutan terletak di bawah kurva air murni pada setiap suhu (Δ*p*). Karena itu larutan baru mencapai 1 atm pada suhu yang lebih tinggi (kenaikan titik didih), dan kurvanya memotong kurva sublimasi es pada suhu yang lebih rendah (penurunan titik beku). Ketiga sifat koligatif pertama ternyata adalah satu gejala yang dilihat dari tiga sisi. Penurunan titik beku lebih besar daripada kenaikan titik didih karena kurva sublimasi es dan kurva penguapan cairan berpotongan dengan sudut kecil, sehingga pergeseran kecil pada kurva cairan menggeser titik potongnya jauh.
 
-![Gambar 10.4 Diagram fasa air di sekitar titik tripel dan titik didih (skala tekanan logaritmik), dengan kurva tekanan uap larutan berfraksi mol air 0,90 (dibesar-besarkan agar terlihat). Penurunan tekanan uap Δ*p* menggeser titik didih naik dan titik beku turun.](fig/koligatif.png){width=84%}
+![Gambar 10.4 Diagram fasa air di sekitar titik tripel dan titik didih (skala tekanan logaritmik), dengan kurva tekanan uap larutan berfraksi mol air 0,90 (dibesar-besarkan agar terlihat). Penurunan tekanan uap Δ*p* menggeser titik didih naik dan titik beku turun.](fig/b10-koligatif.png){width=84%}
 
 ::: {.contoh}
 **Contoh 10.6 · Air gula dan air laut**
@@ -291,7 +291,7 @@ $$
 
 Gambar 10.5 memperlihatkan akibat penurunan potensial kimia pelarut dalam satu pandangan. Garis-garis pada gambar itu adalah potensial kimia pelarut dalam fasa padat, cair, dan gas terhadap suhu, seperti Gambar 7.1. Zat terlarut tidak larut dalam padatan (yang membeku adalah pelarut murni) dan tidak menguap, sehingga hanya garis cairan yang turun, sebesar $RT\ln x_\text{A}$. Akibatnya, titik potong cairan dengan gas bergeser ke kanan (titik didih naik), dan titik potong cairan dengan padatan bergeser ke kiri (titik beku turun).
 
-![Gambar 10.5 Potensial kimia pelarut terhadap suhu (skematis). Zat terlarut menurunkan potensial kimia cairan (garis putus-putus) tetapi tidak mengubah padatan dan gas. Titik potong dengan gas bergeser ke suhu lebih tinggi (kenaikan titik didih) dan titik potong dengan padatan bergeser ke suhu lebih rendah (penurunan titik beku). Kemiringan garis padat lebih kecil daripada gas, sehingga pergeseran titik beku lebih besar.](fig/muT.png){width=72%}
+![Gambar 10.5 Potensial kimia pelarut terhadap suhu (skematis). Zat terlarut menurunkan potensial kimia cairan (garis putus-putus) tetapi tidak mengubah padatan dan gas. Titik potong dengan gas bergeser ke suhu lebih tinggi (kenaikan titik didih) dan titik potong dengan padatan bergeser ke suhu lebih rendah (penurunan titik beku). Kemiringan garis padat lebih kecil daripada gas, sehingga pergeseran titik beku lebih besar.](fig/b10-muT.png){width=72%}
 
 Gambar itu juga menjelaskan mengapa penurunan titik beku lebih besar daripada kenaikan titik didih. Garis padat hampir sejajar dengan garis cair (selisih entropinya kecil), sehingga penurunan kecil pada garis cair menggeser titik potongnya jauh. Garis gas jauh lebih curam, sehingga titik potongnya bergeser sedikit.
 
@@ -405,7 +405,7 @@ Kemiripan dengan gas ideal ini menakjubkan, dan van 't Hoff memperoleh Hadiah No
 
 Gambar 10.6 menunjukkan cara tekanan osmotik diukur. Pelarut mengalir melewati membran sampai kolom larutan cukup tinggi; tekanan hidrostatik ρ*gh* di dasar kolom itulah tekanan osmotik. Karena Π yang kecil sekalipun menghasilkan kolom yang tinggi (1 kPa setara dengan sekitar 10 cm air), osmometri adalah cara paling peka untuk menentukan massa molar polimer dan protein.
 
-![Gambar 10.6 Osmometer skematis. Pelarut mengalir dari kiri ke kanan melewati membran semipermeabel sampai tekanan hidrostatik kolom larutan setinggi *h* menghentikannya; pada kesetimbangan Π = ρ*gh*.](fig/osmometer.png){width=70%}
+![Gambar 10.6 Osmometer skematis. Pelarut mengalir dari kiri ke kanan melewati membran semipermeabel sampai tekanan hidrostatik kolom larutan setinggi *h* menghentikannya; pada kesetimbangan Π = ρ*gh*.](fig/b10-osmometer.png){width=70%}
 
 ::: {.contoh}
 **Contoh 10.12 · Air laut dan cairan infus**

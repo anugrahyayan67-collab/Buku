@@ -23,7 +23,7 @@ for n, s in semua.items():
     ada['subbab'] |= {(n, int(k)) for k in re.findall(rf'^## {n}\.(\d+) ', s, re.M)}
     ada['pers'] |= {(n, int(k)) for k in re.findall(rf'\\text{{\({n}\.(\d+)\)}}', s)}
 POLA = {'Contoh': r'Contoh (\d+)\.(\d+)', 'Gambar': r'Gambar (\d+)\.(\d+)', 'Tabel': r'Tabel (\d+)\.(\d+)',
-        'subbab': r'subbab (\d+)\.(\d+)', 'pers': r'(?<![\\\w])\((\d+)\.(\d+)\)'}
+        'subbab': r'[Ss]ubbab (\d+)\.(\d+)', 'pers': r'(?<![\\\w])\((\d+)\.(\d+)\)'}
 TIDAKBAKU = r'\b(milyar\w*|praktek|analisa|resiko|nampak|merubah|dirubah|sekedar|jaman|aktifitas|obyek|sistim|ijin|silahkan|antar molekul|tsb)\b'
 for n in BAB:
     if n not in semua: continue
@@ -46,7 +46,7 @@ for n in BAB:
             if '{.contoh}' not in sb: print('  subbab tanpa contoh:', j)
     for m in re.finditer(TIDAKBAKU, isi, re.I): print('  ejaan tidak baku:', m.group(0))
     for m in re.finditer(r'\bAnda\b', isi): print('  sapaan "Anda" (pakai "kamu"/"kita"):', isi[max(0, m.start()-30):m.end()+20].replace('\n', ' '))
-    for m in re.finditer(r'(?<![\d.\\{])\d+\.\d+(?![\d.])', re.sub(r'```.*?```|\$[^$]*\$|\(\d+\.\d+\)|Gambar \d+\.\d+|Tabel \d+\.\d+|Contoh \d+\.\d+|subbab \d+\.\d+|Kuis cepat \d+\.\d+|## \d+\.\d+|Bab \d+\.\d+|\d+\.\d+ [A-Z]', '', isi, flags=re.S)):
+    for m in re.finditer(r'(?<![\d.\\{])\d+\.\d+(?![\d.])', re.sub(r'```.*?```|\$[^$]*\$|\(\d+\.\d+\)|Gambar \d+\.\d+|Tabel \d+\.\d+|Contoh \d+\.\d+|[Ss]ubbab \d+\.\d+|Kuis cepat \d+\.\d+|## \d+\.\d+|Bab \d+\.\d+|\d+\.\d+ [A-Z]', '', isi, flags=re.S)):
         a, b = m.group(0).split('.')
         if (int(a),int(b)) in ada['subbab'] or (int(a),int(b)) in ada['Contoh']: continue   # hampir pasti nomor subbab/persamaan
         print('  kemungkinan desimal bertitik:', m.group(0))

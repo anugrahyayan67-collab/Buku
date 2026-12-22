@@ -41,8 +41,8 @@ Ilmuwan terkemuka (Kolthoff, Richards, Schwarzenbach, Martin dan Synge, Giddings
 3. **Setiap pendekatan diuji.** Bila ada asumsi (misalnya *x* ≪ *C*), hasilnya selalu dicek dan dinyatakan berapa persen galat yang ditimbulkannya.
 4. **Pikirkan galat sebelum mengukur.** Setiap metode dibahas bersama sumber galatnya: mana yang sistematik, mana yang acak, mana yang paling besar, dan bagaimana mengurangi yang paling besar dulu.
 5. **Otak-atik.** Setelah contoh penting, kotak `.otak` (**Otak-atik**) mengubah satu parameter ("Bagaimana jika sampelnya dua kali lebih encer?", "… jika pH dinaikkan satu satuan?") dan menunjukkan akibatnya dengan hitungan singkat. Tujuannya: pembaca melihat bagaimana hasil bergantung pada setiap besaran, bukan sekadar satu jawaban.
-6. **Pertanyaan yang muncul di kepala dijawab.** Paragraf disusun mengikuti pertanyaan yang wajar muncul ("Mengapa tidak langsung …?", "Bukankah …?"). Pertanyaan itu ditulis terang-terangan lalu dijawab.
-7. **Jejak ilmuwan.** Kotak `.ilmuwan` (**Jejak ilmuwan**, satu atau dua per bab) menceritakan bagaimana seorang ilmuwan menghadapi masalah analitik nyata: pertanyaannya, kesulitannya, cara berpikirnya, dan pelajaran untuk kita. Semua fakta sejarah (nama, tahun, angka) dicek ke sumber yang dapat dipercaya (nobelprize.org, memoar biografi NAS, artikel asli, buku sejarah kimia) dan sumbernya dicatat di `SUMBER.md`. Jangan mengarang kutipan langsung.
+6. **Pertanyaan yang muncul di kepala dijawab.** Paragraf disusun mengikuti pertanyaan yang wajar muncul ("Mengapa tidak langsung …?", "Bukankah …?"). Jawab keraguan itu tepat ketika muncul. Tulis pertanyaannya hanya bila benar-benar membantu pembaca memilih antara dua kemungkinan.
+7. **Jejak ilmuwan.** Kotak `.ilmuwan` (**Jejak ilmuwan**, sesuai ATURAN.md) menceritakan bagaimana seorang ilmuwan menghadapi masalah ilmiah yang relevan: pertanyaannya, kesulitannya, cara berpikirnya, dan pelajaran untuk kita. Semua fakta sejarah (nama, tahun, angka) dicek ke sumber yang dapat dipercaya (nobelprize.org, memoar biografi NAS, artikel asli, buku sejarah kimia) dan sumbernya dicatat di sumber/babNN.md. Jangan mengarang kutipan langsung.
 8. **Konsep dari dasar sampai mendalam.** Setiap subbab bergerak dari gambaran sederhana → definisi → hitungan → kasus nyata → batas model. Bagian yang lebih dalam diberi kotak `.dalam` supaya pembaca pemula bisa melewatinya tanpa kehilangan alur.
 
 ## Gaya lain
@@ -64,7 +64,7 @@ Pada putaran narasi, baca pengantar, Jalur baca, semua subbab, kotak belajar, co
 
 Sesuatu **ditambahkan** hanya bila memenuhi salah satu dari lima alasan berikut:
 
-1. Ada **loncatan penalaran**: langkah penurunan atau asal angka tidak dijelaskan. Tambahkan 1–2 kalimat penjelas.
+1. Ada **loncatan penalaran**: langkah penurunan atau asal angka tidak dijelaskan. Pulihkan alasan yang hilang dengan kalimat, data pembanding atau sketsa sesuai kebutuhan.
 2. Ada **konsep yang dipakai sebelum dijelaskan**, atau janji ke bab lain yang tidak ditepati.
 3. Ada **salah paham umum mahasiswa** yang belum diantisipasi. Tambahkan kotak Awas.
 4. Ada **tipe soal RPS/ujian** yang belum pernah dicontohkan. Tambahkan satu contoh, bukan tiga.
@@ -92,6 +92,6 @@ Pembaca revisi membaca setiap subbab sambil menjawab sembilan pertanyaan berikut
 5. Apakah ada **gambaran fisis atau molekul** sebelum rumus abstrak?
 6. Apakah paragraf berikutnya **menyambung** dari pertanyaan yang ditinggalkan paragraf sebelumnya?
 7. Apakah istilah baru dicetak tebal **sekali**, di tempat ia didefinisikan?
-8. Apakah ada kalimat yang **terlalu padat** (lebih dari dua gagasan)? Pecah.
+8. Apakah pembaca masih dapat mengikuti subjek, kondisi dan akibatnya? Pecah bila relasi hilang. Satukan kalimat yang terputus bila keduanya menerangkan satu keputusan.
 9. Apakah "Memahami hasil" benar-benar **menambah pemahaman**, bukan mengulang jawaban?
 

@@ -167,7 +167,7 @@ $$
 dG = \left[G_\text{m}(\beta) - G_\text{m}(\alpha)\right]dn . \qquad \text{(10.1)}
 $$
 
-Bila $G_\text{m}(\beta)$ lebih rendah, perpindahan itu menurunkan energi Gibbs dan berlangsung spontan. Zat terus berpindah sampai fase α habis. Bila $G_\text{m}(\beta)$ lebih tinggi, perpindahan berlangsung ke arah sebaliknya. Di titik potong, selisih dalam kurung sama dengan nol. Memindahkan sedikit zat ke arah mana pun tidak mengubah energi Gibbs total, sehingga kedua fase dapat berdampingan dalam perbandingan berapa pun.
+Bila $G_\text{m}(\beta)$ lebih rendah, perpindahan dari α ke β menurunkan energi Gibbs. Selama suhu dan tekanan tetap serta hanya kedua fase ini yang bersaing, nilai terendah dicapai ketika seluruh zat sudah menjadi β. Seberapa cepat keadaan itu tercapai bergantung antara lain pada kemudahan terbentuknya inti fase baru. Itulah sebabnya air dingin-lewat tadi masih dapat bertahan. Bila $G_\text{m}(\beta)$ lebih tinggi, perpindahan berlangsung ke arah sebaliknya. Di titik potong, selisih dalam kurung sama dengan nol. Memindahkan sedikit zat ke arah mana pun tidak mengubah energi Gibbs total, sehingga kedua fase dapat setimbang bila tidak ada fase lain yang lebih stabil. Suhu dan tekanan saja belum menentukan berapa bagian yang berupa es. Jika volume total dan jumlah zat juga diketahui, kita mendapat syarat tambahan untuk menentukan pembagiannya.
 
 ::: {.inti}
 **Syarat kesetimbangan dua fase zat murni.** Pada suhu dan tekanan yang sama,

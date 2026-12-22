@@ -1,16 +1,18 @@
 # Bab 2 Gas ideal sebagai model yang dapat diuji
 
-Kita tutup katup silinder dari akhir Bab 1. Tekanan udara di ruangan tetap 1,00 bar. Ketika piston berada pada tanda 2,00 L, kedua alat menunjukkan 2,00 bar dan 3,00 bar. Kita geser piston sampai volume gas tinggal 1,00 L dan menguncinya di sana. Ketika piston sudah diam, angka pada alat masih berubah. Baru setelah suhu gas kembali seperti semula, kedua bacaan menetap pada 5,00 bar dan 6,00 bar.
+Sebuah silinder berpiston berisi gas yang terkurung rapat. Satu alat mengukur tekanan gas terhadap udara ruangan yang tekanannya tetap 1,00 bar. Alat lain memakai vakum sebagai acuan. Ketika piston berada pada tanda 2,00 L, keduanya menunjukkan 2,00 bar dan 3,00 bar. Kita geser piston sampai volume gas tinggal 1,00 L lalu menguncinya. Meskipun piston sudah diam, kedua angka masih berubah selama gas melepaskan kalor ke lingkungan. Begitu suhu gas kembali seperti semula, kedua bacaan menetap pada 5,00 bar dan 6,00 bar.
 
 Perhatikan kedua pasangan angka ilustratif itu. Tekanan pada alat beracuan vakum menjadi dua kali lipat. Alat beracuan udara mencatat kenaikan yang sama besar, 3,00 bar, tetapi bacaannya menjadi dua setengah kali semula. Jika kita hanya mencatat angka tanpa menuliskan acuannya, percobaan yang sama dapat membuat kita menarik dua kesimpulan berbeda.
 
-Satu pasangan pengukuran memberi kita dugaan tentang hubungan tekanan dan volume. Untuk mengujinya, kita perlu mengetahui apa yang akan terbaca pada posisi piston yang lain. Itulah kegunaan **model** dalam bab ini. Kita menggunakan hubungan yang sederhana untuk membuat prediksi yang cukup rinci sehingga dapat dibandingkan dengan hasil pengukuran.
+Ada cara untuk memeriksa apakah pelipatan tekanan absolut itu bagian dari pola yang lebih luas. Pada volume 2,00 L, hasil kali tekanan absolut dan volume adalah 6,00 L bar. Pada 1,00 L hasilnya juga 6,00 L bar. Jika hasil kali itu tetap sama di antara kedua kedudukan piston, pada 1,50 L kita seharusnya membaca 4,00 bar terhadap vakum dan 3,00 bar terhadap udara.
+
+Kita simpan prediksi 4,00 bar itu sebelum membuka catatan pengukuran ketiga. Jika kelak angka yang terbaca sedikit lebih tinggi, kita punya alasan untuk menengok kembali catatan percobaan. Bisa jadi kita membaca alat terlalu cepat, ketika gas masih hangat. Bisa juga hubungan yang kita usulkan perlu diperbaiki. Dalam bab ini kita akan melihat bagaimana **model** sederhana dapat membantu membedakan kemungkinan seperti itu. Dengan meramalkan satu angka sebelum melihat hasilnya, kita sudah tahu bagian mana dari percobaan yang perlu diperiksa lebih teliti.
 
 ::: {.kuis}
 **Pertanyaan pembuka**
 
 1. Mengapa kita menunggu suhu gas kembali seperti semula sebelum membaca tekanan?
-2. Jika piston berhenti pada tanda 1,50 L, berapa tekanan absolut yang kamu perkirakan?
+2. Jika piston berhenti pada tanda 1,20 L, berapa bacaan kedua alat yang kamu perkirakan?
 3. Bila satu titik meleset dari prediksi, pengukuran apa yang perlu diulang?
 4. Bagaimana kita dapat memanaskan gas tanpa menaikkan tekanannya?
 5. Dapatkah dua labu dengan volume, suhu, dan tekanan yang sama berisi massa gas yang berbeda?
