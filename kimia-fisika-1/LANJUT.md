@@ -11,7 +11,8 @@ Baca catatan serah untuk nomor bab yang diminta. Pada cabang kerja, catatan terb
 | 5–6 | Akun 1 | BELUM | Sambungkan tanda kerja ke kalorimetri. |
 | 7–9 | Akun 2 | BELUM | Bawa dua kemiringan energi Gibbs di Bab 9 ke contoh koeksistensi Bab 10. |
 | 10 | Claude | TINJAU · 8 subbab, 25 contoh, 11 gambar, 87 soal | Tutup data yang ditandai di sumber/bab10.md. Cek rujukan 9 dan 18. |
-| 11–12 | Claude | BELUM | Lanjutkan dari zat murni ke campuran dan larutan. |
+| 11 | Claude | PROSES · 11.1–11.4 | Lihat serah/bab11.md. |
+| 12 | Claude | BELUM | Lanjutkan dari zat murni ke campuran dan larutan. |
 | 13–18 | Akun 3 | BELUM | Lihat kartu individual dan urutan konsep di KESEPAKATAN.md. |
 | Lampiran A | Akun 3 | BELUM | Matematika pendukung. |
 | Lampiran C | Akun 2 | BELUM | Data termodinamika dan rujukan utama. |
