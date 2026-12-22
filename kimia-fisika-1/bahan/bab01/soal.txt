@@ -1,0 +1,50 @@
+## Subbab 1.1: Sistem, lingkungan, dan variabel keadaan
+
+> Pakai $R = 8{,}314$ J K⁻¹ mol⁻¹ $= 0{,}082\,06$ L atm K⁻¹ mol⁻¹, $k = 1{,}381 \times 10^{-23}$ J K⁻¹, $g = 9{,}807$ m s⁻², 1 atm = 101,325 kPa = 760 mmHg. Soal bertanda **[P]** dibahas di akhir bab.
+
+Air panas di dalam termos yang tertutup rapat dan berdinding hampa sempurna termasuk sistem apa? ||| terisolasi
+Manakah besaran intensif: tekanan, volume, energi dalam, massa jenis, fraksi mol, jumlah zat? ||| tekanan, massa jenis, fraksi mol
+Massa jenis air cair pada 25 °C adalah 0,997 g cm⁻³. Berapa volume molarnya? ||| 18,07 cm³ mol⁻¹
+
+Jelaskan mengapa konsentrasi molar (mol L⁻¹) adalah besaran intensif walaupun dihitung dari dua besaran ekstensif. ||| hasil bagi dua besaran ekstensif tidak bergantung ukuran sampel
+Sebuah sel bahan bakar menerima H₂ dan O₂ dari tabung, mengeluarkan uap air, dan menghasilkan listrik. Termasuk sistem apa, dan apa saja yang melintasi batasnya? ||| terbuka; materi (H₂, O₂, H₂O), energi (listrik, kalor)
+
+
+Berapa mol air terdapat dalam 1,00 m³ air cair (ρ = 0,997 g cm⁻³)? Apakah jumlah zat besaran intensif atau ekstensif? ||| $5{,}53 \times 10^4$ mol; ekstensif
+Sebutkan dua variabel keadaan yang cukup untuk menentukan keadaan 1 mol gas murni, dan jelaskan mengapa variabel ketiga tidak bebas. ||| misalnya *p* dan *T*; *V* ditentukan oleh persamaan keadaan
+Kopi panas dalam cangkir terbuka: sistem apa, dan apa yang melintasi batasnya? ||| terbuka; uap air (materi) dan kalor
+
+
+## Subbab 1.2: Kesetimbangan termal, hukum ke-nol, dan suhu
+
+Nyatakan 37,0 °C dalam kelvin dan 77 K dalam derajat Celsius. ||| 310,15 K; −196 °C
+Termometer gas bervolume tetap menunjukkan 6,69 kPa pada titik tripel air dan 9,02 kPa di dalam suatu cairan. Berapa suhu cairan itu? ||| 368,3 K (95,1 °C)
+Termometer gas yang sama menunjukkan $p_3$ pada titik tripel air. Berapa tekanannya pada 0 °C, dinyatakan sebagai pecahan $p_3$? ||| 0,999 96 $p_3$
+
+Suhu naik dari 20 °C menjadi 30 °C. Berapa persen kenaikan suhu termodinamikanya? ||| 3,4%
+Dua benda A dan C tidak pernah bersentuhan, tetapi termometer yang sama menunjukkan bacaan yang sama pada keduanya. Hukum apa yang menjamin bahwa A dan C akan setimbang termal bila disentuhkan? ||| hukum ke-nol
+
+Mengapa dua termometer gas yang diisi gas berbeda (misalnya He dan CO₂) dapat memberi bacaan yang sedikit berbeda untuk benda yang sama, dan bagaimana perbedaan itu dihilangkan? ||| gas belum ideal; ukur pada beberapa $p_3$ lalu ekstrapolasi ke $p_3 \to 0$
+
+
+Pada suhu berapa skala Celsius dan Fahrenheit menunjukkan angka yang sama? Nyatakan juga 310,15 K dalam °F. ||| −40; 98,6 °F
+Termometer gas bervolume tetap menunjukkan 0,0500 bar di titik tripel air dan 0,0683 bar di dalam air mendidih. Berapa suhu air mendidih menurut termometer ini? ||| 373,1 K
+Mengapa skala kelvin tidak memakai tanda derajat, dan mengapa selisih 1 K sama dengan selisih 1 °C? ||| kelvin satuan SI mutlak; kedua skala hanya bergeser 273,15
+
+
+## Subbab 1.3: Tekanan dan cara mengukurnya
+
+Nyatakan 1,00 atm dalam kPa, bar, dan torr. ||| 101,3 kPa; 1,013 bar; 760 torr
+Barometer menunjukkan 755 mmHg. Berapa tekanannya dalam kPa? ||| 100,7 kPa
+Berapa tinggi kolom etanol ($\rho = 789$ kg m⁻³) yang ditopang tekanan 1,00 atm? ||| 13,1 m
+
+@mano [P] Gas di dalam labu disambungkan ke manometer raksa ujung terbuka. Raksa di kaki yang tersambung ke labu 42 mm **lebih tinggi** daripada di kaki terbuka. Barometer menunjukkan 762 mmHg. Berapa tekanan gas dalam mmHg dan kPa? ||| 720 mmHg; 96,0 kPa
+Berapa tekanan total yang dialami penyelam pada kedalaman 50 m di laut ($\rho = 1025$ kg m⁻³)? ||| $6{,}04 \times 10^5$ Pa (5,96 atm)
+
+Berapa gaya total udara pada satu sisi kaca jendela seluas 1,00 m² pada tekanan 1,00 atm? Mengapa kaca itu tidak pecah? ||| $1{,}01 \times 10^5$ N; udara menekan sama besar dari kedua sisi
+
+
+Berapa tinggi kolom air (ρ = 997 kg m⁻³) yang setara dengan 1,00 atm? Mengapa barometer air tidak praktis? ||| 10,4 m; terlalu tinggi
+Ban sepeda dipompa sampai pengukur menunjukkan 32 psi (1 psi = 6,895 kPa). Berapa tekanan mutlak di dalam ban dalam kPa? ||| 322 kPa (terbaca 221 kPa + 101 kPa)
+Manometer berisi minyak (ρ = 850 kg m⁻³) menunjukkan selisih tinggi 18,0 cm. Berapa selisih tekanannya dalam Pa dan dalam mmHg? ||| 1500 Pa; 11,3 mmHg
+

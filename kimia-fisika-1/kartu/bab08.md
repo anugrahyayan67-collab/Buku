@@ -1,0 +1,22 @@
+# Bab 8 Menghitung entropi dan membaca data
+
+Bahan lama: subbab 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8 dari Edisi 1 (6252 kata, 20 contoh, 76 soal) di `bahan/bab08/`.
+
+## Pembuka
+Gunakan ekspansi bebas untuk membedakan lintasan aktual dan lintasan pembanding. Bawa cara berpikir ini ke pemanasan, pencampuran, perubahan fase, dan pengukuran entropi mutlak.
+
+## Subbab (nomor tetap, judul boleh dilengkapi)
+- 8.1 Keadaan ujung dan lintasan reversibel
+- 8.2 Gas ideal dalam dua pilihan variabel
+- 8.3 Pencampuran dan gas identik
+- 8.4 Pemanasan dengan kapasitas kalor berubah
+- 8.5 Transisi fase dan Trouton
+- 8.6 Hukum ketiga, Debye dan entropi residual
+- 8.7 Entropi reaksi
+- 8.8 Lingkungan dan entropi total
+
+## Cara mengajar (Rev04, yang didahulukan bila berbeda)
+Pasangkan ekspansi bebas dengan lintasan reversibel khayalan yang menghubungkan keadaan ujung yang sama. Pisahkan kalor aktual dari kalor yang dipakai menghitung entropi.
+
+## Gambar dan latihan
+Arsir luas di bawah kurva kapasitas kalor dibagi suhu. Bedakan sumbangan daerah suhu rendah dari lonjakan saat peleburan. Minta pembaca menjelaskan satuan setiap luas.
