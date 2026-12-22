@@ -16,7 +16,7 @@
 
 **Jawaban kuis cepat**
 
-**9.1** (a) Selisih pH dan p*K*In ialah −0,81. Jadi [In⁻]/[HIn] = $10^{-0{,}81}$ ≈ 0,155. (b) Fenolftalein mulai tampak merah muda ketika konsentrasi bentuk berwarna melewati ambang penglihatan. Karena bentuk awalnya tidak berwarna dan ada beberapa kesetimbangan, batas pengamatan tidak harus simetris.
+**9.1** (a) Selisih pH dan p*K*In adalah −0,81, jadi [In⁻]/[HIn] = $10^{-0{,}81}$ ≈ 0,155. (b) Bentuk asam fenolftalein tidak berwarna. Warna merah muda mulai tampak begitu bentuk berwarnanya melewati ambang penglihatan, walaupun baru sebagian kecil. Selain itu, ada beberapa kesetimbangan yang terlibat, sehingga batas pengamatannya tidak harus simetris di sekitar p*K*In.
 
 **9.2** (a) Dari 1,250 mmol OH⁻, sebanyak 1,245 mmol sudah dinetralkan. Sisa 0,005 mmol dalam 37,45 mL memberi [OH⁻] = 1,34 × 10⁻⁴ M dan pH 10,13. (b) Pada ekuivalen, muatan Na⁺ dan Cl⁻ saling mengimbangi. Maka [H⁺] = [OH⁻] dalam model ideal pada suhu tetap.
 
@@ -28,7 +28,7 @@
 
 **9.6** (a) Satu satuan pH di atas p*K*a memberi nisbah asetat terhadap asam 10 sehingga fraksi asetat 10/11. Dengan Δ ≈ 1,75 × 10⁻⁶ M, persamaan (9.4) memberi 45,45 mL. (b) Jika pH diketahui, semua fraksi dapat langsung dihitung. Bila volume yang diketahui, kita harus mencari pH yang memenuhi neraca muatan.
 
-**9.7** (a) Nilai tengah kedua p*K*a memberi 4,095. Neraca lengkap memberi 4,14 pada 25,00 mL dan kenaikan dari 3,38 ke 4,90 antara 24 dan 26 mL. (b) Untuk pelepasan proton ketiga oleh OH⁻, K ≈ 45. HPO₄²⁻ masih banyak ketika tiga ekuivalen basa sudah masuk sehingga tidak terbentuk lonjakan tajam.
+**9.7** (a) Nilai tengah kedua p*K*a adalah 4,095. Neraca lengkap memberi pH 4,14 pada 25,00 mL, dan pH hanya naik dari 3,38 ke 4,90 antara 24 dan 26 mL. (b) Untuk pelepasan proton ketiga oleh OH⁻, *K* hanya sekitar 45. Ketika tiga ekuivalen basa sudah masuk, masih banyak HPO₄²⁻ yang belum bereaksi, sehingga tidak terbentuk lonjakan tajam.
 
 **9.8** (a) Karena *V*J dua kali *V*F, komponen formalnya Na₂CO₃. Jumlahnya 12,50 × 0,0500 = 0,625 mmol dalam 50,00 mL, jadi konsentrasinya 0,0125 M. (b) Dalam model Warder, hanya HCO₃⁻ yang terhitung bila *V*F nol dan *V*J positif. Hilangnya warna hanya memberi batas pengamatan pH. Kesetimbangan air tetap menghasilkan OH⁻.
 
@@ -312,7 +312,7 @@ Gunakan massa atom pada Lampiran A dan p*K*a pada Lampiran C, kecuali bila soal 
 
 Untuk mengetahui seberapa jauh, gunakan bentuk (9.3) untuk basa. Jumlah awal NH₃ sebesar 2,500 mmol tersebar dalam 50,00 mL pada ekuivalen, jadi *c*e = 0,05000 M. Pada pH 5,068, *q* = [H⁺] − [OH⁻] ≈ 8,55 × 10⁻⁶ M dan fraksi NH₃ bebas sekitar 6,67 × 10⁻⁵. Maka *e* = (*q*/0,05000 − 0,0000667)/(1 − *q*/0,1000) ≈ 0,000104. Galatnya **+0,0104 %**.
 
-Bila kita menunggu sampai 90 % kuning, nisbahnya berubah menjadi 0,10/0,90. pH turun ke 3,746 dan *q* naik menjadi sekitar 1,80 × 10⁻⁴ M. Dengan cara yang sama kita memperoleh **+0,359 %**. Pada volume ekuivalen 25,00 mL, kelebihan titran kini sekitar 0,090 mL. Jadi, menyebut nama indikator saja belum cukup untuk mengulangi pengamatan analis pertama.
+Bila kita menunggu sampai 90 % kuning, nisbahnya berubah menjadi 0,10/0,90. pH turun ke 3,746 dan *q* naik menjadi sekitar 1,80 × 10⁻⁴ M. Dengan cara yang sama kita memperoleh **+0,359 %**. Pada volume ekuivalen 25,00 mL, kelebihan titran kini sekitar 0,090 mL. Indikatornya sama, tetapi galatnya lebih dari tiga puluh kali lebih besar. Jadi, sebutkan warna akhir yang dipakai, bukan hanya nama indikatornya.
 
 **Soal 18.** Karena konsentrasi kedua larutan sama, ketiga titrasi mencapai ekuivalen pada 25,00 mL. Batas 0,20 % setara dengan 0,050 mL ke kedua arah. Kita perlu mengetahui pH pada 24,95 dan 25,05 mL serta pada 25,00 mL di antaranya.
 
@@ -324,21 +324,21 @@ Pada ekuivalen, konsentrasi formal asetat tinggal separuh konsentrasi awal. Untu
 | 0,0100 | 7,444 | 8,228 | 9,011 | 1,568 |
 | 0,00100 | 7,376 | 7,735 | 8,092 | 0,716 |
 
-Pada dua baris pertama, 8,30 berada di dalam selang yang diizinkan. Pada baris terakhir, bahkan setelah 25,05 mL, pH baru 8,092. Agar warna muncul, kita perlu menambah lebih banyak basa. Dengan pH 8,30 sebagai masukan, (9.4) memberi volume berturut-turut 24,9939, 25,0028 dan 25,0926 mL. Galat dari angka sebelum pembulatan ialah **−0,0246 %, +0,0112 % dan +0,3702 %**. Kesimpulan untuk larutan terencer berlaku pada ambang warna yang diberikan.
+Pada dua baris pertama, 8,30 berada di dalam selang yang diizinkan. Pada baris terakhir, bahkan setelah 25,05 mL, pH baru mencapai 8,092. Agar warna muncul, kita perlu menambah lebih banyak basa. Dengan pH 8,30 sebagai masukan, (9.4) memberi volume berturut-turut 24,9939, 25,0028, dan 25,0926 mL. Galatnya, dihitung sebelum pembulatan, **−0,0246 %, +0,0112 %, dan +0,3702 %**. Jadi, untuk larutan paling encer fenolftalein pada ambang warna itu tidak lagi memenuhi syarat 0,20 %.
 
 **Soal 29.** Mulailah dari batas volume yang diperbolehkan. Kita bebas memakai sampel 50,00 mL seperti pada Contoh 9.4 karena perbandingan volume yang dicari tidak bergantung pada skala. Dengan konsentrasi asam dan basa sama, *V*e = 50,00 mL. Sepersepuluh persen dari volume itu hanya 0,050 mL.
 
-Berarti pH terendah yang masih diterima ialah pH pada 49,95 mL, sedangkan pH tertinggi ialah pH pada 50,05 mL. Dalam (9.4) kedua volume ini bersesuaian dengan φ = 0,999 dan 1,001. Untuk masing-masing nilai, cari pH yang menghasilkan φ tersebut dengan fraksi asetat 1/(1 + $10^{4{,}756 - \mathrm{pH}}$). Hasilnya **7,751 sampai 9,704**, seperti pada panel bawah Gambar 9.1.
+Berarti pH terendah yang masih diterima adalah pH pada 49,95 mL, sedangkan pH tertinggi adalah pH pada 50,05 mL. Dalam (9.4) kedua volume ini bersesuaian dengan φ = 0,999 dan 1,001. Untuk masing-masing nilai, cari pH yang menghasilkan φ tersebut dengan fraksi asetat 1/(1 + $10^{4{,}756 - \mathrm{pH}}$). Hasilnya **7,751 sampai 9,704**, seperti pada panel bawah Gambar 9.1.
 
 Rentang kedua biru timol terbentang dari 8,0 sampai 9,6. Pada kedua batas itu galatnya −0,0550 % dan +0,0782 %. Karena kurva terus naik, semua titik di antaranya juga memenuhi syarat. Untuk fenolftalein, merah muda pucat pada pH 8,30 memberi −0,0246 %. Jika kita menunggu sampai pH 10,00, volume menjadi 50,0998 mL dan galat mencapai +0,1996 %. Warna yang lebih mudah dilihat itu justru membuat hasil melampaui batas.
 
-**Soal 34.** Dalam 25,00 mL campuran terdapat 1,250 mmol HCl dan 1,250 mmol asam asetat. Pada setiap pH, jumlah Cl⁻ tetap 1,250 mmol. Adapun jumlah asetat ialah 1,250α mmol, dengan α menyatakan fraksi asam asetat yang terionisasi. Karena kedua anion bermuatan satu, kontribusinya dapat langsung dijumlahkan.
+**Soal 34.** Dalam 25,00 mL campuran terdapat 1,250 mmol HCl dan 1,250 mmol asam asetat. Pada setiap pH, jumlah Cl⁻ tetap 1,250 mmol. Adapun jumlah asetat adalah 1,250α mmol, dengan α menyatakan fraksi asam asetat yang terionisasi. Karena kedua anion bermuatan satu, kontribusinya dapat langsung dijumlahkan.
 
 Sesudah neraca muatan dikalikan dengan volume total, kita peroleh 0,1000*V* + Δ(25,00 + *V*) = 1,250 + 1,250α. Jika volume dalam mL dan konsentrasi dalam M, setiap suku menyatakan mmol. Dengan memindahkan suku yang memuat *V* ke kiri, diperoleh *V* = (1,250 + 1,250α − 25,00Δ)/(0,1000 + Δ).
 
 Pada pH 2,00 misalnya, Δ ≈ 0,0100 M dan α ≈ 0,00175. Hasilnya (1,250 + 0,00219 − 0,250)/0,1100 = 9,11 mL. Dengan memasukkan pH 3,00, 4,756 dan 8,70 kita memperoleh berturut-turut **12,34, 18,74 dan 25,00 mL**.
 
-Secara stoikiometris, penetralan HCl saja memerlukan 1,250/0,1000 = 12,50 mL dan penetralan seluruh asam memerlukan 25,00 mL. Akan tetapi, pada pH 3,00 sebagian asam asetat sudah terionisasi. Setiap kali OH⁻ mengurangi [H⁺], asam asetat dapat melepaskan proton lagi. Itulah sebabnya volume pertama sulit dikenali dari perubahan warna.
+Secara stoikiometri, penetralan HCl saja memerlukan 1,250/0,1000 = 12,50 mL dan penetralan seluruh asam memerlukan 25,00 mL. Namun, titik 12,50 mL tidak ditandai oleh lonjakan pH. Menjelang titik itu, setiap kali OH⁻ mengurangi [H⁺], asam asetat melepaskan proton lagi dan menahan kenaikan pH. Itulah sebabnya volume pertama sulit dikenali dari perubahan warna.
 
 **Soal 41.** Bayangkan kita berhenti dahulu pada 12,00 mL. Saat itu H₃PO₄ awal sudah menerima satu ekuivalen basa dan secara formal menjadi H₂PO₄⁻. NaH₂PO₄ sejak awal sudah menyumbang bentuk tersebut. Jadi, 12,00 × 0,1000 = **1,200 mmol** menyatakan jumlah H₃PO₄ awal.
 
@@ -354,21 +354,21 @@ Alikuot yang dititrasi hanya sepersepuluh larutan. Dalam sampel utuh, massa NaOH
 
 Selisih dua pembacaan menentukan banyaknya karbonat. Perubahan 0,01 mL pada selisih 0,48 mL sudah mengubah hasil karbonat sekitar 2 % secara relatif. Karena itu, untuk pelaporan biasa kadar karbonat lebih wajar ditulis sekitar 5,1 %. Dari titrasi ini saja kita belum dapat menentukan identitas sisa massa sampel.
 
-**Soal 53.** Larutan akhir harus mengandung 1,000 × 0,1000 = 0,1000 mol HCl. Jumlah itu setara dengan 0,1000 × 36,458 = 3,6458 g HCl murni. Larutan pada sertifikat hanya mengandung 0,20222 g HCl dalam setiap gram larutan. Karena itu, massa yang diperlukan ialah 3,6458/0,20222 = **18,03 g larutan**.
+**Soal 53.** Larutan akhir harus mengandung 1,000 × 0,1000 = 0,1000 mol HCl. Jumlah itu setara dengan 0,1000 × 36,458 = 3,6458 g HCl murni. Larutan pada sertifikat hanya mengandung 0,20222 g HCl dalam setiap gram larutan. Karena itu, massa yang diperlukan adalah 3,6458/0,20222 = **18,03 g larutan**.
 
-Hasilnya sekitar lima kali massa HCl murni, sesuai dengan kadar yang mendekati seperlima. Karena kadarnya dinyatakan sebagai fraksi massa, kita tidak memerlukan massa jenis. Angka pada sertifikat berlaku untuk larutan dalam soal. Komposisi campuran didih tetap bergantung pada tekanan.
+Hasilnya sekitar lima kali massa HCl murni, sesuai dengan kadarnya yang mendekati seperlima. Massa jenis tidak diperlukan karena kadarnya dinyatakan sebagai fraksi massa dan larutannya ditimbang. Namun, komposisi campuran didih tetap bergantung pada tekanan saat penyulingan, jadi pakailah angka dari sertifikat botol yang bersangkutan.
 
 **Soal 57.** Ambil dasar 100 g sampel. Pada sampel pertama, 1,00 g urea, CO(NH₂)₂, mengandung 2 × 14,007/60,06 = 0,4664 g N. Apabila semua nitrogen itu terukur, faktor 6,25 mengubahnya menjadi 2,915 g protein kasar terhitung. Jadi, sumbangannya **2,92 poin persentase**.
 
 Pada sampel kedua, tiap molekul melamin, C₃H₆N₆, membawa enam atom N. Dalam 1,00 g melamin terdapat 6 × 14,007/126,12 = 0,6664 g N. Faktor yang sama memberi **4,16 poin persentase**.
 
-Kedua sampel mengandung massa senyawa nonprotein yang sama. Selisih hasil timbul karena bagian massa yang berupa nitrogen berbeda. Perhatikan pula bahwa angka yang dilaporkan sebagai protein dapat melebihi massa senyawa penyumbang N. Ini terjadi ketika faktor yang diturunkan dari komposisi protein diterapkan pada senyawa dengan fraksi nitrogen jauh lebih tinggi.
+Kedua sampel mengandung massa senyawa nonprotein yang sama. Hasilnya berbeda karena bagian nitrogen dalam melamin lebih besar daripada dalam urea. Perhatikan pula bahwa 1,00 g melamin terhitung sebagai 4,16 g protein. Faktor 6,25 diturunkan dari protein yang kira-kira 16 % massanya nitrogen, sehingga hasilnya berlebihan bila diterapkan pada senyawa yang jauh lebih kaya nitrogen.
 
 **Soal 63.** Sebanyak 285,6 mg KHP setara dengan 285,6/204,22 = 1,3985 mmol. Karena tiap ion hidrogen ftalat menerima satu proton, jumlah HClO₄ juga 1,3985 mmol. Dari volume 13,92 mL kita memperoleh **0,10047 M pada 22 °C**, dengan satu digit tambahan untuk membandingkan suhu.
 
-Ketika larutan menghangat, jumlah mol dalam bagian larutan yang kita ikuti tetap. Volumenya berubah dengan faktor 1 + βΔ*T* = 1 + 0,0011 × 5 = 1,0055. Jadi, konsentrasi pada 27 °C ialah 0,1004664/1,0055 = **0,09992 M**.
+Ketika larutan menghangat, jumlah mol dalam bagian larutan yang kita ikuti tetap. Volumenya berubah dengan faktor 1 + βΔ*T* = 1 + 0,0011 × 5 = 1,0055. Jadi, konsentrasi pada 27 °C adalah 0,1004664/1,0055 = **0,09992 M**.
 
-Sebagai pemeriksaan, peningkatan volume harus diikuti penurunan konsentrasi. Jika kita tetap memakai konsentrasi saat pembakuan untuk mengolah volume yang diukur pada 27 °C, jumlah mol akan terhitung sekitar 0,55 % terlalu tinggi. Koreksi ini hanya memperhitungkan pemuaian larutan dengan β yang diberikan.
+Arahnya masuk akal, sebab volume bertambah sedangkan jumlah molnya tetap. Jika kita tetap memakai konsentrasi saat pembakuan untuk mengolah volume yang diukur pada 27 °C, jumlah mol akan terhitung sekitar 0,55 % terlalu tinggi. Koreksi ini hanya memperhitungkan pemuaian larutan dengan β yang diberikan.
 
 # Bacaan lanjut
 

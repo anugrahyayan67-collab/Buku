@@ -2,19 +2,19 @@
 
 | Gagasan | Isi pokok | Subbab |
 |---|---|---|
-| Kurva titrasi redoks | *E* elektrode Pt terhadap volume; sebelum titik ekuivalen dari pasangan analit, sesudahnya dari pasangan titran; volume saling menghapus pada rasio sederhana dalam medium tetap; titik setengah = *E*°′ analit; Ce–Fe: lompatan 0,48 V pada ±0,4 %; bacaan Pt mendekati nilai Nernst bila pertukaran elektron cukup cepat. Tetapan besar tidak menjamin reaksi cepat; MnO₄⁻–Fe tak simetris | 13.1 |
-| Titik ekuivalen | simetris: *E*ek = (*n*₁*E*₁°′ + *n*₂*E*₂°′)/(*n*₁ + *n*₂) (13.1); MnO₄⁻–Fe: 1,369 V pada pH 0, turun 79 mV per pH; dikromat bergantung juga pada [Cr³⁺]; untuk dua pasangan satu elektron dengan jumlah setara, selisih 0,355 V memberi sisa 0,1 % dan 0,236 V memberi sisa 1 % | 13.2 |
-| Indikator | rentang *E*°′In ± 0,05916/*n* (13.2); feroin 1,06 V, difenilaminasulfonat 0,84 V (dengan H₃PO₄ menggeser kurva besi), amilum, KMnO₄ sendiri; galat feroin pada Ce–Fe ≈ 4 × 10⁻⁴ %; indikator tak terbalikkan pada bromatometri; titik akhir potensiometri | 13.3 |
-| Pra-perlakuan | Jones Zn(Hg) kuat (Ti³⁺, Cr²⁺), Walden Ag/HCl lemah (≈ 0,22 V); SnCl₂ + HgCl₂; NaBiO₃, S₂O₈²⁻/Ag⁺, H₂O₂; kelebihan harus dihilangkan; periksa dengan blangko dan baku; Mn dalam baja lewat bismutat + FAS berlebih | 13.4 |
-| Permanganometri | 5 e⁻ dalam asam; indikator sendiri; dibakukan dengan Na₂C₂O₄ panas (autokatalisis Mn²⁺); hindari HCl atau pakai Zimmermann–Reinhardt; mekanisme lewat Mn(III); reaksi terinduksi Cl⁻; Fe, H₂O₂, Ca lewat oksalat, nitrit dengan titrasi kembali (neraca elektron) | 13.5 |
-| Dikromat dan serium | K₂Cr₂O₇ baku primer, stabil, lebih toleran terhadap klorida dalam kondisi titrasi Fe, 6 e⁻, perlu indikator; Ce(IV) 1 e⁻, *E*°′ 1,44–1,70 V bergantung kompleks anion, feroin; selektivitas kinetik pada besi(II) fumarat | 13.6 |
-| Iodin | iodimetri (reduktor + I₂) dan iodometri (oksidator + I⁻ → I₂ → tiosulfat); 1 e⁻ = 1 S₂O₃²⁻; KIO₃ baku primer; amilum menjelang akhir; Cu²⁺ lewat CuI (+ SCN⁻); I₂ + I⁻ ⇌ I₃⁻ (*K* ≈ 7 × 10²); jendela pH; As(III)/As(V) berbalik arah menurut pH | 13.7 |
-| Bromat dan KF | BrO₃⁻ + 5Br⁻ + 6H⁺ → 3Br₂ + 3H₂O; fenol = 3 Br₂, oksin = 2 Br₂; titer KF dengan natrium tartrat dihidrat (15,66 % air); kimia KF lewat metil sulfit, pH semu 5–7; gangguan keton, reduktor, oksidator | 13.8 |
-| Penerapan | COD = (*V*b − *V*s)*C*FAS × 8000/*V* (13.3); Winkler O₂ = 2 I₂ = 4 S₂O₃²⁻; BOD₅ = (DO₀ − DO₅)/*P*; BOD₅/COD perlu ditafsirkan bersama kondisi uji; vitamin C = I₂ | 13.9 |
+| Kurva titrasi redoks | Potensial elektrode Pt digambarkan terhadap volume titran. Sebelum titik ekuivalen, *E* dihitung dari pasangan analit, sesudahnya dari pasangan titran. Pada rasio sederhana volume saling menghapus, dan titik setengah memberi *E*°′ analit. Untuk Ce–Fe lompatannya 0,48 V pada ±0,4 %, sedangkan kurva MnO₄⁻–Fe tidak simetris. Bacaan Pt mendekati nilai Nernst hanya bila pertukaran elektronnya cukup cepat, dan tetapan yang besar tidak menjamin kecepatan itu. | 13.1 |
+| Titik ekuivalen | Untuk reaksi simetris, *E*ek = (*n*₁*E*₁°′ + *n*₂*E*₂°′)/(*n*₁ + *n*₂) (13.1). Untuk MnO₄⁻–Fe nilainya 1,369 V pada pH 0 dan turun 79 mV per satuan pH. Pada dikromat, nilainya juga bergantung pada [Cr³⁺]. Untuk dua pasangan satu elektron dengan jumlah setara, selisih potensial 0,355 V menyisakan 0,1 % dan 0,236 V menyisakan 1 %. | 13.2 |
+| Indikator | Rentang perubahannya *E*°′In ± 0,05916/*n* (13.2). Contohnya feroin (1,06 V) dan difenilaminasulfonat (0,84 V), yang dibantu H₃PO₄ dengan menggeser kurva besi. Amilum bekerja khusus untuk iodin, dan KMnO₄ menjadi indikator sendiri. Galat feroin pada Ce–Fe hanya ≈ 4 × 10⁻⁴ %. Bromatometri memakai indikator tak terbalikkan. Titik akhir juga dapat dicari dengan potensiometri. | 13.3 |
+| Pra-perlakuan | Reduktor Jones, Zn(Hg), kuat dan menghasilkan Ti³⁺ dan Cr²⁺. Reduktor Walden, Ag/HCl, lemah (≈ 0,22 V) sehingga lebih selektif. Pilihan lain SnCl₂ + HgCl₂ untuk mereduksi, serta NaBiO₃, S₂O₈²⁻/Ag⁺, dan H₂O₂ untuk mengoksidasi. Kelebihannya harus dihilangkan, dan hasilnya diperiksa dengan blangko dan baku. Mn dalam baja ditentukan lewat bismutat dan FAS berlebih. | 13.4 |
+| Permanganometri | Dalam asam, MnO₄⁻ menerima 5 e⁻ dan menjadi indikator sendiri. Larutannya dibakukan dengan Na₂C₂O₄ panas; reaksinya berjalan lewat Mn(III) dan dikatalisis Mn²⁺ yang terbentuk. Hindari HCl atau pakai pereaksi Zimmermann–Reinhardt, karena Cl⁻ dapat ikut teroksidasi lewat reaksi terinduksi. Cara ini dipakai untuk Fe, H₂O₂, Ca lewat oksalat, dan nitrit dengan titrasi kembali. | 13.5 |
+| Dikromat dan serium | K₂Cr₂O₇ adalah baku primer yang stabil, menerima 6 e⁻, dan lebih toleran terhadap klorida pada titrasi Fe, tetapi memerlukan indikator. Ce(IV) menerima 1 e⁻ dengan *E*°′ 1,44–1,70 V, bergantung pada anion yang mengompleksnya, dan memakai feroin. Pada besi(II) fumarat, serium dipilih karena lambat mengoksidasi bagian organiknya. | 13.6 |
+| Iodin | Pada iodimetri, reduktor dititrasi dengan I₂. Pada iodometri, oksidator membebaskan I₂ dari I⁻, lalu I₂ dititrasi dengan tiosulfat; satu e⁻ setara dengan satu S₂O₃²⁻. KIO₃ menjadi baku primernya, dan amilum ditambahkan menjelang akhir. Cu²⁺ ditentukan lewat CuI dengan bantuan SCN⁻. I₂ dilarutkan sebagai I₃⁻ (*K* ≈ 7 × 10²). pH dijaga dalam rentang tertentu; pada pasangan As(III)/As(V), arah reaksinya bahkan berbalik menurut pH. | 13.7 |
+| Bromat dan KF | BrO₃⁻ + 5Br⁻ + 6H⁺ → 3Br₂ + 3H₂O. Fenol memakai 3 Br₂ dan oksin 2 Br₂. Titer pereaksi Karl Fischer ditentukan dengan natrium tartrat dihidrat (15,66 % air). Reaksinya berjalan lewat metil sulfit pada pH semu 5–7, dan diganggu oleh keton, reduktor, serta oksidator. | 13.8 |
+| Penerapan | COD = (*V*b − *V*s)*C*FAS × 8000/*V* (13.3). Pada cara Winkler, satu O₂ setara dengan 2 I₂ atau 4 S₂O₃²⁻. BOD₅ = (DO₀ − DO₅)/*P*, dan rasio BOD₅/COD ditafsirkan bersama kondisi ujinya. Satu molekul vitamin C bereaksi dengan satu I₂. | 13.9 |
 
 **Jawaban kuis cepat.**
 
-**13.1** (a) 20,00 mL: 0,68 + 0,05916 log 4 = 0,716 V; 26,00 mL: 1,44 + 0,05916 log (0,100/2,500) = 1,357 V. (b) Dengan volume awal tetap, jumlah Fe²⁺ dan jumlah Ce⁴⁺ yang masuk pada setiap pembacaan sama-sama menjadi separuh. Volume ekuivalen tetap 25,00 mL. Pada setiap volume, faktor setengah saling menghapus dalam rasio kedua bentuk. Kesimpulan ini mengandaikan potensial formal tetap.
+**13.1** (a) Pada 20,00 mL, *E* = 0,68 + 0,05916 log 4 = 0,716 V. Pada 26,00 mL, *E* = 1,44 + 0,05916 log (0,100/2,500) = 1,357 V. (b) Kurvanya tetap sama. Dengan volume awal tetap, jumlah Fe²⁺ dan Ce⁴⁺ sama-sama menjadi separuh, sehingga volume ekuivalennya tetap 25,00 mL dan faktor setengah saling menghapus dalam setiap rasio. Ini berlaku selama potensial formalnya tidak berubah.
 
 **13.2** (a) Sn²⁺ + 2Fe³⁺: *E*ek = (2 × 0,14 + 0,70)/3 = 0,327 V. (b) Setengah reaksi MnO₄⁻ mengandung 8H⁺; suku [H⁺]⁸ tidak hilang saat kedua persamaan Nernst dijumlahkan.
 
@@ -76,7 +76,7 @@
 ## Subbab 13.7: Iodometri dan iodimetri
 
 22. Bedakan iodimetri dan iodometri, dan berikan dua contoh masing-masing.
-23. Mengapa iodometri tembaga berhasil walaupun *E*° Cu²⁺/Cu⁺ lebih rendah dari *E*° I₃⁻/I⁻?
+23. Mengapa iodometri tembaga berhasil walaupun *E*° Cu²⁺/Cu⁺ lebih rendah daripada *E*° I₃⁻/I⁻?
 24. Sebutkan tiga sumber galat iodometri dan cara mengatasinya.
 25. Mengapa iodin biasanya dilarutkan dalam KI, dan apa batas pH titrasi dengan iodin di sisi basa dan di sisi asam?
 
@@ -120,29 +120,29 @@ Ketika volume mencapai 10,00 mL, separuh Fe²⁺ telah teroksidasi. Karena itu p
 
 Pada 20,10 mL, kelebihan 0,10 mL titran membawa 0,002 mmol permanganat yang belum bereaksi. Dengan 0,400 mmol Mn²⁺ yang sudah terbentuk, potensialnya 1,507 + (0,05916/5) log(0,002/0,400) = 1,480 V. Saat volume mencapai 30,00 mL, jumlah permanganat berlebih naik menjadi 0,200 mmol. Rasionya terhadap Mn²⁺ kini 0,5 sehingga potensial naik menjadi 1,503 V.
 
-*Cara berpikir:* sebelum menghitung, tentukan dulu pasangan mana yang "diketahui" di setiap daerah. Jika rasio dua bentuk mangan berubah sepuluh kali, potensial hanya berubah 11,83 mV. Perubahan rasio besi sebesar itu memberi 59,16 mV. Perbandingan lima kali ini berlaku untuk perubahan per dekade rasio. Pada grafik terhadap volume, bentuk kurva juga dipengaruhi oleh cara rasio berubah sewaktu titran masuk.
+*Cara berpikir:* di setiap daerah, tentukan dahulu pasangan yang jumlah kedua bentuknya diketahui. Bentuk kurvanya tidak simetris karena jumlah elektronnya berbeda. Bila rasio kedua bentuk besi berubah sepuluh kali, potensialnya berubah 59,16 mV. Untuk mangan, yang memindahkan lima elektron, perubahannya hanya 11,83 mV. Karena itu, bagian kurva sesudah titik ekuivalen jauh lebih datar.
 
-**Soal {{ek}}.** Satu Sn²⁺ melepaskan dua elektron, sedangkan satu Ce⁴⁺ hanya menerima satu elektron. Karena itu reaksi setaranya ialah Sn²⁺ + 2Ce⁴⁺ → Sn⁴⁺ + 2Ce³⁺.
+**Soal {{ek}}.** Satu Sn²⁺ melepaskan dua elektron, sedangkan satu Ce⁴⁺ hanya menerima satu elektron. Karena itu reaksi setaranya adalah Sn²⁺ + 2Ce⁴⁺ → Sn⁴⁺ + 2Ce³⁺.
 
 Pada titik ekuivalen jumlah Ce³⁺ dua kali jumlah Sn⁴⁺. Bila sebagian produk bereaksi kembali, Ce⁴⁺ yang terbentuk pun dua kali Sn²⁺. Jadi [Ce⁴⁺]/[Ce³⁺] sama dengan [Sn²⁺]/[Sn⁴⁺]. Agar logaritma kedua rasio yang saling berkebalikan dalam persamaan Nernst saling menghapus, kita kalikan persamaan timah dengan dua sebelum menjumlahkannya dengan persamaan serium. Hasilnya *E*ek = (2 × 0,14 + 1,44)/3 = 0,573 V.
 
 *Cara berpikir:* *E*ek adalah rata-rata berbobot elektron. Timah memindahkan dua elektron, sehingga titik ekuivalen tertarik ke arah potensial timah, jauh di bawah titik tengah 0,79 V. Untuk menilai indikator, lanjutkan dengan menghitung potensial pada kedua batas galat volume yang masih dapat diterima.
 
-**Soal {{indikator}}.** Pada titik tengah perubahan warna, potensial larutan kita ambil sama dengan 0,76 V. Dalam H₂SO₄, nilai ini hanya 0,08 V di atas potensial formal besi. Rasio Fe(III) terhadap Fe(II) ialah $10^{0{,}08/0{,}05916}$ = 22,5. Jadi dari 23,5 bagian besi masih ada satu bagian Fe(II), setara dengan 4,3 %.
+**Soal {{indikator}}.** Pada titik tengah perubahan warna, potensial larutan kita ambil sama dengan 0,76 V. Dalam H₂SO₄, nilai ini hanya 0,08 V di atas potensial formal besi. Rasio Fe(III) terhadap Fe(II) adalah $10^{0{,}08/0{,}05916}$ = 22,5. Jadi dari 23,5 bagian besi masih ada satu bagian Fe(II), setara dengan 4,3 %.
 
 Dengan fosfat, selisihnya membesar menjadi 0,76 − 0,44 = 0,32 V. Rasio baru sebesar $10^{0{,}32/0{,}05916}$ ≈ 2,57 × 10⁵ memberi persentase sisa 100/(1 + 2,57 × 10⁵) ≈ 3,9 × 10⁻⁴ %.
 
 *Cara berpikir:* persentase sisa adalah besaran positif. Jika titrasi kita hentikan saat itu, volume yang tercatat kurang dari volume ekuivalen. Galat volume relatifnya dengan demikian bertanda negatif.
 
-**Soal {{reduktor}}.** Pada alikuot yang melewati Walden, hanya besi yang menghasilkan Fe²⁺ untuk dititrasi. Karena satu Ce⁴⁺ menerima satu elektron, jumlah Fe²⁺ ialah 30,10 × 0,05000 = 1,505 mmol. Massanya 1,505 × 55,845 = 84,047 mg. Dalam alikuot yang mewakili 200,0 mg paduan, kadarnya 42,02 % Fe.
+**Soal {{reduktor}}.** Pada alikuot yang melewati Walden, hanya besi yang menghasilkan Fe²⁺ untuk dititrasi. Karena satu Ce⁴⁺ menerima satu elektron, jumlah Fe²⁺ adalah 30,10 × 0,05000 = 1,505 mmol. Massanya 1,505 × 55,845 = 84,047 mg. Dalam alikuot yang mewakili 200,0 mg paduan, kadarnya 42,02 % Fe.
 
-Setelah melewati Jones, Cr²⁺ juga keluar dari kolom. Setiap Cr²⁺ mereduksi satu Fe³⁺ di wadah penampung. Tambahan Fe²⁺ ini memerlukan 38,40 − 30,10 = 8,30 mL Ce⁴⁺. Jadi jumlah Cr ialah 8,30 × 0,05000 = 0,415 mmol. Massanya 0,415 × 51,996 = 21,58 mg. Kadarnya 10,79 % sebelum pembulatan, atau sekitar 10,8 % Cr.
+Setelah melewati Jones, Cr²⁺ juga keluar dari kolom. Setiap Cr²⁺ mereduksi satu Fe³⁺ di wadah penampung. Tambahan Fe²⁺ ini memerlukan 38,40 − 30,10 = 8,30 mL Ce⁴⁺. Jadi jumlah Cr adalah 8,30 × 0,05000 = 0,415 mmol. Massanya 0,415 × 51,996 = 21,58 mg. Kadarnya 10,79 % sebelum pembulatan, atau sekitar 10,8 % Cr.
 
 *Cara berpikir:* kedua alikuot sama besar sehingga kita dapat mengurangkan kedua volume secara langsung. Jika massa yang diwakili alikuot berbeda, kita perlu lebih dahulu menghitung konsumsi titran per gram paduan.
 
 **Soal {{baku}}.** Dalam 0,1520 g atau 152,0 mg Na₂C₂O₄ terdapat 152,0/133,998 = 1,13435 mmol oksalat. Untuk mengoksidasi lima oksalat diperlukan dua permanganat. Jadi, 30,25 mL titran yang kita gunakan mengandung (2/5) × 1,13435 = 0,45374 mmol permanganat. Konsentrasinya 0,45374 mmol/30,25 mL = 0,01500 M.
 
-*Cara berpikir:* perbandingan 2 : 5 berasal dari elektron: setiap MnO₄⁻ menerima 5, setiap oksalat memberi 2. Bila ragu, hitung dalam mmol elektron: 1,1343 × 2 = 2,2686 mmol e⁻, dibagi 5 per MnO₄⁻.
+*Cara berpikir:* perbandingan 2 : 5 berasal dari elektron. Setiap MnO₄⁻ menerima 5, sedangkan setiap oksalat memberi 2. Bila ragu, hitunglah dalam mmol elektron: 1,1343 × 2 = 2,2686 mmol e⁻, lalu bagi 5 untuk memperoleh mmol MnO₄⁻.
 
 **Soal {{nitrit}}.** Permanganat yang kita tambahkan pada awal percobaan dan pada titrasi terakhir berasal dari larutan yang sama. Kita dapat menjumlahkan volumenya sebelum mengalikannya dengan konsentrasi. Hasilnya (30,00 + 2,35) × 0,02000 = 0,6470 mmol MnO₄⁻.
 
@@ -154,17 +154,17 @@ Setiap nitrit melepaskan dua elektron sewaktu berubah menjadi nitrat. Jadi sampe
 
 **Soal {{dikromat}}.** Setiap mililiter titran harus mampu mengoksidasi 1,000 mg Fe. Berarti dalam satu liter titran kita perlu menyediakan cukup dikromat untuk 1,000 g Fe atau 1,000/55,845 = 0,0179067 mol Fe.
 
-Satu mol dikromat menerima elektron dari enam mol Fe²⁺. Karena itu satu liter titran harus memuat 0,0179067/6 = 0,00298445 mol K₂Cr₂O₇. Massa yang perlu ditimbang ialah 0,00298445 mol × 294,18 g/mol = 0,8780 g.
+Satu mol dikromat menerima elektron dari enam mol Fe²⁺. Karena itu satu liter titran harus memuat 0,0179067/6 = 0,00298445 mol K₂Cr₂O₇. Massa yang perlu ditimbang adalah 0,00298445 mol × 294,18 g/mol = 0,8780 g.
 
 *Cara berpikir:* larutan "bertiter" dibuat agar volume langsung dibaca sebagai massa analit. Karena dikromat adalah baku primer, larutan semacam ini dapat dibuat dengan penimbangan langsung tanpa pembakuan.
 
 **Soal {{iodo}}.** Dari penimbangan kita memperoleh 122,5 mg/(294,18 mg/mmol) = 0,41641 mmol dikromat. Ketika bereaksi dengan iodida, setiap dikromat menerima enam elektron. Enam ion iodida yang menyerahkan elektron itu membentuk tiga I₂. Ketiganya memerlukan enam tiosulfat agar kembali menjadi iodida.
 
-Dengan mempertahankan angka tambahan selama perhitungan, jumlah tiosulfat yang terpakai ialah 6 × (122,5/294,18) = 2,49847 mmol. Dari volume 24,95 mL kita memperoleh konsentrasi 2,49847/24,95 = 0,100139 M atau 0,1001 M.
+Dengan mempertahankan angka tambahan selama perhitungan, jumlah tiosulfat yang terpakai adalah 6 × (122,5/294,18) = 2,49847 mmol. Dari volume 24,95 mL kita memperoleh konsentrasi 2,49847/24,95 = 0,100139 M atau 0,1001 M.
 
 *Cara berpikir:* tiosulfat tidak pernah bertemu dikromat; yang dihitung adalah iodin. Tetapi karena satu elektron yang diterima oksidator selalu setara satu tiosulfat, kamu boleh melompati iodin dan langsung menghitung 6 elektron per dikromat.
 
-**Soal {{arsen}}.** Pada pH 7, potensial pasangan arsen untuk rasio kedua bentuk asam sama dengan satu ialah 0,560 − 0,05916 × 7 = 0,14588 V. Dalam model soal, log *K*′ = 2(0,536 − 0,14588)/0,05916 = 13,19 atau sekitar 13,2.
+**Soal {{arsen}}.** Pada pH 7, potensial pasangan arsen untuk rasio kedua bentuk asam sama dengan satu adalah 0,560 − 0,05916 × 7 = 0,14588 V. Dalam model soal, log *K*′ = 2(0,536 − 0,14588)/0,05916 = 13,19 atau sekitar 13,2.
 
 Hasil yang sama kita peroleh dari log *K* = −0,811 dengan menambahkan 2 × 7 karena terbentuk dua H⁺. Jika pH terus dinaikkan, perhitungan ini seolah-olah semakin mendukung titrasi. Namun, pada pH 11 iodin sendiri bereaksi dengan OH⁻ membentuk hipoiodit yang dapat menghasilkan iodat dan iodida.
 
@@ -172,19 +172,19 @@ Hasil yang sama kita peroleh dari log *K* = −0,811 dengan menambahkan 2 × 7 k
 
 **Soal {{oksin}}.** Dalam 25,00 mL larutan terdapat 25,00 × 0,02000 = 0,5000 mmol bromat. Jumlah ini menghasilkan 1,500 mmol Br₂. Iodin yang dibebaskan oleh brom sisa memerlukan 18,40 × 0,1000 = 1,840 mmol tiosulfat. Brom yang tersisa dengan demikian 1,840/2 = 0,9200 mmol.
 
-Brom yang bereaksi dengan oksin ialah 1,500 − 0,9200 = 0,580 mmol. Satu ion Al³⁺ membawa tiga ligan oksin dan masing-masing memakai dua Br₂. Jadi jumlah Al = 0,580/(3 × 2) = 0,09667 mmol. Dengan massa molar 26,982 mg/mmol, massa Al ialah 2,608 mg sebelum pembulatan, atau 2,61 mg.
+Brom yang bereaksi dengan oksin adalah 1,500 − 0,9200 = 0,580 mmol. Satu ion Al³⁺ membawa tiga ligan oksin dan masing-masing memakai dua Br₂. Jadi jumlah Al = 0,580/(3 × 2) = 0,09667 mmol. Dengan massa molar 26,982 mg/mmol, massa Al adalah 2,608 mg sebelum pembulatan, atau 2,61 mg.
 
 *Cara berpikir:* faktor tiga muncul di dua tempat dengan arti berbeda. Satu bromat menghasilkan tiga brom, sedangkan satu aluminium membawa tiga ligan. Menuliskan nama zat bersama setiap jumlah membantu kita membedakan kedua faktor tersebut.
 
 **Soal {{kf}}.** Air yang bereaksi dengan pereaksi KF bermassa 1,85 mL × 4,977 mg/mL = 9,20745 mg. Kita bagi dengan 5 000 mg minyak untuk memperoleh fraksi massa 0,00184149. Jika dikalikan 100 %, hasilnya 0,184 %. Jika dikalikan satu juta, hasilnya 1,84 × 10³ ppm.
 
-Untuk volume 1,85 mL, ketidakpastian relatif dari pembacaan saja ialah (0,02/1,85) × 100 % = 1,08 %. Kontribusi ini sudah melampaui sasaran 0,5 % sebelum kita memperhitungkan ketidakpastian titer dan massa sampel.
+Untuk volume 1,85 mL, ketidakpastian relatif dari pembacaan saja adalah (0,02/1,85) × 100 % = 1,08 %. Kontribusi ini sudah melampaui sasaran 0,5 % sebelum kita memperhitungkan ketidakpastian titer dan massa sampel.
 
 *Cara berpikir:* pada ketidakpastian volume yang sama kita memerlukan setidaknya 0,02/0,005 = 4 mL agar kontribusi volume saja turun ke 0,5 %. Kita dapat mempertimbangkan titran bertiter lebih rendah, massa sampel lebih besar jika kapasitas sel memungkinkan, atau alat dengan ketidakpastian volume lebih kecil. Pilihan kulometri juga perlu dicocokkan dengan rentang kerja alat.
 
-**Soal {{cod}}.** COD = (24,60 − 19,85) × 0,0995 × 8000/25,00 = 151 mg O₂/L.
+**Soal {{cod}}.** Blanko memerlukan 24,60 mL FAS, sedangkan sampel hanya 19,85 mL karena sebagian dikromat sudah dipakai untuk mengoksidasi zat organik. Dari selisihnya, COD = (24,60 − 19,85) × 0,0995 × 8000/25,00 = 151 mg O₂/L.
 
-*Cara berpikir:* selisih volume 4,75 mL menyatakan FAS yang tidak lagi diperlukan karena sebagian dikromat sudah bereaksi dengan sampel. Dikalikan dengan 0,0995 mmol/mL, selisih ini memberi 0,472625 mmol elektron. Setiap mmol elektron setara dengan 8 mg O₂. Jadi sampel 0,02500 L itu memerlukan oksidator yang setara dengan 3,781 mg O₂.
+*Cara berpikir:* asal faktor 8000 dapat ditelusuri dari satuannya. Selisih 4,75 mL dikalikan 0,0995 mmol/mL memberi 0,472625 mmol elektron. Setiap mmol elektron setara dengan 8 mg O₂, sebab satu O₂ (32 g/mol) menerima empat elektron. Jadi 0,02500 L sampel memerlukan oksidator yang setara dengan 3,781 mg O₂, atau 151 mg/L.
 
 **Soal {{winkler}}.** Dalam 8,10 mL titran terdapat 8,10 × 0,02500 = 0,2025 mmol tiosulfat. Untuk mendapatkan jumlah O₂ semula, kita bagi angka itu dengan empat. Hasilnya 0,050625 mmol O₂ atau 0,050625 × 32,00 = 1,620 mg O₂.
 

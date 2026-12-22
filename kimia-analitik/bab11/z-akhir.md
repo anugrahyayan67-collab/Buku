@@ -2,36 +2,36 @@
 
 | Gagasan | Isi pokok | Subbab |
 |---|---|---|
-| Kompleks dan kelat | ligan monodentat terikat bertahap dan melemah tajam pada pengenceran (∝ [L]ⁿ); kelat lebih stabil (efek kelat, terutama entropi: Cd(en)₂²⁺ 10⁴ kali Cd(CH₃NH₂)₄²⁺ dengan Δ*H* hampir sama). Titrasi memerlukan stoikiometri yang jelas | 11.1 |
-| Metode Liebig | 2CN⁻ + Ag⁺ → Ag(CN)₂⁻; titik akhir kekeruhan Ag[Ag(CN)₂] (Denigès: NH₃ + KI); larutan basa; model merkurimetri Hg²⁺ + 2Cl⁻ ⇌ HgCl₂(aq) | 11.2 |
-| EDTA | asam heksaprotik H₆Y²⁺ (p*K*a 0,0; 1,5; 2,00; 2,69; 6,13; 10,37); kompleks 1 : 1 dalam model yang dibahas; Na₂H₂Y·2H₂O (372,24 g/mol), dibakukan dengan CaCO₃ atau Zn; simpan dalam polietilena; deret Irving–Williams Mn < Fe < Co < Ni < Cu > Zn (medan ligan); Ca > Mg karena hidrasi dan rongga; M²⁺ + H₂Y²⁻ → MY²⁻ + 2H⁺, bufer harus cukup | 11.3 |
-| Tetapan bersyarat | *K*′f = αY⁴⁻*K*f; αY⁴⁻ = 0,30 pada pH 10, 2,9 × 10⁻⁷ pada pH 5; syarat log *K*′ ≳ 8 → pH minimum: Fe³⁺ 1,2, Cu 3,0, Zn 4,0, Ca 7,7, Mg 9,7; galat Ringbom *E*t = (10^Δ*p*M^ − 10^−Δ*p*M^)/√(*K*′*C*); syarat log (*K*′*C*) ≥ 6 (pH minimum Ca 8,03 pada 5 mM, 9,83 pada 0,1 mM) | 11.4 |
-| Kurva titrasi | [M] untuk menghitung pM: logam berlebih → √(*C*MY/*K*′) → [MY]/(*K*′[Y′]); persamaan (11.5) *V* = *V*M*g*(*C*M − *m*)/(*C*E + *gm*); Ca pH 10: lompatan 3,2 satuan pada ±0,4 % | 11.5 |
-| Ligan bantu | mencegah hidroksida mengendap; *K*″ = αMαY*K*f; Zn dalam NH₃ 0,1 M: log *K*″ 11,05, dalam 1 M: 7,08 (titik akhir hilang); kondisi titrasi adalah kompromi yang dapat dihitung | 11.6 |
-| Indikator logam | warna berubah pada pM ≈ log *K*′MIn; EBT (merah anggur → biru, pH 10): Mg 5,4 (dekat ekuivalen), Ca 3,8 (terlalu awal) → trik MgY²⁻; murexida/kalkon pH 12–13; jingga xilenol di asam; penghalangan oleh Cu, Ni, Co, Fe, Al; galat model Contoh 11.13: Mg +0,07 %, Ca −2,4 % | 11.7 |
-| Cara titrasi | langsung; balik (Al lambat dan inert, indikator terhalang, padatan); penggantian (MgY²⁻); tidak langsung (sulfat lewat Ba, fosfat lewat Mg); endapan larut dalam EDTA bila *K*sp*K*′ cukup besar (BaSO₄ 0,010 M dalam EDTA 0,05 M pada pH 10) | 11.8 |
-| Selektivitas | pengaturan pH (Fe³⁺ atau Bi³⁺ pada pH 1,5–2 lalu Zn atau Pb pada pH 5–6); penopengan (CN⁻, trietanolamina, F⁻); pembukaan topeng (formaldehida membebaskan Zn, Cd); kedalaman topeng dihitung dengan α (CN⁻ 0,07 M: log *K*″ZnY ≈ 1, NiY ≈ −8) | 11.9 |
-| Kesadahan | total pada pH 10 (EBT), Ca pada pH 12–13, Mg dari selisih; mg CaCO₃/L; 1 °dH = 17,85, 1 °fH = 10, 1 derajat Clark = 14,25 mg CaCO₃/L; EGTA: log *K* Ca 11,0, Mg 5,2, untuk Ca di samping Mg berlebih (air laut) | 11.10 |
+| Kompleks dan kelat | Ligan monodentat terikat bertahap, dan ikatannya melemah tajam pada pengenceran karena sebanding dengan [L]ⁿ. Kelat lebih stabil, terutama karena entropi: Cd(en)₂²⁺ 10⁴ kali lebih stabil daripada Cd(CH₃NH₂)₄²⁺ walaupun Δ*H*-nya hampir sama. Titrasi juga memerlukan stoikiometri yang jelas. | 11.1 |
+| Metode Liebig | Reaksinya 2CN⁻ + Ag⁺ → Ag(CN)₂⁻ dalam larutan basa. Titik akhir ditandai kekeruhan Ag[Ag(CN)₂], atau AgI pada cara Denigès (NH₃ + KI). Merkurimetri bekerja serupa: Hg²⁺ + 2Cl⁻ ⇌ HgCl₂(aq). | 11.2 |
+| EDTA | EDTA dapat menjadi asam heksaprotik H₆Y²⁺ (p*K*a 0,0; 1,5; 2,00; 2,69; 6,13; 10,37) dan membentuk kompleks 1 : 1 dengan logam dalam bab ini. Titrannya dibuat dari Na₂H₂Y·2H₂O (372,24 g/mol), dibakukan dengan CaCO₃ atau Zn, dan disimpan dalam botol polietilena. Kestabilan logam transisi mengikuti deret Irving–Williams, Mn < Fe < Co < Ni < Cu > Zn. Ca terikat lebih kuat daripada Mg karena hidrasi dan ukuran rongga. Reaksi M²⁺ + H₂Y²⁻ → MY²⁻ + 2H⁺ melepaskan proton, sehingga bufernya harus cukup. | 11.3 |
+| Tetapan bersyarat | *K*′f = αY⁴⁻*K*f, dengan αY⁴⁻ = 0,30 pada pH 10 dan 2,9 × 10⁻⁷ pada pH 5. Syarat log *K*′ ≳ 8 memberi pH minimum: Fe³⁺ 1,2, Cu 3,0, Zn 4,0, Ca 7,7, Mg 9,7. Galat Ringbom *E*t = ($10^{\Delta pM}$ − $10^{-\Delta pM}$)/√(*K*′*C*) memberi syarat yang lebih tepat, log (*K*′*C*) ≥ 6, sehingga pH minimum Ca 8,03 pada 5 mM dan 9,83 pada 0,1 mM. | 11.4 |
+| Kurva titrasi | pM dihitung dari logam yang tersisa sebelum titik ekuivalen, dari √(*C*MY/*K*′) di titik ekuivalen, dan dari [MY]/(*K*′[Y′]) sesudahnya. Persamaan (11.5), *V* = *V*M*g*(*C*M − *m*)/(*C*E + *gm*), berlaku di seluruh kurva. Untuk Ca pada pH 10, lompatannya 3,2 satuan pada ±0,4 %. | 11.5 |
+| Ligan bantu | Ligan bantu mencegah hidroksida logam mengendap, tetapi melemahkan titrasi: *K*″ = αMαY*K*f. Untuk Zn, log *K*″ 11,05 dalam NH₃ 0,1 M dan turun menjadi 7,08 dalam 1 M sehingga titik akhirnya hilang. Kondisi titrasi adalah kompromi yang dapat dihitung. | 11.6 |
+| Indikator logam | Warna berubah pada pM ≈ log *K*′MIn. EBT berubah dari merah anggur ke biru pada pH 10. Pusat perubahannya untuk Mg (5,4) dekat dengan titik ekuivalen, sedangkan untuk Ca (3,8) terlalu awal, sehingga ditambahkan sedikit MgY²⁻. Menurut model Contoh 11.13, galatnya +0,07 % untuk Mg dan −2,4 % untuk Ca. Murexida dan kalkon dipakai pada pH 12–13, jingga xilenol dalam asam. Cu, Ni, Co, Fe, dan Al dapat menghalangi indikator. | 11.7 |
+| Cara titrasi | Titrasi langsung dipakai bila mungkin. Titrasi balik dipakai bila reaksinya lambat (Al), indikatornya terhalang, atau analitnya padatan. Titrasi penggantian memakai MgY²⁻, dan cara tidak langsung menentukan sulfat lewat Ba atau fosfat lewat Mg. Endapan dapat larut dalam EDTA bila *K*sp*K*′ cukup besar (BaSO₄ 0,010 M dalam EDTA 0,05 M pada pH 10). | 11.8 |
+| Selektivitas | Ada tiga jalan. Yang pertama mengatur pH, misalnya Fe³⁺ atau Bi³⁺ pada pH 1,5–2, lalu Zn atau Pb pada pH 5–6. Yang kedua menopengi pengganggu dengan CN⁻, trietanolamina, atau F⁻. Yang ketiga membuka topengnya kembali, misalnya formaldehida membebaskan Zn dan Cd. Kuatnya penopengan dihitung dengan α: pada CN⁻ 0,07 M, log *K*″ ZnY ≈ 1 dan NiY ≈ −8. | 11.9 |
+| Kesadahan | Kesadahan total dititrasi pada pH 10 dengan EBT, kalsium pada pH 12–13, dan magnesium dihitung dari selisihnya. Hasilnya dinyatakan sebagai mg CaCO₃/L: 1 °dH = 17,85, 1 °fH = 10, dan 1 derajat Clark = 14,25 mg CaCO₃/L. EGTA (log *K* Ca 11,0, Mg 5,2) dipakai untuk Ca di samping Mg berlebih, seperti dalam air laut. | 11.10 |
 
 **Jawaban kuis cepat.**
 
-**11.1** (a) 10^(10,62−6,55)^ = 10⁴·⁰⁷ = 1,2 × 10⁴, setara Δ*G*° 23,2 kJ/mol lebih negatif untuk kelat. (b) Kompleks terbentuk bertahap dengan tetapan bertahap yang berdekatan sehingga beberapa spesies hadir bersamaan; dan kompleks ligan monodentat sebanding dengan [L]ⁿ sehingga melemah tajam pada konsentrasi titrasi yang encer.
+**11.1** (a) Perbandingannya $10^{10{,}62-6{,}55}$ = 10⁴·⁰⁷ = 1,2 × 10⁴, setara dengan Δ*G*° yang 23,2 kJ/mol lebih negatif untuk kelat. (b) Kompleksnya terbentuk bertahap dengan tetapan yang berdekatan, sehingga beberapa spesies hadir bersamaan. Selain itu, jumlah kompleksnya sebanding dengan [L]ⁿ, sehingga melemah tajam pada konsentrasi titrasi yang encer.
 
 **11.2** (a) 37,85 × 0,1000 × 2 × 65,116/501,2 × 100 = 98,35 %. (b) Belum tentu. Bandingkan [Ag⁺][Cl⁻] dengan *K*sp AgCl (1,8 × 10⁻¹⁰). Selama sianida berlebih, [Ag⁺] bebas sangat kecil. Hanya jika AgCl mengendap dan kekeruhannya menetap sebelum titik akhir yang diharapkan, pembacaan bisa terlalu dini.
 
-**11.3** (a) pH 3: H₂Y²⁻ (64,9 %), diikuti H₃Y⁻ (31,8 %) dan H₄Y (3,18 %); pH 8: HY³⁻; pH 12: Y⁴⁻. (b) Kompleks EDTA ion bermuatan +1 lemah (Ag⁺ log *K*f 7,20, Na⁺ jauh lebih kecil); dengan αY⁴⁻ di bawah 1, *K*′ tidak pernah mencapai 10⁸.
+**11.3** (a) Pada pH 3 bentuk utamanya H₂Y²⁻ (64,9 %), diikuti H₃Y⁻ (31,8 %) dan H₄Y (3,18 %). Pada pH 8 bentuk utamanya HY³⁻ dan pada pH 12 Y⁴⁻. (b) Ion bermuatan +1 terikat lemah (log *K*f Ag⁺ 7,20 dan Na⁺ jauh lebih kecil). Karena αY⁴⁻ tidak pernah melebihi 1, *K*′-nya tidak dapat mencapai 10⁸.
 
-**11.4** (a) pH 9: 8,79 − 1,39 = 7,40; pH 10: 8,27. Magnesium dititrasi pada pH 10 (pH minimum 9,7). (b) Antara p*K*a₅ dan p*K*a₆, αY⁴⁻ ≈ *K*a₆/[H⁺], sehingga turun satu satuan log per satuan pH; di bawah p*K*a₅ dua proton terlibat (≈ *K*a₅*K*a₆/[H⁺]²), sehingga turun dua satuan.
+**11.4** (a) Pada pH 9, 8,79 − 1,39 = 7,40, dan pada pH 10, 8,27. Karena itu magnesium dititrasi pada pH 10 (pH minimumnya 9,7). (b) Antara p*K*a₅ dan p*K*a₆, αY⁴⁻ ≈ *K*a₆/[H⁺], sehingga log αY⁴⁻ turun satu satuan untuk setiap penurunan satu satuan pH. Di bawah p*K*a₅ dua proton terlibat (≈ *K*a₅*K*a₆/[H⁺]²), sehingga turunnya dua satuan.
 
-**11.5** (a) 20,00 mL: Ca sisa 0,1000 mmol dalam 70,00 mL, pCa 2,85. 30,00 mL: [CaY]/[Y′] = 0,5000/0,1000 = 5, pCa = 10,13 − 0,70 = 9,43. (b) log *K*′MgY pada pH 10 (8,27) lebih kecil dari CaY (10,13), sehingga bagian kurva sesudah titik ekuivalen lebih rendah.
+**11.5** (a) Pada 20,00 mL, Ca yang tersisa 0,1000 mmol dalam 70,00 mL, jadi pCa 2,85. Pada 30,00 mL, [CaY]/[Y′] = 0,5000/0,1000 = 5, jadi pCa = 10,13 − 0,70 = 9,43. (b) log *K*′MgY pada pH 10 (8,27) lebih kecil daripada CaY (10,13), sehingga bagian kurva sesudah titik ekuivalen terletak lebih rendah.
 
-**11.6** (a) αZn = 4,8 × 10⁻²; log *K*″ = 16,5 − 0,52 − 1,32 = 14,66. (b) Jauh sebelum titik ekuivalen, jika reaksi hampir lengkap, pZn′ ditentukan oleh jumlah seng total yang belum terikat EDTA, yang tidak bergantung pada bagaimana seng itu terbagi antara Zn²⁺ dan kompleks amonia; yang bergeser hanya pZn bebas.
+**11.6** (a) αZn = 4,8 × 10⁻², jadi log *K*″ = 16,5 − 0,52 − 1,32 = 14,66. (b) Jauh sebelum titik ekuivalen, pZn′ ditentukan oleh jumlah seluruh seng yang belum terikat EDTA. Jumlah itu tidak bergantung pada pembagian seng antara Zn²⁺ dan kompleks amonia. Yang bergeser hanya pZn bebas.
 
 **11.7** (a) pH 9: 4,40; pH 11: 6,30. Pada pH terlalu tinggi indikator bebas mulai berubah ke In³⁻ yang jingga sehingga perubahan ke biru kurang kontras, dan Mg(OH)₂ dapat mengendap bila hasil kali ion melampaui *K*sp. (b) Cu²⁺ menghalangi EBT: kompleks Cu–EBT tidak dapat direbut oleh EDTA di titik ekuivalen, sehingga warna tidak berubah.
 
-**11.8** (a) (0,5000 − 0,2140)/25,00 = 0,01144 M. (b) log *K*f MgY (8,79) jauh di bawah NiY (18,4), dan NiY terurai lambat; Mg²⁺ hanya bereaksi dengan EDTA bebas.
+**11.8** (a) (0,5000 − 0,2140)/25,00 = 0,01144 M. (b) log *K*f MgY (8,79) jauh di bawah NiY (18,4), dan NiY terurai lambat. Karena itu Mg²⁺ hanya bereaksi dengan EDTA bebas dan tidak merebut EDTA dari nikel.
 
-**11.9** (a) Sekitar pH 1,5–2 (pH minimum Fe³⁺ 1,2); pada pH 2 log *K*′CaY = −2,94, praktis tidak bereaksi. (b) Trietanolamina mengikat Fe³⁺ (dan Al³⁺) sehingga tidak ikut dititrasi dan tidak menghalangi EBT.
+**11.9** (a) Sekitar pH 1,5–2, sebab pH minimum Fe³⁺ 1,2. Pada pH 2, log *K*′CaY = −2,94, sehingga kalsium praktis tidak bereaksi. (b) Trietanolamina mengikat Fe³⁺ dan Al³⁺ sehingga keduanya tidak ikut dititrasi dan tidak menghalangi EBT.
 
 **11.10** (a) 85/100,09 × 0,1000 L = 0,0849 mmol; 0,0849/0,01000 = 8,49 mL. (b) Pada pH 12,5 Mg²⁺ mengendap sebagai Mg(OH)₂ yang bereaksi sangat lambat dengan EDTA.
 
@@ -84,7 +84,7 @@
 ## Subbab 11.8: Cara titrasi: langsung, balik, penggantian, tidak langsung
 
 24. Sebutkan empat keadaan yang membuat titrasi balik lebih baik dari titrasi langsung.
-25. Mengapa titrasi balik aluminium dengan seng berhasil, padahal log *K*f ZnY sedikit lebih besar dari AlY?
+25. Mengapa titrasi balik aluminium dengan seng berhasil, padahal log *K*f ZnY sedikit lebih besar daripada AlY?
 26. Kapan EDTA dapat melarutkan endapan? Nyatakan syaratnya dengan *K*sp dan *K*′f.
 
 ## Subbab 11.9: Selektivitas: pengaturan pH, penopengan, dan pembukaan topeng
@@ -287,47 +287,55 @@ Data: massa atom dari Lampiran A; log *K*f kompleks EDTA dari Tabel D.2 (25 °C,
 
 **Soal 3.** Kita diminta mencari bagian nikel yang masih berupa Ni²⁺ bebas. Dalam model soal ini hanya ada dua bentuk nikel, yaitu ion bebas dan kompleks akhir. Jika jumlah masing-masing kita bagi dengan jumlah ion bebas, bagian yang bebas menyumbang 1 pada penyebut, sedangkan bagian yang terikat menyumbang rasio konsentrasi kompleks terhadap konsentrasi Ni²⁺ bebas.
 
-Satu ion nikel mengikat enam molekul NH₃, sehingga fraksi Ni²⁺ bebas ialah 1/(1 + 10⁸·³⁷[NH₃]⁶). Pada [NH₃] = 0,20 M, rasio kompleks terhadap ion bebas mencapai 10⁸·³⁷ × 6,4 × 10⁻⁵ = 1,5 × 10⁴. Fraksi bebasnya hanya 6,7 × 10⁻⁵.
+Satu ion nikel mengikat enam molekul NH₃, sehingga fraksi Ni²⁺ bebas adalah 1/(1 + 10⁸·³⁷[NH₃]⁶). Pada [NH₃] = 0,20 M, rasio kompleks terhadap ion bebas mencapai 10⁸·³⁷ × 6,4 × 10⁻⁵ = 1,5 × 10⁴. Fraksi bebasnya hanya 6,7 × 10⁻⁵.
 
 Dengan etilenadiamina (en), satu ion nikel mengikat tiga molekul ligan. Karena itu, konsentrasi en kita pangkatkan tiga. Pada konsentrasi en bebas 0,10 M, rasionya menjadi 10¹⁸·³ × 10⁻³ = 2,0 × 10¹⁵ dan fraksi bebasnya 5,0 × 10⁻¹⁶.
 
 Sekarang turunkan kedua konsentrasi ligan bebas menjadi seperseratus nilai semula. Pada [NH₃] = 0,0020 M, rasionya tinggal 10⁸·³⁷ × 6,4 × 10⁻¹⁷ = 1,5 × 10⁻⁸. Dibandingkan dengan 1 pada penyebut, suku ini begitu kecil sehingga fraksi nikel bebas praktis sama dengan 1,00. Sebaliknya, pada konsentrasi en bebas 0,0010 M, rasionya masih 10¹⁸·³ × 10⁻⁹ = 2,0 × 10⁹ dan fraksi bebasnya hanya 5,0 × 10⁻¹⁰.
 
-*Cara berpikir.* Ketika konsentrasi ligan bebas turun 100 kali, rasio kompleks terhadap ion bebas turun 10¹² kali untuk NH₃ dan 10⁶ kali untuk en. Tetapan pembentukan masing-masing kompleks tetap sama. Untuk memperkirakan berapa banyak nikel yang masih terikat, kita perlu memperhatikan nilai awal rasio itu sekaligus pangkat konsentrasi ligannya.
+*Cara berpikir.* Tetapan pembentukan kedua kompleks tidak berubah oleh pengenceran. Yang berubah adalah [L]ⁿ. Ketika konsentrasi ligan turun 100 kali, rasio kompleks terhadap ion bebas turun 10¹² kali untuk NH₃ (pangkat enam) dan 10⁶ kali untuk en (pangkat tiga). Kompleks en bertahan karena rasio awalnya jauh lebih besar dan pangkatnya lebih kecil. Inilah alasan kelat cocok untuk titrasi larutan encer.
 
-**Soal 12.** mol CaCO₃ dalam alikuot = 251,2/100,09 × 25,00/250,0 = 0,2510 mmol; *C*EDTA = 0,2510/24,35 = 0,01031 M. Satu mL titran setara 0,01030695 mmol × 100,09 mg/mmol = 1,032 mg CaCO₃ (langsung dari 25,12 mg ÷ 24,35 mL sebelum pembulatan).
+**Soal 12.** Alikuot 25,00 mL mengandung sepersepuluh dari CaCO₃ yang ditimbang, yaitu 251,2/100,09 × 25,00/250,0 = 0,2510 mmol. Karena EDTA bereaksi 1 : 1, *C*EDTA = 0,2510/24,35 = 0,01031 M. Satu mililiter titran setara dengan 0,01030695 mmol × 100,09 mg/mmol = 1,032 mg CaCO₃. Angka yang sama diperoleh langsung dari 25,12 mg ÷ 24,35 mL.
 
-*Cara berpikir:* menyatakan konsentrasi titran sebagai "titer" (mg analit per mL) memudahkan pekerjaan rutin. Untuk kesadahan, volume titran dikalikan 1,032 dan dibagi volume sampel dalam liter langsung memberi mg CaCO₃/L.
+*Cara berpikir:* titer, yaitu mg analit per mL titran, memudahkan pekerjaan rutin. Untuk kesadahan, volume titran cukup dikalikan 1,032 lalu dibagi dengan volume sampel dalam liter. Hasilnya langsung dalam mg CaCO₃/L.
 
-**Soal 20.** Cari pH yang memberi log αY⁴⁻ = 8 − log *K*f: Co (16,45) dan Cd (16,5) memerlukan log αY⁴⁻ ≈ −8,5, sekitar pH 4,0; Fe²⁺ (14,30) memerlukan −6,30, pH 5,1; Mn (13,89) memerlukan −5,89, pH 5,3; Sr (8,72) memerlukan −0,72, pH 9,7.
+**Soal 20.** Agar log *K*′ mencapai 8, αY⁴⁻ harus memenuhi log αY⁴⁻ = 8 − log *K*f. Hitung nilai itu untuk setiap logam, lalu cari pH yang sesuai. Co (16,45) dan Cd (16,5) cukup dengan log αY⁴⁻ ≈ −8,5, yaitu sekitar pH 4,0. Fe²⁺ (14,30) memerlukan −6,30 atau pH 5,1. Mn (13,89) memerlukan −5,89 atau pH 5,3. Sr (8,72) memerlukan −0,72, yang baru tercapai pada pH 9,7. Makin lemah kompleksnya, makin basa larutan yang diperlukan.
 
-*Cara berpikir:* tabel log αY⁴⁻ terhadap pH adalah "penggaris" yang sama untuk semua logam. Selisih log *K*f menentukan jarak vertikal dua kurva pada Gambar 11.2. Jarak mendatar antara kedua pH minimum juga dipengaruhi kemiringan kurva. Uji selektivitasnya dengan neraca seperti pada Contoh 11.17.
+*Cara berpikir:* tabel log αY⁴⁻ terhadap pH berlaku untuk semua logam, sehingga dapat dipakai seperti sebuah penggaris. Yang membedakan logam hanyalah log *K*f-nya. Selisih log *K*f menentukan jarak tegak dua kurva pada Gambar 11.2, sedangkan jarak mendatarnya juga bergantung pada kemiringan kurva. Untuk memastikan dua logam dapat dititrasi berurutan, uji dengan neraca seperti pada Contoh 11.17.
 
-**Soal 25.** log *K*′MgY pada pH 10 = 8,27. Sebelum titik ekuivalen: 5,00 mL: Mg sisa 0,4000 mmol dalam 30,00 mL, pMg 1,88; 12,50 mL: 0,2500 mmol dalam 37,50 mL, pMg 2,18; 24,90 mL: 0,0020 mmol dalam 49,90 mL, pMg 4,40 (neraca massa lengkap memberi 4,38 karena disosiasi MgY mulai berarti). Di titik ekuivalen: *C*MgY = 0,0100 M, [Mg²⁺] = √(0,0100/(1,84 × 10⁸)) = 7,4 × 10⁻⁶ M, pMg 5,13. Sesudahnya: 25,10 mL: [MgY]/[Y′] = 0,5000/0,0020 = 250, pMg = 8,27 − 2,40 = 5,87 (neraca massa 5,88); 30,00 mL: perbandingan 0,5000/0,1000 = 5, pMg = 8,27 − 0,70 = 7,57.
+**Soal 25.** Pada pH 10, log *K*′MgY = 8,27. Bagi kurva menjadi tiga daerah.
 
-*Cara berpikir:* bila *K*′ hanya sekitar 10⁸, pendekatan "logam berlebih saja" dan "EDTA berlebih saja" mulai meleset di dekat titik ekuivalen; persamaan (11.5) menangani semuanya sekaligus. Lompatan pMg di ±0,4 % hanya 1,5 satuan: cukup untuk EBT, tetapi tidak lebih.
+*Sebelum titik ekuivalen*, pMg ditentukan oleh Mg²⁺ yang tersisa. Pada 5,00 mL tersisa 0,4000 mmol dalam 30,00 mL, jadi pMg 1,88. Pada 12,50 mL tersisa 0,2500 mmol dalam 37,50 mL, jadi pMg 2,18. Pada 24,90 mL tersisa 0,0020 mmol dalam 49,90 mL, jadi pMg 4,40. Neraca massa lengkap memberi 4,38 untuk titik terakhir ini karena disosiasi MgY mulai berarti.
 
-**Soal 29.** Suku penyebut αCu dengan [NH₃] = 0,050: 1; 10²·⁷⁴; 10⁴·⁸⁷; 10⁶·³⁷; 10⁶·⁵⁵. Jumlahnya didominasi Cu(NH₃)₃²⁺ dan Cu(NH₃)₄²⁺: jumlah seluruh suku 5,917 × 10⁶, sehingga αCu = 1,690 × 10⁻⁷. log *K*″ = 18,78 − 0,52434 − 6,77207 ≈ 11,48.
+*Di titik ekuivalen*, satu-satunya sumber Mg²⁺ adalah disosiasi MgY. Dengan *C*MgY = 0,0100 M, [Mg²⁺] = √(0,0100/(1,84 × 10⁸)) = 7,4 × 10⁻⁶ M dan pMg 5,13.
 
-*Cara berpikir:* untuk menghitung α logam, tuliskan dulu setiap suku β*ₙ*[L]ⁿ dalam bentuk logaritma. Kembalikan ke bentuk biasa sebelum menjumlahkan. Dua suku terbesar di sini sebanding, sehingga mengabaikan salah satunya mengubah hasil secara berarti.
+*Sesudahnya*, EDTA berlebih menentukan pMg. Pada 25,10 mL, [MgY]/[Y′] = 0,5000/0,0020 = 250, sehingga pMg = 8,27 − 2,40 = 5,87 (neraca massa 5,88). Pada 30,00 mL perbandingannya 0,5000/0,1000 = 5, sehingga pMg = 8,27 − 0,70 = 7,57.
 
-**Soal 34.** Pada pH 10 pMg transisi = 7,0 + log αIn³⁻ = 7,0 − 1,61 = 5,39. Titrasi Mg 0,0100 M dengan EDTA 0,0100 M (*C*MgY di titik ekuivalen 0,00500 M) memberi pMg ekuivalen ½(8,27 + 2,30) = 5,28. Titik akhir (pMg 5,39) sedikit sesudah titik ekuivalen; persamaan (11.5) memberi 50,026 mL, galat +0,05 %.
+*Cara berpikir:* bila *K*′ hanya sekitar 10⁸, pendekatan "logam berlebih saja" dan "EDTA berlebih saja" mulai meleset di dekat titik ekuivalen. Persamaan (11.5) menangani semua daerah sekaligus. Lompatan pMg pada ±0,4 % hanya 1,5 satuan. Itu cukup untuk EBT, tetapi hampir tidak menyisakan cadangan.
 
-*Cara berpikir:* galat titrasi indikator adalah jarak antara pM transisi dan pM ekuivalen, diterjemahkan menjadi volume oleh kemiringan kurva. Bila keduanya berjarak 0,1 satuan di daerah curam, galatnya hanya beberapa per sepuluh ribu.
+**Soal 29.** Hitung setiap suku β*ₙ*[NH₃]ⁿ pada [NH₃] = 0,050 M. Berturut-turut nilainya 1, 10²·⁷⁴, 10⁴·⁸⁷, 10⁶·³⁷, dan 10⁶·⁵⁵. Jumlahnya 5,917 × 10⁶, hampir seluruhnya berasal dari Cu(NH₃)₃²⁺ dan Cu(NH₃)₄²⁺. Jadi αCu = 1,690 × 10⁻⁷, dan log *K*″ = 18,78 − 0,52434 − 6,77207 ≈ 11,48. Walaupun amonia menahan sebagian besar tembaga, tetapan ini masih cukup besar untuk titrasi.
 
-**Soal 41.** mol EDTA = 25,00 × 0,02000 = 0,5000 mmol; Zn = 26,80 × 0,01000 = 0,2680 mmol; Al = 0,2320 mmol per alikuot; Al₂O₃ = 0,1160 mmol × 101,96 = 11,83 mg; dalam sampel 118,3 mg, yaitu 34,66 % dengan angka penjaga.
+*Cara berpikir:* tuliskan dahulu setiap suku dalam bentuk logaritma agar mudah dibandingkan, lalu kembalikan ke bentuk biasa sebelum dijumlahkan. Logaritmanya sendiri tidak boleh dijumlahkan. Dua suku terbesar di sini sebanding, sehingga mengabaikan salah satunya mengubah hasil secara berarti.
 
-*Cara berpikir:* pada titrasi balik, analit adalah selisih dua jumlah yang diketahui. Galat relatifnya membesar bila selisih itu kecil dibandingkan masing-masing jumlah, jadi pilih kelebihan yang cukup untuk menuntaskan reaksi sambil menjaga agar selisih tetap dapat diukur dengan teliti.
+**Soal 34.** Bandingkan pMg saat warna berubah dengan pMg di titik ekuivalen. Pada pH 10, perubahan warna EBT berpusat di pMg = 7,0 + log αIn³⁻ = 7,0 − 1,61 = 5,39. Titrasi Mg 0,0100 M dengan EDTA 0,0100 M menyisakan *C*MgY 0,00500 M di titik ekuivalen, sehingga pMg-nya ½(8,27 + 2,30) = 5,28. Karena 5,39 sedikit lebih besar, warna berubah sedikit sesudah titik ekuivalen. Persamaan (11.5) memberi volume 50,026 mL, dengan galat +0,05 %.
 
-**Soal 48.** Bi = 15,20 × 0,02000 = 0,3040 mmol × 208,98 = 63,53 mg per alikuot; ×4 = 254,1 mg = 50,82 %. Pb = 7,50 × 0,02000 = 0,150 mmol × 207,2 = 31,08 mg; ×4 = 124,3 mg ≈ 24,9 %. Dengan menganggap hanya ada tiga unsur, Sn = 100 − 50,823936 − 24,864 ≈ 24,3 %. Volume 7,50 mL membatasi hasil Pb pada tiga angka penting.
+*Cara berpikir:* galat indikator berasal dari jarak antara pM transisi dan pM ekuivalen. Kemiringan kurva menerjemahkan jarak itu menjadi volume. Di daerah yang curam, jarak 0,1 satuan hanya menimbulkan galat beberapa per sepuluh ribu.
 
-*Cara berpikir:* pada pH 1,5, log *K*′BiY 12,2 sedangkan PbY hanya 2,4; titrasi pertama hanya melihat bismut. Volume tambahan pada pH 5,5 adalah timbal saja, karena bismut sudah terikat. Satu alikuot memberi dua hasil karena pH bekerja sebagai sakelar.
+**Soal 41.** EDTA yang ditambahkan 25,00 × 0,02000 = 0,5000 mmol. Sisanya bereaksi dengan seng sebanyak 26,80 × 0,01000 = 0,2680 mmol. Selisihnya, 0,2320 mmol, telah terikat pada aluminium dalam alikuot. Setiap dua Al setara dengan satu Al₂O₃, sehingga massanya 0,1160 mmol × 101,96 = 11,83 mg per alikuot atau 118,3 mg dalam seluruh sampel. Kadarnya 34,66 %.
 
-**Soal 54.** Ca + Mg = 14,62 × 0,01000/0,1000 L = 1,462 mmol/L = 146,3 mg CaCO₃/L = 8,20 °dH (sadah). Ca = 1,005 mmol/L = 40,3 mg/L; Mg = 0,457 mmol/L = 11,1 mg/L.
+*Cara berpikir:* pada titrasi balik, analit adalah selisih dua jumlah yang diketahui. Bila selisih itu kecil dibandingkan dengan masing-masing jumlah, galat relatifnya membesar. Jadi, pilih kelebihan EDTA yang cukup untuk menuntaskan reaksi, tetapi tidak jauh lebih banyak.
 
-*Cara berpikir:* dua titrasi pada pH berbeda memberi dua persamaan untuk dua yang tidak diketahui, persis seperti campuran karbonat–hidroksida di Bab 9. Yang membedakan kedua titrasi bukan titrannya, tetapi kimia larutan: pada pH 12,5 sebagian besar magnesium mengendap sebagai Mg(OH)₂.
+**Soal 48.** Titrasi pertama hanya mengukur bismut, 15,20 × 0,02000 = 0,3040 mmol atau 0,3040 × 208,98 = 63,53 mg per alikuot. Untuk seluruh larutan, kalikan empat: 254,1 mg atau 50,82 %. Volume tambahan pada titrasi kedua mengukur timbal, 7,50 × 0,02000 = 0,150 mmol atau 0,150 × 207,2 = 31,08 mg per alikuot. Dikalikan empat, hasilnya 124,3 mg atau sekitar 24,9 %. Jika paduan hanya mengandung tiga unsur, Sn = 100 − 50,823936 − 24,864 ≈ 24,3 %. Volume 7,50 mL membatasi hasil Pb pada tiga angka penting.
 
-**Soal 15.** Δ*G*° = −2,303*RT* log *K*f = −5,708 log *K*f kJ/mol: Co −93,9; Ni −105,0; Cu −107,2; Zn −94,2 kJ/mol. Selisih Cu − Zn = −13,0 kJ/mol. *Cara berpikir:* jari-jari Zn²⁺ (74 pm) hanya sedikit lebih besar dari Cu²⁺ (73 pm), jadi elektrostatik tidak dapat menjelaskan 13 kJ/mol. Yang berubah adalah konfigurasi elektron: d¹⁰ tidak mendapat energi stabilisasi medan ligan sama sekali. Penurunan ini juga muncul dengan ligan lain (amonia, en, oksalat), tanda bahwa ia sifat ion logamnya, bukan sifat EDTA.
+*Cara berpikir:* pH di sini bekerja seperti sakelar. Pada pH 1,5, log *K*′BiY 12,2 sedangkan PbY hanya 2,4, sehingga hanya bismut yang bereaksi. Setelah pH dinaikkan menjadi 5,5, timbal ikut bereaksi, tetapi bismut sudah terikat. Karena itu satu alikuot dapat memberi dua hasil.
+
+**Soal 54.** Titrasi pada pH 10 memberi jumlah Ca dan Mg, 14,62 × 0,01000/0,1000 L = 1,462 mmol/L. Ini setara dengan 146,3 mg CaCO₃/L atau 8,20 °dH, tergolong sadah. Titrasi pada pH 12,5 hanya memberi Ca, 1,005 mmol/L atau 40,3 mg/L. Selisihnya adalah Mg, 0,457 mmol/L atau 11,1 mg/L.
+
+*Cara berpikir:* dua titrasi pada pH berbeda memberi dua persamaan untuk dua besaran yang dicari, seperti campuran karbonat–hidroksida di Bab 9. Titrannya sama. Yang membedakan adalah kimia larutannya, sebab pada pH 12,5 sebagian besar magnesium sudah mengendap sebagai Mg(OH)₂.
+
+**Soal 15.** Dari Δ*G*° = −2,303*RT* log *K*f = −5,708 log *K*f kJ/mol diperoleh Co −93,9, Ni −105,0, Cu −107,2, dan Zn −94,2 kJ/mol. Dari Cu ke Zn, kestabilannya berkurang 13,0 kJ/mol.
+
+*Cara berpikir:* mengapa turun di Zn? Jari-jari Zn²⁺ (74 pm) hampir sama dengan Cu²⁺ (73 pm), jadi tarikan elektrostatik tidak dapat menjelaskan selisih 13 kJ/mol. Yang berubah adalah konfigurasi elektronnya. Ion d¹⁰ tidak memperoleh energi stabilisasi medan ligan sama sekali. Penurunan yang sama muncul pada amonia, en, dan oksalat. Ini tanda bahwa penyebabnya sifat ion logam, bukan sifat EDTA.
 
 **Soal 16.** Sampel mengandung 25,00 × 0,0200 = 0,500 mmol Zn²⁺. Setiap kali satu Zn²⁺ membentuk kompleks dengan H₂Y²⁻ dari Na₂H₂Y, dua proton dilepaskan. Sampai titik ekuivalen, jumlah proton yang masuk ke dalam penyangga mencapai 1,00 mmol.
 
@@ -335,7 +343,7 @@ Mula-mula tersedia 5,00 mmol NH₃ dan 0,875 mmol NH₄⁺. Setiap proton mengub
 
 Keduanya berada dalam volume akhir yang sama. Dalam persamaan Henderson–Hasselbalch, kita dapat langsung memakai perbandingan jumlah molnya sehingga pH = 9,24 + log (4,00/1,875) = 9,57. Pada pH ini kita memperoleh log αY⁴⁻ = −0,86.
 
-*Cara berpikir.* Setelah pH berubah, fraksi EDTA bebas yang berupa Y⁴⁻ juga berubah. Gunakan pH akhir untuk menghitung tetapan bersyarat. Untuk seng, log *K*′ sekitar 15,6 sebelum koreksi amonia. Jika amonia ikut mengikat logam, kita masih perlu menghitung *K*″. Koreksi ini terutama penting bila tetapan bersyarat sudah dekat dengan batas yang diperlukan untuk titrasi, seperti yang dapat terjadi pada magnesium.
+*Cara berpikir.* Pakailah pH akhir untuk menghitung tetapan bersyarat, karena fraksi Y⁴⁻ ikut turun bersama pH. Untuk seng, log *K*′ masih sekitar 15,6 sebelum koreksi amonia, jadi penurunan ini tidak berbahaya. Jika amonia ikut mengikat logam, hitung *K*″. Penurunan pH baru menjadi masalah bila tetapan bersyarat sudah dekat dengan batasnya, seperti pada magnesium.
 
 **Soal 23.** Persamaan (11.4) memberi syarat log (*K*′*C*) ≥ 6. Untuk mengetahui seberapa besar tetapan bersyarat yang diperlukan pada setiap konsentrasi, kita pisahkan kedua faktor itu sehingga log *K*′ ≥ 6 − log *C*.
 
@@ -345,19 +353,25 @@ Pada *C* = 5,0 × 10⁻⁴ M diperlukan log *K*′ ≥ 9,301. Bahkan jika seluru
 
 *Cara berpikir.* Pengenceran sepuluh kali menuntut *K*′ sepuluh kali lebih besar agar hasil kali *K*′*C* tetap sama. Untuk magnesium yang sangat encer, kita dapat mempertimbangkan penetapan titik akhir secara instrumental dengan ketelitian lebih baik daripada ±0,2 pM atau memekatkan sampel.
 
-**Soal 38.** log *K*′MgY pada pH 10 = 8,27; *C* = 5,00 × 10⁻⁴ M; pMg ek = ½(8,27 + 3,30) = 5,78. pMg warna = 7,0 − 1,61 = 5,39. Δ*p*M ≈ −0,395. Untuk menjaga ketelitian, masukkan *m* = 10^−5,38914^ M ke (11.5). Kita peroleh 24,82955 mL, sehingga galat = (24,82955 − 25,00)/25,00 × 100 % = −0,68 %. *Cara berpikir:* pada soal 34 pMg ekuivalen 5,284 dan transisi 5,389 terjadi sesudahnya (+0,051 %). Pengenceran sepuluh kali menaikkan pMg ekuivalen menjadi 5,784, melewati pusat transisi yang tetap. Sekarang titik akhir mendahului ekuivalen.
+**Soal 38.** Larutannya sepuluh kali lebih encer daripada soal 34. Pada pH 10, log *K*′MgY = 8,27, dan dengan *C* = 5,00 × 10⁻⁴ M, pMg di titik ekuivalen ½(8,27 + 3,30) = 5,78. Perubahan warna tetap di 7,0 − 1,61 = 5,39, jadi Δ*p*M ≈ −0,395. Warna berubah sebelum titik ekuivalen. Dengan *m* = $10^{-5{,}38914}$ M, persamaan (11.5) memberi 24,82955 mL. Galatnya (24,82955 − 25,00)/25,00 × 100 % = −0,68 %.
 
-**Soal 45.** Pada pH 10, log αY⁴⁻ = −0,52. PbSO₄: *K* = 1,6 × 10⁻⁸ × 10¹⁷·⁴⁸ = 4,8 × 10⁹; CaC₂O₄: 1,7 × 10⁻⁹ × 10¹⁰·¹³ = 23; BaSO₄: 2,5 × 10⁻³. Dari *s*²/(0,050 − *s*) = *K*: 0,0500; 0,0499; 0,00999 M. *Cara berpikir:* reaksi pelarutan adalah jumlah dua reaksi (pelarutan endapan dan pembentukan kompleks), sehingga tetapannya hasil kali. Bandingkan *s* dengan 0,050 M. Untuk BaSO₄, 0,00999/0,050 ≈ 0,20. Angka ini menyatakan fraksi EDTA yang terpakai. Fraksi padatan yang larut memerlukan data massa awal dan volume.
+*Cara berpikir:* pada soal 34, pMg ekuivalennya 5,284 dan warna berubah sesudahnya, pada 5,389 (+0,051 %). Pengenceran sepuluh kali menaikkan pMg ekuivalen menjadi 5,784, sedangkan pusat perubahan warna tidak bergeser. Titik akhir yang tadinya sedikit terlambat kini mendahului titik ekuivalen, dan galatnya berganti tanda.
 
-**Soal 52.** log αHg = −(29,8 + 4 log 0,10) = −25,80; log *K*″HgY = 21,5 − 0,52 − 25,80 = −4,82. Sebagai ilustrasi, jika [Y′] di titik ekuivalen seng 10⁻⁹ M, perbandingan HgY/Hg′ sekitar 10⁻¹⁴: raksa sama sekali tidak terhitung. *Cara berpikir:* zat penopeng masuk ke pembukuan Ringbom sebagai ligan bantu dengan α yang sangat kecil. Iodida bekerja pada Hg²⁺ karena keduanya lunak; Zn²⁺ yang lebih keras hampir tidak membentuk kompleks iodida, sehingga tidak ikut ditopengi.
+**Soal 45.** Pelarutan endapan oleh EDTA adalah jumlah dua reaksi, yaitu pelarutan garam dan pembentukan kompleks, sehingga tetapannya *K* = *K*sp*K*′. Pada pH 10, log αY⁴⁻ = −0,52. Untuk PbSO₄, *K* = 1,6 × 10⁻⁸ × 10¹⁷·⁴⁸ = 4,8 × 10⁹. Untuk CaC₂O₄, *K* = 1,7 × 10⁻⁹ × 10¹⁰·¹³ = 23. Untuk BaSO₄, *K* = 2,5 × 10⁻³. Dari *s*²/(0,050 − *s*) = *K* diperoleh *s* berturut-turut 0,0500, 0,0499, dan 0,00999 M.
+
+*Cara berpikir:* bandingkan *s* dengan 0,050 M. PbSO₄ dan CaC₂O₄ memakai hampir seluruh EDTA, sedangkan BaSO₄ hanya sekitar 0,00999/0,050 ≈ 0,20 bagian. Angka ini adalah fraksi EDTA yang terpakai, bukan fraksi padatan yang larut. Untuk yang terakhir, kita memerlukan massa awal dan volumenya.
+
+**Soal 52.** Iodida mengikat Hg²⁺ sangat kuat, dengan log αHg = −(29,8 + 4 log 0,10) = −25,80. Akibatnya, log *K*″HgY = 21,5 − 0,52 − 25,80 = −4,82. Sebagai gambaran, bila [Y′] di titik ekuivalen seng 10⁻⁹ M, perbandingan HgY/Hg′ hanya sekitar 10⁻¹⁴. Raksa sama sekali tidak ikut terhitung.
+
+*Cara berpikir:* dalam perhitungan Ringbom, zat penopeng diperlakukan seperti ligan bantu yang αnya sangat kecil. Iodida efektif untuk Hg²⁺ karena keduanya lunak. Zn²⁺ lebih keras dan hampir tidak membentuk kompleks iodida, sehingga tetap dapat dititrasi.
 
 **Soal 60.** Kita mulai dengan menentukan bagian EGTA bebas yang dapat langsung mengikat logam. Dari keempat p*K*a EGTA, rumus fraksi untuk asam dengan empat tahap penguraian memberi log αY sebesar −2,37 pada pH 8, −0,77 pada pH 9, dan −0,12 pada pH 10.
 
-Pada setiap pH, tambahkan log αY yang sama pada log *K*f masing-masing kompleks. Misalnya, pada pH 8 kita memperoleh 10,97 − 2,37 = 8,60 untuk Ca dan 5,21 − 2,37 = 2,84 untuk Mg. Dengan urutan yang sama, nilai log *K*′ pada pH 9 ialah 10,20 dan 4,44. Pada pH 10 diperoleh 10,85 dan 5,09.
+Pada setiap pH, tambahkan log αY yang sama pada log *K*f masing-masing kompleks. Misalnya, pada pH 8 kita memperoleh 10,97 − 2,37 = 8,60 untuk Ca dan 5,21 − 2,37 = 2,84 untuk Mg. Dengan urutan yang sama, nilai log *K*′ pada pH 9 adalah 10,20 dan 4,44. Pada pH 10 diperoleh 10,85 dan 5,09.
 
 Untuk kalsium dengan *C* = 5 × 10⁻³ M, syarat log (*K*′*C*) ≥ 6 berarti log *K*′ ≥ 8,301. Karena log *K*f CaEGTA sebesar 10,97, kita memerlukan log αY ≥ −2,669. Dengan memasukkan batas fraksi ini ke dalam rumus yang sama, kita memperoleh pH minimum sekitar 7,841. Ketiga pH yang diuji memenuhi syarat.
 
-*Cara berpikir.* Pada pH 8, selisih log *K*′ kedua kompleks ialah 8,60 − 2,84 = 5,76 satuan log, sekitar tiga kali selisih untuk EDTA (1,86). Coba ulangi pengurangan itu pada pH 9 dan 10. Selama hanya protonasi ligan yang bersaing, koreksi log αY saling meniadakan ketika kita menghitung selisihnya. Jumlah logam yang benar-benar terikat masih bergantung pada pH, konsentrasi dan reaksi samping logam.
+*Cara berpikir.* Pada pH 8, selisih log *K*′ kedua kompleks 8,60 − 2,84 = 5,76, sekitar tiga kali selisih untuk EDTA (1,86). Coba hitung juga pada pH 9 dan 10. Selisihnya tetap sama, sebab koreksi log αY berlaku untuk kedua logam dan saling menghapus. Jadi, selektivitas EGTA tidak berubah dengan pH selama hanya protonasi ligan yang bersaing. Yang berubah adalah jumlah logam yang benar-benar terikat.
 
 # Bacaan lanjut
 
