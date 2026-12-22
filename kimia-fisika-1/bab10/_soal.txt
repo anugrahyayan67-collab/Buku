@@ -11,6 +11,7 @@ Pada tekanan tetap, mengapa garis $G_\text{m}$ gas terhadap suhu lebih curam dar
 Dua garis $G_\text{m}$ fase padat hampir sejajar. Apa akibatnya bila salah satu garis bergeser sedikit karena tekanan atau pengotor? ||| titik potongnya, yaitu suhu transisi, bergeser jauh
 @inti [P] Sebanyak 100 g air dingin-lewat pada −15 °C berada dalam wadah terisolasi pada 1 atm. Setelah diberi inti, berapa gram es yang terbentuk, dan berapa suhu akhirnya? Kapasitas kalor air 75,3 J K⁻¹ mol⁻¹. ||| sekitar 19 g es; 0 °C
 Belerang rombik → monoklin mempunyai $\Delta_\text{trs}H$ = +0,40 kJ mol⁻¹ pada 95,5 °C. Taksir ΔG molar perubahan monoklin → rombik pada 25 °C. Fase mana yang stabil? ||| −76 J mol⁻¹; rombik
+Mengapa batu didih harus dimasukkan sebelum cairan dipanaskan? Apa bahayanya bila dimasukkan ke cairan yang sudah lewat panas? ||| menyediakan tempat awal bagi gelembung; pada cairan lewat panas, penguapan terjadi serentak dan isi labu dapat menyembur
 
 ## Subbab 10.2: Syarat koeksistensi
 
@@ -24,6 +25,7 @@ Dari Gambar 10.4, berapa μ(air) − μ(es) pada −1 °C dan 200 bar? Fase mana
 Dari Gambar 10.3, jelaskan mengapa menurunkan tekanan dari 10 bar ke 1 atm menghapus selang suhu tempat cairan CO₂ stabil. ||| μ gas turun jauh karena $V_\text{m}$ besar, sehingga memotong garis padat sebelum garis padat memotong garis cair
 Sepotong es berada dalam air pada 0 °C dan 1 atm. Mengapa menambah es lagi tidak mengubah suhu kesetimbangannya? ||| μ tidak bergantung pada jumlah fase; syaratnya hanya menyangkut *T* dan *p*
 Dengan kurva μ terhadap suhu, jelaskan mengapa kenaikan tekanan 1 bar menggeser titik didih air puluhan derajat, sedangkan titik lelehnya hampir tidak bergerak. ||| μ gas naik jauh lebih banyak daripada μ cairan karena $V_\text{m}$ gas besar; μ es dan μ air naik hampir sama besar
+@wadah [P] Wadah kaku 5,00 L yang kosong diisi 0,200 g air dan dijaga pada 25 °C. Uap jenuhnya bermassa jenis 0,02307 g L⁻¹. Apakah cairannya ada, dan berapa tekanannya? Apa jawabannya bila volumenya 10,0 L pada suhu 30 °C, dengan massa jenis uap jenuh 0,03042 g L⁻¹? ||| ada, 3,17 kPa; pada 10,0 L tidak ada cairan, 2,80 kPa
 
 ## Subbab 10.3: Garis batas dan persamaan Clapeyron
 
@@ -34,9 +36,10 @@ Pada hari bertekanan udara 1,050 bar, berapa titik didih air? Pakai kemiringan 3
 Mengapa garis padat–cair jauh lebih curam daripada garis cair–gas? ||| $\Delta_\text{fus}V$ sangat kecil dibandingkan dengan $\Delta_\text{vap}V$
 Galium cair lebih rapat daripada padatannya. Ke mana titik lelehnya bergeser bila tekanan dinaikkan? ||| turun
 Untuk grafit → intan, $\Delta_\text{trs}S$ = −3,36 J K⁻¹ mol⁻¹ dan $\Delta_\text{trs}V$ = −1,90 cm³ mol⁻¹. (a) Hitung kemiringan garisnya. (b) Bila garis itu melewati 15 kbar pada 298 K, taksir tekanan kesetimbangan pada 1500 K. Sebutkan anggapanmu. ||| (a) +17,7 bar K⁻¹; (b) sekitar 36 kbar, dengan ΔS dan ΔV tetap
-Dengan data Contoh 10.7, berapa tekanan tambahan yang menaikkan titik leleh benzena 1,0 K? ||| 34 bar
+Dengan data Contoh 10.8, berapa tekanan tambahan yang menaikkan titik leleh benzena 1,0 K? ||| 34 bar
 Garis padat–cair suatu zat mempunyai kemiringan +40 bar K⁻¹ dan $\Delta_\text{fus}V$ = +5,0 cm³ mol⁻¹ pada 300 K. Hitung $\Delta_\text{fus}H$. ||| 6,0 kJ mol⁻¹
-Seseorang memanjangkan garis lurus dari Contoh 10.5 sampai −20 °C dan memperoleh 2690 bar. Persamaan IAPWS memberi 1937 bar. Bagian mana dari hitungan orang itu yang keliru? ||| anggapan bahwa $\Delta_\text{fus}S/\Delta_\text{fus}V$ tetap; persamaan Clapeyronnya sendiri tetap berlaku
+Seseorang memanjangkan garis lurus dari Contoh 10.6 sampai −20 °C dan memperoleh 2690 bar. Persamaan IAPWS memberi 1937 bar. Bagian mana dari hitungan orang itu yang keliru? ||| anggapan bahwa $\Delta_\text{fus}S/\Delta_\text{fus}V$ tetap; persamaan Clapeyronnya sendiri tetap berlaku
+Sebuah pengukuran melaporkan selisih $G_\text{m}$ intan dan grafit 3,17 kJ mol⁻¹ pada 25 °C. Dengan volume pada Contoh 10.9, berapa tekanan kesetimbangannya? ||| sekitar 17 kbar
 
 ## Subbab 10.4: Pendekatan Clausius–Clapeyron
 
@@ -46,7 +49,7 @@ Tekanan uap iodin padat pada 25 °C adalah 0,0413 kPa dan $\Delta_\text{sub}H$ =
 Tekanan uap dietil eter 58,9 kPa pada 20 °C dan titik didih normalnya 34,6 °C. Hitung $\Delta_\text{vap}H$. ||| 27,9 kJ mol⁻¹
 Hitung titik didih air di tempat yang tekanan udaranya 0,34 bar, seperti di puncak Everest. ||| 71 °C
 @cc [P] Garis pada Gambar 10.5 mempunyai persamaan ln(*p*/kPa) = −5155,2 K/*T* + 18,451. Taksir tekanan uap air pada 50 °C, lalu bandingkan dengan data 12,35 kPa. ||| 12,2 kPa; 1,5 % terlalu rendah
-Hitung tekanan uap es kering pada −90 °C dengan data Contoh 10.13. ||| 0,37 bar
+Hitung tekanan uap es kering pada −90 °C dengan data Contoh 10.16. ||| 0,37 bar
 Es dalam alat pengering beku dijaga pada −30 °C. Berapa tekanan parsial uap air tertinggi di ruangnya supaya es masih menyublim? ||| 38 Pa
 Taksir tekanan uap toluena pada 25 °C dari titik didihnya, 383,8 K, dengan aturan Trouton. ||| 5,4 kPa
 Untuk toluena, $\Delta_\text{vap}H$ sekitar 33,2 kJ mol⁻¹ pada titik didih dan 38,0 kJ mol⁻¹ pada 25 °C. Hitung dua batas tekanan uapnya pada 25 °C, dan jelaskan letak nilai sebenarnya. ||| 5,1 dan 3,3 kPa; nilai sebenarnya di antara keduanya
@@ -58,6 +61,8 @@ Tekanan uap air 3,170 kPa pada 25 °C dan 101,4 kPa pada 100 °C. Hitung $\Delta
 Pada tekanan berapa air mendidih pada 90 °C? Bila tekanan udara turun 12 % setiap kilometer, pada ketinggian berapa tekanan itu tercapai? ||| 71 kPa; sekitar 2,8 km
 Mengapa bensin cepat menguap pada hari panas, sedangkan oli mesin hampir tidak? ||| molekul oli lebih besar dan $\Delta_\text{vap}H$-nya lebih besar, sehingga tekanan uapnya jauh lebih rendah
 Seseorang memakai persamaan (10.5) untuk menghitung titik leleh es pada 500 bar. Tunjukkan anggapan yang dilanggarnya. ||| tidak ada fase gas; $\Delta_\text{fus}V$ bukan *RT*/*p*. Pakai persamaan Clapeyron
+Udara bersuhu 30 °C mempunyai tekanan parsial uap air 2,34 kPa. Tekanan uap jenuhnya 4,247 kPa pada 30 °C dan 2,339 kPa pada 20 °C. Tentukan kelembapan relatif dan titik embunnya. ||| 55 %; 20 °C
+@udara [P] Dua data tekanan uap suatu cairan adalah 10,0 kPa pada 300 K dan 20,0 kPa pada 316 K. Ternyata udara bertekanan 2,0 kPa masih tertinggal pada kedua pengukuran. Hitung $\Delta_\text{vap}H$ sebelum dan sesudah koreksi. ||| 34,1 dan 39,9 kJ mol⁻¹
 
 ## Subbab 10.5: Diagram fase air dan karbon dioksida
 
@@ -73,6 +78,8 @@ Fase apa yang stabil untuk CO₂ pada −60 °C dan 10 bar? ||| padat; tekanan u
 @tabung [P] Manometer tabung CO₂ pada 25 °C menunjukkan 64 bar. Setelah separuh massa isinya dipakai, manometer masih menunjukkan 64 bar. Jelaskan, lalu uraikan kapan bacaan itu mulai turun. ||| selama ada cairan, tekanannya sama dengan tekanan uap; bacaan turun sesudah cairan habis
 Pakai $\Delta_\text{vap}H$ = 16,6 kJ mol⁻¹ dan titik tripel CO₂ untuk menaksir suhu ketika tekanan uap cairannya 20 bar. ||| 254 K (−19 °C)
 Seorang teman berkata, "Semua zat yang terus dipanaskan akhirnya mendidih." Berikan dua keadaan yang menunjukkan bahwa kalimat itu terlalu luas. ||| misalnya es kering pada 1 atm menyublim; kalsium karbonat terurai; cairan di atas tekanan kritis tidak mendidih
+Tabung 3,00 L berisi 1,20 kg CO₂ pada 25 °C. Dengan data Contoh 10.20, berapa bagian volumenya yang berupa cairan? ||| 0,34
+Dari tabel zat pada subbab 10.5, mana yang dapat dicairkan pada 25 °C hanya dengan menaikkan tekanan: nitrogen, oksigen, amonia, atau karbon dioksida? ||| amonia dan karbon dioksida; suhu kritisnya di atas 298 K
 
 ## Subbab 10.6: Titik tripel dan titik kritis
 
@@ -93,6 +100,7 @@ Berapa paling banyak fase zat murni yang dapat setimbang menurut aturan fase? Tu
 @fase [P] Dapatkah keempat fase belerang setimbang bersama? Berapa titik tripel yang mungkin? ||| tidak; paling banyak empat
 Suatu zat mempunyai lima fase. Berapa banyak kombinasi tiga fase yang mungkin? ||| 10
 Suhu air mendidih dalam panci terbuka tidak naik walaupun apinya dibesarkan. Jelaskan dengan aturan fase. ||| dua fase memberi *F* = 1; tekanan sudah ditetapkan udara, jadi suhunya tidak dapat dipilih lagi
+Panci presto menunjukkan tekanan absolut 2,00 bar, tetapi udara di dalamnya menyumbang 0,30 bar. Mengapa suhu airnya lebih rendah daripada 120 °C, dan berapa nilainya? ||| tekanan uap airnya hanya 1,70 bar; sekitar 115 °C
 
 ## Subbab 10.8: Klasifikasi transisi fase
 

@@ -5,17 +5,20 @@
 | Fase | bagian yang seragam sampai skala molekul dan dipisahkan oleh batas yang jelas | 10.1 |
 | Fase stabil dan metastabil | fase stabil mempunyai $G_\text{m}$ terendah pada *T* dan *p* itu; fase metastabil bertahan karena ada penghalang | 10.1 |
 | Potensial kimia zat murni | $\mu = G_\text{m}$; zat berpindah dari μ tinggi ke μ rendah | 10.2 |
+| Jumlah tiap fase | tidak ditentukan oleh μ; dihitung dari jumlah zat dan volume wadah | 10.2 |
 | Syarat dua fase setimbang | $\mu(\alpha; T, p) = \mu(\beta; T, p)$ | 10.2 |
 | Persamaan Clapeyron | $dp/dT = \Delta_\text{trs}S/\Delta_\text{trs}V = \Delta_\text{trs}H/(T\Delta_\text{trs}V)$, tanpa pendekatan | 10.3 |
 | Garis padat–cair | sangat curam; miring ke kiri bila zat menyusut ketika meleleh (air: −135 bar K⁻¹ di 0 °C) | 10.3 |
 | Clausius–Clapeyron | $d\ln p/dT = \Delta_\text{vap}H/(RT^2)$; uap ideal dan volume cairan diabaikan | 10.4 |
 | Dua keadaan | $\ln(p_2/p_1) = -(\Delta_\text{vap}H/R)(1/T_2 - 1/T_1)$, dengan ΔH tetap | 10.4 |
+| Titik embun | suhu ketika tekanan uap jenuh sama dengan tekanan parsial uap | 10.4 |
 | Penyubliman | $\Delta_\text{sub}H = \Delta_\text{fus}H + \Delta_\text{vap}H$ pada *T* dan *p* yang sama | 10.4 |
 | Air | titik tripel 273,16 K dan 611,657 Pa; titik kritis 647,1 K dan 220,6 bar | 10.5 |
 | Karbon dioksida | titik tripel 216,6 K dan 5,18 bar, di atas 1 atm; titik kritis 304,1 K dan 73,8 bar | 10.5 |
 | Titik kritis | massa jenis kedua fase sama, $\Delta_\text{vap}H = 0$, batas cair–uap lenyap | 10.6 |
 | Aturan fase | $F = C - P + 2$; untuk zat murni $F = 3 - P$ | 10.7 |
 | Orde pertama | entropi melompat dan ada kalor laten | 10.8 |
+| Parameter keteraturan | turun sinambung sampai nol pada transisi tanpa kalor laten | 10.8 |
 | Orde kedua dan λ | entropi dan volume sinambung; $C_p$ melompat atau memuncak | 10.8 |
 
 **Jawaban kuis cepat.**
@@ -120,6 +123,16 @@ $$
 
 *Cara berpikir:* tekanan pada cairan dan tekanan uapnya adalah dua besaran yang berbeda. Seratus bar pada cairan hanya menaikkan tekanan uapnya 8 %. Pada udara bertekanan 1 bar pengaruhnya di bawah 0,1 %, sehingga kita boleh mengabaikannya pada contoh-contoh di bab ini. Pada 100 bar uapnya juga bercampur dengan gas yang rapat, jadi anggapan ideal hanya memberi taksiran.
 
+**Soal {{wadah}}.** Hitung dahulu uap jenuh terbanyak yang dapat ditampung wadah. Pada 25 °C, ruang 5,00 L menampung $(5{,}00)(0{,}02307) = 0{,}115$ g uap. Massa airnya 0,200 g, jadi kelebihannya berupa cairan. Tekanannya sama dengan tekanan uap jenuh, 3,17 kPa.
+
+Pada 30 °C, ruang 10,0 L dapat menampung 0,304 g uap, lebih banyak daripada air yang tersedia. Semua air menguap dan tekanannya
+
+$$
+p = \frac{(0{,}200/18{,}015)(8{,}314)(303{,}15)}{10{,}0\times10^{-3}}\ \text{Pa} = 2{,}80\ \text{kPa} .
+$$
+
+*Cara berpikir:* kesalahan yang mudah terjadi adalah langsung memakai persamaan gas ideal untuk seluruh massa air. Pada wadah pertama cara itu memberi 5,5 kPa, melebihi tekanan uap jenuh. Hasil seperti itu adalah tanda bahwa sebagian uap semestinya sudah mengembun.
+
 **Soal {{es}}.** Tekanan tambahan oleh es setinggi *h* adalah
 
 $$
@@ -128,7 +141,7 @@ $$
 
 Titik lelehnya turun $90/135 = 0{,}67$ K.
 
-*Cara berpikir:* penurunan ini kecil, tetapi es di dasar gletser dapat bersuhu mendekati 0 °C karena menerima kalor dari bumi. Penurunan dua pertiga derajat lalu dapat menentukan ada atau tidaknya air yang melumasi dasar gletser. Pada Contoh 10.6 esnya jauh lebih dingin, sehingga penurunan sebesar itu tidak berarti. Pengaruh yang sama kecilnya dapat penting atau tidak, bergantung pada seberapa dekat sistem dengan garis batas.
+*Cara berpikir:* penurunan ini kecil, tetapi es di dasar gletser dapat bersuhu mendekati 0 °C karena menerima kalor dari bumi. Penurunan dua pertiga derajat lalu dapat menentukan ada atau tidaknya air yang melumasi dasar gletser. Pada Contoh 10.7 esnya jauh lebih dingin, sehingga penurunan sebesar itu tidak berarti. Pengaruh yang sama kecilnya dapat penting atau tidak, bergantung pada seberapa dekat sistem dengan garis batas.
 
 **Soal {{cc}}.** Pada 323,15 K,
 
@@ -155,6 +168,16 @@ $$
 Jadi $p = (101{,}325\ \text{kPa})\,e^{-3{,}4331} = 3{,}27$ kPa. Dengan $\Delta_\text{vap}H$ tetap 40,66 kJ mol⁻¹ hasilnya 3,75 kPa.
 
 *Cara berpikir:* galatnya turun dari 18 % menjadi 3 %. Entalpi penguapan membesar menjadi 43,8 kJ mol⁻¹ pada 25 °C, sehingga tekanan uapnya turun lebih cepat ketika suhu diturunkan. Sisa galat berasal dari uap yang dianggap ideal dan selisih kapasitas kalor yang dianggap tetap. Memperbaiki anggapan yang paling berpengaruh lebih dahulu adalah kebiasaan yang baik.
+
+**Soal {{udara}}.** Tanpa koreksi,
+
+$$
+\Delta_\text{vap}H = \frac{R\ln(20{,}0/10{,}0)}{1/300 - 1/316} = \frac{(8{,}314)(0{,}693)}{1{,}688\times10^{-4}}\ \text{J mol}^{-1} = 34{,}1\ \text{kJ mol}^{-1} .
+$$
+
+Tekanan uap yang sebenarnya 8,0 dan 18,0 kPa. Dengan perbandingan 18,0/8,0, hasilnya 39,9 kJ mol⁻¹.
+
+*Cara berpikir:* udara menambah jumlah yang sama pada kedua bacaan. Bagian relatifnya lebih besar pada tekanan yang rendah, sehingga perbandingan kedua tekanan mengecil dan entalpinya tampak lebih kecil. Galat 2,0 kPa pada bacaan menjadi galat 15 % pada entalpi. Udara juga ikut memuai ketika dipanaskan, dan pengaruh itu kita abaikan di sini.
 
 **Soal {{tabung}}.** Selama cairan dan gas ada bersama, *P* = 2 dan *F* = 1. Suhunya sudah ditetapkan 25 °C, sehingga tekanannya pasti 64 bar. Ketika gas dipakai, sebagian cairan menguap untuk menggantinya. Setelah tetes cairan terakhir habis, *P* = 1 dan *F* = 2. Sejak saat itu pemakaian gas menurunkan tekanan.
 

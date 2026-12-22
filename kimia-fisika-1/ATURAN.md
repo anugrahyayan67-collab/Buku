@@ -6,9 +6,9 @@ Berkas ini adalah satu-satunya instruksi aktif. Arahan terbaru Septian di chat m
 Buku **Kimia Fisika 1: Termodinamika Kimia, Edisi Pertama** untuk mahasiswa S1 kimia tahun pertama yang membaca sendiri. Naskah lamanya 15 bab. Kita menyusunnya ulang menjadi 18 bab yang urut, tersambung, lengkap, dan benar.
 
 - Naskah lama adalah titik awal. Yang benar dan jelas dipindahkan lalu disunting supaya menyambung.
-- Tulis baru untuk subbab yang belum punya bahan, untuk sambungan, untuk perbaikan di kartu, dan untuk unsur wajib di bawah yang belum ada.
+- **Kartu dan rancangan adalah batas bawah** (arahan Septian, 22 Desember 2026). Lengkapi dan perdalam melebihi kartu bila topiknya memang termasuk bab itu. Sebelum menulis, bandingkan cakupan bab dengan sedikitnya dua buku ajar kimia fisika, lalu tutup celahnya. Tulis baru untuk celah, sambungan, perbaikan, contoh terapan, dan penjelasan yang masih terlalu cepat.
 - **Tidak ada yang hilang.** Setiap butir lama punya baris di `kerja/babNN.csv` dan harus jelas nasibnya. Butir boleh digabung atau dikeluarkan hanya dengan alasan ilmiah atau pengulangan nyata, dan alasannya ditulis.
-- Jangan menambah topik di luar kartu. Tulis usulnya di laporan.
+- Tambahan ditaruh sebagai sub-subbab `###`, kotak Lebih dalam, atau contoh di dalam subbab yang sesuai. Nomor subbab tidak diubah supaya rujukan antarbab tetap benar. Topik milik bab lain (lihat `KESEPAKATAN.md`) cukup dirujuk.
 - Tulisan "edisi kedua" di rancangan tidak berlaku.
 
 "Menyusun ulang" bukan alasan untuk meringkas. Bab yang lebih tipis daripada bahannya hampir selalu berarti ada penalaran yang terpotong.
@@ -16,7 +16,7 @@ Buku **Kimia Fisika 1: Termodinamika Kimia, Edisi Pertama** untuk mahasiswa S1 k
 ## Yang dibaca sebelum menulis
 Baca sampai habis, dengan urutan ini:
 1. `LANJUT.md`, ATURAN.md, `KESEPAKATAN.md`.
-2. `standar/gaya-bahasa.md`, `standar/narasi.md`, `standar/cara-mengajar.md`, `CONTOH-GAYA.md`.
+2. `standar/gaya-bahasa.md`, `standar/narasi.md`, `standar/cara-mengajar.md`, `CONTOH-GAYA.md`, dan `standar/contoh-kedalaman.md` (satu subbab yang ditulis dengan beberapa cara; tiru kesabaran penalarannya).
 3. `kartu/babNN.md`, `kerja/babNN.csv`, dan seluruh `bahan/babNN/` termasuk gambarnya.
 4. Akhir bab sebelumnya dan awal bab berikutnya. Bila versi barunya belum ada, pakai kartunya.
 

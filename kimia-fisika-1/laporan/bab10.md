@@ -2,7 +2,9 @@
 
 **Peta.** Bab lama 8.1–8.9 menjadi 10.1–10.8. Subbab air dan CO₂ disatukan di 10.5. Rincian 242 butir ada di `kerja/bab10.csv`.
 
-**Ditulis baru.** Pembuka dua silinder es kering (kartu), Gambar 10.1, Gambar 10.2 (es dan air dihitung), Gambar 10.3 (pasangan μ–T dan p–T dengan sumbu suhu sama), Jalur baca, Jejak ilmuwan Thomson, dua Otak-atik, kotak Awas tentang pemanasan dan pendidihan, baris transisi λ pada Gambar 10.10, 16 soal, dan 4 pembahasan. Semua gambar digambar ulang dari data dengan palet buku ini.
+**Ditulis baru.** Pembuka dua silinder es kering (kartu), Gambar 10.1, Gambar 10.2 (es dan air dihitung), Gambar 10.3 (pasangan μ–T dan p–T dengan sumbu suhu sama), Jalur baca, Jejak ilmuwan Thomson, dua Otak-atik, kotak Awas tentang pemanasan dan pendidihan, serta baris transisi λ pada Gambar 10.10. Semua gambar digambar ulang dari data dengan palet buku ini.
+
+**Pendalaman di luar kartu.** Cairan lewat panas dan batu didih; polimorf obat; jumlah zat tiap fase dalam wadah tertutup; pengaruh tekanan pada tekanan uap; penalaran Clapeyron dengan angka sebelum diferensial; grafit–intan; entalpi penguapan yang berubah beserta tabel galat; persamaan Antoine; cara mengukur tekanan uap; kelembapan dan titik embun; batas pengisian tabung CO₂; tabel titik tripel dan kritis enam zat; kekecualian helium; kompresibilitas di titik kritis; cara menghitung komponen; penurunan persamaan Ehrenfest; parameter keteraturan. Jumlah akhir: 25 contoh, 11 gambar, 87 soal, 11 pembahasan.
 
 **Yang dikoreksi dari naskah lama**
 - Rujukan "persamaan (8.4)" untuk Clapeyron di bagian orde kedua seharusnya (8.3).

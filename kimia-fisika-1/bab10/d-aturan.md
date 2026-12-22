@@ -31,7 +31,7 @@ Kita akan menurunkan bentuk umum ini di subbab 14.1. Untuk zat murni hanya ada t
 Empat fase zat murni akan memberi *F* = −1. Artinya ada tiga persamaan untuk dua variabel, dan persamaan sebanyak itu pada umumnya tidak mempunyai penyelesaian bersama. Karena itu aturan fase meramalkan bahwa paling banyak tiga fase zat murni dapat setimbang. Zat dengan banyak bentuk padat, seperti air, dapat mempunyai banyak titik tripel.
 
 ::: {.contoh}
-**Contoh 10.18 · Menghitung derajat kebebasan**
+**Contoh 10.22 · Menghitung derajat kebebasan**
 
 Tentukan *F* dan jelaskan artinya untuk (a) uap air saja di dalam tabung; (b) air yang mendidih di dalam panci presto, tanpa udara; (c) es, air, dan uap dalam sel titik tripel; (d) es Ih, es III, dan air cair yang setimbang.
 
@@ -46,8 +46,14 @@ Tentukan *F* dan jelaskan artinya untuk (a) uap air saja di dalam tabung; (b) ai
 **Memahami hasil.** Aturan fase menghitung banyaknya pilihan yang tersisa. Letak titik tripelnya harus dicari dari data. Bagian (b) juga menjelaskan mengapa air yang mendidih dapat dipakai untuk menjaga suhu. Selama tekanannya tetap dan kedua fase masih ada, kalor tambahan hanya mengubah jumlah cairan dan uap.
 :::
 
+::: {.awas}
+**Hitung dahulu komponennya.** Air yang mendidih di dalam panci terbuka berada di bawah udara, dan udara itu bukan air. Bila udara ikut dihitung sebagai bagian fase gas, sistemnya mempunyai lebih dari satu komponen dan rumus *F* = 3 − *P* tidak berlaku. Pada Contoh 10.22(b) kita menyebut "tanpa udara" karena alasan itu. Panci presto yang udaranya belum terusir memberi suhu lebih rendah daripada yang diharapkan dari tekanannya, sebab sebagian tekanan berasal dari udara. Hal yang sama harus diperiksa ketika uap bertekanan dipakai untuk mensterilkan alat.
+:::
+
+Derajat kebebasan juga membantu kita merancang percobaan. Untuk mengukur kurva tekanan uap, kita memilih suhu dan membiarkan tekanannya menyesuaikan diri. Mengatur keduanya sekaligus akan menghilangkan salah satu fase. Untuk mengukur massa jenis cairan, suhu dan tekanan keduanya harus dicatat, karena dalam satu fase keduanya bebas.
+
 ::: {.contoh}
-**Contoh 10.19 · Empat fase belerang**
+**Contoh 10.23 · Empat fase belerang**
 
 Belerang dapat berupa padatan rombik, padatan monoklin, cairan, dan gas. Pada 1 atm, bentuk rombik berubah menjadi monoklin pada sekitar 95 °C, dan monoklin meleleh pada sekitar 119 °C. (a) Paling banyak berapa fase yang dapat setimbang bersama? (b) Berapa banyak kombinasi tiga fase yang mungkin? (c) Belerang rombik yang dipanaskan cepat ternyata meleleh pada sekitar 113 °C. Mengapa?
 
@@ -81,14 +87,36 @@ Gambar 10.10 menyandingkan keduanya. Pada baris pertama, kapasitas kalor di suhu
 
 Persamaan Clapeyron (10.3) memerlukan $\Delta_\text{trs}S$ dan $\Delta_\text{trs}V$ yang tidak nol. Pada transisi orde kedua keduanya nol, sehingga ruas kanannya menjadi 0/0 dan persamaan itu tidak memberi informasi. Ehrenfest menurunkan penggantinya dari lompatan turunan kedua, yaitu $dp/dT = \Delta C_{p,\text{m}}/(TV_\text{m}\Delta\alpha)$, dengan α koefisien muai.
 
+::: {.dalam}
+**Lebih dalam: kemiringan garis pada transisi orde kedua.** Pada transisi orde kedua, kedua fase mempunyai entropi molar yang sama di sepanjang garis transisi, $S_\alpha = S_\beta$. Bila kita bergeser sedikit sepanjang garis itu, perubahan entropi keduanya juga harus sama. Untuk setiap fase, perubahan entropi molar terhadap suhu dan tekanan adalah
+
+$$
+dS = \frac{C_p}{T}\,dT - V\alpha\,dp ,
+$$
+
+dengan suku kedua berasal dari hubungan Maxwell (subbab 9.6) dan $\alpha = (1/V)(\partial V/\partial T)_p$. Samakan $dS$ kedua fase, lalu kumpulkan sukunya. Volume molar kedua fase juga sama, sehingga
+
+$$
+\frac{\Delta C_p}{T}\,dT = V\,\Delta\alpha\,dp ,\qquad \frac{dp}{dT} = \frac{\Delta C_p}{TV\,\Delta\alpha} .
+$$
+
+Penalarannya sama dengan penurunan persamaan Clapeyron. Di sana kita menyamakan perubahan $G_\text{m}$, sedangkan di sini kita menyamakan perubahan turunannya.
+:::
+
 ### Transisi λ
 
 Pada banyak transisi nyata tanpa kalor laten, kapasitas kalornya tidak sekadar melompat. Nilainya naik makin cepat ketika suhu transisi didekati, lalu turun tajam sesudahnya. Kurvanya mirip huruf Yunani λ, sehingga disebut **transisi λ**. Helium cair pada 2,17 K, besi pada titik Curie 1043 K, dan kuningan β pada sekitar 740 K memperlihatkan bentuk ini.
 
-Ketiganya mempunyai satu kesamaan, yaitu keteraturan yang hilang secara bertahap. Pada kuningan β yang dingin, atom tembaga dan seng menempati kisi secara bergantian. Ketika suhu naik, sebagian atom bertukar tempat, dan setiap pertukaran memudahkan pertukaran berikutnya. Menjelang suhu transisi, sedikit kenaikan suhu mengacaukan banyak atom sekaligus. Kalor yang diserap per kelvin karena itu membesar. Tidak ada satu suhu tempat seluruh kristal berubah serentak, sehingga tidak ada kalor laten. Dalam bahasa sekarang, transisi tanpa kalor laten disebut transisi **sinambung**, karena jenis lompatan yang dibayangkan Ehrenfest jarang ditemukan dalam bentuk yang murni.
+Ketiganya mempunyai satu kesamaan, yaitu keteraturan yang hilang secara bertahap. Pada kuningan β yang dingin, atom tembaga dan seng menempati kisi secara bergantian. Ketika suhu naik, sebagian atom bertukar tempat, dan setiap pertukaran memudahkan pertukaran berikutnya. Menjelang suhu transisi, sedikit kenaikan suhu mengacaukan banyak atom sekaligus. Kalor yang diserap per kelvin karena itu membesar. Tidak ada satu suhu tempat seluruh kristal berubah serentak, sehingga tidak ada kalor laten.
+
+Kita dapat memberi angka pada keteraturan itu. Pada kuningan β, sebut *s* = 1 bila semua atom tembaga berada di tempatnya, dan *s* = 0 bila setiap tempat sama mungkin diisi tembaga atau seng. Besaran seperti ini disebut **parameter keteraturan**. Gambar 10.11 memperlihatkan hasil model sederhana yang menganggap setiap atom merasakan rata-rata keteraturan seluruh kristal. Mula-mula *s* hampir tidak berubah. Makin dekat ke suhu transisi, penurunannya makin cepat, lalu *s* mencapai nol tanpa lompatan. Bandingkan dengan es yang meleleh, yang keteraturan kristalnya hilang sekaligus pada satu suhu. Bandingkan pula dengan Gambar 10.9. Selisih massa jenis cairan dan uap mengecil sampai nol di titik kritis dengan cara yang serupa, sehingga selisih itu dapat dipandang sebagai parameter keteraturan bagi titik kritis.
+
+![Gambar 10.11 Parameter keteraturan terhadap suhu, dibagi suhu transisi masing-masing. Garis penuh dihitung dengan model rata-rata yang sederhana dan menggambarkan transisi sinambung. Garis putus-putus adalah sketsa transisi orde pertama.](fig/keteraturan.png){width=72%}
+
+Dalam bahasa sekarang, transisi tanpa kalor laten disebut transisi **sinambung**, karena jenis lompatan yang dibayangkan Ehrenfest jarang ditemukan dalam bentuk yang murni.
 
 ::: {.contoh}
-**Contoh 10.20 · Menggolongkan transisi dari data**
+**Contoh 10.24 · Menggolongkan transisi dari data**
 
 Golongkan transisi berikut. (a) Es → air pada 0 °C, ΔH = 6,01 kJ mol⁻¹. (b) Belerang rombik → monoklin pada 95,5 °C, ΔH = 0,40 kJ mol⁻¹. (c) Besi feromagnetik → paramagnetik pada 1043 K, tanpa kalor laten dan kapasitas kalornya memuncak. (d) Helium cair pada 2,17 K, tanpa kalor laten.
 
@@ -98,7 +126,7 @@ Golongkan transisi berikut. (a) Es → air pada 0 °C, ΔH = 6,01 kJ mol⁻¹. (
 :::
 
 ::: {.contoh}
-**Contoh 10.21 · Dua lompatan memberi satu kemiringan**
+**Contoh 10.25 · Dua lompatan memberi satu kemiringan**
 
 Pada 0 °C dan 1 atm, lompatan volume molar saat es meleleh −1,634 cm³ mol⁻¹ dan entalpi peleburannya 6,01 kJ mol⁻¹. Hitung lompatan entropinya, lalu hubungkan kedua lompatan itu dengan garis fasenya. Apa yang akan terjadi pada persamaannya bila kedua lompatan mengecil sampai nol?
 
@@ -114,7 +142,7 @@ $$
 \frac{dp}{dT} = \frac{22{,}0\ \text{J K}^{-1}\,\text{mol}^{-1}}{-1{,}634\times10^{-6}\ \text{m}^3\,\text{mol}^{-1}} = -135\ \text{bar K}^{-1} ,
 $$
 
-sama dengan hasil Contoh 10.5. Bila kedua lompatan mengecil bersama-sama, perbandingannya masih dapat mendekati nilai tertentu. Ketika keduanya tepat nol, persamaan (10.3) sendiri tidak lagi dapat memberi tahu kita nilai itu.
+sama dengan hasil Contoh 10.6. Bila kedua lompatan mengecil bersama-sama, perbandingannya masih dapat mendekati nilai tertentu. Ketika keduanya tepat nol, persamaan (10.3) sendiri tidak lagi dapat memberi tahu kita nilai itu.
 
 **Memahami hasil.** Garis cair–gas memberi contoh nyata. Makin dekat ke titik kritis, $\Delta_\text{vap}S$ dan $\Delta_\text{vap}V$ makin kecil, sedangkan garisnya tetap mempunyai kemiringan yang jelas sampai ke ujungnya. Kemiringan di ujung itu diperoleh dengan mengikuti nilainya dari suhu yang lebih rendah.
 :::

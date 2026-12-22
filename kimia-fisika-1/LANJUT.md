@@ -16,4 +16,4 @@ Induk 01, 22 Desember 2026; diperbarui di repo sesudah Bab 10 selesai. Hanya Cla
 
 Bab 1 menjadi patokan untuk semua bab lain setelah lolos `gerbang.py 1`, diperiksa Claude, dan dibaca Septian. Sebelum itu, jangan menirunya sebagai contoh jadi.
 
-Kemajuan: Bab 10 lolos gerbang, 0 dari 18 bab sudah disetujui.
+Kemajuan: Bab 10 lolos gerbang dan sudah diperdalam (43 halaman baca), 0 dari 18 bab sudah disetujui.

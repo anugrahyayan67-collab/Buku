@@ -108,3 +108,10 @@ for i, s in enumerate(('$G_\\mathrm{m}$', '$S_\\mathrm{m}$', '$C_{p,\\mathrm{m}}
 for i, s in enumerate(('orde pertama', 'orde kedua', 'λ')): axs[i, 0].set_ylabel(s, fontsize=10.5)
 for ax in axs.flat: ax.set_xticks([1]); ax.set_xticklabels(['$T_\\mathrm{trs}$']); ax.set_yticks([]); ax.axvline(1, color=AB, lw=.8, ls=':', zorder=0)
 f.tight_layout(); simpan(f, 'orde-transisi'); print(round(Tsub, 2), round(Tb, 2))
+
+# 11 parameter keteraturan: s = tanh(s Tc/T), model medan rata-rata
+x = np.linspace(.05, 1, 800)[:-1]; s = np.ones_like(x)
+for _ in range(20000): s = np.tanh(s / x)
+f, ax = plt.subplots(figsize=(5.6, 3.2)); ax.plot(np.r_[0, x, 1, 1.3], np.r_[1, s, 0, 0], color=TUA, lw=2.4, label='sinambung (model rata-rata)')
+ax.plot([0, 1, 1, 1.3], [1, .93, 0, 0], color=MRH, lw=1.8, ls='--', label='orde pertama (sketsa)', zorder=0)
+ax.set_xlabel('suhu dibagi suhu transisi'); ax.set_ylabel('parameter keteraturan $s$'); ax.set_ylim(-.03, 1.25); ax.set_xlim(0, 1.3); ax.legend(frameon=False, fontsize=9, loc='upper right'); koma(ax); simpan(f, 'keteraturan')

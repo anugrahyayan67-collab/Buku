@@ -137,6 +137,14 @@ $$
 **Memahami hasil.** Timah abu-abu mempunyai entalpi yang lebih rendah sekaligus entropi yang lebih rendah. Pada suhu rendah selisih entalpi lebih menentukan, sedangkan pada suhu tinggi suku $T\Delta S$ menjadi lebih besar. Persaingan yang sama terjadi antara es dan air. Selisih energi Gibbs di sini hanya beberapa ratus joule per mol dan atom harus berpindah di dalam padatan, jadi tidak mengherankan bila perubahannya lambat.
 :::
 
+### Fase metastabil di sekitar kita
+
+Cairan juga dapat bertahan di atas titik didihnya. Air yang dipanaskan perlahan dalam gelas yang sangat licin dapat melewati 100 °C tanpa satu gelembung pun. Kesulitannya mirip dengan pembekuan. Gelembung yang baru lahir sangat kecil, dan permukaan cairan di sekelilingnya menekan ke dalam seperti selaput balon. Untuk gelembung berjari-jari seperseribu milimeter, tekanan tambahan itu sekitar 1,2 bar (subbab 18.2). Uap di dalamnya harus melawan tekanan udara sekaligus tekanan tambahan tersebut, sehingga pada 100 °C gelembung sekecil itu langsung terhimpit.
+
+Cairan seperti ini disebut **lewat panas**. Ketika akhirnya ada tempat untuk memulai gelembung, energi yang telah tersimpan dipakai untuk menguapkan banyak cairan sekaligus. Di laboratorium, isi labu dapat menyembur. Karena itu kita memasukkan batu didih **sebelum** memanaskan. Pori-porinya menyimpan sedikit udara, dan gelembung dapat tumbuh dari sana tanpa harus mulai dari nol. Bila batu didih terlupa, labu harus didinginkan dahulu. Memasukkannya ke dalam cairan yang sudah lewat panas memberi tempat awal bagi gelembung tepat pada saat yang paling berbahaya.
+
+Fase padat yang metastabil dapat bertahan jauh lebih lama, karena atom atau molekulnya sukar berpindah. Intan pada tekanan udara mempunyai energi Gibbs molar 2,9 kJ mol⁻¹ lebih tinggi daripada grafit. Perubahannya spontan menurut termodinamika, tetapi pada suhu kamar tidak dapat kita amati. Dalam industri obat, polimorf yang metastabil kadang dipilih karena lebih cepat larut. Pembuatnya harus memastikan bahwa bentuk itu tidak berubah selama disimpan. Jadi ada dua pertanyaan yang harus dijawab dengan data yang berbeda. Ke mana zat cenderung berubah kita baca dari $G_\text{m}$, sedangkan berapa lama perubahan itu berlangsung harus dipelajari melalui lajunya.
+
 ::: {.kuis}
 **Kuis cepat 10.1** Air dingin-lewat pada −10 °C berada dalam wadah yang terisolasi dan tiba-tiba mulai membeku. Apakah suhunya tetap −10 °C? Ke mana perginya kalor yang dilepaskan? Kapasitas kalor molar air 75,3 J K⁻¹ mol⁻¹. Taksir berapa bagian air yang membeku.
 :::
@@ -204,6 +212,46 @@ p = p^\circ\exp\left(-\frac{8550}{(8{,}314)(298{,}15)}\right) = 0{,}0318\ \text{
 $$
 
 **Memahami hasil.** Nilai (c) adalah tekanan uap air pada 25 °C, dan nilai dari data uap jenuh adalah 0,0317 bar. Di atas tekanan itu uap mengembun, dan di bawahnya air menguap. Cucian menjadi kering karena tekanan parsial uap air di udara biasanya lebih rendah daripada 0,032 bar. Air dalam botol tertutup berhenti berkurang ketika tekanan uap di atasnya mencapai nilai itu.
+:::
+
+### Berapa banyak zat dalam setiap fase?
+
+Kesamaan potensial kimia memberi tahu kita kapan cairan dan uap dapat hidup bersama. Syarat itu tidak menyebut jumlah masing-masing, karena $G_\text{m}$ dihitung untuk setiap mol. Sebutir embun dan satu danau memiliki potensial kimia yang sama pada suhu dan tekanan yang sama. Untuk mengetahui jumlahnya kita memerlukan keterangan lain, yaitu jumlah zat seluruhnya dan volume wadahnya.
+
+::: {.contoh}
+**Contoh 10.5 · Sepuluh gram air dalam botol satu liter**
+
+Botol kaku 1,000 L yang telah dikosongkan diisi 10,0 g air, lalu ditutup dan dijaga pada 25 °C. Massa jenis air jenuh 997,0 kg m⁻³ dan uap jenuhnya 0,02307 kg m⁻³. (a) Berapa massa uap di dalam botol? (b) Apa yang terjadi bila yang dimasukkan hanya 0,0150 g air?
+
+**Perkiraan.** Seandainya seluruh botol berisi uap jenuh, massanya hanya 0,02307 g, karena 1 kg m⁻³ sama dengan 1 g L⁻¹. Jadi hampir seluruh 10 g air harus tetap cair. Untuk (b), massa yang tersedia lebih kecil daripada itu.
+
+**Penyelesaian.** (a) Sebut massa uapnya $m_\text{g}$. Volume cairan dan volume uap harus berjumlah 1,000 L,
+
+$$
+\frac{10{,}0\ \text{g} - m_\text{g}}{997{,}0\ \text{g L}^{-1}} + \frac{m_\text{g}}{0{,}02307\ \text{g L}^{-1}} = 1{,}000\ \text{L} .
+$$
+
+Suku pertama praktis 0,010 L. Sisanya, 0,990 L, ditempati uap, sehingga $m_\text{g} = (0{,}990\ \text{L})(0{,}02307\ \text{g L}^{-1}) = 0{,}0228$ g.
+
+(b) Uap sebanyak 0,0150 g belum cukup untuk menjenuhkan botol. Semua air menguap, dan tekanannya
+
+$$
+p = \frac{nRT}{V} = \frac{(0{,}0150/18{,}015)(8{,}314)(298{,}15)}{1{,}000\times10^{-3}}\ \text{Pa} = 2{,}06\ \text{kPa} ,
+$$
+
+lebih rendah daripada tekanan uap jenuh 3,17 kPa.
+
+**Memahami hasil.** Pada (a), hanya 0,2 % air berupa uap, tetapi uap itu menempati 99 % volume botol. Menambahkan 10 g air lagi hampir tidak mengubah tekanannya. Pada (b) tidak ada cairan, sehingga tekanan mengikuti jumlah zat. Untuk soal seperti ini, tanyakan dahulu apakah cairannya memang ada. Hitung uap jenuh terbanyak yang dapat ditampung wadah, lalu bandingkan dengan massa yang tersedia.
+:::
+
+::: {.dalam}
+**Lebih dalam: bila cairannya ikut ditekan.** Dalam seluruh hitungan di atas, tekanan pada cairan kita anggap tidak berpengaruh. Seberapa baik anggapan itu? Misalkan cairan ditekan oleh gas lembam yang tidak larut sehingga tekanannya naik sebesar Δ*p*. Potensial kimia cairan naik sebesar $V_\text{m}(\text{l})\,\Delta p$. Supaya tetap setimbang, potensial kimia uapnya harus naik sama besar, dan untuk uap ideal kenaikan itu $RT\ln(p'/p)$. Jadi
+
+$$
+p' = p\,\exp\left(\frac{V_\text{m}(\text{l})\,\Delta p}{RT}\right) .
+$$
+
+Untuk air pada 25 °C dengan Δ*p* = 1 bar, pangkatnya $(18{,}07\times10^{-6})(10^{5})/(2479) = 7{,}3\times10^{-4}$. Udara pada tekanan 1 bar hanya menaikkan tekanan uap air 0,07 %. Karena itu kita boleh memakai tabel tekanan uap murni untuk air yang berada di bawah udara. Pada ratusan bar pengaruhnya mulai terasa.
 :::
 
 Air dingin-lewat pada −10 °C tidak setimbang dengan es, tetapi dapat setimbang dengan uapnya sendiri. Karena μ air dingin-lewat lebih tinggi daripada μ es, uap yang setimbang dengannya juga harus mempunyai μ yang lebih tinggi. Uap mencapai μ yang lebih tinggi pada tekanan yang lebih besar. Jadi tekanan uap air dingin-lewat lebih tinggi daripada tekanan uap es pada suhu yang sama. Di subbab 10.4 kita akan menghitung selisihnya dan melihat perannya dalam pembentukan hujan.

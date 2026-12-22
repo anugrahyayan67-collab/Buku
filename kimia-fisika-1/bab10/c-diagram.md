@@ -12,12 +12,12 @@ Untuk air ada tiga garis yang bertemu di satu titik.
 
 - **Garis cair–gas** adalah kurva tekanan uap air. Garis ini berangkat dari titik tripel pada 0,01 °C dan 611,657 Pa, melewati 1 atm di dekat 100 °C, dan berakhir di titik kritis pada 374 °C dan 221 bar.
 - **Garis padat–gas** adalah kurva tekanan uap es. Di titik tripel garis ini lebih curam daripada garis cair–gas, sesuai dengan persamaan (10.7).
-- **Garis padat–cair** hampir tegak dan miring ke kiri. Kemiringannya sudah kita hitung pada Contoh 10.5.
+- **Garis padat–cair** hampir tegak dan miring ke kiri. Kemiringannya sudah kita hitung pada Contoh 10.6.
 
 Kemiringan ke kiri berasal dari volume es yang lebih besar, dan sifat yang sama membuat es mengapung. Di danau yang mendingin, es terbentuk di permukaan dan menyekat air di bawahnya dari udara yang lebih dingin. Air cair juga mempunyai massa jenis terbesar pada sekitar 4 °C, sehingga air di dasar danau yang cukup dalam dapat bertahan pada suhu itu. Kedua sifat tersebut membantu ikan bertahan hidup di bawah lapisan es.
 
 ::: {.contoh}
-**Contoh 10.14 · Tiga perjalanan pada diagram fase air**
+**Contoh 10.17 · Tiga perjalanan pada diagram fase air**
 
 Uraikan apa yang terjadi pada sampel air murni dalam setiap perjalanan berikut. (a) Es pada −20 °C dipanaskan sampai 150 °C pada 1 atm. (b) Es pada −20 °C dipanaskan sampai 50 °C pada 300 Pa. (c) Uap air pada −5 °C dimampatkan perlahan dari 100 Pa sampai 1000 bar pada suhu tetap.
 
@@ -37,7 +37,7 @@ Uraikan apa yang terjadi pada sampel air murni dalam setiap perjalanan berikut. 
 :::
 
 ::: {.contoh}
-**Contoh 10.15 · Dapatkah air cair bertahan di Mars?**
+**Contoh 10.18 · Dapatkah air cair bertahan di Mars?**
 
 Tekanan udara di permukaan Mars rata-rata sekitar 600 Pa. Di dasar cekungan Hellas yang sangat dalam, tekanannya sekitar 1200 Pa. Pada rentang suhu berapa air murni dapat berupa cairan di bawah kedua tekanan itu? Pakai $\Delta_\text{vap}H = 45{,}05$ kJ mol⁻¹.
 
@@ -71,9 +71,9 @@ Garis padat–cair CO₂ miring ke kanan, seperti pada kebanyakan zat. Padatanny
 Titik kritisnya, 31 °C dan 73,8 bar, dekat dengan suhu kamar. Pada 25 °C, CO₂ dalam tabung pemadam api berupa cairan yang setimbang dengan uapnya pada 64 bar. Selama masih ada cairan, tekanan itu tidak berubah walaupun sebagian isinya sudah dipakai. Manometer tidak dapat memberi tahu kita berapa yang tersisa, sehingga tabung CO₂ perlu ditimbang.
 
 ::: {.contoh}
-**Contoh 10.16 · Tiga entalpi dari tiga titik**
+**Contoh 10.19 · Tiga entalpi dari tiga titik**
 
-Pada diagram CO₂ kita membaca titik tripel (216,59 K; 5,18 bar), titik kritis (304,13 K; 73,8 bar), dan titik sublimasi pada 1 atm (194,65 K). Contoh 10.13 memberi $\Delta_\text{sub}H = 26{,}1$ kJ mol⁻¹. Taksir (a) $\Delta_\text{vap}H$ dari kedua ujung garis cair–gas, dan (b) $\Delta_\text{fus}H$.
+Pada diagram CO₂ kita membaca titik tripel (216,59 K; 5,18 bar), titik kritis (304,13 K; 73,8 bar), dan titik sublimasi pada 1 atm (194,65 K). Contoh 10.16 memberi $\Delta_\text{sub}H = 26{,}1$ kJ mol⁻¹. Taksir (a) $\Delta_\text{vap}H$ dari kedua ujung garis cair–gas, dan (b) $\Delta_\text{fus}H$.
 
 **Perkiraan.** $\Delta_\text{vap}H$ harus lebih kecil daripada 26 kJ mol⁻¹, dan selisihnya adalah entalpi peleburan.
 
@@ -88,6 +88,44 @@ $$
 **Memahami hasil.** Hasil (a) masuk akal menurut perkiraan, tetapi perlu dicurigai. Data uap jenuh memberi $\Delta_\text{vap}H = 15{,}4$ kJ mol⁻¹ di titik tripel, dan nilainya turun sampai nol di titik kritis. Tidak ada satu suhu pun di sepanjang garis itu yang nilainya 16,6 kJ mol⁻¹. Uap CO₂ pada puluhan bar jauh dari ideal, dan volume cairannya tidak lagi dapat diabaikan, jadi kedua anggapan persamaan (10.4) gagal. Hasil (b) adalah selisih dua taksiran, sehingga galat keduanya ikut terbawa. Kita dapat mempercayai bahwa entalpi peleburannya sekitar 9 kJ mol⁻¹, tetapi tidak sampai angka di belakang komanya.
 :::
 
+### Tabung tertutup dan batas pengisiannya
+
+Diagram tekanan–suhu tidak memuat volume. Untuk tabung baja yang kaku, kekurangan itu penting. Volume tabung tidak dapat bertambah, sehingga massa jenis rata-rata isinya tetap sejak diisi. Bila massa jenis rata-rata itu terletak di antara massa jenis uap jenuh dan cairan jenuh, kedua fase ada bersama. Bila suhu naik, cairan memuai dan dapat memenuhi seluruh tabung.
+
+::: {.contoh}
+**Contoh 10.20 · Tabung CO₂ yang diisi cukup penuh**
+
+Tabung bervolume 3,00 L diisi 2,00 kg CO₂. (a) Fase apa saja yang ada pada 25 °C, dan berapa bagian volumenya yang ditempati cairan? (b) Pada suhu berapa cairan memenuhi tabung? Data massa jenis jenuhnya sebagai berikut.
+
+| Suhu (K) | Cairan (kg m⁻³) | Uap (kg m⁻³) | Tekanan (bar) |
+|---:|---:|---:|---:|
+| 298,15 | 710,5 | 242,7 | 64,3 |
+| 300 | 679,2 | 268,6 | 67,1 |
+| 301 | 658,7 | 286,1 | 68,7 |
+
+**Perkiraan.** Massa jenis rata-ratanya 2,00 kg per 3,00 L, yaitu 667 kg m⁻³. Nilai ini sedikit di bawah massa jenis cairan pada 25 °C, jadi tabung hampir penuh oleh cairan.
+
+**Penyelesaian.** (a) Karena 667 terletak di antara 242,7 dan 710,5 kg m⁻³, cairan dan uap ada bersama. Bila φ adalah bagian volume cairannya,
+
+$$
+666{,}7 = 710{,}5\,\varphi + 242{,}7\,(1 - \varphi) ,
+$$
+
+sehingga $\varphi = (666{,}7 - 242{,}7)/(710{,}5 - 242{,}7) = 0{,}906$. Cairan menempati 91 % volume tabung.
+
+(b) Tabung penuh ketika massa jenis cairan jenuhnya turun menjadi 666,7 kg m⁻³. Nilai itu terletak di antara data 300 K dan 301 K. Dengan garis lurus di antara keduanya,
+
+$$
+T = 300\ \text{K} + \frac{679{,}2 - 666{,}7}{679{,}2 - 658{,}7}\times 1\ \text{K} = 300{,}6\ \text{K} ,
+$$
+
+atau sekitar 27,5 °C.
+
+**Memahami hasil.** Setelah ruang uapnya habis, tidak ada lagi bagian yang mudah dimampatkan. Pemanasan selanjutnya menaikkan tekanan dengan cepat, sebab cairan yang ingin memuai ditahan oleh dinding. Pada hari yang panas, suhu 27,5 °C mudah terlampaui. Karena itulah tabung gas cair mempunyai batas pengisian dan katup pengaman. Dalam hitungan ini, tekanan 64 bar pada 25 °C sama sekali tidak memberi peringatan. Yang memberi peringatan adalah massa isinya.
+:::
+
+Keadaan (a) juga dapat kita lihat pada diagram tekanan–volume dari subbab 4.5. Di sana cairan dan uap yang setimbang terletak di kedua ujung sebuah garis mendatar, dan keadaan campurannya berada di antaranya. Letak titik campuran itu menentukan perbandingan jumlah kedua fase. Di subbab 14.3 kita akan memakai cara yang sama untuk campuran dua zat.
+
 Mengapa titik tripel CO₂ setinggi itu, sedangkan titik tripel air hanya 0,006 bar? Tekanan di titik tripel adalah tekanan uap padatan pada suhu lelehnya. Molekul CO₂ saling menarik dengan lemah. Pada suhu ketika kristalnya baru mulai kurang stabil daripada cairannya, tekanan uapnya sudah mencapai 5 bar. Es ditahan oleh ikatan hidrogen, dan pada 0 °C hanya sedikit molekulnya yang lepas menjadi uap.
 
 ::: {.terapan}
@@ -97,6 +135,23 @@ Mengapa titik tripel CO₂ setinggi itu, sedangkan titik tripel air hanya 0,006 
 ::: {.kuis}
 **Kuis cepat 10.5** (a) Air bersuhu kamar ditaruh dalam ruang yang terus dipompa. Mengapa air itu mendidih, lalu sebagian membeku? (b) Sepotong es kering dimasukkan ke dalam botol plastik yang kemudian ditutup rapat. Apa yang terjadi pada tekanannya, dan mengapa tindakan itu berbahaya?
 :::
+
+### Membaca zat lain dari dua titiknya
+
+Dengan letak titik tripel dan titik kritis saja, kita sudah dapat menduga banyak perilaku suatu zat pada tekanan udara.
+
+| Zat | Titik tripel (K) | Tekanan tripel (bar) | Titik kritis (K) | Tekanan kritis (bar) |
+|---|---:|---:|---:|---:|
+| oksigen | 54,4 | 0,0015 | 154,6 | 50,4 |
+| nitrogen | 63,2 | 0,125 | 126,2 | 34 |
+| argon | 83,8 | 0,689 | 150,7 | 48,6 |
+| amonia | 195,5 | 0,061 | 405,4 | 113 |
+| karbon dioksida | 216,6 | 5,18 | 304,1 | 73,8 |
+| air | 273,16 | 0,00612 | 647,1 | 220,6 |
+
+Di antara zat ini, hanya karbon dioksida yang tekanan tripelnya melebihi 1 atm. Zat lainnya meleleh dahulu sebelum mendidih pada tekanan udara. Amonia mempunyai suhu kritis jauh di atas suhu kamar, sehingga pada 25 °C dapat dicairkan dengan tekanan saja. Oksigen dan nitrogen tidak dapat. Keduanya harus didinginkan sampai di bawah suhu kritisnya lebih dahulu, dan itulah sebabnya udara cair baru dapat dibuat setelah orang menguasai cara mencapai suhu yang cukup rendah.
+
+Helium tidak dapat dimasukkan ke dalam tabel ini. Pada tekanan uapnya sendiri, helium tetap cair sampai suhu yang mendekati nol mutlak. Padatannya baru terbentuk bila cairannya ditekan sampai sekitar 25 bar. Garis lelehnya tidak pernah bertemu dengan garis cair–gas, sehingga helium-4 tidak mempunyai titik tripel padat–cair–gas. Atom helium sangat ringan dan saling menarik sangat lemah, sehingga gerak yang tersisa bahkan pada suhu terendah cukup untuk mencegahnya tersusun menjadi kristal. Jadi letak "padat di suhu rendah, cair, lalu gas" yang kita lihat pada air merupakan pola yang umum, dan helium menunjukkan bahwa pola itu mempunyai kekecualian.
 
 ## 10.6 Titik tripel dan titik kritis
 
@@ -109,7 +164,7 @@ Agar padatan, cairan, dan gas setimbang bersama, potensial kimia ketiganya harus
 Kita tidak dapat memilih suhu titik tripel, karena zatnya sendiri yang menentukan. Itulah yang membuatnya berguna sebagai acuan. Dari tahun 1954 sampai 2019, kelvin didefinisikan dengan menetapkan suhu titik tripel air tepat 273,16 K. Sejak 2019 definisinya memakai tetapan Boltzmann, tetapi sel titik tripel air masih dipakai untuk mengalibrasi termometer. Selama es, air, dan uap masih ada di dalam sel, suhunya tidak bergeser. Untuk ketelitian tertinggi, kemurnian dan susunan isotop airnya juga harus ditentukan.
 
 ::: {.contoh}
-**Contoh 10.17 · Kemiringan ketiga garis di titik tripel air**
+**Contoh 10.21 · Kemiringan ketiga garis di titik tripel air**
 
 Hitung kemiringan garis cair–gas dan padat–gas di titik tripel air, 273,16 K dan 611,657 Pa. Pakai $\Delta_\text{vap}H = 45{,}05$ dan $\Delta_\text{sub}H = 51{,}06$ kJ mol⁻¹, lalu bandingkan dengan garis padat–cair.
 
@@ -124,7 +179,7 @@ $$
 \end{aligned}
 $$
 
-Kemiringan garis padat–cair −1,35 × 10⁷ Pa K⁻¹ (Contoh 10.5).
+Kemiringan garis padat–cair −1,35 × 10⁷ Pa K⁻¹ (Contoh 10.6).
 
 **Memahami hasil.** Perbandingannya 50,3/44,4 = 1,13, sesuai dengan perkiraan. Perbedaan 13 % itu terlalu kecil untuk terlihat pada Gambar 10.7, sehingga kedua garis tampak menyambung. Garis padat–cair sekitar tiga ratus ribu kali lebih curam daripada garis cair–gas, dan di dekat titik tripel tampak tegak.
 :::
@@ -136,6 +191,8 @@ Bayangkan air dan uapnya dalam tabung kaca tebal yang tertutup. Jumlah isinya di
 ![Gambar 10.9 Massa jenis air cair dan uap air yang saling setimbang, dari data uap jenuh. Lihat betapa cepat keduanya mendekat pada dua puluh derajat terakhir sebelum titik kritis.](fig/massa-jenis-kritis.png){width=78%}
 
 Pada **titik kritis** kedua massa jenis menjadi sama, entalpi penguapannya nol, dan **meniskus**, yaitu permukaan batas antara cairan dan uap, lenyap. Di sekitar titik itu isi tabung tampak keruh seperti susu. Kepadatan fluida di sana naik turun pada daerah yang ukurannya sebanding dengan panjang gelombang cahaya, sehingga cahaya dihamburkan dengan kuat. Gejala ini disebut **opalesensi kritis**.
+
+Mengapa kepadatannya dapat naik turun sebesar itu? Ingat kembali bentuk isoterm pada diagram tekanan–volume. Di bawah suhu kritis, isoterm mempunyai bagian mendatar tempat cairan dan uap ada bersama. Bagian itu makin pendek ketika suhu naik, dan pada suhu kritis tinggal satu titik yang garis singgungnya mendatar. Di titik itu, perubahan tekanan yang sangat kecil sudah cukup untuk mengubah volume dengan nyata, sehingga kompresibilitasnya menjadi sangat besar. Gerak molekul yang acak selalu menimbulkan perbedaan tekanan kecil dari satu tempat ke tempat lain. Pada fluida biasa akibatnya tidak terlihat. Di dekat titik kritis, gangguan yang sama membuat sebagian daerah menjadi lebih rapat dan sebagian lain lebih renggang.
 
 Kita pernah bertemu titik kritis di subbab 4.6, sebagai titik belok isoterm van der Waals. Rumus $T_\text{c} = 8a/(27Rb)$ memberi 304 K untuk CO₂, sama dengan nilai terukurnya. Kesesuaian itu jangan dibaca sebagai bukti kehebatan modelnya. Nilai *a* dan *b* dalam tabel biasanya justru dihitung dari data kritis.
 
