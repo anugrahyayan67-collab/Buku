@@ -117,6 +117,7 @@ div.mat:not(div.tujuan + div.mat) > p:first-child > strong:first-child { color: 
 /* Inti: hasil penting */
 div.inti { background: var(--muda); border-left-color: var(--biru); margin: 4mm 0; padding: 3mm 6mm; }
 div.inti strong { color: var(--tua); }
+div.inti ol, div.inti ul { text-align: left; }
 /* Lebih dalam */
 div.dalam { background: #fff; border-left-color: var(--hangat); }
 div.dalam > p:first-child > strong:first-child { color: var(--hangat); }

@@ -20,7 +20,7 @@ def koma(s):
     return re.sub(r'<mn>(\d+)</mn><mo>,</mo><msup><mn>(\d+)</mn>', r'<msup><mn>\1,\2</mn>', s)
 def md2html(md, out, css):
     src = out[:-5] + '.md'; open(src, 'w').write(md)
-    cmd = ['pandoc', src, '-s', '--mathml', '--metadata', 'pagetitle=Kimia Analitik 1', '-o', out] + sum([['-c', c] for c in css], [])
+    cmd = ['pandoc', '-f', 'markdown-fancy_lists', src, '-s', '--mathml', '--metadata', 'pagetitle=Kimia Analitik 1', '-o', out] + sum([['-c', c] for c in css], [])
     subprocess.run(cmd, check=True, cwd=os.path.dirname(out), stderr=subprocess.DEVNULL)
     s = koma(open(out).read()); open(out, 'w').write(s)
     s = open(out).read().replace('<h1\n', '<h1 ').replace('<h2\n', '<h2 ').replace('<h3\n', '<h3 ')
