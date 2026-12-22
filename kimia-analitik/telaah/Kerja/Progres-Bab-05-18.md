@@ -77,5 +77,11 @@
 - Angka dihitung ulang: Contoh 16.1–16.22, tabel pH 8,3, Craig (binomial 100/300 pemindahan), Chrastil, Soxhlet, SPME, kafein, QuEChERS.
 - Uji: periksa.py (Bab 16: 19341 kata, 22 contoh, 60 soal), cocokkan_soal.py 1202 cocok, periksa_proyek.py --ulang lolos.
 
+## Bab 17 — selesai dipoles
+- Berkas berubah: `bab17/a-resin.md` (44 pasang), `b-membran.md` (31), `c-osmosis.md` (49).
+- Koreksi isi: tidak ada galat angka. Rujukan yang meragukan ke Bab 5 dihapus. Ditambahkan penjelasan makna: potensial kimia dan arah osmosis, tekanan hanya memengaruhi fluks air dan bukan fluks garam, energi minimum sebagai batas bawah, pH 5,6 sebagai tanda air tanpa penyangga, mengapa muatan kation dan anion tidak dijumlahkan pada elektrodialisis, satu elektron dipakai di setiap pasangan sel.
+- Angka dihitung ulang: Contoh 17.1–17.21, eksklusi Donnan (200/20/4,2), pH air setimbang CO₂, TDS.
+- Uji: periksa.py (Bab 17: 18236 kata, 21 contoh, 59 soal), cocokkan_soal.py 1202 cocok, periksa_proyek.py --ulang lolos.
+
 ## Tindakan berikutnya
-- Bab 17 dan seterusnya dengan cara yang sama.
+- Bab 18 dengan cara yang sama, lalu Bab 4 (hasil ChatGPT, Induk 02 r01).

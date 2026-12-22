@@ -8,11 +8,11 @@ Untuk memilih membran kita sering melihat angka seperti 10 kDa pada kemasannya. 
 
 Pada awal dialisis, garam berdifusi keluar dengan cepat karena perbedaan konsentrasinya besar. Semakin banyak garam terkumpul di luar, semakin kecil perpindahan bersihnya karena sebagian garam juga berdifusi kembali ke dalam kantong. Dalam model paling sederhana, volume tetap, garam tidak terikat, dan pengaruh muatan protein dapat diabaikan. Pada kesetimbangan, garam terbagi merata dalam gabungan volume di dalam dan di luar kantong.
 
-Misalkan volume sampel *V*s dan volume penyangga di luar *V*d. Sebelum dialisis, jumlah garam ialah *c*₀*V*s. Sesudah setimbang, jumlah yang sama tersebar dalam volume *V*s + *V*d. Maka konsentrasi dalam kantong tinggal *c*₀*V*s/(*V*s + *V*d). Ketika penyangga luar kita buang, garam yang sudah keluar ikut terbuang. Penyangga segar kemudian mengurangi konsentrasi yang tersisa dengan faktor yang sama. Seperti pada ekstraksi berulang di Bab 16, setiap tahap dimulai dengan zat yang tersisa dari tahap sebelumnya, sehingga fraksi sisa setiap tahap dikalikan.
+Misalkan volume sampel *V*s dan volume penyangga di luar *V*d. Sebelum dialisis, jumlah garam adalah *c*₀*V*s. Sesudah setimbang, jumlah yang sama tersebar dalam volume *V*s + *V*d. Maka konsentrasi dalam kantong tinggal *c*₀*V*s/(*V*s + *V*d). Ketika penyangga luar kita buang, garam yang sudah keluar ikut terbuang. Penyangga segar kemudian mengurangi konsentrasi yang tersisa dengan faktor yang sama. Seperti pada ekstraksi berulang di Bab 16, setiap tahap dimulai dengan zat yang tersisa dari tahap sebelumnya, sehingga fraksi sisa setiap tahap dikalikan.
 
 Kita juga dapat memisahkan protein dari garam tanpa menunggu keduanya setimbang di dalam dan di luar kantong. Pada **kromatografi eksklusi ukuran** (*size-exclusion chromatography*, SEC), yang juga dikenal sebagai filtrasi gel atau permeasi gel, sampel mengalir di antara butiran berpori. Perhatikan dua lintasan pada Gambar 17.3. Molekul besar yang tidak dapat memasuki pori hanya menjelajahi cairan di antara butiran. Volume cairan ini kita sebut *V*₀. Sementara itu, molekul kecil dapat berdifusi masuk dan keluar dari pori sehingga menjelajahi volume cairan tambahan, paling banyak sebesar *V*i.
 
-Jika molekul hanya dapat menjangkau separuh volume cairan pori, tambahan itu menjadi ½*V*i. Secara umum, kita sebut fraksi yang terjangkau sebagai *K*SEC. Dengan mengabaikan interaksi lain dan mengoreksi volume di luar unggun, volume elusi *V*e pada pusat pita ialah
+Jika molekul hanya dapat menjangkau separuh volume cairan pori, tambahan itu menjadi ½*V*i. Secara umum, kita sebut fraksi yang terjangkau sebagai *K*SEC. Dengan mengabaikan interaksi lain dan mengoreksi volume di luar unggun, volume elusi *V*e pada pusat pita adalah
 
 $$V_\text{e} = V_0 + K_\text{SEC}\,V_\text{i}, \qquad 0 \le K_\text{SEC} \le 1 \qquad \text{(17.5)}$$
 
@@ -31,7 +31,7 @@ Kedua batas ini juga membantu kita membaca kromatogram yang tidak sesuai dugaan.
 
 **Perkiraan.** (a) Setiap kali, NaCl diencerkan sekitar seratus kali: tiga kali menghasilkan sekitar 10⁻⁶ dari semula, sekitar 0,5 µM. Satu kali dengan 1500 mL hanya sekitar 300 kali. (b) Protein di 8 mL, garam di 20 mL.
 
-**Penyelesaian.** (a) Pada setiap tahap, bagian garam yang tertinggal ialah 5,0/(5,0 + 500) = 1/101. Setelah tahap pertama, konsentrasi dalam kantong 0,50/101 = 4,95 × 10⁻³ M. Setelah tahap kedua nilainya tinggal 4,90 × 10⁻⁵ M. Pada akhir tahap ketiga kita peroleh 0,50/101³ = **4,9 × 10⁻⁷ M**.
+**Penyelesaian.** (a) Pada setiap tahap, bagian garam yang tertinggal adalah 5,0/(5,0 + 500) = 1/101. Setelah tahap pertama, konsentrasi dalam kantong 0,50/101 = 4,95 × 10⁻³ M. Setelah tahap kedua nilainya tinggal 4,90 × 10⁻⁵ M. Pada akhir tahap ketiga kita peroleh 0,50/101³ = **4,9 × 10⁻⁷ M**.
 
 Jika seluruh 1.500 mL dipakai sekaligus, konsentrasi akhirnya 0,50 × 5,0/1.505 = **1,7 × 10⁻³ M**. Konsentrasi ini sekitar 3.400 kali konsentrasi setelah tiga tahap tadi.
 
@@ -67,7 +67,7 @@ Kolom SEC dengan *V*₀ = 8,0 mL dan *V*i = 12,0 mL dikalibrasi dengan dua baku 
 
 Untuk sampel, *K*SEC = (13,4 − 8,0)/12,0 = 0,45. Dengan menyimpan angka sebelum pembulatan, kita peroleh log *M* ≈ 4,6564 atau massa molar sekitar **4,53 × 10⁴ g/mol**. Massa molekul yang bersesuaian sekitar **45 kDa**.
 
-**Memahami hasil.** Karena 0,45 tepat di tengah kedua nilai baku, log *M* sampel juga tepat di tengah kedua logaritma. Kita dapat memeriksanya tanpa menyusun persamaan garis. Akar dari 150 × 13,7 ialah 45,3, sesuai dengan taksiran dalam kDa. Rata-rata aritmetika 81,85 kDa akan menempatkan sampel terlalu dekat dengan baku besar pada skala logaritmik.
+**Memahami hasil.** Karena 0,45 tepat di tengah kedua nilai baku, log *M* sampel juga tepat di tengah kedua logaritma. Kita dapat memeriksanya tanpa menyusun persamaan garis. Akar dari 150 × 13,7 adalah 45,3, sesuai dengan taksiran dalam kDa. Rata-rata aritmetika 81,85 kDa akan menempatkan sampel terlalu dekat dengan baku besar pada skala logaritmik.
 
 Ketelitian membaca volume pun berpengaruh. Pergeseran 0,1 mL mengubah *K*SEC sebesar 0,1/12,0 ≈ 0,0083 dan log *M* sebesar 2,598 × 0,0083 ≈ 0,022. Faktor 10⁰·⁰²² ≈ 1,05 berarti pergeseran massa sekitar 5 %. Kesalahan karena bentuk baku yang tidak sesuai dapat lebih besar lagi. Protein memanjang dapat tampak terlalu berat pada kalibrasi protein globular. Untuk membedakan pengaruh bentuk dari penggabungan beberapa molekul, kita dapat membandingkan SEC dengan spektrometri massa atau dengan taksiran massa subunit dari elektroforesis SDS.
 :::
@@ -96,7 +96,7 @@ Sebelum membandingkan membran, perhatikan apa yang mendorong perpindahan dan apa
 
 Membran dapat bersifat **simetris** (struktur sama di seluruh tebal) atau **asimetris**: lapisan tipis yang selektif setebal 0,1–1 µm di atas lapisan penyangga berpori yang tebal. Lapisan tipis itulah yang memisahkan; lapisan penyangga hanya memberi kekuatan mekanis agar lapisan tipis itu tidak robek oleh tekanan. Membran osmosis balik modern adalah **komposit film tipis**: lapisan poliamida setebal sekitar 0,2 µm di atas polisulfon berpori.
 
-Agar dua membran yang luasnya berbeda dapat dibandingkan, volume permeat kita bagi dengan luas aktif dan waktu pengumpulan. Hasilnya disebut **fluks** *J*, lazim dinyatakan dalam liter per meter persegi per jam (L m⁻² h⁻¹ atau LMH). Jika selisih tekanan hidraulik antara sisi umpan dan permeat ialah Δ*P*, sebagian dorongan itu harus mengimbangi kecenderungan air bergerak ke sisi yang lebih pekat. Kita nyatakan hambatan osmotik efektif tersebut sebagai Δπ. Dengan *L*p menyatakan permeansi hidraulik membran dalam LMH per bar, bentuk linear hubungan ini ialah
+Agar dua membran yang luasnya berbeda dapat dibandingkan, volume permeat kita bagi dengan luas aktif dan waktu pengumpulan. Hasilnya disebut **fluks** *J*, lazim dinyatakan dalam liter per meter persegi per jam (L m⁻² h⁻¹ atau LMH). Jika selisih tekanan hidraulik antara sisi umpan dan permeat adalah Δ*P*, sebagian dorongan itu harus mengimbangi kecenderungan air bergerak ke sisi yang lebih pekat. Kita nyatakan hambatan osmotik efektif tersebut sebagai Δπ. Dengan *L*p menyatakan permeansi hidraulik membran dalam LMH per bar, bentuk linear hubungan ini adalah
 
 $$J = L_\text{p}\,(\Delta P - \Delta\pi) \qquad \text{(17.7)}$$
 
@@ -145,7 +145,7 @@ Pada uji Contoh 17.12 (fluks 48 LMH, sulfat 200 mg/L di umpan dan 12 mg/L di per
 
 **Penyelesaian.** Fluks 48 LMH setara dengan 0,048/3.600 = 1,333 × 10⁻⁵ m/s. Ketika nilai ini kita bagi dengan *k* = 2,0 × 10⁻⁵ m/s, kita peroleh *J*/*k* = 0,6667. Faktor polarisasinya exp(0,6667) ≈ 1,948.
 
-Selisih kadar dalam umpan dan permeat ialah 200 − 12 = 188 mg/L. Di permukaan membran, selisih itu menjadi 188 × 1,948 ≈ 366 mg/L. Dengan menambahkan kembali kadar permeat, kita peroleh *c*m = 12 + 366 = **378 mg/L**. Rejeksi sejatinya 1 − 12/378 ≈ **0,968**.
+Selisih kadar dalam umpan dan permeat adalah 200 − 12 = 188 mg/L. Di permukaan membran, selisih itu menjadi 188 × 1,948 ≈ 366 mg/L. Dengan menambahkan kembali kadar permeat, kita peroleh *c*m = 12 + 366 = **378 mg/L**. Rejeksi sejatinya 1 − 12/378 ≈ **0,968**.
 
 **Memahami hasil.** Perhatikan bahwa pembilang dalam kedua hitungan tetap 12 mg/L. Yang berubah hanya larutan pembandingnya. Dibandingkan dengan 200 mg/L di bagian umpan yang tercampur, kadarnya 6 %. Dibandingkan dengan 378 mg/L tepat di permukaan, kadarnya tinggal 3,2 %. Jika kita ingin menilai seberapa jauh kadar sulfat turun dari umpan ke permeat, gunakan konsentrasi dalam umpan yang tercampur. Jika kita ingin menilai kemampuan membran menahan sulfat yang sampai ke permukaannya, gunakan konsentrasi tepat di permukaan itu.
 
@@ -162,11 +162,11 @@ Untuk memperkirakan kemungkinan terbentuknya kerak, justru kadar setempat yang k
 
 **Mikrofiltrasi** (MF) sering menjadi tahap pertama ketika kita menyiapkan sampel air. Jika sebagian besi melekat pada partikel lempung, kadar besi yang terukur sesudah penyaringan dapat lebih rendah daripada kadar dalam sampel utuh. Dalam banyak metode analisis air, besi yang lolos membran 0,45 µm dilaporkan sebagai besi terlarut. Istilah ini menjelaskan cara kita memperoleh fraksi tersebut. Koloid kecil dapat ikut lolos, sedangkan sebagian besi yang semula larut dapat teradsorpsi pada membran. Seperti pada penetapan lemak kasar di Bab 16, prosedur ikut menentukan arti hasil pengukuran.
 
-Kalau yang perlu kita pisahkan dari garam ialah makromolekul yang masih lolos mikrofilter, kita beralih ke **ultrafiltrasi** (UF). Pada pemekatan protein, pelarut bersama sebagian besar garam sederhana keluar sebagai permeat. Protein yang tertinggal menempati volume yang makin kecil. Di laboratorium, perubahan volume ini mudah diikuti pada tabung ultrafiltrasi. Dalam skala lebih besar, prinsip serupa dipakai untuk memekatkan protein whey dan menjernihkan sari buah.
+Kalau yang perlu kita pisahkan dari garam adalah makromolekul yang masih lolos mikrofilter, kita beralih ke **ultrafiltrasi** (UF). Pada pemekatan protein, pelarut bersama sebagian besar garam sederhana keluar sebagai permeat. Protein yang tertinggal menempati volume yang makin kecil. Di laboratorium, perubahan volume ini mudah diikuti pada tabung ultrafiltrasi. Dalam skala lebih besar, prinsip serupa dipakai untuk memekatkan protein whey dan menjernihkan sari buah.
 
 Misalkan kita memekatkan satu sampel dari volume *V*₀ menjadi *V* tanpa menambah pelarut. Konsentrasi awalnya *c*₀. Retentat selalu tercampur baik sehingga pada setiap saat konsentrasinya *c* menjadi pembanding untuk menghitung rejeksi. Jika *R* tetap, konsentrasi dalam tetes permeat yang keluar saat itu adalah (1 − *R*)*c*. Rejeksi kita kaitkan dengan konsentrasi saat itu, bukan dengan konsentrasi awal. Meskipun *R* tetap, tetes terakhir bisa membawa lebih banyak protein daripada tetes pertama karena *c* terus naik.
 
-Ketika volume retentat berubah sebesar *dV* yang bernilai negatif, volume permeat yang terkumpul ialah −*dV*. Perubahan massa zat dalam retentat sama dengan negatif massa yang terbawa tetesan itu. Dengan mengabaikan adsorpsi dan penguraian, neraca kita menjadi
+Ketika volume retentat berubah sebesar *dV* yang bernilai negatif, volume permeat yang terkumpul adalah −*dV*. Perubahan massa zat dalam retentat sama dengan negatif massa yang terbawa tetesan itu. Dengan mengabaikan adsorpsi dan penguraian, neraca kita menjadi
 
 $$d(cV)=(1-R)c\,dV,\qquad V\,dc+c\,dV=(1-R)c\,dV.$$
 
@@ -196,7 +196,7 @@ Sebanyak 100 mL larutan enzim 0,50 mg/mL dipekatkan dengan tabung ultrafiltrasi 
 
 Sekarang bayangkan volume protein yang kita inginkan sudah tercapai, tetapi kadar garamnya masih terlalu tinggi. Jika garam lolos bebas, meneruskan pemekatan tidak akan menurunkan kadarnya. Kita dapat melihat alasannya dari batas *R* = 0 pada persamaan (17.9). Garam keluar bersama permeat, tetapi kadarnya di retentat sama dengan kadar di permeat sehingga perbandingannya tidak berubah. Agar kadar garam turun, setiap mililiter permeat yang keluar perlu kita ganti dengan satu mililiter penyangga bebas garam yang hendak dibuang. Proses ini disebut **diafiltrasi pada volume tetap**.
 
-Untuk retentat bervolume *V*, satu **diavolume** berarti kita sudah menambahkan penyangga sebanyak *V*. Jika total volume penyangga yang masuk *V*d, banyaknya diavolume ialah *N* = *V*d/*V*. Selama retentat tercampur baik, penambahan kecil *dV*d disertai keluarnya massa zat sebesar (1 − *R*)*c dV*d. Karena *V* tetap, perubahan massa di dalam tabung ialah $V\,dc=-(1-R)c\,dV_\mathrm d$. Setelah kedua ruas dibagi dengan *Vc*, kita peroleh $dc/c=-(1-R)\,dN$. Untuk *R* tetap, integrasinya memberi
+Untuk retentat bervolume *V*, satu **diavolume** berarti kita sudah menambahkan penyangga sebanyak *V*. Jika total volume penyangga yang masuk *V*d, banyaknya diavolume adalah *N* = *V*d/*V*. Selama retentat tercampur baik, penambahan kecil *dV*d disertai keluarnya massa zat sebesar (1 − *R*)*c dV*d. Karena *V* tetap, perubahan massa di dalam tabung adalah $V\,dc=-(1-R)c\,dV_\mathrm d$. Setelah kedua ruas dibagi dengan *Vc*, kita peroleh $dc/c=-(1-R)\,dN$. Untuk *R* tetap, integrasinya memberi
 
 $$\frac{c}{c_0} = \exp\left[-N(1 - R)\right] \qquad \text{(17.10)}$$
 
@@ -207,11 +207,11 @@ Untuk garam (*R* ≈ 0), konsentrasinya turun dengan faktor e setiap satu diavol
 
 Larutan protein 50 mL dalam penyangga fosfat berisi NaCl 0,50 M harus dipindahkan ke penyangga tanpa NaCl dengan diafiltrasi pada volume tetap. Rejeksi NaCl 0, rejeksi protein 0,99. Hitung fraksi NaCl yang tersisa dan perolehan protein setelah 3, 5, dan 7 diavolume.
 
-**Rencana.** Masukkan *N* yang sama ke persamaan (17.10) dua kali. Untuk NaCl, 1 − *R* = 1 sehingga fraksi tersisa ialah exp(−*N*). Untuk protein, 1 − *R* = 0,01 sehingga fraksi tersisa ialah exp(−0,01*N*). Pada volume tetap, fraksi konsentrasi yang tersisa juga menyatakan fraksi massa.
+**Rencana.** Masukkan *N* yang sama ke persamaan (17.10) dua kali. Untuk NaCl, 1 − *R* = 1 sehingga fraksi tersisa adalah exp(−*N*). Untuk protein, 1 − *R* = 0,01 sehingga fraksi tersisa adalah exp(−0,01*N*). Pada volume tetap, fraksi konsentrasi yang tersisa juga menyatakan fraksi massa.
 
 **Perkiraan.** e⁻³ ≈ 0,05, e⁻⁵ ≈ 0,007, e⁻⁷ ≈ 0,001. Protein kehilangan sekitar 1 % per diavolume.
 
-**Penyelesaian.** Setelah tiga diavolume, sebanyak 3 × 50 = 150 mL penyangga telah ditambahkan. Kadar NaCl menjadi 500 × exp(−3) = 24,9 mM, sedangkan bagian protein yang tersisa ialah exp(−0,03) = 0,970. Hasil setelah penambahan lebih lanjut dapat kita bandingkan pada tabel berikut.
+**Penyelesaian.** Setelah tiga diavolume, sebanyak 3 × 50 = 150 mL penyangga telah ditambahkan. Kadar NaCl menjadi 500 × exp(−3) = 24,9 mM, sedangkan bagian protein yang tersisa adalah exp(−0,03) = 0,970. Hasil setelah penambahan lebih lanjut dapat kita bandingkan pada tabel berikut.
 
 | Diavolume *N* | 3 | 5 | 7 |
 |---|---|---|---|

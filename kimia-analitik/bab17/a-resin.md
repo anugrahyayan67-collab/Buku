@@ -63,7 +63,7 @@ Agar butiran itu dapat menukar ion, pada kerangka polimernya harus ada gugus yan
 - **Penukar anion basa kuat** membawa gugus amonium kuaterner seperti –CH₂N⁺(CH₃)₃. Muatan positifnya tetap ada dalam rentang pH yang luas. Anion yang mengimbanginya dapat berupa Cl⁻ atau OH⁻.
 - **Penukar anion basa lemah** membawa amina primer, sekunder, atau tersier. Amina menerima proton dalam suasana cukup asam. Begitu pH dinaikkan dan proton itu lepas, gugus tersebut kehilangan muatan positifnya sehingga anion ikut terlepas.
 
-Perbedaan "kuat" dan "lemah" di sini mengikuti perbedaan asam dan basa kuat dan lemah: penukar kuat bermuatan pada hampir semua pH, sedangkan muatan penukar lemah dapat kita nyalakan dan padamkan dengan pH. Pada keempat penukar itu, gugus yang menempel pada polimer tetap berada di tempatnya. Yang dapat bergerak di dalam air di antara rantai polimer ialah **ion lawan**, yaitu ion yang mengimbangi muatan gugus tadi. Misalnya, bila larutan NaCl memasuki resin sulfonat bentuk H⁺, sebagian Na⁺ menggantikan H⁺. Dengan R menyatakan kerangka resin, kita tulis satu peristiwa pertukaran itu sebagai berikut.
+Perbedaan "kuat" dan "lemah" di sini mengikuti perbedaan asam dan basa kuat dan lemah: penukar kuat bermuatan pada hampir semua pH, sedangkan muatan penukar lemah dapat kita nyalakan dan padamkan dengan pH. Pada keempat penukar itu, gugus yang menempel pada polimer tetap berada di tempatnya. Yang dapat bergerak di dalam air di antara rantai polimer adalah **ion lawan**, yaitu ion yang mengimbangi muatan gugus tadi. Misalnya, bila larutan NaCl memasuki resin sulfonat bentuk H⁺, sebagian Na⁺ menggantikan H⁺. Dengan R menyatakan kerangka resin, kita tulis satu peristiwa pertukaran itu sebagai berikut.
 
 $$\text{R–SO}_3^-\text{H}^+ + \text{Na}^+ \rightleftharpoons \text{R–SO}_3^-\text{Na}^+ + \text{H}^+$$
 
@@ -94,7 +94,7 @@ Resin penukar kation bentuk H⁺ yang setara dengan 1,000 g resin kering dibiark
 
 **Perkiraan.** Setiap mililiter titran 0,1 M setara dengan 0,1 mmol H⁺. Pemakaian sekitar 49 mL menunjukkan bahwa 1 g resin melepaskan hampir 5 mmol H⁺. Karena setiap ion H⁺ membawa satu muatan positif, kapasitas resin diperkirakan sekitar 5 meq/g.
 
-**Penyelesaian.** Sebanyak 48,60 mL NaOH menyediakan 48,60 mL × 0,1000 mmol/mL = 4,860 mmol OH⁻. Berarti dari 1,000 g resin dilepaskan 4,860 meq H⁺. Kapasitas yang terukur ialah 4,860 meq/1,000 g = **4,860 meq/g**, atau 100 % × 4,860/5,17 = **94,0 %** dari nilai model.
+**Penyelesaian.** Sebanyak 48,60 mL NaOH menyediakan 48,60 mL × 0,1000 mmol/mL = 4,860 mmol OH⁻. Berarti dari 1,000 g resin dilepaskan 4,860 meq H⁺. Kapasitas yang terukur adalah 4,860 meq/1,000 g = **4,860 meq/g**, atau 100 % × 4,860/5,17 = **94,0 %** dari nilai model.
 
 **Memahami hasil.** Selisih sekitar 6 % itu belum memberi tahu kita penyebabnya. Kita menghitung kapasitas dengan membagi jumlah ekuivalen H⁺ yang keluar dengan massa resin kering. Bila resin masih mengandung air saat ditimbang, kita membagi dengan massa yang terlalu besar. Sebaliknya, bila sebagian H⁺ belum terdesak oleh Na⁺, jumlah ekuivalen yang kita ukur terlalu kecil. Kedua keadaan itu sama-sama membuat kapasitas terukur terlalu rendah. Kita dapat membedakan kemungkinan kedua dengan menampung eluat berikutnya secara terpisah dan memeriksa apakah masih ada asam yang keluar. Bahkan bila pertukaran sudah tuntas, jumlah gugus yang terpasang pada resin sesungguhnya bisa berbeda dari asumsi model, misalnya karena tidak setiap cincin tersulfonasi.
 :::
@@ -104,7 +104,7 @@ Resin penukar kation bentuk H⁺ yang setara dengan 1,000 g resin kering dibiark
 
 Resin karboksilat memiliki kapasitas total 4,0 meq/mL dan p*K*a semu 6,0. Pada pH 4, 5, 6, 7, dan 8, berapa kapasitas yang berasal dari gugus yang terion? Anggap pH terjaga dan gunakan satu p*K*a semu untuk semua gugus.
 
-**Rencana.** Kapasitas total 4,0 meq per mL mencakup semua gugus karboksil, baik yang masih berupa –COOH maupun yang sudah menjadi –COO⁻. Untuk menghitung bagian yang bermuatan, kita bagi banyaknya –COO⁻ dengan jumlah kedua bentuk itu. Karena perbandingan –COOH terhadap –COO⁻ sama dengan $10^{\mathrm{p}K_a-\mathrm{pH}}$ dalam pendekatan Henderson–Hasselbalch, fraksi terionnya ialah $\alpha=1/(1+10^{\mathrm{p}K_a-\mathrm{pH}})$. Kapasitas yang dicari sama dengan α kali kapasitas total.
+**Rencana.** Kapasitas total 4,0 meq per mL mencakup semua gugus karboksil, baik yang masih berupa –COOH maupun yang sudah menjadi –COO⁻. Untuk menghitung bagian yang bermuatan, kita bagi banyaknya –COO⁻ dengan jumlah kedua bentuk itu. Karena perbandingan –COOH terhadap –COO⁻ sama dengan $10^{\mathrm{p}K_a-\mathrm{pH}}$ dalam pendekatan Henderson–Hasselbalch, fraksi terionnya adalah $\alpha=1/(1+10^{\mathrm{p}K_a-\mathrm{pH}})$. Kapasitas yang dicari sama dengan α kali kapasitas total.
 
 **Perkiraan.** Pada pH = p*K*a separuh gugus terion sehingga kapasitasnya sekitar 2,0 meq/mL. Dua satuan pH di bawahnya, hanya sekitar 1 % gugus yang bermuatan.
 
@@ -137,7 +137,7 @@ Pada resin sulfonat dalam larutan encer, dua kecenderungan berikut membantu kita
 1. **Pengaruh muatan.** Dalam persaingan La³⁺, Ca²⁺, dan Na⁺, pengenceran umumnya menguntungkan ion dengan muatan lebih besar. Satu ion bermuatan tiga dapat menggantikan tiga ion bermuatan satu sekaligus. Sebentar lagi kita akan melihat dari mana pengaruh pengenceran itu berasal.
 2. **Untuk muatan yang sama, ion dengan jari-jari terhidrasi lebih kecil ditahan lebih kuat**: Cs⁺ > Rb⁺ > K⁺ > Na⁺ > Li⁺, dan Ba²⁺ > Sr²⁺ > Ca²⁺ > Mg²⁺. Li⁺ adalah ion telanjang terkecil, tetapi selubung airnya paling tebal, sehingga paling tidak disukai resin. Ag⁺ dan Tl⁺, yang mudah terpolarisasi, ditahan sangat kuat.
 
-Untuk latihan perhitungan kita gunakan satu skala relatif bagi ion bermuatan satu, yaitu Li⁺ 0,85, H⁺ 1,27, Na⁺ 2,0, dan K⁺ 2,9. Misalnya, terhadap Na⁺ nilai untuk K⁺ ialah 2,9/2,0 = 1,45. Terhadap H⁺ kita pakai nilai kerja yang dibulatkan, yaitu 1,57 untuk Na⁺ dan 2,28 untuk K⁺. Angka ini menggambarkan satu set kondisi, misalnya resin sulfonat dengan tautan silang tertentu, dan dapat berubah bila resinnya berbeda. Jika ion yang dibandingkan berbeda muatan, kita perlu menuliskan dahulu berapa ion yang saling menggantikan.
+Untuk latihan perhitungan kita gunakan satu skala relatif bagi ion bermuatan satu, yaitu Li⁺ 0,85, H⁺ 1,27, Na⁺ 2,0, dan K⁺ 2,9. Misalnya, terhadap Na⁺ nilai untuk K⁺ adalah 2,9/2,0 = 1,45. Terhadap H⁺ kita pakai nilai kerja yang dibulatkan, yaitu 1,57 untuk Na⁺ dan 2,28 untuk K⁺. Angka ini menggambarkan satu set kondisi, misalnya resin sulfonat dengan tautan silang tertentu, dan dapat berubah bila resinnya berbeda. Jika ion yang dibandingkan berbeda muatan, kita perlu menuliskan dahulu berapa ion yang saling menggantikan.
 
 Di kolom analitik, larutan yang kita alirkan untuk membawa ion keluar disebut **eluen**. Misalkan ion E dari eluen begitu berlimpah sehingga hampir seluruh muatan resin diimbangi E. Dalam keadaan ini analit A disebut **renik** terhadap E. Keuntungannya, [E]ᵣ praktis tetap dan sama dengan kapasitas, sehingga hitungan menjadi jauh lebih sederhana. Kita ingin mengetahui seberapa banyak A berada pada penukar dibandingkan dengan yang masih larut. Untuk itu kita nyatakan jumlah A yang tertukar per liter unggun basah sebagai [A]ᵣ, lalu kita bagi dengan konsentrasi A per liter larutan bergerak. Hasilnya adalah **perbandingan distribusi** berdasarkan volume, *D*v.
 
@@ -163,7 +163,7 @@ Resin sulfonat dengan *Q* = 1,8 meq/mL dipakai dengan eluen HCl. (a) Hitung *D*v
 
 Pada pelunak air, Ca²⁺ dapat menempati sebagian besar kapasitas resin. Jika kita tetap menyamakan [Na⁺]ᵣ dengan *Q*, tempat yang sudah ditempati Ca²⁺ ikut terhitung sebagai tempat Na⁺. Untuk menghindari penghitungan ganda ini, kita buat neraca muatan di kedua fase. Cara ini sama dengan neraca muatan yang kita pakai pada kesetimbangan asam basa.
 
-Misalkan *C* = 2[Ca²⁺] + [Na⁺] dalam eq/L larutan. Bagian muatan yang dibawa kalsium ialah *x* = 2[Ca²⁺]/*C*. Dengan demikian, [Ca²⁺] = *Cx*/2 dan [Na⁺] = *C*(1 − *x*). Kalau bagian kapasitas resin yang diimbangi kalsium kita sebut *y*, di dalam resin berlaku [Ca²⁺]ᵣ = *Qy*/2 dan [Na⁺]ᵣ = *Q*(1 − *y*). Semua besaran ini merujuk pada keadaan setimbang.
+Misalkan *C* = 2[Ca²⁺] + [Na⁺] dalam eq/L larutan. Bagian muatan yang dibawa kalsium adalah *x* = 2[Ca²⁺]/*C*. Dengan demikian, [Ca²⁺] = *Cx*/2 dan [Na⁺] = *C*(1 − *x*). Kalau bagian kapasitas resin yang diimbangi kalsium kita sebut *y*, di dalam resin berlaku [Ca²⁺]ᵣ = *Qy*/2 dan [Na⁺]ᵣ = *Q*(1 − *y*). Semua besaran ini merujuk pada keadaan setimbang.
 
 Satu Ca²⁺ dari larutan bertukar dengan dua Na⁺ dari resin. Karena itu, konsentrasi Na⁺ muncul sebagai kuadrat dalam $K_\mathrm{Na}^\mathrm{Ca}=[\mathrm{Ca}^{2+}]_\mathrm r[\mathrm{Na}^+]^2/([\mathrm{Ca}^{2+}][\mathrm{Na}^+]_\mathrm r^2)$. Ketika keempat konsentrasi tadi kita masukkan, kedua faktor ½ saling meniadakan. Hubungan antara *y* dan *x* pada suhu tetap, yang disebut **isoterm pertukaran**, menjadi
 
@@ -176,7 +176,7 @@ Faktor *Q*/*C* inilah elektroselektivitas dalam bentuk paling jelas: makin encer
 
 Untuk resin sulfonat dengan *Q* = 1,9 eq/L, gunakan koefisien model $K_\mathrm{Na}^\mathrm{Ca}=2{,}6$ pada kedua konsentrasi. Hitung fraksi kapasitas *y* yang ditempati Ca²⁺ bila (a) *C* = 0,010 eq/L dengan *x* = 0,05 dan 0,50 serta (b) *C* = 1,7 eq/L dengan *x* = 0,01, 0,05, dan 0,50. (c) Untuk *x* = 0,05, bandingkan faktor pemisahan α, yaitu nisbah Ca terhadap Na berdasarkan muatan di resin dibagi nisbah yang sama di larutan.
 
-**Rencana.** Sebut nilai ruas kanan persamaan (17.3) sebagai *u*. Setelah kedua ruas dikalikan (1 − *y*)², kita memperoleh $uy^2-(2u+1)y+u=0$. Karena *y* adalah fraksi, kita ambil akar antara nol dan satu. Bentuk yang mudah dipakai pada kalkulator ialah $y=2u/(2u+1+\sqrt{1+4u})$. Untuk menghitung $\alpha=[y/(1-y)]/[x/(1-x)]$, simpan angka sebelum pembulatan.
+**Rencana.** Sebut nilai ruas kanan persamaan (17.3) sebagai *u*. Setelah kedua ruas dikalikan (1 − *y*)², kita memperoleh $uy^2-(2u+1)y+u=0$. Karena *y* adalah fraksi, kita ambil akar antara nol dan satu. Bentuk yang mudah dipakai pada kalkulator adalah $y=2u/(2u+1+\sqrt{1+4u})$. Untuk menghitung $\alpha=[y/(1-y)]/[x/(1-x)]$, simpan angka sebelum pembulatan.
 
 **Perkiraan.** Pada (a), *Q*/*C* = 190, sehingga ruas kanan sangat besar dan *y* mendekati 1. Pada (b), *Q*/*C* ≈ 1,1, sehingga resin hanya sedikit memihak Ca²⁺.
 
@@ -190,7 +190,7 @@ Untuk resin sulfonat dengan *Q* = 1,9 eq/L, gunakan koefisien model $K_\mathrm{N
 | 1,7 | 0,05 | 0,1610 | 0,124 |
 | 1,7 | 0,50 | 5,812 | 0,662 |
 
-Pada *x* = 0,05, nisbah muatan Ca terhadap Na dalam larutan ialah 0,05/0,95. Di resin, nisbah itu 0,82625/0,17375 pada air encer dan 0,12364/0,87636 pada air garam. Dengan membagi masing-masing nisbah dengan 0,05/0,95 kita memperoleh α sebesar **90,4** dan **2,68**.
+Pada *x* = 0,05, nisbah muatan Ca terhadap Na dalam larutan adalah 0,05/0,95. Di resin, nisbah itu 0,82625/0,17375 pada air encer dan 0,12364/0,87636 pada air garam. Dengan membagi masing-masing nisbah dengan 0,05/0,95 kita memperoleh α sebesar **90,4** dan **2,68**.
 
 **Memahami hasil.** Ikuti dua baris yang nilai *x*-nya sama dengan 0,05. Dalam kedua larutan, kalsium membawa 5 % muatan kation. Namun, di dalam resin, bagian yang ditempatinya turun dari sekitar 83 % menjadi 12 % ketika kita beralih ke air garam. Kesamaan fraksi muatan di kedua larutan sering mengecoh kita karena yang menentukan bukan hanya perbandingan ion, melainkan juga kadar totalnya. Di dalam air garam, konsentrasi masing-masing ion jauh lebih tinggi. Karena satu ion kalsium bertukar dengan dua ion natrium, kenaikan konsentrasi kedua ion dengan faktor yang sama tidak saling meniadakan dalam persamaan pertukaran. Itulah sebabnya pengayaan kalsium di resin berubah meskipun nilai *K* tetap. Pada grafik *y* terhadap *x*, kedua kurva ini terletak di atas diagonal dan melandai saat *x* mendekati satu.
 
@@ -207,7 +207,7 @@ Baris terakhir menjelaskan mengapa air garam yang sudah dipakai tidak selalu dap
 
 Bayangkan kita memasukkan setetes larutan NaCl dan KCl di atas kolom, lalu mengalirkan HCl. Selama berada dalam larutan yang mengalir, kedua ion ikut bergerak. Setiap kali tertahan pada resin, ion itu untuk sementara berhenti mengikuti aliran. Karena K⁺ menghabiskan lebih banyak waktu pada resin, sedikit demi sedikit pita K⁺ tertinggal di belakang pita Na⁺. Selisih yang kecil pada setiap pertemuan dengan resin menumpuk menjadi jarak yang nyata di ujung kolom. Seperti pada tabung Craig di subbab 16.7, setiap kali larutan bertemu bagian resin berikutnya, kedua ion mendapat kesempatan lagi untuk terbagi di antara dua fase.
 
-Kita dapat mengikuti pergeseran itu dengan mencatat volume eluen sejak sampel dimasukkan sampai puncak setiap ion muncul di ujung kolom. Volume ini disebut **volume retensi**, *V*R. Andaikan di dalam kolom ada *V*m mL larutan bergerak yang dapat dicapai analit dan *V*b mL unggun basah. Pada konsentrasi larutan *c*, jumlah analit dalam fase bergerak ialah *cV*m. Jumlah tambahan yang terikat pada penukar ialah *D*v*cV*b karena *D*v sudah dinyatakan per volume unggun. Dengan membagi jumlah keduanya dengan *c*, kita memperoleh volume yang diperlukan untuk membawa pusat pita melalui kolom ideal dengan distribusi linear.
+Kita dapat mengikuti pergeseran itu dengan mencatat volume eluen sejak sampel dimasukkan sampai puncak setiap ion muncul di ujung kolom. Volume ini disebut **volume retensi**, *V*R. Andaikan di dalam kolom ada *V*m mL larutan bergerak yang dapat dicapai analit dan *V*b mL unggun basah. Pada konsentrasi larutan *c*, jumlah analit dalam fase bergerak adalah *cV*m. Jumlah tambahan yang terikat pada penukar adalah *D*v*cV*b karena *D*v sudah dinyatakan per volume unggun. Dengan membagi jumlah keduanya dengan *c*, kita memperoleh volume yang diperlukan untuk membawa pusat pita melalui kolom ideal dengan distribusi linear.
 
 $$V_\mathrm R=V_\mathrm m+D_\mathrm v V_\mathrm b\simeq D_\mathrm v V_\mathrm b\qquad\text{(17.4)}$$
 
@@ -258,7 +258,7 @@ Kolom berisi 2,0 mL resin sulfonat (1,9 meq/mL) dipakai untuk memekatkan Cu²⁺
 
 **Penyelesaian.** (a) Dalam 1 L air, muatan Cu²⁺ setara dengan 2 × 0,050/63,55 = **0,00157 meq**, sedangkan muatan Ca²⁺ setara dengan 2 × 40/40,08 = **2,00 meq**. Jadi, dari setiap 1.000 bagian muatan kedua logam itu, kurang dari satu bagian berasal dari tembaga.
 
-(b) Kapasitas kolom ialah 2,0 mL × 1,9 meq/mL = 3,8 meq. Jika seluruh Ca²⁺ tertahan, sebanyak 3,8 meq/(2,00 meq/L) = **1,9 L** air sudah memasok muatan sebanyak kapasitas kolom.
+(b) Kapasitas kolom adalah 2,0 mL × 1,9 meq/mL = 3,8 meq. Jika seluruh Ca²⁺ tertahan, sebanyak 3,8 meq/(2,00 meq/L) = **1,9 L** air sudah memasok muatan sebanyak kapasitas kolom.
 
 (c) Karena Ca²⁺ begitu berlimpah, sebagian Cu²⁺ dapat lolos selama pemuatan. Untuk memperkecil persaingan itu, kita dapat memilih resin iminodiasetat pada pH yang mendukung pengikatan Cu²⁺. Keberhasilannya diperiksa dengan mengukur Cu dalam fraksi air yang keluar selama pemuatan serta dalam eluat yang kita kumpulkan sesudahnya.
 
@@ -278,7 +278,7 @@ Sampel tanah setara dengan 10,00 g tanah kering dijenuhkan dengan amonium asetat
 
 **Perkiraan.** Sekitar 19 mL HCl 0,05 M menetralkan hampir 0,9 mmol amonia yang berasal dari 10 g tanah. Satu kilogram tanah memuat seratus porsi sebesar itu, sehingga kapasitas tukarnya sekitar 90 mmol muatan per kilogram. Setiap sentimol memuat sepuluh milimol, jadi hasilnya mendekati 9 cmol(+)/kg.
 
-**Penyelesaian.** Titrasi memberi 18,60 × 0,0500 = 0,930 mmol NH₄⁺ atau 0,0930 cmol(+). Massa tanah kering 10,00 g sama dengan 0,01000 kg. Jadi, KTK pada pH 7 ialah 0,0930/0,01000 = **9,30 cmol(+)/kg**. Dalam satuan lama hasil ini sama dengan 9,30 meq/100 g.
+**Penyelesaian.** Titrasi memberi 18,60 × 0,0500 = 0,930 mmol NH₄⁺ atau 0,0930 cmol(+). Massa tanah kering 10,00 g sama dengan 0,01000 kg. Jadi, KTK pada pH 7 adalah 0,0930/0,01000 = **9,30 cmol(+)/kg**. Dalam satuan lama hasil ini sama dengan 9,30 meq/100 g.
 
 **Memahami hasil.** Jika hasil ini dilaporkan tanpa pH, dua laboratorium yang meneliti tanah yang sama bisa tampak tidak sepakat. Pada pH lebih rendah, sebagian gugus karboksilat pada bahan organik mengikat kembali H⁺ sehingga lebih sedikit NH₄⁺ yang dapat ditampung. Sebaliknya, jika pembilasan kurang tuntas, NH₄⁺ bebas ikut tersuling dan hasilnya terlalu tinggi. Kedua pengaruh itu dapat kita bedakan dengan menelusuri tahap mana yang menentukan muatan tanah dan tahap mana yang memisahkan NH₄⁺ bebas dari NH₄⁺ yang dipertukarkan.
 :::
@@ -332,7 +332,7 @@ Angka sebesar itu memperlihatkan kepekaan model terhadap kadar Na⁺. Pada awal 
 ::: {.ilmuwan}
 **Jejak ilmuwan · Thompson, Way, dan tanah yang menahan amonia**
 
-Pada pertengahan abad ke-19, pengamatan H. S. Thompson tentang kemampuan tanah menahan amonium menarik perhatian John Thomas Way, kimiawan Royal Agricultural Society of England. Bagi orang yang memupuk tanaman, hal yang ingin diketahui ialah berapa banyak amonium yang masih tinggal di tanah setelah air mengalir melaluinya. Bagi seorang kimiawan, cairan yang keluar dari tanah juga menyimpan petunjuk tentang bagaimana amonium itu tertahan.
+Pada pertengahan abad ke-19, pengamatan H. S. Thompson tentang kemampuan tanah menahan amonium menarik perhatian John Thomas Way, kimiawan Royal Agricultural Society of England. Bagi orang yang memupuk tanaman, hal yang ingin diketahui adalah berapa banyak amonium yang masih tinggal di tanah setelah air mengalir melaluinya. Bagi seorang kimiawan, cairan yang keluar dari tanah juga menyimpan petunjuk tentang bagaimana amonium itu tertahan.
 
 Dalam kajian yang dilaporkannya pada 1850, Way mempelajari perubahan komposisi larutan garam sesudah bersentuhan dengan tanah. Bayangkan larutan amonium sulfat yang kehilangan sebagian besar amoniumnya, sementara sulfat masih ditemukan dalam cairan yang keluar. Jika seluruh garam sekadar menempel pada tanah, sulfat pun semestinya ikut berkurang. Munculnya kalsium dalam larutan memberi penjelasan lain. Muatan positif yang hilang bersama amonium digantikan oleh muatan kalsium yang dilepaskan tanah. Kita dapat menguji penjelasan ini dengan membandingkan ekuivalen kedua ion. Bila muatan yang hilang dan muatan yang muncul sama besar, penjelasan pertukaran menjadi jauh lebih meyakinkan daripada penjelasan penempelan.
 
