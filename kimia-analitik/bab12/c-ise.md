@@ -99,7 +99,7 @@ Elektrode K⁺ dengan membran valinomisin mempunyai *k*K,Na = 2 × 10⁻⁴. Dal
 
 $$E = K + \frac{S_0}{z}\log\left(a + a_0\right) \qquad \text{(12.12)}$$
 
-Ketika *a* jauh lebih besar daripada *a*₀, *a*₀ dapat diabaikan dan kita memperoleh bagian lurus pada grafik *E* terhadap log *a*. Ketika *a* jauh lebih kecil, yang tersisa hanya *a*₀, sehingga potensial mendekati nilai tetap. Menurut konvensi IUPAC untuk ESI, **batas deteksi praktis** diperoleh dari perpotongan perpanjangan kedua bagian lurus. Dalam model ini, kedua garis berpotongan pada *a* = *a*₀. Kurva pengukuran sendiri melengkung di sekitar perpotongan itu karena di sana kedua sumbangan sama besar. Cara ini berbeda dari penggunaan simpangan baku blanko pada subbab 3.10, sehingga batas deteksi ESI tidak boleh langsung dibandingkan dengan batas deteksi metode lain tanpa menyebut cara penentuannya.
+Ketika *a* jauh lebih besar daripada *a*₀, *a*₀ dapat diabaikan dan kita memperoleh bagian lurus pada grafik *E* terhadap log *a*. Ketika *a* jauh lebih kecil, yang tersisa hanya *a*₀, sehingga potensial mendekati nilai tetap. Menurut konvensi IUPAC untuk ESI, **batas deteksi praktis** diperoleh dari perpotongan perpanjangan kedua bagian lurus. Dalam model ini, kedua garis berpotongan pada *a* = *a*₀. Kurva pengukuran sendiri melengkung di sekitar perpotongan itu karena di sana kedua sumbangan sama besar. Cara ini berbeda dari penggunaan simpangan baku blangko pada subbab 3.10, sehingga batas deteksi ESI tidak boleh langsung dibandingkan dengan batas deteksi metode lain tanpa menyebut cara penentuannya.
 
 ::: {.contoh}
 **Contoh 12.22 · Di mana ESI fluorida berhenti melihat?**

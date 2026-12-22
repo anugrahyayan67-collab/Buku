@@ -25,6 +25,7 @@ def subskrip(s):
         if (x, t) in (('a', 'A'), ('t', 'T')): return m.group(0)
         if t[0].islower(): t = t.translate(str.maketrans('₀₁₂₃₄₅₆₇₈₉', '0123456789'))
         return f'<em>{x}</em>{tanda}<sub>{t}</sub>'
+    s = ''.join(x if x.startswith('<') else re.sub(r'α([A-Z][A-Za-z₀-₉⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻]*)', r'α<sub>\1</sub>', x) for x in re.split(r'(<[^>]*>)', s))   # αM, αHA, αY⁴⁻
     return re.sub(r'<em>([A-Za-z])</em>([°′″]*)(?!e⁻)([A-Za-z][A-Za-z₀-₉0-9]*(?:,(?:[A-Z][A-Za-z₀-₉]*|aq|org|bebas|total)\b)?)', g, s)
 def md2html(md, out, css):
     src = out[:-5] + '.md'; open(src, 'w').write(md)

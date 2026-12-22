@@ -31,7 +31,7 @@ Kita mungkin tergoda mengalikan seluruh [Ag⁺] tadi dengan volume untuk menghit
 
 **Memahami hasil.** Ketika larutan baru mencapai kejenuhan, endapan merah yang terbentuk masih sangat sedikit, sehingga perak masih harus ditambahkan agar warnanya terlihat; setiap mmol Ag₂CrO₄ yang terbentuk memerlukan dua mmol Ag⁺. Jadi, +0,0548 % hanya menaksir galat pada awal pengendapan dalam model tadi. Kepekaan mata, pencahayaan, dan latar putih ikut menentukan volume saat kita benar-benar berhenti.
 
-Untuk menaksir kebutuhan pereaksi pada pengamatan warna, beberapa prosedur memakai **blanko indikator**. Analis menyiapkan larutan bebas klorida dengan volume, pH, dan jumlah indikator yang sebanding. Jika prosedur menetapkannya, suspensi CaCO₃ bebas klorida dipakai untuk meniru latar putih AgCl. Volume titran sampai corak akhir yang sama dikurangkan dari volume sampel. Karena blanko tidak memiliki kesetimbangan AgCl seperti sampel, hasil koreksinya perlu diperiksa dengan larutan baku klorida.
+Untuk menaksir kebutuhan pereaksi pada pengamatan warna, beberapa prosedur memakai **blangko indikator**. Analis menyiapkan larutan bebas klorida dengan volume, pH, dan jumlah indikator yang sebanding. Jika prosedur menetapkannya, suspensi CaCO₃ bebas klorida dipakai untuk meniru latar putih AgCl. Volume titran sampai corak akhir yang sama dikurangkan dari volume sampel. Karena blangko tidak memiliki kesetimbangan AgCl seperti sampel, hasil koreksinya perlu diperiksa dengan larutan baku klorida.
 
 Kromat mengandung kromium(VI) yang beracun dan bersifat karsinogen. Untuk praktikum, ikuti prosedur pengendalian paparan dan penanganan limbah kromium serta perak di laboratorium. Bila tujuan percobaan dapat dicapai tanpa kromat, pertimbangkan indikator adsorpsi atau pengukuran potensial.
 :::
@@ -193,7 +193,7 @@ Misalkan *n*Ag dan *n*SCN menyatakan jumlah total perak dan tiosianat yang ditam
 
 $$\Delta n_{\mathrm{Cl}}=V_{\mathrm T}\big([\mathrm{Ag^+}]-[\mathrm{Cl^-}]-[\mathrm{SCN^-}]-[\mathrm{FeSCN^{2+}}]\big).$$
 
-Pada Contoh 10.16, selisih ini sekitar −0,01029 mmol, atau **−0,269 %**, sedangkan konversi saja memberi −0,255 %. Jadi konversi adalah sumber utama galat di sini, tetapi pada kadar Fe³⁺ yang lebih tinggi sumbangan lain dapat menjadi sebanding. Persamaan ini berlaku untuk campuran yang belum disaring dan belum mendapat koreksi blanko. Dalam medium asam yang nyata, aktivitas serta pembentukan kompleks lain dapat mengubah angka tersebut.
+Pada Contoh 10.16, selisih ini sekitar −0,01029 mmol, atau **−0,269 %**, sedangkan konversi saja memberi −0,255 %. Jadi konversi adalah sumber utama galat di sini, tetapi pada kadar Fe³⁺ yang lebih tinggi sumbangan lain dapat menjadi sebanding. Persamaan ini berlaku untuk campuran yang belum disaring dan belum mendapat koreksi blangko. Dalam medium asam yang nyata, aktivitas serta pembentukan kompleks lain dapat mengubah angka tersebut.
 :::
 
 **Warna yang hilang sewaktu labu digoyangkan.** Pada titrasi langsung, warna merah sesaat dapat memudar walaupun tidak ada AgCl. Sebelum ekuivalen, sebagian Ag⁺ teradsorpsi pada AgSCN, sementara tetes SCN⁻ yang baru masuk dapat membentuk kompleks merah setempat sebelum larutan tercampur. Sewaktu diaduk, Ag⁺ yang tersedia, termasuk yang lepas dari permukaan, kembali bereaksi dengan SCN⁻, sehingga SCN⁻ bebas turun dan sebagian kompleks merah terurai.
@@ -344,29 +344,29 @@ Jika perubahan warna sulit diamati, kita dapat mengikuti potensial elektrode per
 ::: {.contoh}
 **Contoh 10.20 · Klorida dalam air sumur dengan metode Mohr**
 
-Sebanyak 100,0 mL air sumur dititrasi dengan AgNO₃ 0,0141 M memakai kromat sampai 6,85 mL. Blanko (air suling dengan indikator yang sama) memerlukan 0,20 mL. Hitung klorida dalam mg/L.
+Sebanyak 100,0 mL air sumur dititrasi dengan AgNO₃ 0,0141 M memakai kromat sampai 6,85 mL. Blangko (air suling dengan indikator yang sama) memerlukan 0,20 mL. Hitung klorida dalam mg/L.
 
-**Rencana.** Selisih volume sampel dan blanko memberi volume yang dikaitkan dengan klorida. Setelah massa klorida diketahui, bagi dengan volume air sumur dalam liter. Anggap sumbangan anion pengganggu dapat diabaikan.
+**Rencana.** Selisih volume sampel dan blangko memberi volume yang dikaitkan dengan klorida. Setelah massa klorida diketahui, bagi dengan volume air sumur dalam liter. Anggap sumbangan anion pengganggu dapat diabaikan.
 
-**Perkiraan.** Setiap 1 mL AgNO₃ 0,0141 M mengendapkan sekitar 0,0141 × 35,45 ≈ 0,5 mg Cl⁻. Setelah koreksi blanko, 6,65 mL titran mewakili sekitar 3,3 mg klorida dalam 100 mL air sumur, atau sekitar 33 mg/L.
+**Perkiraan.** Setiap 1 mL AgNO₃ 0,0141 M mengendapkan sekitar 0,0141 × 35,45 ≈ 0,5 mg Cl⁻. Setelah koreksi blangko, 6,65 mL titran mewakili sekitar 3,3 mg klorida dalam 100 mL air sumur, atau sekitar 33 mg/L.
 
-**Penyelesaian.** Air suling yang diberi indikator pun memerlukan sejumlah titran sebelum warna merah bata terlihat. Agar kebutuhan ini tidak ikut terhitung sebagai klorida, volume blanko dikurangkan dari volume sampel: 6,85 − 0,20 = 6,65 mL. Jumlah klorida yang bersesuaian 6,65 × 0,0141 = 0,093765 mmol. Kalikan dengan 35,45 mg/mmol untuk memperoleh 3,324 mg klorida. Karena volume sampel 0,1000 L, konsentrasinya 3,324/0,1000 = **33,2 mg/L**.
+**Penyelesaian.** Air suling yang diberi indikator pun memerlukan sejumlah titran sebelum warna merah bata terlihat. Agar kebutuhan ini tidak ikut terhitung sebagai klorida, volume blangko dikurangkan dari volume sampel: 6,85 − 0,20 = 6,65 mL. Jumlah klorida yang bersesuaian 6,65 × 0,0141 = 0,093765 mmol. Kalikan dengan 35,45 mg/mmol untuk memperoleh 3,324 mg klorida. Karena volume sampel 0,1000 L, konsentrasinya 3,324/0,1000 = **33,2 mg/L**.
 
-**Memahami hasil.** Satu mililiter AgNO₃ 0,0141 M mewakili 0,499845 mg klorida, hampir tepat 0,5 mg. Pemilihan titer ini memudahkan pemeriksaan cepat, seperti pada larutan penguji perak Gay-Lussac: untuk sampel 100 mL, kadar dalam mg/L kira-kira lima kali volume bersih dalam mL. Tanpa mengurangkan blanko, kita akan melaporkan sekitar 34,2 mg/L; selisih 1,0 mg/L itu sekitar 3 % dari hasil yang sudah dikoreksi.
+**Memahami hasil.** Satu mililiter AgNO₃ 0,0141 M mewakili 0,499845 mg klorida, hampir tepat 0,5 mg. Pemilihan titer ini memudahkan pemeriksaan cepat, seperti pada larutan penguji perak Gay-Lussac: untuk sampel 100 mL, kadar dalam mg/L kira-kira lima kali volume bersih dalam mL. Tanpa mengurangkan blangko, kita akan melaporkan sekitar 34,2 mg/L; selisih 1,0 mg/L itu sekitar 3 % dari hasil yang sudah dikoreksi.
 
-Konsentrasi klorida awal hanya 9,38 × 10⁻⁴ M. Mengapa kita masih dapat memperoleh angka meskipun kurvanya landai? Karena metode ini memakai koreksi blanko yang ditentukan untuk kondisi pengamatannya sendiri. Untuk mengetahui apakah hasilnya memenuhi ketelitian yang diperlukan, uji pula baku klorida berkadar serupa dan periksa pengulangan serta perolehannya. Syarat lompatan satu satuan pada Contoh 10.8 tidak dengan sendirinya menentukan mutu hasil ini.
+Konsentrasi klorida awal hanya 9,38 × 10⁻⁴ M. Mengapa kita masih dapat memperoleh angka meskipun kurvanya landai? Karena metode ini memakai koreksi blangko yang ditentukan untuk kondisi pengamatannya sendiri. Untuk mengetahui apakah hasilnya memenuhi ketelitian yang diperlukan, uji pula baku klorida berkadar serupa dan periksa pengulangan serta perolehannya. Syarat lompatan satu satuan pada Contoh 10.8 tidak dengan sendirinya menentukan mutu hasil ini.
 :::
 
 ::: {.contoh}
 **Contoh 10.21 · Kemurnian garam dapur**
 
-Sebanyak 1,000 g garam dapur dilarutkan menjadi 100,0 mL. Alikuot 10,00 mL dititrasi dengan AgNO₃ 0,1000 M (metode Mohr) sampai 16,92 mL; blanko indikator 0,08 mL. Hitung % NaCl, dengan anggapan semua klorida berasal dari NaCl.
+Sebanyak 1,000 g garam dapur dilarutkan menjadi 100,0 mL. Alikuot 10,00 mL dititrasi dengan AgNO₃ 0,1000 M (metode Mohr) sampai 16,92 mL; blangko indikator 0,08 mL. Hitung % NaCl, dengan anggapan semua klorida berasal dari NaCl.
 
 **Rencana.** Tiap alikuot mewakili sepersepuluh massa garam. Kita dapat menghitung massa NaCl di dalam alikuot lalu membandingkannya dengan 0,1000 g, atau mengalikan hasil alikuot dengan sepuluh sebelum membandingkannya dengan massa awal.
 
 **Perkiraan.** Dengan 16,8 mL AgNO₃ 0,1 M, setiap alikuot mengandung sekitar 1,68 mmol klorida, sehingga satu gram garam mengandung sekitar 16,8 mmol klorida, setara dengan 980 mg NaCl. Kadar yang diharapkan sekitar 98 %.
 
-**Penyelesaian.** Sesudah dikoreksi terhadap blanko, volume AgNO₃ adalah 16,92 − 0,08 = 16,84 mL, sehingga satu alikuot mengandung 16,84 × 0,1000 = 1,684 mmol klorida dan seluruh larutan sepuluh kalinya, 16,84 mmol. Jika semuanya berasal dari NaCl, massanya 16,84 × 58,44 = 984,13 mg dalam 1 000 mg sampel, sehingga kadarnya **98,41 % b/b**.
+**Penyelesaian.** Sesudah dikoreksi terhadap blangko, volume AgNO₃ adalah 16,92 − 0,08 = 16,84 mL, sehingga satu alikuot mengandung 16,84 × 0,1000 = 1,684 mmol klorida dan seluruh larutan sepuluh kalinya, 16,84 mmol. Jika semuanya berasal dari NaCl, massanya 16,84 × 58,44 = 984,13 mg dalam 1 000 mg sampel, sehingga kadarnya **98,41 % b/b**.
 
 **Memahami hasil.** Ingat kembali perhitungan protein dari nitrogen di Bab 9: di sana kita perlu mengetahui asal nitrogen sebelum mengubahnya menjadi massa protein. Di sini pun kita perlu mengetahui asal klorida sebelum menyebut hasilnya sebagai kemurnian NaCl. Satu mmol MgCl₂, misalnya, menyumbang dua mmol klorida, sehingga bila seluruh klorida dinyatakan sebagai NaCl, sumbangannya terbaca sebagai dua mmol NaCl (116,9 mg), padahal massanya hanya 95,2 mg.
 
@@ -378,7 +378,7 @@ Selama komposisi lain belum diketahui, tulislah hasil sebagai **klorida yang din
 
 Sebanyak 5,000 g kecap asin diencerkan menjadi 250,0 mL. Alikuot 25,00 mL diasamkan dengan HNO₃, ditambah 25,00 mL AgNO₃ 0,1000 M, endapan disaring, lalu sisa perak dititrasi dengan KSCN 0,1000 M sampai 7,40 mL. Hitung kadar garam (sebagai NaCl). Mengapa metode Mohr tidak dipakai di sini?
 
-**Rencana.** Hitung dahulu sisa perak yang melewati saringan. Setelah dikurangkan dari perak awal, jumlah klorida yang diperoleh mewakili 25,00 dari 250,0 mL larutan. Anggap pengolahan sampel dan blanko telah dikendalikan sehingga kebutuhan bersih perak dapat dikaitkan dengan klorida.
+**Rencana.** Hitung dahulu sisa perak yang melewati saringan. Setelah dikurangkan dari perak awal, jumlah klorida yang diperoleh mewakili 25,00 dari 250,0 mL larutan. Anggap pengolahan sampel dan blangko telah dikendalikan sehingga kebutuhan bersih perak dapat dikaitkan dengan klorida.
 
 **Perkiraan.** Setelah sisa perak dikurangkan, setiap alikuot mengandung sekitar 2,5 − 0,74 = 1,76 mmol klorida. Seluruh sampel mengandung sepuluh kalinya, setara dengan sekitar 1 g NaCl dalam 5 g kecap, jadi kadarnya sekitar 20 %.
 
@@ -422,7 +422,7 @@ Perbedaan ini juga penting di luar laboratorium pangan. Untuk menilai kemungkina
 ::: {.kuis}
 **Kuis cepat 10.8**
 
-(a) Hitung klorida (mg/L) dalam 50,00 mL sampel yang memerlukan 9,40 mL AgNO₃ 0,0141 M, dengan blanko 0,20 mL. (b) Metode mana yang kamu pilih untuk klorida dalam sampel jus tomat yang asam dan berwarna merah? Jelaskan.
+(a) Hitung klorida (mg/L) dalam 50,00 mL sampel yang memerlukan 9,40 mL AgNO₃ 0,0141 M, dengan blangko 0,20 mL. (b) Metode mana yang kamu pilih untuk klorida dalam sampel jus tomat yang asam dan berwarna merah? Jelaskan.
 :::
 
 ::: {.inti}

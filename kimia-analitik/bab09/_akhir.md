@@ -12,7 +12,7 @@
 | Campuran karbonat | Ukur kedua volume sejak awal. Bandingkan *V*F dengan ½*V*J untuk mengenali komponen formal. Selisih *V*J − *V*F adalah volume tahap kedua. | 9.8 |
 | Larutan baku | Bakukan HCl dengan baku seperti Tris dan NaOH dengan KHP. CO₂ mengubah sebagian OH⁻ menjadi karbonat sehingga kapasitas yang terukur dapat bergantung pada titik akhir. | 9.9 |
 | Penerapan | Pada Kjeldahl, ubah jumlah amonia menjadi massa N sebelum memilih faktor protein. Pada keasaman dan alkalinitas, cantumkan titik akhir serta zat acuan pelaporan. | 9.10 |
-| Pelarut bukan air | Pelarut memengaruhi transfer proton dan respons indikator. Periksa kadar air, blanko dan suhu saat memakai hasil pembakuan. | 9.11 |
+| Pelarut bukan air | Pelarut memengaruhi transfer proton dan respons indikator. Periksa kadar air, blangko dan suhu saat memakai hasil pembakuan. | 9.11 |
 
 **Jawaban kuis cepat**
 
@@ -34,7 +34,7 @@
 
 **9.9** (a) Pembentukan 0,00250 M karbonat memakai 0,00500 M OH⁻. Tambahkan satu atau dua kali konsentrasi karbonat ke sisa 0,0950 M OH⁻. Hasilnya 0,0975 dan 0,1000 mol H⁺ per liter. (b) Pendidihan mengurangi CO₂ terlarut. Selama pendinginan, lindungi air dari penyerapan kembali CO₂.
 
-**9.10** (a) Setelah blanko dikurangkan, 13,10 mL HCl mewakili 1,310 mmol N atau 18,35 mg. Dalam 1,000 g tepung kadarnya 1,835 % N. Faktor 5,70 memberi 10,46 % protein kasar. Faktor 6,25 memberi 11,47 %, lebih tinggi sekitar 1,01 poin persentase. (b) Dari 5,000 mmol HCl, sebanyak 3,240 mmol tersisa. Selisih 1,760 mmol setara dengan 24,65 mg N.
+**9.10** (a) Setelah blangko dikurangkan, 13,10 mL HCl mewakili 1,310 mmol N atau 18,35 mg. Dalam 1,000 g tepung kadarnya 1,835 % N. Faktor 5,70 memberi 10,46 % protein kasar. Faktor 6,25 memberi 11,47 %, lebih tinggi sekitar 1,01 poin persentase. (b) Dari 5,000 mmol HCl, sebanyak 3,240 mmol tersisa. Selisih 1,760 mmol setara dengan 24,65 mg N.
 
 **9.11** (a) Dari 300,0/204,22 = 1,469 mmol KHP diperoleh 0,10131 M pada 20 °C. Volume bertambah dengan faktor 1,0088 sehingga konsentrasi pada 28 °C menjadi 0,10043 M. (b) Dalam air encer, keduanya menyerahkan proton hampir seluruhnya kepada air. Asam asetat lebih lemah sebagai penerima proton sehingga perbedaan kesetimbangan kedua asam lebih mudah tampak.
 

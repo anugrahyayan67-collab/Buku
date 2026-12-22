@@ -301,7 +301,7 @@ Data: massa atom dari Lampiran A; potensial baku dan formal dari Lampiran E (25 
 | 28 | fosfat mengikat Fe³⁺ jauh lebih kuat dari Fe²⁺ sehingga Fe³⁺ bebas berkurang dan potensial turun; fenantrolina mengikat Fe²⁺ lebih kuat sehingga potensial naik | 60 | 8,810 × 10⁻³ M |
 | 29 | 7,94; *K* = 8,8 × 10⁷ | 61 | 214 s; muatan dipakai sebagai ukuran jumlah analit, sehingga setiap elektron yang dipakai reaksi samping langsung menjadi galat |
 | 30 | 8,2 × 10⁻¹⁷ | 62 | *k* = 2,88 × 10⁻³ s⁻¹; *I*₀ = 120,1 mA; *Q* = 41,67 C; Ag = 46,6 mg; 3194 s |
-| 31 | 7,21 | 63 | dugaan arus latar (reduksi O₂ terlarut, pengotor, atau pelarut); bila blanko menegaskan latar konstan, kurangkan arus latar dari setiap titik (atau kurangkan 0,4 mA × waktu dari muatan total) sebelum menghitung *Q*; periksa pengaruh O₂ dengan membandingkan blanko sebelum dan sesudah pengusiran O₂ |
+| 31 | 7,21 | 63 | dugaan arus latar (reduksi O₂ terlarut, pengotor, atau pelarut); bila blangko menegaskan latar konstan, kurangkan arus latar dari setiap titik (atau kurangkan 0,4 mA × waktu dari muatan total) sebelum menghitung *Q*; periksa pengaruh O₂ dengan membandingkan blangko sebelum dan sesudah pengusiran O₂ |
 | 32 | log *K* = 15,47; [Cu²⁺] = 0,0050 M; [Ag⁺] = 1,3 × 10⁻⁹ M |  |  |
 :::
 

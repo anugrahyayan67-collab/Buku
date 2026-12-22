@@ -133,7 +133,7 @@ Bayangkan kita menerima sebotol larutan tanpa keterangan tentang ion penyusunnya
 1. **Catat keadaan awal.** Perhatikan wujud, kejernihan, warna, dan data pH yang tersedia. Warna biru mengarahkan perhatian ke Cu²⁺, dan warna hijau ke Ni²⁺ atau Cr³⁺, tetapi larutan yang cukup encer bisa tampak bening walaupun mengandung ion berwarna.
 2. **Uji yang harus dilakukan pada sampel asli.** Amonium (NaOH, lakmus), karbonat (asam encer, air kapur), uji nyala, dan uji pendahuluan anion.
 3. **Periksa riwayat pelarutan.** Catat pelarut yang dipakai (setelah penilaian bahaya): HCl menambah Cl⁻ dan HNO₃ menambah NO₃⁻. Ion yang juga masuk melalui pelarut harus diuji pada sampel asli yang disisihkan.
-4. **Skema kation**, golongan demi golongan, dengan blanko dan kontrol positif untuk uji yang meragukan.
+4. **Skema kation**, golongan demi golongan, dengan blangko dan kontrol positif untuk uji yang meragukan.
 5. **Uji anion**, dengan ekstrak soda bila perlu.
 6. **Periksa kesesuaian.** Bayangkan semua ion yang kamu identifikasi **berada bersama** dalam sampel semula. Bila dua di antaranya seharusnya membentuk endapan pada pH sampel, padahal sampel semula jernih, periksa kembali hasil uji keduanya. Cocokkan pula kesimpulanmu dengan neraca muatan, warna, dan kelarutan sampel.
 
@@ -142,14 +142,14 @@ Langkah terakhir sering dilupakan, padahal langkah inilah yang menangkap banyak 
 ::: {.contoh}
 **Contoh 6.12 · Sebuah sampel dari awal sampai akhir**
 
-Catatan analisis berikut berasal dari larutan tak berwarna dengan pH sekitar 3. Uji anion dilakukan pada bagian sampel asli yang terpisah. Anggap blanko dan kontrol sesuai, dan gangguan nitrit telah disingkirkan.
+Catatan analisis berikut berasal dari larutan tak berwarna dengan pH sekitar 3. Uji anion dilakukan pada bagian sampel asli yang terpisah. Anggap blangko dan kontrol sesuai, dan gangguan nitrit telah disingkirkan.
 
 1. Sampel asli + NaOH, dihangatkan: kertas lakmus merah tidak berubah.
 2. HCl encer dingin: sedikit endapan putih. Endapan larut **seluruhnya** dalam air panas; larutan panasnya + K₂CrO₄ memberi endapan kuning.
 3. H₂S dalam HCl 0,3 M: sedikit endapan hitam. Endapan tidak larut dalam amonium polisulfida; larut dalam HNO₃ panas tanpa sisa; setelah diberi H₂SO₄ dan diuapkan, terbentuk endapan putih. Larutan sisanya + NH₃ berlebih: tidak ada endapan, tidak berwarna; uji kadmium negatif.
 4. NH₄Cl, NH₃, tioasetamida: endapan putih seperti agar-agar. Dengan NaOH + H₂O₂ tidak ada endapan dan larutannya tidak berwarna. Setelah diasamkan lalu diberi NH₃: endapan putih yang menjadi merah dengan aluminon. Uji seng negatif.
 5. (NH₄)₂CO₃: endapan putih. Dalam asam asetat + K₂CrO₄: tidak ada endapan. Dengan (NH₄)₂SO₄: endapan putih yang memberi nyala merah tua. Amonium oksalat pada larutan sisa: tidak ada endapan.
-6. Uji magnesium negatif. Nyala sampel asli: kuning lemah, sama dengan blanko; tidak ada warna lila melalui kaca kobalt.
+6. Uji magnesium negatif. Nyala sampel asli: kuning lemah, sama dengan blangko; tidak ada warna lila melalui kaca kobalt.
 7. Anion: BaCl₂ tidak memberi endapan; AgNO₃/HNO₃ tidak memberi endapan; uji cincin cokelat positif.
 
 Tentukan kation dan anion yang terdeteksi, dan periksa kesesuaiannya.
@@ -160,7 +160,7 @@ Tentukan kation dan anion yang terdeteksi, dan periksa kesesuaiannya.
 
 Di tahap ketiga, endapan hitam menghasilkan fraksi yang memberi sulfat putih, sesuai dengan timbal yang masih terlarut setelah tahap kedua; jadi dua endapan berbeda dijelaskan oleh ion yang sama (Contoh 6.5). Tidak ada bukti positif untuk Bi, Cu, atau Cd dalam fraksi yang diuji. Bila fraksi polisulfida tidak diuji lebih lanjut, jejak As, Sb, atau Sn tidak dapat disingkirkan hanya dari warna padatan.
 
-Pada tahap keempat, endapan putih yang larut dalam basa berlebih dan memberi respons merah dengan aluminon mendukung Al³⁺, sedangkan uji seng negatif; warna putih saja belum cukup untuk menyingkirkan semua ion lain pada kadar renik. Di tahap kelima, endapan sulfat putih dan nyala merah tua saling mendukung identifikasi Sr²⁺, sedangkan barium dan kalsium tidak terdeteksi. Tahap keenam tidak mendeteksi magnesium atau kalium, dan nyala kuning yang sama dengan blanko belum menjadi bukti natrium dalam sampel.
+Pada tahap keempat, endapan putih yang larut dalam basa berlebih dan memberi respons merah dengan aluminon mendukung Al³⁺, sedangkan uji seng negatif; warna putih saja belum cukup untuk menyingkirkan semua ion lain pada kadar renik. Di tahap kelima, endapan sulfat putih dan nyala merah tua saling mendukung identifikasi Sr²⁺, sedangkan barium dan kalsium tidak terdeteksi. Tahap keenam tidak mendeteksi magnesium atau kalium, dan nyala kuning yang sama dengan blangko belum menjadi bukti natrium dalam sampel.
 
 *Anion.* Uji barium tidak menunjukkan sulfat; pada pH 3, protonasi membuat hasil negatif ini kurang informatif untuk karbonat dan fosfat. Uji perak tidak menunjukkan klorida, bromida, atau iodida. Setelah gangguan nitrit diperiksa, cincin cokelat mendukung adanya nitrat.
 

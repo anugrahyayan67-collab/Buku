@@ -53,12 +53,12 @@ Sampel 1,0 × 10⁻³ M mengandung nikel sekitar 18 kali kadar batas, sehingga b
 
 Gagasan uji bintik hidup terus dalam **kertas uji** dan **kit lapangan**, yaitu strip kertas atau plastik yang sudah diresapi pereaksi, dicelupkan ke sampel, lalu warnanya dibandingkan dengan bagan. Kertas pH adalah contoh yang paling akrab. Strip nitrit memakai reaksi Griess (nitrit membentuk garam diazonium dengan sulfanilamida, yang lalu bergabung dengan pereaksi kedua menjadi zat warna azo merah muda), dan strip lain mengukur kesadahan, besi, klorin bebas, atau nitrat. Hasilnya **semikuantitatif**: tidak sekadar "ada atau tidak", tetapi "sekitar 10, 25, atau 50 mg/L".
 
-Ambil contoh penyaringan awal arsen dalam air tanah, yang nilai pedoman sementara WHO-nya 10 µg/L untuk air minum. Sebagian kit lapangan memakai prinsip Gutzeit, yaitu mengubah arsen menjadi arsina (gas yang sangat beracun) yang bereaksi pada kertas indikator. Contoh berikut hanya memakai data massa dan respons kit; pertanyaan analitiknya ialah apakah arsen pada kadar sasaran menghasilkan noda yang dapat dibedakan dari blanko.
+Ambil contoh penyaringan awal arsen dalam air tanah, yang nilai pedoman sementara WHO-nya 10 µg/L untuk air minum. Sebagian kit lapangan memakai prinsip Gutzeit, yaitu mengubah arsen menjadi arsina (gas yang sangat beracun) yang bereaksi pada kertas indikator. Contoh berikut hanya memakai data massa dan respons kit; pertanyaan analitiknya ialah apakah arsen pada kadar sasaran menghasilkan noda yang dapat dibedakan dari blangko.
 
 ::: {.contoh}
 **Contoh 6.14 · Seberapa peka kit arsen harus dibuat?**
 
-Kit lapangan memakai 50 mL sampel air. (a) Berapa mikrogram arsen yang terkandung bila kadar arsen tepat sama dengan pedoman WHO, 10 µg/L? (b) Jika noda pada kertas baru dapat dibedakan dari blanko untuk 0,5 µg arsen, dan hanya 80 % arsen dalam sampel berhasil diubah menjadi arsina dan sampai ke kertas, berapa kadar arsen terendah yang memberi hasil positif?
+Kit lapangan memakai 50 mL sampel air. (a) Berapa mikrogram arsen yang terkandung bila kadar arsen tepat sama dengan pedoman WHO, 10 µg/L? (b) Jika noda pada kertas baru dapat dibedakan dari blangko untuk 0,5 µg arsen, dan hanya 80 % arsen dalam sampel berhasil diubah menjadi arsina dan sampai ke kertas, berapa kadar arsen terendah yang memberi hasil positif?
 
 **Perkiraan.** Pada kadar 10 µg/L, sampel 50 mL mengandung 0,5 µg arsen, tepat cukup untuk noda terkecil yang masih terbaca bila seluruh arsen sampai ke kertas. Bila seperlimanya hilang, hanya 0,4 µg yang sampai, sehingga ambang deteksi kit akan lebih tinggi daripada 10 µg/L.
 
@@ -76,7 +76,7 @@ Setiap uji kualitatif dapat salah dengan dua cara:
 - Hasil **positif palsu** muncul bila uji positif padahal ion yang dicari tidak ada pada kadar di atas batas. Penyebabnya antara lain pereaksi tercemar, ion lain yang bereaksi serupa, atau "positif" yang sebenarnya berasal dari blangko (natrium dalam uji nyala adalah contoh klasik).
 - Hasil **negatif palsu** muncul bila uji negatif padahal ionnya ada. Penyebabnya antara lain kadar di bawah batas deteksi, kondisi yang salah (pH, suhu), ion lain yang menopengi, pereaksi rusak, atau ion yang "hilang" ke golongan lain (timbal di golongan I, magnesium di golongan IV).
 
-Blanko menangkap positif palsu dari sinyal latar, dan kontrol positif menangkap negatif palsu karena uji yang tidak bekerja. Untuk memperkuat identifikasi, pilih pengukuran kedua yang gangguannya berbeda. Dugaan nikel dari endapan merah dengan dimetilglioksim, misalnya, dapat diperiksa dengan spektrometri serapan atom pada garis nikel, memakai blanko dan standar yang sesuai. Bila kedua hasil berbeda, telusuri dahulu apakah keduanya berasal dari bagian sampel yang sebanding.
+Blangko menangkap positif palsu dari sinyal latar, dan kontrol positif menangkap negatif palsu karena uji yang tidak bekerja. Untuk memperkuat identifikasi, pilih pengukuran kedua yang gangguannya berbeda. Dugaan nikel dari endapan merah dengan dimetilglioksim, misalnya, dapat diperiksa dengan spektrometri serapan atom pada garis nikel, memakai blangko dan standar yang sesuai. Bila kedua hasil berbeda, telusuri dahulu apakah keduanya berasal dari bagian sampel yang sebanding.
 
 ### Tempat analisis kualitatif hari ini
 
@@ -92,7 +92,7 @@ Mengapa skema klasik tetap diajarkan? Ada tiga alasan kuat. Pertama, skema ini a
 
 ## Menuju bab berikutnya
 
-Kembali ke tiga tabung di awal bab. Kontrol positif yang merah menunjukkan bahwa pereaksi bekerja terhadap Fe³⁺, tetapi warna air sumur tidak dapat dibedakan dari blanko. Laporan yang tepat untuk pengamatan itu ialah “respons sampel setara dengan blanko, sehingga keberadaan Fe³⁺ belum dapat dipastikan”. Setelah sumber warna latar ditelusuri, analis dapat mengulang pengukuran dan menguji perolehan kembali pada sampel.
+Kembali ke tiga tabung di awal bab. Kontrol positif yang merah menunjukkan bahwa pereaksi bekerja terhadap Fe³⁺, tetapi warna air sumur tidak dapat dibedakan dari blangko. Laporan yang tepat untuk pengamatan itu ialah “respons sampel setara dengan blangko, sehingga keberadaan Fe³⁺ belum dapat dipastikan”. Setelah sumber warna latar ditelusuri, analis dapat mengulang pengukuran dan menguji perolehan kembali pada sampel.
 
 Sekalipun identitas suatu ion sudah dipastikan, kadarnya belum diketahui. Di sinilah pengetahuan tentang pemisahan berguna lagi, kali ini untuk memakai massa padatan sebagai ukuran jumlah zat dalam sampel.
 

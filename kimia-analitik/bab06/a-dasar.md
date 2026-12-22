@@ -28,7 +28,7 @@ Saat membaca setiap skema, catat dua hal berdampingan, yaitu apa yang tertahan d
 
 Setelah mempelajari bab ini, kamu mampu:
 
-1. menjelaskan perbedaan pereaksi selektif, spesifik, dan pereaksi golongan, serta peran blanko dan kontrol positif dalam uji kualitatif;
+1. menjelaskan perbedaan pereaksi selektif, spesifik, dan pereaksi golongan, serta peran blangko dan kontrol positif dalam uji kualitatif;
 2. bekerja dengan teknik semimikro (tetes, sentrifus, pencucian) dan menghitung efisiensi pencucian endapan;
 3. menghitung [S²⁻] dalam larutan H₂S jenuh sebagai fungsi pH dan meramalkan sulfida mana yang mengendap pada keasaman tertentu;
 4. menjelaskan urutan golongan kation dalam skema klasik dari sudut pandang *K*sp, pH, dan pembentukan kompleks;
@@ -70,16 +70,16 @@ Tiga istilah perlu dibedakan dengan tegas.
 
 Kunci rancangan skema adalah urutan pereaksi golongan: setiap pereaksi harus mengendapkan golongannya **dan tidak mengendapkan** golongan berikutnya. Syarat kedua sama pentingnya dengan yang pertama dan sering lebih sulit dipenuhi. Sebagian besar "aturan" skema klasik (asam berapa molar, amonium klorida berapa banyak, dipanaskan atau tidak) ternyata ada justru untuk memenuhi syarat kedua ini.
 
-### Blanko, kontrol, dan arti "negatif"
+### Blangko, kontrol, dan arti "negatif"
 
 Kembali ke tiga tabung di awal bab. Tabung sampel baru dapat ditafsirkan setelah kita melihat apa yang terjadi pada dua tabung lainnya.
 
-- **Blanko pereaksi** menjalani tahapan yang sama dengan sampel, dengan air yang sesuai sebagai penggantinya. Warnanya menunjukkan latar yang dapat berasal dari air, pereaksi, wadah atau proses analisis.
+- **Blangko pereaksi** menjalani tahapan yang sama dengan sampel, dengan air yang sesuai sebagai penggantinya. Warnanya menunjukkan latar yang dapat berasal dari air, pereaksi, wadah atau proses analisis.
 - **Kontrol positif** mengandung Fe³⁺ dalam kadar yang diketahui, cukup rendah untuk menguji kepekaan yang kita perlukan. Jika kontrol ini tidak memberi warna merah, kondisi uji harus diperiksa dulu sebelum sampel ditafsirkan.
 
-Blanko yang bersih dan kontrol positif yang berhasil pun belum menjamin segalanya, karena komponen lain dalam sampel dapat berpengaruh. Bila sampel mengandung ligan yang mengikat Fe³⁺, misalnya, kontrol dalam air murni dapat berwarna merah sementara sampel tetap bening meskipun mengandung besi. Untuk menyelidikinya, bandingkan sampel dengan sebagian sampel yang diberi tambahan Fe³⁺ dalam jumlah diketahui. Bila tambahan itu pun gagal memberi respons yang diharapkan, ada alasan untuk mencurigai gangguan matriks.
+Blangko yang bersih dan kontrol positif yang berhasil pun belum menjamin segalanya, karena komponen lain dalam sampel dapat berpengaruh. Bila sampel mengandung ligan yang mengikat Fe³⁺, misalnya, kontrol dalam air murni dapat berwarna merah sementara sampel tetap bening meskipun mengandung besi. Untuk menyelidikinya, bandingkan sampel dengan sebagian sampel yang diberi tambahan Fe³⁺ dalam jumlah diketahui. Bila tambahan itu pun gagal memberi respons yang diharapkan, ada alasan untuk mencurigai gangguan matriks.
 
-Kalimat laporan harus mengikuti kekuatan buktinya. Bila semua pemeriksaan sesuai dan warna khas tidak tampak, tulis “Fe³⁺ tidak terdeteksi dengan uji ini”. Bila blanko sama kuat dengan sampel dan latarnya belum dapat dijelaskan, tulis “hasil belum dapat disimpulkan”. Batas kadar hanya dicantumkan bila kemampuan uji pada matriks tersebut sudah diketahui.
+Kalimat laporan harus mengikuti kekuatan buktinya. Bila semua pemeriksaan sesuai dan warna khas tidak tampak, tulis “Fe³⁺ tidak terdeteksi dengan uji ini”. Bila blangko sama kuat dengan sampel dan latarnya belum dapat dijelaskan, tulis “hasil belum dapat disimpulkan”. Batas kadar hanya dicantumkan bila kemampuan uji pada matriks tersebut sudah diketahui.
 
 ::: {.contoh}
 **Contoh 6.1 · Merancang pemisahan empat kation**

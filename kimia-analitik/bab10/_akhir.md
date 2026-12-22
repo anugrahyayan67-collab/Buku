@@ -6,10 +6,10 @@
 | Kurva titrasi | Selama AgX setimbang dengan larutan ideal, pAg + pX = p*K*sp. Selisih [Ag⁺] − [X⁻] mengikuti (10.2). Dari pAg, cari volume dengan (10.3). Dari potensial, gunakan turunan atau ekstrapolasi bagian linear plot Gran. | 10.2 |
 | Ketajaman | Bandingkan selisih konsentrasi dengan √*K*sp. Pada Contoh 10.9 rentang pAg untuk galat ±0,10 % menyempit dari 4,420–5,325 menjadi 4,819–4,926 setelah kedua larutan diencerkan sepuluh kali. | 10.3 |
 | Campuran halida | Bandingkan *K*sp/[X⁻] untuk menentukan pengendapan pertama. Selisih volume kumulatif memberi jumlah komponen kedua bila pemisahan memadai. Jika dua tahap tumpang tindih, pertimbangkan kombinasi mol dan massa endapan. | 10.4 |
-| Mohr | Ag₂CrO₄ mulai terbentuk saat [Ag⁺]²[CrO₄²⁻] mencapai *K*sp. Protonasi mengurangi kromat bebas. NH₃ mengikat Ag⁺. Periksa pH, blanko dan kesesuaian warna pada baku. | 10.5 |
+| Mohr | Ag₂CrO₄ mulai terbentuk saat [Ag⁺]²[CrO₄²⁻] mencapai *K*sp. Protonasi mengurangi kromat bebas. NH₃ mengikat Ag⁺. Periksa pH, blangko dan kesesuaian warna pada baku. | 10.5 |
 | Volhard | Tiosianat mengendapkan perak dan menghasilkan kompleks merah dengan Fe³⁺ dalam asam. Pada titrasi balik klorida, pisahkan AgCl agar tidak mengonsumsi SCN⁻. Hitung jumlah klorida dari perak awal dikurangi perak sisa. | 10.6 |
 | Fajans | Anion zat warna teradsorpsi pada permukaan yang kaya Ag⁺. Perhatikan pH, luas permukaan dan persaingan adsorpsi. Titik muatan nol dan titik akhir warna tidak harus tepat berimpit dengan ekuivalen. | 10.7 |
-| Pelaporan hasil | Periksa volume blanko dan faktor alikuot. Bedakan klorida, halida yang dilaporkan sebagai klorida, kadar setara NaCl dan klorinitas konvensional. | 10.8 |
+| Pelaporan hasil | Periksa volume blangko dan faktor alikuot. Bedakan klorida, halida yang dilaporkan sebagai klorida, kadar setara NaCl dan klorinitas konvensional. | 10.8 |
 
 **Jawaban kuis cepat**
 
@@ -63,7 +63,7 @@
 ## Subbab 10.5: Metode Mohr
 
 18. Pada kadar kromat yang digunakan di Contoh 10.12, mengapa AgCl mengendap lebih dahulu? Kapan Ag₂CrO₄ mulai terbentuk?
-19. Apa keuntungan dan kelemahan mengurangi konsentrasi kromat di bawah nilai yang membuat pengendapan dimulai tepat pada ekuivalen? Apa yang dikoreksi dengan blanko?
+19. Apa keuntungan dan kelemahan mengurangi konsentrasi kromat di bawah nilai yang membuat pengendapan dimulai tepat pada ekuivalen? Apa yang dikoreksi dengan blangko?
 20. Apa yang terjadi pada titrasi Mohr dalam larutan yang terlalu asam dan yang terlalu basa?
 21. Mengapa batas atas pH metode Mohr bergantung pada ada atau tidaknya garam amonium dalam sampel?
 

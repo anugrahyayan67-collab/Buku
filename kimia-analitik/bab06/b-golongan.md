@@ -46,7 +46,7 @@ Kekuatan buku Fresenius bukan pada penemuan reaksi baru; sebagian besar reaksiny
 ::: {.contoh}
 **Contoh 6.4 · Membaca skema sebagai pohon keputusan**
 
-Sebuah sampel mungkin mengandung Ag⁺, Cu²⁺, Zn²⁺, Ca²⁺, dan Na⁺. Pada tahap klorida tidak terlihat endapan, di tahap sulfida asam terbentuk endapan hitam, setelah padatan dipisahkan tahap golongan III tidak menghasilkan endapan, dan pada tahap karbonat muncul endapan putih. Anggap blanko bersih dan kontrol berhasil. Kelompokkan setiap ion menurut bukti yang tersedia dan tentukan uji apa yang masih diperlukan.
+Sebuah sampel mungkin mengandung Ag⁺, Cu²⁺, Zn²⁺, Ca²⁺, dan Na⁺. Pada tahap klorida tidak terlihat endapan, di tahap sulfida asam terbentuk endapan hitam, setelah padatan dipisahkan tahap golongan III tidak menghasilkan endapan, dan pada tahap karbonat muncul endapan putih. Anggap blangko bersih dan kontrol berhasil. Kelompokkan setiap ion menurut bukti yang tersedia dan tentukan uji apa yang masih diperlukan.
 
 **Rencana.** Ikuti pohon golongan, dan pada setiap cabang tanyakan ion mana dari daftar yang akan mengendap di sana.
 

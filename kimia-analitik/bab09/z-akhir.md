@@ -12,7 +12,7 @@
 | Campuran karbonat | Ukur kedua volume sejak awal. Bandingkan *V*F dengan ½*V*J untuk mengenali komponen formal. Selisih *V*J − *V*F adalah volume tahap kedua. | 9.8 |
 | Larutan baku | Bakukan HCl dengan baku seperti Tris dan NaOH dengan KHP. CO₂ mengubah sebagian OH⁻ menjadi karbonat sehingga kapasitas yang terukur dapat bergantung pada titik akhir. | 9.9 |
 | Penerapan | Pada Kjeldahl, ubah jumlah amonia menjadi massa N sebelum memilih faktor protein. Pada keasaman dan alkalinitas, cantumkan titik akhir serta zat acuan pelaporan. | 9.10 |
-| Pelarut bukan air | Pelarut memengaruhi transfer proton dan respons indikator. Periksa kadar air, blanko dan suhu saat memakai hasil pembakuan. | 9.11 |
+| Pelarut bukan air | Pelarut memengaruhi transfer proton dan respons indikator. Periksa kadar air, blangko dan suhu saat memakai hasil pembakuan. | 9.11 |
 
 **Jawaban kuis cepat**
 
@@ -34,7 +34,7 @@
 
 **9.9** (a) Pembentukan 0,00250 M karbonat memakai 0,00500 M OH⁻. Tambahkan satu atau dua kali konsentrasi karbonat ke sisa 0,0950 M OH⁻. Hasilnya 0,0975 dan 0,1000 mol H⁺ per liter. (b) Pendidihan mengurangi CO₂ terlarut. Selama pendinginan, lindungi air dari penyerapan kembali CO₂.
 
-**9.10** (a) Setelah blanko dikurangkan, 13,10 mL HCl mewakili 1,310 mmol N atau 18,35 mg. Dalam 1,000 g tepung kadarnya 1,835 % N. Faktor 5,70 memberi 10,46 % protein kasar. Faktor 6,25 memberi 11,47 %, lebih tinggi sekitar 1,01 poin persentase. (b) Dari 5,000 mmol HCl, sebanyak 3,240 mmol tersisa. Selisih 1,760 mmol setara dengan 24,65 mg N.
+**9.10** (a) Setelah blangko dikurangkan, 13,10 mL HCl mewakili 1,310 mmol N atau 18,35 mg. Dalam 1,000 g tepung kadarnya 1,835 % N. Faktor 5,70 memberi 10,46 % protein kasar. Faktor 6,25 memberi 11,47 %, lebih tinggi sekitar 1,01 poin persentase. (b) Dari 5,000 mmol HCl, sebanyak 3,240 mmol tersisa. Selisih 1,760 mmol setara dengan 24,65 mg N.
 
 **9.11** (a) Dari 300,0/204,22 = 1,469 mmol KHP diperoleh 0,10131 M pada 20 °C. Volume bertambah dengan faktor 1,0088 sehingga konsentrasi pada 28 °C menjadi 0,10043 M. (b) Dalam air encer, keduanya menyerahkan proton hampir seluruhnya kepada air. Asam asetat lebih lemah sebagai penerima proton sehingga perbedaan kesetimbangan kedua asam lebih mudah tampak.
 
@@ -235,9 +235,9 @@ Gunakan massa atom pada Lampiran A dan p*K*a pada Lampiran C, kecuali bila soal 
 
 ## Subbab 9.10: Penerapan: nitrogen, asam makanan, dan alkalinitas air
 
-**55.** Sebanyak 0,2500 g pakan ternak dianalisis dengan Kjeldahl (penangkap asam borat) dan memerlukan 21,35 mL HCl 0,0500 M; blanko 0,12 mL. Hitung % N dan % protein kasar (faktor 6,25). Gunakan 14,007 g/mol untuk N. Laporkan empat angka penting untuk perbandingan hasil hitung.
+**55.** Sebanyak 0,2500 g pakan ternak dianalisis dengan Kjeldahl (penangkap asam borat) dan memerlukan 21,35 mL HCl 0,0500 M; blangko 0,12 mL. Hitung % N dan % protein kasar (faktor 6,25). Gunakan 14,007 g/mol untuk N. Laporkan empat angka penting untuk perbandingan hasil hitung.
 
-**56.** Amonia dari 0,8000 g sampel ditangkap dalam 50,00 mL HCl 0,1000 M; sisa asam memerlukan 28,70 mL NaOH 0,1000 M. Hitung % N. Anggap blanko telah dikoreksi dan gunakan 14,007 g/mol untuk N.
+**56.** Amonia dari 0,8000 g sampel ditangkap dalam 50,00 mL HCl 0,1000 M; sisa asam memerlukan 28,70 mL NaOH 0,1000 M. Hitung % N. Anggap blangko telah dikoreksi dan gunakan 14,007 g/mol untuk N.
 
 **57.** [P] Dua sampel mengandung sumber nitrogen nonprotein yang berbeda, yakni 1,00 g urea atau 1,00 g melamin per 100 g sampel. Hitung kontribusi tiap senyawa terhadap pembacaan protein kasar jika seluruh nitrogennya terukur. Gunakan faktor 6,25 dan massa molar N, urea dan melamin berturut-turut 14,007, 60,06 dan 126,12 g/mol.
 
@@ -253,9 +253,9 @@ Gunakan massa atom pada Lampiran A dan p*K*a pada Lampiran C, kecuali bila soal 
 
 **62.** Basa B dititrasi dengan HCl dalam air. Pada ekuivalen, konsentrasi formal total B dan BH⁺ adalah 0,0500 M. Jika p*K*a BH⁺ = 4,00, berapa fraksi B bebas? Uji syarat bahwa fraksi bebas harus di bawah 0,1 %. Apakah fraksi itu langsung menyatakan galat volume?
 
-**63.** [P] Sebanyak 0,2856 g KHP dititrasi dengan HClO₄ dalam asam asetat glasial sampai 13,92 mL (kristal violet) pada 22 °C. Hitung konsentrasinya, lalu konsentrasinya pada 27 °C (koefisien muai 0,0011 per °C). Gunakan massa molar KHP 204,22 g/mol, anggap blanko sudah dikoreksi dan simpan lima angka penting untuk membandingkan suhu.
+**63.** [P] Sebanyak 0,2856 g KHP dititrasi dengan HClO₄ dalam asam asetat glasial sampai 13,92 mL (kristal violet) pada 22 °C. Hitung konsentrasinya, lalu konsentrasinya pada 27 °C (koefisien muai 0,0011 per °C). Gunakan massa molar KHP 204,22 g/mol, anggap blangko sudah dikoreksi dan simpan lima angka penting untuk membandingkan suhu.
 
-**64.** Sampel obat 0,3420 g mengandung basa bebas bermassa molar 347,4 g/mol dengan satu gugus yang menerima proton. Diperlukan 9,77 mL HClO₄ 0,1003 M dalam asam asetat glasial sesudah koreksi blanko. Jika komponen lain tidak bereaksi, hitung kemurniannya.
+**64.** Sampel obat 0,3420 g mengandung basa bebas bermassa molar 347,4 g/mol dengan satu gugus yang menerima proton. Diperlukan 9,77 mL HClO₄ 0,1003 M dalam asam asetat glasial sesudah koreksi blangko. Jika komponen lain tidak bereaksi, hitung kemurniannya.
 
 **65.** Dapatkah urutan kekuatan HClO₄, HCl, H₂SO₄, HBr dan HNO₃ dalam asam asetat glasial ditentukan hanya dari perilakunya dalam air encer? Tinjau pelepasan proton pertama.
 
@@ -301,7 +301,7 @@ Gunakan massa atom pada Lampiran A dan p*K*a pada Lampiran C, kecuali bila soal 
 | 30 | Di dekat corak kelabu, perubahan kecil pada komposisi warna mudah terlihat. Kontras ini membantu mata mengenali titik akhir tanpa mengubah kemiringan kurva titrasi. | 64 | 99,54 % sebelum pembulatan akhir atau 99,5 % sesuai volume titran |
 | 31 | 1,99 mL; 6,22 mL; 10,78 mL; 12,50 mL | 65 | Tidak. Air meratakan asam kuat menjadi H₃O⁺. Untuk mengurutkannya diperlukan data dalam pelarut yang sama dengan memperhatikan solvasi dan pasangan ion. |
 | 32 | 3,702 mL; 12,493 mL; 24,858 mL; 25,050 mL | 66 | Air ikut menerima proton dan mengubah medium. Asetilasi dapat mengubah amina menjadi amida yang jauh lebih lemah sebagai basa sehingga hasil dapat terlalu rendah. |
-| 33 | [Na⁺] + [H⁺] = [OH⁻] + [HA⁻] + 2[A²⁻]. Kalikan dengan volume total. Dengan Δ = [H⁺] − [OH⁻] diperoleh *V* = *V*a(*C*a *n̄* − Δ)/(*C*b + Δ). | 67 | Dalam air K ≈ 10⁴ untuk reaksi dengan OH⁻. Dalam pelarut lain solvasi dan kesetimbangan transfer proton berubah. Uji ketajaman titik akhir, blanko, pengaruh air dan perolehan kembali dalam medium tersebut. |
+| 33 | [Na⁺] + [H⁺] = [OH⁻] + [HA⁻] + 2[A²⁻]. Kalikan dengan volume total. Dengan Δ = [H⁺] − [OH⁻] diperoleh *V* = *V*a(*C*a *n̄* − Δ)/(*C*b + Δ). | 67 | Dalam air K ≈ 10⁴ untuk reaksi dengan OH⁻. Dalam pelarut lain solvasi dan kesetimbangan transfer proton berubah. Uji ketajaman titik akhir, blangko, pengaruh air dan perolehan kembali dalam medium tersebut. |
 | 34 | 9,11, 12,34, 18,74 dan 25,00 mL. Volume formal 12,50 dan 25,00 mL. Di sekitar 12,50 mL, ionisasi asam asetat mengaburkan perubahan akibat habisnya kelebihan HCl. |  |  |
 :::
 

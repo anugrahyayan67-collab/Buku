@@ -26,8 +26,8 @@ Kita mulai dengan cuka dapur, lalu mengikuti cara analis memilih reaksi, memasti
 
 Setelah mempelajari bab ini, kamu mampu:
 
-1. menjelaskan istilah dasar titrimetri (titran, analit, titik ekuivalen, titik akhir, galat titrasi, blanko) dan menghitung kadar dari data titrasi langsung;
-2. menghitung galat titrasi dari ketidakpastian pembacaan buret, blanko indikator, dan pH titik akhir;
+1. menjelaskan istilah dasar titrimetri (titran, analit, titik ekuivalen, titik akhir, galat titrasi, blangko) dan menghitung kadar dari data titrasi langsung;
+2. menghitung galat titrasi dari ketidakpastian pembacaan buret, blangko indikator, dan pH titik akhir;
 3. menurunkan syarat kelengkapan reaksi titrasi dan menilai apakah sebuah reaksi layak dititrasi;
 4. memilih baku primer, membakukan larutan, dan merambatkan ketidakpastian ke konsentrasi larutan baku sekunder;
 5. memakai mol, titer, berat faktor, dan normalitas dalam perhitungan volumetri;
@@ -122,7 +122,7 @@ Bila tanda muncul terlalu awal, selisih ini negatif; bila ekuivalensi terlewati,
 Galat titrasi mempunyai empat sumber utama.
 
 1. **Galat kimia titik akhir.** Indikator berubah warna pada keadaan larutan tertentu (misalnya pH 8–10 untuk fenolftalein), yang belum tentu sama dengan keadaan di titik ekuivalen. Galat ini sistematik dan dapat dihitung (Contoh 8.4, dan lebih rinci di Bab 9).
-2. **Indikator ikut menghabiskan titran.** Indikator sendiri adalah asam atau basa lemah (atau pereduksi, atau pengompleks) yang ikut bereaksi. Jumlahnya kecil tetapi tidak selalu dapat diabaikan, dan dapat dikoreksi dengan **titrasi blanko**, yaitu titrasi tanpa analit dengan volume larutan dan jumlah indikator yang sama.
+2. **Indikator ikut menghabiskan titran.** Indikator sendiri adalah asam atau basa lemah (atau pereduksi, atau pengompleks) yang ikut bereaksi. Jumlahnya kecil tetapi tidak selalu dapat diabaikan, dan dapat dikoreksi dengan **titrasi blangko**, yaitu titrasi tanpa analit dengan volume larutan dan jumlah indikator yang sama.
 3. **Pengamatan visual.** Mata memerlukan perubahan warna tertentu sebelum "melihat" titik akhir, sehingga analis yang menunggu warna kuat menambah titran berlebih secara sistematik.
 4. **Ketidakpastian pembacaan volume.** Pembacaan meniskus bervariasi dari satu pengamatan ke pengamatan lain. Variasi acak ini perlu dibedakan dari penyimpangan tetap akibat kalibrasi buret. Contoh 8.2 membahas sumbangan dua pembacaan yang independen.
 
@@ -150,9 +150,9 @@ Pada 25,00 mL, nilai relatifnya 0,02828/25,00 × 100 % ≈ 0,11 %. Keempat volum
 :::
 
 ::: {.contoh}
-**Contoh 8.3 · Blanko indikator**
+**Contoh 8.3 · Blangko indikator**
 
-Titrasi sampel memerlukan 24,56 mL titran. Titrasi blanko (air suling dengan volume dan jumlah indikator yang sama) memerlukan 0,04 mL sampai warna yang sama. Berapa volume yang dipakai untuk perhitungan, dan berapa galatnya bila blanko diabaikan?
+Titrasi sampel memerlukan 24,56 mL titran. Titrasi blangko (air suling dengan volume dan jumlah indikator yang sama) memerlukan 0,04 mL sampai warna yang sama. Berapa volume yang dipakai untuk perhitungan, dan berapa galatnya bila blangko diabaikan?
 
 **Perkiraan.** Sebagian kecil titran habis untuk mencapai warna indikator, jadi volume yang mewakili reaksi dengan analit sedikit di bawah 24,56 mL.
 
@@ -160,7 +160,7 @@ Titrasi sampel memerlukan 24,56 mL titran. Titrasi blanko (air suling dengan vol
 
 Bila seluruh titran dianggap bereaksi dengan analit, volume terhitung 0,04 mL terlalu banyak, dan hasil analisis terlalu tinggi sebesar 0,04/24,52 × 100 = 0,16 %.
 
-**Memahami hasil.** Mengurangkan 0,04 mL masuk akal hanya bila kebutuhan tambahan yang sama juga terjadi pada sampel, artinya jumlah indikator, volume akhir, pereaksi, dan kriteria warna harus sebanding. Bila sampel memiliki daya penyangga yang jauh berbeda, blanko air saja belum tentu meniru pengaruh matriks.
+**Memahami hasil.** Mengurangkan 0,04 mL masuk akal hanya bila kebutuhan tambahan yang sama juga terjadi pada sampel, artinya jumlah indikator, volume akhir, pereaksi, dan kriteria warna harus sebanding. Bila sampel memiliki daya penyangga yang jauh berbeda, blangko air saja belum tentu meniru pengaruh matriks.
 :::
 
 ### Galat kimia: pH titik akhir yang tidak tepat di titik ekuivalen
@@ -192,7 +192,7 @@ Pada 0,010 M dan pH 5 diperoleh 49,900 mL, jadi galatnya 49,900 − 50,00 ≈ �
 :::
 
 ::: {.awas}
-**Titik akhir yang "tepat" bukan titik akhir yang "terlihat jelas".** Fenolftalein berubah dari tidak berwarna ke merah muda samar sekitar pH 8,2, lalu menjadi merah tua sekitar pH 10. Analis yang berhenti pada merah muda samar yang bertahan sekitar 30 detik bekerja dekat titik ekuivalen; analis yang menunggu merah muda yang "meyakinkan" sudah menambahkan titran berlebih, sering 0,05–0,1 mL. Bila larutan baku dibakukan dengan satu kebiasaan lalu dipakai dengan kebiasaan lain, galatnya tidak saling meniadakan. Konsistensi warna titik akhir antara pembakuan, blanko, dan sampel lebih penting daripada warna mana yang dipilih.
+**Titik akhir yang "tepat" bukan titik akhir yang "terlihat jelas".** Fenolftalein berubah dari tidak berwarna ke merah muda samar sekitar pH 8,2, lalu menjadi merah tua sekitar pH 10. Analis yang berhenti pada merah muda samar yang bertahan sekitar 30 detik bekerja dekat titik ekuivalen; analis yang menunggu merah muda yang "meyakinkan" sudah menambahkan titran berlebih, sering 0,05–0,1 mL. Bila larutan baku dibakukan dengan satu kebiasaan lalu dipakai dengan kebiasaan lain, galatnya tidak saling meniadakan. Konsistensi warna titik akhir antara pembakuan, blangko, dan sampel lebih penting daripada warna mana yang dipilih.
 :::
 
 ::: {.kuis}

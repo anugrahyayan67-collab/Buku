@@ -3,7 +3,7 @@
 | Gagasan | Isi pokok | Subbab |
 |---|---|---|
 | Gagasan | Pada ekuivalensi, mol analit sama dengan mol titran dikalikan rasio koefisien analit terhadap titran. | 8.1 |
-| Titik akhir | Galat volume = volume titik akhir dikurangi volume ekuivalen. Bedakan bias dari ketidakpastian pembacaan. Periksa juga apakah blanko mewakili keadaan sampel. | 8.2 |
+| Titik akhir | Galat volume = volume titik akhir dikurangi volume ekuivalen. Bedakan bias dari ketidakpastian pembacaan. Periksa juga apakah blangko mewakili keadaan sampel. | 8.2 |
 | Syarat reaksi | Stoikiometri diketahui, reaksi cukup cepat dan lengkap, serta titik akhir dapat dikenali. Untuk reaksi 1 ∶ 1 dengan produk terlarut, *K* = (1 − *f*)/(*f*²*C*) dalam model konsentrasi. | 8.3 |
 | Larutan baku | Baku primer harus murni, stabil, bebas hidrat yang tidak pasti, dan bermassa molar besar; contohnya KHP, Na₂CO₃, Tris, dan boraks. NaOH higroskopis dan menyerap CO₂ sehingga harus dibakukan. Setiap mata rantai pembakuan menambah ketidakpastian (NaOH 0,115 %, HCl lewat NaOH 0,20 %). | 8.4 |
 | Perhitungan | Perhitungan selalu melewati mol. Titer menyatakan mg analit per mL titran, dan massa sampel yang disesuaikan (berat faktor) membuat bacaan mL langsung sama dengan persen. Normalitas bergantung pada reaksinya: KMnO₄ 0,02 M adalah 0,10 *N* dalam asam, tetapi 0,06 *N* dalam larutan netral. | 8.5 |
@@ -44,7 +44,7 @@
 
 4. Jelaskan dengan contohmu sendiri perbedaan titik ekuivalen dan titik akhir.
 5. Sebutkan tiga sumber galat titrasi dan tandai mana yang acak dan mana yang sistematik.
-6. Mengapa blanko indikator hanya sah bila dikerjakan dengan volume, jumlah indikator, dan warna akhir yang sama dengan sampel?
+6. Mengapa blangko indikator hanya sah bila dikerjakan dengan volume, jumlah indikator, dan warna akhir yang sama dengan sampel?
 
 ## Subbab 8.3: Syarat reaksi titrasi
 
@@ -68,7 +68,7 @@
 ## Subbab 8.6: Titrasi langsung, balik, tidak langsung, dan penggantian
 
 17. Sebutkan keadaan yang membuat titrasi balik lebih baik daripada titrasi langsung.
-18. Mengapa titrasi balik memerlukan blanko, dan apa saja yang ditangkap blanko itu?
+18. Mengapa titrasi balik memerlukan blangko, dan apa saja yang ditangkap blangko itu?
 19. Jelaskan prinsip titrasi penggantian dengan contoh, dan sebutkan syarat kestabilan yang harus dipenuhi.
 20. Mengapa titrasi balik hampir selalu sedikit kurang teliti daripada titrasi langsung, dan bagaimana kelebihan pereaksi memengaruhinya?
 
@@ -112,9 +112,9 @@ Pada batas atas, 45 mL HCl menetralkan 2,25 mmol Na₂CO₃. Ini setara dengan 2
 
 **Soal {{galat}}.** (a) Pada pH 9, kelebihan bersih OH⁻ adalah 10⁻⁵ − 10⁻⁹ M. Gunakan cara Contoh 8.4 dengan volume awal 25,00 mL. Titik akhir dicapai pada 25,050 mL. Selisih 0,050 mL terhadap 25,00 mL memberi bias +0,20 %.
 
-(b) Selain kelebihan untuk mencapai pH 9, soal menyebut konsumsi tambahan sebesar 0,030 mL. Selisih totalnya menjadi 0,080 mL atau **+0,32 %**. Dalam percobaan, pastikan blanko belum mencakup kelebihan basa untuk mencapai pH akhir. Kalau sudah, bias yang sama akan terhitung dua kali.
+(b) Selain kelebihan untuk mencapai pH 9, soal menyebut konsumsi tambahan sebesar 0,030 mL. Selisih totalnya menjadi 0,080 mL atau **+0,32 %**. Dalam percobaan, pastikan blangko belum mencakup kelebihan basa untuk mencapai pH akhir. Kalau sudah, bias yang sama akan terhitung dua kali.
 
-(c) Ketidakpastian baku relatif pembacaan adalah 0,028/25,00 × 100 % = 0,112 %. (d) Kedua bias dapat diperkecil dengan mengoreksi konsumsi blanko dan memilih indikator yang berubah warna lebih dekat ke pH 7. Ketidakpastian pembacaan berbeda sifatnya. Ia tidak memiliki arah tertentu sehingga tidak dapat dikoreksi, hanya dapat dikurangi.
+(c) Ketidakpastian baku relatif pembacaan adalah 0,028/25,00 × 100 % = 0,112 %. (d) Kedua bias dapat diperkecil dengan mengoreksi konsumsi blangko dan memilih indikator yang berubah warna lebih dekat ke pH 7. Ketidakpastian pembacaan berbeda sifatnya. Ia tidak memiliki arah tertentu sehingga tidak dapat dikoreksi, hanya dapat dikurangi.
 
 *Cara berpikir:* pisahkan galat sistematik dari galat acak, lalu perbaiki yang terbesar lebih dahulu. Galat sistematik tidak terlihat dari keterulangan. Tiga titrasi yang hasilnya sangat berdekatan pun dapat sama-sama salah 0,3 %.
 

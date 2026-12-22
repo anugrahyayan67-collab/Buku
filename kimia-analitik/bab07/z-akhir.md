@@ -369,7 +369,7 @@ Penyelesaian memberi 0,300096 g CaCO₃ dan 0,199904 g MgCO₃. Kadarnya masing-
 
 (c) Pada 10 mg/L, 0,200 L hanya menyediakan 2 mg sulfat, setara dengan 4,859 mg BaSO₄. Batas 0,25 mg yang sama kini mendekati **5,15 %**. Penurunan konsentrasi tiga puluh kali lipat membuat batas galat relatif membesar tiga puluh kali lipat.
 
-*Cara berpikir.* Bandingkan batas itu dengan selisih terkecil yang ingin dideteksi antarmetode. Dua sumber galat ini saja sudah dapat menutupi perbedaan 1 % pada sampel encer. Pada sampel pekat, periksa pula blanko, kemurnian, perolehan kembali dan keterulangan sebelum memakai hasil sebagai acuan. Lima sampel di sekitar satu konsentrasi hanya menguji sebagian rentang metode.
+*Cara berpikir.* Bandingkan batas itu dengan selisih terkecil yang ingin dideteksi antarmetode. Dua sumber galat ini saja sudah dapat menutupi perbedaan 1 % pada sampel encer. Pada sampel pekat, periksa pula blangko, kemurnian, perolehan kembali dan keterulangan sebelum memakai hasil sebagai acuan. Lima sampel di sekitar satu konsentrasi hanya menguji sebagian rentang metode.
 
 # Bacaan lanjut
 

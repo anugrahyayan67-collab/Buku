@@ -3,7 +3,7 @@
 | Gagasan | Isi pokok | Subbab |
 |---|---|---|
 | Gagasan | Pada ekuivalensi, mol analit sama dengan mol titran dikalikan rasio koefisien analit terhadap titran. | 8.1 |
-| Titik akhir | Galat volume = volume titik akhir dikurangi volume ekuivalen. Bedakan bias dari ketidakpastian pembacaan. Periksa juga apakah blanko mewakili keadaan sampel. | 8.2 |
+| Titik akhir | Galat volume = volume titik akhir dikurangi volume ekuivalen. Bedakan bias dari ketidakpastian pembacaan. Periksa juga apakah blangko mewakili keadaan sampel. | 8.2 |
 | Syarat reaksi | Stoikiometri diketahui, reaksi cukup cepat dan lengkap, serta titik akhir dapat dikenali. Untuk reaksi 1 ∶ 1 dengan produk terlarut, *K* = (1 − *f*)/(*f*²*C*) dalam model konsentrasi. | 8.3 |
 | Larutan baku | Baku primer harus murni, stabil, bebas hidrat yang tidak pasti, dan bermassa molar besar; contohnya KHP, Na₂CO₃, Tris, dan boraks. NaOH higroskopis dan menyerap CO₂ sehingga harus dibakukan. Setiap mata rantai pembakuan menambah ketidakpastian (NaOH 0,115 %, HCl lewat NaOH 0,20 %). | 8.4 |
 | Perhitungan | Perhitungan selalu melewati mol. Titer menyatakan mg analit per mL titran, dan massa sampel yang disesuaikan (berat faktor) membuat bacaan mL langsung sama dengan persen. Normalitas bergantung pada reaksinya: KMnO₄ 0,02 M adalah 0,10 *N* dalam asam, tetapi 0,06 *N* dalam larutan netral. | 8.5 |
@@ -44,7 +44,7 @@
 
 4. Jelaskan dengan contohmu sendiri perbedaan titik ekuivalen dan titik akhir.
 5. Sebutkan tiga sumber galat titrasi dan tandai mana yang acak dan mana yang sistematik.
-6. Mengapa blanko indikator hanya sah bila dikerjakan dengan volume, jumlah indikator, dan warna akhir yang sama dengan sampel?
+6. Mengapa blangko indikator hanya sah bila dikerjakan dengan volume, jumlah indikator, dan warna akhir yang sama dengan sampel?
 
 ## Subbab 8.3: Syarat reaksi titrasi
 
@@ -68,7 +68,7 @@
 ## Subbab 8.6: Titrasi langsung, balik, tidak langsung, dan penggantian
 
 17. Sebutkan keadaan yang membuat titrasi balik lebih baik daripada titrasi langsung.
-18. Mengapa titrasi balik memerlukan blanko, dan apa saja yang ditangkap blanko itu?
+18. Mengapa titrasi balik memerlukan blangko, dan apa saja yang ditangkap blangko itu?
 19. Jelaskan prinsip titrasi penggantian dengan contoh, dan sebutkan syarat kestabilan yang harus dipenuhi.
 20. Mengapa titrasi balik hampir selalu sedikit kurang teliti daripada titrasi langsung, dan bagaimana kelebihan pereaksi memengaruhinya?
 
@@ -114,13 +114,13 @@ Data: massa atom dari Lampiran A; *K*sp dari Lampiran B dan p*K*a dari Lampiran 
 
 **8.** Gunakan ketidakpastian baku volume sebesar 0,028 mL. Berapa volume minimum agar sumbangan relatifnya tidak melebihi 0,1 %?
 
-**9.** Titrasi sampel memerlukan 18,64 mL dan blanko 0,06 mL. Berapa galat relatif bila blanko diabaikan?
+**9.** Titrasi sampel memerlukan 18,64 mL dan blangko 0,06 mL. Berapa galat relatif bila blangko diabaikan?
 
 **10.** Sebanyak 50,00 mL HCl 0,0500 M dititrasi dengan NaOH 0,0500 M. Hitung volume titran dan galat titrasi bila titik akhir terjadi pada (a) pH 4,0; (b) pH 10,0.
 
 **11.** Dapatkah titik akhir terjadi sebelum titik ekuivalen? Beri satu contoh dan jelaskan tanda galatnya.
 
-**12.** [P] Sebanyak 25,00 mL HCl 0,0100 M dititrasi dengan NaOH 0,0100 M. Titik akhir pada pH 9,0. Di luar kebutuhan untuk mencapai pH itu, pereaksi pengganggu menghabiskan tambahan 0,03 mL titran yang terukur pada blanko. Abaikan perubahan volume akibat tambahan ini dalam hitungan pH. Ketidakpastian baku pembacaan volume 0,028 mL. Hitung (a) bias dari pH, (b) bias total bila blanko diabaikan, (c) ketidakpastian relatif pembacaan dan (d) usulkan perbaikan.
+**12.** [P] Sebanyak 25,00 mL HCl 0,0100 M dititrasi dengan NaOH 0,0100 M. Titik akhir pada pH 9,0. Di luar kebutuhan untuk mencapai pH itu, pereaksi pengganggu menghabiskan tambahan 0,03 mL titran yang terukur pada blangko. Abaikan perubahan volume akibat tambahan ini dalam hitungan pH. Ketidakpastian baku pembacaan volume 0,028 mL. Hitung (a) bias dari pH, (b) bias total bila blangko diabaikan, (c) ketidakpastian relatif pembacaan dan (d) usulkan perbaikan.
 
 ## Subbab 8.3: Syarat reaksi titrasi
 
@@ -142,7 +142,7 @@ Data: massa atom dari Lampiran A; *K*sp dari Lampiran B dan p*K*a dari Lampiran 
 
 **20.** Berapa gram KHP harus ditimbang supaya titrasi memerlukan sekitar 35 mL NaOH 0,08 M?
 
-**21.** KHP 0,8124 g memerlukan 38,62 mL NaOH; blanko 0,03 mL. Hitung konsentrasi NaOH.
+**21.** KHP 0,8124 g memerlukan 38,62 mL NaOH; blangko 0,03 mL. Hitung konsentrasi NaOH.
 
 **22.** Na₂CO₃ 0,2516 g memerlukan 46,30 mL HCl sampai titik ekuivalen kedua. Hitung konsentrasi HCl.
 
@@ -182,7 +182,7 @@ Data: massa atom dari Lampiran A; *K*sp dari Lampiran B dan p*K*a dari Lampiran 
 
 **38.** Larutan 50,00 mL yang mengandung Ca²⁺ ditambah MgY²⁻ berlebih (Ca²⁺ + MgY²⁻ → CaY²⁻ + Mg²⁺). Anggap penggantian kuantitatif dan tidak ada Mg²⁺ bebas semula. Mg²⁺ yang dilepaskan memerlukan 22,46 mL EDTA 0,01000 M. Hitung kadar Ca dalam mg/L.
 
-**39.** Etil asetat 0,4000 g disabunkan dengan 50,00 mL KOH sekitar 0,5 M. Kelebihan KOH memerlukan 41,10 mL HCl 0,5000 M; blanko memerlukan 49,92 mL. Hitung kemurnian etil asetat.
+**39.** Etil asetat 0,4000 g disabunkan dengan 50,00 mL KOH sekitar 0,5 M. Kelebihan KOH memerlukan 41,10 mL HCl 0,5000 M; blangko memerlukan 49,92 mL. Hitung kemurnian etil asetat.
 
 **40.** Pilih cara titrasi dan beri alasan: (a) CaCO₃ dalam tablet yang tidak larut; (b) Al³⁺ yang bereaksi lambat dengan EDTA; (c) sulfat (tidak bereaksi dengan titran baku yang umum); (d) HCl dalam asam lambung.
 
@@ -253,7 +253,7 @@ Data: massa atom dari Lampiran A; *K*sp dari Lampiran B dan p*K*a dari Lampiran 
 | 9 | +0,32 % | 40 | (a) Titrasi balik dengan HCl berlebih. (b) Beri EDTA berlebih dan waktu untuk kompleksasi, lalu titrasi balik sisa EDTA dengan Zn²⁺ pada kondisi yang sesuai. (c) Endapkan sulfat dengan Ba²⁺ berlebih, pisahkan endapan lalu titrasi balik sisa Ba²⁺. (d) NaOH mengukur keasaman tertitrasi. Penetapan khusus HCl perlu memperhitungkan asam lain |
 | 10 | (a) 49,800 mL, −0,40 %; (b) 50,200 mL, +0,40 % | 41 | (a) analit 0,500 mmol, ketidakpastian 1,15 %; (b) analit 2,000 mmol, ketidakpastian 0,29 %; pereaksi berlebih jangan terlalu banyak dibanding analit, karena hasil adalah selisih dua bilangan besar dan galat mutlaknya tetap |
 | 11 | dapat: indikator yang berubah sebelum titik ekuivalen, misalnya merah metil pada titrasi asam kuat encer oleh basa (pH 5 dicapai sebelum pH 7); galat negatif (volume terlalu kecil) | 42 | 25,00 mL: NaOH 5,00 mL, *s* = 4,8 × 10⁻³ mmol (0,24 %); 50,00 mL: NaOH 30,00 mL, *s* = 7,1 × 10⁻³ mmol (0,36 %); kelebihan asam diperlukan agar CaCO₃ larut sempurna dan CO₂ dapat diusir sebelum titrasi balik |
-| 12 | (a) 25,050 mL atau +0,20 %. (b) +0,32 %. (c) 0,11 %. (d) Koreksi blanko dan gunakan indikator dengan titik akhir lebih dekat pH 7 | 43 | (a) 1,78; (b) 11,38 |
+| 12 | (a) 25,050 mL atau +0,20 %. (b) +0,32 %. (c) 0,11 %. (d) Koreksi blangko dan gunakan indikator dengan titik akhir lebih dekat pH 7 | 43 | (a) 1,78; (b) 11,38 |
 | 13 | *K* = 1,8 × 10¹⁰; *f* = 3,3 × 10⁻⁵ | 44 | 4,30 dan 9,70 |
 | 14 | *K* ≈ 1,02 × 10⁴. Akar positif persamaan kuadrat memberi *f* ≈ 4,32 %, melampaui batas | 45 | 4,00 satuan; rumus kasar 14 + 2 log(0,01 × 0,001) = 4 |
 | 15 | (a) 1,4 × 10⁻⁵; (b) 1,1 × 10⁻² (1,1 %); AgBr layak, SrSO₄ tidak | 46 | 2,130 mS/cm dan 0,632 mS/cm |
@@ -290,9 +290,9 @@ Pada batas atas, 45 mL HCl menetralkan 2,25 mmol Na₂CO₃. Ini setara dengan 2
 
 **Soal 12.** (a) Pada pH 9, kelebihan bersih OH⁻ adalah 10⁻⁵ − 10⁻⁹ M. Gunakan cara Contoh 8.4 dengan volume awal 25,00 mL. Titik akhir dicapai pada 25,050 mL. Selisih 0,050 mL terhadap 25,00 mL memberi bias +0,20 %.
 
-(b) Selain kelebihan untuk mencapai pH 9, soal menyebut konsumsi tambahan sebesar 0,030 mL. Selisih totalnya menjadi 0,080 mL atau **+0,32 %**. Dalam percobaan, pastikan blanko belum mencakup kelebihan basa untuk mencapai pH akhir. Kalau sudah, bias yang sama akan terhitung dua kali.
+(b) Selain kelebihan untuk mencapai pH 9, soal menyebut konsumsi tambahan sebesar 0,030 mL. Selisih totalnya menjadi 0,080 mL atau **+0,32 %**. Dalam percobaan, pastikan blangko belum mencakup kelebihan basa untuk mencapai pH akhir. Kalau sudah, bias yang sama akan terhitung dua kali.
 
-(c) Ketidakpastian baku relatif pembacaan adalah 0,028/25,00 × 100 % = 0,112 %. (d) Kedua bias dapat diperkecil dengan mengoreksi konsumsi blanko dan memilih indikator yang berubah warna lebih dekat ke pH 7. Ketidakpastian pembacaan berbeda sifatnya. Ia tidak memiliki arah tertentu sehingga tidak dapat dikoreksi, hanya dapat dikurangi.
+(c) Ketidakpastian baku relatif pembacaan adalah 0,028/25,00 × 100 % = 0,112 %. (d) Kedua bias dapat diperkecil dengan mengoreksi konsumsi blangko dan memilih indikator yang berubah warna lebih dekat ke pH 7. Ketidakpastian pembacaan berbeda sifatnya. Ia tidak memiliki arah tertentu sehingga tidak dapat dikoreksi, hanya dapat dikurangi.
 
 *Cara berpikir:* pisahkan galat sistematik dari galat acak, lalu perbaiki yang terbesar lebih dahulu. Galat sistematik tidak terlihat dari keterulangan. Tiga titrasi yang hasilnya sangat berdekatan pun dapat sama-sama salah 0,3 %.
 

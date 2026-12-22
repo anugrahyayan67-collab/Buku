@@ -210,7 +210,7 @@ Pakai larutan NaOH yang sama dengan Contoh 9.14 (0,0980 M NaOH + 0,00100 M Na₂
 - Dengan fenolftalein saat pembakuan dan jingga metil pada sampel, nisbahnya 0,09900/0,10000: hasilnya **1,00 % terlalu rendah**.
 - Bila larutan dibakukan terhadap HCl baku sampai jingga metil lalu dipakai sampai fenolftalein, nisbahnya 0,10000/0,09900: hasilnya **1,01 % terlalu tinggi** (besarnya sedikit berbeda karena pembaginya berubah).
 
-Pada percobaan nyata, sebagian CO₂ dapat lolos selagi titran masuk ke dalam asam, sedangkan larutan yang dibiarkan bersentuhan dengan udara dapat menyerap CO₂ lagi. Karena itu, memakai indikator yang sama belum menjamin galatnya hilang; perhatikan pula cara pengadukan, lama pengamatan, penyimpanan, dan pembakuan ulang. Warna merah muda fenolftalein yang memudar perlu diperiksa bersama blanko dan kondisi percobaan, karena dari warna itu saja kadar karbonat dalam titran belum dapat ditentukan.
+Pada percobaan nyata, sebagian CO₂ dapat lolos selagi titran masuk ke dalam asam, sedangkan larutan yang dibiarkan bersentuhan dengan udara dapat menyerap CO₂ lagi. Karena itu, memakai indikator yang sama belum menjamin galatnya hilang; perhatikan pula cara pengadukan, lama pengamatan, penyimpanan, dan pembakuan ulang. Warna merah muda fenolftalein yang memudar perlu diperiksa bersama blangko dan kondisi percobaan, karena dari warna itu saja kadar karbonat dalam titran belum dapat ditentukan.
 :::
 
 ::: {.kuis}

@@ -2,7 +2,7 @@
 
 | Gagasan | Isi pokok | Subbab |
 |---|---|---|
-| Cara berpikir | Pisahkan dahulu, baru uji. Pereaksi golongan sengaja tidak selektif, sedangkan pereaksi yang benar-benar spesifik lebih merupakan cita-cita. Setiap pereaksi golongan harus mengendapkan golongannya tanpa mengendapkan golongan berikutnya. Sertakan blanko dan kontrol positif, dan tulis hasil negatif sebagai "tidak terdeteksi", bukan "tidak ada". | 6.1 |
+| Cara berpikir | Pisahkan dahulu, baru uji. Pereaksi golongan sengaja tidak selektif, sedangkan pereaksi yang benar-benar spesifik lebih merupakan cita-cita. Setiap pereaksi golongan harus mengendapkan golongannya tanpa mengendapkan golongan berikutnya. Sertakan blangko dan kontrol positif, dan tulis hasil negatif sebagai "tidak terdeteksi", bukan "tidak ada". | 6.1 |
 | Semimikro | Satu tetes ≈ 0,05 mL dan RCF = 1,118 × 10⁻⁵ *r N*². Sisa setelah pencucian = [*v*/(*v* + *V*)]ⁿ, sehingga beberapa cucian kecil jauh lebih baik daripada satu cucian besar. Panaskan dengan penangas air dan kendalikan gas beracun. | 6.2 |
 | Sulfida dan pH | Dalam larutan jenuh H₂S, [S²⁻] = 1,24 × 10⁻²²/[H⁺]², sehingga kemiringannya +2 pada diagram log. Sulfida mulai mengendap pada [H⁺] = √(1,24 × 10⁻²²*C*/*K*sp). Jendela [H⁺] ≈ 0,3 M memisahkan golongan II dari III. Nilai mutlak *K*sp sulfida tidak pasti, tetapi urutannya dapat dipercaya. ZnS segar menunjukkan bahwa kinetika ikut berperan. | 6.3 |
 | Skema golongan | Pisahkan klorida, sulfida dalam asam, sulfida dan hidroksida dalam penyangga amonia, lalu karbonat. Uji ion tersisa secara terpisah. Lacak ion yang ikut terbawa cairan. | 6.4 |
@@ -10,7 +10,7 @@
 | Golongan II | Mengendap sebagai sulfida dalam asam. Polisulfida memisahkan subgolongan Cu (Hg, Pb, Bi, Cu, Cd) dari subgolongan As (As, Sb, Sn), yang larut sebagai tioanion. Di subgolongan Cu, HgS tidak larut dalam HNO₃, Pb menjadi PbSO₄, Bi menghitam dengan stanit, Cu menjadi biru tua, dan Cd kuning setelah Cu disingkirkan. Di subgolongan As, As₂S₃ tidak larut dalam HCl pekat dan Sb₂S₃ berwarna jingga. Fe³⁺ dapat memberi endapan belerang yang menyesatkan. | 6.6 |
 | Golongan III | NH₃ bersama NH₄Cl menjaga pH ≈ 9 agar Mg tetap larut dan Al tidak melarut kembali. Al dan Cr mengendap sebagai hidroksida, yang lain sebagai sulfida. CoS dan NiS tidak larut dalam HCl 1 M, lalu dikenali dengan DMG (merah untuk Ni) dan SCN⁻ (biru untuk Co). NaOH + H₂O₂ memisahkan Fe(OH)₃ dan MnO₂ dari Al(OH)₄⁻, CrO₄²⁻, dan Zn(OH)₄²⁻. | 6.7 |
 | Golongan IV | Karbonat memisahkan Ba, Sr dan Ca. Dengan Cr(VI) terlarut tetap 0,010 M dan kadar awal Ba serta Sr masing-masing 0,010 M, rentang pemisahan pada Contoh 6.8 sekitar pH 3,83–5,96. Bila yang diketahui dosis awal, hitung kromat yang masuk ke padatan. | 6.8 |
-| Golongan V | Mg ditegaskan sebagai MgNH₄PO₄·6H₂O. Nyala Na pada 589 nm terlalu peka, jadi bandingkan dengan blanko. K diamati lewat kaca kobalt atau diendapkan sebagai kobaltinitrit, dan NH₄⁺ mengganggu uji itu. NH₄⁺ sendiri diuji pada sampel asli. Garis spektrum, yang dirintis Bunsen dan Kirchhoff, membedakan warna nyala yang bercampur. | 6.9 |
+| Golongan V | Mg ditegaskan sebagai MgNH₄PO₄·6H₂O. Nyala Na pada 589 nm terlalu peka, jadi bandingkan dengan blangko. K diamati lewat kaca kobalt atau diendapkan sebagai kobaltinitrit, dan NH₄⁺ mengganggu uji itu. NH₄⁺ sendiri diuji pada sampel asli. Garis spektrum, yang dirintis Bunsen dan Kirchhoff, membedakan warna nyala yang bercampur. | 6.9 |
 | Sumber sulfida | Tioasetamida dapat menghasilkan sulfida dalam larutan. Risiko H₂S tetap ada. Skema bebas sulfida memanfaatkan reaksi pengendapan, asam–basa dan pembentukan kompleks lain. | 6.10 |
 | Anion | Anion diuji dalam ekstrak soda. H₂SO₄ encer dan pekat memberi petunjuk awal lewat gas yang timbul (CO₂, SO₂, H₂S, NO₂, HX, Br₂, I₂). Sulfat diuji dengan BaCl₂ lalu HCl. Halida diuji dengan AgNO₃/HNO₃ lalu NH₃: AgCl larut, AgBr larut sebagian, AgI tidak. Uji lain memakai air klor, cincin cokelat, dan molibdat. | 6.11 |
 | Sampel tak dikenal | Amati, uji pada sampel asli, larutkan sambil mencatat pelarutnya, lalu kerjakan kation dan anion. Akhiri dengan memeriksa kesesuaian kelarutan, muatan, warna, dan pH. Pertanyaan pertama yang berguna adalah apa yang tidak mungkin ada. | 6.12 |
@@ -18,7 +18,7 @@
 
 **Jawaban kuis cepat.**
 
-**6.1** (a) Tugas pereaksi golongan adalah memisahkan sekelompok ion sekaligus dari sisanya, bukan mengenali satu ion. Makin sedikit pereaksi golongan yang diperlukan untuk membagi 25 kation, makin sederhana skemanya. (b) Kerjakan kontrol positif, yaitu larutan Fe³⁺ encer yang diketahui, dengan pereaksi dan kondisi yang sama, serta blanko. Hanya bila kontrol positif memberi warna merah, hasil negatif pada sampel berarti "besi tidak terdeteksi".
+**6.1** (a) Tugas pereaksi golongan adalah memisahkan sekelompok ion sekaligus dari sisanya, bukan mengenali satu ion. Makin sedikit pereaksi golongan yang diperlukan untuk membagi 25 kation, makin sederhana skemanya. (b) Kerjakan kontrol positif, yaitu larutan Fe³⁺ encer yang diketahui, dengan pereaksi dan kondisi yang sama, serta blangko. Hanya bila kontrol positif memberi warna merah, hasil negatif pada sampel berarti "besi tidak terdeteksi".
 
 **6.2** (a) 1,118 × 10⁻⁵ × 8 × 2000² ≈ 360*g*. (b) (0,10/1,10)² = 0,0083, yaitu 0,83 %.
 
@@ -34,7 +34,7 @@
 
 **6.8** (a) Amonium karbonat terurai menjadi NH₃ dan CO₂ sehingga karbonatnya hilang. (b) α = 0,32, [CO₃²⁻] = 0,032 M, sekitar empat kali nilai pada pH 9,24.
 
-**6.9** (a) NH₄⁺ memberi endapan kuning yang sama dengan kobaltinitrit. (b) Belum dapat disimpulkan; nyala samar dan singkat dapat berasal dari cemaran natrium. Bandingkan dengan blanko; hanya nyala yang jelas lebih kuat dan lebih lama dari blanko yang menunjukkan natrium.
+**6.9** (a) NH₄⁺ memberi endapan kuning yang sama dengan kobaltinitrit. (b) Belum dapat disimpulkan; nyala samar dan singkat dapat berasal dari cemaran natrium. Bandingkan dengan blangko; hanya nyala yang jelas lebih kuat dan lebih lama dari blangko yang menunjukkan natrium.
 
 **6.10** (a) Kepekaan penciuman dapat menurun cepat saat terpapar H₂S. (b) Pembentukan sulfida di dalam larutan mengurangi kebutuhan penyaluran gas dari luar dan memungkinkan pembentukan endapan secara merata. Bahaya paparan tetap perlu dikendalikan.
 

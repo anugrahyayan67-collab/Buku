@@ -335,7 +335,7 @@ Untuk volume 1,85 mL, ketidakpastian relatif dari pembacaan saja adalah (0,02/1,
 
 *Cara berpikir:* pada ketidakpastian volume yang sama kita memerlukan setidaknya 0,02/0,005 = 4 mL agar kontribusi volume saja turun ke 0,5 %. Kita dapat mempertimbangkan titran bertiter lebih rendah, massa sampel lebih besar jika kapasitas sel memungkinkan, atau alat dengan ketidakpastian volume lebih kecil. Pilihan kulometri juga perlu dicocokkan dengan rentang kerja alat.
 
-**Soal 47.** Blanko memerlukan 24,60 mL FAS, sedangkan sampel hanya 19,85 mL karena sebagian dikromat sudah dipakai untuk mengoksidasi zat organik. Dari selisihnya, COD = (24,60 − 19,85) × 0,0995 × 8000/25,00 = 151 mg O₂/L.
+**Soal 47.** Blangko memerlukan 24,60 mL FAS, sedangkan sampel hanya 19,85 mL karena sebagian dikromat sudah dipakai untuk mengoksidasi zat organik. Dari selisihnya, COD = (24,60 − 19,85) × 0,0995 × 8000/25,00 = 151 mg O₂/L.
 
 *Cara berpikir:* asal faktor 8000 dapat ditelusuri dari satuannya. Selisih 4,75 mL dikalikan 0,0995 mmol/mL memberi 0,472625 mmol elektron. Setiap mmol elektron setara dengan 8 mg O₂, sebab satu O₂ (32 g/mol) menerima empat elektron. Jadi 0,02500 L sampel memerlukan oksidator yang setara dengan 3,781 mg O₂, atau 151 mg/L.
 

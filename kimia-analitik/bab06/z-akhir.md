@@ -2,7 +2,7 @@
 
 | Gagasan | Isi pokok | Subbab |
 |---|---|---|
-| Cara berpikir | Pisahkan dahulu, baru uji. Pereaksi golongan sengaja tidak selektif, sedangkan pereaksi yang benar-benar spesifik lebih merupakan cita-cita. Setiap pereaksi golongan harus mengendapkan golongannya tanpa mengendapkan golongan berikutnya. Sertakan blanko dan kontrol positif, dan tulis hasil negatif sebagai "tidak terdeteksi", bukan "tidak ada". | 6.1 |
+| Cara berpikir | Pisahkan dahulu, baru uji. Pereaksi golongan sengaja tidak selektif, sedangkan pereaksi yang benar-benar spesifik lebih merupakan cita-cita. Setiap pereaksi golongan harus mengendapkan golongannya tanpa mengendapkan golongan berikutnya. Sertakan blangko dan kontrol positif, dan tulis hasil negatif sebagai "tidak terdeteksi", bukan "tidak ada". | 6.1 |
 | Semimikro | Satu tetes ≈ 0,05 mL dan RCF = 1,118 × 10⁻⁵ *r N*². Sisa setelah pencucian = [*v*/(*v* + *V*)]ⁿ, sehingga beberapa cucian kecil jauh lebih baik daripada satu cucian besar. Panaskan dengan penangas air dan kendalikan gas beracun. | 6.2 |
 | Sulfida dan pH | Dalam larutan jenuh H₂S, [S²⁻] = 1,24 × 10⁻²²/[H⁺]², sehingga kemiringannya +2 pada diagram log. Sulfida mulai mengendap pada [H⁺] = √(1,24 × 10⁻²²*C*/*K*sp). Jendela [H⁺] ≈ 0,3 M memisahkan golongan II dari III. Nilai mutlak *K*sp sulfida tidak pasti, tetapi urutannya dapat dipercaya. ZnS segar menunjukkan bahwa kinetika ikut berperan. | 6.3 |
 | Skema golongan | Pisahkan klorida, sulfida dalam asam, sulfida dan hidroksida dalam penyangga amonia, lalu karbonat. Uji ion tersisa secara terpisah. Lacak ion yang ikut terbawa cairan. | 6.4 |
@@ -10,7 +10,7 @@
 | Golongan II | Mengendap sebagai sulfida dalam asam. Polisulfida memisahkan subgolongan Cu (Hg, Pb, Bi, Cu, Cd) dari subgolongan As (As, Sb, Sn), yang larut sebagai tioanion. Di subgolongan Cu, HgS tidak larut dalam HNO₃, Pb menjadi PbSO₄, Bi menghitam dengan stanit, Cu menjadi biru tua, dan Cd kuning setelah Cu disingkirkan. Di subgolongan As, As₂S₃ tidak larut dalam HCl pekat dan Sb₂S₃ berwarna jingga. Fe³⁺ dapat memberi endapan belerang yang menyesatkan. | 6.6 |
 | Golongan III | NH₃ bersama NH₄Cl menjaga pH ≈ 9 agar Mg tetap larut dan Al tidak melarut kembali. Al dan Cr mengendap sebagai hidroksida, yang lain sebagai sulfida. CoS dan NiS tidak larut dalam HCl 1 M, lalu dikenali dengan DMG (merah untuk Ni) dan SCN⁻ (biru untuk Co). NaOH + H₂O₂ memisahkan Fe(OH)₃ dan MnO₂ dari Al(OH)₄⁻, CrO₄²⁻, dan Zn(OH)₄²⁻. | 6.7 |
 | Golongan IV | Karbonat memisahkan Ba, Sr dan Ca. Dengan Cr(VI) terlarut tetap 0,010 M dan kadar awal Ba serta Sr masing-masing 0,010 M, rentang pemisahan pada Contoh 6.8 sekitar pH 3,83–5,96. Bila yang diketahui dosis awal, hitung kromat yang masuk ke padatan. | 6.8 |
-| Golongan V | Mg ditegaskan sebagai MgNH₄PO₄·6H₂O. Nyala Na pada 589 nm terlalu peka, jadi bandingkan dengan blanko. K diamati lewat kaca kobalt atau diendapkan sebagai kobaltinitrit, dan NH₄⁺ mengganggu uji itu. NH₄⁺ sendiri diuji pada sampel asli. Garis spektrum, yang dirintis Bunsen dan Kirchhoff, membedakan warna nyala yang bercampur. | 6.9 |
+| Golongan V | Mg ditegaskan sebagai MgNH₄PO₄·6H₂O. Nyala Na pada 589 nm terlalu peka, jadi bandingkan dengan blangko. K diamati lewat kaca kobalt atau diendapkan sebagai kobaltinitrit, dan NH₄⁺ mengganggu uji itu. NH₄⁺ sendiri diuji pada sampel asli. Garis spektrum, yang dirintis Bunsen dan Kirchhoff, membedakan warna nyala yang bercampur. | 6.9 |
 | Sumber sulfida | Tioasetamida dapat menghasilkan sulfida dalam larutan. Risiko H₂S tetap ada. Skema bebas sulfida memanfaatkan reaksi pengendapan, asam–basa dan pembentukan kompleks lain. | 6.10 |
 | Anion | Anion diuji dalam ekstrak soda. H₂SO₄ encer dan pekat memberi petunjuk awal lewat gas yang timbul (CO₂, SO₂, H₂S, NO₂, HX, Br₂, I₂). Sulfat diuji dengan BaCl₂ lalu HCl. Halida diuji dengan AgNO₃/HNO₃ lalu NH₃: AgCl larut, AgBr larut sebagian, AgI tidak. Uji lain memakai air klor, cincin cokelat, dan molibdat. | 6.11 |
 | Sampel tak dikenal | Amati, uji pada sampel asli, larutkan sambil mencatat pelarutnya, lalu kerjakan kation dan anion. Akhiri dengan memeriksa kesesuaian kelarutan, muatan, warna, dan pH. Pertanyaan pertama yang berguna adalah apa yang tidak mungkin ada. | 6.12 |
@@ -18,7 +18,7 @@
 
 **Jawaban kuis cepat.**
 
-**6.1** (a) Tugas pereaksi golongan adalah memisahkan sekelompok ion sekaligus dari sisanya, bukan mengenali satu ion. Makin sedikit pereaksi golongan yang diperlukan untuk membagi 25 kation, makin sederhana skemanya. (b) Kerjakan kontrol positif, yaitu larutan Fe³⁺ encer yang diketahui, dengan pereaksi dan kondisi yang sama, serta blanko. Hanya bila kontrol positif memberi warna merah, hasil negatif pada sampel berarti "besi tidak terdeteksi".
+**6.1** (a) Tugas pereaksi golongan adalah memisahkan sekelompok ion sekaligus dari sisanya, bukan mengenali satu ion. Makin sedikit pereaksi golongan yang diperlukan untuk membagi 25 kation, makin sederhana skemanya. (b) Kerjakan kontrol positif, yaitu larutan Fe³⁺ encer yang diketahui, dengan pereaksi dan kondisi yang sama, serta blangko. Hanya bila kontrol positif memberi warna merah, hasil negatif pada sampel berarti "besi tidak terdeteksi".
 
 **6.2** (a) 1,118 × 10⁻⁵ × 8 × 2000² ≈ 360*g*. (b) (0,10/1,10)² = 0,0083, yaitu 0,83 %.
 
@@ -34,7 +34,7 @@
 
 **6.8** (a) Amonium karbonat terurai menjadi NH₃ dan CO₂ sehingga karbonatnya hilang. (b) α = 0,32, [CO₃²⁻] = 0,032 M, sekitar empat kali nilai pada pH 9,24.
 
-**6.9** (a) NH₄⁺ memberi endapan kuning yang sama dengan kobaltinitrit. (b) Belum dapat disimpulkan; nyala samar dan singkat dapat berasal dari cemaran natrium. Bandingkan dengan blanko; hanya nyala yang jelas lebih kuat dan lebih lama dari blanko yang menunjukkan natrium.
+**6.9** (a) NH₄⁺ memberi endapan kuning yang sama dengan kobaltinitrit. (b) Belum dapat disimpulkan; nyala samar dan singkat dapat berasal dari cemaran natrium. Bandingkan dengan blangko; hanya nyala yang jelas lebih kuat dan lebih lama dari blangko yang menunjukkan natrium.
 
 **6.10** (a) Kepekaan penciuman dapat menurun cepat saat terpapar H₂S. (b) Pembentukan sulfida di dalam larutan mengurangi kebutuhan penyaluran gas dari luar dan memungkinkan pembentukan endapan secara merata. Bahaya paparan tetap perlu dikendalikan.
 
@@ -127,7 +127,7 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 
 **3.** Larutan mengandung Ag⁺ dan Ba²⁺, masing-masing 0,020 M. Abaikan perubahan volume. Seorang praktikan menambahkan H₂SO₄ lebih dulu sampai [SO₄²⁻] = 0,10 M. Berapa bagian perak yang ikut mengendap sebagai Ag₂SO₄? Apa pelajarannya?
 
-**4.** Blanko uji Fe³⁺ dengan tiosianat menunjukkan warna merah muda samar, sama dengan sampel. Apa yang bisa dilaporkan dan apa yang perlu diperiksa?
+**4.** Blangko uji Fe³⁺ dengan tiosianat menunjukkan warna merah muda samar, sama dengan sampel. Apa yang bisa dilaporkan dan apa yang perlu diperiksa?
 
 **5.** [P] Larutan mengandung Pb²⁺, Cu²⁺, dan Al³⁺, masing-masing 0,010 M. (a) Tunjukkan dengan *K*sp mengapa HCl bukan pilihan yang baik untuk memisahkan timbal. (b) Rancang pemisahan dengan H₂SO₄ dan NH₃, dan hitung kadar ion bebas pada [SO₄²⁻] bebas 0,10 M untuk tahap pertama, lalu pH 9,24 dan [NH₃] bebas 0,50 M untuk tahap kedua. Abaikan pengenceran.
 
@@ -243,7 +243,7 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 
 **53.** Tuliskan rumus endapan uji magnesium dengan fosfat dan uji kalium dengan kobaltinitrit. Ion apa yang mengganggu uji kalium?
 
-**54.** Nyala kuning sampel jauh lebih kuat dan bertahan lebih lama daripada blanko. Apa kesimpulan yang dapat diambil?
+**54.** Nyala kuning sampel jauh lebih kuat dan bertahan lebih lama daripada blangko. Apa kesimpulan yang dapat diambil?
 
 ## Subbab 6.10: Skema tanpa pasokan gas H₂S dan skema bebas sulfida
 
@@ -300,7 +300,7 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 | 1 | (a) pereaksi golongan (mengendapkan Ag⁺, Hg₂²⁺, Pb²⁺); (b) selektif (di antara kation umum hanya Ni²⁺ memberi endapan merah); (c) pereaksi golongan (Ba²⁺, Sr²⁺, Ca²⁺); (d) sangat selektif untuk mangan (MnO₄⁻ ungu), tetapi tetap bukan spesifik mutlak | 38 | pH batas ≈ 9,076 dan rasio minimum ≈ 1,472. Jika dinyatakan hingga dua desimal, pilih rasio 1,48 atau lebih |
 | 2 | 3,6 × 10⁻⁹ M; tidak, ZnCl₂ mudah larut | 39 | 2Cr(OH)₄⁻ + 3H₂O₂ + 2OH⁻ → 2CrO₄²⁻ + 8H₂O |
 | 3 | [Ag⁺] maks 0,0122 M; sekitar 39 % perak ikut mengendap; perak harus dipisahkan lebih dulu dengan HCl | 40 | 2Mn²⁺ + 5BiO₃⁻ + 14H⁺ → 2MnO₄⁻ + 5Bi³⁺ + 7H₂O |
-| 4 | Respons sampel tidak dapat dibedakan dari blanko. Telusuri air, alat dan pereaksi, lalu ulangi dengan blanko dan kontrol positif. Jika perlu, cek respons sampel yang diberi tambahan Fe³⁺. | 41 | Bentuk padatan dapat berubah selama penyimpanan. Tetapan untuk endapan segar belum tentu sesuai dan laju pelarutan bisa lambat pada waktu pengamatan. |
+| 4 | Respons sampel tidak dapat dibedakan dari blangko. Telusuri air, alat dan pereaksi, lalu ulangi dengan blangko dan kontrol positif. Jika perlu, cek respons sampel yang diberi tambahan Fe³⁺. | 41 | Bentuk padatan dapat berubah selama penyimpanan. Tetapan untuk endapan segar belum tentu sesuai dan laju pelarutan bisa lambat pada waktu pengamatan. |
 | 5 | (a) PbCl₂ baru mulai mengendap pada [Cl⁻] = 0,041 M, dan pada 0,10 M masih 17 % tersisa; (b) H₂SO₄ ([SO₄²⁻] = 0,10 M): sisa Pb²⁺ 1,6 × 10⁻⁷ M (0,0016 %); lalu NH₃ berlebih dengan NH₄⁺ (pH 9,24): Al(OH)₃ mengendap, sisa Al³⁺ ≤ 5,7 × 10⁻²⁰ M; Cu²⁺ tetap larut sebagai Cu(NH₃)₄²⁺ biru | 42 | Warna dan kelarutan mendukung Al³⁺ atau Zn²⁺, atau keduanya. Periksa dengan uji penegasan terpisah. Warna saja kurang peka untuk mengesampingkan komponen renik. |
 | 6 | sekitar 840*g* | 43 | (a) Sekitar 0,329 M. (b) pH 8,943. Batas Mg²⁺ 0,092 M dan Al³⁺ 4,45 × 10⁻¹⁹ M. Al(OH)₃ diperkirakan mengendap, tetapi kadar aluminium total memerlukan data spesies hidroksi yang larut. |
 | 7 | sekitar 3900 putaran per menit | 44 | 0,32; 0,032 M |
@@ -313,7 +313,7 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 | 14 | pH formal sekitar −0,60. Ambang sangat rendah ini menunjukkan kecenderungan kuat CdS mengendap dalam suasana asam. Model ideal tidak dapat langsung meramalkan perilaku asam pekat. | 51 | Na 2,10 eV (203 kJ/mol); K 1,62 eV (156 kJ/mol) |
 | 15 | Cu sisa 5,1 × 10⁻¹⁶ M; *Q*/*K*sp ZnS 0,50 (tidak mengendap, tetapi dekat batas); pada pH 2,0 *Q*/*K*sp = 50 (mengendap) | 52 | kaca kobalt menyerap cahaya kuning natrium yang menutupi nyala kalium, tetapi meneruskan sebagian cahaya ungu dan merah kalium |
 | 16 | pH 3,71; tidak, karena FeS sudah mulai mengendap pada pH 3,35 | 53 | MgNH₄PO₄·6H₂O; K₂Na[Co(NO₂)₆]; NH₄⁺ |
-| 17 | [S²⁻] ∝ 1/[H⁺]², sehingga log[S²⁻] = tetapan + 2pH | 54 | Hasil mendukung adanya natrium di atas latar blanko. Periksa pengulangan dan kemungkinan kontaminasi selama pengambilan sampel sebelum menyimpulkan asalnya. |
+| 17 | [S²⁻] ∝ 1/[H⁺]², sehingga log[S²⁻] = tetapan + 2pH | 54 | Hasil mendukung adanya natrium di atas latar blangko. Periksa pengulangan dan kemungkinan kontaminasi selama pengambilan sampel sebelum menyimpulkan asalnya. |
 | 18 | *Q*/*K*sp sekitar 8,62 untuk sfalerit dan 0,055 untuk ZnS segar. Larutan lewat jenuh terhadap sfalerit, tetapi pembentukan intinya bisa lambat. | 55 | 49 ppm. IDLH bukan batas kerja aman. Rata-rata juga dapat berbeda dari kadar setempat yang terhirup. |
 | 19 | (a) 0,07047 M < [H⁺] ≤ 0,39 M (pH 0,40–1,15); (b) seng (sfalerit) baru tidak mengendap bila [H⁺] > 0,88 M, di luar batas kadmium: secara termodinamika tidak ada jendela; pemisahan bekerja karena ZnS segar dan lambatnya pengintian | 56 | CH₃CSNH₂ + 2OH⁻ → CH₃COO⁻ + NH₃ + HS⁻ |
 | 20 | ketiganya mengendap bersama sebagai Ag₂S, CuS, ZnS; tidak ada pemisahan | 57 | timbal: sebagian di golongan HCl, sisanya di golongan H₂SO₄ (PbSO₄); aluminium: larut dalam NaOH berlebih sebagai Al(OH)₄⁻ (golongan amfoter) |
@@ -321,7 +321,7 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 | 22 | gol. I: endapan putih (Hg₂Cl₂) yang menghitam dengan NH₃; gol. II: kekeruhan belerang putih kekuningan (Fe³⁺ mengoksidasi H₂S); gol. III: endapan hitam FeS; gol. IV: endapan putih BaCO₃ (kromat kuning); gol. V: nyala lila melalui kaca kobalt | 59 | sekitar 0,7 mL |
 | 23 | penomoran hanya label; sebagian buku menukar golongan III dan IV atau memecah golongan III; yang penting urutan pereaksi dari yang paling sempit ke yang paling luas | 60 | 3Fe²⁺ + NO₃⁻ + 4H⁺ → 3Fe³⁺ + NO + 2H₂O; [Fe(H₂O)₆]²⁺ + NO → [Fe(H₂O)₅NO]²⁺ + H₂O |
 | 24 | 3,6 × 10⁻⁹ M dan 1,8 × 10⁻⁹ M. Menggandakan [Cl⁻] bebas menurunkan [Ag⁺] menjadi separuh selama padatan masih ada. | 61 | Sulfit. BaSO₃ dapat menghasilkan SO₂ dalam suasana asam. CO₂ dari karbonat tidak memberi respons reduksi itu. |
-| 25 | 8,5 %; 0,029 M | 62 | I₂ memberi warna ungu dan dapat teroksidasi lanjut menjadi iodat. Br₂ memberi warna jingga kecoklatan. Bandingkan dengan blanko serta standar iodida dan bromida terpisah. Urutan warna saja belum membuktikan urutan reaksi yang mutlak. |
+| 25 | 8,5 %; 0,029 M | 62 | I₂ memberi warna ungu dan dapat teroksidasi lanjut menjadi iodat. Br₂ memberi warna jingga kecoklatan. Bandingkan dengan blangko serta standar iodida dan bromida terpisah. Urutan warna saja belum membuktikan urutan reaksi yang mutlak. |
 | 26 | Hg₂Cl₂ + 2NH₃ → Hg + HgNH₂Cl + NH₄⁺ + Cl⁻; disproporsionasi Hg(I) menjadi Hg(0) halus yang hitam dan Hg(II) dalam HgNH₂Cl putih | 63 | Protonasi menurunkan kadar karbonat dan fosfat bebas sehingga mengurangi pengendapan garam perak pengganggu. HNO₃ tidak memasok halida. Pengaruhnya bergantung pada pH dan kadar pengganggu. |
 | 27 | klorida berlebih membentuk kompleks AgCl₂⁻ dan PbCl₃⁻/PbCl₄²⁻ sehingga endapan melarut kembali | 64 | Seluruh 2,00 mg AgCl larut pada kedua keadaan. AgI yang larut sekitar 2,19 × 10⁻⁵ mg pada 1,0 M dan 8,26 × 10⁻⁴ mg pada 6,0 M. Pengasaman yang cukup mengendapkan kembali terutama AgCl putih. Jejak AgI tidak dapat dipastikan secara visual. |
 | 28 | HNO₃ memprotonasi NH₃ tanpa membawa Cl⁻. Dengan HCl, AgCl masih dapat menunjukkan adanya perak pada fraksi yang tepat, tetapi asal kloridanya menjadi rancu. | 65 | SO₄²⁻ 1,6 × 10⁻⁶ M; Cl⁻ 0,041 M; CrO₄²⁻ 3 × 10⁻¹¹ M |
@@ -332,7 +332,7 @@ Data: *K*sp dari Lampiran B, p*K*a dari Lampiran C, tetapan kompleks dari Lampir
 | 33 | ditionit mereduksi Cu²⁺ menjadi tembaga logam yang disaring, sedangkan Cd²⁺ tidak tereduksi; H₂S lalu memberi CdS kuning tanpa tertutup CuS hitam | 70 | 16,7 µg/mL; p*D* 4,78 |
 | 34 | 2Bi(OH)₃ + 3Sn(OH)₃⁻ + 3OH⁻ → 2Bi + 3Sn(OH)₆²⁻ | 71 | 1,0 µg/mL; 1,6 × 10⁻⁵ M |
 | 35 | As₂S₃ sangat sukar larut dan arsen membentuk kompleks kloro yang lemah; antimon dan timah membentuk kompleks kloro yang stabil (SbCl₄⁻, SnCl₆²⁻) yang menarik kesetimbangan ke larutan | 72 | 5,56 µg/L. Batas nominal berada di bawah 10 µg/L. Keandalan klasifikasi masih memerlukan data perolehan kembali, gangguan, pengulangan dan frekuensi salah klasifikasi. |
-| 36 | (a) pH 1,30; ZnS 2,0 (dapat mengendap), CoS 0,12, NiS 0,0016; (b) ZnS tidak larut dalam polisulfida sehingga masuk subgolongan tembaga, larut dalam HNO₃, tetap larut dalam NH₃ sebagai Zn(NH₃)₄²⁺, lalu memberi endapan putih ZnS pada uji kadmium yang dapat mengaburkan atau disangka hasil kadmium | 73 | positif palsu: nyala kuning natrium dari cemaran (cegah dengan blanko); negatif palsu: timbal tidak mengendap di golongan I karena encer (cari lagi di golongan II), atau Mg hilang di golongan III tanpa NH₄Cl |
+| 36 | (a) pH 1,30; ZnS 2,0 (dapat mengendap), CoS 0,12, NiS 0,0016; (b) ZnS tidak larut dalam polisulfida sehingga masuk subgolongan tembaga, larut dalam HNO₃, tetap larut dalam NH₃ sebagai Zn(NH₃)₄²⁺, lalu memberi endapan putih ZnS pada uji kadmium yang dapat mengaburkan atau disangka hasil kadmium | 73 | positif palsu: nyala kuning natrium dari cemaran (cegah dengan blangko); negatif palsu: timbal tidak mengendap di golongan I karena encer (cari lagi di golongan II), atau Mg hilang di golongan III tanpa NH₄Cl |
 | 37 | 0,071 M; 7,1 × 10⁻³ M |  |  |
 :::
 

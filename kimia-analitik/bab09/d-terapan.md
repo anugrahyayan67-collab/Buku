@@ -16,22 +16,22 @@ $$\mathrm{NH_3+B(OH)_3+H_2O\rightleftharpoons NH_4^++B(OH)_4^-}.$$
 
 Tanda kesetimbangan ini penting. Nilai p*K*a amonium dan asam borat sama-sama sekitar 9,24, sehingga tetapan reaksi di atas hanya sekitar 1. Bila konsentrasi awal keduanya sebanding, reaksi itu tidak berlangsung tuntas. Karena itu asam borat dipakai berlebih banyak agar NH₃ tertahan di dalam larutan. Sewaktu kita menitrasi dengan HCl, H⁺ menetralkan B(OH)₄⁻ kembali menjadi B(OH)₃ dan memprotonasi NH₃ yang masih bebas. Pada pH akhir sekitar 5, hampir seluruh amonia berupa NH₄⁺ dan hampir semua borat sudah kembali menjadi asam borat.
 
-Dengan penangkapan yang kuantitatif dan koreksi blanko yang sesuai, kebutuhan bersih HCl mendekati satu mol per mol NH₃. Karena yang kita ukur adalah selisih terhadap blanko, jumlah asam borat cukup dibuat berlebih secara konsisten. Konsentrasinya tidak masuk ke dalam hitungan, berbeda dengan konsentrasi HCl penangkap pada cara titrasi balik. Campuran merah metil dan hijau bromkresol dapat memberikan peralihan dari hijau melalui corak kelabu ke merah muda pada kondisi yang sesuai.
+Dengan penangkapan yang kuantitatif dan koreksi blangko yang sesuai, kebutuhan bersih HCl mendekati satu mol per mol NH₃. Karena yang kita ukur adalah selisih terhadap blangko, jumlah asam borat cukup dibuat berlebih secara konsisten. Konsentrasinya tidak masuk ke dalam hitungan, berbeda dengan konsentrasi HCl penangkap pada cara titrasi balik. Campuran merah metil dan hijau bromkresol dapat memberikan peralihan dari hijau melalui corak kelabu ke merah muda pada kondisi yang sesuai.
 
 ::: {.contoh}
 **Contoh 9.15 · Protein dalam susu bubuk**
 
-Sebanyak 0,5000 g susu bubuk didestruksi, amonianya didistilasi ke dalam asam borat, lalu dititrasi dengan HCl 0,1000 M sampai 14,85 mL. Blanko pereaksi (destruksi dan distilasi tanpa sampel) memerlukan 0,15 mL. Hitung % N dan % protein (faktor 6,38 untuk protein susu).
+Sebanyak 0,5000 g susu bubuk didestruksi, amonianya didistilasi ke dalam asam borat, lalu dititrasi dengan HCl 0,1000 M sampai 14,85 mL. Blangko pereaksi (destruksi dan distilasi tanpa sampel) memerlukan 0,15 mL. Hitung % N dan % protein (faktor 6,38 untuk protein susu).
 
-**Rencana.** Kurangkan volume blanko dari pembacaan sampel. Ikuti urutan mmol HCl, mmol NH₃, mmol N, lalu mg N. Terapkan faktor protein hanya setelah mendapatkan persen massa nitrogen.
+**Rencana.** Kurangkan volume blangko dari pembacaan sampel. Ikuti urutan mmol HCl, mmol NH₃, mmol N, lalu mg N. Terapkan faktor protein hanya setelah mendapatkan persen massa nitrogen.
 
 **Perkiraan.** Sekitar 15 mL HCl 0,1 M memasok 1,5 mmol proton. Setiap mol amonia yang tertangkap mewakili satu mol N dan memerlukan satu mol proton dalam titrasi, sehingga kita memperkirakan ada 1,5 mmol N atau sekitar 21 mg N. Dalam 500 mg susu bubuk, kadar N itu sekitar 4 %. Dengan faktor konversi susu, kita memperkirakan kadar protein kasar sekitar 4 × 6,4 ≈ 26 %.
 
-**Penyelesaian.** Dari 14,85 mL yang terbaca pada buret, 0,15 mL merupakan kebutuhan blanko. Sisanya, 14,70 mL, mewakili 14,70 × 0,1000 = 1,470 mmol HCl. Karena satu NH₃ mengandung satu N dan menerima satu proton, jumlah N yang terukur juga 1,470 mmol.
+**Penyelesaian.** Dari 14,85 mL yang terbaca pada buret, 0,15 mL merupakan kebutuhan blangko. Sisanya, 14,70 mL, mewakili 14,70 × 0,1000 = 1,470 mmol HCl. Karena satu NH₃ mengandung satu N dan menerima satu proton, jumlah N yang terukur juga 1,470 mmol.
 
 Setiap mmol N bermassa 14,007 mg, sehingga massa N = 1,470 × 14,007 = 20,59 mg. Sampel yang ditimbang 0,5000 g atau 500,0 mg. Dengan menyimpan angka sebelum pembulatan, kadar N = (20,5903/500,0) × 100 % = **4,118 %**. Jika dipakai faktor susu 6,38, hasil protein kasar = 4,118 × 6,38 ≈ **26,27 % b/b**.
 
-**Memahami hasil.** Seandainya blanko dilewatkan, tambahan 0,15 mL tadi akan dibaca sebagai 0,015 mmol N dari sampel, dan angka protein naik sekitar 0,27 poin persentase. Blanko pereaksi menjalani seluruh tahap tanpa sampel, sehingga ia mencakup sumbangan pereaksi, alat, dan penentuan titik akhir. Namun, blanko tidak dapat mengoreksi amonia yang hilang dari sampel. Untuk menguji pemulihan, kita memerlukan bahan kontrol dengan kandungan nitrogen yang diketahui.
+**Memahami hasil.** Seandainya blangko dilewatkan, tambahan 0,15 mL tadi akan dibaca sebagai 0,015 mmol N dari sampel, dan angka protein naik sekitar 0,27 poin persentase. Blangko pereaksi menjalani seluruh tahap tanpa sampel, sehingga ia mencakup sumbangan pereaksi, alat, dan penentuan titik akhir. Namun, blangko tidak dapat mengoreksi amonia yang hilang dari sampel. Untuk menguji pemulihan, kita memerlukan bahan kontrol dengan kandungan nitrogen yang diketahui.
 :::
 
 ::: {.awas}
@@ -117,7 +117,7 @@ Mengapa dalam contoh ini kita berhenti tepat pada pH 4,5? Seperti pada titrasi k
 ::: {.terapan}
 **Terapan: titrasi asam–basa yang masih dipakai setiap hari**
 
-Pada pengendalian mutu minyak, kita menjumpai contoh lain dalam bentuk **bilangan asam**. Hasilnya dinyatakan sebagai mg KOH yang setara dengan asam yang dititrasi per gram sampel. Jika 2,00 g minyak memerlukan 0,200 mmol KOH setelah koreksi blanko, bilangan asamnya 0,200 × 56,11/2,00 = 5,61 mg KOH/g. Angka itu menunjukkan seberapa banyak asam lemak bebas yang terbentuk, misalnya karena minyak sudah terurai, tetapi belum memberi tahu jenis setiap asam lemaknya.
+Pada pengendalian mutu minyak, kita menjumpai contoh lain dalam bentuk **bilangan asam**. Hasilnya dinyatakan sebagai mg KOH yang setara dengan asam yang dititrasi per gram sampel. Jika 2,00 g minyak memerlukan 0,200 mmol KOH setelah koreksi blangko, bilangan asamnya 0,200 × 56,11/2,00 = 5,61 mg KOH/g. Angka itu menunjukkan seberapa banyak asam lemak bebas yang terbentuk, misalnya karena minyak sudah terurai, tetapi belum memberi tahu jenis setiap asam lemaknya.
 
 Pertanyaan serupa muncul pada pemeriksaan biodiesel, cuka, susu, air untuk ketel uap dan bahan obat. Jika tujuannya membandingkan kapasitas total menurut satu prosedur, titrasi memberi jawaban langsung. Jika yang dicari adalah satu komponen dalam campuran, pemisahan seperti yang akan kita pelajari di Bab 14–18 dapat diperlukan sebelum pengukuran.
 :::
@@ -125,7 +125,7 @@ Pertanyaan serupa muncul pada pemeriksaan biodiesel, cuka, susu, air untuk ketel
 ::: {.kuis}
 **Kuis cepat 9.10**
 
-(a) Sebanyak 1,000 g tepung terigu dianalisis dengan Kjeldahl (penangkap asam borat), menghabiskan 13,20 mL HCl 0,1000 M; blanko 0,10 mL. Hitung % N dan % protein (faktor 5,70). Berapa protein bila analis keliru memakai faktor 6,25? (b) Pada cara penangkap HCl berlebih, amonia ditangkap oleh 50,00 mL HCl 0,1000 M, dan sisa asam memerlukan 32,40 mL NaOH 0,1000 M. Berapa mg nitrogen dalam sampel?
+(a) Sebanyak 1,000 g tepung terigu dianalisis dengan Kjeldahl (penangkap asam borat), menghabiskan 13,20 mL HCl 0,1000 M; blangko 0,10 mL. Hitung % N dan % protein (faktor 5,70). Berapa protein bila analis keliru memakai faktor 6,25? (b) Pada cara penangkap HCl berlebih, amonia ditangkap oleh 50,00 mL HCl 0,1000 M, dan sisa asam memerlukan 32,40 mL NaOH 0,1000 M. Berapa mg nitrogen dalam sampel?
 :::
 
 ## 9.11 Titrasi dalam pelarut bukan air
@@ -206,7 +206,7 @@ Arah koreksi suhu juga perlu kita periksa. Larutan yang lebih hangat memuai sehi
 
 ## Menuju bab berikutnya
 
-Kini kita dapat membaca kembali angka 14,85 mL pada buret di awal bab. Perubahan warna menandai saat analis berhenti. Sesudah 0,15 mL untuk blanko dikurangkan, HCl yang terpakai mewakili 1,470 mmol nitrogen. Sampai di sini setiap angka masih dapat kita telusuri melalui reaksi di dalam labu. Namun, ketika angka itu diubah menjadi 26,27 % protein kasar, kita menambahkan satu anggapan lagi: bahwa semua nitrogen itu berasal dari protein susu.
+Kini kita dapat membaca kembali angka 14,85 mL pada buret di awal bab. Perubahan warna menandai saat analis berhenti. Sesudah 0,15 mL untuk blangko dikurangkan, HCl yang terpakai mewakili 1,470 mmol nitrogen. Sampai di sini setiap angka masih dapat kita telusuri melalui reaksi di dalam labu. Namun, ketika angka itu diubah menjadi 26,27 % protein kasar, kita menambahkan satu anggapan lagi: bahwa semua nitrogen itu berasal dari protein susu.
 
 Pada peristiwa pencemaran susu tahun 2008, justru anggapan itulah yang dilanggar dan perlu diuji dengan metode lain. Ketelitian membaca warna dan volume tetap penting, tetapi agar jawaban kita sesuai dengan pertanyaan tentang mutu sampel, kita juga perlu mengetahui zat apa saja yang dapat menghasilkan pembacaan yang sama.
 

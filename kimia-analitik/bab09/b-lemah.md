@@ -152,7 +152,7 @@ Sekarang perhatikan apa yang tertinggal tepat di ekuivalen: asetat menerima prot
 
 Bayangkan dua analis menitrasi asam asetat seperti Contoh 9.4, sama-sama memakai fenolftalein. Yang pertama berhenti ketika warna merah muda pucat bertahan setelah pengadukan; yang kedua menunggu sampai warnanya pekat. Akibat pilihan itu dapat dinilai dengan membaca kurva dari arah sebaliknya: mulai dari pH warna akhir, lalu cari volume yang menghasilkan pH tersebut.
 
-Menurut definisi Bab 8, galat relatif bertanda adalah *e* = (*V*akhir − *V*e)/*V*e; nilai negatif berarti kita berhenti terlalu dini. Bila kadar analit dihitung langsung dari volume titran baku, galat relatif volume ini diteruskan ke hasil kadar dengan tanda yang sama. Di sini kita hanya menghitung pengaruh pemilihan warna, terpisah dari titran yang dipakai indikator, galat buret, dan blanko.
+Menurut definisi Bab 8, galat relatif bertanda adalah *e* = (*V*akhir − *V*e)/*V*e; nilai negatif berarti kita berhenti terlalu dini. Bila kadar analit dihitung langsung dari volume titran baku, galat relatif volume ini diteruskan ke hasil kadar dengan tanda yang sama. Di sini kita hanya menghitung pengaruh pemilihan warna, terpisah dari titran yang dipakai indikator, galat buret, dan blangko.
 
 Untuk melihat asal galat, misalkan ada *n*₀ mmol HA sejak awal. Saat kita berhenti, fraksi yang masih berbentuk HA adalah $\alpha_{\mathrm{HA}}$ = [HA]/([HA] + [A⁻]), sehingga jumlah A⁻ adalah *n*₀(1 − $\alpha_{\mathrm{HA}}$). Karena larutan juga mengandung H⁺ dan OH⁻, neraca muatan menuntut jumlah Na⁺ yang masuk bersama titran sama dengan jumlah A⁻ ditambah kelebihan bersih OH⁻ terhadap H⁺.
 

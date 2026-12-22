@@ -126,7 +126,7 @@ Tiga tetes (0,15 mL) larutan hijau bromkresol 0,04 % b/v (*M* 698,0 g/mol) ditam
 
 **Penyelesaian.** Larutan 0,04 % b/v mengandung 0,04 g dalam 100 mL, atau 0,40 mg/mL, sehingga tiga tetes mengandung 0,15 × 0,40 = 0,060 mg indikator. Dengan massa molar 698,0 mg/mmol, jumlahnya 0,060/698,0 = 8,60 × 10⁻⁵ mmol. Bila seluruhnya berubah, tambahan titran terhadap kebutuhan analit adalah (8,60 × 10⁻⁵/2,5) × 100 % ≈ **0,0034 %**.
 
-**Memahami hasil.** Dengan NaOH 0,1000 M, tambahan itu setara dengan 0,00086 mL, jauh lebih kecil daripada satu tetes (sekitar 0,05 mL). Untuk sampel ini pengaruhnya dapat diabaikan. Namun bila jumlah analit tinggal seperseratusnya sementara indikator tetap tiga tetes, persentasenya naik menjadi sekitar 0,34 %. Itulah sebabnya jumlah indikator ikut disesuaikan ketika skala titrasi diperkecil. Blanko yang diberi indikator dalam jumlah sama dapat membantu menaksir tambahan volume tersebut.
+**Memahami hasil.** Dengan NaOH 0,1000 M, tambahan itu setara dengan 0,00086 mL, jauh lebih kecil daripada satu tetes (sekitar 0,05 mL). Untuk sampel ini pengaruhnya dapat diabaikan. Namun bila jumlah analit tinggal seperseratusnya sementara indikator tetap tiga tetes, persentasenya naik menjadi sekitar 0,34 %. Itulah sebabnya jumlah indikator ikut disesuaikan ketika skala titrasi diperkecil. Blangko yang diberi indikator dalam jumlah sama dapat membantu menaksir tambahan volume tersebut.
 :::
 
 ::: {.ilmuwan}

@@ -6,10 +6,10 @@
 | Kurva titrasi | Selama AgX setimbang dengan larutan ideal, pAg + pX = p*K*sp. Selisih [Ag⁺] − [X⁻] mengikuti (10.2). Dari pAg, cari volume dengan (10.3). Dari potensial, gunakan turunan atau ekstrapolasi bagian linear plot Gran. | 10.2 |
 | Ketajaman | Bandingkan selisih konsentrasi dengan √*K*sp. Pada Contoh 10.9 rentang pAg untuk galat ±0,10 % menyempit dari 4,420–5,325 menjadi 4,819–4,926 setelah kedua larutan diencerkan sepuluh kali. | 10.3 |
 | Campuran halida | Bandingkan *K*sp/[X⁻] untuk menentukan pengendapan pertama. Selisih volume kumulatif memberi jumlah komponen kedua bila pemisahan memadai. Jika dua tahap tumpang tindih, pertimbangkan kombinasi mol dan massa endapan. | 10.4 |
-| Mohr | Ag₂CrO₄ mulai terbentuk saat [Ag⁺]²[CrO₄²⁻] mencapai *K*sp. Protonasi mengurangi kromat bebas. NH₃ mengikat Ag⁺. Periksa pH, blanko dan kesesuaian warna pada baku. | 10.5 |
+| Mohr | Ag₂CrO₄ mulai terbentuk saat [Ag⁺]²[CrO₄²⁻] mencapai *K*sp. Protonasi mengurangi kromat bebas. NH₃ mengikat Ag⁺. Periksa pH, blangko dan kesesuaian warna pada baku. | 10.5 |
 | Volhard | Tiosianat mengendapkan perak dan menghasilkan kompleks merah dengan Fe³⁺ dalam asam. Pada titrasi balik klorida, pisahkan AgCl agar tidak mengonsumsi SCN⁻. Hitung jumlah klorida dari perak awal dikurangi perak sisa. | 10.6 |
 | Fajans | Anion zat warna teradsorpsi pada permukaan yang kaya Ag⁺. Perhatikan pH, luas permukaan dan persaingan adsorpsi. Titik muatan nol dan titik akhir warna tidak harus tepat berimpit dengan ekuivalen. | 10.7 |
-| Pelaporan hasil | Periksa volume blanko dan faktor alikuot. Bedakan klorida, halida yang dilaporkan sebagai klorida, kadar setara NaCl dan klorinitas konvensional. | 10.8 |
+| Pelaporan hasil | Periksa volume blangko dan faktor alikuot. Bedakan klorida, halida yang dilaporkan sebagai klorida, kadar setara NaCl dan klorinitas konvensional. | 10.8 |
 
 **Jawaban kuis cepat**
 
@@ -63,7 +63,7 @@
 ## Subbab 10.5: Metode Mohr
 
 18. Pada kadar kromat yang digunakan di Contoh 10.12, mengapa AgCl mengendap lebih dahulu? Kapan Ag₂CrO₄ mulai terbentuk?
-19. Apa keuntungan dan kelemahan mengurangi konsentrasi kromat di bawah nilai yang membuat pengendapan dimulai tepat pada ekuivalen? Apa yang dikoreksi dengan blanko?
+19. Apa keuntungan dan kelemahan mengurangi konsentrasi kromat di bawah nilai yang membuat pengendapan dimulai tepat pada ekuivalen? Apa yang dikoreksi dengan blangko?
 20. Apa yang terjadi pada titrasi Mohr dalam larutan yang terlalu asam dan yang terlalu basa?
 21. Mengapa batas atas pH metode Mohr bergantung pada ada atau tidaknya garam amonium dalam sampel?
 
@@ -154,7 +154,7 @@ Gunakan data Lampiran A–D pada 25 °C kecuali bila nilai lain diberikan. Abaik
 
 **26.** [P] Sebanyak 25,00 mL campuran KI dan KCl dititrasi secara potensiometri dengan AgNO₃ 0,1000 M. Titik ekuivalen pertama 18,30 mL dan kedua 42,65 mL. Hitung konsentrasi I⁻ dan Cl⁻ dalam g/L sebagai KI dan KCl. Gunakan massa molar KI 166,00 dan KCl 74,55 g/mol.
 
-**27.** Sebanyak 0,5000 g campuran NaCl dan KBr dilarutkan dan dititrasi dengan AgNO₃ 0,1000 M (metode Mohr) sampai 58,40 mL. Hitung % NaCl dan % KBr, dengan anggapan sampel hanya berisi kedua garam itu. Anggap volume sudah dikoreksi terhadap blanko. Gunakan 58,44 dan 119,00 g/mol untuk NaCl dan KBr.
+**27.** Sebanyak 0,5000 g campuran NaCl dan KBr dilarutkan dan dititrasi dengan AgNO₃ 0,1000 M (metode Mohr) sampai 58,40 mL. Hitung % NaCl dan % KBr, dengan anggapan sampel hanya berisi kedua garam itu. Anggap volume sudah dikoreksi terhadap blangko. Gunakan 58,44 dan 119,00 g/mol untuk NaCl dan KBr.
 
 **28.** Mengapa satu perubahan warna kromat kurang memadai untuk menentukan dua kadar dalam campuran iodida dan klorida? Apa keuntungan mengikuti potensial elektrode perak?
 
@@ -166,13 +166,13 @@ Gunakan data Lampiran A–D pada 25 °C kecuali bila nilai lain diberikan. Abaik
 
 **31.** Hitung [Ag⁺] saat Ag₂CrO₄ mulai mengendap bila [CrO₄²⁻] = 0,0010 M, dan galat (%) untuk 2,00 mmol Cl⁻ dalam 80 mL. Gunakan konsentrasi kromat bebas dan hitung galat pada awal pengendapan saja.
 
-**32.** Titrasi 0,2500 g sampel memerlukan 32,15 mL AgNO₃ 0,1012 M dengan kromat; blanko indikator 0,10 mL. Hitung % Cl.
+**32.** Titrasi 0,2500 g sampel memerlukan 32,15 mL AgNO₃ 0,1012 M dengan kromat; blangko indikator 0,10 mL. Hitung % Cl.
 
 **33.** [P] Pada pH 5,5, berapa fraksi kromat yang berbentuk CrO₄²⁻ (p*K*a HCrO₄⁻ 6,51)? Hitung galat titik akhir untuk kromat total 0,0025 M dan 2,50 mmol Cl⁻ dalam 100 mL. Abaikan dikromat, kompleks perak dan jumlah Ag₂CrO₄ yang diperlukan agar warna terlihat.
 
 **34.** Mengapa amonia bebas dapat membuat hasil klorida pada metode Mohr terlalu tinggi?
 
-**35.** Dalam prosedur Mohr yang memakai suspensi CaCO₃ untuk blanko, kondisi apa yang perlu disamakan dan apa kegunaan CaCO₃?
+**35.** Dalam prosedur Mohr yang memakai suspensi CaCO₃ untuk blangko, kondisi apa yang perlu disamakan dan apa kegunaan CaCO₃?
 
 **36.** Mengapa perubahan warna Mohr sulit diamati bila mula-mula ada Ag⁺ berlebih dalam labu dan NaCl di buret? Bagaimana membalik urutan pengukuran agar kadar perak tetap dapat ditentukan?
 
@@ -186,7 +186,7 @@ Gunakan data Lampiran A–D pada 25 °C kecuali bila nilai lain diberikan. Abaik
 
 **40.** Sebanyak 0,3500 g sampel bromida diasamkan dan diberi 40,00 mL AgNO₃ 0,1000 M. Sisa perak memerlukan 11,25 mL KSCN 0,1000 M. Hitung persen massa Br. Mengapa risiko konversi pada AgBr jauh lebih kecil daripada pada AgCl?
 
-**41.** [P] Ulangi Contoh 10.16 untuk [Fe³⁺] bebas 0,100 M dengan [FeSCN²⁺] pada ambang warna 6,4 × 10⁻⁶ M. Kedua padatan tetap ada. Hitung [Cl⁻], sumbangan konversi dan galat total model sebelum koreksi blanko untuk 3,832 mmol klorida dalam 100 mL. Mengapa tanda kedua galat dapat berbeda?
+**41.** [P] Ulangi Contoh 10.16 untuk [Fe³⁺] bebas 0,100 M dengan [FeSCN²⁺] pada ambang warna 6,4 × 10⁻⁶ M. Kedua padatan tetap ada. Hitung [Cl⁻], sumbangan konversi dan galat total model sebelum koreksi blangko untuk 3,832 mmol klorida dalam 100 mL. Mengapa tanda kedua galat dapat berbeda?
 
 **42.** Sebanyak 10,00 mL larutan yang mengandung I⁻ ditambah 25,00 mL AgNO₃ 0,0500 M, lalu tawas besi(III) dan dititrasi dengan KSCN 0,0400 M sampai 8,60 mL. Hitung [I⁻]. Mengapa tawas besi baru ditambahkan setelah AgNO₃?
 
@@ -220,9 +220,9 @@ Gunakan data Lampiran A–D pada 25 °C kecuali bila nilai lain diberikan. Abaik
 
 ## Subbab 10.8: Penerapan: klorida dalam air, garam, dan makanan
 
-**56.** Sebanyak 50,00 mL air payau dititrasi dengan AgNO₃ 0,0282 M (metode Mohr) sampai 21,45 mL; blanko 0,15 mL. Hitung klorida dalam mg/L. Anggap kebutuhan titran setelah blanko seluruhnya berasal dari klorida. Jika ada bromida, bagaimana sebaiknya hasil dilaporkan?
+**56.** Sebanyak 50,00 mL air payau dititrasi dengan AgNO₃ 0,0282 M (metode Mohr) sampai 21,45 mL; blangko 0,15 mL. Hitung klorida dalam mg/L. Anggap kebutuhan titran setelah blangko seluruhnya berasal dari klorida. Jika ada bromida, bagaimana sebaiknya hasil dilaporkan?
 
-**57.** Sebanyak 2,000 g keju dianalisis dengan Volhard. Sesudah pengolahan sampel dengan 25,00 mL AgNO₃ 0,1000 M dan pemisahan AgCl, sisa perak memerlukan 13,30 mL KSCN 0,1000 M. Anggap blanko sudah dikoreksi. Hitung persen massa klorida yang dinyatakan sebagai NaCl.
+**57.** Sebanyak 2,000 g keju dianalisis dengan Volhard. Sesudah pengolahan sampel dengan 25,00 mL AgNO₃ 0,1000 M dan pemisahan AgCl, sisa perak memerlukan 13,30 mL KSCN 0,1000 M. Anggap blangko sudah dikoreksi. Hitung persen massa klorida yang dinyatakan sebagai NaCl.
 
 **58.** Sebanyak 10,00 mL cairan infus KCl diencerkan menjadi 100,0 mL. Alikuot 25,00 mL memerlukan 20,10 mL AgNO₃ 0,1000 M (metode Fajans). Hitung kadar KCl dalam % b/v. Gunakan massa molar KCl 74,55 g/mol dan anggap KCl satu-satunya sumber klorida.
 

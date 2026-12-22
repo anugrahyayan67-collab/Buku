@@ -277,11 +277,11 @@ Meski begitu, kurva yang direkam alat tetap perlu diperiksa. Bila elektrode lamb
 ::: {.inti}
 **Inti Bab 8**
 
-- Titrasi mengukur jumlah pereaksi yang konsentrasinya diketahui; titik ekuivalen adalah konsep stoikiometri, titik akhir adalah pengamatan. Galat titrasi adalah selisih keduanya, ditambah galat pembacaan dan blanko.
+- Titrasi mengukur jumlah pereaksi yang konsentrasinya diketahui; titik ekuivalen adalah konsep stoikiometri, titik akhir adalah pengamatan. Galat titrasi adalah selisih keduanya, ditambah galat pembacaan dan blangko.
 - Reaksi titrasi harus stoikiometri, cepat, lengkap (*K* cukup besar terhadap konsentrasi), dan titik akhirnya dapat dideteksi.
 - Konsentrasi titran berpangkal pada baku primer yang ditimbang; setiap langkah tambahan dalam rantai baku menambah ketidakpastian.
 - Semua perhitungan dapat dikerjakan dengan mol dan stoikiometri; titer dan berat faktor adalah jalan pintas untuk analisis rutin.
-- Bila titrasi langsung gagal, gunakan titrasi balik (dengan blanko), tidak langsung, atau penggantian.
+- Bila titrasi langsung gagal, gunakan titrasi balik (dengan blangko), tidak langsung, atau penggantian.
 - Pada titrasi asam kuat dengan basa kuat yang sama pekat, pengenceran sepuluh kali memperkecil lompatan sekitar dua satuan pH untuk selang relatif yang sama selama kontribusi air masih kecil.
 - Titik ekuivalen dapat dicari dari indikator, turunan kurva potensiometri, atau ekstrapolasi plot Gran dari data jauh sebelum titik ekuivalen.
 - Syarat "cepat" kuantitatif: *t*½ = 1/(*kc*) membesar seribu kali di dekat titik ekuivalen; reaksi dengan *k* ≲ 10⁴ M⁻¹ s⁻¹ memerlukan panas, katalis, atau titrasi balik. Titrasi balik menghitung selisih dua besaran; kelebihan pereaksi yang terlalu besar melipatgandakan ketidakpastian.
@@ -295,13 +295,13 @@ Buka kembali catatan kedua analis dari awal bab. Keduanya menimbang 510,6 mg KHP
 | Catatan pembakuan | Analis pertama | Analis kedua |
 |---|---|---|
 | Volume terbaca | 24,60 mL | 24,70 mL |
-| Blanko yang dikurangkan | 0,04 mL | 0,00 mL |
+| Blangko yang dikurangkan | 0,04 mL | 0,00 mL |
 | Volume untuk menghitung konsentrasi | 24,56 mL | 24,70 mL |
 | Konsentrasi yang dilaporkan | 0,1018 M | 0,1012 M |
 
-Analis kedua mencatat warna akhir yang lebih pekat, dan selisih pembacaan 0,10 mL searah dengan dugaan bahwa ia menambahkan basa lebih banyak. Perbedaan perlakuan blanko menyumbang 0,04 mL lagi. Selisih total 0,14 mL pada penyebut cukup untuk menjelaskan perbedaan sekitar 0,57 % (dihitung dari volume, sebelum konsentrasi dibulatkan).
+Analis kedua mencatat warna akhir yang lebih pekat, dan selisih pembacaan 0,10 mL searah dengan dugaan bahwa ia menambahkan basa lebih banyak. Perbedaan perlakuan blangko menyumbang 0,04 mL lagi. Selisih total 0,14 mL pada penyebut cukup untuk menjelaskan perbedaan sekitar 0,57 % (dihitung dari volume, sebelum konsentrasi dibulatkan).
 
-Catatan pertama lebih sesuai dengan prosedur, asalkan blankonya mewakili kondisi sampel. Untuk memastikan, kedua analis sebaiknya menyepakati kriteria warna dan koreksi blanko yang sama, lalu mengulangi pembakuan. Bila selisihnya masih besar, periksa kalibrasi buret, kemurnian KHP, dan kemungkinan larutan NaOH sudah berubah.
+Catatan pertama lebih sesuai dengan prosedur, asalkan blankonya mewakili kondisi sampel. Untuk memastikan, kedua analis sebaiknya menyepakati kriteria warna dan koreksi blangko yang sama, lalu mengulangi pembakuan. Bila selisihnya masih besar, periksa kalibrasi buret, kemurnian KHP, dan kemungkinan larutan NaOH sudah berubah.
 
 Pada titrasi asam asetat dengan NaOH (Contoh 8.19), titik ekuivalen tercapai pada pH 8,73. Mengapa larutan bersifat basa padahal NaOH yang ditambahkan tepat setara dengan asam asetat semula? Jawabannya terletak pada sifat ion asetat yang tertinggal sesudah netralisasi.
 

@@ -161,24 +161,24 @@ Pada cuka, basa dapat langsung ditambahkan sambil mengikuti perubahan warna. Pad
 
 Pada titrasi balik, kita perlu tahu berapa pereaksi yang tersedia sejak awal dan berapa yang tersisa setelah bereaksi dengan analit; jumlah yang dipakai analit adalah **selisih** keduanya. Bila kedua jumlah itu hampir sama, galat kecil pada salah satunya menjadi besar dibandingkan dengan selisih yang dicari (Otak-atik subbab 7.7).
 
-Selama pemanasan, misalnya, NaOH dapat menyerap CO₂. Bagaimana memperkirakan berapa basa yang masih tersedia seandainya tidak ada analit? Siapkan labu kedua berisi volume pereaksi yang sama tanpa sampel, beri kedua labu perlakuan yang sama (termasuk lama pemanasan), lalu titrasi sisa pereaksi di masing-masing labu. Hasil **titrasi blanko** pada labu kedua menjadi dasar untuk menghitung berapa pereaksi yang terpakai oleh analit.
+Selama pemanasan, misalnya, NaOH dapat menyerap CO₂. Bagaimana memperkirakan berapa basa yang masih tersedia seandainya tidak ada analit? Siapkan labu kedua berisi volume pereaksi yang sama tanpa sampel, beri kedua labu perlakuan yang sama (termasuk lama pemanasan), lalu titrasi sisa pereaksi di masing-masing labu. Hasil **titrasi blangko** pada labu kedua menjadi dasar untuk menghitung berapa pereaksi yang terpakai oleh analit.
 
 ::: {.contoh}
 **Contoh 8.12 · Asam asetilsalisilat (aspirin) dengan titrasi balik**
 
-Serbuk tablet aspirin 1,5020 g ditambah 50,00 mL NaOH 0,5000 M dan dipanaskan untuk menghidrolisis ester. Setiap molekul aspirin (C₉H₈O₄, *M* 180,16) mengonsumsi dua OH⁻: satu untuk gugus karboksil, satu untuk hidrolisis ester asetil. Setelah didinginkan, kelebihan NaOH dititrasi dengan HCl 0,5000 M dan memerlukan 16,62 mL. Blanko (50,00 mL NaOH yang sama, dipanaskan tanpa sampel) memerlukan 49,85 mL HCl. Hitung kadar aspirin dalam serbuk, dengan dan tanpa koreksi blanko.
+Serbuk tablet aspirin 1,5020 g ditambah 50,00 mL NaOH 0,5000 M dan dipanaskan untuk menghidrolisis ester. Setiap molekul aspirin (C₉H₈O₄, *M* 180,16) mengonsumsi dua OH⁻: satu untuk gugus karboksil, satu untuk hidrolisis ester asetil. Setelah didinginkan, kelebihan NaOH dititrasi dengan HCl 0,5000 M dan memerlukan 16,62 mL. Blangko (50,00 mL NaOH yang sama, dipanaskan tanpa sampel) memerlukan 49,85 mL HCl. Hitung kadar aspirin dalam serbuk, dengan dan tanpa koreksi blangko.
 
 **Perkiraan.** NaOH yang terpakai sekitar (50 − 17) × 0,5 ≈ 16,5 mmol, setara dengan sekitar 8,3 mmol aspirin atau 1,5 g. Jadi hampir seluruh serbuk adalah aspirin.
 
-**Penyelesaian.** Kedua labu menerima NaOH dalam jumlah sama. Pada blanko, seluruh basa yang tersisa setelah pemanasan tersedia untuk bereaksi dengan HCl, sedangkan pada labu sampel sebagian basa sudah dipakai aspirin. Itulah sebabnya **volume HCl blanko lebih besar**.
+**Penyelesaian.** Kedua labu menerima NaOH dalam jumlah sama. Pada blangko, seluruh basa yang tersisa setelah pemanasan tersedia untuk bereaksi dengan HCl, sedangkan pada labu sampel sebagian basa sudah dipakai aspirin. Itulah sebabnya **volume HCl blangko lebih besar**.
 
 Selisih volumenya 49,85 − 16,62 = 33,23 mL. Karena setiap mmol HCl menetralkan satu mmol NaOH, selisih ini mewakili 33,23 × 0,5000 = 16,615 mmol NaOH.
 
 Satu molekul aspirin menghabiskan dua OH⁻, jadi aspirin = 16,615/2 = 8,3075 mmol, bermassa 8,3075 × 180,16 ≈ 1496,68 mg. Dalam 1502,0 mg serbuk, kadarnya 1496,68/1502,0 × 100 % ≈ **99,65 %**.
 
-Tanpa koreksi blanko, NaOH yang ditambahkan dianggap setara dengan 50,00 mL HCl. Dengan volume ini sebagai pengganti 49,85 mL, aspirin menjadi (50,00 − 16,62) × 0,5000/2 = 8,345 mmol, atau 1503,4 mg, yaitu 100,10 % dari massa serbuk, angka yang mustahil karena melebihi 100 %.
+Tanpa koreksi blangko, NaOH yang ditambahkan dianggap setara dengan 50,00 mL HCl. Dengan volume ini sebagai pengganti 49,85 mL, aspirin menjadi (50,00 − 16,62) × 0,5000/2 = 8,345 mmol, atau 1503,4 mg, yaitu 100,10 % dari massa serbuk, angka yang mustahil karena melebihi 100 %.
 
-**Memahami hasil.** Selisih antara 50,00 dan 49,85 mL setara dengan 0,075 mmol basa yang hilang tanpa analit, misalnya karena menyerap CO₂ selama pemanasan; catatan volume saja tidak menunjukkan penyebabnya. Dengan anggapan kehilangan itu sama di kedua labu, koreksi blanko menurunkan kadar sekitar 0,45 poin persentase. Kita juga menganggap bahan pengisi tidak memakai basa; bila anggapan itu gagal, blanko tanpa tablet tidak dapat menangkap gangguan tersebut.
+**Memahami hasil.** Selisih antara 50,00 dan 49,85 mL setara dengan 0,075 mmol basa yang hilang tanpa analit, misalnya karena menyerap CO₂ selama pemanasan; catatan volume saja tidak menunjukkan penyebabnya. Dengan anggapan kehilangan itu sama di kedua labu, koreksi blangko menurunkan kadar sekitar 0,45 poin persentase. Kita juga menganggap bahan pengisi tidak memakai basa; bila anggapan itu gagal, blangko tanpa tablet tidak dapat menangkap gangguan tersebut.
 :::
 
 **Berapa banyak pereaksi berlebih?** Titrasi balik menghitung analit sebagai **selisih** dua besaran: mol pereaksi yang ditambahkan dikurangi mol yang tersisa. Ketidakpastian selisih adalah gabungan ketidakpastian kedua suku (rambatan galat, subbab 2.6), padahal nilai selisihnya hanya sebesar analit. Makin besar kelebihan pereaksi, makin besar kedua suku dan ketidakpastiannya, sementara selisihnya tetap. Sebaliknya, kelebihan yang terlalu kecil membuat reaksi analit lambat dan mungkin tidak lengkap (Contoh 8.6). Pilihan praktisnya biasanya kelebihan sekitar 20–100 %.

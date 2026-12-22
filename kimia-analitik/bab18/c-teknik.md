@@ -202,17 +202,17 @@ Karena itu garis kedua lebih lama tampak lurus. Pita tetap melebar akibat difusi
 
 **Menilai identitas.** Pada pelat, dua zat netral dapat menempuh jarak yang sama. Di dalam kapiler, dua ion dapat tiba pada waktu yang sama. Di kedua percobaan itu kita hanya mengamati satu sifat pada satu kondisi. Kecocokan seperti ini belum membuktikan identitas, sedangkan ketidakcocokan yang jelas dapat menyingkirkan dugaan. Karena itu, pilih percobaan lanjutan yang memberi kesempatan bagi senyawa lain untuk memperlihatkan perbedaannya.
 
-1. Jalankan **baku pembanding** pada kondisi yang sama. Gunakan pengulangan baku untuk mengetahui seberapa besar variasi posisi atau waktu yang lazim. Periksa blanko agar puncak dari pereaksi tidak disangka berasal dari sampel.
+1. Jalankan **baku pembanding** pada kondisi yang sama. Gunakan pengulangan baku untuk mengetahui seberapa besar variasi posisi atau waktu yang lazim. Periksa blangko agar puncak dari pereaksi tidak disangka berasal dari sampel.
 2. **Tambahkan baku** ke sebagian sampel. Bila muncul dua puncak yang jelas, dugaan bahwa puncak semula hanya berasal dari zat baku perlu ditinjau kembali. Jika yang tampak hanya satu puncak yang membesar, pengganggu yang keluar bersama analit masih mungkin ada.
 3. Ubah **selektivitas**. Mengganti fase diam atau mengubah pH untuk membedakan asam dari senyawa netral lebih informatif daripada sekadar mengulang suntikan. Kecocokan yang bertahan pada dua sistem dengan dasar interaksi berbeda memberi dukungan lebih kuat.
 4. Periksa sifat lain sepanjang puncak. Detektor larik dioda dapat merekam spektrum UV di sisi depan, puncak dan sisi belakang. Bandingkan bentuk spektrum sesudah koreksi latar dan normalisasi intensitas. Perbedaan yang melampaui derau dapat menandakan komponen lain. Spektrum yang serupa pun dapat dimiliki beberapa senyawa. Untuk pemeriksaan lebih lanjut, cocokkan pola ion dan waktu retensi dengan baku menggunakan spektrometri massa yang sesuai.
 
 **Menentukan kadar.** Setelah yakin sinyal mana yang akan diukur, kita perlu menentukan berapa besar respons yang berasal dari analit. Tarik garis dasar yang mewakili sinyal latar selama puncak lewat, lalu jumlahkan respons di atasnya sepanjang waktu. Inilah **luas puncak**. Bila pita melebar tanpa kehilangan zat dan detektor bekerja linear pada aliran tetap, puncak dapat menjadi lebih rendah dengan luas yang hampir sama. Tinggi puncak juga dapat dipakai jika bentuk dan lebarnya cukup tetap.
 
-Luas yang dilaporkan alat bergantung pada cara menarik garis dasar. Pada puncak kecil di sisi puncak besar, menggeser batas integrasi sedikit saja dapat mengubah luas pengotor cukup banyak. Karena itu, periksa garis dasar, blanko dan pemisahan sebelum memilih cara menghitung konsentrasi.
+Luas yang dilaporkan alat bergantung pada cara menarik garis dasar. Pada puncak kecil di sisi puncak besar, menggeser batas integrasi sedikit saja dapat mengubah luas pengotor cukup banyak. Karena itu, periksa garis dasar, blangko dan pemisahan sebelum memilih cara menghitung konsentrasi.
 
 - **Baku eksternal.** Ukur sederet larutan baku dan cocokkan luas *A* terhadap konsentrasi *c*, misalnya *A* = *mc* + *b*. Jika *A* = 2020, intersep 20 dan kemiringan 500 satuan luas per µg/mL, larutan yang disuntikkan mengandung (2020 − 20)/500 = 4,00 µg/mL. Bila 2,00 mL ekstrak telah diencerkan sampai 10,00 mL, kadar ekstrak asal 4,00 × 10,00/2,00 = 20,0 µg/mL. Pastikan respons sampel diapit oleh respons baku.
-- **Baku internal.** Tambahkan zat S dalam jumlah diketahui ke baku dan sampel (Bab 3). Pilih S yang tidak mengganggu analit X, mengalami perubahan serupa selama tahap yang ingin dikoreksi dan memberi puncak terpisah. Jika volume suntik sedikit lebih besar, kedua luas bertambah bersama sehingga nisbah luas lebih stabil. Untuk respons linear dengan intersep yang dapat diabaikan sesudah koreksi blanko, kita bandingkan luas per satuan konsentrasi X dengan luas per satuan konsentrasi S. Nisbahnya adalah faktor respons relatif *F*.
+- **Baku internal.** Tambahkan zat S dalam jumlah diketahui ke baku dan sampel (Bab 3). Pilih S yang tidak mengganggu analit X, mengalami perubahan serupa selama tahap yang ingin dikoreksi dan memberi puncak terpisah. Jika volume suntik sedikit lebih besar, kedua luas bertambah bersama sehingga nisbah luas lebih stabil. Untuk respons linear dengan intersep yang dapat diabaikan sesudah koreksi blangko, kita bandingkan luas per satuan konsentrasi X dengan luas per satuan konsentrasi S. Nisbahnya adalah faktor respons relatif *F*.
 
 $$F = \frac{A_\text{X}/[\text{X}]}{A_\text{S}/[\text{S}]} \qquad \text{(18.17)}$$
 
@@ -249,7 +249,7 @@ Kromatogram KCKT-UV memperlihatkan 90,0 % luas untuk obat dan 10,0 % untuk pengo
 **Memahami hasil.** Sebagai cek, 25 bagian massa pengotor memang menghasilkan 25 × 0,40 = 10 satuan luas. Pengotor yang tampak 10 % ternyata lebih dari seperlima massa kedua komponen. Ada pula zat yang tidak terlihat sama sekali. Bayangkan sampel mengandung air, yang tidak menyerap cahaya pada panjang gelombang pengukuran. Persen luas kedua puncak tidak berubah, padahal fraksi massa obat dalam sampel berkurang. Jadi, bila sampel mengandung air yang tidak terukur, angka 78,3 % hanya berlaku di antara dua komponen yang terukur. Kita belum dapat menyebutnya kemurnian seluruh sampel.
 :::
 
-Pengotor yang memberi respons lemah akhirnya sulit dibedakan dari fluktuasi garis dasar. Untuk menaksir batas pengukuran, kita bandingkan tinggi sinyal dengan derau pada bagian kromatogram yang mewakili latar di sekitar waktu retensi analit, misalnya dari blanko matriks.
+Pengotor yang memberi respons lemah akhirnya sulit dibedakan dari fluktuasi garis dasar. Untuk menaksir batas pengukuran, kita bandingkan tinggi sinyal dengan derau pada bagian kromatogram yang mewakili latar di sekitar waktu retensi analit, misalnya dari blangko matriks.
 
 Dalam contoh ini kita definisikan **S/N** sebagai tinggi puncak di atas garis dasar dibagi rentang derau puncak ke puncak dalam jendela yang ditetapkan. Sebagian prosedur memakai dua kali tinggi dibagi rentang itu atau memakai ukuran derau lain. Kromatogram yang sama dapat memberi angka S/N yang berbeda, jadi selalu sebutkan definisinya. Untuk latihan ini kita pakai S/N sekitar 3 untuk menaksir batas deteksi dan 10 untuk menaksir batas kuantitasi.
 
@@ -264,7 +264,7 @@ Larutan baku 0,50 µg/mL memberi puncak setinggi 6,0 mAU; derau garis dasar (pun
 
 **Penyelesaian.** S/N = 6,0/0,12 = **50**. Batas deteksi = 0,50 × 3/50 = **0,030 µg/mL**; batas kuantitasi = 0,50 × 10/50 = **0,10 µg/mL**.
 
-**Memahami hasil.** Pada 0,030 µg/mL, tinggi yang diharapkan hanya 0,36 mAU, tepat tiga kali derau menurut konvensi tadi. Ini masih ekstrapolasi dari satu larutan yang hampir 17 kali lebih pekat. Karena itu, uji blanko dan ulangi pengukuran pada kadar rendah dalam matriks yang sesuai. Khusus di sekitar batas kuantitasi, periksa apakah presisi dan ketepatan memenuhi tujuan analisis. Menemukan puncak kecil belum menjamin kita dapat melaporkan kadarnya dengan baik.
+**Memahami hasil.** Pada 0,030 µg/mL, tinggi yang diharapkan hanya 0,36 mAU, tepat tiga kali derau menurut konvensi tadi. Ini masih ekstrapolasi dari satu larutan yang hampir 17 kali lebih pekat. Karena itu, uji blangko dan ulangi pengukuran pada kadar rendah dalam matriks yang sesuai. Khusus di sekitar batas kuantitasi, periksa apakah presisi dan ketepatan memenuhi tujuan analisis. Menemukan puncak kecil belum menjamin kita dapat melaporkan kadarnya dengan baik.
 :::
 
 ::: {.kuis}
@@ -305,7 +305,7 @@ Bayangkan kita hendak mengukur etanol dalam darah. Jika cairan sampel langsung d
 
 Yang diukur detektor adalah etanol yang mencapai kolom dari fase gas. Untuk menghubungkannya dengan kadar dalam darah, laboratorium mengendalikan suhu, waktu kesetimbangan, volume cairan dan ruang uap, serta komposisi matriks. Baku internal yang sesuai, misalnya 1-propanol bila tidak ada dalam sampel dan terpisah dari komponen lain, membantu mengendalikan variasi pengambilan gas.
 
-Di sinilah kesetimbangan uap–cair di Bab 15 bertemu dengan kalibrasi di Bab 3. Jika pembagian etanol antara gas dan cairan berbeda dalam baku dan sampel, volume suntik yang sangat teliti pun belum menjamin hasil yang tepat. Karena itu, periksa metode dengan bahan kontrol yang sesuai dengan matriks, blanko, pengulangan dan pemeriksaan terhadap senyawa atsiri lain. Dua kolom dengan selektivitas berbeda dapat membantu menguji apakah puncak yang diukur benar-benar berasal dari etanol.
+Di sinilah kesetimbangan uap–cair di Bab 15 bertemu dengan kalibrasi di Bab 3. Jika pembagian etanol antara gas dan cairan berbeda dalam baku dan sampel, volume suntik yang sangat teliti pun belum menjamin hasil yang tepat. Karena itu, periksa metode dengan bahan kontrol yang sesuai dengan matriks, blangko, pengulangan dan pemeriksaan terhadap senyawa atsiri lain. Dua kolom dengan selektivitas berbeda dapat membantu menguji apakah puncak yang diukur benar-benar berasal dari etanol.
 :::
 
 ## Menuju buku berikutnya
@@ -314,7 +314,7 @@ Mari kita letakkan lagi pelat jamu di meja. Jarak 3,2 cm dari perjalanan pelarut
 
 Untuk dua bercak yang sejajar itu, bayangkan kita mengulang percobaan dengan eluen yang selektivitasnya berbeda. Misalkan kali ini baku bergerak 4,8 cm dan bercak sampel 4,0 cm saat pelarut menempuh 8,0 cm. Pada jalur campuran tampak dua bercak terpisah. Nilai 0,60 dan 0,50 pada pelat kedua memperlihatkan perbedaan yang tersembunyi di balik angka 0,40 pada pelat pertama.
 
-Kita kini punya alasan untuk menolak anggapan bahwa bercak sampel itu adalah obat pembanding. Namun, kita juga belum dapat menyatakan bahwa jamu bebas dari obat tersebut. Mungkin jumlahnya terlalu kecil untuk terlihat atau sebagian hilang selama ekstraksi. Untuk menilai kemungkinan itu, sertakan sampel yang diberi tambahan baku sebelum ekstraksi, periksa blanko dan gunakan metode konfirmasi yang cukup selektif dan peka. Bila kedua bercak tetap sejajar pada pelat kedua sekalipun, kita masih perlu membandingkan bukti lain, misalnya waktu retensi dan pola ion dengan baku melalui KCKT–SM.
+Kita kini punya alasan untuk menolak anggapan bahwa bercak sampel itu adalah obat pembanding. Namun, kita juga belum dapat menyatakan bahwa jamu bebas dari obat tersebut. Mungkin jumlahnya terlalu kecil untuk terlihat atau sebagian hilang selama ekstraksi. Untuk menilai kemungkinan itu, sertakan sampel yang diberi tambahan baku sebelum ekstraksi, periksa blangko dan gunakan metode konfirmasi yang cukup selektif dan peka. Bila kedua bercak tetap sejajar pada pelat kedua sekalipun, kita masih perlu membandingkan bukti lain, misalnya waktu retensi dan pola ion dengan baku melalui KCKT–SM.
 
 Di awal buku, kita belajar menyatakan dengan cermat apa yang sebenarnya kita ukur. Di ujung buku ini, kebiasaan itu membantu kita memilih kalimat yang tepat untuk laporan. “Salah satu bercak ekstrak memiliki *R*f yang sama dengan baku pada pelat pertama” adalah pernyataan yang dapat kita tunjukkan langsung pada pelat. Untuk menuliskan nama senyawa dan kadarnya, kita perlu menempuh beberapa langkah lagi.
 
