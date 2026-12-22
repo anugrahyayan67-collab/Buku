@@ -1,5 +1,7 @@
 # Prompt induk untuk sesi Claude di akun mana pun
 
+> **Baca dahulu `PANDUAN-SEPTIAN.md` sampai penanda akhirnya.** Itu pedoman utama penyusun untuk semua buku kimia.
+
 Berkas ini membuat sesi baru (akun lain, perangkat lain, atau sesi yang konteksnya sudah hilang) langsung paham proyek, tahu apa yang harus dikerjakan tanpa disuruh satu per satu, dan tahu alat apa yang tersedia.
 
 **Cara pakai di akun lain.**

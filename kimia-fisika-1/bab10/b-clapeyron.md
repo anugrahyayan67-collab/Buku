@@ -2,9 +2,26 @@
 
 Gambar 10.4 menunjukkan bahwa es dan air yang setimbang pada 0 °C dan 1 atm dapat setimbang juga pada −1 °C, asalkan ditekan sampai lebih dari seratus bar. Kita telah berpindah dari satu titik ke titik lain pada garis batas yang sama. Seberapa besar tekanan harus berubah untuk setiap derajat perubahan suhu? Pertanyaan itu menanyakan kemiringan garis batas, $dp/dT$.
 
-Sebelum memakai diferensial, cobalah dengan angka. Pada 0 °C dan 1 bar, es dan air setimbang. Sekarang turunkan suhunya 1 K tanpa mengubah tekanan. Entropi molar es sekitar 41 J K⁻¹ mol⁻¹ dan entropi molar air sekitar 63 J K⁻¹ mol⁻¹. Karena itu potensial kimia es naik 41 J mol⁻¹, sedangkan potensial kimia air naik 63 J mol⁻¹. Air sekarang berada 22 J mol⁻¹ di atas es, dan kesetimbangannya hilang.
+Kita mulai dengan angka dan mengacu pada satu mol zat dalam setiap fase. Pada 0 °C dan 1 bar, es dan air setimbang, sehingga potensial kimianya sama. Sekarang turunkan suhunya 1 K tanpa mengubah tekanan. Entropi molar es sekitar 41 J K⁻¹ mol⁻¹, sedangkan entropi molar air sekitar 63 J K⁻¹ mol⁻¹. Karena kemiringannya $-S_\text{m}$, penurunan suhu menaikkan kedua potensial kimia, yaitu 41 J mol⁻¹ untuk es dan 63 J mol⁻¹ untuk air. Air kini berada 22 J mol⁻¹ di atas es. Pada diagram fase, kita telah bergeser ke kiri dari garis batas dan masuk ke daerah es.
 
-Kita dapat mengembalikannya dengan menekan keduanya. Setiap kenaikan 1 bar menaikkan potensial kimia es sebesar $V_\text{m}\,\Delta p = (19{,}65\times10^{-6})(10^{5}) = 1{,}965$ J mol⁻¹ dan potensial kimia air sebesar 1,802 J mol⁻¹. Es naik sedikit lebih cepat, yaitu 0,163 J mol⁻¹ untuk setiap bar. Untuk mengejar selisih 22 J mol⁻¹ diperlukan 22/0,163, sekitar 135 bar. Angka ini sudah merupakan kemiringan garisnya, 135 bar untuk setiap kelvin, dan arahnya berlawanan dengan arah perubahan suhu. Yang akan kita lakukan sekarang hanyalah menuliskan penalaran yang sama dalam bentuk yang berlaku untuk zat apa pun.
+Supaya kembali ke garis itu, kita harus menghapus selisih 22 J mol⁻¹ dengan cara lain, dan yang tersisa adalah tekanan. Naiknya potensial kimia ketika ditekan sebanding dengan volume molar. Untuk tambahan 1 bar atau $10^5$ Pa,
+
+$$
+\begin{aligned}
+\text{es:}\quad &(19{,}65\times10^{-6}\ \text{m}^3\,\text{mol}^{-1})(10^{5}\ \text{Pa}) = 1{,}965\ \text{J mol}^{-1},\\
+\text{air:}\quad &(18{,}02\times10^{-6}\ \text{m}^3\,\text{mol}^{-1})(10^{5}\ \text{Pa}) = 1{,}802\ \text{J mol}^{-1} .
+\end{aligned}
+$$
+
+Keduanya naik, tetapi es naik lebih banyak karena satu mol es menempati ruang yang lebih besar. Untuk setiap bar, es mengejar air sebesar 0,163 J mol⁻¹. Tekanan yang diperlukan adalah
+
+$$
+\frac{22\ \text{J mol}^{-1}}{0{,}163\ \text{J mol}^{-1}\,\text{bar}^{-1}} \approx 135\ \text{bar} .
+$$
+
+Periksa hasil itu pada Gambar 10.4. Garisnya mulai dari 22 J mol⁻¹ dan memotong nol di sekitar 136 bar, karena tekanan awalnya 1 bar. Jadi untuk setiap penurunan suhu 1 K, tekanannya harus naik sekitar 135 bar, dan kemiringan garis batasnya sekitar −135 bar K⁻¹.
+
+Arahnya bergantung pada fase mana yang volume molarnya lebih besar. Seandainya padatannya lebih rapat, menaikkan tekanan justru akan memperbesar selisih yang ditimbulkan oleh penurunan suhu. Untuk kembali ke garis, tekanan harus diturunkan, sehingga kemiringannya positif. Hitungan ini baru berlaku di dekat 0 °C dan untuk satu zat. Sekarang kita tuliskan kedua langkahnya, geser suhu lalu geser tekanan, dalam bentuk yang berlaku untuk dua fase zat apa pun.
 
 Mulailah dari satu titik pada garis, tempat μ(α) = μ(β). Sekarang geser suhu sebesar $dT$. Potensial kimia kedua fase berubah, tetapi besarnya tidak sama karena entropi molarnya berbeda. Supaya keduanya kembali sama, tekanan harus digeser sebesar $dp$. Pada keadaan yang baru, perubahan potensial kimia kedua fase haruslah sama besar, $d\mu(\alpha) = d\mu(\beta)$.
 
@@ -39,7 +56,7 @@ Besar kemiringan juga dapat diduga. Volume molar hanya berubah beberapa persen p
 ::: {.contoh}
 **Contoh 10.6 · Es yang ditekan**
 
-Pada 0 °C, massa jenis air cair 0,99984 g cm⁻³ dan massa jenis es 0,9167 g cm⁻³. Entalpi peleburannya 6,01 kJ mol⁻¹. (a) Hitung kemiringan garis padat–cair air. (b) Taksir titik leleh es pada 100 bar.
+Kemiringan tadi kita peroleh dari entropi dan volume molar yang sudah tersedia. Sekarang hitung dari besaran yang diukur di laboratorium. Pada 0 °C, massa jenis air cair 0,99984 g cm⁻³ dan massa jenis es 0,9167 g cm⁻³. Entalpi peleburannya 6,01 kJ mol⁻¹. (a) Hitung kemiringan garis padat–cair air. (b) Taksir titik leleh es pada 100 bar.
 
 **Perkiraan.** Es menyusut ketika meleleh, jadi kemiringannya negatif. Perubahan volumenya hanya sekitar 1,6 cm³ mol⁻¹, sehingga angkanya akan besar.
 
@@ -151,7 +168,7 @@ $$
 p - p^\circ = \frac{2900\ \text{J mol}^{-1}}{1{,}90\times10^{-6}\ \text{m}^3\,\text{mol}^{-1}} = 1{,}53\times10^{9}\ \text{Pa} \approx 15\ \text{kbar} .
 $$
 
-**Memahami hasil.** Di atas sekitar 15 kbar, intan menjadi fase stabil pada suhu kamar. Hasil ini adalah taksiran. Kedua padatan sedikit termampatkan, dan sebuah pengukuran yang lebih baru melaporkan selisih energi Gibbs yang lebih besar, sekitar 3,2 kJ mol⁻¹. Dengan nilai itu tekanannya menjadi sekitar 17 kbar.
+**Memahami hasil.** Di atas sekitar 15 kbar, intan menjadi fase stabil pada suhu kamar. Hasil ini adalah taksiran. Kedua padatan sedikit termampatkan, dan nilai selisih energi Gibbsnya sendiri belum sepenuhnya disepakati. Sebuah pengukuran melaporkan (3,17 ± 0,15) kJ mol⁻¹. Dengan nilai itu tekanannya menjadi sekitar 17 kbar.
 
 Menekan grafit sampai 15 kbar pada suhu kamar juga tidak menghasilkan intan. Ikatan antaratomnya harus disusun ulang, dan pada suhu itu lajunya terlalu kecil. Pembuatan intan memerlukan suhu tinggi, biasanya dengan logam cair yang membantu atom karbon berpindah. Suhu yang tinggi menaikkan juga tekanan kesetimbangannya, seperti yang akan kamu hitung pada soal.
 :::
@@ -194,7 +211,7 @@ $$
 \frac{dp}{dT} = \frac{\Delta_\text{vap}H}{T(RT/p)} = \frac{p\,\Delta_\text{vap}H}{RT^2} .
 $$
 
-Tekanan sekarang muncul di ruas kanan. Bagi kedua ruas dengan *p* dan ingat bahwa $dp/p = d\ln p$.
+Tekanan sekarang muncul di ruas kanan. Kemiringannya membesar bersama tekanan itu sendiri, jadi yang lebih sederhana adalah perubahan **relatifnya**, $dp/p$. Bagi kedua ruas dengan *p*. Turunan ln *p* terhadap *p* adalah 1/*p*, sehingga perubahan kecil $dp/p$ sama dengan perubahan ln *p*. Kita tulis $dp/p = d\ln p$.
 
 ::: {.inti}
 **Persamaan Clausius–Clapeyron.** Bila volume fase terkondensasi diabaikan dan uap dianggap ideal,
@@ -226,12 +243,54 @@ $$
 \ln\frac{p}{p^\circ} = -\frac{\Delta_\text{vap}H}{R}\cdot\frac{1}{T} + C . \qquad \text{(10.6)}
 $$
 
-Bentuk pertama menghubungkan dua keadaan. Bentuk kedua memberi cara memperoleh entalpi penguapan tanpa kalorimeter. Ukur tekanan uap pada beberapa suhu, gambarkan logaritmanya terhadap 1/*T*, dan bacalah kemiringannya. Satuan tekanan yang dipakai di dalam logaritma hanya mengubah tetapan *C*, sehingga kemiringannya tidak berubah.
+Bentuk pertama menghubungkan dua keadaan pada garis yang sama. Bila satu titik sudah diketahui, titik lain dapat dihitung. Itulah yang kita perlukan untuk pertanyaan tentang gunung tadi.
+
+### Titik didih mengikuti tekanan luar
+
+Cairan mendidih ketika tekanan uapnya mencapai tekanan di sekitarnya, sehingga gelembung uap dapat bertahan di dalam cairan. Di gunung, tekanan udara lebih rendah. Tekanan uap yang diperlukan juga lebih rendah, dan nilai itu sudah tercapai pada suhu yang lebih rendah.
+
+::: {.contoh}
+**Contoh 10.11 · Memasak di puncak Semeru dan di dalam panci presto**
+
+Hitung titik didih air (a) di puncak Semeru bila tekanan udaranya 0,65 bar, dan (b) di dalam panci presto dengan tekanan absolut 2,0 bar. Pakai titik didih 373,15 K pada 1,013 bar dan $\Delta_\text{vap}H = 40{,}66$ kJ mol⁻¹.
+
+**Perkiraan.** Kemiringan garis didih 3,6 kPa K⁻¹. Tekanan di Semeru lebih rendah 36 kPa, jadi titik didihnya turun sekitar 10 K atau lebih. Tekanan panci presto lebih tinggi 99 kPa. Di sana garisnya makin curam, sehingga kenaikannya kurang dari 28 K.
+
+**Rencana.** Kita mencari suhu, jadi persamaan (10.5) diatur menjadi
+
+$$
+\frac{1}{T_2} = \frac{1}{T_1} - \frac{R}{\Delta_\text{vap}H}\ln\frac{p_2}{p_1} .
+$$
+
+**Penyelesaian.** (a) Suku pertama $1/373{,}15 = 2{,}6799\times10^{-3}$ K⁻¹. Karena tekanan turun, logaritmanya negatif dan 1/*T* bertambah,
+
+$$
+\frac{1}{T_2} = 2{,}6799\times10^{-3}\ \text{K}^{-1} + 0{,}0908\times10^{-3}\ \text{K}^{-1} = 2{,}7707\times10^{-3}\ \text{K}^{-1} .
+$$
+
+Jadi $T_2 = 360{,}9$ K atau 87,8 °C.
+
+(b) Dengan cara yang sama, $1/T_2 = 2{,}5409\times10^{-3}$ K⁻¹, sehingga $T_2 = 393{,}6$ K atau 120,4 °C.
+
+**Memahami hasil.** Kedua hasil sesuai dengan perkiraan. Air mendidih di dalam panci presto 32 °C lebih panas daripada air mendidih di puncak Semeru. Perubahan yang mematangkan makanan berlangsung lebih cepat pada suhu yang lebih tinggi, jadi waktu memasaknya berbeda jauh. Membesarkan api di puncak gunung hanya mempercepat habisnya air. Suhunya tetap 88 °C selama air masih mendidih.
+:::
+
+::: {.otak}
+**Otak-atik · Data mana yang harus lebih teliti?**
+
+Tekanan udara di puncak gunung berubah mengikuti cuaca, dan nilai $\Delta_\text{vap}H$ yang kita pakai pun tidak persis tetap. Mana yang lebih mengganggu hasil Contoh 10.11(a)? Duga dahulu, lalu bandingkan.
+
+Bila tekanannya 0,66 bar, titik didihnya naik 0,4 °C menjadi 88,2 °C. Bila tekanannya tetap 0,65 bar tetapi $\Delta_\text{vap}H$ kita naikkan 5 %, hasilnya 88,3 °C, naik 0,6 °C. Perubahan 5 % pada entalpi hanya menggeser hasil setengah derajat karena suhu acuannya dekat. Seandainya kita berangkat dari 100 °C menuju 25 °C, galat entalpi akan terbawa sepanjang selang yang jauh lebih lebar.
+:::
+
+### Memperoleh entalpi penguapan dari tekanan uap
+
+Sejauh ini $\Delta_\text{vap}H$ kita ambil dari tabel. Bentuk (10.6) memberi cara memperoleh entalpi penguapan tanpa kalorimeter. Ukur tekanan uap pada beberapa suhu, gambarkan logaritmanya terhadap 1/*T*, dan bacalah kemiringannya. Satuan tekanan yang dipakai di dalam logaritma hanya mengubah tetapan *C*, sehingga kemiringannya tidak berubah.
 
 ![Gambar 10.5 Logaritma tekanan uap air terhadap 1000/*T*. Titik berasal dari data uap jenuh, dan garisnya adalah garis lurus terbaik. Suhu naik dari kanan ke kiri.](fig/clausius.png){width=68%}
 
 ::: {.contoh}
-**Contoh 10.11 · Entalpi penguapan air dari tekanan uapnya**
+**Contoh 10.12 · Entalpi penguapan air dari tekanan uapnya**
 
 Tekanan uap air pada 20, 40, 60, 80, dan 100 °C berturut-turut 2,339; 7,385; 19,95; 47,41; dan 101,4 kPa. Tentukan $\Delta_\text{vap}H$.
 
@@ -274,44 +333,6 @@ Angka-angka dalam tabel tadi berasal dari percobaan, dan caranya bergantung pada
 
 Cara kedua menetapkan tekanannya, lalu mengukur suhu ketika cairan mendidih tenang di bawah tekanan itu. Untuk padatan yang tekanan uapnya sangat kecil, kedua cara tersebut tidak lagi peka. Uapnya dibiarkan keluar melalui lubang sangat kecil ke ruang hampa, dan massa yang hilang setiap detik diukur. Teori efusi dari subbab 3.8 mengubah laju kehilangan massa itu menjadi tekanan.
 
-### Titik didih mengikuti tekanan luar
-
-Cairan mendidih ketika tekanan uapnya mencapai tekanan di sekitarnya, sehingga gelembung uap dapat bertahan di dalam cairan. Di gunung, tekanan udara lebih rendah. Tekanan uap yang diperlukan juga lebih rendah, dan nilai itu sudah tercapai pada suhu yang lebih rendah.
-
-::: {.contoh}
-**Contoh 10.12 · Memasak di puncak Semeru dan di dalam panci presto**
-
-Hitung titik didih air (a) di puncak Semeru bila tekanan udaranya 0,65 bar, dan (b) di dalam panci presto dengan tekanan absolut 2,0 bar. Pakai titik didih 373,15 K pada 1,013 bar dan $\Delta_\text{vap}H = 40{,}66$ kJ mol⁻¹.
-
-**Perkiraan.** Kemiringan garis didih 3,6 kPa K⁻¹. Tekanan di Semeru lebih rendah 36 kPa, jadi titik didihnya turun sekitar 10 K atau lebih. Tekanan panci presto lebih tinggi 99 kPa. Di sana garisnya makin curam, sehingga kenaikannya kurang dari 28 K.
-
-**Rencana.** Kita mencari suhu, jadi persamaan (10.5) diatur menjadi
-
-$$
-\frac{1}{T_2} = \frac{1}{T_1} - \frac{R}{\Delta_\text{vap}H}\ln\frac{p_2}{p_1} .
-$$
-
-**Penyelesaian.** (a) Suku pertama $1/373{,}15 = 2{,}6799\times10^{-3}$ K⁻¹. Karena tekanan turun, logaritmanya negatif dan 1/*T* bertambah,
-
-$$
-\frac{1}{T_2} = 2{,}6799\times10^{-3}\ \text{K}^{-1} + 0{,}0908\times10^{-3}\ \text{K}^{-1} = 2{,}7707\times10^{-3}\ \text{K}^{-1} .
-$$
-
-Jadi $T_2 = 360{,}9$ K atau 87,8 °C.
-
-(b) Dengan cara yang sama, $1/T_2 = 2{,}5409\times10^{-3}$ K⁻¹, sehingga $T_2 = 393{,}6$ K atau 120,4 °C.
-
-**Memahami hasil.** Kedua hasil sesuai dengan perkiraan. Air mendidih di dalam panci presto 32 °C lebih panas daripada air mendidih di puncak Semeru. Perubahan yang mematangkan makanan berlangsung lebih cepat pada suhu yang lebih tinggi, jadi waktu memasaknya berbeda jauh. Membesarkan api di puncak gunung hanya mempercepat habisnya air. Suhunya tetap 88 °C selama air masih mendidih.
-:::
-
-::: {.otak}
-**Otak-atik · Data mana yang harus lebih teliti?**
-
-Tekanan udara di puncak gunung berubah mengikuti cuaca, dan nilai $\Delta_\text{vap}H$ yang kita pakai pun tidak persis tetap. Mana yang lebih mengganggu hasil Contoh 10.12(a)? Duga dahulu, lalu bandingkan.
-
-Bila tekanannya 0,66 bar, titik didihnya naik 0,4 °C menjadi 88,2 °C. Bila tekanannya tetap 0,65 bar tetapi $\Delta_\text{vap}H$ kita naikkan 5 %, hasilnya 88,3 °C, naik 0,6 °C. Perubahan 5 % pada entalpi hanya menggeser hasil setengah derajat karena suhu acuannya dekat. Seandainya kita berangkat dari 100 °C menuju 25 °C, galat entalpi akan terbawa sepanjang selang yang jauh lebih lebar.
-:::
-
 ### Kelembapan udara dan titik embun
 
 Pada pagi hari, permukaan daun dan kaca mobil sering basah walaupun tidak ada hujan. Air itu berasal dari uap yang sudah ada di udara. Selama tekanan parsial uap air lebih rendah daripada tekanan uap jenuh pada suhu setempat, udara dapat menampungnya. Ketika udara mendingin, tekanan parsial uapnya hampir tidak berubah, tetapi tekanan uap jenuhnya turun. Suhu saat keduanya menjadi sama disebut **titik embun**. Perbandingan antara tekanan parsial uap dan tekanan uap jenuh pada suhu itu disebut **kelembapan relatif**.
@@ -336,7 +357,9 @@ yang memberi $T = 298{,}2$ K atau 25,1 °C.
 **Memahami hasil.** Selisih 6 °C saja sudah melewati titik embun, sesuai dengan pengalaman di daerah tropis yang udaranya lembap. Permukaan logam di dalam alat pendingin jauh lebih dingin daripada 24 °C, sehingga air yang mengembun sebenarnya lebih banyak. Perhatikan pula bahwa udara ruangan yang keluar dari alat itu hampir jenuh. Bila udara tersebut kemudian menghangat tanpa tambahan uap, kelembapan relatifnya turun dan terasa lebih kering.
 :::
 
-Kadang $\Delta_\text{vap}H$ tidak tersedia. Untuk cairan yang molekulnya tidak berikatan kuat satu sama lain, aturan Trouton (subbab 8.5) memberi taksiran $\Delta_\text{vap}H \approx (85\ \text{J K}^{-1}\,\text{mol}^{-1})\,T_\text{b}$. Dengan aturan itu, satu data saja, yaitu titik didih, sudah cukup untuk menaksir tekanan uap.
+### Bila yang tersedia hanya titik didih
+
+Untuk banyak pelarut, buku data hanya mencantumkan titik didih normal, sedangkan kita ingin tahu seberapa mudah pelarut itu menguap di suhu kamar. Kita memerlukan perkiraan entalpi penguapannya. Untuk cairan yang molekulnya tidak berikatan kuat satu sama lain, aturan Trouton (subbab 8.5) memberi taksiran $\Delta_\text{vap}H \approx (85\ \text{J K}^{-1}\,\text{mol}^{-1})\,T_\text{b}$. Dengan aturan itu, satu data saja, yaitu titik didih, sudah cukup untuk menaksir tekanan uap.
 
 ::: {.contoh}
 **Contoh 10.14 · Tekanan uap benzena dari titik didihnya**

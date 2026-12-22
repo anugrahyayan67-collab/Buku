@@ -38,13 +38,21 @@ Setelah mempelajari bab ini, kamu mampu:
 ::: {.mat}
 **Prasyarat**
 
-Dari Bab 9 kita memerlukan dua kemiringan. Bila suhu naik pada tekanan tetap, energi Gibbs molar turun dengan kemiringan $(\partial G_\text{m}/\partial T)_p = -S_\text{m}$ (subbab 9.5). Bila tekanan naik pada suhu tetap, energi Gibbs molar naik dengan kemiringan $(\partial G_\text{m}/\partial p)_T = V_\text{m}$ (subbab 9.9). Dari Bab 8 kita memakai entropi perubahan fase, $\Delta_\text{trs}S = \Delta_\text{trs}H/T_\text{trs}$, serta aturan Trouton (subbab 8.5). Integral yang diperlukan hanya $\int dT/T^2 = -1/T$, dan kita akan mengingatkannya lagi saat dipakai.
+Dari Bab 9 kita memerlukan dua kemiringan. Bila suhu naik pada tekanan tetap, energi Gibbs molar turun dengan kemiringan $(\partial G_\text{m}/\partial T)_p = -S_\text{m}$ (subbab 9.5). Bila tekanan naik pada suhu tetap, energi Gibbs molar naik dengan kemiringan $(\partial G_\text{m}/\partial p)_T = V_\text{m}$ (subbab 9.9). Dari Bab 8 kita memakai entropi perubahan fase, $\Delta_\text{trs}S = \Delta_\text{trs}H/T_\text{trs}$, serta aturan Trouton (subbab 8.5). 
+
+**Membaca kemiringan.** Tanda kurung dengan huruf kecil di bawahnya, seperti $(\partial G_\text{m}/\partial T)_p$, menyatakan kemiringan yang diukur sambil menjaga besaran di luar kurung tetap. Misalkan entropi molar suatu zat 40 J K⁻¹ mol⁻¹. Bila suhunya dinaikkan 1 K pada tekanan tetap, energi Gibbs molarnya turun sekitar 40 J mol⁻¹. Bila volume molarnya 20 cm³ mol⁻¹, yaitu $2{,}0\times10^{-5}$ m³ mol⁻¹, setiap tambahan 1 bar atau $10^5$ Pa menaikkan energi Gibbs molarnya 2,0 J mol⁻¹. Kedua hitungan kecil ini akan kita pakai berulang kali.
+
+**Logaritma dan pangkatnya.** Bila $\ln x = y$, maka $x = e^y$. Logaritma selalu diambil dari bilangan tanpa satuan, misalnya perbandingan dua tekanan. Nilainya positif bila perbandingan itu lebih besar dari satu dan negatif bila lebih kecil dari satu.
 :::
 
 ::: {.strategi}
 **Jalur baca**
 
-Untuk memahami mengapa es kering tidak meleleh, baca berurutan subbab 10.1, 10.2, dan 10.5. Untuk menghitung titik didih di gunung atau di dalam panci presto, kamu juga memerlukan subbab 10.3 dan 10.4. Subbab 10.6 sampai 10.8 memperluas gambaran itu, dan subbab 10.7 akan dipakai lagi ketika kita membahas campuran di Bab 14.
+**Pembacaan pertama.** Ikuti subbab 10.1 sampai 10.5 berurutan, karena setiap subbab memakai hasil sebelumnya. Kita membandingkan dua fase, mencari syarat keduanya setimbang, mengikuti kesetimbangan itu ketika tekanan berubah, lalu mengumpulkan semuanya dalam satu peta. Teruskan ke bagian awal 10.6 dan ke 10.7. Kotak *Lebih dalam*, pengukuran tekanan uap di 10.4, dan perbandingan antarzat di akhir 10.5 aman dilewati dahulu.
+
+**Pendalaman.** Subbab 10.8 menggolongkan transisi yang tidak mempunyai kalor laten. Bab 11 dan 12 tidak memerlukannya. Kembalilah ke sana sesudah kamu dapat menjelaskan mengapa kurva $G_\text{m}$ patah di titik leleh.
+
+**Pencarian kembali.** Bila kelak kamu memerlukan titik didih pada tekanan lain, lihat Contoh 10.11. Untuk kemiringan garis batas, lihat Contoh 10.6. Untuk memeriksa apakah cairan masih ada di dalam wadah tertutup, lihat Contoh 10.5.
 
 **Cek setelah contoh.** Setiap kali memperoleh titik didih atau titik leleh pada tekanan baru, periksa arahnya. Tekanan yang lebih tinggi harus menggeser kesetimbangan ke fase yang volume molarnya lebih kecil. Bila hasilmu berlawanan, periksa tanda logaritma atau tanda perubahan volumenya.
 :::
@@ -77,9 +85,9 @@ Berapa banyak fase dalam setiap sistem berikut? (a) Segelas es teh dengan tiga b
 
 Perubahan dari satu fase ke fase lain disebut **transisi fase**. Peleburan, penguapan, penyubliman, dan perubahan bentuk kristal termasuk di dalamnya. Pada tekanan tertentu, dua fase dapat setimbang pada satu suhu yang disebut **suhu transisi**, $T_\text{trs}$. Untuk tekanan 1 atm, suhu transisi cair–gas disebut titik didih normal dan suhu transisi padat–cair disebut titik leleh normal. Bila tekanannya 1 bar, kita menyebutnya titik didih standar. Untuk air, titik didih standarnya 99,6 °C, sedikit di bawah titik didih normalnya.
 
-Mengapa es stabil pada −10 °C dan air cair stabil pada +10 °C? Pada suhu dan tekanan tetap, perubahan spontan menurunkan energi Gibbs. Untuk zat murni dalam satu fase, energi Gibbs sebanding dengan jumlah zatnya, $G = nG_\text{m}$. Jadi bila satu mol zat dapat memilih di antara dua fase, energi Gibbs sistem paling rendah ketika semua zat berada dalam fase yang $G_\text{m}$-nya paling rendah. Fase itu disebut fase **stabil** pada suhu dan tekanan tersebut.
+Mengapa es stabil pada −10 °C dan air cair stabil pada +10 °C? Pada suhu dan tekanan tetap, perubahan spontan menurunkan energi Gibbs. Untuk zat murni dalam satu fase, energi Gibbs sebanding dengan jumlah zatnya, $G = nG_\text{m}$. Sekarang bandingkan dua keadaan untuk satu mol H₂O pada suhu dan tekanan yang sama, yaitu semuanya es atau semuanya air. Bila $G_\text{m}$ es lebih rendah, setiap mol yang berpindah dari air ke es menurunkan energi Gibbs sistem. Penurunan itu baru berhenti ketika semua zat berada dalam fase yang $G_\text{m}$-nya paling rendah. Fase itu disebut fase **stabil** pada suhu dan tekanan tersebut.
 
-Gambar 10.2 memperlihatkan perbandingan itu untuk es dan air pada 1 atm. Kedua garis turun ketika suhu naik karena kemiringannya $-S_\text{m}$ dan entropi molar selalu positif. Entropi molar air cair lebih besar daripada entropi molar es, selisihnya 22 J K⁻¹ mol⁻¹. Akibatnya garis air turun lebih curam. Di sebelah kiri titik potong garis es berada di bawah, dan di sebelah kanannya garis air yang berada di bawah. Titik potongnya jatuh pada 0 °C.
+Gambar 10.2 memperlihatkan perbandingan itu untuk es dan air pada 1 atm. Kedua garis turun ketika suhu naik karena kemiringannya $-S_\text{m}$ dan entropi molar selalu positif. Entropi molar air cair lebih besar daripada entropi molar es, selisihnya 22 J K⁻¹ mol⁻¹. Artinya, untuk setiap kenaikan 1 K, garis air turun 22 J mol⁻¹ lebih banyak daripada garis es. Di sebelah kiri titik potong garis es berada di bawah, dan di sebelah kanannya garis air yang berada di bawah. Titik potongnya jatuh pada 0 °C.
 
 ![Gambar 10.2 Energi Gibbs molar es dan air cair di sekitar 0 °C pada 1 atm, dihitung dengan entropi molar yang dianggap tetap. Nilai pada 0 °C dijadikan nol supaya selisihnya mudah dibaca. Garis yang lebih rendah menunjukkan fase yang stabil.](fig/gibbs-es-air.png){width=78%}
 
@@ -141,7 +149,7 @@ $$
 
 Cairan juga dapat bertahan di atas titik didihnya. Air yang dipanaskan perlahan dalam gelas yang sangat licin dapat melewati 100 °C tanpa satu gelembung pun. Kesulitannya mirip dengan pembekuan. Gelembung yang baru lahir sangat kecil, dan permukaan cairan di sekelilingnya menekan ke dalam seperti selaput balon. Untuk gelembung berjari-jari seperseribu milimeter, tekanan tambahan itu sekitar 1,2 bar (subbab 18.2). Uap di dalamnya harus melawan tekanan udara sekaligus tekanan tambahan tersebut, sehingga pada 100 °C gelembung sekecil itu langsung terhimpit.
 
-Cairan seperti ini disebut **lewat panas**. Ketika akhirnya ada tempat untuk memulai gelembung, energi yang telah tersimpan dipakai untuk menguapkan banyak cairan sekaligus. Di laboratorium, isi labu dapat menyembur. Karena itu kita memasukkan batu didih **sebelum** memanaskan. Pori-porinya menyimpan sedikit udara, dan gelembung dapat tumbuh dari sana tanpa harus mulai dari nol. Bila batu didih terlupa, labu harus didinginkan dahulu. Memasukkannya ke dalam cairan yang sudah lewat panas memberi tempat awal bagi gelembung tepat pada saat yang paling berbahaya.
+Cairan seperti ini disebut **lewat panas**. Ketika akhirnya ada tempat untuk memulai gelembung, energi yang telah tersimpan dipakai untuk menguapkan banyak cairan sekaligus. Di laboratorium, isi labu dapat menyembur. Batu didih mencegahnya dengan menyediakan tempat awal. Pori-porinya menyimpan sedikit udara, dan gelembung uap dapat tumbuh dari sana tanpa harus melewati ukuran yang sangat kecil. Penalaran yang sama menjelaskan mengapa batu didih dimasukkan sebelum pemanasan. Pada cairan yang sudah lewat panas, tempat awal itu justru memicu penguapan serentak. Uraian ini menerangkan sebabnya. Untuk bekerja di laboratorium, ikuti prosedur keselamatan yang berlaku di sana.
 
 Fase padat yang metastabil dapat bertahan jauh lebih lama, karena atom atau molekulnya sukar berpindah. Intan pada tekanan udara mempunyai energi Gibbs molar 2,9 kJ mol⁻¹ lebih tinggi daripada grafit. Perubahannya spontan menurut termodinamika, tetapi pada suhu kamar tidak dapat kita amati. Dalam industri obat, polimorf yang metastabil kadang dipilih karena lebih cepat larut. Pembuatnya harus memastikan bahwa bentuk itu tidak berubah selama disimpan. Jadi ada dua pertanyaan yang harus dijawab dengan data yang berbeda. Ke mana zat cenderung berubah kita baca dari $G_\text{m}$, sedangkan berapa lama perubahan itu berlangsung harus dipelajari melalui lajunya.
 
@@ -153,7 +161,7 @@ Fase padat yang metastabil dapat bertahan jauh lebih lama, karena atom atau mole
 
 Di titik potong pada Gambar 10.2, es dan air mempunyai energi Gibbs molar yang sama. Apa yang istimewa dari keadaan itu? Untuk menjawabnya, bayangkan es dan air berada bersama dalam silinder yang suhu dan tekanannya dijaga tetap. Kita lalu memindahkan sedikit zat dari es ke air dan memeriksa apa yang terjadi pada energi Gibbs seluruh sistem.
 
-Sebut kedua fase itu α dan β. Ketika $dn$ mol berpindah dari α ke β, energi Gibbs fase α berkurang sebesar $G_\text{m}(\alpha)\,dn$, sedangkan energi Gibbs fase β bertambah sebesar $G_\text{m}(\beta)\,dn$. Perubahan totalnya adalah
+Sebut kedua fase itu α dan β. Suhu dan tekanannya tidak berubah, jadi $G_\text{m}$ setiap fase juga tidak berubah. Yang berubah hanya jumlah zatnya. Ketika $dn$ mol berpindah dari α ke β, energi Gibbs fase α berkurang sebesar $G_\text{m}(\alpha)\,dn$, sedangkan energi Gibbs fase β bertambah sebesar $G_\text{m}(\beta)\,dn$. Perubahan totalnya adalah
 
 $$
 dG = \left[G_\text{m}(\beta) - G_\text{m}(\alpha)\right]dn . \qquad \text{(10.1)}
@@ -177,11 +185,23 @@ Sekarang kita dapat kembali ke dua silinder es kering. Gambar 10.3 menempatkan g
 
 ![Gambar 10.3 Potensial kimia karbon dioksida padat, cair, dan gas pada 10 bar (atas) dan 1 atm (tengah), beserta diagram tekanan–suhunya (bawah). Ikuti garis titik-titik dari setiap titik potong ke bawah. Titik potong itu jatuh tepat pada garis batas di peta. Grafik dihitung dengan entalpi transisi tetap dan gas ideal.](fig/pasangan.png){width=82%}
 
-Pada 10 bar, pita kuning mengikuti garis padat, lalu garis cair, lalu garis gas. Ada dua titik potong, sehingga ada dua transisi. Ketika tekanan diturunkan ke 1 atm, garis padat hampir tidak berubah kedudukannya terhadap garis cair, karena volume molar keduanya kecil. Garis gas turun jauh. Volume molar gas besar, dan penurunan tekanan menurunkan potensial kimianya sebesar $RT\ln(p_2/p_1)$. Akibatnya garis gas memotong garis padat sebelum garis padat sempat memotong garis cair. Pada 1 atm tidak ada satu suhu pun tempat cairan mempunyai μ terendah, dan itulah sebabnya kita tidak pernah melihat es kering meleleh di atas meja.
+Mulailah dari grafik 10 bar. Pada suhu rendah, garis padat berada paling bawah. Di sekitar 217 K garis itu memotong garis cair, dan sesudahnya cairan yang paling rendah. Di sekitar 233 K garis gas turun sampai memotong garis cair. Dua titik potong inilah yang kita amati sebagai peleburan dan pendidihan dalam silinder kedua.
+
+Sekarang tetaplah pada satu suhu, 217 K, dan turunkan tekanannya dari 10 bar menjadi 1 atm. Apa yang terjadi pada ketiga potensial kimia? Untuk padatan dan cairan, perubahannya $V_\text{m}\,\Delta p$. Volume molarnya hanya beberapa puluh sentimeter kubik, sehingga penurunan sekitar 9 bar mengubah keduanya beberapa puluh joule per mol, dan selisih di antara keduanya bergeser kurang dari 10 J mol⁻¹. Pada skala grafik, garis padat terhadap garis cair tampak tetap.
+
+Gas berbeda karena volumenya ikut membesar ketika tekanan turun, jadi $V_\text{m}$ tidak dapat dianggap tetap. Dengan $V_\text{m} = RT/p$, perubahan potensial kimianya $RT\ln(p_2/p_1)$ (subbab 9.9). Pada 217 K nilainya
+
+$$
+(8{,}314\ \text{J K}^{-1}\,\text{mol}^{-1})(217\ \text{K})\ln\frac{1{,}013}{10} = -4{,}1\ \text{kJ mol}^{-1} .
+$$
+
+Pada 10 bar, gas berada sekitar 1,2 kJ mol⁻¹ di atas cairan. Sesudah tekanan diturunkan, gas berada sekitar 2,9 kJ mol⁻¹ di bawahnya. Pada suhu ketika padatan dan cairan setimbang satu sama lain, gas kini lebih stabil daripada keduanya. Titik potong gas dengan padatan sudah terjadi pada suhu yang lebih rendah, di 195 K. Sebelum suhu mencapai titik leleh, padatan sudah tidak lagi stabil.
+
+Kesimpulan ini berlaku untuk semua suhu pada grafik tengah. Tidak ada satu bagian pun tempat garis cairan menjadi yang terendah. Itulah sebabnya cairan tidak muncul dalam silinder pertama, meskipun CO₂ cair dapat dibuat pada tekanan lain.
 
 Persamaan (10.2) adalah satu persamaan dengan dua variabel, *T* dan *p*. Untuk setiap tekanan yang kita pilih, persamaan itu menentukan satu suhu. Kumpulan semua pasangan suhu dan tekanan tersebut membentuk **garis batas fase**, dan peta yang memuat semua garis itu disebut **diagram fase**. Di dalam daerah di antara garis-garis hanya satu fase yang stabil. Tepat pada garis, dua fase setimbang.
 
-Tekanan juga dapat membalik kestabilan dua fase terkondensasi, meskipun pengaruhnya jauh lebih kecil. Gambar 10.4 memperlihatkan es dan air pada −1 °C. Pada 1 bar, potensial kimia air 22 J mol⁻¹ lebih tinggi daripada es, jadi es yang stabil. Volume molar es lebih besar daripada volume molar air, sehingga potensial kimia es naik lebih cepat ketika ditekan. Di sekitar 136 bar keduanya sama, dan di atas tekanan itu air menjadi fase stabil.
+Tekanan juga dapat membalik kestabilan dua fase terkondensasi, meskipun pengaruhnya jauh lebih kecil. Gambar 10.4 memperlihatkan es dan air pada −1 °C. Pada 1 bar, potensial kimia air 22 J mol⁻¹ lebih tinggi daripada es, jadi es yang stabil. Volume molar es lebih besar daripada volume molar air, sehingga potensial kimia es naik lebih cepat ketika ditekan. Selisih 22 J mol⁻¹ tadi karena itu makin kecil. Di sekitar 136 bar keduanya sama, dan di atas tekanan itu air menjadi fase stabil. Jadi tekanan yang tinggi mendukung fase yang volume molarnya lebih kecil.
 
 ![Gambar 10.4 Selisih potensial kimia air dan es pada −1 °C terhadap tekanan, dihitung dengan volume molar yang dianggap tetap. Garisnya memotong nol ketika kedua fase setimbang.](fig/es-air-tekanan.png){width=78%}
 
@@ -216,7 +236,7 @@ $$
 
 ### Berapa banyak zat dalam setiap fase?
 
-Kesamaan potensial kimia memberi tahu kita kapan cairan dan uap dapat hidup bersama. Syarat itu tidak menyebut jumlah masing-masing, karena $G_\text{m}$ dihitung untuk setiap mol. Sebutir embun dan satu danau memiliki potensial kimia yang sama pada suhu dan tekanan yang sama. Untuk mengetahui jumlahnya kita memerlukan keterangan lain, yaitu jumlah zat seluruhnya dan volume wadahnya.
+Kesamaan potensial kimia memberi tahu kita kapan cairan dan uap dapat ada bersama. Syarat itu tidak menyebut jumlah masing-masing, karena $G_\text{m}$ dihitung untuk setiap mol. Sebutir embun dan satu danau memiliki potensial kimia yang sama pada suhu dan tekanan yang sama. Untuk mengetahui jumlahnya kita memerlukan keterangan lain, yaitu jumlah zat seluruhnya dan volume wadahnya.
 
 ::: {.contoh}
 **Contoh 10.5 · Sepuluh gram air dalam botol satu liter**

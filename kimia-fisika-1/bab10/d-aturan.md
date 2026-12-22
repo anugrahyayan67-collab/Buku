@@ -2,7 +2,7 @@
 
 Sebuah tabung berisi air cair saja. Kita dapat mengatur suhunya menjadi 30 °C dan tekanannya menjadi 2 bar, lalu mengubah salah satunya tanpa menyentuh yang lain. Begitu air itu mendidih, kebebasan kita berkurang. Bila tekanannya kita tetapkan 2 bar, suhunya sudah pasti 120 °C. Di titik tripel tidak ada lagi yang dapat dipilih. Banyaknya besaran intensif yang dapat kita ubah secara bebas tanpa mengubah banyaknya fase disebut **derajat kebebasan**, *F*.
 
-Pola itu dapat kita peroleh dengan menghitung. Keadaan intensif zat murni ditentukan oleh dua variabel, *T* dan *p*. Bila ada *P* fase yang setimbang, potensial kimia semuanya harus sama. Untuk dua fase diperlukan satu persamaan, untuk tiga fase dua persamaan, dan seterusnya sampai $P - 1$ persamaan. Setiap persamaan menghapus satu pilihan. Jadi
+Pola itu dapat kita peroleh dengan menghitung. Keadaan intensif zat murni ditentukan oleh dua variabel, *T* dan *p*. Bila ada *P* fase yang setimbang, potensial kimia semuanya harus sama. Untuk dua fase diperlukan satu persamaan, untuk tiga fase dua persamaan, dan seterusnya sampai $P - 1$ persamaan. Setiap persamaan mengikat *T* dan *p* satu sama lain. Pada garis didih, misalnya, begitu tekanan kita pilih, persamaan μ(l) = μ(g) menentukan suhunya. Dua besaran yang semula bebas tinggal satu. Bila ditambah satu persamaan lagi, seperti di titik tripel, yang terakhir pun ikut ditentukan. Dengan menghitung variabel dikurangi persamaannya, kita memperoleh
 
 $$
 F = 2 - (P - 1) = 3 - P . \qquad \text{(10.8)}
@@ -55,7 +55,7 @@ Derajat kebebasan juga membantu kita merancang percobaan. Untuk mengukur kurva t
 ::: {.contoh}
 **Contoh 10.23 · Empat fase belerang**
 
-Belerang dapat berupa padatan rombik, padatan monoklin, cairan, dan gas. Pada 1 atm, bentuk rombik berubah menjadi monoklin pada sekitar 95 °C, dan monoklin meleleh pada sekitar 119 °C. (a) Paling banyak berapa fase yang dapat setimbang bersama? (b) Berapa banyak kombinasi tiga fase yang mungkin? (c) Belerang rombik yang dipanaskan cepat ternyata meleleh pada sekitar 113 °C. Mengapa?
+Belerang dapat berupa padatan rombik, padatan monoklin, cairan, dan gas. Pada 1 atm, bentuk rombik berubah menjadi monoklin pada sekitar 95 °C, dan monoklin yang dipanaskan cepat meleleh pada sekitar 119 °C. (a) Paling banyak berapa fase yang dapat setimbang bersama? (b) Berapa banyak kombinasi tiga fase yang mungkin? (c) Belerang rombik yang dipanaskan cepat ternyata meleleh pada sekitar 113 °C. Mengapa?
 
 **Penyelesaian.** (a) Tiga, karena *F* tidak boleh negatif.
 
@@ -63,7 +63,7 @@ Belerang dapat berupa padatan rombik, padatan monoklin, cairan, dan gas. Pada 1 
 
 (c) Atom-atom belerang memerlukan waktu untuk menyusun ulang kristalnya. Bila pemanasannya cepat, bentuk rombik terbawa melewati 95 °C sebagai fase metastabil. Garis μ-nya kemudian memotong garis μ cairan pada suhu yang lebih rendah daripada titik leleh monoklin.
 
-**Memahami hasil.** Pada bagian (c), rombik meleleh lebih dahulu karena pada suhu itu μ-nya lebih tinggi daripada monoklin. Garis yang kedudukannya lebih tinggi akan memotong garis cairan pada suhu yang lebih rendah. Jadi sebuah pengukuran titik leleh perlu disertai keterangan tentang bentuk kristal dan laju pemanasannya. Hal yang sama penting bagi obat, karena bentuk kristal yang kurang stabil sering lebih cepat larut, tetapi dapat berubah selama disimpan.
+**Memahami hasil.** Pada bagian (c), rombik meleleh lebih dahulu karena pada suhu itu μ-nya lebih tinggi daripada monoklin. Garis yang kedudukannya lebih tinggi akan memotong garis cairan pada suhu yang lebih rendah. Jadi sebuah pengukuran titik leleh perlu disertai keterangan tentang bentuk kristal dan laju pemanasannya. Untuk belerang bahkan ada satu hal lagi. Cincin S₈ di dalam cairannya perlahan-lahan berubah menjadi susunan lain, sehingga titik leleh yang diukur setelah cairannya mencapai kesetimbangan lebih rendah, sekitar 115 °C. Hal yang sama penting bagi obat, karena bentuk kristal yang kurang stabil sering lebih cepat larut, tetapi dapat berubah selama disimpan.
 :::
 
 ::: {.kuis}
@@ -79,7 +79,7 @@ Es yang meleleh menyerap kalor sementara suhunya tetap. Kalor yang diserap tanpa
 Pada setiap transisi, energi Gibbs molar kedua fase sama di suhu transisi. Perbedaannya baru terlihat pada kemiringan kurvanya. Kemiringan $G_\text{m}$ terhadap suhu adalah $-S_\text{m}$, dan kemiringannya terhadap tekanan adalah $V_\text{m}$. Paul Ehrenfest pada tahun 1933 mengusulkan penggolongan berdasarkan turunan mana yang mula-mula melompat.
 
 * Pada **transisi orde pertama**, turunan pertamanya melompat. Kurva $G_\text{m}$ patah di suhu transisi, sehingga entropi molar melompat dan pada umumnya volume molar juga melompat. Lompatan entropi berarti ada kalor laten sebesar $\Delta_\text{trs}H = T_\text{trs}\Delta_\text{trs}S$. Peleburan, penguapan, penyubliman, dan banyak perubahan bentuk kristal termasuk golongan ini.
-* Pada **transisi orde kedua**, turunan pertamanya sinambung, sehingga tidak ada kalor laten dan tidak ada lompatan volume. Yang melompat adalah turunan keduanya. Turunan kedua $G_\text{m}$ terhadap suhu adalah $-C_{p,\text{m}}/T$, jadi kapasitas kalorlah yang melompat. Koefisien muai dan kompresibilitas pun demikian.
+* Pada **transisi orde kedua**, turunan pertamanya sinambung, sehingga tidak ada kalor laten dan tidak ada lompatan volume. Yang melompat adalah turunan keduanya. Turunan pertama terhadap suhu adalah $-S_\text{m}$, dan pada tekanan tetap entropi berubah sebesar $C_{p,\text{m}}/T$ untuk setiap kelvin (subbab 8.4). Jadi turunan keduanya $-C_{p,\text{m}}/T$, dan kapasitas kalorlah yang melompat. Koefisien muai dan kompresibilitas pun demikian.
 
 Gambar 10.10 menyandingkan keduanya. Pada baris pertama, kapasitas kalor di suhu transisi digambar sebagai panah. Di suhu itu kalor terus masuk tanpa menaikkan suhu, sehingga perbandingan antara kalor dan kenaikan suhu menjadi tak hingga. Pada baris kedua, kurva $G_\text{m}$ tetap mulus dan hanya kelengkungannya yang berubah.
 
@@ -109,7 +109,7 @@ Pada banyak transisi nyata tanpa kalor laten, kapasitas kalornya tidak sekadar m
 
 Ketiganya mempunyai satu kesamaan, yaitu keteraturan yang hilang secara bertahap. Pada kuningan β yang dingin, atom tembaga dan seng menempati kisi secara bergantian. Ketika suhu naik, sebagian atom bertukar tempat, dan setiap pertukaran memudahkan pertukaran berikutnya. Menjelang suhu transisi, sedikit kenaikan suhu mengacaukan banyak atom sekaligus. Kalor yang diserap per kelvin karena itu membesar. Tidak ada satu suhu tempat seluruh kristal berubah serentak, sehingga tidak ada kalor laten.
 
-Kita dapat memberi angka pada keteraturan itu. Pada kuningan β, sebut *s* = 1 bila semua atom tembaga berada di tempatnya, dan *s* = 0 bila setiap tempat sama mungkin diisi tembaga atau seng. Besaran seperti ini disebut **parameter keteraturan**. Gambar 10.11 memperlihatkan hasil model sederhana yang menganggap setiap atom merasakan rata-rata keteraturan seluruh kristal. Mula-mula *s* hampir tidak berubah. Makin dekat ke suhu transisi, penurunannya makin cepat, lalu *s* mencapai nol tanpa lompatan. Bandingkan dengan es yang meleleh, yang keteraturan kristalnya hilang sekaligus pada satu suhu. Bandingkan pula dengan Gambar 10.9. Selisih massa jenis cairan dan uap mengecil sampai nol di titik kritis dengan cara yang serupa, sehingga selisih itu dapat dipandang sebagai parameter keteraturan bagi titik kritis.
+Kita dapat memberi angka pada keteraturan itu. Pada kuningan β, sebut *s* = 1 bila semua atom tembaga berada di tempatnya, dan *s* = 0 bila setiap tempat sama mungkin diisi tembaga atau seng. Besaran seperti ini disebut **parameter keteraturan**. Gambar 10.11 memperlihatkan hasil model sederhana yang menganggap setiap atom dipengaruhi oleh keteraturan rata-rata seluruh kristal. Model itu memberi persamaan $s = \tanh(sT_\text{trs}/T)$, yang diselesaikan secara numerik untuk setiap suhu. Mula-mula *s* hampir tidak berubah. Makin dekat ke suhu transisi, penurunannya makin cepat, lalu *s* mencapai nol tanpa lompatan. Bandingkan dengan es yang meleleh, yang keteraturan kristalnya hilang sekaligus pada satu suhu. Bandingkan pula dengan Gambar 10.9. Selisih massa jenis cairan dan uap mengecil sampai nol di titik kritis dengan cara yang serupa, sehingga selisih itu dapat dipandang sebagai parameter keteraturan bagi titik kritis.
 
 ![Gambar 10.11 Parameter keteraturan terhadap suhu, dibagi suhu transisi masing-masing. Garis penuh dihitung dengan model rata-rata yang sederhana dan menggambarkan transisi sinambung. Garis putus-putus adalah sketsa transisi orde pertama.](fig/keteraturan.png){width=72%}
 
@@ -118,9 +118,9 @@ Dalam bahasa sekarang, transisi tanpa kalor laten disebut transisi **sinambung**
 ::: {.contoh}
 **Contoh 10.24 · Menggolongkan transisi dari data**
 
-Golongkan transisi berikut. (a) Es → air pada 0 °C, ΔH = 6,01 kJ mol⁻¹. (b) Belerang rombik → monoklin pada 95,5 °C, ΔH = 0,40 kJ mol⁻¹. (c) Besi feromagnetik → paramagnetik pada 1043 K, tanpa kalor laten dan kapasitas kalornya memuncak. (d) Helium cair pada 2,17 K, tanpa kalor laten.
+Golongkan transisi berikut. (a) Es → air pada 0 °C, ΔH = 6,01 kJ mol⁻¹. (b) Belerang rombik → monoklin pada 95,2 °C (368,3 K), ΔH = 0,40 kJ mol⁻¹. (c) Besi feromagnetik → paramagnetik pada 1043 K, tanpa kalor laten dan kapasitas kalornya memuncak. (d) Helium cair pada 2,17 K, tanpa kalor laten.
 
-**Penyelesaian.** Transisi (a) dan (b) mempunyai kalor laten, jadi entropinya melompat. Keduanya orde pertama. Untuk (b), lompatannya hanya $400/368{,}65 = 1{,}1$ J K⁻¹ mol⁻¹, tetapi tetap tidak nol. Transisi (c) dan (d) tidak mempunyai kalor laten dan kapasitas kalornya memuncak, sehingga termasuk transisi λ.
+**Penyelesaian.** Transisi (a) dan (b) mempunyai kalor laten, jadi entropinya melompat. Keduanya orde pertama. Untuk (b), lompatannya hanya $400/368{,}3 = 1{,}1$ J K⁻¹ mol⁻¹, tetapi tetap tidak nol. Transisi (c) dan (d) tidak mempunyai kalor laten dan kapasitas kalornya memuncak, sehingga termasuk transisi λ.
 
 **Memahami hasil.** Besar kecilnya kalor laten tidak menentukan golongannya. Yang diperiksa adalah ada atau tidaknya lompatan. Dalam kalorimeter pemindaian, transisi orde pertama tampak sebagai puncak yang luasnya sama dengan kalor laten. Transisi λ tampak sebagai kenaikan kapasitas kalor yang tersebar di sekitar suhu transisi. Pada percobaan nyata keduanya kadang sukar dibedakan, karena puncak yang tajam selalu dilebarkan oleh laju pemanasan alat.
 :::
@@ -154,5 +154,7 @@ sama dengan hasil Contoh 10.6. Bila kedua lompatan mengecil bersama-sama, perban
 ## Menuju bab berikutnya
 
 Kita kembali ke dua silinder es kering. Pada 1 atm, tekanan luar lebih rendah daripada tekanan titik tripel CO₂. Potensial kimia gasnya cukup rendah untuk memotong garis padatan sebelum cairan sempat menjadi fase stabil, sehingga es kering menyublim. Pada 10 bar, garis gas terangkat dan memberi tempat bagi cairan pada selang sekitar 16 derajat. Persamaan Clapeyron memberi kemiringan garis batasnya, dan aturan fase memberi tahu kita berapa besaran yang masih dapat dipilih.
+
+Perhatikan pula apa yang belum dapat kita jawab. Diagram fase menyatakan bahwa pada 10 bar padatan harus meleleh di sekitar −56,5 °C, tetapi tidak memberi tahu berapa lama peleburan itu berlangsung. Letak garisnya pun tidak lahir dari teori. Kita memerlukan pengukuran entalpi, volume, dan sedikitnya satu titik pada setiap garis. Untuk mendekati titik kritis atau tekanan ribuan bar, kita juga memerlukan data tentang perubahan entalpi dan volume di sepanjang garis itu.
 
 Dalam seluruh bab ini hanya ada satu zat, sehingga potensial kimianya sama dengan energi Gibbs molarnya. Sekarang larutkan sedikit garam ke dalam air yang setimbang dengan es pada 0 °C. Es tetap murni, tetapi molekul air di dalam cairannya sekarang berbagi tempat dengan ion. Apakah potensial kimia air di dalam larutan masih sama dengan potensial kimia es? Pengalaman bahwa air laut membeku di bawah 0 °C mengisyaratkan bahwa nilainya sudah berubah. Di Bab 11 kita akan mencari cara menghitung potensial kimia satu zat di dalam campuran, dan di Bab 12 kita memakainya untuk menjawab pertanyaan tentang air laut ini.

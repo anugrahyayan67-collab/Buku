@@ -111,9 +111,9 @@ Kecuali disebutkan lain, pakai *R* = 8,314 J K⁻¹ mol⁻¹. Untuk air, $\Delta
 
 **8.** [P] Sebanyak 100 g air dingin-lewat pada −15 °C berada dalam wadah terisolasi pada 1 atm. Setelah diberi inti, berapa gram es yang terbentuk, dan berapa suhu akhirnya? Kapasitas kalor air 75,3 J K⁻¹ mol⁻¹.
 
-**9.** Belerang rombik → monoklin mempunyai $\Delta_\text{trs}H$ = +0,40 kJ mol⁻¹ pada 95,5 °C. Taksir ΔG molar perubahan monoklin → rombik pada 25 °C. Fase mana yang stabil?
+**9.** Belerang rombik → monoklin mempunyai $\Delta_\text{trs}H$ = +0,40 kJ mol⁻¹ pada 95,2 °C. Taksir ΔG molar perubahan monoklin → rombik pada 25 °C. Fase mana yang stabil?
 
-**10.** Mengapa batu didih harus dimasukkan sebelum cairan dipanaskan? Apa bahayanya bila dimasukkan ke cairan yang sudah lewat panas?
+**10.** Mengapa batu didih dimasukkan sebelum cairan dipanaskan? Jelaskan apa yang dapat terjadi pada cairan yang sudah lewat panas.
 
 ## Subbab 10.2: Syarat koeksistensi
 
@@ -231,7 +231,7 @@ Kecuali disebutkan lain, pakai *R* = 8,314 J K⁻¹ mol⁻¹. Untuk air, $\Delta
 
 **64.** Seorang teman berkata, "Semua zat yang terus dipanaskan akhirnya mendidih." Berikan dua keadaan yang menunjukkan bahwa kalimat itu terlalu luas.
 
-**65.** Tabung 3,00 L berisi 1,20 kg CO₂ pada 25 °C. Dengan data Contoh 10.20, berapa bagian volumenya yang berupa cairan?
+**65.** Wadah kaku 3,00 L berisi 1,20 kg CO₂ pada 25 °C. Dengan data Contoh 10.20, berapa bagian volumenya yang berupa cairan?
 
 **66.** Dari tabel zat pada subbab 10.5, mana yang dapat dicairkan pada 25 °C hanya dengan menaikkan tekanan: nitrogen, oksigen, amonia, atau karbon dioksida?
 
@@ -281,7 +281,7 @@ Kecuali disebutkan lain, pakai *R* = 8,314 J K⁻¹ mol⁻¹. Untuk air, $\Delta
 
 **86.** [P] Kuningan β teratur di bawah sekitar 740 K dan tidak teratur di atasnya. Jelaskan dari kedudukan atomnya mengapa tidak ada kalor laten tetapi kapasitas kalornya memuncak. Berapa kenaikan entropi paling besar bila susunannya menjadi acak sempurna?
 
-**87.** Bandingkan lompatan entropi pada transisi rombik → monoklin (0,40 kJ mol⁻¹ pada 95,5 °C) dengan pada penguapan air pada 100 °C. Apakah perbedaan besarnya mengubah golongannya?
+**87.** Bandingkan lompatan entropi pada transisi rombik → monoklin (0,40 kJ mol⁻¹ pada 95,2 °C) dengan pada penguapan air pada 100 °C. Apakah perbedaan besarnya mengubah golongannya?
 
 
 # Jawaban

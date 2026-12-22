@@ -1,6 +1,6 @@
 # Aturan kerja Kimia Fisika 1
 
-Berkas ini adalah satu-satunya instruksi aktif. Arahan terbaru Septian di chat mengalahkannya. Bila berkas lain berbeda, urutannya: ATURAN.md, `KESEPAKATAN.md`, kartu bab, `RANCANGAN-Rev04.txt`, `standar/`, lalu `standar/PANDUAN-BUKU.md` dan `standar/PROMPT-BUKU.md`. Kedua panduan itu dipakai seluruh seri, jadi abaikan bagiannya tentang model, cetak, commit, dan warna. Yang disebutnya `kimia-analitik/PROMPT-GAYA-GPT.md` ada di `standar/gaya-bahasa.md`.
+Pedoman utama isi dan cara mengajar adalah `PANDUAN-SEPTIAN.md` (di repo: folder akar; di paket Induk: folder `standar/`). Baca utuh sebelum menulis. Berkas ini mengatur cara kerjanya untuk Kimia Fisika 1. Arahan terbaru Septian di chat mengalahkannya. Bila berkas lain berbeda, urutannya: PANDUAN-SEPTIAN.md, ATURAN.md, `KESEPAKATAN.md`, kartu bab, `RANCANGAN-Rev04.txt`, `standar/`, lalu `standar/PANDUAN-BUKU.md` dan `standar/PROMPT-BUKU.md`. Kedua panduan itu dipakai seluruh seri, jadi abaikan bagiannya tentang model, cetak, commit, dan warna. Yang disebutnya `kimia-analitik/PROMPT-GAYA-GPT.md` ada di `standar/gaya-bahasa.md`.
 
 ## Pekerjaannya
 Buku **Kimia Fisika 1: Termodinamika Kimia, Edisi Pertama** untuk mahasiswa S1 kimia tahun pertama yang membaca sendiri. Naskah lamanya 15 bab. Kita menyusunnya ulang menjadi 18 bab yang urut, tersambung, lengkap, dan benar.
@@ -15,7 +15,7 @@ Buku **Kimia Fisika 1: Termodinamika Kimia, Edisi Pertama** untuk mahasiswa S1 k
 
 ## Yang dibaca sebelum menulis
 Baca sampai habis, dengan urutan ini:
-1. `LANJUT.md`, ATURAN.md, `KESEPAKATAN.md`.
+1. `LANJUT.md`, `PANDUAN-SEPTIAN.md` sampai penanda akhirnya, ATURAN.md, `KESEPAKATAN.md`, dan **`RANCANGAN-Rev04.txt` utuh** sebelum kartu.
 2. `standar/gaya-bahasa.md`, `standar/narasi.md`, `standar/cara-mengajar.md`, `CONTOH-GAYA.md`, dan `standar/contoh-kedalaman.md` (satu subbab yang ditulis dengan beberapa cara; tiru kesabaran penalarannya).
 3. `kartu/babNN.md`, `kerja/babNN.csv`, dan seluruh `bahan/babNN/` termasuk gambarnya.
 4. Akhir bab sebelumnya dan awal bab berikutnya. Bila versi barunya belum ada, pakai kartunya.
@@ -23,6 +23,9 @@ Baca sampai habis, dengan urutan ini:
 Baca `standar/visual.md` sebelum membuat gambar atau soal, dan `standar/audit.md` sebelum memeriksa. Bab lain dan kedua panduan seri cukup dibuka saat diperlukan. Tidak perlu membaca 18 bab.
 
 Kerjakan **satu bab sampai selesai**. Jangan memulai bab lain untuk mengisi sisa sesi.
+
+## Langkah 0: catat hasil membaca
+Tulis di awal `laporan/babNN.md`: sumber dan versinya, status tiap sumber (dibaca utuh, sebagian, belum, tidak tersedia), satu keputusan dari rancangan yang tidak terlihat di kartu, satu penerapan dari contoh 4.12, dan lokasi penerapannya.
 
 ## Langkah 1: materi
 1. Dari `kerja/babNN.csv`, tentukan tempat baru setiap butir lama. Catat celahnya, yaitu subbab di kartu yang tidak punya bahan.
@@ -66,6 +69,8 @@ Sebut pemeriksaan ini "uji ulang mandiri". Pemeriksaan independen dilakukan Clau
 | Jawaban | semua soal |
 | Pembahasan `[P]` | sedikitnya satu per subbab, ditutup *Cara berpikir:* |
 | Bacaan lanjut | paling banyak enam judul yang benar-benar ada, dengan satu kalimat keterangan |
+
+Kotak Jalur baca memuat tiga jalur: pembacaan pertama, pendalaman, dan pencarian kembali. Bagian yang boleh dilewati disebutkan, dan pembahasan inti tidak boleh diam-diam memerlukannya. Penutup bab juga menyebut apa yang belum dapat dijawab dan data apa yang masih diperlukan. Jangan membuat petunjuk keselamatan operasional dari model sederhana.
 
 Panjang mengikuti kebutuhan penalaran. Jangan menebalkan dengan kalimat kosong atau contoh yang hanya berganti angka.
 

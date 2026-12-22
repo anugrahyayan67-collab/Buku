@@ -13,6 +13,9 @@ Repo ini berisi naskah buku sains berbahasa Indonesia untuk mahasiswa kimia, dib
 - Hasil PDF dikirim ke penyusun lewat SendUserFile. PDF hasil akhir disimpan di folder `pdf/` (salin dari fisika-umum/ dan kimia-kuantum/ setelah cetak ulang); PDF lain tidak di-commit.
 - Jangan memasukkan data pribadi penyusun selain nama (tanpa tanggal lahir, tanpa surel) ke berkas mana pun.
 
+## Pedoman utama penyusun (wajib dibaca utuh)
+**`PANDUAN-SEPTIAN.md`** adalah arahan Septian untuk seluruh seri kimia. Sebelum menulis atau menyunting bab mana pun, baca sampai penanda "Akhir arahan Septian", termasuk kedua lampirannya. Jangan diubah atau diringkas; berkas itu salinan persis dari Septian. Untuk mutu isi dan cara mengajar, panduan ini mendahului `PANDUAN-BUKU.md` dan `PROMPT-BUKU.md`. Perintah terbaru Septian di chat tetap di atas semuanya. Sebelum menulis prosa, catat hasil membaca di laporan bab (judul sumber, bagian yang benar-benar dibaca, keputusan, lokasi penerapannya).
+
 ## Awal setiap sesi
 Jalankan `python3 status.py`, lalu baca `PROMPT-AKUN-LAIN.md` (prompt induk: konteks, daftar pekerjaan berikutnya, cara mengambil keputusan, alat, plugin). Bila penyusun hanya bilang "lanjut" atau tidak memberi perintah khusus, kerjakan butir ☐ pertama di bagian 3 berkas itu sampai tuntas, centang, commit, lalu lanjut.
 

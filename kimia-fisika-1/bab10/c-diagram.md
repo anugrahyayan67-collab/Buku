@@ -88,14 +88,14 @@ $$
 **Memahami hasil.** Hasil (a) masuk akal menurut perkiraan, tetapi perlu dicurigai. Data uap jenuh memberi $\Delta_\text{vap}H = 15{,}4$ kJ mol⁻¹ di titik tripel, dan nilainya turun sampai nol di titik kritis. Tidak ada satu suhu pun di sepanjang garis itu yang nilainya 16,6 kJ mol⁻¹. Uap CO₂ pada puluhan bar jauh dari ideal, dan volume cairannya tidak lagi dapat diabaikan, jadi kedua anggapan persamaan (10.4) gagal. Hasil (b) adalah selisih dua taksiran, sehingga galat keduanya ikut terbawa. Kita dapat mempercayai bahwa entalpi peleburannya sekitar 9 kJ mol⁻¹, tetapi tidak sampai angka di belakang komanya.
 :::
 
-### Tabung tertutup dan batas pengisiannya
+### Apa yang tidak terlihat pada diagram tekanan–suhu
 
-Diagram tekanan–suhu tidak memuat volume. Untuk tabung baja yang kaku, kekurangan itu penting. Volume tabung tidak dapat bertambah, sehingga massa jenis rata-rata isinya tetap sejak diisi. Bila massa jenis rata-rata itu terletak di antara massa jenis uap jenuh dan cairan jenuh, kedua fase ada bersama. Bila suhu naik, cairan memuai dan dapat memenuhi seluruh tabung.
+Diagram tekanan–suhu tidak memuat volume. Pada bacaan 64 bar dan 25 °C, titiknya tepat di garis cair–gas, dan kita tidak tahu berapa bagian isinya yang cair. Untuk wadah kaku, keterangan yang hilang itu dapat diperoleh dari massa jenis rata-rata. Massa dan volumenya tidak berubah, sehingga perbandingan keduanya juga tetap walaupun suhu berubah. Bila massa jenis rata-rata itu terletak di antara massa jenis uap jenuh dan cairan jenuh, kedua fase ada bersama. Bila suhu naik, cairan memuai dan dapat memenuhi seluruh wadah.
 
 ::: {.contoh}
-**Contoh 10.20 · Tabung CO₂ yang diisi cukup penuh**
+**Contoh 10.20 · Satu tekanan, dua isi yang berbeda**
 
-Tabung bervolume 3,00 L diisi 2,00 kg CO₂. (a) Fase apa saja yang ada pada 25 °C, dan berapa bagian volumenya yang ditempati cairan? (b) Pada suhu berapa cairan memenuhi tabung? Data massa jenis jenuhnya sebagai berikut.
+Dalam hitungan ini sebuah wadah kaku ideal bervolume 3,00 L berisi 2,00 kg CO₂. (a) Fase apa saja yang ada pada 25 °C, dan berapa bagian volumenya yang ditempati cairan? (b) Ketika wadah dihangatkan perlahan, pada suhu berapa ruang uapnya habis? Data massa jenis jenuhnya sebagai berikut.
 
 | Suhu (K) | Cairan (kg m⁻³) | Uap (kg m⁻³) | Tekanan (bar) |
 |---:|---:|---:|---:|
@@ -103,7 +103,7 @@ Tabung bervolume 3,00 L diisi 2,00 kg CO₂. (a) Fase apa saja yang ada pada 25 
 | 300 | 679,2 | 268,6 | 67,1 |
 | 301 | 658,7 | 286,1 | 68,7 |
 
-**Perkiraan.** Massa jenis rata-ratanya 2,00 kg per 3,00 L, yaitu 667 kg m⁻³. Nilai ini sedikit di bawah massa jenis cairan pada 25 °C, jadi tabung hampir penuh oleh cairan.
+**Perkiraan.** Massa jenis rata-ratanya 2,00 kg per 3,00 L, yaitu 667 kg m⁻³. Nilai ini sedikit di bawah massa jenis cairan pada 25 °C, jadi sebagian besar volumenya ditempati cairan.
 
 **Penyelesaian.** (a) Karena 667 terletak di antara 242,7 dan 710,5 kg m⁻³, cairan dan uap ada bersama. Bila φ adalah bagian volume cairannya,
 
@@ -111,9 +111,9 @@ $$
 666{,}7 = 710{,}5\,\varphi + 242{,}7\,(1 - \varphi) ,
 $$
 
-sehingga $\varphi = (666{,}7 - 242{,}7)/(710{,}5 - 242{,}7) = 0{,}906$. Cairan menempati 91 % volume tabung.
+sehingga $\varphi = (666{,}7 - 242{,}7)/(710{,}5 - 242{,}7) = 0{,}906$. Cairan menempati 91 % volume wadah.
 
-(b) Tabung penuh ketika massa jenis cairan jenuhnya turun menjadi 666,7 kg m⁻³. Nilai itu terletak di antara data 300 K dan 301 K. Dengan garis lurus di antara keduanya,
+(b) Ruang uap habis ketika massa jenis cairan jenuhnya turun menjadi 666,7 kg m⁻³. Nilai itu terletak di antara data 300 K dan 301 K. Dengan garis lurus di antara keduanya,
 
 $$
 T = 300\ \text{K} + \frac{679{,}2 - 666{,}7}{679{,}2 - 658{,}7}\times 1\ \text{K} = 300{,}6\ \text{K} ,
@@ -121,7 +121,9 @@ $$
 
 atau sekitar 27,5 °C.
 
-**Memahami hasil.** Setelah ruang uapnya habis, tidak ada lagi bagian yang mudah dimampatkan. Pemanasan selanjutnya menaikkan tekanan dengan cepat, sebab cairan yang ingin memuai ditahan oleh dinding. Pada hari yang panas, suhu 27,5 °C mudah terlampaui. Karena itulah tabung gas cair mempunyai batas pengisian dan katup pengaman. Dalam hitungan ini, tekanan 64 bar pada 25 °C sama sekali tidak memberi peringatan. Yang memberi peringatan adalah massa isinya.
+**Memahami hasil.** Wadah yang sama dengan isi 1,00 kg juga menunjukkan 64 bar pada 25 °C, padahal bagian cairnya jauh lebih kecil. Tekanan hanya memberi tahu kita bahwa cairan dan uap ada bersama. Untuk mengetahui isinya, kita perlu menimbang.
+
+Sesudah 300,6 K keadaannya berbeda sama sekali. Isi wadah tinggal satu fase, sehingga titiknya meninggalkan garis cair–gas dan tekanannya tidak lagi mengikuti kurva tekanan uap. Cairan jauh lebih sukar dimampatkan daripada uap, jadi pemanasan pada volume tetap menaikkan tekanan dengan cepat. Hitungan ini memakai wadah ideal dan data zat murni untuk melatih pembacaan massa jenis. Hasilnya tidak boleh dipakai untuk menentukan pengisian tabung yang sebenarnya, karena hal itu diatur oleh standar yang memperhitungkan suhu tertinggi, kekuatan tabung, dan alat pengamannya.
 :::
 
 Keadaan (a) juga dapat kita lihat pada diagram tekanan–volume dari subbab 4.5. Di sana cairan dan uap yang setimbang terletak di kedua ujung sebuah garis mendatar, dan keadaan campurannya berada di antaranya. Letak titik campuran itu menentukan perbandingan jumlah kedua fase. Di subbab 14.3 kita akan memakai cara yang sama untuk campuran dua zat.
@@ -130,10 +132,6 @@ Mengapa titik tripel CO₂ setinggi itu, sedangkan titik tripel air hanya 0,006 
 
 ::: {.terapan}
 **CO₂ superkritis sebagai pelarut.** Suhu kritis CO₂ mudah dicapai. Di atas suhu dan tekanan kritisnya, massa jenis fluida itu dapat diatur dengan tekanan, dan daya larutnya ikut berubah (subbab 4.9). Cara ini dipakai antara lain untuk mengambil kafein dari biji kopi dan minyak atsiri dari rempah-rempah. Setelah tekanannya diturunkan, CO₂ kembali menjadi gas dan memisah dari hasilnya.
-:::
-
-::: {.kuis}
-**Kuis cepat 10.5** (a) Air bersuhu kamar ditaruh dalam ruang yang terus dipompa. Mengapa air itu mendidih, lalu sebagian membeku? (b) Sepotong es kering dimasukkan ke dalam botol plastik yang kemudian ditutup rapat. Apa yang terjadi pada tekanannya, dan mengapa tindakan itu berbahaya?
 :::
 
 ### Membaca zat lain dari dua titiknya
@@ -152,6 +150,10 @@ Dengan letak titik tripel dan titik kritis saja, kita sudah dapat menduga banyak
 Di antara zat ini, hanya karbon dioksida yang tekanan tripelnya melebihi 1 atm. Zat lainnya meleleh dahulu sebelum mendidih pada tekanan udara. Amonia mempunyai suhu kritis jauh di atas suhu kamar, sehingga pada 25 °C dapat dicairkan dengan tekanan saja. Oksigen dan nitrogen tidak dapat. Keduanya harus didinginkan sampai di bawah suhu kritisnya lebih dahulu, dan itulah sebabnya udara cair baru dapat dibuat setelah orang menguasai cara mencapai suhu yang cukup rendah.
 
 Helium tidak dapat dimasukkan ke dalam tabel ini. Pada tekanan uapnya sendiri, helium tetap cair sampai suhu yang mendekati nol mutlak. Padatannya baru terbentuk bila cairannya ditekan sampai sekitar 25 bar. Garis lelehnya tidak pernah bertemu dengan garis cair–gas, sehingga helium-4 tidak mempunyai titik tripel padat–cair–gas. Atom helium sangat ringan dan saling menarik sangat lemah, sehingga gerak yang tersisa bahkan pada suhu terendah cukup untuk mencegahnya tersusun menjadi kristal. Jadi letak "padat di suhu rendah, cair, lalu gas" yang kita lihat pada air merupakan pola yang umum, dan helium menunjukkan bahwa pola itu mempunyai kekecualian.
+
+::: {.kuis}
+**Kuis cepat 10.5** (a) Air bersuhu kamar ditaruh dalam ruang yang terus dipompa. Mengapa air itu mendidih, lalu sebagian membeku? (b) Sepotong es kering dimasukkan ke dalam botol plastik yang kemudian ditutup rapat. Apa yang terjadi pada tekanannya, dan mengapa tindakan itu berbahaya?
+:::
 
 ## 10.6 Titik tripel dan titik kritis
 
@@ -199,7 +201,7 @@ Kita pernah bertemu titik kritis di subbab 4.6, sebagai titik belok isoterm van 
 Di atas suhu kritis tidak ada lagi garis cair–gas. Menaikkan tekanan membuat gas makin rapat secara berangsur-angsur, tetapi tidak pernah menghasilkan permukaan cairan. Karena garis itu berhenti, kita bahkan dapat mengubah cairan menjadi gas tanpa pernah melihatnya mendidih. Tekan cairan sampai melampaui tekanan kritisnya, panaskan sampai di atas suhu kritisnya, turunkan tekanannya, lalu dinginkan. Perjalanan memutari titik kritis itu tidak memotong satu garis pun. Isinya selalu seragam, dari awal yang rapat sampai akhir yang renggang.
 
 ::: {.dalam}
-**Lebih dalam: mengapa garis padat–cair tidak berakhir seperti itu?** Cairan dan gas sama-sama tidak mempunyai susunan yang teratur. Perbedaan massa jenis di antara keduanya dapat diperkecil sampai nol. Kristal mempunyai susunan berulang dengan simetri tertentu, dan cairan tidak mempunyainya. Sebuah simetri ada atau tidak ada, dan tidak dapat hadir separuh. Karena itu kristal tidak dapat berubah menjadi cairan melalui keadaan antara yang seragam, sehingga garis padat–cairnya tidak mungkin berakhir di titik kritis semacam ini. Penalaran berdasarkan simetri ini berasal dari Lev Landau. Sampai sekarang, percobaan juga belum menemukan ujung garis leleh.
+**Lebih dalam: mengapa garis padat–cair tidak berakhir seperti itu?** Cairan dan gas sama-sama tidak mempunyai susunan yang teratur. Perbedaan massa jenis di antara keduanya dapat diperkecil sampai nol. Kristal mempunyai susunan berulang dengan simetri tertentu, dan cairan tidak mempunyainya. Sebuah simetri ada atau tidak ada, dan tidak dapat hadir separuh. Karena itu kristal tidak dapat berubah menjadi cairan melalui keadaan antara yang seragam, sehingga garis padat–cairnya tidak mungkin berakhir di titik kritis semacam ini. Cara menggolongkan transisi menurut simetri kedua fasenya dikembangkan oleh Lev Landau pada tahun 1937.
 :::
 
 ::: {.kuis}

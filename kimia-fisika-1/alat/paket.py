@@ -7,7 +7,7 @@ for r, ds, fs in os.walk(R):
     for f in fs:
         p = os.path.relpath(f'{r}/{f}', R)
         if p not in ('DASAR.json', 'alat/siapkan.py', 'alat/paket.py', 'alat/terima.py', 'alat/inventaris.py'): F[p] = f'{r}/{f}'
-for f in ('PANDUAN-BUKU.md', 'PROMPT-BUKU.md'): F[f'standar/{f}'] = f'{R}/../{f}'
+for f in ('PANDUAN-SEPTIAN.md', 'PANDUAN-BUKU.md', 'PROMPT-BUKU.md'): F[f'standar/{f}'] = f'{R}/../{f}'
 for f in ('a-tetapan.md', 'b-data.md'): F[f'lampiran-lama/{f}'] = f'{R}/../termodinamika-kimia/lampiran/{f}'
 G = f'{R}/../termodinamika-kimia/alat/gambar'
 for f in os.listdir(G):

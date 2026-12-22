@@ -10,8 +10,8 @@ Mengapa air dingin-lewat segera membeku ketika sebutir es dimasukkan? ||| butir 
 Pada tekanan tetap, mengapa garis $G_\text{m}$ gas terhadap suhu lebih curam daripada garis cairannya? ||| kemiringannya $-S_\text{m}$, dan entropi molar gas lebih besar
 Dua garis $G_\text{m}$ fase padat hampir sejajar. Apa akibatnya bila salah satu garis bergeser sedikit karena tekanan atau pengotor? ||| titik potongnya, yaitu suhu transisi, bergeser jauh
 @inti [P] Sebanyak 100 g air dingin-lewat pada −15 °C berada dalam wadah terisolasi pada 1 atm. Setelah diberi inti, berapa gram es yang terbentuk, dan berapa suhu akhirnya? Kapasitas kalor air 75,3 J K⁻¹ mol⁻¹. ||| sekitar 19 g es; 0 °C
-Belerang rombik → monoklin mempunyai $\Delta_\text{trs}H$ = +0,40 kJ mol⁻¹ pada 95,5 °C. Taksir ΔG molar perubahan monoklin → rombik pada 25 °C. Fase mana yang stabil? ||| −76 J mol⁻¹; rombik
-Mengapa batu didih harus dimasukkan sebelum cairan dipanaskan? Apa bahayanya bila dimasukkan ke cairan yang sudah lewat panas? ||| menyediakan tempat awal bagi gelembung; pada cairan lewat panas, penguapan terjadi serentak dan isi labu dapat menyembur
+Belerang rombik → monoklin mempunyai $\Delta_\text{trs}H$ = +0,40 kJ mol⁻¹ pada 95,2 °C. Taksir ΔG molar perubahan monoklin → rombik pada 25 °C. Fase mana yang stabil? ||| −76 J mol⁻¹; rombik
+Mengapa batu didih dimasukkan sebelum cairan dipanaskan? Jelaskan apa yang dapat terjadi pada cairan yang sudah lewat panas. ||| menyediakan tempat awal bagi gelembung; pada cairan lewat panas, penguapan terjadi serentak dan isi labu dapat menyembur
 
 ## Subbab 10.2: Syarat koeksistensi
 
@@ -78,7 +78,7 @@ Fase apa yang stabil untuk CO₂ pada −60 °C dan 10 bar? ||| padat; tekanan u
 @tabung [P] Manometer tabung CO₂ pada 25 °C menunjukkan 64 bar. Setelah separuh massa isinya dipakai, manometer masih menunjukkan 64 bar. Jelaskan, lalu uraikan kapan bacaan itu mulai turun. ||| selama ada cairan, tekanannya sama dengan tekanan uap; bacaan turun sesudah cairan habis
 Pakai $\Delta_\text{vap}H$ = 16,6 kJ mol⁻¹ dan titik tripel CO₂ untuk menaksir suhu ketika tekanan uap cairannya 20 bar. ||| 254 K (−19 °C)
 Seorang teman berkata, "Semua zat yang terus dipanaskan akhirnya mendidih." Berikan dua keadaan yang menunjukkan bahwa kalimat itu terlalu luas. ||| misalnya es kering pada 1 atm menyublim; kalsium karbonat terurai; cairan di atas tekanan kritis tidak mendidih
-Tabung 3,00 L berisi 1,20 kg CO₂ pada 25 °C. Dengan data Contoh 10.20, berapa bagian volumenya yang berupa cairan? ||| 0,34
+Wadah kaku 3,00 L berisi 1,20 kg CO₂ pada 25 °C. Dengan data Contoh 10.20, berapa bagian volumenya yang berupa cairan? ||| 0,34
 Dari tabel zat pada subbab 10.5, mana yang dapat dicairkan pada 25 °C hanya dengan menaikkan tekanan: nitrogen, oksigen, amonia, atau karbon dioksida? ||| amonia dan karbon dioksida; suhu kritisnya di atas 298 K
 
 ## Subbab 10.6: Titik tripel dan titik kritis
@@ -109,4 +109,4 @@ Mengapa kapasitas kalor tak hingga di suhu transisi orde pertama? ||| kalor masu
 Pada transisi orde kedua menurut Ehrenfest, mana yang melompat: *V*, *S*, $C_p$, koefisien muai, atau kompresibilitas? ||| $C_p$, koefisien muai, dan kompresibilitas
 Mengapa persamaan Clapeyron tidak dapat langsung dipakai untuk transisi orde kedua? ||| ΔS dan ΔV keduanya nol, sehingga ruas kanannya 0/0
 @lambda [P] Kuningan β teratur di bawah sekitar 740 K dan tidak teratur di atasnya. Jelaskan dari kedudukan atomnya mengapa tidak ada kalor laten tetapi kapasitas kalornya memuncak. Berapa kenaikan entropi paling besar bila susunannya menjadi acak sempurna? ||| keteraturan hilang bertahap dan saling memudahkan; *R* ln 2 = 5,76 J K⁻¹ per mol atom
-Bandingkan lompatan entropi pada transisi rombik → monoklin (0,40 kJ mol⁻¹ pada 95,5 °C) dengan pada penguapan air pada 100 °C. Apakah perbedaan besarnya mengubah golongannya? ||| 1,1 dan 109 J K⁻¹ mol⁻¹; tidak, keduanya orde pertama
+Bandingkan lompatan entropi pada transisi rombik → monoklin (0,40 kJ mol⁻¹ pada 95,2 °C) dengan pada penguapan air pada 100 °C. Apakah perbedaan besarnya mengubah golongannya? ||| 1,1 dan 109 J K⁻¹ mol⁻¹; tidak, keduanya orde pertama
