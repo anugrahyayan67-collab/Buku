@@ -12,11 +12,13 @@ Neraca energi menentukan berapa banyak, sedangkan neraca entropi menentukan arah
 | Koefisien kinerja terbesar | $T_\text{c}/(T_\text{h} - T_\text{c})$ untuk pendingin dan $T_\text{h}/(T_\text{h} - T_\text{c})$ untuk pompa kalor | 7.5 |
 | Entropi | $dS = dq_\text{rev}/T$, fungsi keadaan | 7.6 |
 | Benda berkapasitas kalor tetap | $\Delta S = C\ln(T_2/T_1)$ | 7.6 |
+| Suhu rata-rata pemasukan kalor | $\bar T = q_\text{rev}/\Delta S$, dipakai dalam $\eta = 1 - T_\text{c}/\bar T$ | 7.6 |
 | Ketaksamaan Clausius | $\Delta S \ge \int dq/T$ dengan suhu di batas | 7.7 |
 | Entropi total | $\Delta S_\text{sistem} + \Delta S_\text{lingkungan} \ge 0$, dan maksimum pada kesetimbangan | 7.7 |
 | Lingkungan besar bersuhu tetap | $\Delta S_\text{lingkungan} = -q_\text{sistem}/T$ dengan kalor sebenarnya | 7.7 |
 | Entropi yang dihasilkan | $S_\text{prod} = \Delta S - \int dq/T \ge 0$. Kerja yang hilang $T_0S_\text{prod}$. | 7.8 |
 | Rumus Boltzmann | $S = k_\text{B}\ln W$ | 7.9 |
+| Faktor Boltzmann | Peluang keadaan berenergi *E* per mol sebanding dengan $e^{-E/RT}$ | 7.9 |
 
 ## Jawaban kuis cepat
 
@@ -44,52 +46,59 @@ Neraca energi menentukan berapa banyak, sedangkan neraca entropi menentukan arah
 
 1. Mengapa hukum pertama tidak dapat menentukan arah suatu proses?
 2. Katalis mempercepat reaksi. Dapatkah katalis mengubah reaksi yang tidak spontan menjadi spontan?
+3. Penguapan dan pengembunan berlangsung di ruangan yang sama pada saat yang sama. Apa artinya bagi kata "spontan"?
 
 ## Subbab 7.2
 
-3. Mengapa kemampuan mesin dinilai dengan satu siklus penuh?
-4. Apa yang membuat sebuah benda pantas disebut reservoir? Berikan contoh ketika anggapan itu gagal.
+4. Mengapa kemampuan mesin dinilai dengan satu siklus penuh?
+5. Apa yang membuat sebuah benda pantas disebut reservoir? Berikan contoh ketika anggapan itu gagal.
 
 ## Subbab 7.3
 
-5. Jelaskan kesetaraan pernyataan Kelvin dan Clausius tanpa memakai angka.
-6. Mengapa kerja dapat berubah seluruhnya menjadi kalor, sedangkan kebalikannya tidak dalam sebuah siklus?
+6. Jelaskan kesetaraan pernyataan Kelvin dan Clausius tanpa memakai angka.
+7. Mengapa kerja dapat berubah seluruhnya menjadi kalor, sedangkan kebalikannya tidak dalam sebuah siklus?
+8. Bagaimana kamu menguji apakah sebuah alat yang bergerak terus benar-benar hanya memakai satu reservoir?
 
 ## Subbab 7.4
 
-7. Mengapa siklus reversibel di antara dua reservoir harus terdiri atas dua isoterm dan dua adiabat?
-8. Mesin Carnot yang sempurna mempunyai daya yang mendekati nol. Mengapa?
+9. Mengapa siklus reversibel tanpa regenerator di antara dua reservoir harus terdiri atas dua isoterm dan dua adiabat?
+10. Mesin Carnot yang sempurna mempunyai daya yang mendekati nol. Mengapa?
+11. Bagaimana regenerator membuat siklus Stirling setara dengan siklus Carnot?
 
 ## Subbab 7.5
 
-9. Mengapa efisiensi mesin reversibel tidak bergantung pada zat kerjanya?
-10. Dua mesin mempunyai efisiensi nyata yang sama. Bagaimana menentukan mana yang lebih baik buatannya?
-11. Mengapa COP boleh lebih besar dari satu, sedangkan efisiensi mesin tidak?
+12. Mengapa efisiensi mesin reversibel tidak bergantung pada zat kerjanya?
+13. Dua mesin mempunyai efisiensi nyata yang sama. Bagaimana menentukan mana yang lebih baik buatannya?
+14. Mengapa COP boleh lebih besar dari satu, sedangkan efisiensi mesin tidak?
 
 ## Subbab 7.6
 
-12. Apa yang membuat $dq_\text{rev}/T$ menghasilkan fungsi keadaan, padahal $dq_\text{rev}$ sendiri tidak?
-13. Mengapa kita boleh menghitung Δ*S* kedua balok dengan lintasan yang tidak pernah terjadi?
-14. Dua mesin Carnot mempunyai persegi panjang dengan lebar berbeda pada diagram suhu terhadap entropi. Besaran mana yang sama dan mana yang berbeda?
+15. Apa yang membuat $dq_\text{rev}/T$ menghasilkan fungsi keadaan, padahal $dq_\text{rev}$ sendiri tidak?
+16. Mengapa kita boleh menghitung Δ*S* kedua balok dengan lintasan yang tidak pernah terjadi?
+17. Dua mesin Carnot mempunyai persegi panjang dengan lebar berbeda pada diagram suhu terhadap entropi. Besaran mana yang sama dan mana yang berbeda?
+18. Mengapa suhu uap tertinggi memberi gambaran terlalu bagus tentang batas efisiensi pembangkit?
 
 ## Subbab 7.7
 
-15. Mengapa proses yang menurunkan entropi sistem tidak selalu mustahil?
-16. Bagaimana kompres dingin dapat bekerja walaupun pelarutannya menyerap kalor?
-17. Apa hubungan antara puncak kurva entropi pada Gambar 7.10 dan kesetimbangan?
-18. Mengapa hukum kedua kadang dikatakan menentukan arah waktu?
+19. Mengapa proses yang menurunkan entropi sistem tidak selalu mustahil?
+20. Bagaimana kompres dingin dapat bekerja walaupun pelarutannya menyerap kalor?
+21. Apa hubungan antara puncak kurva entropi pada Gambar 7.15 dan kesetimbangan?
+22. Mengapa hukum kedua kadang dikatakan menentukan arah waktu?
+23. Pengadukan air di dalam termos tidak melibatkan kalor. Mengapa entropinya tetap naik?
 
 ## Subbab 7.8
 
-19. Apa bedanya entropi yang berpindah bersama kalor dan entropi yang dihasilkan?
-20. Energi tidak pernah hilang. Lalu apa yang sebenarnya hilang ketika dua balok berbeda suhu disentuhkan?
+24. Apa bedanya entropi yang berpindah bersama kalor dan entropi yang dihasilkan?
+25. Energi tidak pernah hilang. Lalu apa yang sebenarnya hilang ketika dua balok berbeda suhu disentuhkan?
+26. Satu balok dapat menjadi lebih panas daripada semua balok semula tanpa bantuan luar. Mengapa hal ini tidak melanggar pernyataan Clausius?
 
 ## Subbab 7.9
 
-21. Apa perbedaan keadaan mikro dan keadaan makro? Pakai empat partikel sebagai contoh.
-22. Setiap tabrakan molekul tampak wajar bila diputar mundur. Mengapa film kedua balok tidak?
-23. Mengapa hukum kedua dapat bersifat statistik dan tetap sangat dapat diandalkan?
-24. Mengapa energi yang sama menaikkan entropi benda dingin lebih banyak? Jawab dengan tabel pada Contoh 7.34.
+27. Apa perbedaan keadaan mikro dan keadaan makro? Pakai empat partikel sebagai contoh.
+28. Setiap tabrakan molekul tampak wajar bila diputar mundur. Mengapa film kedua balok tidak?
+29. Mengapa hukum kedua dapat bersifat statistik dan tetap sangat dapat diandalkan?
+30. Mengapa energi yang sama menaikkan entropi benda dingin lebih banyak? Jawab dengan tabel pada Contoh 7.49.
+31. Mengapa molekul berenergi tinggi lebih jarang ditemukan? Jawab tanpa menyebut bahwa molekul "menyukai" energi rendah.
 
 # Soal
 
@@ -105,49 +114,63 @@ Neraca energi menentukan berapa banyak, sedangkan neraca entropi menentukan arah
 
 **2.** Tidak. Katalis hanya mengubah laju. Keadaan awal dan akhirnya sama, sehingga perubahan entropi totalnya juga sama.
 
-**3.** Dalam proses satu kali, perubahan keadaan zat kerja ikut membayar kerja. Sesudah satu siklus penuh, zat kerja tidak menyimpan perubahan apa pun.
+**3.** Kata itu berlaku untuk proses dalam keadaan tertentu. Suhu permukaan dan tekanan uap menentukan ke arah mana air berpindah.
 
-**4.** Suhunya praktis tidak berubah ketika menerima atau melepaskan kalor yang sedang dibahas. Anggapan itu gagal untuk kolam kecil yang menerima buangan pembangkit besar.
+**4.** Dalam proses satu kali, perubahan keadaan zat kerja ikut membayar kerja. Sesudah satu siklus penuh, zat kerja tidak menyimpan perubahan apa pun.
 
-**5.** Bila kalor dari satu reservoir dapat berubah seluruhnya menjadi kerja, kerja itu dapat menggerakkan kulkas dan hasil gabungannya memindahkan kalor dari dingin ke panas saja. Bila kalor dapat pindah dari dingin ke panas dengan sendirinya, kalor buangan sebuah mesin dapat dikembalikan dan hasil gabungannya mengubah kalor seluruhnya menjadi kerja.
+**5.** Suhunya praktis tidak berubah ketika menerima atau melepaskan kalor yang sedang dibahas. Anggapan itu gagal untuk kolam kecil yang menerima buangan pembangkit besar.
 
-**6.** Kalor yang masuk membawa entropi ke dalam mesin. Entropi itu harus dikeluarkan sebelum siklusnya selesai, dan hanya kalor yang dapat membawanya keluar. Perubahan kerja menjadi kalor menaikkan entropi, sehingga tidak dilarang.
+**6.** Bila kalor dari satu reservoir dapat berubah seluruhnya menjadi kerja, kerja itu dapat menggerakkan kulkas dan hasil gabungannya memindahkan kalor dari dingin ke panas saja. Bila kalor dapat pindah dari dingin ke panas dengan sendirinya, kalor buangan sebuah mesin dapat dikembalikan dan hasil gabungannya mengubah kalor seluruhnya menjadi kerja.
 
-**7.** Kalor hanya boleh dipertukarkan ketika suhu gas sama dengan suhu reservoir. Di antara kedua suhu itu gas tidak boleh bertukar kalor dengan reservoir mana pun.
+**7.** Kalor yang masuk membawa entropi ke dalam mesin. Entropi itu harus dikeluarkan sebelum siklusnya selesai, dan hanya kalor yang dapat membawanya keluar. Perubahan kerja menjadi kalor menaikkan entropi, sehingga tidak dilarang.
 
-**8.** Pertukaran kalor yang reversibel memerlukan beda suhu yang mendekati nol, sehingga satu siklus memerlukan waktu yang sangat lama.
+**8.** Hilangkan kemungkinan beda suhu, beda tekanan, dan beda komposisi satu per satu. Burung minum, misalnya, berhenti di bawah sungkup karena penguapannya berhenti.
 
-**9.** Bila ada dua mesin reversibel dengan efisiensi berbeda, yang lebih baik dapat menggerakkan yang lain secara terbalik dan memindahkan kalor dari dingin ke panas tanpa hasil lain. Argumen itu tidak pernah menyebut zat kerjanya.
+**9.** Kalor hanya boleh dipertukarkan ketika suhu gas sama dengan suhu reservoir. Di antara kedua suhu itu gas tidak boleh bertukar kalor dengan reservoir mana pun.
 
-**10.** Bandingkan masing-masing dengan batas Carnotnya sendiri. Mesin dengan batas lebih rendah tetapi efisiensi nyata yang sama lebih baik buatannya.
+**10.** Pertukaran kalor yang reversibel memerlukan beda suhu yang mendekati nol, sehingga satu siklus memerlukan waktu yang sangat lama.
 
-**11.** Efisiensi menyatakan bagian kalor yang berubah menjadi kerja, sehingga tidak dapat melebihi seluruhnya. COP membandingkan kalor yang dipindahkan dengan kerja yang dibayar, dan kalor itu sudah ada sebelumnya di tempat dingin.
+**11.** Kalor yang dilepaskan ketika gas mendingin disimpan dan dipakai lagi pada suhu yang sama. Dengan begitu kalor dari reservoir hanya masuk pada $T_\text{h}$ dan hanya keluar pada $T_\text{c}$.
 
-**12.** Pembagian dengan suhu menghapus ketergantungan pada lintasan reversibel yang dipilih. Buktinya, jumlahnya nol untuk setiap siklus reversibel.
+**12.** Bila ada dua mesin reversibel dengan efisiensi berbeda, yang lebih baik dapat menggerakkan yang lain secara terbalik dan memindahkan kalor dari dingin ke panas tanpa hasil lain. Argumen itu tidak pernah menyebut zat kerjanya.
 
-**13.** Entropi hanya bergantung pada keadaan. Lintasan pengganti berangkat dan tiba di keadaan yang sama dengan proses sebenarnya.
+**13.** Bandingkan masing-masing dengan batas Carnotnya sendiri. Mesin dengan batas lebih rendah tetapi efisiensi nyata yang sama lebih baik buatannya.
 
-**14.** Bila suhu atas dan bawahnya sama, efisiensinya sama. Kalor dan kerjanya berbeda, sebanding dengan lebar persegi panjang.
+**14.** Efisiensi menyatakan bagian kalor yang berubah menjadi kerja, sehingga tidak dapat melebihi seluruhnya. COP membandingkan kalor yang dipindahkan dengan kerja yang dibayar, dan kalor itu sudah ada sebelumnya di tempat dingin.
 
-**15.** Yang tidak boleh turun adalah entropi total. Entropi sistem boleh turun bila lingkungan memperoleh sedikitnya sebanyak itu.
+**15.** Pembagian dengan suhu menghapus ketergantungan pada lintasan reversibel yang dipilih. Buktinya, jumlahnya nol untuk setiap siklus reversibel.
 
-**16.** Pelarutan menaikkan entropi garam dan air lebih banyak daripada penurunan entropi lingkungan yang memberi kalor.
+**16.** Entropi hanya bergantung pada keadaan. Lintasan pengganti berangkat dan tiba di keadaan yang sama dengan proses sebenarnya.
 
-**17.** Sistem terisolasi bergerak ke arah entropi yang lebih besar dan berhenti ketika entropinya tidak dapat naik lagi. Puncak kurva adalah keadaan setimbang.
+**17.** Bila suhu atas dan bawahnya sama, efisiensinya sama. Kalor dan kerjanya berbeda, sebanding dengan lebar persegi panjang.
 
-**18.** Dari dua gambar suatu sistem terisolasi, gambar dengan entropi lebih besar berasal dari waktu yang lebih kemudian.
+**18.** Sebagian besar kalor masuk ketika air masih lebih dingin, yaitu selama pemanasan cairan dan pendidihan. Yang menentukan adalah suhu rata-rata pemasukan kalornya.
 
-**19.** Yang pertama melewati batas sistem dan mengurangi entropi di sisi lain. Yang kedua muncul di dalam sistem tanpa pengurangan di tempat mana pun.
+**19.** Yang tidak boleh turun adalah entropi total. Entropi sistem boleh turun bila lingkungan memperoleh sedikitnya sebanyak itu.
 
-**20.** Kesempatan memperoleh kerja. Energinya tetap ada di dalam balok, tetapi sesudah suhunya sama tidak ada lagi beda suhu yang dapat dimanfaatkan.
+**20.** Pelarutan menaikkan entropi garam dan air lebih banyak daripada penurunan entropi lingkungan yang memberi kalor.
 
-**21.** Keadaan mikro menyebut partikel mana di ruang mana, misalnya a dan c di kiri. Keadaan makro hanya menyebut jumlahnya, misalnya dua di kiri, dan mencakup enam keadaan mikro.
+**21.** Sistem terisolasi bergerak ke arah entropi yang lebih besar dan berhenti ketika entropinya tidak dapat naik lagi. Puncak kurva adalah keadaan setimbang.
 
-**22.** Film mundur memerlukan pilihan gerak yang sangat khusus bagi semua atom sekaligus. Setiap tabrakannya wajar, tetapi susunan awal yang menghasilkan pemisahan suhu hampir tidak pernah ada di antara susunan yang mungkin.
+**22.** Dari dua gambar suatu sistem terisolasi, gambar dengan entropi lebih besar berasal dari waktu yang lebih kemudian.
 
-**23.** Peluang penyimpangannya mengecil secara eksponensial dengan jumlah molekul. Untuk benda sehari-hari peluang itu begitu kecil sehingga tidak pernah teramati.
+**23.** Kerja pengaduk disebarkan menjadi gerak acak molekul dan entropi dihasilkan di dalam air. Ketaksamaan Clausius hanya memberi batas bawah, yang di sini bernilai nol.
 
-**24.** Balok yang miskin energi memperoleh kenaikan *W* dengan faktor besar untuk satu butir tambahan, dari 1 menjadi 3. Balok yang kaya energi hanya naik dari 21 menjadi 28.
+**24.** Yang pertama melewati batas sistem dan mengurangi entropi di sisi lain. Yang kedua muncul di dalam sistem tanpa pengurangan di tempat mana pun.
+
+**25.** Kesempatan memperoleh kerja. Energinya tetap ada di dalam balok, tetapi sesudah suhunya sama tidak ada lagi beda suhu yang dapat dimanfaatkan.
+
+**26.** Naiknya sebagian kalor disertai turunnya kalor lain ke balok dingin. Jadi pemindahan ke suhu tinggi bukan satu-satunya hasil, dan entropi totalnya tidak berkurang.
+
+**27.** Keadaan mikro menyebut partikel mana di ruang mana, misalnya a dan c di kiri. Keadaan makro hanya menyebut jumlahnya, misalnya dua di kiri, dan mencakup enam keadaan mikro.
+
+**28.** Film mundur memerlukan pilihan gerak yang sangat khusus bagi semua atom sekaligus. Setiap tabrakannya wajar, tetapi susunan awal yang menghasilkan pemisahan suhu hampir tidak pernah ada di antara susunan yang mungkin.
+
+**29.** Peluang penyimpangannya mengecil secara eksponensial dengan jumlah molekul. Untuk benda sehari-hari peluang itu begitu kecil sehingga tidak pernah teramati.
+
+**30.** Balok yang miskin energi memperoleh kenaikan *W* dengan faktor besar untuk satu butir tambahan, dari 1 menjadi 3. Balok yang kaya energi hanya naik dari 21 menjadi 28.
+
+**31.** Energi yang dipegang satu molekul diambil dari lingkungannya, sehingga banyaknya cara di lingkungan berkurang. Keadaan seperti itu mempunyai lebih sedikit keadaan mikro.
 
 # Pembahasan soal terpilih
 
@@ -177,13 +200,21 @@ Kerja pada pemuaian adiabatik $w = (2)(\tfrac52)(8{,}314)(-300) = -12{,}47$ kJ. 
 
 *Cara berpikir:* bila dua cara yang berbeda memberi angka yang sama, kamu dapat lebih yakin pada tanda dan suhu yang dipilih.
 
+**Soal {{persegi}}.** Kerja bersih adalah luas persegi, $(2{,}00\ \text{bar})(10{,}0\ \text{L}) = 20{,}0$ bar L atau 2,00 kJ. Pada pemanasan bervolume tetap, *pV* naik dari 10,0 ke 30,0 bar L, sehingga $q = \tfrac32(20{,}0) = 30{,}0$ bar L atau 3,00 kJ. Pada pemuaian bertekanan tetap, *pV* naik ke 60,0 bar L, sehingga $q = \tfrac52(30{,}0) = 75{,}0$ bar L atau 7,50 kJ. Efisiensinya $2{,}00/10{,}5 = 0{,}190$. Suhu sudutnya sebanding dengan *pV*, yaitu 300, 900, 1 800, dan 600 K.
+
+*Cara berpikir:* jumlah mol tidak diberikan dan memang tidak diperlukan. Untuk gas ideal, perubahan energi dalam dan entalpi dapat ditulis langsung dengan *pV*. Batas Carnot antara 1 800 K dan 300 K adalah 0,833, sehingga bentuk siklus ini membuang sebagian besar kesempatannya.
+
 **Soal {{serap}}.** Setiap joule kalor dari 500 K menghasilkan kerja 0,40 J. COP pendinginnya $250/(300 - 250) = 5{,}0$, sehingga 0,40 J kerja mengambil 2,0 J dari ruang dingin.
 
 *Cara berpikir:* kerja di tengah hanya perantara. Pemeriksaan entropi memberi hasil yang sama. Reservoir 500 K kehilangan 1 J, ruang 250 K kehilangan 2 J, dan reservoir 300 K menerima 3 J, sehingga $-1/500 - 2/250 + 3/300 = 0$. Kulkas yang digerakkan nyala api bekerja menurut gagasan ini.
 
 **Soal {{lingkar}}.** Kedua isoterm menyumbang $+2\,305/400 = +5{,}76$ dan $-1\,729/300 = -5{,}76$ J K⁻¹. Pendinginan pada volume tetap dari 400 ke 300 K menyumbang $\tfrac32R\ln(300/400) = -3{,}59$ J K⁻¹, dan pemanasan kembali menyumbang +3,59 J K⁻¹. Jumlahnya nol.
 
-*Cara berpikir:* siklus ini memakai lebih dari dua suhu dan bentuknya jauh dari siklus Carnot, tetapi entropinya tetap kembali. Inilah yang dijanjikan oleh petak-petak pada Gambar 7.8.
+*Cara berpikir:* siklus ini memakai lebih dari dua suhu dan bentuknya jauh dari siklus Carnot, tetapi entropinya tetap kembali. Inilah yang dijanjikan oleh petak-petak pada Gambar 7.12.
+
+**Soal {{jalan}}.** Volume menjadi dua kali pada tekanan tetap, sehingga suhu naik ke 600 K. Kalornya $\tfrac52R(300) = 6\,236$ J dan kalor dibagi suhu $\tfrac52R\ln 2 = 14{,}41$ J K⁻¹. Pendinginan pada volume tetap menyumbang $-\tfrac32R(300) = -3\,741$ J dan $-\tfrac32R\ln 2 = -8{,}64$ J K⁻¹. Jumlahnya +2 494 J dan $R\ln 2 = 5{,}76$ J K⁻¹.
+
+*Cara berpikir:* kapasitas kalor yang berbeda pada kedua langkah, $\tfrac52R$ dan $\tfrac32R$, menyisakan tepat satu *R*. Dari situlah $R\ln 2$ muncul lagi, sama seperti pada pemuaian isotermal, walaupun suhu gas sempat mencapai 600 K.
 
 **Soal {{beku}}.** Lingkungan menerima 5 634 J pada 263,15 K dan entropinya naik 21,41 J K⁻¹. Jumlahnya $21{,}41 - 20{,}60 = +0{,}81$ J K⁻¹, sehingga air membeku dengan sendirinya. Pada 0 °C, air kehilangan $6\,010/273{,}15 = 22{,}0$ J K⁻¹ dan lingkungan memperoleh jumlah yang sama. Totalnya nol ke kedua arah, jadi air dan es dapat hidup berdampingan.
 
@@ -195,15 +226,27 @@ Kerja pada pemuaian adiabatik $w = (2)(\tfrac52)(8{,}314)(-300) = -12{,}47$ kJ. 
 
 **Soal {{tahap}}.** Pada tahap pertama balok berubah $100\ln(400/500) = -22{,}3$ J K⁻¹ dan reservoir menerima $10\,000/400 = 25{,}0$ J K⁻¹. Pada tahap kedua perubahannya −28,8 dan +33,3 J K⁻¹. Totalnya $2{,}69 + 4{,}57 = 7{,}25$ J K⁻¹.
 
-*Cara berpikir:* perubahan entropi balok sama dengan pada satu tahap, −51,1 J K⁻¹. Yang berubah hanya entropi reservoir. Bila setiap tahap hanya menurunkan suhu sedikit, entropi yang diterima reservoir mendekati 51,1 J K⁻¹ dan pendinginannya mendekati reversibel. Inilah arti lintasan dengan "serangkaian reservoir" pada Contoh 7.22.
+*Cara berpikir:* perubahan entropi balok sama dengan pada satu tahap, −51,1 J K⁻¹. Yang berubah hanya entropi reservoir. Bila setiap tahap hanya menurunkan suhu sedikit, entropi yang diterima reservoir mendekati 51,1 J K⁻¹ dan pendinginannya mendekati reversibel. Inilah arti lintasan dengan "serangkaian reservoir" pada Contoh 7.31.
 
 **Soal {{beda}}.** Suhu akhirnya $(200 \times 400 + 600 \times 300)/800 = 325$ K. Entropi yang dihasilkan $200\ln(325/400) + 600\ln(325/300) = -41{,}53 + 48{,}03 = +6{,}50$ J K⁻¹. Dengan mesin reversibel, $200\ln(T_\text{f}/400) + 600\ln(T_\text{f}/300) = 0$, sehingga $T_\text{f} = 400^{1/4}\,300^{3/4} = 322{,}4$ K dan kerjanya $800(325 - 322{,}37) = 2{,}10$ kJ.
 
 *Cara berpikir:* tanpa mesin, suhu akhir adalah rata-rata biasa yang dibobot kapasitas kalor. Dengan mesin reversibel, yang dirata-ratakan adalah logaritma suhunya. Rata-rata jenis kedua selalu lebih kecil, dan selisihnya menjadi kerja.
 
+**Soal {{bagian}}.** Kerja minimum $200(303 - 278)/278 = 18{,}0$ W. Celah dalam menghasilkan $200(1/263 - 1/278) = 0{,}0410$ J K⁻¹ setiap sekon, dan celah belakang $280(1/303 - 1/318) = 0{,}0436$ J K⁻¹. Jumlah seluruhnya $280/303 - 200/278 = 0{,}2047$ J K⁻¹, sehingga bagian lainnya menyumbang 0,1200 J K⁻¹. Setelah dikalikan 303 K, kerugiannya berturut-turut 12,4, 13,2, dan 36,4 W. Bersama kerja minimum jumlahnya 80,0 W.
+
+*Cara berpikir:* hitung jumlah seluruh entropi dari kedua ruangan dahulu, lalu kurangi dengan yang dapat ditunjuk tempatnya. Sisanya pasti milik komponen yang belum diperiksa. Pemeriksaan dengan 80 W memastikan tidak ada celah yang dihitung dua kali.
+
+**Soal {{tigabalok}}.** Sebut suhu dua balok yang berakhir sama *x* dan suhu balok terpanas *z*. Energi memberi $2x + z = 700$ K, dan entropi memberi $x^2z = 300 \times 300 \times 100 = 9{,}0 \times 10^6$ K³. Nilai $x = 150$ K dan $z = 400$ K memenuhi keduanya, sebab $150^2 \times 400 = 9{,}0 \times 10^6$.
+
+*Cara berpikir:* persamaan pangkat tiganya juga dipenuhi oleh $x = 300$ K dan $z = 100$ K, yaitu keadaan awal. Akar itu dibuang karena kita mencari balok yang paling panas. Balok dingin 100 K sangat berharga di sini, karena ia memberi tempat pembuangan bagi mesin.
+
 **Soal {{butir}}.** Untuk empat butir di A, $W_\text{A}W_\text{B} = 5 \times 1 = 5$. Untuk tiga butir $4 \times 2 = 8$, dan untuk dua butir $3 \times 3 = 9$. Sisanya simetris, sehingga jumlahnya 35. Peluang dua-dua $9/35 = 26\%$ dan peluang semua energi di A $5/35 = 14\%$.
 
 *Cara berpikir:* bandingkan perbandingan puncak terhadap tepinya. Untuk balok beratom dua nilainya $9/5 = 1{,}8$, untuk balok beratom tiga $100/28 = 3{,}6$. Kecenderungan menuju pembagian merata menguat dengan cepat ketika sistemnya membesar.
+
+**Soal {{bentuk}}.** Perbandingan jumlah kedua bentuk $0{,}050/0{,}950 = 0{,}0526$. Dari $e^{-E/RT} = 0{,}0526$ diperoleh $E = RT\ln 19 = (2{,}479)(2{,}944) = 7{,}3$ kJ mol⁻¹.
+
+*Cara berpikir:* yang dimasukkan ke faktor Boltzmann adalah perbandingan kedua bentuk, 5 terhadap 95. Memakai 5 terhadap 100 memberi 7,4 kJ mol⁻¹. Selisihnya kecil di sini, tetapi akan besar bila kedua bentuk hampir sama banyak.
 
 # Bacaan lanjut
 

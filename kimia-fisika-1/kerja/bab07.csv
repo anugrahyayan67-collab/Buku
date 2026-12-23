@@ -4,11 +4,11 @@ Subbab;5.1;Proses spontan dan arah perubahan;DIPERBAIKI;7.1;Judul baru dan uruta
 Gagasan;5.1;proses spontan;DIPERBAIKI;7.1;Arah dan laju dipisahkan dengan dua batang
 Gagasan;5.1;apakah;DIPERBAIKI;7.1;Arah dan laju dipisahkan dengan dua batang
 Gagasan;5.1;seberapa cepat;DIPERBAIKI;7.1;Arah dan laju dipisahkan dengan dua batang
-Gagasan;5.1;tidak;DIPERBAIKI;7.1, Contoh 7.3;
+Gagasan;5.1;tidak;DIPERBAIKI;7.1, Contoh 7.4;
 Gagasan;5.1;penyebaran;DIPERBAIKI;7.1 dan 7.9;Penyebaran diuji dahulu, diberi arti lewat hitungan di 7.9
 Gagasan;5.1;lingkungan;DIPERBAIKI;7.7;
 Gagasan;5.1;Makhluk hidup dan hukum kedua.;BAB LAIN;Bab 8, 8.8;Makhluk hidup sudah dibahas dengan hitungan pada subbab lingkungan di Bab 8
-Contoh;5.1;Spontan atau tidak?;DIPERBAIKI;Contoh 7.3;Tiga dugaan diuji dengan empat proses
+Contoh;5.1;Spontan atau tidak?;DIPERBAIKI;Contoh 7.4;Tiga dugaan diuji dengan empat proses
 Kuis cepat;5.1;Apakah reaksi spontan selalu berlangsung cepat? Berikan satu contoh reaksi spontan yang sangat lambat.;DIPERBAIKI;Kuis cepat 7.1;Besi yang dicat
 Kotak terapan;5.1;**Makhluk hidup dan hukum kedua.** Sel hidup membangun protein dan DNA yang sangat teratur dari molekul-molekul kecil yang tersebar. Apakah ;BAB LAIN;Bab 8, 8.8;Makhluk hidup sudah dibahas dengan hitungan pada subbab lingkungan di Bab 8
 Subbab;5.2;Mesin kalor dan pernyataan hukum kedua;DIPERBAIKI;7.2 dan 7.3;Mesin dan hukum kedua dipisah
@@ -19,12 +19,12 @@ Gagasan;5.2;semua;DIPERBAIKI;7.3;
 Gagasan;5.2;Hukum kedua termodinamika (Kelvin).;DIPERBAIKI;7.3;Rumusan Kelvin dan Clausius
 Gagasan;5.2;harus;DIPERBAIKI;7.3;
 Gagasan;5.2;Hukum kedua termodinamika (Clausius).;DIPERBAIKI;7.3;Rumusan Kelvin dan Clausius
-Gagasan;5.2;siklus Otto;DIPINDAH;Contoh 7.16;
+Gagasan;5.2;siklus Otto;DIPINDAH;Contoh 7.24;
 Persamaan;5.1;di subbab 5.2;DIPERBAIKI;Persamaan (7.2);
-Contoh;5.2;Ke mana perginya energi pembangkit listrik?;DIPERBAIKI;Contoh 7.5;Ditambah aliran air sungai
-Contoh;5.3;Efisiensi mesin bensin ideal;DIPINDAH;Contoh 7.16;
+Contoh;5.2;Ke mana perginya energi pembangkit listrik?;DIPERBAIKI;Contoh 7.6;Ditambah aliran air sungai
+Contoh;5.3;Efisiensi mesin bensin ideal;DIPINDAH;Contoh 7.24;
 Kuis cepat;5.2;Kapal yang mengambil kalor dari air laut dan mengubahnya seluruhnya menjadi kerja tidak melanggar hukum pertama. Hukum apa yang dilanggarnya;DIGABUNG;Pembuka 7.3 dan Soal 17;
-Gambar;5.1;Kiri: mesin kalor mengambil kalor dari reservoir panas, mengubah sebagian menjadi kerja, dan membuang sisanya ke reservoir dingin. Kanan: me;DIPERBAIKI;Gambar 7.3;Lebar panah mengikuti energinya
+Gambar;5.1;Kiri: mesin kalor mengambil kalor dari reservoir panas, mengubah sebagian menjadi kerja, dan membuang sisanya ke reservoir dingin. Kanan: me;DIPERBAIKI;Gambar 7.4;Lebar panah mengikuti energinya
 Kotak inti;5.2;**Hukum kedua termodinamika (Kelvin).** Tidak ada proses siklus yang satu-satunya hasil adalah menyerap kalor dari satu sumber dan mengubahn;DIPERBAIKI;7.3;Rumusan Kelvin dan Clausius
 Kotak inti;5.2;**Hukum kedua termodinamika (Clausius).** Tidak ada proses yang satu-satunya hasil adalah memindahkan kalor dari benda yang lebih dingin ke ;DIPERBAIKI;7.3;Rumusan Kelvin dan Clausius
 Subbab;5.3;Siklus Carnot tahap demi tahap;DIPERBAIKI;7.4;
@@ -34,26 +34,26 @@ Gagasan;5.3;Ekspansi adiabatik;DIPINDAH;7.4;
 Gagasan;5.3;Kompresi isotermal pada $T_\text{c}$;DIPINDAH;7.4;
 Gagasan;5.3;Kompresi adiabatik;DIPINDAH;7.4;
 Gagasan;5.3;Siklus;DIPERBAIKI;7.4;
-Gagasan;5.3;+1153;DIGABUNG;Contoh 7.9;
-Gagasan;5.3;−1153;DIGABUNG;Contoh 7.9;
-Gagasan;5.3;|;DIGABUNG;Contoh 7.9;
-Contoh;5.4;Siklus Carnot dalam angka;DIPERBAIKI;Contoh 7.9;
+Gagasan;5.3;+1153;DIGABUNG;Contoh 7.14;
+Gagasan;5.3;−1153;DIGABUNG;Contoh 7.14;
+Gagasan;5.3;|;DIGABUNG;Contoh 7.14;
+Contoh;5.4;Siklus Carnot dalam angka;DIPERBAIKI;Contoh 7.14;
 Kuis cepat;5.3;Pada tahap mana dalam siklus Carnot suhu gas berubah? Pada tahap mana gas menerima atau melepaskan kalor?;DIPINDAH;Soal 23;
-Gambar;5.2;Siklus Carnot untuk 1 mol gas ideal monoatomik antara 500 K dan 300 K. Luas daerah yang dikurung siklus sama dengan kerja bersih yang dilaku;DIPERBAIKI;Gambar 7.5;
-Tabel;5.3;| Tahap | *q* (J) | *w* (J) | Δ*U* (J) | Δ*H* (J) | Δ*S* (J K⁻¹) |;DIPERBAIKI;Contoh 7.9 dan 7.6;Kolom entropi ditunda sampai entropi didefinisikan
+Gambar;5.2;Siklus Carnot untuk 1 mol gas ideal monoatomik antara 500 K dan 300 K. Luas daerah yang dikurung siklus sama dengan kerja bersih yang dilaku;DIPERBAIKI;Gambar 7.6;
+Tabel;5.3;| Tahap | *q* (J) | *w* (J) | Δ*U* (J) | Δ*H* (J) | Δ*S* (J K⁻¹) |;DIPERBAIKI;Contoh 7.14 dan 7.9;Kolom entropi ditunda sampai entropi didefinisikan
 Subbab;5.4;Efisiensi mesin Carnot;DIPERBAIKI;7.5;
 Gagasan;5.4;Efisiensi mesin Carnot;DIPERBAIKI;7.5;
 Gagasan;5.4;semua;DIPERBAIKI;7.5;
-Gagasan;5.4;eksergi;DIPERBAIKI;Contoh 7.15;
+Gagasan;5.4;eksergi;DIPERBAIKI;Contoh 7.23;
 Gagasan;5.4;Lebih dalam: skala suhu termodinamika.;DIPERBAIKI;7.5, Suhu tanpa termometer;
 Gagasan;5.4;termodinamika;DIPERBAIKI;7.5, Suhu tanpa termometer;
 Persamaan;5.2;di subbab 5.4;DIPERBAIKI;Persamaan (7.3);
 Persamaan;5.3;di subbab 5.4;DIPERBAIKI;Persamaan (7.4);
-Contoh;5.5;Batas efisiensi pembangkit listrik;DIPERBAIKI;Contoh 7.13;Tiga pembangkit dari satu tabel data
-Contoh;5.6;Kerja dari panas bumi dan laut;DIPERBAIKI;Contoh 7.13 dan 7.14;
-Contoh;5.7;Berapa kerja yang tersimpan dalam air panas?;DIPERBAIKI;Contoh 7.15;
+Contoh;5.5;Batas efisiensi pembangkit listrik;DIPERBAIKI;Contoh 7.20;Tiga pembangkit dari satu tabel data
+Contoh;5.6;Kerja dari panas bumi dan laut;DIPERBAIKI;Contoh 7.20 dan 7.22;
+Contoh;5.7;Berapa kerja yang tersimpan dalam air panas?;DIPERBAIKI;Contoh 7.23;
 Kuis cepat;5.4;Mana yang lebih efektif menaikkan efisiensi Carnot: menaikkan $T_\text{h}$ sebesar 10 K atau menurunkan $T_\text{c}$ sebesar 10 K? (Petunjuk;DIPERBAIKI;Otak-atik 7.5;
-Gambar;5.3;Efisiensi Carnot $1 - T_\text{c}/T_\text{h}$ terhadap suhu reservoir panas untuk tiga suhu reservoir dingin. Titik hijau menandai batas teor;DIPERBAIKI;Gambar 7.6;
+Gambar;5.3;Efisiensi Carnot $1 - T_\text{c}/T_\text{h}$ terhadap suhu reservoir panas untuk tiga suhu reservoir dingin. Titik hijau menandai batas teor;DIPERBAIKI;Gambar 7.8;
 Kotak inti;5.4;$$;DIPERBAIKI;Persamaan (7.4);
 Kotak dalam;5.4;**Lebih dalam: skala suhu termodinamika.** Persamaan (5.2) memberi cara mendefinisikan suhu yang sama sekali tidak bergantung pada zat termo;DIPERBAIKI;7.5, Suhu tanpa termometer;
 Subbab;5.5;Mesin pendingin dan pompa kalor;DIPERBAIKI;7.5;
@@ -65,29 +65,29 @@ Gagasan;5.5;membuat;DIPERBAIKI;7.5;
 Gagasan;5.5;memindahkan;DIPERBAIKI;7.5;
 Persamaan;5.4;di subbab 5.5;DIPERBAIKI;Persamaan (7.5);
 Persamaan;5.5;di subbab 5.5;DIPERBAIKI;Persamaan (7.6);
-Contoh;5.8;Kulkas dan AC;DIPERBAIKI;Contoh 7.17 dan 7.18;
-Contoh;5.9;Pompa kalor atau pemanas listrik?;DIPERBAIKI;Contoh 7.19;
+Contoh;5.8;Kulkas dan AC;DIPERBAIKI;Contoh 7.25 dan 7.26;
+Contoh;5.9;Pompa kalor atau pemanas listrik?;DIPERBAIKI;Contoh 7.27;
 Kuis cepat;5.5;Dapatkah dapur didinginkan dengan membiarkan pintu kulkas terbuka? Jelaskan dengan hukum pertama.;DIPERBAIKI;Kuis cepat 7.5;Ditambah hitungan energi
-Gambar;5.4;Koefisien kinerja maksimum (Carnot) mesin pendingin dan pompa kalor terhadap beda suhu antara kedua reservoir. Makin kecil beda suhu, makin ;DIPERBAIKI;Gambar 7.7;
+Gambar;5.4;Koefisien kinerja maksimum (Carnot) mesin pendingin dan pompa kalor terhadap beda suhu antara kedua reservoir. Makin kecil beda suhu, makin ;DIPERBAIKI;Gambar 7.10;
 Subbab;5.6;Entropi sebagai fungsi keadaan;DIPERBAIKI;7.6;
 Gagasan;5.6;sembarang;DIPERBAIKI;7.6;
 Gagasan;5.6;entropi;DIPERBAIKI;7.6;
 Gagasan;5.6;Entropi;DIPERBAIKI;7.6;
 Gagasan;5.6;reversibel;DIPERBAIKI;7.6;
 Gagasan;5.6;Ekspansi isotermal gas ideal.;DIGABUNG;"7.6 dan 7.9; lengkapnya 8.1";
-Gagasan;5.6;Perubahan fasa pada suhu transisinya.;DIPERBAIKI;Contoh 7.21;
-Gagasan;5.6;Pemanasan pada tekanan tetap.;DIPERBAIKI;7.6 dan Contoh 7.22;
+Gagasan;5.6;Perubahan fasa pada suhu transisinya.;DIPERBAIKI;Contoh 7.30;
+Gagasan;5.6;Pemanasan pada tekanan tetap.;DIPERBAIKI;7.6 dan Contoh 7.31;
 Gagasan;5.6;aturan Trouton;BAB LAIN;Bab 8, 8.5;Aturan Trouton dibahas bersama data penguapan
 Persamaan;5.6;di subbab 5.6;DIPERBAIKI;7.6, sesudah (7.7);
 Persamaan;5.7;di subbab 5.6;DIPERBAIKI;Persamaan (7.8);
 Persamaan;5.8;di subbab 5.6;BAB LAIN;Bab 8, 8.1;"Rumus umum gas ideal; di sini cukup contoh angkanya"
-Persamaan;5.9;di subbab 5.6;DIGABUNG;Contoh 7.21;
+Persamaan;5.9;di subbab 5.6;DIGABUNG;Contoh 7.30;
 Persamaan;5.10;di subbab 5.6;DIPERBAIKI;7.6, rumus C ln(T₂/T₁);
-Contoh;5.10;Tiga perubahan entropi air;DIGABUNG;Contoh 7.21, Soal 48 dan 50;Rangkaian lengkapnya di 8.5
+Contoh;5.10;Tiga perubahan entropi air;DIGABUNG;Contoh 7.30, Soal 48 dan 50;Rangkaian lengkapnya di 8.5
 Contoh;5.11;Aturan Trouton;BAB LAIN;Bab 8, 8.5;Aturan Trouton dibahas bersama data penguapan
 Kuis cepat;5.6;Gas ideal memuai secara isotermal sampai volumenya tiga kali. Bila prosesnya dilakukan secara tak reversibel, apakah Δ*S* gas lebih besar, l;BAB LAIN;Bab 8, 8.1;Perbandingan pemuaian reversibel dan tak reversibel adalah pokok 8.1
-Gambar;5.5;"Siklus reversibel sembarang (kurva tebal) dipetak oleh isoterm (jingga) dan adiabat (biru). Setiap petak kecil adalah satu siklus Carnot; ma";DIPERBAIKI;Gambar 7.8;
-Gambar;5.6;Siklus Carnot pada diagram suhu–entropi. Tahap isotermal mendatar, tahap adiabatik tegak. Luas di bawah garis atas adalah kalor yang diserap;DIPERBAIKI;Gambar 7.9;
+Gambar;5.5;"Siklus reversibel sembarang (kurva tebal) dipetak oleh isoterm (jingga) dan adiabat (biru). Setiap petak kecil adalah satu siklus Carnot; ma";DIPERBAIKI;Gambar 7.12;
+Gambar;5.6;Siklus Carnot pada diagram suhu–entropi. Tahap isotermal mendatar, tahap adiabatik tegak. Luas di bawah garis atas adalah kalor yang diserap;DIPERBAIKI;Gambar 7.13;
 Kotak inti;5.6;$$;DIPERBAIKI;Persamaan (7.8);
 Subbab;5.7;Ketaksamaan Clausius;DIPERBAIKI;7.7;
 Gagasan;5.7;Ketaksamaan Clausius.;DIPERBAIKI;7.7;
@@ -101,9 +101,9 @@ Persamaan;5.11;di subbab 5.7;DIPERBAIKI;Persamaan (7.9);
 Persamaan;5.12;di subbab 5.7;DIPERBAIKI;Persamaan (7.10);
 Persamaan;5.13;di subbab 5.7;DIPERBAIKI;Persamaan (7.11);
 Persamaan;5.14;di subbab 5.7;DIPERBAIKI;Persamaan (7.12);
-Contoh;5.12;Kalor mengalir dari panas ke dingin;DIPERBAIKI;Contoh 7.24;
+Contoh;5.12;Kalor mengalir dari panas ke dingin;DIPERBAIKI;Contoh 7.34;
 Contoh;5.13;Ekspansi yang sama, entropi total yang berbeda;BAB LAIN;Bab 8, 8.1;Contoh pembuka Bab 8
-Contoh;5.14;Mengapa kompres dingin bekerja;DIPERBAIKI;Contoh 7.26;
+Contoh;5.14;Mengapa kompres dingin bekerja;DIPERBAIKI;Contoh 7.37;
 Contoh;5.15;Entropi pencampuran dua gas;BAB LAIN;Bab 8, 8.3;Pencampuran mempunyai subbab sendiri
 Kuis cepat;5.7;Air pada −10 °C membeku dengan sendirinya walaupun entropi air turun ketika membeku. Dari mana datangnya kenaikan entropi total?;DIPERBAIKI;Kuis cepat 7.7;
 Kotak inti;5.7;$$;DIPERBAIKI;Persamaan (7.9);
@@ -118,16 +118,16 @@ Gagasan;5.8;molekul;DIPERBAIKI;7.9;
 Gagasan;5.8;Lebih dalam: rumus Stirling dan entropi pencampuran.;DIPERBAIKI;7.9, kotak Lebih dalam;
 Persamaan;5.15;di subbab 5.8;DIPERBAIKI;Persamaan (7.15);
 Contoh;5.16;Entropi sisa karbon monoksida;BAB LAIN;Bab 8, 8.6;Entropi residu memerlukan hukum ketiga
-Contoh;5.17;"Seberapa mustahil ""mustahil""?";DIPERBAIKI;Contoh 7.36;
-Contoh;5.18;Entropi setumpuk kartu yang dikocok;DIPERBAIKI;Contoh 7.38;
+Contoh;5.17;"Seberapa mustahil ""mustahil""?";DIPERBAIKI;Contoh 7.51;
+Contoh;5.18;Entropi setumpuk kartu yang dikocok;DIPERBAIKI;Contoh 7.55;
 Kuis cepat;5.8;Menurut rumus Boltzmann, berapa entropi kristal sempurna yang semua molekulnya tersusun dengan satu-satunya cara yang mungkin?;DIPERBAIKI;Kuis cepat 7.9;
-Gambar;5.7;Peluang relatif menemukan suatu fraksi molekul di separuh kiri wadah, untuk 10, 100, dan 1000 molekul. Makin banyak molekul, makin tajam pun;DIPERBAIKI;Gambar 7.14;
+Gambar;5.7;Peluang relatif menemukan suatu fraksi molekul di separuh kiri wadah, untuk 10, 100, dan 1000 molekul. Makin banyak molekul, makin tajam pun;DIPERBAIKI;Gambar 7.20;
 Kotak inti;5.8;$$;DIPERBAIKI;Persamaan (7.15);
 Kotak dalam;5.8;**Lebih dalam: rumus Stirling dan entropi pencampuran.** Untuk *N* yang besar, $\ln N! \approx N\ln N - N$ (rumus Stirling). Bila $N_A$ mole;DIPERBAIKI;7.9, kotak Lebih dalam;
-Tabel;5.8;| Molekul di kiri | 0 | 1 | 2 | 3 | 4 |;DIPERBAIKI;7.9 dan Gambar 7.12;Susunannya digambar satu per satu
+Tabel;5.8;| Molekul di kiri | 0 | 1 | 2 | 3 | 4 |;DIPERBAIKI;7.9 dan Gambar 7.18;Susunannya digambar satu per satu
 Pertanyaan;1;Mengapa hukum pertama tidak dapat menentukan arah suatu proses?;DIPERBAIKI;Pertanyaan 1;
-Pertanyaan;2;Berikan tiga contoh proses spontan dan jelaskan masing-masing sebagai penyebaran materi atau energi.;DIGABUNG;7.1 dan Contoh 7.3;
-Pertanyaan;3;Mengapa setiap mesin kalor harus membuang sebagian kalor ke penampung yang lebih dingin?;DIGABUNG;Pertanyaan 6 dan Contoh 7.25;
+Pertanyaan;2;Berikan tiga contoh proses spontan dan jelaskan masing-masing sebagai penyebaran materi atau energi.;DIGABUNG;7.1 dan Contoh 7.4;
+Pertanyaan;3;Mengapa setiap mesin kalor harus membuang sebagian kalor ke penampung yang lebih dingin?;DIGABUNG;Pertanyaan 6 dan Contoh 7.35;
 Pertanyaan;4;Jelaskan dengan kata-katamu sendiri kesetaraan pernyataan Kelvin dan Clausius.;DIPERBAIKI;Pertanyaan 5;
 Pertanyaan;5;Mengapa kalor tidak dapat diubah seluruhnya menjadi kerja dalam siklus, padahal kerja dapat diubah seluruhnya menjadi kalor (misalnya oleh g;DIGABUNG;Pertanyaan 6;
 Pertanyaan;6;Mengapa siklus Carnot harus terdiri atas dua isoterm dan dua adiabat?;DIPERBAIKI;Pertanyaan 7;
@@ -166,16 +166,16 @@ Soal;S17;Mengapa mesin kalor harus membuang sebagian kalornya ke reservoir dingi
 Soal;S18;Pada tahap mana dalam siklus Carnot kalor dipertukarkan, dan pada tahap mana suhu berubah?;DIPINDAH;Soal 23;
 Soal;S19;Mengapa kerja kedua tahap adiabatik dalam siklus Carnot gas ideal saling menghapus?;DIPINDAH;Soal 26;
 Soal;S20;@carnot [P] Dua mol gas ideal diatomik ($C_{V,\text{m}} = \tfrac52R$) menjalani siklus Carnot antara 600 K dan 300 K, dengan $V_\text{A} = 5;DIPINDAH;Soal 25;
-Soal;S21;Pada Contoh 5.4, bila gasnya diatomik, apakah volume titik C dan efisiensinya berubah?;DIPERBAIKI;Contoh 7.10;
+Soal;S21;Pada Contoh 5.4, bila gasnya diatomik, apakah volume titik C dan efisiensinya berubah?;DIPERBAIKI;Contoh 7.15;
 Soal;S22;Hitung Δ*H* untuk satu siklus Carnot penuh. Mengapa hasilnya pasti nol?;DIPERBAIKI;Soal 27;
 Soal;S23;Pada tahap mana dalam siklus Carnot gas menyerap kalor, dan pada tahap mana suhunya berubah?;DIGABUNG;Soal 23;
 Soal;S24;Mengapa tahap isotermal siklus Carnot harus dijalankan sangat lambat?;DIPINDAH;Soal 28;
-Soal;S25;Pada Gambar 5.2, mengapa luas di dalam siklus sama dengan kerja bersih per siklus?;DIGABUNG;Contoh 7.9 dan Gambar 7.5;
+Soal;S25;Pada Gambar 5.2, mengapa luas di dalam siklus sama dengan kerja bersih per siklus?;DIGABUNG;Contoh 7.14 dan Gambar 7.6;
 Soal;S26;Hitung efisiensi Carnot antara 400 K dan 300 K, dan antara 1000 K dan 300 K.;DIPINDAH;Soal 31;
 Soal;S27;Penampung dingin bersuhu 300 K. Berapa suhu penampung panas agar efisiensi Carnot 50%?;DIPINDAH;Soal 32;
 Soal;S28;Hitung efisiensi Carnot pembangkit dengan uap 300 °C dan pembuangan 30 °C.;DIPERBAIKI;Soal 33;Ditambah kesalahan Celsius
 Soal;S29;Untuk $T_\text{h} = 600$ K dan $T_\text{c} = 300$ K, mana yang menaikkan efisiensi Carnot lebih banyak: menaikkan $T_\text{h}$ 10 K atau men;DIPERBAIKI;Otak-atik 7.5;
-Soal;S30;Seorang penemu mengaku mesinnya berefisiensi 45% antara 500 K dan 300 K. Apakah mungkin?;DIPERBAIKI;Soal 34;"48% antara 550 K dan 300 K; 45% menjadi mesin R pada Contoh 7.6"
+Soal;S30;Seorang penemu mengaku mesinnya berefisiensi 45% antara 500 K dan 300 K. Apakah mungkin?;DIPERBAIKI;Soal 34;"48% antara 550 K dan 300 K; 45% menjadi mesin R pada Contoh 7.9"
 Soal;S31;Berapa kerja maksimum yang dapat diperoleh dari 1,00 kg air yang mendingin dari 60 °C ke lingkungan 20 °C?;DIPINDAH;Soal 36;
 Soal;S32;Mengapa nol mutlak tidak dapat dicapai menurut efisiensi Carnot?;DIPERBAIKI;7.5, Suhu tanpa termometer;
 Soal;S33;Dua mesin Carnot dirangkai: mesin pertama bekerja antara $T_\text{h}$ dan $T_\text{m}$, mesin kedua menerima kalor buangan mesin pertama dan;DIGABUNG;Soal 35;
@@ -187,8 +187,8 @@ Soal;S38;Hitung COP maksimum kulkas yang bagian dalamnya 0 °C di dapur 30 °C.;
 Soal;S39;Hitung COP maksimum pompa kalor yang memanaskan rumah pada 20 °C ketika suhu luar −5 °C.;DIPINDAH;Soal 40;
 Soal;S40;AC mengambil kalor 3,5 kW dari ruangan 22 °C dan membuangnya ke luar bersuhu 34 °C. Berapa daya listrik minimum yang diperlukan?;DIPINDAH;Soal 41;
 Soal;S41;Kulkas dengan COP 5 menerima kerja 100 J. Berapa kalor yang diambil dari dalam dan dibuang ke dapur?;DIPINDAH;Soal 43;
-Soal;S42;Pompa kalor nyata dengan COP 3,0 memanaskan rumah. Berapa kWh listrik untuk 15 kWh kalor?;DIGABUNG;Contoh 7.19;
-Soal;S43;Mengapa memanaskan rumah dengan pompa kalor lebih hemat listrik daripada dengan pemanas listrik biasa?;DIGABUNG;Contoh 7.19;
+Soal;S42;Pompa kalor nyata dengan COP 3,0 memanaskan rumah. Berapa kWh listrik untuk 15 kWh kalor?;DIGABUNG;Contoh 7.27;
+Soal;S43;Mengapa memanaskan rumah dengan pompa kalor lebih hemat listrik daripada dengan pemanas listrik biasa?;DIGABUNG;Contoh 7.27;
 Soal;S44;Hitung COP maksimum pendingin dengan ruang beku −18 °C dan dapur 25 °C, serta pompa kalor antara 0 °C dan 35 °C.;DIGABUNG;Soal 39 dan 42;
 Soal;S45;Berapa kerja minimum untuk mengambil 100 kJ kalor dari ruang beku −18 °C ke dapur 25 °C?;DIPINDAH;Soal 42;
 Soal;S46;Pompa kalor memasok 10,0 kW kalor ke rumah pada 40 °C dari udara luar 5 °C. Berapa daya listrik minimumnya?;DIPINDAH;Soal 44;
@@ -201,13 +201,13 @@ Soal;S52;Hitung Δ*S* satu mol gas ideal yang dimampatkan secara isotermal dari 
 Soal;S53;Taksir entalpi penguapan toluena (titik didih 383,8 K) dengan aturan Trouton.;BAB LAIN;Bab 8, 8.5;Aturan Trouton menjadi pokok subbab itu
 Soal;S54;Mengapa entropi penguapan metana (73 J K⁻¹ mol⁻¹) di bawah nilai Trouton?;BAB LAIN;Bab 8, 8.5;Aturan Trouton menjadi pokok subbab itu
 Soal;S55;Satu mol gas ideal monoatomik dibawa dari (300 K, 10,0 L) ke (600 K, 20,0 L). Hitung Δ*S* melalui jalan reversibel: ekspansi isotermal lalu ;BAB LAIN;Bab 8, 8.2;Perubahan suhu dan volume sekaligus menjadi pokok subbab itu
-Soal;S56;Hitung Δ*S* untuk melelehkan 1 mol es pada 0 °C dan menguapkan 1 mol air pada 100 °C.;DIGABUNG;Contoh 7.21 dan Soal 48;
+Soal;S56;Hitung Δ*S* untuk melelehkan 1 mol es pada 0 °C dan menguapkan 1 mol air pada 100 °C.;DIGABUNG;Contoh 7.30 dan Soal 48;
 Soal;S57;Hitung Δ*S* untuk 2,00 mol gas ideal yang volumenya menjadi dua kali pada suhu tetap.;DIGABUNG;Soal 51;
 Soal;S58;Hitung Δ*S* untuk memanaskan 1,00 kg air dari 20 °C ke 80 °C.;DIGABUNG;Soal 50;
 Soal;S59;Dari Gambar 5.6, mengapa siklus Carnot berbentuk persegi panjang pada diagram *T*–*S*?;DIPINDAH;Soal 54;
 Soal;S60;Kalor 500 J mengalir dari benda besar 400 K ke benda besar 300 K. Hitung $\Delta S_\text{total}$.;DIGABUNG;Soal 57;
 Soal;S61;Reaksi pada 298 K melepaskan kalor 100 kJ ke lingkungan. Berapa $\Delta S_\text{lingkungan}$?;DIPINDAH;Soal 58;
-Soal;S62;Mengapa proses reversibel tidak menciptakan entropi?;DIGABUNG;Contoh 7.25 dan 7.8;
+Soal;S62;Mengapa proses reversibel tidak menciptakan entropi?;DIGABUNG;Contoh 7.35 dan 7.12;
 Soal;S63;@beku [P] Satu mol air yang sangat dingin (−10 °C) membeku pada tekanan 1 atm. Pada −10 °C, $\Delta H = -5{,}63$ kJ mol⁻¹ dan $\Delta S_\tex;DIPINDAH;Soal 63;
 Soal;S64;Sebanyak 100 g air 80 °C dicampur dengan 100 g air 20 °C dalam wadah terisolasi. Hitung Δ*S* total.;DIPINDAH;Soal 59;
 Soal;S65;Dua mol gas ideal memuai ke ruang hampa sampai volumenya tiga kali. Hitung $\Delta S_\text{total}$.;BAB LAIN;Bab 8, 8.1;Pemuaian bebas menjadi pokok subbab itu
@@ -216,7 +216,7 @@ Soal;S67;Hitung Δ*S* total ketika 1,00 kg air 100 °C dicampur dengan 1,00 kg a
 Soal;S68;Kalor 1000 J mengalir langsung dari benda 400 K ke benda 300 K. Hitung Δ*S* total.;DIPINDAH;Soal 57;
 Soal;S69;@campurair [P] Sebanyak 100 g air 80 °C dicampur dengan 100 g air 20 °C dalam wadah terisolasi. Hitung Δ*S* total dan jelaskan tandanya.;DIGABUNG;Soal 59 dan pembahasan balok tak sama besar;
 Soal;S70;Satu mol gas ideal memuai bebas ke ruang hampa sampai volumenya dua kali. Hitung Δ*S* sistem, lingkungan, dan total.;BAB LAIN;Bab 8, 8.1;Pemuaian bebas menjadi pokok subbab itu
-Soal;S71;Mengapa entropi sistem boleh turun, misalnya air membeku di lemari es, tanpa melanggar hukum kedua?;DIPERBAIKI;Contoh 7.27;Menjadi contoh dengan angka
+Soal;S71;Mengapa entropi sistem boleh turun, misalnya air membeku di lemari es, tanpa melanggar hukum kedua?;DIPERBAIKI;Contoh 7.38;Menjadi contoh dengan angka
 Soal;S72;Ada berapa cara menyusun 6 molekul sehingga tepat 3 di kiri dan 3 di kanan?;DIPINDAH;Soal 79;
 Soal;S73;Berapa peluang menemukan 10 molekul semuanya di separuh kiri wadah?;DIPINDAH;Soal 80;
 Soal;S74;Molekul N₂O (N–N–O) dapat terkunci di kristal dalam dua arah. Hitung entropi residunya bila arahnya acak sempurna.;BAB LAIN;Bab 8, 8.6;Entropi residu menjadi pokok subbab itu
@@ -224,7 +224,7 @@ Soal;S75;Dengan rumus Boltzmann, hitung Δ*S* satu mol gas yang volumenya dilipa
 Soal;S76;Hitung $\ln 100!$ secara tepat dan dengan rumus Stirling. Berapa persen selisihnya?;DIPINDAH;Soal 84;
 Soal;S77;Berapa entropi susunan 10 kartu berbeda yang dikocok, dalam J K⁻¹?;DIPINDAH;Soal 85;
 Soal;S78;@pauling [P] Pauling menunjukkan bahwa dalam es, setiap molekul H₂O mempunyai rata-rata 3/2 susunan yang diizinkan. Hitung entropi residu es;BAB LAIN;Bab 8, 8.6;Entropi residu menjadi pokok subbab itu
-Soal;S79;Berapa peluang keempat molekul gas berada di separuh kiri wadah? Dan peluang 100 molekul?;DIGABUNG;7.9 dan Contoh 7.36;
+Soal;S79;Berapa peluang keempat molekul gas berada di separuh kiri wadah? Dan peluang 100 molekul?;DIGABUNG;7.9 dan Contoh 7.51;
 Soal;S80;Gunakan $S = k\ln W$ untuk menghitung kenaikan entropi 1 mol gas yang volumenya menjadi dua kali, dengan $W$ naik menjadi $2^{N_\text{A}}$ k;DIGABUNG;7.9, sesudah (7.15);
 Soal;S81;Kristal CO pada 0 K mempunyai entropi sisa sekitar *R* ln 2. Jelaskan asalnya.;BAB LAIN;Bab 8, 8.6;Entropi residu menjadi pokok subbab itu
 Pembahasan;carnot;;DIPINDAH;Pembahasan soal 25;

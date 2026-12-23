@@ -50,3 +50,33 @@ print('7.8',_R*300*_l(2),_R*300/2,_R*300)
 _q=1000/18.015*6010
 print('7.27',_q,-_q/273.15,_q*4/3,_q*4/3/298.15,_q*4/3/298.15-_q/273.15,_q/298.15)
 print('7.35',_l(28/21),_l(3),_l(3)/_l(28/21))
+
+# ===== Pendalaman 23-12-2026 =====
+from math import log,exp,sqrt,comb,erf
+from CoolProp.CoolProp import PropsSI as P
+R_=8.314;K0=273.15;kB=1.380649e-23
+def h(n,*v): print(f'{n:30s}',*[f'{x:.5g}' if isinstance(x,float) else x for x in v])
+ps=lambda t:P('P','T',t+K0,'Q',0,'Water')/1e3
+pv=.75*ps(28); h('embun ps28,pv,ps8,dew',ps(28),pv,ps(8),P('T','P',pv*1e3,'Q',1,'Water')-K0)
+h('kogen terpisah',35/.4,50/.9,35/.4+50/.9,1-100/(35/.4+50/.9))
+h('burung',1-295/298); h('gas rumah',.45*3.5)
+for x in (490.,480.,460.,1/((1+sqrt(500/300))/2)*0+(500+sqrt(500*300))/2,430.,400.,375.):
+    y=300*x/(2*x-500);h('daya x,y,qh,P kW,eta',x,y,10*(500-x),10*(500-x)-10*(y-300),1-y/x)
+for a,b in ((838,298),(573,298),(523,353)): h('CA',1-sqrt(b/a))
+for n in (1,2,4,10,100):
+    s=sum(500*(100/n)/(300+100*(i+1)/n) for i in range(n)); h('bak n, dS reservoir',n,s,500*log(4/3)-s)
+p=160e5;h1=P('H','T',40+K0,'P',p,'Water');h2=P('H','T',565+K0,'P',p,'Water');s1=P('S','T',40+K0,'P',p,'Water');s2=P('S','T',565+K0,'P',p,'Water')
+Tm=(h2-h1)/(s2-s1);h('uap q kJ/kg, ds, Tavg, eta, etaC, Tsat',(h2-h1)/1e3,(s2-s1)/1e3,Tm,1-313.15/Tm,1-313.15/838.15,P('T','P',p,'Q',0,'Water')-K0)
+h('jalan ketiga',1.5*R_*log(.6),R_*log(20*(5/3)**1.5/10),1.5*R_*log(.6)+R_*log(20*(5/3)**1.5/10),1.5*R_*(-200),R_*300*log(4.3033),1.5*R_*(-200)+R_*300*log(4.3033))
+h('tubuh',100/298.15,100*86400/298.15/1e3,8640/1.0)
+h('aduk dT,S',5000/4184,4184*log((298.15+5000/4184)/298.15),5000/298.15)
+qc=3500.;w=qc/3.2;qh=qc+w
+a=qc*(1/283-1/297);b=qh*(1/307-1/321);tot=qh/307-qc/297
+h('AC w,qh,dalam,luar,total,sisa',w,qh,a,b,tot,tot-a-b);h(' kerja',307*a,307*b,307*(tot-a-b),307*tot,qc*10/297)
+x=(300+sqrt(90000+960000))/4;h('tiga balok',x,1100-2*x,x*x*(1100-2*x),(x-300)*500,(400-x)*500,(1100-2*x-400)*500);h(' disentuhkan',1100/3,500*log((1100/3)**3/(4.8e7)))
+for N in (100,10**4,10**8,6e23): h('lebar',N,1/sqrt(N))
+W=lambda q,n:comb(q+n-1,q)
+T=[W(q,100)*W(200-q,100) for q in range(201)];S=sum(T);h('100 atom total',float(S)/1e100,T[200]/S,T[100]/S,sum(T[80:121])/S,sum(T[60:141])/S,sum(T[150:])/S, log(T[100]/T[200])/log(10))
+T6=[W(q,3)*W(6-q,3) for q in range(7)];h('3 atom sampai >=75%',sum(T6[5:])/sum(T6))
+f=exp(-3800/R_/298.15);h('butana',f,1/(1+2*f),2*f/(1+2*f));f=exp(-3800/R_/500);h(' 500K',f,1/(1+2*f))
+h('Carnot balik',1729/1153)

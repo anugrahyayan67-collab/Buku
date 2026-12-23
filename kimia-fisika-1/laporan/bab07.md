@@ -16,11 +16,17 @@ Keputusan: subbab 7.8 tentang entropi yang dihasilkan ditulis baru. Pemuaian tak
 
 ## Alur
 
-Dua balok tembaga 400 K dan 300 K disentuhkan di dalam kotak terisolasi, lalu filmnya diputar mundur. Hukum pertama tidak dapat membedakan kedua film (7.1). Entropi kedua balok dihitung di 7.6, tandanya dibaca di 7.7, kerja yang hilang ditemukan di 7.8, dan peluang film mundur dihitung di 7.9. Celah suhu 20 K pada Contoh 7.11 kembali di Contoh 7.31 dengan kerugian 192 J yang sama, dihitung dengan cara lain.
+Dua balok tembaga 400 K dan 300 K disentuhkan di dalam kotak terisolasi, lalu filmnya diputar mundur. Hukum pertama tidak dapat membedakan kedua film (7.1). Entropi kedua balok dihitung di 7.6, tandanya dibaca di 7.7, kerja yang hilang ditemukan di 7.8, dan peluang film mundur dihitung di 7.9. Celah suhu 20 K pada Contoh 7.18 kembali di Contoh 7.44 dengan kerugian 192 J yang sama, dihitung dengan cara lain.
 
 ## Isi
 
-9 subbab, 38 contoh, 14 gambar, 15 persamaan bernomor, 90 soal berkunci, 12 pembahasan, dan 24 pertanyaan konsep dengan alasan jawabannya. Naskah lama memuat 18 contoh, 7 gambar, dan 81 soal. Semua 232 butir lama mempunyai status di kerja/bab07.csv.
+9 subbab, 56 contoh, 21 gambar, 16 persamaan bernomor, 116 soal berkunci, 17 pembahasan, dan 31 pertanyaan konsep dengan alasan jawabannya. Naskah lama memuat 18 contoh, 7 gambar, dan 81 soal. Semua 232 butir lama mempunyai status di kerja/bab07.csv.
+
+## Pendalaman tahap kedua
+
+Dikerjakan pada hari yang sama atas permintaan Septian supaya kedalamannya setara dengan Bab 9. PANDUAN-SEPTIAN dibaca utuh sebelum menulis. Cara menyambung penalaran pada lampiran 4.12 dipakai di Contoh 7.3, yang mempertahankan satu ruangan dan mengubah hanya suhu permukaannya.
+
+Yang ditambahkan: arah yang berbalik bersama keadaan, mesin bertingkat dan listrik bersama kalor, burung minum, siklus persegi, siklus Stirling, mesin mundur, daya terbesar, jalan ketiga dari A ke C, suhu rata-rata pemasukan kalor, kerja pengaduk, tubuh, rangkaian bak, audit AC, tiga balok, balok beratom seratus, goyahan, asal faktor Boltzmann, bentuk butana, dan setan Maxwell.
 
 ## Koreksi terhadap naskah lama
 

@@ -30,3 +30,40 @@ c('100!',sum(log(i) for i in range(1,101)),100*log(100)-100); c('10 kartu',k*log
 W=lambda q,n:comb(q+n-1,n-1)
 c('4 butir 2+2 atom',*[W(q,2)*W(4-q,2) for q in range(5)],sum(W(q,2)*W(4-q,2) for q in range(5))); c('2 atom 4 butir W',W(4,2)); c('mix 1:3 mol4',-4*R*(.25*log(.25)+.75*log(.75)))
 c('peluang dS=-1e-22',exp(-1e-22/k)); c('6 butir ke 1 atom',7)
+
+# ===== Soal tambahan 23-12-2026 =====
+def tambahan():
+    from math import log,exp,sqrt,comb
+    R=8.314;kB=1.380649e-23
+    def h(n,*v): print(f'{n:22s}',*[f'{x:.5g}' if isinstance(x,float) else x for x in v])
+    h('gabung3',.40+.60*.30); h('kogen',30/.38,45/.88,30/.38+45/.88,1-90/(30/.38+45/.88)); h('kolam+pemanas',1-.6*.0)
+    h('burung',1-295/298); h('persegi1:3', 'W',2.0,'q',1.5*2*1+2.5*3*(1),'eta',2.0/(1.5*2+2.5*3*1),'T',300,900,1800,600)
+    h('stirling diatomik',R*600*log(3),R*300*log(3),2.5*R*300,R*300*log(3)/(R*600*log(3)+2.5*R*300))
+    h('mundur 600/300 ',2*R*300*log(3)/(2*R*300*log(3)))
+    h('daya 600/300',1-sqrt(.5),(600+sqrt(180000))/2,(300+sqrt(180000))/2)
+    x=(600+sqrt(180000))/2;y=300*x/(2*x-600);h(' P K=20',y,20*(600-x),20*(600-x)-20*(y-300))
+    h('jalan p tetap: 300K,10->20L lalu V tetap',2.5*R*log(2),1.5*R*log(.5),R*log(2),2.5*R*300,-1.5*R*300,R*300)
+    h('uap T',2700/6.0,1-303/(2700/6.0),2700*(1-303/450))
+    h('tubuh',2.0*log(1),80*3600/295)
+    h('aduk',2000/(200*4.184),200*4.184*log((293.15+2000/836.8)/293.15),2000/293.15)
+    h('resistor termos',60*300/(500*4.184),500*4.184*log((298.15+18000/2092)/298.15))
+    h('bak3',300*log(500/200),sum(300*100/T for T in (300,400,500)),300*log(2.5)-sum(300*100/T for T in (300,400,500)),300*log(2.5)-300*300/500)
+    qh=200+80; h('kulkas audit',200/278,280/303,280/303-200/278,(280/303-200/278)*303,200*(303-278)/278,200*(1/263-1/278),280*(1/303-1/318)); 
+    a=200*(1/263-1/278);b=280*(1/303-1/318);c=280/303-200/278;h('  W',303*a,303*b,303*(c-a-b),303*c)
+    # tiga balok 200,200,400? cari z: 2x+z=S, x^2 z=P
+    def tiga(T):
+        S=sum(T);P=T[0]*T[1]*T[2];lo,hi=1e-6,S/3
+        f=lambda x:x*x*(S-2*x)-P
+        for _ in range(200):
+            m=(lo+hi)/2
+            if f(m)>0:hi=m
+            else:lo=m
+        return lo,S-2*lo
+    h('tiga 300 300 100',*tiga((300,300,100)))
+    h('goyah',1/sqrt(2.5e4),1/sqrt(2.5e16),1e-6**-2)
+    h('boltz 6 kJ',exp(-6000/R/298.15),exp(-6000/R/298.15)/(1+exp(-6000/R/298.15)),exp(-6000/R/600)/(1+exp(-6000/R/600)))
+    h('E dari 5%',R*298.15*log(.95/.05)); h('HCl vib 34.5',exp(-34500/R/298.15),exp(-34500/R/2000))
+    h('landauer 1 GB',8e9*kB*300*log(2))
+    W=lambda q,n:comb(q+n-1,q);T=[W(q,10)*W(20-q,10) for q in range(21)];h('10 atom 20 butir',T[20]/sum(T),T[10]/sum(T),sum(T[8:13])/sum(T))
+    h('kursi',7*R/2)
+if __name__=='__main__': tambahan()

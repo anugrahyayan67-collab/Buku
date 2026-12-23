@@ -9,7 +9,7 @@ Jawabannya sudah tampak pada kedua balok. Ketika kalor mengalir langsung dari be
 Kata "reversibel" lebih berat daripada "dapat dikembalikan". Hampir semua gas yang memuai dapat dimampatkan lagi ke volume semula. Yang menentukan adalah apakah dunia di luar gas juga kembali seperti semula.
 
 ::: {.contoh}
-**Contoh 7.8 · Pergi dan pulang dengan dua cara**
+**Contoh 7.12 · Pergi dan pulang dengan dua cara**
 
 Satu mol gas ideal pada 300 K, mula-mula 12,5 L, dibawa ke 25,0 L lalu dikembalikan ke 12,5 L di dalam bak air 300 K. Cara pertama memakai perubahan beban yang sangat kecil dan lambat. Cara kedua memakai dua hentakan. Beban diturunkan mendadak sampai tekanan luar sama dengan tekanan gas pada 25,0 L, lalu dinaikkan mendadak sampai sama dengan tekanan gas pada 12,5 L. Apa yang tertinggal di luar gas?
 
@@ -22,6 +22,24 @@ Pada cara mendadak, tekanan luar ketika pergi $p = RT/(25{,}0\ \text{L})$, sehin
 **Memahami hasil.** Bila hanya melihat gas, kedua cara tidak dapat dibedakan. Jejaknya ada di luar, berupa kerja yang telah berubah menjadi kalor. Untuk menghapus jejak itu, kita harus mengubah kalor dari satu reservoir seluruhnya menjadi kerja, dan Kelvin melarangnya. Proses reversibel adalah proses yang dapat dibalik tanpa meninggalkan jejak seperti ini.
 :::
 
+Bagaimana bila kita mengabaikan syarat itu dan memilih siklus yang paling mudah digambar? Hasilnya memberi alasan yang baik untuk bersusah payah dengan rancangan Carnot.
+
+::: {.contoh}
+**Contoh 7.13 · Siklus yang berbentuk persegi**
+
+Gas ideal monoatomik mula-mula bertekanan 1,00 bar dan bervolume 10,0 L pada 300 K. Gas dipanaskan pada volume tetap sampai 2,00 bar, memuai pada tekanan tetap sampai 20,0 L, didinginkan pada volume tetap sampai 1,00 bar, lalu dimampatkan pada tekanan tetap ke keadaan awal. Hitung kerja, kalor masuk, efisiensi, serta suhu tertinggi dan terendahnya.
+
+**Perkiraan.** Kerja bersihnya luas persegi, yaitu 1,00 bar × 10,0 L. Kalor yang masuk harus jauh lebih besar karena gas dipanaskan sampai beberapa kali suhu awalnya.
+
+**Rencana.** Untuk gas monoatomik $\Delta U = \tfrac32\Delta(pV)$ dan $\Delta H = \tfrac52\Delta(pV)$. Kalor pada volume tetap sama dengan Δ*U* dan pada tekanan tetap sama dengan Δ*H*. Satuan 1 bar L sama dengan 100 J.
+
+**Penyelesaian.** Kerja bersih $1{,}00 \times 10{,}0$ bar L $= 1{,}00$ kJ. Pada pemanasan bervolume tetap *pV* naik 10,0 bar L, sehingga $q = 1{,}50$ kJ. Pada pemuaian bertekanan tetap *pV* naik 20,0 bar L, sehingga $q = 5{,}00$ kJ. Kalor masuk seluruhnya 6,50 kJ dan $\eta = 1{,}00/6{,}50 = 0{,}154$.
+
+Suhu sebanding dengan *pV*. Keempat sudutnya bersuhu 300, 600, 1 200, dan 600 K.
+
+**Memahami hasil.** Gas ini mencapai 1 200 K dan kembali ke 300 K, tetapi hanya 15% kalornya menjadi kerja. Sebentar lagi kita akan menemukan bahwa mesin terbaik di antara 1 200 K dan 300 K mencapai 75%. Kerugiannya datang dari cara kalor masuk. Bila sumbernya satu reservoir 1 200 K, gas 300 K menyentuh benda yang 900 K lebih panas. Bentuk siklus harus dipilih dengan memikirkan suhu gas setiap kali kalor berpindah.
+:::
+
 ### Bentuk siklusnya
 
 Syarat bahwa setiap langkah harus reversibel hampir sepenuhnya menentukan bentuk siklusnya. Selama gas bertukar kalor dengan reservoir, suhunya harus sama dengan reservoir, sehingga langkahnya isotermal. Selama gas berpindah dari satu suhu ke suhu lain, ia tidak boleh bertukar kalor dengan reservoir mana pun, sehingga langkahnya adiabatik. Hasilnya adalah **siklus Carnot**.
@@ -31,10 +49,10 @@ Syarat bahwa setiap langkah harus reversibel hampir sepenuhnya menentukan bentuk
 3. **Pemampatan isotermal pada $T_\text{c}$**, dari C ke D. Gas melepaskan kalor ke reservoir dingin.
 4. **Pemampatan adiabatik**, dari D ke A. Suhu gas naik kembali ke $T_\text{h}$.
 
-![Gambar 7.5 Siklus Carnot untuk satu mol gas ideal monoatomik antara 500 K dan 300 K, digambar dengan data Contoh 7.9. Luas yang dikurung sama dengan kerja bersih per siklus.](fig/carnot.png){width=74%}
+![Gambar 7.6 Siklus Carnot untuk satu mol gas ideal monoatomik antara 500 K dan 300 K, digambar dengan data Contoh 7.14. Luas yang dikurung sama dengan kerja bersih per siklus.](fig/carnot.png){width=74%}
 
 ::: {.contoh}
-**Contoh 7.9 · Siklus Carnot dalam angka**
+**Contoh 7.14 · Siklus Carnot dalam angka**
 
 Satu mol gas ideal monoatomik ($C_{V,\text{m}} = \tfrac32R$) menjalani siklus Carnot antara 500 K dan 300 K. Volumenya 10,0 L di A dan 20,0 L di B. Hitung volume di C dan D, lalu *q*, *w*, Δ*U*, dan Δ*H* pada setiap langkah. Berapa efisiensinya?
 
@@ -60,7 +78,7 @@ Efisiensinya $1\,153/2\,881 = 0{,}400$.
 Simpan tabel itu, karena kita akan kembali kepadanya di 7.6 dan menemukan sesuatu yang belum terlihat sekarang.
 
 ::: {.contoh}
-**Contoh 7.10 · Mengganti gas di dalam silinder**
+**Contoh 7.15 · Mengganti gas di dalam silinder**
 
 Gas monoatomik diganti dengan gas diatomik ($C_{V,\text{m}} = \tfrac52R$). Suhu kedua reservoir, $V_\text{A}$, dan $V_\text{B}$ tetap. Besaran mana yang berubah?
 
@@ -71,10 +89,46 @@ Gas monoatomik diganti dengan gas diatomik ($C_{V,\text{m}} = \tfrac52R$). Suhu 
 **Memahami hasil.** Silindernya harus lebih panjang dan gas mendorong lebih kuat pada langkah adiabatik, tetapi semua itu dikembalikan pada langkah keempat. Kerja bersih dan efisiensinya tidak berubah sedikit pun. Mungkin ini petunjuk bahwa jenis zat di dalam mesin memang tidak penting.
 :::
 
+Karena setiap langkahnya reversibel, siklus Carnot dapat dijalankan ke arah sebaliknya. Tabel pada Contoh 7.14 tidak perlu dihitung lagi.
+
+::: {.contoh}
+**Contoh 7.16 · Tabel yang dibaca dari bawah**
+
+Siklus pada Contoh 7.14 dijalankan mundur, A → D → C → B → A. Tentukan kalor dan kerjanya. Apa kegunaan mesin ini?
+
+**Penyelesaian.** Setiap langkah dilalui dalam arah berlawanan, sehingga semua tanda di tabel berbalik. Gas memuai pada 300 K dari D ke C dan menyerap 1 729 J dari reservoir dingin. Gas dimampatkan pada 500 K dari B ke A dan melepaskan 2 881 J ke reservoir panas. Kerja bersih yang harus diberikan 1 153 J.
+
+**Memahami hasil.** Mesin ini memindahkan kalor dari 300 K ke 500 K, dan 1 153 J kerja adalah ongkosnya. Untuk setiap joule kerja, 1,5 J kalor diangkat dari tempat dingin. Pemeriksaan energinya $1\,729 + 1\,153 = 2\,882$ J, cocok kecuali pembulatan. Mesin nyata tidak dapat diperlakukan begini. Gasnya menerima kalor karena sedikit lebih dingin daripada reservoir panas. Bila dijalankan mundur, gas harus lebih panas daripada reservoir itu supaya dapat melepaskan kalor, sehingga suhunya harus diubah dan angka di tabel ikut berubah.
+:::
+
+### Reversibel tanpa adiabat
+
+Kedua adiabat diperlukan karena gas tidak boleh menyentuh reservoir ketika suhunya berubah. Robert Stirling menemukan jalan lain. Gas boleh bertukar kalor ketika suhunya berubah, asalkan pertukarannya dengan benda yang selalu bersuhu sama dengan gas itu.
+
+::: {.contoh}
+**Contoh 7.17 · Meminjam kalor dari diri sendiri**
+
+Satu mol gas monoatomik memuai pada 500 K dari 10,0 ke 20,0 L, didinginkan pada 20,0 L ke 300 K, dimampatkan pada 300 K ke 10,0 L, lalu dipanaskan pada 10,0 L ke 500 K. Hitung efisiensinya (a) bila semua kalor pemanasan diambil dari reservoir panas, dan (b) bila kalor yang dilepaskan ketika gas mendingin disimpan di dalam tumpukan kawat halus dan dipakai lagi ketika gas dipanaskan.
+
+**Perkiraan.** Kerjanya sama pada kedua kasus. Pada (b) kalor yang harus dibeli lebih sedikit, sehingga efisiensinya lebih tinggi.
+
+**Penyelesaian.** Kerja hanya terjadi pada kedua isoterm, sama seperti pada Contoh 7.14, yaitu $2\,881 - 1\,729 = 1\,153$ J. Pendinginan dan pemanasan pada volume tetap masing-masing melibatkan $\tfrac32R(200) = 2\,494$ J.
+
+(a) Kalor dari reservoir panas $2\,881 + 2\,494 = 5\,376$ J, sehingga $\eta = 0{,}214$.
+
+(b) Kalor 2 494 J berputar di dalam mesin. Yang diambil dari reservoir panas hanya 2 881 J, sehingga $\eta = 0{,}400$.
+
+**Memahami hasil.** Dengan penyimpan kalor yang sempurna, efisiensinya kembali tepat ke nilai Carnot. Penyimpan ini disebut **regenerator**. Ujungnya yang satu bersuhu 500 K dan ujung lainnya 300 K. Gas panas yang melewatinya bertemu kawat yang makin dingin, dan di setiap titik suhu gas hampir sama dengan suhu kawat. Tanpa regenerator, gas 300 K langsung menyentuh reservoir 500 K. Jadi siklus Carnot bukan satu-satunya siklus reversibel di antara dua reservoir. Yang wajib hanyalah kalor tidak pernah turun melewati beda suhu.
+:::
+
+![Gambar 7.7 Dua siklus selain Carnot. Kiri, siklus persegi pada Contoh 7.13 dengan suhu di setiap sudut. Kanan, siklus Stirling pada Contoh 7.17. Garis ungu menunjukkan 2 494 J yang disimpan regenerator pada pendinginan dan dikembalikan pada pemanasan.](fig/bentuk.png){width=94%}
+
+### Celah yang tidak dapat dihindari
+
 Dalam mesin sungguhan, kalor tidak akan mengalir bila gas dan reservoir bersuhu tepat sama. Harus ada beda suhu, dan beda suhu itu ada harganya.
 
 ::: {.contoh}
-**Contoh 7.11 · Harga sebuah beda suhu**
+**Contoh 7.18 · Harga sebuah beda suhu**
 
 Supaya kalor mengalir cukup cepat, gas dalam mesin bekerja pada 480 K ketika menyentuh reservoir 500 K, dan pada 320 K ketika menyentuh reservoir 300 K. Di dalam gas semuanya tetap reversibel. Dari 2 881 J kalor yang masuk, berapa kerja yang dihasilkan sekarang?
 
@@ -91,7 +145,7 @@ Supaya kalor mengalir cukup cepat, gas dalam mesin bekerja pada 480 K ketika men
 
 ## 7.5 Efisiensi, pendingin dan pompa kalor
 
-Efisiensi pada Contoh 7.9 tepat 0,400, dan $1 - 300/500$ juga 0,400. Kita dapat memperlihatkan bahwa ini berlaku untuk suhu mana pun. Untuk gas ideal,
+Efisiensi pada Contoh 7.14 tepat 0,400, dan $1 - 300/500$ juga 0,400. Kita dapat memperlihatkan bahwa ini berlaku untuk suhu mana pun. Untuk gas ideal,
 
 $$
 q_\text{h} = nRT_\text{h}\ln\frac{V_\text{B}}{V_\text{A}} , \qquad |q_\text{c}| = nRT_\text{c}\ln\frac{V_\text{C}}{V_\text{D}} .
@@ -112,10 +166,10 @@ $$
 
 ### Mengapa tidak ada yang lebih baik
 
-Penurunan tadi memakai gas ideal. Dari mana kita tahu bahwa mesin dengan zat lain, atau rancangan yang belum ditemukan siapa pun, tidak dapat melampauinya? Cara menjawabnya mirip dengan Contoh 7.7. Kita pasangkan mesin yang mengaku lebih hebat dengan mesin Carnot yang dijalankan terbalik.
+Penurunan tadi memakai gas ideal. Dari mana kita tahu bahwa mesin dengan zat lain, atau rancangan yang belum ditemukan siapa pun, tidak dapat melampauinya? Cara menjawabnya mirip dengan Contoh 7.11. Kita pasangkan mesin yang mengaku lebih hebat dengan mesin Carnot yang dijalankan terbalik.
 
 ::: {.contoh}
-**Contoh 7.12 · Menguji pengakuan 50%**
+**Contoh 7.19 · Menguji pengakuan 50%**
 
 Seorang penemu mengaku mesinnya mempunyai efisiensi 50% di antara 500 K dan 300 K. Pakai mesin itu untuk menggerakkan mesin Carnot (efisiensi 40%) secara terbalik. Setiap siklus memindahkan 1 000 J kerja di antara keduanya. Apa hasil bersihnya?
 
@@ -125,10 +179,10 @@ Seorang penemu mengaku mesinnya mempunyai efisiensi 50% di antara 500 K dan 300 
 
 Reservoir panas menerima bersih 500 J dan reservoir dingin kehilangan 500 J. Kerjanya saling menghapus.
 
-**Memahami hasil.** Gabungan itu memindahkan kalor dari dingin ke panas tanpa hasil lain, sehingga melanggar Clausius. Pengakuan sang penemu harus ditolak tanpa perlu melihat isi mesinnya. Mesin R pada Contoh 7.6, dengan efisiensi 45%, gugur oleh alasan yang sama.
+**Memahami hasil.** Gabungan itu memindahkan kalor dari dingin ke panas tanpa hasil lain, sehingga melanggar Clausius. Pengakuan sang penemu harus ditolak tanpa perlu melihat isi mesinnya. Mesin R pada Contoh 7.9, dengan efisiensi 45%, gugur oleh alasan yang sama.
 :::
 
-Penalaran ini tidak memakai sifat gas apa pun. Sekarang andaikan mesin yang diuji juga reversibel tetapi efisiensinya kurang dari Carnot. Kita tinggal menukar perannya, menjalankan mesin Carnot maju dan mesin yang diuji mundur, dan pelanggaran yang sama muncul. Kesimpulannya, semua mesin reversibel di antara dua suhu yang sama mempunyai efisiensi yang sama, apa pun zat kerjanya. Itulah alasan sebenarnya di balik Contoh 7.10.
+Penalaran ini tidak memakai sifat gas apa pun. Sekarang andaikan mesin yang diuji juga reversibel tetapi efisiensinya kurang dari Carnot. Kita tinggal menukar perannya, menjalankan mesin Carnot maju dan mesin yang diuji mundur, dan pelanggaran yang sama muncul. Kesimpulannya, semua mesin reversibel di antara dua suhu yang sama mempunyai efisiensi yang sama, apa pun zat kerjanya. Itulah alasan sebenarnya di balik Contoh 7.15.
 
 ::: {.ilmuwan}
 **Jejak ilmuwan · Sadi Carnot, 1824**
@@ -145,7 +199,7 @@ Carnot masih menganggap kalor berpindah dari benda panas ke benda dingin tanpa b
 ### Membaca batas itu pada mesin nyata
 
 ::: {.contoh}
-**Contoh 7.13 · Tiga pembangkit**
+**Contoh 7.20 · Tiga pembangkit**
 
 Data berikut dikumpulkan Curzon dan Ahlborn pada 1975. Hitung batas Carnot masing-masing, lalu bandingkan dengan efisiensi yang teramati.
 
@@ -159,15 +213,44 @@ Data berikut dikumpulkan Curzon dan Ahlborn pada 1975. Hitung batas Carnot masin
 
 **Penyelesaian.** Setelah suhu diubah ke kelvin, batas Carnotnya $1 - 298/838 = 0{,}644$ untuk batu bara, $1 - 298/573 = 0{,}480$ untuk nuklir, dan $1 - 353/523 = 0{,}325$ untuk panas bumi. Ketiganya mencapai 56%, 63%, dan 49% dari batas masing-masing.
 
-**Memahami hasil.** Efisiensi teramati pembangkit nuklir lebih rendah daripada pembangkit batu bara, tetapi ia lebih dekat ke batasnya sendiri. Jadi rendahnya efisiensi dapat berasal dari dua sebab yang berbeda, yaitu suhu yang tersedia dan mutu mesinnya. Sebagian besar jarak yang tersisa disebabkan oleh celah suhu seperti pada Contoh 7.11, gesekan, dan kebocoran kalor.
+**Memahami hasil.** Efisiensi teramati pembangkit nuklir lebih rendah daripada pembangkit batu bara, tetapi ia lebih dekat ke batasnya sendiri. Jadi rendahnya efisiensi dapat berasal dari dua sebab yang berbeda, yaitu suhu yang tersedia dan mutu mesinnya. Sebagian besar jarak yang tersisa disebabkan oleh celah suhu seperti pada Contoh 7.18, gesekan, dan kebocoran kalor.
 :::
 
-![Gambar 7.6 Batas efisiensi Carnot terhadap suhu reservoir panas untuk $T_\text{c}$ = 25 °C dan 80 °C. Lingkaran menandai efisiensi teramati ketiga pembangkit pada Contoh 7.13. Garis tegak menunjukkan jarak ke batasnya.](fig/efisiensi.png){width=80%}
+![Gambar 7.8 Batas efisiensi Carnot terhadap suhu reservoir panas untuk $T_\text{c}$ = 25 °C dan 80 °C. Lingkaran menandai efisiensi teramati ketiga pembangkit pada Contoh 7.20. Garis tegak menunjukkan jarak ke batasnya.](fig/efisiensi.png){width=80%}
 
-Kurva pada Gambar 7.6 naik cepat di dekat suhu kamar, lalu makin landai. Karena suhu buangan ditentukan oleh sungai atau udara, cara utama menaikkan batas itu adalah menaikkan suhu sumbernya. Untuk uap 700 °C batasnya menjadi 0,694. Penghalangnya adalah bahan, karena pipa dan sudu turbin harus tahan suhu dan tekanan setinggi itu selama bertahun-tahun.
+Jarak antara batas Carnot dan mesin nyata sebagian besar dapat dijelaskan tanpa menyalahkan siapa pun. Mesin yang mencapai batas itu harus bekerja dengan celah suhu nol dan dayanya nol, sedangkan pembangkit listrik dibangun untuk menghasilkan daya.
 
 ::: {.contoh}
-**Contoh 7.14 · Listrik dari laut yang hangat**
+**Contoh 7.21 · Mesin yang harus segera selesai**
+
+Mesin di antara reservoir 500 K dan 300 K menerima dan membuang kalor lewat dinding yang masing-masing meneruskan 10 W untuk setiap kelvin beda suhu. Zat kerjanya bersuhu *x* ketika menerima kalor dan *y* ketika membuangnya. Bagian dalam mesin reversibel. Hitung laju kalor, daya, dan efisiensi untuk beberapa nilai *x*, lalu cari keadaan yang dayanya terbesar.
+
+**Perkiraan.** Bila *x* mendekati 500 K, kalor hampir tidak masuk dan dayanya nol. Bila *x* terlalu rendah, *x* dan *y* bertemu dan efisiensinya nol. Daya terbesar terletak di antaranya.
+
+**Rencana.** Laju kalor masuk $10(500 - x)$ dan laju kalor keluar $10(y - 300)$. Bagian dalam yang reversibel menuntut perbandingan keduanya sama dengan $x/y$ menurut persamaan (7.3). Dari syarat itu $y = 300x/(2x - 500)$.
+
+**Penyelesaian.**
+
+| *x* (K) | *y* (K) | Kalor masuk (W) | Daya (W) | Efisiensi |
+|---:|---:|---:|---:|---:|
+| 490 | 306 | 100 | 38 | 0,375 |
+| 480 | 313 | 200 | 70 | 0,348 |
+| 460 | 329 | 400 | 114 | 0,286 |
+| 444 | 344 | 564 | 127 | 0,225 |
+| 430 | 358 | 700 | 117 | 0,167 |
+| 400 | 400 | 1 000 | 0 | 0 |
+
+Daya terbesar 127 W diperoleh pada efisiensi 0,225, jauh di bawah batas Carnot 0,400.
+
+**Memahami hasil.** Mengejar efisiensi 0,375 berarti menerima daya kurang dari sepertiga daya terbesarnya. Untuk model ini efisiensi pada daya terbesar adalah $1 - \sqrt{T_\text{c}/T_\text{h}}$. Dengan suhu pada Contoh 7.20, rumus itu memberi 0,40 untuk pembangkit batu bara, 0,28 untuk nuklir, dan 0,18 untuk panas bumi. Yang teramati 0,36, 0,30, dan 0,16. Kedekatannya mengesankan untuk model sesederhana ini, tetapi angka itu perkiraan dan boleh dilampaui, seperti yang terjadi pada pembangkit nuklir. Batas Carnot tidak boleh dilampaui oleh siapa pun.
+:::
+
+![Gambar 7.9 Daya mesin pada Contoh 7.21 terhadap efisiensinya. Kurva mulai dari nol, mencapai puncak pada efisiensi 0,225, dan kembali ke nol pada batas Carnot.](fig/daya.png){width=70%}
+
+Kurva pada Gambar 7.8 naik cepat di dekat suhu kamar, lalu makin landai. Karena suhu buangan ditentukan oleh sungai atau udara, cara utama menaikkan batas itu adalah menaikkan suhu sumbernya. Untuk uap 700 °C batasnya menjadi 0,694. Penghalangnya adalah bahan, karena pipa dan sudu turbin harus tahan suhu dan tekanan setinggi itu selama bertahun-tahun.
+
+::: {.contoh}
+**Contoh 7.22 · Listrik dari laut yang hangat**
 
 Air permukaan laut tropis bersuhu 28 °C, sedangkan air di kedalaman sekitar satu kilometer 5 °C. Berapa efisiensi terbesar mesin yang bekerja di antara keduanya? Untuk 1 MW listrik pada efisiensi nyata 3%, berapa kalor yang harus diambil dari air hangat?
 
@@ -181,7 +264,7 @@ Air permukaan laut tropis bersuhu 28 °C, sedangkan air di kedalaman sekitar sat
 Sampai di sini suhu reservoir selalu tetap. Benda yang mendingin, seperti balok kita atau seember air panas, memberi kerja makin sedikit untuk setiap joule berikutnya.
 
 ::: {.contoh}
-**Contoh 7.15 · Kerja yang tersimpan dalam air panas**
+**Contoh 7.23 · Kerja yang tersimpan dalam air panas**
 
 Satu kilogram air pada 90 °C mendingin sampai suhu lingkungan, 20 °C. Berapa kalor yang dilepaskannya dan berapa kerja terbesar yang dapat diperoleh dari kalor itu?
 
@@ -201,7 +284,7 @@ $$
 Mesin bensin tidak bekerja di antara dua reservoir bersuhu tetap. Campuran bensin dan udara dimampatkan secara adiabatik, dibakar hampir seketika pada volume tetap, memuai secara adiabatik, lalu melepaskan kalor pada volume tetap. Model idealnya disebut **siklus Otto**.
 
 ::: {.contoh}
-**Contoh 7.16 · Batas mesin bensin**
+**Contoh 7.24 · Batas mesin bensin**
 
 Untuk siklus Otto dengan gas ideal, $\eta = 1 - r^{1-\gamma}$, dengan *r* perbandingan volume terbesar terhadap terkecil. Tunjukkan asal rumus itu, lalu hitung untuk $r = 8$ dan $r = 10$ dengan $\gamma = 1{,}40$.
 
@@ -228,12 +311,12 @@ $$
 \text{COP}_\text{pompa} = \frac{|q_\text{h}|}{w} = \frac{T_\text{h}}{T_\text{h} - T_\text{c}} . \qquad \text{(7.6)}
 $$
 
-Nilai COP boleh jauh di atas satu. Mesin ini tidak membuat energi. Ia memindahkan kalor yang sudah ada, dan kerja diperlukan hanya untuk mengangkatnya ke suhu yang lebih tinggi. Makin kecil kenaikan suhunya, makin murah ongkosnya (Gambar 7.7).
+Nilai COP boleh jauh di atas satu. Mesin ini tidak membuat energi. Ia memindahkan kalor yang sudah ada, dan kerja diperlukan hanya untuk mengangkatnya ke suhu yang lebih tinggi. Makin kecil kenaikan suhunya, makin murah ongkosnya (Gambar 7.10).
 
 Kulkas rumah melakukan pengangkatan itu dengan cairan yang mudah menguap. Di pipa bagian dalam, cairan bertekanan rendah mendidih pada suhu di bawah suhu makanan, dan kalor penguapannya diambil dari sana. Kompresor lalu memampatkan uapnya. Kita sudah melihat bahwa gas memanas ketika dimampatkan dengan cepat, dan di sini pemanasan itu disengaja supaya uapnya lebih panas daripada udara dapur. Di pipa belakang, uap panas mengembun dan melepaskan kalornya. Cairan yang terbentuk melewati saluran sempit, tekanannya jatuh, sebagian langsung menguap, dan suhunya turun kembali ke suhu awal. Satu-satunya bagian yang memerlukan kerja adalah kompresor. Penurunan tekanan di saluran sempit itu tidak reversibel, sehingga kulkas seperti ini tidak dapat mencapai COP pada persamaan (7.5).
 
 ::: {.contoh}
-**Contoh 7.17 · Mengapa pendingin ruangan tidak mencapai 30**
+**Contoh 7.25 · Mengapa pendingin ruangan tidak mencapai 30**
 
 Sebuah AC mengambil 3,5 kW kalor dari ruangan 24 °C dan membuangnya ke udara luar 34 °C. (a) Berapa COP terbesar dan daya listrik terkecilnya? (b) Pipa di dalam ruangan ternyata bersuhu 10 °C dan pipa di luar 48 °C. Hitung ulang. (c) AC nyata mempunyai COP 3,2. Berapa daya listriknya?
 
@@ -245,11 +328,11 @@ Sebuah AC mengambil 3,5 kW kalor dari ruangan 24 °C dan membuangnya ke udara lu
 
 (c) $3{,}5/3{,}2 = 1{,}1$ kW.
 
-**Memahami hasil.** Sebagian besar jarak dari 29,7 ke 3,2 muncul karena pipa harus jauh lebih dingin daripada ruangan dan jauh lebih panas daripada udara luar. Tanpa beda suhu itu kalor tidak akan mengalir cukup cepat. Filter yang kotor dan unit luar yang terjepit tembok memaksa beda suhunya melebar, dan tagihan listrik naik. Kisah pada Contoh 7.11 terulang dengan arah terbalik.
+**Memahami hasil.** Sebagian besar jarak dari 29,7 ke 3,2 muncul karena pipa harus jauh lebih dingin daripada ruangan dan jauh lebih panas daripada udara luar. Tanpa beda suhu itu kalor tidak akan mengalir cukup cepat. Filter yang kotor dan unit luar yang terjepit tembok memaksa beda suhunya melebar, dan tagihan listrik naik. Kisah pada Contoh 7.18 terulang dengan arah terbalik.
 :::
 
 ::: {.contoh}
-**Contoh 7.18 · Kerja untuk membuat es**
+**Contoh 7.26 · Kerja untuk membuat es**
 
 Berapa kerja paling sedikit untuk membekukan 1,00 kg air yang sudah bersuhu 0 °C? Dapur bersuhu 25 °C. Bandingkan pembeku ideal yang bekerja tepat pada 0 °C dengan pembeku yang bagian dalamnya −10 °C. Entalpi peleburan es 6,01 kJ mol⁻¹.
 
@@ -261,7 +344,7 @@ Berapa kerja paling sedikit untuk membekukan 1,00 kg air yang sudah bersuhu 0 °
 :::
 
 ::: {.contoh}
-**Contoh 7.19 · Memanaskan ruangan dengan dua cara**
+**Contoh 7.27 · Memanaskan ruangan dengan dua cara**
 
 Sebuah ruangan memerlukan 10 kWh kalor sehari. Bandingkan pemanas listrik biasa dengan pompa kalor yang COP nyatanya 3,5.
 
@@ -270,7 +353,7 @@ Sebuah ruangan memerlukan 10 kWh kalor sehari. Bandingkan pemanas listrik biasa 
 **Memahami hasil.** Menurut hukum pertama, pemanas listrik adalah alat tanpa cela karena semua energinya sampai ke ruangan. Hukum kedua menilainya dengan ukuran lain. Listrik yang sama sebenarnya dapat memindahkan kalor beberapa kali lebih banyak, dan kemampuan itu terbuang.
 :::
 
-![Gambar 7.7 Koefisien kinerja terbesar untuk pendingin dengan $T_\text{c}$ = 273 K dan pompa kalor dengan $T_\text{h}$ = 313 K terhadap beda suhu yang harus diatasi. Kedua kurva naik tajam ketika beda suhunya mengecil.](fig/cop.png){width=76%}
+![Gambar 7.10 Koefisien kinerja terbesar untuk pendingin dengan $T_\text{c}$ = 273 K dan pompa kalor dengan $T_\text{h}$ = 313 K terhadap beda suhu yang harus diatasi. Kedua kurva naik tajam ketika beda suhunya mengecil.](fig/cop.png){width=76%}
 
 ::: {.otak}
 **Otak-atik · Sepuluh kelvin yang mana?**

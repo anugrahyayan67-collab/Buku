@@ -137,5 +137,46 @@ def binomial():
     for N,c,ls in ((10,t,'--'),(100,teks,'-'),(1000,r,'-')):
         n=np.arange(N+1);l=np.array([lgamma(N+1)-lgamma(i+1)-lgamma(N-i+1) for i in n]);a.plot(n/N,np.exp(l-l.max()),color=c,lw=2.2,ls=ls,marker='o' if N==10 else None,ms=5)
     a.text(.2,.4,'10 molekul',color=t,weight='bold',ha='center');a.text(.6,.45,'100',color=teks,weight='bold',ha='left');a.text(.47,.95,'1 000',color=r,weight='bold',ha='right');a.set(xlim=(0,1),ylim=(0,1.08),xlabel='Fraksi molekul di separuh kiri',ylabel='Peluang relatif');save(fig,'binomial')
-F=dict(dua_film=dua_film,laju=laju,mesin=mesin,setara=setara,carnot=carnot,efisiensi=efisiensi,cop=cop,ubin=ubin,ts=ts,puncak=puncak,celah=celah,empat=empat,butir=butir,binomial=binomial)
+def embun():
+    from CoolProp.CoolProp import PropsSI as S
+    fig,a=start(1,3.2,5.9);x=np.linspace(2,34,200);y=np.array([S('P','T',v+273.15,'Q',0,'Water')/1e3 for v in x]);a.plot(x,y,color=t,lw=2.5);a.axhline(2.837,color=r,lw=1.6,ls='--')
+    for X,Y,n,dx,dy,ha in ((8,1.073,'kaleng 8 °C',.8,-.42,'left'),(28,3.783,'handuk 28 °C',-.8,.25,'right'),(23.15,2.837,'23,2 °C',.7,-.42,'left')):a.plot(X,Y,'o',color=k,ms=7,zorder=5);a.text(X+dx,Y+dy,n,ha=ha)
+    arr(a,(8,2.75),(8,1.2),r,lw=2);arr(a,(28,3.68),(28,2.92),t,lw=2);a.text(8.6,1.95,'uap mengembun',color=r,weight='bold');a.text(28.5,3.2,'air\nmenguap',color=t,weight='bold',va='center')
+    a.text(2.4,2.97,'uap di udara, 2,84 kPa',color=r);a.set(xlim=(2,34),ylim=(0,5.2),xlabel='Suhu permukaan benda (°C)',ylabel='Tekanan uap (kPa)');save(fig,'embun')
+ungu='#8a6fa8'
+def bentuk():
+    fig,ax=start(2,3.3,7.3);a=ax[0];a.fill([10,20,20,10],[1,1,2,2],color=o,alpha=.3,lw=0);a.plot([10,10,20],[1,2,2],color=r,lw=2.5);a.plot([20,20,10],[2,1,1],color=t,lw=2.5)
+    for X,Y,n,dx,dy,ha in ((10,1,'300 K',-.4,-.16,'right'),(10,2,'600 K',-.4,.1,'right'),(20,2,'1 200 K',.4,.1,'left'),(20,1,'600 K',.4,-.16,'left')):a.plot(X,Y,'o',color=k,ms=6,zorder=5);a.text(X+dx,Y+dy,n,ha=ha)
+    a.text(15,1.5,'kerja\n1,00 kJ',ha='center',va='center',weight='bold');a.text(9.6,1.5,'+1,50 kJ',color=r,ha='right',va='center');a.text(15,2.1,'+5,00 kJ',color=r,ha='center');a.set(xlim=(3.5,25.5),ylim=(.5,2.45),xlabel='Volume (L)',ylabel='Tekanan (bar)');a.set_title('Siklus persegi',weight='bold',size=11)
+    a=ax[1];V=np.linspace(10,20,80);P=lambda T,V:.08314*T/V;a.fill_between(V,P(300,V),P(500,V),color=o,alpha=.3,lw=0);a.plot(V,P(500,V),color=r,lw=2.5);a.plot(V,P(300,V),color=t,lw=2.5)
+    for v in (10,20):a.plot([v,v],[P(300,v),P(500,v)],color=ungu,lw=2.5)
+    a.text(15.3,2.95,'500 K, +2 881 J',color=r,weight='bold');a.text(14,1.2,'300 K, −1 729 J',color=t,weight='bold',ha='center')
+    a.text(9.6,3.3,'+2 494',color=ungu,ha='right',va='center',weight='bold');a.text(20.4,1.66,'−2 494',color=ungu,ha='left',va='center',weight='bold');a.set(xlim=(5.5,24.5),ylim=(.7,4.6),xlabel='Volume (L)',ylabel='Tekanan (bar)');a.set_title('Siklus Stirling',weight='bold',size=11);save(fig,'bentuk')
+def daya():
+    fig,a=start(1,3.2,5.8);x=np.linspace(400,499.99,400);y=300*x/(2*x-500);P=10*(500-x)-10*(y-300);e=1-y/x;a.plot(e,P,color=r,lw=2.5);a.axvline(.4,color=k,lw=1.2,ls='--');a.text(.394,133,'batas Carnot',ha='right');a.plot(.2254,127.02,'o',color=k,ms=7,zorder=5);a.text(.2254,133,'127 W',ha='center',weight='bold')
+    a.plot(.375,37.5,'o',color=t,ms=7);a.text(.366,37.5,'$x$ = 490 K',ha='right',va='center',color=t);a.set(xlim=(0,.43),ylim=(0,148),xlabel='Efisiensi',ylabel='Daya (W)');save(fig,'daya')
+def jalan():
+    fig,a=start(1,3.5,5.9);b=(5/3)**1.5;P=lambda T,V:.08314*T/V;v=lambda p,q:np.linspace(p,q,80)
+    a.plot(v(10,20),P(500,v(10,20)),color=r,lw=2.5);x=v(20,20*b);a.plot(x,P(500,20)*(20/x)**(5/3),color=r,lw=2.5)
+    x=v(10,10*b);a.plot(x,P(500,10)*(10/x)**(5/3),color=t,lw=2.5,ls='--');a.plot([10,10],[P(300,10),P(500,10)],color=ungu,lw=2.5);x=v(10,10*b);a.plot(x,P(300,x),color=ungu,lw=2.5);x=v(10*b,20*b);a.plot(x,P(300,x),color=ungu,lw=4.4);a.plot(x,P(300,x),color=t,lw=2.2,ls='--')
+    for n,X,Y,dx,dy in (('A',10,P(500,10),-1.7,.05),('B',20,P(500,20),.8,.1),('C',20*b,P(300,20*b),.7,.12),('D',10*b,P(300,10*b),.2,.2)):a.plot(X,Y,'o',color=k,ms=6,zorder=5);a.text(X+dx,Y+dy,n,weight='bold',size=12)
+    a.text(26,2.95,'lewat B: +2 881 J',color=r,weight='bold');a.text(26,2.55,'lewat D: +1 729 J',color=t,weight='bold');a.text(26,2.15,'lewat pendinginan: +1 146 J',color=ungu,weight='bold');a.text(26,3.45,'kalor dari A ke C',weight='bold');a.set(xlim=(5,50),ylim=(0,4.6),xlabel='Volume (L)',ylabel='Tekanan (bar)');save(fig,'jalan')
+def uap():
+    from CoolProp.CoolProp import PropsSI as S
+    fig,a=start(1,3.6,6.0);p=160e5;H=np.linspace(S('H','T',313.15,'P',p,'Water'),S('H','T',838.15,'P',p,'Water'),500);T=np.array([S('T','H',h,'P',p,'Water') for h in H]);s=np.array([S('S','H',h,'P',p,'Water') for h in H])/1e3
+    a.fill_between(s,0,T,color=g,alpha=.25,lw=0);a.plot(s,T,color=r,lw=2.6);a.plot([s[0],s[-1]],[552.95]*2,color=k,lw=1.6,ls='--');a.text(s[0]+.05,570,'rata-rata 553 K',weight='bold');a.plot([s[0],s[-1]],[313.15]*2,color=t,lw=2);a.text(3.6,255,'kalor dibuang pada 313 K',color=t,ha='center')
+    a.text(4.45,640,'mendidih, 347 °C',ha='center',color=r);a.text(6.35,838,'565 °C',ha='right',va='center',color=r);a.text(1.75,375,'air cair',color=r);a.set(xlim=(0,7),ylim=(0,900),xlabel='Entropi (kJ K$^{-1}$ kg$^{-1}$)',ylabel='Suhu (K)');save(fig,'uap')
+def bak():
+    fig,ax=start(3,2.9,7.3,sharey=True);x=np.linspace(0,50,300)
+    for a,n,s in zip(ax,(1,2,10),('18,84','9,91','2,06')):
+        T=300+x/.5;B=300+100*np.minimum(np.floor(x/50*n)+1,n)/n;a.fill_between(x,T,B,color=o,alpha=.5,lw=0,step=None);a.plot(x,B,color=r,lw=1.7);a.plot(x,T,color=t,lw=2.8);a.set_title(f'{n} bak',weight='bold',size=11);a.text(49,305,s+' J K$^{-1}$',ha='right',weight='bold');a.set(xlim=(0,50),ylim=(295,410),xlabel='Kalor masuk (kJ)')
+    ax[0].set_ylabel('Suhu (K)');save(fig,'bak')
+def seratus():
+    from math import comb
+    fig,ax=start(2,3.0,7.3)
+    for a,N,Q in ((ax[0],3,6),(ax[1],100,200)):
+        w=[comb(q+N-1,q)*comb(Q-q+N-1,Q-q) for q in range(Q+1)];P=np.array([100*v/sum(w) for v in w]);X=np.arange(Q+1)/Q
+        a.bar(X,P,width=.8/Q if N==3 else 1/Q,color=t if N==3 else r);a.set(xlim=(-.09,1.09),xlabel='Bagian energi di balok A',ylabel='Peluang (%)');a.set_title(f'{N} atom per balok, {Q} butir',weight='bold',size=11);a.set_ylim(0,P.max()*1.12)
+    save(fig,'seratus')
+F=dict(dua_film=dua_film,laju=laju,mesin=mesin,setara=setara,carnot=carnot,efisiensi=efisiensi,cop=cop,ubin=ubin,ts=ts,puncak=puncak,celah=celah,empat=empat,butir=butir,binomial=binomial,embun=embun,bentuk=bentuk,daya=daya,jalan=jalan,uap=uap,bak=bak,seratus=seratus)
 for n in (sys.argv[1:] or F): F[n.replace('-','_')]()

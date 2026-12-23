@@ -33,6 +33,7 @@ Setelah mempelajari bab ini, kamu mampu:
 7. Memakai ketaksamaan Clausius dan entropi total untuk menentukan arah proses.
 8. Menghitung entropi yang dihasilkan dan kaitannya dengan kerja yang hilang.
 9. Menghubungkan entropi dengan banyaknya keadaan mikro.
+10. Menaksir pembagian molekul di antara keadaan yang energinya berbeda.
 :::
 
 ::: {.mat}
@@ -48,7 +49,7 @@ Dari Bab 5 kita membawa hukum pertama, $\Delta U = q + w$, dengan *q* dan *w* po
 ::: {.strategi}
 **Jalur baca**
 
-**Pembacaan pertama.** Baca 7.1 sampai 7.3, lalu Contoh 7.9 di subbab 7.4 dan hasil akhir 7.5. Subbab 7.6 dan 7.7 adalah inti bab ini dan sebaiknya dibaca dua kali. Akhiri dengan 7.9, dengan contoh pertama tentang butir energi dan bagian "Seberapa mustahil?".
+**Pembacaan pertama.** Baca 7.1 sampai 7.3, lalu Contoh 7.14 di subbab 7.4 dan hasil akhir 7.5. Subbab 7.6 dan 7.7 adalah inti bab ini dan sebaiknya dibaca dua kali. Akhiri dengan 7.9, dengan contoh pertama tentang butir energi dan bagian "Seberapa mustahil?". Contoh tentang burung minum, siklus Stirling, dan ketiga balok boleh ditunda sampai pembacaan kedua.
 
 **Pendalaman.** Bukti bahwa semua mesin reversibel sama baiknya ada di 7.5, dan perluasannya ke siklus sembarang ada di 7.6. Subbab 7.8 menghubungkan entropi dengan kerja yang hilang. Ketiganya berguna bagi pembaca yang ingin tahu asal rumus.
 
@@ -100,14 +101,36 @@ Kedua balok sekarang tidak bersentuhan langsung. Keduanya dihubungkan oleh batan
 
 ![Gambar 7.2 Suhu kedua balok dalam Contoh 7.2. Sumbu waktu berskala logaritmik. Garis penuh untuk batang tembaga, garis putus-putus untuk batang kayu. Kedua pasangan kurva menuju 350 K.](fig/laju.png){width=80%}
 
-Hal yang sama berlaku pada reaksi kimia. Pada suhu dan tekanan kamar, intan cenderung berubah menjadi grafit, tetapi atom-atom karbonnya harus melepaskan ikatan yang sangat kuat sebelum dapat menata diri kembali. Cincin intan karena itu aman dipakai turun-temurun. Campuran hidrogen dan oksigen juga dapat disimpan lama tanpa perubahan yang teramati, lalu bereaksi seketika bila terkena percikan api. Percikan itu mengubah lajunya. Arah menuju air sudah ditentukan sebelum percikan datang. Laju akan dibahas dalam *Kimia Fisika 2*, sedangkan di sini kita mencari penentu arahnya.
+### Arah dapat berbalik ketika keadaannya berubah
+
+Karena kalor dari benda panas ke benda dingin selalu berjalan ke satu arah, mudah timbul kesan bahwa setiap proses mempunyai arah bawaan. Satu ruangan yang lembap cukup untuk menghapus kesan itu.
+
+::: {.contoh}
+**Contoh 7.3 · Handuk basah dan kaleng dingin**
+
+Udara ruangan bersuhu 28 °C dan mengandung uap air bertekanan 2,84 kPa. Di ruangan itu ada handuk basah bersuhu 28 °C dan kaleng minuman yang permukaannya 8 °C. Tekanan uap jenuh air 3,78 kPa pada 28 °C dan 1,07 kPa pada 8 °C. Ke arah mana air berpindah pada masing-masing benda? Pada suhu berapa arahnya berbalik?
+
+**Perkiraan.** Handuk akan mengering dan kaleng akan berembun, seperti yang biasa kita lihat. Suhu pembaliknya terletak di antara 8 dan 28 °C.
+
+**Rencana.** Tekanan uap jenuh adalah tekanan uap yang setimbang dengan air cair pada suhu itu (2.7). Bandingkan tekanan uap yang tersedia di udara dengan nilai tersebut di permukaan setiap benda.
+
+**Penyelesaian.** Di permukaan handuk, udara baru jenuh bila uapnya mencapai 3,78 kPa. Uap yang ada hanya 2,84 kPa, sehingga air terus menguap. Di permukaan kaleng, 1,07 kPa sudah cukup untuk menjenuhkan udara. Uap yang tersedia melebihi angka itu, sehingga uap mengembun. Arahnya berbalik pada suhu yang tekanan uap jenuhnya tepat 2,84 kPa, yaitu 23,2 °C.
+
+**Memahami hasil.** Penguapan dan pengembunan sama-sama berlangsung sendiri di ruangan yang sama dan pada saat yang sama. Jadi kata "spontan" tidak melekat pada nama prosesnya. Kata itu berlaku untuk proses dalam keadaan tertentu, sehingga suhu, tekanan, dan komposisinya harus disebutkan. Pada benda bersuhu 23,2 °C air tidak bertambah dan tidak berkurang. Keadaan tanpa arah seperti ini adalah kesetimbangan, dan kelak kita memerlukan ukuran yang bernilai nol tepat di sana.
+:::
+
+![Gambar 7.3 Tekanan uap jenuh air terhadap suhu. Garis mendatar adalah tekanan uap yang ada di udara ruangan pada Contoh 7.3. Di kiri titik potong uap mengembun pada permukaan benda, di kanannya air menguap.](fig/embun.png){width=72%}
+
+### Reaksi yang menunggu
+
+Perbedaan antara arah dan laju paling mencolok pada reaksi kimia. Pada suhu dan tekanan kamar, intan cenderung berubah menjadi grafit, tetapi atom-atom karbonnya harus melepaskan ikatan yang sangat kuat sebelum dapat menata diri kembali. Cincin intan karena itu aman dipakai turun-temurun. Campuran hidrogen dan oksigen juga dapat disimpan lama tanpa perubahan yang teramati, lalu bereaksi seketika bila terkena percikan api. Percikan itu mengubah lajunya. Arah menuju air sudah ditentukan sebelum percikan datang. Laju akan dibahas dalam *Kimia Fisika 2*, sedangkan di sini kita mencari penentu arahnya.
 
 ### Mencari penentu arah
 
 Dugaan pertama biasanya menyangkut energi. Bola menggelinding ke bawah sambil kehilangan energi potensial, dan banyak reaksi yang berlangsung sendiri melepaskan kalor. Mungkinkah sistem selalu memilih arah yang menurunkan energinya? Sebuah dugaan tentang alam harus bersedia diuji dengan contoh yang dapat menggugurkannya.
 
 ::: {.contoh}
-**Contoh 7.3 · Menguji tiga dugaan**
+**Contoh 7.4 · Menguji tiga dugaan**
 
 Periksa tiga dugaan berikut dengan empat proses yang kita ketahui spontan. Dugaan I: sistem selalu melepaskan kalor. Dugaan II: energi sistem selalu turun. Dugaan III: molekul di dalam sistem selalu menjadi lebih tersebar. Prosesnya adalah (a) es mencair di atas meja bersuhu 25 °C, (b) gas ideal memuai ke ruang hampa di dalam wadah terisolasi, (c) air murni membeku pada −10 °C, dan (d) metana terbakar menjadi CO₂ dan air cair.
 
