@@ -1,0 +1,100 @@
+> Pakai *R* = 8,314 J K⁻¹ mol⁻¹, $k_\text{B} = 1{,}381 \times 10^{-23}$ J K⁻¹, dan kapasitas kalor air 4,184 J K⁻¹ g⁻¹. Gas dianggap ideal. Suhu dalam rumus efisiensi dan entropi harus dalam kelvin. Soal bertanda **[P]** dibahas setelah kunci.
+## Subbab 7.1: Arah spontan dan laju
+Manakah yang spontan pada 25 °C dan 1 atm: (a) kopi panas mendingin, (b) garam dapur larut dalam air, (c) air terurai menjadi H₂ dan O₂, (d) besi berkarat di udara lembap? ||| (a), (b), dan (d)
+Sebanyak 200 g air 90 °C dicampur dengan 300 g air 20 °C di dalam termos. Hitung suhu akhirnya dan kalor yang berpindah. Apakah hitungan ini membuktikan bahwa pencampuran itu spontan? ||| 48 °C dan 35,1 kJ. Hitungan ini tidak membuktikan arahnya, karena kebalikannya memenuhi neraca energi yang sama.
+@tunggu [P] Dua balok berkapasitas kalor 250 J K⁻¹ dihubungkan batang yang mengalirkan 0,50 W untuk setiap kelvin beda suhu. Berapa lama sampai beda suhunya turun dari 100 K ke 5 K? ||| 749 s atau 12,5 menit
+Intan pada suhu dan tekanan kamar cenderung berubah menjadi grafit. Mengapa cincin intan tidak berubah? ||| Lajunya sangat lambat karena ikatan C–C yang kuat harus diputus dahulu. Arahnya tetap menuju grafit.
+Campuran H₂ dan O₂ bertahan lama sampai terkena percikan api. Seorang siswa menyimpulkan bahwa percikan membuat reaksinya spontan. Perbaiki kesimpulan itu. ||| Reaksinya sudah spontan. Percikan memberi energi untuk memulai sehingga lajunya naik.
+Reaksi endotermik ada yang berlangsung sendiri. Dugaan mana pada Contoh 7.3 yang digugurkannya, dan besaran apa yang belum dihitung oleh dugaan itu? ||| Dugaan I dan II. Yang belum dihitung adalah perubahan pada lingkungan serta banyaknya cara molekul dan energi tersusun.
+Air di dalam gelas terbuka menguap habis, sedangkan air di dalam botol tertutup rapat berhenti menguap. Apakah sifat airnya berbeda? Sebutkan apa yang berbeda. ||| Airnya sama. Di dalam botol uap menumpuk sampai setimbang dengan cairannya, sedangkan di gelas uap terus terbawa pergi.
+## Subbab 7.2: Reservoir dan mesin
+Dalam satu siklus, mesin menerima 900 J dan membuang 630 J. Hitung kerja dan efisiensinya. ||| 270 J dan 0,30
+Mesin berefisiensi 30% menghasilkan 300 J kerja per siklus. Hitung kalor yang diterima dan dibuang. ||| 1 000 J dan 700 J
+Mesin mobil berefisiensi 25% menghasilkan daya 40 kW. Hitung laju kalor dari bahan bakar dan laju kalor yang dibuang. ||| 160 kW dan 120 kW
+Pembangkit 500 MW mempunyai efisiensi 38%. Hitung laju kalor buangannya. ||| 816 MW
+Sebuah kolam berisi 500 ton air dipakai sebagai pembuangan kalor 20 MW. Berapa menit sampai suhunya naik 2 K? Apakah kolam ini reservoir yang baik untuk mesin tersebut? ||| 3,5 menit. Kolam itu terlalu kecil karena suhunya cepat berubah.
+Gas ideal memuai secara isotermal dan mengubah semua kalor yang masuk menjadi kerja. Mengapa ini tidak dihitung sebagai mesin berefisiensi 100%? ||| Gas tidak kembali ke keadaan awal. Perubahan volumenya adalah hasil lain di samping kerja.
+Berapa perubahan energi dalam zat kerja sesudah seribu siklus? Jelaskan. ||| Nol, karena setiap siklus berakhir di keadaan awal dan energi dalam adalah fungsi keadaan.
+@tabung [P] Satu mol gas ideal memuai secara isotermal pada 400 K sampai volumenya dua kali, didinginkan pada volume tetap ke 300 K, dimampatkan secara isotermal ke volume semula, lalu dipanaskan pada volume tetap. Hitung kerja bersihnya. ||| Gas melakukan $R(400 - 300)\ln 2 = 576$ J.
+## Subbab 7.3: Hukum kedua
+Mengapa kulkas tidak melanggar pernyataan Clausius? ||| Ada hasil lain, yaitu kerja listrik yang berubah menjadi kalor di dapur.
+Seorang penemu menawarkan alat yang mengambil kalor dari udara kamar dan mengubah seluruhnya menjadi listrik. Hukum mana yang dipatuhi dan mana yang dilanggar? ||| Hukum pertama dipatuhi. Hukum kedua menurut Kelvin dilanggar karena hanya ada satu reservoir.
+@balik [P] Andaikan ada alat yang memindahkan kalor dari dingin ke panas tanpa hasil lain. Pasangkan alat itu dengan mesin yang menerima 1 000 J, melakukan kerja 300 J, dan membuang 700 J. Tunjukkan bahwa pernyataan Kelvin ikut dilanggar. ||| Alat itu mengembalikan 700 J ke reservoir panas. Hasil bersihnya, 300 J kalor dari satu reservoir berubah seluruhnya menjadi kerja.
+Mesin menerima 800 J dari reservoir panas, menghasilkan 500 J kerja, dan membuang 400 J. Hukum mana yang dilanggar? ||| Hukum pertama, karena energi yang keluar 900 J.
+Gesekan mengubah kerja seluruhnya menjadi kalor. Mengapa hal ini diperbolehkan? ||| Pernyataan Kelvin melarang perubahan kalor dari satu reservoir seluruhnya menjadi kerja. Arah sebaliknya tidak dilarang.
+Kata apa yang harus ditambahkan pada kalimat "kalor tidak dapat berpindah dari benda dingin ke benda panas" supaya benar? ||| "Sebagai satu-satunya hasil", atau "dengan sendirinya".
+Hukum kedua tidak dibuktikan dari hukum yang lebih dasar di bab ini. Atas dasar apa kita menerimanya? ||| Atas dasar pengalaman. Belum pernah ditemukan mesin yang melanggarnya, dan semua akibatnya cocok dengan pengukuran.
+## Subbab 7.4: Empat langkah Carnot
+Pada langkah mana siklus Carnot bertukar kalor, dan pada langkah mana suhunya berubah? ||| Kalor dipertukarkan pada kedua langkah isotermal. Suhu berubah pada kedua langkah adiabatik.
+Satu mol gas monoatomik menjalani siklus Carnot antara 450 K dan 300 K dengan $V_\text{A}$ = 8,00 L dan $V_\text{B}$ = 16,0 L. Hitung $V_\text{C}$, $V_\text{D}$, kalor pada kedua isoterm, dan kerja bersihnya. ||| 29,4 L dan 14,7 L. Kalornya +2 593 J dan −1 729 J. Gas melakukan kerja bersih 864 J.
+@carnot [P] Dua mol gas diatomik menjalani siklus Carnot antara 600 K dan 300 K dengan $V_\text{A}$ = 5,00 L dan $V_\text{B}$ = 15,0 L. Hitung $V_\text{C}$, $V_\text{D}$, $q_\text{h}$, $q_\text{c}$, *w* pada pemuaian adiabatik, dan efisiensinya. ||| 84,9 L, 28,3 L, +10,96 kJ, −5,48 kJ, −12,47 kJ, dan 0,50
+Mengapa kerja pada kedua langkah adiabatik saling menghapus untuk gas ideal? ||| Keduanya berlangsung di antara dua suhu yang sama dengan arah berlawanan, dan $w = nC_{V,\text{m}}\Delta T$.
+Hitung Δ*H* satu mol gas monoatomik untuk satu siklus Carnot penuh dan untuk langkah pemuaian adiabatik dari 500 K ke 300 K. ||| Nol untuk satu siklus dan −4,16 kJ untuk pemuaian adiabatik.
+Mengapa langkah isotermal harus sangat lambat supaya siklusnya reversibel? ||| Suhu gas harus hampir sama dengan reservoir, dan pada beda suhu yang sangat kecil kalor mengalir sangat lambat.
+Satu mol gas bekerja di antara 500 K dan 300 K dengan $V_\text{B}/V_\text{A} = 3$. Hitung kerja per siklus dan bandingkan efisiensinya dengan Contoh 7.9. ||| 1 827 J. Efisiensinya sama, 0,400.
+@celah [P] Mesin di antara reservoir 600 K dan 300 K bekerja dengan gas bersuhu 580 K dan 320 K. Bagian dalamnya reversibel. Hitung efisiensinya, lalu hitung kerja yang hilang untuk setiap 1 000 J kalor masuk. ||| 0,448. Kerja yang hilang 52 J.
+## Subbab 7.5: Efisiensi, pendingin dan pompa kalor
+Hitung efisiensi Carnot antara 400 K dan 300 K serta antara 1 000 K dan 300 K. ||| 0,25 dan 0,70
+Reservoir dinginnya 300 K. Berapa suhu reservoir panas supaya batas efisiensinya 50%? ||| 600 K
+Uap bersuhu 300 °C dan pembuangan 30 °C. Hitung batas efisiensinya. Seorang siswa memperoleh 0,90. Apa kesalahannya? ||| 0,471. Siswa itu memakai suhu dalam derajat Celsius.
+Sebuah mesin diakui berefisiensi 48% antara 550 K dan 300 K. Mungkinkah? ||| Tidak. Batasnya 45,5%.
+Mesin Carnot pertama bekerja antara 900 K dan 600 K. Seluruh kalor buangannya dipakai mesin Carnot kedua yang membuang ke 300 K. Hitung efisiensi masing-masing dan efisiensi gabungannya. ||| 1/3, 1/2, dan 2/3. Gabungannya sama dengan satu mesin antara 900 K dan 300 K.
+Berapa kerja terbesar yang dapat diperoleh dari 1,00 kg air yang mendingin dari 60 °C ke lingkungan 20 °C? Berapa bagian dari kalornya? ||| 10,5 kJ dari 167 kJ, sekitar 6%
+Hitung batas efisiensi mesin yang memakai air laut 26 °C dan 4 °C. ||| 0,074
+Hitung efisiensi ideal siklus Otto dengan perbandingan volume 9 dan γ = 1,40. ||| 0,585
+Hitung COP terbesar kulkas bersuhu 0 °C di dapur 30 °C. ||| 9,1
+Hitung COP terbesar pompa kalor yang menjaga ruangan 20 °C ketika di luar −5 °C. ||| 11,7
+AC mengambil 3,5 kW dari ruangan 22 °C dan membuangnya ke udara 34 °C. Berapa daya listrik paling kecilnya? ||| 0,14 kW
+Berapa kerja minimum untuk mengambil 100 kJ dari ruang −18 °C dan membuangnya ke dapur 25 °C? ||| 16,9 kJ
+Kulkas dengan COP 5 menerima 100 J kerja. Berapa kalor yang diambil dan yang dibuang? ||| 500 J dan 600 J
+Pompa kalor memberi 10,0 kW pada 40 °C dari udara 5 °C. Berapa daya terkecilnya? Bandingkan dengan pemanas listrik. ||| 1,12 kW, sedangkan pemanas listrik memerlukan 10,0 kW.
+@serap [P] Mesin Carnot antara 500 K dan 300 K menggerakkan pendingin Carnot antara 250 K dan 300 K. Berapa joule kalor dapat diambil dari ruang 250 K untuk setiap joule kalor dari reservoir 500 K? ||| 2,0 J
+Mengapa menaikkan $T_\text{h}$ dari 800 K ke 1 400 K hanya menaikkan batas efisiensi sekitar 16 poin persen bila $T_\text{c}$ = 300 K? ||| Batasnya naik dari 0,625 ke 0,786. Perbandingan $T_\text{c}/T_\text{h}$ sudah kecil, sehingga pengurangannya makin kecil.
+Mengapa COP pompa kalor selalu lebih besar satu daripada COP pendingin yang bekerja di antara dua suhu yang sama? ||| Kalor yang dibuang sama dengan kalor yang diambil ditambah kerja, $|q_\text{h}|/w = q_\text{c}/w + 1$.
+## Subbab 7.6: Kalor reversibel dan entropi
+Hitung Δ*S* ketika 1,00 mol air menguap pada 100 °C dan 1 atm. $\Delta_\text{vap}H = 40{,}66$ kJ mol⁻¹. ||| +109 J K⁻¹
+Natrium meleleh pada 371 K dengan $\Delta_\text{fus}H = 2{,}60$ kJ mol⁻¹. Hitung entropi peleburannya. ||| +7,01 J K⁻¹ mol⁻¹
+Hitung Δ*S* untuk 100 g air yang dipanaskan dari 20 ke 80 °C. ||| +77,9 J K⁻¹
+Sebanyak 2,00 mol gas ideal memuai secara isotermal dari 10,0 ke 50,0 L. Hitung Δ*S*. Apakah jawabannya bergantung pada suhu? ||| +26,8 J K⁻¹. Tidak bergantung pada suhu.
+Sebalok tembaga berkapasitas kalor 385 J K⁻¹ mendingin dari 400 ke 300 K. Hitung Δ*S*. ||| −111 J K⁻¹
+Siklus Carnot antara 600 K dan 300 K selebar 10,0 J K⁻¹ pada diagram suhu terhadap entropi. Hitung kalor masuk, kalor buangan, dan kerjanya. ||| 6,00 kJ, 3,00 kJ, dan 3,00 kJ
+Mengapa siklus Carnot berbentuk persegi panjang pada diagram suhu terhadap entropi? ||| Suhu tetap pada langkah isotermal, dan entropi tetap pada langkah adiabatik reversibel.
+Seorang mahasiswa berkata bahwa entropi gas pada akhir satu siklus bertambah karena gas menerima kalor lebih banyak daripada yang dibuangnya. Tunjukkan kekeliruannya dengan Contoh 7.9. ||| Kalor harus dibagi suhunya. $2\,881/500 - 1\,729/300 = 0$, sehingga entropi gas kembali ke nilai awal.
+@lingkar [P] Hitung $\oint dq/T$ untuk siklus pada soal terakhir subbab 7.2. Pakai $C_{V,\text{m}} = \tfrac32R$ dan anggap semua langkah reversibel. ||| Nol. Isoterm menyumbang $+R\ln 2$ dan $-R\ln 2$. Kedua langkah pada volume tetap menyumbang $\mp\tfrac32R\ln(4/3)$.
+## Subbab 7.7: Ketaksamaan Clausius
+Kalor 1 000 J mengalir dari benda besar 400 K ke benda besar 300 K. Hitung Δ*S* total. ||| +0,833 J K⁻¹
+Reaksi pada 25 °C melepaskan 100 kJ ke lingkungan. Hitung Δ*S* lingkungan. ||| +335 J K⁻¹
+Sebanyak 100 g air 80 °C dicampur dengan 100 g air 20 °C di dalam termos. Hitung Δ*S* masing-masing dan totalnya. ||| −37,1, +40,8, dan +3,62 J K⁻¹
+Sebanyak 1,00 kg air 100 °C dicampur dengan 1,00 kg air 0 °C. Hitung Δ*S* total. ||| +101 J K⁻¹
+Dua mesin menerima 1 000 J dari 800 K dan membuang ke 300 K. Kerjanya 500 J dan 700 J. Nilai keduanya dengan entropi total. ||| Mesin pertama +0,417 J K⁻¹, mungkin. Mesin kedua −0,250 J K⁻¹, mustahil.
+Satu mol es mencair di ruangan 25 °C. Pakai Δ*H* = 6,01 kJ dan Δ*S* es = 22,0 J K⁻¹. Hitung Δ*S* total. ||| +1,84 J K⁻¹
+@beku [P] Satu mol air pada −10 °C membeku dan melepaskan 5,634 kJ. Entropinya turun 20,60 J K⁻¹. Tunjukkan bahwa prosesnya spontan bila lingkungannya −10 °C. Jelaskan mengapa pada 0 °C air dan es dapat hidup berdampingan. ||| Lingkungan +21,41 dan total +0,81 J K⁻¹. Pada 0 °C kedua perubahan sama besar sehingga totalnya nol.
+Suatu proses menurunkan entropi sistem 50 J K⁻¹ pada 300 K dan tekanan tetap. Berapa kalor paling sedikit yang harus dilepaskan ke lingkungan supaya proses itu mungkin? ||| 15 kJ
+Tunjukkan bahwa entropi total dua balok yang sama tidak berubah pada orde pertama ketika sedikit kalor *dq* berpindah di antara keduanya pada suhu yang sama. ||| $dS = -dq/T + dq/T = 0$. Ini terjadi di puncak kurva entropi.
+Mengapa suhu yang dipakai untuk lingkungan adalah suhu di batas, sedangkan untuk Δ*S* sistem diperlukan lintasan reversibel? ||| Lingkungan yang besar menerima kalor pada suhu tetap tanpa keluar dari kesetimbangan. Sistem dapat melewati keadaan tak setimbang, sehingga kalor sebenarnya tidak mewakili perubahan entropinya.
+Balok berkapasitas kalor 100 J K⁻¹ bersuhu 500 K dicelupkan ke danau 300 K. Hitung Δ*S* balok, danau, dan totalnya. ||| −51,1, +66,7, dan +15,6 J K⁻¹
+## Subbab 7.8: Produksi entropi
+Dinding rumah menghantarkan 2,0 kW dari dalam (295 K) ke luar (275 K). Berapa entropi yang dihasilkan dinding setiap sekon? ||| 0,49 J K⁻¹
+Hambatan listrik 60 W terendam dalam bak besar 300 K. Berapa entropi yang dihasilkan setiap sekon? ||| 0,20 J K⁻¹
+Mobil 1 500 kg direm dari 25 m s⁻¹. Udara sekitarnya 300 K. Hitung entropi yang dihasilkan. ||| 1,56 kJ K⁻¹
+Mesin menerima 1 000 J dari 600 K, melakukan kerja 350 J, dan membuang sisanya ke 300 K. Hitung entropi yang dihasilkan dan kerja yang hilang. ||| 0,500 J K⁻¹ dan 150 J
+@audit [P] Kulkas mengambil 300 J dari ruang 270 K dengan kerja 100 J dan membuang kalornya ke dapur 300 K. Hitung entropi yang dihasilkan dan kerja terkecil yang sebenarnya diperlukan. ||| 0,222 J K⁻¹ dan 33 J
+@tahap [P] Balok pada soal terakhir subbab 7.7 didinginkan dalam dua tahap, mula-mula di reservoir 400 K, lalu di danau 300 K. Hitung entropi totalnya. Apa yang terjadi bila tahapnya ditambah terus? ||| +7,25 J K⁻¹, kurang dari setengah nilai satu tahap. Dengan tahap yang makin banyak, nilainya mendekati nol.
+@beda [P] Balok berkapasitas kalor 200 J K⁻¹ bersuhu 400 K dan balok 600 J K⁻¹ bersuhu 300 K disentuhkan. Hitung suhu akhir dan entropi yang dihasilkan. Berapa kerja yang diperoleh bila dipasang mesin reversibel di antaranya? ||| 325 K dan 6,50 J K⁻¹. Dengan mesin reversibel suhu akhirnya 322,4 K dan kerjanya 2,10 kJ.
+Dua balok berkapasitas kalor 100 J K⁻¹ bersuhu 500 K dan 250 K. Hitung kerja terbesar yang dapat diperoleh dari keduanya. ||| 4,29 kJ, dengan suhu akhir 353,6 K
+Bedakan keadaan tunak dari kesetimbangan dengan memakai batang yang menghantarkan kalor. ||| Pada keadaan tunak suhu setiap titik tetap, tetapi kalor terus mengalir dan entropi terus dihasilkan. Pada kesetimbangan suhunya merata dan tidak ada yang dihasilkan.
+Entropi sistem turun 5 J K⁻¹, sedangkan entropi yang dihasilkannya 2 J K⁻¹. Berapa entropi yang dikirim keluar bersama kalor? ||| 7 J K⁻¹
+Seorang pengusaha ingin mengurangi entropi yang dihasilkan penukar kalornya sampai nol. Apa yang harus dibayarnya? ||| Beda suhunya harus mendekati nol, sehingga diperlukan permukaan yang sangat luas atau waktu yang sangat lama.
+## Subbab 7.9: Peluang dan keadaan mikro
+Enam molekul berada di wadah yang dibagi dua. Hitung banyaknya susunan tiga di kiri dan tiga di kanan, serta peluangnya. ||| 20 dan 0,31
+Berapa peluang sepuluh molekul semuanya berada di separuh kiri? ||| $9{,}8 \times 10^{-4}$
+Untuk delapan molekul, bandingkan banyaknya susunan 4–4 dengan 6–2. ||| 70 dan 28
+Banyaknya keadaan mikro suatu sistem bertambah sejuta kali. Hitung Δ*S*. Dapatkah kalorimeter mengukurnya? ||| $1{,}9 \times 10^{-22}$ J K⁻¹, jauh terlalu kecil untuk diukur.
+Dengan rumus Boltzmann, hitung Δ*S* satu mol gas yang volumenya menjadi tiga kali pada suhu tetap. ||| +9,13 J K⁻¹
+Hitung ln 100! dan bandingkan dengan rumus Stirling. ||| 363,7 dan 360,5, selisihnya 0,9%
+Hitung entropi yang berasal dari urutan sepuluh kartu berbeda yang dikocok. ||| $2{,}1 \times 10^{-22}$ J K⁻¹
+@butir [P] Dua balok kecil masing-masing terdiri atas dua atom dan berbagi empat butir energi. Banyaknya cara membagi *q* butir kepada dua atom adalah $q + 1$. Buat tabel seperti Contoh 7.34, lalu hitung peluang pembagian dua-dua dan peluang semua energi kembali ke satu balok tertentu. ||| Hasil kalinya 5, 8, 9, 8, 5 dengan jumlah 35. Peluangnya 26% dan 14%.
+Kalor 100 J berpindah dari 400 K ke 300 K. Dengan faktor berapa banyaknya keadaan mikro bertambah? Tuliskan sebagai pangkat sepuluh. ||| $10^{2{,}6 \times 10^{21}}$
+Satu mol Ar dan tiga mol He dicampur pada suhu dan tekanan yang sama. Hitung entropi pencampurannya dengan rumus dari kotak *Lebih dalam*. ||| +18,7 J K⁻¹
+Pada kelompok molekul yang sangat kecil, entropi sesaat dapat turun $10^{-22}$ J K⁻¹. Hitung $e^{\Delta S/k_\text{B}}$ dan tafsirkan. ||| $7 \times 10^{-4}$. Penurunan sekecil itu masih dapat terjadi sesekali, jauh berbeda dari benda besar.
+Mengapa rumus Boltzmann memakai logaritma? Jawab dengan dua sistem yang digabungkan. ||| Banyaknya keadaan mikro dua sistem dikalikan, sedangkan entropinya dijumlahkan. Logaritma mengubah perkalian menjadi penjumlahan.
