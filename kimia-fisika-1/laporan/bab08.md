@@ -13,7 +13,7 @@
 | Bab 1–4 Astra 11 | Dibaca utuh pada hari yang sama, sebagai contoh alur dan kedalaman |
 | Bab 10 | Bagian yang memakai hasil Bab 8 (10.1, 10.4, 10.8) |
 
-Keputusan dari rancangan yang tidak terlihat di kartu: tabel kapasitas kalor pendek dengan satu transisi fase. Diterapkan dengan data belerang (Contoh 8.13 dan 8.14).
+Keputusan dari rancangan yang tidak terlihat di kartu: tabel kapasitas kalor pendek dengan satu transisi fase. Diterapkan dengan data belerang (Contoh 8.23 dan 8.25).
 
 ## Alur
 
@@ -21,7 +21,11 @@ Dua mahasiswa memuaikan argon dari keadaan yang sama ke keadaan yang sama, tetap
 
 ## Isi
 
-8 subbab, 33 contoh, 13 gambar, 13 persamaan bernomor, 92 soal berkunci, 11 pembahasan, 24 pertanyaan konsep dengan alasan jawabannya. Semua 203 butir lama mempunyai status di kerja/bab08.csv.
+8 subbab, 59 contoh, 23 gambar, 13 persamaan bernomor, 119 soal berkunci, 18 pembahasan, 32 pertanyaan konsep dengan alasan jawabannya. Semua 203 butir lama mempunyai status di kerja/bab08.csv.
+
+## Pendalaman tahap kedua
+
+Dikerjakan pada hari yang sama atas permintaan Septian supaya setara dengan Bab 9. PANDUAN-SEPTIAN dan ASTRA-08 dibaca utuh sebelumnya. Yang ditambahkan: pemuaian bertahap, regulator, udara yang naik, letak piston sebagai puncak entropi, ongkos memurnikan, isotop neon, penghitungan susunan, pulsa berulang, taksiran suhu tengah, dua tungku, puncak kapasitas kalor, es kering, Trouton pada volume gas yang sama, entropi peleburan, uji hukum *T*³, elektron pada logam, suhu Debye, isotop klorin, cairan yang mengejar kristal, garam gadolinium, massa atom dan entropi, deret alkana, CO dari grafit, PbSO₄, pengaruh tekanan pada amonia, ozon, dan reaksi di dalam termos.
 
 ## Koreksi terhadap naskah lama
 

@@ -35,6 +35,7 @@ Setelah mempelajari bab ini, kamu mampu:
 7. Menafsirkan selisih antara entropi kalorimetri dan entropi yang dihitung dari tingkat energi.
 8. Menghitung entropi reaksi pada 298 K dan pada suhu lain.
 9. Menggabungkan entropi sistem dan lingkungan untuk meramalkan arah proses, beserta batas berlakunya.
+10. Memilah entropi sebuah zat menjadi sumbangan massa, bentuk molekul, kekakuan kristal, dan susunan yang tertinggal.
 :::
 
 ::: {.mat}
@@ -52,7 +53,7 @@ Dari Bab 7 kita membawa definisi entropi melalui kalor reversibel (7.6), ketaksa
 
 **Pendalaman.** Subbab 8.3 menjelaskan mengapa pencampuran gas yang sama tidak mengubah entropi. Bagian akhir 8.6 tentang entropi residu memperlihatkan bagaimana sebuah selisih kecil pada data dapat mengungkap susunan molekul di dalam kristal.
 
-**Pencarian kembali.** Untuk gas ideal, lihat persamaan (8.2) dan (8.3). Untuk proses yang terjadi jauh dari suhu transisinya, lihat Contoh 8.16. Untuk memindahkan entropi reaksi ke suhu lain, lihat Contoh 8.28.
+**Pencarian kembali.** Untuk gas ideal, lihat persamaan (8.2) dan (8.3). Untuk proses yang terjadi jauh dari suhu transisinya, lihat Contoh 8.27. Untuk memindahkan entropi reaksi ke suhu lain, lihat Contoh 8.52.
 
 **Cek setelah contoh.** Sesudah menghitung, tanyakan dua hal. Apakah lintasan hitungmu berangkat dan berakhir di keadaan yang sama dengan proses sebenarnya? Apakah kalor untuk lingkungan diambil dari proses yang benar-benar terjadi? Kedua pertanyaan itu memerlukan jawaban yang berbeda, dan sebagian besar kekeliruan di bab ini berasal dari menukarnya.
 :::
@@ -106,8 +107,33 @@ Baca tabel itu baris demi baris. Kalornya berbeda-beda karena kalor bergantung p
 
 Dari sini kita memperoleh pembagian tugas yang akan terus dipakai. Untuk **sistem**, pilih lintasan reversibel yang paling mudah dan hitung kalor di sepanjang lintasan itu. Untuk **lingkungan** yang besar dan bersuhu tetap, pakai kalor yang sungguh-sungguh berpindah. Subbab 8.5 dan 8.8 akan berulang kali mengandalkan pembagian ini.
 
+Di antara kolom pertama dan kolom ketiga tabel itu masih ada banyak cara lain. Beban dapat diangkat dalam dua, sepuluh, atau seratus kali pengurangan. Entropi argon tidak akan peduli, tetapi entropi bak akan mencatat setiap perbedaannya.
+
 ::: {.contoh}
-**Contoh 8.2 · Air yang hangat tanpa pernah dipanaskan**
+**Contoh 8.2 · Memuai dalam beberapa langkah**
+
+Argon tadi, satu mol pada 300 K, memuai sampai dua kali volumenya di dalam bak air dalam *n* langkah. Pada setiap langkah beban diturunkan sekaligus, lalu piston dibiarkan naik sampai berhenti. Perbandingan tekanan awal dan akhir dibuat sama untuk setiap langkah. Hitung kalor yang masuk dan entropi total untuk *n* = 1, 2, 4, dan 10.
+
+**Perkiraan.** Makin banyak langkahnya, makin kecil beda tekanan ketika piston bergerak. Entropi total harus turun menuju nol, sedangkan entropi argon tetap 5,76 J K⁻¹.
+
+**Rencana.** Pada satu langkah, gas memuai dari $V_\text{i}$ ke $V_\text{f}$ melawan tekanan luar yang sama dengan tekanan akhirnya, $RT/V_\text{f}$. Kerja yang dilakukan gas, dan karena itu juga kalor yang masuk, $RT(1 - V_\text{i}/V_\text{f})$. Dengan *n* langkah yang sebanding, $V_\text{f}/V_\text{i} = 2^{1/n}$.
+
+**Penyelesaian.** Untuk seluruh perjalanan $q = nRT(1 - 2^{-1/n})$, dan entropi bak turun sebesar *q*/*T*.
+
+| Banyaknya langkah | *q* (J) | Δ*S* bak (J K⁻¹) | Δ*S* total (J K⁻¹) |
+|---|---:|---:|---:|
+| 1 | 1 247 | −4,16 | +1,61 |
+| 2 | 1 461 | −4,87 | +0,89 |
+| 4 | 1 587 | −5,29 | +0,47 |
+| 10 | 1 670 | −5,57 | +0,20 |
+
+**Memahami hasil.** Setiap kali banyaknya langkah digandakan, entropi total kira-kira tinggal separuhnya. Dengan seratus langkah sisanya 0,02 J K⁻¹. Proses reversibel adalah ujung dari deretan ini, dan tidak ada langkah ke berapa pun yang tiba-tiba menjadikannya reversibel. Selama mengerjakan tabel ini kita juga tidak pernah perlu menghitung ulang entropi argon.
+:::
+
+![Gambar 8.2 Entropi total ketika satu mol gas ideal memuai isotermal menjadi dua kali volume dalam beberapa langkah. Kedua sumbu logaritmik. Titik-titiknya mendekati garis lurus menurun, yang berarti entropi total berbanding terbalik dengan banyaknya langkah.](fig/langkah.png){width=68%}
+
+::: {.contoh}
+**Contoh 8.3 · Air yang hangat tanpa pernah dipanaskan**
 
 Sebuah pengaduk listrik memutar 1,00 kg air di dalam termos sampai suhunya naik dari 20,0 menjadi 22,0 °C. Dinding termos tidak meneruskan kalor. Berapa perubahan entropi air? Kapasitas kalor air 4 184 J K⁻¹ kg⁻¹.
 
@@ -131,7 +157,7 @@ Lintasan pembanding boleh khayal, tetapi ujungnya tidak boleh digeser. Syarat in
 Lintasan itu memang reversibel. Namun, argon yang memuai secara adiabatik sambil mendorong piston mengeluarkan energi sebagai kerja, sehingga suhunya turun. Ketika volumenya mencapai 25,0 L, argon itu jauh lebih dingin daripada argon di dalam labu.
 
 ::: {.contoh}
-**Contoh 8.3 · Lintasan yang berhenti di tempat lain**
+**Contoh 8.4 · Lintasan yang berhenti di tempat lain**
 
 Satu mol argon pada 300 K dimuaikan secara adiabatik reversibel sampai volumenya dua kali. Berapa suhunya? Lengkapi lintasan itu supaya berakhir pada 300 K, lalu hitung perubahan entropi seluruhnya.
 

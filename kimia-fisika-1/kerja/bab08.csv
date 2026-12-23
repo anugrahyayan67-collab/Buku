@@ -5,9 +5,9 @@ Gagasan;6.1;Entropi gas ideal sebagai fungsi suhu dan volume.;DIPINDAH;8.2;
 Gagasan;6.1;volume;DIPINDAH;8.2;
 Gagasan;6.1;Lebih dalam: entropi gas nyata.;DIPINDAH;8.2;
 Persamaan;6.1;di subbab 6.1;DIPINDAH;Persamaan (8.2);
-Contoh;6.1;Memanaskan helium dalam wadah tertutup;DIGABUNG;8.2, Gambar 8.3;Bandingan volume tetap dan tekanan tetap disatukan
-Contoh;6.2;Dua langkah, satu jawaban;DIPERBAIKI;Contoh 8.4;Dua urutan sekarang dibandingkan kalornya
-Contoh;6.3;Entropi ekspansi CO₂ nyata;DIPERBAIKI;Contoh 8.8;Ditambah nilai acuan pada 350 K
+Contoh;6.1;Memanaskan helium dalam wadah tertutup;DIGABUNG;8.2, Gambar 8.4;Bandingan volume tetap dan tekanan tetap disatukan
+Contoh;6.2;Dua langkah, satu jawaban;DIPERBAIKI;Contoh 8.5;Dua urutan sekarang dibandingkan kalornya
+Contoh;6.3;Entropi ekspansi CO₂ nyata;DIPERBAIKI;Contoh 8.12;Ditambah nilai acuan pada 350 K
 Kuis cepat;6.1;Gas ideal memuai secara adiabatik ke ruang hampa sampai volumenya dua kali. Apakah Δ*S*-nya nol, seperti ekspansi adiabatik reversibel? Hitu;DIPERBAIKI;Kuis cepat 8.1;Situasi diubah supaya tidak mengulang contoh
 Kotak inti;6.1;$$;DIPINDAH;8.2;
 Kotak dalam;6.1;**Lebih dalam: entropi gas nyata.** Penurunan (6.1) memakai $p/T = nR/V$, yang hanya berlaku untuk gas ideal. Untuk zat apa pun, subbab 7.6 ;DIPINDAH;8.2;
@@ -16,11 +16,11 @@ Gagasan;6.2;Entropi gas ideal sebagai fungsi suhu dan tekanan.;DIPINDAH;8.2;
 Gagasan;6.2;cairan dan padatan;DIPINDAH;8.2;
 Persamaan;6.2;di subbab 6.2;DIPINDAH;Persamaan (8.3);
 Persamaan;6.3;di subbab 6.2;DIPINDAH;Persamaan (8.4);
-Contoh;6.4;Memanaskan dan memampatkan argon;DIPERBAIKI;Contoh 8.5;Ditambah pembanding CoolProp
-Contoh;6.5;Mendinginkan sekilo air;DIPERBAIKI;Contoh 8.7;Entropi udara pendingin ikut dihitung
-Contoh;6.6;Mengisi tabung selam;DIPERBAIKI;Contoh 8.6;Galat model ideal terhadap acuan
+Contoh;6.4;Memanaskan dan memampatkan argon;DIPERBAIKI;Contoh 8.6;Ditambah pembanding CoolProp
+Contoh;6.5;Mendinginkan sekilo air;DIPERBAIKI;Contoh 8.11;Entropi udara pendingin ikut dihitung
+Contoh;6.6;Mengisi tabung selam;DIPERBAIKI;Contoh 8.7;Galat model ideal terhadap acuan
 Kuis cepat;6.2;Tekanan satu mol gas ideal diturunkan dari 1 bar ke 0,1 bar pada suhu tetap. Berapa perubahan entropinya, dan mengapa tandanya positif?;DIPERBAIKI;Kuis cepat 8.2;Situasi diubah supaya tidak mengulang contoh
-Gambar;6.1;Kiri: kenaikan entropi molar gas ideal yang dipanaskan dari 298 K, pada volume tetap dan pada tekanan tetap. Kanan: perubahan entropi molar ;DIPERBAIKI;Gambar 8.3;Digambar ulang
+Gambar;6.1;Kiri: kenaikan entropi molar gas ideal yang dipanaskan dari 298 K, pada volume tetap dan pada tekanan tetap. Kanan: perubahan entropi molar ;DIPERBAIKI;Gambar 8.4;Digambar ulang
 Kotak inti;6.2;$$;DIPINDAH;8.2;
 Subbab;6.3;Entropi pemuaian dan pencampuran gas ideal;DIPINDAH;8.3;Urutan mengikuti kartu
 Gagasan;6.3;Entropi pencampuran gas ideal.;DIPINDAH;8.3;
@@ -28,43 +28,43 @@ Gagasan;6.3;paradoks Gibbs;DIPINDAH;8.3;
 Gagasan;6.3;sama;DIPINDAH;8.3;
 Gagasan;6.3;memisahkan;DIPINDAH;8.3;
 Persamaan;6.4;di subbab 6.3;DIPINDAH;Persamaan (8.5);
-Contoh;6.7;Entropi pencampuran udara;DIPERBAIKI;Contoh 8.10;Batas kerja minimum dijelaskan
-Contoh;6.8;Pencampuran gas yang volumenya berbeda;DIPINDAH;Contoh 8.9;
+Contoh;6.7;Entropi pencampuran udara;DIPERBAIKI;Contoh 8.14;Batas kerja minimum dijelaskan
+Contoh;6.8;Pencampuran gas yang volumenya berbeda;DIPINDAH;Contoh 8.13;
 Kuis cepat;6.3;Untuk campuran biner, pada fraksi mol berapa entropi pencampuran per mol paling besar? Berapa nilainya bila $x_A = 0{,}1$?;DIPERBAIKI;Kuis cepat 8.4, Soal x = 0,10;Situasi diubah supaya tidak mengulang contoh
-Gambar;6.2;Entropi pencampuran gas ideal per mol campuran untuk dua komponen. Kurvanya simetris, paling tinggi di tengah, dan sangat curam di kedua uju;DIPERBAIKI;Gambar 8.4;Digambar ulang
+Gambar;6.2;Entropi pencampuran gas ideal per mol campuran untuk dua komponen. Kurvanya simetris, paling tinggi di tengah, dan sangat curam di kedua uju;DIPERBAIKI;Gambar 8.6;Digambar ulang
 Kotak inti;6.3;$$;DIPINDAH;8.3;
 Subbab;6.4;Entropi perubahan fasa dan aturan Trouton;DIPINDAH;8.5;Urutan mengikuti kartu
 Gagasan;6.4;lewat dingin;DIPINDAH;8.5;
 Gagasan;6.4;sebenarnya;DIPINDAH;8.5;
-Contoh;6.9;Pembekuan air lewat dingin;DIPERBAIKI;Contoh 8.16;Dilengkapi Gambar 8.8
-Contoh;6.10;Entropi penguapan air pada 25 °C;DIPINDAH;Contoh 8.17;Pembanding CODATA
+Contoh;6.9;Pembekuan air lewat dingin;DIPERBAIKI;Contoh 8.27;Dilengkapi Gambar 8.8
+Contoh;6.10;Entropi penguapan air pada 25 °C;DIPINDAH;Contoh 8.28;Pembanding CODATA
 Kuis cepat;6.4;Pada 0 °C, mengapa $\Delta S_\text{total}$ untuk pembekuan air sama dengan nol? Apa artinya bagi es dan air pada suhu itu?;DIPERBAIKI;Kuis cepat 8.5 dan pertanyaan 12;Situasi diubah supaya tidak mengulang contoh
-Gambar;6.3;Entropi penguapan pada titik didih normal, $\Delta_\text{vap}H/T_\text{b}$, untuk delapan cairan. Cairan tanpa ikatan hidrogen mengikuti atu;DIPERBAIKI;Gambar 8.9;Digambar ulang
+Gambar;6.3;Entropi penguapan pada titik didih normal, $\Delta_\text{vap}H/T_\text{b}$, untuk delapan cairan. Cairan tanpa ikatan hidrogen mengikuti atu;DIPERBAIKI;Gambar 8.13;Digambar ulang
 Subbab;6.5;Entropi pemanasan;DIPINDAH;8.4;Urutan mengikuti kartu
 Gagasan;6.5;Jumlah;DIPINDAH;8.4;
 Gagasan;6.5;159,1;DIPINDAH;8.4;
 Persamaan;6.5;di subbab 6.5;DIPINDAH;Persamaan (8.6);
 Persamaan;6.6;di subbab 6.5;DIPINDAH;Persamaan (8.7);
-Contoh;6.11;Memanaskan CO₂ sampai suhu tungku;DIPERBAIKI;Contoh 8.12;Pembanding JANAF 55,50
-Contoh;6.12;Dari es ke uap;DIPINDAH;Contoh 8.15;
+Contoh;6.11;Memanaskan CO₂ sampai suhu tungku;DIPERBAIKI;Contoh 8.20;Pembanding JANAF 55,50
+Contoh;6.12;Dari es ke uap;DIPINDAH;Contoh 8.26;
 Kuis cepat;6.5;Mengapa Δ*S* pemanasan dari 10 K ke 20 K dapat sebanding dengan Δ*S* pemanasan dari 100 K ke 200 K, walaupun selisih suhunya jauh lebih keci;DIPERBAIKI;Kuis cepat 8.4;Situasi diubah supaya tidak mengulang contoh
-Gambar;6.4;Entropi molar air dari es pada 230 K sampai uap pada 420 K, pada 1 bar, dihitung dari $S_\text{m}^\circ$(l, 298 K) = 69,91 J K⁻¹ mol⁻¹, kapa;DIPERBAIKI;Gambar 8.7;Digambar ulang
+Gambar;6.4;Entropi molar air dari es pada 230 K sampai uap pada 420 K, pada 1 bar, dihitung dari $S_\text{m}^\circ$(l, 298 K) = 69,91 J K⁻¹ mol⁻¹, kapa;DIPERBAIKI;Gambar 8.11;Digambar ulang
 Tabel;6.5;| Langkah | J K⁻¹ |;DIPINDAH;8.4;
 Subbab;6.6;Hukum ketiga dan entropi mutlak;DIPINDAH;8.6;Urutan mengikuti kartu
 Gagasan;6.6;Hukum ketiga termodinamika.;DIPINDAH;8.6;
 Gagasan;6.6;entropi ketiga hukum;DIPINDAH;8.6;
 Gagasan;6.6;Jumlah;DIPINDAH;8.6;
-Gagasan;6.6;146,7;DIPERBAIKI;Contoh 8.24;Jumlah lama memakai model Debye yang meleset 5%
+Gagasan;6.6;146,7;DIPERBAIKI;Contoh 8.40;Jumlah lama memakai model Debye yang meleset 5%
 Gagasan;6.6;Lebih dalam: nol mutlak tidak dapat dicapai.;DIPINDAH;8.6;
 Gagasan;6.6;Kaca dan entropi yang membeku.;DIPINDAH;8.6;
 Gagasan;6.6;amorf;DIPINDAH;8.6;
 Gagasan;6.6;sempurna;DIPINDAH;8.6;
 Persamaan;6.7;di subbab 6.6;DIPINDAH;Persamaan (8.9);
 Persamaan;6.8;di subbab 6.6;DIPINDAH;Persamaan (8.10);
-Contoh;6.13;Entropi mutlak argon dari kalorimetri;DIPERBAIKI;Contoh 8.24;Argon dihitung mundur dari gas ke padatan, model Debye lama tidak dipakai
-Contoh;6.14;Hukum T³ Debye;DIPERBAIKI;Contoh 8.20;Ditambah penilaian galat
+Contoh;6.13;Entropi mutlak argon dari kalorimetri;DIPERBAIKI;Contoh 8.40;Argon dihitung mundur dari gas ke padatan, model Debye lama tidak dipakai
+Contoh;6.14;Hukum T³ Debye;DIPERBAIKI;Contoh 8.34;Ditambah penilaian galat
 Kuis cepat;6.6;Mengapa entropi molar standar intan (2,4 J K⁻¹ mol⁻¹) jauh lebih kecil daripada grafit (5,7 J K⁻¹ mol⁻¹)?;DIPERBAIKI;Kuis cepat 8.6;Situasi diubah supaya tidak mengulang contoh
-Gambar;6.5;Entropi molar argon dari 0 K sampai 300 K, dihitung dari model Debye untuk padatan dan data peleburan, cairan, penguapan, serta gas. Lompata;DIPERBAIKI;Gambar 8.10, Contoh 8.24;Digambar ulang
+Gambar;6.5;Entropi molar argon dari 0 K sampai 300 K, dihitung dari model Debye untuk padatan dan data peleburan, cairan, penguapan, serta gas. Lompata;DIPERBAIKI;Gambar 8.16, Contoh 8.40;Digambar ulang
 Kotak inti;6.6;**Hukum ketiga termodinamika.** Entropi kristal sempurna setiap unsur dan senyawa adalah nol pada nol mutlak.;DIPINDAH;8.6;
 Kotak dalam;6.6;**Lebih dalam: nol mutlak tidak dapat dicapai.** Hukum ketiga mempunyai pernyataan lain yang setara: tidak ada proses dengan jumlah langkah ;DIPINDAH;8.6;
 Kotak terapan;6.6;**Kaca dan entropi yang membeku.** Kaca jendela, plastik, dan permen keras adalah padatan **amorf**: molekul-molekulnya tersusun acak sepert;DIPINDAH;8.6;
@@ -78,8 +78,8 @@ Gagasan;6.7;Atom lebih berat, entropi lebih besar.;DIPINDAH;8.7;
 Gagasan;6.7;Molekul lebih kompleks, entropi lebih besar.;DIPINDAH;8.7;
 Gagasan;6.7;menurunkan;DIPINDAH;8.7;
 Persamaan;6.9;di subbab 6.7;DIPINDAH;Persamaan (8.11);
-Contoh;6.15;Tiga entropi reaksi;DIPERBAIKI;Contoh 8.26;Data CODATA
-Contoh;6.16;Ion yang menata air;DIPERBAIKI;Contoh 8.27;Data CODATA
+Contoh;6.15;Tiga entropi reaksi;DIPERBAIKI;Contoh 8.48;Data CODATA
+Contoh;6.16;Ion yang menata air;DIPERBAIKI;Contoh 8.50;Data CODATA
 Kuis cepat;6.7;"Tanpa menghitung, tebak tanda $\Delta_\text{r}S^\circ$ untuk (a) $2\text{H}_2\text{O}_2(l) \to 2\text{H}_2\text{O}(l) + \text{O}_2(g)$; (b) ";DIPERBAIKI;Kuis cepat 8.7;Situasi diubah supaya tidak mengulang contoh
 Gambar;6.6;"Entropi molar standar zat dalam Tabel 6.1, dikelompokkan menurut wujud. Gas jauh di atas cairan dan padatan; di dalam setiap kelompok, atom ";DIPERBAIKI;Gambar 8.12;Digambar ulang
 Kotak inti;6.7;$$;DIPINDAH;8.7;
@@ -91,110 +91,110 @@ Gagasan;6.8;bertekanan 1 bar;DIPINDAH;8.8;
 Gagasan;6.8;hanya;DIPINDAH;8.8;
 Gagasan;6.8;energi bebas Gibbs;DIPERBAIKI;Menuju bab berikutnya;Nama besarannya ditunda ke Bab 9
 Persamaan;6.10;di subbab 6.8;DIPINDAH;Persamaan (8.13);
-Contoh;6.17;Sintesis amonia pada suhu kamar;DIPERBAIKI;Contoh 8.30;Data CODATA
-Contoh;6.18;Pada suhu berapa batu kapur terurai?;DIPERBAIKI;Contoh 8.31;Data CODATA dan NBS
+Contoh;6.17;Sintesis amonia pada suhu kamar;DIPERBAIKI;Contoh 8.54;Data CODATA
+Contoh;6.18;Pada suhu berapa batu kapur terurai?;DIPERBAIKI;Contoh 8.56;Data CODATA dan NBS
 Contoh;6.19;Es di hari yang hangat;DIGABUNG;8.8, Soal es +10 °C;Dipakai sebagai pasangan soal dengan koreksi kapasitas kalor
-Contoh;6.20;Mengapa air tidak mendidih pada 25 °C;DIPERBAIKI;Contoh 8.32;Diperluas ke dua tekanan uap
+Contoh;6.20;Mengapa air tidak mendidih pada 25 °C;DIPERBAIKI;Contoh 8.57;Diperluas ke dua tekanan uap
 Kuis cepat;6.8;Suatu reaksi eksoterm mengurangi jumlah mol gas. Apakah ia lebih mungkin spontan pada suhu rendah atau tinggi?;DIPERBAIKI;Kuis cepat 8.8;Situasi diubah supaya tidak mengulang contoh
-Gambar;6.7;Pembekuan air pada 1 bar. Kiri: perubahan entropi sistem dan lingkungan. Kanan: jumlahnya, yaitu entropi total, positif di bawah 273 K (pemb;DIPERBAIKI;Gambar 8.13;Digambar ulang
+Gambar;6.7;Pembekuan air pada 1 bar. Kiri: perubahan entropi sistem dan lingkungan. Kanan: jumlahnya, yaitu entropi total, positif di bawah 273 K (pemb;DIPERBAIKI;Gambar 8.23;Digambar ulang
 Kotak awas;6.8;**Jangan lupa satuan.** Δ*H* biasanya ditabelkan dalam kJ mol⁻¹, sedangkan Δ*S* dalam J K⁻¹ mol⁻¹. Kesalahan paling sering dalam memakai (6.;DIPINDAH;8.8;
 Tabel;6.8;| $\Delta_\text{r}H$ | $\Delta_\text{r}S$ | Spontan? |;DIPINDAH;8.8;
-Pertanyaan;1;Mengapa entropi gas ideal bertambah bila suhunya naik? Jelaskan dengan gambaran molekul.;DIPINDAH;Pertanyaan 3;
-Pertanyaan;2;Tunjukkan bahwa (6.1) memberi Δ*S* = 0 untuk proses adiabatik reversibel, tetapi tidak untuk ekspansi bebas.;DIPINDAH;Pertanyaan 4;
-Pertanyaan;3;Mengapa kenaikan tekanan pada suhu tetap menurunkan entropi gas?;DIPINDAH;Pertanyaan 5;
-Pertanyaan;4;Mengapa entropi pencampuran selalu positif?;DIPINDAH;Pertanyaan 6;
-Pertanyaan;5;Apa isi paradoks Gibbs dan bagaimana penyelesaiannya?;DIPINDAH;Pertanyaan 7;
-Pertanyaan;6;Mengapa pencampuran gas ideal selalu spontan walaupun tidak ada kalor yang dilepas atau diserap?;DIPINDAH;Pertanyaan 6;
-Pertanyaan;7;Jelaskan strategi menghitung Δ*S* untuk proses tak reversibel seperti pembekuan air lewat dingin.;DIPINDAH;Pertanyaan 11;
-Pertanyaan;8;Mengapa titik leleh adalah suhu ketika $\Delta S_\text{total}$ untuk peleburan sama dengan nol?;DIPINDAH;Pertanyaan 12;
-Pertanyaan;9;"Apa yang dikatakan aturan Trouton tentang perubahan ""banyaknya cara"" ketika cairan menjadi gas, dan mengapa nilainya hampir sama untuk banya";DIPINDAH;Pertanyaan 13;
-Pertanyaan;10;Mengapa entropi dapat mempunyai nilai mutlak, sedangkan energi dalam dan entalpi tidak?;DIPINDAH;Pertanyaan 14;
-Pertanyaan;11;Mengapa hukum *T*³ Debye diperlukan dalam pengukuran entropi mutlak?;DIPINDAH;Pertanyaan 15;
-Pertanyaan;12;Mengapa sumbangan terbesar pada entropi suatu gas pada suhu kamar biasanya berasal dari penguapan?;DIPINDAH;Pertanyaan 16;
-Pertanyaan;13;Apa yang dimaksud kristal sempurna dalam hukum ketiga, dan mengapa kaca atau es biasa tidak memenuhinya?;DIPINDAH;Pertanyaan 17;
-Pertanyaan;14;Mengapa entropi standar unsur tidak nol, padahal entalpi pembentukan standarnya nol?;DIPINDAH;Pertanyaan 18;
-Pertanyaan;15;Jelaskan mengapa entropi molar standar Ar lebih besar daripada He.;DIPINDAH;Pertanyaan 19;
-Pertanyaan;16;Mengapa perubahan jumlah mol gas biasanya menentukan tanda entropi reaksi?;DIPINDAH;Pertanyaan 20;
-Pertanyaan;17;Mengapa reaksi yang menghasilkan lebih banyak mol gas hampir selalu mempunyai Δ$_\text{r}$*S*° positif?;DIPINDAH;Pertanyaan 20;
-Pertanyaan;18;Jelaskan keempat kombinasi tanda Δ*H* dan Δ*S* serta akibatnya pada spontanitas.;DIPINDAH;Pertanyaan 21;
-Pertanyaan;19;Mengapa reaksi yang spontan pada suhu kamar, seperti sintesis amonia, tetap memerlukan katalis?;DIPINDAH;Pertanyaan 22;
-Pertanyaan;20;Reaksi eksoterm menaikkan entropi lingkungan. Mengapa kenaikan itu lebih besar bila lingkungannya dingin?;DIPINDAH;Pertanyaan 23;
-Soal;S1;Dua mol neon dipanaskan dari 300 K ke 450 K pada volume tetap. Hitung Δ*S*.;DIPINDAH;Soal 11;
+Pertanyaan;1;Mengapa entropi gas ideal bertambah bila suhunya naik? Jelaskan dengan gambaran molekul.;DIPINDAH;Pertanyaan 4;
+Pertanyaan;2;Tunjukkan bahwa (6.1) memberi Δ*S* = 0 untuk proses adiabatik reversibel, tetapi tidak untuk ekspansi bebas.;DIPINDAH;Pertanyaan 5;
+Pertanyaan;3;Mengapa kenaikan tekanan pada suhu tetap menurunkan entropi gas?;DIPINDAH;Pertanyaan 6;
+Pertanyaan;4;Mengapa entropi pencampuran selalu positif?;DIPINDAH;Pertanyaan 8;
+Pertanyaan;5;Apa isi paradoks Gibbs dan bagaimana penyelesaiannya?;DIPINDAH;Pertanyaan 9;
+Pertanyaan;6;Mengapa pencampuran gas ideal selalu spontan walaupun tidak ada kalor yang dilepas atau diserap?;DIPINDAH;Pertanyaan 8;
+Pertanyaan;7;Jelaskan strategi menghitung Δ*S* untuk proses tak reversibel seperti pembekuan air lewat dingin.;DIPINDAH;Pertanyaan 15;
+Pertanyaan;8;Mengapa titik leleh adalah suhu ketika $\Delta S_\text{total}$ untuk peleburan sama dengan nol?;DIPINDAH;Pertanyaan 16;
+Pertanyaan;9;"Apa yang dikatakan aturan Trouton tentang perubahan ""banyaknya cara"" ketika cairan menjadi gas, dan mengapa nilainya hampir sama untuk banya";DIPINDAH;Pertanyaan 17;
+Pertanyaan;10;Mengapa entropi dapat mempunyai nilai mutlak, sedangkan energi dalam dan entalpi tidak?;DIPINDAH;Pertanyaan 19;
+Pertanyaan;11;Mengapa hukum *T*³ Debye diperlukan dalam pengukuran entropi mutlak?;DIPINDAH;Pertanyaan 20;
+Pertanyaan;12;Mengapa sumbangan terbesar pada entropi suatu gas pada suhu kamar biasanya berasal dari penguapan?;DIPINDAH;Pertanyaan 21;
+Pertanyaan;13;Apa yang dimaksud kristal sempurna dalam hukum ketiga, dan mengapa kaca atau es biasa tidak memenuhinya?;DIPINDAH;Pertanyaan 22;
+Pertanyaan;14;Mengapa entropi standar unsur tidak nol, padahal entalpi pembentukan standarnya nol?;DIPINDAH;Pertanyaan 24;
+Pertanyaan;15;Jelaskan mengapa entropi molar standar Ar lebih besar daripada He.;DIPINDAH;Pertanyaan 25;
+Pertanyaan;16;Mengapa perubahan jumlah mol gas biasanya menentukan tanda entropi reaksi?;DIPINDAH;Pertanyaan 26;
+Pertanyaan;17;Mengapa reaksi yang menghasilkan lebih banyak mol gas hampir selalu mempunyai Δ$_\text{r}$*S*° positif?;DIPINDAH;Pertanyaan 26;
+Pertanyaan;18;Jelaskan keempat kombinasi tanda Δ*H* dan Δ*S* serta akibatnya pada spontanitas.;DIPINDAH;Pertanyaan 28;
+Pertanyaan;19;Mengapa reaksi yang spontan pada suhu kamar, seperti sintesis amonia, tetap memerlukan katalis?;DIPINDAH;Pertanyaan 29;
+Pertanyaan;20;Reaksi eksoterm menaikkan entropi lingkungan. Mengapa kenaikan itu lebih besar bila lingkungannya dingin?;DIPINDAH;Pertanyaan 30;
+Soal;S1;Dua mol neon dipanaskan dari 300 K ke 450 K pada volume tetap. Hitung Δ*S*.;DIPINDAH;Soal 13;
 Soal;S2;Satu mol N₂ memuai secara isotermal dari 1,00 L ke 5,00 L. Hitung Δ*S*.;DIPINDAH;Soal 2;
 Soal;S3;Berapa Δ*S* gas pada ekspansi adiabatik reversibel, dan mengapa?;DIPINDAH;Soal 3;
 Soal;S4;"Satu mol helium dibawa dari (300 K; 20,0 L) ke (150 K; 40,0 L). Hitung Δ*S*.";DIPINDAH;Soal 12;
-Soal;S5;Tunjukkan dari (6.1) bahwa syarat Δ*S* = 0 menghasilkan $TV^{\gamma - 1} = \text{tetap}$.;DIPINDAH;Soal 13;
-Soal;S6;Dua mol CO₂ memuai secara isotermal dari 0,200 L ke 2,00 L. Hitung Δ*S* menurut van der Waals ($b = 0{,}042\,67$ L mol⁻¹, per mol) dan gas i;DIPERBAIKI;Soal 21;Kunci lama van der Waals 21,0 keliru. Nilai yang benar 23,4 J K⁻¹ mol⁻¹.
-Soal;S7;Hitung Δ*S* untuk 1,00 mol argon yang dipanaskan dari 300 K ke 600 K pada volume tetap, lalu bila sekaligus volumenya menjadi dua kali.;DIPINDAH;Soal 14;
-Soal;S8;Mengapa Δ*S* untuk pemanasan pada volume tetap memakai $C_V$, sedangkan pada tekanan tetap memakai $C_p$?;DIPERBAIKI;Pertanyaan 5;
+Soal;S5;Tunjukkan dari (6.1) bahwa syarat Δ*S* = 0 menghasilkan $TV^{\gamma - 1} = \text{tetap}$.;DIPINDAH;Soal 15;
+Soal;S6;Dua mol CO₂ memuai secara isotermal dari 0,200 L ke 2,00 L. Hitung Δ*S* menurut van der Waals ($b = 0{,}042\,67$ L mol⁻¹, per mol) dan gas i;DIPERBAIKI;Soal 23;Kunci lama van der Waals 21,0 keliru. Nilai yang benar 23,4 J K⁻¹ mol⁻¹.
+Soal;S7;Hitung Δ*S* untuk 1,00 mol argon yang dipanaskan dari 300 K ke 600 K pada volume tetap, lalu bila sekaligus volumenya menjadi dua kali.;DIPINDAH;Soal 16;
+Soal;S8;Mengapa Δ*S* untuk pemanasan pada volume tetap memakai $C_V$, sedangkan pada tekanan tetap memakai $C_p$?;DIPERBAIKI;Pertanyaan 6;
 Soal;S9;Untuk gas ideal, mengapa suku volume dalam *dS* hanya bergantung pada *V*, tidak pada *T*?;DIPERBAIKI;8.2, kotak Lebih dalam;Dijawab dalam uraian suku volume
-Soal;S10;Satu mol O₂ ($C_{p,\text{m}} = 29{,}36$ J K⁻¹ mol⁻¹) dipanaskan dari 298 K ke 500 K pada tekanan tetap. Hitung Δ*S*.;DIPINDAH;Soal 15;
-Soal;S11;Dua mol gas ideal dimampatkan secara isotermal dari 1,00 bar ke 5,00 bar. Hitung Δ*S*.;DIPINDAH;Soal 16;
-Soal;S12;Sebanyak 500 g tembaga ($c_s = 0{,}385$ J K⁻¹ g⁻¹) dipanaskan dari 20 °C ke 100 °C. Hitung Δ*S*.;DIPINDAH;Soal 17;
-Soal;S13;Satu mol CO₂ ($C_{p,\text{m}} = 37{,}11$ J K⁻¹ mol⁻¹) dibawa dari 25 °C dan 1,00 bar ke 150 °C dan 5,00 bar. Hitung Δ*S*.;DIPINDAH;Soal 18;
-Soal;S14;Mengapa suku suhu dalam (6.2) memakai $C_p$, sedangkan dalam (6.1) memakai $C_V$?;DIPERBAIKI;Pertanyaan 5;
-Soal;S15;Berapa kalor minimum yang dibuang per mol bila udara dimampatkan secara isotermal pada 25 °C dari 1 bar ke 200 bar?;DIGABUNG;Contoh 8.6 dan Soal 24;
-Soal;S16;Hitung Δ*S* untuk 1 mol N₂ yang dipanaskan dari 300 K ke 500 K pada tekanan tetap, dan untuk pemampatan isotermal 1 mol gas ideal dari 1 bar;DIGABUNG;Soal 15 dan 16;
-Soal;S17;Hitung Δ*S* untuk 2,00 mol O₂ dari 25 °C dan 1,00 bar ke 100 °C dan 5,00 bar.;DIPINDAH;Soal 19;
-Soal;S18;Mengapa entropi gas turun ketika dimampatkan pada suhu tetap? Jelaskan dari sudut molekul.;DIPERBAIKI;Pertanyaan 5;
-Soal;S19;Hitung entropi pencampuran 2,00 mol N₂ dan 1,00 mol O₂ pada suhu dan tekanan tetap.;DIPERBAIKI;Soal 25;
-Soal;S20;Hitung entropi pencampuran per mol campuran biner dengan $x_A = 0{,}10$.;DIPINDAH;Soal 26;
-Soal;S21;Berapa kerja minimum pada 298 K untuk memisahkan 2,00 mol campuran ekuimolar dua gas ideal menjadi gas-gas murni?;DIPINDAH;Soal 27;
-Soal;S22;Jelaskan mengapa membuka sekat di antara dua bagian berisi gas nitrogen yang sama tidak menaikkan entropi.;DIGABUNG;Pertanyaan 7 dan Soal 35;
-Soal;S23;@campurT [P] Satu mol He pada 300 K dan satu mol Ar pada 400 K berada dalam dua bagian wadah kaku yang volumenya sama, dipisahkan sekat, dan;DIPINDAH;Soal 32;
-Soal;S24;Satu mol He dalam *V* dan satu mol Ar dalam 3*V* dicampur pada suhu sama. Hitung Δ*S*.;DIPINDAH;Soal 30;
-Soal;S25;Hitung entropi pencampuran 3,00 mol gas yang terdiri atas tiga komponen dengan jumlah mol sama.;DIPINDAH;Soal 28;
-Soal;S26;Hitung Δ$_\text{mix}$*S* untuk 1 mol N₂ dan 1 mol O₂ pada suhu dan tekanan sama.;DIPINDAH;Soal 29;
-Soal;S27;Hitung Δ$_\text{mix}$*S* per mol udara (78% N₂, 21% O₂, 1% Ar).;DIPINDAH;Soal 31;
-Soal;S28;Hitung Δ$_\text{mix}$*S* untuk 2,00 mol He dan 3,00 mol Ar pada suhu dan tekanan sama.;DIPINDAH;Soal 29;
-Soal;S29;Mengapa mencampur dua bagian gas yang **sama** tidak menaikkan entropi (paradoks Gibbs)?;DIGABUNG;Pertanyaan 7 dan Soal 35;
-Soal;S30;Benzena meleleh pada 278,6 K dengan $\Delta_\text{fus}H = 9{,}87$ kJ mol⁻¹. Hitung $\Delta_\text{fus}S$.;DIPINDAH;Soal 46;
-Soal;S31;Mengapa rumus $\Delta H/T$ tidak dapat langsung dipakai untuk pembekuan air pada −10 °C?;DIPINDAH;Soal 47;
-Soal;S32;@benzen [P] Satu mol benzena lewat dingin membeku pada 268,6 K (10 K di bawah titik lelehnya). Dengan $C_{p,\text{m}}$(cair) = 136,1 dan $C_;DIPINDAH;Soal 48;
-Soal;S33;Hitung $\Delta S_\text{sistem}$ pembekuan 1 mol air lewat dingin pada −5 °C dengan data Contoh 6.9.;DIPERBAIKI;Soal 49;
-Soal;S34;@adiabeku [P] Satu mol air lewat dingin pada −10 °C berada di dalam termos yang terisolasi sempurna. Air itu diguncang dan sebagian membeku ;DIPINDAH;Soal 50;
-Soal;S35;Hitung Δ$_\text{vap}$*S* benzena (Δ$_\text{vap}$*H* = 30,72 kJ mol⁻¹, $T_\text{b}$ = 353,2 K). Apakah mengikuti aturan Trouton?;DIPINDAH;Soal 51;
-Soal;S36;Dengan aturan Trouton (85 J K⁻¹ mol⁻¹), perkirakan titik didih cairan dengan Δ$_\text{vap}$*H* = 29,8 kJ mol⁻¹.;DIPINDAH;Soal 52;
-Soal;S37;Etanol meleleh pada 159 K dengan Δ$_\text{fus}$*H* = 4,93 kJ mol⁻¹. Hitung Δ$_\text{fus}$*S*.;DIPINDAH;Soal 53;
-Soal;S38;Dari Gambar 6.3, mengapa metana menyimpang ke bawah dari aturan Trouton?;DIPERBAIKI;Soal 54;
-Soal;S39;Hitung Δ*S* untuk pemanasan 1 mol aluminium ($C_{p,\text{m}} = 24{,}35$ J K⁻¹ mol⁻¹) dari 298 K ke 600 K.;DIPINDAH;Soal 36;
-Soal;S40;Untuk N₂, $C_{p,\text{m}} = 28{,}58 + 3{,}77 \times 10^{-3}T - 0{,}50 \times 10^5/T^2$ J K⁻¹ mol⁻¹. Hitung Δ*S* untuk pemanasan 1 mol dari 2;DIPINDAH;Soal 38;
-Soal;S41;Jelaskan arti grafis persamaan (6.5).;DIGABUNG;Soal 40 dan Pertanyaan 9;
-Soal;S42;Hitung Δ*S* satu mol air dari cair 50 °C ke uap 150 °C pada 1 atm (data Contoh 6.12).;DIPERBAIKI;Soal 55;
+Soal;S10;Satu mol O₂ ($C_{p,\text{m}} = 29{,}36$ J K⁻¹ mol⁻¹) dipanaskan dari 298 K ke 500 K pada tekanan tetap. Hitung Δ*S*.;DIPINDAH;Soal 17;
+Soal;S11;Dua mol gas ideal dimampatkan secara isotermal dari 1,00 bar ke 5,00 bar. Hitung Δ*S*.;DIPINDAH;Soal 18;
+Soal;S12;Sebanyak 500 g tembaga ($c_s = 0{,}385$ J K⁻¹ g⁻¹) dipanaskan dari 20 °C ke 100 °C. Hitung Δ*S*.;DIPINDAH;Soal 19;
+Soal;S13;Satu mol CO₂ ($C_{p,\text{m}} = 37{,}11$ J K⁻¹ mol⁻¹) dibawa dari 25 °C dan 1,00 bar ke 150 °C dan 5,00 bar. Hitung Δ*S*.;DIPINDAH;Soal 20;
+Soal;S14;Mengapa suku suhu dalam (6.2) memakai $C_p$, sedangkan dalam (6.1) memakai $C_V$?;DIPERBAIKI;Pertanyaan 6;
+Soal;S15;Berapa kalor minimum yang dibuang per mol bila udara dimampatkan secara isotermal pada 25 °C dari 1 bar ke 200 bar?;DIGABUNG;Contoh 8.7 dan Soal 26;
+Soal;S16;Hitung Δ*S* untuk 1 mol N₂ yang dipanaskan dari 300 K ke 500 K pada tekanan tetap, dan untuk pemampatan isotermal 1 mol gas ideal dari 1 bar;DIGABUNG;Soal 17 dan 18;
+Soal;S17;Hitung Δ*S* untuk 2,00 mol O₂ dari 25 °C dan 1,00 bar ke 100 °C dan 5,00 bar.;DIPINDAH;Soal 21;
+Soal;S18;Mengapa entropi gas turun ketika dimampatkan pada suhu tetap? Jelaskan dari sudut molekul.;DIPERBAIKI;Pertanyaan 6;
+Soal;S19;Hitung entropi pencampuran 2,00 mol N₂ dan 1,00 mol O₂ pada suhu dan tekanan tetap.;DIPERBAIKI;Soal 30;
+Soal;S20;Hitung entropi pencampuran per mol campuran biner dengan $x_A = 0{,}10$.;DIPINDAH;Soal 31;
+Soal;S21;Berapa kerja minimum pada 298 K untuk memisahkan 2,00 mol campuran ekuimolar dua gas ideal menjadi gas-gas murni?;DIPINDAH;Soal 32;
+Soal;S22;Jelaskan mengapa membuka sekat di antara dua bagian berisi gas nitrogen yang sama tidak menaikkan entropi.;DIGABUNG;Pertanyaan 9 dan Soal 40;
+Soal;S23;@campurT [P] Satu mol He pada 300 K dan satu mol Ar pada 400 K berada dalam dua bagian wadah kaku yang volumenya sama, dipisahkan sekat, dan;DIPINDAH;Soal 37;
+Soal;S24;Satu mol He dalam *V* dan satu mol Ar dalam 3*V* dicampur pada suhu sama. Hitung Δ*S*.;DIPINDAH;Soal 35;
+Soal;S25;Hitung entropi pencampuran 3,00 mol gas yang terdiri atas tiga komponen dengan jumlah mol sama.;DIPINDAH;Soal 33;
+Soal;S26;Hitung Δ$_\text{mix}$*S* untuk 1 mol N₂ dan 1 mol O₂ pada suhu dan tekanan sama.;DIPINDAH;Soal 34;
+Soal;S27;Hitung Δ$_\text{mix}$*S* per mol udara (78% N₂, 21% O₂, 1% Ar).;DIPINDAH;Soal 36;
+Soal;S28;Hitung Δ$_\text{mix}$*S* untuk 2,00 mol He dan 3,00 mol Ar pada suhu dan tekanan sama.;DIPINDAH;Soal 34;
+Soal;S29;Mengapa mencampur dua bagian gas yang **sama** tidak menaikkan entropi (paradoks Gibbs)?;DIGABUNG;Pertanyaan 9 dan Soal 40;
+Soal;S30;Benzena meleleh pada 278,6 K dengan $\Delta_\text{fus}H = 9{,}87$ kJ mol⁻¹. Hitung $\Delta_\text{fus}S$.;DIPINDAH;Soal 57;
+Soal;S31;Mengapa rumus $\Delta H/T$ tidak dapat langsung dipakai untuk pembekuan air pada −10 °C?;DIPINDAH;Soal 58;
+Soal;S32;@benzen [P] Satu mol benzena lewat dingin membeku pada 268,6 K (10 K di bawah titik lelehnya). Dengan $C_{p,\text{m}}$(cair) = 136,1 dan $C_;DIPINDAH;Soal 59;
+Soal;S33;Hitung $\Delta S_\text{sistem}$ pembekuan 1 mol air lewat dingin pada −5 °C dengan data Contoh 6.9.;DIPERBAIKI;Soal 60;
+Soal;S34;@adiabeku [P] Satu mol air lewat dingin pada −10 °C berada di dalam termos yang terisolasi sempurna. Air itu diguncang dan sebagian membeku ;DIPINDAH;Soal 61;
+Soal;S35;Hitung Δ$_\text{vap}$*S* benzena (Δ$_\text{vap}$*H* = 30,72 kJ mol⁻¹, $T_\text{b}$ = 353,2 K). Apakah mengikuti aturan Trouton?;DIPINDAH;Soal 62;
+Soal;S36;Dengan aturan Trouton (85 J K⁻¹ mol⁻¹), perkirakan titik didih cairan dengan Δ$_\text{vap}$*H* = 29,8 kJ mol⁻¹.;DIPINDAH;Soal 63;
+Soal;S37;Etanol meleleh pada 159 K dengan Δ$_\text{fus}$*H* = 4,93 kJ mol⁻¹. Hitung Δ$_\text{fus}$*S*.;DIPINDAH;Soal 64;
+Soal;S38;Dari Gambar 6.3, mengapa metana menyimpang ke bawah dari aturan Trouton?;DIPERBAIKI;Soal 65;
+Soal;S39;Hitung Δ*S* untuk pemanasan 1 mol aluminium ($C_{p,\text{m}} = 24{,}35$ J K⁻¹ mol⁻¹) dari 298 K ke 600 K.;DIPINDAH;Soal 44;
+Soal;S40;Untuk N₂, $C_{p,\text{m}} = 28{,}58 + 3{,}77 \times 10^{-3}T - 0{,}50 \times 10^5/T^2$ J K⁻¹ mol⁻¹. Hitung Δ*S* untuk pemanasan 1 mol dari 2;DIPINDAH;Soal 46;
+Soal;S41;Jelaskan arti grafis persamaan (6.5).;DIGABUNG;Soal 48 dan Pertanyaan 12;
+Soal;S42;Hitung Δ*S* satu mol air dari cair 50 °C ke uap 150 °C pada 1 atm (data Contoh 6.12).;DIPERBAIKI;Soal 66;
 Soal;S43;"@numerik [P] (Python) Kapasitas kalor suatu padatan terukur (J K⁻¹ mol⁻¹): 10 K 0,43; 20 K 3,1; 50 K 14,2; 100 K 21,5; 150 K 23,8; 200 K 24,";DIPINDAH;Soal 41;
-Soal;S44;Hitung Δ*S* untuk memanaskan 1,00 mol air cair dari 0 °C ke 100 °C.;DIPINDAH;Soal 39;
+Soal;S44;Hitung Δ*S* untuk memanaskan 1,00 mol air cair dari 0 °C ke 100 °C.;DIPINDAH;Soal 47;
 Soal;S45;"Hitung Δ*S* untuk mengubah 1,00 mol es −10 °C menjadi uap 110 °C ($C_p$: es 37,8; cair 75,3; uap 33,6 J K⁻¹ mol⁻¹).";DIPINDAH;Soal 56;
-Soal;S46;Untuk aluminium, $C_{p,\text{m}} = 20{,}67 + 0{,}012\,38\,T$ J K⁻¹ mol⁻¹. Hitung Δ*S* untuk memanaskan 1 mol dari 300 K ke 600 K.;DIPINDAH;Soal 37;
-Soal;S47;Dari Gambar 6.4, mengapa lompatan entropi pada titik didih jauh lebih besar daripada pada titik leleh?;DIGABUNG;Pertanyaan 16 dan Contoh 8.15;
-Soal;S48;Kapasitas kalor suatu padatan pada 5,0 K adalah 0,052 J K⁻¹ mol⁻¹. Taksir entropinya pada 5,0 K.;DIPINDAH;Soal 58;
+Soal;S46;Untuk aluminium, $C_{p,\text{m}} = 20{,}67 + 0{,}012\,38\,T$ J K⁻¹ mol⁻¹. Hitung Δ*S* untuk memanaskan 1 mol dari 300 K ke 600 K.;DIPINDAH;Soal 45;
+Soal;S47;Dari Gambar 6.4, mengapa lompatan entropi pada titik didih jauh lebih besar daripada pada titik leleh?;DIGABUNG;Pertanyaan 21 dan Contoh 8.26;
+Soal;S48;Kapasitas kalor suatu padatan pada 5,0 K adalah 0,052 J K⁻¹ mol⁻¹. Taksir entropinya pada 5,0 K.;DIPINDAH;Soal 72;
 Soal;S49;Nyatakan hukum ketiga termodinamika.;DIPERBAIKI;8.6, kotak inti;
 Soal;S50;"Hitung entropi molar zat X pada 298 K dari data: $C_p(20\ \text{K}) = 2{,}10$ J K⁻¹ mol⁻¹ (hukum *T*³ di bawah 20 K); sumbangan padatan 20–2";DIPINDAH;Soal 60;
-Soal;S51;Mengapa entropi kalorimetri CO lebih kecil daripada entropi sebenarnya?;DIPINDAH;Soal 61;
-Soal;S52;Mengapa kapasitas kalor semua zat menuju nol pada 0 K?;DIPERBAIKI;Soal 62;
-Soal;S53;@pauling [P] Turunkan entropi residu es dengan cara Pauling. Dalam es, setiap atom O dikelilingi empat atom H: dua dekat (ikatan kovalen) da;DIPINDAH;Soal 63;
-Soal;S54;Pada suhu sangat rendah $C_p \approx aT^3$ (hukum Debye). Tunjukkan bahwa $S(T) = C_p(T)/3$, lalu hitung *S* pada 10 K bila $C_p$ = 0,50 J K;DIPINDAH;Soal 59;
-Soal;S55;Mengapa hukum ketiga memungkinkan kita menulis entropi **mutlak**, padahal energi dalam dan entalpi hanya punya nilai relatif?;DIPERBAIKI;Pertanyaan 14;
-Soal;S56;Mengapa nol mutlak tidak dapat dicapai dalam jumlah langkah yang berhingga?;DIPINDAH;Soal 69;
-Soal;S57;Hitung $\Delta_\text{r}S^\circ$ untuk $2\text{H}_2(g) + \text{O}_2(g) \to 2\text{H}_2\text{O}(g)$.;DIPINDAH;Soal 77;
-Soal;S58;Hitung $\Delta_\text{r}S^\circ$ untuk $\text{C}(\text{grafit}) + \text{O}_2(g) \to \text{CO}_2(g)$. Mengapa hampir nol?;DIPINDAH;Soal 71;
+Soal;S51;Mengapa entropi kalorimetri CO lebih kecil daripada entropi sebenarnya?;DIPINDAH;Soal 75;
+Soal;S52;Mengapa kapasitas kalor semua zat menuju nol pada 0 K?;DIPERBAIKI;Soal 76;
+Soal;S53;@pauling [P] Turunkan entropi residu es dengan cara Pauling. Dalam es, setiap atom O dikelilingi empat atom H: dua dekat (ikatan kovalen) da;DIPINDAH;Soal 77;
+Soal;S54;Pada suhu sangat rendah $C_p \approx aT^3$ (hukum Debye). Tunjukkan bahwa $S(T) = C_p(T)/3$, lalu hitung *S* pada 10 K bila $C_p$ = 0,50 J K;DIPINDAH;Soal 73;
+Soal;S55;Mengapa hukum ketiga memungkinkan kita menulis entropi **mutlak**, padahal energi dalam dan entalpi hanya punya nilai relatif?;DIPERBAIKI;Pertanyaan 19;
+Soal;S56;Mengapa nol mutlak tidak dapat dicapai dalam jumlah langkah yang berhingga?;DIPINDAH;Soal 83;
+Soal;S57;Hitung $\Delta_\text{r}S^\circ$ untuk $2\text{H}_2(g) + \text{O}_2(g) \to 2\text{H}_2\text{O}(g)$.;DIPINDAH;Soal 96;
+Soal;S58;Hitung $\Delta_\text{r}S^\circ$ untuk $\text{C}(\text{grafit}) + \text{O}_2(g) \to \text{CO}_2(g)$. Mengapa hampir nol?;DIPINDAH;Soal 90;
 Soal;S59;"Tebak tanda $\Delta_\text{r}S^\circ$: (a) $\text{N}_2\text{O}_4(g) \to 2\text{NO}_2(g)$; (b) $\text{Ag}^+(aq) + \text{Cl}^-(aq) \to \text{Ag";DIPINDAH;Soal 72;
-Soal;S60;Hitung $\Delta_\text{r}S^\circ$ pembakaran metana ($S_\text{m}^\circ = 186{,}26$ J K⁻¹ mol⁻¹) dengan air cair.;DIPINDAH;Soal 73;
-Soal;S61;Urutkan menurut entropi molar standar dan jelaskan: H₂O(g), H₂O(l), C(intan), I₂(g), Fe(s).;DIPINDAH;Soal 74;
-Soal;S62;Mengapa entropi pelarutan MgCl₂ negatif, sedangkan NaCl positif?;DIPINDAH;Soal 76;
-Soal;S63;Hitung Δ$_\text{r}$*S*° untuk 2H₂(g) + O₂(g) → 2H₂O(l) dan N₂ + 3H₂ → 2NH₃.;DIPINDAH;Soal 77;
-Soal;S64;Hitung Δ$_\text{r}$*S*° untuk CaCO₃(s) → CaO(s) + CO₂(g) dan I₂(s) → I₂(g).;DIPINDAH;Soal 77;
-Soal;S65;Hitung Δ*S*° untuk C(grafit) → C(intan) dan jelaskan tandanya.;DIPINDAH;Soal 78;
-Soal;S66;Tanpa tabel, ramalkan tanda Δ*S*° untuk (a) 2SO₂ + O₂ → 2SO₃, (b) NH₄Cl(s) → NH₃(g) + HCl(g), (c) H₂(g) + Cl₂(g) → 2HCl(g).;DIPERBAIKI;Soal 72;
-Soal;S67;Hitung $\Delta S_\text{total}$ untuk pembentukan air cair dari H₂ dan O₂ pada 298 K ($\Delta_\text{r}H^\circ = -285{,}83$ kJ mol⁻¹, $\Delta_;DIPINDAH;Soal 81;
-Soal;S68;Reaksi endoterm dengan $\Delta_\text{r}S > 0$: spontan pada suhu rendah atau tinggi?;DIPINDAH;Soal 82;
-Soal;S69;Dengan $\Delta_\text{sub}H^\circ = 62{,}44$ kJ mol⁻¹ dan Tabel 6.1, taksir suhu ketika sublimasi iodin menjadi spontan dalam keadaan standar;DIPERBAIKI;Soal 83;
-Soal;S70;Di atas suhu berapa sintesis amonia dalam keadaan standar berhenti spontan (Δ*H* dan Δ*S* dianggap tetap)?;DIGABUNG;Contoh 8.30 dan Soal 84;
-Soal;S71;@tanur [P] Dalam tanur tinggi, $\text{Fe}_2\text{O}_3(s) + 3\text{C}(s) \to 2\text{Fe}(s) + 3\text{CO}(g)$. Dengan $\Delta_\text{f}H^\circ$ ;DIPERBAIKI;Soal 85;
-Soal;S72;Taksir titik didih normal air dari $\Delta_\text{vap}H^\circ$ dan $\Delta_\text{vap}S^\circ$ pada 298 K. Mengapa tidak tepat 373 K?;DIPINDAH;Soal 86;
-Soal;S73;Mengapa air tetap menguap dari gelas terbuka pada 25 °C, walaupun $\Delta S_\text{total}$ penguapan standar negatif?;DIGABUNG;Contoh 8.32;
-Soal;S74;Untuk sintesis amonia pada 298 K (Δ*H*° = −92,22 kJ), hitung Δ*S* lingkungan dan Δ*S* total.;DIPINDAH;Soal 84;
-Soal;S75;@kalsinasi [P] Untuk CaCO₃ → CaO + CO₂ (Δ*H*° = +178,3 kJ), hitung Δ*S* total pada 298 K, lalu perkirakan suhu terendah tempat penguraian sp;DIGABUNG;Contoh 8.31 dan Soal 88;Soal diganti dengan tekanan CO₂ 0,10 bar
-Soal;S76;Hitung Δ*S* sistem, lingkungan, dan total untuk penguapan 1 mol air pada 25 °C dan 1 bar (Δ$_\text{vap}$*H* = 44,01 kJ mol⁻¹). Mengapa air t;DIGABUNG;Contoh 8.32;
+Soal;S60;Hitung $\Delta_\text{r}S^\circ$ pembakaran metana ($S_\text{m}^\circ = 186{,}26$ J K⁻¹ mol⁻¹) dengan air cair.;DIPINDAH;Soal 92;
+Soal;S61;Urutkan menurut entropi molar standar dan jelaskan: H₂O(g), H₂O(l), C(intan), I₂(g), Fe(s).;DIPINDAH;Soal 93;
+Soal;S62;Mengapa entropi pelarutan MgCl₂ negatif, sedangkan NaCl positif?;DIPINDAH;Soal 95;
+Soal;S63;Hitung Δ$_\text{r}$*S*° untuk 2H₂(g) + O₂(g) → 2H₂O(l) dan N₂ + 3H₂ → 2NH₃.;DIPINDAH;Soal 96;
+Soal;S64;Hitung Δ$_\text{r}$*S*° untuk CaCO₃(s) → CaO(s) + CO₂(g) dan I₂(s) → I₂(g).;DIPINDAH;Soal 96;
+Soal;S65;Hitung Δ*S*° untuk C(grafit) → C(intan) dan jelaskan tandanya.;DIPINDAH;Soal 97;
+Soal;S66;Tanpa tabel, ramalkan tanda Δ*S*° untuk (a) 2SO₂ + O₂ → 2SO₃, (b) NH₄Cl(s) → NH₃(g) + HCl(g), (c) H₂(g) + Cl₂(g) → 2HCl(g).;DIPERBAIKI;Soal 91;
+Soal;S67;Hitung $\Delta S_\text{total}$ untuk pembentukan air cair dari H₂ dan O₂ pada 298 K ($\Delta_\text{r}H^\circ = -285{,}83$ kJ mol⁻¹, $\Delta_;DIPINDAH;Soal 104;
+Soal;S68;Reaksi endoterm dengan $\Delta_\text{r}S > 0$: spontan pada suhu rendah atau tinggi?;DIPINDAH;Soal 105;
+Soal;S69;Dengan $\Delta_\text{sub}H^\circ = 62{,}44$ kJ mol⁻¹ dan Tabel 6.1, taksir suhu ketika sublimasi iodin menjadi spontan dalam keadaan standar;DIPERBAIKI;Soal 106;
+Soal;S70;Di atas suhu berapa sintesis amonia dalam keadaan standar berhenti spontan (Δ*H* dan Δ*S* dianggap tetap)?;DIGABUNG;Contoh 8.54 dan Soal 107;
+Soal;S71;@tanur [P] Dalam tanur tinggi, $\text{Fe}_2\text{O}_3(s) + 3\text{C}(s) \to 2\text{Fe}(s) + 3\text{CO}(g)$. Dengan $\Delta_\text{f}H^\circ$ ;DIPERBAIKI;Soal 108;
+Soal;S72;Taksir titik didih normal air dari $\Delta_\text{vap}H^\circ$ dan $\Delta_\text{vap}S^\circ$ pada 298 K. Mengapa tidak tepat 373 K?;DIPINDAH;Soal 109;
+Soal;S73;Mengapa air tetap menguap dari gelas terbuka pada 25 °C, walaupun $\Delta S_\text{total}$ penguapan standar negatif?;DIGABUNG;Contoh 8.57;
+Soal;S74;Untuk sintesis amonia pada 298 K (Δ*H*° = −92,22 kJ), hitung Δ*S* lingkungan dan Δ*S* total.;DIPINDAH;Soal 107;
+Soal;S75;@kalsinasi [P] Untuk CaCO₃ → CaO + CO₂ (Δ*H*° = +178,3 kJ), hitung Δ*S* total pada 298 K, lalu perkirakan suhu terendah tempat penguraian sp;DIGABUNG;Contoh 8.56 dan Soal 111;Soal diganti dengan tekanan CO₂ 0,10 bar
+Soal;S76;Hitung Δ*S* sistem, lingkungan, dan total untuk penguapan 1 mol air pada 25 °C dan 1 bar (Δ$_\text{vap}$*H* = 44,01 kJ mol⁻¹). Mengapa air t;DIGABUNG;Contoh 8.57;
 Pembahasan;campurT;;DIPERBAIKI;Pembahasan soal terpilih;campurT
 Pembahasan;benzen;;DIPERBAIKI;Pembahasan soal terpilih;benzen
 Pembahasan;adiabeku;;DIPERBAIKI;Pembahasan soal terpilih;adiabeku

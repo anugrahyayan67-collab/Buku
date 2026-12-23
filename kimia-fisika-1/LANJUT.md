@@ -13,7 +13,7 @@ Baca catatan serah untuk nomor bab yang diminta. Pada cabang kerja, catatan terb
 | 5–6 | Akun 1 | BELUM | Sambungkan tanda kerja ke kalorimetri. |
 | 7 | Claude | SELESAI DITULIS · 9 subbab, 56 contoh, 21 gambar, 116 soal | Uji mandiri 23 Desember 2026. Tutup data di sumber/bab07.md. |
 | 9 | Claude | SELESAI DITULIS · 9 subbab, 57 contoh, 22 gambar, 123 soal | Uji mandiri 23 Desember 2026. Telaah independen dan data yang ditandai di sumber/bab09.md. |
-| 8 | Claude | SELESAI DITULIS · 8 subbab, 33 contoh, 13 gambar, 92 soal | Uji mandiri 23 Desember 2026. Sudah tersambung dengan Bab 7 dan 9. |
+| 8 | Claude | SELESAI DITULIS · 8 subbab, 59 contoh, 23 gambar, 119 soal | Uji mandiri 23 Desember 2026. Sudah tersambung dengan Bab 7 dan 9. |
 | 10 | Claude | TINJAU · 8 subbab, 25 contoh, 12 gambar, 87 soal | Tutup data yang ditandai di sumber/bab10.md. Cek rujukan 9 dan 18. |
 | 11 | Claude | TINJAU · 9 subbab, 27 contoh, 14 gambar, 93 soal | Telaah independen. Tutup data di sumber/bab11.md. |
 | 12 | Claude | BELUM | Mulai dari tekanan uap di atas larutan, sambungan Bab 11. |

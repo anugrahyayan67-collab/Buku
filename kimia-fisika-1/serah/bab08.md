@@ -7,3 +7,4 @@
 - Bab 9 dapat mulai dari akhir 8.8. $\Delta H - T\Delta S$ untuk pembentukan air sudah dihitung, −237,1 kJ mol⁻¹, tanpa menyebut nama energi Gibbs di dalam uraian intinya.
 - Data amonia dan batu kapur memakai CODATA. Bab 6, 9, 15 dan Lampiran C perlu mengikuti.
 - Yang masih terbuka: telaah independen, artikel asli Giauque–Clayton dan Eastman–McGavock, sumber γ tembaga.
+- Contoh 8.10 (piston) memperkenalkan entropi total terbesar sebagai syarat kesetimbangan. Contoh 8.55 menghitung pengaruh tekanan pada amonia dan dapat dirujuk Bab 15. Contoh 8.46 menunggu penurunan di 17.5.

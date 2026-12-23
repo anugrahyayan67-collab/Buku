@@ -14,7 +14,7 @@ Diperiksa 23 Desember 2026. "Dibuka" berarti halamannya benar-benar dibaca pada 
 | 7.8, penukar kalor dan kaki burung air | Pengetahuan umum | Belum dicatat sumbernya. Tidak ada angka yang dipakai. |
 | Contoh 7.25 dan 7.27, suhu pipa serta COP 3,2 dan 3,5 | Angka contoh | Dipilih supaya wajar. Bukan data alat tertentu. |
 | Soal 61, peleburan natrium | Naskah lama | Belum dibandingkan dengan sumber primer. |
-| Entalpi pembekuan air pada −10 °C, 5,634 kJ mol⁻¹, dan −20,60 J K⁻¹ mol⁻¹ | Dihitung pada Contoh 8.16 | Kedua bab memakai angka yang sama. |
+| Entalpi pembekuan air pada −10 °C, 5,634 kJ mol⁻¹, dan −20,60 J K⁻¹ mol⁻¹ | Dihitung pada Contoh 8.27 | Kedua bab memakai angka yang sama. |
 | Contoh 7.3 dan 7.33, tekanan uap jenuh serta kalor dan entropi air pada 160 bar | Persamaan keadaan air di pustaka CoolProp | Dihitung di alat/hitung_bab07.py. |
 | Contoh 7.7, 7.8, 7.41, dan 7.45 | Angka contoh | Dipilih supaya wajar. Bukan data alat tertentu. |
 | Contoh 7.10, burung minum | Pengetahuan umum | Beda suhu 3 K adalah pengandaian. Sumbernya belum dicatat. |

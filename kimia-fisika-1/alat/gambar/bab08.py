@@ -125,5 +125,56 @@ def beku_total():
     d=H/T-s;ax[1].plot(T,d,color=k,lw=2.3);ax[1].axhline(0,color=k,lw=.9);ax[1].fill_between(T,0,d,where=d>=0,color=r,alpha=.3,lw=0);ax[1].fill_between(T,0,d,where=d<0,color=t,alpha=.25,lw=0);ax[1].text(262,1.35,'membeku',color=r,weight='bold',ha='left');ax[1].text(283,-1.35,'mencair',color=t,weight='bold',ha='center');ax[1].set(ylabel='Δ$S$ total (J K$^{-1}$ mol$^{-1}$)',xlabel='Suhu (K)',ylim=(-1.9,2.1))
     for a in ax:a.axvline(273.15,color=k,lw=.9,ls=':');a.set_xticks([253.15,263.15,273.15,283.15,293.15])
     ax[0].set_ylim(20.2,24.2);save(fig,'beku-total')
-F=dict(dua_catatan=dua_catatan,dua_urutan=dua_urutan,gas_tv=gas_tv,campur=campur,identik=identik,dua_luas=dua_luas,tangga_air=tangga_air,jalan_beku=jalan_beku,trouton=trouton,tangga_nitrogen=tangga_nitrogen,menuju_nol=menuju_nol,tabel_entropi=tabel_entropi,beku_total=beku_total)
+def langkah():
+    fig,a=start(1,3.1,5.4);n=np.array([1,2,3,4,6,10,20,50,100]);y=R*np.log(2)-R*n*(1-2**(-1/n));a.loglog(n,y,'-o',color=r,lw=1.8,ms=6)
+    for q,l in ((1,'1,61'),(10,'0,20'),(100,'0,02')):a.annotate(l,(q,R*np.log(2)-R*q*(1-2**(-1/q))),xytext=(7,5),textcoords='offset points',size=10.5)
+    a.xaxis.set_major_formatter(fmt);a.yaxis.set_major_formatter(fmt);a.set(xlabel='Banyaknya langkah',ylabel='Δ$S$ total (J K$^{-1}$)',xlim=(.8,190),ylim=(.012,3.2));save(fig,'langkah')
+def piston():
+    fig,a=start(1,3.2,5.8);V=np.linspace(3,26,300);S=lambda v:R*np.log(v/20)+3*R*np.log((40-v)/20);a.plot(V,S(V),color=r,lw=2.5);a.axhline(0,color=k,lw=.8)
+    a.plot([20,10],[0,S(10)],'o',color=k,ms=7,zorder=5);a.text(20.5,.35,'awal',size=10.5);a.text(10,S(10)+.45,'berhenti: 10,0 L, +4,35',ha='center',size=10.5,weight='bold');arr(a,(18.6,2.6),(14.3,4.45),t,cs='arc3,rad=.12')
+    a.axvline(10,color=k,lw=.8,ls=':');a.set(xlabel='Volume bagian kiri (L)',ylabel='Δ$S$ total (J K$^{-1}$)',xlim=(3,26),ylim=(-5,6));save(fig,'piston')
+def susun():
+    from math import lgamma
+    fig,a=start(1,3.0,5.2);n=np.unique(np.round(np.logspace(0,5,60)).astype(int));y=[(lgamma(2*i+1)-2*lgamma(i+1))/(2*i*np.log(2)) for i in n];a.semilogx(n,y,'-o',color=t,lw=1.6,ms=3.5);a.axhline(1,color=r,lw=1.3,ls='--')
+    a.set_xticks([1,10,100,1e3,1e4,1e5]);a.xaxis.set_major_formatter(FuncFormatter(lambda x,i:f'{int(x):,}'.replace(',',' ')));a.set(xlabel='Banyaknya atom setiap jenis, $N$',ylabel='ln $W$ / (2$N$ ln 2)',ylim=(.4,1.07));save(fig,'susun')
+def puncak():
+    fig,ax=start(2,3.1);T=np.linspace(.4,40,500);e=10.;C=R*(e/T)**2*np.exp(e/T)/(1+np.exp(e/T))**2
+    ax[0].plot(T,C,color=r,lw=2.4);ax[0].set(xlabel='Suhu (K)',ylabel='$C_\\mathrm{m}$ (J K$^{-1}$ mol$^{-1}$)',xlim=(0,40),ylim=(0,4.2))
+    ax[1].fill_between(T,0,C/T,color=o,alpha=.45,lw=0);ax[1].plot(T,C/T,color=r,lw=2.4);ax[1].text(14,.5,'luas = $R$ ln 2\n5,76 J K$^{-1}$ mol$^{-1}$',size=11,weight='bold');ax[1].set(xlabel='Suhu (K)',ylabel='$C_\\mathrm{m}$ / $T$ (J K$^{-2}$ mol$^{-1}$)',xlim=(0,40),ylim=(0,1.17));save(fig,'puncak')
+def lebur():
+    D=[('Natrium',7.0,0),('Timbal',7.9,0),('Tembaga',9.8,0),('Aluminium',11.5,0),('Argon',14.2,0),('Air',22.0,1),('Benzena',35.4,1),('Heksana',73.6,2),('Dekana',118.0,2)]
+    fig,a=start(1,3.3,6.6)
+    for i,(n,s,c) in enumerate(D):a.barh(i,s,color=[t,g,r][c],height=.66,hatch=['','','//'][c],ec='white',lw=0);a.text(s+1.2,i,koma(s,1),va='center',size=10)
+    a.set_yticks(range(len(D)));a.grid(axis='y',visible=False)
+    for y,s,c in ((2,'atom tunggal',t),(5.5,'molekul kaku','#b8661f')):a.text(52,y,s,color=c,weight='bold',va='center')
+    a.text(96,7,'rantai lentur',color=r,weight='bold',va='center')
+    a.set(xlim=(0,134),xlabel='Δ$_\\mathrm{fus}$$S$ (J K$^{-1}$ mol$^{-1}$)');a.yaxis.set_major_formatter(FuncFormatter(lambda x,i:D[int(round(x))][0] if 0<=round(x)<len(D) else ''));save(fig,'lebur')
+def logam():
+    fig,a=start(1,3.0,5.2);x=np.array([1,4,9,16]);a.plot([0,18],[.695,.695+.048*18],color=r,lw=2);a.plot(x,.695+.048*x,'o',color=k,ms=7,zorder=5);a.plot(0,.695,'o',mfc='white',mec=t,mew=2,ms=8,zorder=6,clip_on=False)
+    a.text(.6,.52,'γ = 0,695 (elektron)',color=t,weight='bold');a.text(10.3,1.05,'kemiringan $a$ = 0,048',color=r,weight='bold');a.set(xlabel='$T$$^2$ (K$^2$)',ylabel='$C_{p,\\mathrm{m}}$ / $T$ (mJ K$^{-2}$ mol$^{-1}$)',xlim=(0,18),ylim=(0,1.75));save(fig,'logam')
+def kaku():
+    def CD(T,th):
+        x=th/T;u=np.linspace(1e-6,min(x,60),1500);return 9*R/x**3*np.trapezoid(u**4*np.exp(-u)/(-np.expm1(-u))**2,u)
+    fig,a=start(1,3.3,6.3);T=np.linspace(1,298,300)
+    for th,c,n,xy,h_ in ((105,t,'timbal  64,8',(47,.46),'left'),(343,g,'tembaga  33,2',(72,.09),'left'),(2230,r,'intan  2,4',(200,.026),'left')):
+        y=np.array([CD(q,th)/q for q in T]);a.plot(T,y,color=c,lw=2.4);a.fill_between(T,0,y,color=c,alpha=.12,lw=0);a.text(*xy,n,color=c if c!=g else '#b8661f',weight='bold',ha=h_)
+    a.text(292,.55,'angka: entropi tabel pada 298 K\n(J K$^{-1}$ mol$^{-1}$)',ha='right',size=9.5);a.set(xlabel='Suhu (K)',ylabel='$C_\\mathrm{m}$ / $T$ (J K$^{-2}$ mol$^{-1}$)',xlim=(0,298),ylim=(0,.68));save(fig,'kaku')
+def kejar():
+    fig,a=start(1,3.2,5.8);f=lambda T:60-80*np.log(300/T);T=np.linspace(180,300,80);U=np.linspace(141.7,180,40)
+    a.plot(T,f(T),color=r,lw=2.5);a.plot(U,f(U),color=r,lw=1.7,ls='--');a.plot([0,180],[f(180)]*2,color=t,lw=2.5);a.plot([300,300],[0,60],color=k,lw=1.3,ls=':');a.plot([180,141.7,300],[f(180),0,60],'o',color=k,ms=6,zorder=5)
+    a.text(60,f(180)+2.2,'kaca, 19,1',color=t,weight='bold');a.text(228,48,'cairan',color=r,weight='bold',ha='right');a.text(136,2.2,'142 K',size=10.5,ha='right');a.text(296,20,'titik\nleleh',ha='right',size=10)
+    a.set(xlabel='Suhu (K)',ylabel='$S$ cairan − $S$ kristal (J K$^{-1}$ mol$^{-1}$)',xlim=(0,315),ylim=(0,66));save(fig,'kejar')
+def mulia():
+    fig,a=start(1,3.5,6.2);M=np.logspace(np.log10(1.7),np.log10(320),50);a.semilogx(M,126.153+1.5*R*np.log(M/4.0026),color=t,lw=2)
+    for n,m,s in (('He',4.003,126.15),('Ne',20.18,146.33),('Ar',39.95,154.85),('Kr',83.8,164.09),('Xe',131.29,169.69)):a.plot(m,s,'o',color=t,ms=7,zorder=5);a.text(m*1.05,s-9.5,n,color=t,weight='bold')
+    for n,m,s,dx,dy,ha in (('H₂',2.016,130.68,1.1,2,'left'),('CH₄',16.04,186.26,.92,1,'right'),('N₂',28.01,191.61,.92,2,'right'),('O₂',32.0,205.15,.92,2,'right'),('CO₂',44.01,213.79,1.1,0,'left'),('I₂',253.8,260.69,.9,-1,'right')):
+        b=126.153+1.5*R*np.log(m/4.0026);a.plot([m,m],[b,s],color=g,lw=1.5);a.plot(m,s,'s',color=r,ms=7,zorder=5);a.text(m*dx,s+dy,n,color=r,weight='bold',ha=ha)
+    a.set_xticks([2,5,10,20,50,100,200]);a.xaxis.set_major_formatter(fmt);a.xaxis.set_minor_formatter(FuncFormatter(lambda x,i:''));a.set(xlabel='Massa molar (g mol$^{-1}$)',ylabel='$S$°$_\\mathrm{m}$ (J K$^{-1}$ mol$^{-1}$)',xlim=(1.7,320),ylim=(100,275));save(fig,'mulia')
+def tekan():
+    fig,a=start(1,3.3,6.0);T=np.linspace(330,900,200);a.axvspan(650,900,color='#8a8a8a',alpha=.17,lw=0)
+    for p,c,ls in ((1,t,'-'),(10,g,'--'),(100,r,'-')):
+        S=-198.1+2*R*np.log(p);a.plot(T,S+91880/T,color=c,lw=2.4,ls=ls);x=91880/-S;a.plot(x,0,'o',color=k,ms=6,zorder=5);a.text(x+6,5,f'{x:.0f} K',size=10)
+        a.text(895,S+91880/895-7,f'{p} bar',ha='right',va='top',color=c if c!=g else '#b8661f',weight='bold')
+    a.axhline(0,color=k,lw=.9);a.set(xlabel='Suhu (K)',ylabel='Δ$S$ total (J K$^{-1}$ mol$^{-1}$)',xlim=(330,900),ylim=(-125,165));save(fig,'tekan')
+F=dict(dua_catatan=dua_catatan,dua_urutan=dua_urutan,gas_tv=gas_tv,campur=campur,identik=identik,dua_luas=dua_luas,tangga_air=tangga_air,jalan_beku=jalan_beku,trouton=trouton,tangga_nitrogen=tangga_nitrogen,menuju_nol=menuju_nol,tabel_entropi=tabel_entropi,beku_total=beku_total,langkah=langkah,piston=piston,susun=susun,puncak=puncak,lebur=lebur,logam=logam,kaku=kaku,kejar=kejar,mulia=mulia,tekan=tekan)
 for n in (sys.argv[1:] or F): F[n.replace('-','_')]()

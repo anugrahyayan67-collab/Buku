@@ -236,7 +236,7 @@ Es melebur dengan $\Delta H = 6\,010$ J mol⁻¹ dan $\Delta S = 22{,}00$ J K⁻
 | 273,15 | 6 010 | 6 010 | 0 | setimbang |
 | 283,15 | 6 010 | 6 230 | −220 | es melebur |
 
-**Memahami hasil.** Entalpi selalu menentang peleburan dan entropi selalu mendukungnya. Suhu menjadi pengali bagi pendukungnya. Pada 0 °C keduanya tepat seimbang, dan di sanalah titik lebur berada. Untuk hitungan yang lebih teliti, Δ*H* dan Δ*S* ikut berubah dengan suhu seperti pada Contoh 8.16, tetapi tandanya tidak berubah.
+**Memahami hasil.** Entalpi selalu menentang peleburan dan entropi selalu mendukungnya. Suhu menjadi pengali bagi pendukungnya. Pada 0 °C keduanya tepat seimbang, dan di sanalah titik lebur berada. Untuk hitungan yang lebih teliti, Δ*H* dan Δ*S* ikut berubah dengan suhu seperti pada Contoh 8.27, tetapi tandanya tidak berubah.
 :::
 
 ![Gambar 9.3 Peleburan es pada 1 bar. Garis datar adalah Δ*H* dan garis miring adalah *T*Δ*S*. Jarak tegak di antara keduanya adalah Δ*G*, yang berganti tanda pada 0 °C. Sumbu tegak tidak dimulai dari nol.](fig/es.png){width=78%}

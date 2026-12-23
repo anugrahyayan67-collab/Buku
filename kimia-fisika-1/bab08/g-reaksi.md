@@ -20,9 +20,47 @@ Angka yang ditabelkan disebut **entropi molar standar**, $S_\text{m}^\circ$, yai
 
 Tabel 8.1 Entropi molar standar pada 298,15 K dalam J K⁻¹ mol⁻¹.
 
-![Gambar 8.12 Isi Tabel 8.1 dalam bentuk batang. Bandingkan dahulu kelompok padat dan cair dengan kelompok gas. Setelah itu carilah pasangan zat yang sama dalam dua wujud, yaitu air dan iodin.](fig/tabel-entropi.png){width=92%}
+![Gambar 8.20 Isi Tabel 8.1 dalam bentuk batang. Bandingkan dahulu kelompok padat dan cair dengan kelompok gas. Setelah itu carilah pasangan zat yang sama dalam dua wujud, yaitu air dan iodin.](fig/tabel-entropi.png){width=92%}
 
 Urutan di dalam tabel itu dapat dibaca kembali sebagai cerita dari subbab-subbab sebelumnya. Semua gas berada di atas 125 karena sudah melewati lompatan penguapan. Di antara gas monoatomik, argon lebih besar daripada helium karena atom yang lebih berat mempunyai tingkat energi gerak yang lebih rapat (17.5). Molekul seperti N₂ dan CO₂ menambahkan putaran dan getaran. Intan paling kecil karena ikatannya sangat kaku. Getarannya memerlukan energi besar dan hampir tidak terbangkitkan pada suhu kamar.
+
+Penjelasan tentang massa atom itu dapat diuji dengan angka. Untuk gas monoatomik, statistika memberi ramalan yang sederhana. Pada suhu dan tekanan yang sama, entropi molarnya bertambah $\tfrac32R\ln M$ ketika massa molar *M* membesar. Penurunannya ada di 17.5. Di sini kita cukup memeriksa apakah tabel mengikutinya.
+
+::: {.contoh}
+**Contoh 8.46 · Meramalkan gas mulia dari helium**
+
+Dari entropi molar standar helium, 126,15 J K⁻¹ mol⁻¹, ramalkan nilai untuk neon, argon, kripton, dan xenon. Massa molarnya 4,003, 20,18, 39,95, 83,80, dan 131,29 g mol⁻¹. Nilai tabelnya 146,33, 154,85, 164,09, dan 169,69 J K⁻¹ mol⁻¹. Lakukan hal yang sama untuk N₂ dan jelaskan hasilnya.
+
+**Perkiraan.** Argon sepuluh kali lebih berat daripada helium. Selisihnya $\tfrac32R\ln 10$, sekitar 29 J K⁻¹ mol⁻¹.
+
+**Penyelesaian.** Tambahkan $(12{,}47)\ln(M/4{,}003)$ pada 126,15.
+
+| Gas | Ramalan | Tabel | Selisih |
+|---|---:|---:|---:|
+| Ne | 146,33 | 146,33 | 0,00 |
+| Ar | 154,84 | 154,85 | 0,01 |
+| Kr | 164,08 | 164,09 | 0,01 |
+| Xe | 169,68 | 169,69 | 0,01 |
+| N₂ | 150,4 | 191,6 | 41,2 |
+
+**Memahami hasil.** Empat gas mulia cocok sampai seperseratus satuan. Untuk nitrogen ada kelebihan 41,2 J K⁻¹ mol⁻¹. Molekulnya terdiri atas dua atom dan dapat berputar, sesuatu yang tidak dimiliki atom tunggal. Getarannya hampir tidak menyumbang pada suhu kamar. Dengan cara ini, satu angka di tabel dapat dipilah menjadi bagian yang berasal dari massa dan bagian yang berasal dari bentuk molekul.
+:::
+
+![Gambar 8.21 Entropi molar standar gas terhadap massa molarnya. Sumbu mendatar logaritmik. Garis lurus adalah ramalan dari massa saja dan melewati semua gas mulia. Jarak setiap molekul di atas garis adalah sumbangan putaran dan getarannya.](fig/mulia.png){width=80%}
+
+Pola di dalam tabel juga menolong ketika suatu zat belum ada datanya.
+
+::: {.contoh}
+**Contoh 8.47 · Mengisi baris yang kosong**
+
+Entropi molar standar gas etana, propana, dan butana 229,6, 269,9, dan 310,2 J K⁻¹ mol⁻¹. Taksir nilai untuk pentana dan heksana. Hasil kalorimetrinya 349,5 dan 388,8 J K⁻¹ mol⁻¹.
+
+**Perkiraan.** Setiap anggota deret lebih panjang satu gugus CH₂ daripada pendahulunya, dan kenaikannya tampak hampir sama.
+
+**Penyelesaian.** Kedua selisihnya 40,3 J K⁻¹ mol⁻¹. Maka pentana $310{,}2 + 40{,}3 = 350{,}5$ dan heksana 390,8 J K⁻¹ mol⁻¹. Keduanya terlalu tinggi, tetapi hanya 0,3% dan 0,5%.
+
+**Memahami hasil.** Setiap gugus CH₂ menambah massa, tempat menekuk, dan getaran baru, dan tambahannya hampir tidak bergantung pada panjang rantai. Taksiran semacam ini cukup baik untuk memeriksa kewajaran data atau untuk hitungan awal. Ia tidak boleh diperpanjang ke zat yang gugusnya berbeda. Mengganti CH₃ dengan OH, misalnya, mengubah massa hanya sedikit tetapi mengubah cara molekul saling mengikat di dalam cairan.
+:::
 
 Entropi reaksi diperoleh dengan mengurangkan entropi pereaksi dari entropi hasil, masing-masing dikalikan koefisiennya.
 
@@ -34,7 +72,7 @@ $$
 :::
 
 ::: {.contoh}
-**Contoh 8.26 · Tiga reaksi, satu petunjuk**
+**Contoh 8.48 · Tiga reaksi, satu petunjuk**
 
 Hitung $\Delta_\text{r}S^\circ$ pada 298 K untuk (a) $\text{N}_2(g) + 3\,\text{H}_2(g) \rightarrow 2\,\text{NH}_3(g)$, (b) $\text{CaCO}_3(s) \rightarrow \text{CaO}(s) + \text{CO}_2(g)$, dan (c) $\text{H}_2(g) + \tfrac12\,\text{O}_2(g) \rightarrow \text{H}_2\text{O}(l)$.
 
@@ -53,6 +91,29 @@ $$
 **Memahami hasil.** Semua tanda cocok. Dibagi dengan perubahan mol gasnya, ketiga nilai itu menjadi 99, 159, dan 109 J K⁻¹ per mol gas. Jadi mol gas memberi tanda dan orde besarnya, sedangkan angka tepatnya tetap memerlukan tabel.
 :::
 
+Karena entropi adalah fungsi keadaan, entropi reaksi juga dapat dijumlahkan seperti entalpi reaksi (6.6). Hal ini berguna untuk reaksi yang tidak dapat dijalankan sendirian di laboratorium.
+
+::: {.contoh}
+**Contoh 8.49 · Reaksi yang tidak mau berhenti di tengah**
+
+Membakar grafit menjadi karbon monoksida murni sulit dilakukan, karena sebagian selalu terbakar terus menjadi CO₂. Hitung $\Delta_\text{r}S^\circ$ untuk (a) $\text{C(grafit)} + \tfrac12\,\text{O}_2(g) \rightarrow \text{CO}(g)$ dan (b) $\text{CO}(g) + \tfrac12\,\text{O}_2(g) \rightarrow \text{CO}_2(g)$. (c) Jumlahkan dan periksa.
+
+**Perkiraan.** Reaksi pertama menambah setengah mol gas dan yang kedua menguranginya setengah mol. Tandanya berlawanan dan besarnya mirip.
+
+**Penyelesaian.** Dengan Tabel 8.1, dalam J K⁻¹ mol⁻¹,
+
+$$
+\begin{aligned}
+\text{(a)}\quad & 197{,}66 - 5{,}74 - \tfrac12(205{,}15) = +89{,}3 \\
+\text{(b)}\quad & 213{,}79 - 197{,}66 - \tfrac12(205{,}15) = -86{,}4
+\end{aligned}
+$$
+
+(c) Jumlahnya +2,9 J K⁻¹ mol⁻¹, sama dengan entropi reaksi $\text{C(grafit)} + \text{O}_2(g) \rightarrow \text{CO}_2(g)$ yang dihitung langsung.
+
+**Memahami hasil.** Reaksi (a) jarang ditemui karena menambah gas dan sekaligus melepaskan kalor, sehingga ia diuntungkan pada suhu berapa pun. Makin tinggi suhunya, makin besar peran entropi sistem, dan makin kuat karbon menarik oksigen dari zat lain. Peleburan logam dari bijihnya bertumpu pada kenyataan ini. Salah satu soal subbab 8.8 memakainya untuk bijih besi.
+:::
+
 Bila mol gas tidak berubah, petunjuk itu kehilangan daya. Untuk $\text{H}_2 + \text{Cl}_2 \rightarrow 2\,\text{HCl}$ nilainya hanya +20,0 J K⁻¹ mol⁻¹, dan untuk pembakaran grafit menjadi CO₂ hanya +2,9. Pada keadaan seperti ini, tebakan tanda sebaiknya tidak dipakai untuk mengambil keputusan.
 
 ### Melarutkan garam tidak selalu menaikkan entropi
@@ -60,7 +121,7 @@ Bila mol gas tidak berubah, petunjuk itu kehilangan daya. Untuk $\text{H}_2 + \t
 Ketika kristal garam larut, ion yang semula terkunci di kisi menjadi bebas mengembara. Wajar bila kita menduga entropinya selalu naik. Mari kita uji dengan dua garam klorida.
 
 ::: {.contoh}
-**Contoh 8.27 · Ion yang menata air**
+**Contoh 8.50 · Ion yang menata air**
 
 Entropi molar standar ion dalam air 58,45 untuk Na⁺, −137 untuk Mg²⁺, dan 56,60 J K⁻¹ mol⁻¹ untuk Cl⁻. Entropi NaCl padat 72,1 dan MgCl₂ padat 89,6 J K⁻¹ mol⁻¹. Hitung entropi pelarutan standar keduanya.
 
@@ -73,6 +134,22 @@ Entropi molar standar ion dalam air 58,45 untuk Na⁺, −137 untuk Mg²⁺, dan
 
 Entropi ion boleh bernilai negatif karena acuannya lain. Ion tidak pernah dapat dilarutkan sendirian tanpa ion lawannya, sehingga yang terukur hanya jumlah entropi pasangan ion. Orang sepakat menetapkan $S_\text{m}^\circ(\text{H}^+, aq) = 0$. Nilai −137 untuk Mg²⁺ berarti 137 J K⁻¹ mol⁻¹ lebih rendah daripada dua kali nilai H⁺ yang dinolkan itu, dan sama sekali tidak menyatakan entropi mutlak yang negatif. Dalam reaksi yang muatannya setara, acuan ini saling menghapus.
 
+Penataan air oleh ion juga bekerja ke arah sebaliknya. Ketika ion bergabung menjadi endapan, air yang tadinya tertahan dilepaskan.
+
+::: {.contoh}
+**Contoh 8.51 · Endapan yang menaikkan entropi**
+
+Untuk $\text{Pb}^{2+}(aq) + \text{SO}_4^{2-}(aq) \rightarrow \text{PbSO}_4(s)$, entropi molar standar Pb²⁺ dan SO₄²⁻ sama-sama 18,5 dan PbSO₄ padat 148,5 J K⁻¹ mol⁻¹. Entalpi reaksinya −11,6 kJ mol⁻¹. (a) Hitung $\Delta_\text{r}S^\circ$. (b) Berapa entropi yang diterima lingkungan pada 298 K? Bagian mana yang lebih menentukan?
+
+**Perkiraan.** Dua ion yang bebas menjadi satu kristal. Dari gambaran itu kita menduga entropinya turun. Namun kedua ion bermuatan dua, dan MgCl₂ baru saja mengajari kita untuk tidak melupakan airnya.
+
+**Penyelesaian.** (a) $\Delta_\text{r}S^\circ = 148{,}5 - 18{,}5 - 18{,}5 = +111{,}5$ J K⁻¹ mol⁻¹.
+
+(b) Lingkungan menerima 11,6 kJ dan entropinya naik $11\,550/298{,}15 = 38{,}7$ J K⁻¹ mol⁻¹. Bagian sistem hampir tiga kali lebih besar.
+
+**Memahami hasil.** Timbal sulfat mengendap terutama karena air di sekitar ionnya memperoleh kebebasan kembali. Bandingkan dengan pengendapan AgCl pada Kuis cepat 8.7. Di sana kedua ion bermuatan satu, air yang tertata lebih sedikit, dan entropinya turun. Reaksi yang membentuk PbSO₄ ini berlangsung di dalam aki setiap kali aki dipakai.
+:::
+
 ### Memindahkan entropi reaksi ke suhu lain
 
 Pabrik amonia bekerja pada beberapa ratus derajat, sedangkan tabel berlaku pada 25 °C. Kita dapat memakai lintasan memutar sekali lagi. Dinginkan pereaksi ke 298 K, reaksikan di sana, lalu panaskan hasilnya. Selisih kapasitas kalor hasil dan pereaksi, $\Delta_\text{r}C_p^\circ$, menentukan koreksinya.
@@ -84,7 +161,7 @@ $$
 Bentuk ini adalah pasangan persamaan Kirchhoff untuk entalpi (6.7). Ia berlaku selama tidak ada zat yang berganti fase di antara kedua suhu. Bila ada, entropi transisinya harus ditambahkan.
 
 ::: {.contoh}
-**Contoh 8.28 · Sintesis amonia pada 700 K**
+**Contoh 8.52 · Sintesis amonia pada 700 K**
 
 Kapasitas kalor molar pada 298 K untuk NH₃, N₂, dan H₂ berturut-turut 35,65, 29,12, dan 28,84 J K⁻¹ mol⁻¹. Taksir $\Delta_\text{r}S^\circ$ pada 700 K. Tabel JANAF memberi −228,0 J K⁻¹ mol⁻¹.
 
@@ -102,7 +179,7 @@ $$
 Syarat tentang transisi fase itu tidak boleh dianggap hiasan. Pembakaran hidrogen pada 25 °C menghasilkan air cair, sedangkan pada 400 K hasilnya uap. Di antara kedua suhu itu ada titik didih.
 
 ::: {.contoh}
-**Contoh 8.29 · Reaksi yang hasilnya mendidih di tengah jalan**
+**Contoh 8.53 · Reaksi yang hasilnya mendidih di tengah jalan**
 
 Hitung $\Delta_\text{r}S^\circ$ untuk $\text{H}_2(g) + \tfrac12\,\text{O}_2(g) \rightarrow \text{H}_2\text{O}(g)$ pada 400 K, dimulai dari entropi air **cair** pada 298 K. Pakai $C_{p,\text{m}}$ H₂ 28,84 dan O₂ 29,38 J K⁻¹ mol⁻¹. Tabel JANAF memberi −47,4 J K⁻¹ mol⁻¹.
 

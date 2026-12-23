@@ -10,6 +10,8 @@ Sebuah hambatan listrik terendam dalam bak besar 300 K. Selama percobaan 1 000 J
 Di buku catatan tertulis keadaan awal gas, keadaan akhir gas, kalor yang masuk, dan lamanya percobaan. Data mana yang diperlukan untuk menghitung Δ*S* gas, dan data mana untuk Δ*S* bak air bersuhu tetap? ||| Untuk gas cukup keadaan awal dan akhirnya. Untuk bak diperlukan kalor yang berpindah dan suhu bak. Lamanya percobaan tidak diperlukan.
 Satu mol argon 300 K dimampatkan dari 25,0 ke 12,5 L oleh tekanan luar tetap yang sama dengan tekanan akhirnya, sementara bak air menjaga suhu. Hitung kalor yang diterima bak, Δ*S* argon, dan Δ*S* total. ||| 2 494 J, −5,76 J K⁻¹, dan +2,55 J K⁻¹
 Pada pemuaian 1,50 mol gas ke ruang hampa, entropinya naik 20,0 J K⁻¹. Berapa kali volumenya bertambah? ||| 4,97 kali
+@tigalangkah [P] Satu mol gas ideal pada 300 K memuai isotermal dari 8,00 ke 1,00 bar di dalam bak air. (a) Hitung kalor yang masuk dan Δ*S* total bila tekanan luar diturunkan dalam tiga langkah, 4,00, 2,00, lalu 1,00 bar, dan gas dibiarkan setimbang pada setiap langkah. (b) Ulangi untuk satu langkah langsung ke 1,00 bar. ||| (a) 3,74 kJ dan +4,82 J K⁻¹. (b) 2,18 kJ dan +10,0 J K⁻¹
+Untuk pemuaian isotermal dua kali lipat dalam *n* langkah yang sebanding, entropi total per mol mendekati $R(\ln 2)^2/(2n)$ bila *n* besar. Berapa langkah yang diperlukan supaya entropi totalnya 0,010 J K⁻¹? ||| Sekitar 200 langkah
 ## Subbab 8.2: Gas ideal dalam dua pilihan variabel
 Dua mol neon dipanaskan dari 300 ke 450 K pada volume tetap. Hitung Δ*S*. ||| +10,1 J K⁻¹
 Satu mol helium dibawa dari 300 K dan 20,0 L ke 150 K dan 40,0 L. Hitung Δ*S*. ||| −2,88 J K⁻¹
@@ -21,10 +23,13 @@ Sebanyak 500 g tembaga ($c_p = 0{,}385$ J K⁻¹ g⁻¹) dipanaskan dari 20 ke 1
 Satu mol CO₂ ($C_{p,\text{m}} = 37{,}11$ J K⁻¹ mol⁻¹) dibawa dari 25 °C dan 1,00 bar ke 150 °C dan 5,00 bar. Hitung Δ*S* dan jelaskan mengapa nilainya hampir nol. ||| −0,39 J K⁻¹. Kenaikan karena pemanasan hampir terhapus oleh penurunan karena pemampatan.
 Hitung Δ*S* untuk 2,00 mol O₂ dari 25 °C dan 1,00 bar ke 100 °C dan 5,00 bar. ||| −13,6 J K⁻¹
 Nitrogen 300 K dimampatkan dari 1,00 ke 10,0 bar. Sampai suhu berapa gas harus memanas supaya entropinya tidak berubah? Ambil $C_{p,\text{m}} = \tfrac72R$. ||| 579 K
-CO₂ memuai secara isotermal dari 0,100 ke 1,00 L mol⁻¹. Hitung $\Delta S_\text{m}$ menurut gas ideal dan menurut van der Waals ($b = 0{,}04267$ L mol⁻¹). Mengapa selisihnya jauh lebih besar daripada pada Contoh 8.8? ||| 19,1 dan 23,4 J K⁻¹ mol⁻¹. Pada 0,100 L mol⁻¹ hampir separuh ruang sudah tertutup, sehingga ruang bebasnya bertambah hampir 17 kali.
+CO₂ memuai secara isotermal dari 0,100 ke 1,00 L mol⁻¹. Hitung $\Delta S_\text{m}$ menurut gas ideal dan menurut van der Waals ($b = 0{,}04267$ L mol⁻¹). Mengapa selisihnya jauh lebih besar daripada pada Contoh 8.12? ||| 19,1 dan 23,4 J K⁻¹ mol⁻¹. Pada 0,100 L mol⁻¹ hampir separuh ruang sudah tertutup, sehingga ruang bebasnya bertambah hampir 17 kali.
 @lepas [P] Satu mol argon pada 400 K dan 5,00 bar berada dalam silinder terisolasi. Tekanan luar mendadak diturunkan menjadi 1,00 bar dan gas memuai sampai setimbang. (a) Hitung suhu akhirnya. (b) Hitung Δ*S*. (c) Bandingkan suhu akhir itu dengan pemuaian adiabatik reversibel ke tekanan yang sama. ||| (a) 272 K. (b) +5,36 J K⁻¹. (c) Pemuaian reversibel mendinginkan gas sampai 210 K.
 Seratus gram air 80 °C dicampur dengan 100 g air 20 °C di dalam termos. Hitung Δ*S* setiap bagian dan jumlahnya. ||| −37,1, +40,8, dan jumlahnya +3,6 J K⁻¹
 Berapa kalor paling sedikit yang harus dibuang bila 5,00 mol gas ideal dimampatkan pada 25 °C dari 1,00 ke 50,0 bar? ||| 48,5 kJ
+@pistondua [P] Silinder terisolasi dan kaku dibagi oleh piston yang dapat bergeser dan menghantarkan kalor. Di kiri ada 1,00 mol He pada 400 K dalam 10,0 L, di kanan 2,00 mol He pada 250 K dalam 10,0 L. Piston dilepas. Tentukan suhu akhir, kedua volume akhir, dan Δ*S* total. ||| 300 K, 6,67 L dan 13,3 L, serta +2,37 J K⁻¹
+Nitrogen dari tabung 150 bar keluar lewat regulator terisolasi pada 1,00 bar. Hitung Δ*S* per mol dengan anggapan gas ideal. Mengapa angka ini sekaligus entropi yang dihasilkan? ||| +41,7 J K⁻¹ mol⁻¹. Regulator terisolasi, sehingga entropi lingkungannya tidak berubah.
+Udara kering di ketinggian bertekanan 500 mbar bersuhu −20 °C. (a) Berapa suhunya bila dibawa tanpa bertukar kalor ke 1 000 mbar? (b) Bandingkan entropi molarnya dengan udara 850 mbar dan 12 °C pada Contoh 8.9. ||| (a) 309 K, sekitar 35 °C. (b) Lebih besar 0,95 J K⁻¹ mol⁻¹
 ## Subbab 8.3: Pencampuran dan gas identik
 Hitung entropi pencampuran 2,00 mol N₂ dan 1,00 mol O₂ yang mula-mula bersuhu dan bertekanan sama. ||| +15,9 J K⁻¹
 Hitung entropi pencampuran per mol campuran dua gas dengan $x_\text{A} = 0{,}10$. ||| +2,70 J K⁻¹ mol⁻¹
@@ -37,6 +42,9 @@ Hitung $\Delta_\text{mix}S$ per mol udara dengan komposisi 78% N₂, 21% O₂, d
 Labu berisi 1,00 mol N₂ dihubungkan dengan labu sama besar berisi 3,00 mol N₂ pada suhu yang sama. Hitung Δ*S*. Berapa nilainya bila labu kedua berisi 3,00 mol argon? ||| +4,35 J K⁻¹ untuk gas sejenis dan +23,1 J K⁻¹ untuk gas berlainan
 Fraksi mol CO₂ di udara sekitar 420 × 10⁻⁶. Taksir kerja minimum per mol CO₂ untuk mengambil sebagian kecil CO₂ dari udara 25 °C dan mengembalikannya ke tekanan total semula sebagai gas murni. ||| Sekitar 19,3 kJ mol⁻¹, dari $-RT\ln x$
 Dua labu berisi N₂ pada suhu dan tekanan sama dihubungkan. Sebutkan dua pengukuran yang dapat dilakukan sebelum dan sesudah katup dibuka untuk mendukung Δ*S* = 0. ||| Misalnya tekanan, suhu, dan komposisi setiap labu. Semuanya sama sebelum dan sesudahnya, jadi keadaannya tidak berubah.
+Berapa kerja terkecil per mol pengotor untuk mengambil pengotor berfraksi mol 10⁻⁶ dari gas pada 25 °C, bila yang dihitung hanya pemampatan pengotor itu sampai tekanan totalnya? ||| 34,2 kJ mol⁻¹
+Tiga atom argon dan tiga atom helium menempati enam tempat. Berapa banyak susunannya? Berapa perbandingan ln *W* dengan $2N\ln 2$? ||| 20 susunan, dengan perbandingan 0,72
+Boron alami terdiri atas ¹⁰B 19,9% dan ¹¹B 80,1%. Hitung entropi pencampuran isotopnya. ||| 4,15 J K⁻¹ mol⁻¹
 ## Subbab 8.4: Pemanasan dengan kapasitas kalor berubah
 Hitung Δ*S* untuk pemanasan 1 mol aluminium dari 25 °C ke 600 K dengan $C_{p,\text{m}} = 24{,}35$ J K⁻¹ mol⁻¹. ||| +17,0 J K⁻¹
 Untuk aluminium, bentuk yang lebih teliti $C_{p,\text{m}} = 20{,}67 + 0{,}01238\,T$ J K⁻¹ mol⁻¹. Hitung Δ*S* untuk 1 mol dari 300 ke 600 K. ||| +18,0 J K⁻¹
@@ -48,6 +56,9 @@ Balok dengan kapasitas kalor tetap 25 J K⁻¹ menerima 200 J ketika bersuhu 40 
 Dalam suatu rentang, kapasitas kalor zat mengikuti *C* = *bT* dengan *b* = 0,100 J K⁻². Hitung Δ*S* dan kalor yang diperlukan dari 20 ke 60 K. ||| +4,00 J K⁻¹ dan 160 J
 Pemanasan suatu zat berkapasitas kalor tetap dari 200 ke 300 K menaikkan entropi sebanyak pemanasan dari 50 K ke suhu *T*. Tentukan *T*. ||| 75 K
 Kapasitas kalor belerang monoklin 23,23 pada 298,15 K, 24,41 pada 350 K, dan 24,77 J K⁻¹ mol⁻¹ pada 368,3 K. Hitung $\Delta S_\text{m}$ dengan aturan trapesium dan bandingkan dengan nilai JANAF, 5,075 J K⁻¹ mol⁻¹. ||| 5,08 J K⁻¹ mol⁻¹, selisihnya sekitar 0,1%
+Taksir Δ*S* untuk menghangatkan 1,00 kg air dari 20 ke 30 °C dengan membagi kalornya dengan suhu tengah 298,15 K, lalu bandingkan dengan rumus logaritma. Kapasitas kalor air 4 184 J K⁻¹ kg⁻¹. ||| 140,33 dan 140,35 J K⁻¹, praktis sama
+@duatungku [P] Balok dengan kapasitas kalor 500 J K⁻¹ dipanaskan dari 300 ke 600 K. Hitung Δ*S* total bila (a) balok langsung diletakkan di tungku 600 K, (b) balok lebih dahulu disetimbangkan di tungku 424 K. ||| (a) +96,6 J K⁻¹. (b) +53,7 J K⁻¹
+Luas di bawah $C_\text{m}/T$ untuk bagian magnetik kapasitas kalor suatu garam 9,1 J K⁻¹ mol⁻¹. Berapa banyak keadaan yang dimiliki setiap ion? ||| Tiga, karena $e^{9{,}1/8{,}314} = 3{,}0$
 ## Subbab 8.5: Transisi fase dan aturan Trouton
 Benzena meleleh pada 278,6 K dengan $\Delta_\text{fus}H = 9{,}87$ kJ mol⁻¹. Hitung $\Delta_\text{fus}S$. ||| +35,4 J K⁻¹ mol⁻¹
 Mengapa Δ*H*/*T* tidak dapat dipakai untuk menghitung Δ*S* air yang membeku pada −10 °C, tetapi dapat dipakai untuk bak pendinginnya? ||| Air dan es tidak setimbang pada −10 °C, sehingga kalornya bukan kalor reversibel bagi air. Bak besar bersuhu tetap hanya menerima kalor itu pada suhunya.
@@ -61,6 +72,9 @@ Mengapa entropi penguapan metana lebih kecil daripada 85 J K⁻¹ mol⁻¹? Paka
 Hitung Δ*S* untuk 1 mol air dari cairan 50 °C ke uap 150 °C pada 1 atm. ||| +124 J K⁻¹
 Hitung Δ*S* untuk mengubah 1,00 mol es −10 °C menjadi uap 110 °C pada 1 atm. ||| +157 J K⁻¹
 Es dan air pada +10 °C juga tidak setimbang. Hitung Δ*S* total untuk pencairan 1 mol es pada 10 °C dengan lintasan lewat 0 °C, termasuk koreksi kapasitas kalor. ||| Sistem +23,35, lingkungan −22,55, dan total +0,80 J K⁻¹
+Entropi penguapan kripton pada titik didih normalnya 74,9 J K⁻¹ mol⁻¹ dan volume molar gasnya 9,5 L. Hitung nilainya setelah gas dimuaikan isotermal sampai 28,0 L mol⁻¹. ||| 83,9 J K⁻¹ mol⁻¹
+@timbal [P] Timbal cair didinginkan sampai 590 K, sekitar sepuluh kelvin di bawah titik lelehnya (600,6 K), lalu membeku. Ambil $\Delta_\text{fus}H = 4{,}77$ kJ mol⁻¹ dan anggap kapasitas kalor cairan dan padatan sama. Hitung Δ*S* sistem, lingkungan, dan total. Mengapa totalnya jauh lebih kecil daripada pada air yang membeku di −10 °C? ||| −7,94, +8,08, dan +0,14 J K⁻¹ mol⁻¹. Entropi peleburan timbal lebih kecil dan 10 K pada suhu 600 K adalah beda suhu yang secara nisbi lebih kecil.
+Dua zat mempunyai massa molar yang hampir sama. Yang satu molekulnya bulat dan kaku, yang lain berupa rantai lentur. Zat mana yang kamu duga mempunyai entropi peleburan lebih besar, dan mengapa? ||| Rantai lentur. Selain tempat dan arah, kristalnya juga mengunci lekukan rantai, dan semuanya dilepaskan ketika meleleh.
 ## Subbab 8.6: Hukum ketiga, Debye, dan entropi residu
 Kapasitas kalor suatu padatan bukan logam pada 5,0 K adalah 0,052 J K⁻¹ mol⁻¹. Taksir entropinya. ||| 0,017 J K⁻¹ mol⁻¹
 Tunjukkan bahwa hukum $C_p = aT^3$ memberi $S(T) = C_p(T)/3$, lalu hitung *S* pada 10 K bila $C_{p,\text{m}} = 0{,}50$ J K⁻¹ mol⁻¹. ||| Integral $aT^2$ dari nol adalah $aT^3/3$. Hasilnya 0,17 J K⁻¹ mol⁻¹.
@@ -71,9 +85,14 @@ Apa yang akan terjadi pada integral entropi seandainya kapasitas kalor padatan t
 @arahco [P] Entropi residu CO 4,6 J K⁻¹ mol⁻¹. Anggap sebagian *x* molekul menghadap ke arah yang salah secara acak. Tentukan *x*. ||| Sekitar 0,24
 Berapa entropi residu paling besar untuk kristal CH₃D bila atom D dapat menempati keempat sudut molekul dengan peluang sama? ||| *R* ln 4 = 11,5 J K⁻¹ mol⁻¹
 Pada 2,0 K, kapasitas kalor tembaga $\gamma T + aT^3$ dengan $\gamma = 0{,}695$ mJ K⁻² mol⁻¹ dan $a = 0{,}048$ mJ K⁻⁴ mol⁻¹. Hitung entropinya dan bagian yang berasal dari elektron. ||| 1,52 mJ K⁻¹ mol⁻¹, sekitar 92% dari elektron
-Dari Contoh 8.23, hitung entropi molar nitrogen cair pada titik didihnya. ||| 79,8 J K⁻¹ mol⁻¹
+Dari Contoh 8.39, hitung entropi molar nitrogen cair pada titik didihnya. ||| 79,8 J K⁻¹ mol⁻¹
 Hitung entropi molar argon pada 500 K dan 1 bar. ||| 165,6 J K⁻¹ mol⁻¹
-Mengapa nol mutlak tidak dapat dicapai dalam jumlah langkah yang terbatas? Jelaskan dengan Gambar 8.11. ||| Kurva entropi kedua keadaan bertemu di 0 K. Makin dekat ke nol, jaraknya makin sempit dan penurunan suhu setiap langkah makin kecil.
+Mengapa nol mutlak tidak dapat dicapai dalam jumlah langkah yang terbatas? Jelaskan dengan Gambar 8.19. ||| Kurva entropi kedua keadaan bertemu di 0 K. Makin dekat ke nol, jaraknya makin sempit dan penurunan suhu setiap langkah makin kecil.
+Kapasitas kalor suatu padatan bukan logam 0,0150 pada 2 K, 0,120 pada 4 K, 0,930 pada 8 K, dan 5,60 J K⁻¹ mol⁻¹ pada 16 K. Sampai suhu mana hukum *T*³ masih berlaku dalam batas 4%? Taksir entropinya pada suhu itu. ||| Sampai 8 K. Entropinya 0,31 J K⁻¹ mol⁻¹.
+@natrium [P] Kapasitas kalor suatu logam 1,87 mJ K⁻¹ mol⁻¹ pada 1,00 K dan 6,70 mJ K⁻¹ mol⁻¹ pada 2,00 K. Dengan $C_{p,\text{m}} = \gamma T + aT^3$, tentukan γ dan *a*, lalu hitung entropinya pada 2,00 K. ||| γ = 1,38 mJ K⁻² mol⁻¹, *a* = 0,49 mJ K⁻⁴ mol⁻¹, dan $S_\text{m} = 4{,}07$ mJ K⁻¹ mol⁻¹
+Brom alami terdiri atas ⁷⁹Br 50,69% dan ⁸¹Br 49,31%. Hitung entropi pencampuran isotop per mol atom brom. Mengapa nilainya tidak perlu dimasukkan ketika menghitung entropi pembentukan HBr? ||| 5,76 J K⁻¹ mol⁻¹. Jumlah atom brom sama di kedua sisi, sehingga entropi isotopnya saling menghapus.
+Suatu cairan meleleh pada 250 K dengan $\Delta_\text{fus}S = 45$ J K⁻¹ mol⁻¹ dan kapasitas kalor 70 J K⁻¹ mol⁻¹ lebih besar daripada kristalnya. Pada suhu berapa entropi cairan dingin-lewat akan sama dengan entropi kristal? ||| 131 K
+Ion Fe³⁺ dalam suatu garam mempunyai enam arah magnet. (a) Berapa entropi magnetik terbesarnya? (b) Garam dijajarkan pada 1,2 K dalam medan 3,0 T, lalu medannya diturunkan perlahan sampai 0,030 T tanpa kalor. Berapa suhunya? ||| (a) 14,9 J K⁻¹ mol⁻¹. (b) 0,012 K
 ## Subbab 8.7: Entropi reaksi
 Hitung $\Delta_\text{r}S^\circ$ untuk $2\,\text{H}_2(g) + \text{O}_2(g) \rightarrow 2\,\text{H}_2\text{O}$ bila airnya (a) gas dan (b) cair. ||| (a) −88,8 dan (b) −326,6 J K⁻¹ mol⁻¹
 Hitung $\Delta_\text{r}S^\circ$ untuk $\text{C(grafit)} + \text{O}_2(g) \rightarrow \text{CO}_2(g)$. Mengapa hampir nol? ||| +2,9 J K⁻¹ mol⁻¹. Jumlah mol gas tidak berubah.
@@ -86,16 +105,24 @@ Hitung $\Delta S^\circ$ untuk $\text{I}_2(s) \rightarrow \text{I}_2(g)$ pada 298
 Hitung $\Delta S^\circ$ untuk C(grafit) → C(intan) dan jelaskan tandanya. ||| −3,36 J K⁻¹ mol⁻¹. Intan lebih kaku sehingga getarannya lebih sedikit terbangkitkan.
 Hitung entropi pembentukan standar NH₃, yaitu $\Delta_\text{r}S^\circ$ untuk $\tfrac12\,\text{N}_2 + \tfrac32\,\text{H}_2 \rightarrow \text{NH}_3$. Mengapa nilainya berbeda dari entropi molar standar NH₃? ||| −99,1 J K⁻¹ mol⁻¹. Entropi unsur-unsurnya tidak nol dan harus dikurangkan.
 @air500 [P] Untuk $\text{H}_2(g) + \tfrac12\,\text{O}_2(g) \rightarrow \text{H}_2\text{O}(g)$, kapasitas kalor molar H₂, O₂, dan H₂O gas pada 298 K 28,84, 29,38, dan 33,59 J K⁻¹ mol⁻¹. Taksir $\Delta_\text{r}S^\circ$ pada 500 K dan bandingkan dengan nilai JANAF, −49,55 J K⁻¹ mol⁻¹. ||| −49,6 J K⁻¹ mol⁻¹, cocok sampai 0,1%
+Ramalkan entropi molar standar raksa gas dari helium, 126,15 J K⁻¹ mol⁻¹, dengan massa molar 200,59 dan 4,003 g mol⁻¹. ||| 175,0 J K⁻¹ mol⁻¹
+Dari entropi heksana gas, 388,8 J K⁻¹ mol⁻¹, taksir nilai untuk heptana dengan tambahan 40,3 J K⁻¹ mol⁻¹ per gugus CH₂. ||| 429 J K⁻¹ mol⁻¹
+Hitung $\Delta_\text{r}S^\circ$ untuk $\text{C(grafit)} + \text{H}_2\text{O}(g) \rightarrow \text{CO}(g) + \text{H}_2(g)$. ||| +133,8 J K⁻¹ mol⁻¹
+@kerak [P] Kerak ketel terbentuk menurut $\text{Ca}^{2+}(aq) + \text{CO}_3^{2-}(aq) \rightarrow \text{CaCO}_3(s)$. Entropi molar standar Ca²⁺ −56,2, CO₃²⁻ −50,0, dan kalsit 92,9 J K⁻¹ mol⁻¹. Entalpi reaksinya +11,3 kJ mol⁻¹. (a) Hitung $\Delta_\text{r}S^\circ$ dan Δ*S* total pada 298 K. (b) Mengapa kerak lebih mudah terbentuk di air panas? ||| (a) +199,1 dan +161 J K⁻¹ mol⁻¹. (b) Reaksinya menyerap kalor, sehingga penurunan entropi lingkungan mengecil ketika suhunya naik.
 ## Subbab 8.8: Lingkungan dan entropi total
 Hitung Δ*S* total untuk pembentukan air cair dari unsurnya pada 298 K dan 1 bar bila semua energinya keluar sebagai kalor ($\Delta_\text{r}H^\circ = -285{,}83$ kJ mol⁻¹). ||| +795 J K⁻¹ mol⁻¹
 Suatu reaksi endoterm menaikkan entropi sistem. Pada suhu rendah atau tinggi reaksi itu lebih mungkin spontan? ||| Pada suhu tinggi, karena penurunan entropi lingkungan mengecil.
 Dengan $\Delta_\text{sub}H^\circ = 62{,}42$ kJ mol⁻¹ dan Tabel 8.1, taksir suhu ketika iodin padat setimbang dengan uapnya pada 1 bar. ||| 432 K
-Hitung Δ*S* total untuk sintesis amonia dalam keadaan standar pada 500 K dengan data 298 K pada Contoh 8.30. Apa artinya? ||| −14,3 J K⁻¹ mol⁻¹. Pada 500 K dan semua gas bertekanan 1 bar, arah spontannya adalah penguraian amonia.
+Hitung Δ*S* total untuk sintesis amonia dalam keadaan standar pada 500 K dengan data 298 K pada Contoh 8.54. Apa artinya? ||| −14,3 J K⁻¹ mol⁻¹. Pada 500 K dan semua gas bertekanan 1 bar, arah spontannya adalah penguraian amonia.
 @tanur [P] Bijih besi dapat direduksi menurut $\text{Fe}_2\text{O}_3(s) + 3\,\text{C(grafit)} \rightarrow 2\,\text{Fe}(s) + 3\,\text{CO}(g)$. Ambil $\Delta_\text{f}H^\circ$ Fe₂O₃ −824,2 dan CO −110,53 kJ mol⁻¹, serta $S_\text{m}^\circ$ Fe₂O₃ 87,4 J K⁻¹ mol⁻¹. Taksir suhu terendah agar reaksi ini spontan. ||| Sekitar 907 K
 Taksir titik didih standar air dari data 298 K, yaitu $\Delta_\text{vap}H^\circ = 44{,}00$ kJ mol⁻¹ dan $\Delta_\text{vap}S^\circ = 118{,}9$ J K⁻¹ mol⁻¹. Mengapa hasilnya tidak tepat 373 K? ||| 370 K. Entalpi dan entropi penguapan berubah antara 25 dan 100 °C.
 Hitung Δ*S* total untuk penguapan 1 mol air pada 25 °C ke udara berkelembapan 80%. ||| +1,9 J K⁻¹ mol⁻¹
-@kapur [P] Tanur kapur dialiri udara sehingga tekanan CO₂ di sekitar batu hanya 0,10 bar. Dengan data Contoh 8.31, taksir suhu terendah penguraian CaCO₃. ||| Sekitar 1 002 K, lebih rendah 121 K daripada pada 1 bar
-Dengan menganggap entalpi dan entropi peleburan tetap, hitung Δ*S* total untuk pencairan 1 mol es pada +10 °C. Bandingkan dengan soal terakhir subbab 8.5. ||| +0,78 J K⁻¹. Koreksi kapasitas kalor hanya mengubahnya menjadi +0,80.
-Sel bahan bakar pada Contoh 8.33 hanya menghasilkan 150 kJ kerja per mol hidrogen. Hitung Δ*S* total. ||| +292 J K⁻¹ mol⁻¹
+@kapur [P] Tanur kapur dialiri udara sehingga tekanan CO₂ di sekitar batu hanya 0,10 bar. Dengan data Contoh 8.56, taksir suhu terendah penguraian CaCO₃. ||| Sekitar 1 002 K, lebih rendah 121 K daripada pada 1 bar
+Dengan menganggap entalpi dan entropi peleburan tetap, hitung Δ*S* total untuk pencairan 1 mol es pada +10 °C. Bandingkan dengan soal tentang es +10 °C di subbab 8.5. ||| +0,78 J K⁻¹. Koreksi kapasitas kalor hanya mengubahnya menjadi +0,80.
+Sel bahan bakar pada Contoh 8.59 hanya menghasilkan 150 kJ kerja per mol hidrogen. Hitung Δ*S* total. ||| +292 J K⁻¹ mol⁻¹
 Pelarutan NH₄NO₃ mempunyai Δ*H* = +25,7 kJ mol⁻¹ dan Δ*S* = +108,7 J K⁻¹ mol⁻¹. Hitung Δ*S* total pada 25 °C. Di bawah suhu berapa pelarutan ini berhenti spontan bila keduanya dianggap tetap? ||| +22,5 J K⁻¹ mol⁻¹. Di bawah sekitar 236 K, walaupun pada suhu itu anggapan data tetap dan pelarut cair sudah tidak berlaku.
 Mengapa persamaan (8.13) tidak dapat langsung dipakai untuk reaksi di dalam baterai yang sedang menyalakan lampu? ||| Sebagian energi keluar sebagai kerja listrik, sehingga kalor yang diterima lingkungan di sekitar sel tidak sama dengan $-\Delta_\text{r}H$.
+Pada tekanan berapa bar setiap gas, suhu peralihan sintesis amonia mencapai 691 K menurut taksiran pada Contoh 8.55? ||| 50 bar
+Untuk $\text{C(grafit)} + \text{H}_2\text{O}(g) \rightarrow \text{CO}(g) + \text{H}_2(g)$, $\Delta_\text{r}H^\circ = +131{,}3$ kJ mol⁻¹ dan $\Delta_\text{r}S^\circ = +133{,}8$ J K⁻¹ mol⁻¹. Hitung Δ*S* total pada 298 K dan taksir suhu ketika tandanya berbalik. ||| −307 J K⁻¹ mol⁻¹ dan sekitar 981 K
+@termoskecil [P] Sebanyak 0,100 mol asam kuat dan 0,100 mol basa kuat bereaksi pada 25,0 °C di dalam termos yang larutannya mengandung 200 g air. Pakai data Contoh 8.58. (a) Berapa kenaikan suhunya? (b) Hitung Δ*S* total. (c) Berapa entropi yang masih akan dihasilkan bila larutan kemudian mendingin kembali ke 25,0 °C di kamar? ||| (a) 6,67 K. (b) +26,6 J K⁻¹. (c) +0,21 J K⁻¹
+Dapatkah pemanasan membuat perubahan oksigen menjadi ozon spontan pada tekanan 1 bar? Jelaskan dengan tanda Δ*H* dan Δ*S*. ||| Tidak. Δ*H* positif membuat suku lingkungan selalu negatif, dan Δ*S* sistem juga negatif. Pemanasan hanya mengecilkan suku lingkungan.
