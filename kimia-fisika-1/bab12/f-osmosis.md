@@ -175,8 +175,8 @@ Dua larutan masing-masing berisi 10,0 g zat dalam 1,00 kg air pada 25 °C, yaitu
 |---|---:|---:|
 | Molalitas (mol kg⁻¹) | 0,0555 | 0,000155 |
 | Δ*p* (Pa) | 3,17 | 0,0089 |
-| Δ*T*_b (K) | 0,028 | 0,00008 |
-| Δ*T*_f (K) | 0,103 | 0,00029 |
+| $\Delta T_\text{b}$ (K) | 0,028 | 0,00008 |
+| $\Delta T_\text{f}$ (K) | 0,103 | 0,00029 |
 | Π (Pa) | 137 000 | 383 |
 | Tinggi kolom air | 14 m | 3,9 cm |
 
@@ -308,6 +308,6 @@ Kita mulai dengan dua cawan di bawah sungkup dan berakhir dengan molekul protein
 
 > Larutan pegangan, 0,500 mol sukrosa dalam 1,000 kg air. Potensial kimia airnya 22,2 J mol⁻¹ lebih rendah. Tekanan uap turun 28 Pa. Titik didih naik 0,26 K. Titik beku turun 0,93 K. Tekanan osmotik 12,3 bar.
 
-Kelima baris itu menjawab satu pertanyaan yang diajukan dengan lima cara. Perbedaan besarnya berasal dari entropi penguapan, entropi peleburan, dan volume molar air. Semuanya sifat pelarut.
+Kelima angka itu menjawab satu pertanyaan yang diajukan dengan lima cara. Perbedaan besarnya berasal dari entropi penguapan, entropi peleburan, dan volume molar air. Semuanya sifat pelarut.
 
 Beberapa catatan belum dapat kita tutup. Air laut berperilaku seolah-olah 9% ionnya tidak hadir. Garam MCl₂ memberi 2,9 partikel dan tidak mencapai 3. Titik beku cairan pendingin mesin lebih rendah daripada ramalan, dan uap aseton di atas kloroform jauh di bawah garis Raoult. Hubungan (12.5) tetap berlaku untuk semuanya, karena ia hanya memerlukan tekanan uap yang terukur. Yang gagal adalah fraksi mol sebagai ukuran keadaan molekul. Bab 13 menggantinya dengan aktivitas, lalu mencari dari mana penyimpangan itu datang, terutama untuk ion yang saling merasakan dari jauh.
