@@ -16,7 +16,7 @@ Baca catatan serah untuk nomor bab yang diminta. Pada cabang kerja, catatan terb
 | 8 | Claude | SELESAI DITULIS · 8 subbab, 59 contoh, 23 gambar, 119 soal | Uji mandiri 23 Desember 2026. Sudah tersambung dengan Bab 7 dan 9. |
 | 10 | Claude | TINJAU · 8 subbab, 25 contoh, 12 gambar, 87 soal | Tutup data yang ditandai di sumber/bab10.md. Cek rujukan 9 dan 18. |
 | 11 | Claude | TINJAU · 9 subbab, 27 contoh, 14 gambar, 93 soal | Telaah independen. Tutup data di sumber/bab11.md. |
-| 12 | Claude | BELUM | Mulai dari tekanan uap di atas larutan, sambungan Bab 11. |
+| 12 | Claude | SELESAI DITULIS · 8 subbab, 59 contoh, 19 gambar, 110 soal | Uji mandiri 23 Desember 2026. Sambungan ke Bab 13 di serah/bab12.md. |
 | 13–18 | Akun 3 | BELUM | Lihat kartu individual dan urutan konsep di KESEPAKATAN.md. |
 | Lampiran A | Akun 3 | BELUM | Matematika pendukung. |
 | Lampiran C | Akun 2 | BELUM | Data termodinamika dan rujukan utama. |

@@ -19,7 +19,7 @@ ada = {k: set() for k in ('Contoh', 'Gambar', 'Tabel', 'subbab', 'pers')}
 for n, s in semua.items():
     ada['Contoh'] |= {(n, int(k)) for k in re.findall(rf'\*\*Contoh {n}\.(\d+)', s)}
     ada['Gambar'] |= {(n, int(k)) for k in re.findall(rf'!\[Gambar {n}\.(\d+)', s)}
-    ada['Tabel'] |= {(n, int(k)) for k in re.findall(rf'^Tabel {n}\.(\d+)', s, re.M)}
+    ada['Tabel'] |= {(n, int(k)) for k in re.findall(rf'^\*?Tabel {n}\.(\d+)', s, re.M)}
     ada['subbab'] |= {(n, int(k)) for k in re.findall(rf'^## {n}\.(\d+) ', s, re.M)}
     ada['pers'] |= {(n, int(k)) for k in re.findall(rf'\\text{{\({n}\.(\d+)\)}}', s)}
 POLA = {'Contoh': r'Contoh (\d+)\.(\d+)', 'Gambar': r'Gambar (\d+)\.(\d+)', 'Tabel': r'Tabel (\d+)\.(\d+)',

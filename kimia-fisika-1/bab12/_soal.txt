@@ -1,0 +1,135 @@
+> Pakai *T* = 298,15 K kecuali disebutkan lain, $p^*$ air 3,169 kPa, benzena 12,7 kPa, dan toluena 3,80 kPa pada 25 °C. Tetapan pelarut ada di Tabel 12.1. Anggap larutannya ideal atau encer ideal bila tidak ada keterangan lain. Soal bertanda **[P]** dibahas di akhir bab.
+
+## Subbab 12.1: Energi pencampuran
+
+Hitung $\Delta_\text{mix}G$ dan $\Delta_\text{mix}S$ bila 2,00 mol A dan 3,00 mol B membentuk larutan ideal. ||| −8,34 kJ; +28,0 J K⁻¹
+Hitung $\Delta_\text{mix}G$ per mol larutan heksana–heptana dengan $x_\text{heksana} = 0{,}25$. ||| −1,39 kJ mol⁻¹
+Satu mol heksana dicampur dengan 3,00 mol heptana. Hitung $\Delta_\text{mix}G$ dan $\Delta_\text{mix}S$. ||| −5,58 kJ; +18,7 J K⁻¹
+Pada komposisi berapa entropi pencampuran per mol larutan biner paling besar, dan berapa nilainya? ||| $x = 0{,}5$; $R\ln2 = 5{,}76$ J K⁻¹ mol⁻¹
+Mengapa $\Delta_\text{mix}H$ larutan ideal nol, padahal molekul cairannya saling menarik kuat? ||| Tarikan A–B sama dengan rata-rata A–A dan B–B
+Mengapa $\Delta_\text{mix}V$ larutan ideal nol? ||| Ukuran dan tarikan molekulnya serupa sehingga penggantian tetangga tidak mengubah ruang yang diperlukan
+Mengapa minyak dan air tidak bercampur, padahal penyebaran molekul menambah susunan? ||| Penyusunan ulang air di sekitar minyak membuat $\Delta_\text{mix}G$ positif pada hampir semua komposisi
+Tiga cairan serupa masing-masing 1,00 mol dicampur. Hitung $\Delta_\text{mix}G$ dan $\Delta_\text{mix}S$. ||| −8,17 kJ; +27,4 J K⁻¹
+Berapa penurunan potensial kimia suatu komponen pada $x = 0{,}10$ dan pada $x = 0{,}90$? ||| 5,71 kJ mol⁻¹; 0,261 kJ mol⁻¹
+Pada campuran model, energi pasangan A–A −4,0 dan B–B −5,0 kJ mol⁻¹. Berapa energi A–B supaya larutannya tidak menyerap kalor? ||| −4,5 kJ mol⁻¹
+@gabung [P] Satu mol campuran dengan $x_\text{A} = 0{,}20$ dituang ke dalam satu mol campuran dengan $x_\text{A} = 0{,}60$. Hitung $\Delta G$. Mengapa nilainya jauh lebih kecil daripada pencampuran zat murni? ||| −0,43 kJ; sebagian besar pencampuran sudah terjadi
+Hitung kerja terkecil per mol campuran untuk memurnikan cairan dari 99,0% menjadi 99,9%, dengan pengotor yang tetap tercampur sampai kadar yang sama. Pakai selisih $\Delta_\text{mix}G$ kedua campuran sebagai taksiran. ||| Sekitar 119 J
+Suatu campuran mengikuti (12.4) dengan β = 2,5. (a) Tunjukkan bahwa $\Delta_\text{mix}G/nRT$ pada $x = 0{,}5$ lebih tinggi daripada pada $x = 0{,}145$. (b) Apa yang terjadi pada campuran setara? ||| (a) −0,068 dan −0,104; (b) memisah menjadi fase dengan $x \approx 0{,}14$ dan 0,86
+@pisah [P] Kalor pencampuran suatu pasangan cairan $w\,x_\text{A}x_\text{B}$ dengan *w* = 5,0 kJ mol⁻¹ yang tidak bergantung suhu. Pada suhu berapa kedua cairan mulai bercampur sempurna pada semua komposisi? ||| 301 K
+
+## Subbab 12.2: Hukum Raoult dan jendela uap
+
+Hitung tekanan uap total dan fraksi mol benzena di uap untuk campuran benzena–toluena dengan $x_\text{benzena} = 0{,}700$. ||| 10,0 kPa; 0,886
+Hitung tekanan uap total campuran benzena–toluena dengan $x_\text{benzena} = 0{,}200$. ||| 5,58 kPa
+Untuk campuran benzena–toluena ekuimolar, hitung tekanan uap total dan komposisi uapnya. ||| 8,25 kPa; $y_\text{benzena} = 0{,}770$
+Campuran benzena–toluena mempunyai $x_\text{benzena} = 0{,}30$. Hitung tekanan uap total dan fraksi mol benzena di uap. ||| 6,47 kPa; 0,589
+Berapa komposisi cairan benzena–toluena yang uapnya berisi 50% mol benzena? ||| $x_\text{benzena} = 0{,}230$
+Pada 90 °C tekanan uap benzena 136,2 kPa dan toluena 54,3 kPa. Pada tekanan berapa campuran dengan $x_\text{benzena} = 0{,}300$ mendidih? ||| 78,9 kPa
+Pasangan mana yang paling mendekati larutan ideal: (a) benzena–toluena, (b) air–etanol, atau (c) heksana–air? ||| (a)
+Mengapa uap di atas campuran ideal selalu lebih kaya akan komponen yang lebih mudah menguap? ||| $y_\text{A}/y_\text{B} = (x_\text{A}/x_\text{B})(p_\text{A}^*/p_\text{B}^*)$
+@uap [P] Uap di atas campuran benzena–toluena dengan $x_\text{benzena} = 0{,}400$ diembunkan seluruhnya, lalu embunannya dibiarkan setimbang dengan uapnya pada 25 °C. Berapa fraksi mol benzena di uap kedua? ||| 0,882
+Uap benzena–toluena dengan $y_\text{benzena} = 0{,}25$ ditekan perlahan pada 25 °C. Pada tekanan berapa tetes pertama terbentuk? ||| 4,61 kPa
+Tekanan parsial aseton di atas campuran dengan $x = 0{,}6034$ adalah 24,45 kPa, sedangkan aseton murni 45,93 kPa. (a) Hitung penurunan potensial kimianya. (b) Bandingkan tekanannya dengan ramalan Raoult. ||| (a) 1,56 kJ mol⁻¹; (b) 88% dari 27,7 kPa
+Tekanan uap air di atas suatu larutan 2,85 kPa. Berapa penurunan potensial kimia airnya? Apakah kamu perlu tahu zat terlarutnya? ||| 263 J mol⁻¹; tidak
+Taksir berapa tahap sempurna yang diperlukan untuk menaikkan benzena dari 0,50 menjadi 0,99 pada 25 °C. ||| Sekitar 4
+@dekat [P] Dua cairan ideal mempunyai perbandingan tekanan uap 1,05. Berapa tahap yang diperlukan untuk mengubah campuran dari 1% menjadi 99%? Mengapa pemisahan seperti ini mahal? ||| Sekitar 188; setiap tahap mengalikan $x_\text{A}/x_\text{B}$ hanya dengan 1,05
+
+## Subbab 12.3: Hukum Henry dan larutan encer ideal
+
+Hitung kelarutan O₂ dalam air di bawah O₂ murni 1,00 bar pada 25 °C, dalam mg per kg air. ($K = 4{,}34 \times 10^4$ bar) ||| 41 mg kg⁻¹
+Hitung kelarutan N₂ dalam air yang bersentuhan dengan udara. ($p = 0{,}78$ bar, $K = 8{,}68 \times 10^4$ bar) ||| 14 mg kg⁻¹
+Dalam larutan encer ideal, komponen mana yang mengikuti Raoult dan mana yang mengikuti Henry? ||| Pelarut mengikuti Raoult, zat terlarut mengikuti Henry
+Pada 35 °C tetapan Henry O₂ sekitar $5{,}11 \times 10^4$ bar. Hitung oksigen terlarut dalam air jenuh udara. ||| 7,3 mg kg⁻¹
+Tetapan Henry O₂ dalam bentuk lain 769 L atm mol⁻¹. Hitung kelarutan O₂ dari udara (0,21 atm) dalam mol L⁻¹ dan mg L⁻¹. ||| $2{,}7 \times 10^{-4}$ mol L⁻¹; 8,7 mg L⁻¹
+Minuman bersoda dikemas di bawah CO₂ 4,0 atm (29,4 L atm mol⁻¹). Berapa gram CO₂ larut per liter? ||| 6,0 g
+Mengapa penyelam yang naik terlalu cepat dapat mengalami penyakit dekompresi? ||| N₂ yang larut pada tekanan tinggi keluar sebagai gelembung ketika tekanan turun cepat
+Mengapa keadaan acuan zat terlarut menurut Henry disebut hipotetis? ||| B murni yang setiap molekulnya tetap dikelilingi A tidak ada
+@selam [P] Penyelam berada lama di kedalaman dengan $p(\text{N}_2) = 3{,}95$ bar. Taksir kelebihan N₂ terlarut per kilogram air tubuh dibandingkan di permukaan (0,78 bar), dan volumenya sebagai gas pada 37 °C dan 1 bar. Pakai $K = 8{,}68 \times 10^4$ bar. ||| $2{,}0 \times 10^{-3}$ mol; 52 mL
+Akuarium berisi 50 kg air jenuh udara pada 25 °C (8,6 mg O₂ per kg). Berapa gram O₂ yang tersimpan, dan berapa liter gas O₂ setaranya pada 1 bar? ||| 0,43 g; 0,33 L
+@tutup [P] Satu liter air dan satu liter ruang gas berada di dalam botol tertutup. Tetapan CO₂ $1{,}67 \times 10^3$ bar. Berapa bagian CO₂ berada di dalam air pada 25 °C? Apakah jawabannya bergantung pada jumlah CO₂ seluruhnya? ||| 45%; tidak, selama encer
+Botol soda bertekanan 4,0 bar pada 25 °C didinginkan ke 5 °C. Dengan $K = 936$ bar pada 5 °C dan jumlah CO₂ terlarut yang dianggap tetap, berapa tekanannya? ||| 2,2 bar
+Untuk N₂ di air, ln *K* turun dengan lereng 1 300 K terhadap 1/*T*. (a) Hitung kalor pelarutannya. (b) Hitung *K* pada 37 °C dari $8{,}68 \times 10^4$ bar pada 25 °C. ||| (a) −10,8 kJ mol⁻¹; (b) $1{,}03 \times 10^5$ bar
+Tekanan parsial suatu gas di atas larutannya dinaikkan 10 kali. Berapa kenaikan potensial kimia zat terlarutnya setelah setimbang? ||| 5,71 kJ mol⁻¹
+Zat B encer mempunyai $x_\text{B} = 0{,}020$ dan mengikuti Henry. Hitung perubahan potensial kimia pelarutnya, dan sebutkan persamaan yang menjamin pelarut mengikuti Raoult. ||| −50 J mol⁻¹; Gibbs–Duhem
+
+## Subbab 12.4: Pelarut dan tekanan uapnya
+
+Hitung penurunan tekanan uap air bila 0,500 mol urea dilarutkan dalam 1,000 kg air. ||| 28,3 Pa
+Mengapa penurunan tekanan uap disebut sifat koligatif? ||| Hanya bergantung pada banyaknya partikel terlarut di dalam pelarut tertentu
+Sebanyak 5,00 g zat tak menguap dalam 50,0 g air menurunkan tekanan uap dari 3,169 menjadi 3,140 kPa. Tentukan massa molarnya. ||| 195 g mol⁻¹
+Hitung penurunan potensial kimia air dalam larutan sukrosa 2,00 mol kg⁻¹. ||| 87,7 J mol⁻¹
+Mengapa gagasan "zat terlarut menutupi permukaan" tidak cukup untuk menjelaskan penurunan tekanan uap? ||| Permukaan yang tertutup juga menghambat pengembunan; penurunannya berasal dari potensial kimia pelarut
+Fraksi mol zat terlarut dalam air 0,050. Berapa penurunan tekanan uapnya? ||| 0,158 kPa
+Hitung tekanan uap larutan gliserol 2,00 mol kg⁻¹ dan penurunannya. ||| 3,059 kPa; 0,110 kPa
+Berapa gram glukosa harus dilarutkan dalam 100 g air supaya tekanan uapnya turun 1,0%? ||| 10,1 g
+Hitung penurunan tekanan uap larutan MgCl₂ 0,20 mol kg⁻¹ bila terurai sempurna. ||| 34 Pa
+@sungkup [P] Di bawah satu sungkup terdapat larutan glukosa 0,050 mol dalam 150 g air dan larutan KCl 0,050 mol dalam 150 g air. Berapa gram air di setiap cawan setelah setimbang? ||| 100 g dan 200 g
+Berapa molalitas NaCl yang secara ideal menjaga udara pada kelembapan 75%? Larutan jenuh NaCl sekitar 6,1 mol kg⁻¹ sebenarnya memberi kelembapan itu. Ke arah mana larutan nyata menyimpang? ||| 9,3 mol kg⁻¹; potensial kimia airnya lebih rendah daripada ramalan ideal
+Aktivitas air suatu makanan 0,95. (a) Hitung penurunan potensial kimia airnya. (b) Berapa molalitas partikel ideal yang setara? ||| (a) 127 J mol⁻¹; (b) 2,9 mol kg⁻¹
+Keringat berisi sekitar 0,30 mol partikel per kilogram air. Berapa persen tekanan uapnya turun? Apakah itu dapat menjelaskan mengapa keringat sukar menguap pada hari lembap? ||| 0,54%; tidak, kelembapan udara jauh lebih menentukan
+Ke dalam air ditambahkan 2,0% mol zat yang tidak menguap, atau 2,0% mol etanol yang tekanan parsialnya mengikuti Henry dengan *K* sekitar 35 kPa. Bandingkan tekanan uap total keduanya. ||| 3,11 dan 3,81 kPa; etanol justru menaikkan tekanan total
+
+## Subbab 12.5: Kenaikan titik didih
+
+Sebanyak 10,0 g urea (60,06 g mol⁻¹) dilarutkan dalam 200 g air. Hitung titik didihnya pada 1 atm. ||| 100,43 °C
+Mengapa kenaikan titik didih lebih kecil daripada penurunan titik beku untuk larutan yang sama? ||| Entropi penguapan jauh lebih besar, sehingga garis uap lebih curam terhadap garis cairan
+Tunjukkan bahwa dengan $\Delta_\text{vap}S = 85$ J K⁻¹ mol⁻¹, $K_\text{b} \approx RT_\text{b}^*M_\text{A}/85$. Hitung untuk benzena dan bandingkan dengan Tabel 12.1. ||| 2,70 K kg mol⁻¹; tabel 2,53
+Hitung $K_\text{b}$ kloroform dari titik didih 334,3 K, entalpi penguapan 29,24 kJ mol⁻¹, dan massa molar 119,38 g mol⁻¹. ||| 3,79 K kg mol⁻¹
+Sebanyak 5,00 g zat dalam 100 g benzena menaikkan titik didih 0,81 K. Hitung massa molarnya. ||| 156 g mol⁻¹
+Air laut bertindak seperti larutan 1,06 mol partikel per kilogram air. Berapa titik didihnya pada 1 atm? ||| 100,5 °C
+Hitung kenaikan titik didih larutan 100 g CaCl₂ per kilogram air bila ideal dan terurai sempurna. ||| 1,4 K
+@tepat [P] Larutan ideal dalam air mempunyai $x_\text{A} = 0{,}970$. Hitung kenaikan titik didihnya dengan (12.14). ||| 0,87 K
+Larutan 1% mol dalam air dan dalam cairan berentropi penguapan 87 J K⁻¹ mol⁻¹ yang mendidih pada 373 K dibandingkan. Mana yang titik didihnya naik lebih banyak, dan berapa kali? ||| Cairan kedua, 1,25 kali
+@tekanan [P] Seorang praktikan mengukur titik didih air 99,1 °C pada pagi hari dan titik didih larutan 0,500 mol kg⁻¹ sebesar 99,1 °C pada siang hari. Apa kesimpulan yang paling masuk akal? ||| Tekanan udara siang lebih rendah; di sana air murni mendidih sekitar 98,8 °C
+
+## Subbab 12.6: Penurunan titik beku
+
+Sebanyak 10,0 g urea dilarutkan dalam 200 g air. Hitung titik bekunya. ||| −1,55 °C
+Hitung $K_\text{f}$ benzena dari $T_\text{f}^* = 278{,}7$ K dan $\Delta_\text{fus}H = 9{,}87$ kJ mol⁻¹. ||| 5,11 K kg mol⁻¹
+Sebuah sumber memberi $\Delta_\text{fus}H$ benzena 10,59 kJ mol⁻¹. Hitung $K_\text{f}$-nya, lalu bandingkan dengan nilai terukur 5,12. Nilai entalpi mana yang lebih sesuai? ||| 4,76 K kg mol⁻¹; 9,87 kJ mol⁻¹
+Berapa gram NaCl per kilogram air yang secara ideal menurunkan titik beku sampai −10,0 °C? ||| 157 g
+Berapa gram etilena glikol harus ditambahkan ke 1,00 kg air supaya titik bekunya −10,0 °C menurut $K_\text{f}b$? ||| 334 g
+Sebanyak 2,00 kg etilena glikol dicampur dengan 5,00 kg air. Taksir titik bekunya. ||| −12 °C
+Hitung penurunan titik beku larutan 1,28 g naftalena (128,17 g mol⁻¹) dalam 100 g benzena. ||| 0,511 K
+Mengapa satu mol garam lebih banyak mencairkan es daripada satu mol gula? ||| Garam terurai menjadi dua ion atau lebih
+Berdasarkan massa yang sama dan rumus ideal, mana yang menurunkan titik beku lebih banyak, NaCl atau CaCl₂? Mengapa CaCl₂ tetap dipakai pada cuaca sangat dingin? ||| NaCl, 34 dibandingkan 27 mmol partikel per gram; eutektik CaCl₂ jauh lebih rendah dan pelarutannya melepas kalor
+@es [P] Larutan gula 0,500 mol dalam 1,000 kg air didinginkan sampai −3,0 °C. Berapa gram es yang terbentuk? ||| 0,69 kg
+@glikol [P] Titik beku cairan pendingin pada Contoh 12.40 terukur −15,0 °C. (a) Dengan $\Delta_\text{fus}H$ tetap, hitung bilangan yang harus menggantikan $x_\text{A}$ di (12.16). (b) Bandingkan dengan $x_\text{A} = 0{,}889$. Apa artinya? ||| (a) 0,857; (b) 0,964 kalinya, potensial kimia air lebih rendah daripada di larutan ideal
+Hitung kelarutan ideal fenantrena pada 40 °C (372,4 K; 16,46 kJ mol⁻¹). ||| $x = 0{,}37$
+@lereng [P] Kelarutan ideal suatu zat padat 0,302 pada 25 °C dan 0,435 pada 40 °C. Hitung entalpi peleburannya. ||| 18,9 kJ mol⁻¹
+Naftalena mengandung 0,50% mol pengotor yang hanya larut di cairan. Berapa penurunan suhu tempat kristal terakhir meleleh? ||| 0,27 K
+Zat terlarut dalam air mempunyai $x_\text{B} = 0{,}030$ di cairan dan 0,012 di es. Hitung penurunan titik bekunya. ||| 1,86 K
+
+## Subbab 12.7: Tekanan osmotik
+
+Hitung tekanan osmotik larutan glukosa 0,100 mol L⁻¹ pada 25 °C. ||| 2,48 bar
+Hitung tekanan osmotik larutan sukrosa 0,100 mol L⁻¹ pada 25 °C. Mengapa jawabannya sama dengan glukosa? ||| 2,48 bar; jumlah partikelnya sama
+Hitung tekanan osmotik larutan KCl 0,020 mol L⁻¹ pada 25 °C bila terurai sempurna. ||| 0,99 bar
+Berapa gram glukosa per liter yang isotonik dengan salin normal (0,308 mol partikel per liter)? ||| 55,5 g
+Cairan infus glukosa berisi 50 g per liter. Hitung tekanan osmotiknya pada 37 °C dan bandingkan dengan darah (7,7 bar). ||| 7,2 bar; sedikit lebih rendah
+Tekanan osmotik darah 7,7 bar setara dengan kolom air setinggi berapa? ||| 78 m
+Hitung tekanan osmotik larutan berkonsentrasi 0,30 mol partikel per liter pada 37 °C. ||| 7,7 bar
+Mengapa sel darah merah pecah di dalam air murni? ||| Potensial kimia air di luar lebih tinggi, sehingga air masuk
+Air laut (25,9 bar) ditekan 60 bar. Berapa selisih potensial kimia yang mendorong air melewati membran ke air murni bertekanan 1 bar? ||| Sekitar 62 J mol⁻¹
+Air payau mempunyai Π = 3,0 bar. Hitung kerja terkecil per m³ bila (a) bagian yang diambil sangat kecil dan (b) 75% airnya diambil. ||| (a) 0,083 kWh; (b) 0,15 kWh
+Tunjukkan bahwa mengambil 80% air dari air laut memerlukan sekurang-kurangnya 1,45 kWh m⁻³. ||| $(0{,}72)(\ln5)/0{,}80 = 1{,}45$
+@membran [P] Sebuah sel berisi 0,30 mol L⁻¹ zat yang tertahan membran. Sel dimasukkan ke dalam larutan yang berisi 0,30 mol L⁻¹ zat tertahan **dan** 0,10 mol L⁻¹ urea yang dapat lewat. Ke mana air bergerak pada saat awal, dan bagaimana keadaan akhirnya? ||| Awalnya keluar; setelah urea merata, sel kembali ke volume semula
+Pohon setinggi 100 m. Hitung penurunan potensial kimia air yang diperlukan untuk melawan gravitasi dan tekanan yang setara. ||| 17,7 J mol⁻¹; 9,8 bar
+@pekat [P] Tunjukkan dari (12.18) bahwa Π dan titik beku mengukur potensial kimia yang sama. Hitung tekanan osmotik larutan yang membeku pada −5,0 °C, dengan $\Delta_\text{fus}H$ tetap dan $V_\text{A} = 18{,}07$ cm³ mol⁻¹. ||| 61 bar pada 268 K
+
+## Subbab 12.8: Massa molar
+
+Larutan 2,00 g L⁻¹ suatu polimer mempunyai tekanan osmotik 80 Pa pada 25 °C. Tentukan massa molarnya. ||| 62 kg mol⁻¹
+Larutan polimer 5,0 g L⁻¹ mempunyai tekanan osmotik 0,80 kPa pada 25 °C. Hitung massa molarnya. ||| 15 kg mol⁻¹
+Larutan 2,0 g L⁻¹ suatu polimer mempunyai tekanan osmotik 250 Pa pada 25 °C. Hitung massa molarnya. ||| 20 kg mol⁻¹
+Mengapa osmometri lebih cocok daripada penurunan titik beku untuk protein? ||| Sinyal osmotiknya masih beberapa cm air, sedangkan perubahan suhunya di bawah 0,001 K
+Sebanyak 50,0 mg zat dilarutkan dalam 1,00 g kamper dan titik bekunya turun 4,2 K. Hitung massa molarnya. ||| 449 g mol⁻¹
+Sebanyak 0,641 g belerang dalam 25,0 g benzena menurunkan titik beku 0,512 K. Hitung massa molarnya dan rumus molekulnya (S = 32,06). ||| 256 g mol⁻¹; S₈
+@beku [P] Sebanyak 0,500 g hidrokarbon dalam 25,0 g benzena menurunkan titik beku 0,66 K. Tentukan massa molarnya, lalu usulkan rumus molekulnya bila zat itu mempunyai 12 atom karbon. ||| 155 g mol⁻¹; C₁₂H₁₀
+Hitung tekanan osmotik dan tinggi kolom air untuk larutan albumin 5,0 g L⁻¹ (66,4 kg mol⁻¹) pada 25 °C. ||| 187 Pa; 1,9 cm
+Larutan protein 6,0 g L⁻¹ menahan kolom air 4,0 cm pada 25 °C. Hitung massa molarnya. ||| 38 kg mol⁻¹
+Suatu asam lemah 0,100 mol kg⁻¹ menurunkan titik beku air 0,1953 K. Berapa bagian yang terurai menjadi dua ion? ||| 5,0%
+Garam K₃X larut 0,050 mol kg⁻¹ dan terurai sempurna. Berapa penurunan titik bekunya bila ideal? ||| 0,37 K
+Termometer mempunyai kesalahan 0,02 K. Berapa kesalahan relatif *M* bila Δ*T* terukur 0,25 K? Bagaimana bila kesalahannya 0,002 K? ||| 8%; 0,8%
+@polimer [P] Untuk suatu polimer pada 25 °C, $\Pi/\rho$ adalah 27,5; 32,5; dan 37,5 J kg⁻¹ pada 1,0; 3,0; dan 5,0 g L⁻¹. Tentukan massa molarnya. Berapa hasil dari titik terakhir saja? ||| 99 kg mol⁻¹; 66 kg mol⁻¹
+Campuran berisi massa yang sama dari rantai 10, 40, dan 200 kg mol⁻¹. Berapa massa molar menurut osmometer? ||| 23 kg mol⁻¹
