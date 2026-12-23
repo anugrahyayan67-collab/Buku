@@ -9,6 +9,7 @@ Dua piston pada pembuka memperlihatkan bahwa menyamakan suhu, tekanan dan jumlah
 | Potensial Lennard–Jones | $V(r)=4\varepsilon[(\sigma/r)^{12}-(\sigma/r)^6]$. Energi nol pada $\sigma$, sedangkan gaya nol pada $2^{1/6}\sigma$. | 4.3 |
 | Persamaan van der Waals | $p=RT/(V_\mathrm{m}-b)-a/V_\mathrm{m}^2$. Akar yang mungkin secara fisik harus memenuhi $V_\mathrm{m}>b$. | 4.4 |
 | Pengembunan | Pada suhu tetap, tekanan zat murni tetap selama cairan dan uap setimbang. Konstruksi Maxwell menyamakan luas dua daerah antara kurva dan garis mendatar. | 4.5 |
+| Isi dua fase | Fraksi uap $x=(V_\mathrm{m}-v_\mathrm{cair})/(v_\mathrm{u}-v_\mathrm{cair})$ dihitung menurut jumlah zat. Bagian volume yang ditempati uap berbeda dari angka itu. | 4.5 |
 | Titik kritis | Model van der Waals memberi $V_\mathrm{c}=3b$, $p_\mathrm{c}=a/(27b^2)$ dan $T_\mathrm{c}=8a/(27Rb)$. | 4.6 |
 | Keadaan sehubungan | Bandingkan $T/T_\mathrm{c}$ dan $p/p_\mathrm{c}$. Untuk gas van der Waals pada cabang yang sama, kedua rasio menentukan $Z$ melalui persamaan tereduksi. | 4.6 |
 | Virial | $Z=1+B/V_\mathrm{m}+C/V_\mathrm{m}^2+\cdots$. Saat tekanan rendah, $Z\approx1+Bp/(RT)$. Pada suhu Boyle, $B=0$. | 4.7 |
@@ -19,7 +20,7 @@ Dua piston pada pembuka memperlihatkan bahwa menyamakan suhu, tekanan dan jumlah
 
 **4.1** Volume molarnya 10% lebih besar daripada volume molar ideal. Pembaginya di sini adalah volume molar ideal.
 
-**4.2** Dari cekungan paling dangkal ke paling dalam, urutannya He, N₂, lalu CO₂. Kurva He bahkan langsung naik. Pada 350 K, pengaruh tarikan relatif terhadap koreksi ukuran paling jelas pada CO₂ di bagian awal kurva.
+**4.2** Kurva He langsung naik. Kurva N₂ membentuk cekungan dangkal dan CO₂ membentuk cekungan yang lebih dalam. Pada 350 K, pengaruh tarikan relatif terhadap koreksi ukuran paling jelas pada CO₂ di bagian awal kurva.
 
 **4.3** Pada $r=\sigma$, energi turun jika jarak bertambah sedikit. Kedua atom saling menolak. Letak gaya nol ada lebih jauh ke kanan, di dasar sumur.
 
@@ -39,16 +40,21 @@ Dua piston pada pembuka memperlihatkan bahwa menyamakan suhu, tekanan dan jumlah
 
 # Pertanyaan
 
+## Dari pembacaan alat ke gaya antarmolekul
+
 1. Satu mol gas mempunyai $Z<1$. Bagaimana perbandingan volumenya dengan volume ideal pada *T* dan *p* yang sama? Berikan pula satu contoh keadaan dengan $Z>1$.
 2. Seorang mahasiswa menganggap molekul menyusut ketika *Z* turun. Pengamatan apa yang sebenarnya diberikan oleh pengukuran *Z*?
 3. Bagaimana dua atom gas mulia yang netral dapat saling menarik meskipun keduanya tidak memiliki dipol permanen?
-4. Mengapa penyimpangan yang kecil dari satu pada gas rapat belum membuktikan bahwa interaksi lemah? Gunakan dua daerah pada Gambar 4.1.
+4. Mengapa penyimpangan yang kecil dari satu pada gas rapat belum membuktikan bahwa interaksi lemah? Gunakan dua daerah pada Gambar 4.2.
 5. Jika jarak dua atom dikurangi menjadi separuh, berapa kali lipat perubahan besar tiap suku potensial Lennard–Jones? Mana yang akhirnya mendominasi?
 6. Di antara $\sigma$ dan $2^{1/6}\sigma$, energi pasangan negatif. Bagaimana kamu menentukan arah gaya di daerah itu tanpa memakai tanda energi saja?
 7. Mengapa koreksi tarikan van der Waals menurunkan tekanan? Gambarkan posisi tetangga suatu molekul di dekat dinding.
 8. Dalam model bola keras yang renggang, mengapa volume yang dikecualikan per mol mendekati empat kali volume geometris semua bola dalam satu mol?
 9. Saat jumlah molekul per satuan volume dilipatduakan, dua faktor apa yang membuat koreksi tarikan naik kira-kira empat kali lipat?
 10. Apa yang berubah dan apa yang tetap ketika piston memperkecil volume campuran cairan dan uap murni pada suhu tetap?
+
+## Dari pengembunan ke pemilihan model
+
 11. Pada bagian isoterm dengan kemiringan positif, dorong piston sedikit ke dalam. Apakah selisih tekanan yang timbul mengembalikan piston ke posisi awal?
 12. Apa yang terjadi pada perbedaan volume molar cairan dan uap ketika suhu mendekati suhu kritis dari bawah?
 13. Mengapa di laboratorium bersuhu 25 °C kita dapat menyimpan CO₂ sebagai cairan bersama uapnya, sedangkan N₂ tidak dapat diembunkan dengan menaikkan tekanan saja?
@@ -76,11 +82,11 @@ Nomornya mengikuti bagian **Pertanyaan**. Bandingkan alasannya, lalu sebutkan da
 
 **1.** Volumenya lebih kecil daripada volume ideal, karena $Z$ adalah perbandingan keduanya pada *T* dan *p* yang sama. Contoh $Z>1$ adalah nitrogen pada 350 K dan 100 bar, dengan $Z$ sekitar 1,027.
 
-**2.** Yang diukur adalah volume yang ditempati sejumlah gas pada suhu dan tekanan tertentu. Penurunan $Z$ berarti jarak rata-rata antarmolekul lebih kecil daripada ramalan ideal. Ukuran molekulnya sendiri tidak ikut diukur.
+**2.** Yang diukur adalah volume yang ditempati sejumlah gas pada suhu dan tekanan tertentu. Jika $Z<1$, volume per molekul lebih kecil daripada ramalan ideal pada suhu dan tekanan yang sama. Ukuran molekulnya sendiri tidak ikut diukur.
 
 **3.** Sebaran elektron dalam atom berubah-ubah, sehingga suatu saat satu sisi lebih negatif daripada sisi lain. Dipol sesaat itu menggeser elektron atom tetangganya ke arah yang membuat keduanya saling tertarik. Rata-rata dipolnya nol, tetapi rata-rata tarikannya tidak.
 
-**4.** Di ujung kiri Gambar 4.1, $Z$ mendekati satu karena molekul jarang berdekatan. Di dekat 450 bar, kurva model CO₂ juga melewati satu, tetapi di sana dua koreksi yang sama-sama besar saling menghapus. Kemiringan kurva di sekitar titik itu membedakannya. Pada gas rapat, $Z$ segera menjauh dari satu ketika tekanan digeser.
+**4.** Di ujung kiri Gambar 4.2, $Z$ mendekati satu karena molekul jarang berdekatan. Di dekat 450 bar, kurva model CO₂ juga melewati satu, tetapi di sana dua koreksi yang sama-sama besar saling menghapus. Kemiringan kurva di sekitar titik itu membedakannya. Pada gas rapat, $Z$ segera menjauh dari satu ketika tekanan digeser.
 
 **5.** Suku tarikan menjadi $2^6=64$ kali dan suku tolakan $2^{12}=4096$ kali. Bila jarak terus diperkecil, tolakan akhirnya jauh lebih besar.
 
@@ -128,7 +134,7 @@ $$
 
 Jika tekanan diganti dengan 324 bar, pembilang menjadi sepuluh kali semula sehingga $Z=1{,}30$. Perbaikan itu konsisten secara aritmetika. Kesalahan pada volume atau jumlah mol juga dapat menghasilkan faktor sepuluh. Untuk memastikan kolom mana yang keliru, kita perlu kembali ke catatan asli.
 
-*Cara berpikir:* hitung rasio dari data mentah dahulu. Ketidaksesuaian sebesar satu orde besaran adalah alasan untuk memeriksa desimal dan satuan sebelum menjelaskan perilaku molekul.
+*Cara berpikir.* Hitung rasio dari data mentah dahulu. Ketidaksesuaian sebesar satu orde besaran adalah alasan untuk memeriksa desimal dan satuan sebelum menjelaskan perilaku molekul.
 
 **Soal {{imbang}}.** Untuk gas sangat renggang, ruang yang dikecualikan kecil dibandingkan dengan volume molar dan molekul jarang berdekatan. Di sini masing-masing koreksi terhadap tekanan ideal kecil.
 
@@ -138,9 +144,9 @@ $$
 p-\frac{RT}{V_{\mathrm m}}=\frac{RTb}{V_{\mathrm m}(V_{\mathrm m}-b)}-\frac{a}{V_{\mathrm m}^2}.
 $$
 
-Jika dua suku di kanan sama besar, selisih tekanan nol sekalipun setiap suku besar. Pada Gambar 4.1, kurva model CO₂ melintasi garis satu di dekat 450 bar. Titik acuan pada tekanan itu masih berada di bawah satu.
+Jika dua suku di kanan sama besar, selisih tekanan nol sekalipun setiap suku besar. Pada Gambar 4.2, kurva model CO₂ melintasi garis satu di dekat 450 bar. Titik acuan pada tekanan itu masih berada di bawah satu.
 
-*Cara berpikir:* periksa apakah hasil kecil berasal dari dua bilangan kecil atau dari pengurangan dua bilangan besar. Uji titik di kedua sisi sebelum menarik kesimpulan tentang rentang tekanan.
+*Cara berpikir.* Periksa apakah hasil kecil berasal dari dua bilangan kecil atau dari pengurangan dua bilangan besar. Uji titik di kedua sisi sebelum menarik kesimpulan tentang rentang tekanan.
 
 **Soal {{lj}}.** Jarak 0,50 nm lebih besar daripada jarak minimum 0,382 nm. Energinya harus negatif dan besarnya kurang dari 1,00 kJ mol⁻¹. Kita dapat menghitung pangkat keenam satu kali, lalu menguadratkannya untuk memperoleh pangkat kedua belas.
 
@@ -151,7 +157,7 @@ $$
 
 Kita berada di sisi kanan sumur. Ketika jarak diperbesar, energi mendekati nol dari bawah sehingga kedua atom cenderung saling mendekat.
 
-*Cara berpikir:* baca posisi pasangan pada kurva terlebih dahulu. Tanda energi, kedalaman minimum dan arah gaya memberi tiga pemeriksaan yang berbeda.
+*Cara berpikir.* Baca posisi pasangan pada kurva terlebih dahulu. Tanda energi, kedalaman minimum dan arah gaya memberi tiga pemeriksaan yang berbeda.
 
 **Soal {{o2}}.** Kita mengetahui volume seluruh tabung. Persamaan van der Waals memakai volume **per mol**, sehingga kedua volume ini perlu dibedakan. Untuk model ideal, jumlah oksigennya
 
@@ -160,7 +166,7 @@ n=\frac{(150\ \mathrm{bar})(50{,}0\ \mathrm L)}{(0{,}08314\ \mathrm{L\,bar\,K^{-
 \approx302{,}6\ \mathrm{mol}.
 $$
 
-Kalikan dengan 32,00 g mol⁻¹ untuk memperoleh 9,68 kg. Untuk model van der Waals, gunakan $a=1{,}382$ L² bar mol⁻² dan $b=0{,}03186$ L mol⁻¹. Pada suhu ini oksigen berada di atas suhu kritisnya. Kita cari satu akar fisik dengan cara Contoh 4.5.
+Kalikan dengan 32,00 g mol⁻¹ untuk memperoleh 9,68 kg. Untuk model van der Waals, gunakan $a=1{,}382$ L² bar mol⁻² dan $b=0{,}03186$ L mol⁻¹. Pada suhu ini oksigen berada di atas suhu kritisnya. Kita cari satu akar fisik dengan cara Contoh 4.12.
 
 $$
 V_{\mathrm m}=0{,}148346\ \mathrm{L\,mol^{-1}},\qquad
@@ -169,7 +175,7 @@ $$
 
 Massanya sekitar 10,8 kg. Karena volume molar model lebih kecil daripada volume molar ideal, jumlah mol yang muat dalam tabung bertambah.
 
-*Cara berpikir:* masukkan kembali akar ke persamaan tekanan. Jika hasilnya mendekati 150 bar, periksa sekali lagi bahwa pembagian volume tabung dengan volume molar menghasilkan mol.
+*Cara berpikir.* Masukkan kembali akar ke persamaan tekanan. Jika hasilnya mendekati 150 bar, periksa sekali lagi bahwa pembagian volume tabung dengan volume molar menghasilkan mol.
 
 **Soal {{akar}}.** Pada 290 K, suhu CO₂ berada di bawah suhu kritis. Karena itu garis 60 bar mungkin memotong beberapa cabang isoterm. Kita gunakan bentuk kubik yang diperoleh dengan mengalikan persamaan van der Waals dengan $V_{\mathrm m}^2(V_{\mathrm m}-b)$.
 
@@ -184,7 +190,7 @@ $$
 \rho_\mathrm{uap}=\frac{44{,}01\ \mathrm{g\,mol^{-1}}}{0{,}22884\ \mathrm{L\,mol^{-1}}}\approx192\ \mathrm{g\,L^{-1}}.
 $$
 
-*Cara berpikir:* massa jenis membantu mengenali cabang. Kedua cabang luar baru mewakili fase yang setimbang satu sama lain jika tekanannya sama dengan tekanan jenuh model.
+*Cara berpikir.* Massa jenis membantu mengenali cabang. Kedua cabang luar baru mewakili fase yang setimbang satu sama lain jika tekanannya sama dengan tekanan jenuh model.
 
 **Soal {{zc}}.** Ketiga tetapan kritis berasal dari model yang sama. Kita bisa menguji apakah identitas gas masih muncul setelah ketiganya digabungkan.
 
@@ -198,7 +204,7 @@ $$
 Z_{\mathrm c}=\frac{(73{,}8\ \mathrm{bar})(0{,}094\ \mathrm{L\,mol^{-1}})}{(0{,}08314\ \mathrm{L\,bar\,K^{-1}\,mol^{-1}})(304{,}1\ \mathrm K)}\approx0{,}274.
 $$
 
-*Cara berpikir:* hilangnya *a* dan *b* menjelaskan mengapa model selalu memberi angka sama. Selisih dengan tabel menunjukkan batas model justru di daerah kritis.
+*Cara berpikir.* Hilangnya *a* dan *b* menjelaskan mengapa model selalu memberi angka sama. Selisih dengan tabel menunjukkan batas model justru di daerah kritis.
 
 **Soal {{red}}.** Untuk nitrogen kita hitung dua rasio tanpa satuan, $T_{\mathrm r}=(300\ \mathrm K)/(126{,}2\ \mathrm K)=2{,}377$ dan $p_{\mathrm r}=(50{,}0\ \mathrm{bar})/(34{,}0\ \mathrm{bar})=1{,}471$. Gunakan rasio sebelum pembulatan pada skala oksigen.
 
@@ -207,7 +213,7 @@ T=\frac{300}{126{,}2}(154{,}6\ \mathrm K)\approx368\ \mathrm K,\qquad
 p=\frac{50{,}0}{34{,}0}(50{,}5\ \mathrm{bar})\approx74{,}3\ \mathrm{bar}.
 $$
 
-*Cara berpikir:* kedua tetapan kritis oksigen lebih besar. Agar rasionya tetap, suhu dan tekanan oksigen juga harus lebih tinggi. Membagi kembali dengan tetapan kritis oksigen menguji kedua hasil.
+*Cara berpikir.* Kedua tetapan kritis oksigen lebih besar. Agar rasionya tetap, suhu dan tekanan oksigen juga harus lebih tinggi. Membagi kembali dengan tetapan kritis oksigen menguji kedua hasil.
 
 **Soal {{vir}}.** Untuk mencocokkan koefisien, kita perlu menuliskan *Z* dalam pangkat kebalikan volume molar. Kalikan persamaan tekanan dengan $V_{\mathrm m}/(RT)$, lalu bagi pembilang dan penyebut pecahan pertama dengan $V_{\mathrm m}$.
 
@@ -218,18 +224,18 @@ $$
 
 Deret geometri ini konvergen untuk $b/V_{\mathrm m}<1$. Agar beberapa suku pertama saja cukup teliti, rasio itu perlu cukup kecil. Dari (4.9) kita baca $B=b-a/(RT)$ dan $C=b^2$. Di sini *C* tidak bergantung pada suhu karena bentuk khusus model.
 
-*Cara berpikir:* cocokkan pangkat yang sama dan cek satuannya. Jika *B* bersatuan L mol⁻¹, *C* harus bersatuan L² mol⁻² agar kedua koreksi tidak bersatuan.
+*Cara berpikir.* Cocokkan pangkat yang sama dan cek satuannya. Jika *B* bersatuan L mol⁻¹, *C* harus bersatuan L² mol⁻² agar kedua koreksi tidak bersatuan.
 
-**Soal {{galat}}.** Untuk Ar, $B=-21{,}7$ cm³ mol⁻¹ atau −0,0217 L mol⁻¹. Koefisien negatif memberi volume lebih kecil daripada ramalan ideal.
+**Soal {{galat}}.** Untuk Ar, $B=-21{,}24$ cm³ mol⁻¹ atau −0,02124 L mol⁻¹. Koefisien negatif memberi volume lebih kecil daripada ramalan ideal.
 
 $$
-Z\approx1+\frac{(-0{,}0217\ \mathrm{L\,mol^{-1}})(50\ \mathrm{bar})}{(0{,}08314\ \mathrm{L\,bar\,K^{-1}\,mol^{-1}})(273\ \mathrm K)}
-=0{,}95220.
+Z\approx1+\frac{(-0{,}02124\ \mathrm{L\,mol^{-1}})(50\ \mathrm{bar})}{(0{,}08314\ \mathrm{L\,bar\,K^{-1}\,mol^{-1}})(273\ \mathrm K)}
+=0{,}95321.
 $$
 
-Karena kita menilai volume ideal terhadap volume virial, pembaginya adalah volume virial. Galat relatifnya $(1/0{,}95220-1)\times100\%\approx+5{,}02\%$. Nilai positif sesuai dengan dugaan. Ini perbandingan dua pendekatan, sehingga ketelitian terhadap pengukuran masih perlu diuji.
+Karena kita menilai volume ideal terhadap volume virial, pembaginya adalah volume virial. Galat relatifnya $(1/0{,}95321-1)\times100\%\approx+4{,}91\%$. Nilai positif sesuai dengan dugaan. Ini perbandingan dua pendekatan, sehingga ketelitian terhadap pengukuran masih perlu diuji.
 
-*Cara berpikir:* tulis dahulu pecahan galat dalam besaran yang diminta. Membagi selisih yang sama dengan volume ideal akan memberi persentase berbeda.
+*Cara berpikir.* Tulis dahulu pecahan galat dalam besaran yang diminta. Membagi selisih yang sama dengan volume ideal akan memberi persentase berbeda.
 
 **Soal {{rk}}.** Volume molar N₂ adalah 0,100 L mol⁻¹ dan $RT=16{,}628$ L bar mol⁻¹. Tekanan idealnya 166,28 bar. Untuk van der Waals, koreksi ruang gerak dan tarikan dapat dihitung langsung.
 
@@ -241,7 +247,7 @@ $$
 
 Sekarang hitung ulang parameter dengan (4.12) pada $T_{\mathrm c}=126{,}2$ K dan $p_{\mathrm c}=34{,}0$ bar. Kita peroleh $a=15{,}5491$ L² bar K½ mol⁻² dan $b=0{,}026737$ L mol⁻¹. Suku pertama Redlich–Kwong memberi sekitar 227 bar dan suku yang dikurangkan sekitar 87 bar. Hasil akhirnya 140,21 bar.
 
-*Cara berpikir:* periksa faktor $\sqrt T$ pada penyebut suku tarikan. Satuan K½ pada parameter *a* harus habis dibagi faktor itu. Kedua tekanan yang lebih rendah daripada tekanan ideal belum menentukan model mana yang lebih teliti.
+*Cara berpikir.* Periksa faktor $\sqrt T$ pada penyebut suku tarikan. Satuan K½ pada parameter *a* harus habis dibagi faktor itu. Kedua tekanan yang lebih rendah daripada tekanan ideal belum menentukan model mana yang lebih teliti.
 
 **Soal {{super}}.** Tujuan ekstraksi mencakup dua langkah. Pertama, kafein harus berpindah dari biji ke pelarut. Kedua, kita perlu memisahkan kembali zat yang terekstrak dari pelarut.
 
@@ -249,7 +255,43 @@ Pada suhu sedikit di atas suhu kritis, perubahan tekanan dapat mengubah kerapata
 
 Keuntungan tersebut harus ditimbang bersama kebutuhan energi pemampatan, kadar air biji, dan hasil pemisahan komponen aroma. Data kelarutan dan hasil ekstraksi diperlukan untuk memilih kondisi operasi.
 
-*Cara berpikir:* bandingkan pelarut pada tahap pengambilan zat dan pada tahap pemisahan kembali. Pelarut yang sangat baik untuk tahap pertama belum tentu paling mudah dipisahkan pada tahap kedua.
+*Cara berpikir.* Bandingkan pelarut pada tahap pengambilan zat dan pada tahap pemisahan kembali. Pelarut yang sangat baik untuk tahap pertama belum tentu paling mudah dipisahkan pada tahap kedua.
+
+**Soal {{skala}}.** Rasio volumenya 4,80/5,00 = 0,960. Ramalan ideal berlebih 0,20 L dari 4,80 L, sehingga galatnya +4,17%. Dengan anggapan ideal setiap mol memerlukan 2,50 L. Karena itu bejana 4,80 L diperkirakan memuat 1,92 mol. Terhadap 2,00 mol selisihnya −4,00%. Hanya besar galat kedua yang lebih kecil daripada 4,1%.
+
+*Cara berpikir.* Pilih penyebut berdasarkan besaran acuan yang sedang diuji.
+
+**Soal {{kunci}}.** Selisih tekanan sebesar 0,20 bar atau 20 000 Pa mendorong piston keluar. Setiap cm² setara dengan 0,0001 m², sehingga luasnya 0,00120 m². Gaya gas setelah dikurangi gaya beban sebesar 20 000 × 0,00120 = 24 N ke luar. Agar gaya total nol, pengunci memberikan gaya sama besar ke dalam.
+
+*Cara berpikir.* Lukiskan arah dorongan sebelum mengurangkan kedua tekanan.
+
+**Soal {{geser}}.** Energi semula di dasar sumur adalah $-\varepsilon$. Untuk menjadikannya nol, tambahkan $\varepsilon$ pada semua titik. Kedua titik yang tadinya berenergi nol kini sama-sama bernilai $+\varepsilon$. Turunan suatu tetapan adalah nol, jadi posisi dengan kemiringan nol tetap di dasar semula.
+
+*Cara berpikir.* Bayangkan menggeser kertas grafik ke atas tanpa memutarnya.
+
+**Soal {{bola}}.** Penampang sasaran berbanding dengan kuadrat diameter sehingga rasionya $1{,}10^2=1{,}21$. Daerah yang tidak boleh dimasuki pusat partikel lain berupa bola berjari-jari satu diameter. Rasionya $1{,}10^3=1{,}331$. Pembagian dua karena penghitungan pasangan berlaku sama untuk kedua ukuran.
+
+*Cara berpikir.* Periksa pangkat panjang melalui satuannya.
+
+**Soal {{tuas}}.** Volume rata-rata per mol adalah 0,700/2,50 = 0,280 L mol⁻¹. Jarak dari batas cair sebesar 0,200 pada ruas sepanjang 0,800 L mol⁻¹. Seperempat jumlah zat berupa uap, yaitu 0,625 mol. Sisanya 1,875 mol cairan menempati 1,875 × 0,080 = 0,150 L. Volume uap 0,550 L melengkapi volume total.
+
+*Cara berpikir.* Bandingkan volume molar dengan volume molar sebelum menghitung fraksi.
+
+**Soal {{batas}}.** Dalam aturan tuas, bila hanya pembilang bergeser, fraksi berubah sebesar pergeseran dibagi lebar ruas. Untuk membandingkan dua pengaruh itu, bagi hasil pada 304 K dengan hasil pada 280 K. Pergeseran yang sama saling menghapus dan tersisa 0,3117/0,0253 = 12,32.
+
+*Cara berpikir.* Ketika dua batas makin berdekatan, kecilnya penyebut menjadi penting.
+
+**Soal {{sumbu}}.** Koefisien linear adalah $B/(RT)=-0{,}100/25{,}0=-0{,}00400$ bar⁻¹. Pada orde kedua, $C-B^2=0{,}020-0{,}010=0{,}010$ L² mol⁻². Membaginya dengan $25^2=625$ dalam satuan yang sama dikalikan bar² memberi 0,0000160 bar⁻².
+
+*Cara berpikir.* Masukkan kembali satuan tekanan untuk memastikan setiap koreksi tak berdimensi.
+
+**Soal {{pilih}}.** Kurangkan tekanan acuan dari setiap hasil. Untuk Redlich–Kwong, besar selisihnya 0,218, 0,415 dan 0,798 bar. Untuk Peng–Robinson hasilnya 0,535, 0,693 dan 0,589 bar. Selisih terbesar Peng–Robinson terjadi pada 350 K dan masih lebih kecil dari batas. Redlich–Kwong melampauinya pada 400 K.
+
+*Cara berpikir.* Syarat dalam bar memberi lebar toleransi tetap meski tekanan acuan berubah.
+
+**Soal {{larut}}.** Pada keadaan akhir larutan jenuh dapat memuat 3,00 × 0,50 = 1,50 g. Sampel hanya membawa 1,20 g, sehingga semuanya dapat tetap larut. Selisih 0,30 g menunjukkan kapasitas tambahan pada keadaan itu.
+
+*Cara berpikir.* Bedakan jumlah yang tersedia dari jumlah maksimum yang dapat ditampung.
 
 # Bacaan lanjut
 

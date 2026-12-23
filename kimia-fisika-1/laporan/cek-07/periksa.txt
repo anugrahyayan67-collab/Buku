@@ -1,0 +1,10 @@
+== Bab 1
+  statistik: 10372 kata, 8 contoh, 58 soal (7 dibahas), 5 gambar, kotak inti/dalam/terapan/awas = 1/1/1/2
+== Bab 2
+  statistik: 9518 kata, 10 contoh, 45 soal (9 dibahas), 5 gambar, kotak inti/dalam/terapan/awas = 2/2/1/2
+== Bab 4
+  statistik: 11787 kata, 14 contoh, 81 soal (11 dibahas), 7 gambar, kotak inti/dalam/terapan/awas = 2/2/1/2
+== Bab 10
+  statistik: 15950 kata, 25 contoh, 87 soal (11 dibahas), 12 gambar, kotak inti/dalam/terapan/awas = 4/3/3/4
+== Bab 11
+  statistik: 14587 kata, 27 contoh, 93 soal (12 dibahas), 14 gambar, kotak inti/dalam/terapan/awas = 11/5/2/3

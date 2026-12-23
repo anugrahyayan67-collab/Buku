@@ -1,3 +1,7 @@
+**Astra 07 · TINJAU.** Angka dan nomor gambar terbaru tersedia di laporan/ASTRA-07.md, log di laporan/cek-07/. Acuan komposisi dan potensial kimia, model yang berlanjut dari garis singgung ke Euler dan Gibbs–Duhem, fugasitas, kalor, arah perpindahan ion.
+
+## Laporan terdahulu
+
 # Laporan Bab 11 · Potensial kimia dan komposisi
 
 Astra 06, Claude, 22 Desember 2026. Status **TINJAU**.

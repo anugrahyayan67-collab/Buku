@@ -135,6 +135,16 @@ Berapa angka yang diperlukan untuk menetapkan (a) keadaan intensif udara yang di
 **Memahami hasil.** Pada bagian (c) kita menghitung garam sebagai satu komponen meskipun di dalam air ia terurai menjadi dua jenis ion. Jumlah kation dan anion terikat oleh kenetralan muatan, sehingga keduanya tidak dapat dipilih sendiri-sendiri. Yang dihitung adalah banyaknya kadar yang benar-benar dapat kita ubah secara terpisah.
 :::
 
+### Dua label untuk larutan yang sama
+
+Pada satu botol tertulis “10,0% massa zat terlarut”. Pada lembar kerja, kita diminta mencatat jumlah mol zat terlarut per kilogram pelarut. Andaikan massa molar zat itu 50,0 g per mol. Tidak ada keterangan tentang volume isi botol. Kita dapat menyelesaikan perhitungan ini bahkan tanpa membuka tutupnya.
+
+Pilih 100 g larutan sebagai dasar hitung. Pilihan ini memudahkan kita membaca persen massa langsung dalam gram. Dari 100 g tadi, sebanyak 10,0 g adalah zat terlarut dan sisanya 90,0 g pelarut. Ada $10{,}0/50{,}0=0{,}200$ mol zat terlarut. Karena setiap kilogram yang dimaksud pada lembar kerja hanya mencakup pelarut, kita membagi jumlah itu dengan 0,0900 kg. Molalitasnya 2,22 mol per kilogram pelarut.
+
+Andaikan kita tadi membagi dengan 0,100 kg. Hasilnya 2,00 mol per kilogram **larutan**. Angka itu juga berguna. Bila seluruh larutan dalam botol bermassa setengah kilogram, kita langsung tahu bahwa di dalamnya ada 1,00 mol zat terlarut. Menuliskan apa yang ditimbang sesudah kata “kilogram” mencegah kedua angka ini tertukar.
+
+Sekarang coba isi kolom yang meminta mol per liter larutan. Kita tahu jumlah mol dalam 100 g tadi, tetapi belum tahu sampai tanda berapa 100 g itu akan mengisi gelas ukur. Di sinilah massa jenis pada suhu pengukuran dibutuhkan. Jika nilainya 1,05 g per mililiter, volume 100 g larutan adalah 95,2 mL dan konsentrasinya 2,10 mol per liter. Setiap perubahan penyebut mengharuskan kita mengenali kembali bagian sampel yang dijadikan pembanding.
+
 ::: {.kuis}
 **Kuis cepat 11.1** Sebotol larutan gula dibekukan sebagian. Es yang terbentuk hampir murni dan dikeluarkan dari botol. Apa yang terjadi pada fraksi mol gula di dalam cairan yang tersisa? Apakah jumlah mol gulanya berubah?
 :::
@@ -249,6 +259,16 @@ Labu berisi 10,0 mol air dan 2,00 mol etanol bervolume 288,55 cm³. Duga volume 
 
 Pada percobaan pertama komposisinya tidak berubah. Isi labu menjadi dua kali lipat dan volumenya juga tepat dua kali lipat, 577,10 cm³. Pada percobaan kedua hanya air yang bertambah. Volumenya naik 17,83 cm³, dekat dengan volume molar parsial air pada komposisi awal, 17,80 cm³ mol⁻¹. Sedikit perbedaannya muncul karena 1,00 mol air sudah menggeser komposisi. Bila kamu membagi volume awal dengan 12 mol lalu memakainya untuk meramalkan percobaan kedua, hasilnya 24 cm³, meleset sepertiga.
 :::
+
+### Seberapa kecil tambahan yang masih bisa terbaca?
+
+Dua mahasiswa sepakat bahwa mereka perlu menambahkan sesedikit mungkin B agar komposisi larutan hampir tetap. Mahasiswa pertama menambahkan 0,0100 mol, yang kedua 0,00100 mol ke sampel awal yang identik. Keduanya membaca volume sebelum dan sesudah penambahan pada suhu dan tekanan yang sama. Anggap jumlah mol diketahui dengan teliti dan setiap pembacaan volume bisa meleset sampai 0,01 cm³ ke salah satu arah.
+
+Misalkan volume bertambah 0,500 cm³ pada percobaan pertama dan 0,050 cm³ pada percobaan kedua. Kedua hasil bagi sama-sama memberi 50 cm³ per mol. Namun pertambahan volume diperoleh dari selisih dua bacaan. Dalam keadaan yang paling merugikan, bacaan akhir terlalu tinggi 0,01 cm³ dan bacaan awal terlalu rendah 0,01 cm³. Akibatnya, selisih yang kita peroleh terlalu besar 0,02 cm³.
+
+Pada percobaan pertama, batas kesalahan ini setara dengan $0{,}02/0{,}0100=2$ cm³ per mol. Pada percobaan kedua, batasnya mencapai **20 cm³ per mol**. Memperkecil penambahan sepuluh kali sekaligus memperbesar pengaruh kesalahan baca pada hasil bagi sepuluh kali.
+
+Jadi ada dua hal yang perlu dijaga. Penambahan yang besar dapat membawa kita ke bagian kurva yang kemiringannya sudah berlainan. Penambahan yang terlalu kecil membuat selisih volume sulit dibedakan dari galat bacaan. Salah satu jalan keluarnya adalah menyiapkan beberapa sampel di sekitar komposisi yang diinginkan, mempertahankan jumlah A yang sama, lalu mencocokkan garis pada bagian kurva yang masih hampir lurus. Persempit rentangnya dan periksa apakah kemiringan yang diperoleh masih sesuai dalam batas ketelitian pengukuran.
 
 ::: {.kuis}
 **Kuis cepat 11.2** Volume molar parsial etanol dalam suatu campuran 57,0 cm³ mol⁻¹. Seorang teman menambahkan 0,0200 mol etanol ke dalam 5 L campuran itu. Taksir pertambahan volumenya. Mengapa taksiran yang sama tidak boleh dipakai untuk 50 mol etanol?

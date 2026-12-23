@@ -1,6 +1,6 @@
 # Ringkasan Bab 2
 
-Sebelum memilih persamaan, bayangkan apa yang dapat bergerak atau berpindah. Piston yang dikunci menahan volume, katup tertutup menjaga jumlah gas jika tidak ada reaksi, sedangkan kontak termal yang cukup lama dapat mengembalikan suhu gas ke suhu lingkungannya. Setelah kendalanya jelas, tentukan apakah tekanan yang terbaca sudah mengacu pada vakum.
+Sebelum memilih persamaan, bayangkan apa yang dapat bergerak atau berpindah. Piston yang dikunci menahan volume, katup tertutup menjaga jumlah gas jika tidak ada reaksi, sedangkan kontak termal yang cukup lama dapat mengembalikan suhu gas ke suhu lingkungannya. Jika gas mengalami reaksi, hitung kembali jumlah partikel yang masih berada dalam fase gas. Setelah kendalanya jelas, tentukan apakah tekanan yang terbaca sudah mengacu pada vakum.
 
 | Gagasan | Hubungan dan batas pemakaian | Subbab |
 |---|---|---|
@@ -11,6 +11,8 @@ Sebelum memilih persamaan, bayangkan apa yang dapat bergerak atau berpindah. Pis
 | Massa jenis | $M=\rho RT/p$. Beberapa zat dapat memiliki massa molar yang hampir sama. | 2.5 |
 | Campuran | $p_i=x_i p$. Fraksi yang digunakan adalah fraksi mol. | 2.6 |
 | Gas basah | Dari tekanan total kurangi tekanan parsial setiap komponen selain gas yang dicari. Gunakan tekanan uap jenuh hanya bila kondisi memungkinkan. | 2.7 |
+
+**Kembali ke percobaan.** Pada volume terkunci, membagi tekanan absolut dengan suhu mutlak menghasilkan $p/T=nR/V$. Besaran ini membantu kita membandingkan jumlah mol pada waktu berbeda. Untuk menilai apakah gas sempat keluar dan masuk lagi, kita memerlukan informasi tambahan tentang proses di antara kedua waktu itu.
 
 ## Jawaban kuis cepat
 
@@ -72,7 +74,7 @@ Nomornya mengikuti bagian **Pertanyaan**. Setelah membandingkan alasanmu, coba u
 
 **1.** Pada suhu tetap, pola kelajuan molekul tidak berubah. Ruang yang lebih sempit membuat dinding lebih sering ditumbuk pada setiap satuan luas, sehingga tekanan naik. Bila gas dipanaskan pada volume tetap, molekul bergerak lebih cepat. Tumbukan menjadi lebih sering dan setiap tumbukan mendorong dinding lebih kuat.
 
-**2.** Catat suhu dan tekanan pada volume tetap sampai keduanya berhenti berubah. Pengaruh pemanasan sementara akan hilang ketika suhu pulih. Kebocoran ke luar justru membuat tekanan terus turun walaupun suhunya sudah tetap. Setelah itu kembalikan piston ke volume awal. Bila tekanannya tidak kembali ke nilai awal pada suhu yang sama, jumlah gasnya patut dicurigai.
+**2.** Catat suhu dan tekanan pada volume tetap sampai keduanya berhenti berubah. Pengaruh pemanasan sementara akan hilang ketika suhu pulih. Jika gas masih terus keluar ketika suhu sudah tetap dan volume terkunci, tekanan akan terus turun. Kebocoran yang sempat terjadi lalu berhenti perlu diuji dengan membandingkan keadaan awal dan akhir pada suhu serta volume yang sama. Setelah itu kembalikan piston ke volume awal. Bila tekanannya tidak kembali ke nilai awal pada suhu yang sama, jumlah gasnya patut dicurigai.
 
 **3.** Volume gas ideal sebanding dengan suhu mutlak, jadi setiap garis menuju volume nol pada 0 K, yaitu −273,15 °C. Jumlah zat dan tekanan hanya mengubah kemiringannya. Untuk gas nyata, titik potong itu diperoleh dengan memperpanjang garis dari daerah gas renggang. Gas sudah mengembun atau menyimpang jauh sebelum mencapai suhu tersebut.
 
@@ -82,17 +84,17 @@ Nomornya mengikuti bagian **Pertanyaan**. Setelah membandingkan alasanmu, coba u
 
 **6.** Koefisien dapat langsung dibaca sebagai perbandingan volume bila semua zat yang dibandingkan berupa gas pada suhu dan tekanan yang sama. Bila air mengembun, jumlah mol air yang terbentuk tetap mengikuti koefisien. Volume gas yang tersisa hanya mewakili uap yang masih ada.
 
-**7.** Yang sama pada kedua keadaan adalah $R$, sehingga nilainya tidak perlu dimasukkan. Jumlah mol ikut saling menghapus hanya bila tidak ada gas yang masuk, keluar, terbentuk, atau mengembun. Selain itu $n_1$ dan $n_2$ harus tetap ditulis.
+**7.** Yang sama pada kedua keadaan adalah $R$, sehingga nilainya tidak perlu dimasukkan. Kita boleh mencoret jumlah mol jika $n_1=n_2$. Ini bisa terjadi bahkan ketika ada reaksi, asalkan jumlah mol gas yang terbentuk sama dengan yang habis. Bila kesamaan jumlah mol belum diketahui, pertahankan kedua suku itu.
 
 **8.** Menurunkan tekanan pada suhu tetap memperbesar jarak rata-rata antarmolekul. Tarikan antarmolekul dan ruang yang ditempati molekul menjadi kurang berarti dibandingkan dengan gerak bebasnya. Syarat suhu disebut karena gas yang hampir mengembun masih dapat menyimpang pada tekanan yang tidak tinggi.
 
-**9.** Massa jenis hanya memberi massa per mol. Data itu tidak memuat keterangan tentang susunan atomnya. Spektrum inframerah, reaksi kimia yang khas, atau titik didih dapat membedakan kedua kandidat karena ketiganya peka terhadap struktur dan gaya antarmolekul.
+**9.** Massa jenis hanya memberi massa per mol. Data itu tidak memuat keterangan tentang susunan atomnya. Pilih pengamatan yang diperkirakan memberi hasil berbeda untuk kedua kandidat, misalnya pita serapan inframerah yang khas pada salah satu senyawa.
 
-**10.** Neraca hanya mencatat gas yang ditambahkan, sehingga massa yang dipakai terlalu kecil. Tekanan akhir berasal dari seluruh gas, termasuk sisa awal. Pembilang $\rho RT/p$ terlalu kecil sedangkan penyebutnya benar, jadi taksiran massa molar terlalu rendah.
+**10.** Neraca hanya mencatat gas yang ditambahkan, sehingga massa yang dipakai terlalu kecil. Tekanan akhir berasal dari seluruh gas, termasuk sisa awal. Dalam persamaan $M=\rho RT/p$, nilai $\rho$ terlalu kecil sedangkan tekanan dan suhu benar, jadi taksiran massa molar terlalu rendah.
 
-**11.** Anggapan itu dipakai ketika kita menulis $p_J=n_JRT/V$ dengan volume seluruh wadah. Bila molekul dua gas saling menarik kuat, tumbukan gas pertama pada dinding tidak lagi sama seperti ketika gas itu sendirian. Tekanan total lalu tidak tepat sama dengan jumlah tekanan masing-masing gas murni.
+**11.** Anggapan itu dipakai ketika kita menulis $p_J=n_JRT/V$ dengan volume seluruh wadah. Bila molekul dua gas saling menarik kuat, tumbukan gas pertama pada dinding tidak lagi sama seperti ketika gas itu sendirian. Jika setiap gas murni kita ukur sendiri pada suhu dan volume campuran, jumlah tekanan yang terukur dapat berbeda dari tekanan campuran.
 
-**12.** Fraksi mol dibagi dengan jumlah seluruh mol, dan penyebut itu bertambah. Tekanan parsial gas pertama hanya bergantung pada jumlah gas itu sendiri, volume, dan suhu. Dalam $p_J=x_Jp$, fraksi mol turun dengan faktor yang sama seperti kenaikan tekanan total.
+**12.** Untuk menghitung fraksi mol, kita membagi jumlah mol gas pertama dengan jumlah mol seluruh campuran. Penambahan gas kedua memperbesar penyebut sementara pembilangnya tetap. Tekanan parsial gas pertama hanya bergantung pada jumlah gas itu sendiri, volume, dan suhu. Dalam $p_J=x_Jp$, fraksi mol turun dengan faktor yang sama seperti kenaikan tekanan total.
 
 **13.** Tekanan uap air masih harus dikurangkan. Permukaan yang sama tinggi hanya menunjukkan bahwa tekanan total di dalam sama dengan tekanan udara luar. Di dalam tekanan total itu masih ada sumbangan uap air.
 
@@ -104,6 +106,12 @@ Nomornya mengikuti bagian **Pertanyaan**. Setelah membandingkan alasanmu, coba u
 
 *Cara berpikir:* Periksa pasangan ujung yang paling dekat. Ketidaksesuaian ini mengharuskan kita meninjau kondisi pengukuran dan model. Satu titik belum menunjukkan mana yang salah.
 
+**Soal {{ruang}}.** Tekanan bertambah dengan faktor 1,75. Jika ruang silinder saja yang terisi, kita mengharapkan faktor dua. Jadi arah selisihnya cocok dengan adanya saluran. Misalkan saluran itu memuat $v$ liter. Dengan menyatakan tekanan dalam bar dan volume dalam liter, kita mendapat $2(1+v)=3{,}5(0{,}5+v)$. Setelah memindahkan suku yang mengandung $v$ ke kanan, tersisa $0{,}25=1{,}5v$. Volume saluran adalah seperenam liter.
+
+Hasil kali tekanan dan volume terkoreksi sama dengan $2(1+1/6)$ L bar. Pada posisi berikutnya volume gas menjadi $0{,}750+1/6$ L. Pembagian keduanya memberi 2,545… bar atau 2,55 bar.
+
+*Cara berpikir:* Koreksi yang kita duga harus masuk ke setiap pembacaan. Nilai di posisi ketiga dapat dipakai untuk menguji dugaan itu.
+
 **Soal {{ban}}.** Seandainya pengukur dibawa ke ruang bertekanan luar lebih rendah tanpa mengubah keadaan gas di dalam ban, bacaannya akan naik. Jadi bacaan itu sendiri belum menyatakan tekanan yang masuk ke persamaan keadaan. Pada awal perjalanan, tekanan absolutnya $2{,}20+1{,}013=3{,}213$ bar. Jika jumlah gas dan volume tidak berubah, rasio kenaikan tekanan sama dengan rasio suhu mutlak.
 
 $$
@@ -114,9 +122,17 @@ Alat membandingkan tekanan akhir itu dengan udara luar yang sama. Kita masih har
 
 *Cara berpikir:* Ubah dulu bacaan ke acuan yang dipakai model. Kembalikan ke acuan alat hanya setelah hitungan selesai. Membulatkan tekanan absolut terlalu dini akan mengubah digit terakhir.
 
+**Soal {{tahan}}.** Untuk mencapai penahan, volume perlu naik dengan faktor $2{,}40/2{,}00=1{,}20$. Selama piston bebas, tekanan tetap sehingga suhu sentuhnya $300\times1{,}20=360$ K. Karena 450 K melampaui 360 K, ada tahap kedua dengan volume tetap. Pada tahap inilah tekanan naik dari 120 kPa menjadi $120(450/360)=150$ kPa.
+
+*Cara berpikir:* Gunakan keadaan saat menyentuh penahan sebagai akhir perhitungan pertama sekaligus awal perhitungan kedua. Sebagai cek, hasil bagi $pV/T$ pada awal dan akhir sama-sama 0,800 L kPa K⁻¹.
+
 **Soal {{bakar}}.** Setiap atom C pada CH₄ menjadi bagian dari satu CO₂, sedangkan empat atom H memerlukan dua H₂O. Dengan demikian, produk memerlukan empat atom oksigen untuk setiap molekul metana. Persamaan setaranya adalah CH₄ + 2 O₂ → CO₂ + 2 H₂O. Pada suhu dan tekanan yang sama, setiap liter gas ideal mengandung jumlah molekul yang sama. Untuk 5,0 L CH₄ kita memerlukan 10 L O₂ dan memperoleh 5,0 L CO₂.
 
 *Cara berpikir:* Setarakan atom dahulu. Setelah itu periksa apakah setiap volume yang dibandingkan merujuk pada gas pada kondisi yang sama.
+
+**Soal {{pasang}}.** Bayangkan 100 atom terpisah. Volume akhir 3,50/5,00 atau 70% volume awal berarti tinggal 70 partikel gas per 100 partikel awal. Setiap kali dua atom menjadi satu pasangan, jumlah partikel berkurang satu. Untuk mengurangi jumlah partikel sebanyak 30 diperlukan 30 pasangan. Di dalamnya ada 60 atom, sehingga 60,0% atom telah berpasangan.
+
+*Cara berpikir:* Hitung kembali 40 atom tunggal dan 30 pasangan. Kita mendapatkan 70 partikel, tetapi jumlah atom tetap 100.
 
 **Soal {{sisa}}.** Wadah yang masih bertekanan 1,00 atm belum kosong. Pada suhu tetap, besaran $pV$ sebanding dengan jumlah mol. Selisih antara isi awal dan akhir karena itu setara dengan $(150-1)\times50{,}0=7450$ L atm. Satu kantong memerlukan 5,00 L atm sehingga hasil model adalah 1490 kantong. Jika seluruh isi awal ikut dihitung, hasilnya lebih besar sepuluh kantong. Itulah jumlah yang setara dengan gas tersisa.
 
@@ -155,6 +171,12 @@ Dalam volume 1,00 m³, selisih kedua massa adalah 0,238 kg. Untuk mendapatkan se
 
 *Cara berpikir:* Periksa dengan jalur kedua. Nilai awal $pV$ kedua gas berbanding 2 terhadap 3. Karena suhu sama, tiga dari setiap lima molekul adalah oksigen.
 
+**Soal {{encer}}.** A mula-mula menyumbang $30/120=1/4$ dari seluruh mol. Jika jumlah mol awal kita sebut satu bagian, setelah penambahan B terdapat tiga bagian. Jumlah A tetap seperempat bagian, sehingga fraksi molnya sekarang $(1/4)/3=1/12$.
+
+Di wadah kaku, tekanan total menjadi $3\times120=360$ kPa. Seperdua belasnya adalah 30 kPa. Pada tekanan total tetap, seperdua belas dari 120 kPa hanya 10 kPa.
+
+*Cara berpikir:* Di wadah kaku jumlah A per liter tidak berubah. Di silinder bertekanan tetap, A memperoleh ruang tiga kali lebih besar. Kedua hasil itu sesuai dengan gambaran ruangnya.
+
 **Soal {{basah}}.** Tekanan 750 mmHg sudah merujuk pada seluruh ruang gas. Di sana H₂ berbagi ruang dengan uap air. Bagian tekanan yang dapat kita gunakan untuk menghitung H₂ adalah $750-17{,}54=732{,}46$ mmHg. Ubah ke atmosfer agar cocok dengan tetapan gas, lalu gunakan seluruh volume 0,180 L.
 
 $$
@@ -164,7 +186,13 @@ $$
 
 *Cara berpikir:* Kedua gas menempati ruang yang sama. Koreksi dilakukan pada tekanan. Jika seluruh 750 mmHg dianggap berasal dari H₂, jumlah mol akan terlalu tinggi sekitar 2,39%.
 
+**Soal {{tinggi}}.** Untuk mencapai ketinggian permukaan luar dari permukaan dalam, kita turun 0,150 m melalui air. Tekanan bertambah sebesar $(998)(9{,}81)(0{,}150)=1\,468{,}557$ Pa. Karena ujung perjalanan sudah diketahui bertekanan 100,00 kPa, titik awalnya bertekanan $100{,}00-1{,}468557\approx98{,}53$ kPa. Uap air ikut menekan permukaan dalam. Setelah bagiannya dikeluarkan, tekanan gas kering sekitar $98{,}531443-2{,}34=96{,}19$ kPa.
+
+*Cara berpikir:* Berjalanlah dari satu permukaan ke permukaan lain untuk menetapkan tanda. Pemeriksaan baliknya adalah $96{,}19+2{,}34+1{,}47=100{,}00$ kPa.
+
 # Bacaan lanjut
 
 1. OpenStax, *Chemistry 2e*, bagian 9.2. Bandingkan cara menyatukan hukum gas dengan penurunan pada subbab 2.4.
 2. OpenStax, *Chemistry 2e*, bagian 9.3. Perhatikan bagaimana perbandingan mol digunakan dalam stoikiometri gas dan pengumpulan gas di atas air.
+3. Paul Ellgen, *Thermodynamics and Chemical Equilibrium*, Bab 2. Ikuti bagaimana ketergantungan volume pada suhu dan tekanan dirangkai dari percobaan terpisah.
+4. Howard DeVoe, *Thermodynamics and Chemistry*, bagian 9.3.2. Bandingkan arti tekanan parsial dan volume yang akan diperoleh jika satu gas dipisahkan pada tekanan total campuran.

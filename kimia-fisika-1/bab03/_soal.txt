@@ -1,0 +1,89 @@
+> Semua data latihan adalah ilustrasi atau masukan model. Gunakan gas ideal klasik setimbang kecuali jika keadaan lain dijelaskan. Ambil R = 8,314 J mol⁻¹ K⁻¹, $k_\mathrm B$ = 1,380649 × 10⁻²³ J K⁻¹ dan 1 atm = 101 325 Pa = 760 torr. Gunakan massa molar latihan berikut dalam g mol⁻¹, yaitu H₂ 2,016, He 4,003, N₂ 28,0, O₂ 32,0, Ar 40,0, CO₂ 44,01. Untuk efusi, anggap gas murni dengan tekanan dan suhu sumber yang sama dan tetap, bukaan identik yang memenuhi syarat serta arus balik yang dapat diabaikan, kecuali dinyatakan lain. Soal bertanda [P] dibahas setelah kunci.
+## Subbab 3.1 · Momentum dan impuls
+Partikel bermassa 4,00 × 10⁻²⁶ kg bergerak ke kanan pada 250 m s⁻¹ dan berhenti. Tentukan perubahan momentum partikel dengan kanan positif. ||| −1,00 × 10⁻²³ N s.
+Partikel pada soal 1 justru memantul ke kiri pada 150 m s⁻¹. Berapa impuls yang diterima dinding? ||| +1,60 × 10⁻²³ N s.
+@miring [P] Partikel bermassa 6,00 × 10⁻²⁶ kg melaju 500 m s⁻¹ membentuk sudut 60° terhadap garis normal menuju dinding. Pantulan lenting dan licin. Hitung impuls normal pada dinding serta perubahan momentum sejajar permukaan. ||| 3,00 × 10⁻²³ N s dan nol.
+Dua partikel sejenis datang dengan komponen kecepatan (200, 0) dan (200, 450) dalam m s⁻¹. Bandingkan impulsnya pada dinding kanan licin dalam pantulan lenting. ||| Sama besar, rasionya 1.
+Gaya rata-rata 3,0 × 10⁻¹¹ N berlangsung selama 2,0 ps. Berapa impulsnya jika 1 ps = 10⁻¹² s? ||| 6,0 × 10⁻²³ N s.
+Jika lama kontak tinggal seperempat pada impuls yang sama, bagaimana gaya rata-rata selama kontak berubah? ||| Empat kali semula.
+Dalam 5,00 µs sebuah petak menerima 120 tumbukan, masing-masing memberi impuls normal 2,00 × 10⁻²³ N s. Berapa gaya rata-ratanya? ||| 4,80 × 10⁻¹⁶ N.
+@pulsa [P] Gaya dari suatu tumbukan naik linear dari nol sampai 8,0 × 10⁻¹¹ N lalu turun linear ke nol. Lebar dasar pulsa segitiga 0,60 ps. Tentukan impuls dan gaya rata-rata bila direkam selama 2,0 ps termasuk waktu tanpa gaya. ||| 2,4 × 10⁻²³ N s dan 1,2 × 10⁻¹¹ N.
+Sebuah pelat yang bebas bergerak menerima impuls sama dalam dua percobaan dari keadaan diam. Jika massa pelat kedua tiga kali massa pertama, bagaimana perbandingan energi gerak akhir kedua terhadap pertama? ||| Sepertiga.
+Pada dinding licin tegak, komponen y berubah dari +50 menjadi −50 m s⁻¹ dalam data simulasi. Sumbu y sejajar dinding. Dapatkah ini berasal dari pantulan tunggal tanpa gaya lain? ||| Tidak. Perubahan itu memerlukan impuls sejajar.
+## Subbab 3.2 · Tekanan
+Dalam kotak sepanjang 0,200 m, partikel memiliki besar komponen mendatar 400 m s⁻¹. Berapa waktu antarkunjungan ke dinding yang sama? ||| 1,00 ms.
+@dinding [P] Pencacah di kedua ujung kotak bersama-sama mencatat rata-rata 4 000 tumbukan per sekon dari satu partikel. Jika L = 0,100 m dan massa partikel 5,00 × 10⁻²⁶ kg, hitung besar komponen kecepatan dan gaya rata-rata pada dinding kanan. Abaikan tumbukan lain. ||| 400 m s⁻¹ dan 8,00 × 10⁻²⁰ N.
+Jika besar komponen mendatar menjadi tiga kali dan panjang kotak menjadi dua kali, berapa kali gaya rata-rata satu partikel pada dinding kanan? ||| 4,5 kali.
+Dinding 40,0 cm² mendapat gaya normal 480 N. Hitung tekanan gas jika sisi seberangnya vakum. ||| 120 kPa.
+Gas sejenis bermassa jenis 0,900 kg m⁻³ mempunyai rata-rata kuadrat kelajuan 300 000 m² s⁻². Berapa tekanan isotropiknya? ||| 90,0 kPa.
+Hitung rata-rata komponen dan rata-rata kuadrat komponen untuk −300, +100, +200 m s⁻¹. ||| 0 m s⁻¹ dan 46 667 m² s⁻².
+@arah [P] Simulasi partikel bebas tanpa aliran mempunyai rata-rata kuadrat komponen x, y, z dengan rasio 1 : 2 : 3. Rata-rata tiga tekanan normalnya 90 kPa. Tentukan ketiga tekanan. Apakah pembacaan satu dinding cukup untuk menggambarkan keadaan ini? ||| 45, 90, 135 kPa. Tidak.
+Dari (3.5), tunjukkan hubungan antara tekanan dan energi translasi per volume. Hitung energi translasi 1,00 L gas pada 1,00 atm. ||| $p=2E_\mathrm{tr}/(3V)$ dan 152 J.
+Jika hanya luas dinding kanan dilipatduakan pada panjang, jumlah partikel dan suhu tetap, berapa faktor perubahan gaya total dan tekanan pada dinding itu? ||| Gaya tetap, tekanan separuh.
+Pada satu arah, partikel kelompok A dan B sama banyak. Massa B dua kali A, tetapi setiap besar komponen kecepatan B setengah nilai padanannya di A. Tentukan rasio tekanan normal B terhadap A pada volume yang sama. ||| 0,50.
+## Subbab 3.3 · Suhu dan energi translasi
+Berapa energi kinetik translasi rata-rata satu molekul pada 25 °C? ||| 6,17 × 10⁻²¹ J.
+Hitung energi translasi 1,00 mol gas pada 300 K. Apakah jenis gas berpengaruh? ||| 3,74 kJ. Tidak dalam model ini.
+@sampel [P] Bejana A memuat 0,200 mol pada 450 K, B memuat 0,300 mol pada 300 K. Bandingkan energi translasi total dan energi rata-rata per partikel. ||| Sama, masing-masing 1,12 kJ. Per partikel A 1,50 kali B.
+Tentukan kelajuan rms CO₂ pada 25 °C. ||| 411 m s⁻¹.
+Pada suhu berapa kelajuan rms O₂ mencapai 1 000 m s⁻¹? ||| 1 283 K.
+Berapa rasio kelajuan rms H₂ terhadap I₂ pada suhu sama? Ambil M untuk I₂ sebesar 253,8 g mol⁻¹. ||| 11,2.
+Gas dipanaskan dari 300 sampai 1 200 K sambil kehilangan setengah jumlah molnya. Berapa faktor perubahan kelajuan rms dan energi translasi total jika jenis gas tetap? ||| Keduanya menjadi dua kali.
+@arus [P] Gas N₂ bersuhu 300 K mengalir seragam pada 100 m s⁻¹. Bila kuadrat kelajuan rata-rata aliran ikut dijumlahkan ke rata-rata kuadrat kelajuan termal, berapa kelebihan suhu semu yang dihitung dengan (3.8)? ||| Sekitar 11,2 K.
+Untuk gas H₂ hipotetis yang sangat renggang pada 20 K, hitung kelajuan rms klasik. Mengapa hasil ini tidak langsung menggambarkan hidrogen cair? ||| 497 m s⁻¹. Model gas renggang tidak mewakili interaksi dalam cairan.
+Dua gas pada suhu sama mempunyai massa molar 40,0 dan 41,0 g mol⁻¹. Hitung rasio kelajuan rms gas ringan terhadap gas berat sampai empat desimal. ||| 1,0124.
+## Subbab 3.4 · Kerapatan peluang
+Sebanyak 24 dari 120 partikel ada dalam kelas selebar 80 m s⁻¹. Berapa tinggi histogram kerapatannya? ||| 0,00250 s m⁻¹.
+@kelas [P] Tiga kelas selebar 100, 200 dan 400 m s⁻¹ berisi 30, 45 dan 25 partikel. Hitung tinggi ketiga batang dan tentukan kelas dengan luas terbesar. ||| 0,00300, 0,00225 dan 0,000625 s m⁻¹. Luas terbesar di kelas kedua.
+Dua kelas pertama suatu histogram mempunyai luas 0,25 dan 0,35. Kelas terakhir lebarnya 160 m s⁻¹. Berapa tinggi kelas terakhir? ||| 0,00250 s m⁻¹.
+Tinggi histogram 0,004 s m⁻¹. Berapa angka tinggi untuk sumbu kelajuan dalam km s⁻¹? ||| 4 s km⁻¹.
+Di antara 2 500 partikel, harapan fraksi untuk satu selang adalah 0,032. Berapa jumlah yang diharapkan? Apakah jumlah sesungguhnya wajib sama? ||| 80. Tidak.
+Jika kerapatan hampir datar pada 0,0018 s m⁻¹ sepanjang 20 m s⁻¹, taksir luasnya. ||| Sekitar 0,036.
+Diketahui peluang kelajuan kurang dari 400 m s⁻¹ adalah 0,38 dan kurang dari 600 m s⁻¹ adalah 0,72. Berapa peluang berada di antara kedua batas? ||| 0,34.
+@trap [P] Di kelajuan 300, 350 dan 400 m s⁻¹, tinggi kerapatan berturut-turut 0,0012, 0,0016 dan 0,0018 s m⁻¹. Taksir luas dengan dua trapesium. Bandingkan dengan satu persegi panjang yang tingginya diambil di titik tengah. ||| 0,155 dan 0,160. Selisih 0,005.
+Kelas 400 sampai kurang dari 600 m s⁻¹ memuat 50 pengamatan. Tanpa informasi tambahan, berapa jumlah minimum dan maksimum di bagian 450 sampai kurang dari 550 m s⁻¹? ||| Minimum 0 dan maksimum 50.
+Untuk kurva kontinu, sebuah instrumen membulatkan kelajuan ke 1 m s⁻¹ terdekat. Selang mana yang dilaporkan sebagai 500 m s⁻¹ jika setengah satuan dibulatkan ke atas? ||| 499,5 sampai kurang dari 500,5 m s⁻¹.
+## Subbab 3.5 · Tiga ukuran kelajuan
+Hitung kelajuan paling mungkin, rata-rata dan rms He pada 25 °C. ||| 1 113, 1 256 dan 1 363 m s⁻¹.
+@data [P] Empat kelajuan adalah 100, 100, 300, 300 m s⁻¹. Hitung rata-rata, rms dan varians. Adakah satu modus tunggal? ||| 200 dan 224 m s⁻¹, 10 000 m² s⁻². Ada dua modus.
+Urutkan ketiga kelajuan khas gas Maxwell dari kecil ke besar. Bandingkan dengan data tunggal ketika semua kelajuannya sama. ||| Paling mungkin, rata-rata, rms. Untuk satu nilai semuanya sama.
+Tentukan suhu gas N₂ yang puncak sebarannya sama dengan He pada 300 K. Pakai massa molar bulat 28 dan 4 g mol⁻¹. Apakah tekanan keduanya harus sama? ||| 2 100 K. Tidak.
+Tunjukkan mengapa rasio kelajuan rata-rata terhadap yang paling mungkin tidak bergantung pada jenis gas dalam sebaran Maxwell. Hitung nilainya. ||| Faktor akar T/M habis, tersisa $\sqrt{4/\pi}\approx1{,}128$.
+@py [P] Gunakan integrasi numerik untuk O₂ pada 300 K. Periksa luas seluruh kurva, kelajuan rata-rata, rms dan fraksi yang melampaui 1 000 m s⁻¹. ||| 1,000, 446 m s⁻¹, 484 m s⁻¹ dan sekitar 0,502%.
+Dalam model atmosfer, bandingkan kelajuan lepas yang diberikan 11,2 km s⁻¹ dengan kelajuan paling mungkin H₂ pada 1 000 K. Apakah semua partikel berada di bawah batas tersebut? ||| Puncak 2,87 km s⁻¹. Ekor model masih melampaui batas.
+Hitung tiga kelajuan khas Cl₂ pada 25 °C untuk M = 70,9 g mol⁻¹. ||| 264, 298 dan 324 m s⁻¹.
+Hitung secara numerik fraksi N₂ yang melampaui 1 000 m s⁻¹ pada 298 dan 1 000 K. ||| 0,0102 dan 0,338.
+Gas A dan B memiliki massa molar sama dan suhu B 2,25 kali A. Berapa rasio tinggi puncak B terhadap A jika masing-masing kurva berluas satu? ||| 2/3.
+## Subbab 3.6 · Tumbukan
+Nitrogen mempunyai jalan bebas 67 nm pada 1 atm. Berapa nilainya pada 0,10 atm dengan suhu sama? ||| 670 nm.
+Tekanan dilipatduakan pada suhu tetap. Bandingkan frekuensi tumbukan satu molekul dan jumlah peristiwa antarmolekul per volume per waktu. ||| Dua kali dan empat kali.
+@argon [P] Hitung jalan bebas Ar untuk penampang 0,36 nm², suhu 25 °C dan tekanan 1,00 bar. ||| 81 nm.
+Ambil jalan bebas N₂ sebesar 67 nm pada 1,00 atm dan 25 °C. Pada tekanan berapa jalan bebasnya mencapai 1,0 cm pada suhu sama? ||| 0,68 Pa atau 0,0051 torr.
+Hitung jalan bebas gas bola keras pada 25 °C dan 1,00 atm jika d = 0,370 nm. Nyatakan sebagai kelipatan diameter dan bandingkan dengan hasil jika jari-jari salah dipakai sebagai d. ||| 66,8 nm atau 181 diameter. Nilai keliru empat kali lebih panjang.
+Dengan data soal 55 dan M = 28,02 g mol⁻¹, hitung frekuensi dan selang waktu rata-rata tumbukan. Berapa jumlah pertemuan rata-rata dalam 10 ns per molekul? ||| 7,11 × 10⁹ s⁻¹, 0,141 ns, sekitar 71.
+Gunakan acuan soal 54. Pada tekanan berapa jalan bebas mencapai 10 cm? ||| 0,068 Pa atau 0,00051 torr.
+@skala [P] Tekanan dan suhu mutlak dilipatduakan bersama pada diameter tetap. Bagaimana jalan bebas, frekuensi dan waktu bebas berubah? ||| Tetap, dikali √2 dan dibagi √2.
+Pada satu gas bola keras, diameter efektif naik 20% dalam variasi model pada rapat jumlah dan kelajuan rata-rata tetap. Berapa persen penurunan jalan bebas? ||| 30,6%.
+Dua partikel bergerak dalam arah saling tegak lurus dengan kelajuan 300 dan 400 m s⁻¹. Berapa besar kecepatan relatifnya? ||| 500 m s⁻¹.
+## Subbab 3.7 · Difusi dan aliran
+Langkah satu dimensi berturut-turut +3, −5, +1, −2 µm. Hitung panjang lintasan dan perpindahan. ||| 11 µm dan −3 µm.
+Dengan D = 1,06 × 10⁻⁵ m² s⁻¹, hitung skala waktu untuk lebar rms satu arah 1,0 cm dan 5,0 m. Berapa skala waktu jika 5,0 m menyatakan jarak rms tiga dimensi? ||| 4,7 s, 1,18 × 10⁶ s dan 3,93 × 10⁵ s.
+@awan [P] Lebar rms dari pusat awan berubah dari 1,0 mm menjadi 3,0 mm dalam 4,0 s. Pusatnya berpindah 20 mm. Perkirakan koefisien difusi dan kecepatan aliran seragam. ||| 1,0 × 10⁻⁶ m² s⁻¹ dan 5,0 mm s⁻¹.
+Pelacak bergerak dalam aliran 0,25 m s⁻¹. Berapa jauh pusat kumpulannya berpindah dalam 12 s? ||| 3,0 m.
+Sumber titik dalam medium diam mempunyai D = 2,0 × 10⁻⁵ m² s⁻¹. Hitung lebar rms satu sumbu sesudah 10 s. ||| 2,0 cm.
+Gradien konsentrasi +0,20 mol m⁻⁴, D = 3,0 × 10⁻⁵ m² s⁻¹. Tentukan fluks difusi beserta tandanya. ||| −6,0 × 10⁻⁶ mol m⁻² s⁻¹.
+Fluks seragam 4,0 µmol m⁻² s⁻¹ melalui luas 25 cm² selama 40 s. Berapa jumlah mol bersih yang lewat? ||| 0,40 µmol.
+@lawan [P] Pada suatu titik, c = 0,020 mol m⁻³ dan fluks difusi −6,0 × 10⁻⁶ mol m⁻² s⁻¹. Tentukan kecepatan aliran yang meniadakan fluks total. Apakah molekul berhenti bergerak? ||| +3,0 × 10⁻⁴ m s⁻¹. Tidak.
+Suatu model posisi cincin reaksi mengasumsikan dua zat menempuh jarak dengan rasio 1,46 sebelum bertemu dalam tabung 1,00 m. Hitung jarak pertemuan dari sisi zat pertama dan sebutkan mengapa rasio ini perlu diuji tersendiri. ||| 0,593 m. Transport di udara melibatkan difusi dan reaksi.
+Setelah 900 langkah acak bebas ke kiri atau kanan sepanjang 1,0 µm, bandingkan lintasan dengan perpindahan rms dari titik awal. ||| 900 µm dan 30 µm.
+## Subbab 3.8 · Efusi
+Hitung rasio laju mol He terhadap CH₄ dengan massa molar latihan 4,00 dan 16,0 g mol⁻¹. ||| 2,00.
+Untuk jumlah mol tertentu, N₂ memerlukan 100 s. Berapa waktu O₂ untuk jumlah mol sama? ||| 107 s.
+@waktu [P] Gas X memerlukan waktu 1,50 kali waktu N₂ untuk jumlah mol yang sama. Berapa massa molarnya? Bagaimana jika yang dibandingkan ternyata jumlah gram yang sama? ||| 63,0 g mol⁻¹ untuk mol sama. 12,4 g mol⁻¹ untuk gram sama.
+Volume gas yang sama pada keadaan acuan sama dikumpulkan dalam 1,00 menit dari X dan 2,40 menit dari O₂. Berapa massa molar X? ||| 5,56 g mol⁻¹.
+Jalan bebas 2,0 µm dan diameter bukaan 0,050 µm. Hitung bilangan Knudsen. Sebutkan satu informasi lain yang diperlukan untuk menerapkan (3.17) sebagai laju keluar bersih. ||| 40. Periksa arus balik dan ketebalan dinding.
+Pada gas dengan rapat jumlah 2,0 × 10²⁰ m⁻³ dan kelajuan rata-rata 400 m s⁻¹, berapa banyak partikel mengenai petak seluas 1,0 × 10⁻¹² m² tiap sekon? ||| 2,0 × 10¹⁰ s⁻¹.
+Untuk gas sama, tekanan sumber dipertahankan saat suhu mutlak menjadi empat kali. Bagaimana laju efusi mol berubah? ||| Menjadi setengah.
+@campur [P] Campuran A dan B bermassa molar 16 dan 64 g mol⁻¹ memiliki fraksi mol A 0,20. Tentukan rasio laju awal mol A terhadap B dan fraksi mol A dalam aliran keluar awal. Anggap campuran ideal dengan bukaan tipis dan tujuan vakum. ||| Rasio 0,50. Fraksi A 1/3.
+Sebuah bejana kaku pada suhu tetap perlahan kehilangan 30% jumlah gas tunggalnya melalui efusi. Berapa rasio laju sesaat akhir terhadap awal jika sebaran tetap setimbang secara lokal? ||| 0,70.
+Sebuah ruangan memiliki celah selebar 1,0 cm. Jalan bebas molekul 70 nm dan kedua sisi mengandung udara bertekanan hampir sama. Nilai kelayakan model efusi ke vakum. ||| Rasio 7 × 10⁻⁶ dan ada arus balik. Model tidak sesuai.

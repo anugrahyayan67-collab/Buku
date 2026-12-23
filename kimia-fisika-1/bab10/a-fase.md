@@ -153,6 +153,16 @@ Cairan seperti ini disebut **lewat panas**. Ketika akhirnya ada tempat untuk mem
 
 Fase padat yang metastabil dapat bertahan jauh lebih lama, karena atom atau molekulnya sukar berpindah. Intan pada tekanan udara mempunyai energi Gibbs molar 2,9 kJ mol⁻¹ lebih tinggi daripada grafit. Perubahannya spontan menurut termodinamika, tetapi pada suhu kamar tidak dapat kita amati. Dalam industri obat, polimorf yang metastabil kadang dipilih karena lebih cepat larut. Pembuatnya harus memastikan bahwa bentuk itu tidak berubah selama disimpan. Jadi ada dua pertanyaan yang harus dijawab dengan data yang berbeda. Ke mana zat cenderung berubah kita baca dari $G_\text{m}$, sedangkan berapa lama perubahan itu berlangsung harus dipelajari melalui lajunya.
 
+### Dua waktu yang berbeda dalam percobaan yang sama
+
+Dalam suatu rekaman video, dua tetes air yang tampak serupa didinginkan berdampingan sampai −5 °C. Suhu landasan kemudian dijaga tetap. Pada detik ke-18 tetes kiri mulai keruh dan dalam sekejap tampak kristal di seluruh tetes. Tetes kanan tetap bening sampai detik ke-76. Angka waktu ini kita pilih untuk membedakan dua hal yang dapat diukur dari rekaman.
+
+Putar kembali video tetes kiri dengan gerak lambat. Sebagian besar dari 18 detik pertama kita habiskan untuk menunggu munculnya kristal yang dapat terus tumbuh. Sesudah itu, kita bisa mengikuti gerak batas kristal melintasi tetes. Waktu menunggu dan waktu pertumbuhan mengandung informasi yang berlainan. Sebuah kristal dapat tumbuh cepat sesudah masa tunggu yang panjang.
+
+Mengapa awalnya begitu sulit? Pada gugus es yang baru terbentuk, molekul di bagian dalam memperoleh keuntungan energi Gibbs karena pada suhu ini es lebih stabil. Namun ada biaya untuk membentuk permukaan yang memisahkan es dari air. Bayangkan jari-jari gugus yang hampir bulat bertambah dua kali. Luas permukaannya bertambah empat kali, sedangkan volumenya bertambah delapan kali. Makin besar gugus itu, makin berarti keuntungan dari bagian dalam dibandingkan dengan biaya permukaannya. Gugus yang terlalu kecil justru lebih mudah menghilang kembali.
+
+Perbedaan waktu pada dua tetes tadi belum memberi dua titik leleh yang berbeda. Untuk menyelidiki peran tempat kristal mulai tumbuh, kita dapat membandingkan banyak tetes pada suhu yang sama, dengan dan tanpa permukaan asing tertentu. Yang kita catat adalah bagian tetes yang masih cair dari waktu ke waktu. Dengan begitu satu tetes yang kebetulan membeku paling awal tidak menentukan kesimpulan seluruh percobaan.
+
 ::: {.kuis}
 **Kuis cepat 10.1** Air dingin-lewat pada −10 °C berada dalam wadah yang terisolasi dan tiba-tiba mulai membeku. Apakah suhunya tetap −10 °C? Ke mana perginya kalor yang dilepaskan? Kapasitas kalor molar air 75,3 J K⁻¹ mol⁻¹. Taksir berapa bagian air yang membeku.
 :::
@@ -279,6 +289,24 @@ Air dingin-lewat pada −10 °C tidak setimbang dengan es, tetapi dapat setimban
 ::: {.awas}
 **Setimbang tidak berarti molekulnya berhenti.** Pada kesetimbangan cair–uap, molekul terus menguap dari permukaan dan terus mengembun. Banyaknya yang berangkat dan yang kembali per detik sama besar, sehingga jumlah cairan tidak berubah. Kesamaan μ memberi tahu kita bahwa perpindahan **bersihnya** nol.
 :::
+
+### Tetes terakhir menentukan cara tekanan berubah
+
+Dalam botol yang berisi 10 g air tadi, hanya sebagian kecil air perlu menguap untuk memenuhi ruang di atas cairan dengan uap jenuh. Sekarang bayangkan bejana berpiston yang mula-mula hampa. Kita masukkan hanya 0,0400 g air dan menjaga suhunya pada 25 °C. Piston dapat kita geser perlahan sambil menunggu kesetimbangan pada setiap langkah. Untuk volume berapa tetes terakhir tepat habis?
+
+Mulailah dari kebutuhan uap per liter. Pada 25 °C, tekanan uap jenuh air 3,17 kPa. Pada tekanan serendah itu kita dapat memperlakukan uap sebagai gas ideal. Untuk memenuhi satu liter diperlukan
+
+$$
+n=\frac{(3{,}17\ \mathrm{kPa})(1{,}00\ \mathrm L)}
+{(8{,}314\ \mathrm{kPa\,L\,mol^{-1}\,K^{-1}})(298{,}15\ \mathrm K)}
+=1{,}28\times10^{-3}\ \mathrm{mol},
+$$
+
+atau sekitar 0,0230 g air. Karena volume tetes sangat kecil dibandingkan dengan satu liter, pada volume bejana 1,00 L masih tersisa kira-kira 0,017 g cairan. Ketika piston ditarik, tambahan ruang diisi oleh molekul yang menguap dari tetes itu. Tekanannya bertahan pada 3,17 kPa selama cairan masih ada.
+
+Dengan kebutuhan uap yang sudah kita bulatkan, persediaan 0,0400 g cukup sampai volume sekitar $0{,}0400/0{,}0230=1{,}74$ L. Pada 2,00 L, seluruh air sudah menjadi uap. Massa yang diperlukan untuk mencapai kejenuhan sekarang 0,0460 g. Karena pada suhu dan volume tetap tekanan gas ideal sebanding dengan jumlah molekulnya, tekanannya hanya sekitar $3{,}17(0{,}0400/0{,}0460)\approx2{,}76$ kPa. Bila massa uap per liter disimpan tanpa pembulatan, hasilnya 2,75 kPa. Keduanya memberi kesimpulan yang sama tentang fase yang tersisa.
+
+Pada kurva tekanan terhadap volume, kita dapat mengenali hilangnya tetes terakhir tanpa melihat ke dalam bejana. Bagian mendatar berakhir tepat ketika penambahan ruang mulai menurunkan tekanan.
 
 ::: {.kuis}
 **Kuis cepat 10.2** Botol tertutup pada 25 °C berisi air, dan ruang di atasnya berisi udara 1 bar serta uap air 3,17 kPa. Apakah air di dalamnya masih menguap? Apakah jumlah air cair berubah? Apa yang terjadi bila tutupnya dibuka di ruangan yang udaranya kering?

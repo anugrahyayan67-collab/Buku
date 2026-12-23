@@ -1,0 +1,16 @@
+== Bab 1
+  kemungkinan desimal bertitik: 16.00
+  kemungkinan desimal bertitik: 08.00
+  kemungkinan desimal bertitik: 16.00
+  kemungkinan desimal bertitik: 08.00
+  kemungkinan desimal bertitik: 16.00
+  kemungkinan desimal bertitik: 08.00
+  statistik: 13291 kata, 17 contoh, 72 soal (14 dibahas), 11 gambar, kotak inti/dalam/terapan/awas = 1/1/1/2
+== Bab 2
+  statistik: 13780 kata, 19 contoh, 70 soal (14 dibahas), 11 gambar, kotak inti/dalam/terapan/awas = 2/2/1/2
+== Bab 4
+  statistik: 11787 kata, 14 contoh, 81 soal (11 dibahas), 7 gambar, kotak inti/dalam/terapan/awas = 2/2/1/2
+== Bab 10
+  statistik: 15950 kata, 25 contoh, 87 soal (11 dibahas), 12 gambar, kotak inti/dalam/terapan/awas = 4/3/3/4
+== Bab 11
+  statistik: 14587 kata, 27 contoh, 93 soal (12 dibahas), 14 gambar, kotak inti/dalam/terapan/awas = 11/5/2/3

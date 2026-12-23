@@ -74,6 +74,16 @@ pada suhu dan tekanan yang sama. Turunkan kedua ruas terhadap λ. Di ruas kiri, 
 Penurunan ini juga menunjukkan kapan hubungannya gagal. Bila campuran berupa tetes yang sangat kecil, sebagian energinya bergantung pada luas permukaan. Menggandakan isi tetes tidak menggandakan luasnya, sehingga suku permukaan harus ditambahkan (subbab 18.1).
 :::
 
+### Memeriksa penjumlahan dengan dua cara memperbesar sampel
+
+Kembali ke campuran model pada akhir subbab 11.3. Kita mempunyai 3 mol A dan 1 mol B, dengan volume molar parsial 39,5 dan 55,5 cm³ per mol. Persamaan Euler mengembalikan volume semula, yaitu $3(39{,}5)+1(55{,}5)=174$ cm³. Sekarang disediakan tambahan satu mol zat. Apakah volume akan bertambah 43,5 cm³ seperti rata-rata semula?
+
+Jawabannya bergantung pada apa yang dibawa satu mol tambahan itu. Jika kita mengambil 0,75 mol A dan 0,25 mol B yang sudah bercampur pada suhu dan tekanan yang sama, setiap bagian sampel lama dan baru mempunyai komposisi identik. Kedua volume molar parsial tetap. Tambahan volumenya tepat $0{,}75(39{,}5)+0{,}25(55{,}5)=43{,}5$ cm³.
+
+Jika yang datang seluruhnya B, komposisi akhir menjadi 3 mol A dan 2 mol B. Fraksi mol B kini 0,40. Kurva model memberi $V_\text{m}=46{,}08$ cm³ mol⁻¹, sehingga lima mol campuran menempati 230,4 cm³. Pertambahannya 56,4 cm³. Bahkan taksiran 55,5 cm³ yang memakai kemiringan awal sudah meleset 0,9 cm³.
+
+Untuk memeriksa persamaan Euler pada keadaan akhir, tentukan kembali kedua ujung garis singgung di 0,40. Hasilnya 38,72 dan 57,12 cm³ per mol. Penjumlahan $3(38{,}72)+2(57{,}12)$ memang memberi 230,4 cm³. Menariknya, jumlah A tidak berubah sedikit pun, tetapi sumbangan yang kita hitung untuk A ikut berubah. B yang masuk telah mengubah lingkungan A. Di subbab berikutnya kita akan melihat bagaimana kedua perubahan ini saling berkaitan.
+
 ::: {.kuis}
 **Kuis cepat 11.5** Suatu campuran berisi 2,00 mol A dan 3,00 mol B dengan $V_\text{A} = 40{,}0$ dan $V_\text{B} = 55{,}0$ cm³ mol⁻¹. Berapa volumenya? Kemudian 1,00 mol A ditambahkan. Dapatkah volume akhirnya dihitung tepat dari data itu?
 :::
@@ -117,16 +127,32 @@ Untuk dua komponen, $d\mu_\text{B} = -\dfrac{n_\text{A}}{n_\text{B}}\,d\mu_\text
 ::: {.contoh}
 **Contoh 11.14 · Memeriksa dua laporan**
 
-Dua kelompok melaporkan volume molar parsial campuran etanol–air ketika $x_\text{E}$ naik dari 0,30 menjadi 0,34. Kelompok pertama memperoleh $V_\text{E}$ naik 0,23 dan $V_\text{W}$ turun 0,11 cm³ mol⁻¹. Kelompok kedua memperoleh $V_\text{E}$ naik 0,23 dan $V_\text{W}$ turun 0,23 cm³ mol⁻¹. Laporan mana yang mungkin benar?
+Dua kelompok melaporkan volume molar parsial campuran etanol–air ketika $x_\text{E}$ naik dari 0,30 menjadi 0,34. Kelompok pertama memperoleh $V_\text{E}$ naik 0,23 dan $V_\text{W}$ turun 0,11 cm³ mol⁻¹. Kelompok kedua memperoleh $V_\text{E}$ naik 0,23 dan $V_\text{W}$ turun 0,23 cm³ mol⁻¹. Laporan mana yang lebih sesuai dengan Gibbs–Duhem jika kurva hampir lurus dalam selang itu?
 
 **Perkiraan.** Jumlah air dua kali lebih banyak daripada etanol. Supaya hasil kalinya saling menghapus, perubahan pada air harus sekitar separuh perubahan pada etanol.
 
 **Rencana.** Bagi persamaan (11.11) dengan jumlah mol seluruhnya. Komposisi berubah sedikit selama selang ini, jadi pakai nilai tengahnya, $x_\text{E} = 0{,}32$ dan $x_\text{W} = 0{,}68$.
 
-**Penyelesaian.** Kelompok pertama memperoleh $(0{,}32)(+0{,}23) + (0{,}68)(-0{,}11) = 0{,}074 - 0{,}075 = -0{,}001$ cm³ mol⁻¹. Kelompok kedua memperoleh $0{,}074 - 0{,}156 = -0{,}083$ cm³ mol⁻¹.
+**Penyelesaian.** Kelompok pertama memperoleh $(0{,}32)(+0{,}23) + (0{,}68)(-0{,}11) = -0{,}0012$ cm³ mol⁻¹. Kelompok kedua memperoleh $(0{,}32)(+0{,}23)+(0{,}68)(-0{,}23)=-0{,}0828$ cm³ mol⁻¹.
 
-**Memahami hasil.** Data kelompok pertama cocok sampai batas pembulatan. Data kelompok kedua melanggar hubungan yang harus dipenuhi oleh campuran apa pun, jadi ada kekeliruan dalam pengukuran atau pengolahannya. Berlawanan arah saja belum cukup. Besarnya juga diatur oleh perbandingan jumlah mol. Perhatikan pula batasnya. Data yang lolos pemeriksaan ini belum tentu benar, sebab kedua volume molar parsial yang dihitung dari satu garis singgung akan selalu cocok satu sama lain walaupun massa jenisnya salah.
+**Memahami hasil.** Jika kedua perubahan dibulatkan ke 0,01 cm³ mol⁻¹ terdekat, jumlah berbobotnya dapat bergeser sampai 0,005 cm³ mol⁻¹ akibat pembulatan saja. Sisa pada kelompok pertama masih masuk rentang itu. Pada kelompok kedua sisanya jauh lebih besar. Kita perlu memeriksa data antara, ketidakpastian dan cara pengolahannya sebelum menunjuk sumber selisih. Hubungan diferensial berlaku tepat di satu komposisi, sedangkan di sini kita memakai bobot tengah untuk selang berhingga. Berlawanan arah saja belum cukup. Besarnya juga diatur oleh perbandingan jumlah mol. Perhatikan pula batasnya. Data yang lolos pemeriksaan ini belum tentu benar, sebab kedua volume molar parsial yang dihitung dari satu garis singgung akan selalu cocok satu sama lain walaupun massa jenisnya salah.
 :::
+
+### Menguji hasil kali pada selang yang lebar
+
+Pada contoh dua laporan tadi, kita tidak mengetahui bentuk kurva di antara dua pengukuran. Campuran model di subbab 11.3 memberi kita kesempatan memeriksa apa yang hilang bila seluruh selang diwakili oleh satu angka komposisi.
+
+Dari kedua ujung garis singgung diperoleh $V_\text{A}=40-8x^2$ dan $V_\text{B}=60-8(1-x)^2$ dalam cm³ per mol. Di $x=0{,}25$, kemiringan kedua fungsi terhadap $x$ adalah −4 dan +12. Dengan 3 mol A dan 1 mol B, jumlah berbobotnya $3(-4)+1(12)=0$.
+
+Sekarang gunakan lagi keadaan akhir di subbab 11.5. Ketika $x$ berubah dari 0,25 ke 0,40, volume molar parsial A turun dari 39,50 menjadi 38,72 dan volume molar parsial B naik dari 55,50 menjadi 57,12 cm³ per mol. Jika seluruh perubahan kita kalikan dengan jumlah mol **awal**, hasilnya
+
+$$
+3(-0{,}78)+1(1{,}62)=-0{,}72\ \mathrm{cm^3}.
+$$
+
+Dari mana muncul sisa itu? Setiap kali sedikit B masuk, jumlah A tetap 3 mol, tetapi jumlah B yang mengalikan perubahan berikutnya sudah lebih besar. Pada akhir penambahan bahkan sudah ada 2 mol B. Memakai satu mol sepanjang perhitungan membuat kita terus memberi bobot terlalu kecil pada perubahan yang positif.
+
+Kita dapat melihat keseimbangannya kembali tanpa mengambil selang sekecil mungkin. Di setiap komposisi, kemiringan untuk A adalah $-16x$ dan untuk B adalah $16(1-x)$. Kalikan dengan fraksi mol setempat, yaitu $1-x$ untuk A dan $x$ untuk B. Hasilnya $-16x(1-x)+16x(1-x)=0$ untuk setiap $x$. Jadi modelnya konsisten di sepanjang perjalanan. Yang perlu diperbaiki adalah cara kita menggabungkan data dari dua ujung perjalanan tersebut.
 
 ### Pelarut yang hampir tidak berubah
 

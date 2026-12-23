@@ -1,3 +1,36 @@
+# Jejak sumber Astra 09 • 23 Desember 2026
+
+## Rujukan yang diperiksa pada putaran ini
+
+- [Paul Ellgen, Thermodynamics and Chemical Equilibrium, Bab 2](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Thermodynamics_and_Chemical_Equilibrium_%28Ellgen%29/02%3A_Gas_Laws). Ikhtisar hukum gas dan batas kerapatan rendah. Perbandingan cakupan mendorong penambahan hubungan volume parsial Amagat di 2.6.
+- [Howard DeVoe, Thermodynamics and Chemistry, §9.3.2](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/DeVoes_Thermodynamics_and_Chemistry/09%3A_Mixtures/9.03%3A_Gas_Mixtures). Komponen tunggal pada suhu dan volume campuran, pembatasan interpretasi pada campuran ideal di 2.6.
+- [NIST, CODATA 2022](https://physics.nist.gov/cgi-bin/cuu/Value?r=). Nilai tetapan gas. Konversi di 2.4.
+- [NIST Chemistry WebBook, air](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Mask=C0F). Koefisien Antoine untuk rentang 273–303 K, suhu dalam kelvin, tekanan dalam bar. Hasil pembanding 2,337 dan 3,167 kPa pada 20 dan 25 °C mendukung pembulatan 2,34 dan 3,17 kPa dalam Contoh 2.19. Ini korelasi pembanding, bukan sumber angka mmHg presisi tinggi pada Contoh 2.17.
+- [NHTSA, Summer Driving Tips](https://www.nhtsa.gov/summer-driving-tips). Kondisi ban dingin dalam Contoh 2.9. [Divers Alert Network, Developing Oxygen Toxicity Guidelines](https://world.dan.org/id/alert-diver/article/developing-oxygen-toxicity-guidelines/). Batas penafsiran contoh hitungan 2.15, tanpa penetapan kedalaman aman.
+
+Pemeriksaan memakai petikan dan bagian yang relevan. Catatan sebelumnya tentang riwayat dan tabel sifat termofisika diwarisi dari edisi terdahulu. Rujukan tersebut belum seluruhnya diperiksa ulang.
+
+## Asal ilustrasi
+
+Data percobaan silinder, waktu, catatan massa dan hasil reaksi dalam contoh baru adalah rekaan pedagogis. Enam ilustrasi baru dibuat dengan alat/gambar/bab02_09.py dari data dan persamaan di dalam bab.
+
+| Gambar | Yang dapat diperiksa |
+|---|---|
+| 2.2 | Empat selang tekanan, prediksi dihitung dari 3,00 ± 0,03 bar pada 2,00 L |
+| 2.5 | Delapan atom He dan delapan molekul N₂ dengan dua atom per molekul |
+| 2.7 | Lima bacaan dan hasil perkalian dengan 300 K dibagi suhu masing-masing |
+| 2.8 | Perubahan 0,449 g sepanjang 0,800 bar, termasuk satu titik uji di tengah |
+| 2.9 | Dua tanda oksigen di setiap ruang, jumlah total 10, 20, 20 |
+| 2.11 | Koreksi tekanan hidrostatik positif dan pengurangan sumbangan uap |
+
+## Padanan untuk catatan versi sebelumnya
+
+Contoh lama 2.1 sampai 2.10 kini berurutan menjadi 2.1, 2.3, 2.5, 2.7, 2.8, 2.9, 2.11, 2.14, 2.15 dan 2.17. Gambar 2.1 sampai 2.5 kini 2.1, 2.3, 2.4, 2.6 dan 2.10. Nomor di bawah mengikuti versi lama.
+
+## Riwayat sumber
+
+**Tambahan Bab 2 pada Astra 07.** Baca sumber/ASTRA-07.md untuk batas model, sumber pembanding dan asal ilustrasi baru. Gambar tambahan dapat dibuat ulang dengan alat/gambar/pendalaman07.py.
+
 # Sumber dan jejak hitungan Bab 2
 
 Akun 1, tahap materi. Sumber pada tabel dibuka dan dicocokkan dengan klaim yang tercantum. Data latihan pada soal contoh berasal dari bahan lama 1.4–1.6 atau dinyatakan sebagai ilustrasi. Angka yang ditampilkan pada grafik silinder tidak berasal dari eksperimen Boyle.
@@ -30,7 +63,7 @@ Sumber angka adalah alat/hitung_bab02.py. Skrip alat/gambar/bab02.py menghasilka
 
 ## Tambahan Astra · perangkat latihan
 
-Latihan disusun dari 28 butir bahan lama dan 17 butir tambahan. Angka merupakan masukan latihan. Tekanan uap 17,54 mmHg diwarisi dari S23 sebagai data soal, bukan hasil pengukuran baru. Rujukan untuk bacaan stoikiometri gas dan campuran https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions . Gambar 2.4 adalah sketsa asli dalam alat/gambar/gas_basah.py. Tekanan pada gambar menggunakan acuan absolut. Garis setinggi permukaan cairan mengandaikan air diam dan terhubung.
+Latihan disusun dari 28 butir bahan lama dan 17 butir tambahan. Angka merupakan masukan latihan. Tekanan uap 17,54 mmHg diwarisi dari S23 sebagai data soal, bukan hasil pengukuran baru. Rujukan untuk bacaan stoikiometri gas dan campuran https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions . Gambar 2.5 adalah sketsa asli dalam alat/gambar/gas_basah.py. Tekanan pada gambar menggunakan acuan absolut. Garis setinggi permukaan cairan mengandaikan air diam dan terhubung.
 
 ## Tambahan polesan · Otak-atik 2.7
 

@@ -157,6 +157,22 @@ Amonia mempunyai suhu kritis jauh di atas suhu kamar, sehingga pada 25 °C dapat
 
 Helium tidak dapat dimasukkan ke dalam tabel ini. Pada tekanan uapnya sendiri, helium tetap cair sampai suhu yang mendekati nol mutlak. Padatannya baru terbentuk bila cairannya ditekan sampai sekitar 25 bar. Garis lelehnya tidak pernah bertemu dengan garis cair–gas, sehingga helium-4 tidak mempunyai titik tripel padat–cair–gas. Atom helium sangat ringan dan saling menarik sangat lemah, sehingga gerak yang tersisa bahkan pada suhu terendah cukup untuk mencegahnya tersusun menjadi kristal. Jadi letak "padat di suhu rendah, cair, lalu gas" yang kita lihat pada air merupakan pola yang umum, dan helium menunjukkan bahwa pola itu mempunyai kekecualian.
 
+### Satu titik pada peta, tiga keadaan di dalam silinder
+
+Pada 25 °C, seorang peneliti mencatat tekanan 3,17 kPa di dalam silinder yang hanya berisi air. Ia menandai perpotongan kedua angka itu pada diagram fase, tepat di garis cair–uap. Rekannya kemudian meminta foto bagian dalam silinder. Rupanya ia ingin tahu apakah sebagian besar massa air ada di atas atau di bawah permukaan cairan.
+
+Untuk melihat mengapa foto itu berguna, bayangkan ada 1,00 g air dalam silinder berpiston. Gunakan kembali hasil bahwa satu liter uap jenuh pada suhu ini mengandung sekitar 0,0230 g air. Andaikan volume ruang uap dapat dibaca dari posisi piston dan permukaan cairan.
+
+| Ruang uap | Massa uap | Massa cairan yang tersisa |
+|---:|---:|---:|
+| 1,00 L | 0,023 g | 0,977 g |
+| 20,0 L | 0,460 g | 0,540 g |
+| 40,0 L | 0,920 g | 0,080 g |
+
+Pada ketiga baris masih ada cairan yang setimbang dengan uapnya. Ketika kita menarik piston perlahan sambil mempertahankan suhu, hampir seluruh massa sampel dapat berpindah ke ruang uap tanpa membuat tanda pensil di peta bergeser sedikit pun. Selama itu lingkungan perlu memasok energi untuk penguapan.
+
+Sekarang tambahkan satu kolom pada catatan laboratorium, yaitu volume ruang uap. Angka tersebut membedakan tiga keadaan yang tadi menempati koordinat sama. Jadi pilihan sumbu menentukan informasi apa yang tampak. Untuk mengikuti banyaknya zat yang berubah fase ketika piston bergerak, grafik tekanan terhadap volume seperti di Bab 4 jauh lebih membantu. Untuk menetapkan suhu dan tekanan saat dua fase dapat bertahan bersama, diagram tekanan–suhu langsung memperlihatkan jawabannya.
+
 ::: {.kuis}
 **Kuis cepat 10.5** (a) Air bersuhu kamar ditaruh dalam ruang yang terus dipompa. Mengapa air itu mendidih, lalu sebagian membeku? (b) Sepotong es kering dimasukkan ke dalam botol plastik yang kemudian ditutup rapat. Apa yang terjadi pada tekanannya, dan mengapa tindakan itu berbahaya?
 :::
@@ -209,6 +225,16 @@ Di atas suhu kritis tidak ada lagi garis cair–gas. Menaikkan tekanan membuat g
 ::: {.dalam}
 **Lebih dalam: mengapa garis padat–cair tidak berakhir seperti itu?** Cairan dan gas sama-sama tidak mempunyai susunan yang teratur. Perbedaan massa jenis di antara keduanya dapat diperkecil sampai nol. Kristal mempunyai susunan berulang dengan simetri tertentu, dan cairan tidak mempunyainya. Sebuah simetri ada atau tidak ada, dan tidak dapat hadir separuh. Karena itu kristal tidak dapat berubah menjadi cairan melalui keadaan antara yang seragam, sehingga garis padat–cairnya tidak mungkin berakhir di titik kritis semacam ini. Cara menggolongkan transisi menurut simetri kedua fasenya dikembangkan oleh Lev Landau pada tahun 1937.
 :::
+
+### Ketika permukaan cairan hilang dari pandangan
+
+Dalam sebuah rekaman pemanasan fluida murni di sel tertutup, meniskus perlahan turun sampai menyentuh dasar dan menghilang. Dalam rekaman kedua meniskus tetap jauh dari dasar, tetapi batas antara cairan dan uap makin sulit dikenali. Kedua rekaman berakhir dengan satu fase yang tampak seragam. Apakah keduanya memperlihatkan titik kritis?
+
+Perhatikan terlebih dahulu apa yang tetap selama pemanasan. Bila dinding sel kaku dan massa zat tetap, massa jenis rata-rata $m/V$ juga tetap. Pada Gambar 10.9, bayangkan sebuah garis mendatar pada nilai massa jenis rata-rata itu, dengan suhu bertambah ke kanan. Selama garis tersebut terletak di antara massa jenis uap jenuh dan cairan jenuh, keduanya dapat berbagi ruang untuk menghasilkan rata-rata yang kita tetapkan.
+
+Jika massa jenis rata-rata rendah, garis mendatar itu lebih dahulu bertemu cabang uap jenuh. Pada saat itu uap saja sudah dapat mengisi seluruh sel dengan massa yang tersedia. Meniskus mencapai dasar karena cairannya habis, meskipun massa jenis uap dan cairan yang dapat hidup berdampingan pada suhu tersebut masih berbeda. Pada sel dengan massa jenis rata-rata tinggi, yang habis lebih dahulu justru fase uap.
+
+Untuk mengikuti kedua fase sampai sifatnya menyatu, massa jenis rata-rata harus sesuai dengan massa jenis kritis. Karena itu, ketika menafsirkan rekaman kedua, kita mencari bukti tambahan berupa massa zat dan volume sel, lalu membandingkannya dengan data massa jenis kedua fase. Hilangnya batas yang tampak oleh mata baru memperoleh arti setelah kita tahu apa yang terjadi pada kedua sisi batas itu.
 
 ::: {.kuis}
 **Kuis cepat 10.6** Dapatkah CO₂ pada 40 °C diubah menjadi cairan yang memiliki permukaan hanya dengan menaikkan tekanannya? Bagaimana dengan CO₂ pada 20 °C, dan pada tekanan berapa hal itu terjadi?

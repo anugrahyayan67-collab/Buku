@@ -1,3 +1,5 @@
+> Astra 11 · Kartu awal. Penerapan terbaru tercatat di laporan/bab04.md dan sumber/bab04.md.
+
 # Bab 4 Gas nyata dan batas model ideal
 
 Bahan lama: subbab 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.10 dari naskah lama (6319 kata, 13 contoh, 76 soal) di `bahan/bab04/`.

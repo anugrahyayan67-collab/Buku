@@ -1,3 +1,13 @@
+# Bab 2 • Astra 09 • TINJAU
+
+Baca laporan/ASTRA-09.md. Naskah yang disunting bersumber dari proyek Astra 08. Pekerjaan ini menggunakan kartu dan serah Bab 2, standar pendalaman, notasi, akhir Bab 1, kartu Bab 3, bagian terkait dalam rancangan dan pedoman, draf Bab 2 serta soal dan ilustrasinya. Peninjauan rancangan, pedoman panjang, bahan lama dan lampiran bersifat selektif. Tidak seluruh PDF, panduan dan dokumen induk dibaca ulang dari awal hingga akhir. Penanganan dua calon gas dengan massa molar nyaris sama mengikuti rancangan lengkap bagian Bab 2. Cara membedakan kesamaan yang tampak dari variabel yang tidak dikendalikan dalam contoh 4.12 diterapkan pada dua silinder dengan komposisi sama di 2.6.
+
+## Riwayat sebelumnya
+
+**Astra 07 · TINJAU.** Angka dan nomor gambar terbaru tersedia di laporan/ASTRA-07.md, log di laporan/cek-07/. Ruang gas di luar skala, dua tahap piston dan pembacaan balik, reaksi, lintasan, massa kecil, sekat dan sisa udara.
+
+## Laporan terdahulu
+
 # Bab 2 · Revisi Astra 06 · TINJAU
 
 Pembuka kini dapat dibaca tanpa mengandaikan pembaca sedang melihat halaman Bab 1. Pengukuran ketiga pada 1,50 L masih disimpan ketika pembaca memprediksi 4,00 bar. Angka 4,20 bar baru muncul di data. Status di peta migrasi mengikuti akhir bab yang sudah ada. Isi lainnya diwarisi dari Astra 05. Catatan pemeriksaan dalam cek-06 dan titik lanjut di serah/bab02.md. Uji sumber dan kunci yang belum ditutup masih perlu dilakukan.
@@ -43,3 +53,5 @@ LOLOS
 | Akhir bab | 14 pertanyaan konsep tanpa alasan jawaban | Alasan untuk semuanya | disebut di tiap jawaban |
 
 Seluruh materi, akhir bab, soal, dan Gambar 2.4 dibaca. Angka baru ada di alat/hitung_bab02.py. Pemeriksaan mandiri. Status tetap TINJAU.
+
+**Pembacaan ulang 23 Desember 2026.** Seluruh bab dan 11 gambar dibaca. Kata "usaha" pada 2.4 diganti "kerja" agar sama dengan istilah buku.

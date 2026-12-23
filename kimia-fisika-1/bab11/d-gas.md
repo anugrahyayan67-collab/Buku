@@ -219,6 +219,21 @@ Besaran baru itu tidak dapat dibaca pada alat ukur tekanan. Nilainya diperoleh d
 *Pelajaran untuk kita:* ketika suatu hukum gagal, periksa apakah bentuknya masih dapat dipertahankan dengan mendefinisikan besaran yang tepat. Definisi seperti itu baru berguna bila disertai cara mengukurnya. Di Bab 13 gagasan yang sama dipakai untuk larutan dan diberi nama aktivitas.
 :::
 
+### Dua gas dengan angka akhir yang sama
+
+Bayangkan dua gas murni hipotetis pada suhu tetap. Ketika tekanannya mencapai 20 bar, keduanya mempunyai $Z=1$. Untuk gas pertama, $Z$ memang satu sepanjang lintasan. Pada gas kedua, $Z$ sempat turun ke 0,95 pada 10 bar sebelum naik kembali. Kita ingin melihat seberapa jauh fugasitas gas kedua menyimpang dari 20 bar.
+
+Agar luas di bawah kurva dapat dihitung persis, tulis $u=p/(20\ \mathrm{bar})$. Ambil model $Z=1-0{,}20u(1-u)$ untuk gas kedua. Masukkan $u=0$, $0{,}5$ dan 1 untuk memeriksa tiga titik yang baru kita sebutkan. Karena $dp/p=du/u$, persamaan koefisien fugasitas menjadi
+
+$$
+\ln\phi=\int_0^1\frac{-0{,}20u(1-u)}{u}\,du
+=-0{,}20\int_0^1(1-u)\,du=-0{,}10 .
+$$
+
+Faktor $u$ di pembilang menghapus $u$ di penyebut. Jadi di dekat tekanan nol nilai integrannya mendekati −0,20 dan dapat kita ikuti dengan mulus. Secara geometris, besar integral itu sama dengan luas segitiga beralas satu dan tinggi 0,20. Tanda negatif muncul karena seluruh segitiga berada di bawah sumbu.
+
+Hasilnya $\phi=e^{-0{,}10}=0{,}905$, sehingga fugasitas gas kedua sekitar 18,1 bar. Gas pertama memberi 20 bar. Pada tekanan akhir, kedua gas mempunyai volume molar yang sama. Yang membedakan potensial kimia relatif terhadap acuan gas ideal masing-masing adalah akumulasi penyimpangan di seluruh rentang tekanan. Karena itu, satu pengukuran volume di 20 bar belum cukup untuk menentukan koreksi potensial kimia.
+
 ::: {.kuis}
 **Kuis cepat 11.7** Untuk nitrogen pada 25 °C, *B* = −4,9 cm³ mol⁻¹. Tentukan φ pada 50 bar, lalu bandingkan dengan nilai acuan 0,993. Mengapa cara yang sama tidak dapat meramalkan bahwa φ nitrogen melewati satu di sekitar 200 bar?
 :::

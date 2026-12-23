@@ -93,7 +93,7 @@ finish('zumum')
 start('Suhu, T (K)','Koefisien virial kedua, B (cm³/mol)')
 x=np.linspace(180,1000,800)
 ax.axhline(0,color=ink,lw=.9)
-for j,(s,y,tb) in enumerate([('CO₂',-149.7,714.8),('Ar',-21.7,411.5),('N₂',-10.5,327.2),('He',11.9,22.6),('O₂',-21.8,405.9)]):
+for j,(s,y,tb) in enumerate([('CO₂',-150.49,714.8),('Ar',-21.24,411.5),('N₂',-10.33,327.2),('He',11.95,22.6),('O₂',-21.78,405.9)]):
  ax.plot(x,y*(1-tb/x)/(1-tb/273),color=colors[j],ls=styles[j],lw=2,label=s)
  if tb>180:ax.plot(tb,0,marker='os^vD'[j],ms=5,color=colors[j])
 ax.set(xlim=(180,1000),ylim=(-260,80))

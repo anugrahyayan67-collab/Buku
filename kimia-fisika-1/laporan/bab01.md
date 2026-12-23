@@ -1,3 +1,13 @@
+# Astra 08 • TINJAU
+
+Bab 1 disusun ulang. Lihat laporan/ASTRA-08.md dan laporan/cek-08/ untuk 7 subbab, 17 contoh, 11 gambar, 72 soal berkunci dan 14 pembahasan. Angka dan nomor pada riwayat di bawah adalah milik versi lama.
+
+## Riwayat
+
+**Astra 07 · TINJAU.** Angka dan nomor gambar terbaru tersedia di laporan/ASTRA-07.md, log di laporan/cek-07/. Neraca aliran, massa dan jumlah molekul, lapisan, gangguan sensor, acuan tekanan, keadaan tunak dan diagnosis kalibrasi.
+
+## Laporan terdahulu
+
 # Bab 1 · Revisi Astra 06 · TINJAU
 
 **Lingkup.** Tujuh berkas materi, gambar, pertanyaan, latihan dan pembahasan Bab 1 ditinjau dalam konteks. Bekal yang diterapkan mencakup arahan Septian dan contoh 4.12, rancangan Rev04 dan Astra 05, laporan telaah Bab 1, kesepakatan simbol serta catatan sumber yang relevan. Data pembanding eksternal digunakan secara terarah sesuai sumber/bab01.md. Naskah PDF lama dan bab di luar lingkup ini belum ditelaah ulang halaman demi halaman.
@@ -56,3 +66,5 @@ Induk 01, Akun 1, 22 Desember 2026. Uji ulang mandiri selesai. Pembuka dua alat 
 | 1.4 | "Namun" berulang dan digit penjaga berlebih (370,600045) | Kalimat dihaluskan, angka ditulis 370,600 | tidak ada |
 
 Seluruh materi, akhir bab, dan soal dibaca. Gerbang dan skrip hitung lolos. Ini pemeriksaan mandiri. Uji pembaca belum dilakukan. Status tetap TINJAU.
+
+**Pembacaan ulang 23 Desember 2026.** Seluruh bab, soal, kunci, dan gambar dibaca oleh pembaca kedua. Tidak ditemukan perbaikan yang diperlukan. Sumber tidak ditelusuri ulang.

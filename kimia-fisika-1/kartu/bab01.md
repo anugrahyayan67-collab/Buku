@@ -30,3 +30,7 @@ Mulai dari dua ruas Gambar 1.1. Ketika alat pertama berubah, periksa dulu apakah
 **Uji setelah contoh.** Tekanan ukur naik dari 2,00 ke 2,02 bar. Bila tekanan udara turun dari 1,00 ke 0,98 bar, jumlah keduanya tetap 3,00 bar. Bila tekanan udara tetap, jumlahnya berubah. Catatan waktu dan ketidakpastian masih diperlukan sebelum menafsirkan perubahan kecil itu.
 
 Gunakan kasus ini untuk menilai penalaran. Jika sudah terwakili, periksa pembahasannya dan hindari latihan ganda. Angka pada kartu berfungsi sebagai ilustrasi.
+
+## Penerapan Astra 08
+
+Pertahankan catatan mahasiswa sebagai dugaan awal. Batas sistem menentukan apa yang ditimbang, pengukuran suhu menguji apakah dua pengamatan layak dibandingkan, dan tekanan udara menjelaskan gerak jarum. Baru setelah batas simpangan neraca diketahui, pembaca dapat menulis kesimpulan akhir yang cukup hati-hati.

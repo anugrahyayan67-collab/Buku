@@ -1,3 +1,9 @@
+# Pembaruan Astra 07 · Bab 10 · TINJAU
+
+Seluruh subbab berkembang. Sekarang ada 12 gambar. Waktu muncul kristal, habisnya cairan, pembacaan balik garis fase, skala grafik, komposisi fase dan luas puncak. Periksa laporan/ASTRA-07.md serta sumber/ASTRA-07.md. Tugas lama yang memerlukan verifikasi independen tetap berlaku.
+
+## Riwayat sebelumnya
+
 # Bab 10 · Fase zat murni
 
 **Astra 06 · 22 Desember 2026 · TINJAU.** Naskah 25 contoh, 11 gambar dan 87 soal dari Astra 05. Pertahankan urutan dari pergeseran relatif energi Gibbs ke arah garis koeksistensi. Perkiraan lokal perlu satuan per mol dan pernyataan tentang keadaan awal.

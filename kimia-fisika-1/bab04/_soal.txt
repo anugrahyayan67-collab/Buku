@@ -1,109 +1,121 @@
 > Gunakan tekanan absolut, suhu dalam kelvin dan $R=0{,}08314$ L bar K⁻¹ mol⁻¹ atau 8,314 J K⁻¹ mol⁻¹. Parameter ada di Tabel 4.1–4.3. Untuk soal virial dengan satu nilai *B*, gunakan (4.10). Gunakan massa molar CO₂ 44,01 g mol⁻¹. Angka soal merupakan data latihan kecuali jika disebut sebagai hasil acuan. Tanda [P] menunjukkan soal yang dibahas.
 
-## Subbab 4.1: Faktor kompresi
+## Subbab 4.1 · Faktor kompresi
 
 Misalkan 1,00 mol gas dalam wadah 1,00 L pada 300 K bertekanan 23,5 bar. Hitung *Z*. ||| 0,942
-Pada kondisi tertentu suatu gas mempunyai $Z = 1{,}10$. Apa artinya? ||| volume molarnya 10% lebih besar daripada gas ideal
-Dalam keadaan apa *Z* semua gas mendekati 1? ||| tekanan mendekati nol (molekul berjauhan)
+Pada suatu keadaan $Z=1{,}10$. Seorang mahasiswa menggunakan volume ideal untuk memesan bejana dan menganggap galatnya +10% dari volume nyata. Perbaiki tanda dan pembaginya. ||| Galat volume ideal terhadap volume nyata adalah $(1/1{,}10-1)\times100\%=-9{,}09\%$.
+Dalam keadaan apa *Z* semua gas mendekati 1? ||| Ketika tekanan mendekati nol, karena molekul makin berjauhan.
 Suatu gas mempunyai $Z = 0{,}85$ pada 50,0 bar dan 300 K. Berapa volume molarnya? ||| 0,424 L mol⁻¹
 @he [P] Catatan latihan untuk 1,00 mol He pada 300 K dalam 0,100 L memuat 32,4 bar dan $Z=1{,}30$. Uji konsistensinya. Bagaimana jika tekanan yang dimaksud 324 bar? ||| 32,4 bar memberi 0,130. Dengan 324 bar diperoleh 1,30.
-Menurut kurva van der Waals CO₂ pada 350 K, *Z* pada 400, 450 dan 500 bar adalah 0,913, 1,001 dan 1,089. Titik mana memenuhi toleransi 1% dari volume ideal? Apakah seluruh rentang memenuhi syarat? ||| Hanya 450 bar di antara tiga titik. Seluruh rentang tidak memenuhi syarat.
+Untuk CO₂ pada 350 K dan 455 bar, ambil $Z=1{,}00995$ dari model van der Waals. Apakah titik ini lolos batas 1% dari volume ideal? Jika hasil dicatat hanya sebagai 1,01, dapatkah kita memastikan keputusan yang sama? ||| Ya, selisihnya 0,995%. Angka 1,01 saja dapat mewakili selisih di atas atau di bawah batas.
 
-## Subbab 4.2: Tarikan dan tolakan
+## Subbab 4.2 · Tarikan dan tolakan
 
 Pada 350 K, kurva model CO₂ turun jauh di bawah satu sedangkan kurva He langsung naik. Jelaskan pola itu dengan membandingkan kedua jenis interaksi. ||| Koreksi tarikan CO₂ dominan pada awal kurva. Untuk He, pengaruh ukuran lebih besar.
-Misalkan 1,00 mol CO₂ dalam wadah 0,500 L pada 300 K bertekanan 40,0 bar. Hitung *Z* dan tafsirkan penyimpangannya. ||| 0,802. Tekanan lebih rendah daripada ramalan ideal, sesuai dengan dominasi tarikan.
+Pada 300 K, satu mol gas dalam wadah 0,500 L memberi $Z=0{,}802$. Pencatat ragu antara 40,0 dan 44,0 bar. Mana yang konsisten? Jelaskan arti arahnya terhadap tekanan ideal. ||| 40,0 bar. Tekanan lebih rendah daripada nilai ideal 49,9 bar.
 Ketika gas dipompa keluar dari tabung pada suhu tetap, jelaskan mengapa jenis molekul makin sedikit memengaruhi *Z*. ||| Molekul makin berjauhan. Pengaruh relatif tarikan dan volume yang dikecualikan mengecil.
 Urutkan He, N₂ dan CO₂ menurut besarnya koreksi tarikan pada volume molar yang sama berdasarkan Tabel 4.1. Mengapa syarat volume itu penting? ||| He < N₂ < CO₂ karena pada $V_{\mathrm m}$ tetap koreksi sebanding dengan *a*.
 @imbang [P] Dua gas mempunyai *Z* sama dengan satu. Gas pertama sangat renggang dan gas kedua sangat rapat. Apakah interaksi keduanya pasti sama lemah? ||| Tidak. Pada gas rapat dua koreksi besar dapat saling mengimbangi.
 Pada suhu dan volume molar tetap, apa yang terjadi pada tekanan bila hanya tarikan diperkuat? ||| Tekanan turun karena koreksi tarikan bertambah.
 Bila konsentrasi digandakan pada suhu tetap, bagaimana besar koreksi tekanan akibat tarikan berubah menurut van der Waals? ||| Menjadi empat kali semula.
 
-## Subbab 4.3: Potensial Lennard–Jones
+## Subbab 4.3 · Potensial Lennard–Jones
 
 Gunakan parameter latihan σ = 0,363 nm untuk Kr. Tentukan jarak saat energi potensial minimum untuk model Lennard–Jones. ||| 0,407 nm
 Gunakan parameter latihan $\varepsilon/k_{\mathrm B}=221$ K untuk Xe. Berapa kedalaman sumur per mol pasangan? ||| 1,84 kJ mol⁻¹
 @lj [P] Hitung energi potensial per mol pasangan Ar pada jarak 0,50 nm dengan $\sigma=0{,}3405$ nm dan $N_{\mathrm A}\varepsilon=1{,}00$ kJ mol⁻¹. ||| −0,36 kJ mol⁻¹
 Model He memakai $\varepsilon/k_{\mathrm B}=10{,}2$ K. Bandingkan kedalaman sumur dengan energi termal pada 4,2 K dan 298 K. Mengapa perbandingan ini saja belum menetapkan titik didih? ||| $\varepsilon/(k_{\mathrm B}T)$ sekitar 2,43 dan 0,0342. Tekanan dan interaksi banyak atom ikut menentukan fase.
-Tunjukkan bahwa minimum potensial Lennard–Jones terletak pada $r = 2^{1/6}\sigma$ dan bahwa kedalamannya ε. ||| $dV/dr = 0 \Rightarrow (\sigma/r)^6 = \tfrac12$; $V = 4\varepsilon(\tfrac14 - \tfrac12) = -\varepsilon$
+Tunjukkan bahwa minimum potensial Lennard–Jones terletak pada $r = 2^{1/6}\sigma$ dan bahwa kedalamannya ε. ||| Syarat $dV/dr=0$ memberi $(\sigma/r)^6=\tfrac12$. Energinya $4\varepsilon(\tfrac14-\tfrac12)=-\varepsilon$.
 Gunakan parameter Ar $\sigma=0{,}3405$ nm dan $\varepsilon/k_{\mathrm B}=120$ K. Hitung jarak setimbang dan kedalaman sumur per mol pasangan. ||| 0,382 nm dan 998 J mol⁻¹
 Bandingkan kedalaman sumur argon (≈ 1 kJ mol⁻¹) dengan *RT* pada 25 °C. Apakah perbandingan itu cukup untuk menentukan fase argon? ||| RT ≈ 2,48 kJ mol⁻¹. Tarikan relatif kecil terhadap energi termal. Perlu tekanan untuk menilai keadaan gas.
-Mengapa suku tolakan pada potensial Lennard–Jones dipilih berpangkat 12, sedangkan suku tarikan berpangkat 6? ||| tarikan dispersi memang ∝ $r^{-6}$; pangkat 12 pilihan praktis untuk tolakan yang sangat curam
-Sebuah pasangan atom berada pada $r=\sigma$. Tentukan nilai energi dan arah gaya. Ke arah mana pasangan itu bergerak jika dilepas dari keadaan diam? ||| Energi nol, gaya menolak. Jarak bertambah.
+Mengapa suku tolakan pada potensial Lennard–Jones dipilih berpangkat 12, sedangkan suku tarikan berpangkat 6? ||| Tarikan dispersi memang sebanding dengan $r^{-6}$. Pangkat 12 dipilih karena praktis untuk tolakan yang sangat curam.
+Dua atom di $r=\sigma$ sedang bergerak saling mendekat. Seorang mahasiswa melihat gaya tolak dan menyimpulkan jarak langsung bertambah. Nilai pernyataan itu untuk gerak segaris. ||| Kelajuan mendekat mula-mula berkurang. Jarak baru bertambah sesudah titik balik.
 
-## Subbab 4.4: Persamaan van der Waals
+## Subbab 4.4 · Persamaan van der Waals
 
 Hitung tekanan 1,00 mol N₂ dalam 1,00 L pada 273 K menurut persamaan gas ideal dan van der Waals. ||| 22,7 bar dan 22,2 bar
-Apa satuan SI tetapan *a* dan *b*? ||| *a*: Pa m⁶ mol⁻²; *b*: m³ mol⁻¹
-Hitung tekanan 1,00 mol NH₃ dalam 2,00 L pada 400 K menurut van der Waals dan gas ideal. ||| 15,9 bar; 16,6 bar
+Apa satuan SI tetapan *a* dan *b*? ||| *a* bersatuan Pa m⁶ mol⁻² dan *b* bersatuan m³ mol⁻¹.
+Hitung tekanan 1,00 mol NH₃ dalam 2,00 L pada 400 K menurut van der Waals dan gas ideal. ||| 15,9 bar menurut van der Waals dan 16,6 bar menurut gas ideal.
 @o2 [P] Tabung 50,0 L berisi O₂ murni pada 150 bar dan 25 °C. Hitung massa isinya menurut gas ideal dan van der Waals. Gunakan massa molar 32,00 g mol⁻¹. ||| 9,68 kg dan 10,8 kg
 Untuk 1,00 mol H₂ dalam 0,100 L pada 300 K, hitung kedua suku persamaan van der Waals. Suku mana yang dominan, dan apakah *Z* lebih atau kurang dari 1? ||| 339,9 bar dikurangi 24,8 bar. Koreksi ukuran lebih besar dan Z ≈ 1,26.
-Hitung tekanan 2,00 mol CH₄ dalam 1,00 L pada 300 K menurut van der Waals dan menurut gas ideal. ||| 45,4 bar; 49,9 bar
+Hitung tekanan 2,00 mol CH₄ dalam 1,00 L pada 300 K menurut van der Waals dan menurut gas ideal. ||| 45,4 bar menurut van der Waals dan 49,9 bar menurut gas ideal.
 Hitung tekanan 1,00 mol H₂ dalam 0,0500 L pada 300 K menurut van der Waals dan gas ideal. Mengapa van der Waals lebih besar? ||| 967 bar dan 499 bar. Volume yang dikecualikan melebihi separuh volume molar sehingga koreksi ukuran dominan.
 Anggap atom Ar berupa bola keras. Dari $b=0{,}03201$ L mol⁻¹ dan $b=4N_{\mathrm A}\pi d^3/6$, taksir diameternya. Gunakan $N_{\mathrm A}=6{,}02214\times10^{23}$ mol⁻¹. ||| 0,294 nm
 Untuk N₂ pada 25 °C, gunakan akar van der Waals untuk mencari $b/V_{\mathrm m}$ pada 1 dan 300 bar. Pada tekanan mana pengabaian *b* lebih berisiko? ||| 0,00156 dan 0,418. Pada 300 bar koreksi ruang gerak besar.
 Taksir koreksi tekanan $a/V_{\mathrm m}^2$ untuk CO₂ pada 1 bar dan 25 °C dengan volume molar ideal. Bandingkan dengan tekanan luar saat setimbang. ||| 0,00592 bar atau 0,59%
 
-## Subbab 4.5: Isoterm dan pengembunan
+## Subbab 4.5 · Isoterm dan pengembunan
 
 Mengapa isoterm zat murni di antara suhu tripel dan kritis memiliki bagian mendatar selama pengembunan setimbang? ||| Tekanan jenuh tetap pada suhu tersebut, sementara fraksi cair bertambah.
 Dari tiga akar nyata persamaan van der Waals, mana yang mewakili cairan dan mana yang mewakili gas? ||| Akar terluar menunjukkan cabang cair dan uap. Akar tengah tidak stabil. Periksa tekanan jenuh untuk memilih fase stabil.
 @akar [P] Hitung ketiga akar persamaan van der Waals untuk CO₂ pada 290 K dan 60 bar, serta massa jenis untuk akar terkecil dan terbesar. ||| 0,09004, 0,12563 dan 0,22884 L mol⁻¹. Massa jenis kedua cabang luar 489 dan 192 g L⁻¹.
-Apa yang dimaksud konstruksi Maxwell? ||| garis mendatar yang memotong luas sama di atas dan di bawah lengkungan
+Apa yang dimaksud konstruksi Maxwell? ||| Garis mendatar yang memotong dua daerah berluas sama di atas dan di bawahnya.
 (Python) Gambarkan isoterm van der Waals CO₂ pada 260, 280, 304, dan 330 K untuk $V_\text{m}$ antara 0,05 dan 0,6 L mol⁻¹. Pada suhu mana lengkungan hilang? ||| Pada 330 K. Pada 304 K masih ada lengkungan sangat sempit karena suhu kritis model 304,015 K.
 Gambarkan perubahan tekanan saat uap CO₂ pada 280 K dimampatkan perlahan hingga menjadi cairan, dengan suhu dijaga tetap. ||| Tekanan naik, tetap selama dua fase setimbang, lalu naik tajam setelah semua uap mengembun.
-Mengapa bagian isoterm van der Waals dengan $(\partial p/\partial V)_T > 0$ tidak dapat diwujudkan? ||| tekanan naik saat volume bertambah: tidak stabil mekanis
+Mengapa bagian isoterm van der Waals dengan $(\partial p/\partial V)_T > 0$ tidak dapat diwujudkan? ||| Tekanan naik saat volume bertambah, sehingga gangguan kecil pada piston membesar. Keadaan itu tidak stabil secara mekanis.
 Untuk zat murni pada garis Maxwell, apa yang dinyatakan oleh ketinggian garis dan kedua titik potong terluar? ||| Tekanan jenuh model serta volume molar cairan dan uap jenuh.
 
-## Subbab 4.6: Titik kritis dan keadaan sehubungan
+## Subbab 4.6 · Titik kritis dan keadaan sehubungan
 
 Tentukan suhu dan tekanan kritis N₂ dari parameter van der Waals. Berapa volume molar yang harus dipakai saat memeriksa titik beloknya? ||| 126,16 K, 33,88 bar dan 0,1161 L mol⁻¹
-Hitung *a* dan *b* van der Waals untuk CH₄ dari $T_\text{c} = 190{,}6$ K dan $p_\text{c} = 46{,}0$ bar. ||| 2,30 L² bar mol⁻²; 0,0431 L mol⁻¹
-Dapatkah oksigen dicairkan pada 25 °C hanya dengan menekannya? ||| tidak; $T_\text{c}$ = 154,6 K
+Hitung *a* dan *b* van der Waals untuk CH₄ dari $T_\text{c} = 190{,}6$ K dan $p_\text{c} = 46{,}0$ bar. ||| *a* = 2,30 L² bar mol⁻² dan *b* = 0,0431 L mol⁻¹.
+Dapatkah oksigen dicairkan pada 25 °C hanya dengan menekannya? ||| Tidak, karena 298,15 K melampaui suhu kritis oksigen, 154,6 K.
 @zc [P] Tunjukkan bahwa persamaan van der Waals meramalkan $Z_\text{c} = 3/8$ untuk semua gas, lalu bandingkan dengan nilai CO₂ dari Tabel 4.2. ||| Model memberi 0,375. Nilai dari tabel 0,274.
 Bila *b* dihitung dari volume kritis acuan CO₂ ($b = V_\text{c}/3$), berapa nilainya? Bandingkan dengan Tabel 4.1. ||| 31,3 cm³ mol⁻¹ dibandingkan dengan 42,67 cm³ mol⁻¹
-Hitung $T_\text{c}$, $p_\text{c}$, dan $V_\text{c}$ N₂ menurut van der Waals, lalu bandingkan dengan Tabel 4.2. ||| 126,16 K, 33,88 bar dan 116,1 cm³ mol⁻¹. Pembandingnya 126,2 K, 34,0 bar dan 89 cm³ mol⁻¹.
-Hitung $T_\text{c}$ dan $p_\text{c}$ He menurut van der Waals. ||| 5,18 K; 2,26 bar
+Gunakan hasil soal 41 dan Tabel 4.2. Jika toleransi untuk setiap sifat kritis N₂ adalah 1%, mana yang tidak lolos? Nyatakan besar galatnya. ||| Volume molar kritis gagal, sekitar 30,4% terlalu tinggi. Suhu dan tekanan lolos.
+Hitung $T_\text{c}$ dan $p_\text{c}$ He menurut van der Waals. ||| 5,18 K dan 2,26 bar
 Faktor kompresi kritis $Z_\text{c} = p_\text{c}V_\text{c}/RT_\text{c}$ menurut van der Waals selalu 3/8. Hitung $Z_\text{c}$ acuan N₂ dan CO₂ dari Tabel 4.2. ||| N₂ 0,288 dan CO₂ 0,274
-Seorang mahasiswa menaikkan tekanan O₂ pada 298 K lalu menyebut fluida rapat yang terbentuk sebagai cairan hasil pengembunan. Apa yang perlu diperiksa? ||| 298 K melebihi 154,6 K. Tidak ada lintasan pengembunan isotermal pada suhu ini.
-Hitung suhu dan tekanan tereduksi CO₂ pada 350 K dan 100 bar. ||| 1,15; 1,36
-Tuliskan tiga variabel tereduksi. ||| $T/T_\text{c}$, $p/p_\text{c}$, $V_\text{m}/V_\text{c}$
+Bandingkan dua rekaman pemampatan O₂ pada 298 K dan 140 K. Keduanya melewati 50,5 bar. Pada rekaman mana permukaan antara cairan dan uap dapat muncul jika pemampatan dimulai dari uap renggang dan kesetimbangan selalu terjaga? ||| Hanya pada 140 K, saat tekanan jenuh tercapai. Melewati tekanan kritis saja tidak menentukan pengembunan.
+Hitung suhu dan tekanan tereduksi CO₂ pada 350 K dan 100 bar. ||| $T_\text{r}$ = 1,15 dan $p_\text{r}$ = 1,36.
+Tuliskan tiga variabel tereduksi. ||| $T/T_\text{c}$, $p/p_\text{c}$ dan $V_\text{m}/V_\text{c}$.
 @red [P] Nitrogen berada pada 300 K dan 50,0 bar. Pada suhu dan tekanan berapa oksigen berada dalam keadaan sehubungan? ||| 368 K dan 74,3 bar
 Hitung *Z* dari persamaan van der Waals tereduksi untuk $T_\text{r} = 1{,}5$ dan $p_\text{r} = 1{,}0$. ||| 0,893
-Turunkan persamaan (4.8) dengan memasukkan (4.5) dan (4.7) ke dalam persamaan van der Waals. ||| substitusi $p = p_\text{r}a/27b^2$, $V_\text{m} = 3bV_\text{r}$, $T = 8aT_\text{r}/27Rb$
+Turunkan persamaan (4.8) dengan memasukkan (4.5) dan (4.7) ke dalam persamaan van der Waals. ||| Substitusikan $p = p_\text{r}a/27b^2$, $V_\text{m} = 3bV_\text{r}$ dan $T = 8aT_\text{r}/27Rb$, lalu bagi kedua ruas dengan $a/27b$.
 Argon pada 300 K dan 100 bar. Pada suhu dan tekanan berapa CO₂ berada dalam keadaan sehubungan? ||| 605 K dan 152 bar
-Dari Gambar 4.4, perkirakan *Z* gas pada $T_r$ = 1,5 dan $p_r$ = 3. ||| ≈ 0,75
+Dari Gambar 4.10, perkirakan *Z* gas pada $T_r$ = 1,5 dan $p_r$ = 3. ||| ≈ 0,75
 Mengapa pendekatan keadaan sehubungan dua parameter sering lebih cocok untuk Ar daripada untuk H₂O atau NH₃? ||| Skala suhu dan tekanan kritis saja tidak menangkap arah interaksi ikatan hidrogen.
 
-## Subbab 4.7: Virial dan suhu Boyle
+## Subbab 4.7 · Virial dan suhu Boyle
 
 @vir [P] Kembangkan persamaan van der Waals pada volume molar besar. Tentukan *B* dan *C* dengan membandingkan hasilnya dengan (4.9). ||| $B=b-a/(RT)$ dan $C=b^2$
-Untuk Ar pada 273 K, $B = -21{,}7$ cm³ mol⁻¹. Hitung *Z* pada 50 bar. ||| 0,952
-Hitung *Z* He pada 273 K dan 100 bar ($B = +11{,}9$ cm³ mol⁻¹). ||| 1,052
+Untuk Ar pada 273 K, $B = -21{,}24$ cm³ mol⁻¹. Hitung *Z* pada 50 bar. ||| 0,9532
+Hitung *Z* He pada 273 K dan 100 bar ($B = +11{,}95$ cm³ mol⁻¹). ||| 1,05265
 Hitung suhu Boyle O₂ menurut van der Waals dan bandingkan dengan Tabel 4.3. ||| 522 K dibandingkan dengan 405,9 K
 Hitung koefisien virial kedua N₂ pada 273 K dari (4.11). Mengapa berbeda dari nilai Tabel 4.3? ||| −21,7 cm³ mol⁻¹. Model hanya memperkirakan pengaruh interaksi.
 Pada suhu berapa *B* N₂ menurut van der Waals sama dengan +10 cm³ mol⁻¹? ||| 574 K
-@galat [P] Untuk Ar pada 273 K dan 50 bar, gunakan *B* pada Tabel 4.3. Berapa galat volume ideal terhadap hasil virial orde pertama? ||| Sekitar +5,02%
-Untuk He pada 273 K dan 100 bar, pakai *B* pada Tabel 4.3. Berapa galat jumlah mol ideal relatif terhadap jumlah mol dari virial pada volume sama? ||| Sekitar +5,24%
+@galat [P] Untuk Ar pada 273 K dan 50 bar, gunakan *B* pada Tabel 4.3. Berapa galat volume ideal terhadap hasil virial orde pertama? ||| Sekitar +4,91%
+Untuk He pada 273 K dan 100 bar, pakai *B* pada Tabel 4.3. Berapa galat jumlah mol ideal relatif terhadap jumlah mol dari virial pada volume sama? ||| Sekitar +5,26%
 Hitung *Z* CO₂ pada 273 K dan 10 bar dari Tabel 4.3. ||| 0,934
-Hitung suhu Boyle Ar dan O₂ menurut van der Waals dan bandingkan dengan Tabel 4.3. ||| Ar 509 K dan O₂ 522 K. Keduanya lebih tinggi daripada 411,5 dan 405,9 K.
+Gunakan hasil O₂ pada soal 61. Hitung suhu Boyle Ar menurut van der Waals. Apakah urutan kedua gas juga cocok dengan Tabel 4.3? ||| Ar 509 K dan O₂ 522 K. Urutannya terbalik. Acuan Ar 411,5 K melebihi O₂ 405,9 K.
 Menurut van der Waals, perbandingan $T_\text{B}/T_\text{c}$ sama untuk semua gas. Berapa nilainya? ||| 27/8 = 3,375
 
-## Subbab 4.8: Persamaan teknik
+## Subbab 4.8 · Persamaan teknik
 
 Hitung tetapan Redlich–Kwong *a* dan *b* untuk N₂ ($T_\text{c} = 126{,}2$ K, $p_\text{c} = 34{,}0$ bar). ||| 15,55 L² bar K½ mol⁻² dan 0,02674 L mol⁻¹
-@rk [P] Satu mol N₂ dalam 0,100 L pada 200 K. Hitung tekanannya menurut gas ideal, van der Waals, dan Redlich–Kwong. ||| 166; 134; 140 bar
-Dengan persamaan Redlich–Kwong, hitung jumlah mol CH₄ dalam 50,0 L pada 200 bar dan 25 °C. Gunakan suhu kritis 190,6 K dan tekanan kritis 46,0 bar. Bandingkan dengan Contoh 4.5. ||| 480 mol dibandingkan dengan 492 mol
-Mengapa persamaan keadaan yang parameternya hanya dihitung dari $T_\text{c}$ dan $p_\text{c}$ sering lebih cocok untuk molekul sederhana yang hampir bulat dan nonpolar? ||| hukum keadaan sehubungan berlaku paling baik untuk molekul semacam itu
+@rk [P] Satu mol N₂ dalam 0,100 L pada 200 K. Hitung tekanannya menurut gas ideal, van der Waals, dan Redlich–Kwong. ||| Berturut-turut 166, 134 dan 140 bar.
+Dengan persamaan Redlich–Kwong, hitung jumlah mol CH₄ dalam 50,0 L pada 200 bar dan 25 °C. Gunakan suhu kritis 190,6 K dan tekanan kritis 46,0 bar. Bandingkan dengan Contoh 4.12. ||| 480 mol dibandingkan dengan 492 mol
+Mengapa persamaan keadaan yang parameternya hanya dihitung dari $T_\text{c}$ dan $p_\text{c}$ sering lebih cocok untuk molekul sederhana yang hampir bulat dan nonpolar? ||| Hukum keadaan sehubungan berlaku paling baik untuk molekul semacam itu.
 Hitung volume molar dan *Z* metana pada 250 K dan 92,0 bar dengan persamaan Redlich–Kwong ($a = 0{,}427\,48\,R^2T_\text{c}^{2{,}5}/p_\text{c}$, $b = 0{,}086\,64\,RT_\text{c}/p_\text{c}$; $T_\text{c}$ = 190,6 K, $p_\text{c}$ = 46,0 bar). ||| 0,1614 L mol⁻¹ dan Z = 0,714
 Apa keunggulan persamaan kubik seperti Peng–Robinson dibanding persamaan virial untuk perhitungan teknik? ||| Persamaan kubik dapat memberi cabang cair dan uap. Ketelitiannya tetap harus diuji.
 Mengapa pada satu suhu dan tekanan persamaan kubik dapat menghasilkan tiga volume molar nyata? Apa syarat fisik untuk memakai akar terbesar sebagai uap stabil? ||| Isoterm dapat memotong garis tekanan tiga kali. Cabang uap stabil di bawah tekanan jenuh, dan setimbang dengan cairan pada kejenuhan.
 
-## Subbab 4.9: Fluida superkritis
+## Subbab 4.9 · Fluida superkritis
 
-Apakah CO₂ pada 35 °C dan 50 bar merupakan fluida superkritis? Bagaimana pada 40 °C dan 100 bar? ||| tidak (p < pc); ya
+Apakah CO₂ pada 35 °C dan 50 bar merupakan fluida superkritis? Bagaimana pada 40 °C dan 100 bar? ||| Pada 35 °C dan 50 bar tidak, karena tekanannya di bawah 73,8 bar. Pada 40 °C dan 100 bar ya.
 Sebutkan tiga alasan CO₂ banyak dipakai sebagai fluida superkritis. ||| Suhu kritis dekat suhu kamar, kerapatan mudah diatur dan pemisahan dapat dibantu dengan menurunkan tekanan.
 Hitung massa jenis ideal air pada 400 °C dan 250 bar dengan massa molar 18,02 g mol⁻¹. Bandingkan dengan hitungan acuan 166,54 g L⁻¹. Hitung *Z* dari massa jenis acuan. ||| 80,5 g L⁻¹. Z ≈ 0,483.
 Dengan persamaan Peng–Robinson (ω = 0,225), massa jenis CO₂ pada 40 °C dan 100 bar adalah 563 g L⁻¹. Bandingkan dengan gas ideal dan jelaskan perbedaannya. ||| 169 g L⁻¹ menurut gas ideal. Model ideal mengabaikan interaksi yang penting di daerah rapat.
 @super [P] Mengapa CO₂ superkritis dipakai untuk menghilangkan kafein dari biji kopi, padahal pelarut organik seperti diklorometana juga melarutkan kafein? Jelaskan tiga pertimbangan untuk memilih CO₂ dan satu keterbatasannya. ||| Kerapatan dapat diatur, CO₂ mudah dipisahkan dengan menurunkan tekanan dan suhu operasi dapat dipilih dekat suhu kamar. Pemampatan memerlukan energi.
 Bagaimana perubahan jaringan ikatan hidrogen pada air superkritis yang renggang dapat meningkatkan kelarutan beberapa komponen minyak? ||| Berkurangnya ikatan hidrogen mengubah sifat pelarut dan dapat menguntungkan zat nonpolar.
+
+## Menghubungkan hasil dari beberapa subbab
+
+@skala [P] Suatu gas pada tekanan dan suhu tertentu mempunyai volume acuan 4,80 L untuk 2,00 mol. Ramalan ideal memberi 5,00 L. Dengan toleransi 4,1%, uji ramalan volume dan ramalan jumlah mol jika bejana 4,80 L dianggap berisi gas ideal. ||| Volume gagal (+4,17%), jumlah mol lolos (−4,00%).
+@kunci [P] Sebuah piston berpenampang 12,0 cm² dikunci. Tekanan gas 8,20 bar dan tekanan luar total 8,00 bar. Berapa besar dan arah gaya yang perlu diberikan pengunci supaya piston tetap diam? ||| 24 N ke dalam.
+@geser [P] Pada kurva Lennard–Jones, acuan energi digeser sehingga energi di dasar sumur kini nol. Nyatakan energi baru pada $r=\sigma$ dan pada jarak sangat jauh. Di mana gaya nol pada jarak berhingga? ||| Keduanya $+\varepsilon$. Gaya nol di $2^{1/6}\sigma$.
+@bola [P] Dalam model bola keras renggang diameter setiap partikel meningkat 10%. Bandingkan perubahan penampang tumbukan dan volume yang dikecualikan per mol jika jumlah partikel per mol tetap. ||| Luas naik 21%, volume naik 33,1%.
+@tuas [P] Pada suhu tetap, volume molar cair dan uap jenuh suatu zat berturut-turut 0,080 dan 0,880 L mol⁻¹. Tentukan jumlah mol uap dan volume cairan bila 2,50 mol zat setimbang mengisi 0,700 L. ||| 0,625 mol uap dan 0,150 L cairan.
+@batas [P] Untuk CO₂, gunakan lebar ruas dua fase 0,3117 L mol⁻¹ pada 280 K dan 0,0253 L mol⁻¹ pada 304 K. Berapa kali pengaruh kesalahan pembacaan volume molar yang sama terhadap fraksi uap membesar? Anggap kedua ujung diketahui tepat. ||| Sekitar 12,3 kali.
+@sumbu [P] Diketahui $B=-0{,}100$ L mol⁻¹ dan $C=0{,}020$ L² mol⁻² pada suhu dengan $RT=25{,}0$ L bar mol⁻¹. Cari koefisien linear dan kuadrat dalam deret $Z$ terhadap tekanan. ||| −0,00400 bar⁻¹ dan +0,0000160 bar⁻².
+@pilih [P] Dari tabel perbandingan pada 4.8, pilih satu model jika syaratnya sekarang besar galat absolut paling tinggi 0,75 bar pada ketiga suhu. Tunjukkan titik penentu. ||| Peng–Robinson lolos, Redlich–Kwong gagal di 400 K.
+@larut [P] Sampel 3,00 kg pelarut membawa 1,20 g X. Setelah tekanan diubah, kelarutan setimbang X adalah 0,50 g per kilogram pelarut. Hitung massa yang harus terpisah dan berapa lagi X dapat larut. Anggap pelarut tetap seluruhnya. ||| Tidak ada yang harus terpisah. Masih dapat larut 0,30 g.

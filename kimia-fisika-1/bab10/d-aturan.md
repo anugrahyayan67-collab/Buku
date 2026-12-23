@@ -68,6 +68,16 @@ Belerang dapat berupa padatan rombik, padatan monoklin, cairan, dan gas. Pada 1 
 **Memahami hasil.** Pada bagian (c), rombik meleleh lebih dahulu karena pada suhu itu μ-nya lebih tinggi daripada monoklin. Garis yang kedudukannya lebih tinggi akan memotong garis cairan pada suhu yang lebih rendah. Jadi sebuah pengukuran titik leleh perlu disertai keterangan tentang bentuk kristal dan laju pemanasannya. Untuk belerang bahkan ada satu hal lagi. Cincin S₈ di dalam cairannya perlahan-lahan berubah menjadi susunan lain, sehingga titik leleh yang diukur setelah cairannya mencapai kesetimbangan lebih rendah, sekitar 115 °C. Hal yang sama penting bagi obat, karena bentuk kristal yang kurang stabil sering lebih cepat larut, tetapi dapat berubah selama disimpan.
 :::
 
+### Apa yang masih dapat diubah ketika derajat kebebasannya nol?
+
+Tiga foto memperlihatkan es, air cair dan uap air di titik tripel. Pada foto pertama esnya hanya serpihan kecil. Pada foto kedua, es mengisi hampir seluruh bagian bawah bejana. Jika aturan fase memberi nol derajat kebebasan, mengapa kedua foto itu sama-sama mungkin?
+
+Bayangkan kita menyusun catatan untuk masing-masing foto. Kolom suhu dan tekanan sudah terisi begitu kita menyatakan bahwa ketiga fase air murni berada dalam kesetimbangan. Kolom massa tiap fase masih kosong. Untuk mengisinya kita perlu keterangan tentang sampelnya. Andaikan masing-masing bejana mengandung 10,00 g air dan 0,01 g di antaranya berupa uap. Sisa 9,99 g dapat terbagi menjadi 1,00 g es dan 8,99 g cairan, atau 7,00 g es dan 2,99 g cairan. Volume total kedua bejana boleh berbeda agar masing-masing pembagian dapat terwujud.
+
+Aturan fase menghitung pilihan bebas untuk **keadaan intensif fase-fase yang setimbang**. Membatasi massa dan volume total adalah pekerjaan tambahan. Jika kedua bejana tadi juga diwajibkan mempunyai volume yang sama, kita harus menjumlahkan volume es, cairan dan uap, lalu memeriksa apakah jumlahnya memenuhi syarat baru itu. Mengganti satu gram air cair dengan satu gram es akan mengubah volume yang diperlukan.
+
+Sekarang bayangkan foto ketiga, tepat setelah serpihan es terakhir mencair. Suhu dan tekanan pada saat itu mungkin masih terbaca sama seperti sebelumnya. Namun sejak es habis, kita dapat mengikuti garis cair–uap dengan mengubah suhu dan membiarkan tekanan menyesuaikan. Satu pilihan bebas muncul karena kini tinggal dua fase yang harus dipertahankan bersama.
+
 ::: {.kuis}
 **Kuis cepat 10.7** Sebuah laporan menyatakan bahwa es Ih, es III, air cair, dan uap air murni berada bersama dalam kesetimbangan pada satu suhu dan tekanan. Periksa klaim itu dengan aturan fase dan dengan letak kedua titik tripel yang sudah kamu ketahui.
 :::
@@ -152,6 +162,18 @@ sama dengan hasil Contoh 10.6. Bila kedua lompatan mengecil bersama-sama, perban
 
 **Memahami hasil.** Garis cair–gas memberi contoh nyata. Makin dekat ke titik kritis, $\Delta_\text{vap}S$ dan $\Delta_\text{vap}V$ makin kecil, sedangkan garisnya tetap mempunyai kemiringan yang jelas sampai ke ujungnya. Kemiringan di ujung itu diperoleh dengan mengikuti nilainya dari suhu yang lebih rendah.
 :::
+
+### Membaca luas puncak pada rekaman kalorimeter
+
+Sebuah kalorimeter memanaskan dua sampel identik dengan laju yang sama. Setelah daya yang diperlukan untuk pemanasan biasa dikurangkan, muncul dua puncak seperti pada Gambar 10.12. Puncak A dua kali lebih tinggi. Sekilas, perubahan pada A tampak memerlukan energi dua kali lebih besar.
+
+![Gambar 10.12 Dua rekaman daya berlebih yang disederhanakan menjadi segitiga. Waktu dihitung dari awal masing-masing puncak. Arsiran menunjukkan bagian rekaman yang dijumlahkan untuk memperoleh energi.](fig/luas-daya.png){width=97%}
+
+Bacalah dahulu satuan sumbu tegak. Pada puncaknya, A memerlukan tambahan 4 joule **setiap detik**. Untuk mengetahui berapa joule yang digunakan selama seluruh perubahan, kita perlu memperhitungkan lamanya tambahan daya itu diberikan. Dalam selang 30 detik, daya A naik secara linear selama 15 detik pertama lalu turun kembali dengan laju yang sama. Daya rata-ratanya 2 W sehingga energi tambahannya 60 J. Pada B, daya rata-rata hanya 1 W, tetapi berlangsung 60 detik. Luas kedua segitiga sama.
+
+Jika masing-masing sampel mengandung 0,0100 mol, luas itu setara dengan 6,0 kJ per mol. Untuk menafsirkannya sebagai entalpi transisi, kita perlu memastikan bahwa perubahan berlangsung tuntas pada tekanan tetap, hanya ada kerja pemuaian, dan kontribusi pemanasan biasa sudah dipisahkan dengan tepat. Pada data asli, cara menarik garis dasar di bawah puncak turut memengaruhi hasil.
+
+Masih ada satu pertanyaan sebelum kita menyebutnya kalor laten. Apakah energi tersebut diserap ketika dua fase dengan entalpi berbeda saling menggantikan, atau karena kapasitas kalor membesar dalam suatu rentang suhu? Keduanya dapat menghasilkan puncak. Karena itu kita periksa pula apakah kedua fase dapat diamati bersama pada suhu transisi dan apakah entalpi setimbang memperlihatkan lompatan ketika suhu itu dilewati.
 
 ::: {.kuis}
 **Kuis cepat 10.8** Pada titik kritis air, entalpi penguapan menjadi nol. Bagaimana perilaku $\Delta_\text{vap}S$ dan $\Delta_\text{vap}V$ ketika titik itu didekati di sepanjang garis cair–gas? Masih dapatkah kita menyebut perubahan di titik kritis sebagai transisi orde pertama?

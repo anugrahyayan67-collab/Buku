@@ -7,17 +7,17 @@ Gagasan;2.1;lebih besar;DIPINDAH;4.1;Disesuaikan dengan urutan kartu dan notasi 
 Gagasan;2.1;semua;DIPERBAIKI;4.1–4.2;Bedakan limit tekanan rendah dan dua pengaruh dalam model.
 Gagasan;2.1;dua;DIPERBAIKI;4.1–4.2;Bedakan limit tekanan rendah dan dua pengaruh dalam model.
 Persamaan;2.1;di subbab 2.1;DIPINDAH;Persamaan (4.1);Disesuaikan dengan urutan kartu dan notasi buku.
-Contoh;2.1;Menghitung faktor kompresi dari data;DIPERBAIKI;Contoh 4.1;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
+Contoh;2.1;Menghitung faktor kompresi dari data;DIPERBAIKI;Contoh 4.2;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
 Kuis cepat;2.1;Untuk suatu gas, $Z = 1{,}10$ pada kondisi tertentu. Apakah volume molarnya lebih besar atau lebih kecil daripada gas ideal pada suhu dan te;DIPINDAH;Kuis cepat 4.1;Disesuaikan dengan urutan kartu dan notasi buku.
-Gambar;2.1;Faktor kompresi beberapa gas sebagai fungsi tekanan pada 350 K, dihitung dengan persamaan van der Waals (subbab 2.3). Semua gas berperilaku ;DIPERBAIKI;Gambar 4.1;Grafik digambar ulang, termasuk skala dan penanda.
+Gambar;2.1;Faktor kompresi beberapa gas sebagai fungsi tekanan pada 350 K, dihitung dengan persamaan van der Waals (subbab 2.3). Semua gas berperilaku ;DIPERBAIKI;Gambar 4.2;Grafik digambar ulang, termasuk skala dan penanda.
 Subbab;2.2;Gaya antarmolekul dan potensial Lennard-Jones;DIPERBAIKI;4.2 dan 4.3;Gaya dipisahkan dari kurva energi.
 Gagasan;2.2;gaya dispersi London;DIPINDAH;4.2;Disesuaikan dengan urutan kartu dan notasi buku.
 Gagasan;2.2;ukuran;DIPINDAH;4.2;Disesuaikan dengan urutan kartu dan notasi buku.
 Gagasan;2.2;potensial Lennard-Jones;DIPINDAH;4.3;Disesuaikan dengan urutan kartu dan notasi buku.
 Persamaan;2.2;di subbab 2.2;DIPINDAH;Persamaan (4.2);Disesuaikan dengan urutan kartu dan notasi buku.
-Contoh;2.2;Seberapa kuat tarikan antaratom argon?;DIPERBAIKI;Contoh 4.3;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
+Contoh;2.2;Seberapa kuat tarikan antaratom argon?;DIPERBAIKI;Contoh 4.7;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
 Kuis cepat;2.2;Urutkan menurut kedalaman cekungan *Z* yang diharapkan: He, N₂, CO₂. Jelaskan dengan gaya antarmolekul.;DIPINDAH;Kuis cepat 4.2;Disesuaikan dengan urutan kartu dan notasi buku.
-Gambar;2.2;"Potensial Lennard-Jones untuk sepasang atom argon (σ = 0,3405 nm, ε = 1,00 kJ mol⁻¹). Pada jarak jauh atom-atom saling menarik; pada jarak l";DIPERBAIKI;Gambar 4.2;Grafik digambar ulang, termasuk skala dan penanda.
+Gambar;2.2;"Potensial Lennard-Jones untuk sepasang atom argon (σ = 0,3405 nm, ε = 1,00 kJ mol⁻¹). Pada jarak jauh atom-atom saling menarik; pada jarak l";DIPERBAIKI;Gambar 4.4;Grafik digambar ulang, termasuk skala dan penanda.
 Kotak awas;2.2;***Z* < 1 tidak berarti molekulnya mengecil.** Ukuran molekul CO₂ pada 40 bar sama dengan ukurannya pada 1 bar. Yang berubah adalah peran ta;DIPINDAH;4.2;Disesuaikan dengan urutan kartu dan notasi buku.
 Subbab;2.3;Persamaan van der Waals;DIPINDAH;4.4;Disesuaikan dengan urutan kartu dan notasi buku.
 Gagasan;2.3;Koreksi ukuran.;DIPINDAH;4.4;Disesuaikan dengan urutan kartu dan notasi buku.
@@ -25,8 +25,8 @@ Gagasan;2.3;Koreksi tarikan.;DIPINDAH;4.4;Disesuaikan dengan urutan kartu dan no
 Gagasan;2.3;berkurang;DIPINDAH;4.4;Disesuaikan dengan urutan kartu dan notasi buku.
 Gagasan;2.3;Persamaan van der Waals.;DIPINDAH;4.4;Disesuaikan dengan urutan kartu dan notasi buku.
 Persamaan;2.3;di subbab 2.3;DIPINDAH;Persamaan (4.3);Disesuaikan dengan urutan kartu dan notasi buku.
-Contoh;2.3;Empat gas dalam wadah yang sama;DIPERBAIKI;Contoh 4.4;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
-Contoh;2.4;Berapa banyak metana dalam tabung CNG?;DIPERBAIKI;Contoh 4.5;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
+Contoh;2.3;Empat gas dalam wadah yang sama;DIPERBAIKI;Contoh 4.10;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
+Contoh;2.4;Berapa banyak metana dalam tabung CNG?;DIPERBAIKI;Contoh 4.12;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
 Kuis cepat;2.3;Dalam persamaan van der Waals, apa yang terjadi bila $a = 0$ dan $b = 0$? Bila hanya $a = 0$, apakah *Z* lebih besar atau lebih kecil dari 1;DIPINDAH;Kuis cepat 4.4;Disesuaikan dengan urutan kartu dan notasi buku.
 Kotak inti;2.3;$$;DIPINDAH;4.4;Disesuaikan dengan urutan kartu dan notasi buku.
 Tabel;2.3;| Gas | *a* (L² bar mol⁻²) | *b* (L mol⁻¹) |;DIPERBAIKI;Tabel 4.1;Cek asal nilai dan pembulatan di sumber/bab04.md.
@@ -37,9 +37,9 @@ Gagasan;2.4;lengkungan;DIPINDAH;4.5;Disesuaikan dengan urutan kartu dan notasi b
 Gagasan;2.4;konstruksi Maxwell;DIPINDAH;4.5;Disesuaikan dengan urutan kartu dan notasi buku.
 Gagasan;2.4;gas;DIPINDAH;4.5;Disesuaikan dengan urutan kartu dan notasi buku.
 Gagasan;2.4;cairan;DIPINDAH;4.5;Disesuaikan dengan urutan kartu dan notasi buku.
-Contoh;2.5;Tiga akar persamaan van der Waals;DIPERBAIKI;Contoh 4.6;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
+Contoh;2.5;Tiga akar persamaan van der Waals;DIPERBAIKI;Contoh 4.14;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
 Kuis cepat;2.4;Mengapa tekanan tidak naik ketika gas yang sedang mencair ditekan lebih lanjut pada suhu tetap?;DIPINDAH;Kuis cepat 4.5;Disesuaikan dengan urutan kartu dan notasi buku.
-Gambar;2.3;Isoterm van der Waals dalam variabel tereduksi (subbab 2.6). Di atas suhu kritis isotermnya mirip isoterm gas ideal. Di bawahnya muncul leng;DIPERBAIKI;Gambar 4.3;Grafik digambar ulang, termasuk skala dan penanda.
+Gambar;2.3;Isoterm van der Waals dalam variabel tereduksi (subbab 2.6). Di atas suhu kritis isotermnya mirip isoterm gas ideal. Di bawahnya muncul leng;DIPERBAIKI;Gambar 4.7;Grafik digambar ulang, termasuk skala dan penanda.
 Subbab;2.5;Titik kritis dan tetapan kritis;DIGABUNG;4.6;Kartu menyatukan skala kritis dan variabel tereduksi.
 Gagasan;2.5;suhu kritis;DIPINDAH;4.6;Disesuaikan dengan urutan kartu dan notasi buku.
 Gagasan;2.5;titik kritis;DIPINDAH;4.6;Disesuaikan dengan urutan kartu dan notasi buku.
@@ -49,7 +49,7 @@ Gagasan;2.5;Tabung elpiji: gas yang dijual dalam bentuk cair.;DIPERBAIKI;4.6;Bed
 Persamaan;2.4;di subbab 2.5;DIPINDAH;Persamaan (4.4);Disesuaikan dengan urutan kartu dan notasi buku.
 Persamaan;2.5;di subbab 2.5;DIPINDAH;Persamaan (4.5);Disesuaikan dengan urutan kartu dan notasi buku.
 Persamaan;2.6;di subbab 2.5;DIPINDAH;Persamaan (4.6);Disesuaikan dengan urutan kartu dan notasi buku.
-Contoh;2.6;Meramalkan titik kritis CO₂;DIPERBAIKI;Contoh 4.7;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
+Contoh;2.6;Meramalkan titik kritis CO₂;DIPERBAIKI;Contoh 4.16;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
 Kuis cepat;2.5;Suhu kritis NH₃ adalah 405,5 K. Dapatkah amonia dicairkan pada suhu kamar hanya dengan menekannya? Bagaimana dengan metana ($T_\text{c} = 19;DIPINDAH;Kuis cepat 4.6;Disesuaikan dengan urutan kartu dan notasi buku.
 Kotak inti;2.5;$$;DIPINDAH;4.6;Disesuaikan dengan urutan kartu dan notasi buku.
 Kotak dalam;2.5;**Lebih dalam: menurunkan tetapan kritis.** Dari (2.3), $p = RT/(V_\text{m} - b) - a/V_\text{m}^2$. Kedua turunannya:;DIPINDAH;4.6;Disesuaikan dengan urutan kartu dan notasi buku.
@@ -62,10 +62,10 @@ Gagasan;2.6;hukum keadaan sehubungan;DIPINDAH;4.6;Disesuaikan dengan urutan kart
 Gagasan;2.6;diagram faktor kompresi umum;DIPINDAH;4.6;Disesuaikan dengan urutan kartu dan notasi buku.
 Persamaan;2.7;di subbab 2.6;DIPINDAH;Persamaan (4.7);Disesuaikan dengan urutan kartu dan notasi buku.
 Persamaan;2.8;di subbab 2.6;DIPINDAH;Persamaan (4.8);Disesuaikan dengan urutan kartu dan notasi buku.
-Contoh;2.7;Metana di tabung bertekanan, dibaca dari diagram umum;DIPERBAIKI;Contoh 4.8;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
-Contoh;2.8;"Dua gas dalam keadaan yang ""sama""";DIPERBAIKI;Contoh 4.9;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
+Contoh;2.7;Metana di tabung bertekanan, dibaca dari diagram umum;DIPERBAIKI;Contoh 4.17;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
+Contoh;2.8;"Dua gas dalam keadaan yang ""sama""";DIPERBAIKI;Contoh 4.18;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
 Kuis cepat;2.6;Gas A mempunyai $T_\text{c} = 150$ K dan gas B $T_\text{c} = 300$ K. Pada 300 K dan tekanan tereduksi yang sama, gas mana yang lebih mendeka;DIGABUNG;4.6, latihan lanjutan;Satu subbab dengan titik kritis, pertanyaan kedua dipertahankan.
-Gambar;2.4;Diagram faktor kompresi umum menurut persamaan van der Waals tereduksi. Setiap kurva berlaku untuk semua gas pada suhu tereduksi yang sama. ;DIPERBAIKI;Gambar 4.4;Grafik digambar ulang, termasuk skala dan penanda.
+Gambar;2.4;Diagram faktor kompresi umum menurut persamaan van der Waals tereduksi. Setiap kurva berlaku untuk semua gas pada suhu tereduksi yang sama. ;DIPERBAIKI;Gambar 4.10;Grafik digambar ulang, termasuk skala dan penanda.
 Subbab;2.7;Persamaan virial dan suhu Boyle;DIPINDAH;4.7;Disesuaikan dengan urutan kartu dan notasi buku.
 Gagasan;2.7;persamaan virial;DIPINDAH;4.7;Disesuaikan dengan urutan kartu dan notasi buku.
 Gagasan;2.7;koefisien virial kedua;DIPINDAH;4.7;Disesuaikan dengan urutan kartu dan notasi buku.
@@ -75,18 +75,18 @@ Gagasan;2.7;di atas;DIPINDAH;4.7;Disesuaikan dengan urutan kartu dan notasi buku
 Persamaan;2.9;di subbab 2.7;DIPINDAH;Persamaan (4.9);Disesuaikan dengan urutan kartu dan notasi buku.
 Persamaan;2.10;di subbab 2.7;DIPINDAH;Persamaan (4.10);Disesuaikan dengan urutan kartu dan notasi buku.
 Persamaan;2.11;di subbab 2.7;DIPINDAH;Persamaan (4.11);Disesuaikan dengan urutan kartu dan notasi buku.
-Contoh;2.9;Seberapa salah gas ideal untuk nitrogen di laboratorium?;DIPERBAIKI;Contoh 4.10;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
-Contoh;2.10;Koreksi virial untuk CO₂;DIPERBAIKI;Contoh 4.11;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
-Contoh;2.11;Suhu Boyle menurut van der Waals;DIPERBAIKI;Contoh 4.12;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
+Contoh;2.9;Seberapa salah gas ideal untuk nitrogen di laboratorium?;DIPERBAIKI;Contoh 4.19;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
+Contoh;2.10;Koreksi virial untuk CO₂;DIPERBAIKI;Contoh 4.20;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
+Contoh;2.11;Suhu Boyle menurut van der Waals;DIPERBAIKI;Contoh 4.21;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
 Kuis cepat;2.7;Pada 600 K, koefisien virial kedua CO₂ menjadi jauh lebih kecil nilai mutlaknya daripada pada 273 K. Mengapa?;DIPINDAH;Kuis cepat 4.7;Disesuaikan dengan urutan kartu dan notasi buku.
-Gambar;2.5;Koefisien virial kedua terhadap suhu, dari rumus $B = b' - a'/T$ yang dicocokkan pada nilai *B* di 273 K dan suhu Boyle terukur (Tabel 2.3).;DIPERBAIKI;Gambar 4.5;Grafik digambar ulang, termasuk skala dan penanda.
+Gambar;2.5;Koefisien virial kedua terhadap suhu, dari rumus $B = b' - a'/T$ yang dicocokkan pada nilai *B* di 273 K dan suhu Boyle terukur (Tabel 2.3).;DIPERBAIKI;Gambar 4.11;Grafik digambar ulang, termasuk skala dan penanda.
 Tabel;2.7;| Gas | *B* pada 273 K (cm³ mol⁻¹) | $T_\text{B}$ terukur (K) |;DIPERBAIKI;Tabel 4.3;Cek asal nilai dan pembulatan di sumber/bab04.md.
 Subbab;2.8;Persamaan keadaan lain;DIPINDAH;4.8;Disesuaikan dengan urutan kartu dan notasi buku.
 Gagasan;2.8;Persamaan Redlich–Kwong (1949);DIPERBAIKI;4.8;Pertahankan model. Tahun publikasi dikeluarkan dari judul karena belum dicek pada artikel asli.
 Gagasan;2.8;Persamaan Peng–Robinson (1976);DIPERBAIKI;4.8;Pertahankan model. Tahun publikasi dikeluarkan dari judul karena belum dicek pada artikel asli.
 Gagasan;2.8;faktor asentrik;DIPINDAH;4.8;Disesuaikan dengan urutan kartu dan notasi buku.
 Persamaan;2.12;di subbab 2.8;DIPINDAH;Persamaan (4.12);Disesuaikan dengan urutan kartu dan notasi buku.
-Contoh;2.12;Membandingkan tiga persamaan;DIPERBAIKI;Contoh 4.13;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
+Contoh;2.12;Membandingkan tiga persamaan;DIPERBAIKI;Contoh 4.22;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
 Kuis cepat;2.8;Mengapa persamaan keadaan teknik seperti Peng–Robinson memerlukan lebih banyak data zat (misalnya faktor asentrik) daripada persamaan van de;DIPERBAIKI;Kuis cepat 4.8;Pertahankan model. Tahun publikasi dikeluarkan dari judul karena belum dicek pada artikel asli.
 Subbab;2.10;Fluida superkritis;DIPINDAH;4.9;Disesuaikan dengan urutan kartu dan notasi buku.
 Subjudul;2.10;Menuju bab berikutnya;DIPINDAH;Menuju bab berikutnya;Disesuaikan dengan urutan kartu dan notasi buku.
@@ -98,9 +98,9 @@ Gagasan;2.10;pencucian kering;DIPINDAH;4.9;Disesuaikan dengan urutan kartu dan n
 Gagasan;2.10;kimia hijau;DIPINDAH;4.9;Disesuaikan dengan urutan kartu dan notasi buku.
 Gagasan;2.10;keadaan;DIPINDAH;Menuju bab berikutnya;Disesuaikan dengan urutan kartu dan notasi buku.
 Gagasan;2.10;berubah;DIPINDAH;Menuju bab berikutnya;Disesuaikan dengan urutan kartu dan notasi buku.
-Contoh;2.15;Massa jenis CO₂ superkritis;DIPERBAIKI;Contoh 4.14;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
+Contoh;2.15;Massa jenis CO₂ superkritis;DIPERBAIKI;Contoh 4.25;Dihitung ulang dan dilengkapi perkiraan serta penafsiran.
 Kuis cepat;2.10;Mengapa air superkritis (di atas 374 °C dan 221 bar) dapat melarutkan minyak, padahal air biasa tidak? Petunjuk: pikirkan apa yang terjadi p;DIPERBAIKI;4.9, Coba jelaskan;Hindari generalisasi untuk semua minyak atau semua kerapatan.
-Gambar;2.7;Diagram fasa CO₂ (skala tekanan logaritmik). Garis padat–gas dan cair–gas dihitung dari persamaan Clausius–Clapeyron (Bab 8) dengan titik tr;DIPERBAIKI;Gambar 4.6;Grafik digambar ulang, termasuk skala dan penanda.
+Gambar;2.7;Diagram fasa CO₂ (skala tekanan logaritmik). Garis padat–gas dan cair–gas dihitung dari persamaan Clausius–Clapeyron (Bab 8) dengan titik tr;DIPERBAIKI;Gambar 4.13;Grafik digambar ulang, termasuk skala dan penanda.
 Pertanyaan;1;Apa arti fisis $Z < 1$ dan $Z > 1$? Berikan satu contoh gas dan kondisi untuk masing-masing.;DIPERBAIKI;Pertanyaan 1;Pertanyaan disesuaikan dengan urutan dan batas model.
 Pertanyaan;2;Apakah *Z* < 1 berarti molekul gas lebih kecil daripada yang dibayangkan? Jelaskan arti fisis *Z* < 1 dan *Z* > 1.;DIPERBAIKI;Pertanyaan 2;Pertanyaan disesuaikan dengan urutan dan batas model.
 Pertanyaan;3;Mengapa gaya dispersi London ada di antara semua molekul, bahkan atom gas mulia?;DIPERBAIKI;Pertanyaan 3;Pertanyaan disesuaikan dengan urutan dan batas model.
@@ -119,11 +119,11 @@ Pertanyaan;18;"Apa yang membuat fluida superkritis menjadi pelarut yang dapat ""
 Pertanyaan;19;Jelaskan seluruh jawaban teka-teki pembuka bab ini: mengapa tabung CO₂ berisi cairan, tabung O₂ berisi gas, dan mulut tabung pemadam CO₂ mem;DIPERBAIKI;Pertanyaan 21;Pembahasan terperinci katup tetap di 6.9.
 Pertanyaan;20;Bagaimana mungkin berpindah dari gas ke cair tanpa pernah melihat pendidihan atau pengembunan? Gambarkan jalurnya pada diagram fasa.;DIPERBAIKI;Pertanyaan 22;Pertanyaan disesuaikan dengan urutan dan batas model.
 Soal;S1;Satu mol gas dalam wadah 1,00 L pada 300 K terukur bertekanan 23,5 bar. Hitung *Z*.;DIPERBAIKI;Soal 1;Nomor, konteks dan kunci diperiksa ulang.
-Soal;S2;Pada kondisi tertentu suatu gas mempunyai $Z = 1{,}10$. Apa artinya?;DIPINDAH;Soal 2;Nomor, konteks dan kunci diperiksa ulang.
+Soal;S2;Pada kondisi tertentu suatu gas mempunyai $Z = 1{,}10$. Apa artinya?;DIPERBAIKI;Soal 2;Data atau sasaran latihan disesuaikan agar konsisten dengan acuan dan tidak menduplikasi pertanyaan lama.
 Soal;S3;Dalam keadaan apa *Z* semua gas mendekati 1?;DIPINDAH;Soal 3;Nomor, konteks dan kunci diperiksa ulang.
 Soal;S4;Suatu gas mempunyai $Z = 0{,}85$ pada 50,0 bar dan 300 K. Berapa volume molarnya?;DIPINDAH;Soal 4;Nomor, konteks dan kunci diperiksa ulang.
 Soal;S5;Mengapa kurva *Z* terhadap *p* untuk CO₂ turun jauh di bawah 1, sedangkan untuk He langsung naik?;DIPERBAIKI;Soal 7;Nomor, konteks dan kunci diperiksa ulang.
-Soal;S6;Satu mol CO₂ dalam wadah 0,500 L pada 300 K bertekanan 40,0 bar. Hitung *Z* dan katakan gaya mana yang dominan.;DIPERBAIKI;Soal 8;Nomor, konteks dan kunci diperiksa ulang.
+Soal;S6;Satu mol CO₂ dalam wadah 0,500 L pada 300 K bertekanan 40,0 bar. Hitung *Z* dan katakan gaya mana yang dominan.;DIPERBAIKI;Soal 8;Data atau sasaran latihan disesuaikan agar konsisten dengan acuan dan tidak menduplikasi pertanyaan lama.
 Soal;S7;Helium 1,00 mol dalam 0,100 L pada 300 K bertekanan 32,4 bar. Hitung *Z*, lalu jelaskan mengapa nilainya lebih besar dari 1.;DIPERBAIKI;Soal 5;Pertahankan salah desimal sebagai latihan diagnosis.
 Soal;S8;Mengapa pada tekanan mendekati nol semua gas mempunyai *Z* = 1, apa pun jenisnya?;DIPERBAIKI;Soal 9;Nomor, konteks dan kunci diperiksa ulang.
 Soal;S9;Untuk kripton, σ = 0,363 nm. Pada jarak berapa energi potensial Lennard-Jones-nya minimum?;DIPERBAIKI;Soal 14;Nomor, konteks dan kunci diperiksa ulang.
@@ -159,10 +159,10 @@ Soal;S38;Hitung *a* dan *b* van der Waals untuk CH₄ dari $T_\text{c} = 190{,}6
 Soal;S39;Dapatkah oksigen dicairkan pada 25 °C hanya dengan menekannya?;DIPINDAH;Soal 43;Nomor, konteks dan kunci diperiksa ulang.
 Soal;S40;@zc [P] Tunjukkan bahwa persamaan van der Waals meramalkan $Z_\text{c} = 3/8$ untuk semua gas, lalu bandingkan dengan nilai CO₂ dari Tabel 2;DIPERBAIKI;Soal 44;Nomor, konteks dan kunci diperiksa ulang.
 Soal;S41;Bila *b* dihitung dari volume kritis terukur CO₂ ($b = V_\text{c}/3$), berapa nilainya? Bandingkan dengan Tabel 2.1.;DIPINDAH;Soal 45;Nomor, konteks dan kunci diperiksa ulang.
-Soal;S42;Hitung $T_\text{c}$, $p_\text{c}$, dan $V_\text{c}$ N₂ menurut van der Waals, lalu bandingkan dengan Tabel 2.2.;DIPERBAIKI;Soal 46;Nomor, konteks dan kunci diperiksa ulang.
+Soal;S42;Hitung $T_\text{c}$, $p_\text{c}$, dan $V_\text{c}$ N₂ menurut van der Waals, lalu bandingkan dengan Tabel 2.2.;DIPERBAIKI;Soal 46;Data atau sasaran latihan disesuaikan agar konsisten dengan acuan dan tidak menduplikasi pertanyaan lama.
 Soal;S43;Hitung $T_\text{c}$ dan $p_\text{c}$ He menurut van der Waals.;DIPINDAH;Soal 47;Nomor, konteks dan kunci diperiksa ulang.
 Soal;S44;Faktor kompresi kritis $Z_\text{c} = p_\text{c}V_\text{c}/RT_\text{c}$ menurut van der Waals selalu 3/8. Hitung $Z_\text{c}$ terukur N₂ dan ;DIPERBAIKI;Soal 48;Nomor, konteks dan kunci diperiksa ulang.
-Soal;S45;Mengapa oksigen tidak dapat dicairkan pada suhu kamar berapa pun tekanannya?;DIPERBAIKI;Soal 49;Nomor, konteks dan kunci diperiksa ulang.
+Soal;S45;Mengapa oksigen tidak dapat dicairkan pada suhu kamar berapa pun tekanannya?;DIPERBAIKI;Soal 49;Data atau sasaran latihan disesuaikan agar konsisten dengan acuan dan tidak menduplikasi pertanyaan lama.
 Soal;S46;Hitung suhu dan tekanan tereduksi CO₂ pada 350 K dan 100 bar.;DIPINDAH;Soal 50;Nomor, konteks dan kunci diperiksa ulang.
 Soal;S47;Tuliskan tiga variabel tereduksi.;DIPINDAH;Soal 51;Nomor, konteks dan kunci diperiksa ulang.
 Soal;S48;@red [P] Nitrogen berada pada 300 K dan 50,0 bar. Pada suhu dan tekanan berapa oksigen berada dalam keadaan sehubungan?;DIPERBAIKI;Soal 52;Nomor, konteks dan kunci diperiksa ulang.
@@ -171,15 +171,15 @@ Soal;S50;Turunkan persamaan (2.8) dengan memasukkan (2.5) dan (2.7) ke dalam per
 Soal;S51;Argon pada 300 K dan 100 bar. Pada suhu dan tekanan berapa CO₂ berada dalam keadaan sehubungan?;DIPERBAIKI;Soal 55;Nomor, konteks dan kunci diperiksa ulang.
 Soal;S52;Dari Gambar 2.4, perkirakan *Z* gas pada $T_r$ = 1,5 dan $p_r$ = 3.;DIPINDAH;Soal 56;Nomor, konteks dan kunci diperiksa ulang.
 Soal;S53;Mengapa hukum keadaan sehubungan bekerja baik untuk Ar, N₂, dan CH₄ tetapi buruk untuk H₂O dan NH₃?;DIPERBAIKI;Soal 57;Nomor, konteks dan kunci diperiksa ulang.
-Soal;S54;Untuk Ar pada 273 K, $B = -21{,}7$ cm³ mol⁻¹. Hitung *Z* pada 50 bar.;DIPINDAH;Soal 59;Nomor, konteks dan kunci diperiksa ulang.
-Soal;S55;Hitung *Z* He pada 273 K dan 100 bar ($B = +11{,}9$ cm³ mol⁻¹).;DIPINDAH;Soal 60;Nomor, konteks dan kunci diperiksa ulang.
+Soal;S54;Untuk Ar pada 273 K, $B = -21{,}7$ cm³ mol⁻¹. Hitung *Z* pada 50 bar.;DIPERBAIKI;Soal 59;Data atau sasaran latihan disesuaikan agar konsisten dengan acuan dan tidak menduplikasi pertanyaan lama.
+Soal;S55;Hitung *Z* He pada 273 K dan 100 bar ($B = +11{,}9$ cm³ mol⁻¹).;DIPERBAIKI;Soal 60;Data atau sasaran latihan disesuaikan agar konsisten dengan acuan dan tidak menduplikasi pertanyaan lama.
 Soal;S56;Hitung suhu Boyle O₂ menurut van der Waals dan bandingkan dengan Tabel 2.3.;DIPERBAIKI;Soal 61;Nomor, konteks dan kunci diperiksa ulang.
 Soal;S57;Hitung koefisien virial kedua N₂ pada 273 K dari (2.11). Mengapa berbeda dari nilai Tabel 2.3?;DIPERBAIKI;Soal 62;Nomor, konteks dan kunci diperiksa ulang.
 Soal;S58;Pada suhu berapa *B* N₂ menurut van der Waals sama dengan +10 cm³ mol⁻¹?;DIPINDAH;Soal 63;Nomor, konteks dan kunci diperiksa ulang.
-Soal;S59;Hitung *Z* argon pada 273 K dan 50 bar dengan $B = -21{,}7$ cm³ mol⁻¹.;DIPERBAIKI;Soal 64;Soal berulang diubah menjadi perbandingan galat untuk kondisi yang sama.
-Soal;S60;Hitung *Z* helium pada 273 K dan 100 bar dengan $B = +11{,}9$ cm³ mol⁻¹.;DIPERBAIKI;Soal 65;Soal berulang diubah menjadi perbandingan galat untuk kondisi yang sama.
-Soal;S61;Hitung *Z* CO₂ pada 273 K dan 10 bar dari Tabel 2.3.;DIPINDAH;Soal 66;Nomor, konteks dan kunci diperiksa ulang.
-Soal;S62;Hitung suhu Boyle Ar dan O₂ menurut van der Waals dan bandingkan dengan Tabel 2.3.;DIPERBAIKI;Soal 67;Nomor, konteks dan kunci diperiksa ulang.
+Soal;S59;Hitung *Z* argon pada 273 K dan 50 bar dengan $B = -21{,}7$ cm³ mol⁻¹.;DIPERBAIKI;Soal 64;Data atau sasaran latihan disesuaikan agar konsisten dengan acuan dan tidak menduplikasi pertanyaan lama.
+Soal;S60;Hitung *Z* helium pada 273 K dan 100 bar dengan $B = +11{,}9$ cm³ mol⁻¹.;DIPERBAIKI;Soal 65;Data atau sasaran latihan disesuaikan agar konsisten dengan acuan dan tidak menduplikasi pertanyaan lama.
+Soal;S61;Hitung *Z* CO₂ pada 273 K dan 10 bar dari Tabel 2.3.;DIPERBAIKI;Soal 66;Data atau sasaran latihan disesuaikan agar konsisten dengan acuan dan tidak menduplikasi pertanyaan lama.
+Soal;S62;Hitung suhu Boyle Ar dan O₂ menurut van der Waals dan bandingkan dengan Tabel 2.3.;DIPERBAIKI;Soal 67;Data atau sasaran latihan disesuaikan agar konsisten dengan acuan dan tidak menduplikasi pertanyaan lama.
 Soal;S63;Menurut van der Waals, perbandingan $T_\text{B}/T_\text{c}$ sama untuk semua gas. Berapa nilainya?;DIPINDAH;Soal 68;Nomor, konteks dan kunci diperiksa ulang.
 Soal;S64;Hitung tetapan Redlich–Kwong *a* dan *b* untuk N₂ ($T_\text{c} = 126{,}2$ K, $p_\text{c} = 34{,}0$ bar).;DIPERBAIKI;Soal 69;Nomor, konteks dan kunci diperiksa ulang.
 Soal;S65;Satu mol N₂ dalam 0,100 L pada 200 K. Hitung tekanannya menurut gas ideal, van der Waals, dan Redlich–Kwong.;DIPINDAH;Soal 70;Nomor, konteks dan kunci diperiksa ulang.

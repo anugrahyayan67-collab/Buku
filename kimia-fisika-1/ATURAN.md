@@ -1,6 +1,6 @@
-# Aturan kerja Kimia Fisika 1 · Astra 06
+# Aturan kerja Kimia Fisika 1 · Astra 11
 
-Mulai di 00-MULAI.txt. PETA-ATURAN.md menjelaskan urutan kewenangan dan padanan nama berkas lama. Ikuti arahan terbaru Septian dan gunakan standar/PANDUAN-SEPTIAN.md beserta standar/ASTRA-06.md untuk keputusan isi dan bahasa. Semua penulis memakai sumber, notasi dan ukuran mutu yang sama.
+Mulai di 00-MULAI.txt. PETA-ATURAN.md menjelaskan urutan kewenangan dan padanan nama berkas lama. Ikuti arahan terbaru Septian dan gunakan standar/PANDUAN-SEPTIAN.md beserta standar/ASTRA-06.md, standar/ASTRA-07.md dan standar/ASTRA-08.md untuk keputusan isi dan bahasa. Semua penulis memakai sumber, notasi dan ukuran mutu yang sama.
 
 ## Pekerjaannya
 Buku **Kimia Fisika 1: Termodinamika Kimia, Edisi Pertama** untuk mahasiswa S1 kimia tahun pertama yang membaca sendiri. Naskah lamanya 15 bab. Kita menyusunnya ulang menjadi 18 bab yang urut, tersambung, lengkap, dan benar.
@@ -21,7 +21,7 @@ Untuk tugas penulisan atau penyuntingan, baca berurutan. Pertahankan catatan bac
 2. Baca standar/PANDUAN-SEPTIAN.md sampai penanda *Akhir arahan Septian*, termasuk kedua lampiran, lalu standar/ASTRA-06.md, ATURAN.md, PETA-ATURAN.md dan KESEPAKATAN.md. Baca PEMBAGIAN.md untuk alih tugas dan kerja antarpenulis.
 3. Pelajari RANCANGAN-Rev04.txt, RANCANGAN-ASTRA-05.md serta PDF Astra 05 secara utuh. PDF menyimpan alasan, contoh dan rujukan di luar daftar subbab. Jika alat pembaca gambar PDF terbatas, gunakan juga teks bantu di laporan/bahan-rancangan05.txt dan sebutkan yang belum dapat dilihat.
 4. Baca standar/gaya-bahasa.md, standar/narasi.md, standar/cara-mengajar.md, standar/visual.md, standar/audit.md, panduan seri standar/PANDUAN-BUKU.md dan standar/PROMPT-BUKU.md. Ambil contoh di CONTOH-GAYA.md serta ketiga versi 4.12 yang juga tersimpan di standar/contoh-kedalaman.md. Isi yang merupakan salinan identik cukup dibaca sekali. Pakai notasi buku ini.
-5. Baca Bab 1 Astra 06 secara berurutan sebagai contoh. Baru kemudian telaah kartu/babNN.md, kerja/babNN.csv, seluruh bahan/babNN/ beserta gambar dan akhir bab, serta versi baru bab tujuan bila sudah ada. Tinjau sumber dan catatan yang relevan. Untuk sambungan, baca akhir bab sebelumnya dan awal bab berikutnya. Bila belum ditulis, gunakan kartu tetangganya sambil menandai rujukan yang masih perlu diperiksa.
+5. Baca Bab 1 Astra 08 dan Bab 2 Astra 09 sebagai contoh alur dan kedalaman. Baru kemudian telaah kartu/babNN.md, kerja/babNN.csv, seluruh bahan/babNN/ beserta gambar dan akhir bab, serta versi baru bab tujuan bila sudah ada. Tinjau sumber dan catatan yang relevan. Untuk sambungan, baca akhir bab sebelumnya dan awal bab berikutnya. Bila belum ditulis, gunakan kartu tetangganya sambil menandai rujukan yang masih perlu diperiksa.
 
 Bagi bacaan panjang ke beberapa bagian bila perlu. Tulis apa yang sungguh dibaca dan apa yang masih kurang. Jangan mengganti rancangan lengkap dengan kartu. Saat menelaah kunci secara mandiri, pisahkan dulu soal dari kunci agar keputusan awal tidak dipengaruhi jawabannya.
 

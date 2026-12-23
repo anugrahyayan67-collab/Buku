@@ -1,7 +1,7 @@
-KIMIA FISIKA 1   /   ASTRA 06   /   SALINAN RINGAN
+KIMIA FISIKA 1   /   ASTRA 11   /   SALINAN RINGAN
 
-Untuk mengerjakan buku cukup gunakan ZIP ini. Semua aturan yang berlaku untuk buku ini sudah disertakan. Baca 00-MULAI.txt dan ikuti petunjuk di dalamnya. ZIP Panduan Semua Buku disediakan terpisah untuk memulai atau meneruskan jilid lain.
+Semua isi dan aturan untuk melanjutkan buku ini tersedia di ZIP. Mulai dari 00-MULAI.txt. Panduan semua buku tetap terpisah untuk jilid lain.
 
-Naskah kerja, rancangan, gambar sumber, latihan, kunci, catatan, pemeriksa dan panduan buku sama dengan Astra 06. Hanya salinan PDF 15 bab dalam arsip/buku-lama yang dipadatkan. Untuk membaca diagram lama secara rinci, gunakan PNG beresolusi penuh di bahan/babNN/fig. Berkas arsip/buku-lama/Lokasi-PNG.csv menghubungkan nomor halaman fisik PDF dengan nama PNG yang sesuai. Jangan menggunakan PDF lama untuk mengganti draf aktif.
+PDF arsip 15 bab pada kemasan 06 yang diterima dipadatkan lagi tanpa mengubah isi halaman. Pemeriksaan membandingkan jumlah dan isi 457 halaman, teks, daftar isi, jumlah tautan tiap halaman serta data gambar setelah dekompresi. Berkas sumber gambar dalam bahan/babNN/fig dan arsip/buku-lama/Lokasi-PNG.csv tetap tersedia. PDF arsip bukan versi bacaan draf baru.
 
-DASAR.json tetap menunjuk pada Astra 06 asli agar dua akun yang memakai kemasan berlainan tetap dapat dibandingkan. Saat pertama membuka salinan ringan, alat/oper.py melaporkan satu perubahan PDF dan dua berkas baru, yaitu catatan ini dan daftar lokasi PNG. Itulah seluruh perbedaan kemasan. Jangan memasukkan kembali PDF lama berukuran besar ketika menggabungkan salinan yang perlu dikirim di bawah 25 MB. Periksa ukuran ZIP keluaran sebelum mengirim karena isi bab baru dapat menambah ukuran.
+DASAR.json tetap mengacu ke Astra 06 untuk perbandingan antar akun. Perubahan yang dilaporkan alat/oper.py mencakup revisi naskah dan kemasan, termasuk PDF lama. Simpan ZIP ini sebagai titik perbandingan 11. Hindari mengganti arsip dengan versi PDF besar. Periksa ukuran ZIP berikutnya terhadap batas pengiriman 25 MB.

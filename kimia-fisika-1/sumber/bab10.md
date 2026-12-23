@@ -1,3 +1,5 @@
+**Tambahan Bab 10 pada Astra 07.** Baca sumber/ASTRA-07.md untuk batas model, sumber pembanding dan asal ilustrasi baru. Gambar tambahan dapat dibuat ulang dengan alat/gambar/pendalaman07.py.
+
 # Sumber Bab 10
 
 Semua yang berstatus "dibuka" dibuka pada 22 Desember 2026.

@@ -1,10 +1,10 @@
 # Peta berkas dan keputusan yang berlaku
 
-Astra 06 adalah versi panduan, contoh penerapan dan alih tugas. Susunan ilmiahnya tetap memakai rancangan Astra 05 beserta Rev04. Angka 05 pada nama rancangan memang dipertahankan agar asalnya dapat diperiksa. Buku ini tetap Edisi Pertama.
+Astra 09 melanjutkan susun ulang pada Bab 2 dengan panduan yang sama. Lihat laporan/ASTRA-09.md. Astra 08 menerapkan rombak penuh pertama pada Bab 1. Baca standar/ASTRA-08.md dan laporan/ASTRA-08.md. Astra 07 menambah standar pendalaman per subbab pada panduan, contoh penerapan dan alih tugas Astra 06. Susunan ilmiahnya tetap memakai rancangan Astra 05 beserta Rev04. Angka 05 pada nama rancangan memang dipertahankan agar asalnya dapat diperiksa. Buku ini tetap Edisi Pertama.
 
 ## Jika dua arahan tampak berbeda
 
-Gunakan tugas terbaru Septian, kemudian tujuan dan ketentuan di standar/PANDUAN-SEPTIAN.md. Berkas standar/ASTRA-06.md menjabarkan cara menulis dan menguji pemahaman. ATURAN.md menjabarkan format dan pemeriksaan buku ini. KESEPAKATAN.md menetapkan notasi. Kartu memegang nomor subbab. Rancangan Astra 05 memperbarui cara mengajar dari Rev04. Tambahan Astra 06 di setiap kartu memberi kasus untuk menguji penalaran. Pertahankan isi ilmiah yang masih benar. Jika ada persoalan ilmiah, tinjau bukti dan tandai temuan sebelum memutuskan.
+Gunakan tugas terbaru Septian, kemudian tujuan dan ketentuan di standar/PANDUAN-SEPTIAN.md. Berkas standar/ASTRA-06.md dan standar/ASTRA-07.md menjabarkan cara menulis dan menguji pemahaman. ATURAN.md menjabarkan format dan pemeriksaan buku ini. KESEPAKATAN.md menetapkan notasi. Kartu memegang nomor subbab. Rancangan Astra 05 memperbarui cara mengajar dari Rev04. Tambahan Astra 06 di setiap kartu memberi kasus untuk menguji penalaran. Pertahankan isi ilmiah yang masih benar. Jika ada persoalan ilmiah, tinjau bukti dan tandai temuan sebelum memutuskan.
 
 | Keperluan | Berkas yang dipakai |
 |---|---|

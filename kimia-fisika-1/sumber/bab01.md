@@ -1,3 +1,26 @@
+# Sumber dan asal data • Bab 1 Astra 08
+
+Kasus tabung, data instrumen, contoh dan latihan disusun sebagai simulasi pembelajaran. Angka dalam catatan laboratorium pembuka tidak berasal dari pengukuran lapangan. Ilustrasi baru 1.2, 1.3, 1.5, 1.6, 1.8 dan 1.9 dibuat untuk bab ini dengan alat/gambar/bab01_08.py. Nomor lama lainnya dipetakan di serah/bab01.md.
+
+## Bacaan pembanding menurut pokok bahasan
+
+- [DeVoe • Thermodynamics and Chemistry, §2.1 • letak batas sistem, 1.1](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/DeVoes_Thermodynamics_and_Chemistry/02%3A_Systems_and_Their_Properties/2.01%3A_The_System_Surroundings_and_Boundary)
+- [DeVoe • §2.3 • sifat dan pengukuran, 1.3–1.5](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/DeVoes_Thermodynamics_and_Chemistry/02%3A_Systems_and_Their_Properties/2.03%3A_Some_Basic_Properties_and_Their_Measurement)
+- [Ellgen • §2.9 • termometri gas, 1.4](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Thermodynamics_and_Chemical_Equilibrium_%28Ellgen%29/02%3A_Gas_Laws/2.09%3A_Temperature_and_the_Ideal_Gas_Thermometer)
+- [Ellgen • Bab 7 • fungsi keadaan, 1.6](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Thermodynamics_and_Chemical_Equilibrium_%28Ellgen%29/07%3A_State_Functions_and_The_First_Law)
+- [OpenStax • Chemistry 2e §9.1 • tekanan gas dan manometer, 1.5](https://openstax.org/books/chemistry-2e/pages/9-1-gas-pressure)
+- [NIST • ketidakpastian baku, 1.7](https://physics.nist.gov/cuu/Constants/definitions.html)
+- [BIPM • definisi mol, 1.2](https://www.bipm.org/en/si-base-units/mole)
+- [NIST • suhu dan satuan, 1.4](https://www.nist.gov/pml/owm/si-units-temperature)
+- [Museo Galileo • percobaan Torricelli, 1.5](https://catalogue.museogalileo.it/indepth/TorricellianExperiment.html)
+- [BIPM • definisi kelvin, 1.4](https://www.bipm.org/en/si-base-units/kelvin)
+
+Daftar ini menunjukkan tempat memeriksa konsep. Jangkauan pembacaan sumber daring bervariasi, termasuk cuplikan dan ikhtisar bab. Belum semua angka atau pernyataan dicocokkan secara independen ke dokumen primer. Bedakan batas simpangan yang diasumsikan dalam kasus penimbangan dari ketidakpastian baku. Rujukan bernomor di bawah mengikuti edisi terdahulu.
+
+## Riwayat rujukan
+
+**Tambahan Bab 1 pada Astra 07.** Baca sumber/ASTRA-07.md untuk batas model, sumber pembanding dan asal ilustrasi baru. Gambar tambahan dapat dibuat ulang dengan alat/gambar/pendalaman07.py.
+
 # Sumber Bab 1
 
 | Klaim | Lokasi | Sumber | Status |

@@ -1,3 +1,7 @@
+**Astra 07 · TINJAU.** Angka dan nomor gambar terbaru tersedia di laporan/ASTRA-07.md, log di laporan/cek-07/. Waktu muncul kristal, habisnya cairan, pembacaan balik garis fase, skala grafik, komposisi fase dan luas puncak.
+
+## Laporan terdahulu
+
 # Bab 10 · Astra 06 · TINJAU
 
 Naskah dan soal versi Astra 05 dipertahankan. Kartu memperoleh contoh tambahan untuk menguji penalaran. Hasil pemeriksaan ulang otomatis berada di cek-06. Untuk bukti sumber dan telaah mandiri yang masih terbuka, gunakan serah/bab10.md dan sumber/bab10.md. Arahan di bawah merupakan riwayat pengerjaan.

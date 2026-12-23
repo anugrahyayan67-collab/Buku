@@ -1,4 +1,4 @@
-"""Gambar 1.1 sampai 1.4. Jalankan dari paket hasil dengan Python dan matplotlib."""
+"""Gambar 1.1, 1.4, 1.7 dan 1.10. Jalankan dari paket hasil dengan Python dan matplotlib."""
 from pathlib import Path
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch,Rectangle
@@ -54,7 +54,7 @@ for x,h,txt,c in ((3.66,-1.30,'Tekanan ukur  2,00 bar',r),(1,-2.00,'Tekanan abso
     a.annotate('',(8.98,h),(x,h),arrowprops=dict(arrowstyle='|-|',color=c,lw=1.9,shrinkA=0,shrinkB=0))
     a.text((8.98+x)/2,h,txt,ha='center',va='center',fontsize=11,weight='bold',color=c,bbox=dict(edgecolor='none',facecolor='#fff8ee',pad=3))
 save('dua-acuan.png')
-# Gambar 1.2. Simbol mewakili jumlah zat, bukan jalur atau cuplikan dinamika.
+# Gambar 1.4. Simbol mewakili jumlah zat, bukan jalur atau cuplikan dinamika.
 start()
 f.set_size_inches(7.4,4.24)
 a.set_ylim(-.18,5.58)
@@ -101,7 +101,7 @@ a.scatter(5.24,-.012,s=30,facecolors='white',edgecolors='#837878',lw=.8)
 a.text(5.42,-.012,'0,010 mol di luar bagian yang diamati',va='center',fontsize=10)
 save('sekat-piston.png')
 
-# Gambar 1.3. Gambar lama digambar ulang agar kaki bawah barometer terbuka ke bak.
+# Gambar 1.7. Gambar lama digambar ulang agar kaki bawah barometer terbuka ke bak.
 start()
 label(2.2,4.73,'Barometer',14,True)
 label(7.3,4.73,'Manometer ujung terbuka',14,True)
@@ -136,7 +136,7 @@ label(7.8,2.63,'Δh')
 label(7.3,.23,'p gas = p udara + ρgΔh',11)
 save('manometer.png')
 
-# Gambar 1.4. Prediksi pada p absolut tetap dan satu bacaan rekaan.
+# Gambar 1.10. Prediksi pada p absolut tetap dan satu bacaan rekaan.
 from matplotlib.ticker import FuncFormatter
 import numpy as np
 x=np.array([.98,1,1.02])

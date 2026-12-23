@@ -1,8 +1,8 @@
 ## 11.8 Kalor pelarutan
 
-Encerkan asam sulfat pekat dan larutannya menjadi panas. Kebiasaan laboratorium yang paling sering diulang menyatakan bahwa asam dituang ke dalam air, dan urutannya tidak boleh dibalik. Kalor adalah perubahan entalpi pada tekanan tetap, dan entalpi adalah fungsi keadaan. Bila jumlah akhir asam dan airnya sama, kalor totalnya juga sama pada kedua urutan. Lalu apa yang berbeda?
+Encerkan asam sulfat pekat dan larutannya menjadi panas. Kebiasaan laboratorium yang paling sering diulang menyatakan bahwa asam dituang ke dalam air, dan urutannya tidak boleh dibalik. Pada tekanan tetap, bila hanya ada kerja pemuaian, kalor yang diterima sistem sama dengan perubahan entalpinya. Jika keadaan awal dan akhir kedua percobaan sama, termasuk suhunya, dan tidak ada zat yang hilang, kalor totalnya juga sama pada kedua urutan. Lalu apa yang berbeda?
 
-Untuk menjawabnya kita kembali membedakan rata-rata dari kemiringan. Kalor yang dilepaskan ketika seluruh asam dan air bercampur, dibagi jumlah mol asam, disebut **entalpi pelarutan integral**. Nilai ini merangkum seluruh proses. Kalor per mol yang dilepaskan oleh tambahan yang **sangat sedikit** pada komposisi tertentu disebut **entalpi pelarutan diferensial**. Yang kedua adalah kemiringan, dan dapat ditulis dengan **entalpi molar parsial** $H_\text{J} = (\partial H/\partial n_\text{J})_{T,p,n'}$. Satu mol J yang semula murni membawa entalpi $H^*_\text{J}$, dan sesudah masuk ke campuran menambah entalpi sebesar $H_\text{J}$. Selisihnya, $H_\text{J} - H^*_\text{J}$, adalah entalpi pelarutan diferensial J.
+Untuk menjawabnya kita kembali membedakan rata-rata dari kemiringan. Perubahan entalpi ketika seluruh asam dan air bercampur pada suhu dan tekanan yang ditentukan, dibagi jumlah mol asam, disebut **entalpi pelarutan integral**. Nilai ini merangkum seluruh proses. Jika pencampuran melepaskan kalor, perubahan entalpi sistem bertanda negatif. Perubahan entalpi per mol untuk penambahan yang **sangat sedikit** pada komposisi tertentu disebut **entalpi pelarutan diferensial**. Yang kedua adalah kemiringan, dan dapat ditulis dengan **entalpi molar parsial** $H_\text{J} = (\partial H/\partial n_\text{J})_{T,p,n'}$. Satu mol J yang semula murni membawa entalpi $H^*_\text{J}$, dan sesudah masuk ke campuran menambah entalpi sebesar $H_\text{J}$. Selisihnya, $H_\text{J} - H^*_\text{J}$, adalah entalpi pelarutan diferensial J.
 
 Karena entalpi bersifat ekstensif, hubungan penjumlahan dari subbab 11.5 berlaku,
 
@@ -114,6 +114,16 @@ $$
 
 Alasannya sama dengan persamaan (11.9). Urutan mengambil kemiringan terhadap *T* dan terhadap $n_\text{J}$ boleh ditukar. Hubungan ini menjelaskan mengapa kelarutan berubah dengan suhu. Yang masuk ke dalamnya adalah entalpi pelarutan **diferensial** di larutan yang hampir jenuh, sebab zat berikutnya larut ke sana. Nilai integral yang diukur dengan kalorimeter dapat berbeda, bahkan tandanya.
 :::
+
+### Mengukur kalor satu penambahan dari dua percobaan lengkap
+
+Gunakan lagi campuran model dengan $w=-6{,}0$ kJ per mol. Mula-mula kita mencampur 1 mol A dengan 1 mol B. Sesudah campuran kembali ke suhu awal, kita tambahkan 1 mol B lagi. Kita ingin mengetahui kalor tahap kedua, sementara tabel hanya memberi entalpi pencampuran yang dihitung dari zat murni.
+
+Gambarlah batas yang mencakup semua bahan sejak awal, termasuk satu mol B yang masih menunggu di wadah terpisah. Setelah tahap pertama, B yang menunggu masih murni. Kontribusinya terhadap entalpi pencampuran nol. Untuk dua mol yang sudah bercampur, kedua fraksi mol sama dengan setengah, sehingga perubahan entalpi tahap pertama adalah $2(-6{,}0)(1/2)(1/2)=-3{,}0$ kJ.
+
+Pada keadaan akhir ada 3 mol campuran dengan fraksi mol A sebesar 1/3 dan B sebesar 2/3. Dibandingkan dengan ketiga mol zat murni semula, perubahan entalpinya $3(-6{,}0)(1/3)(2/3)=-4{,}0$ kJ. Dari penurunan total 4,0 kJ itu, sebesar 3,0 kJ sudah terjadi pada tahap pertama. Jadi tahap kedua menyumbang $-4{,}0-(-3{,}0)=-1{,}0$ kJ. Pada tekanan tetap dengan kerja pemuaian saja, lingkungan menerima 1,0 kJ setelah suhu dikembalikan ke nilai awal.
+
+Kedua penambahan sama-sama membawa satu mol B. Perbedaannya terletak pada cairan yang menerima B. Jika kita terus memperkecil jumlah pada tahap kedua, membagi perubahan entalpi tahap itu dengan jumlah B yang baru masuk memberi jalan untuk mengukur entalpi pelarutan diferensial di komposisi awal tahap kedua.
 
 ::: {.kuis}
 **Kuis cepat 11.8** Untuk campuran model dengan *w* = −6,0 kJ mol⁻¹, komponen mana yang entalpi molar parsialnya paling menyimpang dari zat murninya pada $x_\text{B} = 0{,}10$? Berapa nilai yang didekati $H_\text{B} - H^*_\text{B}$ ketika $x_\text{B}$ menuju nol?
@@ -238,6 +248,18 @@ Untuk K⁺ pada contoh tadi nilainya −89 mV, tidak jauh dari −70 mV yang ter
 ::: {.awas}
 **Potensial kimia yang sama tidak lagi menjadi syarat ketika ada medan.** Pada kesetimbangan di membran, konsentrasi K⁺ di dalam dan di luar berbeda, dan $\mu$-nya juga berbeda. Yang sama adalah $\tilde\mu$. Untuk zat tak bermuatan seperti O₂, potensial listrik tidak berpengaruh dan syarat lama tetap berlaku. Sebelum menuliskan syarat kesetimbangan, periksa dahulu energi apa saja yang ikut berubah ketika zat dipindahkan.
 :::
+
+### Membalik arah tanpa mengubah perbandingan konsentrasi
+
+Dua ruang berisi larutan encer pada 298 K. Konsentrasi suatu kation bermuatan +1 di dalam sepuluh kali konsentrasinya di luar. Membran hanya dapat dilalui kation itu. Kita akan mengikuti perpindahan dari luar ke dalam dan mencari beda potensial yang tepat mengimbangi pengaruh konsentrasi. Anggap pelarut di kedua sisi sama dan rasio aktivitas dapat dihampiri dengan rasio konsentrasi.
+
+Tanpa beda potensial, potensial kimia kation di dalam lebih tinggi sebesar $RT\ln10$, sekitar 5,71 kJ per mol. Angka per mol ini menyatakan kecenderungan setempat. Kita cukup membayangkan perpindahan yang sangat kecil agar kedua konsentrasi praktis tetap. Untuk mengimbangi kenaikan itu, energi listrik harus turun 5,71 kJ per mol. Muatan positif kehilangan energi jika bergerak menuju potensial yang lebih rendah, sehingga bagian dalam harus lebih negatif.
+
+![Gambar 11.14 Perubahan potensial elektrokimia kation dari luar ke dalam. Garis memotong nol dekat −59 mV. Di atas garis nol perpindahan spontan berlangsung ke luar, sedangkan di bawahnya kation cenderung masuk. Model larutan encer pada 298 K dengan rasio konsentrasi tetap sepuluh.](fig/arah-ion.png){width=94%}
+
+Dengan membagi $-5710$ J per mol oleh 96 485 C per mol, kita memperoleh sekitar −0,0592 J per coulomb, atau −59,2 mV. Pada −40 mV, pengaruh listrik baru menurunkan energi sekitar 3,86 kJ per mol. Masih ada kenaikan sekitar 1,85 kJ per mol untuk arah masuk, sehingga kation cenderung keluar. Pada −80 mV, penurunannya sekitar 7,72 kJ per mol dan kation cenderung masuk.
+
+Bila kedua pengaruh tepat seimbang, ion masih dapat melintasi membran dari kedua arah. Pada kesetimbangan, jumlah rata-rata yang lewat ke satu arah sama dengan yang lewat ke arah sebaliknya. Kesimpulan ini berlaku untuk ion yang kita ikuti. Untuk menilai ion lain, kita harus memeriksa muatan, perbandingan konsentrasi dan apakah membran dapat dilaluinya.
 
 ::: {.kuis}
 **Kuis cepat 11.9** Lipoprotein tertentu mempunyai $\bar v\rho > 1$ di dalam larutan garam pekat. Ke mana zat itu terkumpul dalam ultrasentrifus? Apa yang terjadi bila $\bar v\rho$ tepat satu?

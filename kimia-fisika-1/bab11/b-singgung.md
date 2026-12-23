@@ -110,6 +110,22 @@ Pada Gambar 11.3, geser titik singgung ke kiri sampai hampir menyentuh $x_\text{
 Titik potong kiri mendekati nol, karena titik singgungnya sendiri hampir berada di sumbu kiri. Air yang hampir murni bervolume molar parsial sama dengan air murni. Titik potong kanan tidak menuju nol. Di sana kita membaca etanol yang sangat encer, yang setiap molekulnya hanya bertetangga dengan air. Nilai seperti ini disebut volume molar parsial pada **pengenceran tak hingga**. Pada data ini nilainya sukar ditentukan dengan teliti, sebab garis singgung yang ditarik dari titik di tepi kiri harus dibaca di tepi kanan, dan sedikit kesalahan kemiringan membesar sepanjang jalan.
 :::
 
+### Menguji garis singgung dengan satu campuran kecil
+
+Untuk melihat apa arti kedua ujung garis singgung, kita gunakan campuran rekaan yang seluruh kurvanya diketahui. Tuliskan $x=x_\text{B}$. Volume per mol dalam cm³ mol⁻¹ mengikuti
+
+$$
+V_\text{m}=40(1-x)+60x-8x(1-x).
+$$
+
+Dua suku pertama memberi volume yang akan kita peroleh bila volume zat murni cukup dijumlahkan. Suku terakhir menyatakan penyusutan yang lenyap di kedua ujung karena di sana hanya ada satu zat.
+
+Kita pilih $x=0{,}25$. Kurva memberi $V_\text{m}=43{,}5$ cm³ mol⁻¹. Dengan menulis ruas kanan sebagai $40+12x+8x^2$, kita mendapat kemiringan $12+16x=16$. Dari titik ini, mundur 0,25 satuan sepanjang garis singgung menurunkan ketinggiannya sebesar $0{,}25(16)=4$. Maju 0,75 satuan menaikkannya sebesar 12. Kedua ujung garis singgung memberi $V_\text{A}=39{,}5$ dan $V_\text{B}=55{,}5$ cm³ mol⁻¹.
+
+Perhatikan bahwa di ujung kanan **kurva** kita menemukan 60, sedangkan di ujung kanan **garis singgung** kita menemukan 55,5. Untuk memutuskan angka mana yang menggambarkan penambahan B, ambil 3 mol A dan 1 mol B. Volume awalnya $4(43{,}5)=174$ cm³. Setelah ditambah 0,010 mol B, masukkan $x=1{,}010/4{,}010$ ke persamaan kurva, lalu kalikan dengan 4,010 mol. Volume akhirnya sekitar 174,5551 cm³.
+
+Pertambahannya hampir tepat $0{,}010(55{,}5)=0{,}555$ cm³. Sepanjang perhitungan itu, komposisi hanya bergeser dari 0,2500 ke sekitar 0,2519. Inilah alasan kita memperpanjang garis yang menyentuh kurva di 0,25. Mengikuti kurva sampai ke 1 akan membawa kita ke lingkungan molekul yang sama sekali berbeda.
+
 ::: {.kuis}
 **Kuis cepat 11.3** Pada suatu komposisi, garis singgung kurva $V_\text{m}$ terhadap $x_\text{B}$ kebetulan mendatar. Apa yang dapat kamu simpulkan tentang $V_\text{A}$ dan $V_\text{B}$ pada komposisi itu? Apakah volume campurannya pasti sama dengan jumlah volume zat murninya?
 :::
@@ -141,7 +157,7 @@ Tiga mol A dan satu mol B bercampur pada 25 °C. Energi Gibbs campuran terhadap 
 
 (a) Berapa energi Gibbs rata-rata per mol campuran? (b) Taksir potensial kimia B terhadap B murni. (c) Apakah hasil (a) dapat dipakai untuk meramalkan perubahan *G* bila 0,010 mol B ditambahkan?
 
-**Perkiraan.** Menambah 0,1 mol B menurunkan *G* sekitar 0,34 kJ, jadi kemiringannya sekitar −3,4 kJ per mol B. Rata-ratanya jauh lebih kecil, karena −5,6 kJ dibagi empat mol.
+**Perkiraan.** Menambah 0,1 mol B menurunkan *G* sekitar 0,34 kJ, jadi kemiringannya sekitar −3,4 kJ per mol B. Jika −5,6 kJ dibagi rata di antara empat mol campuran, kita memperoleh sekitar −1,4 kJ per mol. Besar penurunan per mol pada perhitungan kedua ini kurang dari separuh besar kemiringan tadi.
 
 **Penyelesaian.** (a) $-5{,}576\ \text{kJ}/4{,}000\ \text{mol} = -1{,}394$ kJ mol⁻¹.
 
@@ -153,10 +169,24 @@ $$
 
 (c) Tidak. Perubahan *G* terhadap zat murninya mengikuti kemiringan, $(-3{,}44)(0{,}010) = -0{,}034$ kJ. Rata-rata akan memberi −0,014 kJ, kurang dari separuhnya.
 
-**Memahami hasil.** Pada Gambar 11.5, rata-rata diperoleh dari **ketinggian** titik dibagi jumlah mol, sedangkan potensial kimia dibaca dari **kemiringan** di titik itu. Kesimpulan tentang perpindahan zat memerlukan yang kedua. Satu mol B tambahan masuk ke campuran yang tiga perempatnya A, dan perubahan yang ditimbulkannya tidak dibagi rata dengan molekul A yang sudah ada.
+**Memahami hasil.** Pada Gambar 11.5, rata-rata diperoleh dari **ketinggian** titik dibagi jumlah mol, sedangkan potensial kimia dibaca dari **kemiringan** di titik itu. Kesimpulan tentang perpindahan zat memerlukan yang kedua. Kemiringan itu mengikuti penambahan B yang sangat sedikit ke dalam campuran yang tiga perempat jumlah molekulnya berupa A.
 :::
 
-![Gambar 11.5 Energi Gibbs campuran 3 mol A dengan berbagai jumlah B, dihitung dengan model campuran ideal pada 25 °C. Ketinggian titik memberi energi Gibbs seluruh campuran. Kemiringan garis putus-putus memberi potensial kimia B terhadap B murni.](fig/gibbs-total.png){width=80%}
+![Gambar 11.5 Energi Gibbs campuran 3 mol A dengan berbagai jumlah B, dihitung dengan model campuran ideal pada 25 °C. Ketinggian titik memberi energi Gibbs pencampuran terhadap zat murni yang jumlahnya sesuai dengan titik itu. Kemiringan garis putus-putus memberi potensial kimia B terhadap B murni.](fig/gibbs-total.png){width=80%}
+
+### Menjaga acuan ketika jumlah mol berubah
+
+Ada alasan kita berkali-kali menyebut “terhadap B murni” pada Contoh 11.8. Bayangkan meja laboratorium memuat sebuah bejana campuran dan sebuah tabung persediaan B murni pada suhu dan tekanan yang sama. Kita hendak memindahkan 0,010 mol B dari tabung ke bejana. Agar semua zat terhitung, ikuti kedua wadah bersama-sama.
+
+Di bejana, pertambahan energi Gibbs mendekati $\mu_\text{B}\,dn_\text{B}$. Di tabung persediaan, jumlah B berkurang sebanyak yang masuk ke bejana. Perubahan energi Gibbs tabung itu adalah $-\mu^*_\text{B}\,dn_\text{B}$. Jika kita menjumlahkan kedua catatan, yang tersisa adalah
+
+$$
+dG_\text{kedua wadah}=(\mu_\text{B}-\mu^*_\text{B})\,dn_\text{B}.
+$$
+
+Dengan cara inilah kita dapat membaca kemiringan −3,44 kJ per mol di Gambar 11.5. Angka itu sudah memperhitungkan B yang diambil dari persediaan murni. Untuk perpindahan kecil tadi, energi Gibbs kedua wadah turun kira-kira 34 J. Jika kita hendak melaporkan perubahan energi Gibbs isi bejana saja pada acuan lain, kita juga perlu mengetahui nilai $\mu^*_\text{B}$ pada acuan tersebut.
+
+Sekarang ganti tabung B murni dengan bejana kedua yang juga berisi campuran. Perhitungan tetap berjalan. Kita kurangi potensial kimia B di tujuan dengan nilainya di tempat asal, lalu kalikan dengan jumlah yang dipindahkan. Dengan menulis nama kedua wadah di samping setiap suku, arah perpindahan tetap jelas sekalipun kedua angka potensial kimia bertanda negatif.
 
 ### Persamaan untuk komposisi yang berubah
 

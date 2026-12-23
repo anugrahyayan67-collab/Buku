@@ -1,3 +1,5 @@
+**Tambahan Bab 11 pada Astra 07.** Baca sumber/ASTRA-07.md untuk batas model, sumber pembanding dan asal ilustrasi baru. Gambar tambahan dapat dibuat ulang dengan alat/gambar/pendalaman07.py.
+
 # Sumber Bab 11
 
 "Dibuka" berarti halaman atau berkasnya dibuka pada 22 Desember 2026. "Ringkasan" berarti hanya terbaca lewat hasil pencarian.

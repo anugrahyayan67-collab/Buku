@@ -8,6 +8,8 @@ Katup di antara dua tangki dibuka dan gas mengalir. Dinding luar keduanya rapat 
 Udara mengalir melalui daerah khayal berbentuk kubus. Dapatkah kubus menjadi sistem meskipun tanpa dinding? Tentukan jenisnya. ||| Ya, batas khayal dilintasi materi. Terbuka.
 Sebuah piston kedap bergerak menekan gas dalam silinder berisolasi termal. Energi masuk lewat gerakan piston. Apakah gas terisolasi? ||| Tertutup. Energi masuk meski kalor tidak masuk.
 Dalam satu menit tidak tampak perubahan massa air di gelas terbuka. Apakah pengamatan ini membuktikan sistem tertutup? Berikan alasan. ||| Tidak. Penguapan kecil dapat luput dari neraca atau diimbangi pengembunan.
+@bilas [P] Dalam sebuah bejana terdapat 200 g larutan seragam. Sebanyak 50 g diambil dan diganti dengan 50 g air murni. Setelah campuran diaduk, langkah ini diulangi dua kali lagi. Berapa persen zat terlarut semula yang masih ada sesudah ketiga penggantian? Anggap zat tidak menguap dan tidak bereaksi. ||| 42,2% dari jumlah awal.
+Dua wadah masing-masing berisi 100 g air. Pada wadah pertama, 12 g air masuk dan 9 g keluar. Wadah kedua tertutup tetapi dipanaskan. Berapa massa air dalam semua fase di tiap wadah pada akhir pengamatan? ||| 103 g dan 100 g.
 
 ## Subbab 1.2: Mol, massa molar, dan komposisi
 > Gunakan massa molar latihan dalam g mol⁻¹ sebesar 28,0 untuk N₂, 32,0 untuk O₂, 44,0 untuk CO₂ dan 18,015 untuk H₂O.
@@ -19,6 +21,8 @@ Untuk memperoleh molekul N₂ dan O₂ sama banyak dengan 8,00 g O₂ yang terse
 Berapa mol air dalam 1,00 m³ air cair jika massa jenisnya 0,997 g cm⁻³? Pakai 1 m³ = 10⁶ cm³. Setelah membaca 1.3, tentukan jenis besaran jumlah zat. ||| $5{,}53\times10^4$ mol, ekstensif.
 Campuran 0,300 mol hanya berisi 0,100 mol N₂ dan sisanya CO₂. Berapa massa total campuran? ||| 11,6 g.
 Sampel 0,100 mol CO₂ mengandung berapa mol atom C dan berapa mol atom O? Apakah hasil penjumlahan keduanya menyatakan jumlah mol molekul CO₂? ||| 0,100 mol C dan 0,200 mol O. Jumlahnya menghitung atom.
+@tetes [P] Massa tabung dicatat sebesar 90,00 g ketika kosong, 92,90 g setelah penambahan N₂ dan 96,00 g setelah O₂ ditambahkan. Hanya pada penimbangan tengah ada tetes air 0,10 g di luar tabung. Tentukan massa masing-masing gas dan persentase N₂ menurut jumlah molekul sesudah koreksi. Mengapa massa total tampak benar sebelum dikoreksi? ||| 2,80 g N₂ dan 3,20 g O₂. Sebanyak 50,0% molekul berupa N₂. Bacaan tengah saling menghapus dalam jumlah.
+Sebanyak 0,200 mol molekul O₂ mengalami penguraian sebagian. Jika seperempat molekul awal terurai menjadi atom terpisah dan sisanya tetap O₂, berapa mol partikel bebas seluruhnya dan berapa mol atom O bila yang masih terikat pun dihitung? ||| 0,250 mol partikel bebas dan 0,400 mol atom O.
 
 ## Subbab 1.3: Besaran intensif dan ekstensif
 Kelompokkan tekanan, volume, energi dalam (energi mikroskopik total sampel), massa jenis, bagian jumlah mol suatu komponen terhadap jumlah mol total, dan jumlah zat. Abaikan interaksi antarsampel saat digabung. ||| Intensif meliputi tekanan, massa jenis dan bagian mol. Sisanya ekstensif.
@@ -26,9 +30,11 @@ Kelompokkan tekanan, volume, energi dalam (energi mikroskopik total sampel), mas
 Konsentrasi molar adalah jumlah mol zat terlarut dibagi volume larutan. Mengapa konsentrasi ini intensif pada larutan seragam? ||| Pembilang dan penyebut berubah dengan faktor yang sama.
 Sampel gas homogen 6,00 L bermassa 9,00 g. Berapa massa dan massa jenis bagian berukuran 2,00 L pada kondisi yang sama? ||| 3,00 g dan 1,50 g L⁻¹.
 Tiga labu identik masing-masing memuat 0,100 mol gas yang sama dalam 2,50 L. Berapa volume total dan volume molar gabungan jika volume saluran dapat diabaikan? ||| 7,50 L dan 25,0 L mol⁻¹.
-Dua bejana memuat gas sejenis dalam satu fase seragam pada suhu dan tekanan yang sama. Volume bejana kedua empat kali volume pertama. Berapa perbandingan kapasitas kalor kedua terhadap pertama pada volume tetap? ||| 4 banding 1, karena jumlah zat empat kali lipat.
-Sampel atas dan bawah dari cairan yang belum tercampur memberi massa jenis berbeda. Apakah massa jenis menjadi ekstensif? ||| Tidak. Komposisi atau suhu lokal dapat berbeda.
+Gunakan sifat kapasitas kalor di subbab 1.4. Dua bejana memuat gas sejenis dalam satu fase seragam pada suhu dan tekanan yang sama. Volume bejana kedua empat kali volume pertama. Berapa perbandingan kapasitas kalor kedua terhadap pertama pada volume tetap? ||| 4 banding 1, karena jumlah zat empat kali lipat.
+Sampel atas dan bawah dari cairan yang belum tercampur memberi massa jenis berbeda. Apakah perbedaan ini menunjukkan bahwa massa jenis bersifat ekstensif? ||| Tidak. Komposisi atau suhu lokal dapat berbeda.
 Piston bebas gesekan memisahkan gas bertekanan 1,20 bar di kiri dan 1,00 bar di kanan. Hanya kedua gas memberi gaya mendatar. Ke mana piston mula-mula bergerak? Bagaimana jika dikunci? ||| Ke kanan. Saat dikunci, penahan mengimbangi selisih gaya.
+@lapis [P] Dua cairan tak saling campur bermassa jenis 0,80 dan 1,20 g mL⁻¹ menempati total 100 mL dengan massa 92 g. Tentukan volume tiap lapisan. Periksa hasil dari massa total. ||| 70 mL lapisan ringan dan 30 mL lapisan berat.
+Sampel gas seragam 0,600 mol dalam 9,00 L dibagi sehingga tiga perempat jumlah zat berada di bagian kiri. Seluruh gas di bagian kiri lalu dimampatkan menjadi 2,25 L tanpa kebocoran. Berapa volume molarnya sebelum dan sesudah pemampatan? ||| 15,0 dan 5,00 L mol⁻¹.
 
 ## Subbab 1.4: Suhu dan hukum ke-nol
 > Untuk termometer gas gunakan tekanan absolut pada volume dan jumlah zat tetap serta pendekatan gas renggang dengan suhu acuan 273,16 K.
@@ -41,6 +47,8 @@ Mengapa termometer gas berisi He dan CO₂ dapat memberi hasil sedikit berbeda p
 Untuk suhu yang sama, angka Fahrenheit sama dengan 1,8 kali angka Celsius ditambah 32. Pada suhu berapa kedua skala menunjukkan angka sama? Nyatakan juga 310,15 K dalam °F. ||| −40 °C = −40 °F dan 98,6 °F untuk 310,15 K.
 Termometer gas menunjukkan 0,0500 bar pada titik tripel air dan 0,0683 bar dalam air mendidih. Hitung suhu air mendidih. Apakah tekanan gas itu sama dengan tekanan di atas air? ||| 373 K. Kedua tekanan tidak harus sama.
 Mengapa kelvin ditulis K tanpa tanda derajat? Mengapa selisih 1 K sama besar dengan selisih 1 °C? ||| Simbol SI untuk kelvin adalah K. Kedua skala hanya berbeda titik nol.
+@sensor [P] Dua sampel air mula-mula bersuhu 42,0 °C. Masing-masing diukur memakai sensor terpisah yang semula bersuhu 20,0 °C dengan kapasitas kalor 2,00 J K⁻¹. Kapasitas kalor sampel pertama 20,0 J K⁻¹ dan kedua 42,0 J K⁻¹. Hanya air dan sensor yang bertukar energi. Tentukan kedua bacaan akhir dan jelaskan perbedaannya. ||| 40,0 °C dan 41,0 °C. Sampel kedua kurang terganggu karena kapasitas kalornya lebih besar.
+Pada uji seperti panel kanan Gambar 1.6, tekanan acuan 12 dan 24 kPa memberi taksiran 300,06 dan 300,12 K. Jika kecenderungannya linear sampai batas tekanan acuan nol, berapa suhu hasil ekstrapolasi? ||| 300,00 K.
 
 ## Subbab 1.5: Tekanan absolut dan tekanan ukur
 > Gunakan $g=9{,}807\ \mathrm{m\,s^{-2}}$, 1 atm = 101,325 kPa dan 1 mmHg ≈ 133,3224 Pa. Abaikan tekanan uap dalam hitungan tinggi kolom. Anggap beda tinggi raksa 1 mm setara dengan 1 mmHg.
@@ -53,6 +61,8 @@ Berapa gaya udara pada satu sisi kaca jendela seluas 1,00 m² pada tekanan 1,00 
 Berapa tinggi kolom air dengan massa jenis 997 kg m⁻³ yang setara dengan 1,00 atm? Mengapa barometer air tidak praktis? ||| 10,4 m. Tabung harus sangat tinggi.
 Pengukur ban menunjukkan tekanan ukur 32 psi. Gunakan 1 psi ≈ 6,895 kPa dan tekanan udara 101,3 kPa. Berapa tekanan absolut hingga kPa terdekat? ||| Sekitar 322 kPa.
 Manometer berisi minyak bermassa jenis $8{,}50\times10^2$ kg m⁻³ menunjukkan selisih tinggi 18,0 cm. Berapa besar selisih tekanan dalam Pa dan mmHg? ||| $1{,}50\times10^3$ Pa atau 11,3 mmHg.
+@dua [P] Sebuah manometer mula-mula membaca −0,15 bar ketika barometer menunjukkan 1,00 bar. Pada pengukuran kedua, manometer membaca −0,10 bar dan barometer menunjukkan 0,92 bar. Tentukan perubahan tekanan absolut serta jelaskan mengapa tandanya berbeda dari perubahan bacaan manometer. ||| Tekanan absolut turun dari 0,85 ke 0,82 bar. Perubahan −0,03 bar.
+Pada manometer air, kedua permukaan bergeser berlawanan arah sejauh 2,0 cm masing-masing dari ketinggian awal yang sama. Permukaan di sisi gas lebih rendah. Gunakan massa jenis 1 000 kg m⁻³ dan percepatan gravitasi 9,81 m s⁻². Tentukan tekanan ukur gas dengan dua angka penting. ||| Positif, $3{,}9\times10^2$ Pa.
 
 ## Subbab 1.6: Keadaan setimbang dan lintasan
 Sebutkan dua variabel yang dapat menentukan keadaan 1 mol gas murni dalam satu fase setimbang bila hubungan antara tekanan, volume dan suhu diketahui dan memberikan satu solusi. Mengapa variabel ketiga tidak bebas? ||| Misalnya suhu dan volume. Hubungan keadaan menentukan tekanan.
@@ -63,9 +73,11 @@ Dua termometer terkalibrasi di ujung berbeda tabung menunjukkan 298 K dan 310 K,
 Piston terkunci memisahkan dua gas dengan tekanan berbeda. Apakah tekanan itu harus segera sama? Apa yang berubah bila pengunci dilepas tanpa gesekan? ||| Tidak. Saat bebas, piston terdorong ke sisi bertekanan lebih rendah.
 Catatan suhu awal dan akhir sama-sama 25,0 °C. Berikan dua lintasan berbeda dengan hasil ini. ||| Tetap 25,0 °C atau naik ke 30,0 °C lalu kembali.
 Gas dalam wadah kaku tertutup telah seragam suhunya. Komposisi masih berubah akibat reaksi. Apakah kesetimbangan termodinamika sudah tercapai? ||| Belum, komposisi masih berubah.
+@label [P] Pada Gambar 1.8, anggap suhu berubah linear di antara titik yang digambar. Hitung waktu ketika gas B melintasi 35 °C dalam tiap arah dan lama suhu berada di atas 35 °C. Sejauh mana perubahan warna label saja dapat memberi keterangan yang sama? ||| Menit ke-3 dan ke-6. Lama 3 menit. Label hanya mencatat ambang pernah terlampaui.
+Selama 30 s, bagian tengah sebuah batang menerima energi 12 J setiap sekon dari kiri dan melepaskan 9 J setiap sekon ke kanan. Tidak ada perpindahan energi lain. Berapa perubahan energi bagian itu? Dapatkah keadaannya tunak? ||| Bertambah 90 J sehingga belum tunak.
 
 ## Subbab 1.7: Angka penting, ketidakpastian, dan grafik
-> Tafsirkan tanda ± sebagai batas simpangan dalam latihan ini. Gunakan Gambar 1.4 untuk tiga soal pertama.
+> Tafsirkan tanda ± sebagai batas simpangan dalam latihan ini. Gunakan Gambar 1.10 untuk tiga soal pertama.
 Berapa bacaan prediksi kedua alat saat tekanan luar 0,98 bar? Sebutkan juga bentuk penandanya. ||| Lingkaran 2,02 bar dan segitiga 3,00 bar.
 Hitung gradien garis yang ditandai segitiga dari dua titik terluar. Apa arti fisiknya? ||| Nol. Tekanan absolut tetap.
 @grafik [P] Pada tekanan luar 1,02 bar, berapa batas simpangan simetris terkecil untuk titik uji berpusat di 2,01 bar agar ruasnya mencapai prediksi? Anggap tekanan luar dan garis prediksi diketahui tepat. ||| ±0,03 bar.
@@ -74,3 +86,5 @@ Apakah hasil soal sebelumnya sesuai dengan pengukuran absolut (2,56 ± 0,01) bar
 Berapa banyak angka penting pada 0,0200 bar? Nyatakan dalam pascal dengan ketelitian yang sama. ||| Tiga, $2{,}00\times10^3$ Pa.
 Pengukur dengan resolusi 0,01 bar selalu menunjukkan +0,04 bar saat kedua sisinya terbuka ke udara yang sama. Apakah merata-ratakan seratus bacaan memperbaiki titik nol? ||| Tidak. Periksa pergeseran nol dengan acuan.
 Tekanan ukur 2,0 bar dan tekanan udara 0,985 bar. Laporkan jumlah menurut pedoman tempat desimal. Mengapa hasil ini tidak memberi batas ketidakpastian lengkap? ||| 3,0 bar. Kalibrasi dan sebaran belum diketahui.
+@timbang [P] Massa awal perangkat 846,20 g dan massa akhir 846,17 g. Setiap penimbangan mempunyai batas simpangan ±0,02 g. Hanya gas yang mungkin keluar dan tidak ada zat yang masuk. Tentukan rentang kehilangan massa yang mungkin. Dapatkah kita memastikan ada gas yang keluar? ||| 0 hingga 0,07 g. Kehilangan belum terbukti.
+Dua sensor mengikuti pola A dan B di Gambar 1.11. Pada pengujian baru A menunjukkan 2,15 bar dan B menunjukkan 2,205 bar. Tentukan nilai setelah tiap koreksi. Apakah kecocokan itu cukup untuk menjamin keduanya benar? ||| Keduanya memberi 2,10 bar. Kesalahan acuan bersama masih mungkin.

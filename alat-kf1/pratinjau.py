@@ -17,7 +17,7 @@ with tempfile.TemporaryDirectory() as K:
         if q: blok = q.group(0) + blok[:q.start()] + blok[q.end():]
         s = s[:a.end()] + '<div class="soal2">' + blok + '</div>' + s[z.start():]
     kn = open(f'{R}/../kimia-analitik/edisi/kn.css').read(); i = kn.index('div.ilmuwan, div.otak'); kotak = kn[i:kn.index('/*', i)]   # gaya Jejak ilmuwan dan Otak-atik
-    s = s.replace('</head>', '<style>' + kotak + 'math mo[stretchy="true"], math mo[fence="true"] { font-family: "STIX Math", "STIX Two Math", serif; }</style></head>')
+    s = s.replace('</head>', '<style>' + kotak + 'math mo[stretchy="true"], math mo[fence="true"], math msqrt, math mroot { font-family: "STIX Math", "STIX Two Math", serif; }</style></head>')
     open(h, 'w').write(s); json.dump([{'html': h, 'pdf': f'{K}/b.pdf'}], open(f'{K}/j.json', 'w'))
     subprocess.run(['node', f'{T}/edisi/render.cjs', f'{K}/j.json'], check=True, stdout=subprocess.DEVNULL)
     r, w = PdfReader(f'{K}/b.pdf'), PdfWriter()

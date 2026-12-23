@@ -201,6 +201,24 @@ $$
 Dua anggapan perlu kita uji. Volume cairan hanya 0,06 % dari volume uap, sehingga mengabaikannya hampir tidak mengubah hasil. Volume molar uap yang sebenarnya pada keadaan ini 0,03012 m³ mol⁻¹, sekitar 1,6 % lebih kecil daripada gas ideal. Dengan nilai itu kemiringannya menjadi 3,62 kPa K⁻¹. Jadi galat terbesar berasal dari anggapan gas ideal.
 :::
 
+### Garis leleh sebagai alat untuk mengukur perubahan volume
+
+Bayangkan kita menerima dua hasil eksperimen tentang zat yang sama. Kalorimeter memberi entalpi peleburan 9,00 kJ per mol pada 300 K. Di alat lain, ketika tekanan dinaikkan 40,0 bar, suhu lelehnya naik 0,200 K. Kedua pengukuran itu tampaknya tidak bercerita tentang ukuran sampel. Namun kita dapat memakainya untuk memperkirakan perubahan volume ketika satu mol zat tersebut meleleh.
+
+Di sepanjang garis leleh, kenaikan tekanan menguntungkan fase yang volumenya lebih kecil. Dalam percobaan ini kita perlu **menaikkan** suhu untuk mengembalikan cairan dan padatan ke kesetimbangan. Pemanasan menguntungkan cairan, jadi tambahan tekanan tadi menguntungkan padatan. Kita mengharapkan volume bertambah saat zat meleleh.
+
+Untuk menghitungnya, susun kembali persamaan Clapeyron agar besaran yang terbaca langsung di laboratorium muncul sebagai rasio perubahan suhu terhadap perubahan tekanan. Selama garis leleh hampir lurus dalam selang kecil ini,
+
+$$
+\Delta_\text{fus}V \simeq
+\frac{\Delta_\text{fus}H}{T}\frac{\Delta T}{\Delta p}
+=\frac{9000\ \mathrm{J\,mol^{-1}}}{300\ \mathrm K}
+\frac{0{,}200\ \mathrm K}{4{,}00\times10^6\ \mathrm{Pa}}
+=1{,}50\times10^{-6}\ \mathrm{m^3\,mol^{-1}}.
+$$
+
+Satuan volume muncul karena satu joule sama dengan satu pascal meter kubik. Dengan demikian, peleburan satu mol memperbesar volume sekitar 1,50 cm³. Nilainya positif seperti yang kita duga. Data ilustrasi ini juga memperlihatkan mengapa hasil pengukuran garis leleh perlu dilaporkan bersama rentang tekanannya. Jika dilanjutkan terlalu jauh, kemiringan garis serta entalpi dan volume peleburannya dapat berubah.
+
 ::: {.kuis}
 **Kuis cepat 10.3** Garis padat–cair suatu zat miring ke kanan. Fase mana yang massa jenisnya lebih besar? Cairannya berada sedikit di atas titik leleh, lalu ditekan pada suhu tetap. Apa yang terjadi?
 :::
@@ -443,6 +461,16 @@ $$
 ::: {.awas}
 **Periksa kedua anggapannya.** Persamaan (10.4) memerlukan satu fase gas yang mendekati ideal dan fase lain yang volumenya dapat diabaikan. Pada garis padat–cair kedua syarat itu tidak terpenuhi, jadi pakailah persamaan Clapeyron (10.3). Di dekat titik kritis, volume cairan dan uap menjadi hampir sama, sehingga persamaan (10.4) juga gagal di sana.
 :::
+
+### Dua kemiringan dari kumpulan data yang sama
+
+Di atas meja ada dua cetakan grafik tekanan uap suatu cairan. Titik-titiknya membentuk garis lurus yang sama rapi, tetapi kemiringan yang dicantumkan pada cetakan pertama −5,00 dan pada cetakan kedua −2,17. Sebelum mengambil rata-rata, perhatikan tulisan kecil di samping sumbu tegak. Grafik pertama memakai $\ln(p/\mathrm{kPa})$, sedangkan grafik kedua memakai $\log_{10}(p/\mathrm{kPa})$. Keduanya memakai $1000/T$ pada sumbu mendatar dengan suhu dalam kelvin.
+
+Pilih dua tekanan yang perbandingannya tepat sepuluh. Pada grafik kedua, jarak tegak antara kedua titik adalah satu. Pada grafik pertama, jarak yang sama dalam satuan sumbunya adalah $\ln 10=2{,}303$. Karena jarak mendatar pada kedua cetakan sama, kemiringan grafik pertama juga 2,303 kali kemiringan grafik kedua. Angka $-2{,}17\times2{,}303$ memang mendekati −5,00.
+
+Masih ada faktor seribu dari sumbu mendatar. Waktu kita mengalikan semua nilai $1/T$ dengan seribu, setiap jarak mendatar membesar seribu kali dan besar kemiringannya menyusut menjadi seperseribu. Jadi pada grafik dengan logaritma alami terhadap $1/T$, kemiringannya sekitar −5000 K. Jika entalpi penguapan praktis tetap dalam rentang itu, nilainya sekitar $(5000\ \mathrm K)R=41{,}6$ kJ per mol.
+
+Lalu bagaimana bila tekanan dicatat dalam pascal? Semua angka tekanan menjadi seribu kali semula. Pada grafik logaritma alami, semua titik bergeser ke atas sejauh $\ln 1000$. Selisih ketinggian antartitik tetap, sehingga entalpi yang diperoleh pun tetap. Inilah cara sederhana memeriksa bagian mana dari pengolahan data yang dapat mengubah hasil pengukuran kemiringan.
 
 ::: {.kuis}
 **Kuis cepat 10.4** Cairan A dan B mempunyai titik didih normal yang sama, tetapi $\Delta_\text{vap}H$ cairan A dua kali $\Delta_\text{vap}H$ cairan B. Pada suhu 30 °C di bawah titik didih itu, cairan mana yang tekanan uapnya lebih tinggi?

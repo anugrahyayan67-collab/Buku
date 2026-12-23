@@ -1,3 +1,4 @@
+# Label contoh mengikuti Astra 07. Lihat peta nomor di sumber/bab04.md. B telah diperbarui untuk Astra 11.
 """Hitungan Bab 4. Python 3 + numpy. Opsi --acuan memakai CoolProp 8.1.0.
 Tekanan bar absolut, volume molar L/mol, massa molar g/mol, suhu K.
 Untuk reproduksi tanpa CoolProp, tabel acuan dicatat di bawah.
@@ -70,7 +71,7 @@ def main():
   print('4.5/8',p,vm,50/vm,50/vi,vi/vm,err(vi,vm),err(vr,vi),err(vr,vm),.802/vi,.802/vm,.802/vr)
  for v in [.1,.105,.10169]:print('balik',v,press(298.15,v,'CH4'))
  print('luas pada 52 dan 53 bar',area(280,52),area(280,53))
- print('toleransi 5%',38.73837684*np.array([.05,.95,1.05]),'galat B',err(-5.15304556,-4.910245))
+ print('toleransi 5%',38.73837684*np.array([.05,.95,1.05]),'galat B',err(-5.06961530,-4.910245))
  sat=zero(lambda p:area(280,p),52,53)
  v=roots(280,50)
  print('4.6',v,44.01/v,sat,err(sat,41.607),area(280,sat),roots(280,sat))
@@ -82,8 +83,8 @@ def main():
  for t in [250/190.6,2]:
   print('4.8/9',t,red(t,2),red(t,2)*8*t/6,err(1,red(t,2)))
  print('4.9',2*np.array([126.2,34,304.1,73.8]))
- print('4.10 interpolasi',-10.5*(1-327.2/298.15)/(1-327.2/273))
- for t,p,B,ref in [(298.15,20,-.0052,.9970155727),(273.15,1,-.1497,.9934087719),(273.15,10,-.1497,.9300542343)]:
+ print('4.10 interpolasi',-10.33*(1-327.2/298.15)/(1-327.2/273))
+ for t,p,B,ref in [(298.15,20,-.00507,.9970155727),(273.15,1,-.15030,.9934087719),(273.15,10,-.15030,.9300542343)]:
   u=1+B*p/(R*t)
   print('4.10/11',t,p,R*t,u,err(u,1),err(1,u),err(u,ref),err(1,ref))
  for g,Tb in [('N2',327.2),('He',22.6)]:
@@ -103,5 +104,5 @@ def tambahan():
   import CoolProp.CoolProp as C
   from scipy.optimize import brentq
  except ImportError: print('4.1 potong Z=1: 614 bar (tersimpan)'); return
- q=brentq(lambda p:C.PropsSI('Z','T',350,'P',p*1e5,'CO2')-1,450,790);print('4.1 potong Z=1 bar',q);assert abs(q-614)<1
+ q=brentq(lambda p:p*1000/C.PropsSI('Dmolar','T',350,'P',p*1e5,'CO2')/(R*350)-1,450,790);print('4.1 potong Z=1 bar',q);assert abs(q-614)<1
 if __name__=='__main__':main();tambahan()
