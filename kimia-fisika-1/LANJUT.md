@@ -11,7 +11,8 @@ Baca catatan serah untuk nomor bab yang diminta. Pada cabang kerja, catatan terb
 | 3 | Akun 1 | SELESAI DITULIS · 8 subbab, 24 contoh, 13 gambar, 80 soal | Uji mandiri Astra 10. Sambungan ke Bab 4 sudah tersedia. |
 | 4 | Akun 1 | SELESAI DITULIS · 9 subbab, 27 contoh, 14 gambar, 90 soal | Uji mandiri Astra 11. Lanjut ke Bab 5. |
 | 5–6 | Akun 1 | BELUM | Sambungkan tanda kerja ke kalorimetri. |
-| 7–9 | Akun 2 | BELUM | Bawa dua kemiringan energi Gibbs di Bab 9 ke contoh koeksistensi Bab 10. |
+| 7, 9 | Akun 2 | BELUM | Bawa dua kemiringan energi Gibbs di Bab 9 ke contoh koeksistensi Bab 10. Baca serah/bab08.md sebelum menulis Bab 7. |
+| 8 | Claude | SELESAI DITULIS · 8 subbab, 33 contoh, 13 gambar, 92 soal | Uji mandiri 23 Desember 2026. Sambungkan dengan Bab 7 dan 9 setelah keduanya ditulis. |
 | 10 | Claude | TINJAU · 8 subbab, 25 contoh, 12 gambar, 87 soal | Tutup data yang ditandai di sumber/bab10.md. Cek rujukan 9 dan 18. |
 | 11 | Claude | TINJAU · 9 subbab, 27 contoh, 14 gambar, 93 soal | Telaah independen. Tutup data di sumber/bab11.md. |
 | 12 | Claude | BELUM | Mulai dari tekanan uap di atas larutan, sambungan Bab 11. |
