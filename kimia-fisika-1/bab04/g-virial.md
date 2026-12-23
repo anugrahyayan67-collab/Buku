@@ -23,7 +23,7 @@ $$
 ::: {.dalam}
 **Lebih dalam · Mengganti sumbu mendatar mengubah koefisien**
 
-Kadang tabel menuliskan $Z=1+B_p p+C_p p^2+\cdots$. Tanda indeks di sini kita pakai untuk menandai pilihan sumbu tekanan. Karena tekanan dikalikan dengan $B_p$, satuan koefisien itu harus berupa kebalikan tekanan. Jika $B$ dinyatakan dalam L mol⁻¹, membaginya dengan $RT$ dalam L bar mol⁻¹ memberi bar⁻¹. Itulah koefisien $B_p=B/(RT)$ yang kita baca pada (4.10).
+Kadang tabel menuliskan $Z=1+B_p p+C_p p^2+\cdots$. Huruf *p* kecil pada kedua koefisien mengingatkan bahwa deretnya ditulis dalam tekanan. Karena tekanan dikalikan dengan $B_p$, satuan koefisien itu harus berupa kebalikan tekanan. Jika $B$ dinyatakan dalam L mol⁻¹, membaginya dengan $RT$ dalam L bar mol⁻¹ memberi bar⁻¹. Itulah koefisien $B_p=B/(RT)$ yang kita baca pada (4.10).
 
 Pada orde berikutnya, sekadar membagi $C$ dengan kuadrat $RT$ akan melewatkan satu sumbangan. Untuk melihat asalnya, tulis $y=p/(RT)$. Karena $y=cZ$, persamaan (4.9) memberi $y=c+Bc^2+\cdots$. Pada orde pertama $c$ hampir sama dengan $y$. Maka untuk menghitung $c$ sampai orde kedua, pindahkan suku kuadrat ke kiri dan pakai $c^2\approx y^2$ di suku kecil itu saja. Hasilnya $c\approx y-By^2$.
 
@@ -76,7 +76,7 @@ $$
 B(T)=B(273\ \mathrm K)\frac{1-T_\mathrm B/T}{1-T_\mathrm B/(273\ \mathrm K)}.
 $$
 
-Pada 298,15 K kita memperoleh $(-10{,}33\ \mathrm{cm^3\,mol^{-1}})(1-327{,}2/298{,}15)/(1-327{,}2/273)=-5{,}07$ cm³ mol⁻¹. Nilai acuan CoolProp sekitar −4,91 cm³ mol⁻¹. Besar hasil interpolasi sekitar 3,25% lebih tinggi. Kita akan melihat pengaruhnya terhadap *Z*.
+Pada 298,15 K kita memperoleh $(-10{,}33\ \mathrm{cm^3\,mol^{-1}})(1-327{,}2/298{,}15)/(1-327{,}2/273)=-5{,}07$ cm³ mol⁻¹. Nilai acuan CoolProp sekitar −4,91 cm³ mol⁻¹. Besarnya meleset sekitar 3,25%. Contoh berikut memperlihatkan seberapa jauh kesalahan itu terbawa ke *Z*.
 
 ::: {.contoh}
 **Contoh 4.19 · Seberapa salah gas ideal untuk nitrogen di laboratorium?**
@@ -130,7 +130,7 @@ Untuk helium, pembilangnya menjadi 0,0346 L² bar mol⁻² dan volume yang dikec
 
 ### Mengambil koefisien virial dari sederet pengukuran
 
-Bayangkan kita memperoleh sejumlah volume molar pada suhu tetap. Jika $Z$ digambar langsung terhadap tekanan, semua titik pada tekanan rendah berkumpul begitu dekat ke satu sehingga perbedaan dua gas sulit terlihat. Kita dapat mengubah cara menggambar data agar informasi kecil itu menjadi pusat perhatian.
+Bayangkan kita memperoleh sejumlah volume molar pada suhu tetap. Jika $Z$ digambar langsung terhadap tekanan, semua titik pada tekanan rendah berkumpul begitu dekat ke satu sehingga perbedaan dua gas sulit terlihat. Dengan memilih sumbu yang lain, perbedaan kecil itu dapat dibuat jelas.
 
 Pakai lagi $c=1/V_\mathrm{m}$. Dalam persamaan (4.9), pengaruh pertama di luar angka satu sebanding dengan $c$. Karena itu kurangi satu dari setiap nilai $Z$, lalu bagi hasilnya dengan $c$. Selama $c$ belum nol, kita mempunyai
 

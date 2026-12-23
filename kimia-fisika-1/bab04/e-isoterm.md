@@ -11,18 +11,18 @@ Di atas kertas, seluruh rangkaian pengamatan sejak tetes pertama hingga gelembun
 ::: {.contoh}
 **Contoh 4.13 · Membaca tiga catatan piston**
 
-Dalam ilustrasi satu mol zat murni pada suhu tetap, awal pengembunan tercatat pada 2,00 L dan akhir pengembunan pada 0,050 L. Tekanan jenuhnya 12,0 bar. Bandingkan tekanan pada 2,30 L, 1,22 L dan 0,048 L. Anggap sistem selalu setimbang dan hanya ada kemungkinan uap dan cairan.
+Satu mol zat murni rekaan dimampatkan pada suhu tetap. Tetes pertama muncul pada 2,00 L dan gelembung uap terakhir hilang pada 0,050 L. Tekanan jenuhnya 12,0 bar. Bandingkan tekanan pada 2,30 L, 1,22 L dan 0,048 L. Anggap sistem selalu setimbang dan hanya ada kemungkinan uap dan cairan.
 
 **Perkiraan.** Kita mengikuti pemampatan dari volume besar ke kecil. Catatan pertama mendahului tetes pertama, sedangkan catatan terakhir dibuat sesudah gelembung terakhir lenyap.
 
 **Penyelesaian.** Pada 2,30 L sistem masih berupa uap di bawah 12,0 bar. Angka 1,22 L terletak di antara kedua batas sehingga tekanan sama dengan 12,0 bar. Pada 0,048 L cairan sudah dimampatkan melampaui keadaan jenuhnya. Tekanan di sana lebih besar daripada 12,0 bar.
 
-**Memahami hasil.** Hanya satu dari ketiga tekanan dapat kita nyatakan nilainya secara tepat dari data yang diberikan. Untuk menentukan dua nilai lainnya diperlukan bentuk cabang uap dan cairan. Kita akan menggunakan kembali catatan 1,22 L untuk mencari banyaknya zat di setiap fase.
+**Memahami hasil.** Dari data ini hanya satu tekanan yang nilainya dapat kita sebut. Untuk dua yang lain kita baru tahu letaknya, di bawah atau di atas 12,0 bar. Angkanya baru dapat dihitung bila bentuk kurva di daerah uap dan di daerah cairan diketahui. Kita akan menggunakan kembali catatan 1,22 L untuk mencari banyaknya zat di setiap fase.
 :::
 
 ### Mengapa persamaan untuk satu fase perlu dibaca hati-hati
 
-Untuk sesaat, lupakan adanya tetes pertama. Bayangkan kita terus memakai persamaan van der Waals dengan mengandaikan seluruh isi silinder tetap seragam. Kini ada dua kurva yang dapat kita bandingkan, yaitu hasil hitungan untuk zat yang dipaksa seragam dan hasil pengamatan ketika zat boleh memisah menjadi dua fase.
+Persamaan van der Waals tidak tahu bahwa zat dapat memisah menjadi cairan dan uap. Ia menghitung tekanan seolah-olah seluruh isi silinder tetap seragam. Kini ada dua kurva yang dapat kita bandingkan, yaitu hasil hitungan untuk zat yang dipaksa seragam dan hasil pengamatan ketika zat boleh memisah menjadi dua fase.
 
 Ikuti kurva terbawah pada Gambar 4.7 dari kanan ke kiri. Persamaan van der Waals untuk satu fase menghasilkan lengkungan naik-turun. Di bagian tengah, memperkecil volume justru menurunkan tekanan. Jika piston sedikit terdorong masuk, tekanan dari dalam makin lemah sehingga piston terdorong lebih jauh lagi. Keadaan seperti ini tidak stabil.
 
@@ -88,7 +88,7 @@ $$
 n_\text{cair}=\frac{0{,}78\ \mathrm L}{1{,}95\ \mathrm{L\,mol^{-1}}}=0{,}40\ \mathrm{mol}.
 $$
 
-**Memahami hasil.** Periksa dengan menyusun kembali isi silinder. Uap yang tersisa 0,60 mol menempati 1,20 L. Cairan 0,40 mol menempati 0,020 L. Penjumlahan keduanya memberi 1,22 L seperti yang dibaca pada skala. Empat puluh persen zat telah menjadi cairan, padahal cairan mengisi kurang dari dua persen ruang silinder. Kesan yang diperoleh mata mengenai banyaknya ruang mudah sekali terbawa ke dalam taksiran banyaknya molekul. Persentase ruang yang diisi cairan adalah $(0{,}020/1{,}22)\times100\%=1{,}64\%$.
+**Memahami hasil.** Periksa dengan menyusun kembali isi silinder. Uap yang tersisa 0,60 mol menempati 1,20 L. Cairan 0,40 mol menempati 0,020 L. Penjumlahan keduanya memberi 1,22 L seperti yang dibaca pada skala. Empat puluh persen zat telah menjadi cairan, padahal cairan mengisi kurang dari dua persen ruang silinder. Lapisan yang tampak tipis itu mudah membuat kita mengira molekulnya pun sedikit. Persentase ruang yang diisi cairan adalah $(0{,}020/1{,}22)\times100\%=1{,}64\%$.
 :::
 
 Bandingkan panjang dua bagian berwarna pada setiap baris Gambar 4.8. Seandainya kita hanya memiliki foto silinder, kita akan mudah menyamakan tinggi lapisan dengan persentase jumlah zat.
@@ -102,9 +102,9 @@ V_\mathrm{m}=v_\mathrm{cair}+x(v_\mathrm{u}-v_\mathrm{cair}),\qquad
 x=\frac{V_\mathrm{m}-v_\mathrm{cair}}{v_\mathrm{u}-v_\mathrm{cair}}.
 $$
 
-Periksa rumus itu di kedua ujung garis mendatar. Tepat di ujung kiri pembilang nol. Di ujung kanan pembilang sama dengan penyebut. Di antaranya, fraksi uap sama dengan bagian panjang ruas yang sudah kita tempuh jika berjalan dari kiri ke kanan. Hubungan geometris ini dikenal sebagai **aturan tuas**. Nilai di luar selang nol sampai satu memperingatkan kita untuk memeriksa asumsi dua fase dan satuan volume.
+Periksa rumus itu di kedua ujung garis mendatar. Tepat di ujung kiri pembilang nol. Di ujung kanan pembilang sama dengan penyebut. Di antaranya, fraksi uap sama dengan bagian panjang ruas yang sudah kita tempuh jika berjalan dari kiri ke kanan. Hubungan geometris ini dikenal sebagai **aturan tuas**. Bila hitungan memberi nilai negatif atau lebih dari satu, periksa apakah kedua fase memang ada dan apakah satuan volumenya sudah sama.
 
-Selama kedua fase masih ada, penurunan volume berikutnya dapat ditampung dengan mengubah lagi perbandingan jumlah zat dalam kedua fase. Begitu gelembung uap terakhir hilang, cara itu tidak tersedia lagi. Piston harus memampatkan cairan yang sudah rapat. Di ujung kiri bagian mendatar itulah tekanan mulai meningkat tajam untuk perubahan volume yang kecil.
+Selama kedua fase masih ada, setiap penurunan volume cukup diimbangi dengan mengembunnya sebagian uap. Begitu gelembung uap terakhir hilang, tidak ada lagi yang dapat mengembun. Piston harus memampatkan cairan yang sudah rapat. Di ujung kiri bagian mendatar itulah tekanan mulai meningkat tajam untuk perubahan volume yang kecil.
 
 ::: {.kuis}
 **Kuis cepat 4.5** Mengapa tekanan tidak naik ketika gas yang sedang mencair ditekan lebih lanjut pada suhu tetap?

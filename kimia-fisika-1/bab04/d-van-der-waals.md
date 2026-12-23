@@ -82,7 +82,7 @@ Gunakan kembali pembilang 24,942 L bar mol⁻¹ untuk ketiga gas yang lain. Deng
 
 Bayangkan kita menutup suku tarikan pada persamaan (4.3) dengan selembar kertas. Karena $V_\mathrm{m}-b$ lebih kecil daripada $V_\mathrm{m}$, tekanan yang tersisa lebih tinggi daripada tekanan ideal. Buka kembali suku itu. Sekarang kita mengurangkan besaran positif $a/V_\mathrm{m}^2$ dari tekanan yang sudah dinaikkan tadi.
 
-Mengapa di ruas kiri bentuk kedua justru muncul tanda tambah? Di sana kita mulai dari tekanan gas yang sudah dipengaruhi tarikan. Untuk mengetahui seberapa besar tekanan yang akan dipakai dalam perhitungan ruang gerak saja, kita harus mengembalikan bagian yang berkurang karena tarikan itu. Kedua bentuk persamaan menyatakan cerita yang sama, hanya saja dibaca dari arah berbeda.
+Mengapa di ruas kiri bentuk kedua justru muncul tanda tambah? Di sana kita mulai dari tekanan gas yang sudah dipengaruhi tarikan. Kalau kita ingin tekanan yang hanya berasal dari sempitnya ruang gerak, bagian yang hilang karena tarikan harus ditambahkan kembali. Kedua bentuk persamaan menceritakan hal yang sama dari arah yang berlawanan.
 
 Sebagai uji, gunakan gas model dengan $RT=25{,}0$ L bar mol⁻¹, $b=0{,}0500$ L mol⁻¹ dan $a=1{,}50$ L² bar mol⁻². Kita ingin mengetahui mengapa volume yang makin kecil dapat mengubah pengaruh mana yang lebih menonjol. Masukkan volume molar dalam L mol⁻¹ agar kedua suku tekanan keluar dalam bar. Kolom tengah di bawah menunjukkan tekanan sesudah hanya ruang gerak yang dikoreksi. Dari kolom itu kurangkan pengurangan akibat tarikan untuk memperoleh kolom terakhir.
 
@@ -94,7 +94,7 @@ Sebagai uji, gunakan gas model dengan $RT=25{,}0$ L bar mol⁻¹, $b=0{,}0500$ L
 
 Pada baris kedua, volume yang tersedia per mol tinggal 0,250 L. Koreksi ini menaikkan tekanan sebesar 16,67 bar dan tarikan menurunkannya tepat sebesar itu pula. Jika kita hanya menyimpan angka terakhir, seluruh pengaruh molekul seolah menghilang. Kini kita mempunyai contoh hitungan untuk titik potong yang kita lihat pada Gambar 4.2. Kecocokan pada satu volume belum menjamin kedua mekanisme itu kecil.
 
-Ketika membaca baris ketiga, perhatikan penyebut kedua suku saat $V_\mathrm{m}$ mendekati $b$ dari atas. Suku pertama tumbuh tanpa batas dalam model, sedangkan suku tarikan mendekati nilai berhingga. Pernyataan ini menunjukkan sifat matematis persamaan. Untuk zat sungguhan yang sangat rapat, anggapan tentang volume yang dikecualikan tadi perlu diuji lagi.
+Ketika membaca baris ketiga, perhatikan penyebut kedua suku saat $V_\mathrm{m}$ mendekati $b$ dari atas. Suku pertama tumbuh tanpa batas dalam model, sedangkan suku tarikan mendekati nilai berhingga. Lonjakan tanpa batas itu milik persamaannya. Zat sungguhan yang sangat rapat masih dapat dimampatkan sedikit, sehingga di daerah ini nilai *b* yang tetap tidak lagi dapat diandalkan.
 
 ::: {.contoh}
 **Contoh 4.11 · Dua koreksi yang masing-masing melebihi tekanan akhir**
@@ -120,7 +120,7 @@ Hitung sekarang $a/V_\mathrm{m}^2=3{,}640/(0{,}06476)^2\approx868$ bar. Tambahan
 
 ### Menghitung isi tabung ketika volumenya sudah diketahui
 
-Ada dua volume yang mudah tertukar pada tabung bertekanan. Angka yang dicap pada tabung menyatakan volume seluruh ruang di bagian dalam. Persamaan gas pada bentuk molarnya memerlukan volume yang tersedia untuk **satu mol**. Kalau kita sudah tahu berapa mol yang ada di dalam, kita tinggal membagi. Namun justru jumlah itulah yang dicari. Kita dapat mengatasi kesulitan ini dengan mencari dahulu volume satu mol yang akan menghasilkan tekanan terukur, lalu melihat berapa kali volume tersebut termuat di dalam tabung.
+Ada dua volume yang mudah tertukar pada tabung bertekanan. Angka yang dicap pada tabung menyatakan volume seluruh ruang di bagian dalam. Persamaan (4.3) dalam bentuk molar meminta volume untuk **satu mol**. Kalau jumlah molnya sudah diketahui, kita tinggal membagi. Namun, justru jumlah itulah yang dicari. Jalan keluarnya, cari dahulu volume satu mol yang menghasilkan tekanan terukur, lalu hitung berapa kali volume itu termuat di dalam tabung.
 
 ::: {.contoh}
 **Contoh 4.12 · Berapa banyak metana dalam tabung CNG?**

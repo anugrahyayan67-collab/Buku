@@ -200,7 +200,7 @@ Mula-mula biarkan piston bergerak pada tekanan 1,00 bar selama suhu naik dari 30
 
 Kita dapat memeriksa hasil itu dengan membalik urutan kedua langkah. Jika tekanan digandakan dahulu pada 300 K, volume sementara tinggal 1,00 L. Pemanasan berikutnya pada 2,00 bar mengembangkannya dengan faktor 1,50. Kedua jalan mencapai volume akhir yang sama walaupun salah satunya sempat melewati 3,00 L dan yang lain melalui 1,00 L.
 
-Pada perhitungan yang langsung memakai persamaan gas, kedua langkah tadi tersembunyi dalam satu hasil kali. Suhu akhir ditempatkan di atas agar pemanasan memberi faktor lebih dari satu, sedangkan tekanan akhir ditempatkan di bawah agar pemampatan memberi faktor kurang dari satu. Itulah cara kita bisa menyusun kembali perbandingan saat lupa urutan indeksnya. Kesamaan hasil untuk volume akhir juga memberi kesempatan menguji satu gagasan dari Bab 1. Untuk memperkirakan seberapa besar kerja yang dilakukan piston sepanjang masing-masing jalan, kita masih memerlukan riwayat tekanan dan perpindahannya.
+Pada perhitungan yang langsung memakai persamaan gas, kedua langkah tadi tersembunyi dalam satu hasil kali. Suhu akhir ditempatkan di atas agar pemanasan memberi faktor lebih dari satu, sedangkan tekanan akhir ditempatkan di bawah agar pemampatan memberi faktor kurang dari satu. Itulah cara kita bisa menyusun kembali perbandingan saat lupa urutan indeksnya. Kedua jalan memberi volume akhir yang sama karena volume adalah fungsi keadaan, seperti yang kita kenal di Bab 1. Kerja yang dilakukan piston tidak demikian. Untuk menghitungnya kita memerlukan riwayat tekanan dan perpindahan sepanjang masing-masing jalan.
 
 ### Membuka kembali catatan ketiga
 

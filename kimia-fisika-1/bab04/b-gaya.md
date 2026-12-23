@@ -1,12 +1,12 @@
 ## 4.2 Tarikan dan tolakan antarmolekul
 
-Sekarang lepaskan kunci piston dalam Contoh 4.2, tetapi pertahankan beban yang setara dengan tekanan ideal 49,9 bar. Tekanan dari dalam baru 40,0 bar. Piston mulai turun. Dalam ilustrasi ini kita anggap gas tetap berada pada satu fase yang stabil dan suhunya dipertahankan pada 300 K. Dengan syarat tersebut, pengurangan volume akan menaikkan tekanannya. Dengan peredaman yang cukup, piston akhirnya berhenti saat dorongan dari dalam mampu mengimbangi beban.
+Sekarang lepaskan kunci piston dalam Contoh 4.2, tetapi pertahankan beban yang setara dengan tekanan ideal 49,9 bar. Tekanan dari dalam baru 40,0 bar. Piston mulai turun. Dalam ilustrasi ini kita anggap gas tetap berada pada satu fase yang stabil dan suhunya dipertahankan pada 300 K. Dengan syarat tersebut, pengurangan volume akan menaikkan tekanannya. Piston mungkin sempat berayun, lalu berhenti ketika dorongan dari dalam sama kuat dengan beban.
 
 Ada dua cara untuk menceritakan percobaan itu. Ketika piston terkunci, tekanan yang terbaca lebih rendah daripada ramalan ideal. Ketika beban yang ditetapkan, volume yang kita peroleh lebih kecil daripada ramalan ideal. Hubungan di antara keduanya dapat kita lihat tanpa mengikuti satu pun molekul.
 
 ![Gambar 4.3 Percobaan ilustratif pada suhu tetap. Mulai dari titik A pada volume yang dikunci. Selisih tegak ke tanda ideal menunjukkan kekurangan tekanan. Ikuti kurva menuju B untuk melihat pengurangan volume yang diperlukan agar tekanan mencapai nilai beban. Kurva hanya melukiskan arah respons.](fig/beban.png)
 
-Untuk menafsirkan penyebabnya, ingat bagaimana dinding mendapat dorongan di Bab 3. Di tengah gas yang seragam, tetangga terdapat di segala arah. Sangat dekat dengan dinding, hampir semua tetangga sebuah molekul ada di sisi yang menghadap ke dalam gas. Jika tarikan antarmolekul berperan kuat, ada kecenderungan menarik molekul itu kembali ke bagian dalam. Gambaran sederhana ini membantu kita memahami mengapa tekanan dapat berkurang pada volume tetap. Bila jarak antarpartikel sangat pendek, pengaruh lain menjadi penting. Memaksa dua molekul menempati ruang yang hampir sama memerlukan gaya yang besar sehingga tekanan dapat melampaui ramalan ideal.
+Untuk menafsirkan penyebabnya, ingat bagaimana dinding mendapat dorongan di Bab 3. Di tengah gas yang seragam, tetangga terdapat di segala arah. Sangat dekat dengan dinding, hampir semua tetangga sebuah molekul ada di sisi yang menghadap ke dalam gas. Bila tarikan antarmolekul cukup kuat, tetangga-tetangga itu menariknya kembali ke dalam, sehingga dorongannya pada dinding melemah. Itulah gambaran sederhana mengapa tekanan dapat berkurang pada volume tetap. Bila jarak antarpartikel sangat pendek, pengaruh lain yang menang. Memaksa dua molekul menempati ruang yang hampir sama memerlukan gaya yang besar sehingga tekanan dapat melampaui ramalan ideal.
 
 ::: {.contoh}
 **Contoh 4.4 · Melepas pengunci pada dua piston**
@@ -48,13 +48,13 @@ Pada fluktuasi dengan arah sebaliknya, tanda kedua sisi tadi ikut berbalik. Seka
 
 Gambaran ini membantu kita mengikuti asal tarikan dispersi London. Dalam uraian kuantum, yang dihitung adalah korelasi fluktuasi muatan pada kedua atom. Kita tidak dapat menggunakan sketsa dua kutub tadi untuk menetapkan lintasan elektron atau menghitung sendiri kekuatan tarikannya.
 
-Pada molekul polar seperti NH₃, muatan yang terpisah di dalam satu molekul memberi dipol permanen. Orientasi dua molekul kini ikut menentukan energi interaksinya. Dalam air dan amonia, susunan tertentu memungkinkan ikatan hidrogen. Tarikan dispersi tetap ada di samping interaksi tersebut. Karena itu, menilai semua tarikan hanya dari ada atau tidaknya dipol permanen akan membuat kita kesulitan menjelaskan gas mulia.
+Pada molekul polar seperti NH₃, muatan yang terpisah di dalam satu molekul memberi dipol permanen. Orientasi dua molekul kini ikut menentukan energi interaksinya. Dalam air dan amonia, susunan tertentu memungkinkan ikatan hidrogen. Tarikan dispersi tetap ada di samping interaksi tersebut. Kalau tarikan hanya kita kaitkan dengan dipol permanen, kita tidak akan dapat menjelaskan mengapa gas mulia pun dapat mencair.
 
 ### Mengapa mendekatkan atom akhirnya memerlukan kerja?
 
 Sekarang bayangkan jarak kedua inti diperkecil terus. Sewaktu awan elektron mulai banyak bertumpang tindih, kita tak dapat lagi memakai begitu saja keadaan elektron dari dua atom yang terpisah. Keadaan gabungan elektron harus memenuhi asas larangan Pauli. Penataan ulang keadaan elektron beserta interaksi listrik dalam pasangan itu membuat energi meningkat sangat tajam pada jarak yang pendek.
 
-Kedua pengaruh ini meninggalkan tanda yang berbeda pada percobaan dengan piston. Pada gas renggang, sebagian besar waktu dihabiskan oleh molekul yang saling berjauhan. Pemampatan membuat perjumpaan pada jarak yang memberi tarikan makin sering. Ketika ruang dipersempit lebih jauh, makin sulit menghindari perjumpaan pada jarak yang memerlukan energi besar. Karena yang dibaca alat adalah akibat gabungan dari banyak pasangan dengan jarak yang berubah-ubah, satu nilai tekanan tidak dapat langsung kita ubah menjadi satu jarak antarmolekul yang pasti.
+Kedua pengaruh ini meninggalkan tanda yang berbeda pada percobaan dengan piston. Pada gas renggang, molekul hampir selalu berjauhan. Ketika gas dimampatkan, molekul makin sering berpapasan pada jarak yang membuatnya saling menarik. Bila ruangnya dipersempit lagi, molekul makin sulit menghindari jarak yang begitu dekat sehingga tolakan muncul. Karena yang dibaca alat adalah akibat gabungan dari banyak pasangan dengan jarak yang berubah-ubah, satu nilai tekanan tidak dapat langsung kita ubah menjadi satu jarak antarmolekul yang pasti.
 
 ::: {.contoh}
 **Contoh 4.6 · Apa yang berubah jika tanda dipol berbalik bersama?**

@@ -224,7 +224,7 @@ Angka latihan adalah ilustrasi. Gunakan model gas ideal, tekanan absolut dan suh
 ::: {.panjang}
 | No. | Jawaban | No. | Jawaban |
 |---|---|---|---|
-| 1 | 167 mL | 36 | 22,71 L mol⁻¹; 22,41 L mol⁻¹ |
+| 1 | 167 mL | 36 | Berturut-turut 22,71 dan 22,41 L mol⁻¹. |
 | 2 | Prediksi 5,88 mL. Jumlah akhir sekitar 93,5% dari semula. | 37 | Sekitar 2,5 × 10³ mol dan 71 kg. |
 | 3 | Tidak. Prediksi 3,96–4,04 bar, bacaan 4,17–4,23 bar. | 38 | 2,82 mol N₂ membutuhkan 122 g A. |
 | 4 | 4,00 bar. | 39 | 8,00 L. |
@@ -242,7 +242,7 @@ Angka latihan adalah ilustrasi. Gunakan model gas ideal, tekanan absolut dan suh
 | 16 | 0,00732 L per kelvin. | 51 | 248 dan 492 kPa. Total sekitar 740 kPa. |
 | 17 | 360 K. | 52 | 0,20 |
 | 18 | 360 K dan 150 kPa. | 53 | Mula-mula masing-masing 1,5 atm. Setelah pemisahan H₂ 0,75 atm dan O₂ 1,5 atm. |
-| 19 | 100 kPa. | 54 | 1,25 atm; $x(\text{O}_2) = 0{,}60$ |
+| 19 | 100 kPa. | 54 | Tekanan totalnya 1,25 atm dan $x(\text{O}_2) = 0{,}60$ |
 | 20 | Gaya tekan penahan pada piston turun hingga nol. Saat dorongan gas kurang dari beban dan gaya udara, piston turun. | 55 | 28,97 g mol⁻¹ |
 | 21 | 10 L O₂ dan 5,0 L CO₂. | 56 | 0,210 dan 0,105 atm. Lokasi kedua memiliki separuh jumlah molekul O₂ per liter. |
 | 22 | 4,8 L. | 57 | 0,021. |

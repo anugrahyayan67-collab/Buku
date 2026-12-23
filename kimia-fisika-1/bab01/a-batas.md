@@ -50,7 +50,7 @@ Setelah mempelajari bab ini, kamu mampu
 ::: {.mat}
 **Prasyarat**
 
-Siapkan cara membaca perbandingan dan pangkat sepuluh. Jika tiga bagian yang sama bersama-sama bermassa 12 g, tiap bagian bermassa 4 g. Ketika kita membagi 12 g dengan tiga, kita sekaligus memilih apa yang hendak kita laporkan, yakni massa *per bagian*. Cara berpikir ini akan kita pakai untuk massa per mol, gaya per luas dan perubahan satu besaran per perubahan besaran lain. Arti mol, kelvin dan pascal dibangun di dalam bab ini.
+Bekal untuk bab ini hanya perbandingan dan pangkat sepuluh. Jika tiga bagian yang sama bersama-sama bermassa 12 g, tiap bagian bermassa 4 g. Ketika kita membagi 12 g dengan tiga, kita sekaligus memilih apa yang hendak kita laporkan, yakni massa *per bagian*. Cara berpikir ini akan kita pakai untuk massa per mol, gaya per luas dan perubahan satu besaran per perubahan besaran lain. Arti mol, kelvin dan pascal dibangun di dalam bab ini.
 :::
 
 ::: {.strategi}

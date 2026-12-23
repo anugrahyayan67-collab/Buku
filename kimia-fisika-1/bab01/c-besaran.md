@@ -50,7 +50,7 @@ $$
 
 Seorang mahasiswa memindahkan letak pemasangan sekat ke tanda 1,20 L. Ia menduga volume molar sekarang hanya seperempat nilai semula. Perhatikan apa yang mesti ia lakukan terhadap jumlah zat agar dugaan itu benar.
 
-Jika ia memasang sekat pada gas semula yang seragam, ruang kiri hanya menerima $0{,}200/4=0{,}0500$ mol dan volume molarnya tetap 24,0 L mol⁻¹. Untuk mencapai 6,00 L mol⁻¹ ia harus membawa semua 0,200 mol ke dalam 1,20 L. Jadi ramalannya sesuai dengan gerakan piston. Kedudukan akhir batas saja belum memberitahukan proses yang berlangsung.
+Jika ia memasang sekat pada gas semula yang seragam, ruang kiri hanya menerima $0{,}200/4=0{,}0500$ mol dan volume molarnya tetap 24,0 L mol⁻¹. Untuk mencapai 6,00 L mol⁻¹ ia harus membawa semua 0,200 mol ke dalam 1,20 L. Jadi ramalannya sesuai dengan gerakan piston. Dari letak akhir batasnya saja, kita belum tahu mana yang terjadi.
 :::
 
 ### Berapa gram yang akan mengisi satu liter?

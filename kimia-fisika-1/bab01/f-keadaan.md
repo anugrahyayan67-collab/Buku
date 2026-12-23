@@ -20,7 +20,7 @@ Bayangkan tabung dibagi dua oleh piston yang dikunci. Suhu gas di kedua sisi sam
 
 Hal yang sama berlaku untuk materi. Air dalam dua ruang dapat berbeda kadar garamnya selama dipisahkan dinding kedap. Jika kita mengganti dinding itu dengan membran yang dapat dilewati air, muncul kemungkinan perpindahan yang sebelumnya tertutup. Maka setiap kali membicarakan kesetimbangan, kita perlu menjelaskan kendala yang berlaku.
 
-Dalam **kesetimbangan termodinamika**, pada kendala yang ditetapkan tidak ada lagi kecenderungan untuk mengalami perubahan makroskopik spontan yang diizinkan. Berikut beberapa cara memeriksanya dalam percobaan yang berbeda.
+Sistem berada dalam **kesetimbangan termodinamika** bila, selama kendalanya tidak diubah, tidak ada lagi perubahan makroskopik yang cenderung berlangsung dengan sendirinya. Berikut beberapa cara memeriksanya dalam percobaan yang berbeda.
 
 | Jika sistem mengizinkan ... | Yang masih perlu kita selidiki |
 |---|---|

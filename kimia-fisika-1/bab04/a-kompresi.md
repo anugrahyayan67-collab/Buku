@@ -30,7 +30,7 @@ Piston nitrogen berhenti sedikit lebih tinggi daripada tanda kita. Piston karbon
 2. Jika suatu gas tepat memenuhi $pV=nRT$ pada satu tekanan, apa yang perlu diperiksa sebelum memakai persamaan itu pada tekanan lain?
 3. Bagaimana jarak antarmolekul menentukan apakah dua molekul saling menarik atau menolak?
 4. Mengapa kita perlu mengoreksi volume dan tekanan sekaligus ketika gas makin rapat?
-5. Mengapa pada suhu tertentu kita dapat mengembunkan uap dengan menekannya, sedangkan pada suhu lain permukaan cairan tak kunjung muncul?
+5. Mengapa pada suhu tertentu kita dapat mengembunkan uap dengan menekannya, sedangkan pada suhu lain cairan tidak pernah terbentuk, sekuat apa pun kita menekan?
 6. Mengapa sedikit perubahan tekanan di dekat titik kritis dapat mengubah kemampuan CO₂ melarutkan kafein?
 :::
 
@@ -111,7 +111,7 @@ Pada kedua silinder tadi, beban menentukan tekanan dan piston bebas mencari temp
 ::: {.contoh}
 **Contoh 4.2 · Menghitung faktor kompresi dari data**
 
-Dalam contoh ilustratif ini, pada 300 K, satu mol CO₂ yang dikurung dalam wadah 0,500 L dianggap bertekanan 40,0 bar. (a) Hitung *Z*. (b) Berapa tekanan yang diramalkan persamaan gas ideal, dan berapa persen kesalahannya?
+Satu mol CO₂ dikurung dalam wadah 0,500 L pada 300 K. Untuk latihan ini, anggap tekanannya 40,0 bar. (a) Hitung *Z*. (b) Berapa tekanan yang diramalkan persamaan gas ideal, dan berapa persen kesalahannya?
 
 **Perkiraan.** Pada 300 K, nilai *RT* mendekati 25 L bar mol⁻¹. Membaginya dengan setengah liter per mol memberi tekanan ideal sekitar 50 bar. Tekanan yang diberikan hanya sekitar empat perlima nilai itu, sehingga kita menduga *Z* dekat 0,8.
 
@@ -128,23 +128,23 @@ $$
 
 Misalkan pada suatu suhu dan tekanan, satu mol gas ideal akan menempati 25,0 L. Pengukuran pada gas yang kita pelajari memberi 20,0 L untuk satu mol. Dalam ilustrasi ini faktor kompresinya $Z=20{,}0/25{,}0=0{,}800$. Kita akan mengikuti angka 0,800 itu dari meja seorang peneliti ke meja rekannya.
 
-Peneliti pertama sudah mengetahui bahwa jumlah gasnya satu mol. Ia perlu memperkirakan volume satu mol gas untuk memilih skala alat ukur. Dengan menganggap gasnya ideal, ia menyediakan skala berdasarkan 25,0 L. Ketika volume yang diukur ternyata hanya 20,0 L, ramalannya kelebihan 5,0 L. Untuk menyatakan besar kesalahan ramalan terhadap hasil pengukuran, ia membagi 5,0 L dengan **20,0 L yang terukur**. Hasilnya 25%.
+Peneliti pertama sudah mengetahui bahwa jumlah gasnya satu mol. Ia perlu memperkirakan volume satu mol gas untuk memilih skala alat ukur. Karena menganggap gasnya ideal, ia memilih alat dengan skala sampai sekitar 25,0 L. Ketika volume yang diukur ternyata hanya 20,0 L, ramalannya kelebihan 5,0 L. Untuk menyatakan besar kesalahan ramalan terhadap hasil pengukuran, ia membagi 5,0 L dengan **20,0 L yang terukur**. Hasilnya 25%.
 
 Rekannya menghadapi persoalan terbalik. Di dalam bejana 20,0 L sudah ada gas pada suhu dan tekanan tadi. Ia perlu melaporkan jumlah molnya. Karena mengira setiap mol memerlukan 25,0 L, ia membagi 20,0 L dengan 25,0 L mol⁻¹ dan melaporkan 0,800 mol. Padahal menurut pengukuran pertama, ruang itu memuat tepat 1,00 mol pada ketelitian yang kita pakai. Laporannya kekurangan 0,200 mol dari 1,00 mol, atau 20%.
 
-Kedua hasil itu dapat kita periksa langsung melalui definisi $Z$. Jika jumlah gas diketahui, volume yang dihitung secara ideal dibandingkan dengan volume nyata memberikan
+Kedua hasil itu dapat kita periksa langsung melalui definisi $Z$. Peneliti pertama mengetahui jumlah gasnya. Perbandingan volume ideal terhadap volume nyata yang ia peroleh adalah
 
 $$
 \frac{V_\text{ideal}}{V_\text{nyata}}=\frac{nRT/p}{V_\text{nyata}}=\frac{1}{Z}.
 $$
 
-Jika volumenya yang diketahui, jumlah mol hasil perhitungan ideal dibandingkan dengan jumlah mol nyata justru memberikan
+Rekannya mengetahui volumenya. Perbandingan jumlah mol ideal terhadap jumlah mol nyata justru sama dengan *Z*.
 
 $$
 \frac{n_\text{ideal}}{n_\text{nyata}}=\frac{pV/(RT)}{n_\text{nyata}}=Z.
 $$
 
-Kedua perbandingan tak bersatuan itu menjadi satu ketika gas mendekati perilaku ideal. Selama penyimpangannya kecil, kedua galat relatif tampak hampir sama besar sehingga kita mudah melewatkan perbedaannya. Angka 0,800 sengaja dipilih agar perbedaan itu terlihat. Saat membaca laporan bahwa suatu gas menyimpang sekian persen, periksa besaran apa yang diramalkan dan nilai mana yang dipakai sebagai pembanding.
+Bila gas mendekati perilaku ideal, kedua perbandingan itu sama-sama mendekati satu. Selama penyimpangannya kecil, kedua galat relatif tampak hampir sama besar sehingga kita mudah melewatkan perbedaannya. Angka 0,800 sengaja dipilih agar perbedaan itu terlihat. Saat membaca laporan bahwa suatu gas menyimpang sekian persen, tanyakan dua hal, yaitu besaran apa yang diramalkan dan angka mana yang dijadikan pembagi.
 
 ### Satu titik pertemuan dan dua macam pembanding
 
@@ -179,7 +179,7 @@ Pada 350 K dan 450 bar sebuah laporan menyatakan bahwa model van der Waals mempe
 
 **Penyelesaian.** Untuk membandingkan volume molar pada suhu dan tekanan yang sama, setiap nilai $Z$ dikalikan faktor $RT/p$ yang sama. Faktor ini saling menghapus dalam rasio, sehingga galat volume model dapat dihitung sebagai $(Z_\mathrm{model}/Z_\mathrm{acuan}-1)\times100\%$. Untuk van der Waals kita peroleh $(1{,}00118/0{,}79029-1)\times100\%=26{,}7\%$. Untuk gas ideal nilainya 26,5%.
 
-**Memahami hasil.** Pada titik ini jarak antara dua prediksi hanya sekitar 0,15 poin persentase sebelum pembulatan, sedangkan keduanya meleset lebih dari seperempat volume acuan. Kesepakatan antarmodel saja memberi kesan ketelitian yang menyesatkan.
+**Memahami hasil.** Pada titik ini jarak antara dua prediksi hanya sekitar 0,15 poin persentase sebelum pembulatan, sedangkan keduanya meleset lebih dari seperempat volume acuan. Dua model yang sepakat belum tentu dua model yang benar.
 :::
 
 ::: {.kuis}

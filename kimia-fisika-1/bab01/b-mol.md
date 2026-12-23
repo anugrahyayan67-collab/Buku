@@ -56,7 +56,7 @@ n(\mathrm{O_2})&=\frac{2{,}80\ \mathrm g}{32{,}0\ \mathrm{g\,mol^{-1}}}=0{,}0875
 \end{aligned}
 $$
 
-Bila kita ingin mengetahui bagian N₂ di antara *semua* molekul, penyebutnya harus mencakup kedua gas. Sebelum pembulatan akhir, jumlahnya 0,1875 mol. Dengan demikian bagian N₂ adalah
+Bila kita ingin mengetahui bagian N₂ di antara *semua* molekul, penyebutnya harus mencakup kedua gas. Sebelum pembulatan akhir, jumlahnya 0,1875 mol. Jadi bagian N₂ adalah
 
 $$
 \frac{0{,}100\ \mathrm{mol}}{0{,}1875\ \mathrm{mol}}\times100\%=53{,}3\%.

@@ -55,3 +55,5 @@ LOLOS
 Seluruh materi, akhir bab, soal, dan Gambar 2.4 dibaca. Angka baru ada di alat/hitung_bab02.py. Pemeriksaan mandiri. Status tetap TINJAU.
 
 **Pembacaan ulang 23 Desember 2026.** Seluruh bab dan 11 gambar dibaca. Kata "usaha" pada 2.4 diganti "kerja" agar sama dengan istilah buku.
+
+**Poles bahasa 23 Desember 2026.** Pembacaan kedua khusus mencari kalimat kaku menemukan 5 bagian dan semuanya ditulis ulang. Angka tidak berubah.

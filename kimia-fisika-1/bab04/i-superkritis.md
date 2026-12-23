@@ -28,7 +28,7 @@ Pada 40 °C dan 100 bar, hitung massa jenis CO₂ menurut persamaan gas ideal da
 
 **Penyelesaian.** Untuk gas ideal, $\rho=pM/(RT)=(100\ \mathrm{bar})(44{,}01\ \mathrm{g\,mol^{-1}})/(26{,}04\ \mathrm{L\,bar\,mol^{-1}})=169$ g L⁻¹. Dengan cara Contoh 4.12, persamaan van der Waals memberi satu akar nyata, $V_\mathrm{m}=0{,}09044$ L mol⁻¹. Maka $\rho=(44{,}01\ \mathrm{g\,mol^{-1}})/(0{,}09044\ \mathrm{L\,mol^{-1}})\approx487$ g L⁻¹.
 
-**Memahami hasil.** Terhadap 628,6 g L⁻¹, hasil ideal terlalu rendah 73,1% dan hasil van der Waals terlalu rendah 22,6%. Kedua model memperkirakan massa CO₂ dalam satu liter terlalu kecil. Meski kita telah membetulkan arah ramalannya, selisih sekitar 142 g dalam setiap liter masih tersisa.
+**Memahami hasil.** Terhadap 628,6 g L⁻¹, hasil ideal terlalu rendah 73,1% dan hasil van der Waals terlalu rendah 22,6%. Kedua model memperkirakan massa CO₂ dalam satu liter terlalu kecil. Van der Waals memang jauh lebih dekat, tetapi setiap liter masih kekurangan sekitar 142 g.
 :::
 
 ::: {.otak}
@@ -71,11 +71,11 @@ Kita belum boleh menyimpulkan bahwa seluruh minyak akan larut. Minyak berisi ban
 
 Pada diagram fase, tutuplah dahulu angka tekanan dan ikuti dua garis suhu tetap. Pilih satu suhu di bawah suhu kritis tetapi di atas suhu titik tripel. Mulailah di daerah uap dan naikkan tekanan. Begitu lintasan memotong garis kesetimbangan cair–uap, cairan dapat muncul. Selama masih ada kedua fase pada suhu itu, pemampatan berikutnya terutama mengubah proporsi keduanya. Tekanan ketika tetes pertama muncul di sini lebih rendah daripada tekanan kritis.
 
-Sekarang ambil suhu di atas suhu kritis. Ketika tekanan kita naikkan melewati nilai kritis, lintasan tidak memotong perpanjangan garis cair–uap karena garis itu sudah berakhir. Kita dapat menandai tempat $p=p_\mathrm{c}$ sebagai batas penamaan daerah pada peta. Pengamat yang mengikuti perubahan massa jenis sepanjang lintasan akan melihat perubahan yang kontinu, walaupun pada selang tertentu perubahan itu dapat sangat cepat.
+Sekarang ambil suhu di atas suhu kritis. Ketika tekanan kita naikkan melewati nilai kritis, lintasan tidak memotong perpanjangan garis cair–uap karena garis itu sudah berakhir. Batas $p=p_\mathrm{c}$ hanya menandai di mana kita mulai memakai nama superkritis. Tidak ada yang mendadak terjadi di sana. Pengamat yang mengikuti perubahan massa jenis sepanjang lintasan akan melihat perubahan yang kontinu, walaupun pada selang tertentu perubahan itu dapat sangat cepat.
 
 Perbedaan ini penting ketika menafsirkan hasil pemisahan. Bayangkan pada suhu tetap kita memperoleh larutan homogen suatu zat dalam CO₂ rapat. Ketika tekanan diturunkan, sebagian zat terlarut muncul sebagai padatan. Apakah kemunculan padatan itu membuktikan CO₂ sudah melintasi garis pengembunan? Padatan yang terlihat berasal dari komponen lain. Untuk menilai apakah komponen itu masih larut, kita perlu membandingkan banyaknya zat yang dibawa dengan kelarutannya pada keadaan baru.
 
-Diagram untuk CO₂ murni membantu kita menelusuri perilaku pelarut murni. Begitu jumlah zat terlarut cukup besar untuk memengaruhi perilaku fase, kita juga memerlukan komposisi campuran. Pertanyaan tentang fase mana yang muncul lalu menjadi persoalan campuran yang akan kita temui dalam Bab 14.
+Diagram untuk CO₂ murni membantu kita menelusuri perilaku pelarut murni. Begitu jumlah zat terlarut cukup besar untuk memengaruhi perilaku fase, kita juga memerlukan komposisi campuran. Kesetimbangan fase dalam campuran akan kita pelajari di Bab 14.
 
 ::: {.contoh}
 **Contoh 4.27 · Berapa banyak zat yang dapat keluar dari larutan?**

@@ -45,7 +45,7 @@ Coba kembali ke penimbangan nitrogen. Masing-masing angka 128,20 g dan 125,40 g 
 
 ### Seberapa jauh dua hasil boleh berbeda?
 
-**Ketidakpastian pengukuran** menyatakan seberapa tersebar nilai yang secara masuk akal dapat diberikan kepada besaran yang diukur berdasarkan informasi yang tersedia. Ada beberapa cara melaporkannya. Sebagai contoh, ketidakpastian baku dinyatakan dalam bentuk simpangan baku. Bila suatu laporan menyertakan tanda ±, kita perlu membaca keterangan yang menyertainya sebelum memutuskan cara menggunakannya.
+**Ketidakpastian pengukuran** menyatakan seberapa lebar sebaran nilai yang masih masuk akal bagi besaran yang diukur, menurut informasi yang kita punya. Ada beberapa cara melaporkannya. Sebagai contoh, ketidakpastian baku dinyatakan dalam bentuk simpangan baku. Bila suatu laporan menyertakan tanda ±, kita perlu membaca keterangan yang menyertainya sebelum memutuskan cara menggunakannya.
 
 Untuk latihan berikut, kita sengaja memilih arti yang sederhana. Jika alat dilaporkan memberi $(2{,}00\pm0{,}02)$ bar, kita anggap tekanan yang sesuai dengan bacaan itu berada di antara 1,98 dan 2,02 bar, termasuk kedua ujungnya. Angka 0,02 bar di sini adalah **batas simpangan** yang ditetapkan dalam model latihan. Kita tidak menafsirkan satu simpangan baku sebagai batas mutlak.
 

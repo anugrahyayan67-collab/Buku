@@ -65,7 +65,7 @@ m_1-m_2=\frac{(p_1-p_2)VM}{RT}
 \approx0{,}34\ \mathrm g.
 $$
 
-**Memahami hasil.** Pada neraca pertama, hasil awal bisa terlalu tinggi 0,20 g sementara hasil akhir terlalu rendah 0,20 g. Selisih semu hingga 0,40 g masih mungkin muncul saat massa sebenarnya tetap. Pada neraca kedua, batas yang sama hanya 0,04 g. Jika penurunan teramati mendekati 0,34 g, hanya neraca kedua yang dapat menyingkirkan nol dari selang selisih itu berdasarkan batas yang diberikan. Ketelitian yang kita perlukan ditentukan oleh perubahan yang dicari, walaupun yang ditimbang adalah seluruh perangkat.
+**Memahami hasil.** Pada neraca pertama, hasil awal bisa terlalu tinggi 0,20 g sementara hasil akhir terlalu rendah 0,20 g. Selisih semu hingga 0,40 g masih mungkin muncul saat massa sebenarnya tetap. Pada neraca kedua, batas yang sama hanya 0,04 g. Jika penurunan teramati mendekati 0,34 g, hanya neraca kedua yang dapat memastikan bahwa memang ada massa yang hilang. Ketelitian yang kita perlukan ditentukan oleh perubahan yang dicari, walaupun yang ditimbang adalah seluruh perangkat.
 :::
 
 ### Menimbang selisih yang terlalu kecil

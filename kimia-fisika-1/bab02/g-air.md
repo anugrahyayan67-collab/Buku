@@ -53,7 +53,7 @@ m_{\mathrm{O_2}}&\approx(9{,}8324\times10^{-3}\ \mathrm{mol})(32{,}00\ \mathrm{g
 \end{aligned}
 $$
 
-**Memahami hasil.** Jika seluruh tekanan diberikan kepada oksigen, massa hitungan menjadi sekitar 0,325 g. Pada volume dan suhu tetap, massa gas tertentu sebanding dengan tekanannya. Jadi kita dapat menghitung besar galat tanpa mengulangi seluruh penyelesaian. Kita bandingkan kelebihan tekanan dengan tekanan oksigen yang benar dalam model,
+**Memahami hasil.** Jika seluruh tekanan kita anggap berasal dari oksigen, massa hitungan menjadi sekitar 0,325 g. Pada volume dan suhu tetap, massa gas tertentu sebanding dengan tekanannya. Jadi kita dapat menghitung besar galat tanpa mengulangi seluruh penyelesaian. Kita bandingkan kelebihan tekanan dengan tekanan oksigen yang benar dalam model,
 
 $$
 \frac{p_\text{total}-p_{\mathrm{O_2}}}{p_{\mathrm{O_2}}}\times100\%
@@ -122,7 +122,7 @@ Mengapa di sini cukup mengurangkan kedua volume? Dalam persamaan (2.10) faktor y
 
 Udara yang terperangkap sendiri mengandung oksigen. Saat mengurangkan seluruh udara awal, kita juga mengurangkan oksigen yang memang sudah ada sebelum reaksi. Itulah keputusan yang tepat jika kita hendak mengukur **oksigen yang dihasilkan**. Jika yang diperlukan adalah **seluruh oksigen yang berada di dalam alat pada akhir percobaan**, kita masih harus mengetahui kandungan oksigen dalam udara awal.
 
-Jika suhu atau tinggi permukaan air berbeda antara pembacaan pertama dan terakhir, kita kembali ke langkah yang lebih umum. Tentukan tekanan bagian kering pada setiap keadaan, ubah masing-masing volume menjadi mol pada suhunya sendiri, baru kurangkan. Selisih dua angka pada skala volume hanya mempunyai arti yang kita kehendaki saat faktor pengubahnya sama.
+Jika suhu atau tinggi permukaan air berbeda antara pembacaan pertama dan terakhir, kita kembali ke langkah yang lebih umum. Tentukan tekanan bagian kering pada setiap keadaan, ubah masing-masing volume menjadi mol pada suhunya sendiri, baru kurangkan. Kedua volume boleh langsung dikurangkan hanya bila suhu dan tekanan gas keringnya sama pada kedua pembacaan.
 
 ::: {.contoh}
 **Contoh 2.19 · Ketika dua volume dibaca pada suhu berbeda**

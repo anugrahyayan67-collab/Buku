@@ -38,7 +38,7 @@ Berapa mol CO₂ yang ada dalam 5,00 L pada 1,00 bar dan 25 °C? ||| 0,202 mol
 Berapa volume 1,00 mol gas ideal pada 100 °C dan 1,00 atm? ||| 30,6 L
 Sebanyak 0,243 g Mg (24,31 g mol⁻¹) bereaksi sempurna dengan HCl berlebih. Tiap mol Mg menghasilkan satu mol H₂. Berapa volume H₂ kering pada 25 °C dan 1,00 atm? ||| 0,245 L
 @sisa [P] Dalam model ideal, gas dari wadah 50,0 L pada 150 atm dipindah ke kantong kosong 5,00 L pada 1,00 atm. Wadah asal masih bertekanan 1,00 atm. Pada suhu sama, berapa kantong penuh yang setara dengan gas yang berpindah? Mengapa hasilnya hanya perkiraan? ||| 1490 kantong. Pada 150 atm idealitas perlu diuji.
-Hitung volume molar gas ideal pada 0 °C dan 1 bar, lalu pada 0 °C dan 1 atm. ||| 22,71 L mol⁻¹; 22,41 L mol⁻¹
+Hitung volume molar gas ideal pada 0 °C dan 1 bar, lalu pada 0 °C dan 1 atm. ||| Berturut-turut 22,71 dan 22,41 L mol⁻¹.
 Ruang 4,0 m × 5,0 m × 3,0 m berisi udara pada 1,00 atm dan 25 °C. Hitung mol dan massa udara dengan M = 28,97 g mol⁻¹. ||| Sekitar 2,5 × 10³ mol dan 71 kg.
 @airbag [P] Dalam model kantong udara, setiap 2 mol zat sumber A menghasilkan 3 mol N₂. Jika massa molar A sebesar 65,01 g mol⁻¹, berapa massa A yang setara dengan 60,0 L N₂ pada 1,15 atm dan 25 °C? ||| 2,82 mol N₂ membutuhkan 122 g A.
 Gas 8,00 L kehilangan seperempat jumlah molnya. Suhu mutlak akhirnya naik 20% dan tekanan absolut turun 10%. Berapa volume akhirnya? ||| 8,00 L.
@@ -58,7 +58,7 @@ Volume labu yang dipakai dalam perhitungan 5,0% lebih besar daripada volume sebe
 Gas He (4,00 g) dan H₂ (4,00 g) berada dalam 10,0 L pada 25 °C. Gunakan massa molar 4,00 dan 2,016 g mol⁻¹. Hitung kedua tekanan parsial serta tekanan total. ||| 248 dan 492 kPa. Total sekitar 740 kPa.
 Dalam campuran bertekanan total 1,50 atm, tekanan parsial O₂ 0,30 atm. Berapa fraksi mol O₂? ||| 0,20
 Campuran tanpa reaksi mengandung 2,0 g H₂ dan 32 g O₂ pada 3,0 atm. Gunakan massa molar 2,0 dan 32 g mol⁻¹. Tentukan kedua tekanan parsial, lalu ulangi jika separuh mol H₂ dipisahkan pada suhu dan volume tetap. ||| Mula-mula masing-masing 1,5 atm. Setelah pemisahan H₂ 0,75 atm dan O₂ 1,5 atm.
-@campur [P] Labu 1,00 L berisi N₂ pada 2,00 atm dihubungkan dengan labu 3,00 L berisi O₂ pada 1,00 atm, pada suhu tetap. Berapa tekanan total dan fraksi mol O₂ setelah bercampur? ||| 1,25 atm; $x(\text{O}_2) = 0{,}60$
+@campur [P] Labu 1,00 L berisi N₂ pada 2,00 atm dihubungkan dengan labu 3,00 L berisi O₂ pada 1,00 atm, pada suhu tetap. Berapa tekanan total dan fraksi mol O₂ setelah bercampur? ||| Tekanan totalnya 1,25 atm dan $x(\text{O}_2) = 0{,}60$
 Dalam model latihan, udara kering terdiri atas N₂ 78,08%, O₂ 20,95%, Ar 0,93%, dan CO₂ 0,04% (fraksi mol). Hitung massa molar rata-ratanya.  Gunakan massa molar berturut-turut 28,014, 31,998, 39,948 dan 44,01 g mol⁻¹. ||| 28,97 g mol⁻¹
 Dua lokasi memiliki fraksi mol O₂ yang sama, 0,210. Tekanan totalnya 1,00 dan 0,500 atm. Bandingkan tekanan parsial serta jumlah molekul O₂ per liter pada suhu sama. ||| 0,210 dan 0,105 atm. Lokasi kedua memiliki separuh jumlah molekul O₂ per liter.
 Campuran ideal He dan O₂ pada 10,0 atm memiliki tekanan parsial O₂ sebesar 0,21 atm. Tentukan fraksi mol O₂. ||| 0,021.

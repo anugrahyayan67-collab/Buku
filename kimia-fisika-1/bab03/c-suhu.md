@@ -92,7 +92,7 @@ $$
 **Memahami hasil.** Rasio kelajuan sekitar 2,65. Kuadratnya mengimbangi rasio massa. Pada suhu ini keduanya membawa energi translasi sekitar 3,72 kJ per mol, sehingga energi translasi per volume juga sama untuk kedua silinder. Persamaan (3.7) lalu memberi tekanan yang sama.
 :::
 
-Pada Gambar 3.4, ambil nitrogen sebagai patokan. Untuk gerak dengan arah dan kelajuan relatif terhadap skala masing-masing yang sebanding, atom helium memberi impuls lebih kecil dalam setiap tumbukan, tetapi kembali lebih sering. Di 3.5 kita akan melihat mengapa seluruh sebaran kelajuan ikut bergeser dengan faktor yang sama. Itulah yang membuat argumen ini tetap berlaku ketika tidak semua partikel melaju dengan kelajuan khasnya.
+Pada Gambar 3.4, ambil nitrogen sebagai patokan. Pada kelajuan khasnya, atom helium memberi impuls lebih kecil pada setiap tumbukan, tetapi kembali lebih sering. Di 3.5 kita akan melihat mengapa seluruh sebaran kelajuan ikut bergeser dengan faktor yang sama. Itulah yang membuat argumen ini tetap berlaku ketika tidak semua partikel melaju dengan kelajuan khasnya.
 
 ![Gambar 3.4 Perbandingan skala gerak pada suhu dan rapat jumlah sama. Nilai nitrogen dijadikan satu. Impuls khas sebanding dengan akar massa, frekuensi khas berbanding terbalik dengan akar massa. Hasil kalinya sama.](fig/imbang.png){width=96%}
 

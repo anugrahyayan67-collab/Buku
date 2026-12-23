@@ -1,6 +1,6 @@
 ## 4.3 Potensial Lennard–Jones
 
-Tanda yang berbalik bersama membantu kita memahami adanya tarikan. Untuk memprediksi seberapa jauh dua atom dapat mendekat sebelum tolakan menguasai geraknya, kita perlu mengetahui bagaimana energi pasangan berubah bersama jarak.
+Kita sudah tahu mengapa dua atom netral saling menarik dan mengapa keduanya menolak bila terlalu dekat. Yang belum kita ketahui adalah di jarak berapa tarikan berganti menjadi tolakan. Untuk menjawabnya, kita ikuti energi pasangan itu ketika jaraknya diubah.
 
 ### Membuat dua pengaruh tampak pada satu kurva
 
@@ -8,9 +8,9 @@ Kita pilih dua atom argon. Jarak kedua intinya kita sebut $r$ dan energi interak
 
 Ambil sebuah atom di kiri sebagai penanda dan bayangkan kita dapat memindahkan atom di kanan perlahan-lahan. Pada jarak yang sangat jauh energi interaksi hampir nol. Ketika kita mendekatkan keduanya sedikit demi sedikit dari sana, tarikan membantu gerak tangan kita. Agar atom tidak memperoleh kelajuan, kita justru perlu menahannya. Energi yang bisa kita ambil selama gerak perlahan ini sama dengan penurunan energi potensial pasangan.
 
-Setelah mencapai dasar cekungan, pengalaman kita berubah. Mendekatkan kedua atom lebih jauh kini memerlukan masukan energi. Jika setiap kali berpindah kita mencatat jarak dan perubahan energi, kita dapat membangun bentuk kurva bahkan sebelum mengetahui rumusnya. Di sisi jarak pendek harus ada dinding yang menanjak tajam. Di sisi jarak panjang kurva mendekati nol dari bawah.
+Pada suatu jarak, energi itu mencapai nilai terendahnya. Mulai dari sana, tangan kita harus mendorong. Mendekatkan kedua atom lebih jauh kini memerlukan energi. Jika setiap kali berpindah kita mencatat jarak dan perubahan energi, kita dapat membangun bentuk kurva bahkan sebelum mengetahui rumusnya. Di jarak pendek kurva menanjak tajam seperti dinding, di jarak jauh kurva mendekati nol dari bawah, dan di antara keduanya terdapat sebuah cekungan.
 
-Kita memerlukan dua ukuran untuk memperbandingkan kurva pasangan atom yang berbeda. Yang pertama berupa panjang, kita sebut $\sigma$, agar jarak dapat dinyatakan sebagai kelipatan ukuran khas pasangan. Yang kedua berupa energi, $\varepsilon$, yang menyatakan seberapa dalam dasar cekungan di bawah acuan dua atom yang berjauhan. Karena $\sigma/r$ tak bersatuan, setiap pangkatnya juga tak bersatuan. Faktor di depan kurunglah yang memberi hasil akhir dalam satuan energi.
+Agar kurva berbagai pasangan atom dapat dibandingkan, kita memerlukan dua ukuran. Yang pertama berupa panjang, kita sebut $\sigma$, agar jarak dapat dinyatakan sebagai kelipatan ukuran khas pasangan. Yang kedua berupa energi, $\varepsilon$, yang menyatakan seberapa dalam dasar cekungan di bawah acuan dua atom yang berjauhan. Karena $\sigma/r$ tak bersatuan, setiap pangkatnya juga tak bersatuan. Faktor di depan kurunglah yang memberi hasil akhir dalam satuan energi.
 
 Dalam model sederhana untuk sepasang atom seperti argon, suku dispersi pada jarak cukup jauh mengikuti ketergantungan $-1/r^6$. Kita memerlukan suku positif yang bertambah lebih cepat ketika jarak mengecil. Model Lennard–Jones memilih pangkat dua belas. Lihat bagaimana selisih dua pangkat ini menghasilkan tiga daerah pada satu kurva.
 
@@ -26,7 +26,7 @@ Cobalah membaca satu titik pada kurva itu dengan membagi jarak oleh $\sigma$. Pa
 
 ### Mengapa gaya dibaca dari kemiringan?
 
-Letakkan kembali atom kanan sedikit di sebelah kanan dasar cekungan. Geser atom itu sedikit menjauhi pasangannya. Kurva naik, jadi energi harus kita berikan. Ini berarti gaya yang diberikan oleh pasangan atom melawan perpindahan ke kanan tadi. Jika kita melepaskan penahan saat atom diam di titik itu, percepatan awalnya mengarah ke kiri.
+Letakkan kembali atom kanan sedikit di sebelah kanan dasar cekungan. Geser atom itu sedikit menjauhi pasangannya. Kurva naik, jadi energi harus kita berikan. Artinya, tarikan pasangannya melawan geseran ke kanan tadi. Jika kita melepaskan penahan saat atom diam di titik itu, percepatan awalnya mengarah ke kiri.
 
 Supaya besarnya gaya juga dapat ditaksir, perhatikan gerak yang sangat pendek, sepanjang $\Delta r$. Selama selang itu, misalkan gaya hampir tetap. Kerja oleh gaya interaksi sepanjang arah radial kira-kira $F_r\Delta r$. Jika gaya melakukan kerja positif, energi potensial berkurang sebesar kerja tersebut. Dengan arah positif menuju jarak yang makin besar, kita memperoleh
 
@@ -35,7 +35,7 @@ $$
 F_r\approx-\frac{\Delta V}{\Delta r}.
 $$
 
-Ketika selang yang dipakai makin pendek, garis yang menghubungkan dua titik mendekati garis singgung. Kita menulis kemiringan setempat itu sebagai $dV/dr$, sehingga $F_r=-dV/dr$. Tanda minus menyimpan keterangan fisik yang baru saja kita temukan. Gaya mengarah ke sisi tempat energi berkurang. Jika energi satu pasangan dinyatakan dalam joule dan jarak dalam meter, hasil bagi joule per meter sama dengan newton. Untuk grafik yang memakai energi per mol pasangan, bagi dahulu energi molar dengan tetapan Avogadro bila yang dicari adalah gaya pada satu atom.
+Ketika selang yang dipakai makin pendek, garis yang menghubungkan dua titik mendekati garis singgung. Kita menulis kemiringan setempat itu sebagai $dV/dr$, sehingga $F_r=-dV/dr$. Tanda minus itu menyatakan apa yang baru saja kita temukan, yaitu bahwa gaya mengarah ke sisi tempat energi berkurang. Jika energi satu pasangan dinyatakan dalam joule dan jarak dalam meter, hasil bagi joule per meter sama dengan newton. Untuk grafik yang memakai energi per mol pasangan, bagi dahulu energi molar dengan tetapan Avogadro bila yang dicari adalah gaya pada satu atom.
 
 Bayangkan sekarang kita menggeser seluruh kurva energi ke atas dengan menambahkan suatu tetapan. Selisih ketinggian antara dua titik yang berdekatan tetap sama. Dengan demikian, letak titik potong dengan sumbu mendatar bisa berubah tanpa memengaruhi gaya sedikit pun. Sebaliknya, dasar cekungan tetap berada di tempat yang sama karena kemiringannya tetap nol di sana.
 
@@ -76,7 +76,7 @@ $$
 
 Pada $r=\sigma$, isi kurung menjadi $2-1=1$. Skala energi per pasangan adalah $(1{,}380649\times10^{-23}\ \mathrm{J\,K^{-1}})(119{,}8\ \mathrm K)=1{,}654\times10^{-21}$ J. Dengan jarak dalam meter diperoleh $24(1{,}654\times10^{-21})/(3{,}405\times10^{-10})=1{,}17\times10^{-10}$ N.
 
-**Memahami hasil.** Dua suku energi saling menghapus pada jarak ini. Turunannya membawa pengali 12 dan 6 yang berbeda, sehingga penghapusan itu tidak berlaku untuk gaya.
+**Memahami hasil.** Dua suku energi saling menghapus pada jarak ini. Ketika diturunkan, keduanya mendapat pengali yang berbeda, 12 dan 6. Karena itu gayanya tidak ikut nol.
 :::
 
 ### Sepasang atom yang melewati dasar cekungan

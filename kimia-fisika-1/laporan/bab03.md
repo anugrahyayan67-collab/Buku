@@ -25,3 +25,5 @@ Alat periksa.py dan gerbang.py memakai cara menghitung kata berbeda. Perbedaan s
 Lanjutkan ke Bab 4 sesuai permintaan berikutnya. Tidak ada antrean tinjau ulang Bab 3. Sumber suntingan tersedia di bab03/, termasuk _akhir.md dan _soal.txt. Bentuk ulang z-akhir.md dengan perintah python -B alat/soal.py bab03 setelah mengubah dua berkas itu. Word dikirim terpisah sebagai salinan baca.
 
 **Pembacaan ulang 23 Desember 2026.** Seluruh bab, soal, kunci, dan gambar dibaca oleh pembaca kedua. Tidak ditemukan perbaikan yang diperlukan. Sumber tidak ditelusuri ulang.
+
+**Poles bahasa 23 Desember 2026.** Pembacaan kedua khusus mencari kalimat kaku menemukan 6 bagian dan semuanya ditulis ulang. Angka tidak berubah.

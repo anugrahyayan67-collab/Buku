@@ -114,7 +114,7 @@ $$
 Batas bawah bacaan baru adalah $4{,}20\ \mathrm{bar}-0{,}03\ \mathrm{bar}=4{,}17\ \mathrm{bar}$. Kedua selang terpisah. Tuliskan satu pengukuran ulang yang dapat membedakan pemanasan sesaat dari penyimpangan yang menetap.
 :::
 
-Ikuti sepasang ruas paling bawah pada Gambar 2.2. Dengan memberi kelonggaran pada kedua pembacaan sekaligus, kita masih menyisakan celah 0,13 bar. Itulah bagian selisih yang belum tertutup oleh batas simpangan yang kita pakai. Selang seperti ini menyatakan batas yang kita asumsikan dalam contoh, sehingga kita tidak dapat memberinya arti peluang tertentu.
+Ikuti sepasang ruas paling bawah pada Gambar 2.2. Dengan memberi kelonggaran pada kedua pembacaan sekaligus, kita masih menyisakan celah 0,13 bar. Itulah bagian selisih yang belum tertutup oleh batas simpangan yang kita pakai. Batas ±0,03 bar itu hanya kita andaikan untuk contoh ini. Dari selang tersebut kita belum dapat menghitung peluang apa pun.
 
 ![Gambar 2.2 Prediksi dari tekanan acuan dan bacaan alat. Posisi mendatar menyatakan tekanan absolut. Pada 1,60 L ada tekanan yang sesuai dengan kedua selang. Pada 1,50 L tidak ada. Skala volume dianggap tepat.](fig/selang-boyle.png){width=96%}
 

@@ -36,7 +36,7 @@ Dalam simulasi satu dimensi, setiap langkah panjangnya 2,00 µm dan memerlukan 1
 
 ### Menetapkan skala waktu difusi
 
-Jika satu langkah memerlukan waktu $\delta t$, dalam waktu $t$ ada $j=t/\delta t$ langkah. Maka $\langle(\Delta x)^2\rangle=(a^2/\delta t)t$. Dalam model langkah sederhana ini kita menamai $a^2/(2\delta t)$ sebagai koefisien difusi $D$. Untuk gerak acak sesungguhnya, panjang langkah bervariasi dan arah berturut-turut bisa saling berkaitan. Pada waktu yang cukup panjang dibandingkan dengan waktu hilangnya ingatan arah, banyak sistem tetap menunjukkan hubungan linear antara rata-rata kuadrat perpindahan dan waktu. Kemiringan yang terukur pada satu sumbu memberi $2D$.
+Jika satu langkah memerlukan waktu $\delta t$, dalam waktu $t$ ada $j=t/\delta t$ langkah. Maka $\langle(\Delta x)^2\rangle=(a^2/\delta t)t$. Dalam model langkah sederhana ini kita menamai $a^2/(2\delta t)$ sebagai koefisien difusi $D$. Untuk gerak acak sesungguhnya, panjang langkah bervariasi dan arah berturut-turut bisa saling berkaitan. Namun, sesudah cukup banyak tumbukan, arah gerak partikel tidak lagi berkaitan dengan arah awalnya. Sejak saat itu banyak sistem menunjukkan hubungan linear antara rata-rata kuadrat perpindahan dan waktu. Kemiringan yang terukur pada satu sumbu memberi $2D$.
 
 ::: {.inti}
 **Pelebaran dari sumber sempit dalam medium seragam**

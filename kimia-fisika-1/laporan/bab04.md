@@ -95,3 +95,5 @@ Seluruh materi, akhir bab, soal, dan 14 gambar dibaca sebagai pembaca kedua. Per
 | Ringkasan | Fraksi uap belum tercantum | Satu baris ditambahkan |
 
 Tekanan, akar kubik, dan galat model diperiksa dengan skrip yang tersedia. Sumber tidak ditelusuri ulang.
+
+**Poles lanjutan 23 Desember 2026.** Bagian 4.8 disusun ulang menjadi langkah pendek: tarikan yang bergantung pada suhu, perbandingan tekanan uap empat zat sebagai alasan memperkenalkan ω, lalu cara ω masuk ke Peng–Robinson. Keterangan ω untuk CO₂ dipindah ke kotak Lebih dalam, Contoh 4.23 ditata dalam tabel langkah, dan tabel pemilihan persamaan ditambahkan. Penurunan bentuk tereduksi di 4.6 ditulis lengkap. Empat puluh satu bagian yang kaku di 4.1–4.9 ditulis ulang. Tekanan uap keempat zat dan bilangan Contoh 4.23 dihitung dengan CoolProp dan Python.
