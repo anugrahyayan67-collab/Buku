@@ -243,6 +243,7 @@ $$
 Amonia dapat dioksidasi menjadi NO atau menjadi N₂. Hitung $\Delta_\text{r}G^\circ$ untuk
 
 (a) $4\text{NH}_3 + 5\text{O}_2 \rightarrow 4\text{NO} + 6\text{H}_2\text{O(g)}$
+
 (b) $4\text{NH}_3 + 3\text{O}_2 \rightarrow 2\text{N}_2 + 6\text{H}_2\text{O(g)}$
 
 Manakah yang diinginkan pabrik asam nitrat, dan bagaimana mereka memperolehnya?

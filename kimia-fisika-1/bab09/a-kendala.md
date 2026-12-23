@@ -277,8 +277,11 @@ Empat gabungan tanda dapat diringkas dalam satu gambar. Daripada menghafalnya, t
 Tentukan letak keempat reaksi berikut pada Gambar 9.4 dan jelaskan pengaruh suhunya. Nilai dalam kurung adalah Δ*H*° dalam kJ mol⁻¹ dan Δ*S*° dalam J K⁻¹ mol⁻¹.
 
 (a) $\text{N}_2 + 3\text{H}_2 \rightarrow 2\text{NH}_3$ (−91,9 dan −198,1)
+
 (b) $\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$ (+178,5 dan +159,0)
+
 (c) $2\text{O}_3 \rightarrow 3\text{O}_2$ (−285,4 dan +137,6)
+
 (d) $3\text{O}_2 \rightarrow 2\text{O}_3$ (+285,4 dan −137,6)
 
 **Perkiraan.** Reaksi (c) dan (d) saling berkebalikan, jadi letaknya harus berseberangan terhadap titik pusat.

@@ -212,7 +212,7 @@ $$
 
 *Cara berpikir:* dari 181 J mol⁻¹ kerja dorong $V\Delta p$, 14 J keluar sebagai kalor ketika suhunya dijaga tetap. Hubungkan dengan persamaan (9.15), yang pembilangnya adalah $-(\partial H/\partial p)_T$.
 
-**Soal {{gh}}.** 
+**Soal {{gh}}.** Dengan entalpi yang dianggap tetap, persamaan (9.17) memberi
 
 $$
 \frac{\Delta_\text{r}G^\circ}{1\,000} = \frac{131{,}1}{298{,}15} + 178{,}5\left(\frac1{1\,000} - \frac1{298{,}15}\right) = 0{,}43971 - 0{,}42020 = 0{,}0195\ \text{kJ K}^{-1}\ \text{mol}^{-1}.

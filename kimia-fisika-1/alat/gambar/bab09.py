@@ -69,7 +69,7 @@ def dinding():
     a.plot(15,f(15),'o',ms=10,color=g,mec=k);a.plot(10,0,'o',ms=10,color=r,mec=k);arr(a,(14.3,f(14.3)+.32),(10.9,.42),k);a.text(15.6,.25,'awal',va='center');a.text(10,-.48,'setimbang',ha='center')
     a.set(xlabel='volume kiri (L)',ylabel='$A$ − $A$ terendah (kJ)',xlim=(0,30),ylim=(-.6,5));save(fig,'dinding')
 def neraca():
-    fig,a=start(1,2.9,7.3);d=[('H₂, terbaik',237.1,48.7,0,285.8),('H₂ pada 0,70 V',135.1,48.7,102.05,285.8),('Zn pada 1,30 V',250.9,30.0,69.6,350.5)]
+    fig,a=start(1,2.9,7.3);d=[('H₂, terbaik',237.1,48.7,0,285.8),('H₂ pada 0,70 V',135.1,48.7,102.06,285.8),('Zn pada 1,30 V',250.9,30.0,69.6,350.5)]
     for i,(n,w,q,l,H) in enumerate(d[::-1]):
         i+=1
         a.barh(i,w,color=t,height=.55);a.barh(i,q,left=w,color=o,height=.55);a.barh(i,l,left=w+q,color=r,height=.55)
