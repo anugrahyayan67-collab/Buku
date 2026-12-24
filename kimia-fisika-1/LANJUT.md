@@ -9,8 +9,9 @@ Baca catatan serah untuk nomor bab yang diminta. Pada cabang kerja, catatan terb
 | 1 | Akun 1 | TINJAU · 7 subbab, 17 contoh, 11 gambar, 72 soal | Rombak Astra 08. Uji alur dengan pembaca baru dan telaah jawaban konsep. |
 | 2 | Akun 1 | TINJAU · 7 subbab, 19 contoh, 11 gambar, 70 soal | Rombak Astra 09. Uji baca dan periksa sumber serta kunci secara independen. |
 | 3 | Akun 1 | SELESAI DITULIS · 8 subbab, 24 contoh, 13 gambar, 80 soal | Uji mandiri Astra 10. Sambungan ke Bab 4 sudah tersedia. |
-| 4 | Akun 1 | SELESAI DITULIS · 9 subbab, 27 contoh, 14 gambar, 90 soal | Uji mandiri Astra 11. Lanjut ke Bab 5. |
-| 5–6 | Akun 1 | BELUM | Sambungkan tanda kerja ke kalorimetri. |
+| 4 | Akun 1 | SELESAI DITULIS · 9 subbab, 27 contoh, 14 gambar, 90 soal | Uji mandiri Astra 11. |
+| 5 | Akun 1, ditelaah Claude | SELESAI DITULIS · 9 subbab, 27 contoh, 15 gambar, 91 soal | Uji mandiri Astra 12. Telaah Claude 24 Desember 2026 di laporan/bab05.md. |
+| 6 | Claude | PROSES | Ditulis setelah Bab 5 digabung. |
 | 7 | Claude | SELESAI DITULIS · 9 subbab, 56 contoh, 21 gambar, 116 soal | Uji mandiri 23 Desember 2026. Tutup data di sumber/bab07.md. |
 | 9 | Claude | SELESAI DITULIS · 9 subbab, 57 contoh, 22 gambar, 123 soal | Uji mandiri 23 Desember 2026. Telaah independen dan data yang ditandai di sumber/bab09.md. |
 | 8 | Claude | SELESAI DITULIS · 8 subbab, 59 contoh, 23 gambar, 119 soal | Uji mandiri 23 Desember 2026. Sudah tersambung dengan Bab 7 dan 9. |

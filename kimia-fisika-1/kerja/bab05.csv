@@ -1,226 +1,226 @@
 ﻿jenis;nomor lama;isi lama;status;lokasi baru;catatan
-Pembuka;P;paragraf pembuka, pertanyaan pembuka, dan tujuan belajar bab lama;BELUM;;
-Subbab;3.1;Energi dalam dan fungsi keadaan;BELUM;;
-Gagasan;3.1;energi dalam;BELUM;;
-Gagasan;3.1;perubahannya;BELUM;;
-Gagasan;3.1;fungsi keadaan;BELUM;;
-Gagasan;3.1;kerja;BELUM;;
-Gagasan;3.1;kalor;BELUM;;
-Gagasan;3.1;berpindah;BELUM;;
-Gagasan;3.1;Kerja;BELUM;;
-Gagasan;3.1;teratur;BELUM;;
-Gagasan;3.1;Kalor;BELUM;;
-Gagasan;3.1;acak;BELUM;;
-Gagasan;3.1;Konvensi tanda IUPAC.;BELUM;;
-Gagasan;3.1;masuk;BELUM;;
-Gagasan;3.1;keluar;BELUM;;
-Gagasan;3.1;Dua konvensi tanda.;BELUM;;
-Gagasan;3.1;oleh;BELUM;;
-Gagasan;3.1;pada;BELUM;;
-Gagasan;3.1;proses;BELUM;;
-Gagasan;3.1;sekarang;BELUM;;
-Persamaan;3.1;di subbab 3.1;BELUM;;
-Contoh;3.1;Fungsi keadaan atau bukan?;BELUM;;
-Kuis cepat;3.1;Tangan yang digosok-gosokkan menjadi hangat. Apakah energi masuk ke tangan sebagai kerja atau sebagai kalor?;BELUM;;
-Kotak inti;3.1;**Konvensi tanda IUPAC.** *w* dan *q* positif bila energi **masuk** ke sistem, dan negatif bila energi **keluar** dari sistem.;BELUM;;
-Kotak awas;3.1;**Dua konvensi tanda.** Buku fisika dan teknik, termasuk *Fisika Umum*, sering menulis hukum pertama sebagai $\Delta U = Q - W$, dengan *W* ;BELUM;;
-Subbab;3.2;Kerja ekspansi;BELUM;;
-Gagasan;3.2;kerja ekspansi;BELUM;;
-Gagasan;3.2;keluar;BELUM;;
-Gagasan;3.2;luar;BELUM;;
-Gagasan;3.2;Ekspansi bebas.;BELUM;;
-Gagasan;3.2;Ekspansi terhadap tekanan luar tetap.;BELUM;;
-Persamaan;3.2;di subbab 3.2;BELUM;;
-Persamaan;3.3;di subbab 3.2;BELUM;;
-Contoh;3.2;Kerja reaksi yang menghasilkan gas;BELUM;;
-Kuis cepat;3.2;Bila reaksi pada Contoh 3.2 dilakukan di dalam bejana tertutup yang kaku, berapa kerjanya?;BELUM;;
-Gambar;3.1;Kerja ekspansi. Gas mendorong piston seluas *A* sejauh Δ*h* melawan tekanan luar, sehingga volumenya bertambah Δ*V* = *A*Δ*h*. Energi yang d;BELUM;;
-Subbab;3.3;Proses reversibel dan tak reversibel;BELUM;;
-Gagasan;3.3;proses reversibel;BELUM;;
-Gagasan;3.3;satu butir demi satu butir;BELUM;;
-Gagasan;3.3;Proses reversibel memberikan kerja maksimum.;BELUM;;
-Gagasan;3.3;patokan;BELUM;;
-Persamaan;3.4;di subbab 3.3;BELUM;;
-Contoh;3.3;Tiga cara memuai;BELUM;;
-Kuis cepat;3.3;Bila gas yang sama **dimampatkan** dari 20 L ke 10 L pada 298 K, apakah kerja yang diperlukan paling sedikit pada proses reversibel atau pad;BELUM;;
-Gambar;3.2;Kerja ekspansi isotermal 1 mol gas ideal pada 298 K dari 10 L ke 20 L, digambarkan sebagai luas di bawah tekanan luar. Garis gelap adalah te;BELUM;;
-Gambar;3.3;Ekspansi yang mendekati reversibel. Butir-butir pasir yang menahan piston diambil satu per satu, sehingga tekanan luar setiap saat hanya sed;BELUM;;
-Kotak inti;3.3;**Proses reversibel memberikan kerja maksimum.** Pada ekspansi, gas tidak pernah dapat mendorong lebih kuat daripada tekanannya sendiri. Kar;BELUM;;
-Subbab;3.4;Kalor dan kapasitas kalor;BELUM;;
-Gagasan;3.4;diatermik;BELUM;;
-Gagasan;3.4;adiabatik;BELUM;;
-Gagasan;3.4;proses adiabatik;BELUM;;
-Gagasan;3.4;kapasitas kalor;BELUM;;
-Gagasan;3.4;kapasitas kalor spesifik;BELUM;;
-Gagasan;3.4;kapasitas kalor molar;BELUM;;
-Gagasan;3.4;kondisi;BELUM;;
-Gagasan;3.4;kalorimeter;BELUM;;
-Persamaan;3.5;di subbab 3.4;BELUM;;
-Persamaan;3.6;di subbab 3.4;BELUM;;
-Contoh;3.4;Kalibrasi kalorimeter;BELUM;;
-Contoh;3.5;Merebus air untuk teh;BELUM;;
-Kuis cepat;3.4;Dua gelas berisi 100 g air dan 100 g etanol ($c_s = 2{,}44$ J K⁻¹ g⁻¹) menerima kalor yang sama. Mana yang suhunya naik lebih banyak, dan be;BELUM;;
-Subbab;3.5;Hukum pertama termodinamika;BELUM;;
-Gagasan;3.5;Hukum pertama termodinamika.;BELUM;;
-Gagasan;3.5;oleh;BELUM;;
-Gagasan;3.5;pada;BELUM;;
-Gagasan;3.5;mesin abadi jenis pertama;BELUM;;
-Persamaan;3.7;di subbab 3.5;BELUM;;
-Contoh;3.6;Membaca hukum pertama;BELUM;;
-Contoh;3.7;Percobaan Joule dalam angka;BELUM;;
-Kuis cepat;3.5;"Sebuah reaksi di dalam bom kalorimeter (volume tetap, terisolasi dari laboratorium) melepaskan energi. Berapa Δ*U* sistem gabungan ""reaksi +";BELUM;;
-Gambar;3.4;"Konvensi tanda IUPAC. Kalor yang diterima sistem dan kerja yang dilakukan lingkungan **pada** sistem (pemampatan) bertanda positif; kalor ya";BELUM;;
-Kotak inti;3.5;$$;BELUM;;
-Kotak awas;3.5;"**Tanda *q* dan *w* dalam soal cerita.** Soal jarang menuliskan tanda; ia memakai kata kerja. Terjemahkan dalam dua langkah. Pertama, tetapk";BELUM;;
-Subbab;3.6;Diferensial eksak dan tak eksak;BELUM;;
-Gagasan;3.6;diferensial eksak;BELUM;;
-Gagasan;3.6;diferensial tak eksak;BELUM;;
-Gagasan;3.6;Matematika: diferensial total dan uji eksak.;BELUM;;
-Persamaan;3.8;di subbab 3.6;BELUM;;
-Contoh;3.8;Dua jalan, satu Δ*U;BELUM;;
-Kuis cepat;3.6;Gas dibawa melalui suatu siklus dan kembali ke keadaan awalnya. Berapa Δ*U* untuk siklus itu? Apakah *q* dan *w* juga harus nol?;BELUM;;
-Gambar;3.5;Tiga jalur dari keadaan 1 ke keadaan 2 untuk satu mol gas ideal (keduanya pada 300 K). Kerja gas sama dengan luas di bawah jalur (arsiran un;BELUM;;
-Subbab;3.7;Proses isotermal gas ideal;BELUM;;
-Gagasan;3.7;energi dalam gas ideal hanya bergantung pada suhu;BELUM;;
-Gagasan;3.7;isotermal;BELUM;;
-Gagasan;3.7;memberikan;BELUM;;
-Gagasan;3.7;memerlukan;BELUM;;
-Gagasan;3.7;paling sedikit;BELUM;;
-Gagasan;3.7;paling banyak;BELUM;;
-Persamaan;3.9;di subbab 3.7;BELUM;;
-Persamaan;3.10;di subbab 3.7;BELUM;;
-Contoh;3.9;Memampatkan nitrogen pada suhu tetap;BELUM;;
-Contoh;3.10;Memampatkan dalam satu, dua, dan tak terhingga tahap;BELUM;;
-Kuis cepat;3.7;Pada proses isotermal reversibel gas ideal, kalor masuk tetapi suhu tidak naik. Ke mana perginya kalor itu?;BELUM;;
-Subbab;3.8;Proses adiabatik gas ideal;BELUM;;
-Gagasan;3.8;adiabatik;BELUM;;
-Gagasan;3.8;reversibel;BELUM;;
-Gagasan;3.8;perbandingan kapasitas kalor;BELUM;;
-Gagasan;3.8;Adiabat reversibel gas ideal.;BELUM;;
-Gagasan;3.8;Mengapa puncak gunung dingin.;BELUM;;
-Persamaan;3.11;di subbab 3.8;BELUM;;
-Persamaan;3.12;di subbab 3.8;BELUM;;
-Contoh;3.11;Pompa sepeda;BELUM;;
-Contoh;3.12;Mesin diesel menyalakan bahan bakar tanpa busi;BELUM;;
-Contoh;3.13;Argon yang mendingin;BELUM;;
-Kuis cepat;3.8;Angin gending yang turun dari Pegunungan Tengger ke Probolinggo terasa panas dan kering. Pakai gagasan kotak di atas untuk menjelaskan menga;BELUM;;
-Gambar;3.6;"Isoterm dan adiabat reversibel gas ideal yang berawal dari keadaan yang sama. Adiabat lebih curam karena suhu gas turun selama ekspansi; mak";BELUM;;
-Kotak inti;3.8;$$;BELUM;;
-Kotak terapan;3.8;**Mengapa puncak gunung dingin.** Udara yang naik ke lereng gunung masuk ke daerah bertekanan lebih rendah. Ia memuai hampir tanpa pertukara;BELUM;;
-Subbab;3.9;Energi dalam dari sudut molekul: ekuipartisi;BELUM;;
-Subjudul;3.9;Menuju bab berikutnya;BELUM;;
-Gagasan;3.9;asas ekuipartisi energi;BELUM;;
-Gagasan;3.9;Gas monoatomik;BELUM;;
-Gagasan;3.9;Molekul linear;BELUM;;
-Gagasan;3.9;Molekul tak linear;BELUM;;
-Gagasan;3.9;Getaran;BELUM;;
-Gagasan;3.9;asalkan getaran diabaikan;BELUM;;
-Gagasan;3.9;entalpi;BELUM;;
-Contoh;3.14;Getaran klorin yang setengah bangun;BELUM;;
-Contoh;3.15;Menghitung γ dari ekuipartisi;BELUM;;
-Kuis cepat;3.9;Mengapa kapasitas kalor molar gas monoatomik tidak bergantung pada suhu, sedangkan kapasitas kalor Cl₂ bertambah bila suhu dinaikkan?;BELUM;;
-Gambar;3.7;"Kapasitas kalor molar hidrogen terhadap suhu (skematis). Pada suhu sangat rendah hanya translasi yang aktif ($\tfrac32 R$). Rotasi ""bangun"" ";BELUM;;
-Tabel;3.9;| Gas | Terukur pada 298 K (J K⁻¹ mol⁻¹) | Ekuipartisi tanpa getaran |;BELUM;;
-Pertanyaan;1;Mengapa nilai mutlak energi dalam tidak dapat (dan tidak perlu) diketahui?;BELUM;;
-Pertanyaan;2;Bedakan kerja dan kalor dari sudut gerak molekul.;BELUM;;
-Pertanyaan;3;Mengapa kerja ekspansi dihitung dengan tekanan luar, bukan tekanan gas?;BELUM;;
-Pertanyaan;4;Mengapa reaksi yang menghasilkan gas melakukan kerja walaupun tidak ada piston?;BELUM;;
-Pertanyaan;5;Jelaskan dengan diagram *p*–*V* mengapa kerja ekspansi bertahap selalu lebih kecil daripada kerja ekspansi reversibel.;BELUM;;
-Pertanyaan;6;"Apa arti ""reversibel"" dalam termodinamika, dan mengapa tidak ada proses nyata yang benar-benar reversibel?";BELUM;;
-Pertanyaan;7;Mengapa $C_p$ selalu lebih besar daripada $C_V$?;BELUM;;
-Pertanyaan;8;Mengapa kapasitas kalor pada tekanan tetap selalu lebih besar daripada pada volume tetap, padahal zatnya sama?;BELUM;;
-Pertanyaan;9;Bagaimana percobaan Joule membuktikan bahwa kalor bukan zat, melainkan energi?;BELUM;;
-Pertanyaan;10;Mengapa mesin abadi jenis pertama mustahil?;BELUM;;
-Pertanyaan;11;Kalor dan kerja keduanya adalah energi yang berpindah. Apa yang membedakan keduanya dari sudut gerak molekul?;BELUM;;
-Pertanyaan;12;Jelaskan perbedaan diferensial eksak dan tak eksak dengan contoh dari kehidupan sehari-hari.;BELUM;;
-Pertanyaan;13;Mengapa energi dalam gas ideal hanya bergantung pada suhu, sedangkan energi dalam gas nyata juga bergantung pada volume?;BELUM;;
-Pertanyaan;14;Mengapa adiabat lebih curam daripada isoterm pada diagram *p*–*V*?;BELUM;;
-Pertanyaan;15;Jelaskan mengapa pompa sepeda menjadi panas dan kaleng semprot menjadi dingin.;BELUM;;
-Pertanyaan;16;Mengapa gas yang dimampatkan secara adiabatik menjadi panas, padahal tidak ada kalor yang masuk?;BELUM;;
-Pertanyaan;17;Apa isi asas ekuipartisi, dan mengapa asas itu gagal untuk getaran molekul pada suhu kamar?;BELUM;;
-Pertanyaan;18;Mengapa γ gas monoatomik lebih besar daripada γ gas poliatomik?;BELUM;;
-Pertanyaan;19;Asas ekuipartisi meramalkan $C_{V,\text{m}}$ yang tidak bergantung suhu. Mengapa kapasitas kalor nyata justru naik bertangga dengan suhu (Ga;BELUM;;
-Soal;S1;Manakah fungsi keadaan: entalpi, kerja, energi dalam, kalor, tekanan, massa?;BELUM;;
-Soal;S2;Rem sepeda menjadi panas saat dipakai. Apakah energi masuk ke cakram rem sebagai kerja atau kalor?;BELUM;;
-Soal;S3;Mengapa kita menulis Δ*U* tetapi tidak menulis Δ*q* atau Δ*w*?;BELUM;;
-Soal;S4;Dalam konvensi *Fisika Umum*, gas melakukan kerja 200 J dan menerima kalor 500 J. Berapa *Q*, *W*, *q*, *w*, dan Δ*U*?;BELUM;;
-Soal;S5;Sebutkan tiga contoh fungsi keadaan dan dua besaran yang bergantung pada jalur.;BELUM;;
-Soal;S6;Pendaki naik dari kaki ke puncak gunung lewat jalan landai atau tebing. Besaran apa yang sama untuk kedua jalan, dan apa yang berbeda? Kaitk;BELUM;;
-Soal;S7;Mengapa energi dalam mutlak suatu zat tidak pernah perlu diketahui dalam termodinamika?;BELUM;;
-Soal;S8;Gas memuai dari 2,0 L ke 5,0 L melawan tekanan luar tetap 1,00 atm. Hitung *w*.;BELUM;;
-Soal;S9;Berapa kerja yang dilakukan gas yang memuai ke ruang hampa?;BELUM;;
-Soal;S10;Sebanyak 10,0 g CaCO₃ terurai pada 800 °C dan 1 atm: $\text{CaCO}_3(s) \to \text{CaO}(s) + \text{CO}_2(g)$. Hitung kerja sistem.;BELUM;;
-Soal;S11;Satu mol oktana cair dibakar sempurna pada 25 °C dan tekanan tetap, menghasilkan CO₂(g) dan H₂O(l). Hitung *w*, dan jelaskan tandanya.;BELUM;;
-Soal;S12;Satu mol air cair dielektrolisis menjadi H₂ dan O₂ pada 25 °C dan 1 atm. Berapa kerja ekspansinya?;BELUM;;
-Soal;S13;Gas memuai dari 3,00 L ke 8,00 L melawan tekanan luar tetap 1,50 bar. Hitung *w* dalam joule.;BELUM;;
-Soal;S14;Sebanyak 6,50 g seng bereaksi dengan HCl berlebih pada 25 °C dan 1 atm. Hitung kerja ekspansi oleh H₂ yang terbentuk.;BELUM;;
-Soal;S15;Hitung kerja ketika 1,00 mol air menguap pada 100 °C dan 1 atm, dengan dan tanpa memperhitungkan volume cairan (18,8 cm³ mol⁻¹).;BELUM;;
-Soal;S16;Mengapa reaksi dalam larutan hampir tidak melakukan kerja ekspansi?;BELUM;;
-Soal;S17;Satu mol gas ideal memuai secara isotermal reversibel pada 300 K dari 5,00 L ke 15,0 L. Hitung *w*.;BELUM;;
-Soal;S18;Gas yang sama memuai dari 5,00 L ke 15,0 L melawan tekanan luar tetap yang sama dengan tekanan akhirnya. Hitung *w*.;BELUM;;
-Soal;S19;Satu mol gas ideal pada 298 K dimampatkan dari 20,0 L ke 10,0 L dalam satu tahap dengan tekanan luar sama dengan tekanan akhir. Bandingkan k;BELUM;;
-Soal;S20;Mengapa proses reversibel memerlukan waktu tak terhingga?;BELUM;;
-Soal;S21;@tahap [P] (Python) Hitung kerja ekspansi isotermal 1 mol gas ideal pada 298 K dari 10,0 L ke 20,0 L yang dilakukan dalam *N* tahap sama leb;BELUM;;
-Soal;S22;Hitung kerja untuk memampatkan 1,00 mol gas ideal secara isotermal reversibel pada 300 K dari 1,00 bar ke 10,0 bar.;BELUM;;
-Soal;S23;Mengapa kerja reversibel adalah kerja **paling besar** yang dapat diperoleh dari pemuaian, tetapi kerja **paling kecil** yang diperlukan unt;BELUM;;
-Soal;S24;Pada Gambar 3.3, butir pasir diambil satu per satu. Apa yang terjadi pada kerja bila butirnya dibuat makin kecil dan makin banyak?;BELUM;;
-Soal;S25;Berapa kalor yang diperlukan untuk memanaskan 500 g aluminium ($c_s = 0{,}897$ J K⁻¹ g⁻¹) dari 20 °C ke 80 °C?;BELUM;;
-Soal;S26;Hitung kapasitas kalor molar air cair dari $c_s = 4{,}184$ J K⁻¹ g⁻¹.;BELUM;;
-Soal;S27;Sebanyak 100 g air dan 100 g etanol ($c_s = 2{,}44$ J K⁻¹ g⁻¹) menerima kalor yang sama. Berapa perbandingan kenaikan suhunya?;BELUM;;
-Soal;S28;Kalor listrik 5,00 kJ menaikkan suhu kalorimeter 1,84 K. Reaksi di dalamnya kemudian menaikkan suhu 2,31 K. Berapa kalor yang dilepaskan rea;BELUM;;
-Soal;S29;Sebanyak 200 g air 80 °C dicampur dengan 300 g air 20 °C dalam wadah terisolasi. Berapa suhu akhirnya?;BELUM;;
-Soal;S30;Hitung kalor untuk memanaskan 250 g aluminium dari 20 °C ke 80 °C ($c$ = 0,897 J g⁻¹ K⁻¹).;BELUM;;
-Soal;S31;Sebanyak 100 g air 80 °C dicampur dengan 200 g air 20 °C dalam wadah terisolasi. Berapa suhu akhirnya?;BELUM;;
-Soal;S32;"Logam 50,0 g pada 100,0 °C dimasukkan ke 100,0 g air 20,0 °C; suhu akhir 24,3 °C. Hitung kalor jenis logam itu.";BELUM;;
-Soal;S33;Kapasitas kalor molar air cair 75,3 J K⁻¹ mol⁻¹. Hitung kalor jenisnya, lalu jelaskan mengapa air dipakai sebagai pendingin mesin.;BELUM;;
-Soal;S34;Sistem menerima kalor 250 J dan melakukan kerja 400 J. Berapa Δ*U*?;BELUM;;
-Soal;S35;Gas dimampatkan secara adiabatik dengan kerja 100 J. Berapa Δ*U*?;BELUM;;
-Soal;S36;Berapa Δ*U* sistem terisolasi selama reaksi kimia berlangsung di dalamnya?;BELUM;;
-Soal;S37;Beban 5,0 kg dijatuhkan 50 kali dari ketinggian 1,5 m untuk mengaduk 500 g air dalam bejana terisolasi. Berapa kenaikan suhu air?;BELUM;;
-Soal;S38;Air terjun setinggi 50 m. Bila semua energi potensial air menjadi energi dalam air, berapa kenaikan suhunya di dasar?;BELUM;;
-Soal;S39;Gas dimampatkan dengan kerja 500 J dan sementara itu melepas kalor 180 J. Berapa Δ*U*, dan apakah suhunya naik bila gas ideal?;BELUM;;
-Soal;S40;Baterai 1,50 V mengalirkan arus 2,00 A selama 60,0 s sambil melepas kalor 20 J. Berapa perubahan energi dalam baterai?;BELUM;;
-Soal;S41;Mengapa mesin abadi jenis pertama mustahil?;BELUM;;
-Soal;S42;Sistem menerima kalor 250 J dan melakukan kerja 120 J. Berapa Δ*U*?;BELUM;;
-Soal;S43;Manakah diferensial eksak: *dU*, *dq*, *dw*, *dV*, *dT*?;BELUM;;
-Soal;S44;Periksa apakah $2xy\,dx + x^2\,dy$ diferensial eksak. Bila ya, tentukan fungsinya.;BELUM;;
-Soal;S45;Periksa apakah $y\,dx - x\,dy$ diferensial eksak.;BELUM;;
-Soal;S46;"@jalan [P] Satu mol gas ideal monoatomik dibawa dari (2,00 bar; 10,0 L) ke (1,00 bar; 30,0 L) melalui jalan A (tekanan tetap lalu volume tet";BELUM;;
-Soal;S47;@eksakq [P] Untuk satu mol gas ideal dengan peubah *T* dan *V*, $dw_\text{rev} = -(RT/V)\,dV$ dan $dq_\text{rev} = C_{V,\text{m}}\,dT + (RT/;BELUM;;
-Soal;S48;Untuk satu mol gas ideal, apakah $dq = C_V\,dT + (RT/V)\,dV$ merupakan diferensial eksak? Uji dengan turunan silang.;BELUM;;
-Soal;S49;Tunjukkan bahwa $dU = C_V\,dT$ untuk gas ideal adalah diferensial eksak.;BELUM;;
-Soal;S50;Dari Gambar 3.5, urutkan kerja yang dilakukan gas pada jalur A, B, dan C, lalu jelaskan mengapa Δ*U* sama untuk ketiganya.;BELUM;;
-Soal;S51;Satu mol gas ideal memuai secara isotermal reversibel pada 298 K dari 1,00 bar ke 0,100 bar. Hitung *w*, *q*, dan Δ*U*.;BELUM;;
-Soal;S52;Mengapa Δ*U* = 0 untuk setiap proses isotermal gas ideal?;BELUM;;
-Soal;S53;Tiga mol gas ideal dimampatkan secara isotermal reversibel pada 350 K dari 50,0 L ke 10,0 L. Hitung *w* dan *q*.;BELUM;;
-Soal;S54;Satu mol gas ideal pada 298 K memuai dari 10,0 bar ke 1,00 bar melawan tekanan luar tetap 1,00 bar. Hitung *w* dan bandingkan dengan ekspans;BELUM;;
-Soal;S55;Sebanyak 0,500 mol N₂ memuai secara isotermal reversibel pada 298 K dari 1,00 bar ke 0,200 bar. Hitung *q*.;BELUM;;
-Soal;S56;Gas yang sama memuai dari 1,00 bar ke 0,200 bar melawan tekanan luar tetap 0,200 bar. Hitung *w* dan *q*.;BELUM;;
-Soal;S57;Mengapa pada proses isotermal gas ideal *q* = −*w*?;BELUM;;
-Soal;S58;Helium pada 300 K dimampatkan secara adiabatik reversibel sampai setengah volumenya. Berapa suhu akhirnya?;BELUM;;
-Soal;S59;Nitrogen ($\gamma = 1{,}40$) pada 300 K dan 1,00 bar dimampatkan secara adiabatik reversibel sampai 10,0 bar. Berapa suhu akhirnya?;BELUM;;
-Soal;S60;Pada soal helium di atas, bila tekanan awal 1,00 bar, berapa tekanan akhirnya?;BELUM;;
-Soal;S61;Berapa kerja yang diperlukan untuk memampatkan 2,00 mol N₂ pada soal nitrogen di atas?;BELUM;;
-Soal;S62;Udara lembap ($\gamma = 1{,}40$) pada 298 K naik di lereng gunung dari tekanan 1,00 bar ke 0,80 bar tanpa pertukaran kalor. Berapa penurunan;BELUM;;
-Soal;S63;@adb [P] Mulai dari $TV^{\gamma - 1} = \text{tetap}$ dan $pV = nRT$, turunkan $pV^\gamma = \text{tetap}$ dan $Tp^{(1 - \gamma)/\gamma} = \te;BELUM;;
-Soal;S64;@adbtak [P] Satu mol argon ($C_{V,\text{m}} = \tfrac32R$) pada 300 K dan 10,0 bar memuai secara adiabatik melawan tekanan luar tetap 1,00 ba;BELUM;;
-Soal;S65;Udara (γ = 1,40) pada 300 K dimampatkan secara adiabatik reversibel sampai volumenya setengah. Berapa suhu akhir dan perbandingan tekanannya;BELUM;;
-Soal;S66;Argon pada 1,00 bar dan 300 K dimampatkan secara adiabatik reversibel sampai 10,0 bar. Hitung suhu akhir dan kerja per mol.;BELUM;;
-Soal;S67;Gas diatomik pada 400 K memuai secara adiabatik reversibel sampai volumenya dua kali. Hitung suhu akhirnya.;BELUM;;
-Soal;S68;@adb [P] Satu mol gas ideal diatomik pada 300 K dan 10,0 bar memuai sampai 1,00 bar. Bandingkan suhu akhir dan kerjanya untuk (a) adiabatik ;BELUM;;
-Soal;S69;Ramalkan $C_{V,\text{m}}$ neon dan HCl (tanpa getaran) dengan asas ekuipartisi.;BELUM;;
-Soal;S70;Berapa energi translasi dan rotasi total satu mol N₂ pada 298 K menurut ekuipartisi?;BELUM;;
-Soal;S71;$C_{V,\text{m}}$ CH₄ terukur pada 298 K adalah 27,0 J K⁻¹ mol⁻¹. Bandingkan dengan ramalan ekuipartisi tanpa getaran dan jelaskan selisihnya;BELUM;;
-Soal;S72;@br2 [P] Bilangan gelombang getaran Br₂ adalah 323 cm⁻¹. Hitung $C_{V,\text{m}}$ Br₂ pada 298 K dengan model Contoh 3.14.;BELUM;;
-Soal;S73;Mengapa pada suhu sangat rendah (beberapa puluh kelvin) kapasitas kalor H₂ turun mendekati $\tfrac32R$?;BELUM;;
-Soal;S74;Ramalkan $C_{V,\text{m}}$ CH₄ tanpa getaran dan CO₂ dengan semua getaran aktif menurut ekuipartisi.;BELUM;;
-Soal;S75;Hitung γ untuk gas monoatomik, molekul tak linear tanpa getaran, dan CO₂ dengan semua getaran aktif.;BELUM;;
-Soal;S76;Hitung energi dalam translasi dan rotasi 1 mol N₂ pada 298 K.;BELUM;;
-Soal;S77;Mengapa getaran Cl₂ sudah menyumbang pada suhu kamar, sedangkan getaran H₂ belum?;BELUM;;
-Pembahasan;tahap;;BELUM;;
-Pembahasan;jalan;;BELUM;;
-Pembahasan;eksakq;;BELUM;;
-Pembahasan;adb;;BELUM;;
-Pembahasan;adbtak;;BELUM;;
-Pembahasan;br2;;BELUM;;
-Pembahasan;adb;;BELUM;;
+Pembuka;P;paragraf pembuka, pertanyaan pembuka, dan tujuan belajar bab lama;DIPERBAIKI;Pembuka dan 5.8;Dua foto dan pembuktian lewat besaran terukur. Pompa tetap di Contoh 5.22.
+Subbab;3.1;Energi dalam dan fungsi keadaan;DIPERBAIKI;5.1 dan 5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;energi dalam;DIPERBAIKI;5.1;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;perubahannya;DIPERBAIKI;5.1;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;fungsi keadaan;DIPERBAIKI;5.1;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;kerja;DIPERBAIKI;5.1 dan 5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;kalor;DIPERBAIKI;5.1 dan 5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;berpindah;DIPERBAIKI;5.1 dan 5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;Kerja;DIPERBAIKI;5.1 dan 5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;teratur;DIPERBAIKI;5.1 dan 5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;Kalor;DIPERBAIKI;5.1 dan 5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;acak;DIPERBAIKI;5.1 dan 5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;Konvensi tanda IUPAC.;DIPERBAIKI;5.1 dan 5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;masuk;DIPERBAIKI;5.1 dan 5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;keluar;DIPERBAIKI;5.1 dan 5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;Dua konvensi tanda.;DIPERBAIKI;5.1 dan 5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;oleh;DIPERBAIKI;5.1 dan 5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;pada;DIPERBAIKI;5.1 dan 5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;proses;DIPERBAIKI;5.1 dan 5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Gagasan;3.1;sekarang;DIPERBAIKI;5.1 dan 5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Persamaan;3.1;di subbab 3.1;DIPERBAIKI;Persamaan (5.1);Nomor mengikuti penurunan baru. Batas dan satuan dibahas di dekat hubungan.
+Contoh;3.1;Fungsi keadaan atau bukan?;DIPERBAIKI;Contoh 5.2;Contoh ditulis ulang dengan penalaran, satuan dan pemeriksaan hasil.
+Kuis cepat;3.1;Tangan yang digosok-gosokkan menjadi hangat. Apakah energi masuk ke tangan sebagai kerja atau sebagai kalor?;DIPERBAIKI;Soal 26;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Kotak inti;3.1;**Konvensi tanda IUPAC.** *w* dan *q* positif bila energi **masuk** ke sistem, dan negatif bila energi **keluar** dari sistem.;DIPERBAIKI;5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Kotak awas;3.1;**Dua konvensi tanda.** Buku fisika dan teknik, termasuk *Fisika Umum*, sering menulis hukum pertama sebagai $\Delta U = Q - W$, dengan *W* ;DIPERBAIKI;5.3;Pisahkan kondisi gas, batas, dan arah perpindahan.
+Subbab;3.2;Kerja ekspansi;DIPERBAIKI;5.2–5.4;Gunakan beban total serta gerak piston dari diam ke diam.
+Gagasan;3.2;kerja ekspansi;DIPERBAIKI;5.2–5.4;Gunakan beban total serta gerak piston dari diam ke diam.
+Gagasan;3.2;keluar;DIPERBAIKI;5.2–5.4;Gunakan beban total serta gerak piston dari diam ke diam.
+Gagasan;3.2;luar;DIPERBAIKI;5.2–5.4;Gunakan beban total serta gerak piston dari diam ke diam.
+Gagasan;3.2;Ekspansi bebas.;DIPERBAIKI;5.2–5.4;Gunakan beban total serta gerak piston dari diam ke diam.
+Gagasan;3.2;Ekspansi terhadap tekanan luar tetap.;DIPERBAIKI;5.2–5.4;Gunakan beban total serta gerak piston dari diam ke diam.
+Persamaan;3.2;di subbab 3.2;DIPERBAIKI;Persamaan (5.5);Nomor mengikuti penurunan baru. Batas dan satuan dibahas di dekat hubungan.
+Persamaan;3.3;di subbab 3.2;DIPERBAIKI;Persamaan (5.3);Nomor mengikuti penurunan baru. Batas dan satuan dibahas di dekat hubungan.
+Contoh;3.2;Kerja reaksi yang menghasilkan gas;DIPERBAIKI;Contoh 5.6;Contoh ditulis ulang dengan penalaran, satuan dan pemeriksaan hasil.
+Kuis cepat;3.2;Bila reaksi pada Contoh 3.2 dilakukan di dalam bejana tertutup yang kaku, berapa kerjanya?;DIPERBAIKI;Kotak 5.3 dan soal 15;Gunakan beban total serta gerak piston dari diam ke diam.
+Gambar;3.1;Kerja ekspansi. Gas mendorong piston seluas *A* sejauh Δ*h* melawan tekanan luar, sehingga volumenya bertambah Δ*V* = *A*Δ*h*. Energi yang d;DIPERBAIKI;Gambar 5.3;Gambar digambar ulang dengan keterangan dan skala yang menyertai uraian.
+Subbab;3.3;Proses reversibel dan tak reversibel;DIPERBAIKI;5.4 dan 5.8;Syarat bak, gesekan dan batas reversibel dibuat eksplisit.
+Gagasan;3.3;proses reversibel;DIPERBAIKI;5.4 dan 5.8;Syarat bak, gesekan dan batas reversibel dibuat eksplisit.
+Gagasan;3.3;satu butir demi satu butir;DIPERBAIKI;5.4 dan 5.8;Syarat bak, gesekan dan batas reversibel dibuat eksplisit.
+Gagasan;3.3;Proses reversibel memberikan kerja maksimum.;DIPERBAIKI;5.4 dan 5.8;Syarat bak, gesekan dan batas reversibel dibuat eksplisit.
+Gagasan;3.3;patokan;DIPERBAIKI;5.4 dan 5.8;Syarat bak, gesekan dan batas reversibel dibuat eksplisit.
+Persamaan;3.4;di subbab 3.3;DIPERBAIKI;Persamaan (5.6);Nomor mengikuti penurunan baru. Batas dan satuan dibahas di dekat hubungan.
+Contoh;3.3;Tiga cara memuai;DIPERBAIKI;Contoh 5.19;Contoh ditulis ulang dengan penalaran, satuan dan pemeriksaan hasil.
+Kuis cepat;3.3;Bila gas yang sama **dimampatkan** dari 20 L ke 10 L pada 298 K, apakah kerja yang diperlukan paling sedikit pada proses reversibel atau pad;DIPERBAIKI;Otak-atik 5.4 dan soal 29;Syarat bak, gesekan dan batas reversibel dibuat eksplisit.
+Gambar;3.2;Kerja ekspansi isotermal 1 mol gas ideal pada 298 K dari 10 L ke 20 L, digambarkan sebagai luas di bawah tekanan luar. Garis gelap adalah te;DIPERBAIKI;Gambar 5.5–5.6;Gambar digambar ulang dengan keterangan dan skala yang menyertai uraian.
+Gambar;3.3;Ekspansi yang mendekati reversibel. Butir-butir pasir yang menahan piston diambil satu per satu, sehingga tekanan luar setiap saat hanya sed;DIPERBAIKI;Gambar 5.6;Gambar digambar ulang dengan keterangan dan skala yang menyertai uraian.
+Kotak inti;3.3;**Proses reversibel memberikan kerja maksimum.** Pada ekspansi, gas tidak pernah dapat mendorong lebih kuat daripada tekanannya sendiri. Kar;DIPERBAIKI;5.4;Syarat bak, gesekan dan batas reversibel dibuat eksplisit.
+Subbab;3.4;Kalor dan kapasitas kalor;DIPERBAIKI;5.5–5.6;Pisahkan kerja listrik dari kalor. Nyatakan syarat penggunaan C.
+Gagasan;3.4;diatermik;DIPERBAIKI;5.5–5.6;Pisahkan kerja listrik dari kalor. Nyatakan syarat penggunaan C.
+Gagasan;3.4;adiabatik;DIPERBAIKI;5.5–5.6;Pisahkan kerja listrik dari kalor. Nyatakan syarat penggunaan C.
+Gagasan;3.4;proses adiabatik;DIPERBAIKI;5.5–5.6;Pisahkan kerja listrik dari kalor. Nyatakan syarat penggunaan C.
+Gagasan;3.4;kapasitas kalor;DIPERBAIKI;5.5–5.6;Pisahkan kerja listrik dari kalor. Nyatakan syarat penggunaan C.
+Gagasan;3.4;kapasitas kalor spesifik;DIPERBAIKI;5.5–5.6;Pisahkan kerja listrik dari kalor. Nyatakan syarat penggunaan C.
+Gagasan;3.4;kapasitas kalor molar;DIPERBAIKI;5.5–5.6;Pisahkan kerja listrik dari kalor. Nyatakan syarat penggunaan C.
+Gagasan;3.4;kondisi;DIPERBAIKI;5.5–5.6;Pisahkan kerja listrik dari kalor. Nyatakan syarat penggunaan C.
+Gagasan;3.4;kalorimeter;DIPERBAIKI;5.5–5.6;Pisahkan kerja listrik dari kalor. Nyatakan syarat penggunaan C.
+Persamaan;3.5;di subbab 3.4;DIPERBAIKI;Persamaan (5.7);Nomor mengikuti penurunan baru. Batas dan satuan dibahas di dekat hubungan.
+Persamaan;3.6;di subbab 3.4;DIPERBAIKI;Persamaan (5.9);Nomor mengikuti penurunan baru. Batas dan satuan dibahas di dekat hubungan.
+Contoh;3.4;Kalibrasi kalorimeter;DIPERBAIKI;Contoh 5.13;Contoh ditulis ulang dengan penalaran, satuan dan pemeriksaan hasil.
+Contoh;3.5;Merebus air untuk teh;DIPERBAIKI;Contoh 5.11;Contoh ditulis ulang dengan penalaran, satuan dan pemeriksaan hasil.
+Kuis cepat;3.4;Dua gelas berisi 100 g air dan 100 g etanol ($c_s = 2{,}44$ J K⁻¹ g⁻¹) menerima kalor yang sama. Mana yang suhunya naik lebih banyak, dan be;DIPERBAIKI;Kuis 5.5;Pisahkan kerja listrik dari kalor. Nyatakan syarat penggunaan C.
+Subbab;3.5;Hukum pertama termodinamika;DIPERBAIKI;5.3 dan 5.6;Gabungkan kerja nonvolume dan perubahan energi makroskopis.
+Gagasan;3.5;Hukum pertama termodinamika.;DIPERBAIKI;5.3 dan 5.6;Gabungkan kerja nonvolume dan perubahan energi makroskopis.
+Gagasan;3.5;oleh;DIPERBAIKI;5.3 dan 5.6;Gabungkan kerja nonvolume dan perubahan energi makroskopis.
+Gagasan;3.5;pada;DIPERBAIKI;5.3 dan 5.6;Gabungkan kerja nonvolume dan perubahan energi makroskopis.
+Gagasan;3.5;mesin abadi jenis pertama;DIPERBAIKI;5.6 dan soal 54;Gabungkan kerja nonvolume dan perubahan energi makroskopis.
+Persamaan;3.7;di subbab 3.5;DIPERBAIKI;Persamaan (5.10);Nomor mengikuti penurunan baru. Batas dan satuan dibahas di dekat hubungan.
+Contoh;3.6;Membaca hukum pertama;DIPERBAIKI;Contoh 5.5;Contoh ditulis ulang dengan penalaran, satuan dan pemeriksaan hasil.
+Contoh;3.7;Percobaan Joule dalam angka;DIPERBAIKI;Contoh 5.14;Contoh ditulis ulang dengan penalaran, satuan dan pemeriksaan hasil.
+Kuis cepat;3.5;"Sebuah reaksi di dalam bom kalorimeter (volume tetap, terisolasi dari laboratorium) melepaskan energi. Berapa Δ*U* sistem gabungan ""reaksi +";DIPERBAIKI;Kuis 5.6;Gabungkan kerja nonvolume dan perubahan energi makroskopis.
+Gambar;3.4;"Konvensi tanda IUPAC. Kalor yang diterima sistem dan kerja yang dilakukan lingkungan **pada** sistem (pemampatan) bertanda positif; kalor ya";DIPERBAIKI;Gambar 5.4;Gambar digambar ulang dengan keterangan dan skala yang menyertai uraian.
+Kotak inti;3.5;$$;DIPERBAIKI;5.6;Gabungkan kerja nonvolume dan perubahan energi makroskopis.
+Kotak awas;3.5;"**Tanda *q* dan *w* dalam soal cerita.** Soal jarang menuliskan tanda; ia memakai kata kerja. Terjemahkan dalam dua langkah. Pertama, tetapk";DIPERBAIKI;5.3 dan 5.5;Gabungkan kerja nonvolume dan perubahan energi makroskopis.
+Subbab;3.6;Diferensial eksak dan tak eksak;DIPERBAIKI;5.7;Tiga lintasan, satu siklus dan uji silang dibangun dari pengamatan.
+Gagasan;3.6;diferensial eksak;DIPERBAIKI;5.7;Tiga lintasan, satu siklus dan uji silang dibangun dari pengamatan.
+Gagasan;3.6;diferensial tak eksak;DIPERBAIKI;5.7;Tiga lintasan, satu siklus dan uji silang dibangun dari pengamatan.
+Gagasan;3.6;Matematika: diferensial total dan uji eksak.;DIPERBAIKI;5.7;Tiga lintasan, satu siklus dan uji silang dibangun dari pengamatan.
+Persamaan;3.8;di subbab 3.6;DIPERBAIKI;Persamaan (5.13) dan uraian dU di 5.7;Nomor mengikuti penurunan baru. Batas dan satuan dibahas di dekat hubungan.
+Contoh;3.8;Dua jalan, satu Δ*U;DIPERBAIKI;Contoh 5.17;Contoh ditulis ulang dengan penalaran, satuan dan pemeriksaan hasil.
+Kuis cepat;3.6;Gas dibawa melalui suatu siklus dan kembali ke keadaan awalnya. Berapa Δ*U* untuk siklus itu? Apakah *q* dan *w* juga harus nol?;DIPERBAIKI;Kuis 5.7;Tiga lintasan, satu siklus dan uji silang dibangun dari pengamatan.
+Gambar;3.5;Tiga jalur dari keadaan 1 ke keadaan 2 untuk satu mol gas ideal (keduanya pada 300 K). Kerja gas sama dengan luas di bawah jalur (arsiran un;DIPERBAIKI;Gambar 5.11;Gambar digambar ulang dengan keterangan dan skala yang menyertai uraian.
+Subbab;3.7;Proses isotermal gas ideal;DIPERBAIKI;5.4 dan 5.8;Bedakan suhu ujung dan suhu sepanjang lintasan.
+Gagasan;3.7;energi dalam gas ideal hanya bergantung pada suhu;DIPERBAIKI;5.4 dan 5.8;Bedakan suhu ujung dan suhu sepanjang lintasan.
+Gagasan;3.7;isotermal;DIPERBAIKI;5.4 dan 5.8;Bedakan suhu ujung dan suhu sepanjang lintasan.
+Gagasan;3.7;memberikan;DIPERBAIKI;5.4 dan 5.8;Bedakan suhu ujung dan suhu sepanjang lintasan.
+Gagasan;3.7;memerlukan;DIPERBAIKI;5.4 dan 5.8;Bedakan suhu ujung dan suhu sepanjang lintasan.
+Gagasan;3.7;paling sedikit;DIPERBAIKI;5.4 dan 5.8;Bedakan suhu ujung dan suhu sepanjang lintasan.
+Gagasan;3.7;paling banyak;DIPERBAIKI;5.4 dan 5.8;Bedakan suhu ujung dan suhu sepanjang lintasan.
+Persamaan;3.9;di subbab 3.7;DIPERBAIKI;Persamaan (5.10) dan Contoh 5.19;Nomor mengikuti penurunan baru. Batas dan satuan dibahas di dekat hubungan.
+Persamaan;3.10;di subbab 3.7;DIPERBAIKI;Persamaan (5.6), (5.15);Nomor mengikuti penurunan baru. Batas dan satuan dibahas di dekat hubungan.
+Contoh;3.9;Memampatkan nitrogen pada suhu tetap;DIPERBAIKI;Contoh 5.20;Contoh ditulis ulang dengan penalaran, satuan dan pemeriksaan hasil.
+Contoh;3.10;Memampatkan dalam satu, dua, dan tak terhingga tahap;DIPERBAIKI;Contoh 5.21;Contoh ditulis ulang dengan penalaran, satuan dan pemeriksaan hasil.
+Kuis cepat;3.7;Pada proses isotermal reversibel gas ideal, kalor masuk tetapi suhu tidak naik. Ke mana perginya kalor itu?;DIPERBAIKI;Contoh 5.19 dan soal 71;Bedakan suhu ujung dan suhu sepanjang lintasan.
+Subbab;3.8;Proses adiabatik gas ideal;DIPERBAIKI;5.8;Bandingkan dua cara mengatur beban dan periksa syarat adiabat.
+Gagasan;3.8;adiabatik;DIPERBAIKI;5.8;Bandingkan dua cara mengatur beban dan periksa syarat adiabat.
+Gagasan;3.8;reversibel;DIPERBAIKI;5.8;Bandingkan dua cara mengatur beban dan periksa syarat adiabat.
+Gagasan;3.8;perbandingan kapasitas kalor;DIPERBAIKI;5.8;Bandingkan dua cara mengatur beban dan periksa syarat adiabat.
+Gagasan;3.8;Adiabat reversibel gas ideal.;DIPERBAIKI;5.8;Bandingkan dua cara mengatur beban dan periksa syarat adiabat.
+Gagasan;3.8;Mengapa puncak gunung dingin.;DIPERBAIKI;5.8;Bandingkan dua cara mengatur beban dan periksa syarat adiabat.
+Persamaan;3.11;di subbab 3.8;DIPERBAIKI;Persamaan (5.10)–(5.11) dan 5.8;Nomor mengikuti penurunan baru. Batas dan satuan dibahas di dekat hubungan.
+Persamaan;3.12;di subbab 3.8;DIPERBAIKI;Persamaan (5.16)–(5.17);Nomor mengikuti penurunan baru. Batas dan satuan dibahas di dekat hubungan.
+Contoh;3.11;Pompa sepeda;DIPERBAIKI;Contoh 5.22;Contoh ditulis ulang dengan penalaran, satuan dan pemeriksaan hasil.
+Contoh;3.12;Mesin diesel menyalakan bahan bakar tanpa busi;DIPERBAIKI;Contoh 5.23;Contoh ditulis ulang dengan penalaran, satuan dan pemeriksaan hasil.
+Contoh;3.13;Argon yang mendingin;DIPERBAIKI;Contoh 5.24;Contoh ditulis ulang dengan penalaran, satuan dan pemeriksaan hasil.
+Kuis cepat;3.8;Angin gending yang turun dari Pegunungan Tengger ke Probolinggo terasa panas dan kering. Pakai gagasan kotak di atas untuk menjelaskan menga;DIPERBAIKI;Terapan 5.8 dan soal 76;Bandingkan dua cara mengatur beban dan periksa syarat adiabat.
+Gambar;3.6;"Isoterm dan adiabat reversibel gas ideal yang berawal dari keadaan yang sama. Adiabat lebih curam karena suhu gas turun selama ekspansi; mak";DIPERBAIKI;Gambar 5.13;Gambar digambar ulang dengan keterangan dan skala yang menyertai uraian.
+Kotak inti;3.8;$$;DIPERBAIKI;5.8;Bandingkan dua cara mengatur beban dan periksa syarat adiabat.
+Kotak terapan;3.8;**Mengapa puncak gunung dingin.** Udara yang naik ke lereng gunung masuk ke daerah bertekanan lebih rendah. Ia memuai hampir tanpa pertukara;DIPERBAIKI;5.8;Bandingkan dua cara mengatur beban dan periksa syarat adiabat.
+Subbab;3.9;Energi dalam dari sudut molekul: ekuipartisi;DIPERBAIKI;5.9;Pisahkan nilai klasik dari ramalan getaran serta acuan NIST.
+Subjudul;3.9;Menuju bab berikutnya;DIPERBAIKI;Menuju bab berikutnya;Pengantar 6.1 dari perbandingan kapsul dan piston.
+Gagasan;3.9;asas ekuipartisi energi;DIPERBAIKI;5.9;Pisahkan nilai klasik dari ramalan getaran serta acuan NIST.
+Gagasan;3.9;Gas monoatomik;DIPERBAIKI;5.9;Pisahkan nilai klasik dari ramalan getaran serta acuan NIST.
+Gagasan;3.9;Molekul linear;DIPERBAIKI;5.9;Pisahkan nilai klasik dari ramalan getaran serta acuan NIST.
+Gagasan;3.9;Molekul tak linear;DIPERBAIKI;5.9;Pisahkan nilai klasik dari ramalan getaran serta acuan NIST.
+Gagasan;3.9;Getaran;DIPERBAIKI;5.9;Pisahkan nilai klasik dari ramalan getaran serta acuan NIST.
+Gagasan;3.9;asalkan getaran diabaikan;DIPERBAIKI;5.9;Pisahkan nilai klasik dari ramalan getaran serta acuan NIST.
+Gagasan;3.9;entalpi;DIPERBAIKI;Menuju bab berikutnya;Pengantar 6.1 dari perbandingan kapsul dan piston.
+Contoh;3.14;Getaran klorin yang setengah bangun;DIPERBAIKI;Contoh 5.26;Contoh ditulis ulang dengan penalaran, satuan dan pemeriksaan hasil.
+Contoh;3.15;Menghitung γ dari ekuipartisi;DIPERBAIKI;Contoh 5.25;Contoh ditulis ulang dengan penalaran, satuan dan pemeriksaan hasil.
+Kuis cepat;3.9;Mengapa kapasitas kalor molar gas monoatomik tidak bergantung pada suhu, sedangkan kapasitas kalor Cl₂ bertambah bila suhu dinaikkan?;DIPERBAIKI;5.9 dan pertanyaan 19, 21;Pisahkan nilai klasik dari ramalan getaran serta acuan NIST.
+Gambar;3.7;"Kapasitas kalor molar hidrogen terhadap suhu (skematis). Pada suhu sangat rendah hanya translasi yang aktif ($\tfrac32 R$). Rotasi ""bangun"" ";DIPERBAIKI;Gambar 5.15;Kurva kuantitatif satu mode mengganti skema H₂ tanpa data. Batas rotasi H₂ tetap di akhir 5.9 dan soal 87.
+Tabel;3.9;| Gas | Terukur pada 298 K (J K⁻¹ mol⁻¹) | Ekuipartisi tanpa getaran |;DIPERBAIKI;Tabel 5.1 dan Contoh 5.25;Ganti daftar tanpa sumber dengan empat pembanding terlacak dan ramalan atom, linear, tak linear.
+Pertanyaan;1;Mengapa nilai mutlak energi dalam tidak dapat (dan tidak perlu) diketahui?;DIPERBAIKI;Pertanyaan 1;Alasan tersedia setelah tabel jawaban.
+Pertanyaan;2;Bedakan kerja dan kalor dari sudut gerak molekul.;DIPERBAIKI;Pertanyaan 3;Alasan tersedia setelah tabel jawaban.
+Pertanyaan;3;Mengapa kerja ekspansi dihitung dengan tekanan luar, bukan tekanan gas?;DIPERBAIKI;Pertanyaan 4;Alasan tersedia setelah tabel jawaban.
+Pertanyaan;4;Mengapa reaksi yang menghasilkan gas melakukan kerja walaupun tidak ada piston?;DIPERBAIKI;Pertanyaan 5;Alasan tersedia setelah tabel jawaban.
+Pertanyaan;5;Jelaskan dengan diagram *p*–*V* mengapa kerja ekspansi bertahap selalu lebih kecil daripada kerja ekspansi reversibel.;DIPERBAIKI;Pertanyaan 8;Alasan tersedia setelah tabel jawaban.
+Pertanyaan;6;"Apa arti ""reversibel"" dalam termodinamika, dan mengapa tidak ada proses nyata yang benar-benar reversibel?";DIPERBAIKI;Pertanyaan 9;Alasan tersedia setelah tabel jawaban.
+Pertanyaan;7;Mengapa $C_p$ selalu lebih besar daripada $C_V$?;DIGABUNG;Pertanyaan 11;Dua pertanyaan setara. Syarat gas ideal dan batas penerapan untuk cairan ditambahkan.
+Pertanyaan;8;Mengapa kapasitas kalor pada tekanan tetap selalu lebih besar daripada pada volume tetap, padahal zatnya sama?;DIGABUNG;Pertanyaan 11;Dua pertanyaan setara. Syarat gas ideal dan batas penerapan untuk cairan ditambahkan.
+Pertanyaan;9;Bagaimana percobaan Joule membuktikan bahwa kalor bukan zat, melainkan energi?;DIPERBAIKI;Pertanyaan 12;Alasan tersedia setelah tabel jawaban.
+Pertanyaan;10;Mengapa mesin abadi jenis pertama mustahil?;DIPERBAIKI;Pertanyaan 13;Alasan tersedia setelah tabel jawaban.
+Pertanyaan;11;Kalor dan kerja keduanya adalah energi yang berpindah. Apa yang membedakan keduanya dari sudut gerak molekul?;DIPERBAIKI;Pertanyaan 7;Alasan tersedia setelah tabel jawaban.
+Pertanyaan;12;Jelaskan perbedaan diferensial eksak dan tak eksak dengan contoh dari kehidupan sehari-hari.;DIPERBAIKI;Pertanyaan 14;Alasan tersedia setelah tabel jawaban.
+Pertanyaan;13;Mengapa energi dalam gas ideal hanya bergantung pada suhu, sedangkan energi dalam gas nyata juga bergantung pada volume?;DIPERBAIKI;Pertanyaan 2;Alasan tersedia setelah tabel jawaban.
+Pertanyaan;14;Mengapa adiabat lebih curam daripada isoterm pada diagram *p*–*V*?;DIPERBAIKI;Pertanyaan 16;Alasan tersedia setelah tabel jawaban.
+Pertanyaan;15;Jelaskan mengapa pompa sepeda menjadi panas dan kaleng semprot menjadi dingin.;DIPERBAIKI;Pertanyaan 17;Alasan tersedia setelah tabel jawaban.
+Pertanyaan;16;Mengapa gas yang dimampatkan secara adiabatik menjadi panas, padahal tidak ada kalor yang masuk?;DIPERBAIKI;Pertanyaan 18;Alasan tersedia setelah tabel jawaban.
+Pertanyaan;17;Apa isi asas ekuipartisi, dan mengapa asas itu gagal untuk getaran molekul pada suhu kamar?;DIPERBAIKI;Pertanyaan 19;Alasan tersedia setelah tabel jawaban.
+Pertanyaan;18;Mengapa γ gas monoatomik lebih besar daripada γ gas poliatomik?;DIPERBAIKI;Pertanyaan 20;Alasan tersedia setelah tabel jawaban.
+Pertanyaan;19;Asas ekuipartisi meramalkan $C_{V,\text{m}}$ yang tidak bergantung suhu. Mengapa kapasitas kalor nyata justru naik bertangga dengan suhu (Ga;DIPERBAIKI;Pertanyaan 21;Alasan tersedia setelah tabel jawaban.
+Soal;S1;Manakah fungsi keadaan: entalpi, kerja, energi dalam, kalor, tekanan, massa?;DIPERBAIKI;Soal 1;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S2;Rem sepeda menjadi panas saat dipakai. Apakah energi masuk ke cakram rem sebagai kerja atau kalor?;DIPERBAIKI;Soal 17;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S3;Mengapa kita menulis Δ*U* tetapi tidak menulis Δ*q* atau Δ*w*?;DIPERBAIKI;Soal 2;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S4;Dalam konvensi *Fisika Umum*, gas melakukan kerja 200 J dan menerima kalor 500 J. Berapa *Q*, *W*, *q*, *w*, dan Δ*U*?;DIPERBAIKI;Soal 18;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S5;Sebutkan tiga contoh fungsi keadaan dan dua besaran yang bergantung pada jalur.;DIPERBAIKI;Soal 3;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S6;Pendaki naik dari kaki ke puncak gunung lewat jalan landai atau tebing. Besaran apa yang sama untuk kedua jalan, dan apa yang berbeda? Kaitk;DIPERBAIKI;Soal 4;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S7;Mengapa energi dalam mutlak suatu zat tidak pernah perlu diketahui dalam termodinamika?;DIPERBAIKI;Soal 5;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S8;Gas memuai dari 2,0 L ke 5,0 L melawan tekanan luar tetap 1,00 atm. Hitung *w*.;DIPERBAIKI;Soal 9;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S9;Berapa kerja yang dilakukan gas yang memuai ke ruang hampa?;DIPERBAIKI;Soal 10;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S10;Sebanyak 10,0 g CaCO₃ terurai pada 800 °C dan 1 atm: $\text{CaCO}_3(s) \to \text{CaO}(s) + \text{CO}_2(g)$. Hitung kerja sistem.;DIPERBAIKI;Soal 19;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S11;Satu mol oktana cair dibakar sempurna pada 25 °C dan tekanan tetap, menghasilkan CO₂(g) dan H₂O(l). Hitung *w*, dan jelaskan tandanya.;DIPERBAIKI;Soal 20;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S12;Satu mol air cair dielektrolisis menjadi H₂ dan O₂ pada 25 °C dan 1 atm. Berapa kerja ekspansinya?;DIPERBAIKI;Soal 21;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S13;Gas memuai dari 3,00 L ke 8,00 L melawan tekanan luar tetap 1,50 bar. Hitung *w* dalam joule.;DIPERBAIKI;Soal 11;Variasi mengubah syarat, cara verifikasi, atau besaran yang ditanyakan untuk membedakan latihan sejenis.
+Soal;S14;Sebanyak 6,50 g seng bereaksi dengan HCl berlebih pada 25 °C dan 1 atm. Hitung kerja ekspansi oleh H₂ yang terbentuk.;DIPERBAIKI;Soal 22;Variasi mengubah syarat, cara verifikasi, atau besaran yang ditanyakan untuk membedakan latihan sejenis.
+Soal;S15;Hitung kerja ketika 1,00 mol air menguap pada 100 °C dan 1 atm, dengan dan tanpa memperhitungkan volume cairan (18,8 cm³ mol⁻¹).;DIPERBAIKI;Soal 23;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S16;Mengapa reaksi dalam larutan hampir tidak melakukan kerja ekspansi?;DIPERBAIKI;Soal 12;Variasi mengubah syarat, cara verifikasi, atau besaran yang ditanyakan untuk membedakan latihan sejenis.
+Soal;S17;Satu mol gas ideal memuai secara isotermal reversibel pada 300 K dari 5,00 L ke 15,0 L. Hitung *w*.;DIPERBAIKI;Soal 27;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S18;Gas yang sama memuai dari 5,00 L ke 15,0 L melawan tekanan luar tetap yang sama dengan tekanan akhirnya. Hitung *w*.;DIPERBAIKI;Soal 28;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S19;Satu mol gas ideal pada 298 K dimampatkan dari 20,0 L ke 10,0 L dalam satu tahap dengan tekanan luar sama dengan tekanan akhir. Bandingkan k;DIPERBAIKI;Soal 29;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S20;Mengapa proses reversibel memerlukan waktu tak terhingga?;DIPERBAIKI;Soal 30;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S21;@tahap [P] (Python) Hitung kerja ekspansi isotermal 1 mol gas ideal pada 298 K dari 10,0 L ke 20,0 L yang dilakukan dalam *N* tahap sama leb;DIPERBAIKI;Soal 31;Hitung ulang dengan R 8,314 dan suhu tepat seperti tertulis dalam soal.
+Soal;S22;Hitung kerja untuk memampatkan 1,00 mol gas ideal secara isotermal reversibel pada 300 K dari 1,00 bar ke 10,0 bar.;DIPERBAIKI;Soal 32;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S23;Mengapa kerja reversibel adalah kerja **paling besar** yang dapat diperoleh dari pemuaian, tetapi kerja **paling kecil** yang diperlukan unt;DIPERBAIKI;Soal 33;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S24;Pada Gambar 3.3, butir pasir diambil satu per satu. Apa yang terjadi pada kerja bila butirnya dibuat makin kecil dan makin banyak?;DIPERBAIKI;Soal 34;Variasi mengubah syarat, cara verifikasi, atau besaran yang ditanyakan untuk membedakan latihan sejenis.
+Soal;S25;Berapa kalor yang diperlukan untuk memanaskan 500 g aluminium ($c_s = 0{,}897$ J K⁻¹ g⁻¹) dari 20 °C ke 80 °C?;DIPERBAIKI;Soal 37;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S26;Hitung kapasitas kalor molar air cair dari $c_s = 4{,}184$ J K⁻¹ g⁻¹.;DIPERBAIKI;Soal 38;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S27;Sebanyak 100 g air dan 100 g etanol ($c_s = 2{,}44$ J K⁻¹ g⁻¹) menerima kalor yang sama. Berapa perbandingan kenaikan suhunya?;DIPERBAIKI;Soal 39;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S28;Kalor listrik 5,00 kJ menaikkan suhu kalorimeter 1,84 K. Reaksi di dalamnya kemudian menaikkan suhu 2,31 K. Berapa kalor yang dilepaskan rea;DIPERBAIKI;Soal 40;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S29;Sebanyak 200 g air 80 °C dicampur dengan 300 g air 20 °C dalam wadah terisolasi. Berapa suhu akhirnya?;DIPERBAIKI;Soal 41;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S30;Hitung kalor untuk memanaskan 250 g aluminium dari 20 °C ke 80 °C ($c$ = 0,897 J g⁻¹ K⁻¹).;DIPERBAIKI;Soal 42;Variasi mengubah syarat, cara verifikasi, atau besaran yang ditanyakan untuk membedakan latihan sejenis.
+Soal;S31;Sebanyak 100 g air 80 °C dicampur dengan 200 g air 20 °C dalam wadah terisolasi. Berapa suhu akhirnya?;DIPERBAIKI;Soal 43;Variasi mengubah syarat, cara verifikasi, atau besaran yang ditanyakan untuk membedakan latihan sejenis.
+Soal;S32;"Logam 50,0 g pada 100,0 °C dimasukkan ke 100,0 g air 20,0 °C; suhu akhir 24,3 °C. Hitung kalor jenis logam itu.";DIPERBAIKI;Soal 44;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S33;Kapasitas kalor molar air cair 75,3 J K⁻¹ mol⁻¹. Hitung kalor jenisnya, lalu jelaskan mengapa air dipakai sebagai pendingin mesin.;DIPERBAIKI;Soal 45;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S34;Sistem menerima kalor 250 J dan melakukan kerja 400 J. Berapa Δ*U*?;DIPERBAIKI;Soal 47;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S35;Gas dimampatkan secara adiabatik dengan kerja 100 J. Berapa Δ*U*?;DIPERBAIKI;Soal 48;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S36;Berapa Δ*U* sistem terisolasi selama reaksi kimia berlangsung di dalamnya?;DIPERBAIKI;Soal 49;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S37;Beban 5,0 kg dijatuhkan 50 kali dari ketinggian 1,5 m untuk mengaduk 500 g air dalam bejana terisolasi. Berapa kenaikan suhu air?;DIPERBAIKI;Soal 50;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S38;Air terjun setinggi 50 m. Bila semua energi potensial air menjadi energi dalam air, berapa kenaikan suhunya di dasar?;DIPERBAIKI;Soal 51;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S39;Gas dimampatkan dengan kerja 500 J dan sementara itu melepas kalor 180 J. Berapa Δ*U*, dan apakah suhunya naik bila gas ideal?;DIPERBAIKI;Soal 52;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S40;Baterai 1,50 V mengalirkan arus 2,00 A selama 60,0 s sambil melepas kalor 20 J. Berapa perubahan energi dalam baterai?;DIPERBAIKI;Soal 53;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S41;Mengapa mesin abadi jenis pertama mustahil?;DIPERBAIKI;Soal 54;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S42;Sistem menerima kalor 250 J dan melakukan kerja 120 J. Berapa Δ*U*?;DIPERBAIKI;Soal 55;Variasi mengubah syarat, cara verifikasi, atau besaran yang ditanyakan untuk membedakan latihan sejenis.
+Soal;S43;Manakah diferensial eksak: *dU*, *dq*, *dw*, *dV*, *dT*?;DIPERBAIKI;Soal 57;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S44;Periksa apakah $2xy\,dx + x^2\,dy$ diferensial eksak. Bila ya, tentukan fungsinya.;DIPERBAIKI;Soal 58;Variasi mengubah syarat, cara verifikasi, atau besaran yang ditanyakan untuk membedakan latihan sejenis.
+Soal;S45;Periksa apakah $y\,dx - x\,dy$ diferensial eksak.;DIPERBAIKI;Soal 59;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S46;"@jalan [P] Satu mol gas ideal monoatomik dibawa dari (2,00 bar; 10,0 L) ke (1,00 bar; 30,0 L) melalui jalan A (tekanan tetap lalu volume tet";DIPERBAIKI;Soal 60;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S47;@eksakq [P] Untuk satu mol gas ideal dengan peubah *T* dan *V*, $dw_\text{rev} = -(RT/V)\,dV$ dan $dq_\text{rev} = C_{V,\text{m}}\,dT + (RT/;DIPERBAIKI;Soal 61;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S48;Untuk satu mol gas ideal, apakah $dq = C_V\,dT + (RT/V)\,dV$ merupakan diferensial eksak? Uji dengan turunan silang.;DIPERBAIKI;Soal 62;Variasi mengubah syarat, cara verifikasi, atau besaran yang ditanyakan untuk membedakan latihan sejenis.
+Soal;S49;Tunjukkan bahwa $dU = C_V\,dT$ untuk gas ideal adalah diferensial eksak.;DIPERBAIKI;Soal 63;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S50;Dari Gambar 3.5, urutkan kerja yang dilakukan gas pada jalur A, B, dan C, lalu jelaskan mengapa Δ*U* sama untuk ketiganya.;DIPERBAIKI;Soal 64;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S51;Satu mol gas ideal memuai secara isotermal reversibel pada 298 K dari 1,00 bar ke 0,100 bar. Hitung *w*, *q*, dan Δ*U*.;DIPERBAIKI;Soal 65;Hitung ulang dengan R 8,314 dan suhu tepat seperti tertulis dalam soal.
+Soal;S52;Mengapa Δ*U* = 0 untuk setiap proses isotermal gas ideal?;DIPERBAIKI;Soal 66;Variasi mengubah syarat, cara verifikasi, atau besaran yang ditanyakan untuk membedakan latihan sejenis.
+Soal;S53;Tiga mol gas ideal dimampatkan secara isotermal reversibel pada 350 K dari 50,0 L ke 10,0 L. Hitung *w* dan *q*.;DIPERBAIKI;Soal 67;Hitung ulang dengan R 8,314 dan suhu tepat seperti tertulis dalam soal.
+Soal;S54;Satu mol gas ideal pada 298 K memuai dari 10,0 bar ke 1,00 bar melawan tekanan luar tetap 1,00 bar. Hitung *w* dan bandingkan dengan ekspans;DIPERBAIKI;Soal 68;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S55;Sebanyak 0,500 mol N₂ memuai secara isotermal reversibel pada 298 K dari 1,00 bar ke 0,200 bar. Hitung *q*.;DIPERBAIKI;Soal 69;Hitung ulang dengan R 8,314 dan suhu tepat seperti tertulis dalam soal.
+Soal;S56;Gas yang sama memuai dari 1,00 bar ke 0,200 bar melawan tekanan luar tetap 0,200 bar. Hitung *w* dan *q*.;DIPERBAIKI;Soal 70;Hitung ulang dengan R 8,314 dan suhu tepat seperti tertulis dalam soal.
+Soal;S57;Mengapa pada proses isotermal gas ideal *q* = −*w*?;DIPERBAIKI;Soal 71;Variasi mengubah syarat, cara verifikasi, atau besaran yang ditanyakan untuk membedakan latihan sejenis.
+Soal;S58;Helium pada 300 K dimampatkan secara adiabatik reversibel sampai setengah volumenya. Berapa suhu akhirnya?;DIPERBAIKI;Soal 72;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S59;Nitrogen ($\gamma = 1{,}40$) pada 300 K dan 1,00 bar dimampatkan secara adiabatik reversibel sampai 10,0 bar. Berapa suhu akhirnya?;DIPERBAIKI;Soal 73;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S60;Pada soal helium di atas, bila tekanan awal 1,00 bar, berapa tekanan akhirnya?;DIPERBAIKI;Soal 74;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S61;Berapa kerja yang diperlukan untuk memampatkan 2,00 mol N₂ pada soal nitrogen di atas?;DIPERBAIKI;Soal 75;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S62;Udara lembap ($\gamma = 1{,}40$) pada 298 K naik di lereng gunung dari tekanan 1,00 bar ke 0,80 bar tanpa pertukaran kalor. Berapa penurunan;DIPERBAIKI;Soal 76;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S63;@adb [P] Mulai dari $TV^{\gamma - 1} = \text{tetap}$ dan $pV = nRT$, turunkan $pV^\gamma = \text{tetap}$ dan $Tp^{(1 - \gamma)/\gamma} = \te;DIPERBAIKI;Soal 77;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S64;@adbtak [P] Satu mol argon ($C_{V,\text{m}} = \tfrac32R$) pada 300 K dan 10,0 bar memuai secara adiabatik melawan tekanan luar tetap 1,00 ba;DIPERBAIKI;Soal 78;Variasi mengubah syarat, cara verifikasi, atau besaran yang ditanyakan untuk membedakan latihan sejenis.
+Soal;S65;Udara (γ = 1,40) pada 300 K dimampatkan secara adiabatik reversibel sampai volumenya setengah. Berapa suhu akhir dan perbandingan tekanannya;DIPERBAIKI;Soal 79;Variasi mengubah syarat, cara verifikasi, atau besaran yang ditanyakan untuk membedakan latihan sejenis.
+Soal;S66;Argon pada 1,00 bar dan 300 K dimampatkan secara adiabatik reversibel sampai 10,0 bar. Hitung suhu akhir dan kerja per mol.;DIPERBAIKI;Soal 80;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S67;Gas diatomik pada 400 K memuai secara adiabatik reversibel sampai volumenya dua kali. Hitung suhu akhirnya.;DIPERBAIKI;Soal 81;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S68;@adb [P] Satu mol gas ideal diatomik pada 300 K dan 10,0 bar memuai sampai 1,00 bar. Bandingkan suhu akhir dan kerjanya untuk (a) adiabatik ;DIPERBAIKI;Soal 82;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S69;Ramalkan $C_{V,\text{m}}$ neon dan HCl (tanpa getaran) dengan asas ekuipartisi.;DIPERBAIKI;Soal 83;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S70;Berapa energi translasi dan rotasi total satu mol N₂ pada 298 K menurut ekuipartisi?;DIPERBAIKI;Soal 84;Hitung ulang dengan R 8,314 dan suhu tepat seperti tertulis dalam soal.
+Soal;S71;$C_{V,\text{m}}$ CH₄ terukur pada 298 K adalah 27,0 J K⁻¹ mol⁻¹. Bandingkan dengan ramalan ekuipartisi tanpa getaran dan jelaskan selisihnya;DIPERBAIKI;Soal 85;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S72;@br2 [P] Bilangan gelombang getaran Br₂ adalah 323 cm⁻¹. Hitung $C_{V,\text{m}}$ Br₂ pada 298 K dengan model Contoh 3.14.;DIPERBAIKI;Soal 86;Variasi mengubah syarat, cara verifikasi, atau besaran yang ditanyakan untuk membedakan latihan sejenis.
+Soal;S73;Mengapa pada suhu sangat rendah (beberapa puluh kelvin) kapasitas kalor H₂ turun mendekati $\tfrac32R$?;DIPERBAIKI;Soal 87;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S74;Ramalkan $C_{V,\text{m}}$ CH₄ tanpa getaran dan CO₂ dengan semua getaran aktif menurut ekuipartisi.;DIPERBAIKI;Soal 88;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S75;Hitung γ untuk gas monoatomik, molekul tak linear tanpa getaran, dan CO₂ dengan semua getaran aktif.;DIPERBAIKI;Soal 89;Nomor dan kunci diselaraskan dengan konteks baru.
+Soal;S76;Hitung energi dalam translasi dan rotasi 1 mol N₂ pada 298 K.;DIPERBAIKI;Soal 90;Variasi mengubah syarat, cara verifikasi, atau besaran yang ditanyakan untuk membedakan latihan sejenis.
+Soal;S77;Mengapa getaran Cl₂ sudah menyumbang pada suhu kamar, sedangkan getaran H₂ belum?;DIPERBAIKI;Soal 91;Nomor dan kunci diselaraskan dengan konteks baru.
+Pembahasan;tahap;;DIPERBAIKI;Pembahasan soal 31;ID tahap unik. Langkah dan alasan diperluas.
+Pembahasan;jalan;;DIPERBAIKI;Pembahasan soal 60;ID jalan unik. Langkah dan alasan diperluas.
+Pembahasan;eksakq;;DIPERBAIKI;Pembahasan soal 61;ID eksakq unik. Langkah dan alasan diperluas.
+Pembahasan;adb;;DIPERBAIKI;Pembahasan soal 77;ID adb unik. Langkah dan alasan diperluas.
+Pembahasan;adbtak;;DIPERBAIKI;Pembahasan soal 78;ID adbtak unik. Langkah dan alasan diperluas.
+Pembahasan;br2;;DIPERBAIKI;Pembahasan soal 86;ID br2 unik. Langkah dan alasan diperluas.
+Pembahasan;adb;;DIPERBAIKI;Pembahasan soal 82;ID dua unik. Langkah dan alasan diperluas.

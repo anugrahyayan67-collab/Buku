@@ -1,0 +1,2 @@
+== Bab 5
+  statistik: 14200 kata, 27 contoh, 91 soal (19 dibahas), 15 gambar, kotak inti/dalam/terapan/awas = 3/4/1/2

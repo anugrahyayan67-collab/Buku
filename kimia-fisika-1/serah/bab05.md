@@ -1,0 +1,5 @@
+# Serah Bab 5 · Astra 12 · 23 Desember 2026
+
+Bab 5 selesai ditulis dan diuji mandiri di atas ZIP Astra 11 hasil poles Claude. Naskah aktif ada di bab05/a-energi.md sampai i-ekuipartisi.md serta z-akhir.md. Sunting akhir bab melalui _soal.txt dan _akhir.md lalu jalankan alat/soal.py bab05. Lihat laporan/bab05.md, sumber/bab05.md dan laporan/cek-12. Versi ini belum ditelaah pembaca independen.
+
+Bila Septian meminta lanjut berurutan, kerjakan Bab 6 dalam paket lengkap ini. Awali dengan dua reaksi di kapsul kaku dan di bawah piston. Tekankan apa yang ditangkap penerima energi, lalu turunkan alasan memakai entalpi dan syarat kalor pada tekanan tetap. Di 5.5–5.6 sudah ada kapasitas kalor, kalibrasi listrik, kerja poros, neraca energi total, serta selisih kapasitas kalor molar gas ideal. Gunakan sebagai prasyarat. Tunjukkan pengaruh kehilangan ke lingkungan dan kalibrasi nyata di 6.3. Kembali ke dua termometer pada akhir 4.9 saat membahas aliran di 6.9. Pertahankan bab lain kecuali ada tugas khusus.
