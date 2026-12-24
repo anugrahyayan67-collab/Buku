@@ -1,0 +1,73 @@
+5.1 satu mol J                    3741.3000000   sasaran 3740, toleransi 5
+5.1 dua mol J                     7482.6000000   sasaran 7480, toleransi 5
+5.3 seluruh J                       11.9200000   sasaran 11.92, toleransi 0.001
+5.3 beban %                         19.7315436   sasaran 19.7, toleransi 0.05
+5.3 variasi J                        9.9600000   sasaran 9.96, toleransi 0.001
+5.4 gerak J                          6.8000000   sasaran 6.8, toleransi 0.01
+5.6 seng J                        -189.5701361   sasaran -190, toleransi 0.5
+p pada 10 L                          2.4942000   sasaran 2.4942, toleransi 5e-05
+p pada 15 L                          1.6628000   sasaran 1.6628, toleransi 5e-05
+p pada 20 L                          1.2471000   sasaran 1.2471, toleransi 5e-05
+5.8–10 kerja keluar 1             1247.1000000   sasaran 1247.1, toleransi 0.005
+5.8–10 kerja keluar 2             1454.9500000   sasaran 1454.95, toleransi 0.005
+5.8–10 kerja keluar 4             1582.6292857   sasaran 1582.63, toleransi 0.005
+5.8–10 kerja keluar 10            1668.0496338   sasaran 1668.05, toleransi 0.005
+5.8–10 kerja keluar 12            1677.9668134   sasaran 1677.97, toleransi 0.005
+5.8–10 kerja keluar 100           1722.6277863   sasaran 1722.63, toleransi 0.005
+5.8 selisih J                      207.8500000   sasaran 207.85, toleransi 0.001
+5.9 pegas J                       -390.0000000   sasaran -390, toleransi 0.01
+5.10 reversibel J                 1728.8476978   sasaran 1728.85, toleransi 0.005
+5.10 galat N=1 %                    27.8652480   sasaran 27.87, toleransi 0.005
+5.10 galat N=2 %                    15.8427893   sasaran 15.84, toleransi 0.005
+5.10 galat N=4 %                     8.4575647   sasaran 8.46, toleransi 0.005
+5.10 galat N=10 %                    3.5166813   sasaran 3.52, toleransi 0.005
+5.10 galat N=100 %                   0.3597721   sasaran 0.36, toleransi 0.005
+5.11 ketel s                        98.0625000   sasaran 98.1, toleransi 0.05
+5.11 persen                         81.7187500   sasaran 81.7, toleransi 0.05
+5.12 galat 100 K                    -9.0909091   sasaran -9.09, toleransi 0.005
+5.12 galat 10 K                     -0.9900990   sasaran -0.99, toleransi 0.005
+5.13 kalibrasi J/K                2526.3157895   sasaran 2526.3, toleransi 0.05
+5.13 campuran kJ                    -4.0926316   sasaran -4.09, toleransi 0.005
+5.14 kincir K                        0.9369025   sasaran 0.937, toleransi 0.0005
+5.14 selisih J                     572.8000000   sasaran 573, toleransi 0.5
+5.15 bak K                           0.0103925   sasaran 0.0104, toleransi 5e-05
+5.16 suhu K                          7.1443292   sasaran 7.14, toleransi 0.005
+5.17 kalor J                      6500.0000000   sasaran 6500, toleransi 0.01
+5.17 kalor J                      5500.0000000   sasaran 5500, toleransi 0.01
+5.17 kalor J                      6000.0000000   sasaran 6000, toleransi 0.01
+5.19 bebas J                         0.0000000   sasaran 0, toleransi 0
+5.20 reversibel kJ                  11.4862155   sasaran 11.49, toleransi 0.005
+5.20 langsung kJ                    44.8956000   sasaran 44.9, toleransi 0.005
+5.21 kerja kJ                       19.9536000   sasaran 19.95, toleransi 0.005
+5.21 kerja kJ                       12.4710000   sasaran 12.47, toleransi 0.005
+5.21 kerja kJ                       12.3320030   sasaran 12.33, toleransi 0.005
+5.21 batas kJ                        8.0285201   sasaran 8.03, toleransi 0.005
+5.22 pompa K                       395.8523732   sasaran 396, toleransi 0.5
+5.22 tekanan                         2.6390158   sasaran 2.64, toleransi 0.005
+5.23 kompresi K                    953.3014569   sasaran 953, toleransi 0.5
+5.23 kompresi K                    801.5191563   sasaran 802, toleransi 0.5
+5.23 perubahan %                    15.9217527   sasaran 15.9, toleransi 0.05
+5.24 volume L                        9.9295890   sasaran 9.93, toleransi 0.005
+5.24 kerja kJ                       -2.2518616   sasaran -2.25, toleransi 0.005
+5.24 volume L                       15.9628800   sasaran 15.96, toleransi 0.005
+5.24 kerja kJ                       -1.3468680   sasaran -1.35, toleransi 0.005
+udara lereng K                     279.5938980   sasaran 280, toleransi 0.5
+5.25 kapasitas                      12.4710000   sasaran 12.47, toleransi 0.005
+5.25 kapasitas                      20.7850000   sasaran 20.79, toleransi 0.005
+5.25 kapasitas                      24.9420000   sasaran 24.94, toleransi 0.005
+Tabel 5.1 Cl2                       25.6322985   sasaran 25.63, toleransi 0.005
+Cp, selisih, 20 J / Cv 33.9462985066291 4.847298506629098 0.7802655698172188
+Tabel 5.1 N2                        20.8097908   sasaran 20.81, toleransi 0.005
+Cp, selisih, 20 J / Cv 29.123790833086648 0.02479083308664798 0.961086065709074
+Tabel 5.1 CO2                       28.8159625   sasaran 28.82, toleransi 0.005
+Cp, selisih, 20 J / Cv 37.129962495230224 8.030962495230224 0.6940597595277447
+Tabel 5.1 CH4                       27.3760000   sasaran 27.38, toleransi 0.005
+Cp, selisih, 20 J / Cv 35.69 2.4339999999999975 0.7305669199298657
+5.26 vibrasi                         4.6767652   sasaran 4.677, toleransi 0.0005
+Galat tanpa dan dengan getaran, % -18.910900656745532 -0.6653064990398971
+5.26 vibrasi                         0.0122578   sasaran 0.012, toleransi 0.0005
+Galat tanpa dan dengan getaran, % -0.11913062118448225 -0.060226447723443766
+5.27 batas klasik                   54.0410000   sasaran 54.04, toleransi 0.005
+kuis 9 6 0.08967911194032868
+kuis 9 3 0.49626904951853784
+Nomor 9 subbab, 9 kuis, 27 contoh, 15 gambar, 18 persamaan berurutan.

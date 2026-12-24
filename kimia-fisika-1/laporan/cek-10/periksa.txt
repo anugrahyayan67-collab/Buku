@@ -1,0 +1,2 @@
+== Bab 3
+  statistik: 13119 kata, 24 contoh, 80 soal (16 dibahas), 13 gambar, kotak inti/dalam/terapan/awas = 4/4/1/2

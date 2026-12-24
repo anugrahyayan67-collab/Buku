@@ -1,0 +1,20 @@
+Uji kemasan, pembandingan, pembacaan, soal.py, periksa.py dan gerbang.py
+Python 3.10 atau lebih baru dengan pustaka standar.
+
+Untuk mereproduksi perhitungan dan gambar lengkap lima bab
+NumPy, SciPy, CoolProp 8.1.0, Matplotlib dan font Liberation Sans.
+Versi yang diuji dicatat di laporan/cek-06/lingkungan.txt.
+Pada alat/hitung_bab04.py, opsi --acuan menjalankan bagian acuan tambahan.
+Gambar 2.5 juga memerlukan alat/gambar/gas_basah.py.
+Berkas historis laporan/rancang05.py hanya untuk membuat rancangan PDF 05.
+Pustaka ini tidak diperlukan untuk membaca naskah atau mengoper ZIP.
+
+Tambahan Astra 07 memakai alat/gambar/pendalaman07.py (NumPy, Matplotlib), alat/uji_pendalaman07.py (pustaka standar) dan alat/uji_CO2_07.py (CoolProp). Jalankan Python dengan -B untuk mencegah cache lokal.
+
+Ilustrasi baru Bab 1 dapat dibuat ulang dengan Python, NumPy, Matplotlib dan Pillow melalui alat/gambar/bab01_08.py.
+
+Astra 09 memakai NumPy, Matplotlib dan Pillow untuk alat/gambar/bab02_09.py. Uji struktur alat/uji_bab02_09.py memakai Pillow.
+
+Astra 10 · Bab 3. Python 3 untuk pemeriksaan hitungan. NumPy, Matplotlib dan Pillow untuk membuat ulang gambar.
+
+Bab 4 Astra 11 menggunakan Python 3, NumPy, SciPy, CoolProp 8.1.0, Pillow dan Matplotlib. Data hitung tersimpan di laporan/cek-11.

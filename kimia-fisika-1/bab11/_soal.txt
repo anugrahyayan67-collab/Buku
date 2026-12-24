@@ -1,0 +1,121 @@
+## Subbab 11.1: Komposisi dan variabel bebas
+
+> Pakai $R = 8{,}314$ J K⁻¹ mol⁻¹ dan, kecuali disebutkan lain, *T* = 298,15 K. Volume molar etanol murni 58,68 dan air murni 18,07 cm³ mol⁻¹. Massa molar air 18,02 g mol⁻¹. Soal bertanda **[P]** dibahas di akhir bab.
+
+@skala [P] Larutan sukrosa (*M* = 342,3 g mol⁻¹) 10,0% massa mempunyai massa jenis 1,038 g mL⁻¹. Hitung fraksi mol, molalitas, dan konsentrasinya. ||| 0,00581; 0,325 mol kg⁻¹; 0,303 mol L⁻¹
+Suatu larutan air mengandung 1,000 mol zat terlarut per kilogram air. Berapa fraksi mol zat terlarutnya? ||| 0,0177
+Fraksi mol zat terlarut dalam air 0,0100. Berapa molalitasnya? ||| 0,561 mol kg⁻¹
+Larutan NaCl 3,50% massa (*M* = 58,44 g mol⁻¹). Hitung molalitas garam dan fraksi mol garam bila garam dihitung sebagai satu komponen. ||| 0,621 mol kg⁻¹; 0,0111
+Udara dengan fraksi mol N₂ 0,79 dan O₂ 0,21. Hitung fraksi massa N₂. ||| 0,767
+Labu tertutup berisi larutan encer dihangatkan. Skala mana yang berubah: fraksi mol, molalitas, atau konsentrasi? ||| konsentrasi, karena volume larutan memuai
+Berapa angka yang diperlukan untuk menetapkan keadaan intensif satu fase yang terdiri atas empat komponen? ||| lima (*T*, *p*, dan tiga fraksi mol)
+
+## Subbab 11.2: Volume molar parsial
+
+Apa yang dimaksud volume molar parsial? Mengapa nilainya bergantung pada komposisi? ||| $(\partial V/\partial n_\text{J})_{T,p,n'}$; perubahan volume bergantung pada molekul di sekitar zat yang masuk
+Satu mol air ditambahkan ke sejumlah sangat besar etanol murni. Taksir pertambahan volumenya dari Gambar 11.4. ||| sekitar 14 cm³
+Mengapa besaran molar parsial bersifat intensif? ||| perbandingan dua perubahan yang sama-sama sebanding dengan ukuran sampel; hanya bergantung pada *T*, *p*, dan komposisi
+Mengapa volume molar parsial dapat negatif, sedangkan volume molar zat murni tidak? ||| yang diukur perubahan volume seluruh larutan; air di sekitar ion dapat menyusut lebih banyak daripada ruang ion
+Dengan rumus Contoh 11.4, hitung volume molar parsial NaCl dan volume larutan pada 0,100 mol NaCl dalam 1,000 kg air. ||| 17,48 cm³ mol⁻¹; 1004,68 cm³
+Mengapa volume molar parsial MgSO₄ dalam larutan encer dapat negatif? ||| ion kecil bermuatan dua merapatkan banyak air (elektrostriksi)
+@lab [P] Larutan sukrosa dalam 1,000 kg air bervolume 1063,9; 1066,1; dan 1068,3 cm³ untuk 0,290; 0,300; dan 0,310 mol sukrosa. (a) Taksir volume molar parsial sukrosa pada 0,300 mol. (b) Bila setiap volume dapat meleset 0,1 cm³, berapa batas simpangan hasilnya? (c) Usulkan cara memperkecil simpangan itu. ||| (a) 220 cm³ mol⁻¹; (b) ±10 cm³ mol⁻¹; (c) ukur volume lebih teliti atau pakai beberapa titik pada rentang lebih lebar
+Volume molar parsial NaCl dalam larutan sangat encer 16,6 cm³ mol⁻¹. Taksir pertambahan volume bila 0,500 mol NaCl dilarutkan dalam 1,000 kg air, lalu bandingkan dengan hasil rumus Contoh 11.4. ||| 8,3 cm³; rumus memberi 8,97 cm³ karena kemiringannya naik selama garam bertambah
+Volume molar parsial MgSO₄ dalam larutan sangat encer −7,4 cm³ mol⁻¹. Bagaimana volume berubah bila 0,010 mol garam dilarutkan dalam banyak air? ||| berkurang 0,074 cm³
+Ke dalam 10 L campuran etanol–air dengan $x_\text{E} = 0{,}90$ ditambahkan 0,0500 mol air. Berapa pertambahan volumenya? ($V_\text{W} = 14{,}78$ cm³ mol⁻¹) ||| 0,739 cm³
+
+## Subbab 11.3: Metode garis singgung
+
+Pada $x_\text{E} = 0{,}40$, $V_\text{E} = 57{,}52$ dan $V_\text{W} = 17{,}04$ cm³ mol⁻¹. Hitung volume 1,00 mol campuran dan volume pencampurannya. ||| 33,23 cm³; −1,09 cm³ mol⁻¹
+@potong [P] Tunjukkan dengan $V_\text{m} = x_\text{A}V_\text{A} + x_\text{B}V_\text{B}$ dan persamaan Gibbs–Duhem bahwa garis singgung kurva $V_\text{m}(x_\text{B})$ memotong $x_\text{B} = 0$ di $V_\text{A}$ dan $x_\text{B} = 1$ di $V_\text{B}$. ||| lihat pembahasan
+Berapa volume etanol murni dan air murni yang diperlukan untuk membuat 1000 cm³ campuran dengan $x_\text{E} = 0{,}30$? Volume molar campurannya 29,22 cm³ mol⁻¹. ||| 603 cm³ etanol, 433 cm³ air
+Jelaskan cara membaca volume molar parsial kedua komponen dari satu garis singgung pada kurva $V_\text{m}$ terhadap $x_\text{B}$. ||| titik potong di $x_\text{B} = 0$ memberi $V_\text{A}$, di $x_\text{B} = 1$ memberi $V_\text{B}$
+Pada $x_\text{E} = 0{,}60$, garis singgung kurva $\Delta_\text{mix}V_\text{m}$ etanol–air memotong sumbu kiri di −1,63 dan sumbu kanan di −0,57 cm³ mol⁻¹. Hitung kedua volume molar parsial dan volume pencampuran di titik itu. ||| air 16,44; etanol 58,11; −0,99 cm³ mol⁻¹
+Pada $x_\text{E} = 0{,}30$, kemiringan kurva $V_\text{m}$ terhadap $x_\text{E}$ adalah 39,7 cm³ mol⁻¹. Seorang teman menyebutnya volume molar parsial etanol. Apa arti angka itu sebenarnya? ||| selisih $V_\text{E} - V_\text{W}$, perubahan volume bila satu mol air diganti satu mol etanol
+Dalam campuran ideal, berapa volume molar parsial setiap komponen, dan bagaimana bentuk kurva $\Delta_\text{mix}V_\text{m}$? ||| sama dengan volume molar murninya; garis mendatar di nol
+
+## Subbab 11.4: Potensial kimia
+
+Tuliskan persamaan (11.7) untuk campuran dua zat A dan B. ||| $dG = -S\,dT + V\,dp + \mu_\text{A}dn_\text{A} + \mu_\text{B}dn_\text{B}$
+Potensial kimia J dalam fase α −20,0 kJ mol⁻¹ dan dalam fase β −22,5 kJ mol⁻¹. Ke arah mana J berpindah? Berapa Δ*G* bila 0,10 mol berpindah dan kedua fase sangat banyak? ||| α → β; −0,25 kJ
+Mengapa oksigen dan karbon dioksida dapat melewati membran yang sama dalam arah berlawanan? ||| arah setiap zat ditentukan oleh selisih potensial kimianya sendiri
+Turunkan $(\partial\mu_\text{J}/\partial p)_{T,n} = V_\text{J}$ dari persamaan (11.7). ||| urutan turunan *G* terhadap *p* dan $n_\text{J}$ boleh ditukar
+Tekanan osmotik darah sekitar 7,7 bar. Berapa selisih potensial kimia air murni dan air dalam darah? ||| 14 J mol⁻¹
+Air laut pada Contoh 11.11 ditekan 60 bar di atas air murni. Berapa selisih potensial kimia airnya sekarang, dan ke mana air mengalir? ||| air laut 62 J mol⁻¹ lebih tinggi; air mengalir ke sisi air murni
+Mengapa potensial kimia sering dibandingkan dengan suhu? ||| perbedaan μ menentukan arah perpindahan zat, seperti perbedaan suhu menentukan arah aliran kalor
+Iodin dalam sistem air–CCl₄ sudah setimbang. Sedikit CCl₄ murni ditambahkan. Ke mana iodin berpindah? ||| dari air ke CCl₄, karena pengenceran menurunkan μ iodin di sana
+Berapa kenaikan potensial kimia air cair bila tekanannya dinaikkan 100 bar? Bandingkan dengan selisih potensial kimia air dan es pada −10 °C, 220 J mol⁻¹ (subbab 10.1). ||| 181 J mol⁻¹, sebanding
+@ekstraksi [P] Iodin terbagi antara CCl₄ dan air dengan perbandingan konsentrasi 85. Berapa bagian iodin yang tertinggal dalam 50,0 mL air setelah dikocok dengan 10,0 mL CCl₄ (a) sekaligus, (b) dibagi dua, dan (c) dibagi tiga sama banyak? Mengapa hasilnya berbeda padahal jumlah CCl₄ sama? ||| (a) 5,6%; (b) 1,1%; (c) 0,34%
+Mengapa potensial kimia menentukan arah perpindahan zat antarfase, sedangkan konsentrasi tidak selalu? ||| μ juga memuat pengaruh lingkungan molekul di setiap fase
+Energi Gibbs suatu campuran terhadap zat murninya −7,41 kJ untuk $n_\text{B}$ = 1,90 mol dan −7,96 kJ untuk 2,10 mol, dengan jumlah A tetap. Taksir $\mu_\text{B} - \mu^*_\text{B}$ pada 2,00 mol. ||| −2,75 kJ mol⁻¹
+
+## Subbab 11.5: Ekstensivitas dan hubungan Euler
+
+Suatu campuran berisi 2,00 mol A dan 3,00 mol B dengan $V_\text{A} = 40{,}0$ dan $V_\text{B} = 55{,}0$ cm³ mol⁻¹. Hitung volumenya. ||| 245 cm³
+Mengapa persamaan (11.10) hanya boleh dipakai dengan volume molar parsial pada komposisi campuran akhir? ||| nilainya berubah dengan komposisi; pembangunan campuran yang dipakai menahan komposisi akhir sejak awal
+@euler [P] Volume campuran $V = n_\text{A}V_\text{A} + n_\text{B}V_\text{B}$ berlaku walaupun $V_\text{A}$ dan $V_\text{B}$ berubah dengan komposisi. Jelaskan mengapa, lalu uji untuk $V = an_\text{A} + bn_\text{B} + c\,n_\text{A}n_\text{B}/(n_\text{A} + n_\text{B})$ dengan *a*, *b*, *c* tetap. ||| volume bersifat ekstensif; jumlahnya kembali ke rumus *V*
+Dalam campuran 1,00 mol etanol dan 1,00 mol air pada suatu suhu, $V_\text{E}$ = 56,0 dan $V_\text{W}$ = 17,0 cm³ mol⁻¹. Hitung volumenya dan bandingkan dengan jumlah volume murninya (58,7 dan 18,1 cm³ mol⁻¹). ||| 73,0 cm³ dibandingkan dengan 76,8 cm³
+Sebutkan tiga besaran molar parsial selain volume dan tuliskan definisinya. ||| $H_\text{J}$, $S_\text{J}$, dan $\mu_\text{J}$, masing-masing $(\partial X/\partial n_\text{J})_{T,p,n'}$ dengan *X* = *H*, *S*, *G*
+Campuran 1,00 mol etanol dan 3,00 mol air bervolume terukur 109,1 cm³. Sebuah laporan menulis $V_\text{E}$ = 57,2 dan $V_\text{W}$ = 17,9 cm³ mol⁻¹. Apakah cocok? Bila *V* dan $V_\text{E}$ benar, berapa $V_\text{W}$? ||| tidak, jumlahnya 110,9 cm³; 17,3 cm³ mol⁻¹
+Campuran 2,00 mol A dan 3,00 mol B mempunyai $H_\text{A} - H^*_\text{A}$ = −0,80 dan $H_\text{B} - H^*_\text{B}$ = −0,30 kJ mol⁻¹. Berapa kalor yang dilepaskan ketika campuran itu dibuat pada suhu dan tekanan tetap? ||| 2,5 kJ
+
+## Subbab 11.6: Gibbs–Duhem
+
+Dalam campuran dengan $x_\text{A} = 0{,}60$, potensial kimia A naik 30 J mol⁻¹ karena sedikit perubahan komposisi. Berapa perubahan potensial kimia B? ||| −45 J mol⁻¹
+Pada $x_\text{A} = 0{,}25$, volume molar parsial A naik 0,10 cm³ mol⁻¹. Berapa perubahan volume molar parsial B? ||| −0,033 cm³ mol⁻¹
+@gd [P] Turunkan persamaan Gibbs–Duhem dari $G = \sum n_\text{J}\mu_\text{J}$ dan persamaan (11.7). ||| lihat pembahasan
+Mengapa potensial kimia zat terlarut dalam larutan encer jauh lebih peka terhadap komposisi daripada potensial kimia pelarut? ||| $d\mu_\text{B} = -(x_\text{A}/x_\text{B})d\mu_\text{A}$ dengan $x_\text{A}/x_\text{B}$ besar
+Bagaimana Gibbs–Duhem dipakai untuk memperoleh potensial kimia sukrosa dalam air? ||| ukur μ air pada banyak konsentrasi, misalnya dari tekanan uapnya, lalu jumlahkan perubahannya
+Bila $\mu_\text{A} = \mu_\text{A}^* + RT\ln x_\text{A} + w x_\text{B}^2$ di seluruh rentang, dengan *w* tetap, tentukan $\mu_\text{B}$. ||| $\mu_\text{B} = \mu_\text{B}^* + RT\ln x_\text{B} + w x_\text{A}^2$
+Tunjukkan bahwa bentuk lengkap $S\,dT - V\,dp + n\,d\mu = 0$ untuk zat murni memberi $d\mu = -S_\text{m}\,dT + V_\text{m}\,dp$. ||| bagi dengan *n*
+@margules [P] Volume molar parsial A dalam campuran biner mengikuti $V_\text{A} = V^*_\text{A} + a\,x_\text{B}^2$ pada semua komposisi, dengan *a* tetap. (a) Tentukan $V_\text{B}$. (b) Tunjukkan bahwa $\Delta_\text{mix}V_\text{m} = a\,x_\text{A}x_\text{B}$. (c) Pada komposisi berapa penyusutan paling besar, dan berapa nilainya bila $a = -3{,}0$ cm³ mol⁻¹? ||| (a) $V^*_\text{B} + a\,x_\text{A}^2$; (c) *x* = 0,5; −0,75 cm³ mol⁻¹
+Dalam campuran biner pada $x_\text{B}$ = 0,30, $V_\text{B}$ naik 0,80 cm³ mol⁻¹ untuk perubahan kecil komposisi. Berapa perubahan $V_\text{A}$? ||| −0,34 cm³ mol⁻¹
+Tunjukkan bahwa pada suhu dan tekanan tetap, kenaikan $\mu_\text{B}$ dalam campuran biner harus disertai penurunan $\mu_\text{A}$. ||| $x_\text{A}d\mu_\text{A} = -x_\text{B}d\mu_\text{B}$ dan kedua fraksi mol positif
+Mengapa persamaan Gibbs–Duhem dapat dipakai untuk memeriksa data tekanan uap campuran yang kedua komponennya diukur terpisah? ||| kedua potensial kimianya tidak bebas; data yang melanggar hubungan itu pasti memuat kekeliruan
+Pada Gambar 11.4, mengapa $V_\text{E}$ terendah dan $V_\text{W}$ tertinggi terjadi pada komposisi yang sama? ||| di titik ekstrem $dV_\text{E} = 0$, sehingga $dV_\text{W}$ juga nol
+
+## Subbab 11.7: Gas ideal dan fugasitas
+
+Hitung $\mu - \mu^\circ$ untuk N₂ dalam udara pada 1 bar ($p_{\text{N}_2} = 0{,}79$ bar). ||| −584 J mol⁻¹
+Hitung $\Delta_\text{mix}G$ dan $\Delta_\text{mix}S$ untuk mencampur 1,00 mol He dan 1,00 mol Ar pada tekanan yang sama. ||| −3,44 kJ; +11,5 J K⁻¹
+Seorang pendaki berada di tempat dengan tekanan parsial O₂ udara 0,13 bar. Berapa penurunan potensial kimia O₂ dibandingkan dengan di permukaan laut (0,21 bar) pada 37 °C? ||| 1,24 kJ mol⁻¹
+Apa yang dimaksud dengan fugasitas? ||| tekanan yang harus dimiliki gas ideal agar potensial kimianya sama dengan gas nyata itu pada suhu yang sama
+@campur [P] Tunjukkan bahwa $\Delta_\text{mix}G$ per mol campuran dua gas ideal paling negatif pada *x* = 0,5, lalu hitung nilainya pada 25 °C. ||| −1,72 kJ mol⁻¹
+Hitung kerja minimum untuk memperoleh 1,00 mol N₂ murni 1 bar dari atmosfer. Mengapa lebih kecil daripada untuk O₂? ||| 584 J; fraksi mol N₂ lebih besar, jadi kenaikan tekanannya lebih kecil
+Hitung koefisien fugasitas dan fugasitas N₂ pada 50 bar ($B = -4{,}9$ cm³ mol⁻¹). ||| 0,990; 49,5 bar
+Untuk H₂ pada 25 °C, $B = +14{,}5$ cm³ mol⁻¹. Hitung fugasitasnya pada 100 bar. Mengapa lebih besar daripada tekanannya? ||| 106 bar; tolakan lebih berpengaruh daripada tarikan
+Dari kurva acuan pada Gambar 11.10, taksir fugasitas N₂ pada 200 bar. Berapa taksiran menurut van der Waals? ||| sekitar 202 bar; sekitar 186 bar
+Hitung kenaikan potensial kimia O₂ bila udara dimampatkan dari 1 bar ke 50 bar pada 25 °C, dengan model gas ideal. ||| 9,70 kJ mol⁻¹
+Pada 300 bar dan 25 °C, φ H₂ menurut persamaan acuan 1,20. Hitung fugasitasnya dan selisih $\mu_\text{nyata} - \mu_\text{ideal}$. ||| 360 bar; +0,45 kJ mol⁻¹
+Mengapa tabel $\Delta_\text{f}G^\circ$ tetap dapat dipakai untuk gas nyata bertekanan tinggi? ||| acuannya gas ideal hipotetis pada 1 bar; semua penyimpangan masuk ke φ
+Dari $B = b - a/(RT)$ (subbab 4.7), hitung koefisien virial kedua CH₄ pada 25 °C menurut van der Waals ($a$ = 2,283 L² bar mol⁻², $b$ = 0,04278 L mol⁻¹), lalu φ pada 10 bar. Bandingkan dengan nilai acuan 0,983. ||| −49,3 cm³ mol⁻¹; 0,980; meleset 0,3%
+@fug [P] Turunkan $\ln\varphi = \int_0^p (Z - 1)\,dp'/p'$ dari $d\mu = V_\text{m}\,dp$, lalu pakai untuk gas yang mengikuti $Z = 1 + Bp/(RT)$. ||| $\ln\varphi = Bp/(RT)$
+Hitung kenaikan potensial kimia O₂ bila tekanan parsialnya naik dari 0,21 menjadi 1,00 bar pada 25 °C. ||| +3,87 kJ mol⁻¹
+Hitung kenaikan potensial kimia gas ideal yang dimampatkan dari 1 bar ke 100 bar pada 25 °C. ||| +11,4 kJ mol⁻¹
+Berapa persen fugasitas CO₂ menyimpang dari tekanannya pada 1 bar dan 25 °C ($B$ = −123 cm³ mol⁻¹)? ||| 0,5% lebih rendah
+Dari Gambar 11.9, berapa tekanan gas ideal yang mempunyai potensial kimia sama dengan CO₂ pada 45 bar dan 300 K? Berapa φ-nya? ||| sekitar 35 bar; 0,79
+Hitung $\mu_\text{J} - \mu^*_\text{J}$ pada 25 °C untuk $x_\text{J}$ = 0,50 dan 0,90 dalam campuran gas ideal. ||| −1,72 dan −0,26 kJ mol⁻¹
+Dari Gambar 11.8, mengapa mengeluarkan sisa pengotor yang sangat sedikit memerlukan kerja minimum per mol paling besar? ||| μ pengotor sangat rendah pada *x* kecil dan turun terus ketika *x* mengecil
+
+## Subbab 11.8: Kalor pelarutan
+
+Campuran dua cairan mengikuti $\Delta_\text{mix}H_\text{m} = w\,x_\text{A}x_\text{B}$ dengan *w* = +4,0 kJ mol⁻¹. Hitung $\Delta_\text{mix}H_\text{m}$, $H_\text{A} - H^*_\text{A}$, dan $H_\text{B} - H^*_\text{B}$ pada $x_\text{B}$ = 0,50. Apakah pencampurannya menyerap kalor? ||| +1,0; +1,0; +1,0 kJ mol⁻¹; menyerap
+Untuk model yang sama dengan *w* = −6,0 kJ mol⁻¹, hitung ketiga besaran itu pada $x_\text{B}$ = 0,10. ||| −0,54; −0,06; −4,86 kJ mol⁻¹
+@integral [P] Untuk model dengan *w* = −6,0 kJ mol⁻¹, hitung entalpi pelarutan integral per mol B ketika B dilarutkan ke dalam A sampai $x_\text{B}$ = 0,25. Bandingkan dengan entalpi pelarutan diferensial B pada komposisi itu, dan jelaskan mengapa berbeda. ||| −4,5 kJ mol⁻¹; −3,375 kJ mol⁻¹
+Dengan $\Delta_\text{f}H^\circ$ HCl(g) = −92,31 dan HCl(aq, encer tak hingga) = −167,16 kJ mol⁻¹, hitung entalpi pelarutan HCl(g) dalam banyak air. ||| −74,85 kJ mol⁻¹
+Sebanyak 7,46 g KCl (0,100 mol) dilarutkan dalam 100 g air. Entalpi pelarutannya +17,2 kJ mol⁻¹ dan kapasitas kalor jenis larutan 4,18 J g⁻¹ K⁻¹. Berapa perubahan suhunya? ||| turun 3,8 K
+Sebanyak 5,0 mL asam sulfat 98% (1,84 g mL⁻¹) dituang ke dalam 250 mL air. Entalpi pelarutan integral pada perbandingan sekitar 150 adalah −74,0 kJ mol⁻¹, dan 3,5 kJ mol⁻¹ sudah dilepaskan sebelumnya. Taksir kenaikan suhunya dengan kapasitas kalor jenis 4,0 J g⁻¹ K⁻¹. ||| 6,3 K
+Dari data entalpi pelarutan integral H₂SO₄ −48,99; −54,06; dan −58,03 kJ mol⁻¹ pada 3, 4, dan 5 mol air per mol asam, taksir entalpi pelarutan diferensial air dan asam pada perbandingan 4. ||| air −4,5; asam −36,0 kJ mol⁻¹
+Untuk campuran ideal, hitung $S_\text{A} - S^*_\text{A}$ pada $x_\text{A}$ = 0,75. ||| +2,39 J K⁻¹ mol⁻¹
+Mengapa menuangkan air ke asam sulfat pekat berbahaya, padahal kalor totalnya sama dengan menuangkan asam ke air? ||| air yang pertama masuk melepaskan kalor per mol paling besar, dan massa yang menampungnya sedikit
+
+## Subbab 11.9: Medan gravitasi dan listrik
+
+Hitung tinggi skala *RT*/(*Mg*) untuk CO₂ dan N₂ pada 288 K. Apa arti ketinggian itu? ||| 5,55 km; 8,71 km; tekanan parsialnya turun menjadi 1/e kali
+Bila atmosfer bersuhu 288 K berada dalam kesetimbangan tanpa pengadukan, berapa perbandingan CO₂ terhadap N₂ pada 1 km dibandingkan dengan di permukaan? ||| 0,937 kali
+Hitung perbandingan konsentrasi mioglobin (*M* = 17,8 kg mol⁻¹, $\bar v$ = 0,741 cm³ g⁻¹) pada 7,2 cm terhadap 6,8 cm dalam kondisi Contoh 11.26. ||| 1,45
+@sed [P] (a) Pada kondisi yang sama, hitung perbandingan konsentrasi untuk imunoglobulin G (*M* = 150 kg mol⁻¹, $\bar v$ = 0,739 cm³ g⁻¹). (b) Berapa putaran per menit yang diperlukan agar perbandingan untuk mioglobin menjadi 4,0? ||| (a) 23,9; (b) sekitar 15 400
+Berapa bagian massa protein dengan $\bar v$ = 0,73 cm³ g⁻¹ yang tidak diimbangi gaya apung di dalam air (ρ = 0,998 g cm⁻³)? ||| 0,27
+Hitung beda potensial membran yang menyetimbangkan Cl⁻ pada 37 °C, dengan konsentrasi 10 mmol L⁻¹ di dalam dan 110 mmol L⁻¹ di luar. ||| −64 mV (dalam terhadap luar)
+Untuk sel pada soal sebelumnya dengan $\phi_\text{dalam} - \phi_\text{luar}$ = −70 mV, hitung $\Delta\tilde\mu$ Cl⁻ dari luar ke dalam. Ke mana Cl⁻ cenderung bergerak? ||| +0,57 kJ mol⁻¹; ke luar, dengan dorongan kecil
+@proton [P] Ruang dalam mitokondria (matriks) lebih basa 0,75 satuan pH dan potensial listriknya 0,16 V lebih rendah daripada ruang di luarnya. Hitung $\Delta\tilde\mu$ untuk memindahkan satu mol H⁺ ke dalam matriks pada 37 °C. Bila pembuatan ATP di sana memerlukan 53 kJ mol⁻¹, paling sedikit berapa proton harus masuk untuk setiap ATP? ||| −19,9 kJ mol⁻¹; paling sedikit 3
+Mengapa sebaran konsentrasi pada kesetimbangan ultrasentrifus tidak bergantung pada bentuk molekul, padahal kecepatan mengendapnya bergantung? ||| kesetimbangan ditentukan oleh energi; kecepatan ditentukan oleh gesekan yang bergantung pada bentuk

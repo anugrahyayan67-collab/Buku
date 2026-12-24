@@ -1,0 +1,14 @@
+PANDUAN SEMUA BUKU   /   ASTRA 06
+Pedoman Septian untuk menulis, menyunting dan memeriksa satu seri buku yang dapat dibaca mandiri.
+
+Untuk akun baru, unggah folder panduan ini bersama bahan atau proyek buku tujuan. Salin perintah yang sesuai dari PROMPT.md. Jika proyek sudah memuat pedoman Astra 06 yang sama, tidak perlu memasukkan salinan kedua ke dalamnya.
+
+UNTUK AI PENERIMA
+
+1. Identifikasi buku, tugas, bab, versi terakhir dan bahan yang benar-benar sudah tersedia. Jika Septian baru mengirim panduan, tunggu penugasan. Contoh yang ada di paket ini tidak menentukan buku yang harus dikerjakan.
+2. Baca ATURAN.md. Baca standar/PANDUAN-SEPTIAN.md hingga “Akhir arahan Septian”, termasuk seluruh lampiran. Contoh Tiga Gaya Subbab 4.12 memeragakan kedalaman yang diinginkan. Aslinya tersedia di acuan-word.
+3. Baca standar/ASTRA-06.md, narasi.md, cara-mengajar.md, gaya-bahasa.md, visual.md dan audit.md di folder standar. Gunakan contoh-kedalaman.md serta contoh/bab01/ bila membutuhkan pembanding. Versi B dari 4.12 dan Bab 1 memperlihatkan bagaimana satu pengamatan bisa ditelusuri sampai pertanyaan awal terjawab.
+4. Baca rancangan lengkap, panduan lokal, kemajuan, sumber dan naskah buku yang sedang dikerjakan. Pertahankan struktur dan konvensinya. Kerjakan satu tugas yang diminta. Isi templat hanya jika proyek belum mempunyai tempat untuk mencatat hal yang sama.
+5. Kembalikan proyek buku utuh dengan panduan yang diperlukan dan titik lanjut. Baca SUBAGEN.md hanya untuk kerja tim yang diminta Septian. Jangan memindahkan naskah contoh ke daftar bab buku lain.
+
+Berkas standar/PANDUAN-BUKU.md dan standar/PROMPT-BUKU.md menyimpan panduan seri terdahulu. Petunjuk aplikasi, jalur repo, warna, revisi atau edisi lama di sana khusus bagi proyek asalnya. Berkas riwayat hanya untuk melacak keputusan lama. Ikuti urutan di ATURAN.md jika menemukan perbedaan.

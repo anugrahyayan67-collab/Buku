@@ -1,0 +1,34 @@
+## Subbab 10.7: Larutan nyata dan aktivitas
+
+Tekanan uap air di atas suatu larutan pada 25 °C adalah 2,90 kPa. Hitung aktivitas air. ||| 0,915
+Apa arti γ > 1 untuk pelarut? ||| penyimpangan positif dari hukum Raoult
+
+@reguler [P] Dari $G^\text{E} = nw\,x_\text{A}x_\text{B}$, turunkan $\ln\gamma_\text{A} = \beta x_\text{B}^2$. ||| lihat pembahasan
+Dalam model larutan reguler dengan β = 1,20 dan $p_\text{B}^* = 10{,}0$ kPa, berapa tetapan Henry B? ||| 33,2 kPa
+Hitung $\gamma_\pm$ MgSO₄ 0,0010 mol kg⁻¹ menurut hukum pembatas Debye–Hückel. ||| 0,743
+Hitung kekuatan ion larutan Na₂SO₄ 0,050 mol kg⁻¹. ||| 0,15
+
+Untuk larutan reguler, $\Delta_\text{mix}G_\text{m}/RT = x\ln x + (1 - x)\ln(1 - x) + \beta x(1 - x)$. Tunjukkan bahwa turunan keduanya di *x* = 0,5 negatif bila β > 2, dan jelaskan artinya. ||| $4 - 2\beta$; campuran terpisah menjadi dua fasa
+
+Tekanan uap air di atas suatu larutan garam 2,90 kPa pada 25 °C ($p^*$ = 3,169 kPa). Hitung aktivitas air. ||| 0,915
+Dalam model larutan reguler dengan $W/RT$ = 1, hitung γ$_\text{A}$ pada $x_\text{A}$ = 0,50. ||| 1,28
+Hitung γ$_\pm$ MgSO₄ 0,0010 mol kg⁻¹ dengan hukum pembatas. ||| 0,74
+
+
+Dalam campuran dengan $x_\text{aseton}$ = 0,400, tekanan parsial aseton 15,0 kPa, sedangkan tekanan uap aseton murni 30,6 kPa. Hitung aktivitas dan koefisien aktivitas aseton. ||| 0,490; 1,23
+
+
+## Subbab 10.8: Larutan elektrolit
+
+Hitung kekuatan ion larutan MgSO₄ 0,10 mol kg⁻¹, Na₂SO₄ 0,050 mol kg⁻¹, dan LaCl₃ 0,010 mol kg⁻¹. ||| 0,40; 0,15; 0,060
+Hitung γ$_\pm$ Na₂SO₄ 0,050 mol kg⁻¹ dengan hukum Debye–Hückel yang diperluas. ||| 0,52
+Hitung γ$_\pm$ MgSO₄ 0,010 mol kg⁻¹ dengan bentuk diperluas. ||| 0,46
+Hitung γ$_\pm$ NaCl 0,10 mol kg⁻¹ dengan persamaan Davies dan bandingkan dengan nilai terukur 0,778. ||| 0,782
+Hitung panjang Debye air laut (*I* ≈ 0,7 mol L⁻¹) pada 25 °C. ||| 0,36 nm
+@baso4 [P] $K_\text{sp}$ BaSO₄ = $1{,}08 \times 10^{-10}$ pada 25 °C. Hitung kelarutannya dalam air murni dan dalam KNO₃ 0,10 mol kg⁻¹ (persamaan Davies). Mengapa efeknya jauh lebih besar daripada untuk AgCl? ||| $1{,}04 \times 10^{-5}$ dan $2{,}8 \times 10^{-5}$ mol kg⁻¹; log γ$_\pm$ sebanding |*z*$_+$*z*$_-$| = 4
+Mengapa garam asing menaikkan kelarutan garam sukar larut, sedangkan garam dengan ion senama menurunkannya? ||| garam asing hanya menurunkan γ (atmosfer ion); ion senama menaikkan hasil kali konsentrasi secara langsung
+Mengapa koefisien aktivitas satu jenis ion saja tidak dapat diukur? ||| larutan harus netral; ion tidak dapat ditambahkan tanpa ion lawan
+
+
+Hitung kekuatan ion dan $\gamma_\pm$ (hukum pembatas Debye–Hückel) untuk CaCl₂ 0,020 mol kg⁻¹. ||| 0,060; 0,56
+

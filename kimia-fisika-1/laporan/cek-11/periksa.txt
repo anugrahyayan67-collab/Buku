@@ -1,0 +1,2 @@
+== Bab 4
+  statistik: 15442 kata, 27 contoh, 90 soal (20 dibahas), 14 gambar, kotak inti/dalam/terapan/awas = 2/3/1/2

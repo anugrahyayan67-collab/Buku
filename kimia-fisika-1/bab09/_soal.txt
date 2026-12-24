@@ -1,0 +1,133 @@
+> Pakai *R* = 8,314 J K⁻¹ mol⁻¹, *F* = 96 485 C mol⁻¹, dan suhu 298,15 K bila tidak disebutkan. Data $\Delta_\text{f}G^\circ$ ada di Tabel 9.3. Gas dianggap ideal kecuali dinyatakan lain. Soal bertanda **[P]** dibahas setelah kunci.
+## Subbab 9.1: Kendala percobaan
+Suatu reaksi pada 298 K dan tekanan tetap mempunyai Δ*H* = −80 kJ dan Δ*S* = −120 J K⁻¹. Hitung perubahan entropi lingkungan dan entropi totalnya. ||| +268 dan +148 J K⁻¹
+Tunjukkan bahwa pada suhu dan tekanan tetap tanpa kerja lain, $\Delta H - T\Delta S = -T\Delta S_\text{total}$. ||| $\Delta S_\text{total} = \Delta S - \Delta H/T$, lalu kalikan dengan $-T$
+Baterai seng pada Contoh 9.2 dipakai pada 1,00 V. Hitung kalor yang dilepaskan per mol seng dan entropi totalnya. ||| 157,5 kJ dan +428 J K⁻¹
+@panas [P] Dengan Δ*H* dan Δ*S* yang dianggap tetap, hitung kalor terkecil dan tegangan terbesar baterai seng–oksigen pada 35 °C. Berapa bagian kalor yang wajib dari Δ*H*? ||| 31,0 kJ, 1,656 V, dan 8,8%
+Oktana cair terbakar menjadi CO₂ dan air cair dengan Δ*H*° = −5 470,5 kJ mol⁻¹ dan $\Delta n_\text{gas} = -4{,}5$. Hitung Δ*U*°. Manakah yang dipakai untuk menghitung entropi bak air sebuah bom kalorimeter? ||| −5 459,3 kJ mol⁻¹, dan Δ*U* yang dipakai
+Sintesis amonia dilakukan di bejana kaku pada 298 K. Hitung $\Delta_\text{r}U^\circ$ dari $\Delta_\text{r}H^\circ = -91{,}88$ kJ mol⁻¹. ||| −86,9 kJ mol⁻¹
+Reaksi N₂O₄ → 2NO₂ menyerap 57,2 kJ mol⁻¹ pada tekanan tetap. Berapa kalor yang diserap pada volume tetap? ||| 54,7 kJ mol⁻¹
+Untuk setiap keadaan, sebutkan apakah entropi lingkungan dapat dihitung dari Δ*H*, dari Δ*U*, atau nol: (a) garam larut di gelas terbuka, (b) petasan meledak di ruang baja yang dicelup air, (c) gas memuai ke hampa dalam kotak terisolasi. ||| (a) Δ*H*, (b) Δ*U*, (c) nol
+Reaksi menyebabkan 250 g larutan di dalam termos menghangat 6,0 K. Seorang siswa menghitung entropi lingkungan dengan $-\Delta H/T$ memakai Δ*H* = −6,3 kJ. Perbaiki. ||| Hampir tidak ada kalor yang keluar, jadi entropi lingkungan sekitar nol. Larutannya sendiri yang menghangat dan bertambah entropinya.
+Sebuah sel bekerja reversibel dan menyerap 8,9 kJ kalor pada 298 K. Berapa perubahan entropi sel dan lingkungannya? ||| +30 dan −30 J K⁻¹
+Pada tegangan 0 V dan pada tegangan terbesar, sel yang sama menjalankan reaksi yang sama. Besaran sistem mana yang sama? Besaran mana yang berbeda? ||| Δ*H*, Δ*S*, dan Δ*G* sama. Kalor, kerja, dan entropi lingkungan berbeda.
+## Subbab 9.2: Energi Helmholtz dan energi Gibbs
+Hitung Δ*G* peleburan es pada −5 °C dengan Δ*H* = 6 010 J mol⁻¹ dan Δ*S* = 22,00 J K⁻¹ mol⁻¹. ||| +110 J mol⁻¹
+Penguapan air pada 1 bar mempunyai Δ*H* = 40,66 kJ mol⁻¹ dan Δ*S* = 108,96 J K⁻¹ mol⁻¹. Hitung Δ*G* pada 110 °C. ||| −1,09 kJ mol⁻¹
+Berapa Δ*G* penguapan benzena pada titik didihnya bila uapnya bertekanan sama dengan tekanan luar? ||| Nol
+Reaksi mempunyai Δ*H*° = +40 kJ mol⁻¹ dan Δ*S*° = +120 J K⁻¹ mol⁻¹. Di atas suhu berapa Δ*G*° negatif? ||| 333 K
+Hitung Δ*G*° pelarutan amonium nitrat pada −50 °C dengan data Contoh 9.8. Mengapa hasilnya hanya angka latihan? ||| +1,4 kJ mol⁻¹. Air sudah beku, sehingga kedua nilai tidak lagi berlaku.
+Satu mol gas ideal dimampatkan pada 298 K dari 20,0 L ke 10,0 L. Hitung Δ*A*. ||| +1,72 kJ
+Dua mol gas ideal memuai pada 300 K dari 5,0 L ke 25,0 L. Hitung Δ*A*. ||| −8,03 kJ
+@sekat [P] Silinder 40,0 L disekat dinding bergerak. Kiri berisi 2 mol dan kanan 3 mol gas ideal pada 300 K. Tentukan letak setimbang, tekanannya, dan Δ*A* bila dinding semula di tengah. ||| 16,0 L di kiri, 3,12 bar, dan −251 J
+Untuk 2NO₂ → N₂O₄, Δ*H*° = −57,2 kJ mol⁻¹ dan Δ*S*° = −175,8 J K⁻¹ mol⁻¹. Hitung Δ*G*° pada 298 K dan suhu baliknya. ||| −4,8 kJ mol⁻¹ dan 325 K
+Timah putih berubah menjadi timah abu-abu dengan Δ*H* = −2,1 kJ mol⁻¹ dan Δ*S* = −7,2 J K⁻¹ mol⁻¹. Di bawah suhu berapa timah abu-abu lebih stabil menurut data ini? ||| 292 K atau sekitar 19 °C
+Golongkan menurut pengaruh suhu: (a) pembekuan air, (b) penguraian CaCO₃, (c) penguraian ozon, (d) pembuatan ozon dari O₂. ||| (a) spontan pada suhu rendah, (b) pada suhu tinggi, (c) pada semua suhu, (d) tidak pernah
+Pembakaran etanol cair, $\text{C}_2\text{H}_5\text{OH} + 3\text{O}_2 \rightarrow 2\text{CO}_2 + 3\text{H}_2\text{O(l)}$, mempunyai $\Delta G^\circ = -1\,325{,}3$ kJ mol⁻¹. Hitung $\Delta A^\circ$. ||| −1 322,8 kJ mol⁻¹
+Gas nitrogen di dalam tabung didinginkan oleh udara luar dari 400 K ke 300 K dan *G*-nya naik. Apakah hukum kedua dilanggar? ||| Tidak. Suhunya tidak tetap, sehingga tanda Δ*G* bukan kriteria untuk proses ini.
+## Subbab 9.3: Kerja maksimum
+Suatu reaksi mempunyai Δ*H* = −100 dan Δ*G* = −120 kJ mol⁻¹ pada 298 K. Hitung Δ*S* dan arah kalor bila reaksinya dijalankan reversibel. ||| +67,1 J K⁻¹ mol⁻¹, sistem menyerap 20 kJ
+@metanol [P] Untuk sel bahan bakar metanol, $\text{CH}_3\text{OH(l)} + \tfrac32\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O(l)}$, $\Delta_\text{f}G^\circ$ metanol −166,6 kJ mol⁻¹ dan enam elektron berpindah untuk setiap molekul. Hitung $\Delta_\text{r}G^\circ$ dan tegangan terbesarnya. ||| −702,0 kJ mol⁻¹ dan 1,21 V
+Etanol cair ($\Delta_\text{f}G^\circ = -174{,}8$ kJ mol⁻¹) dioksidasi dalam sel dengan 12 elektron per molekul. Hitung $\Delta_\text{r}G^\circ$ dan tegangan terbesarnya. ||| −1 325,3 kJ mol⁻¹ dan 1,14 V
+Sel hidrogen bekerja pada 0,80 V. Hitung listrik dan kalor per mol H₂ serta efisiensinya terhadap Δ*H*°. ||| 154,4 kJ, 131,4 kJ, dan 54%
+Elektroliser bekerja pada 1,60 V. Berapa kilowatt-jam listrik untuk membuat 1,00 kg H₂? ||| 42,5 kWh
+Sel reversibel mempunyai *E* = 1,10 V dan dua elektron per reaksi. Hitung $\Delta_\text{r}G$. ||| −212 kJ mol⁻¹
+Tabung 5,00 L berisi gas ideal 20,0 bar dimuaikan isotermal sampai 1,00 bar. Hitung kerja terbesar gas dan bagian yang dapat dipakai bila tekanan luar 1,00 bar. ||| 30,0 kJ dan 20,5 kJ
+Reaksi biosintesis mempunyai $\Delta G^{\circ\prime} = +50$ kJ mol⁻¹. Berapa ATP paling sedikit yang harus dipasangkan (−30,5 kJ mol⁻¹ masing-masing)? ||| 2, dengan jumlah −11 kJ mol⁻¹
+Sel hidup menyimpan sekitar 40% dari 2 880 kJ glukosa sebagai ATP. Bila setiap mol ATP menyimpan 30,5 kJ, berapa mol ATP per mol glukosa? ||| Sekitar 38
+Hitung energi satu mol foton 700 nm dan jumlah mol foton paling sedikit untuk membuat 1 mol glukosa. ||| 170,9 kJ dan 17 mol
+Alat bantu dengar memakai daya rata-rata 1,0 mW. Berapa lama 0,76 g seng mencukupi bila tegangannya 1,30 V? ||| Sekitar 34 hari
+@pisah [P] Berapa kerja paling sedikit untuk memperoleh 1 mol O₂ murni 1 bar dari udara dengan tekanan parsial O₂ 0,21 bar? ||| 3,87 kJ
+Mengapa sel bahan bakar tidak tunduk pada batas efisiensi Carnot? ||| Energi kimianya tidak diubah menjadi kalor lebih dahulu, sehingga tidak ada aliran kalor di antara dua suhu yang membatasinya.
+Dapatkah kerja listrik terbesar melebihi −Δ*H*? Beri syarat dan sumber kelebihannya. ||| Dapat bila Δ*S* reaksi positif. Kelebihannya kalor yang diserap dari lingkungan.
+## Subbab 9.4: Diferensial total dan variabel alami
+Tuliskan variabel alami *U*, *H*, *A*, dan *G*. ||| (*S*, *V*), (*S*, *p*), (*T*, *V*), dan (*T*, *p*)
+Turunkan $dA$ dari definisi *A* dan $dU = T\,dS - p\,dV$. ||| $dA = dU - T\,dS - S\,dT = -S\,dT - p\,dV$
+Suatu cairan mempunyai $S_\text{m} = 150$ J K⁻¹ mol⁻¹. Taksir perubahan $G_\text{m}$ bila suhu naik 2,0 K pada tekanan tetap. ||| −300 J mol⁻¹
+@imbang [P] Berapa kenaikan tekanan yang diperlukan agar $G_\text{m}$ air tidak berubah ketika suhu naik 1,0 K dari 25 °C? ||| 38,7 bar
+Suhu air naik 2,0 K dan tekanannya naik 50 bar dari 25 °C dan 1 bar. Taksir $\Delta G_\text{m}$. ||| −49,6 J mol⁻¹
+@esair [P] Pada 0 °C dan 1 bar, es dan air sama tinggi. Suhu naik 1,0 K dan tekanan naik 10 bar. Taksir $\Delta G_\text{m}$ keduanya dengan entropi 41,4 dan 63,4 J K⁻¹ mol⁻¹ serta volume 19,65 dan 18,02 cm³ mol⁻¹. Fase mana yang stabil? ||| Es −21,8 dan air −45,4 J mol⁻¹, sehingga air stabil
+Gas bertekanan 2,00 bar memuai 1,00 L pada suhu tetap dan tekanannya hampir tidak berubah. Taksir Δ*A*. ||| −200 J
+Bejana kaku berisi 1 mol zat dengan $S_\text{m} = 150$ J K⁻¹ mol⁻¹ dihangatkan 5,0 K. Taksir Δ*A*. ||| −750 J
+Pompa menaikkan tekanan 1,00 kg air sebesar 59 bar secara adiabatik reversibel. Taksir kenaikan entalpinya. ||| 5,9 kJ
+Raksa cair ($V_\text{m} = 14{,}8$ cm³ mol⁻¹) dipompa dari 1 ke 50 bar secara adiabatik reversibel. Hitung $\Delta H_\text{m}$. ||| 72,5 J mol⁻¹
+Mengapa $dU = T\,dS - p\,dV$ berlaku juga untuk perubahan tak reversibel antara dua keadaan setimbang? ||| Semua besarannya fungsi keadaan. Yang berubah hanya arti setiap suku sebagai kalor dan kerja.
+Untuk gas dengan $G_\text{m} = g(T) + RT\ln(p/p^\circ)$, hitung perubahan $S_\text{m}$ bila tekanan naik lima kali pada suhu tetap. ||| −13,4 J K⁻¹ mol⁻¹
+Seorang siswa menulis $U = \tfrac32RT$ untuk 1 mol gas dan berusaha memperoleh tekanan dari rumus itu. Mengapa gagal? ||| *T* bukan variabel alami *U*, sehingga keterangan tentang volume sudah hilang.
+## Subbab 9.5: Turunan parsial sebagai kemiringan
+$G_\text{m}$ suatu zat berkurang dari 1 500 ke 1 240 J mol⁻¹ ketika suhu naik 2,0 K pada tekanan tetap. Berapa entropi molarnya? ||| 130 J K⁻¹ mol⁻¹
+Pada grafik $G_\text{m}$ terhadap suhu, mengapa garis uap paling curam? ||| Kemiringannya $-S_\text{m}$ dan entropi uap paling besar.
+Benzena melebur pada 278,7 K dengan entalpi 9,87 kJ mol⁻¹. Berapa selisih kemiringan kedua kurva $G_\text{m}$ di titik lebur, dan berapa jaraknya 5,0 K di atas titik itu? ||| 35,4 J K⁻¹ mol⁻¹ dan sekitar 177 J mol⁻¹
+@sel [P] Suatu sel reversibel dengan dua elektron per reaksi memberi 0,900 V pada 298 K, dan tegangannya naik 0,12 mV setiap kelvin. Hitung $\Delta_\text{r}G$, $\Delta_\text{r}S$, dan $\Delta_\text{r}H$. Apakah sel menyerap kalor? ||| −173,7 kJ, +23,2 J K⁻¹, dan −166,8 kJ mol⁻¹. Sel menyerap 6,9 kJ bila reversibel.
+Sel dengan satu elektron per reaksi memberi 0,2224 V pada 298 K dan tegangannya turun 0,65 mV setiap kelvin. Hitung $\Delta_\text{r}G$, $\Delta_\text{r}S$, dan $\Delta_\text{r}H$. ||| −21,5 kJ, −62,7 J K⁻¹, dan −40,2 kJ mol⁻¹
+Selisih $\Delta G$ sebuah perubahan fase 0 pada 100 °C dan −500 J mol⁻¹ pada 110 °C. Berapa Δ*S* dan Δ*H*-nya kira-kira di sekitar 100 °C? ||| +50 J K⁻¹ mol⁻¹ dan +18,7 kJ mol⁻¹
+Nilai $G_\text{m}$ suatu cairan terhadap nilai pada 300 K adalah +340,00 pada 298 K dan −341,30 J mol⁻¹ pada 302 K. Taksir entropi dan kapasitas kalornya pada 300 K. ||| 170 dan 98 J K⁻¹ mol⁻¹
+Mengapa kurva $G_\text{m}$ terhadap *T* pada tekanan tetap selalu melengkung ke bawah? ||| Kelengkungannya $-C_{p,\text{m}}/T$ dan $C_p$ positif.
+Apakah kurva $G_\text{m}$ terhadap *p* pada suhu tetap melengkung ke atas atau ke bawah? Jelaskan dari volumenya. ||| Ke bawah, karena volume mengecil ketika tekanan naik.
+Tekanan pada campuran es dan air di 0 °C dinaikkan 100 bar tanpa mengubah suhu. Hitung perubahan $G_\text{m}$(air) − $G_\text{m}$(es) dan arah prosesnya. Pakai volume 18,02 dan 19,65 cm³ mol⁻¹. ||| −16,3 J mol⁻¹, es melebur
+Dua kurva $G_\text{m}$ berpotongan. Seorang siswa berkata bahwa entropi kedua fase sama di sana. Perbaiki. ||| Yang sama hanya energi Gibbs molarnya. Kemiringan, yaitu entropi, tetap berbeda.
+Entropi intan 2,38 dan grafit 5,74 J K⁻¹ mol⁻¹. Apakah pemanasan pada 1 bar memperkecil atau memperbesar jarak energi Gibbs intan terhadap grafit? ||| Memperbesar, sekitar 3,4 J mol⁻¹ setiap kelvin
+## Subbab 9.6: Hubungan Maxwell
+Turunkan $(\partial S/\partial V)_T = (\partial p/\partial T)_V$ dari diferensial yang sesuai. ||| Kemiringan silang dari $dA = -S\,dT - p\,dV$
+Pada 20 °C, air mempunyai $\alpha = 2{,}07 \times 10^{-4}$ K⁻¹ dan $V_\text{m} = 18{,}05$ cm³ mol⁻¹. Hitung perubahan entropi molarnya bila tekanan naik 100 bar. ||| −0,037 J K⁻¹ mol⁻¹
+Raksa mempunyai $\alpha = 1{,}82 \times 10^{-4}$ K⁻¹ dan $V_\text{m} = 14{,}8$ cm³ mol⁻¹. Hitung $\Delta S_\text{m}$ untuk kenaikan 1 000 bar. ||| −0,27 J K⁻¹ mol⁻¹
+Berapa kalor yang dilepaskan 1 mol air 25 °C bila ditekan reversibel dan isotermal sebesar 100 bar? Pakai $\alpha = 2{,}57 \times 10^{-4}$ K⁻¹. ||| Sekitar 14 J
+Tiga mol gas ideal ditekan isotermal dari 1,0 ke 6,0 bar. Hitung Δ*S* dengan hubungan Maxwell. ||| −44,7 J K⁻¹
+Hitung tekanan dalam CO₂ (*a* = 3,640 L² bar mol⁻²) pada 0,500 L mol⁻¹. ||| 14,6 bar
+Satu mol CO₂ van der Waals memuai isotermal dari 0,500 ke 5,00 L. Hitung Δ*U*. ||| +655 J
+@maxwell [P] Tunjukkan bahwa perubahan entropi isotermal gas van der Waals tidak bergantung pada *a*. Hitung untuk 1 mol N₂ (*b* = 0,0387 L mol⁻¹) dari 1,00 ke 10,0 L dan bandingkan dengan gas ideal. ||| $\Delta S = R\ln[(V_2 - b)/(V_1 - b)]$, yaitu 19,4 dibandingkan dengan 19,1 J K⁻¹
+Argon (*a* = 1,355 L² bar mol⁻²) memuai bebas dan adiabatik dari 0,500 L mol⁻¹ sampai volume yang sangat besar. Taksir perubahan suhunya dengan $C_{V,\text{m}} = 12{,}47$ J K⁻¹ mol⁻¹. ||| −22 K
+Pita karet ditarik 15 cm dengan gaya rata-rata 3,0 N pada 310 K. Bila gayanya sebanding dengan suhu, hitung Δ*S* dan kalor yang dilepaskan. ||| $-1{,}5 \times 10^{-3}$ J K⁻¹ dan 0,45 J
+Pita karet menahan beban tetap. Apakah beban naik atau turun ketika karetnya dipanaskan? Jelaskan. ||| Naik. Gaya pada panjang tetap membesar dengan suhu, sehingga karet memendek pada beban tetap.
+Pada 90 °C, kalor penguapan air 2 283 J g⁻¹ dan volume uapnya 2,359 m³ kg⁻¹. Taksir kenaikan tekanan uap per kelvin dengan mengabaikan volume cairan. ||| 2,66 kPa K⁻¹
+Tuliskan hubungan Maxwell yang menghubungkan perubahan suhu pada pemampatan adiabatik dengan volume. ||| $(\partial T/\partial p)_S = (\partial V/\partial S)_p$
+## Subbab 9.7: Pemuaian dan kompresibilitas
+Hitung α dan $\kappa_T$ gas ideal pada 300 K dan 2,0 bar. ||| $3{,}33 \times 10^{-3}$ K⁻¹ dan 0,50 bar⁻¹
+Termometer raksa terisi penuh dan dipanaskan 5,0 K melewati batasnya. Dengan $\alpha = 1{,}82 \times 10^{-4}$ K⁻¹ dan $\kappa_T = 3{,}9 \times 10^{-6}$ bar⁻¹, taksir kenaikan tekanannya. ||| Sekitar 230 bar
+Tangki tertutup penuh etanol cair menghangat 8,0 K. Dengan $\alpha = 1{,}12 \times 10^{-3}$ K⁻¹ dan $\kappa_T = 1{,}15 \times 10^{-4}$ bar⁻¹, taksir kenaikan tekanannya. ||| Sekitar 78 bar
+@ruang [P] Botol air 20 °C disisakan ruang udara 1,0% dari volume air. Airnya menghangat 10 K. Dengan mengabaikan pemampatan air dan pemanasan udara, berapa kali tekanan udaranya naik? Pakai $\alpha = 2{,}07 \times 10^{-4}$ K⁻¹. ||| 1,26 kali
+Turunkan $C_p - C_V = nR$ untuk gas ideal dari persamaan (9.14). ||| Masukkan $\alpha = 1/T$ dan $\kappa_T = 1/p$
+Hitung $C_{p,\text{m}} - C_{V,\text{m}}$ raksa pada 25 °C dengan $V_\text{m} = 14{,}8$ cm³ mol⁻¹, $\alpha = 1{,}82 \times 10^{-4}$ K⁻¹, dan $\kappa_T = 3{,}9 \times 10^{-11}$ Pa⁻¹. ||| 3,7 J K⁻¹ mol⁻¹
+$C_{p,\text{m}}$ tembaga 24,44 J K⁻¹ mol⁻¹. Dengan hasil Contoh 9.36, hitung $C_{V,\text{m}}$ dan bandingkan dengan 3*R*. ||| 23,73 J K⁻¹ mol⁻¹, sedikit di bawah 24,94
+Raksa dimampatkan adiabatik dan reversibel sebesar 1 000 bar dari 25 °C. Dengan $C_{p,\text{m}} = 28{,}0$ J K⁻¹ mol⁻¹ dan data soal raksa di atas, taksir kenaikan suhunya. ||| 2,9 K
+@hp [P] (a) Turunkan $(\partial H/\partial p)_T = V(1 - \alpha T)$. (b) Tunjukkan bahwa nilainya nol untuk gas ideal. (c) Hitung $\Delta H_\text{m}$ air pada 25 °C untuk kenaikan 100 bar. ||| (b) $\alpha T = 1$, (c) +167 J mol⁻¹
+Argon mempunyai $\mu_\text{JT} = 0{,}366$ K bar⁻¹ pada 25 °C. Taksir perubahan suhunya bila tekanan turun 50 bar. ||| −18 K
+Helium melewati katup dari 101 ke 1 bar pada suhu kamar. Dengan $\mu_\text{JT} = -0{,}063$ K bar⁻¹, hitung perubahan suhunya. ||| +6,3 K
+Taksir suhu balik CO₂ menurut van der Waals (*a* = 0,3640 Pa m⁶ mol⁻², *b* = $4{,}27 \times 10^{-5}$ m³ mol⁻¹). Bandingkan dengan nilai yang lebih teliti, sekitar 1 350 K. ||| 2 050 K, terlalu tinggi sekitar 50%
+Mengapa hidrogen harus didinginkan lebih dahulu sebelum dicairkan dengan katup? ||| Suhu baliknya sekitar 200 K. Di atas suhu itu hidrogen menghangat di katup.
+Cepat bunyi di helium pada 25 °C dihitung dengan $C_p/C_V = 5/3$. Berapa hasilnya? ||| Sekitar 1 016 m s⁻¹
+## Subbab 9.8: Gibbs–Helmholtz
+Turunkan $(\partial(G/T)/\partial T)_p = -H/T^2$. ||| Turunan hasil bagi, lalu pakai $(\partial G/\partial T)_p = -S$ dan $G + TS = H$
+Untuk reaksi endoterm, apakah Δ*G*/*T* naik atau turun bila suhu naik? ||| Turun
+@gh [P] Untuk penguraian CaCO₃, $\Delta_\text{r}G^\circ(298) = +131{,}1$ dan $\Delta_\text{r}H^\circ = +178{,}5$ kJ mol⁻¹. Hitung $\Delta_\text{r}G^\circ$ pada 1 000 K. ||| +19,5 kJ mol⁻¹
+Hitung $\Delta_\text{r}G^\circ$ sintesis amonia pada 450 K dengan Δ*H* tetap. ||| −2,7 kJ mol⁻¹
+Hitung $\Delta_\text{f}G^\circ$ H₂O(g) dan tegangan standar sel hidrogen pada 1 000 K dari $\Delta_\text{f}G^\circ(298) = -228{,}6$ dan $\Delta_\text{f}H^\circ = -241{,}8$ kJ mol⁻¹. ||| −197,5 kJ mol⁻¹ dan 1,02 V
+Dengan $\Delta_\text{vap}G^\circ(298) = 8{,}55$ dan $\Delta_\text{vap}H^\circ = 44{,}0$ kJ mol⁻¹, taksir $\Delta_\text{vap}G^\circ$ air dan tekanan uapnya pada 350 K. ||| +2,39 kJ mol⁻¹ dan 0,44 bar
+$\Delta G$ suatu reaksi −30 kJ mol⁻¹ pada 300 K dan −20 kJ mol⁻¹ pada 400 K. Hitung Δ*H*. ||| −60 kJ mol⁻¹
+N₂O₄ → 2NO₂ mempunyai $\Delta_\text{r}G^\circ(298) = +4{,}73$ dan $\Delta_\text{r}H^\circ = +57{,}2$ kJ mol⁻¹. Hitung $\Delta_\text{r}G^\circ$ pada 350 K. ||| −4,4 kJ mol⁻¹
+Hitung $\Delta_\text{f}G^\circ$ CO pada 1 000 K dari −137,2 dan −110,5 kJ mol⁻¹. Mengapa nilainya makin negatif, berbeda dari oksida logam? ||| −200,1 kJ mol⁻¹, karena $\Delta_\text{f}S^\circ$ CO positif
+Hidrolisis ATP mempunyai $\Delta G^{\circ\prime} = -30{,}5$ dan $\Delta H^{\circ\prime} \approx -20$ kJ mol⁻¹ pada 25 °C. Taksir $\Delta G^{\circ\prime}$ pada 37 °C. ||| −30,9 kJ mol⁻¹
+Untuk pembentukan H₂O(g), $\Delta C_p = -9{,}9$ J K⁻¹ mol⁻¹. Hitung koreksi pada $\Delta_\text{f}G^\circ(1\,000\ \text{K})$. ||| +5,0 kJ mol⁻¹
+Taksir $\Delta_\text{f}G^\circ$ metana pada 500 K dari Contoh 9.43. Bandingkan dengan tabel JANAF, −32,7 kJ mol⁻¹. ||| −34,5 kJ mol⁻¹, meleset 1,8 kJ
+Grafik Δ*G*/*T* terhadap 1/*T* suatu reaksi melengkung. Apa artinya? ||| Δ*H* berubah dengan suhu, jadi $\Delta C_p$ tidak nol.
+## Subbab 9.9: Pengaruh tekanan dan Gibbs reaksi standar
+Hitung kenaikan $G_\text{m}$ dari 1 ke 10 bar untuk gas ideal pada 298 K, dan dari 1 ke 100 bar untuk raksa cair (14,8 cm³ mol⁻¹). ||| 5,71 kJ mol⁻¹ dan 147 J mol⁻¹
+Tekanan gas ideal dibelah dua pada 298 K. Berapa perubahan $G_\text{m}$-nya? ||| −1,72 kJ mol⁻¹
+Hitung $\Delta G$ untuk grafit → intan pada 298 K dan 1 000 bar. ||| +2,71 kJ mol⁻¹
+Untuk benzena, $\Delta_\text{f}G^\circ$ cair dan gasnya 124,3 dan 129,7 kJ mol⁻¹. Taksir tekanan uapnya pada 25 °C. ||| 0,113 bar
+Berapa kali tekanan uap air 25 °C naik bila cairannya ditekan gas lembam 500 bar? ||| 1,44 kali
+@virial [P] Untuk gas dengan $V_\text{m} = RT/p + B$, turunkan $\Delta G_\text{m}$ dari $p_1$ ke $p_2$. Hitung untuk CO₂ pada 273 K dari 1,00 ke 5,00 bar (*B* = −149,7 cm³ mol⁻¹). ||| $RT\ln(p_2/p_1) + B(p_2 - p_1)$, yaitu 3,60 kJ mol⁻¹
+Hitung $\Delta_\text{r}G^\circ$ untuk $2\text{NO} \rightarrow \text{N}_2 + \text{O}_2$. Mengapa knalpot tetap memerlukan katalis? ||| −173,2 kJ. Penguraiannya sangat lambat tanpa katalis.
+Hitung $\Delta_\text{r}G^\circ$ untuk $2\text{H}_2\text{O}_2\text{(l)} \rightarrow 2\text{H}_2\text{O(l)} + \text{O}_2$ dengan $\Delta_\text{f}G^\circ$ H₂O₂ −120,4 kJ mol⁻¹. Apakah penambahan katalis mengubah nilainya? ||| −233,4 kJ, dan katalis tidak mengubahnya
+Hitung $\Delta_\text{r}G^\circ$ untuk $2\text{NO} + \text{O}_2 \rightarrow 2\text{NO}_2$. ||| −70,6 kJ
+Hitung $\Delta_\text{r}G^\circ$ pembakaran metana menjadi CO₂ dan air cair dari Tabel 9.3. ||| −817,8 kJ mol⁻¹
+Hitung $\Delta_\text{r}G^\circ$ untuk $\text{CO} + \text{H}_2\text{O(g)} \rightarrow \text{CO}_2 + \text{H}_2$. ||| −28,6 kJ mol⁻¹
+Zat mana pada Tabel 9.3 yang tidak stabil terhadap unsur-unsurnya pada keadaan standar? ||| NO, NO₂, N₂O₄, O₃, dan intan
+@kapur [P] Pada 900 K, berapa tekanan CO₂ yang setimbang dengan batu kapur dan kapur tohor? Pakai data Contoh 9.7. ||| $8{,}8 \times 10^{-3}$ bar
+Sel hidrogen memakai H₂ 1 bar dan udara dengan O₂ 0,212 bar. Hitung tegangan reversibelnya pada 298 K. ||| 1,219 V
+@lereng [P] Untuk campuran N₂O₄ dan NO₂ pada Contoh 9.55, hitung *G* dan kemiringannya pada ξ = 0,40. Ke mana reaksi berjalan? ||| −478 J dan +4,06 kJ mol⁻¹, berbalik membentuk N₂O₄
+Pada grafik $G_\text{m}$ terhadap *T* dan grafik *G* terhadap ξ, di mana kesetimbangan ditemukan? ||| Pada perpotongan dua kurva fase dan pada dasar lembah
+Taksir $\Delta G^\circ$ untuk $\text{ZnO} + \text{C} \rightarrow \text{Zn} + \text{CO}$ pada 1 400 K dari data Contoh 9.57. ||| −26 kJ mol⁻¹
+@ellingham [P] SnO₂ mempunyai $\Delta_\text{f}H^\circ = -577{,}6$ kJ mol⁻¹ dan $\Delta_\text{f}S^\circ = -207{,}3$ J K⁻¹ mol⁻¹. Taksir suhu ketika karbon dapat mereduksinya sambil membentuk CO. Mengapa garis CO menurun? ||| Sekitar 924 K. Jumlah gas bertambah ketika CO terbentuk, sehingga Δ*S*° positif.
+Dari $\Delta_\text{f}G^\circ(\text{Al}_2\text{O}_3) = -1\,582$ kJ mol⁻¹, hitung tegangan reversibel sel aluminium–oksigen. ||| 2,73 V
+Dua isomer gas A dan B berada dalam kesetimbangan pada 298 K, dan $\Delta_\text{r}G^\circ$ untuk A → B +2,0 kJ mol⁻¹. Berapa bagian B? ||| 31%

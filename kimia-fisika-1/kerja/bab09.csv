@@ -1,0 +1,222 @@
+﻿jenis;nomor lama;isi lama;status;lokasi baru;catatan
+Pembuka;P;paragraf pembuka, pertanyaan pembuka, dan tujuan belajar bab lama;DIPERBAIKI;Pembuka 9;Diganti baterai seng alat bantu dengar
+Subbab;7.1;Mengapa perlu energi bebas;DIPERBAIKI;9.1;Judul Kendala percobaan
+Gagasan;7.1;energi bebas Helmholtz;DIPINDAH;9.2;
+Persamaan;7.1;di subbab 7.1;DIPERBAIKI;9.2, persamaan (9.3);
+Contoh;7.1;Dua jalan menuju jawaban yang sama;DIPERBAIKI;Contoh 9.3;Data dihitung ulang
+Kuis cepat;7.1;Mengapa energi Gibbs hanya memberi kriteria spontanitas untuk proses pada suhu **dan** tekanan tetap?;DIPERBAIKI;Kuis 9.1 dan 9.2;Syarat suhu dan tekanan diuji lewat kasus
+Subbab;7.2;Energi bebas Helmholtz;DIGABUNG;9.2;Helmholtz dan Gibbs dalam satu subbab
+Gagasan;7.2;Energi bebas Helmholtz.;DIPINDAH;9.2;
+Gagasan;7.2;bebas;DIPINDAH;9.2 dan 9.3;
+Gagasan;7.2;maksimum;DIPINDAH;9.3;
+Persamaan;7.2;di subbab 7.2;DIPINDAH;persamaan (9.1);
+Persamaan;7.3;di subbab 7.2;DIPINDAH;persamaan (9.4);
+Contoh;7.2;Kerja maksimum dari gas yang memuai;DIPERBAIKI;Contoh 9.12;Tabung bertekanan, kerja berguna dipisahkan
+Contoh;7.3;Kerja maksimum pembakaran metana dalam wadah tertutup;DIPERBAIKI;Contoh 9.5 dan Contoh 9.11;
+Kuis cepat;7.2;Untuk proses dengan Δ*S* positif, apakah kerja maksimumnya lebih besar atau lebih kecil daripada −Δ*U*? Dari mana tambahannya?;DIPINDAH;9.3 dan Kuis 9.3;
+Kotak inti;7.2;$$;DIPINDAH;Kotak inti 9.2;
+Subbab;7.3;Energi bebas Gibbs;DIGABUNG;9.2;
+Gagasan;7.3;Energi bebas Gibbs.;DIPINDAH;9.2;
+Gagasan;7.3;dapat;DIPINDAH;9.2;
+Gagasan;7.3;menyerap;DIPINDAH;9.2;
+Persamaan;7.4;di subbab 7.3;DIPINDAH;persamaan (9.1);
+Persamaan;7.5;di subbab 7.3;DIPINDAH;persamaan (9.2);
+Contoh;7.4;Es pada tiga suhu;DIPINDAH;Contoh 9.6;
+Contoh;7.5;Batu kapur sekali lagi;DIPERBAIKI;Contoh 9.7;Data CODATA dan tabel, suhu balik 1 123 K
+Contoh;7.6;Kantong dingin instan;DIPERBAIKI;Contoh 9.8;
+Kuis cepat;7.3;Pada titik didih normal air, berapa Δ*G* penguapan? Mengapa?;DIPINDAH;Soal 14 dan 9.5;
+Gambar;7.1;"Energi Gibbs molar es, air, dan uap air terhadap suhu pada tekanan tetap (skematis). Kemiringan setiap garis sama dengan −*S*; karena gas me";DIPERBAIKI;Gambar 9.9;Dihitung dari data, bukan skematis
+Gambar;7.2;"Empat kemungkinan tanda Δ*H* dan Δ*S*. Pada kuadran kanan bawah proses selalu spontan, pada kuadran kiri atas tidak pernah; pada dua kuadran";DIPERBAIKI;Gambar 9.4;Garis batas 298 K ditambahkan
+Kotak inti;7.3;$$;DIPINDAH;Kotak inti 9.2;
+Subbab;7.4;Kerja maksimum dan kerja bukan-ekspansi;DIPERBAIKI;9.3;Judul Kerja maksimum
+Gagasan;7.4;lain;DIPINDAH;9.3;
+Gagasan;7.4;kerja bukan-ekspansi;DIPINDAH;9.3;
+Gagasan;7.4;oleh;DIPINDAH;9.3;
+Gagasan;7.4;harus;DIPINDAH;9.3;
+Gagasan;7.4;lebih besar;DIPINDAH;9.3;
+Gagasan;7.4;menyerap;DIPINDAH;9.3 dan Kuis 9.3;
+Gagasan;7.4;Reaksi berpasangan dalam sel.;DIPERBAIKI;Contoh 9.16;
+Gagasan;7.4;memasangkan;DIPERBAIKI;Contoh 9.16;
+Persamaan;7.6;di subbab 7.4;DIPINDAH;persamaan (9.4) dan persamaan (9.5);
+Contoh;7.7;Batas sel bahan bakar hidrogen;DIPINDAH;Contoh 9.13;
+Contoh;7.8;Kerja dari glukosa;DIPINDAH;Contoh 9.15;
+Contoh;7.9;Berapa foton untuk satu glukosa?;DIPINDAH;Contoh 9.17;
+Kuis cepat;7.4;Sebuah reaksi mempunyai Δ*H* = −100 kJ mol⁻¹ dan Δ*G* = −120 kJ mol⁻¹ pada 298 K. Apakah Δ*S*-nya positif atau negatif? Berapa kerja tambaha;DIPINDAH;Soal 25;Diganti kasus baru pada Kuis 9.3
+Gambar;7.3;Neraca energi pembentukan satu mol air cair dari hidrogen dan oksigen pada 298 K. Dari 285,83 kJ entalpi yang dilepaskan, paling banyak 237,;DIPERBAIKI;Gambar 9.6;
+Kotak inti;7.4;$$;DIPINDAH;9.3;
+Kotak terapan;7.4;**Reaksi berpasangan dalam sel.** Banyak reaksi yang diperlukan sel hidup mempunyai Δ*G* positif, misalnya pembentukan glutamin dari glutama;DIPERBAIKI;Contoh 9.16 dan Gambar 9.7;
+Subbab;7.5;Persamaan fundamental;DIPERBAIKI;9.4;Judul Diferensial total dan variabel alami
+Gagasan;7.5;persamaan fundamental;DIPINDAH;9.4;
+Gagasan;7.5;setiap;DIPINDAH;9.4;
+Gagasan;7.5;Empat persamaan fundamental.;DIPINDAH;Tabel 9.1;
+Gagasan;7.5;variabel alami;DIPINDAH;9.4;
+Gagasan;7.5;turun;DIPINDAH;9.5;
+Persamaan;7.7;di subbab 7.5;DIPINDAH;persamaan (9.6);
+Persamaan;7.8;di subbab 7.5;DIPINDAH;Tabel 9.1;
+Persamaan;7.9;di subbab 7.5;DIPINDAH;persamaan (9.7) dan persamaan (9.8);
+Contoh;7.10;Membaca persamaan fundamental;DIPERBAIKI;Contoh 9.18 dan Contoh 9.19;
+Kuis cepat;7.5;Dari (7.9), mengapa garis *G* gas pada Gambar 7.1 lebih curam daripada garis cairan?;DIPINDAH;Contoh 9.23 dan Soal 53;
+Kotak inti;7.5;$$;DIPINDAH;9.4;
+Subbab;7.6;Hubungan Maxwell;DIPINDAH;9.6;
+Gagasan;7.6;hubungan Maxwell;DIPINDAH;9.6;
+Gagasan;7.6;kotak termodinamika;DIPINDAH;9.6 dan Gambar 9.12;
+Gagasan;7.6;dari;DIPINDAH;9.6;
+Gagasan;7.6;koefisien muai volume;DIPINDAH;9.7;
+Gagasan;7.6;tekanan dalam;DIPINDAH;9.6;
+Gagasan;7.6;persamaan keadaan termodinamika;DIPINDAH;persamaan (9.11);
+Gagasan;7.6;membuktikan;DIPINDAH;Contoh 9.30;
+Gagasan;7.6;Lebih dalam: $C_p - C_V$ untuk zat apa pun.;DIPINDAH;Lebih dalam di 9.7;
+Gagasan;7.6;kompresibilitas isotermal;DIPINDAH;9.7;
+Persamaan;7.10;di subbab 7.6;DIPINDAH;Tabel 9.2;
+Persamaan;7.11;di subbab 7.6;DIPINDAH;persamaan (9.11);
+Contoh;7.11;Tekanan dalam gas ideal dan gas van der Waals;DIPINDAH;9.6 dan Soal 69;
+Contoh;7.12;Entropi air yang ditekan;DIPERBAIKI;Contoh 9.29;
+Contoh;7.13;Energi yang diperlukan untuk menjauhkan molekul;DIPERBAIKI;Contoh 9.31;Nitrogen
+Kuis cepat;7.6;Dari hubungan Maxwell keempat, apakah entropi karet yang ditekan bertambah atau berkurang, bila karet itu memuai ketika dipanaskan?;DIPERBAIKI;Kuis 9.6;Diganti air di bawah 4 °C, karet menjadi Contoh 9.32
+Gambar;7.4;Kotak termodinamika. Fungsi energi di sisi, variabel alaminya di kedua sudut yang mengapitnya. Koefisien diferensial dibaca di ujung lain pa;DIPINDAH;Gambar 9.12;
+Kotak inti;7.6;$$;DIPINDAH;9.6;
+Kotak dalam;7.6;**Lebih dalam: $C_p - C_V$ untuk zat apa pun.** Untuk gas ideal, $C_p - C_V = nR$ (subbab 4.2). Dengan hubungan Maxwell, dapat diturunkan hu;DIPINDAH;Lebih dalam di 9.7;
+Subbab;7.7;Ketergantungan G pada suhu: persamaan Gibbs–Helmholtz;DIPINDAH;9.8;
+Gagasan;7.7;Persamaan Gibbs–Helmholtz.;DIPINDAH;9.8;
+Persamaan;7.12;di subbab 7.7;DIPINDAH;persamaan (9.16);
+Persamaan;7.13;di subbab 7.7;DIPINDAH;persamaan (9.17);
+Contoh;7.14;Sintesis amonia pada 500 K;DIPERBAIKI;Contoh 9.40 dan Contoh 9.41;Dibandingkan dengan JANAF
+Kuis cepat;7.7;Untuk reaksi endoterm, apakah Δ*G*/*T* bertambah atau berkurang bila suhu dinaikkan?;DIPINDAH;Soal 92;Kuis 9.8 diganti Δ*H* nol
+Gambar;7.5;Energi Gibbs standar sintesis amonia terhadap suhu, dengan $\Delta_\text{r}H^\circ$ dan $\Delta_\text{r}S^\circ$ dianggap tetap. Garis memot;DIPERBAIKI;Gambar 9.17;
+Kotak inti;7.7;$$;DIPINDAH;9.8;
+Subbab;7.8;Ketergantungan G pada tekanan;DIGABUNG;9.9;
+Gagasan;7.8;Cairan dan padatan.;DIPINDAH;9.9;
+Gagasan;7.8;Gas ideal.;DIPINDAH;9.9;
+Gagasan;7.8;tidak;DIPINDAH;9.9;
+Gagasan;7.8;bertekanan 1 bar;DIPINDAH;9.9;
+Persamaan;7.14;di subbab 7.8;DIPINDAH;persamaan (9.8);
+Persamaan;7.15;di subbab 7.8;DIPINDAH;persamaan (9.19);
+Persamaan;7.16;di subbab 7.8;DIPINDAH;persamaan (9.20);
+Contoh;7.15;Air dan uap di bawah tekanan;DIPERBAIKI;Contoh 9.45;
+Contoh;7.16;Membuat intan dari grafit;DIPINDAH;Contoh 9.46;
+Contoh;7.17;Tekanan uap air dari tabel energi Gibbs;DIPINDAH;Contoh 9.47;
+Kuis cepat;7.8;Es kurang rapat daripada air cair. Bila tekanan dinaikkan pada 0 °C, fasa mana yang *G*-nya naik lebih banyak? Apa akibatnya bagi titik lele;DIPINDAH;Soal 61;
+Gambar;7.6;Energi Gibbs molar grafit dan intan terhadap tekanan pada 298 K. Kemiringan setiap garis adalah volume molarnya. Garis intan mulai 2,90 kJ m;DIPINDAH;Gambar 9.20;
+Gambar;7.7;"Perubahan energi Gibbs molar terhadap tekanan pada 298 K, relatif terhadap nilainya pada 1 bar. Gas ideal mengikuti *RT* ln(*p*/*p*°); air c";DIPINDAH;Gambar 9.19;
+Kotak inti;7.8;$$;DIPINDAH;9.9;
+Subbab;7.9;Energi bebas Gibbs reaksi standar;DIGABUNG;9.9;
+Subjudul;7.9;Menuju bab berikutnya;DIPERBAIKI;Akhir 9.9;Menuju Bab 10
+Gagasan;7.9;Energi Gibbs pembentukan standar;DIPINDAH;9.9 dan Tabel 9.3;
+Gagasan;7.9;kestabilan termodinamika;DIPINDAH;9.9 dan Contoh 9.52;
+Gagasan;7.9;stabil secara kinetik;DIPINDAH;9.9 dan Contoh 9.52;
+Gagasan;7.9;pirolisis metana;DIPERBAIKI;Contoh 9.43;
+Gagasan;7.9;Diagram Ellingham: mengapa kokas dapat melebur bijih besi.;DIPERBAIKI;Terapan Ellingham di 9.9;Seng, bukan besi
+Gagasan;7.9;turun;DIPINDAH;9.9;
+Persamaan;7.17;di subbab 7.9;DIPINDAH;persamaan (9.21);
+Contoh;7.18;Memeriksa konsistensi tabel;DIPINDAH;Contoh 9.51;
+Contoh;7.19;Pembuatan asam nitrat dan nasib ozon;DIPERBAIKI;Contoh 9.50;Ozon ke Contoh 9.9
+Contoh;7.20;Metana yang terurai pada suhu tinggi;DIPINDAH;Contoh 9.43;
+Kuis cepat;7.9;Mengapa $\Delta_\text{f}G^\circ$ C(intan) positif, padahal intan terbentuk secara alami?;DIPINDAH;Contoh 9.46 dan 9.9;Kuis 9.9 diganti
+Gambar;7.8;Diagram Ellingham sederhana, dihitung dari Δ*H*° dan *S*° pada 298 K yang dianggap tetap. Garis 2C + O₂ → 2CO turun karena reaksi menghasilk;DIPERBAIKI;Gambar 9.22;
+Kotak inti;7.9;$$;DIPINDAH;9.9;
+Kotak terapan;7.9;**Diagram Ellingham: mengapa kokas dapat melebur bijih besi.** Dalam metalurgi, Δ*G*° pembentukan oksida digambar terhadap suhu untuk satu m;DIPERBAIKI;Contoh 9.57;Besi diganti seng supaya terhubung dengan pembuka
+Tabel;7.9;| Zat | $\Delta_\text{f}G^\circ$ (kJ mol⁻¹) | Zat | $\Delta_\text{f}G^\circ$ (kJ mol⁻¹) |;DIPERBAIKI;Tabel 9.3;Dihitung ulang dari CODATA dan JANAF
+Pertanyaan;1;Jelaskan arti fisis suku *U* dan −*TS* dalam energi Helmholtz.;DIGABUNG;9.2 dan Pertanyaan 4;
+Pertanyaan;2;Kapan kimiawan memakai energi Helmholtz, dan kapan energi Gibbs? Berikan satu contoh situasi untuk masing-masing.;DIGABUNG;9.2 dan Pertanyaan 2;
+Pertanyaan;3;"Mengapa energi Gibbs disebut ""bebas""? Bagian energi mana yang tidak bebas?";DIGABUNG;9.3, Jejak ilmuwan Helmholtz;
+Pertanyaan;4;Mengapa energi Gibbs lebih berguna bagi kimiawan daripada energi Helmholtz?;DIGABUNG;9.2 dan Pertanyaan 4;
+Pertanyaan;5;Apa yang dimaksud kerja bukan-ekspansi? Berikan tiga contoh.;DIGABUNG;9.3;
+Pertanyaan;6;Jelaskan mengapa sel bahan bakar hidrogen dibatasi efisiensi 83%.;DIGABUNG;Contoh 9.13;
+Pertanyaan;7;Bagaimana pembakaran glukosa dapat menghasilkan kerja lebih besar daripada kalornya tanpa melanggar hukum pertama?;DIGABUNG;Pertanyaan 8;
+Pertanyaan;8;Mengapa tubuh manusia dapat dipandang sebagai mesin isotermal yang dibatasi Δ*G*, bukan mesin kalor yang dibatasi efisiensi Carnot?;DIGABUNG;Soal 37;
+Pertanyaan;9;Apa yang dimaksud variabel alami suatu fungsi termodinamika?;DIPINDAH;Pertanyaan 11;
+Pertanyaan;10;Mengapa *G* setiap zat turun bila suhu naik?;DIPINDAH;Pertanyaan 15;
+Pertanyaan;11;Jelaskan dengan Gambar 7.1 mengapa setiap zat akhirnya menguap pada suhu yang cukup tinggi.;DIGABUNG;Contoh 9.23;
+Pertanyaan;12;Mengapa hubungan Maxwell diturunkan dari sifat diferensial eksak?;DIGABUNG;9.6;
+Pertanyaan;13;Berikan satu contoh besaran yang sukar diukur yang dapat dihitung dengan hubungan Maxwell.;DIGABUNG;Pertanyaan 16;
+Pertanyaan;14;Apa arti fisis tekanan dalam, dan mengapa nilainya nol untuk gas ideal?;DIPINDAH;9.6 dan Pertanyaan 17;
+Pertanyaan;15;Apa gunanya hubungan Maxwell bila semua besaran di dalamnya dapat diukur langsung? Petunjuk: entropi tidak dapat diukur langsung.;DIPINDAH;Pertanyaan 16;
+Pertanyaan;16;Mengapa *G* gas jauh lebih peka terhadap tekanan daripada *G* cairan?;DIPINDAH;Pertanyaan 25;
+Pertanyaan;17;Mengapa energi Gibbs gas bergantung kuat pada tekanan, sedangkan energi Gibbs cairan hampir tidak?;DIGABUNG;Pertanyaan 25;
+Pertanyaan;18;Apa yang dimaksud stabil secara termodinamika dan stabil secara kinetik? Berikan contohnya.;DIGABUNG;Pertanyaan 28;
+Pertanyaan;19;Mengapa ozon di stratosfer tetap ada walaupun penguraiannya spontan?;DIGABUNG;Contoh 9.9 dan 9.9;Diperluas dengan cahaya sebagai sumber energi
+Pertanyaan;20;Mengapa nilai Δ$_\text{f}$*G*° yang negatif tidak menjamin bahwa senyawa itu akan terbentuk dengan cepat dari unsurnya?;DIGABUNG;Contoh 9.52;
+Soal;S1;Tunjukkan bahwa pada suhu dan tekanan tetap, $\Delta G = -T\Delta S_\text{total}$.;DIPINDAH;Soal 2;
+Soal;S2;Mengapa energi Gibbs tidak memerlukan perhitungan entropi lingkungan?;DIGABUNG;Pertanyaan 4;
+Soal;S3;Untuk proses apa energi Helmholtz lebih tepat dipakai daripada energi Gibbs?;DIGABUNG;Soal 8;
+Soal;S4;Hitung Δ$_\text{r}$*G*° sintesis amonia pada 298 K dari Δ*H*° = −92,22 kJ dan Δ*S*° = −198,75 J K⁻¹.;DIGABUNG;Contoh 9.3;Data diperbarui
+Soal;S5;Mengapa kriteria Δ*G* < 0 lebih praktis daripada Δ*S*$_\text{total}$ > 0, padahal keduanya setara?;DIGABUNG;Pertanyaan 4;
+Soal;S6;Kriteria Δ*G* < 0 hanya berlaku pada syarat apa?;DIGABUNG;Pertanyaan 4;
+Soal;S7;Satu mol gas ideal dimampatkan secara isotermal pada 298 K dari 20,0 L ke 10,0 L. Hitung Δ*A*.;DIPINDAH;Soal 17;
+Soal;S8;Apa arti fisis −Δ*A*?;DIGABUNG;9.3;
+Soal;S9;Hitung Δ*A* dan Δ*G* untuk pembakaran metana (air cair) pada 298 K, dengan Δ*U* = −885,3 dan Δ*H* = −890,3 kJ mol⁻¹, Δ*S* = −243,0 J K⁻¹ mol;DIPINDAH;Contoh 9.11;
+Soal;S10;Untuk proses isotermal dengan Δ*S* > 0, mengapa kerja maksimum dapat melebihi −Δ*U*?;DIGABUNG;Pertanyaan 8;
+Soal;S11;Dua mol gas ideal memuai secara isotermal pada 300 K dari 5,0 L ke 25,0 L. Hitung Δ*A* dan kerja maksimumnya.;DIPINDAH;Soal 18;
+Soal;S12;Hitung Δ*A* untuk 1,00 mol gas ideal yang memuai isotermal dari *V* ke 2*V* pada 300 K.;DIGABUNG;Kuis 9.2;
+Soal;S13;Pada syarat apa Δ*A* < 0 menjadi kriteria spontanitas?;DIGABUNG;9.2;
+Soal;S14;"Mengapa Δ*A* disebut ""energi bebas"", dan apa yang ""tidak bebas"" dari energi dalam?";DIGABUNG;9.3 dan 9.5;
+Soal;S15;Hitung Δ*G* pencairan es pada −5 °C ($\Delta_\text{fus}H = 6{,}01$ kJ mol⁻¹, $\Delta_\text{fus}S = 22{,}0$ J K⁻¹ mol⁻¹).;DIPINDAH;Soal 12;
+Soal;S16;Hitung Δ*G* penguapan air pada 110 °C ($\Delta_\text{vap}H = 40{,}66$ kJ mol⁻¹, $\Delta_\text{vap}S = 108{,}96$ J K⁻¹ mol⁻¹).;DIPINDAH;Soal 13;
+Soal;S17;Berapa Δ*G* penguapan benzena pada titik didih normalnya, 353,2 K?;DIPINDAH;Soal 14;
+Soal;S18;Reaksi dengan Δ*H* = +50 kJ mol⁻¹ dan Δ*S* = +100 J K⁻¹ mol⁻¹. Di atas suhu berapa reaksi ini spontan?;DIGABUNG;Soal 15;
+Soal;S19;Mengapa Δ*G* < 0 tidak menjamin reaksi berlangsung dalam waktu yang wajar?;DIGABUNG;9.9 dan Soal 110;
+Soal;S20;Tunjukkan bahwa pelarutan NH₄NO₃ (Contoh 7.6) tidak spontan pada −50 °C. Berapa Δ*G*-nya?;DIPINDAH;Soal 16;
+Soal;S21;Reaksi dengan Δ*H* < 0 dan Δ*S* < 0 spontan pada suhu rendah atau tinggi? Berikan satu contoh.;DIGABUNG;Soal 22;
+Soal;S22;Hitung Δ*G* pelelehan 1 mol es pada −10 °C dan +10 °C (Δ*H* = 6,01 kJ, Δ*S* = 22,0 J K⁻¹ dianggap tetap).;DIGABUNG;Contoh 9.6;
+Soal;S23;Dari Gambar 7.2, golongkan: (a) pembakaran metana, (b) penguapan air, (c) dimerisasi 2NO₂ → N₂O₄, (d) N₂ + 2O₂ → 2NO₂.;DIPERBAIKI;Soal 22;
+Soal;S24;Suatu reaksi mempunyai Δ*H*° = +40 kJ dan Δ*S*° = +120 J K⁻¹. Di atas suhu berapa reaksi spontan pada keadaan standar?;DIPINDAH;Soal 15;
+Soal;S25;Mengapa Δ*G* = 0 pada titik leleh normal?;DIGABUNG;Pertanyaan 13;
+Soal;S26;Hitung kerja listrik maksimum dan tegangan maksimum sel bahan bakar etanol, $\text{C}_2\text{H}_5\text{OH}(l) + 3\text{O}_2(g) \to 2\text{CO;DIPINDAH;Soal 27;
+Soal;S27;Sebuah reaksi mempunyai Δ*H* = −100 dan Δ*G* = −120 kJ mol⁻¹ pada 298 K. Berapa Δ*S*-nya?;DIPINDAH;Soal 25;
+Soal;S28;@metanol [P] Untuk sel bahan bakar metanol, $\text{CH}_3\text{OH}(l) + \tfrac32\text{O}_2(g) \to \text{CO}_2(g) + 2\text{H}_2\text{O}(l)$, d;DIPINDAH;Soal 26;
+Soal;S29;Efisiensi sel bahan bakar hidrogen dibatasi 83%, sedangkan mesin kalor dibatasi efisiensi Carnot. Mengapa sel bahan bakar dapat lebih efisie;DIPINDAH;Soal 37;
+Soal;S30;Sebuah reaksi biosintesis mempunyai $\Delta G^{\circ\prime} = +50$ kJ mol⁻¹. Berapa molekul ATP paling sedikit yang harus dihidrolisis bersa;DIPINDAH;Soal 32;
+Soal;S31;Hitung energi satu mol foton 700 nm. Berapa mol foton itu paling sedikit untuk membuat satu mol glukosa?;DIPINDAH;Soal 34;
+Soal;S32;Sel hidup menyimpan sekitar 40% energi Gibbs glukosa sebagai ATP. Bila hidrolisis ATP memberikan 30,5 kJ mol⁻¹, berapa mol ATP yang dihasilk;DIPINDAH;Soal 33;
+Soal;S33;Hitung kerja listrik maksimum dari pembakaran 1 mol glukosa (Δ*G*° = −2879 kJ) dan dari sel bahan bakar H₂–O₂ per mol H₂O(l).;DIGABUNG;Contoh 9.15 dan Contoh 9.13;
+Soal;S34;Mengapa kerja bukan-ekspansi maksimum sama dengan −Δ*G*, bukan −Δ*H*?;DIGABUNG;9.3;
+Soal;S35;Bila Δ*S* reaksi positif, dapatkah kerja listrik maksimum melebihi −Δ*H*? Jelaskan.;DIPINDAH;Soal 38;
+Soal;S36;Tuliskan keempat persamaan fundamental dan variabel alaminya.;DIPINDAH;Soal 39;
+Soal;S37;Dari $dG = -S\,dT + V\,dp$, tentukan $(\partial G/\partial T)_p$ dan $(\partial G/\partial p)_T$.;DIGABUNG;9.5;
+Soal;S38;Mengapa persamaan fundamental berlaku juga untuk proses tak reversibel?;DIPINDAH;Soal 49;
+Soal;S39;Dari $dA = -S\,dT - p\,dV$, apa arti $(\partial A/\partial V)_T$?;DIGABUNG;Tabel 9.1;
+Soal;S40;Turunkan $dG = V\,dp - S\,dT$ dari $G = H - TS$ dan $dH = T\,dS + V\,dp$.;DIPERBAIKI;Soal 40;Diganti dA, dG diturunkan di 9.4
+Soal;S41;Dari *dG* = *V dp* − *S dT*, apa variabel alami *G*, dan mengapa itu membuat *G* cocok untuk kimia?;DIGABUNG;9.4 dan Pertanyaan 11;
+Soal;S42;Tuliskan persamaan fundamental untuk *dU*, *dH*, *dA*, *dG*.;DIGABUNG;Tabel 9.1;
+Soal;S43;Turunkan hubungan Maxwell dari $dG = -S\,dT + V\,dp$.;DIPINDAH;9.6;
+Soal;S44;Hitung tekanan dalam CO₂ ($a = 3{,}640$ L² bar mol⁻²) pada volume molar 0,500 L mol⁻¹.;DIPINDAH;Soal 69;
+Soal;S45;Untuk tembaga pada 25 °C, $\alpha = 4{,}95 \times 10^{-5}$ K⁻¹, $\kappa_T = 7{,}3 \times 10^{-12}$ Pa⁻¹, $V_\text{m} = 7{,}11$ cm³ mol⁻¹. Hi;DIGABUNG;Contoh 9.36 dan Soal 83;
+Soal;S46;@maxwell [P] Pakai hubungan Maxwell ketiga untuk menunjukkan bahwa entropi gas van der Waals tidak bergantung pada tetapan *a*.;DIPINDAH;Soal 71;Ditambah hitungan N₂
+Soal;S47;Satu mol CO₂ ($a = 3{,}640$ L² bar mol⁻²) memuai secara isotermal dari 0,500 L ke 5,00 L. Hitung Δ*U* menurut van der Waals.;DIPINDAH;Soal 70;
+Soal;S48;Tunjukkan dari $C_p - C_V = TV\alpha^2/\kappa_T$ bahwa $C_p - C_V = nR$ untuk gas ideal.;DIPINDAH;Soal 81;
+Soal;S49;@hp [P] (a) Dari $dH = T\,dS + V\,dp$ dan hubungan Maxwell keempat, turunkan $(\partial H/\partial p)_T = V(1 - \alpha T)$. (b) Tunjukkan ba;DIPINDAH;Soal 85;
+Soal;S50;Dengan hubungan Maxwell $(\partial S/\partial p)_T = -(\partial V/\partial T)_p$, hitung perubahan entropi 1 mol air bila tekanan naik 100 b;DIPINDAH;Soal 65;
+Soal;S51;Turunkan hubungan Maxwell dari $dA = -S\,dT - p\,dV$.;DIPINDAH;Soal 64;
+Soal;S52;Dengan kotak termodinamika (Gambar 7.4), tuliskan turunan $(\partial G/\partial T)_p$ dan $(\partial H/\partial p)_S$.;DIGABUNG;9.6 dan Gambar 9.12;
+Soal;S53;Turunkan (7.12) dari $(\partial G/\partial T)_p = -S$.;DIPINDAH;Soal 91;
+Soal;S54;@gh [P] Untuk penguraian CaCO₃, $\Delta_\text{r}G^\circ(298\ \text{K}) = +130{,}4$ dan $\Delta_\text{r}H^\circ = +178{,}3$ kJ mol⁻¹. Hitung ;DIPINDAH;Soal 93;
+Soal;S55;Untuk reaksi endoterm, apakah Δ*G*/*T* bertambah atau berkurang bila suhu naik?;DIPINDAH;Soal 92;
+Soal;S56;Δ$_\text{r}$*G*° sintesis amonia −32,90 kJ pada 298 K dan Δ$_\text{r}$*H*° −92,22 kJ. Dengan Gibbs–Helmholtz (Δ*H* tetap), hitung Δ$_\text{r;DIGABUNG;Contoh 9.40;
+Soal;S57;Mengapa persamaan Gibbs–Helmholtz memakai *G*/*T* dan bukan *G* saja?;DIGABUNG;9.8 dan Pertanyaan 22;
+Soal;S58;Pada Gambar 7.1, mengapa garis uap paling curam?;DIPINDAH;Soal 53;
+Soal;S59;Hitung kenaikan $G_\text{m}$ gas ideal pada 298 K bila tekanan dinaikkan dari 1 bar ke 10 bar.;DIPINDAH;Soal 104;
+Soal;S60;Hitung kenaikan $G_\text{m}$ raksa cair ($V_\text{m} = 14{,}8$ cm³ mol⁻¹) bila tekanan dinaikkan dari 1 bar ke 100 bar.;DIPINDAH;Soal 104;
+Soal;S61;Pada 1000 bar dan 298 K, berapa $\Delta_\text{r}G$ untuk grafit → intan?;DIPINDAH;Soal 106;
+Soal;S62;Es kurang rapat daripada air. Jelaskan dengan (7.14) mengapa titik leleh es turun bila tekanan naik.;DIPERBAIKI;Soal 61;
+Soal;S63;Untuk benzena, $\Delta_\text{f}G^\circ$ cair dan gas berturut-turut 124,3 dan 129,7 kJ mol⁻¹. Taksir tekanan uap benzena pada 25 °C.;DIPINDAH;Soal 107;
+Soal;S64;@virial [P] Untuk gas yang mengikuti persamaan virial terpotong $V_\text{m} = RT/p + B$ (subbab 2.7), turunkan kenaikan energi Gibbs molar d;DIPERBAIKI;Soal 109;Batas atas 5 bar, 10 bar ada di Contoh 9.49
+Soal;S65;Hitung kenaikan $G_\text{m}$ gas ideal yang dimampatkan dari 1 bar ke 10 bar pada 298 K, dan air cair dari 1 bar ke 100 bar.;DIGABUNG;Contoh 9.45;
+Soal;S66;Pada tekanan berapa grafit dan intan setimbang pada 298 K, bila Δ*G*° = +2,90 kJ mol⁻¹ dan rapatannya 2,26 dan 3,51 g cm⁻³ (anggap tak terma;DIGABUNG;Contoh 9.46;
+Soal;S67;Mengapa tekanan hampir tidak memengaruhi energi Gibbs zat padat (Gambar 7.7)?;DIGABUNG;Pertanyaan 25;
+Soal;S68;Hitung $\Delta_\text{r}G^\circ$ untuk $2\text{NO}(g) \to \text{N}_2(g) + \text{O}_2(g)$.;DIPINDAH;Soal 110;
+Soal;S69;Hitung $\Delta_\text{f}G^\circ$ H₂O(g) dari $\Delta_\text{f}H^\circ = -241{,}82$ kJ mol⁻¹ dan Tabel 6.1.;DIGABUNG;Contoh 9.51;
+Soal;S70;Manakah yang secara termodinamika tidak stabil terhadap unsur-unsurnya: NH₃, NO, CH₄, benzena?;DIPINDAH;Soal 115;
+Soal;S71;Hitung $\Delta_\text{r}G^\circ$ pembakaran etanol cair menjadi CO₂ dan H₂O(l).;DIGABUNG;Soal 27;
+Soal;S72;Mengapa knalpot mobil memerlukan katalis untuk mengurai NO, padahal penguraiannya sangat spontan?;DIPINDAH;Soal 110;
+Soal;S73;Dengan data Contoh 7.20, hitung $\Delta_\text{f}G^\circ$ CH₄ pada 1200 K.;DIGABUNG;Contoh 9.43;
+Soal;S74;Hitung Δ$_\text{r}$*G*° pembakaran metana dan etanol (hasil H₂O cair) dari tabel.;DIPINDAH;Soal 113;
+Soal;S75;Hitung Δ$_\text{r}$*G*° untuk 2NO + O₂ → 2NO₂ dan 3O₂ → 2O₃.;DIPINDAH;Soal 112;Ozon ke Contoh 9.9
+Soal;S76;Hitung Δ$_\text{r}$*G*° penguraian CaCO₃ pada 298 K dari tabel.;DIGABUNG;Contoh 9.7;
+Soal;S77;Benzena mempunyai Δ$_\text{f}$*G*° = +124,3 kJ mol⁻¹. Mengapa benzena tetap dapat disimpan bertahun-tahun?;DIGABUNG;Contoh 9.52;
+Soal;S78;@ellingham [P] Dari Gambar 7.8, perkirakan suhu terendah tempat karbon (menjadi CO) dapat mereduksi FeO pada keadaan standar, lalu jelaskan ;DIPERBAIKI;Soal 121;Besi diganti timah
+Pembahasan;metanol;;DIPINDAH;Pembahasan metanol;
+Pembahasan;maxwell;;DIPINDAH;Pembahasan van der Waals;
+Pembahasan;hp;;DIPINDAH;Pembahasan (∂H/∂p);
+Pembahasan;gh;;DIPERBAIKI;Pembahasan CaCO₃;+19,5 dengan data baru
+Pembahasan;virial;;DIPERBAIKI;Pembahasan virial;
+Pembahasan;ellingham;;DIPERBAIKI;Pembahasan SnO₂;

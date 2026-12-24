@@ -1,0 +1,263 @@
+﻿jenis;nomor lama;isi lama;status;lokasi baru;catatan
+Pembuka;P;paragraf pembuka, pertanyaan pembuka, dan tujuan belajar bab lama;DIPERBAIKI;pembuka Bab 6;kasus baru: dua bak kalorimeter
+Subbab;2.9;Efek Joule–Thomson dan pencairan gas;DIPINDAH;subbab 6.9;
+Gagasan;2.9;mendingin;DIGABUNG;subbab 6.9;
+Gagasan;2.9;koefisien Joule–Thomson;DIGABUNG;subbab 6.9;
+Gagasan;2.9;memanas;DIGABUNG;subbab 6.9;
+Gagasan;2.9;suhu inversi;DIPINDAH;subbab 6.9;
+Gagasan;2.9;kurva inversi;DIPINDAH;subbab 6.9;
+Gagasan;2.9;proses Linde;DIPINDAH;Contoh 6.68;
+Gagasan;2.9;Kembali ke tabung pemadam.;DIPINDAH;Contoh 6.67;
+Gagasan;2.9;termokimia;DIGABUNG;pembuka Bab 6;
+Gagasan;2.9;entalpi;DIGABUNG;pembuka Bab 6;
+Gagasan;2.9;Pertanyaan pembuka;DIGABUNG;pembuka Bab 6;
+Gagasan;2.9;Tujuan belajar;DIGABUNG;pembuka Bab 6;
+Gagasan;2.9;Prasyarat;DIGABUNG;pembuka Bab 6;
+Persamaan;2.13;di subbab 2.9;DIPINDAH;subbab 6.9;
+Persamaan;2.14;di subbab 2.9;BAB LAIN;subbab 9.7;taksiran van der Waals diturunkan dan dipakai di 9.7
+Contoh;2.13;Suhu inversi nitrogen dan pendinginan sekali tahap;DIPERBAIKI;Contoh 6.65;"van der Waals dan suhu inversi tersedia di 9.7; di sini hitungan entalpi tetap"
+Contoh;2.14;Pendinginan nitrogen dan pemanasan helium;DIPERBAIKI;Contoh 6.65;
+Kuis cepat;2.9;Mengapa tabung hidrogen yang bocor dengan cepat pada suhu kamar dapat menimbulkan bahaya kebakaran tambahan karena efek Joule–Thomson?;DIPERBAIKI;Contoh 6.70;"klaim lama bahwa pemanasan ini menimbulkan bahaya nyala dilebih-lebihkan; kenaikannya hanya 7 K dari 200 bar"
+Gambar;2.6;Kurva inversi Joule–Thomson menurut persamaan van der Waals dalam variabel tereduksi. Di daerah biru μ$_\text{JT}$ > 0, sehingga pemuaian me;DIPERBAIKI;Gambar 6.19;digambar ulang dari data
+Kotak strategi;2.9;**Pertanyaan pembuka**;DIGABUNG;pembuka Bab 6;
+Tabel;2.9;| Gas | $\mu_\text{JT}$ pada 298 K (K atm⁻¹) | Suhu inversi atas (K) |;DIPERBAIKI;Tabel 6.5;angka dicocokkan ulang
+Subbab;4.1;Entalpi;DIPINDAH;subbab 6.1;
+Gagasan;4.1;entalpi;DIGABUNG;subbab 6.1;
+Gagasan;4.1;Perubahan entalpi sama dengan kalor yang dipertukarkan pada tekanan tetap.;DIGABUNG;subbab 6.1;
+Gagasan;4.1;eksoterm;DIGABUNG;subbab 6.1;
+Gagasan;4.1;endoterm;DIGABUNG;subbab 6.1;
+Gagasan;4.1;mendorong masuk;DIGABUNG;subbab 6.1;
+Gagasan;4.1;Memakai $\Delta H = \Delta U + \Delta n_\text{gas}RT$ dengan benar.;DIGABUNG;subbab 6.1;
+Gagasan;4.1;gas;DIGABUNG;subbab 6.1;
+Persamaan;4.1;di subbab 4.1;DIPINDAH;subbab 6.1;
+Persamaan;4.2;di subbab 4.1;DIPINDAH;subbab 6.1;
+Persamaan;4.3;di subbab 4.1;DIPINDAH;subbab 6.1;
+Contoh;4.1;Δ*H* dan Δ*U* pembakaran metana;DIPINDAH;Contoh 6.2;
+Contoh;4.2;Menguapkan air;DIPINDAH;Contoh 6.3;
+Kuis cepat;4.1;Untuk reaksi $\text{N}_2(g) + 3\text{H}_2(g) \to 2\text{NH}_3(g)$, mana yang lebih negatif, Δ*H* atau Δ*U*? Untuk $\text{H}_2(g) + \text{Cl};DIPERBAIKI;subbab 6.1;"pertanyaannya disusun ulang; pokok lama dijawab dalam uraian"
+Kotak inti;4.1;$$;DIPINDAH;subbab 6.1;
+Kotak awas;4.1;**Memakai $\Delta H = \Delta U + \Delta n_\text{gas}RT$ dengan benar.** Tiga kesalahan sering muncul. Pertama, $\Delta n_\text{gas}$ hanya m;DIPINDAH;subbab 6.1;
+Subbab;4.2;Cp, Cv, dan hubungan keduanya;DIPINDAH;subbab 6.2;
+Persamaan;4.4;di subbab 4.2;DIPINDAH;subbab 6.2;
+Persamaan;4.5;di subbab 4.2;DIPINDAH;subbab 6.2;
+Contoh;4.3;Memanaskan nitrogen dengan dua cara;DIPINDAH;Contoh 6.8;
+Kuis cepat;4.2;Mengapa $C_p$ dan $C_V$ air cair hampir sama, padahal untuk uap air keduanya berbeda *R*?;DIPERBAIKI;subbab 6.2;"pertanyaannya disusun ulang; pokok lama dijawab dalam uraian"
+Subbab;4.3;Kalorimetri: bom dan tekanan tetap;DIPINDAH;subbab 6.3;
+Gagasan;4.3;Bom kalorimeter;DIGABUNG;subbab 6.3;
+Gagasan;4.3;Kalorimeter tekanan tetap;DIGABUNG;subbab 6.3;
+Contoh;4.4;Kalori sesendok gula;DIPERBAIKI;Contoh 6.13;kalibrasi dari sertifikat NIST
+Contoh;4.5;Kalor penetralan;DIPERBAIKI;Contoh 6.17;kapasitas kalor gelas dimasukkan
+Kuis cepat;4.3;Mengapa bom kalorimeter mengukur Δ*U*, bukan Δ*H*? Dalam keadaan apa keduanya sama untuk reaksi pembakaran?;DIPERBAIKI;subbab 6.3;"pertanyaannya disusun ulang; pokok lama dijawab dalam uraian"
+Gambar;4.1;"Skema bom kalorimeter. Sampel dibakar dalam oksigen di dalam bom baja bervolume tetap; kalor yang dilepaskan diserap air dan bom, dan kenaik";DIPERBAIKI;Gambar 6.4;digambar ulang dari data
+Subbab;4.4;Entalpi perubahan fisika;DIPINDAH;subbab 6.4;
+Gagasan;4.4;Entalpi peleburan;DIGABUNG;subbab 6.4;
+Gagasan;4.4;Entalpi penguapan;DIGABUNG;subbab 6.4;
+Gagasan;4.4;Entalpi sublimasi;DIGABUNG;subbab 6.4;
+Persamaan;4.6;di subbab 4.4;DIPINDAH;subbab 6.4;
+Contoh;4.6;Keringat sebagai pendingin;DIPINDAH;Contoh 6.23;
+Contoh;4.7;Entalpi sublimasi es;DIPINDAH;Contoh 6.26;
+Kuis cepat;4.4;Mengapa luka bakar karena uap air 100 °C jauh lebih parah daripada karena air mendidih 100 °C dengan massa yang sama?;DIPERBAIKI;subbab 6.4;"pertanyaannya disusun ulang; pokok lama dijawab dalam uraian"
+Subbab;4.5;Persamaan termokimia dan keadaan standar;DIPINDAH;subbab 6.5;
+Gagasan;4.5;persamaan termokimia;DIGABUNG;subbab 6.5;
+Gagasan;4.5;per mol reaksi sebagaimana tertulis;DIGABUNG;subbab 6.5;
+Gagasan;4.5;keadaan standar;DIGABUNG;subbab 6.5;
+Gagasan;4.5;tidak;DIGABUNG;subbab 6.5;
+Gagasan;4.5;per gram;DIPINDAH;subbab 6.5;
+Contoh;4.8;Kalor dari tabung gas propana;DIPINDAH;Contoh 6.30;
+Kuis cepat;4.5;Untuk $\text{H}_2(g) + \tfrac12\text{O}_2(g) \to \text{H}_2\text{O}(l)$, $\Delta_\text{r}H^\circ = -285{,}8$ kJ mol⁻¹. Berapa $\Delta_\text{;DIPERBAIKI;subbab 6.5;"pertanyaannya disusun ulang; pokok lama dijawab dalam uraian"
+Subbab;4.6;Hukum Hess;DIGABUNG;subbab 6.6;
+Gagasan;4.6;jalan mana pun;DIGABUNG;subbab 6.6;
+Gagasan;4.6;Hukum Hess.;DIGABUNG;subbab 6.6;
+Contoh;4.9;Entalpi pembentukan CO yang tidak dapat diukur langsung;DIPINDAH;Contoh 6.35;
+Contoh;4.10;Hidrogenasi etena dari kalor pembakaran;DIPERBAIKI;Contoh 6.36;data etana −1 560,5
+Kuis cepat;4.6;Mengapa hukum Hess akan gagal bila entalpi bukan fungsi keadaan?;DIPERBAIKI;subbab 6.6;"pertanyaannya disusun ulang; pokok lama dijawab dalam uraian"
+Gambar;4.2;Diagram entalpi untuk pembakaran karbon. Pembakaran grafit langsung menjadi CO₂ dan pembakaran dua langkah melalui CO harus menghasilkan per;DIPERBAIKI;Gambar 6.8;digambar ulang dari data
+Kotak inti;4.6;**Hukum Hess.** Entalpi reaksi keseluruhan sama dengan jumlah entalpi reaksi-reaksi yang dapat dijumlahkan menjadi reaksi itu.;DIPINDAH;subbab 6.6;
+Subbab;4.7;Entalpi pembentukan standar;DIGABUNG;subbab 6.6;
+Gagasan;4.7;zat;DIGABUNG;subbab 6.6;
+Gagasan;4.7;entalpi pembentukan standar;DIGABUNG;subbab 6.6;
+Gagasan;4.7;keadaan acuan;DIGABUNG;subbab 6.6;
+Gagasan;4.7;nol menurut definisi;DIGABUNG;subbab 6.6;
+Gagasan;4.7;entropi;BAB LAIN;Bab 7 dan 8;di sini hanya disebut sebagai besaran yang belum dikenal
+Persamaan;4.7;di subbab 4.7;DIPINDAH;subbab 6.6;
+Contoh;4.11;Pembakaran etanol;DIPINDAH;Contoh 6.38;
+Contoh;4.12;Reaksi termit;DIPINDAH;Contoh 6.40;
+Contoh;4.13;Kompres dingin instan;DIPERBAIKI;Contoh 6.58;konsentrasi diturunkan agar nilai larutan encer layak dipakai
+Kuis cepat;4.7;Mengapa $\Delta_\text{f}H^\circ$ intan tidak nol (nilainya +1,9 kJ mol⁻¹), padahal intan adalah karbon murni?;DIPERBAIKI;subbab 6.6;"pertanyaannya disusun ulang; pokok lama dijawab dalam uraian"
+Gambar;4.3;"Entalpi reaksi dari entalpi pembentukan, dengan pembakaran etanol sebagai contoh. Semua tingkat diukur dari unsur dalam keadaan acuan; Δ$_\t";DIPERBAIKI;Gambar 6.9;digambar ulang dari data
+Kotak inti;4.7;$$;DIPINDAH;subbab 6.6;
+Tabel;4.7;| Zat | $\Delta_\text{f}H^\circ$ (kJ mol⁻¹) | Zat | $\Delta_\text{f}H^\circ$ (kJ mol⁻¹) |;DIPERBAIKI;Tabel 6.1;angka dicocokkan ulang
+Subbab;4.8;Entalpi ikatan;DIGABUNG;subbab 6.6;
+Gagasan;4.8;Entalpi ikatan;DIGABUNG;subbab 6.6;
+Gagasan;4.8;entalpi ikatan rata-rata;DIPINDAH;subbab 6.6;
+Gagasan;4.8;gas;DIGABUNG;subbab 6.6;
+Gagasan;4.8;mengapa;DIGABUNG;subbab 6.6;
+Gagasan;4.8;Lebih dalam: siklus Born–Haber dan entalpi kisi.;DIPINDAH;kotak Lebih dalam di 6.6;
+Gagasan;4.8;entalpi kisi;DIGABUNG;subbab 6.6;
+Persamaan;4.8;di subbab 4.8;DIPINDAH;subbab 6.6;
+Contoh;4.14;Menaksir pembakaran metana;DIPINDAH;Contoh 6.43;
+Contoh;4.15;Batas ketelitian entalpi ikatan rata-rata;DIPINDAH;Contoh 6.44;
+Kuis cepat;4.8;Mengapa entalpi ikatan C=C (612 kJ mol⁻¹) kurang dari dua kali entalpi ikatan C–C (348 kJ mol⁻¹)? Petunjuk: ingat ikatan σ dan π.;DIPERBAIKI;subbab 6.6;"pertanyaannya disusun ulang; pokok lama dijawab dalam uraian"
+Gambar;4.4;Taksiran entalpi pembakaran metana dari entalpi ikatan. Semua ikatan pereaksi diputus (naik), lalu semua ikatan hasil dibentuk (turun). Beda;DIPERBAIKI;Gambar 6.10;digambar ulang dari data
+Gambar;4.5;Siklus Born–Haber untuk NaCl. Jalan bertangga (biru dan hijau) dan jalan langsung (pembentukan lalu memecah kisi) menghubungkan keadaan awal;DIPERBAIKI;Gambar 6.11;digambar ulang dari data
+Kotak dalam;4.8;**Lebih dalam: siklus Born–Haber dan entalpi kisi.** Entalpi ikatan menggambarkan molekul kovalen. Untuk padatan ionik seperti NaCl, besaran;DIPINDAH;subbab 6.6;
+Tabel;4.8;| Ikatan | kJ mol⁻¹ | Ikatan | kJ mol⁻¹ | Ikatan | kJ mol⁻¹ |;DIPERBAIKI;Tabel 6.2 dan siklus Born–Haber;angka dicocokkan ulang
+Tabel;4.8;| Langkah | Δ*H* (kJ mol⁻¹) |;DIPERBAIKI;Tabel 6.2 dan siklus Born–Haber;angka dicocokkan ulang
+Subbab;4.9;Ketergantungan entalpi reaksi pada suhu: hukum Kirchhoff;DIPINDAH;subbab 6.7;
+Gagasan;4.9;Hukum Kirchhoff;DIGABUNG;subbab 6.7;
+Persamaan;4.9;di subbab 4.9;DIPINDAH;subbab 6.7;
+Contoh;4.16;Sintesis amonia pada suhu reaktor;DIPERBAIKI;Contoh 6.46;−91,88 dan pembanding kapasitas kalor berubah
+Contoh;4.17;Mengapa air lebih sukar menguap pada suhu rendah;DIPINDAH;Contoh 6.47;
+Kuis cepat;4.9;Bila $\Delta_\text{r}C_p^\circ = 0$, bagaimana entalpi reaksi berubah dengan suhu?;DIPERBAIKI;subbab 6.7;"pertanyaannya disusun ulang; pokok lama dijawab dalam uraian"
+Gambar;4.6;"Entalpi penguapan air dari 0 °C sampai 100 °C. Garis lurus adalah hukum Kirchhoff dengan Δ$C_p$ tetap, dihitung dari nilai di 100 °C; titik ";DIPERBAIKI;Gambar 6.13;digambar ulang dari data
+Kotak inti;4.9;$$;DIPINDAH;subbab 6.7;
+Subbab;4.10;Termokimia pembakaran dan bahan bakar;DIGABUNG;subbab 6.8;
+Gagasan;4.10;per gram;DIPINDAH;subbab 6.8;
+Gagasan;4.10;per liter;DIPINDAH;subbab 6.8;
+Gagasan;4.10;hidrogen unggul per gram;DIGABUNG;subbab 6.8;
+Gagasan;4.10;senyawa yang sudah mengandung oksigen melepaskan energi lebih sedikit;DIGABUNG;subbab 6.8;
+Contoh;4.18;Kalor dari kantong penghangat tangan;DIPINDAH;Contoh 6.55;
+Kuis cepat;4.10;Metanol (CH₃OH) dan etana (C₂H₆) mempunyai massa molar yang hampir sama. Mana yang kamu duga melepaskan energi lebih banyak per gram ketika ;DIPERBAIKI;subbab 6.8;"pertanyaannya disusun ulang; pokok lama dijawab dalam uraian"
+Gambar;4.7;"Entalpi pembakaran spesifik beberapa bahan bakar (air sebagai cairan). Hidrogen paling unggul per gram; senyawa yang sudah mengandung oksige";DIPERBAIKI;Gambar 6.15;digambar ulang dari data
+Subbab;4.11;Entalpi pelarutan dan hidrasi ion;DIGABUNG;subbab 6.8;
+Subjudul;4.11;Siklus pelarutan;DIPINDAH;subbab 6.8;
+Subjudul;4.11;Entalpi pembentukan ion dalam larutan;DIPINDAH;subbab 6.8;
+Subjudul;4.11;Menuju bab berikutnya;DIPINDAH;Menuju bab berikutnya;
+Gagasan;4.11;entalpi kisi;DIGABUNG;subbab 6.8;
+Gagasan;4.11;entalpi hidrasi;DIGABUNG;subbab 6.8;
+Gagasan;4.11;entalpi pengenceran;DIGABUNG;subbab 6.8;
+Gagasan;4.11;ke arah mana;DIGABUNG;subbab 6.8;
+Gagasan;4.11;entropi;BAB LAIN;Bab 7 dan 8;di sini hanya disebut sebagai besaran yang belum dikenal
+Persamaan;4.10;di subbab 4.11;DIPINDAH;subbab 6.8;
+Contoh;4.19;Garam yang mendinginkan dan garam yang memanaskan;DIPERBAIKI;Contoh 6.56;data ion CODATA
+Kuis cepat;4.11;Entalpi kisi LiF (1037 kJ mol⁻¹) jauh lebih besar daripada CsF (744 kJ mol⁻¹), tetapi entalpi pelarutan keduanya kecil. Apa yang dapat kamu ;DIPERBAIKI;subbab 6.8;"pertanyaannya disusun ulang; pokok lama dijawab dalam uraian"
+Gambar;4.8;"Siklus pelarutan NaCl. Memecah kisi menyerap 787,4 kJ mol⁻¹; menghidrasi kedua ion melepas 783,5 kJ mol⁻¹. Selisih kecil keduanya adalah ent";DIPERBAIKI;Gambar 6.16;digambar ulang dari data
+Tabel;4.11;| Spesies | Δ$_\text{f}$*H*° (kJ mol⁻¹) | Spesies | Δ$_\text{f}$*H*° (kJ mol⁻¹) |;DIPERBAIKI;Tabel 6.4;angka dicocokkan ulang
+Pertanyaan;15;Mengapa gas ideal tidak mengalami efek Joule–Thomson?;DIGABUNG;"Soal ""gas ideal di katup"" (6.9)";
+Pertanyaan;16;Mengapa helium harus didinginkan lebih dulu sebelum dapat dicairkan dengan proses Linde?;DIGABUNG;Soal helium dan Linde (6.9);
+Pertanyaan;17;Pemuaian bebas ke ruang hampa dan pemuaian melalui katup sama-sama tanpa kalor. Apa beda keduanya, dan mengapa gas ideal tidak berubah suhu ;DIGABUNG;Pertanyaan 23;
+Pertanyaan;1;Mengapa entalpi lebih berguna daripada energi dalam bagi kimiawan yang bekerja dengan gelas kimia terbuka?;DIGABUNG;Pertanyaan 1;
+Pertanyaan;2;Entalpi didefinisikan sebagai *H* = *U* + *pV*. Mengapa besaran buatan ini lebih berguna daripada *U* untuk reaksi di labu terbuka?;DIGABUNG;Pertanyaan 2;
+Pertanyaan;3;Jelaskan dengan kata-kata asal suku $\Delta n_\text{gas}RT$ dalam hubungan Δ*H* dan Δ*U*.;DIGABUNG;Pertanyaan 3;
+Pertanyaan;4;Mengapa $C_p$ lebih besar daripada $C_V$, dan mengapa selisihnya tepat *R* untuk gas ideal?;DIGABUNG;Pertanyaan 4;
+Pertanyaan;5;Mengapa asam benzoat dipilih sebagai zat baku kalorimetri?;DIGABUNG;Pertanyaan 6;
+Pertanyaan;6;Mengapa kalor penetralan asam kuat oleh basa kuat hampir sama untuk semua pasangan?;DIGABUNG;Pertanyaan 7;
+Pertanyaan;7;Mengapa entalpi penguapan suatu zat bergantung pada suhu?;DIGABUNG;Pertanyaan 17;
+Pertanyaan;8;"Apa yang dimaksud dengan ""per mol"" dalam satuan kJ mol⁻¹ untuk entalpi reaksi?";DIGABUNG;Pertanyaan 11;
+Pertanyaan;9;Mengapa hukum Hess merupakan akibat langsung dari sifat entalpi sebagai fungsi keadaan?;DIGABUNG;Pertanyaan 13;
+Pertanyaan;10;Mengapa hukum Hess bukan hukum baru, melainkan akibat langsung dari sifat entalpi sebagai fungsi keadaan?;DIGABUNG;Pertanyaan 13;
+Pertanyaan;11;Mengapa unsur dalam keadaan acuannya mempunyai entalpi pembentukan nol, dan apakah itu berarti entalpinya benar-benar nol?;DIGABUNG;Pertanyaan 14;
+Pertanyaan;12;Apa makna kimia dari entalpi pembentukan yang positif?;DIGABUNG;Pertanyaan 15;
+Pertanyaan;13;Mengapa entalpi pembentukan unsur dalam keadaan acuannya ditetapkan nol, dan mengapa pilihan itu tidak memengaruhi entalpi reaksi?;DIGABUNG;Pertanyaan 14;
+Pertanyaan;14;Mengapa entalpi ikatan hanya boleh dipakai untuk reaksi fase gas?;DIGABUNG;Pertanyaan 16;
+Pertanyaan;15;Dalam keadaan apa taksiran entalpi ikatan rata-rata paling tidak teliti?;DIGABUNG;Pertanyaan 16;
+Pertanyaan;16;Mengapa entalpi reaksi yang ditaksir dari entalpi ikatan rata-rata hanya cocok untuk reaksi fase gas?;DIGABUNG;Pertanyaan 16;
+Pertanyaan;17;Jelaskan dengan hukum Kirchhoff mengapa entalpi penguapan air lebih besar pada 25 °C daripada pada 100 °C.;DIGABUNG;Pertanyaan 17;
+Pertanyaan;18;Mengapa bahan bakar yang mengandung oksigen melepaskan energi lebih sedikit per gram?;DIGABUNG;Pertanyaan 19;
+Pertanyaan;19;Kompres dingin menyerap kalor tetapi tetap bekerja dengan sendirinya. Apa artinya bagi hubungan antara Δ*H* dan spontanitas?;DIGABUNG;Pertanyaan 22;
+Pertanyaan;20;Hidrogen melepas kalor paling banyak per kilogram, tetapi sedikit per liter. Mengapa kedua ukuran itu sama penting untuk bahan bakar kendara;DIGABUNG;Pertanyaan 20;
+Pertanyaan;21;Mengapa entalpi pelarutan garam ionik biasanya kecil, padahal entalpi kisi dan entalpi hidrasinya ratusan kJ mol⁻¹?;DIGABUNG;Pertanyaan 21;
+Soal;S1;Apa tanda $\mu_\text{JT}$ untuk gas di atas suhu inversinya, dan apa yang terjadi bila gas itu memuai melalui katup?;DIGABUNG;subbab 6.9;
+Soal;S2;@ar [P] Taksir perubahan suhu argon yang memuai melalui katup dari 100 atm ke 1 atm pada 298 K.;DIPINDAH;Soal 108;
+Soal;S3;Hitung suhu inversi He menurut van der Waals, $T_\text{inv} \approx 2a/Rb$, dan bandingkan dengan Tabel 2.4.;DIPINDAH;Soal 111;
+Soal;S4;Taksir $\mu_\text{JT}$ CO₂ pada 298 K dengan (2.14), $C_{p,\text{m}} = 37{,}1$ J K⁻¹ mol⁻¹.;DIKELUARKAN;;rumus van der Waals untuk koefisien ada di 9.7, tempat ia diturunkan
+Soal;S5;Jelaskan mengapa proses Linde dapat mencairkan udara walaupun satu kali pemuaian hanya menurunkan suhu beberapa puluh kelvin.;DIGABUNG;Contoh 6.68;
+Soal;S6;CO₂ pada 25 °C dimuaikan dari 50 atm ke 1 atm melalui katup. Perkirakan perubahan suhunya dengan μ$_\text{JT}$ = 1,11 K atm⁻¹.;DIPINDAH;Soal 109;
+Soal;S7;Mengapa helium yang dimuaikan melalui katup pada suhu kamar justru memanas?;DIGABUNG;Contoh 6.65;
+Soal;S8;Mengapa proses Joule–Thomson berlangsung pada entalpi tetap, bukan pada energi dalam tetap?;DIPINDAH;Soal 101;
+Soal;S9;Hitung suhu inversi atas He menurut van der Waals, $2a/Rb$, dan bandingkan dengan Tabel 2.4.;DIPINDAH;Soal 111;
+Soal;S10;Untuk $\text{CO}(g) + \tfrac12\text{O}_2(g) \to \text{CO}_2(g)$, $\Delta H = -282{,}98$ kJ mol⁻¹ pada 298 K. Hitung Δ*U*.;DIPINDAH;Soal 2;
+Soal;S11;Reaksi dengan Δ*H* = +45 kJ mol⁻¹ disebut apa, dan apakah gelas kimianya terasa hangat atau dingin?;DIPINDAH;Soal 1;
+Soal;S12;Berapa selisih *H* dan *U* untuk 1 mol gas ideal pada 298 K?;DIPINDAH;Soal 3;
+Soal;S13;Entalpi penguapan etanol pada titik didihnya (78,3 °C) adalah 38,6 kJ mol⁻¹. Hitung $\Delta_\text{vap}U$.;DIPINDAH;Soal 4;
+Soal;S14;Untuk reaksi apa Δ*H* lebih positif daripada Δ*U*? Berikan satu contoh.;DIPINDAH;Soal 7;
+Soal;S15;Untuk pembakaran propana $\text{C}_3\text{H}_8(g) + 5\text{O}_2(g) \to 3\text{CO}_2(g) + 4\text{H}_2\text{O}(l)$ pada 25 °C, hitung $\Delta ;DIPINDAH;Soal 5;
+Soal;S16;Δ*H*° sintesis amonia $\text{N}_2 + 3\text{H}_2 \to 2\text{NH}_3$ adalah −92,22 kJ mol⁻¹ pada 25 °C. Hitung Δ*U*°.;DIPINDAH;Soal 6;
+Soal;S17;Untuk reaksi apa Δ*H* dan Δ*U* praktis sama? Berikan dua contoh.;DIPINDAH;Soal 7;
+Soal;S18;$C_{p,\text{m}}$ CO₂ pada 298 K adalah 37,11 J K⁻¹ mol⁻¹. Berapa $C_{V,\text{m}}$-nya bila dianggap gas ideal?;DIPINDAH;Soal 14;
+Soal;S19;Hitung kalor untuk memanaskan 2,00 mol He dari 300 K ke 400 K pada tekanan tetap dan pada volume tetap.;DIPINDAH;Soal 13;
+Soal;S20;@cpT [P] Untuk O₂, $C_{p,\text{m}} = 29{,}96 + 4{,}18 \times 10^{-3}T - 1{,}67 \times 10^5/T^2$ (J K⁻¹ mol⁻¹). Hitung kalor untuk memanaskan;DIPINDAH;Soal 15;
+Soal;S21;Mengapa $C_p - C_V$ untuk padatan jauh lebih kecil daripada *R*?;DIPINDAH;Soal 17;
+Soal;S22;Hitung kalor untuk memanaskan 2,00 mol argon dari 300 K ke 400 K pada tekanan tetap dan pada volume tetap.;DIPINDAH;Soal 13;
+Soal;S23;$C_{p,\text{m}}$ CO₂ pada 25 °C adalah 37,1 J K⁻¹ mol⁻¹. Perkirakan $C_{V,\text{m}}$-nya.;DIPINDAH;Soal 14;
+Soal;S24;Mengapa untuk cairan dan padatan $C_p \approx C_V$, sedangkan untuk gas selisihnya *R* per mol?;DIPINDAH;Soal 17;
+Soal;S25;Pembakaran 1,000 g asam benzoat ($\Delta_\text{c}U = -26{,}43$ kJ g⁻¹) menaikkan suhu bom kalorimeter 2,64 K. Berapa kapasitas kalornya?;DIPINDAH;Soal 24;
+Soal;S26;Mengapa kalorimeter gelas busa mengukur Δ*H*, bukan Δ*U*?;DIPINDAH;Soal 27;
+Soal;S27;Pembakaran 1,000 g sukrosa ($M = 342{,}30$ g mol⁻¹) dalam bom kalorimeter berkapasitas kalor 10,0 kJ K⁻¹ menaikkan suhu 1,65 K. Hitung $\Del;DIPINDAH;Soal 25;
+Soal;S28;@naf [P] Energi dalam pembakaran naftalena padat, $\text{C}_{10}\text{H}_8(s) + 12\text{O}_2(g) \to 10\text{CO}_2(g) + 4\text{H}_2\text{O}(l;DIPINDAH;Soal 26;
+Soal;S29;Sebanyak 100 mL HCl 0,500 M dicampur dengan 100 mL NaOH 0,500 M. Dengan $\Delta H = -57{,}1$ kJ mol⁻¹, taksir kenaikan suhunya.;DIPINDAH;Soal 29;
+Soal;S30;"Sebanyak 0,640 g naftalena (C₁₀H₈) dibakar dalam bom kalorimeter (*C* = 10,2 kJ K⁻¹); suhu naik 2,513 K. Hitung Δ$_\text{c}$*U* dan Δ$_\text";DIPINDAH;Contoh 6.15;
+Soal;S31;"Sebanyak 50,0 mL HCl 1,00 M dicampur dengan 50,0 mL NaOH 1,00 M dalam kalorimeter gelas gabus; suhu naik 6,7 K. Anggap larutan seperti air. ";DIPERBAIKI;Contoh 6.17;
+Soal;S32;Mengapa bom kalorimeter mengukur Δ*U*, sedangkan kalorimeter gelas gabus mengukur Δ*H*?;DIPINDAH;Soal 27;
+Soal;S33;Mengapa kapasitas kalor bom kalorimeter harus dikalibrasi dulu, misalnya dengan asam benzoat?;DIPINDAH;Soal 28;
+Soal;S34;Berapa kalor yang diperlukan untuk mencairkan 50,0 g es pada 0 °C?;DIPINDAH;Soal 35;
+Soal;S35;Berapa kalor yang diperlukan untuk menguapkan 100 g air pada 100 °C?;DIPINDAH;Soal 36;
+Soal;S36;@es [P] Sebanyak 10,0 g es pada 0 °C dimasukkan ke dalam 100 g air pada 25 °C dalam wadah terisolasi. Berapa suhu akhirnya?;DIPINDAH;Contoh 6.27;
+Soal;S37;Mengapa entalpi penguapan selalu jauh lebih besar daripada entalpi peleburan zat yang sama?;DIPINDAH;Soal 37;
+Soal;S38;Berapa kalor untuk melelehkan 100 g es pada 0 °C, dan untuk menguapkan 1,00 L air pada 100 °C?;DIPINDAH;Soal 35;
+Soal;S39;Hitung kalor untuk mengubah 50,0 g es pada −10 °C menjadi uap pada 100 °C ($c_\text{es}$ = 2,09 J g⁻¹ K⁻¹).;DIPINDAH;Contoh 6.22;
+Soal;S40;Seorang pelari menguapkan 500 g keringat pada 37 °C (Δ$_\text{vap}$*H* = 43,4 kJ mol⁻¹). Berapa kalor yang dibuang tubuhnya?;DIPINDAH;Soal 38;
+Soal;S41;Mengapa luka bakar karena uap air 100 °C lebih parah daripada karena air mendidih 100 °C?;DIPINDAH;Contoh 6.28;
+Soal;S42;Untuk $2\text{H}_2(g) + \text{O}_2(g) \to 2\text{H}_2\text{O}(l)$, $\Delta_\text{r}H^\circ = -571{,}66$ kJ mol⁻¹. Berapa $\Delta_\text{r}H^\;DIPINDAH;Soal 47;
+Soal;S43;Apa yang dimaksud keadaan standar, dan apakah keadaan standar menyebut suhu?;DIPINDAH;Soal 48;
+Soal;S44;Berapa kalor yang dilepaskan pembakaran 1,00 kg metana ($\Delta_\text{c}H^\circ = -890{,}3$ kJ mol⁻¹)?;DIPINDAH;Soal 49;
+Soal;S45;Dari $\Delta_\text{f}H^\circ$ H₂O(l) dan $\Delta_\text{vap}H^\circ = 44{,}01$ kJ mol⁻¹ pada 298 K, hitung $\Delta_\text{f}H^\circ$ H₂O(g).;DIPINDAH;Soal 50;
+Soal;S46;Satu tabung elpiji berisi 3,00 kg propana. Berapa kalor yang dilepas bila semuanya dibakar (Δ$_\text{c}$*H*° = −2220 kJ mol⁻¹)?;DIPINDAH;Contoh 6.30;
+Soal;S47;Δ$_\text{f}$*H*°(H₂O, l) = −285,83 kJ mol⁻¹. Tuliskan persamaan termokimia untuk elektrolisis 2 mol air cair beserta Δ*H*°-nya.;DIPINDAH;Soal 52;
+Soal;S48;Mengapa persamaan termokimia harus menyebut wujud setiap zat? Berikan contoh dengan air.;DIGABUNG;Contoh 6.32;
+Soal;S49;Diketahui $\text{S} + \text{O}_2 \to \text{SO}_2$, Δ*H* = −296,83 kJ mol⁻¹ dan $\text{SO}_2 + \tfrac12\text{O}_2 \to \text{SO}_3$, Δ*H* = −9;DIPINDAH;Soal 59;
+Soal;S50;Entalpi pembakaran grafit −393,51 dan intan −395,41 kJ mol⁻¹. Hitung Δ*H* untuk grafit → intan.;DIPINDAH;Soal 58;
+Soal;S51;Dari entalpi pembakaran CH₄ (−890,36), C (−393,51), dan H₂ (−285,83 kJ mol⁻¹), hitung $\Delta_\text{f}H^\circ$ metana.;DIPINDAH;Contoh 6.39;
+Soal;S52;Entalpi pembakaran C₂H₂ adalah −1299,6 kJ mol⁻¹. Dengan data Contoh 4.10, hitung Δ*H* untuk $\text{C}_2\text{H}_2 + 2\text{H}_2 \to \text{C};DIPINDAH;Soal 60;
+Soal;S53;Dari S(s) + O₂ → SO₂, Δ*H*° = −296,83 kJ mol⁻¹, dan SO₂ + ½O₂ → SO₃, Δ*H*° = −98,9 kJ mol⁻¹, hitung Δ$_\text{f}$*H*°(SO₃, g).;DIPINDAH;Soal 59;
+Soal;S54;Pada Gambar 4.2, mengapa panjang panah langsung C → CO₂ harus sama dengan jumlah kedua panah lewat CO?;DIGABUNG;Gambar 6.8;
+Soal;S55;Hitung $\Delta_\text{r}H^\circ$ untuk $\text{CaCO}_3(s) \to \text{CaO}(s) + \text{CO}_2(g)$, dengan $\Delta_\text{f}H^\circ$ CaO(s) = −635,0;DIPINDAH;Soal 62;
+Soal;S56;Hitung entalpi pembakaran standar glukosa dari Tabel 4.1.;DIPINDAH;Soal 63;
+Soal;S57;Manakah yang entalpi pembentukan standarnya nol pada 298 K: O₂(g), O₃(g), C(intan), Br₂(l), Br₂(g)?;DIPINDAH;Soal 61;
+Soal;S58;Hitung $\Delta_\text{r}H^\circ$ untuk $4\text{NH}_3(g) + 5\text{O}_2(g) \to 4\text{NO}(g) + 6\text{H}_2\text{O}(g)$, langkah pertama pembuat;DIPINDAH;Contoh 6.41;
+Soal;S59;Hitung entalpi pembakaran asetilena per gram, dengan air sebagai cairan.;DIPINDAH;Soal 65;
+Soal;S60;Dengan $\Delta_\text{f}H^\circ$ NH₄⁺(aq) = −132,51 dan NO₃⁻(aq) = −205,0 kJ mol⁻¹, hitung entalpi pelarutan NH₄NO₃ pada pengenceran tak hing;DIPERBAIKI;Contoh 6.56;"jawaban lama +28,1 memakai data ion lama; dengan CODATA +25,45"
+Soal;S61;Hitung Δ$_\text{c}$*H*° metana dari Tabel 4.1.;DIPINDAH;Contoh 6.39;
+Soal;S62;Hitung Δ$_\text{c}$*H*° glukosa dari Tabel 4.1, lalu nyatakan per gram.;DIPINDAH;Soal 63;
+Soal;S63;Hitung Δ$_\text{r}$*H*° untuk reduksi bijih besi $\text{Fe}_2\text{O}_3 + 3\text{CO} \to 2\text{Fe} + 3\text{CO}_2$.;DIPINDAH;Soal 64;
+Soal;S64;Hitung Δ$_\text{r}$*H*° kalsinasi batu kapur CaCO₃ → CaO + CO₂ (Δ$_\text{f}$*H*°(CaO) = −635,09 kJ mol⁻¹).;DIPINDAH;Soal 62;
+Soal;S65;Hitung Δ$_\text{c}$*H*° asetilena (hasil H₂O cair) dan jelaskan mengapa nyala oksiasetilena sangat panas.;DIPINDAH;Soal 65;
+Soal;S66;Hitung Δ$_\text{r}$*H*° oksidasi amonia pada proses Ostwald $4\text{NH}_3 + 5\text{O}_2 \to 4\text{NO} + 6\text{H}_2\text{O}(g)$.;DIPINDAH;Contoh 6.41;
+Soal;S67;Taksir $\Delta_\text{r}H$ untuk $\text{H}_2 + \text{Cl}_2 \to 2\text{HCl}$ dari entalpi ikatan, lalu bandingkan dengan $2\Delta_\text{f}H^\c;DIPINDAH;Soal 69;
+Soal;S68;Taksir $\Delta_\text{r}H$ untuk $\text{N}_2 + 3\text{H}_2 \to 2\text{NH}_3$ dari entalpi ikatan.;DIPINDAH;Soal 70;
+Soal;S69;@hidro [P] Taksir entalpi hidrogenasi etena dari entalpi ikatan dan bandingkan dengan Contoh 4.10.;DIPINDAH;Soal 71;
+Soal;S70;Mengapa taksiran entalpi ikatan untuk pembentukan HCl sangat tepat, tetapi untuk NH₃ meleset hampir 20%?;DIPINDAH;Soal 70;
+Soal;S71;"@kcl Susun siklus Born–Haber untuk KCl dan hitung entalpi kisinya. Data (kJ mol⁻¹): $\Delta_\text{f}H^\circ$ KCl(s) −436,7; sublimasi K +89,";DIPINDAH;Contoh 6.45;
+Soal;S72;Taksir Δ*H* untuk H₂ + Cl₂ → 2HCl dari entalpi ikatan.;DIPINDAH;Soal 69;
+Soal;S73;Taksir Δ*H* sintesis amonia dari entalpi ikatan dan bandingkan dengan −92,2 kJ dari tabel.;DIPINDAH;Soal 70;
+Soal;S74;Taksir Δ*H* hidrogenasi etena dan klorinasi metana (CH₄ + Cl₂ → CH₃Cl + HCl) dari entalpi ikatan.;DIPINDAH;Soal 71;
+Soal;S75;Dari Gambar 4.5, langkah mana dalam siklus Born–Haber NaCl yang melepas energi, dan mengapa NaCl tetap terbentuk walaupun ionisasi Na sangat;DIPINDAH;Soal 73;
+Soal;S76;Suatu reaksi mempunyai $\Delta_\text{r}C_p^\circ = +10{,}0$ J K⁻¹ mol⁻¹. Berapa perubahan $\Delta_\text{r}H^\circ$ antara 298 K dan 398 K?;DIPINDAH;Soal 75;
+Soal;S77;"Taksir $\Delta_\text{f}H^\circ$ H₂O(g) pada 1000 K ($C_{p,\text{m}}$: H₂O(g) 33,58; H₂ 28,82; O₂ 29,36 J K⁻¹ mol⁻¹).";DIPINDAH;Soal 77;
+Soal;S78;Mengapa hukum Kirchhoff dengan $\Delta_\text{r}C_p^\circ$ tetap hanya berlaku untuk rentang suhu yang tidak terlalu lebar?;DIPINDAH;Soal 81;
+Soal;S79;@kirch [P] (Python) Ulangi Contoh 4.16 dengan kapasitas kalor yang bergantung pada suhu, $C_{p,\text{m}} = a + bT + c/T^2$ (J K⁻¹ mol⁻¹): N₂;DIPINDAH;Soal 80;
+Soal;S80;"Hitung Δ$_\text{f}$*H*° H₂O(g) pada 100 °C dari nilainya pada 25 °C ($C_{p,\text{m}}$: H₂O(g) 33,58; H₂ 28,82; O₂ 29,36 J K⁻¹ mol⁻¹).";DIPINDAH;Soal 76;
+Soal;S81;Dari Gambar 4.6, perkirakan Δ$_\text{vap}$*H* air pada 60 °C.;DIPINDAH;Soal 78;
+Soal;S82;Kapan hukum Kirchhoff dengan Δ$C_p$ tetap mulai tidak memadai?;DIPINDAH;Soal 81;
+Soal;S83;Hitung entalpi pembakaran per gram metanol ($\Delta_\text{c}H^\circ = -726{,}1$ kJ mol⁻¹) dan etana (−1559,8 kJ mol⁻¹).;DIPINDAH;Soal 86;
+Soal;S84;Oktana melepaskan 47,9 kJ g⁻¹ dan massa jenisnya 0,703 g mL⁻¹. Berapa energinya per liter?;DIPINDAH;Tabel 6.3;
+Soal;S85;Berapa gram hidrogen yang menghasilkan energi pembakaran sama dengan 1 L oktana?;DIPINDAH;Soal 87;
+Soal;S86;@co2 [P] Hitung massa CO₂ yang dihasilkan per megajoule kalor pembakaran untuk metana dan oktana ($\Delta_\text{c}H^\circ = -5470$ kJ mol⁻¹);DIPINDAH;Contoh 6.52;
+Soal;S87;@thornton [P] Hitung kalor pembakaran per mol O₂ yang dipakai untuk metana (−890,3), propana (−2220), etanol (−1366,8), glukosa (−2808), dan;DIPINDAH;Soal 90;
+Soal;S88;Hitung kalor pembakaran per kilogram untuk H₂ (−285,8), CH₄ (−890,3), dan oktana (−5470 kJ mol⁻¹).;DIPINDAH;Tabel 6.3;
+Soal;S89;@co2 [P] Berapa gram CO₂ dilepas per megajoule kalor dari metana dan dari oktana? Apa artinya bagi peralihan bahan bakar?;DIPINDAH;Contoh 6.52;
+Soal;S90;Mengapa kalor pembakaran bahan bakar biasanya dinyatakan dengan air **cair** sebagai hasil (nilai kalor atas), dan kapan nilai kalor bawah l;DIPINDAH;Soal 91;
+Soal;S91;Dari Tabel 4.3, hitung entalpi pelarutan KCl pada pengenceran tak hingga, lalu hitung entalpi hidrasi K⁺ + Cl⁻ bila entalpi kisi KCl 717,4 k;DIPINDAH;Soal 92;
+Soal;S92;Hitung entalpi pelarutan NaOH dari Tabel 4.3. Berapa kenaikan suhu bila 4,00 g NaOH dilarutkan dalam 100 g air (anggap kapasitas kalor larut;DIPINDAH;Soal 93;
+Soal;S93;Mengapa entalpi pelarutan NH₄NO₃ dari tabel (+28,1 kJ mol⁻¹) berbeda dari nilai +25,7 kJ mol⁻¹ pada kompres dingin?;DIPERBAIKI;Contoh 6.56;klaim lama salah: 25,7 adalah nilai pengenceran tak hingga
+Soal;S94;Mengapa garam yang pelarutannya endoterm, seperti KCl, tetap mudah larut?;DIGABUNG;subbab 6.8, kotak awas;
+Soal;S95;Urutkan entalpi hidrasi Li⁺, Na⁺, K⁺, Mg²⁺ dari yang paling negatif, dan jelaskan alasannya.;DIPINDAH;Soal 96;
+Pembahasan;ar;;DIPINDAH;Soal 108;
+Pembahasan;cpT;;DIPINDAH;Soal 15;
+Pembahasan;naf;;DIPINDAH;Contoh 6.15;
+Pembahasan;es;;DIPINDAH;Contoh 6.27;
+Pembahasan;hidro;;DIPINDAH;Soal 71;
+Pembahasan;kirch;;DIPINDAH;Soal 80;
+Pembahasan;co2;;DIPINDAH;Contoh 6.52;
+Pembahasan;thornton;;DIPINDAH;Soal 90;
+Pembahasan;co2;;DIPINDAH;Contoh 6.52;

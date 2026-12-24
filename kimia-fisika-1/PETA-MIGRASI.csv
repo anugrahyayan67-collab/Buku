@@ -1,0 +1,135 @@
+subbab lama,judul lama,bab baru,judul bab baru,status,lokasi akhir
+1.1,"Sistem, lingkungan, dan variabel keadaan",1,"Sistem, pengukuran, dan keadaan",TINJAU,"1.1, 1.3, 1.6"
+1.2,"Kesetimbangan termal, hukum ke-nol, dan suhu",1,"Sistem, pengukuran, dan keadaan",TINJAU,1.4
+1.3,Tekanan dan cara mengukurnya,1,"Sistem, pengukuran, dan keadaan",TINJAU,1.5
+1.4,"Hukum-hukum gas: Boyle, Charles, Avogadro",2,Gas ideal sebagai model yang dapat diuji,TINJAU,2.1–2.3
+1.5,Persamaan gas ideal dan pemakaiannya,2,Gas ideal sebagai model yang dapat diuji,TINJAU,2.4–2.5
+1.6,Campuran gas: hukum Dalton dan fraksi mol,2,Gas ideal sebagai model yang dapat diuji,TINJAU,2.6–2.7
+1.7,Teori kinetik: dari tumbukan molekul ke tekanan,3,Gerak molekul dan perpindahan gas,SELESAI DITULIS,3.1–3.3
+1.8,Kelajuan molekul dan sebaran Maxwell–Boltzmann,3,Gerak molekul dan perpindahan gas,SELESAI DITULIS,3.4–3.5
+1.9,Efusi dan difusi: hukum Graham,3,Gerak molekul dan perpindahan gas,SELESAI DITULIS,3.7–3.8
+1.10,Tumbukan antarmolekul dan jalan bebas rata-rata,3,Gerak molekul dan perpindahan gas,SELESAI DITULIS,3.6–3.7
+2.1,Penyimpangan dari gas ideal: faktor kompresi,4,Gas nyata dan batas model ideal,SELESAI DITULIS,4.1
+2.2,Gaya antarmolekul dan potensial Lennard-Jones,4,Gas nyata dan batas model ideal,SELESAI DITULIS,4.2–4.3
+2.3,Persamaan van der Waals,4,Gas nyata dan batas model ideal,SELESAI DITULIS,4.4
+2.4,Isoterm gas nyata dan pencairan gas,4,Gas nyata dan batas model ideal,SELESAI DITULIS,4.5
+2.5,Titik kritis dan tetapan kritis,4,Gas nyata dan batas model ideal,SELESAI DITULIS,4.6
+2.6,Hukum keadaan sehubungan,4,Gas nyata dan batas model ideal,SELESAI DITULIS,4.6
+2.7,Persamaan virial dan suhu Boyle,4,Gas nyata dan batas model ideal,SELESAI DITULIS,4.7
+2.8,Persamaan keadaan lain,4,Gas nyata dan batas model ideal,SELESAI DITULIS,4.8
+2.10,Fluida superkritis,4,Gas nyata dan batas model ideal,SELESAI DITULIS,4.9
+3.1,Energi dalam dan fungsi keadaan,5,"Energi, kalor, dan kerja",BELUM,
+3.2,Kerja ekspansi,5,"Energi, kalor, dan kerja",BELUM,
+3.3,Proses reversibel dan tak reversibel,5,"Energi, kalor, dan kerja",BELUM,
+3.4,Kalor dan kapasitas kalor,5,"Energi, kalor, dan kerja",BELUM,
+3.5,Hukum pertama termodinamika,5,"Energi, kalor, dan kerja",BELUM,
+3.6,Diferensial eksak dan tak eksak,5,"Energi, kalor, dan kerja",BELUM,
+3.7,Proses isotermal gas ideal,5,"Energi, kalor, dan kerja",BELUM,
+3.8,Proses adiabatik gas ideal,5,"Energi, kalor, dan kerja",BELUM,
+3.9,Energi dalam dari sudut molekul: ekuipartisi,5,"Energi, kalor, dan kerja",BELUM,
+2.9,Efek Joule–Thomson dan pencairan gas,6,"Entalpi, kalorimetri, dan termokimia",BELUM,
+4.1,Entalpi,6,"Entalpi, kalorimetri, dan termokimia",BELUM,
+4.2,"Cp, Cv, dan hubungan keduanya",6,"Entalpi, kalorimetri, dan termokimia",BELUM,
+4.3,Kalorimetri: bom dan tekanan tetap,6,"Entalpi, kalorimetri, dan termokimia",BELUM,
+4.4,Entalpi perubahan fisika,6,"Entalpi, kalorimetri, dan termokimia",BELUM,
+4.5,Persamaan termokimia dan keadaan standar,6,"Entalpi, kalorimetri, dan termokimia",BELUM,
+4.6,Hukum Hess,6,"Entalpi, kalorimetri, dan termokimia",BELUM,
+4.7,Entalpi pembentukan standar,6,"Entalpi, kalorimetri, dan termokimia",BELUM,
+4.8,Entalpi ikatan,6,"Entalpi, kalorimetri, dan termokimia",BELUM,
+4.9,Ketergantungan entalpi reaksi pada suhu: hukum Kirchhoff,6,"Entalpi, kalorimetri, dan termokimia",BELUM,
+4.10,Termokimia pembakaran dan bahan bakar,6,"Entalpi, kalorimetri, dan termokimia",BELUM,
+4.11,Entalpi pelarutan dan hidrasi ion,6,"Entalpi, kalorimetri, dan termokimia",BELUM,
+5.1,Proses spontan dan arah perubahan,7,Arah proses dan entropi,BELUM,
+5.2,Mesin kalor dan pernyataan hukum kedua,7,Arah proses dan entropi,BELUM,
+5.3,Siklus Carnot tahap demi tahap,7,Arah proses dan entropi,BELUM,
+5.4,Efisiensi mesin Carnot,7,Arah proses dan entropi,BELUM,
+5.5,Mesin pendingin dan pompa kalor,7,Arah proses dan entropi,BELUM,
+5.6,Entropi sebagai fungsi keadaan,7,Arah proses dan entropi,BELUM,
+5.7,Ketaksamaan Clausius,7,Arah proses dan entropi,BELUM,
+5.8,Entropi dan peluang: rumus Boltzmann,7,Arah proses dan entropi,BELUM,
+6.1,Entropi sebagai fungsi T dan V,8,Menghitung entropi dan membaca data,BELUM,
+6.2,Entropi sebagai fungsi T dan P,8,Menghitung entropi dan membaca data,BELUM,
+6.3,Entropi pemuaian dan pencampuran gas ideal,8,Menghitung entropi dan membaca data,BELUM,
+6.4,Entropi perubahan fasa dan aturan Trouton,8,Menghitung entropi dan membaca data,BELUM,
+6.5,Entropi pemanasan,8,Menghitung entropi dan membaca data,BELUM,
+6.6,Hukum ketiga dan entropi mutlak,8,Menghitung entropi dan membaca data,BELUM,
+6.7,Entropi reaksi standar,8,Menghitung entropi dan membaca data,BELUM,
+6.8,Entropi lingkungan dan entropi total,8,Menghitung entropi dan membaca data,BELUM,
+7.1,Mengapa perlu energi bebas,9,Energi bebas dan hubungan Maxwell,BELUM,
+7.2,Energi bebas Helmholtz,9,Energi bebas dan hubungan Maxwell,BELUM,
+7.3,Energi bebas Gibbs,9,Energi bebas dan hubungan Maxwell,BELUM,
+7.4,Kerja maksimum dan kerja bukan-ekspansi,9,Energi bebas dan hubungan Maxwell,BELUM,
+7.5,Persamaan fundamental,9,Energi bebas dan hubungan Maxwell,BELUM,
+7.6,Hubungan Maxwell,9,Energi bebas dan hubungan Maxwell,BELUM,
+7.7,Ketergantungan G pada suhu: persamaan Gibbs–Helmholtz,9,Energi bebas dan hubungan Maxwell,BELUM,
+7.8,Ketergantungan G pada tekanan,9,Energi bebas dan hubungan Maxwell,BELUM,
+7.9,Energi bebas Gibbs reaksi standar,9,Energi bebas dan hubungan Maxwell,BELUM,
+8.1,"Fasa, transisi fasa, dan kestabilan",10,Fase zat murni,TINJAU,10.1
+8.2,Syarat kesetimbangan fasa,10,Fase zat murni,TINJAU,10.2
+8.3,Persamaan Clapeyron,10,Fase zat murni,TINJAU,10.3
+8.4,Persamaan Clausius–Clapeyron,10,Fase zat murni,TINJAU,10.4
+8.5,Diagram fasa air,10,Fase zat murni,TINJAU,10.5
+8.6,Diagram fasa CO₂,10,Fase zat murni,TINJAU,10.5
+8.7,Titik tripel dan titik kritis,10,Fase zat murni,TINJAU,10.6
+8.8,Aturan fasa Gibbs untuk satu komponen,10,Fase zat murni,TINJAU,10.7
+8.9,Klasifikasi transisi fasa,10,Fase zat murni,TINJAU,10.8
+9.1,Besaran molar parsial,11,Potensial kimia dan komposisi,TINJAU,"11.2, 11.5"
+9.2,Volume molar parsial,11,Potensial kimia dan komposisi,TINJAU,11.2–11.3
+9.3,Potensial kimia,11,Potensial kimia dan komposisi,TINJAU,11.4
+9.4,Persamaan Gibbs–Duhem,11,Potensial kimia dan komposisi,TINJAU,11.6
+9.5,Potensial kimia gas ideal dan gas nyata,11,Potensial kimia dan komposisi,TINJAU,11.7
+9.6,Entalpi molar parsial dan kalor pelarutan,11,Potensial kimia dan komposisi,TINJAU,11.8
+9.7,Potensial kimia dalam medan gravitasi dan medan listrik,11,Potensial kimia dan komposisi,TINJAU,11.9
+10.1,Termodinamika pencampuran,12,Larutan ideal dan sifat koligatif,BELUM,
+10.2,Hukum Raoult dan larutan ideal,12,Larutan ideal dan sifat koligatif,BELUM,
+10.3,Hukum Henry dan larutan encer ideal,12,Larutan ideal dan sifat koligatif,BELUM,
+10.4,Penurunan tekanan uap,12,Larutan ideal dan sifat koligatif,BELUM,
+10.5,Kenaikan titik didih dan penurunan titik beku,12,Larutan ideal dan sifat koligatif,BELUM,
+10.6,Tekanan osmotik,12,Larutan ideal dan sifat koligatif,BELUM,
+10.7,Larutan nyata dan aktivitas,13,"Larutan nyata, aktivitas, dan elektrolit",BELUM,
+10.8,Larutan elektrolit,13,"Larutan nyata, aktivitas, dan elektrolit",BELUM,
+11.1,Aturan fasa Gibbs,14,Diagram fase campuran,BELUM,
+11.2,Diagram tekanan uap–komposisi,14,Diagram fase campuran,BELUM,
+11.3,Diagram suhu–komposisi dan distilasi,14,Diagram fase campuran,BELUM,
+11.4,Azeotrop,14,Diagram fase campuran,BELUM,
+11.5,Cairan yang tidak bercampur sempurna,14,Diagram fase campuran,BELUM,
+11.6,Kesetimbangan cair–padat dan eutektik,14,Diagram fase campuran,BELUM,
+11.7,Diagram segitiga tiga komponen,14,Diagram fase campuran,BELUM,
+11.8,Ekstraksi dan sistem tiga komponen dalam praktik,14,Diagram fase campuran,BELUM,
+11.9,Larutan padat dan pemurnian zona,14,Diagram fase campuran,BELUM,
+12.1,Energi Gibbs reaksi dan kemajuan reaksi,15,Kesetimbangan kimia,BELUM,
+12.2,Energi Gibbs standar reaksi dan tetapan kesetimbangan,15,Kesetimbangan kimia,BELUM,
+12.3,"*K*, *K*_c, dan *K*_x",15,Kesetimbangan kimia,BELUM,
+12.4,Menghitung komposisi kesetimbangan,15,Kesetimbangan kimia,BELUM,
+12.5,Pengaruh tekanan dan gas lembam,15,Kesetimbangan kimia,BELUM,
+12.6,Pengaruh suhu: persamaan van 't Hoff,15,Kesetimbangan kimia,BELUM,
+12.7,Asas Le Chatelier secara termodinamika,15,Kesetimbangan kimia,BELUM,
+12.8,Kesetimbangan dalam industri dan biokimia,15,Kesetimbangan kimia,BELUM,
+12.9,Kesetimbangan dalam larutan,15,Kesetimbangan kimia,BELUM,
+13.1,Sel elektrokimia dan reaksi setengah sel,16,Kerja listrik dan kesetimbangan sel,BELUM,
+13.2,Kerja listrik dan ΔG = −nFE,16,Kerja listrik dan kesetimbangan sel,BELUM,
+13.3,Potensial elektrode standar,16,Kerja listrik dan kesetimbangan sel,BELUM,
+13.4,Persamaan Nernst,16,Kerja listrik dan kesetimbangan sel,BELUM,
+13.5,Potensial standar dan tetapan kesetimbangan,16,Kerja listrik dan kesetimbangan sel,BELUM,
+13.6,Ketergantungan *E* pada suhu: ΔS dan ΔH dari pengukuran sel,16,Kerja listrik dan kesetimbangan sel,BELUM,
+13.7,Sel konsentrasi dan pengukuran pH,16,Kerja listrik dan kesetimbangan sel,BELUM,
+13.8,Baterai dan sel bahan bakar,16,Kerja listrik dan kesetimbangan sel,BELUM,
+13.9,Diagram Pourbaix dan korosi,16,Kerja listrik dan kesetimbangan sel,BELUM,
+14.1,Keadaan mikro dan konfigurasi dominan,17,Dari tingkat energi ke termodinamika statistik,BELUM,
+14.2,Sebaran Boltzmann,17,Dari tingkat energi ke termodinamika statistik,BELUM,
+14.3,Fungsi partisi molekul,17,Dari tingkat energi ke termodinamika statistik,BELUM,
+14.4,Fungsi partisi translasi,17,Dari tingkat energi ke termodinamika statistik,BELUM,
+14.5,"Fungsi partisi rotasi, getaran, dan elektronik",17,Dari tingkat energi ke termodinamika statistik,BELUM,
+14.6,Energi dalam dan kapasitas kalor,17,Dari tingkat energi ke termodinamika statistik,BELUM,
+14.7,Entropi statistik,17,Dari tingkat energi ke termodinamika statistik,BELUM,
+14.8,Energi Gibbs dan tetapan kesetimbangan,17,Dari tingkat energi ke termodinamika statistik,BELUM,
+14.9,Faktor Boltzmann dalam kimia,17,Dari tingkat energi ke termodinamika statistik,BELUM,
+15.1,Tegangan permukaan dan energi permukaan,18,Permukaan dan antarmuka,BELUM,
+15.2,Persamaan Young–Laplace,18,Permukaan dan antarmuka,BELUM,
+15.3,Kapilaritas dan sudut kontak,18,Permukaan dan antarmuka,BELUM,
+15.4,Persamaan Kelvin,18,Permukaan dan antarmuka,BELUM,
+15.5,Nukleasi,18,Permukaan dan antarmuka,BELUM,
+15.6,Persamaan adsorpsi Gibbs,18,Permukaan dan antarmuka,BELUM,
+15.7,Surfaktan dan misel,18,Permukaan dan antarmuka,BELUM,
+15.8,Adsorpsi gas pada padatan: isoterm Langmuir,18,Permukaan dan antarmuka,BELUM,
+15.9,Adsorpsi banyak lapisan dan luas permukaan: isoterm BET,18,Permukaan dan antarmuka,BELUM,

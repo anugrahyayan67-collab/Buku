@@ -1,0 +1,28 @@
+--- awal/Buku/kimia-analitik/bab03/a-sampling.md
++++ baru/Buku/kimia-analitik/bab03/a-sampling.md
+@@ -62,7 +62,9 @@
+ 
+ ### Mengapa sampel bisa tidak mewakili
+ 
+-Bila populasinya homogen sempurna, misalnya larutan garam yang sudah diaduk rata, setiap tetes mewakili seluruh larutan, dan sampling tidak menimbulkan masalah. Masalah muncul karena kebanyakan bahan di alam dan di industri **heterogen**:
++Jika garam sudah tersebar merata dalam segelas air, dua porsi masing-masing 10 mL yang diambil dari kedalaman berbeda akan memiliki konsentrasi yang sama dalam batas ketelitian pengukuran biasa. Kita tetap perlu menjaga agar wadah tidak mencemari sampel dan agar air tidak menguap selama penyimpanan.
++
++Pada bijih tembaga di dalam tongkang, kesulitan sudah muncul sebelum sampel menyentuh alat pengambilnya. Kadar tembaga dapat berbeda dari satu bagian muatan ke bagian lain. Untuk memilih cara pengambilan sampel yang tepat, kita perlu mengenali skala variasi dalam bahan **heterogen** dan bagaimana bahan itu dapat terpisah selama penanganan.
+ 
+ - **Heterogen dalam skala besar**: kadar polutan di sungai berbeda antara tepi dan tengah, antara permukaan dan dasar, antara pagi dan siang. Bijih di bagian atas tumpukan sudah tersortir oleh angin dan hujan. Tablet yang dibuat di awal produksi mungkin berbeda dengan yang dibuat di akhir.
+ - **Heterogen dalam skala butir**: bahan padat tersusun atas partikel-partikel yang komposisinya berbeda. Dalam bijih emas, emas terkumpul dalam butir-butir kecil yang jarang. Sejumput bijih yang kebetulan memuat satu butir emas akan memberi kadar jauh lebih besar daripada sejumput yang tidak memuatnya.
+--- awal/Buku/kimia-analitik/bab03/b-kalibrasi.md
++++ baru/Buku/kimia-analitik/bab03/b-kalibrasi.md
+@@ -12,7 +12,11 @@
+ 
+ ### Gagasan kuadrat terkecil
+ 
+-Misalkan garis yang kita coba meramalkan absorbansi 0,400, sedangkan pembacaan alat 0,397. Titik pengamatan berada 0,003 di bawah garis. Selisih bertanda ini disebut **residu**, $d_i=y_i-(mx_i+b)$. Kita mengukur jaraknya secara vertikal karena ketidakpastian konsentrasi standar dianggap kecil dibandingkan dengan ketidakpastian sinyal setelah keduanya dinyatakan pada skala yang sama.
++Untuk salah satu larutan standar, garis yang sedang kita uji memberikan perkiraan absorbansi 0,400, sedangkan alat membaca 0,397. Titik pengamatan terletak 0,003 di bawah garis. Bila kita mengurangkan nilai perkiraan dari hasil ukur, kita memperoleh **residu** $d_i=y_i-(mx_i+b)$ sebesar 0,397 − 0,400 = −0,003. Tanda negatif menunjukkan di sisi mana titik itu berada terhadap garis.
++
++Jarak vertikal pada grafik menyatakan selisih absorbansi pada konsentrasi yang sama. Sebelum memakai konsentrasi standar sebagai patokan, kita perlu menilai seberapa besar ketidakpastian konsentrasi itu memengaruhi absorbansi yang diperkirakan. Kemiringan garis memberi kita cara untuk membandingkan keduanya dalam satuan yang sama.
++
++Sebagai ilustrasi, misalkan kemiringannya 0,20 L/mg dan ketidakpastian baku konsentrasi standar 0,001 mg/L. Perkalian kedua angka itu menghasilkan 0,0002 pada skala absorbansi karena satuan L/mg dan mg/L saling menghapus. Jika ketidakpastian baku pembacaan absorbansi sebesar 0,002, sumbangan dari konsentrasi standar hanya sepersepuluhnya. Bila perbandingan ini berlaku di seluruh rentang kalibrasi, kita mempunyai alasan untuk mengabaikan sumbangan tersebut dalam pendekatan awal.
+ 
+ Jika kita menjumlahkan residu begitu saja, selisih +0,003 dan −0,003 akan saling menghapus. Padahal kedua titik sama-sama meleset. **Metode kuadrat terkecil** mengukur keseluruhan penyimpangan melalui jumlah kuadrat residu
+ 

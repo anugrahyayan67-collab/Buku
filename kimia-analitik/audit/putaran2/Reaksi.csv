@@ -1,0 +1,462 @@
+﻿Sumber,Baris,Segmen yang dikenali,Uji atom dan muatan
+bab01/b-konsentrasi.md,77,CH₃COOH ⇌ H⁺ + CH₃COO⁻,setara
+bab01/b-konsentrasi.md,337,OH⁻ → P²⁻,"{'O': '1', 'H': '1', 'muatan': '1', 'P': '-1'}"
+bab01/b-konsentrasi.md,360,8H⁺ → Mn²⁺,"{'H': '8', 'muatan': '6', 'Mn': '-1'}"
+bab01/b-konsentrasi.md,418,CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O,setara
+bab01/b-konsentrasi.md,418,HCl + NaOH → NaCl + H₂O,setara
+bab01/_soal.txt,92,2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O,setara
+bab01/_akhir.md,49,H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O,setara
+bab01/_akhir.md,161,16H⁺ → 2Mn²⁺,"{'H': '16', 'muatan': '12', 'Mn': '-2'}"
+bab01/_akhir.md,171,CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O,setara
+bab03/a-sampling.md,271,"empatan membuang setengah bahan: 25→12,5 → 6,25 → 3,1 → 1,6 → 0,78 kg. ",di luar pola
+bab03/a-sampling.md,271," membuang setengah bahan: 25 → 12,5→6,25 → 3,1 → 1,6 → 0,78 kg. Diperlu",di luar pola
+bab03/a-sampling.md,271,"ng setengah bahan: 25 → 12,5 → 6,25→3,1 → 1,6 → 0,78 kg. Diperlukan 5 k",di luar pola
+bab03/a-sampling.md,271,"engah bahan: 25 → 12,5 → 6,25 → 3,1→1,6 → 0,78 kg. Diperlukan 5 kali, d",di luar pola
+bab03/a-sampling.md,271,"bahan: 25 → 12,5 → 6,25 → 3,1 → 1,6→0,78 kg. Diperlukan 5 kali, dengan ",di luar pola
+bab03/_soal.txt,52,"a: 0; 2,00; 4,00; 6,00; 8,00; 10,00→0,003; 0,152; 0,307; 0,449; 0,601; ",di luar pola
+bab03/_akhir.md,154,"L. Sampel diencerkan dua kali (5,00→10,00 mL), sehingga kadar sampel **",di luar pola
+bab03/_akhir.md,170,"/mL. Sampel diencerkan 5 kali (5,00→25,00 mL), sehingga kadar metanol d",di luar pola
+bab04/a-dasar.md,141, aA + bB⇌cC + dD ,di luar pola
+bab04/a-dasar.md,178,AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq),setara
+bab04/a-dasar.md,214,CaCO₃(s) + 2H⁺ ⇌ Ca²⁺ + CO₂(g) + H₂O,setara
+bab04/a-dasar.md,221,A ⇌ B,"{'A': '1', 'B': '-1'}"
+bab04/a-dasar.md,221,B ⇌ A,"{'B': '1', 'A': '-1'}"
+bab04/a-dasar.md,222,2A ⇌ 2B,"{'A': '2', 'B': '-2'}"
+bab04/a-dasar.md,230,AgCl(s) + 2NH₃ ⇌ Ag(NH₃)₂⁺ + Cl⁻,setara
+bab04/a-dasar.md,230,Ag⁺ + 2NH₃ ⇌ Ag(NH₃)₂⁺,setara
+bab04/a-dasar.md,237,AgCl(s) ⇌ Ag⁺ + Cl⁻,setara
+bab04/a-dasar.md,238,Ag⁺ + 2NH₃ ⇌ Ag(NH₃)₂⁺,setara
+bab04/a-dasar.md,240,AgCl(s) + 2NH₃ ⇌ Ag(NH₃)₂⁺ + Cl⁻,setara
+bab04/a-dasar.md,249,CH₃COOH + NH₃ ⇌ CH₃COO⁻ + NH₄⁺,setara
+bab04/a-dasar.md,277,CaF₂(s) + 2H⁺ ⇌ Ca²⁺ + 2HF,setara
+bab04/b-kelarutan.md,5, M_mA_n(s)⇌mM^{n+} + nA^{m-} \qquad K_sp = [M^,di luar pola
+bab04/c-asambasa.md,5,H₂O + H₂O ⇌ H₃O⁺ + OH⁻,setara
+bab04/c-asambasa.md,172,HA ⇌ H⁺ + A⁻,setara
+bab04/c-asambasa.md,176,B + H₂O ⇌ BH⁺ + OH⁻,setara
+bab04/c-asambasa.md,249,HA ⇌ H⁺ + A⁻,setara
+bab04/c-asambasa.md,250,A⁻ + H₂O ⇌ HA + OH⁻,setara
+bab04/c-asambasa.md,252,H₂O ⇌ H⁺ + OH⁻,setara
+bab04/c-asambasa.md,267,Fe(H₂O)₆³⁺ ⇌ Fe(H₂O)₅(OH)²⁺ + H⁺,setara
+bab04/d-kompleks-aktivitas.md,12,Cu²⁺ + NH₃ ⇌ Cu(NH₃)²⁺,setara
+bab04/d-kompleks-aktivitas.md,13,Cu(NH₃)²⁺ + NH₃ ⇌ Cu(NH₃)₂²⁺,setara
+bab04/d-kompleks-aktivitas.md,14,Cu(NH₃)₂²⁺ + NH₃ ⇌ Cu(NH₃)₃²⁺,setara
+bab04/d-kompleks-aktivitas.md,15,Cu(NH₃)₃²⁺ + NH₃ ⇌ Cu(NH₃)₄²⁺,setara
+bab04/d-kompleks-aktivitas.md,20,L ⇌ ML,{'M': '-1'}
+bab04/d-kompleks-aktivitas.md,132,CH₃COOH + HPO₄²⁻ ⇌ CH₃COO⁻ + H₂PO₄⁻,setara
+bab04/_soal.txt,12,PbI₂(s) ⇌ Pb²⁺ + 2I⁻,setara
+bab04/_soal.txt,12,NH₃ + H₂O ⇌ NH₄⁺ + OH⁻,setara
+bab04/_soal.txt,12,Zn(s) + Cu²⁺ ⇌ Zn²⁺ + Cu(s),setara
+bab04/_soal.txt,12,CO₂(g) + H₂O ⇌ H⁺ + HCO₃⁻,setara
+bab04/_soal.txt,21,Ag₂CrO₄(s) + 2Cl⁻ ⇌ 2AgCl(s) + CrO₄²⁻,setara
+bab04/_soal.txt,22,HF + CH₃COO⁻ ⇌ F⁻ + CH₃COOH,setara
+bab04/_soal.txt,23,Mg(OH)₂(s) + 2NH₄⁺ ⇌ Mg²⁺ + 2NH₃ + 2H₂O,setara
+bab04/_soal.txt,24,CaCO₃(s) ⇌ Ca²⁺ + CO₃²⁻,setara
+bab04/_soal.txt,83,AgBr(s) + 2S₂O₃²⁻ ⇌ Ag(S₂O₃)₂³⁻ + Br⁻,setara
+bab05/a-sistematis.md,57,CaCO₃(s) ⇌ Ca²⁺ + CO₃²⁻,setara
+bab05/a-sistematis.md,61,CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻,setara
+bab05/a-sistematis.md,198,CaCO₃(s) ⇌ Ca²⁺ + CO₃²⁻,setara
+bab05/a-sistematis.md,199,CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻,setara
+bab05/a-sistematis.md,200,HCO₃⁻ + H₂O ⇌ H₂CO₃ + OH⁻,setara
+bab05/a-sistematis.md,201,H₂O ⇌ H⁺ + OH⁻,setara
+bab05/a-sistematis.md,252,Mg(OH)₂(s) ⇌ Mg²⁺ + 2OH⁻,setara
+bab05/a-sistematis.md,252,H₂O ⇌ H⁺ + OH⁻,setara
+bab05/b-kelarutan.md,144,AgCl + 2NH₃ ⇌ Ag(NH₃)₂⁺ + Cl⁻,setara
+bab05/c-penyangga.md,9,H⁺ → HA,"{'muatan': '1', 'A': '-1'}"
+bab05/c-penyangga.md,9,OH⁻ → A⁻,"{'O': '1', 'H': '1', 'A': '-1'}"
+bab05/d-poliprotik.md,6,H₃PO₄ ⇌ H⁺ + H₂PO₄⁻,setara
+bab05/d-poliprotik.md,7,H₂PO₄⁻ ⇌ H⁺ + HPO₄²⁻,setara
+bab05/d-poliprotik.md,8,HPO₄²⁻ ⇌ H⁺ + PO₄³⁻,setara
+bab05/d-poliprotik.md,50,(HCO₃⁻ → H₂CO₃,di luar pola
+bab05/d-poliprotik.md,69,HCO₃⁻ ⇌ H⁺ + CO₃²⁻,setara
+bab05/d-poliprotik.md,69,HCO₃⁻ + H₂O ⇌ H₂CO₃ + OH⁻,setara
+bab05/d-poliprotik.md,204,CO₂ + CO₃²⁻ + H₂O ⇌ 2HCO₃⁻,setara
+bab05/e-diagram.md,86,"N⁺CH₂COOH \;\overset{pK₁ = 2{,}35}{⇌}\; H₃N⁺CH₂COO⁻ \;\overset{pK₂ = 9{",di luar pola
+bab05/e-diagram.md,86,"N⁺CH₂COO⁻ \;\overset{pK₂ = 9{,}78}{⇌}\; H₂NCH₂COO⁻ ",di luar pola
+bab05/_soal.txt,19,NH₃ + H₂O ⇌ NH₄⁺ + OH⁻,setara
+bab05/_soal.txt,19,H₂O ⇌ H⁺ + OH⁻,setara
+bab05/_akhir.md,7,| Metode sistematis | reaksi→tetapan → neraca massa → neraca mua,di luar pola
+bab05/_akhir.md,7,etode sistematis | reaksi → tetapan→neraca massa → neraca muatan → hitu,di luar pola
+bab05/_akhir.md,7,s | reaksi → tetapan → neraca massa→neraca muatan → hitung persamaan = ,di luar pola
+bab05/_akhir.md,7,apan → neraca massa → neraca muatan→hitung persamaan = tak diketahui → ,di luar pola
+bab05/_akhir.md,7, → hitung persamaan = tak diketahui→selesaikan (pendekatan diuji atau k,di luar pola
+bab05/_akhir.md,25,CaF₂(s) ⇌ Ca²⁺ + 2F⁻,setara
+bab05/_akhir.md,25,F⁻ + H₂O ⇌ HF + OH⁻,setara
+bab05/_akhir.md,25,H₂O ⇌ H⁺ + OH⁻,setara
+bab05/_akhir.md,186,CO₃²⁻ + H₂O → HCO₃⁻ + OH⁻,setara
+bab06/a-dasar.md,192,H₂S ⇌ 2H⁺ + S²⁻,setara
+bab06/b-golongan.md,106,AgCl(s) + 2NH₃ ⇌ Ag(NH₃)₂⁺ + Cl⁻,setara
+bab06/b-golongan.md,108,Hg₂Cl₂(s) + 2NH₃ → Hg(l) + HgNH₂Cl(s) + NH₄⁺ + Cl⁻,setara
+bab06/b-golongan.md,112,(NH₃ + H⁺ → NH₄⁺),di luar pola
+bab06/b-golongan.md,114,Ag(NH₃)₂⁺ + Cl⁻ + 2H⁺ → AgCl(s) + 2NH₄⁺,setara
+bab06/b-golongan.md,156,2Fe³⁺ + H₂S → 2Fe²⁺ + S + 2H⁺,setara
+bab06/b-golongan.md,162,As₂S₃ + 3S²⁻ → 2AsS₃³⁻,setara
+bab06/b-golongan.md,162,SnS₂ + S²⁻ → SnS₃²⁻,setara
+bab06/c-golongan.md,161,NH₄⁺ + OH⁻ → NH₃(g) + H₂O,setara
+bab06/d-anion.md,11,CH₃CSNH₂ + 2H₂O → CH₃COO⁻ + NH₄⁺ + H₂S,setara
+bab06/d-anion.md,67,(Ca(OH)₂ → CaCO₃),di luar pola
+bab06/d-anion.md,87,AgX + 2NH₃ ⇌ Ag(NH₃)₂⁺ + X⁻,setara
+bab06/_soal.txt,42,Hg₂Cl₂ + 2NH₃ → Hg + HgNH₂Cl + NH₄⁺ + Cl⁻,setara
+bab06/_soal.txt,50,2Fe³⁺ + H₂S → 2Fe²⁺ + S + 2H⁺,setara
+bab06/_soal.txt,51,SnS₂ + S²⁻ → SnS₃²⁻,setara
+bab06/_soal.txt,51,As₂S₃ + 3S²⁻ → 2AsS₃³⁻,setara
+bab06/_soal.txt,53,2Bi(OH)₃ + 3Sn(OH)₃⁻ + 3OH⁻ → 2Bi + 3Sn(OH)₆²⁻,setara
+bab06/_soal.txt,61,2Cr(OH)₄⁻ + 3H₂O₂ + 2OH⁻ → 2CrO₄²⁻ + 8H₂O,setara
+bab06/_soal.txt,62,2Mn²⁺ + 5BiO₃⁻ + 14H⁺ → 2MnO₄⁻ + 5Bi³⁺ + 7H₂O,setara
+bab06/_soal.txt,87,CH₃CSNH₂ + 2OH⁻ → CH₃COO⁻ + NH₃ + HS⁻,setara
+bab06/_soal.txt,94,3Fe²⁺ + NO₃⁻ + 4H⁺ → 3Fe³⁺ + NO + 2H₂O,setara
+bab06/_soal.txt,94,[Fe(H₂O)₆]²⁺ + NO → [Fe(H₂O)₅NO]²⁺ + H₂O,setara
+bab06/_akhir.md,9,"0 M, Pb juga di gol. II); air panas→Pb (PbCrO₄ kuning); NH₃ → AgCl laru",di luar pola
+bab06/_akhir.md,9,NH₃ → AgCl,"{'N': '1', 'H': '3', 'Ag': '-1', 'Cl': '-1'}"
+bab06/_akhir.md,9,Hg₂Cl₂ + 2NH₃ → Hg + HgNH₂Cl + NH₄⁺ + Cl⁻,setara
+bab06/_akhir.md,9,HNO₃ → AgCl,"{'H': '1', 'N': '1', 'O': '3', 'Ag': '-1', 'Cl': '-1'}"
+bab06/_akhir.md,10,"longan As (As, Sb, Sn, sulfida asam→tioanion); HgS tidak larut HNO₃; Pb",di luar pola
+bab06/_akhir.md,16,| Sampel tak dikenal | amati→uji pada sampel asli → larutkan (ca,di luar pola
+bab06/_akhir.md,16,enal | amati → uji pada sampel asli→larutkan (catat pelarut) → kation →,di luar pola
+bab06/_akhir.md,16,pel asli → larutkan (catat pelarut)→kation → anion → periksa kesesuaian,di luar pola
+bab06/_akhir.md,16,→ larutkan (catat pelarut) → kation→anion → periksa kesesuaian (kelarut,di luar pola
+bab06/_akhir.md,16,"an (catat pelarut) → kation → anion→periksa kesesuaian (kelarutan, muat",di luar pola
+bab06/_akhir.md,29,Ag(NH₃)₂⁺ + Cl⁻ + 2H⁺ → AgCl(s) + 2NH₄⁺,setara
+bab07/a-dasar.md,57,Ag⁺(aq) + Cl⁻(aq) → AgCl(s),setara
+bab07/b-endapan.md,94,2H⁺ → CO₂,"{'H': '2', 'muatan': '2', 'C': '-1', 'O': '-2'}"
+bab07/b-endapan.md,101,NH₂SO₃H + H₂O → NH₄⁺ + H⁺ + SO₄²⁻,setara
+bab07/b-endapan.md,102,(CH₃)₂SO₄ + 2H₂O → 2CH₃OH + 2H⁺ + SO₄²⁻,setara
+bab07/b-endapan.md,105,CH₃CSNH₂ + H₂O → CH₃CONH₂ + H₂S,setara
+bab07/c-prosedur.md,51,H₂O → Fe₂O₃,"{'H': '2', 'O': '-2', 'Fe': '-2'}"
+bab07/c-prosedur.md,51,MgNH₄PO₄·6H₂O → Mg₂P₂O₇,"{'Mg': '-1', 'N': '1', 'H': '16', 'P': '-1', 'O': '3'}"
+bab07/c-prosedur.md,51,H₂O → Al₂O₃,"{'H': '2', 'O': '-2', 'Al': '-2'}"
+bab07/c-prosedur.md,51,CaC₂O₄·H₂O → CaO,"{'C': '2', 'O': '4', 'H': '2'}"
+bab07/c-prosedur.md,64,CaC₂O₄·H₂O(s) → CaC₂O₄(s) + H₂O(g),setara
+bab07/c-prosedur.md,65,CaC₂O₄(s) → CaCO₃(s) + CO(g),setara
+bab07/c-prosedur.md,66,CaCO₃(s) → CaO(s) + CO₂(g),setara
+bab07/d-pengendap.md,115,2NaOH + CO₂ → Na₂CO₃ + H₂O,setara
+bab07/d-pengendap.md,175,SiO₂(s) + 4HF → SiF₄(g) + 2H₂O,setara
+bab07/_soal.txt,36,NH₂SO₃H + H₂O → NH₄⁺ + H⁺ + SO₄²⁻,setara
+bab07/_akhir.md,5,| Prinsip | analit→endapan murni berumus pasti → timba,di luar pola
+bab07/_akhir.md,5,nalit → endapan murni berumus pasti→timbang; *m*analit = *m*endapan × F,di luar pola
+bab07/_akhir.md,6,"n; RSS = (*Q* − *S*)/*S*; RSS besar→koloid, kecil → kristal; tuas: ence",di luar pola
+bab07/_akhir.md,6,"*S*)/*S*; RSS besar → koloid, kecil→kristal; tuas: encer, perlahan, adu",di luar pola
+bab07/_akhir.md,7,∝ 1/*z*⁶; peptisasi bila dicuci air→cuci dengan elektrolit menguap (HNO,di luar pola
+bab07/_akhir.md,10," / 68,50 / 38,38 %); CaCO₃ sisa 1 %→+0,78 % pada CaO | 7.6 |",di luar pola
+bab07/_akhir.md,13,SiO₂ + 4HF → SiF₄(g) + 2H₂O,setara
+bab07/_akhir.md,24,(NH₂)₂CO + H₂O + 2H⁺ → CO₂ + 2NH₄⁺,setara
+bab08/a-gagasan.md,58,CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O,setara
+bab08/a-gagasan.md,68," Dalam persamaan setara *a*A + *t*T→produk, setiap *t* mol titran T ber",di luar pola
+bab08/a-gagasan.md,204,MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O,setara
+bab08/a-gagasan.md,226,NH₄⁺ + OH⁻ → NH₃ + H₂O,setara
+bab08/b-baku.md,116,MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O,setara
+bab08/b-baku.md,218,2MnO₄⁻ + 5H₂C₂O₄ + 6H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O,setara
+bab08/b-baku.md,228,Ca → C₂O₄²⁻,"{'Ca': '1', 'C': '-2', 'O': '-4', 'muatan': '2'}"
+bab08/b-baku.md,228,C₂O₄²⁻ → MnO₄⁻,"{'C': '2', 'muatan': '-1', 'Mn': '-1'}"
+bab08/b-baku.md,236,2Ag⁺ + Ni(CN)₄²⁻ → 2Ag(CN)₂⁻ + Ni²⁺,setara
+bab08/_soal.txt,8,(MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O),di luar pola
+bab08/_soal.txt,23,HCOOH + OH⁻ → HCOO⁻ + H₂O,setara
+bab08/_soal.txt,45,2MnO₄⁻ + 5H₂C₂O₄ + 6H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O),di luar pola
+bab08/_soal.txt,57,(Ca²⁺ + MgY²⁻ → CaY²⁻ + Mg²⁺),di luar pola
+bab08/_akhir.md,8,; NaOH higroskopis dan menyerap CO₂→dibakukan; rantai baku menambah ket,di luar pola
+bab08/_akhir.md,115,HA + OH⁻ ⇌ A⁻ + H₂O,setara
+bab08/_akhir.md,123,MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻,setara
+bab09/a-indikator.md,66,HIn ⇌ H⁺ + In⁻,setara
+bab09/a-indikator.md,80,Indikator | Rentang pH | Warna asam→basa | p*K*In |,di luar pola
+bab09/a-indikator.md,82,"perubahan pertama) | 1,22,8 | merah→kuning | 1,65 |",di luar pola
+bab09/a-indikator.md,83,"| jingga metil | 3,14,4 | merah→kuning | 3,46 |",di luar pola
+bab09/a-indikator.md,84," hijau bromkresol | 3,85,4 | kuning→biru | 4,66 |",di luar pola
+bab09/a-indikator.md,85,"| merah metil | 4,26,3 | merah→kuning | 5,00 |",di luar pola
+bab09/a-indikator.md,86,"| ungu bromkresol | 5,26,8 | kuning→ungu | 6,12 |",di luar pola
+bab09/a-indikator.md,87,"| biru bromtimol | 6,27,6 | kuning→biru | 7,10 |",di luar pola
+bab09/a-indikator.md,88,"| merah fenol | 6,88,4 | kuning→merah | 7,81 |",di luar pola
+bab09/a-indikator.md,89,"| ungu kresol | 7,69,2 | kuning→ungu | 8,32 |",di luar pola
+bab09/a-indikator.md,90,"(perubahan kedua) | 8,09,6 | kuning→biru | 8,90 |",di luar pola
+bab09/a-indikator.md,91,"nolftalein | 8,310,0 | tak berwarna→merah muda | — |",di luar pola
+bab09/a-indikator.md,92,"molftalein | 9,310,5 | tak berwarna→biru | — |",di luar pola
+bab09/a-indikator.md,150,H⁺ + OH⁻ → H₂O,setara
+bab09/b-lemah.md,7,OH⁻ ⇌ A⁻,"{'O': '1', 'H': '1', 'A': '-1'}"
+bab09/b-lemah.md,15,A⁻ + H₂O ⇌ HA + OH⁻,setara
+bab09/b-lemah.md,106,B + H⁺ ⇌ BH⁺,setara
+bab09/c-poliprotik.md,60,| Asam | Sekitar 25 mL (24→26) | Sekitar 50 mL (49 → 51) | Sek,di luar pola
+bab09/c-poliprotik.md,60,25 mL (24 → 26) | Sekitar 50 mL (49→51) | Sekitar 75 mL (74 → 76) |,di luar pola
+bab09/c-poliprotik.md,60,50 mL (49 → 51) | Sekitar 75 mL (74→76) |,di luar pola
+bab09/c-poliprotik.md,62,"| oksalat | 2,73→3,13 | 5,65 → 11,12 | — |",di luar pola
+bab09/c-poliprotik.md,62,"| oksalat | 2,73 → 3,13 | 5,65→11,12 | — |",di luar pola
+bab09/c-poliprotik.md,63,"| sitrat | 3,87→4,02 | 5,51 → 5,65 | 7,78 → 11,00 |",di luar pola
+bab09/c-poliprotik.md,63,"| sitrat | 3,87 → 4,02 | 5,51→5,65 | 7,78 → 11,00 |",di luar pola
+bab09/c-poliprotik.md,63," | 3,87 → 4,02 | 5,51 → 5,65 | 7,78→11,00 |",di luar pola
+bab09/c-poliprotik.md,102,OH⁻ + H⁺ → H₂O,setara
+bab09/c-poliprotik.md,103,CO₃²⁻ + H⁺ → HCO₃⁻,setara
+bab09/c-poliprotik.md,104,H⁺ ⇌ CO₂(aq),"{'H': '1', 'muatan': '1', 'C': '-1', 'O': '-2'}"
+bab09/c-poliprotik.md,187,OH⁻ + CO₂ → CO₃²⁻ + H₂O),di luar pola
+bab09/d-terapan.md,10,NH₄⁺ + OH⁻ ⇌ NH₃ + H₂O,setara
+bab09/d-terapan.md,15,H₂O ⇌ NH₄⁺,"{'H': '-2', 'O': '1', 'N': '-1', 'muatan': '-1'}"
+bab09/d-terapan.md,140,Py + H⁺ ⇌ PyH⁺,setara
+bab09/d-terapan.md,155,HA + S ⇌ SH⁺ + A⁻,setara
+bab09/d-terapan.md,155,SH⁺ + B ⇌ S + BH⁺,setara
+bab09/d-terapan.md,176,HP⁻ + H⁺ → H₂P,setara
+bab09/_soal.txt,5,"mtimol mempunyai p*K*In 7,1 (kuning→biru). Hitung fraksi bentuk biru pa",di luar pola
+bab09/_soal.txt,10," hijau bromkresol (p*K*In 4,7; biru→kuning). Analis berhenti ketika 30 ",di luar pola
+bab09/_soal.txt,15,"nnya? ||| Pada 0,1 M diperoleh 4,30→9,70, pada 0,01 M 5,30 → 8,70 dan p",di luar pola
+bab09/_soal.txt,15,"roleh 4,30 → 9,70, pada 0,01 M 5,30→8,70 dan pada 0,001 M 6,28 → 7,72. ",di luar pola
+bab09/_soal.txt,15,"M 5,30 → 8,70 dan pada 0,001 M 6,28→7,72. Penyusutan sekitar dua satuan",di luar pola
+bab09/_soal.txt,26,"i layak dengan indikator? ||| 10,92→11,01. Perubahan 0,09 terlalu kecil",di luar pola
+bab10/a-kurva.md,98,AgX(s) ⇌ Ag⁺ + X⁻,setara
+bab10/a-kurva.md,125,Ag⁺ + Cl⁻ ⇌ AgCl(aq),setara
+bab10/a-kurva.md,126,AgCl(aq) + Cl⁻ ⇌ AgCl₂⁻,setara
+bab10/a-kurva.md,127,AgCl₂⁻ + Cl⁻ ⇌ AgCl₃²⁻,setara
+bab10/a-kurva.md,316,Ag⁺ + e⁻ ⇌ Ag(s),setara
+bab10/a-kurva.md,395,"| 0,1 M | 5,59→4,16 (1,43) | 8,13 → 4,18 (3,95) | ",di luar pola
+bab10/a-kurva.md,395,"| 0,1 M | 5,59 → 4,16 (1,43) | 8,13→4,18 (3,95) | 11,91 → 4,18 (7,73) |",di luar pola
+bab10/a-kurva.md,395,"(1,43) | 8,13 → 4,18 (3,95) | 11,91→4,18 (7,73) |",di luar pola
+bab10/a-kurva.md,396,"| 0,01 M | 4,98→4,77 (0,21) | 7,13 → 5,17 (1,96) | ",di luar pola
+bab10/a-kurva.md,396," 0,01 M | 4,98 → 4,77 (0,21) | 7,13→5,17 (1,96) | 10,91 → 5,18 (5,73) |",di luar pola
+bab10/a-kurva.md,396,"(0,21) | 7,13 → 5,17 (1,96) | 10,91→5,18 (5,73) |",di luar pola
+bab10/a-kurva.md,397,"| 0,001 M | 4,88→4,86 (0,02) | 6,35 → 5,95 (0,40) | ",di luar pola
+bab10/a-kurva.md,397,"0,001 M | 4,88 → 4,86 (0,02) | 6,35→5,95 (0,40) | 9,91 → 6,18 (3,73) |",di luar pola
+bab10/a-kurva.md,397," (0,02) | 6,35 → 5,95 (0,40) | 9,91→6,18 (3,73) |",di luar pola
+bab10/b-metode.md,7,2Ag⁺ + CrO₄²⁻ → Ag₂CrO₄(s),setara
+bab10/b-metode.md,42,HCrO₄⁻ ⇌ H⁺ + CrO₄²⁻,setara
+bab10/b-metode.md,59,". Untuk kesetimbangan Ag₂O(s) + H₂O⇌2 Ag⁺ + 2 OH⁻, hasil kali konsentra",di luar pola
+bab10/b-metode.md,115,Ag⁺ + SCN⁻ → AgSCN(s),setara
+bab10/b-metode.md,116,Fe³⁺ + SCN⁻ ⇌ FeSCN²⁺,setara
+bab10/b-metode.md,162,AgCl(s) + SCN⁻ ⇌ AgSCN(s) + Cl⁻,setara
+bab11/a-kelat.md,69,Cd²⁺ + 4CH₃NH₂ ⇌ Cd(CH₃NH₂)₄²⁺,setara
+bab11/a-kelat.md,71,Cd²⁺ + 2en ⇌ Cd(en)₂²⁺,di luar pola
+bab11/a-kelat.md,141,2CN⁻ + Ag⁺ ⇌ Ag(CN)₂⁻,setara
+bab11/a-kelat.md,145,Ag⁺ + Ag(CN)₂⁻ ⇌ Ag[Ag(CN)₂](s),setara
+bab11/a-kelat.md,216,Ca²⁺ + Y⁴⁻ → CaY²⁻,setara
+bab11/a-kelat.md,216,Al³⁺ + Y⁴⁻ → AlY⁻,setara
+bab11/a-kelat.md,216,Zr⁴⁺ + Y⁴⁻ → ZrY,setara
+bab11/a-kelat.md,222,Y⁴⁻ ⇌ MY,"{'muatan': '-4', 'M': '-1'}"
+bab11/a-kelat.md,254,M²⁺ + H₂Y²⁻ → MY²⁻ + 2H⁺,setara
+bab11/b-kurva.md,5,"si dalam bufer cukup ditulis M + Y′⇌MY, dan kurvanya mempunyai tiga dae",di luar pola
+bab11/b-kurva.md,135,"erset{merah}{H₂In⁻ \;\overset{6,3}{⇌}\; \underset{biru}{HIn²⁻} \;\overs",di luar pola
+bab11/b-kurva.md,135,"rset{biru}{HIn²⁻} \;\overset{11,6}{⇌}\; \underset{jingga}{In³⁻} ",di luar pola
+bab11/b-kurva.md,137,"ur**. Supaya perubahan merah anggur→biru terlihat, indikator bebas haru",di luar pola
+bab11/b-kurva.md,172,Ca²⁺ + MgY²⁻ ⇌ CaY²⁻ + Mg²⁺,setara
+bab11/b-kurva.md,178,"*Kalmagit** mirip EBT (merah anggur→biru pada pH 10), tetapi larutannya",di luar pola
+bab11/c-terapan.md,38,MgY²⁻ ⇌ MY,"{'Mg': '1', 'muatan': '-2', 'M': '-1'}"
+bab11/c-terapan.md,55,Ba²⁺ + MgY²⁻ ⇌ BaY²⁻ + Mg²⁺,setara
+bab11/c-terapan.md,58,"pan MA, reaksinya adalah MA(s) + Y′⇌MY + A, dengan tetapan *K* = *K*sp·",di luar pola
+bab11/c-terapan.md,63,Hitung tetapan reaksi BaSO₄(s) + Y′⇌BaY²⁻ + SO₄²⁻ dan kelarutan BaSO₄ (,di luar pola
+bab11/c-terapan.md,91,"indikator asam sulfosalisilat, ungu→kuning pucat, larutan dihangatkan).",di luar pola
+bab11/c-terapan.md,138,Zn(CN)₄²⁻ + 4HCHO + 4H₂O → Zn²⁺ + 4HOCH₂CN + 4OH⁻,setara
+bab11/c-terapan.md,166,(Ca²⁺ + 2HCO₃⁻ → CaCO₃ + CO₂ + H₂O),di luar pola
+bab11/c-terapan.md,262,rva mengikuti urutan logam berlebih→√(*C*MY/*K*′) → [MY]/(*K*′[Y′]); sa,di luar pola
+bab11/c-terapan.md,262,utan logam berlebih → √(*C*MY/*K*′)→[MY]/(*K*′[Y′]); satu persamaan ner,di luar pola
+bab11/c-terapan.md,268,(M²⁺ + H₂Y²⁻ → MY²⁻ + 2H⁺),di luar pola
+bab11/_soal.txt,71,Mg²⁺ + BaY²⁻ ⇌ MgY²⁻ + Ba²⁺,setara
+bab11/_akhir.md,6,2CN⁻ + Ag⁺ → Ag(CN)₂⁻,setara
+bab11/_akhir.md,6,Hg²⁺ + 2Cl⁻ ⇌ HgCl₂(aq),setara
+bab11/_akhir.md,7,M²⁺ + H₂Y²⁻ → MY²⁻ + 2H⁺,setara
+bab11/_akhir.md,8,"10⁻⁷ pada pH 5; syarat log *K*′ ≳ 8→pH minimum: Fe³⁺ 1,2, Cu 3,0, Zn 4,",di luar pola
+bab11/_akhir.md,9,untuk menghitung pM: logam berlebih→√(*C*MY/*K*′) → [MY]/(*K*′[Y′]); pe,di luar pola
+bab11/_akhir.md,9, pM: logam berlebih → √(*C*MY/*K*′)→[MY]/(*K*′[Y′]); persamaan (11.5) *,di luar pola
+bab11/_akhir.md,11,"pM ≈ log *K*′MIn; EBT (merah anggur→biru, pH 10): Mg 5,4 (dekat ekuival",di luar pola
+bab11/_akhir.md,11,"t ekuivalen), Ca 3,8 (terlalu awal)→trik MgY²⁻; murexida/kalkon pH 1213",di luar pola
+bab12/a-sel.md,65,Zn → Zn²⁺ + 2e⁻,setara
+bab12/a-sel.md,65,Cu²⁺ + 2e⁻ → Cu,setara
+bab12/a-sel.md,71,"i**, dengan elektron di kiri. Tanda⇌mengingatkan kita bahwa arah yang t",di luar pola
+bab12/a-sel.md,73,MnO₄⁻ + 8H⁺ + 5e⁻ ⇌ Mn²⁺ + 4H₂O,setara
+bab12/a-sel.md,75,Fe³⁺ + e⁻ ⇌ Fe²⁺,setara
+bab12/a-sel.md,84,5Fe²⁺ → 5Fe³⁺ + 5e⁻,setara
+bab12/a-sel.md,86,MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O,setara
+bab12/a-sel.md,93,MnO₄⁻ → Mn²⁺,"{'O': '4', 'muatan': '-3'}"
+bab12/a-sel.md,110,MnO₄⁻ + 4H⁺ + 3e⁻ → MnO₂ + 2H₂O,setara
+bab12/a-sel.md,110,CN⁻ + H₂O → CNO⁻ + 2H⁺ + 2e⁻,setara
+bab12/a-sel.md,110,2MnO₄⁻ + 3CN⁻ + 2H⁺ → 2MnO₂ + 3CNO⁻ + H₂O,setara
+bab12/a-sel.md,112,2MnO₄⁻ + 3CN⁻ + H₂O → 2MnO₂ + 3CNO⁻ + 2OH⁻,setara
+bab12/a-sel.md,116,Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O,setara
+bab12/a-sel.md,116,C₂H₅OH + H₂O → CH₃COOH + 4H⁺ + 4e⁻,setara
+bab12/a-sel.md,118,2Cr₂O₇²⁻ + 3C₂H₅OH + 16H⁺ → 4Cr³⁺ + 3CH₃COOH + 11H₂O,setara
+bab12/a-sel.md,138,"itulis sebagai reduksi dan dengan ""⇌"", bukan ""→""?",di luar pola
+bab12/a-sel.md,138,"gai reduksi dan dengan ""⇌"", bukan ""→""?",di luar pola
+bab12/a-sel.md,177,Zn + Cu²⁺ → Zn²⁺ + Cu,setara
+bab12/a-sel.md,197,Zn + Cu²⁺ → Zn²⁺ + Cu,setara
+bab12/a-sel.md,219,2Ag⁺ + Cu → 2Ag + Cu²⁺,setara
+bab12/a-sel.md,228,2e⁻ ⇌ H₂(g,di luar pola
+bab12/a-sel.md,243,Cu²⁺ + 2e⁻ ⇌ Cu,setara
+bab12/a-sel.md,243,Cu²⁺ + e⁻ ⇌ Cu⁺,setara
+bab12/a-sel.md,243,Cu⁺ + e⁻ ⇌ Cu,setara
+bab12/a-sel.md,247,Cu²⁺ + e⁻ → Cu⁺,setara
+bab12/a-sel.md,247,Cu²⁺ + 2e⁻ → Cu,setara
+bab12/a-sel.md,247,Cu⁺ + e⁻ → Cu,setara
+bab12/a-sel.md,257,2Cu⁺ → Cu²⁺ + Cu,setara
+bab12/a-sel.md,272, aA + bB + \cdots + ne⁻⇌cC + dD + \cdots ,di luar pola
+bab12/a-sel.md,336,Fe³⁺ + e⁻ ⇌ Fe²⁺,setara
+bab12/a-sel.md,345,O₂ + 4H⁺ + 4e⁻ ⇌ 2H₂O,setara
+bab12/a-sel.md,345,2H⁺ + 2e⁻ ⇌ H₂,setara
+bab12/a-sel.md,362,4Ce⁴⁺ + 2H₂O → 4Ce³⁺ + O₂ + 4H⁺,setara
+bab12/a-sel.md,364,4MnO₄⁻ + 12H⁺ → 4Mn²⁺ + 5O₂ + 6H₂O,setara
+bab12/b-formal.md,5,Fe³⁺ + e⁻ ⇌ Fe²⁺,setara
+bab12/b-formal.md,10,e⁻ ⇌ Red,di luar pola
+bab12/b-formal.md,49,AgCl(s) + e⁻ ⇌ Ag(s) + Cl⁻,setara
+bab12/b-formal.md,55,Ag⁺ + e⁻ ⇌ Ag(s),setara
+bab12/b-formal.md,83,Ce⁴⁺ + Fe²⁺ ⇌ Ce³⁺ + Fe³⁺,setara
+bab12/b-formal.md,111,AgCl(s) ⇌ Ag⁺ + Cl⁻,setara
+bab12/b-formal.md,111,(AgCl + e⁻ → Ag + Cl⁻),di luar pola
+bab12/b-formal.md,111,(Ag⁺ + e⁻ → Ag),di luar pola
+bab12/b-formal.md,119,Sn²⁺ + 2Fe³⁺ ⇌ Sn⁴⁺ + 2Fe²⁺,setara
+bab12/c-ise.md,200,Cu²⁺ + 2e⁻ → Cu,setara
+bab12/c-ise.md,200,Pb²⁺ + 2H₂O → PbO₂ + 4H⁺ + 2e⁻,setara
+bab12/c-ise.md,285,2I⁻ → I₂ + 2e⁻,setara
+bab12/c-ise.md,285,H₃AsO₃ + I₂ + H₂O → H₃AsO₄ + 2I⁻ + 2H⁺,setara
+bab12/c-ise.md,298,3B → 2I⁻,"{'B': '3', 'I': '-2', 'muatan': '2'}"
+bab12/_soal.txt,5,2MnO₄⁻ + 5H₂C₂O₄ + 6H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O,setara
+bab12/_soal.txt,6,Cr₂O₇²⁻ + 6I⁻ + 14H⁺ → 2Cr³⁺ + 3I₂ + 7H₂O,setara
+bab12/_soal.txt,7,IO₃⁻ + 5I⁻ + 6H⁺ → 3I₂ + 3H₂O,setara
+bab12/_soal.txt,8,H₂O₂ + 2H⁺ + 2e⁻ → 2H₂O,setara
+bab12/_soal.txt,8,H₂O₂ → O₂ + 2H⁺ + 2e⁻,setara
+bab12/_soal.txt,8,2MnO₄⁻ + 5H₂O₂ + 6H⁺ → 2Mn²⁺ + 5O₂ + 8H₂O,setara
+bab12/_soal.txt,9,MnO₄⁻ + SO₃²⁻ → MnO₂ + SO₄²⁻,"{'O': '1', 'muatan': '-1'}"
+bab12/_soal.txt,9,H₂O₂ + Cr(OH)₄⁻ → CrO₄²⁻,"{'H': '6', 'O': '2', 'muatan': '1'}"
+bab12/_soal.txt,9,2MnO₄⁻ + 3SO₃²⁻ + H₂O → 2MnO₂ + 3SO₄²⁻ + 2OH⁻,setara
+bab12/_soal.txt,9,3H₂O₂ + 2Cr(OH)₄⁻ + 2OH⁻ → 2CrO₄²⁻ + 8H₂O,setara
+bab12/_soal.txt,15,Zn + 2Ag⁺ → Zn²⁺ + 2Ag,setara
+bab12/_soal.txt,16,Ce⁴⁺ + Fe²⁺ → Ce³⁺ + Fe³⁺,setara
+bab12/_soal.txt,17,Pb + Cu²⁺ → Pb²⁺ + Cu,setara
+bab12/_soal.txt,19,½H₂ + AgCl → Ag + H⁺ + Cl⁻,setara
+bab12/_soal.txt,26,2Cu⁺ ⇌ Cu²⁺ + Cu,setara
+bab12/_soal.txt,36,2Cl₂ + 2H₂O ⇌ 4Cl⁻ + O₂ + 4H⁺,setara
+bab12/_soal.txt,37,Zn + 2H⁺ ⇌ Zn²⁺ + H₂,setara
+bab12/_soal.txt,43,Ag(NH₃)₂⁺ + e⁻ ⇌ Ag + 2NH₃,setara
+bab12/_soal.txt,48,2Fe³⁺ + 3I⁻ ⇌ 2Fe²⁺ + I₃⁻,setara
+bab12/_akhir.md,5,(MnO₄⁻ → MnO₂,di luar pola
+bab12/_akhir.md,5,"ektron per molekul (MnO₄⁻ → MnO₂ 3,→Mn²⁺ 5; etanol → asam asetat 4) men",di luar pola
+bab12/_akhir.md,5,"l (MnO₄⁻ → MnO₂ 3, → Mn²⁺ 5; etanol→asam asetat 4) menentukan stoikiome",di luar pola
+bab12/_akhir.md,8,"ada 25 °C; H⁺ dalam setengah reaksi→*E* bergantung pH (MnO₄⁻ 0,095 V pe",di luar pola
+bab12/_akhir.md,19,Cr₂O₇²⁻ + 6Fe²⁺ + 14H⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O,setara
+bab12/_akhir.md,27,Hg₂Cl₂(s) ⇌ Hg₂²⁺ + 2Cl⁻,setara
+bab12/_akhir.md,79,A + B ⇌ C + D,"{'A': '1', 'B': '1', 'C': '-1', 'D': '-1'}"
+bab12/_akhir.md,126,MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻,setara
+bab12/_akhir.md,126,SO₃²⁻ + 2OH⁻ → SO₄²⁻ + H₂O + 2e⁻,setara
+bab12/_akhir.md,126,2MnO₄⁻ + 3SO₃²⁻ + H₂O → 2MnO₂ + 3SO₄²⁻ + 2OH⁻,setara
+bab12/_akhir.md,128,H₂O₂ + 2e⁻ → 2OH⁻,setara
+bab12/_akhir.md,128,Cr(OH)₄⁻ + 4OH⁻ → CrO₄²⁻ + 4H₂O + 3e⁻,setara
+bab12/_akhir.md,128,3H₂O₂ + 2Cr(OH)₄⁻ + 2OH⁻ → 2CrO₄²⁻ + 8H₂O,setara
+bab12/_akhir.md,130, perubahan bilangan oksidasi (Mn +7→+4; S +4 → +6; O −1 → −2 dua kali; ,di luar pola
+bab12/_akhir.md,130,bilangan oksidasi (Mn +7 → +4; S +4→+6; O −1 → −2 dua kali; Cr +3 → +6),di luar pola
+bab12/_akhir.md,130,sidasi (Mn +7 → +4; S +4 → +6; O −1→−2 dua kali; Cr +3 → +6). Periksa k,di luar pola
+bab12/_akhir.md,130, +4 → +6; O −1 → −2 dua kali; Cr +3→+6). Periksa kembali atom dan muata,di luar pola
+bab12/_akhir.md,140,Zn + Cu²⁺ → Zn²⁺ + Cu,setara
+bab12/_akhir.md,145,2Cl₂ + 2H₂O ⇌ 4Cl⁻ + O₂ + 4H⁺,setara
+bab12/_akhir.md,155,3I⁻ → I₃⁻ + 2e⁻,setara
+bab13/a-kurva.md,61,Ce⁴⁺ + Fe²⁺ → Ce³⁺ + Fe³⁺,setara
+bab13/a-kurva.md,240,e⁻ ⇌ In,"{'muatan': '-1', 'In': '-1'}"
+bab13/b-pereaksi.md,27,2HgCl₂ → Sn⁴⁺,"{'Hg': '2', 'Cl': '4', 'Sn': '-1', 'muatan': '-4'}"
+bab13/b-pereaksi.md,46,Ti(III) + Fe(III) → Ti(IV) + Fe(II),"{'I': '3', 'V': '-1'}"
+bab13/b-pereaksi.md,105,H₂C₂O₄ → 2CO₂,{'H': '2'}
+bab13/b-pereaksi.md,109,2MnO₄⁻ + 5H₂C₂O₄ + 6H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O,setara
+bab13/b-pereaksi.md,135,2MnO₄⁻ + 5H₂O₂ + 6H⁺ → 2Mn²⁺ + 5O₂ + 8H₂O,setara
+bab13/b-pereaksi.md,168,2MnO₄⁻ + 5NO₂⁻ + 6H⁺ → 2Mn²⁺ + 5NO₃⁻ + 3H₂O),di luar pola
+bab13/c-iodo.md,15,I₃⁻ + 2S₂O₃²⁻ → 3I⁻ + S₄O₆²⁻,setara
+bab13/c-iodo.md,25,2H⁺ → SO₂,"{'H': '2', 'muatan': '2', 'S': '-1', 'O': '-2'}"
+bab13/c-iodo.md,31,IO₃⁻ + 5I⁻ + 6H⁺ → 3I₂ + 3H₂O,setara
+bab13/c-iodo.md,37,I⁻ ⇌ I₃⁻,{'I': '-2'}
+bab13/c-iodo.md,47,2OH⁻ → IO⁻,"{'O': '1', 'H': '2', 'muatan': '-1', 'I': '-1'}"
+bab13/c-iodo.md,54,2Cu²⁺ + 4I⁻ → 2CuI(s) + I₂,setara
+bab13/c-iodo.md,72,Cu²⁺ + I⁻ + e⁻ ⇌ CuI(s),setara
+bab13/c-iodo.md,82,H₃AsO₄ + 2H⁺ + 2e⁻ ⇌ H₃AsO₃ + H₂O,setara
+bab13/c-iodo.md,82,I₃⁻ + 2e⁻ ⇌ 3I⁻,setara
+bab13/c-iodo.md,82,H₃AsO₃ + I₃⁻ + H₂O → H₃AsO₄ + 3I⁻ + 2H⁺,setara
+bab13/c-iodo.md,116,4I⁻ + O₂ + 4H⁺ → 2I₂ + 2H₂O,setara
+bab13/c-iodo.md,136,(OCl⁻ + 2I⁻ + 2H⁺ → Cl⁻ + I₂ + H₂O),di luar pola
+bab13/c-iodo.md,145,BrO₃⁻ + 5Br⁻ + 6H⁺ → 3Br₂ + 3H₂O,setara
+bab13/c-iodo.md,147,BrO₃⁻ + 6H⁺ + 6e⁻ → Br⁻ + 3H₂O,setara
+bab13/c-iodo.md,149,Br₂ + 2I⁻ → 2Br⁻ + I₂,setara
+bab13/c-iodo.md,179,CH₃OH + SO₂ + RN → [RNH]⁺[CH₃SO₃]⁻,setara
+bab13/c-iodo.md,183,[RNH]⁺[CH₃SO₃]⁻ + I₂ + H₂O + 2RN → [RNH]⁺[CH₃SO₄]⁻ + 2[RNH]⁺I⁻,setara
+bab13/c-iodo.md,273,Mn²⁺ + 2OH⁻ → Mn(OH)₂(s),setara
+bab13/c-iodo.md,274,2Mn(OH)₂(s) + O₂ → 2MnO(OH)₂(s),setara
+bab13/c-iodo.md,275,MnO(OH)₂(s) + 2I⁻ + 4H⁺ → Mn²⁺ + I₂ + 3H₂O,setara
+bab13/c-iodo.md,276,I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻,setara
+bab13/c-iodo.md,346,C₆H₈O₆ + I₃⁻ → C₆H₆O₆ + 3I⁻ + 2H⁺,setara
+bab13/_soal.txt,17," dikromat tidak simetris (1 Cr₂O₇²⁻→2 Cr³⁺), sehingga suku log di titik",di luar pola
+bab13/_soal.txt,30,(Cr³⁺ → Cr²⁺,di luar pola
+bab13/_soal.txt,32,Sn²⁺ + 2HgCl₂ → Sn⁴⁺ + Hg₂Cl₂(s) + 2Cl⁻,setara
+bab13/_soal.txt,41,(MnO₂ + H₂C₂O₄ + 2H⁺ → Mn²⁺ + 2CO₂ + 2H₂O),di luar pola
+bab13/_soal.txt,59,(H₃AsO₃ + I₂ + H₂O → H₃AsO₄ + 2I⁻ + 2H⁺),di luar pola
+bab13/_soal.txt,60,(SO₂ + I₂ + 2H₂O → SO₄²⁻ + 2I⁻ + 4H⁺),di luar pola
+bab13/_soal.txt,62,I₂ + I⁻ ⇌ I₃⁻,setara
+bab13/_akhir.md,11,I⁻ → I₂,"{'I': '-1', 'muatan': '-1'}"
+bab13/_akhir.md,11, dan iodometri (oksidator + I⁻ → I₂→tiosulfat); 1 e⁻ = 1 S₂O₃²⁻; KIO₃ b,di luar pola
+bab13/_akhir.md,11,I₂ + I⁻ ⇌ I₃⁻,setara
+bab13/_akhir.md,12,BrO₃⁻ + 5Br⁻ + 6H⁺ → 3Br₂ + 3H₂O,setara
+bab13/_akhir.md,27,L → Cr₂O₇²⁻,"{'L': '1', 'Cr': '-2', 'O': '-7', 'muatan': '2'}"
+bab13/_akhir.md,46,1) untuk reaksi *n*₂Oks₁ + *n*₁Red₂→*n*₂Red₁ + *n*₁Oks₂.,di luar pola
+bab13/_akhir.md,123,Sn²⁺ + 2Ce⁴⁺ → Sn⁴⁺ + 2Ce³⁺,setara
+bab14/b-endap.md,179,Al(OH)₃(s) + OH⁻ ⇌ Al(OH)₄⁻,setara
+bab14/c-pekat.md,68,SiO₂ + 4HF → SiF₄,"{'O': '2', 'H': '4'}"
+bab14/c-pekat.md,211,"| 1,1 | 72,48→**73** | 144,95 → **145** |",di luar pola
+bab14/c-pekat.md,211,"| 1,1 | 72,48 → **73** | 144,95→**145** |",di luar pola
+bab14/c-pekat.md,212,"| 1,5 | 17,04→**18** | 34,07 → **35** |",di luar pola
+bab14/c-pekat.md,212,"| 1,5 | 17,04 → **18** | 34,07→**35** |",di luar pola
+bab14/c-pekat.md,213,"| 2,0 | 9,97→**10** | 19,93 → **20** |",di luar pola
+bab14/c-pekat.md,213,"| 2,0 | 9,97 → **10** | 19,93→**20** |",di luar pola
+bab14/_soal.txt,53,NH₃ + H₂O ⇌ NH₄⁺ + OH⁻,setara
+bab14/_soal.txt,71,"i untuk prosedur pemekatan 500,0 mL→5,00 mL ternyata membawa Cd 0,050 n",di luar pola
+bab14/_soal.txt,82,"iap tahap 1,05 dan 1,20? ||| 188,77→189 tahap dan 50,52 → 51 tahap",di luar pola
+bab14/_soal.txt,82,"0? ||| 188,77 → 189 tahap dan 50,52→51 tahap",di luar pola
+bab15/c-analisis.md,133,NH₄⁺ + OH⁻ ⇌ NH₃ + H₂O,setara
+bab15/c-analisis.md,137,H₂O ⇌ NH₄⁺,"{'H': '-2', 'O': '1', 'N': '-1', 'muatan': '-1'}"
+bab15/c-analisis.md,141,H⁺ → B(OH)₃,"{'H': '-2', 'muatan': '1', 'B': '-1', 'O': '-3'}"
+bab15/c-analisis.md,151,NH₄⁺ ⇌ NH₃ + H⁺,setara
+bab15/_soal.txt,57,"isahan umpan cair jenuh *x*F = 0,40→*x*D = 0,98, *x*W = 0,02 (α = 2,0; ",di luar pola
+bab15/_soal.txt,88,"ngan faktor 6,25? ||| urea 46,6 % N→2,92 poin persentase",di luar pola
+bab15/_soal.txt,89,2CN⁻ + Ag⁺ → Ag(CN)₂⁻),di luar pola
+bab16/a-partisi.md,144,I₂ + I⁻ ⇌ I₃⁻,setara
+bab16/a-partisi.md,263,BH⁺ ⇌ B + H⁺,setara
+bab16/b-logam.md,9,HL(org) ⇌ ML,"{'H': '1', 'M': '-1'}"
+bab16/b-logam.md,107,Q⁺(aq) + X⁻(aq) ⇌ QX(org),setara
+bab16/_soal.txt,9,Hitung Δ*G*°pindah (air→oktanol) pada 25 °C untuk zat denga,di luar pola
+bab17/a-resin.md,68,RSO₃⁻H⁺ + Na⁺ ⇌ RSO₃⁻Na⁺ + H⁺,setara
+bab17/a-resin.md,129, A⁺ + B⁺_r⇌A⁺_r + B⁺ \qquad K_B^A = \frac{[A⁺],di luar pola
+bab17/a-resin.md,294,2RSO₃⁻Na⁺ + Ca²⁺ ⇌ (RSO₃⁻)₂Ca²⁺ + 2Na⁺,setara
+bab17/_akhir.md,11," dengan kehilangan (17.9): *R* 0,98→94 %, *R* 0,90 → 74 %; polarisasi k",di luar pola
+bab17/_akhir.md,11,"n (17.9): *R* 0,98 → 94 %, *R* 0,90→74 %; polarisasi konsentrasi dan pe",di luar pola
+lampiran/c-ka.md,3,NH₄⁺ ⇌ NH₃ + H⁺,setara
+lampiran/d-kompleks.md,20,Y⁴⁻ ⇌ MY,"{'muatan': '-4', 'M': '-1'}"
+lampiran/e-potensial.md,11,F₂(g) + 2e⁻ ⇌ 2F⁻,setara
+lampiran/e-potensial.md,12,Co³⁺ + e⁻ ⇌ Co²⁺,setara
+lampiran/e-potensial.md,13,H₂O₂ + 2H⁺ + 2e⁻ ⇌ 2H₂O,setara
+lampiran/e-potensial.md,14,Ce⁴⁺ + e⁻ ⇌ Ce³⁺,setara
+lampiran/e-potensial.md,15,MnO₄⁻ + 8H⁺ + 5e⁻ ⇌ Mn²⁺ + 4H₂O,setara
+lampiran/e-potensial.md,16,PbO₂(s) + 4H⁺ + 2e⁻ ⇌ Pb²⁺ + 2H₂O,setara
+lampiran/e-potensial.md,17,Cl₂(g) + 2e⁻ ⇌ 2Cl⁻,setara
+lampiran/e-potensial.md,18,Cr₂O₇²⁻ + 14H⁺ + 6e⁻ ⇌ 2Cr³⁺ + 7H₂O,setara
+lampiran/e-potensial.md,19,O₂(g) + 4H⁺ + 4e⁻ ⇌ 2H₂O,setara
+lampiran/e-potensial.md,20,MnO₂(s) + 4H⁺ + 2e⁻ ⇌ Mn²⁺ + 2H₂O,setara
+lampiran/e-potensial.md,21,IO₃⁻ + 6H⁺ + 5e⁻ ⇌ ½I₂(s) + 3H₂O,setara
+lampiran/e-potensial.md,22,Br₂(l) + 2e⁻ ⇌ 2Br⁻,setara
+lampiran/e-potensial.md,23,VO₂⁺ + 2H⁺ + e⁻ ⇌ VO²⁺ + H₂O,setara
+lampiran/e-potensial.md,24,NO₃⁻ + 4H⁺ + 3e⁻ ⇌ NO(g) + 2H₂O,setara
+lampiran/e-potensial.md,25,2Hg²⁺ + 2e⁻ ⇌ Hg₂²⁺,setara
+lampiran/e-potensial.md,26,Ag⁺ + e⁻ ⇌ Ag(s),setara
+lampiran/e-potensial.md,27,Hg₂²⁺ + 2e⁻ ⇌ 2Hg(l),setara
+lampiran/e-potensial.md,28,Fe³⁺ + e⁻ ⇌ Fe²⁺,setara
+lampiran/e-potensial.md,29,O₂(g) + 2H⁺ + 2e⁻ ⇌ H₂O₂,setara
+lampiran/e-potensial.md,30,H₃AsO₄ + 2H⁺ + 2e⁻ ⇌ H₃AsO₃ + H₂O,setara
+lampiran/e-potensial.md,31,I₃⁻ + 2e⁻ ⇌ 3I⁻,setara
+lampiran/e-potensial.md,32,I₂(s) + 2e⁻ ⇌ 2I⁻,setara
+lampiran/e-potensial.md,33,Cu⁺ + e⁻ ⇌ Cu(s),setara
+lampiran/e-potensial.md,34,Fe(CN)₆³⁻ + e⁻ ⇌ Fe(CN)₆⁴⁻,setara
+lampiran/e-potensial.md,35,Cu²⁺ + 2e⁻ ⇌ Cu(s),setara
+lampiran/e-potensial.md,36,Hg₂Cl₂(s) + 2e⁻ ⇌ 2Hg(l) + 2Cl⁻,setara
+lampiran/e-potensial.md,37,AgCl(s) + e⁻ ⇌ Ag(s) + Cl⁻,setara
+lampiran/e-potensial.md,38,Cu²⁺ + e⁻ ⇌ Cu⁺,setara
+lampiran/e-potensial.md,39,Sn⁴⁺ + 2e⁻ ⇌ Sn²⁺,setara
+lampiran/e-potensial.md,40,S₄O₆²⁻ + 2e⁻ ⇌ 2S₂O₃²⁻,setara
+lampiran/e-potensial.md,41,AgBr(s) + e⁻ ⇌ Ag(s) + Br⁻,setara
+lampiran/e-potensial.md,42,2H⁺ + 2e⁻ ⇌ H₂(g),setara
+lampiran/e-potensial.md,43,Pb²⁺ + 2e⁻ ⇌ Pb(s),setara
+lampiran/e-potensial.md,44,Sn²⁺ + 2e⁻ ⇌ Sn(s),setara
+lampiran/e-potensial.md,45,AgI(s) + e⁻ ⇌ Ag(s) + I⁻,setara
+lampiran/e-potensial.md,46,Ni²⁺ + 2e⁻ ⇌ Ni(s),setara
+lampiran/e-potensial.md,47,Co²⁺ + 2e⁻ ⇌ Co(s),setara
+lampiran/e-potensial.md,48,Cd²⁺ + 2e⁻ ⇌ Cd(s),setara
+lampiran/e-potensial.md,49,Cr³⁺ + e⁻ ⇌ Cr²⁺,setara
+lampiran/e-potensial.md,50,Fe²⁺ + 2e⁻ ⇌ Fe(s),setara
+lampiran/e-potensial.md,51,2CO₂(g) + 2H⁺ + 2e⁻ ⇌ H₂C₂O₄,setara
+lampiran/e-potensial.md,52,Zn²⁺ + 2e⁻ ⇌ Zn(s),setara
+lampiran/e-potensial.md,53,2H₂O + 2e⁻ ⇌ H₂(g) + 2OH⁻,setara
+lampiran/e-potensial.md,54,Al³⁺ + 3e⁻ ⇌ Al(s),setara
+lampiran/e-potensial.md,55,Mg²⁺ + 2e⁻ ⇌ Mg(s),setara
+lampiran/e-potensial.md,56,Na⁺ + e⁻ ⇌ Na(s),setara
+lampiran/e-potensial.md,57,K⁺ + e⁻ ⇌ K(s),setara
+lampiran/e-potensial.md,58,Li⁺ + e⁻ ⇌ Li(s),setara

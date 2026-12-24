@@ -1,0 +1,63 @@
+## Subbab 1.7: Teori kinetik: dari tumbukan molekul ke tekanan
+
+Hitung $v_\text{rms}$ CO₂ pada 25 °C. ||| 411 m s⁻¹
+Berapa energi kinetik translasi rata-rata satu molekul pada 25 °C? ||| $6{,}17 \times 10^{-21}$ J
+Pada suhu berapa $v_\text{rms}$ O₂ sama dengan 1000 m s⁻¹? ||| 1283 K
+
+Berapa perbandingan $v_\text{rms}$ H₂ terhadap I₂ (*M* = 253,8 g mol⁻¹) pada suhu yang sama? ||| 11,2
+Suhu gas dinaikkan dari 300 K ke 1200 K. Berapa kali $v_\text{rms}$ dan energi kinetik rata-rata bertambah? ||| $v_\text{rms}$ 2 kali; energi 4 kali
+
+Tunjukkan dari (1.14) bahwa tekanan gas ideal sama dengan dua pertiga rapat energi kinetik translasinya, lalu hitung energi kinetik translasi total 1,00 L udara pada 1,00 atm. ||| $p = \tfrac23E_\text{k}/V$; 152 J
+
+
+Berapa energi kinetik translasi total 1,00 mol gas ideal pada 300 K? Apakah jawabannya bergantung pada jenis gas? ||| 3,74 kJ; tidak
+Pemisahan isotop uranium memanfaatkan gas UF₆. Berapa perbandingan $v_\text{rms}$ ²³⁵UF₆ terhadap ²³⁸UF₆? ||| 1,0043
+Hitung $v_\text{rms}$ H₂ pada 20 K, suhu hidrogen cair. ||| 497 m s⁻¹
+
+
+## Subbab 1.8: Kelajuan molekul dan sebaran Maxwell–Boltzmann
+
+Hitung $v_\text{mp}$, $\bar v$, dan $v_\text{rms}$ untuk He pada 25 °C. ||| 1113; 1256; 1363 m s⁻¹
+Tanpa menghitung, urutkan $v_\text{mp}$, $\bar v$, $v_\text{rms}$ dari yang terkecil. ||| $v_\text{mp} < \bar v < v_\text{rms}$
+
+Pada suhu berapa kelajuan paling mungkin N₂ sama dengan kelajuan paling mungkin He pada 300 K? ||| 2100 K
+Tunjukkan bahwa $\bar v/v_\text{mp}$ sama untuk semua gas pada semua suhu, dan hitung nilainya. ||| $\sqrt{4/\pi} = 1{,}128$
+
+@py [P] (Python) Integralkan (1.17) secara numerik untuk O₂ pada 300 K dan periksa bahwa luasnya 1, lalu hitung $\bar v$, $v_\text{rms}$, dan pecahan molekul yang lebih cepat dari 1000 m s⁻¹. ||| luas 1,000; 446 dan 484 m s⁻¹; 0,50%
+
+
+Kelajuan lepas dari Bumi 11,2 km s⁻¹. Bandingkan dengan $v_\text{mp}$ H₂ di atmosfer atas (≈ 1000 K), lalu jelaskan mengapa Bumi kehilangan hidrogen tetapi tidak nitrogen. ||| 2,87 km s⁻¹; ekor sebaran H₂ jauh lebih panjang ke kelajuan tinggi
+Hitung $v_\text{mp}$, $\bar v$, dan $v_\text{rms}$ untuk Cl₂ (*M* = 70,9 g mol⁻¹) pada 25 °C. ||| 264; 298; 324 m s⁻¹
+Dengan integrasi numerik sebaran Maxwell–Boltzmann, hitung fraksi molekul N₂ yang lebih cepat dari 1000 m s⁻¹ pada 298 K dan pada 1000 K. ||| 0,010; 0,34
+
+
+## Subbab 1.9: Efusi dan difusi: hukum Graham
+
+Berapa perbandingan laju efusi He terhadap CH₄? ||| 2,00
+Sejumlah N₂ berefusi dalam 100 s. Berapa lama O₂ dengan jumlah yang sama berefusi melalui lubang yang sama pada kondisi yang sama? ||| 107 s
+
+@nh3 [P] Kapas berisi NH₃ dan HCl diletakkan bersamaan di kedua ujung tabung sepanjang 1,00 m. Menurut hukum Graham, pada jarak berapa dari ujung NH₃ cincin NH₄Cl terbentuk? ||| 0,59 m
+Suatu gas memerlukan waktu 1,50 kali waktu N₂ untuk berefusi dalam jumlah yang sama. Berapa massa molarnya? ||| 63,0 g mol⁻¹
+
+Berapa faktor pemisahan ideal satu tahap efusi untuk campuran D₂ dan H₂? Bandingkan dengan UF₆ (Contoh 1.15) dan jelaskan mengapa isotop hidrogen jauh lebih mudah dipisahkan. ||| 1,414; perbedaan massa relatif besar
+
+
+Volume yang sama gas X berefusi dalam 1,00 menit, sedangkan O₂ dalam 2,40 menit pada kondisi yang sama. Berapa massa molar X? ||| 5,56 g mol⁻¹
+Kapas yang dibasahi NH₃ dan HCl pekat diletakkan di kedua ujung tabung 100 cm. Pada jarak berapa dari ujung NH₃ cincin putih NH₄Cl terbentuk menurut hukum Graham? ||| 59 cm (dalam praktik sedikit kurang)
+Berapa faktor pemisahan satu tahap efusi ²³⁵UF₆/²³⁸UF₆, dan kira-kira berapa tahap diperlukan untuk menaikkan perbandingan isotop sebesar faktor 5? ||| 1,0043; ln 5/ln 1,0043 ≈ 375 tahap
+
+
+## Subbab 1.10: Tumbukan antarmolekul dan jalan bebas rata-rata
+
+Jalan bebas rata-rata N₂ pada 1 atm dan 25 °C adalah 67 nm. Berapa nilainya pada 0,10 atm dan suhu sama? ||| 670 nm
+Bila tekanan dilipatduakan pada suhu tetap, berapa kali frekuensi tumbukan berubah? ||| 2 kali
+
+Hitung jalan bebas rata-rata Ar ($\sigma = 0{,}36$ nm²) pada 25 °C dan 1,00 bar. ||| 81 nm
+Pada tekanan berapa jalan bebas rata-rata N₂ pada 25 °C sama dengan 1,0 cm? ||| 0,68 Pa ($5{,}1 \times 10^{-3}$ torr)
+
+Dengan $D = 1{,}06 \times 10^{-5}$ m² s⁻¹, berapa lama rata-rata molekul N₂ berdifusi sejauh 1,0 cm, dan sejauh 5,0 m? ||| 4,7 s; ≈ $1{,}2 \times 10^6$ s (2 minggu)
+
+Hitung jalan bebas rata-rata N₂ (*d* = 0,37 nm) pada 25 °C dan 1,00 atm, lalu nyatakan sebagai kelipatan diameter molekulnya. ||| 67 nm; ≈ 180 kali *d*
+Hitung frekuensi tumbukan satu molekul N₂ pada 25 °C dan 1,00 atm, dan selang waktu rata-rata antartumbukan. ||| $7{,}1 \times 10^9$ s⁻¹; 0,14 ns
+Pada tekanan berapa jalan bebas rata-rata N₂ pada 25 °C mencapai 10 cm, ukuran ruang hampa sebuah alat? ||| 0,068 Pa ($5{,}1 \times 10^{-4}$ torr)
+

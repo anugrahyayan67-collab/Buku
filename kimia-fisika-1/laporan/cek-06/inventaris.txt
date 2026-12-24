@@ -1,0 +1,18 @@
+Semua nama berkas Astra 05 dipertahankan. 366 jalur.
+Rancangan dan 18 kartu memiliki 156 nomor subbab dalam urutan yang sama.
+134 baris peta migrasi dan status sesuai dengan ketersediaan naskah.
+143 PNG teruji.
+PDF Rancangan-Kimia-Fisika-1-Astra-05.pdf 27 halaman.
+PDF Rancangan-Kimia-Fisika-1-Rev04.pdf 20 halaman.
+PDF Kimia-Fisika-1-naskah-15-bab.pdf 457 halaman.
+PDF Rancangan-Kimia-Fisika-1.pdf 15 halaman.
+DOCX Tiga-Gaya-Subbab-4-12.docx utuh.
+DOCX Standar-Narasi-Kimia-Analitik.docx utuh.
+DOCX Rancangan-Kimia-Fisika-1.docx utuh.
+Bab 1 (subbab, contoh, gambar, soal, pembahasan) 7 8 4 58 7
+Bab 2 (subbab, contoh, gambar, soal, pembahasan) 7 10 4 45 9
+Bab 4 (subbab, contoh, gambar, soal, pembahasan) 9 14 6 81 11
+Bab 10 (subbab, contoh, gambar, soal, pembahasan) 8 25 11 87 11
+Jumlah 31 57 25 271 38
+116 tautan bahan dan 25 gambar naskah memiliki sasaran.
+Skrip aktif dapat dikompilasi. Uji format dan inventaris terpisah dari validasi ilmiah.

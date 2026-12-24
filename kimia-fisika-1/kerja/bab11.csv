@@ -1,0 +1,257 @@
+﻿jenis;nomor lama;isi lama;status;lokasi baru;catatan
+Pembuka;P;paragraf pembuka, pertanyaan pembuka, dan tujuan belajar bab lama;DIPERBAIKI;pembuka Bab 11;"dua bejana menurut rancangan Astra 05; takaran 50 mL pindah ke Contoh 11.12"
+Subbab;9.1;Besaran molar parsial;DIPINDAH;subbab 11.2 dan 11.5;
+Gagasan;9.1;volume molar parsial;DIPINDAH;subbab 11.2 dan 11.5;
+Gagasan;9.1;Volume molar parsial.;DIPINDAH;subbab 11.2 dan 11.5;
+Gagasan;9.1;pada satu komposisi tertentu;DIPINDAH;subbab 11.2 dan 11.5;
+Gagasan;9.1;Matematika: turunan parsial dengan banyak variabel.;DIPINDAH;subbab 11.2 dan 11.5;
+Gagasan;9.1;bersamaan;DIPINDAH;subbab 11.2 dan 11.5;
+Gagasan;9.1;asalkan;DIPINDAH;subbab 11.2 dan 11.5;
+Persamaan;9.1;di subbab 9.1;DIPINDAH;persamaan (11.2);
+Persamaan;9.2;di subbab 9.1;DIPINDAH;persamaan (11.10);
+Persamaan;9.3;di subbab 9.1;DIPINDAH;persamaan (11.10);
+Contoh;9.1;Tiga mililiter yang hilang;DIPERBAIKI;Contoh 11.12;volume dihitung ulang dari tabel massa jenis: 96,5 menggantikan 97,5 cm³
+Kuis cepat;9.1;Bila volume molar parsial etanol dalam suatu campuran lebih kecil daripada volume molar etanol murni, apakah volume campuran lebih kecil ata;DIPERBAIKI;Pertanyaan 13;disusun ulang
+Kotak inti;9.1;$$;DIPINDAH;subbab 11.2 dan 11.5;
+Subbab;9.2;Volume molar parsial;DIPINDAH;subbab 11.2 dan 11.3;
+Gagasan;9.2;metode garis singgung;DIPINDAH;subbab 11.2 dan 11.3;
+Gagasan;9.2;elektrostriksi;DIPINDAH;subbab 11.2 dan 11.3;
+Gagasan;9.2;negatif;DIPINDAH;subbab 11.2 dan 11.3;
+Gagasan;9.2;mengurangi;DIPINDAH;subbab 11.2 dan 11.3;
+Gagasan;9.2;Volume molar parsial bukan ukuran molekul.;DIPINDAH;subbab 11.2 dan 11.3;
+Gagasan;9.2;campuran;DIPINDAH;subbab 11.2 dan 11.3;
+Gagasan;9.2;ditambah;DIPINDAH;subbab 11.2 dan 11.3;
+Gagasan;9.2;metode titik potong;DIPINDAH;subbab 11.2 dan 11.3;
+Gagasan;9.2;larutan akhir;DIPINDAH;subbab 11.2 dan 11.3;
+Gagasan;9.2;piknometer;DIPINDAH;subbab 11.2 dan 11.3;
+Contoh;9.2;Larutan garam dapur;DIPERBAIKI;Contoh 11.4;disunting
+Contoh;9.3;Membaca Gambar 9.1;DIPERBAIKI;Contoh 11.6;data dan garis singgung baru
+Contoh;9.4;Meracik satu liter campuran;DIPERBAIKI;Contoh 11.7;volume molar parsial baru
+Contoh;9.5;Garis singgung dari data laboratorium;DIPERBAIKI;Contoh 11.5;disunting
+Kuis cepat;9.2;Pada Gambar 9.1, mengapa garis singgung di dekat $x_\text{etanol} = 0$ memotong sumbu kiri hampir tepat di nol?;DIPERBAIKI;Otak-atik 11.3;disusun ulang
+Gambar;9.1;Perubahan volume pada pencampuran etanol dan air pada 25 °C, per mol campuran (kurva pendekatan yang dihaluskan dari data terukur). Garis si;DIPERBAIKI;Gambar 11.3;titik data ditampilkan
+Gambar;9.2;Volume molar parsial etanol (sumbu kiri) dan air (sumbu kanan) dalam campuran etanol–air pada 25 °C (dari kurva pendekatan pada Gambar 9.1).;DIPERBAIKI;Gambar 11.4;kurva lama tidak memuat nilai terendah etanol
+Kotak awas;9.2;**Volume molar parsial bukan ukuran molekul.** Volume molar parsial adalah sifat **campuran**, yaitu perubahan volume total ketika zat ditam;DIPINDAH;subbab 11.2 dan 11.3;
+Tabel;9.2;| $n_\text{NaCl}$ (mol) | 0,900 | 1,000 | 1,100 |;DIPINDAH;subbab 11.2 dan 11.3;
+Subbab;9.3;Potensial kimia;DIPINDAH;subbab 11.4;
+Subjudul;9.3;Ke mana zat bergerak;DIPINDAH;subbab 11.4;
+Subjudul;9.3;Potensial kimia, suhu, dan tekanan;DIPINDAH;subbab 11.4;
+Gagasan;9.3;Potensial kimia;DIPINDAH;subbab 11.4;
+Gagasan;9.3;Persamaan fundamental termodinamika kimia.;DIPINDAH;subbab 11.4;
+Gagasan;9.3;Lebih dalam: empat wajah potensial kimia.;DIPINDAH;subbab 11.4;
+Gagasan;9.3;parsial;DIPINDAH;subbab 11.4;
+Gagasan;9.3;tekanan osmotik;DIPINDAH;subbab 11.4;
+Gagasan;9.3;osmosis balik;DIPINDAH;subbab 11.4;
+Persamaan;9.4;di subbab 9.3;DIPINDAH;persamaan (11.6);
+Persamaan;9.5;di subbab 9.3;DIPINDAH;persamaan (11.7);
+Persamaan;9.6;di subbab 9.3;DIPINDAH;persamaan (11.8);
+Persamaan;9.7;di subbab 9.3;DIPINDAH;persamaan (11.9);
+Contoh;9.6;Iodin di antara dua pelarut;DIPERBAIKI;Contoh 11.10;disunting
+Contoh;9.7;Tekanan untuk melawan osmosis;DIPERBAIKI;Contoh 11.11;selisih potensial dari aktivitas air laut 0,9813
+Kuis cepat;9.3;Dalam campuran gas, oksigen mempunyai potensial kimia lebih tinggi di tabung A daripada di tabung B, sedangkan nitrogen sebaliknya. Bila ked;DIPERBAIKI;Kuis cepat 11.4;disusun ulang
+Gambar;9.3;Potensial kimia komponen A dalam campuran ideal, relatif terhadap zat murni, pada dua suhu. Kurva turun perlahan dekat $x_\text{A}$ = 1 dan ;DIPERBAIKI;Gambar 11.8;digambar ulang dengan palet buku
+Kotak inti;9.3;$$;DIPINDAH;subbab 11.4;
+Kotak inti;9.3;$$;DIPINDAH;subbab 11.4;
+Kotak dalam;9.3;**Lebih dalam: empat wajah potensial kimia.** Suku $\sum\mu_\text{J}\,dn_\text{J}$ muncul dengan cara yang sama dalam keempat persamaan fund;DIPINDAH;subbab 11.4;
+Kotak inti;9.3;**Zat berpindah secara spontan dari tempat dengan potensial kimia tinggi ke tempat dengan potensial kimia rendah.** Kesetimbangan tercapai b;DIPINDAH;subbab 11.4;
+Subbab;9.4;Persamaan Gibbs–Duhem;DIPINDAH;subbab 11.6;
+Gagasan;9.4;Persamaan Gibbs–Duhem.;DIPINDAH;subbab 11.6;
+Gagasan;9.4;memeriksa;DIPINDAH;subbab 11.6;
+Gagasan;9.4;menghitung;DIPINDAH;subbab 11.6;
+Gagasan;9.4;Mengukur zat yang tidak menguap lewat pelarutnya.;DIPINDAH;subbab 11.6;
+Gagasan;9.4;air;DIPINDAH;subbab 11.6;
+Gagasan;9.4;osmometer tekanan uap;DIPINDAH;subbab 11.6;
+Gagasan;9.4;Lebih dalam: bentuk lengkap Gibbs–Duhem.;DIPINDAH;subbab 11.6;
+Gagasan;9.4;membangun;DIPINDAH;subbab 11.6;
+Gagasan;9.4;harus;DIPINDAH;subbab 11.6;
+Gagasan;9.4;larutan ideal;DIPINDAH;subbab 11.6;
+Persamaan;9.8;di subbab 9.4;DIPINDAH;persamaan (11.12);
+Persamaan;9.9;di subbab 9.4;DIPINDAH;persamaan (11.11);
+Contoh;9.8;Memeriksa Gambar 9.2;DIPERBAIKI;Contoh 11.14;diubah menjadi pemeriksaan dua laporan
+Contoh;9.9;Pelarut yang tenang, zat terlarut yang peka;DIPERBAIKI;Contoh 11.15;disunting
+Contoh;9.10;Dari pelarut ke zat terlarut;DIPERBAIKI;Contoh 11.16;disunting
+Kuis cepat;9.4;Seorang mahasiswa melaporkan bahwa dalam campuran dua cairan, ketika fraksi mol B dinaikkan, volume molar parsial A dan B **keduanya** naik.;DIPERBAIKI;Kuis cepat 11.6;disusun ulang
+Kotak inti;9.4;$$;DIPINDAH;subbab 11.6;
+Kotak terapan;9.4;**Mengukur zat yang tidak menguap lewat pelarutnya.** Potensial kimia sukrosa dalam air tidak dapat diukur langsung, karena sukrosa tidak me;DIPINDAH;subbab 11.6;
+Kotak dalam;9.4;**Lebih dalam: bentuk lengkap Gibbs–Duhem.** Bila suhu dan tekanan juga boleh berubah, penurunan yang sama dengan (9.5) lengkap memberi;DIPINDAH;subbab 11.6;
+Subbab;9.5;Potensial kimia gas ideal dan gas nyata;DIPINDAH;subbab 11.7;
+Subjudul;9.5;Gas ideal murni dan campuran gas ideal;DIPINDAH;subbab 11.7;
+Subjudul;9.5;Energi Gibbs pencampuran;DIPINDAH;subbab 11.7;
+Subjudul;9.5;Gas nyata: fugasitas;DIPINDAH;subbab 11.7;
+Gagasan;9.5;potensial kimia standar;DIPINDAH;subbab 11.7;
+Gagasan;9.5;Potensial kimia komponen campuran gas ideal.;DIPINDAH;subbab 11.7;
+Gagasan;9.5;nol;DIPINDAH;subbab 11.7;
+Gagasan;9.5;Biaya menangkap CO₂ dari udara.;DIPINDAH;subbab 11.7;
+Gagasan;9.5;pertahankan bentuk rumusnya, dan ganti tekanan dengan besaran baru;DIPINDAH;subbab 11.7;
+Gagasan;9.5;fugasitas;DIPINDAH;subbab 11.7;
+Gagasan;9.5;Fugasitas;DIPINDAH;subbab 11.7;
+Gagasan;9.5;Koefisien fugasitas;DIPINDAH;subbab 11.7;
+Gagasan;9.5;gas ideal hipotetis;DIPINDAH;subbab 11.7;
+Gagasan;9.5;Koefisien fugasitas dari persamaan keadaan.;DIPINDAH;subbab 11.7;
+Gagasan;9.5;lebih rendah;DIPINDAH;subbab 11.7;
+Gagasan;9.5;Lebih dalam: fugasitas gas van der Waals.;DIPINDAH;subbab 11.7;
+Gagasan;9.5;seluruh riwayat;DIPINDAH;subbab 11.7;
+Persamaan;9.10;di subbab 9.5;DIPINDAH;persamaan (11.13);
+Persamaan;9.11;di subbab 9.5;DIPINDAH;persamaan (11.14);
+Persamaan;9.12;di subbab 9.5;DIPINDAH;persamaan (11.16);
+Persamaan;9.13;di subbab 9.5;DIPINDAH;persamaan (11.17);
+Persamaan;9.14;di subbab 9.5;DIPINDAH;persamaan (11.18);
+Persamaan;9.15;di subbab 9.5;DIPINDAH;persamaan (11.19);
+Contoh;9.11;Pertukaran gas di paru-paru;DIPERBAIKI;Contoh 11.17;tekanan parsial dalam mmHg
+Contoh;9.12;Membuat udara, dan memisahkannya kembali;DIPERBAIKI;Contoh 11.18;disunting
+Contoh;9.13;Kerja minimum mengisi tabung selam;DIPERBAIKI;Contoh 11.19;disunting
+Contoh;9.14;Fugasitas CO₂ pada 10 bar;DIPERBAIKI;Contoh 11.20;B = −123 cm³/mol, dibandingkan dengan acuan
+Contoh;9.15;Metana dalam tangki gas alam terkompresi;DIPERBAIKI;Contoh 11.21;ditambah nilai acuan
+Kuis cepat;9.5;Mengapa koefisien fugasitas semua gas mendekati 1 pada tekanan rendah? Untuk gas pada suhu di bawah suhu Boyle-nya, apakah φ pada tekanan se;DIPERBAIKI;Pertanyaan 22 dan Kuis cepat 11.7;disusun ulang
+Gambar;9.4;"Koefisien fugasitas H₂, N₂, dan CH₄ pada 25 °C menurut persamaan van der Waals. Pada tekanan sedang, tarikan antarmolekul membuat φ < 1; pad";DIPERBAIKI;Gambar 11.10;kurva acuan ditambahkan
+Gambar;9.5;Potensial kimia CO₂ pada 300 K terhadap tekanan, untuk gas ideal (garis putus) dan menurut persamaan van der Waals (garis padat). Fugasitas ;DIPERBAIKI;Gambar 11.9;kurva acuan menggantikan van der Waals
+Kotak inti;9.5;$$;DIPINDAH;subbab 11.7;
+Kotak terapan;9.5;**Biaya menangkap CO₂ dari udara.** Penangkapan karbon langsung dari udara (*direct air capture*) harus memisahkan CO₂ yang tekanan parsialn;DIPINDAH;subbab 11.7;
+Kotak inti;9.5;$$;DIPINDAH;subbab 11.7;
+Kotak inti;9.5;$$;DIPINDAH;subbab 11.7;
+Kotak dalam;9.5;**Lebih dalam: fugasitas gas van der Waals.** Untuk persamaan van der Waals, integral (9.14) dapat diselesaikan dalam bentuk tertutup. Denga;DIPINDAH;subbab 11.7;
+Subbab;9.6;Entalpi molar parsial dan kalor pelarutan;DIPINDAH;subbab 11.8;
+Gagasan;9.6;entalpi molar parsial;DIPINDAH;subbab 11.8;
+Gagasan;9.6;entalpi pelarutan diferensial;DIPINDAH;subbab 11.8;
+Gagasan;9.6;entalpi pelarutan integral;DIPINDAH;subbab 11.8;
+Gagasan;9.6;Metode intersep untuk entalpi.;DIPINDAH;subbab 11.8;
+Gagasan;9.6;tuangkan asam pekat ke dalam air, jangan sebaliknya;DIPINDAH;subbab 11.8;
+Persamaan;9.16;di subbab 9.6;DIPINDAH;persamaan (11.20);
+Persamaan;9.17;di subbab 9.6;DIPINDAH;persamaan (11.9) dan (11.22);
+Persamaan;9.18;di subbab 9.6;DIPINDAH;persamaan (11.21);
+Contoh;9.16;Kalor ketika dua cairan bercampur;DIPERBAIKI;Contoh 11.25;disunting
+Contoh;9.17;Mengencerkan asam sulfat;DIPERBAIKI;Contoh 11.24;kalor pelarutan pada perbandingan yang sesuai, menggantikan batas atas
+Kuis cepat;9.6;Dalam larutan reguler dengan *w* < 0, komponen mana yang entalpi molar parsialnya paling menyimpang dari zat murni pada $x_\text{B}$ = 0,1? ;DIPERBAIKI;Kuis cepat 11.8;disusun ulang
+Gambar;9.6;Entalpi pencampuran per mol campuran A–B dengan *w* = −6,0 kJ mol⁻¹ (model larutan reguler), dan garis singgungnya di $x_\text{B}$ = 0,25. P;DIPERBAIKI;Gambar 11.12;digambar ulang dengan palet buku
+Kotak inti;9.6;$$;DIPINDAH;subbab 11.8;
+Subbab;9.7;Potensial kimia dalam medan gravitasi dan medan listrik;DIPINDAH;subbab 11.9;
+Subjudul;9.7;Gravitasi dan sentrifugasi;DIPINDAH;subbab 11.9;
+Subjudul;9.7;Potensial elektrokimia;DIPINDAH;subbab 11.9;
+Subjudul;9.7;Menuju bab berikutnya;DIPINDAH;subbab 11.9;
+Gagasan;9.7;ditambah;DIPINDAH;subbab 11.9;
+Gagasan;9.7;potensial gravitokimia;DIPINDAH;subbab 11.9;
+Gagasan;9.7;ultrasentrifus;DIPINDAH;subbab 11.9;
+Gagasan;9.7;potensial elektrokimia;DIPINDAH;subbab 11.9;
+Gagasan;9.7;dan;DIPINDAH;subbab 11.9;
+Persamaan;9.19;di subbab 9.7;DIPINDAH;persamaan (11.25);
+Persamaan;9.20;di subbab 9.7;DIPINDAH;persamaan (11.26);
+Contoh;9.18;Massa molar protein dari ultrasentrifus;DIPERBAIKI;Contoh 11.26;v̄ 0,733
+Contoh;9.19;Dorongan ion menembus membran sel;DIPERBAIKI;Contoh 11.27;disunting
+Kuis cepat;9.7;Dalam ultrasentrifus, bagaimana sebaran konsentrasi suatu zat terlarut yang kerapatannya **lebih kecil** daripada pelarut ($\bar v\rho > 1$);DIPERBAIKI;Kuis cepat 11.9;disusun ulang
+Gambar;9.7;Sebaran konsentrasi tiga protein dalam sel ultrasentrifus pada kesetimbangan sedimentasi (8000 putaran per menit, 20 °C), dihitung dengan pe;DIPERBAIKI;Gambar 11.13;digambar ulang dengan palet buku
+Kotak inti;9.7;$$;DIPINDAH;subbab 11.9;
+Kotak inti;9.7;$$;DIPINDAH;subbab 11.9;
+Pertanyaan;1;Mengapa 50 mL etanol dan 50 mL air menghasilkan kurang dari 100 mL larutan?;DIPERBAIKI;Pertanyaan 13;1 dan 4 lama digabung
+Pertanyaan;2;Apa perbedaan volume molar parsial dan volume molar?;DIPERBAIKI;Pertanyaan 3;
+Pertanyaan;3;"Mengapa syarat ""campuran yang sangat besar"" diperlukan dalam arti fisis besaran molar parsial?";DIPERBAIKI;Pertanyaan 4;
+Pertanyaan;4;Mengapa 50 mL etanol dan 50 mL air tidak menghasilkan 100 mL campuran? Jelaskan dari sudut molekul.;DIPERBAIKI;Pertanyaan 13;1 dan 4 lama digabung
+Pertanyaan;5;Jelaskan elektrostriksi dan akibatnya bagi volume molar parsial garam.;DIPERBAIKI;Pertanyaan 5;
+Pertanyaan;6;Mengapa kadar alkohol dalam persen volume didefinisikan terhadap volume larutan akhir?;DIPERBAIKI;Pertanyaan 8;
+Pertanyaan;7;Apa arti fisis volume molar parsial yang negatif?;DIPERBAIKI;Pertanyaan 6;
+Pertanyaan;8;"Apa arti fisis potensial kimia? Mengapa ia disebut ""potensial""?";DIPERBAIKI;Pertanyaan 9;
+Pertanyaan;9;Bandingkan potensial kimia dengan suhu dan potensial listrik sebagai pendorong aliran.;DIPERBAIKI;Pertanyaan 9;
+Pertanyaan;10;Mengapa konsentrasi iodin dalam air dan CCl₄ tidak sama pada kesetimbangan, padahal potensial kimianya sama?;DIPERBAIKI;Pertanyaan 10;
+Pertanyaan;11;Bagaimana tekanan dapat menghentikan aliran osmosis?;DIPERBAIKI;Pertanyaan 11;
+Pertanyaan;12;"Mengapa potensial kimia disebut ""tekanan untuk keluar"" suatu zat dari fasanya?";DIPERBAIKI;Pertanyaan 23;
+Pertanyaan;13;Mengapa ln *x* dalam rumus potensial kimia campuran ideal berasal dari entropi, bukan dari energi interaksi?;DIPERBAIKI;Pertanyaan 19;
+Pertanyaan;14;Apa yang dikatakan persamaan Gibbs–Duhem tentang campuran dua zat?;DIPERBAIKI;Pertanyaan 15;
+Pertanyaan;15;Mengapa potensial kimia zat menuju −∞ bila tekanan parsialnya menuju nol? Apa akibatnya bagi pemurnian?;DIPERBAIKI;Pertanyaan 17;
+Pertanyaan;16;Mengapa pencampuran gas ideal spontan walaupun tidak ada kalor yang dilepaskan?;DIPERBAIKI;Pertanyaan 18;
+Pertanyaan;17;Mengapa menangkap CO₂ dari udara lebih mahal daripada dari gas buang cerobong?;DIPERBAIKI;Pertanyaan 20;
+Pertanyaan;18;Apa keadaan standar untuk gas nyata, dan mengapa disebut hipotetis?;DIPERBAIKI;Pertanyaan 21;
+Pertanyaan;19;Mengapa koefisien fugasitas H₂ lebih besar dari 1 pada suhu kamar, sedangkan CH₄ lebih kecil?;DIPERBAIKI;Pertanyaan 22;
+Pertanyaan;20;"Fugasitas sering disebut ""tekanan yang dikoreksi"". Koreksi apa yang dimaksud, dan mengapa koreksinya dapat membuat *f* lebih besar atau lebi";DIPERBAIKI;Pertanyaan 24;
+Pertanyaan;21;Apa beda entalpi pelarutan diferensial dan integral? Bagaimana keduanya terlihat pada grafik entalpi pencampuran?;DIPERBAIKI;Pertanyaan 25;
+Pertanyaan;22;Mengapa semua hubungan Maxwell dan Gibbs–Helmholtz juga berlaku untuk besaran molar parsial?;DIPERBAIKI;Pertanyaan 26;
+Pertanyaan;23;Mengapa syarat kesetimbangan harus memakai potensial gravitokimia atau elektrokimia bila ada medan luar?;DIPERBAIKI;Pertanyaan 27;
+Pertanyaan;24;Mengapa gaya apung sangat mengurangi kemampuan ultrasentrifus memisahkan protein?;DIPERBAIKI;Pertanyaan 28;
+Soal;S1;Apa yang dimaksud volume molar parsial? Mengapa ia bergantung pada komposisi?;DIPERBAIKI;soal subbab 11.2;
+Soal;S2;Suatu campuran berisi 2,00 mol A dan 3,00 mol B. Pada komposisi itu, $V_\text{A} = 40{,}0$ dan $V_\text{B} = 55{,}0$ cm³ mol⁻¹. Hitung volum;DIPERBAIKI;soal subbab 11.5;
+Soal;S3;Dalam campuran ideal, berapa volume molar parsial setiap komponen?;DIPERBAIKI;soal subbab 11.3;
+Soal;S4;Pada $x_\text{etanol} = 0{,}40$, $V_\text{etanol} = 57{,}19$ dan $V_\text{air} = 17{,}48$ cm³ mol⁻¹. Hitung volume 1,00 mol campuran dan vol;DIPERBAIKI;soal subbab 11.3;angka baru
+Soal;S5;Mengapa (9.2) hanya boleh dipakai dengan volume molar parsial pada komposisi campuran akhir?;DIPERBAIKI;soal subbab 11.5;
+Soal;S6;Satu mol air ditambahkan ke danau etanol murni. Berapa kira-kira pertambahan volumenya (lihat Gambar 9.2)?;DIPERBAIKI;soal subbab 11.2;
+Soal;S7;Sebutkan tiga besaran molar parsial selain volume, dan tuliskan definisinya sebagai turunan parsial.;DIPERBAIKI;soal subbab 11.5;
+Soal;S8;Mengapa besaran molar parsial adalah besaran intensif?;DIPERBAIKI;soal subbab 11.2;
+Soal;S9;Volume total campuran adalah $V = n_\text{A}V_\text{A} + n_\text{B}V_\text{B}$. Mengapa rumus ini benar walaupun $V_\text{A}$ dan $V_\text{B;DIPERBAIKI;soal subbab 11.5;
+Soal;S10;Mengapa volume molar parsial dapat bernilai negatif, sedangkan volume molar zat murni tidak pernah?;DIPERBAIKI;soal subbab 11.2;
+Soal;S11;Dengan rumus Contoh 9.2, hitung volume molar parsial NaCl dan volume larutan pada *b* = 0,100 mol kg⁻¹.;DIPERBAIKI;soal subbab 11.2;
+Soal;S12;Mengapa volume molar parsial MgSO₄ dalam larutan encer dapat negatif?;DIPERBAIKI;soal subbab 11.2;
+Soal;S13;@potong [P] Tunjukkan bahwa garis singgung pada kurva $V_\text{m}(x_\text{B})$ campuran dua zat memotong $x_\text{B} = 0$ di $V_\text{A}$ da;DIPERBAIKI;soal subbab 11.3;
+Soal;S14;Dengan rumus Contoh 9.2, hitung volume molar parsial air pada *b* = 0,500 mol kg⁻¹.;DIKELUARKAN;;"mengulang Contoh 11.4 dengan komponen air; penalaran yang sama diuji pada soal konsistensi 11.5"
+Soal;S15;Berapa volume etanol murni dan air murni yang diperlukan untuk membuat 1000 cm³ campuran dengan $x_\text{etanol} = 0{,}30$ (data Contoh 9.3);DIPERBAIKI;soal subbab 11.3;
+Soal;S16;"Pada larutan sukrosa dengan 1,000 kg air, volume 1063,9; 1066,1; dan 1068,3 cm³ untuk 0,290; 0,300; dan 0,310 mol sukrosa. Taksir volume mol";DIPERBAIKI;soal subbab 11.2;
+Soal;S17;Dari rumus Contoh 9.2, tunjukkan bahwa $V_\text{air} = (1002{,}96 - 0{,}885\,b^{3/2} - 0{,}12\,b^2)/55{,}51$ cm³ mol⁻¹.;DIKELUARKAN;;"mengulang Contoh 11.4 dengan komponen air; penalaran yang sama diuji pada soal konsistensi 11.5"
+Soal;S18;Dalam campuran etanol–air pada suatu komposisi, $V_\text{etanol}$ = 56,0 dan $V_\text{air}$ = 17,0 cm³ mol⁻¹. Hitung volume campuran 1,00 mo;DIPERBAIKI;soal subbab 11.5;
+Soal;S19;Volume molar parsial NaCl dalam larutan encer sekitar 16,6 cm³ mol⁻¹. Berapa pertambahan volume bila 0,500 mol NaCl dilarutkan dalam 1 kg ai;DIPERBAIKI;soal subbab 11.2;
+Soal;S20;Volume molar parsial MgSO₄ dalam larutan sangat encer sekitar −1,4 cm³ mol⁻¹. Apa yang terjadi pada volume larutan bila 0,10 mol garam ditam;DIPERBAIKI;soal subbab 11.2;nilai −7,4 menggantikan −1,4 cm³/mol
+Soal;S21;Jelaskan cara membaca volume molar parsial kedua komponen dari satu garis singgung pada kurva $V_\text{m}$ terhadap *x* (Gambar 9.1).;DIPERBAIKI;soal subbab 11.3;
+Soal;S22;Tuliskan persamaan fundamental (9.5) untuk campuran dua zat A dan B.;DIPERBAIKI;soal subbab 11.4;
+Soal;S23;Potensial kimia zat J dalam fasa α adalah −20,0 kJ mol⁻¹ dan dalam fasa β −22,5 kJ mol⁻¹. Ke arah mana J berpindah? Berapa Δ*G* bila 0,10 mo;DIPERBAIKI;soal subbab 11.4;
+Soal;S24;Mengapa oksigen dan karbon dioksida dapat melewati membran yang sama dalam arah berlawanan?;DIPERBAIKI;soal subbab 11.4;
+Soal;S25;Turunkan $(\partial\mu_\text{J}/\partial p)_{T,n} = V_\text{J}$ dari (9.5).;DIPERBAIKI;soal subbab 11.4;
+Soal;S26;Tekanan osmotik darah sekitar 7,7 bar. Berapa selisih potensial kimia air murni dan air dalam darah?;DIPERBAIKI;soal subbab 11.4;
+Soal;S27;Pada pabrik osmosis balik, air laut ditekan 60 bar. Berapa kenaikan potensial kimia air di sisi air laut, dan apakah air mengalir ke sisi ai;DIPERBAIKI;soal subbab 11.4;
+Soal;S28;"Mengapa potensial kimia disebut ""suhu bagi materi""?";DIPERBAIKI;soal subbab 11.4;
+Soal;S29;Iodin dalam sistem air–CCl₄ setimbang. Bila sedikit CCl₄ murni ditambahkan, ke mana iodin berpindah mula-mula?;DIPERBAIKI;soal subbab 11.4;
+Soal;S30;Berapa kenaikan potensial kimia air cair bila tekanannya dinaikkan 100 bar? Bandingkan dengan selisih potensial kimia air dan es pada −10 °C;DIPERBAIKI;soal subbab 11.4;
+Soal;S31;Hitung $\mu_\text{A} - \mu_\text{A}^*$ pada 25 °C untuk $x_\text{A}$ = 0,50 dan 0,90 dalam campuran ideal.;DIPERBAIKI;soal subbab 11.7;
+Soal;S32;Hitung tekanan osmotik larutan sukrosa 0,10 mol L⁻¹ pada 25 °C.;BAB LAIN;;"tekanan osmotik dari konsentrasi memerlukan hukum van 't Hoff; pindahkan ke Bab 12 subbab 12.7"
+Soal;S33;Iodin terbagi antara CCl₄ dan air dengan *K* = 85. Berapa fraksi iodin yang tertinggal dalam 50 mL air setelah diekstraksi sekali dengan 10 ;DIPERBAIKI;soal subbab 11.4;"digabung dengan variasi tiga kali; [P]"
+Soal;S34;Dari Gambar 9.3, mengapa membuang sisa kotoran yang tinggal sedikit memerlukan usaha paling besar?;DIPERBAIKI;soal subbab 11.7;
+Soal;S35;Mengapa potensial kimia menentukan arah perpindahan zat antarfasa, padahal konsentrasi tidak selalu?;DIPERBAIKI;soal subbab 11.4;
+Soal;S36;Dalam campuran dengan $x_\text{A} = 0{,}60$, potensial kimia A naik 30 J mol⁻¹. Berapa perubahan potensial kimia B?;DIPERBAIKI;soal subbab 11.6;
+Soal;S37;Pada $x_\text{A} = 0{,}25$, volume molar parsial A naik 0,10 cm³ mol⁻¹. Berapa perubahan volume molar parsial B?;DIPERBAIKI;soal subbab 11.6;
+Soal;S38;@gd [P] Turunkan persamaan Gibbs–Duhem dari $G = \sum n_\text{J}\mu_\text{J}$ dan (9.5).;DIPERBAIKI;soal subbab 11.6;
+Soal;S39;Mengapa potensial kimia zat terlarut dalam larutan encer jauh lebih peka terhadap komposisi daripada potensial kimia pelarut?;DIPERBAIKI;soal subbab 11.6;
+Soal;S40;Bagaimana Gibbs–Duhem dipakai untuk memperoleh potensial kimia sukrosa dalam air?;DIPERBAIKI;soal subbab 11.6;
+Soal;S41;Bila $\mu_\text{A} = \mu_\text{A}^* + RT\ln x_\text{A} + w x_\text{B}^2$, dengan *w* tetap, tentukan $\mu_\text{B}$ dengan Gibbs–Duhem.;DIPERBAIKI;soal subbab 11.6;
+Soal;S42;Tunjukkan bahwa untuk zat murni, bentuk lengkap Gibbs–Duhem $S\,dT - V\,dp + n\,d\mu = 0$ memberi $d\mu = -S_\text{m}\,dT + V_\text{m}\,dp$.;DIPERBAIKI;soal subbab 11.6;
+Soal;S43;@margules [P] Dalam suatu campuran biner, volume molar parsial A mengikuti $V_\text{A} = V^*_\text{m,A} + a\,x_\text{B}^2$ pada semua kompos;DIPERBAIKI;soal subbab 11.6;
+Soal;S44;Dalam campuran biner pada $x_\text{B}$ = 0,30, $V_\text{B}$ naik 0,80 cm³ mol⁻¹ untuk suatu perubahan kecil komposisi. Berapa perubahan $V_\;DIPERBAIKI;soal subbab 11.6;
+Soal;S45;Tunjukkan dari persamaan Gibbs–Duhem bahwa bila $\mu_\text{B}$ naik, $\mu_\text{A}$ harus turun.;DIPERBAIKI;soal subbab 11.6;
+Soal;S46;Mengapa persamaan Gibbs–Duhem dapat dipakai untuk memeriksa konsistensi data tekanan uap campuran?;DIPERBAIKI;soal subbab 11.6;
+Soal;S47;Pada Gambar 9.2, mengapa ketika $V_\text{etanol}$ mencapai minimum, $V_\text{air}$ mencapai maksimum pada komposisi yang sama?;DIPERBAIKI;soal subbab 11.6;
+Soal;S48;Hitung $\mu - \mu^\circ$ untuk N₂ dalam udara pada 1 bar ($p_{\text{N}_2} = 0{,}79$ bar).;DIPERBAIKI;soal subbab 11.7;
+Soal;S49;Hitung $\Delta_\text{mix}G$ dan $\Delta_\text{mix}S$ untuk mencampur 1,00 mol He dan 1,00 mol Ar.;DIPERBAIKI;soal subbab 11.7;
+Soal;S50;Seorang pendaki berada di ketinggian tempat tekanan parsial O₂ di udara 0,13 bar. Berapa penurunan potensial kimia O₂ dibandingkan di permuk;DIPERBAIKI;soal subbab 11.7;
+Soal;S51;Apa yang dimaksud fugasitas?;DIPERBAIKI;soal subbab 11.7;
+Soal;S52;@campur [P] Tunjukkan bahwa $\Delta_\text{mix}G$ per mol campuran dua gas ideal paling negatif pada $x = 0{,}5$, dan hitung nilainya pada 25;DIPERBAIKI;soal subbab 11.7;
+Soal;S53;Hitung kerja minimum untuk memperoleh 1,00 mol N₂ murni dari atmosfer. Mengapa lebih murah daripada O₂?;DIPERBAIKI;soal subbab 11.7;
+Soal;S54;Hitung koefisien fugasitas dan fugasitas N₂ pada 50 bar ($B = -4{,}5$ cm³ mol⁻¹).;DIPERBAIKI;soal subbab 11.7;B = −4,9
+Soal;S55;Untuk H₂ pada 25 °C, $B = +14{,}1$ cm³ mol⁻¹. Hitung fugasitasnya pada 100 bar. Mengapa lebih besar daripada tekanannya?;DIPERBAIKI;soal subbab 11.7;B = +14,5
+Soal;S56;Dari Gambar 9.4, taksir fugasitas N₂ pada 200 bar.;DIPERBAIKI;soal subbab 11.7;dibandingkan dengan kurva acuan
+Soal;S57;Hitung kenaikan potensial kimia O₂ bila udara dimampatkan dari 1 bar ke 50 bar pada 25 °C.;DIPERBAIKI;soal subbab 11.7;
+Soal;S58;Dari Gambar 9.4, taksir selisih $\mu_\text{nyata} - \mu_\text{ideal}$ untuk H₂ pada 300 bar dan 25 °C.;DIPERBAIKI;soal subbab 11.7;
+Soal;S59;Mengapa tabel $\Delta_\text{f}G^\circ$ tetap dapat dipakai untuk gas nyata?;DIPERBAIKI;soal subbab 11.7;
+Soal;S60;Dari $B = b - a/RT$ (Bab 2), hitung koefisien virial kedua CH₄ pada 25 °C menurut van der Waals, lalu koefisien fugasitasnya pada 10 bar.;DIPERBAIKI;soal subbab 11.7;
+Soal;S61;@fug [P] Turunkan $\ln\varphi = \int_0^p (Z - 1)\,dp/p$ dari $d\mu = V_\text{m}\,dp$, lalu pakai untuk gas yang mengikuti $Z = 1 + Bp/RT$.;DIPERBAIKI;soal subbab 11.7;
+Soal;S62;Hitung kenaikan potensial kimia O₂ bila tekanan parsialnya naik dari 0,21 bar ke 1,00 bar pada 25 °C.;DIPERBAIKI;soal subbab 11.7;
+Soal;S63;Hitung kenaikan potensial kimia 1 mol gas ideal yang dimampatkan dari 1 bar ke 100 bar pada 25 °C.;DIPERBAIKI;soal subbab 11.7;
+Soal;S64;Dengan $\ln\varphi \approx Bp/RT$, hitung φ N₂ pada 25 °C dan 50 bar ($B$ = −5,2 cm³ mol⁻¹) dan CO₂ pada 10 bar ($B$ = −125 cm³ mol⁻¹).;DIPERBAIKI;soal subbab 11.7;
+Soal;S65;Koefisien fugasitas H₂ pada 300 bar dan 25 °C sekitar 1,20. Berapa fugasitasnya, dan mengapa φ > 1?;DIPERBAIKI;soal subbab 11.7;
+Soal;S66;Dari Gambar 9.5, berapa tekanan efektif CO₂ pada 45 bar dan 300 K?;DIPERBAIKI;soal subbab 11.7;
+Soal;S67;Campuran dua cairan mengikuti model reguler dengan *w* = +4,0 kJ mol⁻¹. Hitung $\Delta_\text{campur}H_\text{m}$, $H_\text{A} - H^*_\text{A}$;DIPERBAIKI;soal subbab 11.8;
+Soal;S68;Untuk larutan reguler dengan *w* = −6,0 kJ mol⁻¹, hitung $H_\text{A} - H^*_\text{A}$, $H_\text{B} - H^*_\text{B}$, dan $\Delta_\text{campur};DIPERBAIKI;soal subbab 11.8;
+Soal;S69;Untuk larutan reguler yang sama (*w* = −6,0 kJ mol⁻¹), hitung entalpi pelarutan **integral** per mol B ketika B dilarutkan ke dalam A sampai;DIPERBAIKI;soal subbab 11.8;
+Soal;S70;Dengan $\Delta_\text{f}H^\circ$ HCl(g) = −92,31 dan HCl(aq, encer tak hingga) = −167,16 kJ mol⁻¹, hitung entalpi pelarutan HCl(g) dalam air.;DIPERBAIKI;soal subbab 11.8;
+Soal;S71;Sebanyak 7,46 g KCl (0,100 mol) dilarutkan dalam 100 g air. Dengan $\Delta_\text{sol}H$ = +17,2 kJ mol⁻¹ dan kapasitas kalor jenis 4,18 J g⁻;DIPERBAIKI;soal subbab 11.8;
+Soal;S72;Sebanyak 5,0 mL asam sulfat pekat (98 persen, 1,84 g mL⁻¹) dituang ke dalam 250 mL air. Taksir batas atas kenaikan suhu (kapasitas kalor jen;DIPERBAIKI;soal subbab 11.8;kalor pada perbandingan yang sesuai
+Soal;S73;Untuk larutan ideal, hitung entropi molar parsial A relatif terhadap zat murni, $S_\text{A} - S^*_\text{A}$, pada $x_\text{A}$ = 0,75.;DIPERBAIKI;soal subbab 11.8;
+Soal;S74;Mengapa air tidak boleh dituangkan ke dalam asam sulfat pekat, padahal kalor totalnya sama dengan bila asam dituang ke dalam air?;DIPERBAIKI;soal subbab 11.8;
+Soal;S75;Hitung tinggi skala *RT*/*Mg* untuk CO₂ dan N₂ pada 288 K.;DIPERBAIKI;soal subbab 11.9;
+Soal;S76;Bila atmosfer berada dalam kesetimbangan difusi tanpa pengadukan pada 288 K, berapa kali perbandingan tekanan parsial CO₂ terhadap N₂ pada k;DIPERBAIKI;soal subbab 11.9;
+Soal;S77;Hitung perbandingan konsentrasi mioglobin (*M* = 17,8 kg mol⁻¹, $\bar v$ = 0,741 cm³ g⁻¹) pada *r* = 7,2 cm terhadap 6,8 cm dalam ultrasentr;DIPERBAIKI;soal subbab 11.9;
+Soal;S78;@sed [P] (a) Pada kondisi yang sama dengan soal sebelumnya, hitung perbandingan konsentrasi untuk imunoglobulin G (*M* = 150 kg mol⁻¹, $\bar;DIPERBAIKI;soal subbab 11.9;
+Soal;S79;"Berapa fraksi massa protein dengan $\bar v$ = 0,73 cm³ g⁻¹ yang ""terasa"" di dalam air (ρ = 0,998 g cm⁻³)?";DIPERBAIKI;soal subbab 11.9;
+Soal;S80;Hitung potensial Nernst membran untuk Cl⁻ pada 37 °C, dengan [Cl⁻] 10 mmol L⁻¹ di dalam dan 110 mmol L⁻¹ di luar sel.;DIPERBAIKI;soal subbab 11.9;
+Soal;S81;Untuk sel pada soal sebelumnya dengan $\phi_\text{dalam} - \phi_\text{luar}$ = −70 mV, hitung $\Delta\tilde\mu$ untuk memindahkan Cl⁻ dari l;DIPERBAIKI;soal subbab 11.9;
+Soal;S82;@proton [P] Membran dalam mitokondria memisahkan matriks (lebih basa 0,75 satuan pH dan lebih negatif 0,16 V) dari ruang antarmembran. Hitun;DIPERBAIKI;soal subbab 11.9;
+Soal;S83;Mengapa sebaran konsentrasi dalam ultrasentrifus tidak bergantung pada bentuk molekul, padahal laju sedimentasinya bergantung?;DIPERBAIKI;soal subbab 11.9;
+Pembahasan;potong;;DIPERBAIKI;Pembahasan soal terpilih (subbab 11.3);
+Pembahasan;gd;;DIPERBAIKI;Pembahasan soal terpilih (subbab 11.6);
+Pembahasan;margules;;DIPERBAIKI;Pembahasan soal terpilih (subbab 11.6);
+Pembahasan;campur;;DIPERBAIKI;Pembahasan soal terpilih (subbab 11.7);
+Pembahasan;fug;;DIPERBAIKI;Pembahasan soal terpilih (subbab 11.7);
+Pembahasan;sed;;DIPERBAIKI;Pembahasan soal terpilih (subbab 11.9);
+Pembahasan;proton;;DIPERBAIKI;Pembahasan soal terpilih (subbab 11.9);

@@ -1,0 +1,243 @@
+﻿jenis;nomor lama;isi lama;status;lokasi baru;catatan
+Pembuka;P;paragraf pembuka, pertanyaan pembuka, dan tujuan belajar bab lama;DIPERBAIKI;pembuka bab;"teka-teki es kering didahulukan sesuai kartu; Semeru dan panci presto dipertahankan"
+Subbab;8.1;Fasa, transisi fasa, dan kestabilan;DIPINDAH;subbab 10.1;
+Gagasan;8.1;Fasa;DIPINDAH;subbab 10.1;
+Gagasan;8.1;polimorf;DIPINDAH;subbab 10.1;
+Gagasan;8.1;Transisi fasa;DIPINDAH;subbab 10.1;
+Gagasan;8.1;suhu transisi;DIPINDAH;subbab 10.1;
+Gagasan;8.1;standar;DIPINDAH;subbab 10.1;
+Gagasan;8.1;energi Gibbs molar terendah;DIPINDAH;subbab 10.1;
+Gagasan;8.1;stabil;DIPINDAH;subbab 10.1;
+Gagasan;8.1;dingin-lewat;DIPINDAH;subbab 10.1;
+Gagasan;8.1;metastabil;DIPINDAH;subbab 10.1;
+Gagasan;8.1;wabah timah;DIPINDAH;subbab 10.1;
+Gagasan;8.1;paling bawah;DIPINDAH;subbab 10.1;
+Contoh;8.1;Menghitung fasa;DIPINDAH;Contoh 10.1;
+Contoh;8.2;Air dingin-lewat;DIPERBAIKI;Contoh 10.2;"anggapan ΔCp diuji; perbandingan dengan RT dihapus"
+Contoh;8.3;Wabah timah;DIPINDAH;Contoh 10.3;
+Kuis cepat;8.1;Bila air dingin-lewat pada −10 °C tiba-tiba membeku di dalam wadah yang terisolasi, apakah suhunya tetap −10 °C? Ke mana kalor peleburan yan;DIPINDAH;Kuis cepat 10.1;
+Gambar;8.1;Potensial kimia padat, cair, dan gas terhadap suhu pada tekanan tetap (skematis). Fasa yang stabil adalah yang potensial kimianya paling ren;DIPERBAIKI;Gambar 10.3;diganti pasangan μ–T dan p–T
+Subbab;8.2;Syarat kesetimbangan fasa;DIPINDAH;subbab 10.2;
+Gagasan;8.2;Syarat kesetimbangan fasa zat murni.;DIPINDAH;subbab 10.2;
+Gagasan;8.2;potensial kimia;DIPINDAH;subbab 10.2;
+Gagasan;8.2;garis;DIPINDAH;subbab 10.2;
+Gagasan;8.2;garis batas fasa;DIPINDAH;subbab 10.2;
+Gagasan;8.2;diagram fasa;DIPINDAH;subbab 10.2;
+Gagasan;8.2;dan;DIPINDAH;subbab 10.2;
+Gagasan;8.2;lebih tinggi;DIPINDAH;subbab 10.2;
+Gagasan;8.2;Kesetimbangan bukan berarti diam.;DIPINDAH;subbab 10.2;
+Gagasan;8.2;lajunya;DIPINDAH;subbab 10.2;
+Gagasan;8.2;bersih;DIPINDAH;subbab 10.2;
+Persamaan;8.1;di subbab 8.2;DIPINDAH;persamaan (10.1);
+Persamaan;8.2;di subbab 8.2;DIPINDAH;persamaan (10.2);
+Contoh;8.4;Air atau uap pada 25 °C;DIPINDAH;Contoh 10.4;
+Kuis cepat;8.2;Sebotol air tertutup pada 25 °C, dengan ruang di atasnya berisi udara 1 bar dan uap air 3,17 kPa. Apakah air di botol masih menguap? Apakah ;DIPINDAH;Kuis cepat 10.2;
+Gambar;8.2;Selisih potensial kimia air dan es pada −1 °C terhadap tekanan. Kemiringannya adalah selisih volume molar, −1,63 cm³ mol⁻¹. Di bawah 136 bar;DIPERBAIKI;Gambar 10.4;digambar ulang, palet buku ini
+Kotak inti;8.2;$$;DIPINDAH;subbab 10.2;
+Kotak awas;8.2;**Kesetimbangan bukan berarti diam.** Pada kesetimbangan cair–uap, molekul terus-menerus menguap dari permukaan cairan dan mengembun kembali;DIPINDAH;subbab 10.2;
+Subbab;8.3;Persamaan Clapeyron;DIPINDAH;subbab 10.3;
+Gagasan;8.3;Persamaan Clapeyron.;DIPINDAH;subbab 10.3;
+Gagasan;8.3;bukan;DIPINDAH;subbab 10.3;
+Gagasan;8.3;menolak;DIPINDAH;subbab 10.3;
+Persamaan;8.3;di subbab 8.3;DIPINDAH;persamaan (10.3);
+Contoh;8.5;Es yang ditekan;DIPINDAH;Contoh 10.6;
+Contoh;8.6;Benarkah sepatu luncur melelehkan es?;DIPINDAH;Contoh 10.7;
+Contoh;8.7;Benzena yang ditekan;DIPERBAIKI;Contoh 10.8;pembanding ke hasil ukur yang tidak bersumber dihapus
+Contoh;8.8;Kemiringan garis didih air;DIPERBAIKI;Contoh 10.10;uji volume uap nyata ditambahkan
+Kuis cepat;8.3;Garis padat–cair suatu zat miring ke kanan. Fasa mana yang lebih rapat, padat atau cair? Bila zat cair itu ditekan pada suhu tetap tepat di ;DIPINDAH;Kuis cepat 10.3;
+Kotak inti;8.3;$$;DIPINDAH;subbab 10.3;
+Subbab;8.4;Persamaan Clausius–Clapeyron;DIPINDAH;subbab 10.4;
+Subjudul;8.4;Penyubliman;DIPINDAH;subbab 10.4;
+Gagasan;8.4;Persamaan Clausius–Clapeyron.;DIPINDAH;subbab 10.4;
+Gagasan;8.4;eksponensial;DIPINDAH;subbab 10.4;
+Gagasan;8.4;Matematika: mengintegralkan Clausius–Clapeyron.;DIPINDAH;subbab 10.4;
+Gagasan;8.4;lebih tinggi;DIPINDAH;subbab 10.4;
+Gagasan;8.4;Mengapa hujan turun.;DIPINDAH;subbab 10.4;
+Gagasan;8.4;lewat jenuh;DIPINDAH;subbab 10.4;
+Gagasan;8.4;proses Bergeron;DIPINDAH;subbab 10.4;
+Gagasan;8.4;Pengeringan beku.;DIPINDAH;subbab 10.4;
+Gagasan;8.4;Kapan Clausius–Clapeyron tidak boleh dipakai.;DIPINDAH;subbab 10.4;
+Persamaan;8.4;di subbab 8.4;DIPINDAH;persamaan (10.4);
+Persamaan;8.5;di subbab 8.4;DIPINDAH;persamaan (10.5);
+Persamaan;8.6;di subbab 8.4;DIPINDAH;persamaan (10.6);
+Persamaan;8.7;di subbab 8.4;DIPINDAH;persamaan (10.7);
+Contoh;8.9;Entalpi penguapan air dari tekanan uapnya;DIPERBAIKI;Contoh 10.12;tekanan uap dan ΔvapH memakai NIST
+Contoh;8.10;Memasak di puncak Semeru dan di dalam panci presto;DIPINDAH;Contoh 10.11;
+Contoh;8.11;Tekanan uap benzena hanya dari titik didihnya;DIPINDAH;Contoh 10.14;
+Contoh;8.12;Es dan air dingin-lewat pada −20 °C;DIPERBAIKI;Contoh 10.15;"pembanding air dingin-lewat dihapus; es dicek IAPWS"
+Contoh;8.13;Entalpi penyubliman es kering;DIPERBAIKI;Contoh 10.16;pembanding memakai tabel NIST
+Kuis cepat;8.4;Dua cairan mempunyai titik didih normal yang sama, tetapi Δ*H* penguapan cairan A dua kali cairan B. Pada suhu 30 °C di bawah titik didihnya;DIPINDAH;Kuis cepat 10.4;
+Gambar;8.3;Plot Clausius–Clapeyron untuk air, dari tekanan uap terukur pada 20, 40, 60, 80, dan 100 °C. Titik-titik jatuh hampir tepat pada satu garis ;DIPERBAIKI;Gambar 10.5;digambar ulang, palet buku ini
+Gambar;8.4;Tekanan uap empat cairan terhadap suhu, dihitung dengan persamaan Clausius–Clapeyron dari titik didih normal dan entalpi penguapannya. Titik;DIPERBAIKI;Gambar 10.6;digambar ulang, palet buku ini
+Kotak inti;8.4;$$;DIPINDAH;subbab 10.4;
+Kotak terapan;8.4;**Mengapa hujan turun.** Di bagian atas awan, suhu sering di bawah −10 °C, tetapi kebanyakan tetes air tetap cair karena dingin-lewat. Tetes;DIPERBAIKI;subbab 10.4;penyemaian perak iodida dan porsi hujan per wilayah dihapus karena belum bersumber
+Kotak terapan;8.4;**Pengeringan beku.** Kopi instan bermutu tinggi, vaksin, dan sampel biologis dikeringkan dengan cara yang memanfaatkan penyubliman. Bahan d;DIPINDAH;subbab 10.4;
+Kotak awas;8.4;**Kapan Clausius–Clapeyron tidak boleh dipakai.** Persamaan (8.4) memakai dua anggapan yang hanya berlaku bila salah satu fasa adalah gas: v;DIPINDAH;subbab 10.4;
+Tabel;8.4;| *t* (°C) | 20 | 40 | 60 | 80 | 100 |;DIPINDAH;subbab 10.4;
+Subbab;8.5;Diagram fasa air;DIPINDAH;subbab 10.5;
+Gagasan;8.5;Garis cair–gas;DIPINDAH;subbab 10.5;
+Gagasan;8.5;titik kritis;DIPINDAH;subbab 10.5;
+Gagasan;8.5;Garis padat–gas;DIPINDAH;subbab 10.5;
+Gagasan;8.5;Garis padat–cair;DIPINDAH;subbab 10.5;
+Gagasan;8.5;menyublim;DIPINDAH;subbab 10.5;
+Gagasan;8.5;meleleh;DIPINDAH;subbab 10.5;
+Gagasan;8.5;asin;DIPINDAH;subbab 10.5;
+Contoh;8.14;Tiga perjalanan di diagram fasa air;DIPERBAIKI;Contoh 10.17;tekanan leleh −5 °C: 670 menjadi 600 bar (IAPWS)
+Contoh;8.15;Air di Mars;DIPERBAIKI;Contoh 10.18;"1155 menjadi 1200 Pa; penguapan di udara kering dijelaskan"
+Kuis cepat;8.5;Mengapa air yang ditaruh dalam ruang hampa pada suhu kamar mendidih sambil membeku?;DIGABUNG;Kuis cepat 10.5;dua bagian
+Gambar;8.5;"Diagram fasa air (sumbu tekanan logaritmik). Ketiga garis bertemu di titik tripel; garis cair–gas berakhir di titik kritis. Garis padat–cair";DIPERBAIKI;Gambar 10.7;dari data NIST dan IAPWS
+Subbab;8.6;Diagram fasa CO₂;DIPINDAH;subbab 10.5;
+Gagasan;8.6;titik tripel CO₂ terletak pada 5,18 bar;DIPINDAH;subbab 10.5;
+Gagasan;8.6;garis padat–cair miring ke kanan;DIPINDAH;subbab 10.5;
+Gagasan;8.6;tidak;DIPINDAH;subbab 10.5;
+Gagasan;8.6;CO₂ superkritis sebagai pelarut hijau.;DIPINDAH;subbab 10.5;
+Contoh;8.16;Membaca diagram fasa CO₂;DIPERBAIKI;Contoh 10.19;"alasan pendekatan gagal dijelaskan; ΔfusH terukur dihapus"
+Kuis cepat;8.6;Bila sepotong es kering dimasukkan ke dalam botol plastik kecil yang tertutup rapat, apa yang akan terjadi? Mengapa tindakan ini berbahaya?;DIGABUNG;Kuis cepat 10.5;dua bagian
+Gambar;8.6;Diagram fasa CO₂ (sumbu tekanan logaritmik). Titik tripelnya terletak di atas 1 atm, sehingga pada tekanan udara biasa CO₂ padat menyublim p;DIPERBAIKI;Gambar 10.8;dari data NIST
+Kotak terapan;8.6;**CO₂ superkritis sebagai pelarut hijau.** Titik kritis CO₂ yang rendah membuatnya mudah dibawa ke daerah superkritis (subbab 2.10). Di sana;DIPINDAH;subbab 10.5;
+Subbab;8.7;Titik tripel dan titik kritis;DIPINDAH;subbab 10.6;
+Gagasan;8.7;Titik tripel;DIPINDAH;subbab 10.6;
+Gagasan;8.7;didefinisikan;DIPINDAH;subbab 10.6;
+Gagasan;8.7;Titik kritis;DIPINDAH;subbab 10.6;
+Gagasan;8.7;meniskus;DIPINDAH;subbab 10.6;
+Gagasan;8.7;opalesensi kritis;DIPINDAH;subbab 10.6;
+Gagasan;8.7;tanpa pernah mendidih;DIPINDAH;subbab 10.6;
+Gagasan;8.7;Lebih dalam: mengapa garis padat–cair tidak berakhir.;DIPINDAH;subbab 10.6;
+Gagasan;8.7;kuantitatif;DIPINDAH;subbab 10.6;
+Gagasan;8.7;kualitatif;DIPINDAH;subbab 10.6;
+Contoh;8.17;Kemiringan garis di titik tripel air;DIPINDAH;Contoh 10.21;
+Kuis cepat;8.7;Dapatkah gas CO₂ pada 40 °C dicairkan dengan menaikkan tekanannya saja? Bagaimana dengan gas CO₂ pada 20 °C?;DIPINDAH;Kuis cepat 10.6;
+Gambar;8.7;"Rapatan air cair dan uap air yang saling setimbang terhadap suhu (data IAPWS, dibulatkan; garis putus: perkiraan bentuk di dekat titik kriti";DIPERBAIKI;Gambar 10.9;data sampai 372 °C, tanpa garis perkiraan
+Kotak dalam;8.7;**Lebih dalam: mengapa garis padat–cair tidak berakhir.** Garis cair–gas berakhir di titik kritis karena cairan dan gas berbeda hanya secara;DIPINDAH;subbab 10.6;
+Subbab;8.8;Aturan fasa Gibbs untuk satu komponen;DIPINDAH;subbab 10.7;
+Gagasan;8.8;derajat kebebasan;DIPINDAH;subbab 10.7;
+Gagasan;8.8;Aturan fasa Gibbs.;DIPINDAH;subbab 10.7;
+Gagasan;8.8;empat fasa satu zat murni tidak pernah dapat setimbang bersama;DIPINDAH;subbab 10.7;
+Gagasan;8.8;di mana;DIPINDAH;subbab 10.7;
+Gagasan;8.8;berapa banyak;DIPINDAH;subbab 10.7;
+Gagasan;8.8;paling stabil;DIPINDAH;subbab 10.7;
+Persamaan;8.8;di subbab 8.8;DIPINDAH;persamaan (10.8);
+Persamaan;8.9;di subbab 8.8;DIPINDAH;persamaan (10.9);
+Contoh;8.18;Derajat kebebasan;DIPERBAIKI;Contoh 10.22;2100 menjadi 2086 bar
+Contoh;8.19;Diagram fasa belerang;DIPINDAH;Contoh 10.23;
+Kuis cepat;8.8;Mengapa tidak mungkin ada suatu suhu dan tekanan tempat es, air cair, uap air, dan es III berada bersama dalam kesetimbangan?;DIPINDAH;Kuis cepat 10.7;
+Kotak inti;8.8;$$;DIPINDAH;subbab 10.7;
+Tabel;8.8;| Banyaknya fasa *P* | *F* = 3 − *P* | Pada diagram fasa | Contoh |;DIPINDAH;subbab 10.7;
+Subbab;8.9;Klasifikasi transisi fasa;DIPINDAH;subbab 10.8;
+Subjudul;8.9;Klasifikasi Ehrenfest;DIPINDAH;subbab 10.8;
+Subjudul;8.9;Transisi λ;DIPINDAH;subbab 10.8;
+Subjudul;8.9;Menuju bab berikutnya;DIPINDAH;subbab 10.8;
+Gagasan;8.9;tanpa kalor laten sama sekali;DIPINDAH;subbab 10.8;
+Gagasan;8.9;turunan;DIPINDAH;subbab 10.8;
+Gagasan;8.9;pertama;DIPINDAH;subbab 10.8;
+Gagasan;8.9;transisi orde pertama;DIPINDAH;subbab 10.8;
+Gagasan;8.9;transisi orde kedua;DIPINDAH;subbab 10.8;
+Gagasan;8.9;kedua;DIPINDAH;subbab 10.8;
+Gagasan;8.9;puncak;DIPINDAH;subbab 10.8;
+Gagasan;8.9;transisi λ;DIPINDAH;subbab 10.8;
+Gagasan;8.9;keteraturan;DIPINDAH;subbab 10.8;
+Contoh;8.20;Menggolongkan transisi dari data;DIPINDAH;Contoh 10.24;
+Contoh;8.21;Lompatan turunan pertama pada pelelehan es;DIPINDAH;Contoh 10.25;
+Kuis cepat;8.9;Pada titik kritis air, entalpi penguapan menjadi nol. Apakah itu berarti titik kritis adalah transisi orde kedua? Jelaskan dengan perilaku *;DIPINDAH;Kuis cepat 10.8;
+Gambar;8.8;"Klasifikasi Ehrenfest (skematis). Atas: transisi orde pertama; *G* patah, *S* melompat (kalor laten), *C*$_p$ tak hingga di suhu transisi. B";DIPERBAIKI;Gambar 10.10;ditambah baris transisi λ
+Pertanyaan;1;Apa yang dimaksud fasa? Mengapa segelas air dengan tiga bongkah es hanya mempunyai dua fasa?;DIPERBAIKI;Pertanyaan 1;
+Pertanyaan;2;Mengapa zat murni memilih fasa dengan energi Gibbs molar terendah?;DIPERBAIKI;Pertanyaan 2;
+Pertanyaan;3;Jelaskan mengapa air dingin-lewat dapat bertahan, padahal pembekuannya spontan.;DIPERBAIKI;Pertanyaan 3;
+Pertanyaan;4;"Mengapa potensial kimia disebut ""potensial""?";DIPERBAIKI;Pertanyaan 4;
+Pertanyaan;5;Mengapa persamaan Clapeyron eksak, sedangkan Clausius–Clapeyron hanya pendekatan?;DIPERBAIKI;Pertanyaan 9;
+Pertanyaan;6;Mengapa tanda kemiringan garis padat–cair ditentukan oleh tanda $\Delta_\text{fus}V$?;DIPERBAIKI;Pertanyaan 7;
+Pertanyaan;7;Jelaskan dengan diagram fasa mengapa panci presto memasak lebih cepat.;DIPERBAIKI;Pertanyaan 10;
+Pertanyaan;8;Mengapa plot ln *p* terhadap 1/*T* sedikit melengkung untuk rentang suhu yang lebar?;DIPERBAIKI;Pertanyaan 11;
+Pertanyaan;9;Mengapa garis padat–gas lebih curam daripada garis cair–gas di titik tripel?;DIPERBAIKI;Pertanyaan 12;
+Pertanyaan;10;Jelaskan proses Bergeron dengan memakai tekanan uap es dan air dingin-lewat.;DIPERBAIKI;Pertanyaan 13;
+Pertanyaan;11;Mengapa garis padat–cair air condong ke kiri, sedangkan untuk hampir semua zat lain condong ke kanan?;DIPERBAIKI;Pertanyaan 14;
+Pertanyaan;12;Mengapa es kering menyublim, sedangkan es biasa meleleh?;DIPERBAIKI;Pertanyaan 15;
+Pertanyaan;13;Mengapa manometer tabung CO₂ tidak menunjukkan sisa isinya?;DIPERBAIKI;Pertanyaan 16;
+Pertanyaan;14;Apa yang dimaksud opalesensi kritis?;DIPERBAIKI;Pertanyaan 17;
+Pertanyaan;15;Mengapa garis cair–gas berakhir di titik kritis, sedangkan garis padat–cair tidak?;DIPERBAIKI;Pertanyaan 18;
+Pertanyaan;16;Apa arti fisis titik kritis bila dilihat dari rapatan cairan dan uap yang setimbang?;DIPERBAIKI;Pertanyaan 19;
+Pertanyaan;17;Mengapa empat fasa zat murni tidak dapat setimbang bersama?;DIPERBAIKI;Pertanyaan 20;
+Pertanyaan;18;Apa perbedaan transisi orde pertama dan orde kedua menurut klasifikasi Ehrenfest?;DIPERBAIKI;Pertanyaan 22;
+Pertanyaan;19;Mengapa transisi λ disebut demikian, dan keteraturan apa yang hilang pada transisi itu?;DIPERBAIKI;Pertanyaan 23;
+Pertanyaan;20;Bagaimana kalorimeter pemindaian (DSC) dapat membedakan transisi orde pertama dari transisi λ?;DIPERBAIKI;Pertanyaan 24;
+Soal;S1;"Berapa banyak fasa dalam (a) larutan garam jenuh dengan endapan garam di dasarnya; (b) campuran es biasa dan es kering di dalam kotak pendin";DIPINDAH;Soal 1 (subbab 10.1);
+Soal;S2;Hitung Δ*G* pembekuan air dingin-lewat pada −20 °C.;DIPINDAH;Soal 2 (subbab 10.1);
+Soal;S3;Apa yang dimaksud keadaan metastabil? Berikan dua contoh.;DIPINDAH;Soal 3 (subbab 10.1);
+Soal;S4;Dengan data Contoh 8.3, hitung Δ*G* timah putih → timah abu-abu pada 0 °C.;DIPINDAH;Soal 4 (subbab 10.1);
+Soal;S5;Mengapa air dingin-lewat langsung membeku bila ditambahkan sebutir kristal es?;DIPINDAH;Soal 5 (subbab 10.1);
+Soal;S6;Dari Gambar 8.1, jelaskan mengapa titik didih naik bila tekanan dinaikkan, sedangkan titik leleh hampir tidak berubah.;DIPINDAH;Soal 20 (subbab 10.2);
+Soal;S7;Mengapa garis μ gas lebih curam daripada garis μ cair pada diagram μ–*T*?;DIPINDAH;Soal 6 (subbab 10.1);
+Soal;S8;Apa yang terjadi pada titik leleh bila garis μ padat dan cair hampir sejajar?;DIPINDAH;Soal 7 (subbab 10.1);
+Soal;S9;Tuliskan syarat kesetimbangan antara es dan air cair.;DIPINDAH;Soal 11 (subbab 10.2);
+Soal;S10;Pada 25 °C, hitung $\mu(g) - \mu(l)$ air bila tekanan uapnya 0,0200 bar ($\Delta_\text{vap}G^\circ = 8{,}55$ kJ mol⁻¹). Apakah air menguap?;DIPINDAH;Soal 12 (subbab 10.2);
+Soal;S11;Udara pada 25 °C mempunyai kelembapan relatif 50%, artinya tekanan parsial uap air setengah tekanan uap jenuhnya. Hitung $\mu(g) - \mu(l)$.;DIPINDAH;Soal 13 (subbab 10.2);
+Soal;S12;Mengapa persamaan $\mu(\alpha) = \mu(\beta)$ menghasilkan garis, bukan titik atau daerah, pada bidang *p*–*T*?;DIPINDAH;Soal 14 (subbab 10.2);
+Soal;S13;Mengapa dua fasa yang potensial kimianya berbeda tidak dapat setimbang?;DIGABUNG;Soal 15 (subbab 10.2);isinya sudah tercakup dalam penurunan yang diminta
+Soal;S14;Tunjukkan bahwa perpindahan *dn* mol dari fasa α ke β mengubah *G* sebesar $(\mu_\beta - \mu_\alpha)\,dn$.;DIPINDAH;Soal 15 (subbab 10.2);
+Soal;S15;Raksa meleleh pada 234,3 K dengan $\Delta_\text{fus}H = 2{,}29$ kJ mol⁻¹ dan $\Delta_\text{fus}V = +0{,}517$ cm³ mol⁻¹. Hitung kemiringan ga;DIPINDAH;Soal 22 (subbab 10.3);
+Soal;S16;Berapa tekanan yang diperlukan untuk menurunkan titik leleh es menjadi −2 °C?;DIPINDAH;Soal 23 (subbab 10.3);
+Soal;S17;Pada hari bertekanan udara 1,050 bar, berapa titik didih air?;DIPINDAH;Soal 24 (subbab 10.3);
+Soal;S18;@es [P] Di dasar gletser setebal 1,00 km, es ditekan oleh berat es di atasnya (rapatan 917 kg m⁻³). Hitung tekanan tambahan itu dan penuruna;DIPINDAH;Soal 25 (subbab 10.3);
+Soal;S19;Mengapa garis padat–cair jauh lebih curam daripada garis cair–gas?;DIPINDAH;Soal 26 (subbab 10.3);
+Soal;S20;Galium cair lebih rapat daripada padatannya. Apakah titik leleh galium naik atau turun bila tekanan dinaikkan?;DIPINDAH;Soal 27 (subbab 10.3);
+Soal;S21;Untuk grafit → intan, $\Delta_\text{trs}S = -3{,}36$ J K⁻¹ mol⁻¹ dan $\Delta_\text{trs}V = -1{,}90$ cm³ mol⁻¹. (a) Hitung kemiringan garis g;DIPINDAH;Soal 28 (subbab 10.3);
+Soal;S22;"Hitung $dp/dT$ garis padat–cair benzena pada 5,5 °C (Δ$_\text{fus}$*H* = 10,59 kJ mol⁻¹; Δ$_\text{fus}$*V* = +10,3 cm³ mol⁻¹).";DIGABUNG;Soal 29 (subbab 10.3);ΔfusH 10,59 tidak cocok dengan 9,87 kJ mol⁻¹ (NIST) di Contoh 10.7
+Soal;S23;Berapa tekanan yang diperlukan untuk menurunkan titik leleh es sebesar 1,0 °C?;DIGABUNG;Soal 23 (subbab 10.3);hanya berganti angka
+Soal;S24;Mengapa garis padat–cair hampir tegak pada diagram fasa, sedangkan garis cair–gas landai?;DIGABUNG;Soal 26 (subbab 10.3);pertanyaan sama
+Soal;S25;Garis padat–cair suatu zat mempunyai kemiringan +40 bar K⁻¹ dan Δ$_\text{fus}$*V* = +5,0 cm³ mol⁻¹ pada 300 K. Hitung Δ$_\text{fus}$*H*.;DIPINDAH;Soal 30 (subbab 10.3);
+Soal;S26;Mengapa es di dasar gletser dapat mencair walaupun suhunya sedikit di bawah 0 °C?;DIGABUNG;Soal 25 (subbab 10.3);sama dengan soal gletser
+Soal;S27;Etanol mendidih pada 351,4 K dengan $\Delta_\text{vap}H = 38{,}6$ kJ mol⁻¹. Taksir tekanan uapnya pada 25 °C.;DIPINDAH;Soal 33 (subbab 10.4);
+Soal;S28;Raksa mendidih pada 629,9 K dengan $\Delta_\text{vap}H = 59{,}1$ kJ mol⁻¹. Taksir tekanan uapnya pada 25 °C.;DIPINDAH;Soal 34 (subbab 10.4);
+Soal;S29;Tekanan uap iodin pada 25 °C adalah 0,0413 kPa dan $\Delta_\text{sub}H = 62{,}4$ kJ mol⁻¹. Hitung tekanan uapnya pada 50 °C.;DIPINDAH;Soal 35 (subbab 10.4);
+Soal;S30;Tekanan uap dietil eter 58,9 kPa pada 20 °C dan titik didih normalnya 34,6 °C. Hitung $\Delta_\text{vap}H$.;DIPINDAH;Soal 36 (subbab 10.4);
+Soal;S31;Hitung titik didih air di puncak Everest, tempat tekanan udara sekitar 0,34 bar.;DIPINDAH;Soal 37 (subbab 10.4);
+Soal;S32;@cc [P] Pakai garis pada Gambar 8.3 untuk menaksir tekanan uap air pada 50 °C.;DIPINDAH;Soal 38 (subbab 10.4);
+Soal;S33;Hitung tekanan uap es kering pada −90 °C (data Contoh 8.13).;DIPINDAH;Soal 39 (subbab 10.4);
+Soal;S34;Dalam alat pengering beku, es dijaga pada −30 °C. Berapa tekanan ruang paling tinggi agar es tetap menyublim?;DIPINDAH;Soal 40 (subbab 10.4);
+Soal;S35;Taksir tekanan uap toluena pada 25 °C dari titik didihnya, 383,8 K, dengan aturan Trouton.;DIPINDAH;Soal 41 (subbab 10.4);
+Soal;S36;Mengapa tekanan uap air dingin-lewat lebih tinggi daripada tekanan uap es pada suhu yang sama?;DIPINDAH;Soal 43 (subbab 10.4);
+Soal;S37;@cpint Bila $\Delta_\text{vap}H = a + bT$, dengan *a* dan *b* tetapan, integralkan (8.4) untuk memperoleh ln *p* sebagai fungsi *T*.;DIPINDAH;Soal 44 (subbab 10.4);
+Soal;S38;@uap25 [P] Pakai hasil Soal {{cpint}} untuk air, dengan $b = \Delta C_p = -41{,}7$ J K⁻¹ mol⁻¹ (Contoh 4.17) dan *a* dipilih sehingga $\Delt;DIPINDAH;Soal 45 (subbab 10.4);
+Soal;S39;Dari Gambar 8.4, perkirakan titik didih etanol pada 50 kPa.;DIPINDAH;Soal 46 (subbab 10.4);
+Soal;S40;Tekanan uap air 3,17 kPa pada 25 °C dan 101,3 kPa pada 100 °C. Hitung Δ$_\text{vap}$*H* rata-ratanya.;DIPINDAH;Soal 47 (subbab 10.4);
+Soal;S41;Hitung tekanan uap dietil eter pada 20 °C dari titik didih 34,6 °C dan Δ$_\text{vap}$*H* = 26,5 kJ mol⁻¹.;DIGABUNG;Soal 36 (subbab 10.4);data ΔvapH 26,5 bertentangan dengan 27,9 yang dihitung dari data soal lain
+Soal;S42;Mengapa bensin cepat menguap pada hari panas, tetapi oli mesin hampir tidak?;DIPINDAH;Soal 49 (subbab 10.4);
+Soal;S43;Pada ketinggian berapa air mendidih pada 90 °C, bila tekanan udara turun sekitar 12% per kilometer (Δ$_\text{vap}$*H* = 40,7 kJ mol⁻¹)?;DIPINDAH;Soal 48 (subbab 10.4);
+Soal;S44;Toluena mendidih pada 110,6 °C dengan Δ$_\text{vap}$*H* = 33,2 kJ mol⁻¹. Hitung tekanan uapnya pada 25 °C.;DIGABUNG;Soal 42 (subbab 10.4);diperdalam menjadi dua batas
+Soal;S45;"Fasa apa yang stabil untuk air pada (a) 50 °C dan 0,05 bar; (b) −10 °C dan 1 bar; (c) 200 °C dan 100 bar?";DIPINDAH;Soal 53 (subbab 10.5);
+Soal;S46;Mengapa es mengapung, dan apa akibatnya bagi kehidupan di danau?;DIPINDAH;Soal 54 (subbab 10.5);
+Soal;S47;Berapa titik didih air murni di suatu tempat di Mars yang tekanannya 1000 Pa?;DIPINDAH;Soal 55 (subbab 10.5);
+Soal;S48;Dengan anggapan garis padat–cair lurus, berapa tekanan yang diperlukan untuk mencairkan es pada −10 °C? Mengapa nilai sebenarnya berbeda?;DIPINDAH;Soal 56 (subbab 10.5);
+Soal;S49;Mengapa salju dapat hilang tanpa mencair pada hari dingin yang kering?;DIGABUNG;Soal 57 (subbab 10.5);"penjelasan sama; salju ada di Contoh 10.14"
+Soal;S50;Mengapa es dapat menyublim langsung di lemari pembeku tanpa melewati fasa cair?;DIPINDAH;Soal 57 (subbab 10.5);
+Soal;S51;Pada tekanan berapa air mendidih pada 70 °C (Δ$_\text{vap}$*H* = 42 kJ mol⁻¹)?;DIPINDAH;Soal 59 (subbab 10.5);
+Soal;S52;Mengapa pengeringan beku (*freeze drying*) dilakukan di bawah tekanan titik tripel air?;DIGABUNG;Soal 40 (subbab 10.4);penjelasan ada di kotak Pengeringan beku
+Soal;S53;Mengapa es kering tidak meleleh pada tekanan udara biasa?;DIGABUNG;Soal 60 (subbab 10.5);pertanyaan sama
+Soal;S54;Fasa apa yang stabil untuk CO₂ pada −60 °C dan 10 bar?;DIPINDAH;Soal 61 (subbab 10.5);
+Soal;S55;Manometer tabung CO₂ pada 25 °C menunjukkan 64 bar. Setelah separuh isinya dipakai, berapa yang ditunjukkan? Mengapa?;DIPINDAH;Soal 62 (subbab 10.5);
+Soal;S56;Pakai $\Delta_\text{vap}H = 16{,}6$ kJ mol⁻¹ dan titik tripel CO₂ untuk menaksir suhu tempat tekanan uap CO₂ cair 20 bar.;DIPINDAH;Soal 63 (subbab 10.5);
+Soal;S57;Mengapa CO₂ cair tidak pernah ada pada tekanan 1 atm?;DIPINDAH;Soal 60 (subbab 10.5);
+Soal;S58;Tabung pemadam CO₂ pada 25 °C bertekanan sekitar 64 bar. Fasa apa yang ada di dalamnya?;DIGABUNG;Soal 62 (subbab 10.5);fasenya ditanyakan di dalam soal
+Soal;S59;Apa yang terjadi pada meniskus antara cairan dan uap ketika titik kritis dicapai? Mengapa?;DIPINDAH;Soal 67 (subbab 10.6);
+Soal;S60;Mengapa titik tripel dipakai untuk menera termometer?;DIPINDAH;Soal 68 (subbab 10.6);
+Soal;S61;Hitung suhu kritis N₂ dari tetapan van der Waals $a = 1{,}370$ L² bar mol⁻² dan $b = 0{,}0387$ L mol⁻¹.;DIPINDAH;Soal 69 (subbab 10.6);
+Soal;S62;Di titik tripel CO₂, berapa perbandingan kemiringan garis padat–gas terhadap garis cair–gas?;DIPINDAH;Soal 70 (subbab 10.6);
+Soal;S63;Jelaskan cara mengubah air cair menjadi uap tanpa pernah melihatnya mendidih.;DIPINDAH;Soal 71 (subbab 10.6);
+Soal;S64;Mengapa gas di atas suhu kritisnya tidak dapat dicairkan dengan menaikkan tekanan?;DIPINDAH;Soal 72 (subbab 10.6);
+Soal;S65;Apa yang terjadi pada meniskus antara cairan dan uap ketika tabung tertutup dipanaskan melewati titik kritis?;DIGABUNG;Soal 67 (subbab 10.6);pertanyaan sama
+Soal;S66;Berapa derajat kebebasan untuk es dan air yang setimbang? Bila tekanan ditetapkan 1 atm, berapa yang tersisa?;DIPINDAH;Soal 75 (subbab 10.7);
+Soal;S67;Berapa derajat kebebasan terbesar untuk sistem satu komponen?;DIGABUNG;Soal 76 (subbab 10.7);sudah termasuk bagian (a)
+Soal;S68;@fasa [P] Dapatkah keempat fasa belerang (rombik, monoklin, cair, gas) setimbang bersama? Berapa titik tripel yang mungkin?;DIPINDAH;Soal 78 (subbab 10.7);
+Soal;S69;Suatu zat mempunyai lima fasa. Berapa banyak titik tripel yang mungkin secara kombinatorik?;DIPINDAH;Soal 79 (subbab 10.7);
+Soal;S70;Berapa derajat kebebasan untuk (a) air cair saja, (b) air mendidih, (c) titik tripel?;DIPINDAH;Soal 76 (subbab 10.7);
+Soal;S71;Berapa jumlah fasa paling banyak yang dapat setimbang untuk zat murni, dan mengapa?;DIPINDAH;Soal 77 (subbab 10.7);
+Soal;S72;Golongkan menurut Ehrenfest: pelelehan es, penguapan air, transisi feromagnetik besi pada titik Curie, dan grafit → intan.;DIPINDAH;Soal 82 (subbab 10.8);
+Soal;S73;Mengapa kapasitas kalor tak hingga pada suhu transisi orde pertama?;DIPINDAH;Soal 83 (subbab 10.8);
+Soal;S74;Pada transisi orde kedua, besaran mana yang melompat: *V*, *S*, $C_p$, α, κ$_T$?;DIPINDAH;Soal 84 (subbab 10.8);
+Soal;S75;Mengapa persamaan Clapeyron tidak dapat dipakai untuk transisi orde kedua?;DIPINDAH;Soal 85 (subbab 10.8);
+Soal;S76;@lambda [P] Kuningan β (CuZn) teratur di bawah sekitar 740 K dan tak teratur di atasnya. Jelaskan dari sudut atom mengapa transisi ini tidak;DIPINDAH;Soal 86 (subbab 10.8);
+Pembahasan;es;;DIPERBAIKI;Pembahasan Soal 25;
+Pembahasan;cc;;DIPERBAIKI;Pembahasan Soal 38;
+Pembahasan;uap25;;DIPERBAIKI;Pembahasan Soal 45;
+Pembahasan;fasa;;DIPERBAIKI;Pembahasan Soal 78;
+Pembahasan;lambda;;DIPERBAIKI;Pembahasan Soal 86;

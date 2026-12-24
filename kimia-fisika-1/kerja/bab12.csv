@@ -1,0 +1,162 @@
+﻿jenis;nomor lama;isi lama;status;lokasi baru;catatan
+Pembuka;P;paragraf pembuka, pertanyaan pembuka, dan tujuan belajar bab lama;DIPERBAIKI;Pembuka 12;Diganti dua cawan di bawah satu sungkup
+Subbab;10.1;Termodinamika pencampuran;DIPERBAIKI;12.1;
+Gagasan;10.1;sangat mirip;DIPINDAH;12.1;
+Gagasan;10.1;larutan ideal;DIPINDAH;12.1;
+Gagasan;10.1;Potensial kimia komponen larutan ideal.;DIPINDAH;12.1;
+Gagasan;10.1;sama;DIPINDAH;12.1;
+Gagasan;10.1;tidak;DIPINDAH;12.1;
+Persamaan;10.1;di subbab 10.1;DIPERBAIKI;persamaan (12.1) dan (12.2);
+Persamaan;10.2;di subbab 10.1;DIPERBAIKI;persamaan (12.3);
+Contoh;10.1;Mencampur benzena dan toluena;DIPERBAIKI;Contoh 12.2;Angka dihitung ulang
+Kuis cepat;10.1;Apakah larutan ideal dapat dibuat dari air dan etanol? Pakai hasil Bab 9 tentang volume campuran untuk menjawab.;DIPERBAIKI;Kuis 12.1;
+Gambar;10.1;Kiri: energi Gibbs, entropi (sebagai $T\Delta_\text{mix}S$), dan entalpi pencampuran per mol larutan ideal, dalam satuan *RT*. Kanan: energi;DIPERBAIKI;Gambar 12.3;Digambar ulang
+Kotak inti;10.1;$$;DIPINDAH;12.1;
+Subbab;10.2;Hukum Raoult dan larutan ideal;DIPERBAIKI;12.2;
+Gagasan;10.2;Hukum Raoult.;DIPINDAH;12.2;
+Gagasan;10.2;larutan ideal;DIPINDAH;12.2;
+Gagasan;10.2;larutan apa pun;DIPINDAH;12.2;
+Gagasan;10.2;distilasi fraksional;DIPINDAH;12.2;
+Persamaan;10.3;di subbab 10.2;DIPERBAIKI;persamaan (12.5);
+Persamaan;10.4;di subbab 10.2;DIPERBAIKI;persamaan (12.6);
+Persamaan;10.5;di subbab 10.2;DIPERBAIKI;persamaan (12.7);
+Contoh;10.2;Uap di atas campuran benzena–toluena;DIPERBAIKI;Contoh 12.8;Angka dihitung ulang
+Contoh;10.3;Titik didih campuran;DIPERBAIKI;Contoh 12.10;Angka dihitung ulang
+Kuis cepat;10.2;Dalam Contoh 10.2, mengapa fraksi mol toluena di dalam uap lebih kecil daripada di dalam cairan?;DIPERBAIKI;Kuis 12.2;
+Gambar;10.2;Tekanan uap campuran benzena–toluena pada 25 °C menurut hukum Raoult. Tekanan parsial setiap komponen (garis putus-putus) sebanding dengan f;DIPERBAIKI;Gambar 12.5;Digambar ulang
+Kotak inti;10.2;$$;DIPINDAH;12.2;
+Subbab;10.3;Hukum Henry dan larutan encer ideal;DIPERBAIKI;12.3;
+Gagasan;10.3;bukan;DIPINDAH;12.3;
+Gagasan;10.3;Hukum Henry.;DIPINDAH;12.3;
+Gagasan;10.3;larutan encer ideal;DIPINDAH;12.3;
+Gagasan;10.3;oksigen terlarut;DIPINDAH;12.3;
+Gagasan;10.3;Penyakit dekompresi.;DIPINDAH;12.3;
+Gagasan;10.3;Banyak satuan tetapan Henry.;DIPINDAH;12.3;
+Persamaan;10.6;di subbab 10.3;DIPERBAIKI;persamaan (12.8);
+Persamaan;10.7;di subbab 10.3;DIPERBAIKI;persamaan (12.8);
+Persamaan;10.8;di subbab 10.3;DIPERBAIKI;persamaan (12.10) dan (12.11);
+Contoh;10.4;Oksigen untuk ikan;DIPERBAIKI;Contoh 12.15;Angka dihitung ulang
+Contoh;10.5;Mengapa minuman bersoda berbuih;DIPERBAIKI;Contoh 12.17;Angka dihitung ulang
+Kuis cepat;10.3;Dalam larutan encer O₂ dalam air, komponen mana yang mengikuti hukum Raoult, dan mana yang mengikuti hukum Henry?;DIPERBAIKI;Kuis 12.3;
+Gambar;10.3;Tekanan uap B dalam larutan nyata yang menyimpang positif dari hukum Raoult (skematis). Ketika B hampir murni ($x_\text{B} \to 1$), kurva me;DIPERBAIKI;Gambar 12.7;Digambar ulang
+Kotak inti;10.3;$$;DIPINDAH;12.3;
+Kotak terapan;10.3;**Penyakit dekompresi.** Pada kedalaman 30 m, tekanan total di paru-paru penyelam sekitar 4 bar, dan tekanan parsial N₂ sekitar 3,2 bar. Men;DIPINDAH;12.3;
+Kotak awas;10.3;**Banyak satuan tetapan Henry.** Tetapan Henry ditabelkan dalam berbagai bentuk: berbasis fraksi mol (bar, seperti di bab ini), berbasis mol;DIPINDAH;12.3;
+Subbab;10.4;Penurunan tekanan uap;DIPERBAIKI;12.4;
+Gagasan;10.4;tidak mudah menguap;DIPINDAH;12.4;
+Gagasan;10.4;Penurunan tekanan uap.;DIPINDAH;12.4;
+Gagasan;10.4;partikel;DIPINDAH;12.4;
+Persamaan;10.9;di subbab 10.4;DIPERBAIKI;persamaan (12.12);
+Persamaan;10.10;di subbab 10.4;DIPERBAIKI;persamaan (12.12);
+Contoh;10.6;Air gula dan air laut;DIPERBAIKI;Contoh 12.23 sampai 12.25;Angka dihitung ulang
+Contoh;10.7;Massa molar dari tekanan uap;DIPERBAIKI;Contoh 12.53;Angka dihitung ulang
+Kuis cepat;10.4;Larutan 0,1 mol kg⁻¹ glukosa dan larutan 0,1 mol kg⁻¹ NaCl dalam air. Mana yang tekanan uapnya lebih rendah? Kira-kira berapa kali lipat pen;DIPERBAIKI;Kuis 12.4;
+Gambar;10.4;Diagram fasa air di sekitar titik tripel dan titik didih (skala tekanan logaritmik), dengan kurva tekanan uap larutan berfraksi mol air 0,90;DIPERBAIKI;Gambar 12.11;Digambar ulang
+Kotak inti;10.4;$$;DIPINDAH;12.4;
+Subbab;10.5;Kenaikan titik didih dan penurunan titik beku;DIPERBAIKI;12.5 dan 12.6;Titik didih dan titik beku dipisah
+Subjudul;10.5;Menurunkan rumusnya;DIPERBAIKI;12.5 dan 12.6;Titik didih dan titik beku dipisah
+Gagasan;10.5;Kenaikan titik didih dan penurunan titik beku.;DIPINDAH;12.5 dan 12.6;
+Gagasan;10.5;tidak;DIPINDAH;12.5 dan 12.6;
+Gagasan;10.5;metode Rast;DIPINDAH;12.8;
+Persamaan;10.11;di subbab 10.5;DIPERBAIKI;persamaan (12.13) sampai (12.16);
+Contoh;10.8;Tetapan krioskopik dan ebulioskopik air;DIPERBAIKI;Contoh 12.29 dan 12.35;Angka dihitung ulang
+Contoh;10.9;Metode Rast;DIPERBAIKI;Contoh 12.54;Angka dihitung ulang
+Contoh;10.10;Antibeku radiator;DIPERBAIKI;Contoh 12.40;Angka dihitung ulang
+Contoh;10.11;Benarkah garam membuat air mendidih lebih panas?;DIPERBAIKI;Contoh 12.31;Angka dihitung ulang
+Kuis cepat;10.5;Dalam penurunan rumus (10.11), anggapan apa yang dipakai tentang zat terlarut dalam fasa padat? Apa yang terjadi bila zat terlarut ikut memb;DIPERBAIKI;Contoh 12.44;
+Gambar;10.5;Potensial kimia pelarut terhadap suhu (skematis). Zat terlarut menurunkan potensial kimia cairan (garis putus-putus) tetapi tidak mengubah p;DIPERBAIKI;Gambar 12.10;Digambar ulang
+Kotak inti;10.5;$$;DIPINDAH;12.5 dan 12.6;
+Tabel;10.5;| Pelarut | $T_\text{f}^*$ (°C) | $K_\text{f}$ (K kg mol⁻¹) | $T_\text{b}^*$ (°C) | $K_\text{b}$ (K kg mol⁻¹) |;DIPERBAIKI;Tabel 12.1;K_b air 0,513
+Subbab;10.6;Tekanan osmotik;DIPERBAIKI;12.7;
+Gagasan;10.6;Osmosis;DIPINDAH;12.7;
+Gagasan;10.6;semipermeabel;DIPINDAH;12.7;
+Gagasan;10.6;Tekanan osmotik;DIPINDAH;12.7;
+Gagasan;10.6;Persamaan van 't Hoff.;DIPINDAH;12.7;
+Gagasan;10.6;isotonik;DIPINDAH;12.7;
+Gagasan;10.6;Energi minimum desalinasi.;DIPINDAH;12.7;
+Persamaan;10.12;di subbab 10.6;DIPERBAIKI;persamaan (12.18) dan (12.19);
+Contoh;10.12;Air laut dan cairan infus;DIPERBAIKI;Contoh 12.46 dan 11.11;Angka dihitung ulang
+Contoh;10.13;Massa molar hemoglobin;DIPERBAIKI;Contoh 12.57;Angka dihitung ulang
+Kuis cepat;10.6;Mengapa sayuran yang layu menjadi segar kembali bila direndam dalam air, tetapi mengerut bila direndam dalam air garam pekat?;DIPERBAIKI;Kuis 12.7;
+Gambar;10.6;Osmometer skematis. Pelarut mengalir dari kiri ke kanan melewati membran semipermeabel sampai tekanan hidrostatik kolom larutan setinggi *h*;DIPERBAIKI;Gambar 12.14;Digambar ulang
+Kotak inti;10.6;$$;DIPINDAH;12.7;
+Kotak terapan;10.6;**Energi minimum desalinasi.** Untuk memperoleh air tawar dari air laut dengan osmosis balik, tekanan pada sisi air laut harus melebihi teka;DIPINDAH;Contoh 12.48 dan 11.11;
+Pertanyaan;1;Apa syarat molekul agar dua cairan membentuk larutan ideal?;DIPINDAH;Pertanyaan 1;
+Pertanyaan;2;"Bagaimana tekanan uap menjadi ""jendela"" untuk mengukur potensial kimia zat dalam cairan?";DIPINDAH;Pertanyaan 4;
+Pertanyaan;3;Mengapa uap di atas campuran dua cairan lebih kaya komponen yang mudah menguap?;DIPINDAH;Pertanyaan 5;
+Pertanyaan;4;Mengapa tetapan Henry berbeda dari tekanan uap zat terlarut murni?;DIPINDAH;Pertanyaan 8;
+Pertanyaan;5;Mengapa gas lebih sukar larut dalam air panas?;DIPINDAH;Pertanyaan 9;
+Pertanyaan;6;Jelaskan penyakit dekompresi dengan hukum Henry.;DIPINDAH;Pertanyaan 10;
+Pertanyaan;7;Apa beda keadaan acuan hukum Raoult dan hukum Henry, dan mengapa zat terlarut encer memerlukan acuan Henry?;DIPINDAH;Pertanyaan 11;
+Pertanyaan;8;Mengapa sifat koligatif tidak bergantung pada jenis zat terlarut?;DIPINDAH;Pertanyaan 13;
+Pertanyaan;9;Jelaskan dengan Gambar 10.5 mengapa zat terlarut menaikkan titik didih dan menurunkan titik beku.;DIPINDAH;Pertanyaan 16;
+Pertanyaan;10;Mengapa kamper dipakai dalam metode Rast?;DIPINDAH;Pertanyaan 19;
+Pertanyaan;11;Apakah tekanan osmotik disebabkan oleh tumbukan molekul zat terlarut pada membran? Jelaskan.;DIPINDAH;Pertanyaan 23;
+Pertanyaan;12;Mengapa cairan infus harus isotonik dengan darah?;DIPINDAH;Pertanyaan 24;
+Pertanyaan;13;Bandingkan energi minimum desalinasi dengan osmosis balik dan distilasi.;DIPINDAH;Pertanyaan 25;
+Pertanyaan;14;Mengapa tekanan osmotik larutan encer mirip dengan tekanan gas ideal, $\Pi = cRT$, padahal pelarutnya cair?;DIPINDAH;Pertanyaan 26;
+Soal;S1;Hitung $\Delta_\text{mix}G$ dan $\Delta_\text{mix}S$ bila 2,00 mol A dan 3,00 mol B membentuk larutan ideal.;DIPINDAH;Soal 1;
+Soal;S2;Mengapa $\Delta_\text{mix}H$ larutan ideal nol, padahal molekul cairan saling berinteraksi kuat?;DIPINDAH;Soal 5;
+Soal;S3;Hitung $\Delta_\text{mix}G$ per mol larutan ideal heksana–heptana dengan $x_\text{heksana} = 0{,}25$.;DIPINDAH;Soal 2;
+Soal;S4;Mengapa minyak dan air tidak bercampur, padahal entropi pencampuran selalu positif?;DIPINDAH;Soal 7;
+Soal;S5;Hitung Δ$_\text{mix}$*G* dan Δ$_\text{mix}$*S* untuk 1 mol benzena dan 1 mol toluena pada 25 °C (anggap ideal).;DIPINDAH;Contoh 12.2;
+Soal;S6;Mengapa Δ$_\text{mix}$*H* = 0 dan Δ$_\text{mix}$*V* = 0 untuk larutan ideal?;DIPINDAH;Soal 6;
+Soal;S7;Pada komposisi berapa entropi pencampuran per mol larutan ideal biner paling besar, dan berapa nilainya?;DIPINDAH;Soal 4;
+Soal;S8;Satu mol heksana dicampur dengan 3,00 mol heptana membentuk larutan ideal pada 25 °C. Hitung $\Delta_\text{mix}G$ dan $\Delta_\text{mix}S$.;DIPINDAH;Soal 3;
+Soal;S9;Hitung tekanan uap total dan fraksi mol benzena dalam uap di atas campuran dengan $x_\text{benzena} = 0{,}700$.;DIPINDAH;Soal 15;
+Soal;S10;Hitung tekanan uap total campuran benzena–toluena dengan $x_\text{benzena} = 0{,}200$.;DIPINDAH;Soal 16;
+Soal;S11;Berapa komposisi cairan benzena–toluena yang uapnya berisi 50% benzena?;DIPINDAH;Soal 19;
+Soal;S12;Dengan data Contoh 10.3, pada tekanan berapa campuran dengan $x_\text{benzena} = 0{,}300$ mendidih pada 90,0 °C?;DIPINDAH;Soal 20;
+Soal;S13;@uap [P] Uap di atas campuran benzena–toluena dengan $x_\text{benzena} = 0{,}400$ diembunkan seluruhnya, lalu cairan hasil embunan itu dibia;DIPINDAH;Soal 23;
+Soal;S14;Campuran benzena–toluena dengan $x_\text{benzena}$ = 0,30 pada 25 °C. Hitung tekanan uap total dan fraksi mol benzena dalam uap.;DIPINDAH;Soal 18;
+Soal;S15;Mengapa uap di atas campuran ideal selalu lebih kaya akan komponen yang lebih mudah menguap?;DIPINDAH;Soal 22;
+Soal;S16;Pasangan mana yang paling mendekati larutan ideal: (a) benzena–toluena, (b) air–etanol, (c) heksana–air?;DIPINDAH;Soal 21;
+Soal;S17;Untuk campuran benzena–toluena ekuimolar pada 25 °C, hitung tekanan uap total dan komposisi uapnya.;DIPINDAH;Soal 17;
+Soal;S18;Hitung kelarutan O₂ dalam air (mg L⁻¹) di bawah O₂ murni 1,00 bar pada 25 °C.;DIPINDAH;Soal 29;
+Soal;S19;Hitung kelarutan N₂ dalam air yang bersentuhan dengan udara ($p_{\text{N}_2} = 0{,}78$ bar).;DIPINDAH;Soal 30;
+Soal;S20;Dalam larutan encer ideal, komponen mana yang mengikuti hukum Raoult dan mana yang mengikuti hukum Henry?;DIPINDAH;Soal 31;
+Soal;S21;Pada 35 °C tetapan Henry O₂ dalam air $5{,}07 \times 10^4$ bar. Hitung oksigen terlarut air jenuh udara. Mengapa ikan lebih menderita pada m;DIPINDAH;Soal 32;
+Soal;S22;Seorang penyelam berada lama di kedalaman 40 m ($p_{\text{N}_2} = 3{,}95$ bar). Taksir kelebihan N₂ terlarut per liter darah dibandingkan di;DIPINDAH;Soal 37;
+Soal;S23;Mengapa keadaan standar zat terlarut berbasis hukum Henry disebut hipotetis?;DIPINDAH;Soal 36;
+Soal;S24;Tetapan Henry O₂ dalam air pada 25 °C 769 L atm mol⁻¹. Hitung kelarutan O₂ dari udara (0,21 atm) dalam mol L⁻¹ dan mg L⁻¹.;DIPINDAH;Soal 33;
+Soal;S25;Minuman bersoda dikemas dengan CO₂ 4,0 atm ($K_\text{H}$ = 29,4 L atm mol⁻¹). Berapa gram CO₂ larut per liter?;DIPINDAH;Soal 34;
+Soal;S26;Mengapa penyelam yang naik terlalu cepat dapat mengalami penyakit dekompresi?;DIPINDAH;Soal 35;
+Soal;S27;Hitung penurunan tekanan uap air bila 0,500 mol urea dilarutkan dalam 1,000 kg air pada 25 °C.;DIPINDAH;Soal 44;
+Soal;S28;Mengapa penurunan tekanan uap disebut sifat koligatif?;DIPINDAH;Soal 45;
+Soal;S29;Sebanyak 5,00 g zat tak menguap dalam 50,0 g air menurunkan tekanan uap dari 3,169 ke 3,140 kPa pada 25 °C. Tentukan massa molarnya.;DIPINDAH;Soal 46;
+Soal;S30;Hitung penurunan potensial kimia air dalam larutan sukrosa 2,00 mol kg⁻¹ (anggap ideal).;DIPINDAH;Soal 47;
+Soal;S31;"Mengapa penjelasan ""zat terlarut menutupi permukaan"" untuk penurunan tekanan uap tidak tepat?";DIPINDAH;Soal 48;
+Soal;S32;Larutan dengan fraksi mol zat terlarut 0,050 dalam air pada 25 °C. Berapa penurunan tekanan uapnya?;DIPINDAH;Soal 49;
+Soal;S33;Mengapa penurunan tekanan uap tidak bergantung pada jenis zat terlarut yang tidak mudah menguap?;DIGABUNG;Soal 45;
+Soal;S34;Hitung tekanan uap larutan gliserol 2,00 mol kg⁻¹ dalam air pada 25 °C (anggap ideal) dan penurunannya.;DIPINDAH;Soal 50;
+Soal;S35;Berapa gram glukosa yang harus dilarutkan dalam 100 g air agar tekanan uapnya turun 1,0 persen?;DIPINDAH;Soal 51;
+Soal;S36;Sebanyak 10,0 g urea (*M* = 60,06 g mol⁻¹) dilarutkan dalam 200 g air. Hitung titik beku dan titik didihnya.;DIGABUNG;Soal 58 dan 68;
+Soal;S37;Taksir titik beku air laut (1,09 mol partikel per kg air).;DIPERBAIKI;Contoh 12.37;
+Soal;S38;Hitung $K_\text{f}$ benzena dari $T_\text{f}^* = 278{,}7$ K dan $\Delta_\text{fus}H = 9{,}87$ kJ mol⁻¹.;DIPINDAH;Soal 69;
+Soal;S39;@beku [P] Sebanyak 0,500 g hidrokarbon dalam 25,0 g benzena menurunkan titik beku 0,66 K. Tentukan massa molarnya, dan usulkan rumus molekul;DIPINDAH;Soal 103;
+Soal;S40;Berapa gram NaCl per kg air yang diperlukan, secara ideal, agar larutan tidak membeku sampai −10 °C?;DIPINDAH;Soal 71;
+Soal;S41;Sebanyak 1,00 g asam asetat dalam 100 g benzena menurunkan titik beku 0,43 K. Hitung massa molar tampaknya dan jelaskan.;DIPINDAH;Contoh 12.55;
+Soal;S42;Mengapa kenaikan titik didih lebih kecil daripada penurunan titik beku untuk larutan yang sama?;DIPINDAH;Soal 59;
+Soal;S43;Gabungkan (10.11) dengan aturan Trouton untuk menunjukkan $K_\text{b} \approx RT_\text{b}^*M_\text{A}/(85\ \text{J K}^{-1}\text{mol}^{-1})$.;DIPINDAH;Soal 60;
+Soal;S44;@glikol [P] (a) Hitung titik beku cairan pendingin Contoh 10.10 dengan rumus tanpa pendekatan larutan encer, $\ln x_\text{A} = (\Delta_\text;DIPINDAH;Soal 78;
+Soal;S45;Hitung tetapan krioskopik benzena dari $T_\text{f}$ = 278,65 K dan Δ$_\text{fus}$*H* = 10,59 kJ mol⁻¹.;DIPERBAIKI;Soal 70;
+Soal;S46;Sebanyak 2,00 kg etilena glikol dicampur dengan 5,00 kg air. Perkirakan titik bekunya dengan rumus larutan encer.;DIPINDAH;Soal 73;
+Soal;S47;Mengapa garam lebih efektif daripada gula untuk mencairkan es di jalan, per mol yang ditambahkan?;DIPINDAH;Soal 75;
+Soal;S48;Berapa gram etilena glikol (62,07 g mol⁻¹) harus ditambahkan ke 1,00 kg air agar titik bekunya −10,0 °C (anggap ideal)?;DIPINDAH;Soal 72;
+Soal;S49;Sebanyak 50,0 mg zat dilarutkan dalam 1,00 g kamper dan titik bekunya turun 4,2 K. Hitung massa molar zat itu (metode Rast).;DIPINDAH;Soal 101;
+Soal;S50;Hitung penurunan titik beku larutan 1,28 g naftalena (128,17 g mol⁻¹) dalam 100 g benzena.;DIPINDAH;Soal 74;
+Soal;S51;Hitung tekanan osmotik larutan glukosa 0,100 mol L⁻¹ pada 25 °C.;DIPINDAH;Soal 83;
+Soal;S52;Berapa konsentrasi glukosa (g L⁻¹) yang isotonik dengan salin normal (0,308 mol partikel per liter)?;DIPINDAH;Soal 86;
+Soal;S53;Tekanan osmotik darah 7,7 bar setara dengan kolom air setinggi berapa?;DIPINDAH;Soal 88;
+Soal;S54;Larutan 2,00 g L⁻¹ suatu polimer mempunyai tekanan osmotik 80 Pa pada 25 °C. Tentukan massa molarnya.;DIPINDAH;Soal 97;
+Soal;S55;Mengapa osmometri lebih cocok daripada penurunan titik beku untuk menentukan massa molar protein?;DIPINDAH;Soal 100;
+Soal;S56;Mengapa sel darah merah pecah dalam air murni?;DIPINDAH;Soal 90;
+Soal;S57;Bila separuh air diambil dari air laut dengan osmosis balik, tekanan osmotik air laut sisa naik ketika makin pekat. Tunjukkan bahwa kerja mi;DIPERBAIKI;Contoh 12.48 dan Soal 93;
+Soal;S58;Hitung tekanan osmotik darah (≈ 0,30 osmol L⁻¹) pada 37 °C.;DIPINDAH;Soal 89;
+Soal;S59;Larutan polimer 5,0 g L⁻¹ mempunyai tekanan osmotik 0,80 kPa pada 25 °C. Hitung massa molarnya.;DIPINDAH;Soal 98;
+Soal;S60;Mengapa osmometri lebih cocok daripada penurunan titik beku untuk menentukan massa molar protein?;DIGABUNG;Soal 100;
+Soal;S61;Cairan infus glukosa 5 persen berisi 50 g glukosa (180,16 g mol⁻¹) per liter. Hitung tekanan osmotiknya pada 37 °C dan bandingkan dengan dar;DIPINDAH;Soal 87;
+Soal;S62;Larutan 2,0 g L⁻¹ suatu polimer mempunyai tekanan osmotik 250 Pa pada 25 °C. Hitung massa molarnya.;DIPINDAH;Soal 99;
+Pembahasan;uap;;DIPERBAIKI;Pembahasan Soal 23;
+Pembahasan;beku;;DIPERBAIKI;Pembahasan Soal 103;
+Pembahasan;glikol;;DIPERBAIKI;Pembahasan Soal 78;

@@ -1,0 +1,43 @@
+1.2 N2 mol 0.09999999999999999
+O2 mol 0.0875
+campuran mol 0.1875
+massa balik g 5.6
+persen N2 mol 53.333333333333336
+persen N2 massa 50.0
+kuis O2 g 3.2
+1.3 volume molar L/mol 23.999999999999996
+L, mol 4.8 0.2
+1.3 volume molar L/mol 23.999999999999996
+L, mol 2.4 0.1
+1.3 volume molar L/mol 23.999999999999996
+L, mol 1.2 0.05
+jumlah labu 5.0
+1.4 suhu K 370.6000450112528
+suhu Celsius 97.45004501125283
+p balik kPa 36.169999999999995
+galat persen 0.027002702092526754
+kuis persen 3.4112229234180456
+tripel Celsius 0.010000000000047748
+1.5 bar 3
+kertas Pa 0.9810000000000001
+atm bar 1.01325
+selisih persen 1.3249999999999984
+torr Pa 133.32236842105263
+air m 10.32874617737003
+raksa m 0.7594666306889728
+cek kolom Pa 101396.16
+selisih persen 0.07022945965950989
+kolom hipotetis kPa 98
+galat uap persen 2.0
+1.6 mmHg 880
+kPa 117.323712
+1.7 suhu K 5
+puncak °C 25 40
+1.8 batas bar 2.9699999999999998
+batas alat kedua bar 3.0100000000000002
+1.8 batas bar 3.0300000000000002
+batas alat kedua bar 3.03
+Gambar 1.3 [(0.98, 2.02, 3), (1.0, 2.0, 3), (1.02, 1.98, 3)]
+gradien -1.0
+jarak kuis bar 0.019999999999999796
+tekanan ukur nol bar 0.0

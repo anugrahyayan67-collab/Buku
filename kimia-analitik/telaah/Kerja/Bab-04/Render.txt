@@ -1,0 +1,12 @@
+findfont: Font family ['cursive'] not found. Falling back to DejaVu Sans.
+findfont: Generic family 'cursive' not found because none of the following families were found: Apple Chancery, Textile, Zapf Chancery, Sand, Script MT, Felipa, Comic Neue, Comic Sans MS, cursive
+ok energi-bebas
+ok ion-senama
+ok bertingkat
+ok ph-netral
+ok asam-encer
+ok asam-lemah
+ok kompleks-cu
+ok tangga
+ok aktivitas
+ok efek-garam

@@ -1,0 +1,54 @@
+10.1
+dG beku -20                                    -440.05
+timah 0 C                                      -96.344
+air -15 C lalu inti: bagian beku               0.18794
+monoklin->rombik 25 C: dH -400, Ttrs 368,65    -76.495
+10.2
+0,0200 bar                                     -1147.2
+RH 50%                                         -1718.2
+RH 80%                                         -553.13
+es-air -1 C 1 & 200 bar                        22 -10.517
+Vm cair 18,07: mu naik 100 bar                 180.7 faktor tekanan uap 1.0756
+10.3
+raksa bar/K                                    189.05
+es -2 C bar                                    270.29 256.77
+didih 1,050 bar: lewat dp/dT 3,62              101.02 101.02
+gletser                                        89.958 0.66812
+grafit-intan                                   17.684 36.256
+benzena 1,0 K; 50 bar                          34.383 1.4542
+dHfus dari 40 bar/K                            6
+presto dp/dT di 120 C pakai CC kPa/K           6.1376
+10.4
+etanol                                         9.5698
+etanol 50 kPa                                  60.418
+raksa Pa                                       0.35672
+iodin                                          0.28956
+eter H                                         27.87
+Everest                                        71.301
+air 50 C garis                                 12.159
+es kering -90                                  0.36853
+es -30                                         38.141
+toluena Trouton                                5.3728 H 33,2 5.1078 dHvap 38,0 3.3162
+dCp: a, u, v, p; tetap                         56220 -4.5585 1.1254 3.2714 3.7489
+dHv 25                                         43.788
+dua titik 25-100                               42.738
+90 C kPa; km (12%/km)                          70.628 2.8232
+70 C kPa                                       31.024
+jam presto: T utk 1,5 bar                      111.51
+10.5
+Mars 1000                                      6.9514
+es -10 lurus, IAPWS                            1346.4 1100
+-60 C CO2 padat bar                            4.1008
+CO2 20 bar                                     253.73 K
+sublim 100 Pa                                  -20.353
+10.6
+N2 Tc                                          126.15
+CO2 nisbah                                     1.5723 NIST vap 15,4 1.585
+rho rata2 350 C                                344.16
+tabung 1 L 322 g air 25 C: vol cair mL         322.97
+tabung 1 L 700 g pd 300 C: fraksi vol cair     0.98178
+10.7
+5C3                                            10
+10.8
+R ln 2                                         5.7628
+dS 0,40 kJ; dS air didih                       1.085 108.96

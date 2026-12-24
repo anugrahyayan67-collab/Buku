@@ -1,0 +1,15 @@
+bab01 soal: 58
+Bab 1: 7/7 subbab, 10471 kata (lama 2138), 8 contoh, 5 gambar, 58 soal
+LOLOS
+bab02 soal: 45
+Bab 2: 7/7 subbab, 9621 kata (lama 2016), 10 contoh, 5 gambar, 45 soal
+LOLOS
+bab04 soal: 81
+Bab 4: 9/9 subbab, 12081 kata (lama 5948), 14 contoh, 7 gambar, 81 soal
+LOLOS
+bab10 soal: 87
+Bab 10: 8/8 subbab, 16250 kata (lama 8388), 25 contoh, 12 gambar, 87 soal
+LOLOS
+bab11 soal: 93
+Bab 11: 9/9 subbab, 15267 kata (lama 7855), 27 contoh, 14 gambar, 93 soal
+LOLOS

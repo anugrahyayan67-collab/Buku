@@ -12,4 +12,6 @@ _bab.md
 
 # PDF hasil akhir yang sengaja disimpan
 !pdf/*.pdf
+!kimia-fisika-1/**/*.pdf
+!kimia-fisika-1/**/*.docx
 kirim/

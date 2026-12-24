@@ -1,0 +1,119 @@
+> Semua soal berikut merupakan latihan untuk buku ini. Gunakan $R=8{,}314$ J mol⁻¹ K⁻¹, 1 L bar = 100 J, 1 atm = 101 325 Pa, $g=9{,}80$ m s⁻² dan $c_s$ air cair 4,184 J g⁻¹ K⁻¹. Gunakan model gas ideal dengan jumlah dan komposisi tetap kecuali pada reaksi atau bila disebut lain. Pada soal reaksi, hitung kerja volume untuk sistem tertutup dengan piston pada tekanan tetap, abaikan perubahan volume zat padat dan cair kecuali bila diminta. Pada soal pencampuran, abaikan kehilangan energi dan kapasitas kalor wadah kecuali bila disebutkan. Tanda [P] menunjukkan pembahasan terpilih.
+
+## Subbab 5.1 · Energi dalam
+
+Pilah besaran berikut menurut ketergantungannya pada lintasan. Gunakan $H=U+pV$ sebagai definisi entalpi. Besarannya adalah $H$, kerja, energi dalam, kalor, tekanan dan massa. ||| $H$, $U$, tekanan dan massa ditentukan oleh keadaan. Kerja dan kalor memerlukan riwayat proses.
+Apa yang keliru ketika seseorang menulis $\Delta q=q_2-q_1$ untuk kalor yang berpindah selama pemanasan? ||| Dua keadaan tidak memiliki nilai kalor masing-masing. Gunakan $q$ untuk perpindahan selama proses.
+Sebutkan tiga besaran keadaan yang dapat ditentukan dari massa, volume, dan suhu gas ideal yang diketahui jenisnya, serta dua perpindahan yang belum dapat ditentukan. ||| Misalnya jumlah mol, massa jenis dan tekanan. Kalor dan kerja masih memerlukan informasi proses.
+Dua pendaki menempuh lintasan berbeda dari pos yang sama ke puncak yang sama. Kaitkan beda ketinggian dan panjang perjalanan dengan $U$, $q$, dan $w$. Sebutkan satu batas analogi ini. ||| Beda tinggi menyerupai $\Delta U$. Panjang jalan bergantung pada lintasan seperti kalor dan kerja, tetapi panjang tidak bertanda negatif.
+@acuan [P] Tabel A memberi energi awal −80 J dan akhir 50 J. Tabel B menggunakan acuan 200 J lebih tinggi, sehingga semua nilai energi turun 200 J. Uji akibatnya jika pengamat memakai hanya nilai akhir dari B dan nilai awal dari A. ||| Keduanya memberi +130 J bila konsisten. Pencampuran tabel memberi −70 J.
+@rak [P] Sebuah wadah dan isi bermassa total 2,00 kg dinaikkan 1,50 m. Suhu, fase, komposisi dan keadaan internal lainnya tetap. Kedua ujung diam. Tentukan perubahan energi total dan energi dalam. ||| Energi total naik 29,4 J dan $\Delta U=0$.
+Hitung energi translasi 0,500 mol gas ideal pada 400 K dan bandingkan dengan 1,00 mol pada 200 K. ||| Keduanya 2,49 kJ. Energi rata-rata per partikel sampel pertama dua kali lipat.
+Dua sampel gas nyata mempunyai suhu dan jumlah mol sama, tetapi volumenya berbeda. Apakah kesamaan energi dalam sudah terbukti? ||| Belum. Sumbangan energi antarmolekul dapat bergantung pada jarak dan volume.
+
+## Subbab 5.2 · Gaya dan tekanan luar
+
+Gas mengembang dari 2,00 ke 5,00 L melawan 1,00 atm. Berapa energi yang diterima lingkungan dan berapa kerja pada gas? ||| Lingkungan menerima 304 J dan $w=-304$ J.
+Gas mengisi ruang hampa 4,0 L tanpa menggerakkan beban. Berapa kerja volume dan informasi apa yang masih diperlukan untuk menentukan kalor? ||| Kerja nol. Perlu data isolasi atau neraca energi yang lengkap.
+Gas mengembang dari 3,00 ke 8,00 L melawan tekanan luar tetap 1,50 bar. Berapa kerja pada gas? Bandingkan dengan hasil bila 1,50 bar ternyata tekanan tambahan di atas atmosfer 1,00 bar. ||| Mula-mula −750 J. Dengan atmosfer ditambahkan, −1 250 J.
+Reaksi dalam larutan tanpa pembentukan gas menambah volume 0,20 mL pada 1,0 bar. Hitung besar kerja dan bandingkan dengan tambahan 0,20 L. ||| Besarnya 0,020 J dan 20 J. Perbedaannya seribu kali.
+@luas [P] Piston seluas 20,0 cm² naik 3,00 cm. Massa total piston dan beban 4,00 kg, tekanan atmosfer 1,00 bar. Berapa tekanan luar dan berapa energi yang sampai ke atmosfer saja? ||| Tekanan luar 1,196 bar. Atmosfer menerima 6,00 J dari total 7,18 J.
+Piston tanpa gesekan mendorong beban total 80 N sejauh 0,12 m. Selama cuplikan ini energi kinetik piston berkurang 1,60 J. Berapa energi yang diterima dari gas? ||| Gas menyerahkan 8,00 J. Sisanya berasal dari gerak piston.
+@kunci [P] Tekanan gas di bawah piston terkunci bertambah dari 1,00 ke 4,00 bar. Luas piston 15,0 cm² dan tekanan luar total di luar pengunci tetap 1,00 bar. Tentukan gaya pengunci di akhir dan kerja volume gas. ||| Gaya pengunci 450 N ke bawah. Kerja volume nol.
+Jika massa beban dibuat dua kali lipat dan luas piston juga dua kali lipat, apa yang terjadi pada tekanan tambahan dari beban saja dan pada kerja mengangkat beban untuk pertambahan volume sama? ||| Tekanan tambahan dan besar kerja tetap. Jarak terangkat menjadi separuh.
+
+## Subbab 5.3 · Tanda dan batas sistem
+
+Cakram dan bantalan rem dipilih bersama sebagai sistem yang menerima kerja dari poros berputar. Jika keduanya menghangat sambil melepas energi ke udara dingin, tentukan tanda kerja dan kalor. ||| Kerja poros positif, kalor ke udara bertanda negatif untuk sistem.
+Gas melakukan kerja 200 J dan menerima kalor 500 J. Tuliskan $Q$, $W$ dengan kerja keluar positif, lalu $q$, $w$, dan $\Delta U$ menurut konvensi buku ini. ||| $Q=q=+500$ J, $W=+200$ J, $w=-200$ J dan $\Delta U=+300$ J.
+Sebanyak 10,0 g CaCO₃ bermassa molar 100,09 g mol⁻¹ terurai sempurna menjadi CaO padat dan CO₂ pada 800 °C. Hitung $w$ pada 1 atm. ||| Gas yang terbentuk memberi $w=-891$ J.
+@okt [P] Satu mol oktana cair, C₈H₁₈, dibakar sempurna dengan O₂ pada 25 °C. Produk berupa CO₂(g) dan H₂O(l). Hitung kerja volume dan terangkan tandanya. ||| Jumlah gas berkurang 4,5 mol. Kerja pada sistem +11,2 kJ.
+Satu mol air cair dielektrolisis menjadi H₂ dan O₂ pada 25 °C dan 1 atm. Hitung kerja volume. Mengapa nilai ini belum memberi kerja total? ||| Kerja volume −3,72 kJ. Ada kerja listrik masuk yang nilainya belum diberikan.
+Sebanyak 6,50 g seng bereaksi habis dengan asam berlebih pada 25 °C. Gunakan 65,38 g mol⁻¹. Berapa kerja bila hanya 90,0% hidrogen masuk ke fase gas? Bandingkan dengan hasil bila semuanya berupa gas. ||| Berturut-turut sekitar −222 J dan −246 J.
+@uap [P] Satu mol air menguap pada 373,15 K dan 1 atm. Dengan uap ideal, hitung kerja jika volume cair 18,8 cm³ ikut dihitung dan jika diabaikan. ||| Berturut-turut −3 100,46 dan −3 102,37 J. Selisih sekitar 1,91 J.
+Gas melepas 60 J ke air pendingin sambil menerima kerja 45 J dari luar. Gunakan sistem gas dan air bersama-sama dengan batas luar adiabatik. Berapa kalor dan kerja yang melintasi batas luar? ||| $q=0$ dan $w=+45$ J. Perpindahan 60 J terjadi di dalam sistem.
+Seorang pengamat menulis $W=-80$ J untuk kerja oleh gas dan $Q=-25$ J. Apa yang dialami gas jika hanya ada kerja volume pada tekanan luar positif? ||| Gas dimampatkan dan melepas kalor. Kerja masuk +80 J sehingga $\Delta U=+55$ J.
+Dua telapak tangan yang digerakkan dari luar saling bergesekan. Dengan keduanya sebagai sistem, klasifikasikan energi yang diberikan oleh penggerak dan energi yang kemudian berpindah ke benda dingin. ||| Penggerak memasok kerja. Perpindahan ke benda yang lebih dingin karena selisih suhu merupakan kalor keluar.
+
+## Subbab 5.4 · Luas dan integral
+
+Satu mol gas ideal memuai secara isotermal reversibel pada 300 K dari 5,00 L ke 15,0 L. Hitung $w$. ||| Kerja pada gas −2,74 kJ.
+Gas pada soal sebelumnya memuai dalam satu tahap melawan tekanan akhir. Suhu awal dan akhir 300 K. Hitung $w$ dan selisih besar kerja terhadap proses reversibel. ||| Kerja −1,66 kJ. Energi yang diserahkan sekitar 1,08 kJ lebih kecil.
+@balik [P] Satu mol gas ideal mula-mula dan akhirnya bersuhu 298 K. Bandingkan kerja pemampatan dari 20,0 ke 10,0 L dalam satu tahap melawan tekanan akhir dan secara isotermal reversibel. ||| Satu tahap +2,48 kJ, reversibel +1,72 kJ.
+Apakah menunggu satu jam setelah melepas separuh beban membuat proses itu reversibel? ||| Tidak. Selisih gaya berhingga sudah terjadi ketika beban dilepas.
+@tahap [P] Satu mol gas ideal pada 298 K mengembang dari 10,0 ke 20,0 L dalam $N$ langkah sama lebar. Setiap beban dipilih menurut tekanan setimbang di akhir langkah pada 298 K. Hitung kerja untuk $N=1$, 2, 5, 10, 100 dan 1 000. ||| Hasil ke joule terdekat berturut-turut −1 239, −1 445, −1 600, −1 657, −1 711 dan −1 717 J.
+Hitung kerja memampatkan 1,00 mol gas ideal secara isotermal reversibel pada 300 K dari 1,00 menjadi 10,0 bar. ||| Kerja masuk +5,74 kJ.
+Gunakan gambar persegi panjang untuk menjelaskan mengapa pemampatan bertahap menuju kesetimbangan dengan satu bak suhu tetap mengurangi kerja masuk saat langkah diperhalus. ||| Beban akhir yang tinggi hanya dipakai pada bagian terakhir. Luas berlebih di atas isoterm menyusut.
+Pasir pada baki diambil dalam butir lebih kecil, tetapi jumlah butir yang dilepas sekaligus diatur sehingga massa yang diambil per langkah tetap. Apakah kerja berubah? ||| Tidak jika riwayat beban dan titik berhenti tetap sama.
+Tekanan luar meningkat lurus dari 1,2 menjadi 2,4 bar selama volume naik 2,00 L. Berapa kerja pada gas? ||| Tekanan rata-rata 1,8 bar memberi −360 J.
+Gas mengembang 3 L melawan 1 bar lalu dimampatkan ke volume semula oleh tekanan luar 2 bar. Jika langkah penggantian beban berlangsung pada volume tetap, berapa kerja bersih pada gas? ||| Kerja bersih +300 J.
+
+## Subbab 5.5 · Kalor dan kapasitas kalor
+
+Berapa kalor untuk memanaskan 500 g aluminium dari 20 ke 80 °C dengan kalor jenis 0,897 J g⁻¹ K⁻¹? ||| Diperlukan 26,9 kJ.
+Gunakan massa molar air 18,015 g mol⁻¹. Ubah kalor jenis air menjadi kapasitas kalor molar. ||| Sekitar 75,4 J mol⁻¹ K⁻¹.
+Jika 100 g air dan 100 g etanol masing-masing menerima 418,4 J, berapa kenaikan suhu keduanya? Pakai kalor jenis etanol 2,44 J g⁻¹ K⁻¹. ||| Air naik 1,00 K dan etanol 1,71 K.
+Pemanas memasok 5,00 kJ dan suhu perangkat naik 1,84 K. Reaksi dalam kapsul kemudian menaikkan suhu perangkat yang sama 2,31 K. Tentukan kalor campuran reaksi. ||| Campuran melepas kalor sehingga $q=-6{,}28$ kJ.
+Campurkan 200 g air pada 80 °C dengan 300 g air pada 20 °C. Berapa suhu setimbangnya? ||| Suhu akhir 44 °C.
+Pemanas 300 W menyalurkan 75% dayanya ke 250 g aluminium. Berapa waktu yang diperlukan agar suhunya naik dari 20 ke 80 °C? Gunakan kalor jenis 0,897 J g⁻¹ K⁻¹. ||| Energinya 13,46 kJ dan waktunya 59,8 s.
+@campur [P] Campurkan 100 g air 80 °C dengan 200 g air 20 °C. Wadah mula-mula 20 °C dan kapasitas kalornya 125,52 J K⁻¹. Bandingkan suhu akhir dengan hasil jika wadah diabaikan. ||| Dengan wadah 38,18 °C. Tanpa wadah 40,00 °C.
+@logam [P] Logam 50,0 g pada 100,0 °C dimasukkan ke dalam 100,0 g air 20,0 °C. Suhu akhir 24,3 °C. Berapa kalor jenis logam? Bagaimana arah kesalahan jika wadah ikut menghangat tetapi diabaikan? ||| Sekitar 0,475 J g⁻¹ K⁻¹. Mengabaikan wadah yang juga menerima kalor membuat taksiran terlalu rendah.
+Air cair memiliki kapasitas kalor molar 75,3 J mol⁻¹ K⁻¹. Gunakan massa molar 18,015 g mol⁻¹. Tentukan kalor jenis dan jelaskan manfaatnya untuk pendinginan. ||| Sekitar 4,18 J g⁻¹ K⁻¹. Setiap gram dapat menyerap cukup banyak energi untuk kenaikan suhu kecil.
+Suatu perangkat memiliki kapasitas kalor yang naik lurus dari 30 ke 42 J K⁻¹ selama pemanasan 50 K. Tentukan galat relatif jika hanya nilai akhir yang dipakai. ||| Taksiran 2 100 J melebihi nilai integral 1 800 J sebesar 16,7%.
+
+## Subbab 5.6 · Hukum pertama
+
+Sistem menerima kalor 250 J sambil melakukan kerja 400 J. Tentukan $\Delta U$. ||| Energi dalam turun 150 J.
+Gas dimampatkan secara adiabatik dengan kerja masuk 100 J. Tentukan $\Delta U$ dan arah perubahan suhu. ||| $\Delta U=+100$ J. Suhu gas ideal naik.
+Reaksi berlangsung di dalam sistem kaku terisolasi yang tetap diam. Apakah suhu harus tetap jika energi dalam total tetap? ||| Tidak. Komposisi berubah sehingga energi gerak dapat berubah walau $\Delta U=0$.
+Beban 5,0 kg turun 50 kali sejauh 1,5 m untuk mengaduk 500 g air terisolasi. Seluruh kerja tertahan di air. Berapa kenaikan suhunya? ||| Kenaikan suhu sekitar 1,76 K.
+@terjun [P] Air turun 50 m. Anggap semua penurunan energi potensial berubah menjadi energi dalam air setelah geraknya mereda. Hitung kenaikan suhu. ||| Kenaikan sekitar 0,117 K.
+Gas ideal dimampatkan dengan kerja 500 J sambil melepas kalor 180 J. Tentukan $\Delta U$ dan arah perubahan suhu. ||| Energi dalam naik 320 J sehingga suhu naik.
+@bat [P] Baterai dengan tegangan terminal 1,50 V mengalirkan arus 2,00 A selama 60,0 s dan melepas kalor 20 J. Hitung perubahan energi dalam baterai. ||| Baterai menyerahkan kerja 180 J sehingga $\Delta U=-200$ J.
+Sebuah mesin siklik diklaim menyerahkan kerja bersih 800 J per putaran sambil menerima kalor bersih hanya 600 J. Tidak ada masukan lain. Tentukan besarnya ketidaksesuaian. ||| Kekurangan 200 J per putaran. Keadaan mesin tidak dapat pulih seperti semula.
+Sistem menerima kalor 250 J dan melakukan kerja volume 120 J. Tentukan $\Delta U$ bila hanya ada dua perpindahan itu, lalu jika poros juga memasok 35 J. ||| Mula-mula +130 J. Dengan poros +165 J.
+Pada volume tetap, 0,50 mol gas dengan $C_{V,\mathrm m}=21$ J mol⁻¹ K⁻¹ naik 12 K tanpa kerja lain. Berapa tambahan kalor jika kenaikan sama dilakukan pada tekanan tetap? ||| Perlu tambahan $nR\Delta T=49{,}9$ J di luar 126 J semula.
+
+## Subbab 5.7 · Lintasan dan diferensial
+
+Dari $dU$, $\delta q$, $\delta w$, $dV$ dan $dT$, pilih diferensial eksak. ||| $dU$, $dV$ dan $dT$ eksak.
+Bentuk $2xy\,dx+x^2\,dy$ diubah menjadi $2xy\,dx+(x^2+3y^2)\,dy$. Apakah masih eksak? Rekonstruksi fungsinya. ||| Ya. Fungsi yang sesuai $F=x^2y+y^3$ ditambah tetapan.
+Hitung integral $y\,dx-x\,dy$ dari $(0,0)$ ke $(1,1)$ lewat kanan lalu atas dan lewat atas lalu kanan. Apakah eksak? ||| Urutan pertama memberi −1, urutan kedua +1. Bentuk ini tak eksak.
+@jalan [P] Satu mol gas ideal monoatomik dibawa dari 2,00 bar dan 10,0 L ke 1,00 bar dan 30,0 L. Bandingkan $\Delta U$, $w$ dan $q$ untuk lintasan reversibel dengan tekanan tetap dahulu dan dengan volume tetap dahulu. ||| Keduanya memberi +1 500 J untuk $\Delta U$. Pasangan $(w,q)$ adalah (−4 000, +5 500) J dan (−2 000, +3 500) J.
+@eksakq [P] Untuk satu mol gas ideal dengan $C_V$ tetap, uji keeksakan $\delta q_\mathrm{rev}=C_V\,dT+(nRT/V)\,dV$ dan $\delta q_\mathrm{rev}/T$. Cari fungsi yang sesuai untuk bentuk eksak. Gunakan $n=1$ mol. ||| Bentuk pertama tidak eksak. Yang kedua memberi $C_V\ln(T/T_0)+nR\ln(V/V_0)$ ditambah tetapan.
+Ulangi uji turunan silang pada kalor reversibel gas ideal jika $C_V$ hanya bergantung pada $T$. Apakah mengubah nilai $C_V$ saja dapat membuat kalor itu eksak? ||| Tidak. Turunan silang tetap nol dan $nR/V$.
+Tunjukkan mengapa $dU=C_V(T)\,dT$ eksak untuk gas ideal dengan komposisi tetap. ||| Koefisien $dV$ nol dan koefisien $dT$ bebas dari volume. Kedua turunan silang nol.
+Pada Gambar 5.11, urutkan kerja oleh gas dari kecil ke besar. Lalu hitung kerja bersih pada gas jika A diikuti kebalikan C. ||| Urutannya B, C, A. Kerja bersih pada gas −500 J.
+
+## Subbab 5.8 · Suhu dan beban selama pemuaian
+
+Satu mol gas ideal memuai secara isotermal reversibel pada 298 K dari 1,00 bar ke 0,100 bar. Hitung $w$, $q$ dan $\Delta U$. ||| Berturut-turut −5,705 kJ, +5,705 kJ dan nol.
+Mengapa kesimpulan $\Delta U=0$ untuk proses isotermal gas ideal dapat gagal jika selama proses berlangsung reaksi? ||| Komposisi berubah dan energi dalam juga bergantung pada identitas serta jumlah spesies.
+Tiga mol gas ideal dimampatkan secara isotermal reversibel pada 350 K dari 50,0 L ke 10,0 L. Hitung $w$ dan $q$. ||| Kerja +14,05 kJ dan kalor −14,05 kJ.
+Hitung kerja pemuaian satu mol pada 298 K dari 10,0 ke 1,00 bar melawan tekanan luar tetap 1,00 bar. Bandingkan kerjanya dengan proses isotermal reversibel pada suhu yang sama. Suhu akhir 298 K. ||| Satu langkah −2,23 kJ dibandingkan dengan −5,705 kJ untuk proses reversibel.
+Sebanyak 0,500 mol N₂ mengembang secara isotermal reversibel pada 298 K dari 1,00 bar ke 0,200 bar. Hitung $q$. ||| Gas menyerap 1,994 kJ.
+Untuk keadaan ujung yang sama pada soal sebelumnya, pasang tekanan luar tetap 0,200 bar. Hitung $w$ dan $q$. ||| Kerja −991 J dan kalor +991 J.
+Pada pemuaian isotermal gas ideal, apakah hubungan $q=-w$ masih berlaku jika ada kerja listrik? Jelaskan kerja mana yang dimaksud. ||| Ya untuk kerja total, termasuk kerja listrik dan volume.
+Helium pada 300 K dimampatkan secara adiabatik reversibel sampai setengah volumenya. Pakai $\gamma=5/3$. Hitung suhu akhirnya. ||| Suhu akhir 476 K.
+Nitrogen dengan $\gamma=1{,}40$ pada 300 K dan 1,00 bar dimampatkan secara adiabatik reversibel sampai 10,0 bar. Hitung suhu akhirnya. ||| Suhu akhir 579 K.
+Berapa tekanan akhir helium pada pemampatan hingga setengah volume jika tekanan awal 1,00 bar? Gunakan kondisi adiabatik reversibel dan $\gamma=5/3$. ||| Tekanan akhir 3,17 bar.
+Berapa kerja untuk memampatkan 2,00 mol nitrogen secara adiabatik reversibel dari 300 K dan 1,00 bar ke 10,0 bar jika $\gamma=1{,}40$? ||| Diperlukan kerja +11,61 kJ.
+Udara kering dengan $\gamma=1{,}40$ naik dari 1,00 ke 0,80 bar secara adiabatik reversibel. Jika suhu awal 298 K, hitung penurunan suhu. Kapan model ini perlu diubah untuk udara lembap? ||| Turun 18,4 K. Model perlu diubah terutama bila mulai terjadi pengembunan.
+@adb [P] Turunkan bentuk $pV^\gamma$ tetap dan $Tp^{(1-\gamma)/\gamma}$ tetap dari $TV^{\gamma-1}$ tetap untuk gas ideal dengan jumlah mol dan $\gamma$ tetap. ||| Ganti $T$ dengan $pV/(nR)$ untuk bentuk pertama. Untuk bentuk kedua ganti $V$ dengan $nRT/p$.
+@adbtak [P] Satu mol argon ideal pada 300 K dan 10,0 bar mengembang adiabatik melawan 1,00 bar hingga setimbang. Periksa hasil Contoh 5.24 dengan mencari volume akhir dahulu dari $U=\tfrac32pV$ ditambah tetapan. ||| Volume akhir 15,96 L, suhu 192 K dan kerja −1,35 kJ. Lintasan reversibel memberi 119 K dan −2,25 kJ.
+Udara dengan $\gamma=1{,}40$ pada 300 K dimampatkan secara adiabatik reversibel hingga setengah volume lalu didinginkan pada volume tetap sampai 300 K. Hitung suhu tertinggi dan rasio tekanan terhadap tekanan awal pada kedua tahap. ||| Suhu tertinggi 396 K. Rasio tekanan 2,64 kemudian 2,00.
+Argon pada 1,00 bar dan 300 K dimampatkan secara adiabatik reversibel hingga 10,0 bar. Gunakan $\gamma=5/3$. Tentukan suhu akhir dan kerja per mol. ||| Diperoleh 754 K dan +5,66 kJ mol⁻¹.
+Gas diatomik ideal dengan $\gamma=1{,}40$ pada 400 K mengembang secara adiabatik reversibel hingga dua kali volumenya. Berapa suhu akhir? ||| Suhu akhirnya 303 K.
+@dua [P] Satu mol gas diatomik ideal dengan $\gamma=1{,}40$ pada 300 K dan 10,0 bar mengembang hingga 1,00 bar. Bandingkan suhu akhir dan kerja untuk pemuaian adiabatik reversibel dan adiabatik satu tahap melawan 1,00 bar. ||| Reversibel menghasilkan 155 K dan −3,01 kJ. Satu tahap menghasilkan 223 K dan −1,60 kJ.
+
+## Subbab 5.9 · Ekuipartisi dan batasnya
+
+Ramalkan $C_{V,\mathrm m}$ untuk neon dan HCl tanpa getaran dengan rotasi klasik bila ada. ||| Neon 12,47 dan HCl 20,79 J mol⁻¹ K⁻¹.
+Hitung jumlah energi translasi dan rotasi satu mol N₂ pada 298 K dalam batas klasik. ||| Jumlahnya 6,194 kJ.
+@met [P] Gunakan Tabel 5.1 untuk menghitung galat relatif model tanpa getaran untuk metana. Berapa tambahan kapasitas kalor yang belum dijelaskan? ||| Galat sekitar −8,89%. Selisih sekitar 2,43 J mol⁻¹ K⁻¹.
+@br2 [P] Gunakan bilangan gelombang latihan Br₂ sebesar 323 cm⁻¹ pada 298,15 K. Hitung $C_{V,\mathrm m}$ gas ideal dengan satu mode harmonik dan rotasi klasik. Uji kepekaannya dengan 325,32 cm⁻¹. ||| Berturut-turut 27,60 dan 27,58 J mol⁻¹ K⁻¹.
+Mengapa kapasitas kalor gas H₂ encer dapat mendekati $3R/2$ pada suhu sangat rendah? Sebutkan satu keterangan tambahan untuk membandingkannya dengan pengukuran. ||| Sumbangan rotasi dapat mengecil. Perhatikan komposisi orto dan para serta kesetimbangannya.
+Hitung $C_{V,\mathrm m}$ untuk CH₄ tanpa getaran dan CO₂ dengan seluruh mode getaran mencapai batas klasik. ||| CH₄ memberi 24,94 dan CO₂ memberi 54,04 J mol⁻¹ K⁻¹.
+Hitung $\gamma$ untuk gas monoatomik, molekul tak linear tanpa getaran dan CO₂ dengan seluruh getaran pada batas klasik. ||| Berturut-turut 1,667, 1,333 dan 1,154.
+Pada 298 K, pisahkan energi translasi dan rotasi satu mol N₂. Jika hanya energi translasi yang dihitung, berapa persen dari jumlah kedua energi itu yang terlewat? ||| Translasi 3,716 kJ, rotasi 2,478 kJ. Bagian yang terlewat 40%.
+Pada suhu sama, mengapa kontribusi getaran Cl₂ dapat jauh lebih besar daripada H₂ yang memiliki frekuensi getaran lebih tinggi? ||| Frekuensi lebih rendah memberi $x$ lebih kecil sehingga populasi tingkat getaran lebih peka terhadap suhu.

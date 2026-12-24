@@ -1,0 +1,7 @@
+KIMIA FISIKA 1   /   ASTRA 11   /   SALINAN RINGAN
+
+Semua isi dan aturan untuk melanjutkan buku ini tersedia di ZIP. Mulai dari 00-MULAI.txt. Panduan semua buku tetap terpisah untuk jilid lain.
+
+PDF arsip 15 bab pada kemasan 06 yang diterima dipadatkan lagi tanpa mengubah isi halaman. Pemeriksaan membandingkan jumlah dan isi 457 halaman, teks, daftar isi, jumlah tautan tiap halaman serta data gambar setelah dekompresi. Berkas sumber gambar dalam bahan/babNN/fig dan arsip/buku-lama/Lokasi-PNG.csv tetap tersedia. PDF arsip bukan versi bacaan draf baru.
+
+DASAR.json tetap mengacu ke Astra 06 untuk perbandingan antar akun. Perubahan yang dilaporkan alat/oper.py mencakup revisi naskah dan kemasan, termasuk PDF lama. Simpan ZIP ini sebagai titik perbandingan 11. Hindari mengganti arsip dengan versi PDF besar. Periksa ukuran ZIP berikutnya terhadap batas pengiriman 25 MB.
